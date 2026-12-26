@@ -1,0 +1,106 @@
+{
+  "title": "⭐⭐⭐ Boss : Le maître des cas",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On va de A à B sur le quadrillage en suivant les lignes, d'un carreau à la fois, uniquement vers la droite ou vers le haut. Combien de chemins évitent le point M ?\n<svg viewBox=\"0 0 330 230\"><title>Quadrillage de 6 carreaux de large sur 4 de haut ; A en bas à gauche, B en haut à droite, M à 3 carreaux à droite et 1 au-dessus de A</title><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"24\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"84\" y1=\"200\" x2=\"84\" y2=\"24\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"128\" y1=\"200\" x2=\"128\" y2=\"24\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"172\" y1=\"200\" x2=\"172\" y2=\"24\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"216\" y1=\"200\" x2=\"216\" y2=\"24\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"260\" y1=\"200\" x2=\"260\" y2=\"24\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"304\" y1=\"200\" x2=\"304\" y2=\"24\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"200\" x2=\"304\" y2=\"200\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"156\" x2=\"304\" y2=\"156\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"112\" x2=\"304\" y2=\"112\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"68\" x2=\"304\" y2=\"68\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"24\" x2=\"304\" y2=\"24\" stroke=\"#94a3b8\" stroke-width=\"1.4\"/><circle cx=\"40\" cy=\"200\" r=\"5\" fill=\"#0f172a\"/><text x=\"28\" y=\"216\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><circle cx=\"304\" cy=\"24\" r=\"5\" fill=\"#0f172a\"/><text x=\"317\" y=\"17\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><circle cx=\"172\" cy=\"156\" r=\"5\" fill=\"#b45309\"/><text x=\"183\" y=\"148\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text></svg>",
+      "answerKey": {
+        "value": 130
+      },
+      "explanation": "Un chemin de A à B est un mot de 10 pas avec 6 pas à droite et 4 vers le haut : C₁₀⁴ = 210. Par M : C₄¹ de A à M, puis C₆³ de M à B, soit 4 × 20 = 80. Évitent M : 210 − 80 = 130.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Combien d'anagrammes du mot ORANGE (avec ou sans sens) gardent les trois voyelles O, A, E côte à côte, dans un ordre quelconque ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "30",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "c",
+          "text": "144"
+        },
+        {
+          "id": "d",
+          "text": "576"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On traite le bloc des voyelles comme une seule lettre : avec R, N, G, cela fait 4! = 24 rangements. Dans le bloc, les voyelles se rangent de 3! = 6 façons. Total : 24 × 6 = 144.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On écrit des nombres de 4 chiffres, tous distincts, pris parmi 0, 1, 2, 3, 4, 5, 6. Un nombre de 4 chiffres ne commence pas par 0. Combien de ces nombres sont divisibles par 5 ?",
+      "answerKey": {
+        "value": 220
+      },
+      "explanation": "Le dernier chiffre est 0 ou 5. S'il vaut 0 : A₆³ = 120 nombres. S'il vaut 5 : 5 choix pour le premier chiffre (ni 0 ni 5), puis 5 et 4 choix, soit 100. Total : 220.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une urne contient 7 boules rouges et 4 boules vertes, toutes numérotées différemment. On en tire 3 simultanément. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "39 tirages donnent trois boules de la même couleur"
+        },
+        {
+          "id": "b",
+          "text": "126 tirages mêlent les deux couleurs"
+        },
+        {
+          "id": "c",
+          "text": "46 tirages contiennent au moins deux vertes"
+        },
+        {
+          "id": "d",
+          "text": "180 tirages contiennent au moins une verte"
+        },
+        {
+          "id": "e",
+          "text": "210 tirages ne contiennent aucune verte"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Il y a C₁₁³ = 165 tirages. Même couleur : 35 + 4 = 39, donc 126 mêlent les couleurs. Au moins deux vertes : C₄² × 7 + C₄³ = 46. Au moins une verte : 165 − 35 = 130. Aucune verte : C₇³ = 35.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trouve l'entier n ≥ 3 tel que Cₙ³ = 5n.",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Cₙ³ = n(n − 1)(n − 2)/6. Comme n n'est pas nul, on simplifie : (n − 1)(n − 2) = 30 = 6 × 5. Le produit croît avec n à partir de 3, donc n = 7 est la seule solution.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour x non nul, on développe (x² + 2/x)⁶. Quelle est la valeur du terme qui ne dépend pas de x ?",
+      "answerKey": {
+        "value": 240
+      },
+      "explanation": "Le terme général est C₆ᵏ × (x²)⁶⁻ᵏ × (2/x)ᵏ. La puissance de x vaut 12 − 3k ; elle est nulle pour k = 4. Le terme vaut C₆⁴ × 2⁴ = 15 × 16 = 240.",
+      "difficulty": 3
+    }
+  ]
+}

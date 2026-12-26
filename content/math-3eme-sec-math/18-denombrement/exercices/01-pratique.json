@@ -1,0 +1,195 @@
+{
+  "title": "⭐ Pratique : Compter sans oublier",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "On répartit 6 lettres toutes différentes dans 3 boîtes numérotées. Une boîte peut recevoir plusieurs lettres ou rester vide. Combien de répartitions différentes existe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "216"
+        },
+        {
+          "id": "b",
+          "text": "729"
+        },
+        {
+          "id": "c",
+          "text": "18",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "d",
+          "text": "120",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque lettre choisit sa boîte : 3 possibilités pour chacune des 6 lettres, soit 3⁶ = 729.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un entier n ≥ 1, à quoi est égal le quotient (n + 1)!/(n − 1)! ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(n + 1)/(n − 1)",
+          "misconceptionTag": "math.prob.factorielle-mal-simplifiee"
+        },
+        {
+          "id": "b",
+          "text": "n(n − 1)"
+        },
+        {
+          "id": "c",
+          "text": "n(n + 1)"
+        },
+        {
+          "id": "d",
+          "text": "(n + 1)(n − 1)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(n + 1)! = (n + 1) × n × (n − 1)!. Après simplification par (n − 1)!, il reste n(n + 1).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Parmi les entiers de 1 à 100, combien sont des multiples de 4 sans être des multiples de 10 ?",
+      "answerKey": {
+        "value": 20
+      },
+      "explanation": "Il y a 25 multiples de 4. Ceux qui sont aussi multiples de 10 sont les multiples de 20 : il y en a 5. Il reste 25 − 5 = 20.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un drapeau a trois bandes verticales. On dispose de 6 couleurs. Deux bandes voisines doivent être de couleurs différentes ; les deux bandes extrêmes peuvent avoir la même. Combien de drapeaux peut-on former ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "216",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "120",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "16",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "d",
+          "text": "150"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Bande de gauche : 6 choix. Bande du milieu : 5 choix. Bande de droite : 5 choix, car seule la couleur du milieu est interdite. Au total 6 × 5 × 5 = 150.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Un ensemble E a 5 éléments. Associe à chaque objet à compter son nombre.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Les parties de E"
+        },
+        {
+          "id": "l2",
+          "text": "Les parties de E à 2 éléments"
+        },
+        {
+          "id": "l3",
+          "text": "Les couples d'éléments distincts de E"
+        },
+        {
+          "id": "l4",
+          "text": "Les couples d'éléments de E, répétition permise"
+        },
+        {
+          "id": "l5",
+          "text": "Les permutations des éléments de E"
+        },
+        {
+          "id": "r1",
+          "text": "10"
+        },
+        {
+          "id": "r2",
+          "text": "20"
+        },
+        {
+          "id": "r3",
+          "text": "25"
+        },
+        {
+          "id": "r4",
+          "text": "32"
+        },
+        {
+          "id": "r5",
+          "text": "120"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r3"
+          ],
+          [
+            "l5",
+            "r5"
+          ]
+        ]
+      },
+      "explanation": "Parties : 2⁵ = 32. Parties à 2 éléments : C₅² = 10. Couples d'éléments distincts : A₅² = 20. Couples avec répétition : 5² = 25. Permutations : 5! = 120.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On place 12 points distincts sur un cercle. Combien de segments ont pour extrémités deux de ces points ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "132",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "66"
+        },
+        {
+          "id": "c",
+          "text": "144"
+        },
+        {
+          "id": "d",
+          "text": "23",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un segment est une partie à 2 points : [AB] et [BA] sont le même segment. Il y en a C₁₂² = (12 × 11)/2 = 66.",
+      "difficulty": 1
+    }
+  ]
+}

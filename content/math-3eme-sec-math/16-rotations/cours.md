@@ -49,7 +49,7 @@ Dans un repère orthonormé direct, si la rotation a pour centre Ω et pour angl
 
 Pourquoi ? Pour M ≠ Ω, posons ρ = ΩM et α une mesure de (i⃗, ΩM⃗) : X = ρ cos α et Y = ρ sin α. Le point M′ est à la même distance ρ de Ω, avec l'angle α + θ. Donc X′ = ρ cos(α + θ) = ρ cos α cos θ − ρ sin α sin θ = X cos θ − Y sin θ. De même, Y′ = ρ sin(α + θ) = X sin θ + Y cos θ. Pour M = Ω, tout est nul.
 
-Pour θ = π/2, elles donnent X′ = −Y et Y′ = X. Pour θ = −π/2, elles donnent X′ = Y et Y′ = −X.
+Pour θ = π/2, ces formules donnent X′ = −Y et Y′ = X. Pour θ = −π/2, elles donnent X′ = Y et Y′ = −X.
 
 ::: retenir
 Une rotation, c'est un centre et un angle orienté : distance au centre conservée, angle (OM⃗, OM⃗′) égal à θ.

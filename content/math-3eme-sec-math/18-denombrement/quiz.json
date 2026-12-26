@@ -1,0 +1,153 @@
+{
+  "title": "Test de compréhension ⭐ : Dénombrement",
+  "questions": [
+    {
+      "prompt": "Un club compte 50 membres. 28 font du tennis, 19 font de la natation et 8 pratiquent les deux sports. Combien de membres ne pratiquent aucun de ces deux sports ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3",
+          "misconceptionTag": "math.prob.reunion-intersection-non-retranchee"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "39"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au moins un des deux sports : 28 + 19 − 8 = 39 membres. Aucun des deux : c'est le complémentaire, 50 − 39 = 11.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un menu se compose d'une entrée, d'un plat et d'un dessert, choisis parmi 4 entrées, 6 plats et 3 desserts. Combien de menus différents peut-on composer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "b",
+          "text": "27",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "c",
+          "text": "72"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les trois choix se succèdent et sont indépendants : on multiplie, 4 × 6 × 3 = 72.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule le nombre 12!/(10! × 3!).",
+      "answerKey": {
+        "value": 22
+      },
+      "explanation": "12! = 12 × 11 × 10!, donc 12!/10! = 132. Comme 3! = 6, on obtient 132/6 = 22.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une classe compte 11 volontaires, dont Sami. Dans laquelle de ces situations le nombre de possibilités est-il C₁₁³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Choisir 3 volontaires qui auront tous la même tâche"
+        },
+        {
+          "id": "b",
+          "text": "Choisir un chef, un adjoint et un trésorier distincts",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Choisir qui passe en premier, en deuxième, en troisième",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Choisir pour chacun de 3 jours un volontaire, même répété",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "C₁₁³ compte les parties à 3 éléments : l'ordre ne compte pas et personne n'est répété. Des rôles ou des rangs différents demandent A₁₁³ ; avec répétition possible sur 3 jours, on a 11³.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Sans calculer les grands produits, coche toutes les égalités exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁₀² = C₁₀⁸"
+        },
+        {
+          "id": "b",
+          "text": "C₁₀³ = C₉² + C₉³"
+        },
+        {
+          "id": "c",
+          "text": "C₁₀⁰ = 0"
+        },
+        {
+          "id": "d",
+          "text": "A₁₀² = 2! × C₁₀²"
+        },
+        {
+          "id": "e",
+          "text": "C₁₀¹⁰ = 10"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Choisir 2 éléments revient à écarter les 8 autres. La relation de Pascal donne C₁₀³ = C₉² + C₉³. Chaque paire se range de 2! façons. En revanche C₁₀⁰ = 1 et C₁₀¹⁰ = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le coefficient de x³ dans le développement de (x + 3)⁵ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10",
+          "misconceptionTag": "math.prob.binome-puissance-du-terme-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "30",
+          "misconceptionTag": "math.prob.binome-puissance-du-terme-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "90"
+        },
+        {
+          "id": "d",
+          "text": "270"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le terme en x³ est C₅² × x³ × 3². Son coefficient est 10 × 9 = 90.",
+      "difficulty": 2
+    }
+  ]
+}

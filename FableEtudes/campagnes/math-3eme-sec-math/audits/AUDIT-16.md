@@ -124,3 +124,24 @@ extérieurs (boss Q6), BN = AM et BE = AB (défi Q3). Aucune ne donne la clé.
 ## Fidélité
 
 Tous les encadrés du manuel sont couverts. Rien de ⛔ : pas de centres différents, pas de notation R⁻¹, pas d'écriture complexe.
+
+## Contre-vérification (2026-12-26)
+
+**Verdict : CONFORME.** B1, M1 à M5 et m1 à m10 sont corrigés dans les fichiers. Il ne reste ni BLOCKER ni MAJOR.
+
+- **B1** : réponse juste, (ID⃗, IA⃗) ≡ π/2. Sens de chaque rotation chiffrée du cours, des `::: verifie`, des explications et des 8 figures refait
+  par script (angles et distances relus dans les SVG) : tout concorde. Résumé et légendes relus : aucun sens faux.
+- **M1** : preuve juste et complète (cas M = Ω traité). Elle s'appuie sur les coordonnées polaires et sur cos(a + b), sin(a + b), écrits au
+  chapitre 15, et sur la relation de Chasles du 14.
+- **M2 à M5** : clés recalculées : centre de gravité de ABC ; −π/2 ; 0,6 ; 13. Énoncés, explications et étiquettes justes ; ces questions
+  n'ont pas d'indice. Pas de doublon avec 13 à 15, la 2ᵉ (09) ni le Bac 11 et 12. Voisine la plus proche de la pratique Q1 : Bac 12,
+  `12-devoir` Q6 (angle d'un quart de tour, mais en affixes et de centre A) : acceptée.
+- **π/5** : plus aucune trace dans le cours ni le résumé ; l'exemple des deux symétries est cohérent (π/8, puis π/4).
+- **Commandes** : `content:check`, `content:figures:check`, `content:qa:strict` et `content:tranche` sortent en 0, sans alerte sur le 16.
+  Clé strictement la plus longue : 0 sur la tranche.
+
+Deux MINOR corrigés pendant la contre-vérification :
+
+- `cours.md` : « Pour θ = π/2, elles donnent » suivait désormais la preuve, sans antécédent ; écrit « ces formules donnent ».
+- `quiz.json` Q4 : ma correction m7 plaçait `vecteur-oppose-sans-pi` sur −2π/5, alors que cette erreur mène à 2π/5. Les distracteurs sont
+  maintenant 2π/5 (étiqueté), 7π/5 et −2π/5 (sans étiquette). Clé −3π/5 inchangée, et elle n'est plus la seule option négative.
