@@ -151,3 +151,23 @@ de la qualité. »
 Quiz Q1, Q2, Q5 ; pratique Q3, Q4, Q6 ; boss Q2, Q6 ; révision Q1, Q4, Q5, Q6 ; défi Q1, Q3, Q6. Après corrections, relancer
 `extraire.py 19-produit --mesure`, `content:check` et `figures:check`. Les clés chiffrées et les longueurs des options proposées ont été vérifiées par
 script.
+
+## Revérification
+
+2026-12-26, même auditeur, sur le chapitre corrigé. **Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, 3 MINOR de rédaction (R1 à R3).
+
+- **Clés** : les 30 questions relues sans clés, puis comparées ; 30/30. Chiffrées, refaites par script : quiz Q3 = 4 ; pratique Q1 = 6 − 2 = 4 ;
+  pratique Q5 = 3 ; boss Q1 = 6 (solution unique) ; défi Q1 = 13 ; défi Q2 = 2.
+- **11 MAJOR et 11 MINOR** : tous appliqués ; explications et étiquettes accordées aux nouvelles clés.
+- **Écarts de l'auteur** : pratique Q1 (« menthe », clé 4) et quiz Q1 (options a et d échangées), acceptés.
+- **« Palmoria »** : à garder. Le nom rappelle une marque de savon, mais il désigne ici un jus et une recherche simple n'a trouvé aucune marque de ce nom.
+- **Seconde lecture** : aucune ne change une clé. Trois mots restent à lever (R1 à R3).
+- **Mesures** : clé la plus longue 0/17, la plus courte 5/17 ; positions a 5, b 4, c 4, d 4. `content:check` passe ; `qa:strict` : seulement « not declared » ;
+  `figures:check` : rien.
+- **Figures 2 et 3** rendues et regardées : « Profondeur : 3 » et « l'eau parfumée » sont lisibles, rien ne se touche.
+
+Retouches (MINOR), clés inchangées :
+
+- **R1. `02-boss` Q3, b** : « ligne » désigne déjà une famille de la gamme. Mettre « Une forme élégante qui attire les regards ».
+- **R2. `04-defi` Q5, d** : « Ce chauffeur » dépend de l'option b. Mettre « Un chauffeur de taxi achète une autre voiture pour ses enfants ».
+- **R3. `03-revision` Q3, c** : « ce mot » peut désigner l'un ou l'autre nom. Mettre « La B, car « Savéline » décrit le contenu du flacon ».

@@ -1,0 +1,172 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : La gamme à réorganiser",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La gamme d'un fabricant de peintures compte 19 références en 4 lignes. La ligne « murs » en a 5 et la ligne « bois » 5. La ligne « métal » a le double des variantes de la ligne « façades ». Quelle est la profondeur de la ligne « métal » ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "variantes"
+      },
+      "explanation": "Métal et façades réunis : 19 − (5 + 5) = 9. Métal vaut deux parts et façades une : 9 ÷ 3 = 3 pour façades, donc 6 pour métal. Vérifie : 5 + 5 + 6 + 3 = 19. Partager 9 en deux moitiés oublierait que les lignes sont inégales.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Voici la gamme d'une confiturerie de Testour avant et après sa décision.\nAvant :\n• confitures : figue, abricot, coing ;\n• sirops : grenade, amande ;\n• compotes : pomme, poire.\nAprès :\n• confitures : figue, abricot, coing, fraise ;\n• sirops : grenade, amande ;\n• compotes : pomme, poire ;\n• miels : thym, romarin.\nCoche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La gamme s'est élargie d'une ligne"
+        },
+        {
+          "id": "b",
+          "text": "La profondeur des sirops a augmenté"
+        },
+        {
+          "id": "c",
+          "text": "La largeur est passée de 7 à 10"
+        },
+        {
+          "id": "d",
+          "text": "La ligne des confitures s'est approfondie"
+        },
+        {
+          "id": "e",
+          "text": "La largeur est passée de 3 à 5"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "La ligne des miels s'ajoute : la largeur passe de 3 à 4. La fraise porte les confitures de 3 à 4 variantes. Les sirops restent à 2. Les nombres 7 et 10 comptent les références, pas les lignes.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Voici cinq phrases de la fiche d'une gourde. Coche celles qui décrivent une caractéristique physique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Paroi en inox d'un millimètre d'épaisseur"
+        },
+        {
+          "id": "b",
+          "text": "Une forme élégante qui attire les regards"
+        },
+        {
+          "id": "c",
+          "text": "Présentée dans un tube en carton"
+        },
+        {
+          "id": "d",
+          "text": "Rend potable l'eau d'une source"
+        },
+        {
+          "id": "e",
+          "text": "La gourde de ceux qui aiment l'aventure"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La paroi décrit l'objet et le tube est son conditionnement : c'est physique. Rendre l'eau potable est une fonction. L'élégance et l'idée d'aventure sont psychologiques.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Situation d'une épicerie de Tozeur :\n• un thé y était pesé par le vendeur, qui le conseillait ;\n• l'épicerie passe en libre-service ;\n• le thé est posé dans des sachets blancs sans inscription ;\n• sa recette et son prix ne changent pas, et ses ventes chutent.\nQuelle action répond le mieux au problème constaté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Créer un conditionnement repérable qui présente le thé"
+        },
+        {
+          "id": "b",
+          "text": "Utiliser des cartons beaucoup plus épais pour le transporter",
+          "misconceptionTag": "gestion.produit.conditionnement-emballage-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Ajouter deux parfums à la ligne des thés vendus"
+        },
+        {
+          "id": "d",
+          "text": "Baisser le prix du thé posé dans les sachets blancs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En libre-service, plus personne ne présente le thé : son conditionnement doit le faire repérer et donner une bonne image. Le carton protège seulement pendant le transport. Le prix n'a pas changé : il n'explique pas la chute.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un magasin de machines à laver reçoit 100 visiteurs. 60 repartent sans acheter : personne ne les a aidés à choisir un modèle. Les 40 acheteurs sont contents de tous les services reçus. Pour vendre plus, le gérant veut allonger la garantie. Quelle critique est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La garantie agit après la vente ; la perte se produit avant"
+        },
+        {
+          "id": "b",
+          "text": "La garantie agit pendant la vente ; la perte se produit après",
+          "misconceptionTag": "gestion.produit.service-mal-situe"
+        },
+        {
+          "id": "c",
+          "text": "La garantie agit avant la vente ; la perte se produit pendant",
+          "misconceptionTag": "gestion.produit.service-mal-situe"
+        },
+        {
+          "id": "d",
+          "text": "La garantie et la perte se situent toutes deux après la vente",
+          "misconceptionTag": "gestion.produit.service-mal-situe"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les visiteurs partent faute de conseil, un service avant la vente. La garantie est un service après la vente. Il vaut mieux renforcer le conseil.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un glacier de Hammamet avait quatre lignes : cornets 6 variantes, pots 4, bâtonnets 5 et bûches 2. Il retire 3 variantes de cornets, en ajoute 3 de pots, en retire 1 de bâtonnets et en ajoute 3 de bûches. Classe les lignes après ces changements, de la moins profonde à la plus profonde.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les cornets"
+        },
+        {
+          "id": "b",
+          "text": "Les pots"
+        },
+        {
+          "id": "c",
+          "text": "Les bâtonnets"
+        },
+        {
+          "id": "d",
+          "text": "Les bûches"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "c",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "Cornets : 6 − 3 = 3. Pots : 4 + 3 = 7. Bâtonnets : 5 − 1 = 4. Bûches : 2 + 3 = 5. Donc cornets, bâtonnets, bûches, pots.",
+      "difficulty": 3
+    }
+  ]
+}
