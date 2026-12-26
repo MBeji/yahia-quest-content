@@ -154,6 +154,12 @@ raw markup to the student, and inline `$…$` shows its dollar signs literally. 
   only about comma-separated **notation** inside brackets.)
 - Worked computations in explanations chain standard notation with `→` and end with the
   verification check: `2x = 8 → x = 4. تحقّق: 2(4) + 5 = 13 ✓`.
+- **Arrow between two Arabic words: `←`, never `→`.** An arrow is drawn exactly as written, in a
+  line that reads right to left: `عشب → أرنب` shows the rabbit pointing back at the grass, while
+  the lesson says the arrow goes to the eater. Write `عشب ← أرنب ← ثعلب`, `كيف؟ ← مسرعًا`. Only an
+  arrow **inside a formula** (digits or Latin letters next to it: `21 → 16,4`) keeps `→`, because
+  the renderer isolates it left to right. 257 corrected on 2026-12-26, some of which made a
+  food-chain question unanswerable. `content:qa` refuses it.
 
 ## Self-check before running QA
 
