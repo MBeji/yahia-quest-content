@@ -120,3 +120,7 @@ Chapitres 05 à 07 (audits du 2026-12-26), 31 MAJOR dont une vingtaine de rejeux
 20. **Tout terme employé dans une question est défini dans le cours**, même si le manuel l'emploie sans le définir (définition donnée comme
     usuelle, jamais attribuée au manuel). Chaque élément de « À retenir » est coché un par un dans le tableau-plan.
 21. **Applique l'erreur attendue aux données** : si elle redonne la bonne réponse (même arrondi, seuil non franchi), change les données.
+22. **Espace des milliers partout dans le texte lu par l'élève** (« 3 000 D », jamais « 3000 D »). L'avertissement `qa:strict`
+    « canonical value not echoed » qui en résulte est un faux positif : ne le contourne pas (ni « 3 000 D, soit 3000 D »).
+23. **`multi` : bonnes réponses dispersées** (jamais toutes en tête ; le moteur ne mélange pas les options), une au plus par chapitre dans
+    l'ordre a, b, c. **Tableau, figure et texte d'un même exemple portent les mêmes nombres** : relis-les ensemble.

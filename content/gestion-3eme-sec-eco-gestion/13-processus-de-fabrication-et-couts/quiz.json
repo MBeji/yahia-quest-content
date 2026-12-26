@@ -103,13 +103,29 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "La fabrique de bougies Amel paie chaque mois 900 D de loyer et 150 D d'assurance. La cire coûte 1,200 D par bougie et la mèche 0,100 D par bougie. En août, l'atelier ferme et ne fabrique aucune bougie. Quel est son coût de production du mois, en D ?",
-      "answerKey": {
-        "value": 1050,
-        "unit": "D"
-      },
-      "explanation": "Aucune bougie : la cire et la mèche ne coûtent rien. Les coûts fixes restent : 900 + 150 = 1 050 D.",
+      "prompt": "La fabrique de bougies Amel paie chaque mois 900 D de loyer et 150 D d'assurance. La cire coûte 1,200 D par bougie et la mèche 0,100 D par bougie. En août, l'atelier ferme et ne fabrique aucune bougie. Quel est son coût de production du mois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 D",
+          "misconceptionTag": "gestion.production.cout-fixe-variable-confondus"
+        },
+        {
+          "id": "b",
+          "text": "1 051,300 D"
+        },
+        {
+          "id": "c",
+          "text": "900 D",
+          "misconceptionTag": "gestion.production.cout-fixe-variable-confondus"
+        },
+        {
+          "id": "d",
+          "text": "1 050 D"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Aucune bougie : la cire et la mèche ne coûtent rien. Les coûts fixes, loyer et assurance, restent : 900 + 150 = 1 050 D.",
       "difficulty": 2
     },
     {

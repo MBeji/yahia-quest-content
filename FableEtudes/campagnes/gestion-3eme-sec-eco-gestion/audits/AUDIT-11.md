@@ -104,6 +104,6 @@ et « un vendeur moins cher »), et avancer une date ne baisse aucun coût. Rien
 - **Fidélité** : « À retenir » et Synthèse couverts, sauf MINOR 5 ; ni Gantt, ni PERT, ni contrat de phase, ni calcul de coût de revient ; aucune coquille
   du manuel recopiée ; rien n'est attribué au manuel à tort.
 - **Forme** : clé la plus longue 1/12 (8 %), la plus courte 1/12 ; positions a 3, b 2, c 3, d 4.
-- **Gates** : dans la sortie filtrée sur ce chapitre (40 premières lignes de `content:check`, `content:qa:strict` et `content:figures:check`), seulement
+- **Gates** : `content:check`, `content:qa:strict` et `content:figures:check`, sorties filtrées sur ce chapitre : seulement
   les « not declared » attendus avant la fusion de `etiquettes/11.json`. `content:tranche` vert.
 - Les remplacements M3, M5 et M6 ont été vérifiés par script.

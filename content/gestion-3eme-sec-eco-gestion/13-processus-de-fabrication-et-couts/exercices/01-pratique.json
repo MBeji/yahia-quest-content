@@ -42,14 +42,31 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "La poterie Zaïdi prévoit 200 jarres en mars. Par jarre : argile 1,200 D, émail 0,300 D, emballage 0,500 D. Pour le mois : loyer 750 D, publicité 100 D. Quel est le coût total de ces 200 jarres, en D ?",
-      "answerKey": {
-        "value": 1250,
-        "unit": "D"
-      },
+      "prompt": "La poterie Zaïdi prévoit 200 jarres en mars. Par jarre : argile 1,200 D, émail 0,300 D, emballage 0,500 D. Pour le mois : loyer 750 D, publicité 100 D. Quel est le coût total de ces 200 jarres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 250 D"
+        },
+        {
+          "id": "b",
+          "text": "170 400 D",
+          "misconceptionTag": "gestion.production.cout-total-mal-compose"
+        },
+        {
+          "id": "c",
+          "text": "400 D",
+          "misconceptionTag": "gestion.production.cout-total-mal-compose"
+        },
+        {
+          "id": "d",
+          "text": "852 D",
+          "misconceptionTag": "gestion.production.cout-total-mal-compose"
+        }
+      ],
+      "correctOption": "a",
       "explanation": "Coût variable unitaire : 1,200 + 0,300 + 0,500 = 2 D. Coûts fixes : 750 + 100 = 850 D. Total : 850 + 2 × 200 = 1 250 D.",
-      "difficulty": 2
+      "difficulty": 1
     },
     {
       "type": "matching",
