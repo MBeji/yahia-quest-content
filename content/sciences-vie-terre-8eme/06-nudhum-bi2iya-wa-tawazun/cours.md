@@ -40,9 +40,9 @@
 
 ## 🔗 من السلسلة إلى الشبكة الغذائية
 
-**السلسلة الغذائية** ترتيب لعدّة حلقات يربط بينها سهم (→) معناه الثابت **«يُؤكل من طرف»**، وتبدأ دائمًا بمنتِج:
+**السلسلة الغذائية** ترتيب لعدّة حلقات يربط بينها سهم (←) معناه الثابت **«يُؤكل من طرف»**، وتبدأ دائمًا بمنتِج:
 
-$$ زيتون → عثّة → عصفور → بومة $$
+$$ زيتون ← عثّة ← عصفور ← بومة $$
 
 نقرؤها: الزيتون (منتِج) يُؤكل من طرف العثّة (مستهلك أوّل)، والعثّة تُؤكل من طرف العصفور (مستهلك ثانٍ)، والعصفور يُؤكل من طرف البومة (مستهلك ثالث).
 
@@ -73,7 +73,7 @@ $$ زيتون → عثّة → عصفور → بومة $$
 <g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="150" y="218" text-anchor="middle" fill="#0f6e56" font-size="12.5">زيتون</text><text x="56" y="136" text-anchor="middle" fill="#d97706" font-size="12.5">عثّة</text><text x="150" y="136" text-anchor="middle" fill="#d97706" font-size="12.5">دودة</text><text x="250" y="136" text-anchor="middle" fill="#d97706" font-size="12.5">فأر</text><text x="104" y="50" text-anchor="middle" fill="#2563eb" font-size="12.5">عصفور</text><text x="228" y="50" text-anchor="middle" fill="#7c3aed" font-size="12.5">بومة</text></g>
 <line x1="20" y1="244" x2="44" y2="244" stroke="#0f6e56" stroke-width="2.2"/>
 <polygon points="44,244 36,248 36,240" fill="#0f6e56"/>
-<g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="50" y="248" text-anchor="start" fill="#0f172a" font-size="11">السهم = «يُؤكل من طرف»</text></g>
+<g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="50" y="248" text-anchor="start" fill="#0f172a" font-size="11">السهم: يُؤكل من طرف</text></g>
 </svg>
 
 > 🔮 الشبكة الغذائية أمتن من السلسلة الواحدة: إن قلّت فريسة، وجد المفترس بديلًا في سلسلة أخرى، فيصمد النظام. لكنّ لهذا التشابك حدودًا.

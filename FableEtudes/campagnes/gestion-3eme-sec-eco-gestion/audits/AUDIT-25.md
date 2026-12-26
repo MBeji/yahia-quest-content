@@ -217,3 +217,42 @@ neuves peuvent aussi l'expliquer. »
 ## Après correction
 
 Clés des 17 QCM : a 6, b 5, c 3, d 3. Types inchangés : 17 QCM, 4 `numeric`, 8 `multi`, 1 `matching`. Relancer `extraire.py --mesure` après la pose.
+
+## Contre-audit
+
+2026-12-26, second auditeur en contexte vierge. 30 questions résolues sans les clés, avant la lecture de ce rapport : **30 clés sur 30 retrouvées**, calculs par script
+(cumuls, écarts, rythme de croisière, tableau du centre d'appels). Les 16 MAJOR et les 9 MINOR ci-dessus sont traités dans le chapitre.
+
+**Verdict : NON LIVRABLE en l'état, pour une seule question. 0 BLOCKER, 1 MAJOR, 2 MINOR.** Il devient LIVRABLE dès que C1 est posée et que les gates passent.
+
+### MAJOR
+
+**C1. `01-pratique` Q2 : le doute de l'auteur est fondé.** « Inter-entreprises » se traduit seul par « d'autres banques » : on répond sans le cours. La question retourne aussi le
+piège du cours, et le défi Q5 teste déjà intra / inter, mieux (il faut trouver la cause d'un échec). À l'inverse, la formation à distance n'est testée nulle part.
+Remplacer (`multi`, d1, clés **b, e**, aucune étiquette) :
+
+Énoncé : « Cinq salariés se forment. Coche ceux qui suivent une formation à distance. »
+
+- a Un soudeur de Tozeur passe deux mois d'études dans un institut de Marseille
+- b Une comptable reçoit ses leçons par la poste et renvoie ses devoirs
+- c Une caissière va le soir à l'institut voisin, où le cours passe sur écran
+- d Un agent écoute, dans une salle de sa société, un formateur venu de loin
+- e Un chauffeur écoute, à ses pauses, des leçons enregistrées envoyées par un institut
+
+Explication : « Une formation à distance se suit sans se rendre sur place : par courrier ou avec des leçons enregistrées, par exemple. Le soudeur et la caissière vont à l'institut, et l'agent a son formateur devant lui. Ni un lieu lointain ni un écran ne suffisent. »
+
+(Erreurs visées : « à distance » pris pour « loin », a et d ; pris pour « sur écran », c. Le `::: verifie` du cours ne montre que le module par Internet chez soi.)
+
+### MINOR
+
+- **c1. `01-pratique` Q5** : l'option d dit elle-même que rien ne change (« qui se conduit comme l'ancienne »). Option d : « Il remplace ses quatre presses usées par des neuves du même modèle » (clé **d** inchangée ; longueurs 60, 69, 74, 66).
+  Première phrase de l'explication : « Des machines neuves du même modèle se conduisent comme les anciennes : il n'y a rien de nouveau à apprendre. » Le reste est inchangé.
+- **c2. `resume.md`** : trois éléments testés manquent. Sous « L'entreprise et les salariés », ajouter : « Objectifs économiques : production, qualité, délais, coûts. Objectifs sociaux : satisfaction, motivation, situation des personnes. Les heures de formation mesurent l'effort, pas le résultat. »
+  Sous « Formation continue », remplacer « formation à distance » par « formation à distance (sans se rendre sur place) ».
+
+### Points contrôlés
+
+- **Textes réécrits par l'auteur** : quiz Q1 (M1), quiz Q6 (M5), pratique Q3 (M7), défi Q5 (M15) et défi Q6 (M16), à garder ; une seule réponse à chaque fois. Dans le défi Q6, l'ancien métier gardé rend bien b vérifiable. Pratique Q5 (M9) : voir c1.
+- **Autres questions (28)** : une seule réponse défendable, notion enseignée, ni rejeu, ni doublon avec les chapitres 23, 24, 26 ou le chapitre 18 du Bac.
+- **Cumuls** : 6 questions, au plafond, mais six inconnues différentes. **Figures** : les 2 rendues et regardées, justes et lisibles.
+- Répartition après C1 : 16 QCM, 9 `multi`, 4 `numeric`, 1 `matching` ; clés des QCM a 4, b 4, c 4, d 4. Le texte de C1 n'a pas été relu par un tiers.
