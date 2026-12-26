@@ -10,7 +10,7 @@
 >
 > ⚠️ **Erreurs imprimées** : marquées `[sic]`, récapitulées dans « Écarts constatés » à la fin de chaque chapitre ; ne jamais les reprendre.
 >
-> **Audit R-7 (2026-12-25)** : sondage dirigé contre le PDF (100 % des encadrés, du plan, des écarts et des compléments ; au moins 15 % des autres pages) ; rapports dans `FableEtudes/campagnes/maths-3eme-sec-info/audits/`.
+> **Audit R-7 (2026-12-26)** : relecture intégrale des 349 pages de chapitres sur image, par trois relecteurs à contexte vierge ; 0 correction de fond, 2 de forme ; rapports dans `FableEtudes/campagnes/maths-3eme-sec-info/audits/`.
 
 ## 1. Cadre
 
@@ -2035,6 +2035,7 @@ limite », donne une construction mathématique satisfaisante du calcul différe
 - **p.123, Act. 3 1)** : f(1) et f(−1) sont intervertis. Les inégalités imprimées sont vraies mais n'aident pas ; pour conclure il faut
   f(x) − f(−1) ≤ 0 si x < 0 (maximum local −2 en −1) et f(x) − f(1) ≥ 0 si x > 0 (minimum local 2 en 1).
 - **p.123, Act. 4 3)** : inégalités strictes fausses en x = 1/3 (a.) et en x = 1 (b.) ; lire ≤ et ≥. « ]1/3 , +∞] » [sic, +∞[].
+- **p.124, Remarque 1** : « f' s'annule sans changer de signe » donnée comme suffisante pour conclure à l'absence d'extremum local ; faux si f' est nulle sur tout un intervalle autour de x₀ (fonction constante). Ne pas en faire une règle générale (relevé par la R-7).
 - **p.124, Théorème 1** : énoncé sur « un intervalle I » quelconque ; faux si x₀ est une borne de I (x ↦ x sur [0, 1], maximum en 1,
   dérivée 1). Il faut I ouvert, comme dans le théorème 2.
 - **p.130, Ex. 4 2)** : points incompatibles avec la courbe de f' : l'aire négative sur [−3, −2] dépasse l'aire positive sur [−2, −1], donc
