@@ -2,30 +2,30 @@
   "title": "Compréhension ⭐ : Droites et plans de l'espace",
   "questions": [
     {
-      "prompt": "D a pour représentation paramétrique x = 5 ; y = 2 − 3α ; z = α, avec α ∈ ℝ. Quel couple (point de D, vecteur directeur) convient ?",
+      "prompt": "Une tringle a la direction de l'axe (O, j⃗) et traverse le point A(3, 1, −2). Laquelle de ces écritures la décrit ?",
       "options": [
         {
           "id": "a",
-          "text": "A(0, −3, 1) et u⃗(5, 2, 0)",
+          "text": "x = 3α ; y = 1 + α ; z = −2α",
           "misconceptionTag": "math.esp.point-et-directeur-echanges"
         },
         {
           "id": "b",
-          "text": "A(5, 2, 1) et u⃗(0, −3, 0)",
-          "misconceptionTag": "math.esp.point-et-directeur-echanges"
+          "text": "x = 3 + α ; y = 1 ; z = −2",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
         },
         {
           "id": "c",
-          "text": "A(5, 2, 0) et u⃗(0, −3, 1)"
+          "text": "x = 3 ; y = 1 + α ; z = −2"
         },
         {
           "id": "d",
-          "text": "A(0, 2, 0) et u⃗(5, −3, 1)",
-          "misconceptionTag": "math.esp.point-et-directeur-echanges"
+          "text": "x = 3 ; y = 1 ; z = −2 + α",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour α = 0 on lit A(5, 2, 0). Les coefficients de α sont 0 pour x, −3 pour y et 1 pour z : u⃗(0, −3, 1). La constante 5 n'est pas un coefficient de α.",
+      "explanation": "Le vecteur directeur est j⃗(0, 1, 0) : seule l'ordonnée dépend de α, et x = 3 ; y = 1 + α ; z = −2. L'écriture x = 3α ; y = 1 + α ; z = −2α est celle d'une droite passant par (0, 1, 0) et dirigée par (3, 1, −2).",
       "difficulty": 1
     },
     {
@@ -37,8 +37,7 @@
         },
         {
           "id": "b",
-          "text": "Une droite de l'espace",
-          "misconceptionTag": "math.esp.une-seule-equation-cartesienne"
+          "text": "Une droite de l'espace"
         },
         {
           "id": "c",
@@ -54,31 +53,6 @@
       "correctOption": "a",
       "explanation": "La première équation donne 2x + 2y = 2, la seconde 2x + 2y = 7 : aucun point ne vérifie les deux. Les deux plans sont strictement parallèles.",
       "difficulty": 1
-    },
-    {
-      "prompt": "u⃗(1, 0, 2) et v⃗(0, 3, 1). Quel est l'ensemble des points M tels que AM⃗ = α.u⃗ + α.v⃗, avec α ∈ ℝ ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Le plan P(A, u⃗, v⃗)",
-          "misconceptionTag": "math.esp.un-parametre-compte-pour-deux"
-        },
-        {
-          "id": "b",
-          "text": "La droite D(A, u⃗ + v⃗)"
-        },
-        {
-          "id": "c",
-          "text": "La droite D(A, u⃗)"
-        },
-        {
-          "id": "d",
-          "text": "Les droites D(A, u⃗) et D(A, v⃗)"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "AM⃗ = α.(u⃗ + v⃗) : un seul paramètre, donc une droite, dirigée par u⃗ + v⃗(1, 3, 3). Il faudrait deux paramètres indépendants pour parcourir le plan.",
-      "difficulty": 2
     },
     {
       "prompt": "En quel point le plan P : 3x − y + 2z − 6 = 0 coupe-t-il l'axe (O, j⃗) ?",
@@ -108,6 +82,57 @@
       "difficulty": 1
     },
     {
+      "prompt": "Quelle est la position relative des plans P : x − 2y + 4 = 0 et Q : x − 2z + 4 = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sécants suivant une droite"
+        },
+        {
+          "id": "b",
+          "text": "Confondus",
+          "misconceptionTag": "math.esp.axe-mal-identifie"
+        },
+        {
+          "id": "c",
+          "text": "Strictement parallèles"
+        },
+        {
+          "id": "d",
+          "text": "Sécants en un seul point",
+          "misconceptionTag": "math.esp.deux-plans-crus-secants-en-un-point"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les triplets (1, −2, 0) et (1, 0, −2) ne sont pas proportionnels : les plans sont sécants, et deux plans sécants ont toute une droite en commun.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "u⃗(1, 0, 2) et v⃗(0, 3, 1). Quel est l'ensemble des points M tels que AM⃗ = α.u⃗ + α.v⃗, avec α ∈ ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plan P(A, u⃗, v⃗)",
+          "misconceptionTag": "math.esp.un-parametre-compte-pour-deux"
+        },
+        {
+          "id": "b",
+          "text": "La droite D(A, u⃗ + v⃗)"
+        },
+        {
+          "id": "c",
+          "text": "La droite D(A, u⃗)"
+        },
+        {
+          "id": "d",
+          "text": "Les droites D(A, u⃗) et D(A, v⃗)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "AM⃗ = α.(u⃗ + v⃗) : un seul paramètre, donc une droite, dirigée par u⃗ + v⃗(1, 3, 3). Il faudrait deux paramètres indépendants pour parcourir le plan.",
+      "difficulty": 2
+    },
+    {
       "prompt": "Parmi ces plans, lequel admet k⃗(0, 0, 1) comme vecteur ?",
       "options": [
         {
@@ -133,33 +158,6 @@
       "correctOption": "c",
       "explanation": "k⃗(0, 0, 1) est un vecteur du plan quand le coefficient de z est nul : c'est le cas de x + y = 5. Pour z = 5, le test donne 1 ≠ 0.",
       "difficulty": 2
-    },
-    {
-      "prompt": "Quelle est la position relative des plans P : x − 2y + 4 = 0 et Q : x − 2z + 4 = 0 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Sécants suivant une droite"
-        },
-        {
-          "id": "b",
-          "text": "Confondus",
-          "misconceptionTag": "math.esp.plans-proportionnels-crus-confondus"
-        },
-        {
-          "id": "c",
-          "text": "Strictement parallèles",
-          "misconceptionTag": "math.esp.plans-proportionnels-crus-confondus"
-        },
-        {
-          "id": "d",
-          "text": "Sécants en un seul point",
-          "misconceptionTag": "math.esp.deux-plans-crus-secants-en-un-point"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Les triplets (1, −2, 0) et (1, 0, −2) ne sont pas proportionnels : les plans sont sécants, et deux plans sécants ont toute une droite en commun.",
-      "difficulty": 1
     }
   ]
 }

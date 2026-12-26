@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La pointe d'un traceur suit la droite D : x = 3 + 2α ; y = 1 − α ; z = 4α. Quelle est la cote du point de D d'abscisse 9 ? Saisir un nombre.",
+      "prompt": "Un câble tendu passe par A(1, 5, 8) et B(2, 3, 6), puis rejoint le sol, plan de cote 0. Quelle est l'abscisse du point d'arrivée au sol ? Saisir un nombre.",
       "answerKey": {
-        "value": 12
+        "value": 5
       },
-      "explanation": "3 + 2α = 9 donne α = 3, puis z = 4×3 = 12.",
+      "explanation": "AB⃗(1, −2, −2), donc (AB) : x = 1 + α ; y = 5 − 2α ; z = 8 − 2α. Au sol, z = 0 donne α = 4, puis x = 1 + 4 = 5.",
       "difficulty": 1
     },
     {
@@ -21,7 +21,7 @@
         {
           "id": "a",
           "text": "x = 3 + 4β ; y = −1 + 2β ; z = 4 + 2β",
-          "misconceptionTag": "math.alg.moins-devant-parenthese"
+          "misconceptionTag": "math.vec.produit-reel-signe-ignore"
         },
         {
           "id": "b",
@@ -35,7 +35,7 @@
         {
           "id": "d",
           "text": "x = 1 + 2β ; y = −β ; z = 3 − β",
-          "misconceptionTag": "math.esp.colinearite-testee-sur-deux-composantes"
+          "misconceptionTag": "math.vec.colinearite-un-seul-determinant"
         }
       ],
       "correctOption": "b",
@@ -52,7 +52,7 @@
         },
         {
           "id": "b",
-          "text": "(3, 4, 1)",
+          "text": "(2, 0, 3)",
           "misconceptionTag": "math.esp.une-seule-equation-cartesienne"
         },
         {
@@ -66,34 +66,34 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "(3, 1, 2) vérifie les deux : 3 + 1 − 2 − 2 = 0 et 6 − 1 + 2 − 7 = 0. Les autres ne vérifient pas les deux équations à la fois, même si leur somme ou l'une d'elles convient.",
+      "explanation": "(3, 1, 2) vérifie les deux : 3 + 1 − 2 − 2 = 0 et 6 − 1 + 2 − 7 = 0. Les autres points n'en vérifient qu'une : la première pour (1, 1, 0), la seconde pour (2, 0, 3) et (4, 2, 1).",
       "difficulty": 1
     },
     {
-      "prompt": "Dans l'espace, que représente l'ensemble des points M(x, y, z) tels que y = x ?",
+      "prompt": "Une rainure tracée dans le plan (O, i⃗, j⃗) suit la droite d'équation y = 2x de ce plan. Comment décrire cette droite dans l'espace ?",
       "options": [
         {
           "id": "a",
-          "text": "Un plan contenant l'axe (O, k⃗)"
+          "text": "y − 2x = 0",
+          "misconceptionTag": "math.esp.equation-a-deux-inconnues-prise-pour-une-droite"
         },
         {
           "id": "b",
-          "text": "Une droite du plan (O, i⃗, j⃗)",
+          "text": "y + 2x = 0",
           "misconceptionTag": "math.esp.equation-a-deux-inconnues-prise-pour-une-droite"
         },
         {
           "id": "c",
-          "text": "Un plan contenant l'axe (O, i⃗)",
-          "misconceptionTag": "math.esp.axe-mal-identifie"
+          "text": "y − 2x = 0 et z = 0"
         },
         {
           "id": "d",
-          "text": "Un plan contenant l'axe (O, j⃗)",
-          "misconceptionTag": "math.esp.axe-mal-identifie"
+          "text": "y + 2x = 0 et z = 0",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
         }
       ],
-      "correctOption": "a",
-      "explanation": "x − y = 0 est une équation de plan. La cote z est libre : le vecteur k⃗ est un vecteur de ce plan, qui passe par O.",
+      "correctOption": "c",
+      "explanation": "Dans l'espace, y − 2x = 0 est l'équation d'un plan. La rainure est aussi dans le plan (O, i⃗, j⃗), où z = 0 : il faut les deux équations, y − 2x = 0 et z = 0.",
       "difficulty": 1
     },
     {
@@ -106,30 +106,30 @@
       "difficulty": 1
     },
     {
-      "prompt": "La droite D passe par A(2, 1, 0) avec le vecteur directeur u⃗(1, −1, 2). À quel plan est-elle parallèle ?",
+      "prompt": "Le toit d'un hangar est le plan P : x + 2y − 2z − 1 = 0. Lequel de ces câbles lui est parallèle ?",
       "options": [
         {
           "id": "a",
-          "text": "x − y + 2z = 0",
-          "misconceptionTag": "math.esp.coefficients-pris-pour-vecteur-du-plan"
+          "text": "x = 4 + 2α ; y = 1 + α ; z = 1 + 2α"
         },
         {
           "id": "b",
-          "text": "2x + y − 5 = 0",
-          "misconceptionTag": "math.esp.parallelisme-teste-sur-un-point"
+          "text": "x = 1 + α ; y = 3 + 2α ; z = 2 − 2α",
+          "misconceptionTag": "math.esp.coefficients-pris-pour-vecteur-du-plan"
         },
         {
           "id": "c",
-          "text": "x + 3y + z = 0"
+          "text": "x = 2 + α ; y = 1 + α ; z = 2 + α",
+          "misconceptionTag": "math.esp.point-et-directeur-echanges"
         },
         {
           "id": "d",
-          "text": "x + y − z = 0",
-          "misconceptionTag": "math.esp.signe-perdu-dans-le-test"
+          "text": "x = 3 + α ; y = 1 + α ; z = 2 − α",
+          "misconceptionTag": "math.esp.parallelisme-teste-sur-un-point"
         }
       ],
-      "correctOption": "c",
-      "explanation": "On teste u⃗ : pour x + 3y + z = 0, on a 1 − 3 + 2 = 0. Le plan 2x + y − 5 = 0 passe par A, mais 2×1 − 1 = 1 ≠ 0.",
+      "correctOption": "a",
+      "explanation": "On teste les coefficients de α : pour (2, 1, 2), 2 + 2×1 − 2×2 = 0 : le câble qui passe par (4, 1, 1) est parallèle à P. Le câble x = 3 + α ; y = 1 + α ; z = 2 − α a un point dans P, (3, 1, 2), mais 1 + 2 + 2 = 5 ≠ 0 : il coupe P.",
       "difficulty": 1
     }
   ]

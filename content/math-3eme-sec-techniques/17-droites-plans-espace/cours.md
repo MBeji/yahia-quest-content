@@ -16,7 +16,7 @@ $$ x = x₀ + αa ;  y = y₀ + αb ;  z = z₀ + αc  (α ∈ ℝ) $$
 :::
 
 ::: figure La droite D passe par A et par B, avec AB⃗ = u⃗(3, −2, 4) ; le pavé montre les trois composantes du déplacement
-<svg viewBox="0 0 340 300"><title>La droite D passant par A, de vecteur directeur u égal au vecteur AB, avec le pavé des composantes</title><path d="M143.8 217.7 L93.0 268.5" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M143.8 217.7 L239.7 217.7" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M143.8 217.7 L143.8 26.0" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M143.8 26.0 L93.0 76.8" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M143.8 26.0 L239.7 26.0" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M239.7 217.7 L188.8 268.5" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M239.7 217.7 L239.7 26.0" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M239.7 26.0 L188.8 76.8" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M93.0 268.5 L188.8 268.5" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M93.0 268.5 L93.0 76.8" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M93.0 76.8 L188.8 76.8" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M188.8 268.5 L188.8 76.8" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M298.3 274.0 L41.7 27.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M239.7 217.7 L93.0 76.8" fill="none" stroke="#0f6e56" stroke-width="2.8" stroke-linecap="round"/><path d="M93.0 76.8 L102.3 80.6 L97.1 85.9 Z" fill="#0f6e56"/><circle cx="239.7" cy="217.7" r="4" fill="#0f172a"/><circle cx="93.0" cy="76.8" r="4" fill="#0f172a"/><text x="252.7" y="231.7" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="79.0" y="74.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="152.3" y="147.2" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u</text><path d="M146.3 133.2 H157.3 M154.3 130.2 L158.3 133.2 L154.3 136.2" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="55.7" y="31.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text></svg>
+<svg viewBox="0 0 340 300"><title>La droite D passant par A, de vecteur directeur u égal au vecteur AB, avec le pavé des composantes</title><path d="M143.8 217.7 L93.0 268.5" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M143.8 217.7 L239.7 217.7" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M143.8 217.7 L143.8 26.0" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M143.8 26.0 L93.0 76.8" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M143.8 26.0 L239.7 26.0" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M239.7 217.7 L188.8 268.5" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M239.7 217.7 L239.7 26.0" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M239.7 26.0 L188.8 76.8" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M93.0 268.5 L188.8 268.5" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M93.0 268.5 L93.0 76.8" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M93.0 76.8 L188.8 76.8" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M188.8 268.5 L188.8 76.8" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round"/><path d="M298.3 274.0 L41.7 27.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M239.7 217.7 L93.0 76.8" fill="none" stroke="#0f6e56" stroke-width="2.8" stroke-linecap="round"/><path d="M93.0 76.8 L102.3 80.6 L97.1 85.9 Z" fill="#0f6e56"/><circle cx="239.7" cy="217.7" r="4" fill="#0f172a"/><circle cx="93.0" cy="76.8" r="4" fill="#0f172a"/><text x="252.7" y="231.7" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="79.0" y="74.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="128.0" y="140.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u</text><path d="M122.0 126.0 H133.0 M130.0 123.0 L134.0 126.0 L130.0 129.0" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="55.7" y="31.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text></svg>
 :::
 
 Sur la figure, B est la position au bout d'une seconde : passer de A à B, c'est ajouter u⃗ une fois.
@@ -226,19 +226,29 @@ M est dans P(A, u⃗, v⃗) si et seulement si le déterminant de AM⃗, u⃗, v
 A(2, 0, 1), u⃗(1, 2, 0) et v⃗(0, 1, 3).
 
 1. AM⃗(x − 2, y, z − 1).
-2. Le déterminant de AM⃗, u⃗, v⃗ vaut (x − 2)(2×3 − 1×0) − y(1×3 − 0×0) + (z − 1)(1×1 − 0×2).
+2. On regroupe les six produits de la règle de Sarrus suivant x − 2, y et z − 1 ; le terme du milieu prend un signe moins. Le déterminant de AM⃗, u⃗, v⃗ vaut (x − 2)(2×3 − 1×0) − y(1×3 − 0×0) + (z − 1)(1×1 − 0×2).
 3. Cela donne 6(x − 2) − 3y + (z − 1), d'où P : 6x − 3y + z − 13 = 0.
 4. Contrôle avec B(3, 2, 1) : 18 − 6 + 1 − 13 = 0.
 5. Retour aux paramètres : z = 13 − 6x + 3y, donc x = α ; y = β ; z = 13 − 6α + 3β.
 
 :::
 
+::: exemple Le plan des deux conduites
+Les conduites D et D′ étudiées plus haut se coupent en I(4, −3, 5), avec u⃗(1, −2, 1) et v⃗(1, 1, −2).
+
+1. Le plan qui les contient passe par I et a pour vecteurs directeurs u⃗ et v⃗, non colinéaires.
+2. IM⃗(x − 4, y + 3, z − 5) : le déterminant de IM⃗, u⃗, v⃗ vaut 3(x − 4) + 3(y + 3) + 3(z − 5).
+3. On divise par 3 : x + y + z − 6 = 0.
+4. Contrôle avec (2, 1, 3), un point de D : 2 + 1 + 3 − 6 = 0.
+
+:::
+
 ::: piege
-**Erreur : lire x + 2y − 4 = 0 comme une droite.** Au collège puis dans le plan, c'était bien l'équation d'une droite. Dans l'espace, z n'apparaît pas, donc z est libre : (2, 1, 0) et (2, 1, 50) conviennent. C'est un plan.
+**Erreur : lire x + 2y − 4 = 0 comme une droite.** Dans le plan, c'était bien l'équation d'une droite. Dans l'espace, z n'apparaît pas, donc z est libre : (2, 1, 0) et (2, 1, 50) conviennent. C'est un plan.
 :::
 
 ::: methode
-Choisir un point et deux vecteurs non colinéaires : AB⃗ et AC⃗ pour trois points ; le vecteur directeur d'une droite que le plan contient, ou à laquelle il est parallèle. Écrire ensuite que le déterminant est nul.
+Choisir un point et deux vecteurs non colinéaires : AB⃗ et AC⃗ pour trois points ; le vecteur directeur d'une droite que le plan contient, ou à laquelle il est parallèle. Si le plan contient une droite et un point hors d'elle, le second vecteur va d'un point de la droite à ce point. Écrire ensuite que le déterminant est nul.
 Cas limites : z = 4 est le plan de cote 4 ; x = −1 est le plan d'abscisse −1.
 :::
 
@@ -303,6 +313,10 @@ Vecteur de P : ap + bq + cr = 0, sans le terme d.
 Un foret suit la droite D : x = 1 + α ; y = 2 − α ; z = 3 + 2α, devant une tôle plane.
 La perce-t-il, la longe-t-il, ou est-il posé dessus ?
 
+::: definition
+Une droite et un plan sont **sécants** s'ils ont un seul point commun. Sinon ils sont **parallèles** : la droite est **incluse** dans le plan, ou **strictement parallèle** au plan (aucun point commun).
+:::
+
 ::: figure La droite D traverse le plan P en un point I ; sa partie située sous le plan est en pointillés
 <svg viewBox="0 0 340 270"><title>La droite D traverse le plan P au point I ; la partie située sous le plan est en pointillés</title><path d="M76.0 109.7 L18.0 167.7 L264.0 167.7 L322.0 109.7 Z" fill="#0f6e56" fill-opacity="0.16" stroke="none"/><path d="M76.0 109.7 L18.0 167.7" fill="none" stroke="#0f6e56" stroke-width="1.4" stroke-linecap="round"/><path d="M18.0 167.7 L264.0 167.7" fill="none" stroke="#0f6e56" stroke-width="1.4" stroke-linecap="round"/><path d="M264.0 167.7 L322.0 109.7" fill="none" stroke="#0f6e56" stroke-width="1.4" stroke-linecap="round"/><path d="M322.0 109.7 L76.0 109.7" fill="none" stroke="#0f6e56" stroke-width="1.4" stroke-linecap="round"/><path d="M223.6 58.0 L170.0 138.7" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/><path d="M170.0 138.7 L150.8 167.6" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M150.8 167.6 L121.3 212.0" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/><circle cx="170.0" cy="138.7" r="5" fill="#b45309"/><text x="185.0" y="144.7" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">I</text><text x="236.6" y="64.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text><text x="250.0" y="161.7" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text></svg>
 :::
@@ -357,8 +371,9 @@ Deux plans sont **sécants** si leur intersection est une droite ; il existe alo
 :::
 
 ::: propriete
-Soit P : ax + by + cz + d = 0 et P′ : a′x + b′y + c′z + d′ = 0, avec a′b′c′ ≠ 0. P et P′ sont parallèles si et seulement si a/a′ = b/b′ = c/c′. Ils sont confondus si ce quotient est aussi celui de d par d′.
+Soit P : ax + by + cz + d = 0 et P′ : a′x + b′y + c′z + d′ = 0, avec a′b′c′ ≠ 0. P et P′ sont parallèles si et seulement si a/a′ = b/b′ = c/c′. Si k est ce quotient, ils sont confondus quand d = kd′, et strictement parallèles sinon.
 Si l'un de a′, b′, c′ est nul, on écrit que (a, b, c) et (a′, b′, c′) sont proportionnels, sans diviser par zéro.
+Pour des plans sécants dont l'un est donné par des paramètres, on reporte x, y, z dans l'équation de l'autre : la relation obtenue entre α et β ne laisse qu'un paramètre, celui de la droite commune.
 :::
 
 ::: exemple La ligne de jonction du capot

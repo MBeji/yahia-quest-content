@@ -38,11 +38,11 @@ L'addition dans 𝒲 a les mêmes propriétés que dans le plan : elle est commu
 :::
 
 ::: verifie À toi : une somme sans figure
-A, B, C et D sont quatre points. Simplifier AB⃗ + CD⃗ − CB⃗.
+E, F et G sont trois points. Simplifier EF⃗ − GF⃗ + GE⃗.
 
 ---
 
-−CB⃗ = BC⃗. Donc la somme vaut AB⃗ + BC⃗ + CD⃗, et Chasles deux fois donne AD⃗.
+−GF⃗ = FG⃗. Donc la somme vaut EF⃗ + FG⃗ + GE⃗, et Chasles deux fois donne EE⃗ = 0⃗ : on est revenu au départ.
 :::
 
 ::: retenir
@@ -51,7 +51,7 @@ AB⃗ = CD⃗ si [AD] et [BC] ont même milieu ; Chasles : AB⃗ + BC⃗ = AC⃗
 
 ## 📏 Produit par un réel, colinéarité, alignement
 
-Un treuil tire une charge le long d'un câble [AB]. Elle est en C quand AC⃗ = (1/2)AB⃗ ; une autre position est D avec AD⃗ = (−1)AB⃗.
+Un chariot roule sur un rail droit qui passe par A et B. Il est en C quand AC⃗ = (1/2)AB⃗ ; s'il recule au-delà de A, il est en D avec AD⃗ = (−1)AB⃗.
 Comment multiplier un vecteur de l'espace par un nombre ?
 
 ::: definition
@@ -64,21 +64,21 @@ Comme dans le plan : α(u⃗ + v⃗) = αu⃗ + αv⃗ ; (α + β)u⃗ = αu⃗ 
 Trois points A, B, C sont **alignés** si et seulement si AB⃗ et AC⃗ sont colinéaires. Si AB⃗ et CD⃗ sont colinéaires (A ≠ B, C ≠ D), les droites (AB) et (CD) sont parallèles (ou confondues).
 :::
 
-::: figure Sur les arêtes issues de A, I et J sont aux trois quarts : la flèche IJ⃗ a la direction de BC⃗
-<svg viewBox="0 0 300 225"><title>Tétraèdre ABCD avec I aux trois quarts de [AB] et J aux trois quarts de [AC] : (IJ) est parallèle à (BC)</title><line x1="150" y1="28" x2="36" y2="160" stroke="#0f172a" stroke-width="1.6"/><line x1="150" y1="28" x2="178" y2="204" stroke="#0f172a" stroke-width="1.6"/><line x1="150" y1="28" x2="268" y2="140" stroke="#0f172a" stroke-width="1.6"/><line x1="36" y1="160" x2="178" y2="204" stroke="#0f172a" stroke-width="1.6"/><line x1="178" y1="204" x2="268" y2="140" stroke="#0f172a" stroke-width="1.6"/><line x1="36" y1="160" x2="268" y2="140" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="64.5" y1="127" x2="163.4" y2="157.6" stroke="#b45309" stroke-width="2.4"/><path d="M171 160 L161.8 152.4 L159.2 161 z" fill="#b45309"/><line x1="36" y1="160" x2="170.4" y2="201.6" stroke="#0f6e56" stroke-width="2.4"/><path d="M178 204 L168.8 196.4 L166.2 205 z" fill="#0f6e56"/><circle cx="150" cy="28" r="3.2" fill="#0f172a"/><circle cx="36" cy="160" r="3.2" fill="#0f172a"/><circle cx="178" cy="204" r="3.2" fill="#0f172a"/><circle cx="268" cy="140" r="3.2" fill="#0f172a"/><circle cx="64.5" cy="127" r="3.2" fill="#0f172a"/><circle cx="171" cy="160" r="3.2" fill="#0f172a"/><text x="150" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="24" y="164" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="180" y="221" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><text x="282" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text><text x="51.5" y="129" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">I</text><text x="184" y="162" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">J</text></svg>
+::: figure Sur les arêtes issues de A, I et J sont aux cinq huitièmes : la flèche IJ⃗ a la direction de BC⃗
+<svg viewBox="0 0 300 225"><title>Tétraèdre ABCD avec I aux cinq huitièmes de [AB] et J aux cinq huitièmes de [AC] : (IJ) est parallèle à (BC)</title><line x1="150" y1="28" x2="36" y2="160" stroke="#0f172a" stroke-width="1.6"/><line x1="150" y1="28" x2="178" y2="204" stroke="#0f172a" stroke-width="1.6"/><line x1="150" y1="28" x2="268" y2="140" stroke="#0f172a" stroke-width="1.6"/><line x1="36" y1="160" x2="178" y2="204" stroke="#0f172a" stroke-width="1.6"/><line x1="178" y1="204" x2="268" y2="140" stroke="#0f172a" stroke-width="1.6"/><line x1="36" y1="160" x2="268" y2="140" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="78.8" y1="110.5" x2="159.9" y2="135.6" stroke="#b45309" stroke-width="2.4"/><path d="M167.5 138.0 L158.3 130.4 L155.7 139.0 z" fill="#b45309"/><line x1="36" y1="160" x2="170.4" y2="201.6" stroke="#0f6e56" stroke-width="2.4"/><path d="M178 204 L168.8 196.4 L166.2 205 z" fill="#0f6e56"/><circle cx="150" cy="28" r="3.2" fill="#0f172a"/><circle cx="36" cy="160" r="3.2" fill="#0f172a"/><circle cx="178" cy="204" r="3.2" fill="#0f172a"/><circle cx="268" cy="140" r="3.2" fill="#0f172a"/><circle cx="78.8" cy="110.5" r="3.2" fill="#0f172a"/><circle cx="167.5" cy="138.0" r="3.2" fill="#0f172a"/><text x="150" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="24" y="164" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="180" y="221" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><text x="282" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text><text x="65.8" y="112.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">I</text><text x="180.5" y="140.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">J</text></svg>
 :::
 
 ::: exemple Deux points sur les arêtes d'un tétraèdre
 
-ABCD est un tétraèdre, AI⃗ = (3/4)AB⃗ et AJ⃗ = (3/4)AC⃗.
+ABCD est un tétraèdre, AI⃗ = (5/8)AB⃗ et AJ⃗ = (5/8)AC⃗.
 1. IJ⃗ = IA⃗ + AJ⃗, par Chasles : on passe par le sommet commun A.
-2. IJ⃗ = −(3/4)AB⃗ + (3/4)AC⃗ = (3/4)(AC⃗ − AB⃗), par distribution.
-3. AC⃗ − AB⃗ = BC⃗, donc IJ⃗ = (3/4)BC⃗ : (IJ) est parallèle à (BC).
+2. IJ⃗ = −(5/8)AB⃗ + (5/8)AC⃗ = (5/8)(AC⃗ − AB⃗), par distribution.
+3. AC⃗ − AB⃗ = BC⃗, donc IJ⃗ = (5/8)BC⃗ : (IJ) est parallèle à (BC).
 
 :::
 
 ::: piege
-**Erreur : traduire AM⃗ = 3MB⃗ par AM⃗ = 3AB⃗.** Elle tente parce que le nombre 3 reste. Or AB⃗ = AM⃗ + MB⃗ = 4MB⃗ : M partage [AB] en 3 parts sur 4, donc AM⃗ = (3/4)AB⃗.
+**Erreur : traduire AM⃗ = 5MB⃗ par AM⃗ = 5AB⃗.** Elle tente parce que le nombre 5 reste. Or AB⃗ = AM⃗ + MB⃗ = 6MB⃗ : AM⃗ vaut 5 parts sur 6, donc AM⃗ = (5/6)AB⃗.
 :::
 
 ::: verifie À toi : un point extérieur
@@ -107,8 +107,8 @@ u⃗, v⃗ et w⃗ sont coplanaires si et seulement s'il existe deux réels α e
 Si u⃗ et v⃗ ne sont pas colinéaires, il suffit de chercher w⃗ = αu⃗ + βv⃗.
 :::
 
-::: figure AB⃗, AD⃗ et AC⃗ sont dans la face colorée ; AA′⃗ en sort
-<svg viewBox="0 0 300 215"><title>Parallélépipède : AB, AD et AC restent sur la face ABCD colorée, AA′ en sort</title><path d="M40 190 L190 190 L255 142 L105 142 Z" fill="#0f6e56" fill-opacity="0.16" stroke="none"/><line x1="40" y1="190" x2="190" y2="190" stroke="#0f172a" stroke-width="1.6"/><line x1="190" y1="190" x2="255" y2="142" stroke="#0f172a" stroke-width="1.6"/><line x1="255" y1="142" x2="105" y2="142" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="105" y1="142" x2="40" y2="190" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="40" y1="65" x2="190" y2="65" stroke="#0f172a" stroke-width="1.6"/><line x1="190" y1="65" x2="255" y2="17" stroke="#0f172a" stroke-width="1.6"/><line x1="255" y1="17" x2="105" y2="17" stroke="#0f172a" stroke-width="1.6"/><line x1="105" y1="17" x2="40" y2="65" stroke="#0f172a" stroke-width="1.6"/><line x1="40" y1="190" x2="40" y2="65" stroke="#0f172a" stroke-width="1.6"/><line x1="190" y1="190" x2="190" y2="65" stroke="#0f172a" stroke-width="1.6"/><line x1="255" y1="142" x2="255" y2="17" stroke="#0f172a" stroke-width="1.6"/><line x1="105" y1="142" x2="105" y2="17" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="40" y1="190" x2="182" y2="190" stroke="#b45309" stroke-width="2.4"/><path d="M190 190 L179 185.5 L179 194.5 z" fill="#b45309"/><line x1="40" y1="190" x2="98.6" y2="146.8" stroke="#b45309" stroke-width="2.4"/><path d="M105 142 L93.5 144.9 L98.8 152.2 z" fill="#b45309"/><line x1="40" y1="190" x2="247.2" y2="143.7" stroke="#b45309" stroke-width="2.4"/><path d="M255 142 L243.3 140 L245.2 148.8 z" fill="#b45309"/><line x1="40" y1="190" x2="40" y2="73" stroke="#0f6e56" stroke-width="2.4"/><path d="M40 65 L35.5 76 L44.5 76 z" fill="#0f6e56"/><circle cx="40" cy="190" r="3.2" fill="#0f172a"/><circle cx="190" cy="190" r="3.2" fill="#0f172a"/><circle cx="255" cy="142" r="3.2" fill="#0f172a"/><circle cx="105" cy="142" r="3.2" fill="#0f172a"/><circle cx="40" cy="65" r="3.2" fill="#0f172a"/><circle cx="190" cy="65" r="3.2" fill="#0f172a"/><circle cx="255" cy="17" r="3.2" fill="#0f172a"/><circle cx="105" cy="17" r="3.2" fill="#0f172a"/><text x="30" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="198" y="205" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="267" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><text x="96" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text><text x="28" y="65" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A′</text><text x="201" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B′</text><text x="267" y="14" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C′</text><text x="98" y="10" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D′</text></svg>
+::: figure AB⃗, AD⃗ et AC⃗ sont dans la face colorée ; AA′⃗ en sort. Pointillés : ce que le solide cache
+<svg viewBox="0 0 300 215"><title>Parallélépipède : AB, AD et AC restent sur la face ABCD colorée, AA′ en sort</title><path d="M40 190 L190 190 L255 142 L105 142 Z" fill="#0f6e56" fill-opacity="0.16" stroke="none"/><line x1="40" y1="190" x2="190" y2="190" stroke="#0f172a" stroke-width="1.6"/><line x1="190" y1="190" x2="255" y2="142" stroke="#0f172a" stroke-width="1.6"/><line x1="255" y1="142" x2="105" y2="142" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="105" y1="142" x2="40" y2="190" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="40" y1="65" x2="190" y2="65" stroke="#0f172a" stroke-width="1.6"/><line x1="190" y1="65" x2="255" y2="17" stroke="#0f172a" stroke-width="1.6"/><line x1="255" y1="17" x2="105" y2="17" stroke="#0f172a" stroke-width="1.6"/><line x1="105" y1="17" x2="40" y2="65" stroke="#0f172a" stroke-width="1.6"/><line x1="40" y1="190" x2="40" y2="65" stroke="#0f172a" stroke-width="1.6"/><line x1="190" y1="190" x2="190" y2="65" stroke="#0f172a" stroke-width="1.6"/><line x1="255" y1="142" x2="255" y2="17" stroke="#0f172a" stroke-width="1.6"/><line x1="105" y1="142" x2="105" y2="17" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="40" y1="190" x2="182" y2="190" stroke="#b45309" stroke-width="2.4"/><path d="M190 190 L179 185.5 L179 194.5 z" fill="#b45309"/><line x1="40" y1="190" x2="98.6" y2="146.8" stroke="#b45309" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M105 142 L93.5 144.9 L98.8 152.2 z" fill="#b45309"/><line x1="40" y1="190" x2="247.2" y2="143.7" stroke="#b45309" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M255 142 L243.3 140 L245.2 148.8 z" fill="#b45309"/><line x1="40" y1="190" x2="40" y2="73" stroke="#0f6e56" stroke-width="2.4"/><path d="M40 65 L35.5 76 L44.5 76 z" fill="#0f6e56"/><circle cx="40" cy="190" r="3.2" fill="#0f172a"/><circle cx="190" cy="190" r="3.2" fill="#0f172a"/><circle cx="255" cy="142" r="3.2" fill="#0f172a"/><circle cx="105" cy="142" r="3.2" fill="#0f172a"/><circle cx="40" cy="65" r="3.2" fill="#0f172a"/><circle cx="190" cy="65" r="3.2" fill="#0f172a"/><circle cx="255" cy="17" r="3.2" fill="#0f172a"/><circle cx="105" cy="17" r="3.2" fill="#0f172a"/><text x="30" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="198" y="205" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="267" y="148" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><text x="96" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text><text x="28" y="65" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A′</text><text x="201" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B′</text><text x="267" y="14" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C′</text><text x="98" y="10" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D′</text></svg>
 :::
 
 ::: exemple Une combinaison cachée
@@ -148,7 +148,7 @@ x est l'**abscisse**, y l'**ordonnée**, z la **cote** ; on note u⃗(x, y, z) e
 :::
 
 ::: figure M(2, 3, 2) : P est le pied de M dans le plan (O, i⃗, j⃗), puis on monte de 2 suivant k⃗
-<svg viewBox="0 0 280 215"><title>Repère de l'espace : de O, avancer de 2 suivant i, de 3 suivant j puis monter de 2 suivant k mène au point M</title><line x1="95" y1="150" x2="41.5" y2="203.5" stroke="#64748b" stroke-width="1.2"/><line x1="95" y1="150" x2="239" y2="150" stroke="#64748b" stroke-width="1.2"/><line x1="95" y1="150" x2="95" y2="42" stroke="#64748b" stroke-width="1.2"/><line x1="59.4" y1="185.6" x2="167.4" y2="185.6" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="203" y1="150" x2="167.4" y2="185.6" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="167.4" y1="185.6" x2="167.4" y2="113.6" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="95" y1="150" x2="167.4" y2="185.6" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="95" y1="78" x2="167.4" y2="113.6" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="95" y1="150" x2="82.8" y2="162.2" stroke="#0f6e56" stroke-width="3"/><path d="M77.2 167.8 L88.1 163.2 L81.8 156.9 z" fill="#0f6e56"/><line x1="95" y1="150" x2="123" y2="150" stroke="#0f6e56" stroke-width="3"/><path d="M131 150 L120 145.5 L120 154.5 z" fill="#0f6e56"/><line x1="95" y1="150" x2="95" y2="122" stroke="#0f6e56" stroke-width="3"/><path d="M95 114 L90.5 125 L99.5 125 z" fill="#0f6e56"/><line x1="95" y1="150" x2="160.2" y2="117.2" stroke="#b45309" stroke-width="2.4"/><path d="M167.4 113.6 L155.5 114.6 L159.6 122.6 z" fill="#b45309"/><circle cx="95" cy="150" r="3.2" fill="#0f172a"/><circle cx="167.4" cy="113.6" r="3.2" fill="#0f172a"/><circle cx="167.4" cy="185.6" r="3.2" fill="#0f172a"/><circle cx="59.4" cy="185.6" r="3.2" fill="#0f172a"/><circle cx="203" cy="150" r="3.2" fill="#0f172a"/><circle cx="95" cy="78" r="3.2" fill="#0f172a"/><text x="67.2" y="171.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">i</text><path d="M61.2 157.8 H72.2 M69.2 154.8 L73.2 157.8 L69.2 160.8" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="131" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">j</text><path d="M125 156 H136 M133 153 L137 156 L133 159" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="82" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">k</text><path d="M76 108 H87 M84 105 L88 108 L84 111" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="91" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="179.4" y="109.6" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">M</text><text x="179.4" y="195.6" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text><text x="49.4" y="191.6" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><text x="207" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text><text x="84" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text></svg>
+<svg viewBox="0 0 280 215"><title>Repère de l'espace : de O, avancer de 2 suivant i, de 3 suivant j puis monter de 2 suivant k mène au point M</title><line x1="95" y1="150" x2="41.5" y2="203.5" stroke="#64748b" stroke-width="1.2"/><line x1="95" y1="150" x2="239" y2="150" stroke="#64748b" stroke-width="1.2"/><line x1="95" y1="150" x2="95" y2="42" stroke="#64748b" stroke-width="1.2"/><line x1="59.4" y1="185.6" x2="167.4" y2="185.6" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="203" y1="150" x2="167.4" y2="185.6" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="167.4" y1="185.6" x2="167.4" y2="113.6" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="95" y1="150" x2="167.4" y2="185.6" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="95" y1="78" x2="167.4" y2="113.6" stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"/><line x1="95" y1="150" x2="82.8" y2="162.2" stroke="#0f6e56" stroke-width="3"/><path d="M77.2 167.8 L88.1 163.2 L81.8 156.9 z" fill="#0f6e56"/><line x1="95" y1="150" x2="123" y2="150" stroke="#0f6e56" stroke-width="3"/><path d="M131 150 L120 145.5 L120 154.5 z" fill="#0f6e56"/><line x1="95" y1="150" x2="95" y2="122" stroke="#0f6e56" stroke-width="3"/><path d="M95 114 L90.5 125 L99.5 125 z" fill="#0f6e56"/><line x1="95" y1="150" x2="160.2" y2="117.2" stroke="#b45309" stroke-width="2.4"/><path d="M167.4 113.6 L155.5 114.6 L159.6 122.6 z" fill="#b45309"/><circle cx="95" cy="150" r="3.2" fill="#0f172a"/><circle cx="167.4" cy="113.6" r="3.2" fill="#0f172a"/><circle cx="167.4" cy="185.6" r="3.2" fill="#0f172a"/><circle cx="59.4" cy="185.6" r="3.2" fill="#0f172a"/><circle cx="203" cy="150" r="3.2" fill="#0f172a"/><circle cx="95" cy="78" r="3.2" fill="#0f172a"/><text x="67.2" y="171.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">i</text><path d="M61.2 157.8 H72.2 M69.2 154.8 L73.2 157.8 L69.2 160.8" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="131" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">j</text><path d="M125 156 H136 M133 153 L137 156 L133 159" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="82" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">k</text><path d="M76 108 H87 M84 105 L88 108 L84 111" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="83" y="147" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="179.4" y="109.6" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">M</text><text x="179.4" y="195.6" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text><text x="49.4" y="191.6" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><text x="207" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text><text x="84" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text></svg>
 :::
 
 Le point P(2, 3, 0) du dessin a une cote nulle. Les plans de coordonnées sont donnés par : z = 0 pour (O, i⃗, j⃗), x = 0 pour (O, j⃗, k⃗), y = 0 pour (O, i⃗, k⃗).
@@ -199,6 +199,16 @@ Dans un repère (O, i⃗, j⃗, k⃗), pour u⃗(x, y, z), v⃗(x′, y′, z′
 :::
 
 Le **centre de gravité** G d'un triangle ABC vérifie GA⃗ + GB⃗ + GC⃗ = 0⃗ ; ses coordonnées sont les moyennes de celles des sommets. Celui d'un tétraèdre ABCD vérifie GA⃗ + GB⃗ + GC⃗ + GD⃗ = 0⃗ : on fait la moyenne des quatre sommets.
+De même, si I est le milieu de [AB], alors IA⃗ + IB⃗ = 0⃗ et, pour tout point M, MA⃗ + MB⃗ = 2MI⃗.
+
+::: exemple Le centre de gravité d'un tétraèdre
+S(1, 0, 2), T(3, 4, 0), U(−1, 2, 5) et V(5, −2, 1).
+
+1. Quatre sommets : on divise chaque somme par 4, et non par 3.
+2. G((1 + 3 − 1 + 5)/4, (0 + 4 + 2 − 2)/4, (2 + 0 + 5 + 1)/4) = (2, 1, 2).
+3. Contrôle : GS⃗(−1, −1, 0), GT⃗(1, 3, −2), GU⃗(−3, 1, 3), GV⃗(3, −3, −1) ont bien pour somme 0⃗.
+
+:::
 
 ::: piege
 **Erreur : écrire AB⃗ avec les sommes xA + xB.** Elle tente parce que la formule du milieu additionne. AB⃗ est une différence : arrivée moins départ.
@@ -218,7 +228,7 @@ AB⃗ : arrivée moins départ ; milieu et centre de gravité : moyennes.
 
 ## 🔗 Condition analytique de colinéarité
 
-Deux barres d'une charpente ont pour directions u⃗(3, −6, 9) et v⃗(−2, 4, −6).
+Deux barres d'une charpente ont pour directions u⃗(4, 6, −2) et v⃗(−6, −9, 3).
 Comment savoir, par le calcul, si elles sont parallèles ?
 
 ::: propriete
@@ -229,15 +239,15 @@ Si a′, b′, c′ sont tous non nuls, cela revient à a/a′ = b/b′ = c/c′
 
 ::: exemple Les deux barres
 
-1. 3 × 4 − (−2) × (−6) = 12 − 12 = 0 : premier déterminant (abscisse, ordonnée).
-2. 3 × (−6) − (−2) × 9 = −18 + 18 = 0 : deuxième (abscisse, cote).
-3. (−6) × (−6) − 4 × 9 = 36 − 36 = 0 : troisième (ordonnée, cote).
-4. Les trois sont nuls : u⃗ et v⃗ sont colinéaires, ici u⃗ = −(3/2)v⃗.
+1. 4 × (−9) − (−6) × 6 = −36 + 36 = 0 : premier déterminant (abscisse, ordonnée).
+2. 4 × 3 − (−6) × (−2) = 12 − 12 = 0 : deuxième (abscisse, cote).
+3. 6 × 3 − (−9) × (−2) = 18 − 18 = 0 : troisième (ordonnée, cote).
+4. Les trois sont nuls : u⃗ et v⃗ sont colinéaires, ici u⃗ = −(2/3)v⃗.
 
 :::
 
 ::: piege
-**Erreur : conclure dès qu'un seul déterminant est nul.** Avec w⃗(−2, 4, 5) et u⃗(3, −6, 9) : 3 × 4 − (−2) × (−6) = 0, mais 3 × 5 − (−2) × 9 = 33. Ils ne sont pas colinéaires.
+**Erreur : conclure dès qu'un seul déterminant est nul.** Avec u⃗(4, 6, −2) et w⃗(−6, −9, 5) : 4 × (−9) − (−6) × 6 = 0, mais 4 × 5 − (−6) × (−2) = 8. Ils ne sont pas colinéaires.
 :::
 
 ::: verifie À toi : trois points
@@ -254,7 +264,7 @@ Colinéarité : trois déterminants extraits nuls, jamais un seul.
 
 ## 🧊 Déterminant d'ordre 3 et coplanarité
 
-Un panneau solaire est fixé en A(1, 0, 2), B(3, 1, 2), C(0, 3, 3) et D(6, −1, 1).
+Un panneau solaire est fixé en A(0, 1, 3), B(1, 3, 2), C(3, 1, 4) et D(−1, 5, 0).
 Les quatre fixations sont-elles dans un même plan ?
 
 ::: definition
@@ -273,10 +283,10 @@ On écrit un vecteur par colonne, et la **règle de Sarrus** donne le calcul.
 
 ::: exemple Les quatre fixations
 
-1. AB⃗(2, 1, 0), AC⃗(−1, 3, 1), AD⃗(5, −1, −1) : coplanarité des points = coplanarité de ces vecteurs.
-2. Signe + : 2×3×(−1) + 1×1×5 + 0×(−1)×(−1) = −1.
-3. Signe − : 5×3×0 + (−1)×1×2 + (−1)×(−1)×1 = −1.
-4. D = −1 − (−1) = 0 : les quatre points sont coplanaires.
+1. AB⃗(1, 2, −1), AC⃗(3, 0, 1), AD⃗(−1, 4, −3) : coplanarité des points = coplanarité de ces vecteurs.
+2. Signe + : 1×0×(−3) + 2×1×(−1) + (−1)×3×4 = −14.
+3. Signe − : (−1)×0×(−1) + 4×1×1 + (−3)×3×2 = −14.
+4. D = −14 − (−14) = 0 : les quatre points sont coplanaires.
 
 :::
 
