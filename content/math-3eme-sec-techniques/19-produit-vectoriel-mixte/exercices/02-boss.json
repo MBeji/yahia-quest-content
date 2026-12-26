@@ -1,0 +1,165 @@
+{
+  "title": "Boss ⭐⭐⭐ : Le maître des orientations",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "‖u⃗‖ = 3, ‖v⃗‖ = 5 et u⃗.v⃗ = −9. Que vaut ‖u⃗ ∧ v⃗‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9",
+          "misconceptionTag": "math.vec.vectoriel-sinus-cosinus-confondus"
+        },
+        {
+          "id": "b",
+          "text": "15",
+          "misconceptionTag": "math.vec.vectoriel-sinus-oublie"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "cos θ = −9/15 = −3/5. Comme θ est entre 0 et π, sin θ = √(1 − 9/25) = 4/5, et la norme vaut 15 × 4/5 = 12.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u⃗ et v⃗ ne sont pas colinéaires. Pour quel réel m les vecteurs 2u⃗ + v⃗ et mu⃗ + 3v⃗ sont-ils colinéaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 6"
+        },
+        {
+          "id": "b",
+          "text": "m = −6",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "c",
+          "text": "m = 3/2"
+        },
+        {
+          "id": "d",
+          "text": "m = 2/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(2u⃗ + v⃗) ∧ (mu⃗ + 3v⃗) = 6u⃗ ∧ v⃗ + m v⃗ ∧ u⃗ = (6 − m) u⃗ ∧ v⃗. Comme u⃗ ∧ v⃗ ≠ 0⃗, il faut m = 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Repère orthonormé direct : A(2, 0, 0) et B(1, t, 2). Pour quels réels t le triangle OAB a-t-il pour aire √13 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t = 3 seulement",
+          "misconceptionTag": "math.num.racine-carree-negative-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "t = −3 ou t = 3"
+        },
+        {
+          "id": "c",
+          "text": "Aucun réel t",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "d",
+          "text": "t = −9 ou t = 9",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "OA⃗ ∧ OB⃗ = (0, −4, 2t), de norme √(16 + 4t²). L'aire est la moitié : √(4 + t²). Elle vaut √13 quand t² = 9.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "AB⃗(1, 1, 0) et AC⃗(0, 1, 1), repère orthonormé direct. Pour quel réel m une droite dirigée par w⃗(m, 1, 2) est-elle parallèle au plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = −3",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "b",
+          "text": "m = 3"
+        },
+        {
+          "id": "c",
+          "text": "m = −1"
+        },
+        {
+          "id": "d",
+          "text": "m = −4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗ ∧ AC⃗ = (1, −1, 1) est normal au plan. La droite lui est parallèle quand m − 1 + 2 = 0, soit m = −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "D passe par A(1, 0, 0), dirigée par u⃗(1, 1, 0) ; D′ passe par B(0, 2, h), dirigée par v⃗(0, 1, 1). Pour quel réel h sont-elles sécantes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "h = 2",
+          "misconceptionTag": "math.esp.point-pris-pour-vecteur"
+        },
+        {
+          "id": "b",
+          "text": "h = −1",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "c",
+          "text": "h = −3"
+        },
+        {
+          "id": "d",
+          "text": "h = 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u⃗ ∧ v⃗ = (1, −1, 1) n'est pas nul et AB⃗(−1, 2, h). Les droites sont coplanaires, donc ici sécantes, quand (u⃗ ∧ v⃗).AB⃗ = h − 3 = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le parallélépipède construit sur AB⃗, AD⃗ et AE⃗ a pour volume 30, et I est le milieu de [AE]. Quel est le volume du tétraèdre ABDI ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5/2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "15/2",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        },
+        {
+          "id": "d",
+          "text": "15",
+          "misconceptionTag": "math.vec.volume-tetraedre-sans-sixieme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(AB⃗ ∧ AD⃗).AI⃗ est la moitié de (AB⃗ ∧ AD⃗).AE⃗, de valeur absolue 15. Le tétraèdre en prend le sixième : 15/6 = 5/2.",
+      "difficulty": 3
+    }
+  ]
+}

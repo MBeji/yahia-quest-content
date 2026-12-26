@@ -384,6 +384,15 @@ Pour des plans sécants dont l'un est donné par des paramètres, on reporte x, 
 
 :::
 
+::: exemple Un plan donné par des paramètres
+P : x = α ; y = 1 + β ; z = α + β et Q : 2x + y − z − 3 = 0.
+
+1. On reporte P dans Q : 2α + (1 + β) − (α + β) − 3 = 0, soit α = 2.
+2. Ici la relation fixe α, et β reste libre : P et Q sont sécants suivant la droite x = 2 ; y = 1 + β ; z = 2 + β.
+3. Contrôle avec (2, 1, 2), le point de β = 0 : 4 + 1 − 2 − 3 = 0.
+
+:::
+
 ::: figure Les plans d'une même famille peuvent tous contenir une droite D
 <svg viewBox="0 0 340 240"><title>Trois plans d'une même famille contiennent tous la droite D</title><path d="M62.0 167.1 L291.9 167.1 L318.0 52.9 L88.1 52.9 Z" fill="#7c3aed" fill-opacity="0.13" stroke="none"/><path d="M62.0 167.1 L291.9 167.1 L278.0 72.9 L48.1 72.9 Z" fill="#b45309" fill-opacity="0.13" stroke="none"/><path d="M62.0 167.1 L291.9 167.1 L251.9 187.1 L22.0 187.1 Z" fill="#0f6e56" fill-opacity="0.13" stroke="none"/><path d="M291.9 167.1 L251.9 187.1" fill="none" stroke="#0f6e56" stroke-width="1.6" stroke-linecap="round"/><path d="M251.9 187.1 L22.0 187.1" fill="none" stroke="#0f6e56" stroke-width="1.6" stroke-linecap="round"/><path d="M22.0 187.1 L62.0 167.1" fill="none" stroke="#0f6e56" stroke-width="1.6" stroke-linecap="round"/><path d="M291.9 167.1 L278.0 72.9" fill="none" stroke="#b45309" stroke-width="1.6" stroke-linecap="round"/><path d="M278.0 72.9 L48.1 72.9" fill="none" stroke="#b45309" stroke-width="1.6" stroke-linecap="round"/><path d="M48.1 72.9 L62.0 167.1" fill="none" stroke="#b45309" stroke-width="1.6" stroke-linecap="round"/><path d="M291.9 167.1 L318.0 52.9" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round"/><path d="M318.0 52.9 L88.1 52.9" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round"/><path d="M88.1 52.9 L83.6 72.9" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round"/><path d="M83.6 72.9 L62.0 167.1" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M62.0 167.1 L291.9 167.1" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/><text x="304.9" y="175.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text></svg>
 :::

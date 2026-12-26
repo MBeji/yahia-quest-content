@@ -1,0 +1,165 @@
+{
+  "title": "Révision ⭐⭐ : La tournée de l'atelier",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "(a⃗, b⃗, c⃗) est une base orthonormée indirecte. À quoi est égal a⃗ ∧ b⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "c⃗",
+          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+        },
+        {
+          "id": "b",
+          "text": "a⃗"
+        },
+        {
+          "id": "c",
+          "text": "−c⃗"
+        },
+        {
+          "id": "d",
+          "text": "0⃗",
+          "misconceptionTag": "math.vec.vectoriel-nul-orthogonalite-confondue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "a⃗ ∧ b⃗ est unitaire, orthogonal à a⃗ et b⃗, donc égal à c⃗ ou −c⃗. Il doit former avec eux une base directe : ce n'est pas c⃗, donc c'est −c⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour u⃗(2, 1, 3) et v⃗(1, −1, 2), une copie donne u⃗ ∧ v⃗ = (5, 1, −3). Quelle coordonnée est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'abscisse seulement"
+        },
+        {
+          "id": "b",
+          "text": "L'ordonnée seulement"
+        },
+        {
+          "id": "c",
+          "text": "La cote seulement"
+        },
+        {
+          "id": "d",
+          "text": "Aucune des trois",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le calcul donne (5, −1, −3). Contrôle rapide de la copie : (5, 1, −3).u⃗ = 10 + 1 − 9 = 2, qui n'est pas nul.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct, AB = 6 et ‖AB⃗ ∧ AC⃗‖ = 30. Quelle est la distance de C à la droite (AB) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "10",
+          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+        },
+        {
+          "id": "c",
+          "text": "5/2",
+          "misconceptionTag": "math.mes.aire-division-par-deux-appliquee-a-tort"
+        },
+        {
+          "id": "d",
+          "text": "30",
+          "misconceptionTag": "math.vec.distance-droite-sans-diviser-par-la-norme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "30 est l'aire du parallélogramme de base AB : la hauteur vaut 30/6 = 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct, u⃗(2, 0, 0), v⃗(1, 3, 0) et w⃗(4, 5, m). Pour quel réel m a-t-on (u⃗ ∧ v⃗).w⃗ = −12 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 2",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "b",
+          "text": "m = −4"
+        },
+        {
+          "id": "c",
+          "text": "m = −6"
+        },
+        {
+          "id": "d",
+          "text": "m = −2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u⃗ ∧ v⃗ = (0, 0, 6), donc le produit mixte vaut 6m. L'équation 6m = −12 donne m = −2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A est un point et u⃗ un vecteur non nul. Quel est l'ensemble des points M de l'espace tels que AM⃗ ∧ u⃗ = 0⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plan passant par A de normale u⃗",
+          "misconceptionTag": "math.vec.vectoriel-nul-orthogonalite-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Le point A, et aucun autre point"
+        },
+        {
+          "id": "c",
+          "text": "La droite passant par A dirigée par u⃗"
+        },
+        {
+          "id": "d",
+          "text": "Le plan passant par O de normale u⃗",
+          "misconceptionTag": "math.vec.vectoriel-nul-orthogonalite-confondue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La condition signifie que AM⃗ et u⃗ sont colinéaires : M décrit la droite passant par A de vecteur directeur u⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u⃗ = (1/3)(1, 2, 2) et v⃗ = (1/3)(2, 1, −2), dans un repère orthonormé direct. Quel vecteur w⃗ fait de (u⃗, v⃗, w⃗) une base orthonormée directe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/3)(2, −2, 1)",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "b",
+          "text": "(1/3)(−2, 2, −1)"
+        },
+        {
+          "id": "c",
+          "text": "(1/3)(−2, −2, −1)",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "d",
+          "text": "(1/9)(2, 2, −4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u⃗ et v⃗ sont unitaires et orthogonaux, donc w⃗ = u⃗ ∧ v⃗ = (1/9)(−6, 6, −3) = (1/3)(−2, 2, −1).",
+      "difficulty": 2
+    }
+  ]
+}

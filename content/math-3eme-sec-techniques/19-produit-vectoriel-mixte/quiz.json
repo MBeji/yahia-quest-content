@@ -1,0 +1,165 @@
+{
+  "title": "Compréhension ⭐ : Orienter et mesurer",
+  "questions": [
+    {
+      "prompt": "La base (i⃗, j⃗, k⃗) est directe. Laquelle de ces bases est directe elle aussi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(j⃗, i⃗, k⃗)",
+          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+        },
+        {
+          "id": "b",
+          "text": "(i⃗, k⃗, j⃗)",
+          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+        },
+        {
+          "id": "c",
+          "text": "(−i⃗, −j⃗, k⃗)"
+        },
+        {
+          "id": "d",
+          "text": "(k⃗, j⃗, i⃗)",
+          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Deux signes changés font deux renversements : l'orientation est conservée. Chacune des trois autres bases se déduit de (i⃗, j⃗, k⃗) par un seul échange.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "ABCDEFGH est un cube d'arête 1 et le repère (A, AB⃗, AD⃗, AE⃗) est orthonormé direct. Quel produit vectoriel est égal à AB⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AD⃗ ∧ AE⃗"
+        },
+        {
+          "id": "b",
+          "text": "AE⃗ ∧ AD⃗",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "c",
+          "text": "AB⃗ ∧ AE⃗",
+          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+        },
+        {
+          "id": "d",
+          "text": "AD⃗ ∧ AB⃗",
+          "misconceptionTag": "math.vec.orientation-base-mal-jugee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AD⃗ et AE⃗ sont orthogonaux, unitaires, tous deux perpendiculaires à (AB), et (AD⃗, AE⃗, AB⃗) se déduit de (AB⃗, AD⃗, AE⃗) par deux échanges : elle est directe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans l'espace orienté, ‖u⃗‖ = 6, ‖v⃗‖ = 5 et ‖u⃗ ∧ v⃗‖ = 15. Quelles mesures peut avoir l'angle géométrique de u⃗ et v⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/3 ou 2π/3",
+          "misconceptionTag": "math.vec.vectoriel-sinus-cosinus-confondus"
+        },
+        {
+          "id": "b",
+          "text": "π/6 ou 5π/6"
+        },
+        {
+          "id": "c",
+          "text": "π/6 seulement"
+        },
+        {
+          "id": "d",
+          "text": "π/3 seulement",
+          "misconceptionTag": "math.vec.vectoriel-sinus-cosinus-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "15 = 30 × sin θ donne sin θ = 1/2. Entre 0 et π, deux angles ont ce sinus : π/6 et 5π/6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u⃗(1, 2, −1) et v⃗(m, 1, 3), dans une base orthonormée directe. Pour quel réel m a-t-on u⃗ ∧ v⃗ = (7, −5, −3) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = −8",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "b",
+          "text": "m = −1",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "c",
+          "text": "m = −2"
+        },
+        {
+          "id": "d",
+          "text": "m = 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u⃗ ∧ v⃗ = (7, −m − 3, 1 − 2m). Les deux dernières coordonnées donnent −m − 3 = −5 et 1 − 2m = −3, soit m = 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u⃗ et v⃗ ne sont pas colinéaires et (u⃗ ∧ v⃗).w⃗ = 0. Qu'est-ce qui est alors certain ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "w⃗ est une combinaison de u⃗ et v⃗"
+        },
+        {
+          "id": "b",
+          "text": "w⃗ est colinéaire au vecteur u⃗ ∧ v⃗",
+          "misconceptionTag": "math.vec.determinant-nul-mal-interprete"
+        },
+        {
+          "id": "c",
+          "text": "w⃗ est colinéaire à u⃗ ou bien à v⃗",
+          "misconceptionTag": "math.vec.coplanaires-exige-deux-colineaires"
+        },
+        {
+          "id": "d",
+          "text": "w⃗ est nécessairement le vecteur nul",
+          "misconceptionTag": "math.vec.determinant-nul-mal-interprete"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un produit mixte nul signifie que les trois vecteurs sont coplanaires. u⃗ et v⃗ n'étant pas colinéaires, w⃗ = αu⃗ + βv⃗ avec deux réels α et β.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct, un tétraèdre ABCD vérifie (AB⃗ ∧ AC⃗).AD⃗ = −18. Quel est son volume ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18",
+          "misconceptionTag": "math.vec.volume-tetraedre-sans-sixieme"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "−3",
+          "misconceptionTag": "math.num.valeur-absolue-negative"
+        },
+        {
+          "id": "d",
+          "text": "9",
+          "misconceptionTag": "math.mes.volume-pyramide-sans-tiers"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le volume du tétraèdre est |−18|/6 = 3. Le signe du produit mixte dépend de l'ordre des sommets, jamais le volume.",
+      "difficulty": 2
+    }
+  ]
+}

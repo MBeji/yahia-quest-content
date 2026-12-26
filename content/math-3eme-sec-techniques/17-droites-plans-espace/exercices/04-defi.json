@@ -7,7 +7,7 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Copie d'élève pour P passant par A(1, 2, 0), de directions u⃗(2, 0, 1) et v⃗(1, 1, 0). L1 : u⃗ et v⃗ ne sont pas colinéaires. L2 : AM⃗(x − 1, y − 2, z). L3 : le déterminant vaut −(x − 1) − (y − 2) + 2z. L4 : P : −x − y + 2z + 3 = 0. Quelle est la première ligne fausse ?",
+      "prompt": "Copie d'élève pour P passant par A(1, 2, 0), de directions u⃗(2, 0, 1) et v⃗(1, 1, 0). L1 : u⃗ et v⃗ ne sont pas colinéaires. L2 : AM⃗(x − 1, y − 2, z). L3 : le déterminant vaut −(x − 1) + (y − 2) + 2z. L4 : P : −x + y + 2z + 1 = 0. Quelle est la première ligne fausse ?",
       "options": [
         {
           "id": "a",
@@ -20,16 +20,16 @@
         },
         {
           "id": "c",
-          "text": "La ligne L3"
+          "text": "La ligne L3",
+          "misconceptionTag": "math.esp.signe-du-terme-central"
         },
         {
           "id": "d",
-          "text": "La ligne L4",
-          "misconceptionTag": "math.esp.signe-du-terme-central"
+          "text": "La ligne L4"
         }
       ],
-      "correctOption": "c",
-      "explanation": "u⃗ et v⃗ ne sont pas colinéaires et AM⃗ est juste. Le terme en y vaut −(y − 2)×(2×0 − 1×1) = +(y − 2) : L3 est fausse, et L4 ne fait que la développer.",
+      "correctOption": "d",
+      "explanation": "L3 est juste : le terme en y vaut −(y − 2)×(2×0 − 1×1) = +(y − 2). En développant, la constante est 1 − 2 = −1, donc P : −x + y + 2z − 1 = 0. Contrôle : avec A(1, 2, 0), L4 donne −1 + 2 + 0 + 1 = 2 ≠ 0.",
       "difficulty": 3
     },
     {

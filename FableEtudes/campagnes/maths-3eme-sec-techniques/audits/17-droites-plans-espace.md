@@ -239,3 +239,109 @@ Une droite et un plan sont **sécants** s'ils ont un seul point commun. Sinon il
 ### m9 — `cours.md`, figure 1 : la flèche de la lettre u touche la droite
 
 Dans le SVG, remplacer `x="152.3" y="147.2"` par `x="128.0" y="140.0"`, et le tracé `M146.3 133.2 H157.3 M154.3 130.2 L158.3 133.2 L154.3 136.2` par `M122.0 126.0 H133.0 M130.0 123.0 L134.0 126.0 L130.0 129.0`.
+
+## Revérification
+
+**Verdict : les fichiers en place ne partent pas encore** (0 BLOCKER, 1 MAJOR, 3 MINOR). **Le chapitre peut partir dès que les quatre changements ci-dessous sont recopiés** ; la copie hors dépôt les contient.
+
+Contrôle fait sur les fichiers, par comparaison avec ma copie du premier passage : cours, résumé et quatre exercices identiques, les six questions du quiz identiques, seul leur ordre change (difficultés 1, 1, 1, 1, 2, 2). M1 à M6 et m1 à m9 sont donc bien en place. Numéros du quiz ci-dessous : ceux de l'ordre retrié.
+
+### R1 (MAJOR) — `quiz.json` Q2 : rejoue le piège « confondus dès que (a, b, c) sont proportionnels »
+
+Manqué au premier passage. Le piège traite déjà une équation qui « ressemble au double » avec une autre constante, et conclut « strictement parallèles » ; Q2 pose le même cas (2x + 2y − 7 contre le double 2x + 2y − 2). Même gravité que M3, même motif. Le système devient celui d'un plan : l'élève doit comparer les constantes, et le réflexe tiré du piège mène à un distracteur.
+
+```json
+{
+  "prompt": "Quel ensemble définit le système x + y − 1 = 0 et −2x − 2y + 2 = 0 ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "L'ensemble vide",
+      "misconceptionTag": "math.esp.plans-proportionnels-crus-confondus"
+    },
+    {
+      "id": "b",
+      "text": "Une droite de l'espace"
+    },
+    {
+      "id": "c",
+      "text": "Un plan de l'espace"
+    },
+    {
+      "id": "d",
+      "text": "Un point de l'espace",
+      "misconceptionTag": "math.esp.deux-plans-crus-secants-en-un-point"
+    }
+  ],
+  "correctOption": "c",
+  "explanation": "En multipliant x + y − 1 = 0 par −2, on obtient −2x − 2y + 2 = 0 : les deux équations sont celles du même plan. Le système définit donc ce plan tout entier.",
+  "difficulty": 1
+}
+```
+
+### R2 (MINOR, point 1 de l'auteur) — Boss Q3 : exemple accepté
+
+La règle est dans la propriété, mais la démarche n'était montrée nulle part. L'exemple proposé est juste ; il fixe α, alors que boss Q3 demande d'exprimer β en fonction de α : il montre la démarche sans rejouer la question. Dans « Positions relatives de deux plans », après « La ligne de jonction du capot » :
+
+```
+::: exemple Un plan donné par des paramètres
+P : x = α ; y = 1 + β ; z = α + β et Q : 2x + y − z − 3 = 0.
+
+1. On reporte P dans Q : 2α + (1 + β) − (α + β) − 3 = 0, soit α = 2.
+2. Ici la relation fixe α, et β reste libre : P et Q sont sécants suivant la droite x = 2 ; y = 1 + β ; z = 2 + β.
+3. Contrôle avec (2, 1, 2), le point de β = 0 : 4 + 1 − 2 − 3 = 0.
+
+:::
+```
+
+### R3 (MINOR, point 2) — Défi Q1 : proposition acceptée
+
+Le cours énonce le signe du terme du milieu, que la question demandait de repérer. Avec L3 juste, l'élève qui applique « signe moins » sans calculer le mineur (−1) accuse L3 à tort : c'est le distracteur étiqueté. La faute passe en L4, sur la constante.
+
+```json
+{
+  "prompt": "Copie d'élève pour P passant par A(1, 2, 0), de directions u⃗(2, 0, 1) et v⃗(1, 1, 0). L1 : u⃗ et v⃗ ne sont pas colinéaires. L2 : AM⃗(x − 1, y − 2, z). L3 : le déterminant vaut −(x − 1) + (y − 2) + 2z. L4 : P : −x + y + 2z + 1 = 0. Quelle est la première ligne fausse ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "La ligne L1"
+    },
+    {
+      "id": "b",
+      "text": "La ligne L2",
+      "misconceptionTag": "math.vec.coordonnees-vecteur-inversees"
+    },
+    {
+      "id": "c",
+      "text": "La ligne L3",
+      "misconceptionTag": "math.esp.signe-du-terme-central"
+    },
+    {
+      "id": "d",
+      "text": "La ligne L4"
+    }
+  ],
+  "correctOption": "d",
+  "explanation": "L3 est juste : le terme en y vaut −(y − 2)×(2×0 − 1×1) = +(y − 2). En développant, la constante est 1 − 2 = −1, donc P : −x + y + 2z − 1 = 0. Contrôle : avec A(1, 2, 0), L4 donne −1 + 2 + 0 + 1 = 2 ≠ 0.",
+  "difficulty": 3
+}
+```
+
+### R4 (MINOR, point 3) — Pratique Q4 : garder l'option « y + 2x = 0 », retirer son étiquette
+
+Deux erreurs mènent à cette option : `content-schema.md` demande alors de la laisser muette. La supprimer ne convient pas : les 470 QCM de la matière ont quatre options, et la clé resterait la seule à partager un morceau avec chacune des deux autres.
+
+### Point 4 — Révision Q6 : phrase de la méthode gardée
+
+Elle énonce une règle, sans donnée ni calcul, pour « une droite et un point hors d'elle ». La question part de deux rails parallèles : l'élève doit voir que la seconde direction n'apporte rien, puis choisir et calculer le vecteur. Boss Q1 a aussi besoin de cette phrase.
+
+### Contrôles
+
+- **Rejeu** : les 30 questions, R1 et R3 compris, relues face à tous les exemples, pièges, cas limites et `::: verifie` du cours corrigé. Seul R1 ressort.
+- **Calculs** : le déterminant de défi Q1, le système de quiz Q2 et l'exemple de R2 refaits avec sympy, justes.
+- **Copie hors dépôt**, reconstruite depuis les fichiers en place (quiz retrié et chapitre 16 actuel compris), avec R1 à R4 appliqués **ensemble**, aucun isolément : `content:check`, `content:qa:strict`, `content:tranche --strict-lessons`, `content:figures:check` et Prettier (JSON du chapitre) verts. Clé la plus longue 2/19 ; clés a 4 · b 5 · c 5 · d 5 ; 0 paire proche.
+- La copie remplace celle du premier passage, au même chemin : `/tmp/claude-0/s/353442659350/scratchpad/audit-17-droites-plans-espace/copie/engine/content/math-3eme-sec-techniques/17-droites-plans-espace/`. Script : `/tmp/claude-0/s/353442659350/scratchpad/audit-17-droites-plans-espace/fix2.py`.
+
+## Clôture
+
+R1 à R4 reprises de la copie corrigée, calculs refaits à part ; fichiers identiques à la copie. Verdict : **peut partir**.
