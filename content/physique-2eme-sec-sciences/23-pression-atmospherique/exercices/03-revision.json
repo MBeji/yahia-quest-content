@@ -1,0 +1,123 @@
+{
+  "title": "Révision ⭐⭐ : Du tube à la carte",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Par une pression normale (760 mm de mercure), on enfonce le tube de Torricelli dans la cuvette jusqu’à ce que son sommet fermé ne soit plus qu’à 60 cm au-dessus de la surface du mercure. Qu’observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le mercure descend à 44 cm, sous 16 cm de vide"
+        },
+        {
+          "id": "b",
+          "text": "Le mercure descend à 16 cm, sous 44 cm de vide"
+        },
+        {
+          "id": "c",
+          "text": "Le tube se vide : il est devenu trop court"
+        },
+        {
+          "id": "d",
+          "text": "Le mercure remplit le tube en entier"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La pression atmosphérique peut soutenir 76 cm de mercure, plus que les 60 cm disponibles. Le mercure monte donc jusqu’au sommet, qu’il presse : il n’y a plus de vide.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au pied d’une tour, un baromètre à mercure indique 760,0 mm ; sur la terrasse, 751,0 mm. Près du sol, la pression baisse d’environ 1 hPa tous les 10 m. Quelle est la hauteur de la tour, en m ? (ρ = 13,6·10³ kg·m⁻³ ; ‖g⃗‖ = 9,8 N·kg⁻¹)",
+      "answerKey": {
+        "value": 120,
+        "tolerance": 2,
+        "unit": "m"
+      },
+      "explanation": "La différence de pression vaut 13 600 × 9,8 × 0,0090 ≈ 1 200 Pa = 12 hPa. À raison de 10 m par hectopascal, la hauteur est d’environ 120 m.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le centre d’une dépression est à 1 500 km à l’ouest d’une ville et avance vers elle à 25 km/h. La pluie s’étend jusqu’à 300 km en avant du centre. Dans combien d’heures commencera-t-il à pleuvoir sur la ville, si rien ne change ?",
+      "answerKey": {
+        "value": 48,
+        "tolerance": 0.5,
+        "unit": "h"
+      },
+      "explanation": "La pluie doit parcourir 1 500 − 300 = 1 200 km avant d’atteindre la ville : 1 200 / 25 = 48 h.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Station X : code de pression 996, variation −09. Station Y : 004 et +25. Station Z : 987 et −04. Laquelle avait la plus basse pression trois heures plus tôt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La station X"
+        },
+        {
+          "id": "b",
+          "text": "La station Y"
+        },
+        {
+          "id": "c",
+          "text": "La station Z"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut pas le savoir"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les pressions actuelles sont X 999,6 ; Y 1000,4 ; Z 998,7 hPa. Trois heures plus tôt on retire la hausse ou on ajoute la baisse : X 1000,5 ; Y 997,9 ; Z 999,1 hPa. C’est Y.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 18 h, une station relève une température de 12 °C et un point de rosée de 7 °C. L’air se refroidit de 2 °C par heure et le point de rosée ne change pas. Au bout de combien d’heures l’humidité relative atteint-elle 100 % ?",
+      "answerKey": {
+        "value": 2.5,
+        "tolerance": 0.05,
+        "unit": "h"
+      },
+      "explanation": "L’air est saturé quand sa température égale le point de rosée : il faut perdre 12 − 7 = 5 °C, soit 5 / 2 = 2,5 h.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range ces quatre relevés de la plus petite à la plus grande pression.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un baromètre à mercure : 750 mm"
+        },
+        {
+          "id": "b",
+          "text": "Un capteur : 990 hPa"
+        },
+        {
+          "id": "c",
+          "text": "Une station météo : code 012"
+        },
+        {
+          "id": "d",
+          "text": "Un bulletin : 0,985 bar"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "En hectopascals : le bulletin donne 985, le capteur 990, le mercure 1013 × 750 / 760 ≈ 999,7 et la station 1001,2 (code 012 complété en 10…).",
+      "difficulty": 2
+    }
+  ]
+}

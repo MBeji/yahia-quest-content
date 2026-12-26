@@ -1,0 +1,131 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : Cap sur la Lune",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Vue de dessus, une pierre tourne au bout d’un fil dans un plan horizontal, dans le sens de la flèche. On néglige l’air. En quel point faut-il lâcher le fil pour que la pierre parte, sur cette vue, droit vers la cible ?\n<svg viewBox=\"0 0 300 214\"><title>Vue de dessus : cercle décrit par la pierre, sens de rotation, quatre points M, N, P, Q et la cible</title><circle cx=\"120\" cy=\"125\" r=\"62\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"120\" cy=\"125\" r=\"4\" fill=\"#0f172a\" stroke=\"none\" stroke-width=\"1\"/><text x=\"120\" y=\"143\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">main</text><path d=\"M87.1 106 A38 38 0 0 0 87.1 144\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\"/><path d=\"M91.1 150.9 L83.8 145.9 L90.4 142.1 Z\" fill=\"#0f6e56\"/><circle cx=\"71.6\" cy=\"163.7\" r=\"5\" fill=\"#1d4ed8\" stroke=\"none\" stroke-width=\"1\"/><text x=\"59.8\" y=\"177.1\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">M</text><circle cx=\"176.2\" cy=\"151.2\" r=\"5\" fill=\"#1d4ed8\" stroke=\"none\" stroke-width=\"1\"/><text x=\"189.8\" y=\"161.5\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">N</text><circle cx=\"168.4\" cy=\"86.3\" r=\"5\" fill=\"#1d4ed8\" stroke=\"none\" stroke-width=\"1\"/><text x=\"180.2\" y=\"80.9\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><circle cx=\"106.9\" cy=\"64.4\" r=\"5\" fill=\"#1d4ed8\" stroke=\"none\" stroke-width=\"1\"/><text x=\"103.7\" y=\"53.7\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><circle cx=\"229\" cy=\"37.9\" r=\"8\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2\"/><circle cx=\"229\" cy=\"37.9\" r=\"2.5\" fill=\"#b91c1c\" stroke=\"none\" stroke-width=\"1\"/><text x=\"243\" y=\"41.9\" text-anchor=\"start\" font-size=\"12\" fill=\"#b91c1c\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">cible</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au point M"
+        },
+        {
+          "id": "b",
+          "text": "Au point N"
+        },
+        {
+          "id": "c",
+          "text": "Au point P"
+        },
+        {
+          "id": "d",
+          "text": "Au point Q"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Lâchée, la pierre part selon la tangente au cercle, dans le sens de sa vitesse. Deux tangentes au cercle passent par la cible, en N et en Q ; en Q, la vitesse est dirigée à l’opposé de la cible. Il faut donc lâcher en N.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un astronaute et son équipement ont une masse de 120 kg. Quelle masse faudrait-il leur ajouter pour que, sur la Lune (‖g⃗‖ = 1,6 N·kg⁻¹), l’ensemble pèse autant que les 120 kg sur Terre (‖g⃗‖ = 9,8 N·kg⁻¹), en kg ?",
+      "answerKey": {
+        "value": 615,
+        "tolerance": 1,
+        "unit": "kg"
+      },
+      "explanation": "Poids sur Terre : 120 × 9,8 = 1 176 N. Sur la Lune il faut 1 176 / 1,6 = 735 kg, soit 615 kg de plus.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois satellites tournent autour de la Terre sur des cercles. S₁ et S₂ ont une masse de 500 kg, S₃ une masse de 900 kg. S₁ et S₃ sont sur la même orbite ; celle de S₂ est plus grande. Comment se classent les attractions F₁, F₂, F₃ qu’ils subissent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F₃ > F₂ > F₁"
+        },
+        {
+          "id": "b",
+          "text": "F₃ > F₁ > F₂"
+        },
+        {
+          "id": "c",
+          "text": "F₁ = F₃ > F₂"
+        },
+        {
+          "id": "d",
+          "text": "F₂ > F₃ > F₁"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "S₃ est à la même distance que S₁ avec une masse plus grande : F₃ > F₁. S₂ a la masse de S₁ mais est plus loin : F₁ > F₂.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur la droite Terre-Lune, à un point donné entre les deux, un vaisseau subit une attraction de 2,9 N de la part de la Terre et de 25,0 N de la part de la Lune. Quelle est l’intensité de la somme de ces deux forces, en N (au dixième) ?",
+      "answerKey": {
+        "value": 22.1,
+        "tolerance": 0.1,
+        "unit": "N"
+      },
+      "explanation": "Entre les deux astres, les deux forces ont des sens opposés : la somme vaut 25,0 − 2,9 = 22,1 N, dirigée vers la Lune.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La planète X a une masse plus grande et un rayon plus petit que la planète Y. On transporte une caisse de la surface de Y à la surface de X. Qu’arrive-t-il à la caisse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son poids et sa masse augmentent tous les deux",
+          "misconceptionTag": "phys.grav.masse-poids-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Son poids diminue, sa masse ne change pas"
+        },
+        {
+          "id": "c",
+          "text": "On ne peut rien dire sur son poids",
+          "misconceptionTag": "phys.grav.comparaison-un-seul-facteur"
+        },
+        {
+          "id": "d",
+          "text": "Son poids augmente, sa masse ne change pas"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur X, la masse attirante est plus grande et la distance au centre plus petite : les deux effets vont dans le même sens. La masse de la caisse ne dépend pas du lieu.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un port a la Lune à sa verticale : la mer y est haute. Douze heures plus tard, en supposant que la Lune n’a pas bougé, où est ce port et quel est l’état de la mer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l’opposé de la Lune, et la mer est haute"
+        },
+        {
+          "id": "b",
+          "text": "À l’opposé de la Lune, et la mer est basse",
+          "misconceptionTag": "phys.grav.maree-un-seul-bourrelet"
+        },
+        {
+          "id": "c",
+          "text": "À un quart de tour de la Lune, et la mer est basse"
+        },
+        {
+          "id": "d",
+          "text": "De nouveau face à la Lune, et la mer est haute"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En 12 h la Terre fait un demi-tour : le port est du côté opposé à la Lune, où se trouve le second bourrelet.",
+      "difficulty": 3
+    }
+  ]
+}
