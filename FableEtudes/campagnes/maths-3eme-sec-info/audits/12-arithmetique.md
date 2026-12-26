@@ -73,3 +73,18 @@ Aucun.
 ## Verdict
 
 **À corriger avant merge** : M1 à M4 (aucune clé fausse). Les MINOR peuvent suivre dans la même passe. Après M1, M2 et m1, relancer les gates : ce sont des questions neuves.
+
+## Contre-vérification
+
+Commit relu : `fbe9e79fc`, seulement les endroits modifiés.
+
+- **Questions remplacées, résolues de nouveau par force brute** : `02-boss` n° 1 → 3 (n = 1, 3, 13) ; `02-boss` n° 7 → H (a = 7 et b = 5, seule solution entre 0 et 25) ; `quiz` n° 4 → 24 (seul entier possible). Les trois clés sont conformes, et chaque erreur citée redonne bien son distracteur.
+- **M1 à M4** : corrigés. La règle par exposants a quitté le résumé ; « hérédité » et « initialisation » ont disparu du chapitre.
+- **m1, m3 à m7, m9** : appliqués, textes justes. **m2** : question gardée, comme permis.
+- **m8 (formulation de l'auteur)** : crible juste. « Le plus petit entier non barré », puis « le suivant non barré », décrit bien la méthode ; l'arrêt à 5 pour 30 reste exact.
+- **m10, m11** : figures rendues de nouveau. « reste 1 » est centré au-dessus de « a = 157 », sans contact ; le trait vertical joint les deux points 96 sans toucher les nombres.
+- **m12** : `04-defi` (p² par 24) et `02-boss` (a + b = 180) sont en d2 et remontées ; les deux séries restent non décroissantes. Leur contenu est inchangé.
+
+Aucun nouveau défaut. Gates non relancés ici.
+
+**Verdict : publiable**, sous réserve des gates.
