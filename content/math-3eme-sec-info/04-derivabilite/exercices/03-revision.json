@@ -1,0 +1,186 @@
+{
+  "title": "⭐⭐ Moyen : Droite, gauche et intervalles",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Soit f(x) = x|x − 3|. Quel est le couple (f'_g(3) ; f'_d(3)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 3)",
+          "misconceptionTag": "math.ana.valeur-absolue-simplifiee-sans-signe"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; −3)"
+        },
+        {
+          "id": "c",
+          "text": "(−3 ; 3)"
+        },
+        {
+          "id": "d",
+          "text": "(−3 ; −3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(3) = 0, donc le quotient vaut x|x − 3|/(x − 3). Pour x < 3 il vaut −x, de limite −3 ; pour x > 3 il vaut x, de limite 3. Remplacer |x − 3| par x − 3 des deux côtés donne à tort (3 ; 3).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = (x + 1)|x − 2|. Quelle est la demi-tangente à gauche de sa courbe au point d'abscisse 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = −3x + 6, avec x ≤ 2"
+        },
+        {
+          "id": "b",
+          "text": "y = 3x − 6, avec x ≥ 2"
+        },
+        {
+          "id": "c",
+          "text": "y = 3x − 6, avec x ≤ 2"
+        },
+        {
+          "id": "d",
+          "text": "y = −3x + 6, avec x ≥ 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(2) = 0 et, pour x < 2, f(x) = −(x + 1)(x − 2) : le quotient vaut −(x + 1), de limite −3. La demi-droite est y = −3(x − 2) = −3x + 6 avec x ≤ 2. La pente 3 est celle de droite, et la condition x ≥ 2 désigne le côté droit.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Au point d'abscisse x₀, le quotient (f(x) − f(x₀))/(x − x₀) a une limite infinie d'un côté. Associe chaque cas à sa demi-tangente.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "À droite, limite +∞"
+        },
+        {
+          "id": "l2",
+          "text": "À droite, limite −∞"
+        },
+        {
+          "id": "l3",
+          "text": "À gauche, limite +∞"
+        },
+        {
+          "id": "l4",
+          "text": "À gauche, limite −∞"
+        },
+        {
+          "id": "r1",
+          "text": "Demi-tangente à gauche vers le haut"
+        },
+        {
+          "id": "r2",
+          "text": "Demi-tangente à droite vers le bas"
+        },
+        {
+          "id": "r3",
+          "text": "Demi-tangente à droite vers le haut"
+        },
+        {
+          "id": "r4",
+          "text": "Demi-tangente à gauche vers le bas"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "À droite, x − x₀ > 0 : le quotient a le signe de f(x) − f(x₀), donc +∞ monte et −∞ descend. À gauche, x − x₀ < 0 : le signe s'inverse, donc +∞ descend et −∞ monte.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose f(3) = m et, pour x ≠ 3, f(x) = (x² + x − 12)/(x − 3). Pour quelle valeur de m la fonction f est-elle dérivable en 3 ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "x² + x − 12 = (x − 3)(x + 4), donc f(x) = x + 4 pour x ≠ 3. Pour être dérivable en 3, f doit y être continue : m = 7. Alors f(x) = x + 4 partout et f'(3) = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le domaine de dérivabilité de la fonction x ↦ √(3 − x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−∞ ; 3]"
+        },
+        {
+          "id": "b",
+          "text": "]3 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "IR − {3}"
+        },
+        {
+          "id": "d",
+          "text": "]−∞ ; 3["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La fonction est définie pour x ≤ 3. En x₀ < 3, le quotient a pour limite −1/(2√(3 − x₀)). En 3, il vaut −1/√(3 − x), de limite −∞ : pas de dérivabilité. D'où ]−∞ ; 3[ ; ]−∞ ; 3] est le domaine de définition.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le coût de fabrication de x pièces est C(x) = 0,5x² + 8x dinars. On remplace le coût de la 101e pièce, C(101) − C(100), par le nombre dérivé C'(100). Quelle erreur commet-on, en dinars ?",
+      "answerKey": {
+        "value": 0.5
+      },
+      "explanation": "C(101) − C(100) = 0,5 × (101² − 100²) + 8 = 108,5 et C'(100) = 2 × 0,5 × 100 + 8 = 108. L'erreur vaut 0,5 dinar.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = −2x² + 12x − 5. En quel point sa courbe a-t-elle une tangente horizontale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 0)",
+          "misconceptionTag": "math.deriv.valeur-et-nombre-derive-confondus"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; 13)"
+        },
+        {
+          "id": "c",
+          "text": "(−3 ; −59)"
+        },
+        {
+          "id": "d",
+          "text": "(6 ; −5)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f'(x₀) = −4x₀ + 12 s'annule pour x₀ = 3, et f(3) = −18 + 36 − 5 = 13. (3 ; 0) donne la valeur de la dérivée pour ordonnée ; −3 se trompe de signe ; 6 oublie le facteur 2 de 2ax₀.",
+      "difficulty": 2
+    }
+  ]
+}

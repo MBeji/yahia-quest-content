@@ -1,0 +1,127 @@
+{
+  "title": "⭐ Compréhension : Dérivabilité",
+  "questions": [
+    {
+      "prompt": "f est dérivable en 4, avec f(4) = −7 et f'(4) = 0. Quelle est l'équation de la tangente à sa courbe au point d'abscisse 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 4"
+        },
+        {
+          "id": "b",
+          "text": "y = −7"
+        },
+        {
+          "id": "c",
+          "text": "y = 4"
+        },
+        {
+          "id": "d",
+          "text": "x = −7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec y = f'(4)(x − 4) + f(4) et f'(4) = 0, il reste y = −7 : la tangente est horizontale. x = 4 et x = −7 sont des droites verticales, et y = 4 prend l'abscisse pour l'ordonnée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est dérivable sur [1 ; 6]. Qu'est-ce que cela signifie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dérivable sur ]1 ; 6[, à gauche en 1 et à droite en 6"
+        },
+        {
+          "id": "b",
+          "text": "Dérivable sur ]1 ; 6[ et seulement continue en 1 et en 6"
+        },
+        {
+          "id": "c",
+          "text": "Dérivable sur ]1 ; 6[, à droite en 1 et à gauche en 6"
+        },
+        {
+          "id": "d",
+          "text": "Dérivable sur ]1 ; 6[, sans aucune condition en 1 et en 6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Aux bornes, on ne regarde que le côté situé dans l'intervalle : à droite de 1 et à gauche de 6. La continuité seule ne suffit pas, et les bornes ne sont pas libres de condition.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le quotient (f(x) − f(2))/(x − 2) tend vers −∞ quand x tend vers 2. Que peut-on dire au point d'abscisse 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tangente verticale, f non dérivable en 2"
+        },
+        {
+          "id": "b",
+          "text": "Tangente verticale, avec f'(2) égal à −∞",
+          "misconceptionTag": "math.ana.taux-infini-lu-comme-derivable"
+        },
+        {
+          "id": "c",
+          "text": "Tangente horizontale, avec f'(2) égal à 0"
+        },
+        {
+          "id": "d",
+          "text": "Aucune tangente, f non continue en 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La limite est infinie : f n'est pas dérivable en 2, car un nombre dérivé est un réel (on n'écrit pas f'(2) = −∞). La courbe admet cependant une tangente verticale en son point d'abscisse 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour h proche de 0, on a, avec ζ de limite 0 en 0 :\nf(2 + h) = 5 − 3h + h ζ(h)\nQue valent f(2) et f'(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(2) = −3 et f'(2) = 5",
+          "misconceptionTag": "math.ana.tangente-image-et-nombre-derive-confondus"
+        },
+        {
+          "id": "b",
+          "text": "f(2) = 5 et f'(2) = 3"
+        },
+        {
+          "id": "c",
+          "text": "f(2) = 2 et f'(2) = −3"
+        },
+        {
+          "id": "d",
+          "text": "f(2) = 5 et f'(2) = −3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La forme est f(2) + f'(2)h + h ζ(h) : le terme constant donne f(2) = 5 et le coefficient de h donne f'(2) = −3. Le signe fait partie du coefficient, et 2 est l'abscisse, pas l'image.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces situations est impossible, pour une fonction f et un réel x₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue en x₀ mais non dérivable en x₀"
+        },
+        {
+          "id": "b",
+          "text": "f est dérivable en x₀ mais non continue en x₀"
+        },
+        {
+          "id": "c",
+          "text": "f est définie en x₀ mais non continue en x₀"
+        },
+        {
+          "id": "d",
+          "text": "f est dérivable à droite en x₀ mais pas à gauche"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le théorème dit que dérivable en x₀ entraîne continue en x₀. Les trois autres situations existent : la valeur absolue en 0 est continue sans être dérivable, une courbe qui saute est définie sans être continue, et un côté peut marcher sans l'autre.",
+      "difficulty": 2
+    }
+  ]
+}

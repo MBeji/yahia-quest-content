@@ -45,3 +45,6 @@ Rapport (≤ 20 lignes) : fichiers, nombre de questions, taux de clé la plus lo
 - Un quasi-doublon d'une question d'un voisin publié (même tâche, autres nombres).
 - Une question `ordering` où deux étapes indépendantes peuvent s'échanger : un seul ordre doit être valide, sinon mettre l'étape libre dans l'énoncé.
 - Les quasi-doublons sont le défaut le plus fréquent (5 dans un seul chapitre) : avant de rendre, cherche les données et la tâche de chaque question par `grep -r` dans tous les `content/math-*`, pas seulement chez le voisin.
+- **Tirages** : l'énoncé dit que les objets sont numérotés ou discernables quand on dénombre, et « indiscernables au toucher » (ou « au hasard ») quand on calcule une probabilité par équiprobabilité.
+- **Ligne de pure notation** : sur téléphone (375 px), une ligne d'énoncé faite seulement de notation ne passe pas à la ligne, elle défile hors écran sans que rien ne le signale. Couper par `\n` : deux ou trois égalités courtes par ligne au plus.
+- **Programmes** : une instruction par ligne, courte ; suivre la lecture des données ligne par ligne (`readln` d'un `char` après des nombres lit l'espace).

@@ -1,0 +1,130 @@
+{
+  "title": "⭐ Quiz : compréhension",
+  "questions": [
+    {
+      "prompt": "Voici une phrase vraie pour une fonction f :\n« pour tout intervalle ouvert J contenant 5, il existe un intervalle ouvert I contenant 2 tel que, si x ∈ I − {2}, alors f(x) ∈ J ».\nQuelle écriture traduit-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "lim x→2 f(x) = 5"
+        },
+        {
+          "id": "b",
+          "text": "lim x→5 f(x) = 2"
+        },
+        {
+          "id": "c",
+          "text": "f(2) = 5",
+          "misconceptionTag": "math.ana.limite-confondue-avec-valeur"
+        },
+        {
+          "id": "d",
+          "text": "f(5) = 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "J est autour de la valeur limite (5) et I autour du point (2), privé de 2 : c'est lim x→2 f(x) = 5. f(2) = 5 n'est pas dit, car x = 2 est exclu ; lim x→5 f(x) = 2 échange les rôles.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Trois nombres décrivent f en 3 : la limite à gauche, la limite à droite et f(3). Dans quel cas f est-elle continue à droite en 3 sans être continue en 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "gauche 4 ; droite 1 ; f(3) = 4",
+          "misconceptionTag": "math.cont.cotes-ou-morceaux-echanges"
+        },
+        {
+          "id": "b",
+          "text": "gauche 4 ; droite 4 ; f(3) = 4"
+        },
+        {
+          "id": "c",
+          "text": "gauche 1 ; droite 4 ; f(3) = 4"
+        },
+        {
+          "id": "d",
+          "text": "gauche 1 ; droite 1 ; f(3) = 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Continue à droite : la limite à droite vaut f(3) = 4. Non continue : la limite à gauche (1) diffère de 4. Avec « gauche 4 ; droite 1 », f est continue à gauche seulement ; les trois égaux à 4 donnent la continuité ; « gauche 1 ; droite 1 » n'est continue d'aucun côté.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces limites vaut +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "lim x→+∞ 1/√x"
+        },
+        {
+          "id": "b",
+          "text": "lim x→0⁻ 1/x",
+          "misconceptionTag": "math.ana.limite-infinie-signe-du-cote"
+        },
+        {
+          "id": "c",
+          "text": "lim x→0⁺ 1/√x"
+        },
+        {
+          "id": "d",
+          "text": "lim x→+∞ 1/x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Près de 0 par la droite, √x est très petit et positif : 1/√x devient très grand, donc vaut +∞. 1/x en 0⁻ tend vers −∞ (x négatif) ; 1/√x et 1/x en +∞ tendent vers 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On sait que lim x→+∞ f(x) = +∞ et lim x→+∞ g(x) = −3. Que vaut la limite de f × g en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞"
+        },
+        {
+          "id": "b",
+          "text": "+∞",
+          "misconceptionTag": "math.ana.limite-infinie-signe-du-cote"
+        },
+        {
+          "id": "c",
+          "text": "−3"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut pas conclure"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f grandit sans borne et g s'approche de −3, un réel négatif non nul : le produit est très grand en valeur absolue et négatif, donc −∞. Répondre +∞ oublie la règle des signes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction f vérifie lim x→−2⁺ f(x) = −∞. Quelle droite est alors asymptote à sa courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = −2",
+          "misconceptionTag": "math.ana.asymptotes-confondues"
+        },
+        {
+          "id": "b",
+          "text": "x = −2"
+        },
+        {
+          "id": "c",
+          "text": "x = 2"
+        },
+        {
+          "id": "d",
+          "text": "y = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une limite infinie en un réel x₀ = −2 donne l'asymptote verticale x = −2. y = −2 serait une asymptote horizontale, qui demande une limite finie à l'infini.",
+      "difficulty": 1
+    }
+  ]
+}
