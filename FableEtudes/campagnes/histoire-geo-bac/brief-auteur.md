@@ -68,3 +68,14 @@ chaque nombre et chaque citation signalés « absents de la fiche » sont justif
 
 ## Rapport (12 lignes au plus)
 Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou citations absents de la fiche, doutes.
+
+## Leçons de l'audit du chapitre 01 (s'imposent à tous les chapitres)
+
+1. Le **plan du manuel** (titres I / II / III) ouvre le cours ; chaque notion se rattache à une de ses parties.
+2. Les **termes du manuel**, vérifiés dans le texte transcrit de la leçon, jamais ceux de la seule « Synthèse » du lecteur.
+3. Aucune distinction, typologie ou opposition absente du manuel. Une aide de méthode de ta main se présente comme telle.
+4. « لأنّ », « بسبب », « أدّى إلى » seulement si le manuel établit cette cause, et dans le seul sens qu'il donne. Pas de cause dite : on constate.
+5. Tout fait testé est **enseigné dans le cours** ; relis chaque question avec le cours sous les yeux.
+6. Le vocabulaire du patron (« حالة حدّية »…) ne paraît jamais dans le texte de l'élève.
+7. Un même piège sert une fois par chapitre, deux au plus. Aucune question ne rejoue un exemple résolu du cours.
+8. Un chiffre garde son périmètre exact (monde / Europe, année, unité). Une notion tient en 60 lignes.
