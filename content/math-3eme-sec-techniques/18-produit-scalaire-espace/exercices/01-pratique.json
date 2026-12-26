@@ -1,0 +1,164 @@
+{
+  "title": "Mise en route ⭐ : Les premières mesures",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "ABCD est un tétraèdre régulier d'arête 6. Que vaut AB⃗.DA⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18",
+          "misconceptionTag": "math.vec.ps-origines-differentes"
+        },
+        {
+          "id": "b",
+          "text": "−36",
+          "misconceptionTag": "math.vec.ps-cosinus-oublie"
+        },
+        {
+          "id": "c",
+          "text": "−18"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "DA⃗ = −AD⃗, donc AB⃗.DA⃗ = −AB⃗.AD⃗ = −6 × 6 × cos (π/3) = −18. Les arêtes [AB] et [AD] d'un tétraèdre régulier ne sont pas orthogonales.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On a ‖u⃗‖ = 5, ‖v⃗‖ = 3 et ‖u⃗ − v⃗‖ = 7. Que vaut u⃗.v⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15/2",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "−15",
+          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+        },
+        {
+          "id": "c",
+          "text": "1/2",
+          "misconceptionTag": "math.geo.pythagore-sans-carres"
+        },
+        {
+          "id": "d",
+          "text": "−15/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "49 = (u⃗ − v⃗)² = 25 − 2u⃗.v⃗ + 9, donc 2u⃗.v⃗ = −15 et u⃗.v⃗ = −15/2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une base orthonormée, u⃗(3, −1, 2) et v⃗(2, 4, k). Pour quel réel k les vecteurs sont-ils orthogonaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "−5",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "d",
+          "text": "−2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u⃗.v⃗ = 6 − 4 + 2k = 2 + 2k. Ce nombre est nul pour k = −1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Lequel de ces vecteurs est normal au plan d'équation x = 2z − 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1, 0, −2)"
+        },
+        {
+          "id": "b",
+          "text": "(1, 0, 2)"
+        },
+        {
+          "id": "c",
+          "text": "(2, 0, 1)",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "(1, −2, 5)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'équation s'écrit x + 0y − 2z + 5 = 0 : n⃗(1, 0, −2) est normal. Le vecteur (2, 0, 1) vérifie n⃗.(2, 0, 1) = 0 : c'est un vecteur du plan.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un foret avance selon la droite de points (1 + 2α, 3, 4 − α). Quelle face plane attaque-t-il à angle droit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + 2z = 5",
+          "misconceptionTag": "math.geo.regle-perpendiculaire-parallele-inversee"
+        },
+        {
+          "id": "b",
+          "text": "x + 3y + 4z = 7"
+        },
+        {
+          "id": "c",
+          "text": "2x + 3y − z = 0"
+        },
+        {
+          "id": "d",
+          "text": "−4x + 2z = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La droite est dirigée par u⃗(2, 0, −1). Le plan −4x + 2z = 1 a pour normale (−4, 0, 2) = −2u⃗. La normale (1, 0, 2) est orthogonale à u⃗ : le plan x + 2z = 5 est parallèle à la droite ou la contient.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quatre capteurs sont posés devant la paroi x + 2y − 2z + 1 = 0. Lequel en est le plus près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0, −4, 0)",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "(0, 0, −1)"
+        },
+        {
+          "id": "c",
+          "text": "(1, 1, 1)"
+        },
+        {
+          "id": "d",
+          "text": "(3, 0, 0)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La distance vaut |x + 2y − 2z + 1|/3. Les numérateurs sont 2 pour (1, 1, 1), 7 pour (0, −4, 0), 3 pour (0, 0, −1) et 4 pour (3, 0, 0). C'est la valeur absolue qu'on compare, pas le nombre −7.",
+      "difficulty": 1
+    }
+  ]
+}

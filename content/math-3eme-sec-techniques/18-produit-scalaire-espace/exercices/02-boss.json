@@ -1,0 +1,169 @@
+{
+  "title": "Boss ⭐⭐⭐ : Le maître de la charpente",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "ABCD est un tétraèdre régulier d'arête 8, I et J les milieux de [AB] et [CD]. Quelle est la longueur IJ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4√3",
+          "misconceptionTag": "math.alg.carre-somme-sans-double-produit"
+        },
+        {
+          "id": "b",
+          "text": "4√2"
+        },
+        {
+          "id": "c",
+          "text": "8√2"
+        },
+        {
+          "id": "d",
+          "text": "4√6",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "IJ⃗ = (1/2)(AC⃗ + AD⃗ − AB⃗). Les produits AC⃗.AD⃗, AC⃗.AB⃗ et AD⃗.AB⃗ valent 32. Donc IJ² = (1/4)(3 × 64 + 2 × (32 − 32 − 32)) = 32 et IJ = 4√2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "(SA) est perpendiculaire au plan (ABC), et ABC est rectangle en B. On a SA = 12, AB = 4 et BC = 3. Que vaut cos BSC^ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/13",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        },
+        {
+          "id": "b",
+          "text": "12/13",
+          "misconceptionTag": "math.geo.segment-mal-choisi"
+        },
+        {
+          "id": "c",
+          "text": "160/169"
+        },
+        {
+          "id": "d",
+          "text": "4√10/13"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(BC) est orthogonale à (AB) et à (SA), donc au plan (SAB) et à (SB). Le projeté de C sur (SB) est B : SB⃗.SC⃗ = SB² = 160. Avec SC = √(144 + 16 + 9) = 13, cos BSC^ = SB/SC = 4√10/13.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "P a pour équation x − y + 2z = 0 et D est dirigée par u⃗(1, 2, −1). Lequel de ces plans est perpendiculaire à P et parallèle à D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x − y − z = 4"
+        },
+        {
+          "id": "b",
+          "text": "x − y + 2z = 4",
+          "misconceptionTag": "math.geo.regle-perpendiculaire-parallele-inversee"
+        },
+        {
+          "id": "c",
+          "text": "x + 2y − z = 4",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "x + y + z = 4",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La normale cherchée (a, b, c) vérifie a − b + 2c = 0 et a + 2b − c = 0. Le vecteur (1, −1, −1) convient aux deux conditions : le plan x − y − z = 4 répond à la question.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour quels réels k le point A(2, −1, k) est-il à la distance 4 du plan x + 2y − 2z + 3 = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k = −9/2 seulement",
+          "misconceptionTag": "math.num.valeur-absolue-une-seule-solution"
+        },
+        {
+          "id": "b",
+          "text": "k = −1/2 ou k = 7/2"
+        },
+        {
+          "id": "c",
+          "text": "k = −9/2 ou k = 15/2"
+        },
+        {
+          "id": "d",
+          "text": "k = −33/2 ou k = 39/2",
+          "misconceptionTag": "math.esp.distance-plan-denominateur-sans-racine"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La distance vaut |3 − 2k|/3. Elle vaut 4 lorsque 3 − 2k = 12 ou 3 − 2k = −12, soit k = −9/2 ou k = 15/2 : un point de chaque côté du plan.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un capteur A est à 8 dm d'un sol plan et à 17 dm de la droite où ce sol rencontre un mur perpendiculaire. À quelle distance, en dm, est-il du mur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9",
+          "misconceptionTag": "math.geo.pythagore-sans-carres"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "√353",
+          "misconceptionTag": "math.geo.hypotenuse-mal-choisie"
+        },
+        {
+          "id": "d",
+          "text": "225",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le sol et le mur sont perpendiculaires, donc 17² = 8² + d². Ainsi d² = 289 − 64 = 225 et d = 15.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(2, 1, 5) et B(3, −2, 1). Quel point de l'axe (O, k⃗) est équidistant de A et de B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0, 0, −2)",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "(0, 0, 3)",
+          "misconceptionTag": "math.geo.mediatrice-un-seul-critere"
+        },
+        {
+          "id": "c",
+          "text": "(0, 0, 4/3)",
+          "misconceptionTag": "math.alg.carre-difference-signes"
+        },
+        {
+          "id": "d",
+          "text": "(0, 0, 2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour M(0, 0, z) : MA² = 4 + 1 + (z − 5)² et MB² = 9 + 4 + (z − 1)². L'égalité donne 30 − 10z = 14 − 2z, donc z = 2. Le point (0, 0, 3) a seulement la cote du milieu de [AB].",
+      "difficulty": 2
+    }
+  ]
+}

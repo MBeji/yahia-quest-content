@@ -1,0 +1,169 @@
+{
+  "title": "Révision ⭐⭐ : Le contrôle du chantier",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "ABCDEFGH est un pavé droit avec AB = 6, AD = 3 et AE = 2. Que vaut AG⃗.BH⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−23"
+        },
+        {
+          "id": "b",
+          "text": "23",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "c",
+          "text": "49",
+          "misconceptionTag": "math.vec.ps-cosinus-oublie"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans la base orthonormée portée par [AB], [AD] et [AE] : AG⃗(6, 3, 2) et BH⃗(−6, 3, 2). Le produit vaut −36 + 9 + 4 = −23, alors que AG = BH = 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u⃗(1, 1, −2) dirige D ; v⃗(2, 0, 1) et w⃗(−4, 0, −2) sont des vecteurs de P. Une copie écrit : « u⃗.v⃗ = 0 et u⃗.w⃗ = 0, donc D ⊥ P ». Quel jugement est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Juste : deux produits nuls suffisent toujours",
+          "misconceptionTag": "math.esp.perpendiculaire-au-plan-deux-secantes"
+        },
+        {
+          "id": "b",
+          "text": "Faux dès le calcul : u⃗.w⃗ est égal à −8",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "c",
+          "text": "Non justifié : v⃗ et w⃗ sont colinéaires"
+        },
+        {
+          "id": "d",
+          "text": "Faux : ces produits prouvent que D est // à P",
+          "misconceptionTag": "math.geo.regle-perpendiculaire-parallele-inversee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "w⃗ = −2v⃗ : les deux produits ne testent qu'une direction du plan. Il faudrait un second vecteur de P non colinéaire à v⃗ pour conclure.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne A(1, 3, 1) et u⃗(2, −1, 2). Quelle équation a l'ensemble des points M tels que u⃗.AM⃗ = −6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x − y + 2z + 6 = 0",
+          "misconceptionTag": "math.vec.repere-origine-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "2x − y + 2z − 7 = 0",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "c",
+          "text": "x + 3y + z + 6 = 0",
+          "misconceptionTag": "math.vec.normal-directeur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "2x − y + 2z + 5 = 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u⃗.AM⃗ = 2(x − 1) − (y − 3) + 2(z − 1) = 2x − y + 2z − 1. En égalant à −6, on obtient 2x − y + 2z + 5 = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La droite D, dirigée par u⃗(m, 2, −1), est perpendiculaire au plan d'équation 6x − 4y + 2z = 5. Que vaut m ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "−3"
+        },
+        {
+          "id": "c",
+          "text": "5/3",
+          "misconceptionTag": "math.geo.regle-perpendiculaire-parallele-inversee"
+        },
+        {
+          "id": "d",
+          "text": "6",
+          "misconceptionTag": "math.vec.rapport-recopie-sans-calcul"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "D ⊥ P quand u⃗ et n⃗(6, −4, 2) sont colinéaires. Les coordonnées connues (−4 ; 2) et (2 ; −1) donnent n⃗ = −2u⃗, donc 6 = −2m et m = −3. L'égalité n⃗.u⃗ = 0 traduirait au contraire D // P.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le symétrique de A(4, 1, 3) par rapport au plan d'équation x − y + 2z = 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2, 3, −1)"
+        },
+        {
+          "id": "b",
+          "text": "(3, 2, 1)",
+          "misconceptionTag": "math.vec.symetrique-confondu-avec-milieu"
+        },
+        {
+          "id": "c",
+          "text": "(6, −1, 7)",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "d",
+          "text": "(−8, 13, −21)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le projeté H vérifie AH⃗ = αn⃗ avec n⃗(1, −1, 2) : 6 + 6α = 0 donne α = −1 et H(3, 2, 1). Le symétrique A′ vérifie AA′⃗ = 2AH⃗, donc A′(2, 3, −1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u⃗(1, 0, 1) et v⃗(1, k, 1). Pour quels réels k l'angle géométrique de ces deux vecteurs mesure-t-il π/3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k = √6 seulement",
+          "misconceptionTag": "math.alg.produit-nul-une-seule-solution"
+        },
+        {
+          "id": "b",
+          "text": "k = 0 seulement",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "c",
+          "text": "k = −√6 ou k = √6"
+        },
+        {
+          "id": "d",
+          "text": "k = −√14 ou k = √14"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "cos (u⃗, v⃗)^ = 2/(√2 × √(k² + 2)) doit valoir 1/2. Alors √(k² + 2) = 2√2, donc k² = 6 : k = √6 ou k = −√6.",
+      "difficulty": 2
+    }
+  ]
+}
