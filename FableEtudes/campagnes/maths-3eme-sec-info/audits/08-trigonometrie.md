@@ -99,3 +99,18 @@ Options, clés et explications inchangées. La phrase de `01-pratique` n° 7 res
 ## Verdict
 
 **À corriger avant merge** : M1 à M6, puis m1 à m9. Contre-vérification utile sur M2 à M5, m2, m3 et m9, puis gates et 375 px.
+
+## Contre-vérification
+
+Portée : le diff depuis `d13d65767`, et lui seul. M1 à M6 et m1 à m9 sont tous appliqués.
+
+- **Questions remplacées ou retouchées** : refaites par calcul, clés justes et uniques. Pratique n° 1 (36), n° 4 (a, c, e : produit scalaire nul, normes 1, sens direct), n° 7 ({−2π/3 ; −π/3}), n° 8 (√3 cos x) ; boss n° 3 (−8/17) ; révision n° 2 (−2π/5), n° 3 (−0,96), n° 4 (1 − cos 4x), n° 7 (deux arcs) ; défi n° 4 ([π/6 ; 5π/6]), n° 7 (0,52).
+- **Erreurs citées** : chacune redonne son distracteur (boss n° 3 : cos 2x = −15/17, sin x cos x = −4/17 ; révision n° 2 : BA⌢ → 3π/5, CB⌢ → 2π/5 ; pratique n° 7 : sin x = −1/2 → {−5π/6 ; −π/6}). Révision n° 5 : explication corrigée.
+- **Conditions de tg** : cours (définition, piège, propriétés) et résumé justes.
+- **Cours** : sin(π/12), sin(x − 5π), notation AB⌢ et bornes exclues justes et cohérents avec le reste.
+- **Déjà résolu dans un cours ?** Non pour les questions (cours et résumés de tous les `content/math*`). L'exemple sin(π/12) existe dans sciences exp. ch. 14, mais par les nombres complexes : autre méthode, accepté.
+- **m9** : plus aucun intervalle à virgule ; repères (O, i⃗, j⃗), couples, ensembles et virgules de phrase intacts ; JSON valides, Prettier vert.
+- **Gates** : `content:tranche --strict-lessons` 0 paire proche, 0 gabarit, 0 clé la plus longue ; `content:check` vert ; `content:qa:strict` sans avertissement sur ce chapitre.
+- **375 px** : 215 éléments mesurés, 0 débordement.
+
+**Verdict : PUBLIABLE.** Aucun défaut restant.

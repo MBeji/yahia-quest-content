@@ -1,0 +1,119 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : Les angles cachés",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une sonde est à 5 km au-dessus d'une planète sphérique. L'horizon qu'elle voit fait, avec la verticale, un angle α tel que sin α = 0,8.\nQuel est le rayon de la planète, en km ?",
+      "answerKey": {
+        "value": 20
+      },
+      "explanation": "La visée de l'horizon est tangente à la sphère : elle est perpendiculaire au rayon au point visé. D'où sin α = R/(R + h). Ainsi R/(R + 5) = 0,8, soit R = 0,8R + 4, donc R = 20 km.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un réel x vérifie A = 2B, avec :\nA = 3 sin x − cos x\nB = sin x + 2 cos x\nQue vaut tg x ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Si cos x = 0, on aurait A = 3 sin x et 2B = 2 sin x, ce qui est impossible car sin x ≠ 0 : donc cos x ≠ 0. On divise par cos x, avec t = tg x : 3t − 1 = 2(t + 2), d'où t = 5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour quels réels m l'équation suivante a-t-elle exactement trois solutions dans ]−π ; π] ?\n(2 cos x − 1)(cos x − m) = 0",
+      "options": [
+        {
+          "id": "a",
+          "text": "{1}"
+        },
+        {
+          "id": "b",
+          "text": "]−1 ; 1["
+        },
+        {
+          "id": "c",
+          "text": "{−1 ; 1/2 ; 1}"
+        },
+        {
+          "id": "d",
+          "text": "{−1 ; 1}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "cos x = 1/2 donne deux solutions, ±π/3. Il en faut exactement une de plus, différente, venant de cos x = m : c'est le cas si m = 1 (x = 0) ou m = −1 (x = π). {1} oublie m = −1 ; pour m = 1/2, il n'y a que deux solutions ; pour m dans ]−1 ; 1[ différent de 1/2, il y en a quatre.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Résous dans ]−π ; π], en posant s = sin x :\ncos 2x + 3 sin x − 2 ≥ 0",
+      "options": [
+        {
+          "id": "a",
+          "text": "[π/6 ; 5π/6]"
+        },
+        {
+          "id": "b",
+          "text": "[π/3 ; 2π/3]"
+        },
+        {
+          "id": "c",
+          "text": "[−5π/6 ; −π/6]"
+        },
+        {
+          "id": "d",
+          "text": "[π/6 ; π/2]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "cos 2x = 1 − 2sin²x. Avec s = sin x : −2s² + 3s − 1 ≥ 0, soit (2s − 1)(s − 1) ≤ 0, donc 1/2 ≤ s ≤ 1. L'arc correspondant est [π/6 ; 5π/6]. [−5π/6 ; −π/6] se trompe de signe, [π/6 ; π/2] ne garde que le premier quadrant et [π/3 ; 2π/3] résout sin x ≥ √3/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On pose t = tg(π/8).\nEn utilisant la formule de tg 2a, quelle est la valeur exacte de t ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√2 + 1"
+        },
+        {
+          "id": "b",
+          "text": "√2 − 1"
+        },
+        {
+          "id": "c",
+          "text": "1 − √2"
+        },
+        {
+          "id": "d",
+          "text": "−1 − √2",
+          "misconceptionTag": "math.trig.quadrant-signe-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "tg(π/4) = 1 = 2t/(1 − t²), donc t² + 2t − 1 = 0, de solutions −1 + √2 et −1 − √2. Comme π/8 est dans le premier quadrant, t > 0 : t = √2 − 1. −1 − √2 est la racine négative, √2 + 1 et 1 − √2 sont les opposés des deux racines.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un triangle ABC, M est le milieu de [BC], AM = AB et tg Ĉ = 1.\nQue vaut tg Â ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Soit H le pied de la hauteur issue de A. Comme AB = AM, H est le milieu de [BM] : BH = BC/4 et HC = 3BC/4. Donc tg B̂ = AH/BH = 3 tg Ĉ = 3. Comme Â = π − (B̂ + Ĉ), tg Â = −tg(B̂ + Ĉ) = −(3 + 1)/(1 − 3) = 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un réel x vérifie sin 2x = 0,8.\nEn partant de (cos²x + sin²x)³, calcule cos⁶x + sin⁶x.",
+      "answerKey": {
+        "value": 0.52
+      },
+      "explanation": "sin x cos x = 0,8/2 = 0,4, donc cos²x sin²x = 0,16. On développe le cube : 1 = cos⁶x + sin⁶x + 3cos²x sin²x (cos²x + sin²x). Donc cos⁶x + sin⁶x = 1 − 3 × 0,16 = 0,52.",
+      "difficulty": 3
+    }
+  ]
+}
