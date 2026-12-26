@@ -1,0 +1,127 @@
+{
+  "title": "🛠️ Pratique ⭐ : Repérer les besoins",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pour une minoterie de Kairouan, chaque sac de farine demande 40 D de charges, déjà payées, et se vend 65 D. Aujourd'hui, 150 sacs attendent en magasin et 90 sacs sont livrés mais pas encore payés par les clients. Quel montant l'entreprise doit-elle encore financer au titre de ces 240 sacs, en D ? (Montants sans TVA.)",
+      "answerKey": {
+        "value": 9600,
+        "unit": "D"
+      },
+      "explanation": "Les 240 sacs ont coûté 240 × 40 = 9 600 D. Qu'ils soient en magasin ou chez un client qui n'a pas payé, seul l'argent dépensé est bloqué, pas le prix de vente.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une clinique de Monastir prévoit ces achats :\n• 4 lits médicaux à 1 250 D l'un ;\n• un échographe : 28 000 D ;\n• la licence d'un logiciel médical : 3 000 D ;\n• des actions d'un laboratoire : 10 000 D.\nQuel est le montant des seuls investissements corporels, en D ? (Montants sans TVA.)",
+      "answerKey": {
+        "value": 33000,
+        "unit": "D"
+      },
+      "explanation": "Les corporels sont les biens physiques : 4 × 1 250 = 5 000 D de lits, plus 28 000 D d'échographe, soit 33 000 D. La licence est incorporelle et les actions sont financières.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une conserverie paie ses fournisseurs à 60 jours. Ses achats sont :\n• janvier : 7 000 D ;\n• février : 9 000 D ;\n• mars : 11 000 D ;\n• avril : 13 000 D.\nQuel montant inscrire en règlements des fournisseurs dans la colonne d'avril, en D ? (Montants sans TVA ; 30 jours = un mois.)",
+      "answerKey": {
+        "value": 9000,
+        "unit": "D"
+      },
+      "explanation": "60 jours font deux mois. En avril, on règle les achats de février : 9 000 D. Les achats d'avril seront payés en juin.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Un transporteur de Médenine remplit la colonne d'avril de son tableau mensuel d'exploitation. Coche les sommes qui doivent y figurer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une course faite en avril, que le client paiera en juin"
+        },
+        {
+          "id": "b",
+          "text": "L'argent reçu en avril pour une course de février"
+        },
+        {
+          "id": "c",
+          "text": "Le prix d'un nouveau camion, payé en avril"
+        },
+        {
+          "id": "d",
+          "text": "Les salaires des chauffeurs, versés en avril"
+        },
+        {
+          "id": "e",
+          "text": "Le gazole d'avril, payé à la pompe le jour même"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "On inscrit l'argent d'exploitation qui bouge en avril : encaissement de la course de février, salaires, gazole. La course payée en juin ira en juin. Le camion est un investissement.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une savonnerie de Sfax verse 25 000 D à une inventrice pour avoir, pendant dix ans, le droit d'utiliser son procédé de séchage (montant sans TVA). Comment classer cette dépense ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Investissement corporel",
+          "misconceptionTag": "gestion.investissement.nature-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Investissement financier",
+          "misconceptionTag": "gestion.investissement.nature-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Investissement incorporel"
+        },
+        {
+          "id": "d",
+          "text": "Dépense d'exploitation courante",
+          "misconceptionTag": "gestion.investissement.charge-prise-pour-immobilisation"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Elle achète un droit sur un procédé, sans bien physique ni part dans une autre entreprise. Ce droit servira des années : c'est un investissement incorporel.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux phrases sur le nouveau four d'une pâtisserie de Sfax :\n• « Nous nous privons d'une somme, dans l'espoir de gagner davantage. »\n• « Les recettes des dix prochaines années couvriront son prix. »\nQuelle phrase exprime le troisième point de vue sur l'investissement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "« Ce four restera à l'atelier, parmi nos biens durables. »"
+        },
+        {
+          "id": "b",
+          "text": "« Ce four sera remboursé par des années de ventes. »"
+        },
+        {
+          "id": "c",
+          "text": "« Ce four nous coûte, mais il rapportera plus que son prix. »"
+        },
+        {
+          "id": "d",
+          "text": "« Ce four sera compté en charge, comme la farine. »",
+          "misconceptionTag": "gestion.investissement.charge-prise-pour-immobilisation"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La première phrase est économique (un sacrifice), la seconde est financière (des recettes qui couvrent la dépense). Il manque le point de vue comptable : le four est une immobilisation, un bien destiné à rester dans l'entreprise.",
+      "difficulty": 1
+    }
+  ]
+}
