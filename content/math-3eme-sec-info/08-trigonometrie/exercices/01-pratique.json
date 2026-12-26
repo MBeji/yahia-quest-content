@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Sur une piste circulaire de rayon 90 m, un coureur parcourt un arc vu du centre sous un angle de 80°.\nLa longueur de l'arc, en mètres, s'écrit kπ.\nDonne k.",
+      "prompt": "Sur une piste circulaire de rayon 90 m, un coureur parcourt un arc vu du centre sous un angle de 80 grades.\nLa longueur de l'arc, en mètres, s'écrit kπ.\nDonne k.",
       "answerKey": {
-        "value": 40
+        "value": 36
       },
-      "explanation": "80° = 80π/180 = 4π/9 radians. La longueur vaut L = 90 × 4π/9 = 40π mètres, donc k = 40.",
+      "explanation": "80 grades = 80π/200 = 2π/5 radians. La longueur vaut L = 90 × 2π/5 = 36π mètres, donc k = 36. Lire 80 degrés donnerait 40.",
       "difficulty": 1
     },
     {
@@ -46,42 +46,38 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "47π/6 − 8π = 47π/6 − 48π/6 = −π/6, qui est dans ]−π, π]. 11π/6 retire seulement 6π et sort de l'intervalle ; 5π/6 retire 7π, un multiple impair de π ; π/6 perd le signe.",
+      "explanation": "47π/6 − 8π = 47π/6 − 48π/6 = −π/6, qui est dans ]−π ; π]. 11π/6 retire seulement 6π et sort de l'intervalle ; 5π/6 retire 7π, un multiple impair de π ; π/6 perd le signe.",
       "difficulty": 1
     },
     {
       "type": "multi",
-      "prompt": "(O, i⃗, j⃗) est un repère orthonormé direct.\nCoche tous les repères qui sont aussi orthonormés directs.",
+      "prompt": "(O, i⃗, j⃗) est un repère orthonormé direct.\nCoche tous les cas où (O, u⃗, v⃗) est aussi un repère orthonormé direct.",
       "options": [
         {
           "id": "a",
-          "text": "(O, i⃗, −j⃗)"
+          "text": "u⃗ = −i⃗ et v⃗ = −j⃗"
         },
         {
           "id": "b",
-          "text": "(O, j⃗, −i⃗)"
+          "text": "u⃗(3/5 ; 4/5) et v⃗(4/5 ; −3/5)"
         },
         {
           "id": "c",
-          "text": "(O, −i⃗, −j⃗)"
+          "text": "u⃗(3/5 ; 4/5) et v⃗(−4/5 ; 3/5)"
         },
         {
           "id": "d",
-          "text": "(O, j⃗, i⃗)"
+          "text": "u⃗(1 ; 0) et v⃗(1 ; 1)"
         },
         {
           "id": "e",
-          "text": "(O, −j⃗, i⃗)"
+          "text": "u⃗(0 ; −1) et v⃗(1 ; 0)"
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "c",
-          "e"
-        ]
+        "correct": ["a", "c", "e"]
       },
-      "explanation": "Il faut qu'en tournant d'un quart de tour dans le sens direct, le premier vecteur arrive sur le second. C'est le cas de j⃗ vers −i⃗, de −i⃗ vers −j⃗ et de −j⃗ vers i⃗. Dans (O, i⃗, −j⃗) et (O, j⃗, i⃗), le quart de tour est dans le sens indirect.",
+      "explanation": "Si u⃗ a pour coordonnées (cos a ; sin a), le repère est orthonormé direct quand v⃗ correspond à a + π/2, donc quand v⃗ a pour coordonnées (−sin a ; cos a). C'est le cas de (3/5 ; 4/5) avec (−4/5 ; 3/5), de (0 ; −1) avec (1 ; 0) et de −i⃗ avec −j⃗. Avec v⃗(4/5 ; −3/5), le quart de tour est dans le sens indirect ; v⃗(1 ; 1) a pour norme √2.",
       "difficulty": 2
     },
     {
@@ -135,33 +131,33 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quel est l'ensemble des solutions, dans ]−π, π], de l'équation suivante ?\n2 sin x + 1 = 0",
+      "prompt": "Quel est l'ensemble des solutions, dans ]−π ; π], de l'équation suivante ?\n2 sin x + √3 = 0",
       "options": [
         {
           "id": "a",
-          "text": "{−π/6 ; π/6}",
+          "text": "{−π/3 ; π/3}",
           "misconceptionTag": "math.trig.famille-de-solutions-oubliee"
         },
         {
           "id": "b",
-          "text": "{−5π/6 ; −π/6}"
+          "text": "{−2π/3 ; −π/3}"
         },
         {
           "id": "c",
-          "text": "{−π/6 ; 7π/6}",
+          "text": "{−π/3 ; 4π/3}",
           "misconceptionTag": "math.trig.bornes-hors-de-l-intervalle"
         },
         {
           "id": "d",
-          "text": "{−2π/3 ; −π/3}"
+          "text": "{−5π/6 ; −π/6}"
         }
       ],
       "correctOption": "b",
-      "explanation": "sin x = −1/2 = sin(−π/6), donc x = −π/6 + 2kπ ou x = 7π/6 + 2kπ. Dans ]−π, π], la seconde famille donne −5π/6. {−π/6 ; 7π/6} laisse 7π/6 hors de l'intervalle, {−π/6 ; π/6} applique la règle du cosinus et {−2π/3 ; −π/3} résout sin x = −√3/2.",
+      "explanation": "sin x = −√3/2 = sin(−π/3), donc x = −π/3 + 2kπ ou x = 4π/3 + 2kπ. Dans ]−π ; π], la seconde famille donne −2π/3. {−π/3 ; 4π/3} laisse 4π/3 hors de l'intervalle, {−π/3 ; π/3} applique la règle du cosinus et {−5π/6 ; −π/6} résout sin x = −1/2.",
       "difficulty": 2
     },
     {
-      "prompt": "Pour tout réel x, à quoi est égale l'expression suivante ?\nsin(x + π/3) − sin(x − π/3)",
+      "prompt": "Développe, puis simplifie pour x réel :\nsin(x + π/3) − sin(x − π/3)",
       "options": [
         {
           "id": "a",

@@ -57,20 +57,20 @@ Un seul nombre peut-il raconter son trajet, tours et sens compris ?
 ::: definition
 Le **sens direct** est le sens contraire des aiguilles d'une montre. Un **cercle trigonométrique** est un cercle de rayon 1 orienté dans le sens direct.
 
-L'**arc orienté** d'origine A et d'extrémité B est parcouru dans le sens direct. Si L est sa longueur, ses **mesures** sont les réels L + 2kπ, k ∈ ℤ.
+L'**arc orienté** d'origine A et d'extrémité B, noté AB⌢, est parcouru dans le sens direct. Si L est sa longueur, ses **mesures**, notées mes(AB⌢), sont les réels L + 2kπ, k ∈ ℤ.
 :::
 
 ::: figure De A vers B en tournant dans le sens direct
 <svg viewBox="0 0 300 300"><title>Arc orienté de A vers B, parcouru dans le sens direct</title><polyline points="242.4,150 242.2,143.3 241.5,136.7 240.3,130.1 238.6,123.7 236.5,117.3 233.9,111.2 230.9,105.2 227.4,99.5 223.6,94.1 219.3,88.9 214.8,84.1 209.8,79.6 204.6,75.4 199.1,71.7 193.3,68.4 187.3,65.4 181.1,63 174.7,61 168.2,59.4 161.6,58.3 155,57.7 148.3,57.6 141.7,58 135,58.8 128.5,60.1 122.1,61.9 115.8,64.1 109.7,66.8 103.8,70 98.1,73.5 92.8,77.5 87.7,81.8 82.9,86.4 78.5,91.5 74.5,96.8 70.8,102.4 67.6,108.2 64.8,114.2 62.4,120.5 60.5,126.9 59.1,133.4 58.1,140 57.6,146.7 57.6,153.3 58.1,160 59.1,166.6 60.5,173.1 62.4,179.5 64.8,185.8 67.6,191.8 70.8,197.6 74.5,203.2 78.5,208.5 82.9,213.6 87.7,218.2 92.8,222.5 98.1,226.5 103.8,230 109.7,233.2 115.8,235.9 122.1,238.1 128.5,239.9 135,241.2 141.7,242 148.3,242.4 155,242.3 161.6,241.7 168.2,240.6 174.7,239 181.1,237 187.3,234.6 193.3,231.6 199.1,228.3 204.6,224.6 209.8,220.4 214.8,215.9 219.3,211.1 223.6,205.9 227.4,200.5 230.9,194.8 233.9,188.8 236.5,182.7 238.6,176.3 240.3,169.9 241.5,163.3 242.2,156.7 242.4,150" fill="none" stroke="#64748b" stroke-width="1.5"/><line x1="37.3" y1="150" x2="262.7" y2="150" stroke="#0f172a" stroke-width="1"/><line x1="150" y1="262.7" x2="150" y2="37.3" stroke="#0f172a" stroke-width="1"/><polyline points="242.4,150 242.2,143.2 241.4,136.4 240.2,129.8 238.4,123.2 236.2,116.7 233.5,110.5 230.4,104.4 226.8,98.7 222.9,93.1 218.5,87.9 213.7,83.1 208.6,78.6 203.2,74.4 197.5,70.7 191.6,67.5 185.4,64.6 179,62.3 172.5,60.4 165.8,58.9 159.1,58 152.3,57.6 145.5,57.7 138.7,58.3 132,59.4 125.4,60.9 118.9,63 112.6,65.5 106.4,68.5 100.6,71.9 94.9,75.8 89.6,80 84.7,84.7" fill="none" stroke="#b45309" stroke-width="4"/><polygon points="202.7,73.9 214.5,76.8 208.3,84.6" fill="#b45309"/><circle cx="242.4" cy="150" r="4" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><circle cx="84.7" cy="84.7" r="4" fill="#0f6e56" stroke="#0f172a" stroke-width="1"/><text x="251.7" y="168.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="71.6" y="75.6" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="138" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="195.3" y="52.8" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">sens direct</text></svg>
 :::
 
-On écrit x ≡ y [2π] (x est congru à y modulo 2π) quand x − y = 2kπ, k ∈ ℤ. La **mesure principale** est l'unique mesure située dans ]−π, π].
+On écrit x ≡ y [2π] (x est congru à y modulo 2π) quand x − y = 2kπ, k ∈ ℤ. La **mesure principale** est l'unique mesure située dans ]−π ; π].
 
 ::: exemple Trouver la mesure principale de 29π/3
 
 1. On cherche le multiple de 2π le plus proche : 29π/3 est proche de 10π.
 2. On retire 10π = 30π/3, qui ne change pas le point : 29π/3 − 30π/3 = −π/3.
-3. −π/3 est dans ]−π, π] : c'est la mesure principale.
+3. −π/3 est dans ]−π ; π] : c'est la mesure principale.
 
 :::
 
@@ -92,7 +92,7 @@ Quelle est la mesure principale de 19π/4 ?
 
 ---
 
-On retire 4π = 16π/4 : il reste 3π/4, qui est bien dans ]−π, π].
+On retire 4π = 16π/4 : il reste 3π/4, qui est bien dans ]−π ; π].
 :::
 
 ::: retenir
@@ -123,7 +123,7 @@ Les valeurs à connaître :
 
 Les axes découpent le cercle en quatre **quadrants**, qui donnent les signes.
 
-::: exemple Trouver sin α sachant cos α = 5/13 et α ∈ ]−π/2, 0[
+::: exemple Trouver sin α sachant cos α = 5/13 et α ∈ ]−π/2 ; 0[
 
 1. On utilise cos²α + sin²α = 1, vrai pour tout réel.
 2. On obtient sin²α = 1 − 25/169 = 144/169.
@@ -140,7 +140,7 @@ Pour tout réel a et tout k ∈ ℤ : −1 ≤ cos a ≤ 1, −1 ≤ sin a ≤ 1
 :::
 
 ::: verifie
-cos α = −3/5 et α ∈ ]π, 3π/2[. Que vaut sin α ?
+cos α = −3/5 et α ∈ ]π ; 3π/2[. Que vaut sin α ?
 
 ---
 
@@ -190,11 +190,11 @@ Retirer les multiples de 2π, reconnaître la ligne du tableau, puis contrôler 
 :::
 
 ::: verifie
-Simplifie cos(x + 3π).
+Simplifie sin(x − 5π).
 
 ---
 
-On retire 2π : il reste cos(x + π), qui vaut −cos x.
+On ajoute 6π : il reste sin(x + π), qui vaut −sin x.
 :::
 
 ::: retenir
@@ -204,7 +204,7 @@ Avec π le nom reste ; avec π/2, cosinus et sinus s'échangent.
 ## ➕ Addition et multiplication par deux
 
 π/12 ne figure dans aucun tableau.
-Pourtant π/12 = π/3 − π/4 : peut-on en tirer son cosinus ?
+Pourtant π/12 = π/3 − π/4 : peut-on en tirer son sinus ?
 
 ::: propriete
 **Formules d'addition**, pour tous réels a et b :
@@ -215,11 +215,11 @@ sin(a + b) = sin a cos b + cos a sin b
 sin(a − b) = sin a cos b − cos a sin b
 :::
 
-::: exemple Calculer cos(π/12)
+::: exemple Calculer sin(π/12)
 
 1. On écrit π/12 = π/3 − π/4, deux réels connus.
-2. On prend la formule de cos(a − b), qui porte un signe +.
-3. cos(π/12) = (1/2)(√2/2) + (√3/2)(√2/2), soit (√2 + √6)/4.
+2. On prend la formule de sin(a − b), qui porte un signe −.
+3. sin(π/12) = (√3/2)(√2/2) − (1/2)(√2/2), soit (√6 − √2)/4.
 
 :::
 
@@ -268,11 +268,11 @@ Si c < −1 ou c > 1, les équations cos x = c et sin x = c n'ont pas de solutio
 
 :::
 
-::: exemple Résoudre cos x = −1/2 dans IR puis dans [0, 2π[
+::: exemple Résoudre cos x = −1/2 dans IR puis dans [0 ; 2π[
 
 1. On reconnaît cos(2π/3) = −1/2 : donc α = 2π/3.
 2. Dans IR : x = 2π/3 + 2kπ ou x = −2π/3 + 2kπ, k ∈ ℤ.
-3. Dans [0, 2π[, on choisit k pour rester dans l'intervalle : 2π/3 et −2π/3 + 2π = 4π/3.
+3. Dans [0 ; 2π[, on choisit k pour rester dans l'intervalle : 2π/3 et −2π/3 + 2π = 4π/3.
 
 :::
 
@@ -306,7 +306,7 @@ La réponse est un arc, et non quelques points.
 ::: methode
 Pour résoudre cos x ≤ c ou sin x ≤ c avec −1 ≤ c < 1 :
 
-1. résoudre l'équation associée dans ]−π, π] ;
+1. résoudre l'équation associée dans ]−π ; π] ;
 2. placer les solutions et colorier l'arc qui convient ;
 3. écrire l'ensemble sur un intervalle de longueur 2π ;
 4. ajouter 2kπ, k ∈ ℤ, aux bornes.
@@ -321,16 +321,16 @@ Pour résoudre cos x ≤ c ou sin x ≤ c avec −1 ≤ c < 1 :
 
 1. L'équation cos x = 1/2 donne π/3 et −π/3.
 2. On garde les points dont l'abscisse est au plus 1/2 : l'arc de π/3 à 5π/3.
-3. Les solutions sont les intervalles [π/3 + 2kπ, 5π/3 + 2kπ], k ∈ ℤ.
+3. Les solutions sont les intervalles [π/3 + 2kπ ; 5π/3 + 2kπ], k ∈ ℤ.
 
 :::
 
 ::: piege Choisir le mauvais arc
-**Erreur : garder [−π/3, π/3].** En x = 0, cos 0 = 1 dépasse 1/2. Tester un point de l'arc évite l'erreur.
+**Erreur : garder [−π/3 ; π/3].** En x = 0, cos 0 = 1 dépasse 1/2. Tester un point de l'arc évite l'erreur.
 :::
 
 ::: propriete
-Cas limites. Si c < −1, cos x ≤ c n'a aucune solution. Si c ≥ 1, tout réel est solution. La même chose vaut pour sin x ≤ c. Pour ≥, on colorie l'autre côté de la droite.
+Cas limites. Si c < −1, cos x ≤ c n'a aucune solution. Si c ≥ 1, tout réel est solution. La même chose vaut pour sin x ≤ c. Pour ≥, on colorie l'autre côté de la droite. Pour < ou >, les bornes sont exclues.
 :::
 
 ::: verifie
@@ -375,7 +375,7 @@ Si la droite (OM) coupe la tangente au cercle en I au point N, alors tg α est l
 :::
 
 ::: piege Appliquer la formule d'addition à π/2
-**Erreur : écrire tg(π/2 − a) avec tg(π/2).** π/2 n'a pas de tangente. On passe par sin et cos : tg(π/2 − a) = cos a / sin a, soit 1/tg a quand tg a ≠ 0.
+**Erreur : écrire tg(π/2 − a) avec tg(π/2).** π/2 n'a pas de tangente. On passe par sin et cos. Si sin a ≠ 0, alors tg(π/2 − a) = cos a / sin a ; si de plus cos a ≠ 0, c'est 1/tg a.
 :::
 
 ::: propriete

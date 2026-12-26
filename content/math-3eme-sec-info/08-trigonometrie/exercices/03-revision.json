@@ -45,55 +45,43 @@
       ],
       "answerKey": {
         "pairs": [
-          [
-            "l1",
-            "r3"
-          ],
-          [
-            "l2",
-            "r4"
-          ],
-          [
-            "l3",
-            "r2"
-          ],
-          [
-            "l4",
-            "r1"
-          ]
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r2"],
+          ["l4", "r1"]
         ]
       },
       "explanation": "On retire des tours complets. cos(x + 5π) = cos(x + π) = −cos x. sin(x − 7π/2) = sin(x + π/2) = cos x. cos(x − 3π/2) = cos(x + π/2) = −sin x. sin(3π − x) = sin(π − x) = sin x.",
       "difficulty": 2
     },
     {
-      "prompt": "Sur un cercle trigonométrique, on connaît deux mesures :\nmes(AB⌢) ≡ 3π/4 [2π]\nmes(AC⌢) ≡ −2π/3 [2π]\nQuelle est la mesure principale de BC⌢ ?",
+      "prompt": "[AC] est un diamètre d'un cercle trigonométrique et B est un point de ce cercle, avec :\nmes(AB⌢) ≡ 17π/5 [2π]\nQuelle est la mesure principale de BC⌢ ?",
       "options": [
         {
           "id": "a",
-          "text": "−17π/12",
+          "text": "−12π/5",
           "misconceptionTag": "math.trig.mesure-principale-hors-intervalle"
         },
         {
           "id": "b",
-          "text": "π/12"
+          "text": "3π/5"
         },
         {
           "id": "c",
-          "text": "7π/12"
+          "text": "−2π/5"
         },
         {
           "id": "d",
-          "text": "−7π/12"
+          "text": "2π/5"
         }
       ],
       "correctOption": "c",
-      "explanation": "Par Chasles, mes(BC⌢) ≡ mes(AC⌢) − mes(AB⌢) = −2π/3 − 3π/4 = −17π/12. On ajoute 2π : 7π/12. −17π/12 n'est pas principale, π/12 additionne les deux mesures et −7π/12 donne l'arc CB⌢.",
+      "explanation": "[AC] est un diamètre, donc mes(AC⌢) ≡ π [2π]. Par Chasles, mes(BC⌢) ≡ π − 17π/5 = −12π/5. On ajoute 2π : −2π/5. −12π/5 est hors de ]−π ; π], 3π/5 est la mesure principale de BA⌢ et 2π/5 celle de CB⌢.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Un réel x vérifie sin x + cos x = 1/5.\nCalcule sin 2x.\nDonne une valeur décimale.",
+      "prompt": "On sait que sin x + cos x = 1/5.\nQue vaut sin 2x, en écriture décimale ?",
       "answerKey": {
         "value": -0.96
       },
@@ -101,7 +89,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour tout réel x, à quoi est égale l'expression suivante ?\n8 sin²x cos²x",
+      "prompt": "Laquelle de ces écritures est égale à 8 sin²x cos²x, quel que soit x ?",
       "options": [
         {
           "id": "a",
@@ -125,7 +113,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Deux réels a et b de ]0, π/2[ vérifient tg a = 2 et tg b = 3.\nQue vaut a + b ?",
+      "prompt": "Deux réels a et b de ]0 ; π/2[ vérifient tg a = 2 et tg b = 3.\nQue vaut a + b ?",
       "options": [
         {
           "id": "a",
@@ -145,7 +133,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "tg(a + b) = (2 + 3)/(1 − 6) = −1. Or a + b appartient à ]0, π[, donc a + b = 3π/4. π/4 oublie le signe moins, 5π/4 a la bonne tangente avec le signe opposé et sort de ]0, π[, π/2 n'a pas de tangente.",
+      "explanation": "tg(a + b) = (2 + 3)/(1 − 6) = −1. Or a + b appartient à ]0 ; π[, donc a + b = 3π/4. π/4 oublie le signe moins, 5π/4 a pour tangente 1 et sort de ]0 ; π[, π/2 n'a pas de tangente.",
       "difficulty": 2
     },
     {
@@ -174,40 +162,34 @@
         }
       ],
       "answerKey": {
-        "order": [
-          "a",
-          "b",
-          "c",
-          "d",
-          "e"
-        ]
+        "order": ["a", "b", "c", "d", "e"]
       },
       "explanation": "L'équation associée fournit les bornes, qu'on place sur le cercle. L'arc sous la droite d'ordonnée 1/2 va, dans le sens direct, de 5π/6 à 13π/6. On ajoute enfin 2kπ, k ∈ ℤ.",
       "difficulty": 2
     },
     {
-      "prompt": "Quel est l'ensemble des solutions, dans ]−π, π], de l'inéquation suivante ?\n4cos²x − 3 ≤ 0",
+      "prompt": "Pour quels réels x de ]−π ; π] le nombre 4cos²x − 3 est-il négatif ou nul ?",
       "options": [
         {
           "id": "a",
-          "text": "[π/6, 5π/6]"
+          "text": "[π/6 ; 5π/6]"
         },
         {
           "id": "b",
-          "text": "[−5π/6, −π/6] ∪ [π/6, 5π/6]"
+          "text": "[−5π/6 ; −π/6] ∪ [π/6 ; 5π/6]"
         },
         {
           "id": "c",
-          "text": "[−π/6, π/6]",
+          "text": "[−π/6 ; π/6]",
           "misconceptionTag": "math.trig.arc-mal-choisi"
         },
         {
           "id": "d",
-          "text": "[−2π/3, −π/3] ∪ [π/3, 2π/3]"
+          "text": "[−2π/3 ; −π/3] ∪ [π/3 ; 2π/3]"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'inéquation s'écrit −√3/2 ≤ cos x ≤ √3/2. Sur le cercle, ce sont les points entre les deux droites verticales : en haut [π/6, 5π/6] et en bas [−5π/6, −π/6]. [π/6, 5π/6] oublie le bas, [−π/6, π/6] donne des cosinus trop grands, et le dernier ensemble restant utilise les angles de cosinus ±1/2.",
+      "explanation": "L'inéquation s'écrit −√3/2 ≤ cos x ≤ √3/2. Sur le cercle, ce sont les points entre les deux droites verticales : en haut [π/6 ; 5π/6] et en bas [−5π/6 ; −π/6]. [π/6 ; 5π/6] oublie le bas, [−π/6 ; π/6] donne des cosinus trop grands, et le dernier ensemble restant utilise les angles de cosinus ±1/2.",
       "difficulty": 3
     }
   ]

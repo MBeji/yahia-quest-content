@@ -25,7 +25,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour quels réels m l'équation suivante a-t-elle exactement trois solutions dans ]−π, π] ?\n(2 cos x − 1)(cos x − m) = 0",
+      "prompt": "Pour quels réels m l'équation suivante a-t-elle exactement trois solutions dans ]−π ; π] ?\n(2 cos x − 1)(cos x − m) = 0",
       "options": [
         {
           "id": "a",
@@ -49,27 +49,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quel est l'ensemble des solutions, dans ]−π, π], de l'inéquation suivante ?\ncos 2x + 3 sin x − 2 ≥ 0",
+      "prompt": "Résous dans ]−π ; π], en posant s = sin x :\ncos 2x + 3 sin x − 2 ≥ 0",
       "options": [
         {
           "id": "a",
-          "text": "[π/6, 5π/6]"
+          "text": "[π/6 ; 5π/6]"
         },
         {
           "id": "b",
-          "text": "[π/3, 2π/3]"
+          "text": "[π/3 ; 2π/3]"
         },
         {
           "id": "c",
-          "text": "[−5π/6, −π/6]"
+          "text": "[−5π/6 ; −π/6]"
         },
         {
           "id": "d",
-          "text": "[π/6, π/2]"
+          "text": "[π/6 ; π/2]"
         }
       ],
       "correctOption": "a",
-      "explanation": "cos 2x = 1 − 2sin²x. Avec s = sin x : −2s² + 3s − 1 ≥ 0, soit (2s − 1)(s − 1) ≤ 0, donc 1/2 ≤ s ≤ 1. L'arc correspondant est [π/6, 5π/6]. [−5π/6, −π/6] se trompe de signe, [π/6, π/2] ne garde que le premier quadrant et [π/3, 2π/3] résout sin x ≥ √3/2.",
+      "explanation": "cos 2x = 1 − 2sin²x. Avec s = sin x : −2s² + 3s − 1 ≥ 0, soit (2s − 1)(s − 1) ≤ 0, donc 1/2 ≤ s ≤ 1. L'arc correspondant est [π/6 ; 5π/6]. [−5π/6 ; −π/6] se trompe de signe, [π/6 ; π/2] ne garde que le premier quadrant et [π/3 ; 2π/3] résout sin x ≥ √3/2.",
       "difficulty": 3
     },
     {
@@ -108,11 +108,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un réel a vérifie cos a = 1/4.\nEn écrivant 3a = 2a + a, calcule cos 3a.\nDonne une valeur décimale.",
+      "prompt": "Un réel x vérifie sin 2x = 0,8.\nEn partant de (cos²x + sin²x)³, calcule cos⁶x + sin⁶x.",
       "answerKey": {
-        "value": -0.6875
+        "value": 0.52
       },
-      "explanation": "cos 3a = cos 2a cos a − sin 2a sin a = (2cos²a − 1) cos a − 2 sin²a cos a = 4cos³a − 3cos a. Avec cos a = 1/4 : 1/16 − 3/4 = −11/16 = −0,6875.",
+      "explanation": "sin x cos x = 0,8/2 = 0,4, donc cos²x sin²x = 0,16. On développe le cube : 1 = cos⁶x + sin⁶x + 3cos²x sin²x (cos²x + sin²x). Donc cos⁶x + sin⁶x = 1 − 3 × 0,16 = 0,52.",
       "difficulty": 3
     }
   ]

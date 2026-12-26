@@ -29,7 +29,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "En une seconde, la mesure varie de −2π/12 = −π/6. Après 100 s, le trajet mesure −50π/3, et −50π/3 + 16π = −2π/3. 2π/3 oublie le sens indirect, −50π/3 et 4π/3 sont hors de ]−π, π].",
+      "explanation": "En une seconde, la mesure varie de −2π/12 = −π/6. Après 100 s, le trajet mesure −50π/3, et −50π/3 + 16π = −2π/3. 2π/3 oublie le sens indirect, −50π/3 et 4π/3 sont hors de ]−π ; π].",
       "difficulty": 2
     },
     {
@@ -42,58 +42,57 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un réel x de ]π, 3π/2[ vérifie tg x = 2.\nQuel est le couple (cos x ; sin x) ?",
+      "prompt": "Un réel x vérifie tg x = −4.\nQue vaut sin 2x ?",
       "options": [
         {
           "id": "a",
-          "text": "(√5/5 ; 2√5/5)",
-          "misconceptionTag": "math.trig.quadrant-signe-oublie"
+          "text": "8/17"
         },
         {
           "id": "b",
-          "text": "(−√5/5 ; −2√5/5)"
+          "text": "−8/17"
         },
         {
           "id": "c",
-          "text": "(−2√5/5 ; −√5/5)"
+          "text": "−15/17"
         },
         {
           "id": "d",
-          "text": "(√5/5 ; −2√5/5)"
+          "text": "−4/17"
         }
       ],
       "correctOption": "b",
-      "explanation": "cos²x = 1/(1 + tg²x) = 1/5, et cos x < 0 sur cet intervalle : cos x = −√5/5. Puis sin x = tg x × cos x = −2√5/5. (√5/5 ; 2√5/5) oublie les signes, (−2√5/5 ; −√5/5) échange les deux valeurs.",
+      "explanation": "cos²x = 1/(1 + tg²x) = 1/17. Comme sin x = tg x × cos x, on a sin 2x = 2 sin x cos x = 2 tg x cos²x = 2 × (−4) × 1/17 = −8/17. 8/17 oublie le signe de tg x, −4/17 oublie le facteur 2 et −15/17 est cos 2x.",
       "difficulty": 2
     },
     {
-      "prompt": "Quel est l'ensemble des réels x de ]−π, π] qui vérifient à la fois les deux conditions suivantes ?\n2 cos x + 1 < 0 et sin x ≥ 0",
+      "prompt": "Quel est l'ensemble des réels x de ]−π ; π] qui vérifient à la fois les deux conditions suivantes ?\n2 cos x + 1 < 0 et sin x ≥ 0",
       "options": [
         {
           "id": "a",
-          "text": "]2π/3, π]"
+          "text": "]2π/3 ; π]"
         },
         {
           "id": "b",
-          "text": "]2π/3, 4π/3[",
+          "text": "]2π/3 ; 4π/3[",
           "misconceptionTag": "math.trig.bornes-hors-de-l-intervalle"
         },
         {
           "id": "c",
-          "text": "[π/3, π]"
+          "text": "[π/3 ; π]"
         },
         {
           "id": "d",
-          "text": "]−π, −2π/3[",
+          "text": "]−π ; −2π/3[",
           "misconceptionTag": "math.trig.arc-mal-choisi"
         }
       ],
       "correctOption": "a",
-      "explanation": "cos x < −1/2 donne l'arc ]2π/3, 4π/3[, soit, dans ]−π, π], les réels ]−π, −2π/3[ ∪ ]2π/3, π]. Le sinus positif garde ]2π/3, π]. ]2π/3, 4π/3[ oublie le sinus et sort de l'intervalle, ]−π, −2π/3[ a un sinus négatif et [π/3, π] utilise un mauvais angle.",
+      "explanation": "cos x < −1/2 donne l'arc ]2π/3 ; 4π/3[, soit, dans ]−π ; π], les réels ]−π ; −2π/3[ ∪ ]2π/3 ; π]. Le sinus positif garde ]2π/3 ; π]. ]2π/3 ; 4π/3[ oublie le sinus et sort de l'intervalle, ]−π ; −2π/3[ a un sinus négatif et [π/3 ; π] utilise un mauvais angle.",
       "difficulty": 3
     },
     {
-      "prompt": "Les réels a et b vérifient :\ncos a = 4/5 avec a ∈ ]0, π/2[\nsin b = 5/13 avec b ∈ ]π/2, π[\nQue vaut cos(a − b) ?",
+      "prompt": "Les réels a et b vérifient :\ncos a = 4/5 avec a ∈ ]0 ; π/2[\nsin b = 5/13 avec b ∈ ]π/2 ; π[\nQue vaut cos(a − b) ?",
       "options": [
         {
           "id": "a",
