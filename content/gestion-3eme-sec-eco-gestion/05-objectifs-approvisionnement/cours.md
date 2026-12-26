@@ -199,7 +199,7 @@ Le choix entre fabriquer, acheter et sous-traiter dépend largement des **coûts
 | Fournisseur unique     | des remises importantes                                    | la dépendance, et des difficultés si ce fournisseur défaille              |
 | Plusieurs fournisseurs | les atouts de chacun, moins de dépendance                  | de petites quantités chez chacun, donc prix et règlement moins favorables |
 
-Une remise de 10 % sur 5 000 D d'achats fait économiser 5 000 × 10 ÷ 100 = 500 D.
+Chez un fournisseur unique, une remise de 10 % sur 5 000 D d'achats fait économiser 5 000 × 10 ÷ 100 = 500 D.
 
 À conditions égales, les acheteurs préfèrent les fournisseurs locaux.
 

@@ -131,3 +131,24 @@ Corriger l'énoncé : « désignation « chaise de bureau à roulettes, modèle 
 
 Les corrections M1, M3, M5, M6, M10 changent des types : re-mesurer la clé la plus longue et les positions (`extraire.py --mesure`), et
 relancer les gates. Ordre des difficultés à garder croissant dans chaque fichier.
+
+## Revérification (2026-12-26)
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR restant. Les 30 questions relues ; les questions remplacées ou modifiées re-résolues avant
+lecture des clés, calculs refaits par un nouveau script : toutes les clés confirmées.
+
+- **M1 à M13 : appliqués et justes.** Résultats : boss Q2 = 24 mois ; révision Q2 = 417 ; révision Q6 = 5 950 ; défi Q1 = 161 ; boss Q4 = 295.
+  Défi Q5 : Nabli 20 309,600, Ferjani 20 142,000, Gharbi 20 797,600 : la clé reste Nabli et l'étiquette de Ferjani est maintenant vraie.
+  L'exemple du taux d'escompte (3 %) est juste et utilise d'autres nombres que défi Q6.
+- **m1 à m11 : appliqués.** Boss Q3 : clé Nord, Est, Centre ; l'exigence ignorée mène bien à la seule option Nord, Sud, Centre. m12 laissé :
+  accepté, comme prévu.
+- **Écart 1, révision Q4** : correct. Les clés a, b, d correspondent aux critères du § 5 et à la négociation. L'option c (vendeur écarté pour
+  son délai) est fausse par la règle des exigences, l'option e par « outil d'aide à la décision ». Meilleurs distracteurs que ceux proposés.
+- **Écart 2, défi Q2** : correct. « Le retour du 16 tient lieu d'accusé de réception » est enseigné au § 8 ; la facture est un distracteur
+  plausible et faux. Une seule lecture.
+- **Mesures** : 11 QCM, clé la plus longue 0/11, la plus courte 4/11, positions a 3, b 3, c 2, d 3. 19 questions hors QCM. Difficultés
+  croissantes dans chaque fichier.
+- **Gates** : `content:check` et `content:figures:check` sans remarque ; `content:tranche` vert ; `content:qa:strict` seulement « not
+  declared », qui doit disparaître à la fusion des étiquettes.
+
+Cosmétique, non bloquant : révision Q6, explication, « 5 950, soit 5950 D » : écrire « 5 950 D ».
