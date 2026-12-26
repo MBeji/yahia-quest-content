@@ -95,4 +95,4 @@ soit 4,900 D l'un. N coûte moins cher. Multiplier par 1,02 est faux : le taux p
 - **Fidélité** : quatre points de « À retenir », Synthèse et document Flexibilité couverts ; rien de ⛔ ; aucune coquille du manuel recopiée.
 - **Gates** : `content:check` et `content:figures:check` sans remarque sur ce chapitre. `content:qa:strict` : les « not declared » attendus avant la
   fusion des étiquettes, et des « canonical value not echoed » dus à l'espace des milliers ou aux 3 décimales (faux positifs).
-  `content:tranche` non lancé.
+  `content:tranche` vert.

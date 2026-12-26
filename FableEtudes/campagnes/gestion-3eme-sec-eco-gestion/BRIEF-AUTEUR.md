@@ -119,3 +119,4 @@ Chapitres 05 à 07 (audits du 2026-12-26), 31 MAJOR dont une vingtaine de rejeux
 19. **Les options se ressemblent** : si trois options ont un « car », la quatrième aussi.
 20. **Tout terme employé dans une question est défini dans le cours**, même si le manuel l'emploie sans le définir (définition donnée comme
     usuelle, jamais attribuée au manuel). Chaque élément de « À retenir » est coché un par un dans le tableau-plan.
+21. **Applique l'erreur attendue aux données** : si elle redonne la bonne réponse (même arrondi, seuil non franchi), change les données.
