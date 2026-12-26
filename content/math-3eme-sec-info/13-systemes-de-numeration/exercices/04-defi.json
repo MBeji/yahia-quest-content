@@ -1,0 +1,103 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : La base secrète",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans une base b, un entier n s'écrit (236)ᵇ et son double 2n s'écrit (474)ᵇ. Donner la valeur de n en base dix.",
+      "answerKey": {
+        "value": 158
+      },
+      "explanation": "2(2b² + 3b + 6) = 4b² + 7b + 4 donne 6b + 12 = 7b + 4, donc b = 8. Alors n = 2×64 + 3×8 + 6 = 158. Contrôle : 2n = 316 = (474)ʰᵘⁱᵗ.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une base a, avec a > 3, le nombre 9³ = 729 s'écrit (1331)ᵃ. Déterminer a.",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "(1331)ᵃ = a³ + 3a² + 3a + 1 = (a + 1)³. On a donc (a + 1)³ = 9³, soit a + 1 = 9 et a = 8.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les deux chiffres x et y, non nuls et inférieurs à 5, sont tels qu'un même nombre s'écrit avec les chiffres x puis y en base sept, et avec les chiffres y puis x en base cinq. Quelle est la valeur de ce nombre en base dix ?",
+      "answerKey": {
+        "value": 17
+      },
+      "explanation": "7x + y = 5y + x donne 6x = 4y, soit 3x = 2y. Avec x et y entre 1 et 4, la seule solution est x = 2 et y = 3. La valeur est 7×2 + 3 = 17, et 32 en base cinq vaut 5×3 + 2 = 17.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une base a, avec a > 2, on pose y = (121)ᵃ et z = (11)ᵃ, et l'on sait que y + z = 56 en base dix. Calculer le produit y × z en base dix.",
+      "answerKey": {
+        "value": 343
+      },
+      "explanation": "y = (a + 1)² et z = a + 1, donc y + z = (a + 1)(a + 2) = 56 = 7 × 8 : a = 6. Alors y = 49 et z = 7, d'où y × z = 343.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Avec a > 2, on note α le chiffre a − 1. En base a, (10101)ᵃ est divisible par (111)ᵃ. Quelle est l'écriture du quotient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1α"
+        },
+        {
+          "id": "b",
+          "text": "α1"
+        },
+        {
+          "id": "c",
+          "text": "α0"
+        },
+        {
+          "id": "d",
+          "text": "1α1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(10101)ᵃ = a⁴ + a² + 1 = (a² + a + 1)(a² − a + 1). Le quotient est a² − a + 1 = (a − 1)×a + 1, soit (α1)ᵃ. 1α vaut 2a − 1, α0 vaut a² − a et 1α1 vaut 2a² − a + 1 : aucun n'est égal au quotient.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans quelle base b l'addition suivante est-elle exacte ?\n(567)ᵇ + (486)ᵇ = (1164)ᵇ",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "À droite : 7 + 6 = 13 et le chiffre posé est 4, donc 13 = b + 4 : b = 9. Contrôle : 6 + 8 + 1 = 15 = 9 + 6, puis 5 + 4 + 1 = 10 = 9 + 1, ce qui donne bien 1164.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Effectuer en base seize la multiplication suivante.\n(2D)ˢᵉⁱᶻᵉ × (1B)ˢᵉⁱᶻᵉ",
+      "options": [
+        {
+          "id": "a",
+          "text": "21C"
+        },
+        {
+          "id": "b",
+          "text": "43F"
+        },
+        {
+          "id": "c",
+          "text": "4BF"
+        },
+        {
+          "id": "d",
+          "text": "1215"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2D × B = (1EF)ˢᵉⁱᶻᵉ et 2D × 1 = 2D, cette seconde ligne étant décalée d'un rang : 1EF + 2D0 = (4BF)ˢᵉⁱᶻᵉ, soit 45 × 27 = 1215. 21C additionne les lignes sans décalage, 43F oublie la retenue 8 dans 2D × B (16F au lieu de 1EF) et 1215 est la valeur en base dix.",
+      "difficulty": 3
+    }
+  ]
+}

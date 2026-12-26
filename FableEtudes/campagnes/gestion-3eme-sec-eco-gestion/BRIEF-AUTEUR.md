@@ -107,3 +107,15 @@ Chapitres 03 et 04 (audits du 2026-12-25) : **le défaut dominant reste la quest
 14. **Varie** le nombre de réponses justes des `multi`, et répartis les clés sur a, b, c, d.
 15. **Critères et définitions** : vérifie qu'un critère du cours n'exclut pas un cas que le cours classe dedans. Reprends toute la partie
     « À retenir » de la fiche.
+
+Chapitres 05 à 07 (audits du 2026-12-26), 31 MAJOR dont une vingtaine de rejeux malgré la leçon 9. D'où :
+
+16. **Passe anti-rejeu APRÈS la rédaction, avant de rendre.** Relis les 30 questions une à une, cours ouvert. Pour chacune, écris le bloc du
+    cours (phrase, tableau, liste, figure, exemple, piège, `verifie`, résumé) où un élève trouverait la réponse telle quelle ou la même
+    suite d'étapes. S'il existe, réécris la question. Une liste ou une figure du cours ne se redonne ni en `ordering` ni en `matching`.
+17. **La donnée piège doit servir** : un seuil de remise est atteint dans un cas et manqué dans un autre ; un délai change la décision.
+    Sinon, retire-la.
+18. **Dans un défi, aucune question de difficulté 1 ou 2.** Boss et défi : deux étapes au moins.
+19. **Les options se ressemblent** : si trois options ont un « car », la quatrième aussi.
+20. **Tout terme employé dans une question est défini dans le cours**, même si le manuel l'emploie sans le définir (définition donnée comme
+    usuelle, jamais attribuée au manuel). Chaque élément de « À retenir » est coché un par un dans le tableau-plan.

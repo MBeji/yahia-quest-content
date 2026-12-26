@@ -43,3 +43,5 @@ Rapport (≤ 20 lignes) : fichiers, nombre de questions, taux de clé la plus lo
 - Une règle classée ⛔ dans la fiche qui revient dans le résumé, ou un mot absent du manuel (« hérédité », « initialisation ») dans une explication.
 - Une clé dont chaque distracteur ne change qu'un seul élément : elle se retrouve par comparaison des options, sans calcul.
 - Un quasi-doublon d'une question d'un voisin publié (même tâche, autres nombres).
+- Une question `ordering` où deux étapes indépendantes peuvent s'échanger : un seul ordre doit être valide, sinon mettre l'étape libre dans l'énoncé.
+- Les quasi-doublons sont le défaut le plus fréquent (5 dans un seul chapitre) : avant de rendre, cherche les données et la tâche de chaque question par `grep -r` dans tous les `content/math-*`, pas seulement chez le voisin.

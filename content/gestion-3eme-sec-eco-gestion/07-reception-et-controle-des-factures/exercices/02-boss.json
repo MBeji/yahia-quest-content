@@ -1,0 +1,185 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : La facture sous la loupe",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Une école achète 40 chaises. Remets les six faits dans l'ordre logique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'économe appelle le menuisier trois jours avant la date promise"
+        },
+        {
+          "id": "b",
+          "text": "L'école envoie son bon de commande au menuisier"
+        },
+        {
+          "id": "c",
+          "text": "Le camion apporte les chaises avec un bon de livraison"
+        },
+        {
+          "id": "d",
+          "text": "Le bon de réception signale deux chaises cassées"
+        },
+        {
+          "id": "e",
+          "text": "Le menuisier facture pourtant 40 chaises et l'école conteste"
+        },
+        {
+          "id": "f",
+          "text": "Le menuisier corrige la somme due pour les deux chaises"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "a",
+          "c",
+          "d",
+          "e",
+          "f"
+        ]
+      },
+      "explanation": "On commande, puis on relance avant la date. Les chaises arrivent, on les contrôle. La facture est ensuite comparée à la réception, et l'avoir corrige la somme due.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Un restaurant achète un four. Associe chaque fait à la phase du cycle de l'achat où il se place.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Le chef précise la capacité voulue et la date limite"
+        },
+        {
+          "id": "l2",
+          "text": "La gérante demande leurs offres à trois vendeurs"
+        },
+        {
+          "id": "l3",
+          "text": "La gérante discute le prix avec le vendeur retenu"
+        },
+        {
+          "id": "l4",
+          "text": "Un an après, on note que le four consomme trop"
+        },
+        {
+          "id": "r1",
+          "text": "Acheter"
+        },
+        {
+          "id": "r2",
+          "text": "Améliorer"
+        },
+        {
+          "id": "r3",
+          "text": "Définir"
+        },
+        {
+          "id": "r4",
+          "text": "Trouver"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Préciser le besoin, c'est définir. Consulter des vendeurs, c'est trouver. Négocier, c'est acheter. Le bilan d'usage, c'est améliorer.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un magasin a commandé 60 lampes à 25 D HT, avec une remise de 10 %. Les 60 lampes sont acceptées. La facture en compte 60 à 26,500 D HT et oublie la remise. TVA : 18 %, aucune autre ligne. Quel doit être le net à payer de la facture corrigée, en D ?",
+      "answerKey": {
+        "value": 1593,
+        "unit": "D"
+      },
+      "explanation": "Prix et remise sont ceux de la commande : 60 × 25 = 1 500 ; remise 150 ; net commercial 1 350. TVA : 243. Net à payer : 1 593 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une stagiaire prépare une facture (montants en D, TVA 18 %) : brut 6 000 ; remise 5 % : 300 ; net commercial 5 700 ; escompte 2 % : 120 ; net financier 5 580 ; TVA : 1 004,400 ; net à payer 6 584,400. Quelle est la première ligne fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La remise, calculée sur le montant brut",
+          "misconceptionTag": "gestion.facture.reduction-mal-calculee"
+        },
+        {
+          "id": "b",
+          "text": "L'escompte, calculé sur le montant brut"
+        },
+        {
+          "id": "c",
+          "text": "La TVA, calculée sur le net financier",
+          "misconceptionTag": "gestion.facture.tva-mauvaise-base"
+        },
+        {
+          "id": "d",
+          "text": "Le net à payer, qui ajoute la TVA"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'escompte porte sur le net commercial : 5 700 × 2 % = 114, et non 120 (2 % de 6 000). Les lignes suivantes héritent de cette erreur.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une facture de boissons a un net à payer de 1 773 D. Elle porte : montant brut 1 500 D HT, remise 10 %, TVA 18 %, et des caisses consignées à 12 D l'une. Il n'y a rien d'autre. Combien de caisses sont consignées ?",
+      "answerKey": {
+        "value": 15,
+        "unit": "caisses"
+      },
+      "explanation": "Net commercial : 1 500 − 150 = 1 350. TVA : 243. Marchandises TTC : 1 593. Emballages : 1 773 − 1 593 = 180 D, soit 180 ÷ 12 = 15 caisses.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une imprimerie contrôle trois dossiers. Dossier K : commandé 20 rames à 8 D, acceptées 20, facturées 20 à 8,400 D. Dossier L : commandé 30 toners à 40 D, acceptés 27, facturés 30 à 40 D. Dossier M : commandé 50 cartons à 3 D, acceptés 50, facturés 50 à 3 D, calculs et références justes. Quelle facture peut être mise en paiement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle du dossier K, car la quantité est bonne",
+          "misconceptionTag": "gestion.reception.paiement-sans-rapprochement"
+        },
+        {
+          "id": "b",
+          "text": "Celle du dossier L, car le prix est respecté",
+          "misconceptionTag": "gestion.reception.paiement-sans-rapprochement"
+        },
+        {
+          "id": "c",
+          "text": "Celle du dossier M, car tout y concorde"
+        },
+        {
+          "id": "d",
+          "text": "Les trois, car chaque commande a été livrée",
+          "misconceptionTag": "gestion.reception.paiement-sans-rapprochement"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Seul le dossier M concorde en prix et en quantité. K a un prix facturé différent de la commande ; L facture 3 toners non acceptés.",
+      "difficulty": 3
+    }
+  ]
+}
