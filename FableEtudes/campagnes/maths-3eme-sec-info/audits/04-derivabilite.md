@@ -90,3 +90,26 @@ Le nombre dérivé de (f(x))² par la définition est la limite de ((f(x))² −
 ## Verdict
 
 33 questions re-résolues, 33 clés justes. 0 BLOCKER, 6 MAJOR, 3 MINOR. **À corriger avant livraison** (M1 à M6), puis contre-vérification des quatre questions remplacées, du quiz n° 3 et de l'exemple ajouté.
+
+## Contre-vérification
+
+Périmètre : `git diff 1537a0c81` sur le chapitre, dans l'arbre de travail. Les numéros sont ceux du chapitre corrigé. Les remplacements viennent de mon propre audit : leurs clés sont recalculées, mais leur choix n'a pas eu de second regard indépendant.
+
+- **M1** : la continuité est dans le quiz n° 3, la révision n° 3, les deux passages du cours et le résumé. Quiz n° 3 : clé a unique ; l'option d est fausse, puisque f est continue et que la limite infinie donne une tangente verticale.
+- **M2** : exemple √(x + 5) refait, f(4) = 3, produit x − 4, quotient 1/(√(x + 5) + 3), limite 1/6. Juste. « Quantité conjuguée » a été remplacée par une formulation explicite, sans terme non défini.
+- **M3**, révision n° 1 : les deux nombres dérivés en 1 valent −1, domaine IR, clé c unique. IR − {1} vient du changement de formule, IR − {0} de 1/x en 0. Révision n° 2 : retirer la valeur absolue donne bien y = 3x − 6 ; l'étiquette est juste, et les six `coursePitfalls` sont portées.
+- **M4**, révision n° 4 : f(4) = −2, pente x − 1, abscisse 4,5. Juste.
+- **M5**, révision n° 7 : a² = (6 − a)² a pour seule solution 3. Juste.
+- **M6**, défi n° 2 : f'(a) = −2/√(5 − 4a), a = −1. Juste. Difficultés du défi : 2, 3, 3, 3, 3, 3.
+- **Retouches d'affichage** : pratique n° 2 (quatre lignes, mêmes valeurs, explication adaptée) et boss n° 1 (une ligne par formule) : sens et clés inchangés, c et c.
+- **Figures** : les quatre SVG modifiés ont été regardés en PNG. Courbes et pentes sont inchangées ; dans x² − 2|x|, les demi-tangentes raccourcies gardent les pentes 2 et −2. Plus aucune graduation signalée en m2 n'est barrée.
+- **375 px** : 33 questions et 2 textes, 228 éléments mesurés, 0 débordement.
+- **Gates** : `content:check` et `content:figures:check` passent ; `content:qa:strict` ne signale rien sur ce chapitre.
+
+Deux remarques facultatives, non bloquantes :
+- Figure x² − 2|x| : les étiquettes « −2 » et « 2 » des abscisses sont décalées d'environ un quart d'unité par rapport à leur graduation.
+- Cours et défi n° 2 : « la même expression à signe changé » peut se lire comme l'opposé de toute l'expression. Plus net : « la même expression, avec + au lieu de − au milieu ». La formule écrite à côté lève le doute.
+
+Mise en forme : `prettier --check` signale `cours.md` et les quatre fichiers d'exercices (alignement des tableaux, listes d'`answerKey` à mettre sur une ligne). Ces écarts existaient avant les corrections et ne touchent pas au contenu ; les chapitres 01 et 02 passent. À régler avec `prettier --write` sur les `.json` et à la main sur `cours.md`, comme le demande la consigne de l'auteur.
+
+**Verdict : publiable.** 0 BLOCKER, 0 MAJOR restant.

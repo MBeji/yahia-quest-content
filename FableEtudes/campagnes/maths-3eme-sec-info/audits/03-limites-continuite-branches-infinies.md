@@ -96,3 +96,30 @@ Limite de f × g avec un réel négatif et un infini : c'est `math-3eme-sec-tech
 ## Verdict
 
 32 questions re-résolues, 32 clés justes. **1 BLOCKER, 7 MAJOR, 9 MINOR.** Non publiable en l'état ; publiable une fois B1 et M1 à M7 appliqués, avec contre-vérification du tableau et des six questions réécrites. Après correction, relancer les gates : ils n'ont pas été rejoués sur les textes proposés.
+
+## Contre-vérification
+
+Portée : le `git diff da915d8c1` du chapitre. B1, M1 à M7 et m1 à m9 sont appliqués.
+
+- **Tableau des opérations** : les 10 lignes sont justes, dont « ±∞ ; 0 » (±∞, ■, ±∞). La règle du signe est correcte pour la somme, le produit et le quotient ; la condition sur le signe de g et l'échange de f et g sont là. Le résumé dit la même chose.
+- **Questions refaites sans la clé** : quiz n° 5 (0) ; pratique n° 4 (−3,6), n° 5 (11), n° 7 (direction (x'Ox)) ; boss n° 1 (a = 9, aucun b), n° 2 (4), n° 6 (a, c, d). Clés justes et uniques. Les erreurs citées redonnent leur distracteur. Les quiz n° 2 à 4 n'ont fait que changer de rang : inchangés sur le fond, difficulté non décroissante.
+- **Révision n° 7**, options reformulées : même sens, un seul ordre valide (a, b, c, d).
+- **Racine du cours**, coupée en deux lignes : juste.
+- **Figures** : seuls des graduations, une étiquette et deux titres ont changé ; aucune courbe, aucun point. Les 11 PNG ont été regardés : plus aucune graduation barrée dans les figures reprises, chaque nombre reste en face de sa graduation.
+- **375 px** : 32 questions et 2 textes mesurés, 0 débordement.
+
+### Reste à corriger : C1 (MAJOR) — `02-boss.json` n° 6
+Remarque de l'auteur fondée, et mon M2 est en cause : je n'avais cherché que dans les questions, pas dans les cours. (√(x + 4) − 2)/x en 0 est un exemple résolu de `math-3eme-sec-math/03-limites-et-continuite/cours.md` et de `math-bac-info/03-continuite/cours.md`, avec la même transformation et la même limite 1/4 : les options a et c y sont écrites telles quelles. Autres données (cherchées dans les questions, cours et résumés de `content/math*` : √(2x + 9) n'y figure pas) et autres pièges :
+
+- `prompt` : « Sur [−4,5 ; +∞[, on pose f(0) = 1/3 et, pour x ≠ 0 :\nf(x) = (√(2x + 9) − 3)/x\nSélectionne toutes les affirmations vraies. »
+- options : a « Pour x ≠ 0, f(x) = 1/(√(2x + 9) + 3) » ; b « f est continue en 0 » ; c « y = 0 est asymptote en +∞ » ; d « Une branche parabolique (x'Ox) en +∞ » ; e « x = 0 est asymptote verticale »
+- `answerKey` : {"correct": ["b", "c"]}
+- `explanation` : « On multiplie et on divise par √(2x + 9) + 3 : le numérateur devient 2x + 9 − 9 = 2x, donc f(x) = 2/(√(2x + 9) + 3) pour x ≠ 0. Écrire 1 au numérateur oublie le facteur 2. En 0, f(x) → 2/6 = 1/3 = f(0) : f est continue en 0, et x = 0 n'est pas asymptote. En +∞, f(x) → 0 : y = 0 est asymptote. Une branche parabolique demanderait que f tende vers l'infini. »
+
+Calculé par sympy (limite 1/3 en 0, 0 en +∞) ; mesuré à 375 px : 0 débordement. Plus proches voisins : `math-3eme-sec-math/03-…` pratique n° 5 (trouver k) et `math-bac-math/01-…` quiz n° 5 (valeur en 0 seule) : tâches différentes.
+
+### Gates
+`content:figures:check` : vert. `content:check`, `content:qa:strict` et `content:tranche` **n'ont rien évalué** : ils s'arrêtent sur le chapitre 05, en cours d'écriture (`quiz.json` absent). À relancer quand il sera complet.
+
+### Verdict
+**Publiable dès que C1 est appliqué tel quel** et que les trois gates bloqués passent. Aucun autre défaut trouvé dans les endroits modifiés ; pas de troisième passage nécessaire si le texte de C1 est repris sans changement.
