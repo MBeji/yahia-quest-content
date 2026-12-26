@@ -1,0 +1,158 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : Le contrôleur des achats",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un magasin commande 40 chauffages à 150 D HT, remise 5 %. Le bon de réception en refuse 4, fêlés, et en accepte 36. La facture en compte 40 et ajoute 200 D HT de port, dû en entier. TVA : 18 % sur les chauffages, 10 % sur le port. De combien de dinars TTC la facture dépasse-t-elle le montant dû ?",
+      "answerKey": {
+        "value": 672.6,
+        "unit": "D"
+      },
+      "explanation": "Seuls les 4 chauffages refusés sont facturés à tort : 4 × 150 = 600 ; remise 30, net 570 ; TVA 102,600. Le port ne change pas. Trop facturé : 672,6 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une tache cache le taux de remise sur le double d'une facture d'un quincaillier. On lit encore : brut 5 000 D ; TVA 18 % ; port 100 D HT, taxé à 10 % ; caisses consignées pour 250 D ; avance retranchée de 500 D ; somme à verser 4 580 D. Il n'y a pas d'escompte. Retrouve ce taux, en %.",
+      "answerKey": {
+        "value": 20,
+        "unit": "%"
+      },
+      "explanation": "TTC des marchandises : 4 580 + 500 − 250 − 110 = 4 720. Net commercial : 4 720 ÷ 1,18 = 4 000. Remise : 1 000 sur 5 000, soit 20 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Commande n° 87 d'un cabinet : 10 chaises à 70 D et 2 tables à 200 D, paiement à 30 jours. Réception : 10 chaises et 2 tables acceptées. Facture du 6 juillet : « commande n° 78 » ; 10 chaises à 70 D : 700 ; 2 bureaux à 200 D : 400 ; total HT 1 100 ; échéance 5 août. Coche toutes les anomalies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le numéro de commande cité"
+        },
+        {
+          "id": "b",
+          "text": "La désignation de la deuxième ligne"
+        },
+        {
+          "id": "c",
+          "text": "Le montant de la ligne des chaises"
+        },
+        {
+          "id": "d",
+          "text": "La date d'échéance"
+        },
+        {
+          "id": "e",
+          "text": "Le total hors taxes"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "La commande est la n° 87 et non la n° 78 ; des tables ont été commandées, pas des bureaux. Les montants sont justes (700 + 400 = 1 100) et le 5 août est bien 30 jours après le 6 juillet (25 jours en juillet, 5 en août).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un imprimeur a le choix : payer à 60 jours une facture de net commercial 3 000 D, ou payer au comptant avec un escompte de 3 %. La TVA est de 18 % et il n'y a pas d'autre ligne. De combien le net à payer baisse-t-il s'il paie au comptant, en D ?",
+      "answerKey": {
+        "value": 106.2,
+        "unit": "D"
+      },
+      "explanation": "À terme : 3 000 × 1,18 = 3 540. Au comptant : net financier 3 000 − 90 = 2 910, TTC 3 433,800. Baisse : 106,2 D, soit l'escompte et la TVA correspondante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une école a choisi l'imprimante la moins chère. Un an après, les cartouches ont coûté plus du double de l'appareil. Elle n'avait jamais parlé du nombre de pages à imprimer. Quelle amélioration tire-t-elle de ce retour d'expérience ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Préciser l'usage prévu dès l'analyse du besoin"
+        },
+        {
+          "id": "b",
+          "text": "Relancer le vendeur avant la date de livraison"
+        },
+        {
+          "id": "c",
+          "text": "Compter les cartons avec plus de soin à l'arrivée"
+        },
+        {
+          "id": "d",
+          "text": "Prévoir une pénalité de retard dans le contrat"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le problème vient d'un besoin mal analysé : le volume d'impression et le coût des cartouches devaient entrer dans la définition du besoin. Les autres actions concernent les délais et la réception.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Une pharmacie vétérinaire contrôle ses achats. Associe chaque anomalie aux deux documents dont la comparaison la fait apparaître.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Un produit est facturé plus cher que le prix demandé"
+        },
+        {
+          "id": "l2",
+          "text": "Le fournisseur déclare 30 boîtes, on en compte 28"
+        },
+        {
+          "id": "l3",
+          "text": "On a demandé 50 flacons, le fournisseur n'en annonce que 40"
+        },
+        {
+          "id": "l4",
+          "text": "La facture compte des sachets refusés à l'arrivée"
+        },
+        {
+          "id": "r1",
+          "text": "Bon de réception et facture"
+        },
+        {
+          "id": "r2",
+          "text": "Bon de commande et facture"
+        },
+        {
+          "id": "r3",
+          "text": "Bon de commande et bon de livraison"
+        },
+        {
+          "id": "r4",
+          "text": "Bon de livraison et bon de réception"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Le prix demandé est sur la commande. Le déclaré est sur le bon de livraison, le compté sur le bon de réception. L'annonce se compare à la demande, et les refus à la facture.",
+      "difficulty": 3
+    }
+  ]
+}

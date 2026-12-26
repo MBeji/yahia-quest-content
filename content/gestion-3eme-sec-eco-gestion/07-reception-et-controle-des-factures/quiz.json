@@ -1,0 +1,188 @@
+{
+  "title": "Test de compréhension ⭐ : Réception et contrôle des factures",
+  "questions": [
+    {
+      "prompt": "Un fabricant de cartables a relancé son fournisseur de fermetures à chaque commande. Les retards continuent. Que peut-il inscrire dans le prochain contrat pour inciter ce fournisseur à respecter les délais ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un escompte de règlement"
+        },
+        {
+          "id": "b",
+          "text": "Une consignation d'emballages"
+        },
+        {
+          "id": "c",
+          "text": "Une pénalité de retard"
+        },
+        {
+          "id": "d",
+          "text": "Une remise sur la quantité"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La pénalité de retard coûte de l'argent au fournisseur qui ne tient pas le délai. L'escompte récompense un paiement rapide, la remise diminue un prix et la consignation concerne les emballages.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À l'arrivée de 12 caisses, le magasinier d'une conserverie remplit un imprimé de sa propre entreprise, numéroté d'avance. Il y inscrit ce qu'il compte et ce qu'il garde. Quel document établit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le bon de livraison",
+          "misconceptionTag": "gestion.reception.documents-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Le bon de commande",
+          "misconceptionTag": "gestion.reception.documents-confondus"
+        },
+        {
+          "id": "c",
+          "text": "La facture d'avoir",
+          "misconceptionTag": "gestion.reception.documents-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le bon de réception"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le client établit le bon de réception à chaque entrée, sur un document pré-numéroté. Le bon de livraison vient du fournisseur.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Un salon de coiffure achète des shampooings. Associe chaque usage au document qui le remplit.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Demander au fournisseur les produits voulus"
+        },
+        {
+          "id": "l2",
+          "text": "Accompagner les cartons pendant leur remise au salon"
+        },
+        {
+          "id": "l3",
+          "text": "Noter chez le salon ce qui est accepté à l'arrivée"
+        },
+        {
+          "id": "l4",
+          "text": "Réclamer au salon la somme due"
+        },
+        {
+          "id": "r1",
+          "text": "Facture"
+        },
+        {
+          "id": "r2",
+          "text": "Bon de réception"
+        },
+        {
+          "id": "r3",
+          "text": "Bon de commande"
+        },
+        {
+          "id": "r4",
+          "text": "Bon de livraison"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "La commande exprime la demande. Le bon de livraison accompagne les produits. Le bon de réception constate ce que le salon accepte. La facture réclame le prix.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un grossiste a facturé 30 cartons de verres à un café. Le café en renvoie 4, cassés. Quel document le grossiste établit-il alors pour diminuer la somme due ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une facture d'avoir"
+        },
+        {
+          "id": "b",
+          "text": "Une facture de doit",
+          "misconceptionTag": "gestion.reception.documents-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Un bon de réception",
+          "misconceptionTag": "gestion.reception.documents-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Un bon de commande",
+          "misconceptionTag": "gestion.reception.documents-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La facture d'avoir diminue la créance du vendeur, ici à cause d'un retour. La facture de doit, au contraire, fait naître la créance.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une mercerie de Kairouan reçoit une facture : montant brut 4 500 D HT, remise 8 %, puis escompte de règlement 3 %. Quel est le net financier, en D (à 3 décimales au plus) ?",
+      "answerKey": {
+        "value": 4015.8,
+        "unit": "D"
+      },
+      "explanation": "Remise : 4 500 × 8 % = 360, net commercial 4 140. Escompte : 4 140 × 3 % = 124,200. Net financier : 4 140 − 124,2 = 4015,8 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un hôtel a acheté des lave-linge il y a six mois. Il veut faire son retour d'expérience sur cet achat. Coche toutes les actions qui en font partie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comparer les pannes constatées avec les performances annoncées"
+        },
+        {
+          "id": "b",
+          "text": "Comparer le prix payé avec celui obtenu par d'autres hôtels"
+        },
+        {
+          "id": "c",
+          "text": "Compter les appareils le jour où le camion les apporte"
+        },
+        {
+          "id": "d",
+          "text": "Chiffrer l'eau et l'électricité réellement consommées"
+        },
+        {
+          "id": "e",
+          "text": "Demander des offres avant de passer la première commande"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le retour d'expérience est un bilan après l'achat : technique (pannes), commercial (prix) et financier (coût d'usage). Compter à l'arrivée relève de la réception. Demander des offres précède la commande.",
+      "difficulty": 2
+    }
+  ]
+}

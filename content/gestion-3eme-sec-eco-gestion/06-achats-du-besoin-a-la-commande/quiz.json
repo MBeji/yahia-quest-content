@@ -1,0 +1,152 @@
+{
+  "title": "Test de compréhension ⭐ : Du besoin à la commande",
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "L'hôtel Dar Jerba dresse la liste de ses dépenses du mois. Lesquelles correspondent à des biens ou des services que sa fonction Achats doit lui procurer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La farine pour les cuisines"
+        },
+        {
+          "id": "b",
+          "text": "Le contrat d'entretien des ascenseurs"
+        },
+        {
+          "id": "c",
+          "text": "Le salaire du réceptionniste"
+        },
+        {
+          "id": "d",
+          "text": "Les savons destinés aux chambres"
+        },
+        {
+          "id": "e",
+          "text": "Le remboursement d'un emprunt à la banque"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "La farine et les savons sont des biens, l'entretien des ascenseurs est un service : la fonction Achats les procure. Le salaire et le remboursement d'un emprunt ne sont pas des achats.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le chef de la cantine d'une usine remplit un imprimé avec les colonnes Code, Désignation, Quantité, Délai et Observation, puis la mention « Service demandeur ». Il le remet au service achats. Quel est ce document ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une demande de prix",
+          "misconceptionTag": "gestion.achats.documents-d-achat-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Une demande d'achat"
+        },
+        {
+          "id": "c",
+          "text": "Un bon de commande",
+          "misconceptionTag": "gestion.achats.documents-d-achat-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Un bulletin de commande",
+          "misconceptionTag": "gestion.achats.documents-d-achat-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un service exprime son besoin au service achats : c'est une demande d'achat. La demande de prix et la commande s'adressent à un fournisseur, pas à un service de l'entreprise.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une laiterie note cinq transporteurs de lait sur 5 critères (1 point par critère satisfait). Gafsa : 1, 1, 0, 1, 1. Kef : 1, 0, 1, 0, 1. Béja : 1, 1, 1, 1, 1. Siliana : 0, 1, 1, 1, 0. Jendouba : 1, 1, 1, 0, 1. Elle retient tous ceux qui ont au moins 4 points. Combien en retient-elle ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "fournisseurs"
+      },
+      "explanation": "Totaux : Gafsa 4, Kef 3, Béja 5, Siliana 3, Jendouba 4. Trois atteignent 4 points : la réponse est 3.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une clinique de Monastir veut acheter des blouses par appel d'offres. Remets ses actions dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Envoyer le dossier aux ateliers retenus"
+        },
+        {
+          "id": "b",
+          "text": "Écarter les ateliers qui remplissent mal les critères de départ"
+        },
+        {
+          "id": "c",
+          "text": "Reporter les réponses reçues dans un tableau noté"
+        },
+        {
+          "id": "d",
+          "text": "Rassembler cahier des charges et quantités dans un dossier"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "c"]
+      },
+      "explanation": "On présélectionne d'abord, puis on prépare le dossier, on l'envoie, et enfin on compare les réponses dans la grille. Sans réponses reçues, il n'y a rien à comparer.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un magasin de Kairouan achète des carreaux. Un transporteur les apporte, et c'est le magasin qui lui règle les frais à l'arrivée. Comment s'appelle ce mode d'expédition ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Port payé",
+          "misconceptionTag": "gestion.achats.transport-mauvais-payeur"
+        },
+        {
+          "id": "b",
+          "text": "Départ usine",
+          "misconceptionTag": "gestion.achats.transport-mauvais-payeur"
+        },
+        {
+          "id": "c",
+          "text": "Franco domicile",
+          "misconceptionTag": "gestion.achats.transport-mauvais-payeur"
+        },
+        {
+          "id": "d",
+          "text": "Port dû"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le port dû : un transporteur livre et le client paie à la réception. En port payé, le fournisseur paie au départ ; en départ usine, le client assure lui-même le transport.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le 3 mai, la société Sami Meubles envoie à un grossiste son bon de commande signé. Le 5 mai, le grossiste n'a encore rien répondu ni retourné. Qui s'est engagé à cette date ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acheteur seul"
+        },
+        {
+          "id": "b",
+          "text": "Le vendeur seul",
+          "misconceptionTag": "gestion.achats.documents-d-achat-confondus"
+        },
+        {
+          "id": "c",
+          "text": "L'acheteur et le vendeur"
+        },
+        {
+          "id": "d",
+          "text": "Le transporteur seul"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En signant et envoyant la commande, l'acheteur s'est engagé. L'engagement du vendeur vient avec son accusé de réception, qui manque encore.",
+      "difficulty": 2
+    }
+  ]
+}

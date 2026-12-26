@@ -1,0 +1,127 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Vérifier avant de payer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un accord entre une clinique et son fournisseur fixe le paiement à 45 jours après la date de la facture. La facture, datée du 12 avril, indique une échéance au 11 juin. De combien de jours cette échéance dépasse-t-elle le délai convenu ?",
+      "answerKey": {
+        "value": 15,
+        "unit": "jours"
+      },
+      "explanation": "Du 12 avril au 11 juin : 18 jours en avril, 31 en mai et 11 en juin, soit 60 jours. Dépassement : 60 − 45 = 15 jours. L'échéance est donc à signaler.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boutique a commandé 25 vestes bleues. La facture reprend exactement la commande. Le bon de réception note que les 25 vestes arrivées sont noires. Que doit faire la boutique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Payer, car la facture reprend bien la commande",
+          "misconceptionTag": "gestion.reception.paiement-sans-rapprochement"
+        },
+        {
+          "id": "b",
+          "text": "Suspendre le paiement et régler le litige"
+        },
+        {
+          "id": "c",
+          "text": "Payer, car le bon de livraison a été signé",
+          "misconceptionTag": "gestion.reception.paiement-sans-rapprochement"
+        },
+        {
+          "id": "d",
+          "text": "Faire une relance pour délai dépassé",
+          "misconceptionTag": "gestion.suivi.relance-confondue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les produits reçus ne sont pas conformes à la commande : il y a litige et la facture n'est pas mise en paiement. Le délai n'est pas en cause.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une facture d'eau minérale porte : brut 8 000 D, remise 5 %, escompte 2 %, TVA 18 % sur les marchandises, port 150 D HT avec TVA 10 %, emballages consignés 300 D. Quel est le total de la TVA, en D (à 3 décimales au plus) ?",
+      "answerKey": {
+        "value": 1355.64,
+        "unit": "D"
+      },
+      "explanation": "Net commercial : 7 600. Escompte : 152, net financier 7 448. TVA : 1 340,640. TVA du port : 15. Les emballages ne portent pas de TVA. Total : 1355,64 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une nouvelle commerçante interroge son comptable sur les factures qu'elle émet et reçoit. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est le vendeur qui établit la facture"
+        },
+        {
+          "id": "b",
+          "text": "Elle est établie en deux exemplaires au minimum"
+        },
+        {
+          "id": "c",
+          "text": "Le client la rédige à partir de son bon de réception"
+        },
+        {
+          "id": "d",
+          "text": "La TVA sur les articles vendus y figure clairement"
+        },
+        {
+          "id": "e",
+          "text": "Elle est facultative quand le client paie à crédit"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le vendeur établit la facture, en deux exemplaires au moins, avec la TVA mentionnée. Le client ne la rédige pas, et elle est obligatoire entre commerçants, quel que soit le règlement.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fleuriste a commandé 100 vases. Le bon de livraison en annonce 80 et le magasinier en accepte 80, tous en bon état. Que révèle le rapprochement avec le bon de commande ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucun écart, puisque le compte suit le bon de livraison",
+          "misconceptionTag": "gestion.reception.paiement-sans-rapprochement"
+        },
+        {
+          "id": "b",
+          "text": "Un manque de 20 vases sur la commande"
+        },
+        {
+          "id": "c",
+          "text": "Un refus de 20 vases abîmés à l'arrivée"
+        },
+        {
+          "id": "d",
+          "text": "Un excédent de 20 vases à renvoyer"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le bon de livraison et le comptage concordent, mais la commande portait sur 100 vases : il en manque 20.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une facture indique : net commercial 2 000 D, TVA 18 %, emballages consignés 100 D, avance déjà versée à déduire, puis net à payer 1 660 D. Il n'y a ni escompte ni port. Quel était le montant de l'avance, en D ?",
+      "answerKey": {
+        "value": 800,
+        "unit": "D"
+      },
+      "explanation": "Avant l'avance : 2 000 + 360 + 100 = 2 460. Avance : 2 460 − 1 660 = 800 D.",
+      "difficulty": 2
+    }
+  ]
+}

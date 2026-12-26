@@ -57,7 +57,7 @@ La biscuiterie Nour, à Sousse, achète de la farine. Autrefois, l'acheteur cher
 Que doit-il surveiller aujourd'hui ?
 
 ::: definition
-La politique d'approvisionnement poursuit **six objectifs**, qui sont aussi six contraintes : **prix/coûts**, **qualité**, **continuité**, **sécurité**, **flexibilité** et **délais**. Le coût reste un critère essentiel, mais il n'est pas le seul.
+La politique d'approvisionnement poursuit **six objectifs**, qui sont aussi six contraintes : **prix/coûts**, **qualité**, **continuité**, **sécurité**, **flexibilité** et **délais**. Ils portent sur les coûts, les délais, la sécurité et la performance de la gestion des flux. Le coût reste un critère essentiel, mais il n'est pas le seul.
 :::
 
 ::: figure Les six objectifs partent tous de la politique d'approvisionnement
@@ -70,6 +70,14 @@ La politique d'approvisionnement poursuit **six objectifs**, qui sont aussi six 
 <path d="M240 120 L248 120"/>
 <path d="M230 140 L248 195"/>
 </g>
+<g fill="#0f6e56">
+<path d="M112 45 L123 52 L115 57 Z"/>
+<path d="M112 120 L122 115 L122 125 Z"/>
+<path d="M112 195 L115 183 L123 188 Z"/>
+<path d="M248 45 L245 57 L237 52 Z"/>
+<path d="M248 120 L238 125 L238 115 Z"/>
+<path d="M248 195 L237 188 L245 183 Z"/>
+</g>
 <g fill="#0f6e56" fill-opacity="0.12" stroke="#0f172a" stroke-width="1.5">
 <ellipse cx="180" cy="120" rx="60" ry="34"/>
 <rect x="12" y="28" width="100" height="34" rx="6"/>
@@ -80,8 +88,7 @@ La politique d'approvisionnement poursuit **six objectifs**, qui sont aussi six 
 <rect x="248" y="178" width="100" height="34" rx="6"/>
 </g>
 <g font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">
-<text x="180" y="117">Objectifs de</text>
-<text x="180" y="132">l'appro.</text>
+<text x="180" y="124">6 objectifs</text>
 <text x="62" y="50">Prix/coûts</text>
 <text x="62" y="125">Continuité</text>
 <text x="62" y="200">Flexibilité</text>
@@ -119,11 +126,11 @@ On écrit « un fournisseur qui livre vite est flexible ». Cela tente, car vite
 :::
 
 ::: verifie
-Une usine de jouets annonce ses besoins six mois à l'avance. Elle dessine aussi ses moules avec son fournisseur. Quel objectif sert chaque action ?
+Un fleuriste en gros veut d'abord la sécurité de ses approvisionnements. Cite deux actions qui servent cet objectif.
 
 ---
 
-Prévoir les besoins sert la continuité. Concevoir avec le fournisseur sert la qualité.
+Par exemple : renforcer la sécurité de son entrepôt et s'assurer de la solidité de ses fournisseurs. On peut aussi citer la continuité des livraisons.
 :::
 
 ::: retenir
@@ -208,11 +215,11 @@ On écrit « 6 D contre 8,500 D, donc on importe ». Cela tente, car le prix aff
 :::
 
 ::: verifie
-Une entreprise maîtrise la couture et possède des machines libres. Elle produit ses sacs elle-même, pour moins cher qu'un achat. Quel choix a-t-elle fait, et pour quelles raisons ?
+Un sac local coûte 11 D, livré. Un sac étranger coûte 9 D, plus 1,500 D de transport et 1 D de droits de douane. Lequel revient le moins cher ?
 
 ---
 
-Elle fabrique. Les raisons sont les deux principales : le coût plus bas et le savoir-faire qu'elle possède.
+Étranger : 9 + 1,500 + 1 = 11,500 D. Le sac local, à 11 D, revient le moins cher, malgré son prix affiché plus élevé.
 :::
 
 ::: retenir

@@ -1,0 +1,121 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le duel des offres",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une usine envoie cette demande de prix à quatre ateliers : « Désignation : sacs en toile, modèle joint. Réponse avant le 9 avril. Merci d'indiquer votre prix. » Les réponses portent sur des volumes très différents. Qu'a-t-elle oublié ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La quantité demandée"
+        },
+        {
+          "id": "b",
+          "text": "Les coefficients de sa grille"
+        },
+        {
+          "id": "c",
+          "text": "Le prix qu'elle veut payer"
+        },
+        {
+          "id": "d",
+          "text": "Les noms des autres ateliers"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans quantité, chaque atelier imagine son propre volume et les offres ne sont plus comparables. Le prix est justement ce qu'on demande ; coefficients et concurrents ne sont pas à communiquer.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux offres de pièces sont notées avec ce barème. Prix : 40 D = 5 points, 44 D = 3. Délai : 1 semaine = 5, 3 semaines = 3. Garantie : 24 mois = 5, 12 mois = 3. Coefficients : prix 8, délai 5, garantie 7. Offre K : 40 D, 3 semaines, 12 mois. Offre L : 44 D, 1 semaine, 24 mois. De combien de points L dépasse-t-elle K ?",
+      "answerKey": {
+        "value": 8,
+        "unit": "points"
+      },
+      "explanation": "K : 5×8 + 3×5 + 3×7 = 76. L : 3×8 + 5×5 + 5×7 = 84. Écart : 84 − 76 = 8 points.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une savonnerie présélectionne des fournisseurs d'huile sur 4 critères notés 1 ou 0 ; la certification ISO 9001 est obligatoire. Notes, dans l'ordre (certification, proximité, capacité, prix) : Nord 1,1,1,0 ; Sud 0,1,1,1 ; Est 1,0,1,1 ; Ouest 1,0,0,0 ; Centre 1,1,0,1. Elle en garde trois, les mieux notés parmi les admissibles. Lesquels ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nord, Sud et Centre",
+          "misconceptionTag": "gestion.achats.exigence-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "Sud, Est et Centre",
+          "misconceptionTag": "gestion.achats.exigence-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "Nord, Est et Ouest"
+        },
+        {
+          "id": "d",
+          "text": "Nord, Est et Centre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sud n'a pas la certification obligatoire : il est écarté malgré ses 3 points. Parmi les autres, Nord, Est et Centre ont 3 points et Ouest 1 seul.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un restaurant achète 500 chaises. Offre R : 24 D l'une, remise 5 %, paiement à crédit, livraison franco domicile. Offre T : 23,500 D l'une, remise 10 % si le brut dépasse 15 000 D, escompte 2 % car le restaurant paiera au comptant, port 180 D. Les deux offres respectent ses exigences. De combien de D l'offre la moins chère est-elle moins chère ?",
+      "answerKey": {
+        "value": 295,
+        "unit": "D"
+      },
+      "explanation": "R : 12 000 − 600 = 11 400 D. T : brut 11 750 D, sous le seuil, donc pas de remise ; escompte 235 D ; coût 11 750 − 235 + 180 = 11 695 D. Écart : 11 695 − 11 400 = 295 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un bon de commande porte en haut « Atelier Sahbi » à gauche et « Fournisseur : Métal Sud » à droite. Ligne : BR-4, barre d'acier, quantité 30, prix unitaire 80,000 D, délai 8 jours. La case du montant global est vide. Seul le responsable des achats de l'atelier a signé. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le document est établi au nom de l'acheteur"
+        },
+        {
+          "id": "b",
+          "text": "La case vide doit recevoir 2 400,000 D"
+        },
+        {
+          "id": "c",
+          "text": "Le document prouve que les barres sont arrivées"
+        },
+        {
+          "id": "d",
+          "text": "L'atelier s'engage sur un achat à livrer en 8 jours"
+        },
+        {
+          "id": "e",
+          "text": "Métal Sud a déjà accusé réception de la commande"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "L'en-tête est celui du client : c'est un bon au nom de l'acheteur, engagé par sa signature. Montant : 30 × 80 = 2 400 D. Rien ne prouve la livraison, et le fournisseur n'a rien signé.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fournisseur de peinture livre départ usine toute commande de moins de 20 seaux, et franco domicile toute commande de plus de 20 seaux. En départ usine, le transport coûte 12 D par seau au client. Un peintre passe trois commandes séparées : 14, 26 et 18 seaux. Combien de D paie-t-il en tout pour le transport ?",
+      "answerKey": {
+        "value": 384,
+        "unit": "D"
+      },
+      "explanation": "14 et 18 seaux sont sous 20 : le client paie 14 × 12 = 168 D et 18 × 12 = 216 D. La commande de 26 est franco. Total : 384 D.",
+      "difficulty": 3
+    }
+  ]
+}

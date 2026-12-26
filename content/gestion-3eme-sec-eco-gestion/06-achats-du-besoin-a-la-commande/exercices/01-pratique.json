@@ -1,0 +1,165 @@
+{
+  "title": "🗡️ Entraînement ⭐ : Les premiers pas de l'acheteur",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un atelier demande au service achats « des lampes », pour éclairer un hangar. Le service commande de petites ampoules de bureau. Quelle rubrique de la demande d'achat était trop vague ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La quantité voulue"
+        },
+        {
+          "id": "b",
+          "text": "Le délai souhaité"
+        },
+        {
+          "id": "c",
+          "text": "La désignation"
+        },
+        {
+          "id": "d",
+          "text": "Le service demandeur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'erreur porte sur la nature de l'article : la désignation devait préciser des projecteurs de hangar. Quantité, délai et service n'expliquent pas un mauvais type de lampe.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "La fromagerie Ksouri cherche trois fournisseurs. Associe chaque démarche à sa solution.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Rappeler le laitier qui la livre chaque semaine"
+        },
+        {
+          "id": "l2",
+          "text": "Feuilleter le répertoire des emballeurs qu'elle tient à jour"
+        },
+        {
+          "id": "l3",
+          "text": "Écrire à des frigoristes choisis pour obtenir leurs conditions"
+        },
+        {
+          "id": "r1",
+          "text": "Appel d'offres"
+        },
+        {
+          "id": "r2",
+          "text": "Consultation du fournisseur habituel"
+        },
+        {
+          "id": "r3",
+          "text": "Consultation de la liste des fournisseurs"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r3"],
+          ["l3", "r1"]
+        ]
+      },
+      "explanation": "Le laitier de chaque semaine est le fournisseur habituel ; le répertoire est la liste des fournisseurs ; l'écrit envoyé à des fournisseurs choisis est un appel d'offres.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans la grille comparative d'une fonderie, le critère « garantie » a le coefficient 7. La note pondérée d'une offre pour ce critère est 21. Quelle note l'offre a-t-elle reçue ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "points"
+      },
+      "explanation": "Note pondérée = note × coefficient, donc note = 21 ÷ 7 = 3.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Quelles expressions désignent aussi un appel d'offres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Demande de devis"
+        },
+        {
+          "id": "b",
+          "text": "Demande d'achat"
+        },
+        {
+          "id": "c",
+          "text": "Consultation des fournisseurs"
+        },
+        {
+          "id": "d",
+          "text": "Bon de commande"
+        },
+        {
+          "id": "e",
+          "text": "Demande de prix"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "La demande de devis, la consultation des fournisseurs et la demande de prix nomment l'appel d'offres. La demande d'achat vient d'un service ; le bon de commande engage l'acheteur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une tannerie va négocier avec un vendeur de produits chimiques. Que doit déjà remplir la proposition technique de ce vendeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Répondre en entier au besoin"
+        },
+        {
+          "id": "b",
+          "text": "Coûter le moins cher de toutes",
+          "misconceptionTag": "gestion.achats.prix-seul-critere"
+        },
+        {
+          "id": "c",
+          "text": "Venir d'une entreprise locale"
+        },
+        {
+          "id": "d",
+          "text": "Être la première à arriver"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La négociation suppose une proposition technique qui répond intégralement au besoin ; on discute alors les conditions commerciales, dont le prix.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un imprimé porte en tête le nom et l'adresse d'un fournisseur. Le client y inscrit les articles qu'il veut, puis le signe. Comment s'appelle cet imprimé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un bon de commande",
+          "misconceptionTag": "gestion.achats.documents-d-achat-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Une demande d'achat",
+          "misconceptionTag": "gestion.achats.documents-d-achat-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Un dossier d'appel d'offres"
+        },
+        {
+          "id": "d",
+          "text": "Un bulletin de commande"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'imprimé à l'en-tête du vendeur est un bulletin de commande. Le bon de commande est au nom de l'acheteur ; la demande d'achat reste dans l'entreprise.",
+      "difficulty": 1
+    }
+  ]
+}

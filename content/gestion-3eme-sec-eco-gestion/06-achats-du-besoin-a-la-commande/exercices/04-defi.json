@@ -1,0 +1,135 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : Les dossiers délicats",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Le traiteur Amira achetait son pain tout prêt. Il décide de le cuire lui-même dans ses locaux. Quelles conséquences en découlent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il achètera de la farine au lieu de ce produit fini"
+        },
+        {
+          "id": "b",
+          "text": "Il se recentre davantage sur son métier de traiteur"
+        },
+        {
+          "id": "c",
+          "text": "Il doit maîtriser une activité de plus"
+        },
+        {
+          "id": "d",
+          "text": "Sa fonction Achats n'a plus rien à lui procurer"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Cuire son pain remplace l'achat d'un produit fini par l'achat de matières premières et ajoute un métier à maîtriser : c'est le contraire du recentrage. Les achats continuent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une entreprise, le magasinier et le chef d'atelier ont commandé chacun 500 boulons le même jour, sans le savoir. Sur quel point la procédure d'achat doit-elle être précisée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La date de paiement de la facture"
+        },
+        {
+          "id": "b",
+          "text": "La personne qui passe les commandes"
+        },
+        {
+          "id": "c",
+          "text": "Le transporteur qui livre les boulons"
+        },
+        {
+          "id": "d",
+          "text": "Le compte où inscrire la dépense"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les procédures précisent quand, en quelle quantité et par qui les commandes sont passées. Ici deux personnes ont commandé : il manque la règle sur qui commande.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un bureau remet au service achats une demande d'achat : désignation « chaise de bureau à roulettes, tissu noir », quantité non remplie, délai « dès que possible », observation « livrer au dépôt de Sousse ». Quels défauts le service achats doit-il faire corriger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le délai ne fixe aucune date précise"
+        },
+        {
+          "id": "b",
+          "text": "La désignation ne permet pas de reconnaître l'article"
+        },
+        {
+          "id": "c",
+          "text": "La quantité voulue n'est pas indiquée"
+        },
+        {
+          "id": "d",
+          "text": "Le lieu de livraison n'est pas donné"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "« Dès que possible » ne donne pas de date et la quantité est vide. L'article est bien décrit et le lieu (dépôt de Sousse) est indiqué.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine compare des offres. S1 : technique 4, prix 5, délai 3. S2 : technique 5, prix 3, délai 4. S3 : technique 5, prix 3, délai 2. Coefficients : technique 8, prix 7, délai 5. Puis S1 corrige son offre : sa note technique passe à 5 et sa note de prix tombe à 3. Après correction, combien de points séparent S1 du premier ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "points"
+      },
+      "explanation": "S1 corrigé : 5×8 + 3×7 + 3×5 = 76. S2 : 40 + 21 + 20 = 81. S3 : 40 + 21 + 10 = 71. S2 est premier : 81 − 76 = 5 points.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un grossiste veut 240 cafetières, livrées en 8 jours au plus, au comptant avec escompte. Nabli : 90 D, remise 5 %, escompte 2 %, port 200 D, 6 jours. Ferjani : 86 D, escompte 2 %, port 150 D, 12 jours. Gharbi : 88 D, remise 10 % si le brut dépasse 25 000 D, escompte 2 %, port 100 D, 7 jours. Mejri : 84 D, remise 5 %, escompte 2 %, port 100 D, 5 jours, 200 unités au plus. Qui retenir au moindre coût ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ferjani",
+          "misconceptionTag": "gestion.achats.exigence-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "Gharbi",
+          "misconceptionTag": "gestion.achats.cout-mal-calcule"
+        },
+        {
+          "id": "c",
+          "text": "Nabli"
+        },
+        {
+          "id": "d",
+          "text": "Mejri",
+          "misconceptionTag": "gestion.achats.exigence-ignoree"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ferjani dépasse le délai et Mejri ne livre pas 240 unités. Nabli : 20 520 − 410,400 + 200 = 20 309,600 D. Gharbi : brut 21 120 D, sans remise ; 21 120 − 422,400 + 100 = 20 797,600 D. Nabli coûte moins.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un magasin compare deux offres respectant ses exigences. Offre A : 500 lampes à 40 D, remise 20 %, port 200 D, avec un escompte pour paiement au comptant à fixer. Offre B : coût H.T.V.A de 15 880 D. Quel taux d'escompte, en %, rendrait le coût de A égal à celui de B ?",
+      "answerKey": {
+        "value": 2,
+        "unit": "%"
+      },
+      "explanation": "Net commercial de A : 20 000 − 4 000 = 16 000 D. Il faut 16 000 − escompte + 200 = 15 880, donc escompte = 320 D, soit 320 ÷ 16 000 = 2 %.",
+      "difficulty": 3
+    }
+  ]
+}
