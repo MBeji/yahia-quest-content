@@ -87,3 +87,11 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 11. Un schéma garde la hiérarchie et le sens de celui du manuel (sommet, base, flèches) et couvre toute la période du titre.
 12. Dans une question, deux options ne disent jamais la même chose en d'autres mots.
 13. Clé la plus longue : vise 10 à 15 %, pas le plafond de 20 %.
+
+## Leçons de l'audit du chapitre 03
+
+14. Un document fictif ne se présente jamais comme une « وثيقة » ni entre guillemets de source : « يقول تلميذ… » seulement. Sinon, un vrai document du manuel, attribué.
+15. Les notions exigées par les consignes et le lexique de la leçon (مفاهيم, « عرّف ») sont toutes définies dans le cours.
+16. Un distracteur ne s'élimine pas à sa seule forme (hors période, absurde, seul de son genre) : il faut savoir pour l'écarter.
+17. Le classement du manuel se garde (qui est rangé sous quel titre), surtout pour les partis et les régimes. Page ambiguë : pas de question.
+18. Pourcentage calculé : la valeur juste à une décimale (« 28,4 % »), pas « environ » mal arrondi ; « valeur » et « volume » distingués.
