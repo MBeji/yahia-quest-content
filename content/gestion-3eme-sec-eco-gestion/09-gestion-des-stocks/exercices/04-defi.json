@@ -8,22 +8,22 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un atelier de couture a un stock initial de 300 m de lin valant 2 700 D. Premier achat, 400 m : montant brut 5 000 D, remise 10 %, port 300 D HT. Second achat, 300 m : net commercial 3 300 D, sans port à payer. La TVA à 18 % est récupérable. L'atelier consomme 750 m. Au CUMP de fin de période, quelle est la valeur du stock final, en D ?",
+      "prompt": "Un atelier de couture a un stock initial de 300 m de lin valant 2 700 D. Il achète 400 m : montant brut 5 000 D, remise 10 %, plus un port hors taxe que l'encre a effacé. La TVA est récupérable et il n'y a pas d'autre achat. La sortie du mois, 500 m, est évaluée à 5 250 D au CUMP de fin de période. Quel est le montant du port, en D ?",
       "answerKey": {
-        "value": 2700,
+        "value": 150,
         "unit": "D"
       },
-      "explanation": "Premier achat : 5 000 − 500 = 4 500 D, plus 300 D de port, soit 4 800 D. CUMP = (2 700 + 4 800 + 3 300) ÷ 1 000 = 10,800 D. Stock final = 1 000 − 750 = 250 m, soit 250 × 10,800 = 2 700 D, ou 2700.",
+      "explanation": "CUMP = 5 250 ÷ 500 = 10,500 D. Valeur totale : 700 × 10,500 = 7 350 D. Coût de l'achat : 7 350 − 2 700 = 4 650 D. Net commercial : 5 000 − 500 = 4 500 D. Port : 4 650 − 4 500 = 150 D.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Une droguerie a un stock initial de 100 bidons à 18 D. Elle achète 200 bidons à 20 D, puis 100 bidons à un prix que la tache d'encre cache. Le CUMP de fin de période est de 21 D. Quel est le coût d'achat d'un bidon du second achat, en D ?",
+      "prompt": "La fiche de stock d'une droguerie affiche 230 bidons. On y trouve deux erreurs. Un bon de réception de 60 bidons reçus et 54 acceptés a été porté pour 60. Un bon de sortie de 12 bidons a été inscrit en entrée. L'inventaire compte 195 bidons. Une fois la fiche corrigée, combien de bidons manquent encore ?",
       "answerKey": {
-        "value": 26,
-        "unit": "D"
+        "value": 5,
+        "unit": "bidons"
       },
-      "explanation": "Valeur totale = 21 × 400 = 8 400 D. Parties connues : 1 800 + 4 000 = 5 800 D. Le second achat vaut 2 600 D pour 100 bidons, soit 26 D le bidon.",
+      "explanation": "Réception : 6 bidons de trop. Sortie inscrite en entrée : il faut retirer 12, puis encore 12, soit 24. Fiche corrigée : 230 − 6 − 24 = 200. Il manque 200 − 195 = 5 bidons.",
       "difficulty": 3
     },
     {
@@ -78,7 +78,7 @@
         },
         {
           "id": "d",
-          "text": "La sortie et le stock final totalisent 2 400 D"
+          "text": "Le CUMP est de 12 D le kilo"
         },
         {
           "id": "e",
@@ -88,7 +88,7 @@
       "answerKey": {
         "correct": ["a", "c", "d"]
       },
-      "explanation": "CUMP = (1 000 + 1 400) ÷ 200 = 12 D, même pour la sortie du 5 : elle vaut 600 D. Stock final : 150 kg, soit 1 800 D. Total : 600 + 1 800 = 2 400 D. Les sorties ne modifient pas le CUMP, qui ne dépend que du stock initial et des achats.",
+      "explanation": "CUMP = (1 000 + 1 400) ÷ 200 = 12 D, même pour la sortie du 5 : elle vaut 600 D. Stock final : 150 kg, soit 1 800 D. Les sorties ne modifient pas le CUMP, qui ne dépend que du stock initial et des achats.",
       "difficulty": 3
     },
     {

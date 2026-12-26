@@ -142,6 +142,10 @@ Un stock doit aussi être gardé et protégé : contre le vol, les intempéries,
 
 :::
 
+::: piege Confondre fiche casier et fiche de stock
+« La fiche accrochée au casier suffit pour savoir quand racheter. » L'erreur tente, car les deux fiches suivent les quantités d'un article. Mais la fiche casier reste dans le casier. C'est la fiche de stock qui permet de déclencher le réapprovisionnement.
+:::
+
 ::: verifie
 Un magasin de tapis craint le vol et l'humidité. Donne une mesure pour chaque risque.
 
@@ -174,6 +178,13 @@ L'**inventaire physique** consiste à compter tous les biens présents en magasi
 :::
 
 Au sens large, on dit aussi que toute entrée est justifiée par un bon d'entrée et toute sortie par un bon de sortie.
+
+Chaque bon porte aussi la date, le code et la désignation de l'article.
+
+| Bon           | Colonnes de quantité                | Celle que la fiche de stock reprend |
+| ------------- | ----------------------------------- | ----------------------------------- |
+| Bon d'entrée  | quantité reçue, quantité acceptée   | la quantité acceptée                |
+| Bon de sortie | quantité commandée, quantité livrée | la quantité livrée                  |
 
 ::: exemple Les chaises de la menuiserie
 
@@ -214,23 +225,23 @@ En fin de période : **Stock final = stock initial + entrées − sorties**.
 
 :::
 
-| Dates | Libellés      | Entrées | Sorties | Existants |
-| ----- | ------------- | ------- | ------- | --------- |
-| 01/06 | Stock initial |         |         | 40        |
-| 06/06 | Bon de sortie |         | 15      | 25        |
-| 12/06 | Bon d'entrée  | 60      |         | 85        |
-| 20/06 | Bon de sortie |         | 30      | 55        |
-| 30/06 | Totaux        | 60      | 45      | 55        |
+| Dates | Libellés         | Entrées | Sorties | Existants |
+| ----- | ---------------- | ------- | ------- | --------- |
+| 01/06 | Stock initial    |         |         | 40        |
+| 06/06 | Bon de livraison |         | 15      | 25        |
+| 12/06 | Bon de réception | 60      |         | 85        |
+| 20/06 | Bon de livraison |         | 30      | 55        |
+| 30/06 | Totaux           | 60      | 45      | 55        |
 
 La dernière ligne se contrôle : 40 + 60 − 45 = 55 sacs.
 
 L'entreprise commerciale suit un stock de marchandises. L'entreprise industrielle suit deux sortes de fiches : matières et produits.
 
-::: figure Deux circuits : le commerçant tient une fiche, l'industriel en tient une avant l'atelier et une après
+::: figure Deux circuits : le commerçant tient une fiche ; l'industriel en tient une pour les matières, venues des livraisons, et une pour les produits, destinés à la vente
 <svg viewBox="0 0 340 200">
 <g fill="none" stroke="#0f172a" stroke-width="2"><rect x="115" y="22" width="110" height="38" rx="6"/><rect x="8" y="128" width="90" height="38" rx="6"/><rect x="127" y="128" width="86" height="38" rx="6"/><rect x="242" y="128" width="90" height="38" rx="6"/><path d="M45 41 H108 M225 41 H290 M98 147 H120 M213 147 H235"/></g>
 <path d="M106 36 L115 41 L106 46 Z M290 36 L299 41 L290 46 Z M118 142 L127 147 L118 152 Z M233 142 L242 147 L233 152 Z" fill="#0f172a"/>
-<g fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle"><text x="170" y="14">Commerce</text><text x="170" y="46">Marchandises</text><text x="60" y="32">achats</text><text x="262" y="32">ventes</text><text x="170" y="108">Industrie</text><text x="53" y="152">Matières</text><text x="170" y="152">Atelier</text><text x="287" y="152">Produits</text><text x="53" y="186">fiche</text><text x="287" y="186">fiche</text></g>
+<g fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle"><text x="170" y="14">Commerce</text><text x="170" y="46">Marchandises</text><text x="170" y="76">fiche</text><text x="60" y="32">achats</text><text x="262" y="32">ventes</text><text x="170" y="108">Industrie</text><text x="53" y="152">Matières</text><text x="170" y="152">Atelier</text><text x="287" y="152">Produits</text><text x="53" y="186">fiche</text><text x="287" y="186">fiche</text></g>
 </svg>
 :::
 
@@ -301,7 +312,7 @@ Le stock final est de 200 kg pour 2 680 D, soit bien 200 × 13,400.
 
 ::: exemple Le coût d'une entrée
 
-Une facture porte 500 litres de sirop : net commercial 5 700 D et port 300 D hors taxe. La TVA de la facture est une donnée de l'exercice.
+Une facture porte 500 litres de sirop : net commercial 5 700 D et port 300 D hors taxe. La TVA est récupérable.
 
 1. Coût d'achat = 5 700 + 300 = 6 000 D, sans la TVA, que l'entreprise récupère.
 2. Coût d'un litre entré = 6 000 ÷ 500 = 12 D.
@@ -357,7 +368,7 @@ Les stocks entraînent trois sortes de frais :
 | disposer d'un produit sans attendre la livraison                                  |                                                                                              |
 | éviter le dérangement d'achats trop fréquents                                     |                                                                                              |
 
-Malgré ses inconvénients, le stock rend service. Gérer un stock, c'est le rendre toujours apte à répondre aux demandes, à un coût raisonnable. Il faut éviter deux dangers : la **rupture** et le **sur-investissement** (l'excès de stock coûte cher).
+Malgré ses inconvénients, le stock rend service. Gérer un stock, c'est le rendre toujours apte à répondre aux demandes, en réduisant au minimum les trois sortes de frais. Il faut éviter deux dangers : la **rupture** et le **sur-investissement** (l'excès de stock coûte cher).
 
 ::: exemple Trois dépenses de la librairie Jaziri
 
@@ -398,15 +409,17 @@ La pâtisserie Ennour commande sa farine. Le minotier ne livre pas le jour même
 
 :::
 
+Du plus haut au plus bas : maximum, minimum, sécurité. La réserve de sécurité est comprise dans le stock.
+
 La commande part dès que le stock atteint le minimum, ou passe en dessous.
 
 ::: figure Le stock descend, la commande part au minimum, la livraison le fait remonter avant qu'il touche la réserve de sécurité
 <svg viewBox="0 0 340 210">
 <path d="M40 15 V185 H325" fill="none" stroke="#0f172a" stroke-width="2"/>
 <g stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"><path d="M40 40 H265 M40 118 H265 M40 158 H265"/></g>
-<path d="M40 40 L160 143 V40 L250 118" fill="none" stroke="#0f6e56" stroke-width="3" stroke-linejoin="round"/>
+<path d="M40 40 L160 143 V65 L222 118" fill="none" stroke="#0f6e56" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="131" cy="118" r="5" fill="#0f172a"/>
-<g fill="#0f172a" font-size="12" font-weight="700"><text x="270" y="44">maximum</text><text x="270" y="122">minimum</text><text x="270" y="162">sécurité</text><text x="44" y="200">temps</text><text x="46" y="20">stock</text><text x="88" y="111">commande</text><text x="168" y="34">livraison</text></g>
+<g fill="#0f172a" font-size="12" font-weight="700"><text x="270" y="44">maximum</text><text x="270" y="122">minimum</text><text x="270" y="162">sécurité</text><text x="44" y="200">temps</text><text x="46" y="20">stock</text><text x="62" y="134">commande</text><text x="168" y="62">livraison</text></g>
 </svg>
 :::
 
@@ -414,14 +427,14 @@ Entre la commande et la livraison passe le délai. Pour commander au plus, on re
 
 **Quantité maximale = stock maximum − stock existant**
 
-Cette règle suppose que rien ne sort avant l'arrivée de la livraison, ou que l'énoncé le précise.
+On calcule le jour de la commande, comme si rien ne sortait avant la livraison. Ainsi, même sans aucune vente pendant le délai, le maximum n'est pas dépassé.
 
 ::: exemple La farine de la pâtisserie Ennour
 
 Maximum 60 sacs, minimum 20 sacs, sécurité 8 sacs.
 
 1. Le stock tombe à 20 sacs : il atteint le minimum, on commande.
-2. Au plus : 60 − 20 = 40 sacs, pour ne pas dépasser le maximum.
+2. Au plus : 60 − 20 = 40 sacs. Même si rien ne sort avant la livraison, le maximum n'est pas dépassé.
 3. Si le minotier a du retard, les 8 sacs de sécurité, compris dans le stock, évitent l'arrêt du four.
 
 :::

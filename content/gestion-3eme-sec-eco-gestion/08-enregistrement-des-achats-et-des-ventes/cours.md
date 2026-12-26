@@ -17,7 +17,7 @@ La **facture** est la principale **pièce comptable** de l'achat et de la vente.
 
 La même facture est enregistrée deux fois : par le **client** (c'est un achat) et par le **fournisseur** (c'est une vente).
 
-Le programme retient l'**intermittence de l'inventaire** : le stock n'est pas suivi à chaque mouvement, il est évalué à la fin de la période. L'autre méthode est la **permanence de l'inventaire**, qui fait le décompte des existants. Chez nous, un achat de marchandises s'inscrit donc dans un compte d'achats, le **607**. Une **marchandise** est achetée pour être revendue en l'état ; un bien gardé pour l'activité est une immobilisation, pas un 607.
+Le programme retient l'**intermittence de l'inventaire** : le stock n'est pas suivi à chaque mouvement, il est évalué à la fin de la période. L'autre méthode est la **permanence de l'inventaire**, qui fait le décompte des existants. Chez nous, un achat de marchandises s'inscrit donc dans un compte d'achats, le **607**. Une **marchandise** est achetée pour être revendue en l'état ; un bien gardé durablement pour l'activité est une immobilisation, pas un 607.
 
 ::: exemple Les tables du magasin
 1. Le bon de commande des six tables : aucune écriture, ni au magasin ni chez le grossiste.
@@ -249,7 +249,7 @@ Port facturé à l'acheteur : HT au 607, TVA au 4366.
 
 ## 📦 Emballages consignés et avances
 
-Le grossiste en boissons Essid livre des bouteilles dans des caisses. Elle veut revoir ses caisses, et demande aussi une avance avant de livrer.
+Le grossiste en boissons Essid livre des bouteilles dans des caisses. Il veut revoir ses caisses, et demande aussi une avance avant de livrer.
 Ces sommes sont-elles des achats et des ventes ?
 
 ::: definition
@@ -293,7 +293,7 @@ Les intitulés sont : **4096** Fournisseurs, créances pour emballages et matér
 Le versement de l'avance a sa propre écriture, avant la facture.
 
 ::: exemple L'avance d'une épicerie
-L'épicerie Rihab verse un chèque de 400 D d'avance. Il reçoit ensuite la facture : net commercial 2 000 D, TVA 18 %, caisses consignées 150 D.
+L'épicerie Rihab verse un chèque de 400 D d'avance. Elle reçoit ensuite la facture : net commercial 2 000 D, TVA 18 %, caisses consignées 150 D.
 
 1. Au versement : 4091 débit 400 ; 532 crédit 400.
 2. À la facture, le reste dû : 2 000 + 360 + 150 − 400 = 2 110.

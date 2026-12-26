@@ -86,30 +86,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une pâtisserie de Sfax suit ses amandes en kilos. Stock initial : 100 kg à 20 D le kilo. Premier achat : 100 kg à 23 D le kilo, puis 150 kg sortent. Second achat : 300 kg pour un coût d'achat total de 7 800 D. Quel est le CUMP de fin de période, en D le kilo ?",
+      "prompt": "Un stagiaire cherche le CUMP de fin de période. Stock initial : 100 kg pour 2 000 D. Achat : 300 kg pour 7 200 D. Sortie : 150 kg. Il écrit 9 200 ÷ 250 = 36,800 D. Quelle erreur a-t-il faite ?",
       "options": [
         {
           "id": "a",
-          "text": "23,000",
-          "misconceptionTag": "gestion.stock.cump-mal-compose"
+          "text": "Il a oublié la quantité du stock initial"
         },
         {
           "id": "b",
-          "text": "24,200"
+          "text": "Il a retiré la sortie de la quantité totale"
         },
         {
           "id": "c",
-          "text": "25,250",
-          "misconceptionTag": "gestion.stock.cump-mal-compose"
+          "text": "Il a ajouté la sortie à la quantité achetée"
         },
         {
           "id": "d",
-          "text": "30,250",
-          "misconceptionTag": "gestion.stock.cump-mal-compose"
+          "text": "Il a oublié la valeur du stock initial"
         }
       ],
       "correctOption": "b",
-      "explanation": "Valeur : 2 000 + 2 300 + 7 800 = 12 100 D. Quantité : 100 + 100 + 300 = 500 kg. CUMP = 12 100 ÷ 500 = 24,200 D. On ne fait pas la moyenne des prix, le stock initial compte, et la sortie ne modifie pas le CUMP.",
+      "explanation": "250, c'est 100 + 300 − 150. Le CUMP divise par les quantités du stock initial et des achats, sans retirer les sorties : 9 200 ÷ 400 = 23 D. La valeur 9 200 D est juste.",
       "difficulty": 2
     },
     {

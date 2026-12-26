@@ -7,4 +7,4 @@
 - **Fiche en quantité** : existant = ancien existant + entrée − sortie ; on porte la quantité réellement entrée ou sortie.
 - **Fiche en valeur** : entrées au coût d'achat hors taxe récupérable ; **CUMP** = (valeur du stock initial + coût des achats) ÷ (quantité initiale + quantités achetées).
 - **Économie du stock** : utile (éviter la pénurie, profiter des réductions, ne pas attendre) mais coûteux : frais de passation, de possession, de rupture.
-- **Niveaux** : minimum (on commande), sécurité (imprévus), maximum (à ne pas dépasser) ; cadence = commandes par an ; délai = attente de la livraison.
+- **Niveaux** : minimum (on commande), sécurité (imprévus), maximum (à ne pas dépasser) ; quantité maximale à commander = maximum − existant ; cadence = commandes par an ; délai = attente de la livraison.

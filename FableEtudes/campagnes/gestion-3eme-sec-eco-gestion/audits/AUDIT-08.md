@@ -90,3 +90,28 @@ marchandises ÷ 1,18, une fois les emballages retirés et l'avance remise ».
   explication : « 2 600 + 468 + 100 + 10 = 3 178 D, moins l'avance de 700 D : 2 478 D. »
 - **m9. Intitulés abrégés** : `02-boss` Q3 « 4096 Emballages à rendre », `03-revision` Q2 et Q4. Reprendre l'intitulé entier du cours.
   `quiz` Q3 est une lecture directe du `retenir` du § « escompte » : difficulté 1.
+
+## Revérification (2026-12-26)
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR ; 6 MINOR de langue ou de formulation, à poser avant le merge (aucune clé touchée).
+
+- **MAJOR M1 à M6 : résolus.** Marchandise distinguée de l'immobilisation ; Lamis et Ezzar négociants ; `01-pratique` Q3 à quatre clés et deux
+  distracteurs ; `quiz` Q4 en recherche d'erreur ; 609 testé ; méthode à rebours juste, avec son exemple (1 030 → 1 180 → 1 000).
+- **MINOR m1 à m9 : appliqués.**
+- **Les 30 questions, relues dans leur nouvelle version, ont la bonne clé.** Énoncés résolus avant les clés, mais plusieurs remplacements venaient
+  de ce rapport : pour eux, le contrôle à l'aveugle vaut surtout par le script. Les 16 `numeric` et toutes les écritures ont été recalculés, dont les nouveaux
+  nombres : 105 ; 470 ; 2 478 ; 1 111,320 et 7 385,320 ; 1 368 ; 118 = 100 + 18. Tout est juste et équilibré.
+- **Nouveaux métiers** : tous achètent pour revendre ; 607 et 707 conviennent partout. Seuls des accords n'ont pas suivi (r1 à r5).
+- Clé strictement la plus longue 0/7 ; positions a 1, b 2, c 2, d 2. `content:check` et figures sans erreur ; `qa:strict` : seulement
+  « not declared » et « not echoed ». Les SVG n'ont pas changé.
+
+Restes (MINOR) :
+
+- **r1. `cours.md` § 6, situation** : « Le grossiste en boissons Essid […] **Elle** veut revoir ses caisses » → « **Il** veut ».
+- **r2. `cours.md` § 6, exemple** : « L'épicerie Rihab […] **Il** reçoit » → « **Elle** reçoit ».
+- **r3. `03-revision` Q3** : « au grossiste Amira […] Amira débite-t-**elle** » → « débite-t-**il** ».
+- **r4. `03-revision` Q4** : « dépôt de boissons Mabrouk », mais les cinq options disent « Elle » → « Il achète », « Il vend », « Il rend »,
+  « Il achète », « Il verse ».
+- **r5. `04-defi` Q4** : « Le commerçant Gharsallah […] chez **elle** » et quatre « Elle » → « chez **lui** » et « Il ».
+- **r6. `cours.md` § 1** : « un bien gardé pour l'activité est une immobilisation » est trop large (des fournitures consommées n'en sont pas) →
+  « un bien gardé **durablement** pour l'activité ».
