@@ -1,0 +1,135 @@
+{
+  "title": "⭐⭐ Révision : Compter avec méthode",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un sondage, 30 personnes utilisent l'application A, 28 la B et 25 la C. 14 utilisent A et B, 11 B et C, 9 A et C, et 5 les trois. Chaque effectif comprend aussi les personnes qui utilisent davantage d'applications.\nCombien de personnes utilisent au moins une des trois applications ?",
+      "answerKey": {
+        "value": 54
+      },
+      "explanation": "On part du centre : 5. Exactement deux : 9 (A et B), 6 (B et C), 4 (A et C). Seulement A : 30 − 9 − 4 − 5 = 12 ; seulement B : 8 ; seulement C : 10. Total 12 + 8 + 10 + 9 + 6 + 4 + 5 = 54.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les numéros de téléphone d'un réseau ont 8 chiffres.\nCombien commencent par 71 et se terminent par un chiffre impair ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 × 10⁶"
+        },
+        {
+          "id": "b",
+          "text": "5 × 10⁵"
+        },
+        {
+          "id": "c",
+          "text": "9 × 10⁵"
+        },
+        {
+          "id": "d",
+          "text": "5 × 8⁵"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux premiers chiffres sont imposés ; les cinq suivants ont 10 choix chacun et le dernier 5 (1, 3, 5, 7, 9) : 5 × 10⁵. 5 × 10⁶ ne fixe qu'un chiffre au début ; 9 × 10⁵ autorise neuf chiffres à la fin ; 5 × 8⁵ confond le nombre de chiffres du numéro avec le nombre de choix.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n entier naturel, à quoi est égal le quotient suivant ?\n(n + 2)! / n!",
+      "options": [
+        {
+          "id": "a",
+          "text": "(n + 2)(n + 1)n"
+        },
+        {
+          "id": "b",
+          "text": "(n + 2) / n"
+        },
+        {
+          "id": "c",
+          "text": "(n + 2)(n + 1)"
+        },
+        {
+          "id": "d",
+          "text": "2!"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(n + 2)! = (n + 2)(n + 1) n!, donc le quotient vaut (n + 2)(n + 1). Le facteur n est déjà contenu dans n! ; (n + 2) / n « simplifie » les factorielles comme des nombres ; 2! fait (n + 2 − n)!.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une urne contient 9 boules numérotées de 1 à 9. On en tire 4 simultanément.\nCombien de tirages contiennent exactement deux numéros pairs ?",
+      "answerKey": {
+        "value": 60
+      },
+      "explanation": "Il y a 4 numéros pairs (2, 4, 6, 8) et 5 impairs. On choisit 2 pairs parmi 4 et 2 impairs parmi 5 : C₄² × C₅² = 6 × 10 = 60.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un sac contient 5 jetons verts et 3 jetons bleus. On tire successivement deux jetons, avec remise.\nCombien de tirages contiennent au moins un jeton vert ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "55"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec remise, il y a 8² = 64 tirages, dont 3² = 9 sans vert : 64 − 9 = 55. 50 = 56 − 6 est le calcul sans remise ; 40 = 5 × 8 n'impose le vert qu'au premier tirage ; 30 ne compte que les tirages à un seul vert.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On développe :\n(x − 3)⁴\nQuel est le coefficient de x ?",
+      "answerKey": {
+        "value": -108
+      },
+      "explanation": "Le terme en x est C₄³ x (−3)³ = 4 × (−27) x = −108x. La puissance de −3 est impaire : le signe reste négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Six fichiers différents sont répartis dans deux dossiers nommés Travail et Loisirs, chaque dossier devant recevoir au moins un fichier.\nCombien de répartitions sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "62"
+        },
+        {
+          "id": "b",
+          "text": "64"
+        },
+        {
+          "id": "c",
+          "text": "34",
+          "misconceptionTag": "math.denomb.applications-base-exposant-inverses"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque fichier choisit un dossier : 2⁶ = 64. Deux répartitions laissent un dossier vide : 64 − 2 = 62. 64 oublie la condition ; 34 applique 6² au lieu de 2⁶ avant de retirer les deux cas ; 30 = A₆² compte deux fichiers ordonnés.",
+      "difficulty": 2
+    }
+  ]
+}

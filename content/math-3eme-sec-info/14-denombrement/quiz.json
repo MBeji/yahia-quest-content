@@ -1,0 +1,131 @@
+{
+  "title": "Test de compréhension ⭐ : Dénombrement",
+  "questions": [
+    {
+      "prompt": "On sait que card(A) = 24, card(B) = 17 et card(A ∩ B) = 6.\nQue vaut card(A ∪ B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "41",
+          "misconceptionTag": "math.denomb.reunion-intersection-comptee-deux-fois"
+        },
+        {
+          "id": "b",
+          "text": "29"
+        },
+        {
+          "id": "c",
+          "text": "35"
+        },
+        {
+          "id": "d",
+          "text": "47"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "card(A ∪ B) = 24 + 17 − 6 = 35. Répondre 41 compte deux fois les éléments communs ; 29 les retranche deux fois ; 47 les ajoute au lieu de les retrancher.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que vaut A₇³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "35",
+          "misconceptionTag": "math.denomb.arrangement-combinaison-confondus"
+        },
+        {
+          "id": "b",
+          "text": "210"
+        },
+        {
+          "id": "c",
+          "text": "343",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A₇³ est le produit de 3 entiers consécutifs à partir de 7 : 7 × 6 × 5 = 210. 35 est C₇³, qui ignore l'ordre ; 343 = 7³ autorise les répétitions ; 21 fait 7 × 3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi 10 membres d'un club, quel choix se compte par A₁₀³ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trois délégués ayant tous le même rôle",
+          "misconceptionTag": "math.denomb.arrangement-combinaison-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Un responsable par jour sur trois jours, cumul permis"
+        },
+        {
+          "id": "c",
+          "text": "Un comité de sept membres sans rôle distinct"
+        },
+        {
+          "id": "d",
+          "text": "Un président, un secrétaire et un trésorier"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec trois rôles différents et trois personnes distinctes, l'ordre compte : A₁₀³. Trois délégués de même rôle et un comité de sept se comptent par des combinaisons ; avec cumul permis, on obtient 10³.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lequel de ces nombres est égal à C₁₂⁹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₁₂³"
+        },
+        {
+          "id": "b",
+          "text": "C₉³"
+        },
+        {
+          "id": "c",
+          "text": "A₁₂³",
+          "misconceptionTag": "math.denomb.arrangement-combinaison-confondus"
+        },
+        {
+          "id": "d",
+          "text": "C₁₂⁴"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Choisir 9 éléments parmi 12 revient à écarter les 3 autres : C₁₂⁹ = C₁₂³ = 220. A₁₂³ compte en plus l'ordre des 3 éléments ; C₉³ change l'ensemble de départ ; C₁₂⁴ n'a pas l'indice complémentaire 12 − 9.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Combien de parties possède un ensemble de 7 éléments ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "49",
+          "misconceptionTag": "math.denomb.applications-base-exposant-inverses"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "128"
+        },
+        {
+          "id": "d",
+          "text": "5040"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un ensemble de n éléments a 2ⁿ parties : 2⁷ = 128, partie vide et ensemble entier compris. 49 est 7² (base et exposant inversés), 14 est 2 × 7 et 5040 = 7! compte les permutations.",
+      "difficulty": 1
+    }
+  ]
+}
