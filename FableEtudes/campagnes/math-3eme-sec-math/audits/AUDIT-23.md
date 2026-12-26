@@ -81,3 +81,19 @@ options, donc elle se devine sans calcul. Un distracteur à changer dans deux d'
 - **Forme** : clé strictement la plus longue 0 QCM sur 12, strictement la plus courte 0 ; positions a 3, b 3, c 3, d 3. Étiquettes d'erreur : les
   9 posées décrivent bien leur distracteur ; les 6 codes sont dans `content/misconceptions.json`.
 - **Figures** : projections cohérentes (ellipse de section, contacts avec le contour, H au bon endroit), étiquettes non barrées ; reste m3 et m4.
+
+## Contre-vérification
+
+**Verdict : CONFORME.** M1 et m1 à m6 sont dans les fichiers, relus un à un. Aucun reste ; je n'ai rien modifié dans le chapitre.
+
+- **M1, révision Q5** : chaque condition développée en coordonnées ne redonne qu'une des quatre équations : un seul appariement. Énoncé et
+  explication justes. Plus de doublon avec le quiz Q5 du 13, ni avec 21, 22 et le Bac 15.
+- **m1, défi Q4** : h = 3, r = 3, R² = 18, d = 8. Clé et explication justes.
+- **m6** : boss Q6 a vérifie x + y − z = 2 mais donne −5 au lieu de 1 dans l'autre plan ; seul b vérifie les deux. Révision Q6 b est à 7/3 et
+  11/3 ; seul d donne les deux plans à la distance 3.
+- **m2** : les 30 explications relues, aucune ne cite une option par sa lettre ou son rang. **m5** : phrase présente et juste.
+- **m3 et m4** : les 3 figures rendues sous Chrome ; traits cachés en pointillés, visibles en trait plein, angle droit marqué en H.
+- **Gates** : `content:check`, `content:figures:check`, `content:qa:strict` (0 erreur, aucun avertissement sur ce chapitre) et
+  `content:tranche` (`--subject math-3eme-sec-math --chapters 23`) sortent en 0. Clé strictement la plus longue 0/12, positions 3-3-3-3.
+- **Paire proche signalée par `content:tranche`** (0,50) : quiz Q5 et défi Q5. À garder : distance de deux plans parallèles d'un côté, distance d'un
+  point à la droite commune de deux plans perpendiculaires de l'autre. Seul le vocabulaire se ressemble.
