@@ -205,11 +205,11 @@ On écrit « l'échantillon est bon, donc les 3 000 boîtes sont bonnes ». Cela
 :::
 
 ::: verifie
-Un atelier fabrique six violons par mois et examine chacun, à l'œil et à l'oreille. De quelle façon contrôle-t-il ?
+Une verrerie produit 8 000 bouteilles par jour et veut connaître la pression qui les fait éclater. Peut-elle contrôler à 100 % ?
 
 ---
 
-À 100 %, avec des essais non destructifs.
+Non : l'essai détruit la bouteille. Il ne resterait rien à vendre, elle contrôle donc un échantillon.
 :::
 
 ::: retenir

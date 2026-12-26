@@ -279,7 +279,7 @@ Un potier travaille seul, pièce après pièce, et propose le même bol à tous 
 
 ---
 
-Un produit standard, fabriqué à l'unité.
+Un produit standard, fabriqué à l'unité. Chaque bol est façonné à part, même si le modèle ne change pas.
 :::
 
 ::: retenir
@@ -392,7 +392,7 @@ Aujourd'hui, peu de produits ne peuvent pas être fabriqués en continu : le cho
 
 1. Calculer le coût total de chaque processus pour la quantité prévue, puis comparer.
 2. Pour la quantité d'égalité, écrire que les deux coûts totaux sont égaux et résoudre. On trouve : différence des coûts fixes ÷ différence des coûts variables unitaires.
-3. Au-delà de l'égalité, le processus au coût variable le plus faible est le moins cher ; en dessous, c'est l'autre.
+3. Au-delà de l'égalité, le processus au coût variable le plus faible est le moins cher ; en dessous, c'est l'autre. Si un processus a les deux plus bas, il est toujours le moins cher : il n'y a pas d'égalité à chercher.
 4. Avec trois processus, comparer les trois totaux, pas seulement deux.
 
 :::

@@ -1,0 +1,148 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le conseil au directeur commercial",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un atelier de sacs a un coût de revient de 18 D par sac. En N-1, il a vendu 500 sacs à 24 D. En N, il prévoit d'en vendre 20 % de plus et veut un bénéfice total supérieur de 10 % à celui de N-1. Quel prix de vente par sac doit-il fixer, en D ?",
+      "answerKey": {
+        "value": 23.5,
+        "unit": "D"
+      },
+      "explanation": "N-1 : (24 − 18) × 500 = 3 000 D. Bénéfice visé : 3 000 × 1,10 = 3 300 D. Quantité prévue : 500 × 1,20 = 600 sacs. Bénéfice par sac : 3 300 ÷ 600 = 5,500 D. Prix : 18 + 5,500 = 23,500 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une marque de jus a vendu 72 000 bouteilles sur un marché de 480 000. L'an prochain, le marché attendu est de 600 000 bouteilles et la marque veut gagner 2 points de part de marché. Combien de bouteilles de plus que cette année doit-elle vendre ?",
+      "answerKey": {
+        "value": 30000,
+        "unit": "bouteilles"
+      },
+      "explanation": "Part actuelle : 72 000 ÷ 480 000 = 15 %. Part visée : 17 %. Ventes visées : 600 000 × 17 % = 102 000 bouteilles. En plus : 102 000 − 72 000 = 30 000 bouteilles.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un pâtissier vend par mois 1 000 boîtes à 5 D, au coût de revient de 4 D. Il veut vendre plus, gagner plus et préserver son image de marque. Quel plan répond aux trois buts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Huile moins chère, mal jugée aux essais : coût 3,400 D, 1 100 boîtes à 5 D"
+        },
+        {
+          "id": "b",
+          "text": "Même recette : coût 4 D, 1 800 boîtes à 4,500 D",
+          "misconceptionTag": "gestion.commercial.vente-jugee-sans-benefice"
+        },
+        {
+          "id": "c",
+          "text": "Même recette : coût 4 D, 1 600 boîtes à 4,800 D"
+        },
+        {
+          "id": "d",
+          "text": "Même recette : coût 4 D, 800 boîtes à 6 D"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Aujourd'hui le bénéfice est de 1 000 D. Le plan à 4,800 D vend 1 600 boîtes et rapporte 0,800 × 1 600 = 1 280 D sans toucher à la recette. À 4,500 D, le bénéfice tombe à 900 D. À 6 D, on vend moins. L'huile mal jugée met l'image en danger.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une boutique de vêtements pour enfants réunit ces notes : son bureau des ventes signale que la taille 6 ans manque souvent ; des clientes réclament contre des boutons qui tombent ; la presse spécialisée annonce la mode du lin. Coche toutes les décisions qui répondent à l'une de ces informations.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Commander davantage d'articles en taille 6 ans"
+        },
+        {
+          "id": "b",
+          "text": "Baisser le prix de tous les articles en coton"
+        },
+        {
+          "id": "c",
+          "text": "Exiger de l'atelier des boutons mieux cousus"
+        },
+        {
+          "id": "d",
+          "text": "Ouvrir un rayon de cartables et de trousses"
+        },
+        {
+          "id": "e",
+          "text": "Essayer quelques modèles en lin la saison prochaine"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La taille manquante appelle plus d'articles en 6 ans, les réclamations une meilleure couture et la mode annoncée un essai en lin. Aucune note ne parle du prix du coton ni de fournitures scolaires.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La marque de café Bahri vendait 90 000 paquets sur un marché de 600 000. L'année suivante, elle en vend 84 000 sur un marché de 500 000. Que devient sa place sur le marché ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle recule, car la marque a vendu 6 000 paquets de moins",
+          "misconceptionTag": "gestion.commercial.part-de-marche-selon-les-ventes"
+        },
+        {
+          "id": "b",
+          "text": "Elle progresse, car sa part passe de 15 % à 16,8 %"
+        },
+        {
+          "id": "c",
+          "text": "Elle recule, car le marché a perdu 100 000 paquets",
+          "misconceptionTag": "gestion.commercial.part-de-marche-selon-les-ventes"
+        },
+        {
+          "id": "d",
+          "text": "Elle reste stable, car ses ventes et le marché baissent"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Part avant : 90 000 ÷ 600 000 = 15 %. Part après : 84 000 ÷ 500 000 = 16,8 %. Les ventes baissent moins vite que le marché : la part gagne 1,8 point.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une entreprise classe quatre articles selon le bénéfice exprimé en pourcentage du coût de revient. Range-les du pourcentage le plus élevé au plus faible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Stylo : coût de revient 0,400 D, prix de vente 0,500 D"
+        },
+        {
+          "id": "b",
+          "text": "Trousse : coût de revient 2 D, prix de vente 2,300 D"
+        },
+        {
+          "id": "c",
+          "text": "Gomme : coût de revient 0,050 D, prix de vente 0,080 D"
+        },
+        {
+          "id": "d",
+          "text": "Sac : coût de revient 5 D, prix de vente 7 D"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "d",
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Gomme : 0,030 ÷ 0,050 = 60 %. Sac : 2 ÷ 5 = 40 %. Stylo : 0,100 ÷ 0,400 = 25 %. Trousse : 0,300 ÷ 2 = 15 %. L'ordre des bénéfices en dinars serait différent : la gomme rapporte le moins en dinars.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -50,56 +50,57 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une entreprise de confection travaille en ateliers spécialisés : coupe, couture, repassage. Elle achète une machine à coudre de plus, qui servira à plusieurs modèles. Où la place-t-elle selon son organisation ?",
+      "prompt": "Une entreprise de confection affirme travailler en discontinu. Quel fait la contredit ?",
       "options": [
         {
           "id": "a",
-          "text": "Au bout d'une ligne réservée au modèle qui se vend le plus souvent",
+          "text": "Les vestes coupées attendent parfois devant la salle de repassage",
           "misconceptionTag": "gestion.production.processus-discontinu-continu-confondus"
         },
         {
           "id": "b",
-          "text": "Entre la coupe et le repassage de chacun des modèles cousus",
+          "text": "Les vestes passent par la salle de broderie, mais pas les robes",
           "misconceptionTag": "gestion.production.processus-discontinu-continu-confondus"
         },
         {
           "id": "c",
-          "text": "Dans la salle de coupe, à côté du premier modèle à traiter"
+          "text": "Les robes et les vestes sont cousues dans une même salle",
+          "misconceptionTag": "gestion.production.processus-discontinu-continu-confondus"
         },
         {
           "id": "d",
-          "text": "Dans l'atelier de couture, près des autres machines à coudre"
+          "text": "Chaque modèle a sa machine à coudre, juste après sa coupe"
         }
       ],
       "correctOption": "d",
-      "explanation": "En discontinu, les équipements du même genre sont regroupés dans un atelier spécialisé.",
-      "difficulty": 1
+      "explanation": "Des machines rangées selon les étapes de chaque modèle forment des lignes : c'est le continu. Attente, parcours variés et salle commune sont des signes du discontinu.",
+      "difficulty": 2
     },
     {
-      "prompt": "La biscuiterie Saïdi a fabriqué à la chaîne toute l'année le même sablé, pour tous ses clients. La fabrique Nour fait dans ses ateliers spécialisés le même modèle de tabouret, pour tous ses clients. Quelle conclusion est juste ?",
+      "prompt": "Un fabricant de portes travaille à la chaîne. Un hôtel lui commande 40 portes dans une teinte absente de son catalogue. Que peut-il faire ?",
       "options": [
         {
           "id": "a",
-          "text": "Un produit standard peut suivre des processus différents"
+          "text": "Accepter, car la chaîne le permet, après calcul du coût"
         },
         {
           "id": "b",
-          "text": "Un produit standard impose la chaîne : Nour se trompe",
+          "text": "Refuser, car une chaîne ne fabrique que du produit standard",
           "misconceptionTag": "gestion.production.processus-selon-le-produit"
         },
         {
           "id": "c",
-          "text": "Nour vend sur commande, puisqu'elle travaille en ateliers",
+          "text": "Fabriquer à l'unité, car toute commande particulière l'impose",
           "misconceptionTag": "gestion.production.processus-selon-le-produit"
         },
         {
           "id": "d",
-          "text": "Les deux suivent un même processus, avec un produit standard",
-          "misconceptionTag": "gestion.production.processus-selon-le-produit"
+          "text": "Accepter au coût habituel, car une chaîne change vite de produit",
+          "misconceptionTag": "gestion.production.processus-discontinu-continu-confondus"
         }
       ],
       "correctOption": "a",
-      "explanation": "Les deux produits sont standard, mais l'une travaille à la chaîne et l'autre en ateliers : le genre du produit ne dicte pas le processus.",
+      "explanation": "Un produit sur commande peut suivre n'importe quel processus, même la chaîne. Mais une chaîne change difficilement de produit : il faut d'abord évaluer ce que coûte ce changement.",
       "difficulty": 2
     },
     {

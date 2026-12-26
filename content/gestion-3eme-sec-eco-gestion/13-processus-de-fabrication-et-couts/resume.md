@@ -6,7 +6,7 @@ Combinaison ordonnée d'actions qui transforme des **entrées** en **sorties** l
 
 ## Les trois processus
 
-- **À l'unité** : toutes les ressources autour du produit. Exact désir du client, mais lent et très cher.
+- **À l'unité** : toutes les ressources autour du produit. Répond au désir exact du client, mais lent et très cher.
 - **Discontinu** : le procédé détermine l'aménagement ; ateliers spécialisés, fabrication interruptible. Flexible, mais lent, volume limité, en-cours importants.
 - **Continu** : le produit détermine l'aménagement ; chaîne sans interruption. Rapide et peu coûteux à l'unité, mais investissement très élevé et peu flexible.
 
