@@ -102,7 +102,7 @@ x = x₀ + αa + βa′ ; y = y₀ + αb + βb′ ; z = z₀ + αc + βc′, ave
 <circle cx="264.0" cy="70.9" r="3.2" fill="#0f172a"/>
 <text x="276.0" y="65.9" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">M</text>
 <text x="102.2" y="179.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u</text>
-<text x="77.5" y="140.2" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">v</text>
+<text x="102.0" y="146.0" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">v</text>
 </svg>
 :::
 
