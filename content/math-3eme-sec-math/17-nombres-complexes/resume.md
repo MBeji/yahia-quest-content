@@ -11,5 +11,4 @@
 - **Ensembles** : |z − a| = r (r > 0), cercle ; |z − b| = |z − c| (b ≠ c), médiatrice.
 - **Argument** (z ≠ 0) : mesure de (u⃗, OM⃗), à 2π près.
 - **Écriture trigonométrique** : z = r(cos θ + i sin θ), avec r = |z| > 0.
-- **Produit** : modules multipliés, arguments ajoutés. **Quotient** : modules divisés, arguments soustraits.
-- **Rotation** de centre O et d'angle θ : M(z) a pour image le point d'affixe z(cos θ + i sin θ).
+- **Produit** : modules multipliés, arguments ajoutés. Donc multiplier par cos θ + i sin θ fait tourner M(z) autour de O de l'angle θ. **Quotient** : modules divisés, arguments soustraits.

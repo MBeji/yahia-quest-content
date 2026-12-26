@@ -7,28 +7,28 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "On cherche les points M du plan complexe deux fois plus éloignés de A, d'affixe 2, que de B, d'affixe −1. Que forment-ils ?",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), que forment les points M d'affixe z tels que z z̄ = 3(z + z̄) + 16 ?",
       "options": [
         {
           "id": "a",
-          "text": "Un cercle de rayon 2, centré au point d'affixe 2",
+          "text": "Un cercle de rayon 5, centré au point d'affixe −3",
           "misconceptionTag": "math.cplx.centre-cercle-signe"
         },
         {
           "id": "b",
-          "text": "Un cercle de rayon 4, centré au point d'affixe −2"
+          "text": "Un cercle de rayon 4, centré au point d'affixe 6"
         },
         {
           "id": "c",
-          "text": "Un cercle de rayon 2, centré au point d'affixe −2"
+          "text": "Un cercle de rayon 5, centré au point d'affixe 3"
         },
         {
           "id": "d",
-          "text": "Une droite verticale, celle d'équation x = 0,5"
+          "text": "Un cercle de rayon 4, centré au point d'affixe 3"
         }
       ],
       "correctOption": "c",
-      "explanation": "La condition MA = 2MB s'écrit |z − 2| = 2|z + 1|. Avec z = x + iy : (x − 2)² + y² = 4((x + 1)² + y²), soit x² + y² + 4x = 0, ou (x + 2)² + y² = 4. Le facteur 2 empêche d'obtenir une médiatrice.",
+      "explanation": "Avec z = x + iy : x² + y² = 6x + 16, soit (x − 3)² + y² = 25. C'est |z − 3| = 5.",
       "difficulty": 3
     },
     {
@@ -50,27 +50,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quels sont les nombres complexes z non nuls tels que |z| = |1/z| = |1 − z| ?",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), quel est l'ensemble des points M d'affixe z non nulle tels que z + 1/z soit réel ?",
       "options": [
         {
           "id": "a",
-          "text": "√3/2 + (1/2)i et √3/2 − (1/2)i"
+          "text": "L'axe (O, u⃗) privé de O, et lui seul"
         },
         {
           "id": "b",
-          "text": "−1/2 + (√3/2)i et −1/2 − (√3/2)i"
+          "text": "Le cercle de centre O et de rayon 1, et lui seul"
         },
         {
           "id": "c",
-          "text": "1/2 + (1/2)i et 1/2 − (1/2)i"
+          "text": "L'axe (O, u⃗) privé de O et le cercle de centre O, de rayon 1"
         },
         {
           "id": "d",
-          "text": "1/2 + (√3/2)i et 1/2 − (√3/2)i"
+          "text": "L'axe (O, v⃗) privé de O et le cercle de centre O, de rayon 1"
         }
       ],
-      "correctOption": "d",
-      "explanation": "|z| = 1/|z| donne |z| = 1 ; alors |z − 1| = 1. Les points cherchés sont sur les cercles de rayon 1 centrés aux points d'affixes 0 et 1. Avec z = x + iy : x² + y² = (x − 1)² + y² donne x = 1/2, puis y = ±√3/2.",
+      "correctOption": "c",
+      "explanation": "Avec z = x + iy, 1/z = (x − iy)/(x² + y²). La partie imaginaire de z + 1/z est y(1 − 1/(x² + y²)). Elle est nulle si y = 0 ou si x² + y² = 1.",
       "difficulty": 3
     },
     {

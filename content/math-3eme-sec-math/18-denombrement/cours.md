@@ -25,7 +25,7 @@ Soit E un ensemble fini et A une partie de E : card A̅ = card E − card A.
 :::
 
 ::: figure La zone commune, 5 élèves, est dans les deux disques : en faisant 18 + 13 on la compte deux fois
-<svg viewBox="0 0 340 220"><title>Diagramme de deux ensembles : 13, 5 et 8 élèves dans les zones des disques, 4 à l’extérieur</title><rect x="10" y="10" width="320" height="200" fill="none" stroke="#0f172a" stroke-width="1.6"/><circle cx="132" cy="112" r="72" fill="none" stroke="#0f6e56" stroke-width="2.6"/><circle cx="212" cy="112" r="72" fill="none" stroke="#b45309" stroke-width="2.6"/><text x="78" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">natation : 18</text><text x="262" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">échecs : 13</text><text x="98" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">13</text><text x="172" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">5</text><text x="246" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">8</text><text x="302" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">4</text><text x="36" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">E</text></svg>
+<svg viewBox="0 0 340 220"><title>Diagramme de deux ensembles : 13, 5 et 8 élèves dans les zones des disques, 4 à l’extérieur</title><rect x="10" y="10" width="320" height="200" fill="none" stroke="#0f172a" stroke-width="1.6"/><circle cx="132" cy="112" r="72" fill="none" stroke="#0f6e56" stroke-width="2.6"/><circle cx="212" cy="112" r="72" fill="none" stroke="#b45309" stroke-width="2.6"/><text x="94" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">natation : 18</text><text x="262" y="32" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">échecs : 13</text><text x="98" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">13</text><text x="172" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">5</text><text x="246" y="117" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">8</text><text x="302" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">4</text><text x="24" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">E</text></svg>
 :::
 
 ::: exemple Les multiples de 3 ou de 4
@@ -85,12 +85,12 @@ Un code est formé de 2 lettres prises parmi A, B, C, D, puis de 2 chiffres de 0
 Des étapes qui se suivent se multiplient. p choix successifs parmi n éléments, avec répétition : nᵖ.
 :::
 
-::: verifie À toi : ranger des objets
-On range 5 livres différents sur 4 étagères. On note seulement l'étagère de chaque livre. Combien de rangements ?
+::: verifie À toi : couples et triplets
+E a 4 éléments et F en a 3. Calcule card(E × F), puis card(F³).
 
 ---
 
-Chaque livre a 4 étagères possibles : 4⁵ = 1024. L'exposant est le nombre de livres.
+card(E × F) = 4 × 3 = 12 et card(F³) = 3³ = 27.
 :::
 
 ## 🔀 Permutations et factorielle
@@ -168,12 +168,12 @@ Une application injective d'un ensemble à p éléments vers un ensemble à n é
 Aₙᵖ a p facteurs qui descendent à partir de n.
 :::
 
-::: verifie À toi : compter des injections
-Combien y a-t-il d'applications injectives d'un ensemble à 3 éléments vers un ensemble à 6 éléments ?
+::: verifie À toi : retrouver n
+Trouve l'entier n ≥ 2 tel que Aₙ² = 72.
 
 ---
 
-A₆³ = 6 × 5 × 4 = 120.
+Aₙ² = n(n − 1) et 72 = 9 × 8, donc n = 9.
 :::
 
 ## 🤝 Combinaisons
@@ -217,12 +217,12 @@ Un trajet vers la droite ou le haut sur un quadrillage s'écrit comme un mot en 
 Ordre sans importance : Cₙᵖ. « Au moins un » : total moins « aucun ».
 :::
 
-::: verifie À toi : des poignées de main
-Sept amis se saluent : chaque paire échange une poignée de main. Combien de poignées de main ?
+::: verifie À toi : sans garçon, avec garçon
+Avec les mêmes 5 filles et 7 garçons, combien de comités de 4 n'ont que des filles ? Combien ont au moins un garçon ?
 
 ---
 
-C₇² = (7 × 6)/2 = 21.
+Que des filles : C₅⁴ = 5. Au moins un garçon : 495 − 5 = 490.
 :::
 
 ## 🔺 Symétrie, relation de Pascal
@@ -308,18 +308,18 @@ Un ensemble E de cardinal n possède 2ⁿ parties, ∅ et E compris :
 Cₙ⁰ + Cₙ¹ + … + Cₙⁿ = 2ⁿ
 :::
 
-C'est le binôme avec a = 1 et b = 1. À gauche, on compte les parties par taille. De plus, en choisissant a et b, on obtient d'autres sommes.
+C'est le binôme avec a = 1 et b = 1. À gauche, on compte les parties par taille. En choisissant d'autres valeurs de a et b, on obtient d'autres sommes.
 
 ::: exemple Deux autres sommes
 
-1. Avec a = 1 et b = −1 : Cₙ⁰ − Cₙ¹ + Cₙ² − … = 0. Les parties de taille paire sont donc aussi nombreuses que celles de taille impaire : 2ⁿ⁻¹ de chaque.
+1. Avec a = 1, b = −1 et n non nul : Cₙ⁰ − Cₙ¹ + Cₙ² − … = 0. Les parties de taille paire sont donc aussi nombreuses que celles de taille impaire : 2ⁿ⁻¹ de chaque.
 2. On pose f(x) = (1 + x)ⁿ avec n ≥ 2. La dérivée est f′(x) = n(1 + x)ⁿ⁻¹.
 3. En dérivant terme à terme : f′(x) = Cₙ¹ + 2Cₙ²x + … + nCₙⁿxⁿ⁻¹.
 4. Pour x = 1 : Cₙ¹ + 2Cₙ² + … + nCₙⁿ = **n × 2ⁿ⁻¹**.
 
 :::
 
-> ⚠️ Piège classique : oublier que la somme de départ commence à Cₙ⁰ = 1. Si une somme démarre à Cₙ¹, elle vaut 2ⁿ − 1.
+> ⚠️ Piège classique : oublier le terme Cₙ⁰ = 1. La somme Cₙ¹ + Cₙ² + … + Cₙⁿ vaut 2ⁿ − 1, et non 2ⁿ.
 
 ::: retenir
 2ⁿ parties en tout. Pour une somme de coefficients, essaie une valeur de x dans (1 + x)ⁿ ou dans sa dérivée.

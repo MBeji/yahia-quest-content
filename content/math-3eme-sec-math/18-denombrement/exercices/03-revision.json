@@ -7,11 +7,11 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Une anagramme est un mot, avec ou sans sens, formé de toutes les lettres d'un mot donné. Combien d'anagrammes le mot TUNISIE possède-t-il ?",
+      "prompt": "Une anagramme est un mot, avec ou sans sens, formé de toutes les lettres d'un mot donné. Combien d'anagrammes du mot TUNISIE commencent par la lettre T ?",
       "options": [
         {
           "id": "a",
-          "text": "5040",
+          "text": "720",
           "misconceptionTag": "math.prob.denombrement-lettres-identiques-distinguees"
         },
         {
@@ -20,16 +20,15 @@
         },
         {
           "id": "c",
-          "text": "720",
-          "misconceptionTag": "math.prob.denombrement-lettres-identiques-distinguees"
+          "text": "120"
         },
         {
           "id": "d",
-          "text": "1260"
+          "text": "360"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Sept lettres, dont deux I identiques. On compte 7! rangements, puis on divise par 2!, car échanger les deux I ne change pas le mot : 5040/2 = 2520.",
+      "correctOption": "d",
+      "explanation": "La lettre T est fixée. Il reste à ranger U, N, I, S, I, E, soit six lettres dont deux I identiques : 6!/2! = 720/2 = 360.",
       "difficulty": 2
     },
     {
@@ -72,24 +71,24 @@
       "options": [
         {
           "id": "a",
-          "text": "365"
-        },
-        {
-          "id": "b",
           "text": "550",
           "misconceptionTag": "math.prob.denombrement-cas-compte-deux-fois"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "280",
           "misconceptionTag": "math.prob.au-moins-et-exactement-confondus"
+        },
+        {
+          "id": "c",
+          "text": "365"
         },
         {
           "id": "d",
           "text": "350"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "explanation": "On sépare les cas : deux médecins C₅² × C₈² = 280, trois médecins C₅³ × C₈¹ = 80, quatre médecins C₅⁴ = 5. Total : 365.",
       "difficulty": 2
     },

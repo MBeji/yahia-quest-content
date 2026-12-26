@@ -1,0 +1,122 @@
+{
+  "title": "Test de compréhension ⭐ : Divisibilité dans ℕ",
+  "questions": [
+    {
+      "prompt": "On veut démontrer par récurrence qu'une propriété Pₙ est vraie pour tout entier naturel n. En quoi consiste la seconde étape, l'hérédité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supposer Pₙ vraie pour tout entier n, puis démontrer Pₙ₊₁"
+        },
+        {
+          "id": "b",
+          "text": "Vérifier P₁, P₂ et P₃, puis étendre le résultat à tout entier n"
+        },
+        {
+          "id": "c",
+          "text": "Supposer Pₙ vraie pour un entier n, puis démontrer Pₙ₊₁"
+        },
+        {
+          "id": "d",
+          "text": "Supposer Pₙ₊₁ vraie pour un entier n, puis démontrer Pₙ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans l'hérédité, on fixe un entier n, on suppose Pₙ vraie pour cet entier et on en déduit Pₙ₊₁. Supposer Pₙ vraie pour tout n reviendrait à supposer ce qu'on veut démontrer, et quelques essais ne prouvent rien pour tous les entiers.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien l'entier naturel 50 a-t-il de diviseurs dans ℕ ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "On cherche les produits égaux à 50 : 1 × 50, 2 × 25 et 5 × 10. Les diviseurs sont 1, 2, 5, 10, 25 et 50 : il y en a 6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle égalité traduit la division euclidienne de 200 par 23 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "200 = 23 × 8 + 16"
+        },
+        {
+          "id": "b",
+          "text": "200 = 23 × 7 + 39",
+          "misconceptionTag": "math.num.reste-superieur-ou-egal-au-diviseur"
+        },
+        {
+          "id": "c",
+          "text": "200 = 23 × 9 − 7"
+        },
+        {
+          "id": "d",
+          "text": "200 = 22 × 9 + 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le diviseur est 23 et le reste r doit vérifier 0 ≤ r < 23. Seule l'égalité 200 = 23 × 8 + 16 convient. Avec un reste 39, on peut encore retirer 23 ; un reste ne s'écrit pas avec un signe moins ; 22 n'est pas le diviseur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit a et b deux entiers naturels non nuls tels que a = 7b + 12. À quel PGCD a ∧ b est-il égal, quel que soit b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "b ∧ 7",
+          "misconceptionTag": "math.arith.euclide-nombre-garde-faux"
+        },
+        {
+          "id": "b",
+          "text": "b ∧ 12"
+        },
+        {
+          "id": "c",
+          "text": "a ∧ 7"
+        },
+        {
+          "id": "d",
+          "text": "b ∧ 19"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un entier divise a et b si, et seulement si, il divise b et a − 7b = 12. Les deux couples ont les mêmes diviseurs communs, donc a ∧ b = b ∧ 12. Le nombre qui multiplie b joue le rôle du quotient : on ne le garde pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit a et b deux entiers naturels non nuls tels que a ∧ b = 4 et ab = 480. Combien vaut a ∨ b ?",
+      "answerKey": {
+        "value": 120
+      },
+      "explanation": "Pour deux entiers naturels non nuls, (a ∧ b) × (a ∨ b) = ab. Donc a ∨ b = 480 ÷ 4 = 120.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le système de numération à base 5, un entier s'écrit 2031. Quelle est son écriture décimale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "202",
+          "misconceptionTag": "math.arith.base-chiffres-rangs-inverses"
+        },
+        {
+          "id": "b",
+          "text": "258"
+        },
+        {
+          "id": "c",
+          "text": "341"
+        },
+        {
+          "id": "d",
+          "text": "266"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les chiffres se lisent avec les puissances de 5, les unités à droite : 2 × 5³ + 0 × 5² + 3 × 5 + 1 = 250 + 15 + 1 = 266.",
+      "difficulty": 1
+    }
+  ]
+}

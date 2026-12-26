@@ -1,0 +1,137 @@
+{
+  "title": "⭐⭐⭐ Boss : Récurrence, Gauss et PGCD",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Pour tout entier naturel n, on note Pₙ la propriété « 3 divise 4ⁿ + 1 ». L'égalité 4ⁿ⁺¹ + 1 = 4(4ⁿ + 1) − 3 montre que, si Pₙ est vraie, alors Pₙ₊₁ est vraie. Quelle conclusion est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pₙ est vraie pour tout entier naturel n",
+          "misconceptionTag": "math.arith.recurrence-initialisation-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "Pₙ est vraie pour tout entier n à partir de 1"
+        },
+        {
+          "id": "c",
+          "text": "Pₙ est vraie pour les seuls entiers n pairs"
+        },
+        {
+          "id": "d",
+          "text": "Pₙ n'est vraie pour aucun entier naturel n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'hérédité seule ne prouve rien : il manque un premier rang vrai. P₀ est fausse, car 3 ne divise pas 2. En fait 3 divise 4ⁿ − 1 pour tout n, donc 4ⁿ + 1 = (4ⁿ − 1) + 2 laisse toujours le reste 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien y a-t-il de couples (a, b) d'entiers naturels non nuls tels que a ≤ b, a + b = 360 et a ∧ b = 24 ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "a = 24a′ et b = 24b′ avec a′ ∧ b′ = 1, a′ ≤ b′ et a′ + b′ = 15. Les couples (a′, b′) sont (1, 14), (2, 13), (4, 11) et (7, 8). Les couples (3, 12), (5, 10) et (6, 9) ne sont pas premiers entre eux. Il y a 4 couples.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est l'ensemble des couples (a, b) d'entiers naturels tels que 15a = 24(b + 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(8k, 5k − 2), avec k dans ℕ*"
+        },
+        {
+          "id": "b",
+          "text": "(5k, 8k − 2), avec k dans ℕ*"
+        },
+        {
+          "id": "c",
+          "text": "(8k, 5k − 2), avec k dans ℕ",
+          "misconceptionTag": "math.alg.solution-hors-contrainte-gardee"
+        },
+        {
+          "id": "d",
+          "text": "(24k, 15k − 2), avec k dans ℕ*",
+          "misconceptionTag": "math.arith.gauss-sans-premiers-entre-eux"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On simplifie par 3 : 5a = 8(b + 2). Comme 8 ∧ 5 = 1, le lemme de Gauss donne 8 divise a, soit a = 8k, puis b + 2 = 5k. Pour k = 0, b vaudrait −2, qui n'est pas dans ℕ : il faut k ≥ 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les entiers naturels non nuls a et b vérifient a ∧ b = 6, a ∨ b = 180 et a + b = 102. Quelle est la valeur du plus grand des deux ?",
+      "answerKey": {
+        "value": 90
+      },
+      "explanation": "a = 6a′ et b = 6b′ avec a′ ∧ b′ = 1. De (a ∧ b)(a ∨ b) = ab on tire a′b′ = 30, et a′ + b′ = 102 ÷ 6 = 17. Le couple est (2, 15), donc les entiers sont 12 et 90.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut démontrer par récurrence que 7 divise 9ⁿ − 2ⁿ pour tout entier naturel n. Quelle égalité, vraie pour tout n, permet de prouver l'hérédité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9ⁿ⁺¹ − 2ⁿ⁺¹ = 9(9ⁿ − 2ⁿ) − 7 × 2ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "9ⁿ⁺¹ − 2ⁿ⁺¹ = 9(9ⁿ − 2ⁿ) + 7 × 2ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "9ⁿ⁺¹ − 2ⁿ⁺¹ = 2(9ⁿ − 2ⁿ) + 7 × 2ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "9ⁿ⁺¹ − 2ⁿ⁺¹ = 7(9ⁿ − 2ⁿ) + 9 × 2ⁿ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "9(9ⁿ − 2ⁿ) + 7 × 2ⁿ = 9ⁿ⁺¹ − 9 × 2ⁿ + 7 × 2ⁿ = 9ⁿ⁺¹ − 2ⁿ⁺¹. Si 7 divise 9ⁿ − 2ⁿ, il divise les deux termes de droite, donc leur somme.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Les lettres a, b et c désignent des entiers naturels non nuls. Quelles affirmations sont vraies pour toutes les valeurs vérifiant leurs hypothèses ? Coche-les toutes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si a divise bc et a ∧ b = 1, alors a divise c"
+        },
+        {
+          "id": "b",
+          "text": "Si a et b divisent c, alors ab divise c"
+        },
+        {
+          "id": "c",
+          "text": "Si a et b divisent c et a ∧ b = 1, alors ab divise c"
+        },
+        {
+          "id": "d",
+          "text": "Si a ∧ b = 1 et a ∧ c = 1, alors a ∧ (b + c) = 1"
+        },
+        {
+          "id": "e",
+          "text": "Si 4 et 6 divisent c, alors 24 divise c"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La première est le lemme de Gauss, la troisième en est une conséquence. Contre-exemples pour les autres : 4 et 6 divisent 12 mais 24 ne le divise pas ; 2 est premier avec 1 et avec 3, mais 2 ∧ (1 + 3) = 2.",
+      "difficulty": 3
+    }
+  ]
+}

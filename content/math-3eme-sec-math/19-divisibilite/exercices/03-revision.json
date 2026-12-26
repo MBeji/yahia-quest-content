@@ -1,0 +1,175 @@
+{
+  "title": "⭐⭐ Révision : Critères, PPCM et bases",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On note Pₙ la propriété « 6 divise 7ⁿ − 1 », pour n dans ℕ. Range les étapes de la démonstration par récurrence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On retranche 1 et on factorise : 7ⁿ⁺¹ − 1 = 6(7k + 1), donc Pₙ₊₁ est vraie"
+        },
+        {
+          "id": "b",
+          "text": "P₀ est vraie, car 7⁰ − 1 = 0 et 0 est divisible par 6"
+        },
+        {
+          "id": "c",
+          "text": "On conclut : pour tout entier naturel n, 6 divise 7ⁿ − 1"
+        },
+        {
+          "id": "d",
+          "text": "On multiplie les deux membres par 7 : 7ⁿ⁺¹ = 42k + 7"
+        },
+        {
+          "id": "e",
+          "text": "On suppose Pₙ vraie pour un entier n : il existe k dans ℕ tel que 7ⁿ = 6k + 1"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "e",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On initialise au rang 0, on suppose Pₙ pour un entier n, on construit 7ⁿ⁺¹ à partir de cette hypothèse, on fait apparaître le facteur 6, puis on conclut par le principe de récurrence.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans l'écriture décimale 47a5, la lettre a désigne le chiffre des dizaines. Calcule la somme de tous les chiffres a pour lesquels cet entier est divisible par 15.",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "L'entier se termine par 5, donc 5 le divise. Comme 3 ∧ 5 = 1, il reste à le rendre divisible par 3 : 16 + a doit être un multiple de 3, soit a = 2, 5 ou 8. La somme vaut 15.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit a, b et c trois entiers naturels, c non nul, tels que c divise a + b. Quelle affirmation est toujours vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "c divise a et c divise aussi b",
+          "misconceptionTag": "math.arith.somme-divisible-termes-supposes-divisibles"
+        },
+        {
+          "id": "b",
+          "text": "c divise au moins l'un de a et b"
+        },
+        {
+          "id": "c",
+          "text": "Si c divise a, alors c divise b"
+        },
+        {
+          "id": "d",
+          "text": "Si c ne divise pas a, c divise b"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si c divise a et a + b, il divise leur différence b. En revanche 5 divise 2 + 3 sans diviser ni 2 ni 3 : la divisibilité d'une somme ne passe pas aux termes.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Soit n un entier naturel non nul. Associe chaque expression à sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "(6n) ∧ (4n)"
+        },
+        {
+          "id": "l2",
+          "text": "(6n) ∨ (4n)"
+        },
+        {
+          "id": "l3",
+          "text": "n ∧ (n + 1)"
+        },
+        {
+          "id": "l4",
+          "text": "n ∨ (n + 1)"
+        },
+        {
+          "id": "r1",
+          "text": "2n"
+        },
+        {
+          "id": "r2",
+          "text": "12n"
+        },
+        {
+          "id": "r3",
+          "text": "1"
+        },
+        {
+          "id": "r4",
+          "text": "n(n + 1)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "(6n) ∧ (4n) = 2n × (3 ∧ 2) = 2n et (6n) ∨ (4n) = 2n × (3 ∨ 2) = 12n. Deux entiers consécutifs non nuls sont premiers entre eux : leur PPCM est leur produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le PPCM des entiers 391 et 493 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "17",
+          "misconceptionTag": "math.arith.pgcd-ppcm-confondus"
+        },
+        {
+          "id": "b",
+          "text": "884"
+        },
+        {
+          "id": "c",
+          "text": "192 763"
+        },
+        {
+          "id": "d",
+          "text": "11 339"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Algorithme d'Euclide : 493 = 391 × 1 + 102 ; 391 = 102 × 3 + 85 ; 102 = 85 × 1 + 17 ; 85 = 17 × 5. Donc 391 ∧ 493 = 17 et 391 ∨ 493 = 391 × 493 ÷ 17 = 11 339.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le système de numération à base a, un entier s'écrit 132. Son écriture décimale est 56. Trouve la base a.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "1 × a² + 3a + 2 = 56, soit a² + 3a − 54 = 0, donc (a − 6)(a + 9) = 0. La base est un entier naturel : a = 6, qui dépasse bien les chiffres 1, 3 et 2.",
+      "difficulty": 2
+    }
+  ]
+}
