@@ -129,3 +129,8 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 
 36. Un `::: verifie` fait expliquer (pourquoi, comment, quelle différence), pas seulement citer un mot, une date ou un nom.
 37. Toute statistique porte sa période, dans le cours comme dans l'énoncé ; tout document visé par une consigne du manuel est traité (chiffres, carte ou texte).
+
+## Leçons de l'audit du chapitre 09
+
+38. Quand un fait est écarté parce que le manuel se contredit, le cours le dit en une phrase à l'élève (les deux versions, sans trancher) si une consigne du manuel le demande ; il n'en est jamais fait une question.
+39. Si le cours range un événement ailleurs que le manuel, il le signale. Quand le manuel donne deux points de vue sur un même événement (Est et Ouest, colonisateur et colonisé), le cours donne les deux.
