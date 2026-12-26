@@ -398,3 +398,85 @@ Pour αMA² + βMB² = m, on isole MG² = (m − αGA² − βGB²)/(α + β). S
   - Vecteur normal, propriété : « la droite ax + by + c = 0, avec (a ; b) ≠ (0 ; 0), admet n⃗(a ; b) pour vecteur normal » ; `::: retenir` : « Pour u⃗ ≠ 0⃗, u⃗.OM⃗ = k décrit une droite de vecteur normal u⃗. »
   - Rapport MA/MB, fin de la méthode, après une ligne vide : « Cas limite : pour k = 1, MA = MB donne la médiatrice de [AB]. »
 - **m9 — `02-boss.json` Q6** : « m = 2 ou m = −3 » vient de racines lues avec le mauvais signe, pas d'un angle obtus. Étiquette : `math.alg.produit-nul-racine-signe-non-oppose`.
+
+## Revérification
+
+**Verdict : ne part pas encore** (0 BLOCKER, 1 MAJOR, 1 MINOR). Les 16 corrections sont en place et justes. Les deux constats sont des rejeux du cours que le premier passage avait manqués ; pour R1, ma correction m3 avait changé les longueurs sans changer l'angle.
+
+- **Fichiers.** Comparés à la copie contrôlée : identiques, à une étiquette près (ci-dessous). 0 clé fausse parmi les questions réécrites.
+- **Défi Q6, option −11 : l'auteur a raison.** AB⃗ = MB⃗ − MA⃗, donc AB² = MA² + MB² − 2MA⃗.MB⃗. L'erreur est un signe faux dans le carré d'une différence : `math.alg.carre-difference-signes` convient, mon étiquette parlait du carré d'une somme. On garde celle de l'auteur.
+- **`math.vec.projection-norme-oubliee`** : retirée du registre, plus aucune occurrence dans `content/`. Toutes les étiquettes du chapitre existent au registre ; chaque piège de `coursePitfalls` est exécuté par au moins un distracteur.
+- **Gates sur les fichiers en place** : `content:check`, `content:qa:strict`, `content:tranche --strict-lessons`, `content:figures:check` et Prettier (JSON) verts ; clé la plus longue 1/29, 0 paire proche.
+- **Rejeu.** Les 30 questions ont été relues face aux exemples, pièges et `::: verifie`, ajouts compris. Les ajouts n'en révèlent aucune : OH est calculé sans donner l'équation que demande quiz Q5, et l'ensemble vide de l'étape 4 a des coefficients positifs, là où défi Q2 demande toutes les valeurs de k avec une somme négative. Restent R1 et R2.
+
+Les deux corrections ci-dessous ont été appliquées ensemble sur la copie hors dépôt : les mêmes contrôles sont verts, clé la plus longue 0/29, 0 paire proche.
+
+### R1 (MAJOR) — `03-revision.json` Q1 rejoue un piège du cours
+
+Le piège « perdre le signe du cosinus d'un angle obtus » prend le même angle, 2π/3, et écrit « cos Â = −1/2 » : c'est mot pour mot le début de la clé. Même motif que M3. L'erreur reste à repérer, avec un autre angle :
+
+```json
+{
+  "prompt": "Dans ABC, AB = 5, AC = 2√3 et Â = 5π/6. Une copie écrit : « BC² = 25 + 12 − 2 × 5 × 2√3 × √3/2 = 7 ». Quel jugement est juste ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "La copie est juste : BC² = 7",
+      "misconceptionTag": "math.vec.ps-signe-oublie"
+    },
+    {
+      "id": "b",
+      "text": "cos Â vaut −√3/2, donc BC² = 67"
+    },
+    {
+      "id": "c",
+      "text": "Le facteur 2 est en trop : BC² = 22",
+      "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+    },
+    {
+      "id": "d",
+      "text": "Il faut ajouter 15 : BC² = 52",
+      "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+    }
+  ],
+  "correctOption": "b",
+  "explanation": "cos (5π/6) = −√3/2, donc BC² = 25 + 12 + 30 = 67. La copie a pris le cosinus de π/6. Ajouter 15 corrige le signe mais perd le facteur 2.",
+  "difficulty": 2
+}
+```
+
+### R2 (MINOR) — `01-pratique.json` Q4 rejoue l'étape 2 de « Développer comme en algèbre »
+
+Développer, puis remplacer ‖u⃗‖ et u⃗.v⃗ par leurs valeurs : même démarche, autres nombres. Sens inverse :
+
+```json
+{
+  "prompt": "On a ‖u⃗‖ = 3 et u⃗.(4v⃗ − 2u⃗) = −10. Que vaut u⃗.v⃗ ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "−7"
+    },
+    {
+      "id": "b",
+      "text": "−1",
+      "misconceptionTag": "math.vec.ps-norme-non-elevee-au-carre"
+    },
+    {
+      "id": "c",
+      "text": "2"
+    },
+    {
+      "id": "d",
+      "text": "8"
+    }
+  ],
+  "correctOption": "c",
+  "explanation": "u⃗.(4v⃗ − 2u⃗) = 4u⃗.v⃗ − 2u⃗² = 4u⃗.v⃗ − 18, car u⃗² = ‖u⃗‖² = 9. Donc 4u⃗.v⃗ = −10 + 18 = 8 et u⃗.v⃗ = 2.",
+  "difficulty": 1
+}
+```
+
+## Clôture
+
+R1 et R2 reprises de la copie corrigée ; fichiers identiques à la copie. Verdict : **peut partir**.

@@ -117,7 +117,7 @@ Pour tout réel c, il existe un α de ]−π/2 ; π/2[ tel que tan α = c.
 :::
 
 ::: figure La droite par les points d'angles π/3 et 4π/3 coupe la tangente en A au point T d'ordonnée √3
-<svg viewBox="0 0 340 270"><title>Deux points opposés du cercle pour une même tangente</title><circle cx="150" cy="170" r="80" fill="none" stroke="#0f172a" stroke-width="1.8"/><line x1="45.0" y1="170.0" x2="275.0" y2="170.0" stroke="#94a3b8" stroke-width="1.2"/><line x1="150.0" y1="262.0" x2="150.0" y2="20.0" stroke="#94a3b8" stroke-width="1.2"/><line x1="230.0" y1="262.0" x2="230.0" y2="15.0" stroke="#94a3b8" stroke-width="1.6"/><line x1="110.0" y1="239.3" x2="230.0" y2="31.4" stroke="#0f172a" stroke-width="1.4"/><line x1="230.0" y1="170.0" x2="230.0" y2="31.4" stroke="#b45309" stroke-width="3.5"/><circle cx="190.0" cy="100.7" r="4" fill="#0f6e56"/><circle cx="110.0" cy="239.3" r="4" fill="#0f6e56"/><circle cx="230.0" cy="31.4" r="4" fill="#b45309"/><text x="243.0" y="187.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">A</text><text x="139.0" y="185.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">O</text><text x="174.0" y="98.7" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">π/3</text><text x="102.0" y="258.3" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">4π/3</text><text x="244.0" y="35.4" text-anchor="start" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">T : √3</text></svg>
+<svg viewBox="0 0 340 270"><title>Deux points opposés du cercle pour une même tangente</title><circle cx="150" cy="170" r="80" fill="none" stroke="#0f172a" stroke-width="1.8"/><line x1="45.0" y1="170.0" x2="275.0" y2="170.0" stroke="#94a3b8" stroke-width="1.2"/><line x1="150.0" y1="262.0" x2="150.0" y2="20.0" stroke="#94a3b8" stroke-width="1.2"/><line x1="230.0" y1="262.0" x2="230.0" y2="15.0" stroke="#94a3b8" stroke-width="1.6"/><line x1="110.0" y1="239.3" x2="230.0" y2="31.4" stroke="#0f172a" stroke-width="1.4"/><line x1="230.0" y1="170.0" x2="230.0" y2="31.4" stroke="#b45309" stroke-width="3.5"/><circle cx="190.0" cy="100.7" r="4" fill="#0f6e56"/><circle cx="110.0" cy="239.3" r="4" fill="#0f6e56"/><circle cx="230.0" cy="31.4" r="4" fill="#b45309"/><text x="243.0" y="187.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">A</text><text x="163.0" y="187.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">O</text><text x="213.0" y="104.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">π/3</text><text x="102.0" y="258.3" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">4π/3</text><text x="244.0" y="35.4" text-anchor="start" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">T : √3</text></svg>
 :::
 
 Sur la figure, deux points diamétralement opposés donnent le même point T : les solutions se répètent tous les demi-tours.
@@ -144,7 +144,7 @@ Sur la figure, deux points diamétralement opposés donnent le même point T : l
 Cas limite : tan x = 0 équivaut à sin x = 0, donc x = kπ.
 
 ::: verifie À toi : tan x = −1
-Donner les valeurs interdites puis résoudre.
+Donner les valeurs interdites, puis résoudre dans ℝ.
 
 ---
 
@@ -185,7 +185,7 @@ Pour cos u = sin v, on écrit d'abord sin v = cos(π/2 − v). Pour sin u = cos 
 **Erreur : passer de 3x = π/2 + 2kπ à x = π/6 + 2kπ.** Elle tente parce qu'on ne divise que le terme visible. La division porte sur tout le membre : x = π/6 + 2kπ/3.
 :::
 
-Cas limite : avec une tangente, on vérifie en plus que chaque valeur trouvée est autorisée.
+Cas limite : avec une tangente, une valeur trouvée peut être interdite. Dans cos x (tan x − 1) = 0, on rejette cos x = 0, car tan x n'y existe pas. Il reste tan x = 1, donc x = π/4 + kπ.
 
 ::: verifie À toi : sin 2x = sin(x + π/6)
 Résoudre dans ℝ.
@@ -212,7 +212,7 @@ On résout d'abord dans ℝ. Puis, pour chaque famille, on encadre l'expression 
 
 1. 2x = ±π/6 + 2kπ, donc x = π/12 + kπ ou x = −π/12 + kπ.
 2. Pour π/12 + kπ : k = −1 et k = 0 conviennent, soit −11π/12 et π/12.
-3. Pour −π/12 + kπ : k = 0 et k = 1 conviennent, soit −π/12 et 11π/12.
+3. Pour −π/12 + kπ : −π < −π/12 + kπ ≤ π donne −11/12 < k ≤ 13/12, donc k = 0 ou k = 1, soit −π/12 et 11π/12.
 4. S = {−11π/12 ; −π/12 ; π/12 ; 11π/12} : quatre solutions.
 
 :::
@@ -269,6 +269,8 @@ Pour un produit, on rassemble tout dans un membre, on factorise, puis chaque fac
 **Erreur : diviser les deux membres de 2 sin x cos x = sin x par sin x.** Elle tente parce que le calcul devient court. Mais on perd les solutions où sin x = 0, ici 0 et π : on factorise au lieu de diviser.
 :::
 
+Cas limite : avec t = tan x, aucune racine n'est rejetée, car une tangente prend toutes les valeurs réelles. Ainsi tan²x = 3 donne tan x = √3 ou tan x = −√3, donc x = π/3 + kπ ou x = −π/3 + kπ.
+
 ::: verifie À toi : 2sin²x + sin x − 1 = 0
 Résoudre dans ℝ.
 
@@ -287,7 +289,7 @@ Un voyant s'allume quand la tension u = 10 sin x dépasse 5 V.
 Sur quels intervalles de phase est-il allumé ?
 
 ::: methode
-On repère les deux points du cercle où il y a égalité, puis on choisit l'arc qui répond à l'inégalité : à droite de la droite x = a pour cos x > a, au-dessus de y = a pour sin x > a. On lit l'arc dans le sens direct, et l'on ajoute 2kπ pour tout ℝ.
+On repère les deux points du cercle où il y a égalité, puis on choisit l'arc qui répond à l'inégalité : les points d'abscisse supérieure à a pour cos x > a, d'ordonnée supérieure à a pour sin x > a. On lit l'arc dans le sens direct, et l'on ajoute 2kπ pour tout ℝ.
 :::
 
 ::: figure Arc en orange des points d'ordonnée strictement supérieure à 1/2 ; les extrémités, creuses, sont exclues
