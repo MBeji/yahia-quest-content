@@ -94,3 +94,31 @@ Les 16 sont vraies : sommets, extrémités, zéros et points communs recalculés
 ## Verdict
 
 32 questions re-résolues, 16 figures vérifiées. **1 BLOCKER, 6 MAJOR, 6 MINOR. À corriger avant livraison** ; contre-vérification à limiter à B1, M1 à M6 et aux questions réécrites.
+
+## Contre-vérification
+
+Portée : les endroits modifiés par le commit `9942e05d2`, avec les nouveaux numéros. Calculs refaits par script, figures retouchées rendues en PNG et regardées, gates relancés.
+
+| Point | Où (nouveau n°) | Résultat |
+| ----- | --------------- | -------- |
+| B1 | boss n° 2 | Corrigé. Énumération des 120 ordres sous les dépendances logiques : un seul reste valide, a, b, c, d, e, qui est la clé. L'ancienne version en admettait quatre (et non deux, comme écrit plus haut) : abcde, bacde, bcade, bcdae. Chaque inégalité affichée a été contrôlée sur des couples tirés au hasard dans ]−4 ; +∞[. |
+| M1 | quiz n° 1 | Juste. Seul −1 n'a pas d'image ; f(−5) = −3/4, f(0) = 2, f(4) = 0. |
+| M2 | quiz n° 2 | Juste. f(6) = 28 ; les erreurs citées redonnent 24, 16 et 7. |
+| M3 | quiz n° 5 | Juste. 4 − 5 = −1. Un exemple où seuls 5 et −1 manquent montre que −5, −3 et 3 peuvent avoir une image : clé unique. Étiquette retirée de `coursePitfalls`. |
+| M4 | révision n° 6 | Juste. Testé sur trois fonctions : seule f(−1) > f(4) est vraie. f(0) = f(2) vient bien de a − x. |
+| M5 | défi n° 4 | Juste. Solution unique u = −5, v = 3, donc −2 ; l'erreur de sens donne bien 8. |
+| M6 | cours, deux endroits | Juste. T = x₁ + x₂ pour x², et l'identité de T pour x³ est vérifiée. La somme de carrés est ≥ 0, donc la conclusion « croissante » convient. |
+| m1 | défi n° 3, cours | Fait : f(−x) réfutée, phrase de méthode ajoutée, difficulté 3, rampe 2-2-3-3-3-3. |
+| m2 | boss n° 7 | Fait. Sans l'hypothèse, a = 2 et b = −3 restent uniques : −1. |
+| m3 | cours | Fait. |
+| m4 | révision n° 2 | Fait. Bornes −5 et 7, puis 1/4 et 1 ; clé a, c, e inchangée. |
+| m5 | pratique n° 6 | Fait, phrase exacte. |
+| m6 | défi n° 1, révision n° 7 | Fait. Les quatre étiquettes sont dégagées et rien d'autre n'a changé dans ces dessins. |
+
+**Quasi-doublons** : les questions remplacées n'ont pas de voisin de même tâche dans les 14 164 questions de maths (ressemblance maximale 0,40, avec des tâches différentes).
+
+**Gates** : `content:check`, `content:qa:strict`, `content:figures:check` et `content:tranche` sur le chapitre 02 sont verts ; clé la plus longue 0/18.
+
+**Reste, facultatif (MINOR)** — révision n° 7 : le décalage que j'avais proposé pour « −2 » est un peu fort, l'étiquette se rapproche de « −1 ». La lecture reste possible, car le point est marqué. `<text x="96" y="168.7"` → `<text x="91" y="168.7"`.
+
+**Verdict : publiable.** 0 BLOCKER, 0 MAJOR, 1 MINOR facultatif.

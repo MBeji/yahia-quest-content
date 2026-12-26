@@ -43,6 +43,9 @@ La méthode de la section « Combinaisons » donne l'instruction mot pour mot : 
 - options : a `84` · b `126` · c `56` · d `21` ; clé c
 - explication : `Ici n − p = 5. Tour 1 : 1 × 6 div 1 = 6 ; tour 2 : 6 × 7 div 2 = 21 ; tour 3 : 21 × 8 div 3 = 56. 21 s'arrête un tour trop tôt ; 126 = C₉⁴ est la valeur finale, après le tour 4 ; 84 = C₉³ est ce que donnerait le programme du cours après 3 tours.`
 
+### m3 — `exercices/04-defi.json` n° 4 : même situation que le chapitre 15, révision n° 4
+Ici quatre jetons dans quatre cases, exactement un bien placé (8) ; au chapitre 15, quatre clés sur quatre crochets, exactement deux bien placées. Même modèle (4 objets, 4 places) et même raisonnement. La question d'ici vient de l'exercice 7 du manuel (p.335) : **la garder** et signaler le doublon à l'auteur du chapitre 15, encore en cours d'écriture (état lu le 26-12). Rien à changer dans ce chapitre.
+
 ## Points signalés par l'auteur
 
 - **Défi n° 3 (somme = 4096) : à garder.** Le `::: verifie` donne la somme pour b = 2 ; ici il faut reconnaître b = 3, puis retrouver n. C'est un sens inverse, conforme aux exercices du manuel (auto évaluation 3 p.330, ex. 17 p.336), et sa difficulté affichée (2) est honnête.
@@ -57,8 +60,8 @@ La méthode de la section « Combinaisons » donne l'instruction mot pour mot : 
 - **Figures** : diagramme 13 + 6 + 8 + 5 = 32 ; arbre à 9 branches ; quadrillage 5 × 3 avec C en (2 ; 1). Aucune ne donne la clé.
 - **Fiche** : aucun terme ⛔ (injection, bijection, ∑, dérangement), pas de formule pour trois ensembles ni pour les lettres répétées.
 - **Forme** : clé la plus longue 0/20 ; positions a 5, b 5, c 6, d 4 ; `coursePitfalls` tous portés par un distracteur ; `content:tranche`, `content:figures:check` verts, rien de signalé par `content:qa:strict` sur ce chapitre.
-- **Quasi-doublons** : recherche par motifs dans tous les `math*` (16 828 questions) et dans l'informatique, plus lecture des énoncés de comptage des chapitres de probabilités hors sujets d'examen. Aucun à corriger. Les voisinages restants sont des tâches de base (équipe sans rôle, ordre de passage) ou des tâches différentes.
+- **Quasi-doublons** : recherche par motifs dans tous les `math*` (16 828 questions) et dans l'informatique, plus lecture des énoncés de comptage des chapitres de probabilités hors sujets d'examen. Un seul relevé (m3). Les autres voisinages sont des tâches de base (équipe sans rôle, ordre de passage) ou des tâches différentes.
 
 ## Verdict
 
-**À corriger avant livraison** : B1 et M1. m1 conseillé, m2 au choix. 34 questions re-résolues : 1 BLOCKER, 1 MAJOR, 2 MINOR.
+**À corriger avant livraison** : B1 et M1. m1 conseillé, m2 au choix. 34 questions re-résolues : 1 BLOCKER, 1 MAJOR, 3 MINOR.
