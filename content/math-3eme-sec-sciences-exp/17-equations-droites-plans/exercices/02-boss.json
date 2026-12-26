@@ -1,0 +1,157 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le géomètre des équations",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans un repère cartésien, A(1 ; 1 ; 0), B(3 ; 0 ; 1) et C(0 ; 2 ; 2). Quelle est une équation du plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3x + 5y − z − 8 = 0"
+        },
+        {
+          "id": "b",
+          "text": "3x + 5y − z + 8 = 0",
+          "misconceptionTag": "math.esp.constante-equation-mal-calculee"
+        },
+        {
+          "id": "c",
+          "text": "2x − y + z − 1 = 0",
+          "misconceptionTag": "math.esp.normal-et-directeur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "3x − 5y − z + 2 = 0",
+          "misconceptionTag": "math.vec.determinant-signe-oublie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "dét(AM⃗, AB⃗, AC⃗) = −3(x − 1) − 5(y − 1) + z = 0, soit 3x + 5y − z − 8 = 0 ✓, vérifiée par B et C. 2x − y + z − 1 = 0 prend AB⃗ pour vecteur normal.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère, 𝒟 : x = 1 + α ; y = 2 + α ; z = −α et 𝒟′ : x = t ; y = 3 − t ; z = m + 2t. Pour quelle valeur de m les droites sont-elles sécantes ?",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "1 + α = t et 2 + α = 3 − t donnent t = 1 et α = 0. L'égalité des cotes, −α = m + 2t, impose 0 = m + 2, donc m = −2 ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans un repère, 𝒟 : {x − 2y + z − 1 = 0 ; x + y − 2z + 2 = 0}. Coche toutes les représentations paramétriques de 𝒟 (t ∈ ℝ).",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = t ; y = t ; z = 1 + t"
+        },
+        {
+          "id": "b",
+          "text": "x = −1 + 2t ; y = −1 + 2t ; z = 2t"
+        },
+        {
+          "id": "c",
+          "text": "x = t ; y = t ; z = t"
+        },
+        {
+          "id": "d",
+          "text": "x = −1 + t ; y = −1 − t ; z = t"
+        },
+        {
+          "id": "e",
+          "text": "x = 3 − t ; y = 3 − t ; z = 4 − t"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "La différence des équations donne y = z − 1, puis x = z − 1 : les points de 𝒟 vérifient x = y = z − 1, et le directeur est colinéaire à (1 ; 1 ; 1). Trois écritures remplissent ces deux conditions.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Repère orthonormé. Quelle est une équation du plan passant par A(1 ; 0 ; 2), perpendiculaire aux plans x + y − z = 0 et 2x − y + z − 3 = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x − 1 = 0"
+        },
+        {
+          "id": "b",
+          "text": "y + z + 2 = 0",
+          "misconceptionTag": "math.esp.constante-equation-mal-calculee"
+        },
+        {
+          "id": "c",
+          "text": "x + y − z + 1 = 0",
+          "misconceptionTag": "math.esp.paralleles-et-perpendiculaires-confondus"
+        },
+        {
+          "id": "d",
+          "text": "y + z − 2 = 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n⃗(a ; b ; c) est orthogonal à (1 ; 1 ; −1) et à (2 ; −1 ; 1) : a = 0 et b = c. Par A : y + z − 2 = 0 ✓. x − 1 = 0 additionne les normales, et x + y − z + 1 = 0 est parallèle au plan x + y − z = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Repère orthonormé. 𝒟 : x = 1 + 2t ; y = t ; z = 2 − 2t et A(6 ; 4 ; 0). Quel point de 𝒟 est le plus proche de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(5 ; 2 ; −2)"
+        },
+        {
+          "id": "b",
+          "text": "(−3 ; −2 ; 6)"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 0 ; 2)",
+          "misconceptionTag": "math.esp.point-et-directeur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "(13 ; 6 ; −10)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le plan passant par A et perpendiculaire à 𝒟 est 2x + y − 2z − 16 = 0. Sur 𝒟 : 9t − 18 = 0, donc t = 2 et H(5 ; 2 ; −2) ✓. (1 ; 0 ; 2) est le point lu dans la représentation. (−3 ; −2 ; 6) vient de t = −2, une erreur de signe ; (13 ; 6 ; −10) vient de t = 6, quand on divise 18 par ‖u⃗‖ = 3 au lieu de ‖u⃗‖² = 9.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Repère orthonormé. A(4 ; 1 ; 3) et 𝒫 : x − y + 2z − 3 = 0. Quel est le symétrique de A par rapport à 𝒫 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 2 ; 1)",
+          "misconceptionTag": "math.vec.symetrique-confondu-avec-milieu"
+        },
+        {
+          "id": "b",
+          "text": "(6 ; −1 ; 7)"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; 3 ; −1)"
+        },
+        {
+          "id": "d",
+          "text": "(−1 ; 1 ; −2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La perpendiculaire x = 4 + t ; y = 1 − t ; z = 3 + 2t coupe 𝒫 pour t = −1, en H(3 ; 2 ; 1). H est le milieu de [AA′], d'où A′(2 ; 3 ; −1) ✓. (6 ; −1 ; 7) part du mauvais côté, et (−1 ; 1 ; −2) est le vecteur AH⃗.",
+      "difficulty": 3
+    }
+  ]
+}
