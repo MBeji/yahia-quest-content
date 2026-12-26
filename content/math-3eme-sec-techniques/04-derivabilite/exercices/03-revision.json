@@ -1,0 +1,126 @@
+{
+  "title": "⭐⭐ Moyen : l'établi des dérivées",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Laquelle de ces fonctions est continue en 3 sans être dérivable en 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ (x − 3)²"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ |x − 3|"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ 1/(x − 3)"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ E(x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "|x − 3| est continue en 3, avec un taux qui vaut −1 à gauche et 1 à droite. 1/(x − 3) et la partie entière E ne sont pas continues en 3, et (x − 3)² est dérivable.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "f et g sont dérivables en 2, avec f'(2) = 4 et g'(2) = −5. Soit k = 3f − 2g + 7. Que vaut k'(2) ? Saisir un nombre.",
+      "answerKey": {
+        "value": 22
+      },
+      "explanation": "Les constantes multiplient, et le terme + 7 a une dérivée nulle : k'(2) = 3 × 4 − 2 × (−5) = 22.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = x sin x. Que vaut f''(0) ? Saisir un nombre.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Le produit donne f'(x) = sin x + x cos x. On dérive encore : f''(x) = cos x + cos x − x sin x = 2 cos x − x sin x. En 0, il reste 2 cos 0 = 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On sait que f est dérivable sur [0, 3], et aussi sur [3, 6]. Quelle affirmation est certaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est dérivable en 3"
+        },
+        {
+          "id": "b",
+          "text": "f n'est pas dérivable en 3"
+        },
+        {
+          "id": "c",
+          "text": "f a une demi-tangente verticale en 3"
+        },
+        {
+          "id": "d",
+          "text": "f'_g(3) et f'_d(3) existent"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dérivable sur [0, 3] entraîne dérivable à gauche en 3 ; dérivable sur [3, 6] entraîne dérivable à droite en 3. Rien ne dit que ces deux nombres finis sont égaux : f peut être dérivable en 3 ou y avoir un point anguleux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "u est dérivable, ne s'annule pas, avec u(2) = 5 et u'(2) = 10. Quelle est la pente de la tangente à la courbe de 1/u au point d'abscisse 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/5"
+        },
+        {
+          "id": "b",
+          "text": "−2/5"
+        },
+        {
+          "id": "c",
+          "text": "1/10",
+          "misconceptionTag": "math.deriv.formule-terme-a-terme"
+        },
+        {
+          "id": "d",
+          "text": "−10"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(1/u)' = −u'/u². En 2 : −10/25 = −2/5. L'inverse du nombre dérivé, 1/10, n'est pas la formule.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable sur ℝ, avec f'(1) = 4 et f'(2) = 7. On pose g(x) = f(3x − 5). Que vaut g'(2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4",
+          "misconceptionTag": "math.deriv.facteur-interne-oublie"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g'(x) = 3 f'(3x − 5). En x = 2, on a 3x − 5 = 1 : g'(2) = 3 × f'(1) = 12.",
+      "difficulty": 3
+    }
+  ]
+}

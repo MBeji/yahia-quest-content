@@ -1,0 +1,144 @@
+{
+  "title": "Mise en route ⭐ : La roue qui tourne",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un réel x vérifie cos x = 0,6. Que vaut cos(2π − x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,6"
+        },
+        {
+          "id": "b",
+          "text": "−0,6",
+          "misconceptionTag": "math.trig.parite-sinus-cosinus-confondues"
+        },
+        {
+          "id": "c",
+          "text": "0,4"
+        },
+        {
+          "id": "d",
+          "text": "0,8",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Par la période, cos(2π − x) = cos(−x), et le cosinus est pair : cos(−x) = cos x = 0,6. Le nombre 0,8 est la valeur absolue de sin x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur [π, 2π], comment varie la fonction sinus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle croît, puis elle décroît"
+        },
+        {
+          "id": "b",
+          "text": "Elle décroît sur tout l'intervalle"
+        },
+        {
+          "id": "c",
+          "text": "Elle croît sur tout l'intervalle"
+        },
+        {
+          "id": "d",
+          "text": "Elle décroît, puis elle croît"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La dérivée cos x est négative sur [π, 3π/2[ et positive sur ]3π/2, 2π] : le sinus décroît de 0 à −1, puis remonte à 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La courbe de x ↦ cos(x − π/3) est l'image de celle du cosinus par une translation. De quel vecteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−(π/3) i⃗",
+          "misconceptionTag": "math.fn.translation-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "(π/3) i⃗"
+        },
+        {
+          "id": "c",
+          "text": "(π/3) j⃗"
+        },
+        {
+          "id": "d",
+          "text": "−(π/3) j⃗",
+          "misconceptionTag": "math.fn.translation-sens-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La valeur cos 0 est retrouvée en x = π/3 : la courbe est décalée de π/3 vers la droite, soit de (π/3) i⃗. Un vecteur porté par j⃗ correspondrait à un terme ajouté après le cosinus.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On pose f(x) = sin(ax + 1), avec a > 0. La plus grande valeur prise par la dérivée f' est 4. Que vaut a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/4"
+        },
+        {
+          "id": "b",
+          "text": "π/2",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f'(x) = a cos(ax + 1), et le cosinus a pour plus grande valeur 1 : le maximum de f' est a, donc a = 4. Le nombre π/2 est la période de f, soit 2π/4.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces équations est celle d'une sinusoïde ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 4 sin(2x + 1)"
+        },
+        {
+          "id": "b",
+          "text": "y = x sin(2x + 1)"
+        },
+        {
+          "id": "c",
+          "text": "y = sin(x²) + 1"
+        },
+        {
+          "id": "d",
+          "text": "y = |sin(2x + 1)|"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une sinusoïde s'écrit y = b sin(ax + c) avec ab ≠ 0 : ici b = 4, a = 2 et c = 1. Les autres ne sont pas de cette forme.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose k(x) = sin x − |sin x|. Que vaut k(−π/2) ? Saisir un nombre.",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "sin(−π/2) = −1, donc |sin(−π/2)| = 1 et k(−π/2) = −1 − 1 = −2.",
+      "difficulty": 1
+    }
+  ]
+}
