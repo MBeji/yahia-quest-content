@@ -13,13 +13,13 @@
 | Droite 𝒟(A, u⃗), u⃗ ≠ 0⃗ | AM⃗ = αu⃗ |
 | Plan 𝒫(A, u⃗, v⃗), u⃗ et v⃗ non colinéaires | AM⃗ = xu⃗ + yv⃗ |
 | Deux droites parallèles | vecteurs directeurs colinéaires |
-| Droite parallèle à un plan | {u⃗, v⃗, w⃗} liée |
-| Deux plans parallèles | {u⃗, v⃗, u'⃗} et {u⃗, v⃗, v'⃗} liées |
+| Droite 𝒟(A, u⃗) parallèle au plan 𝒫(B, v⃗, w⃗) | {u⃗, v⃗, w⃗} liée |
+| Plans 𝒫(A, u⃗, v⃗) et 𝒫'(B, u'⃗, v'⃗) parallèles | {u⃗, v⃗, u'⃗} et {u⃗, v⃗, v'⃗} liées |
 
 ## Coordonnées et déterminant
 
 - Base : famille libre de trois vecteurs. Repère : un point et une base.
-- MN⃗(x' − x ; y' − y ; z' − z). Milieu : demi-somme des coordonnées.
+- MN⃗(x' − x, y' − y, z' − z). Milieu : demi-somme des coordonnées.
 - det(u⃗, v⃗, w⃗) = a(b'c'' − c'b'') − b(a'c'' − c'a'') + c(a'b'' − b'a'').
 - Base, si et seulement si, det ≠ 0 (admis). A, B, C, D coplanaires, si et seulement si, det(AB⃗, AC⃗, AD⃗) = 0.
 
