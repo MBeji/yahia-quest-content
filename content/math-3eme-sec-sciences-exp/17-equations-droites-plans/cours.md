@@ -84,11 +84,11 @@ x = x₀ + αa + βa′ ; y = y₀ + αb + βb′ ; z = z₀ + αc + βc′, ave
 ::: figure Deux paramètres : on avance de αu puis de βv
 <svg viewBox="0 0 340 215">
 <title>Plan passant par A, dirigé par u et v : le point M vérifie AM = 2u + 1,5v</title>
-<polygon points="36.0,185.4 238.8,162.0 331.4,38.6 128.6,62.0" fill="#0f6e56" fill-opacity="0.12"/>
-<line x1="36.0" y1="185.4" x2="238.8" y2="162.0" stroke="#64748b" stroke-width="1.3"/>
-<line x1="238.8" y1="162.0" x2="331.4" y2="38.6" stroke="#64748b" stroke-width="1.3"/>
+<polygon points="19.9,206.9 222.7,183.5 331.4,38.6 128.6,62.0" fill="#0f6e56" fill-opacity="0.12"/>
+<line x1="19.9" y1="206.9" x2="222.7" y2="183.5" stroke="#64748b" stroke-width="1.3"/>
+<line x1="222.7" y1="183.5" x2="331.4" y2="38.6" stroke="#64748b" stroke-width="1.3"/>
 <line x1="331.4" y1="38.6" x2="128.6" y2="62.0" stroke="#64748b" stroke-width="1.3"/>
-<line x1="128.6" y1="62.0" x2="36.0" y2="185.4" stroke="#64748b" stroke-width="1.3"/>
+<line x1="128.6" y1="62.0" x2="19.9" y2="206.9" stroke="#64748b" stroke-width="1.3"/>
 <line x1="203.6" y1="151.4" x2="264.0" y2="70.9" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
 <line x1="128.8" y1="86.5" x2="264.0" y2="70.9" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
 <line x1="136.0" y1="159.2" x2="203.6" y2="151.4" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
@@ -483,7 +483,7 @@ La droite passant par A et perpendiculaire à 𝒫 est dirigée par un vecteur n
 <text x="137.7" y="158.4" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">H</text>
 <circle cx="245.4" cy="159.4" r="3.2" fill="#0f172a"/>
 <text x="256.4" y="169.4" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">K</text>
-<text x="59.6" y="165.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text>
+<text x="290" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text>
 </svg>
 :::
 
