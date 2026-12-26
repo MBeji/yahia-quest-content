@@ -20,7 +20,7 @@
         },
         {
           "id": "l3",
-          "text": "Rim garde ses lunettes, car les lentilles lui semblent trop chères"
+          "text": "Rim garde ses lunettes, car elle craint d'avoir mal en posant des lentilles"
         },
         {
           "id": "l4",
@@ -63,7 +63,7 @@
           ]
         ]
       },
-      "explanation": "Sana est cliente de Nour, Walid d'un rival. Rim pourrait acheter si le prix baissait : non consommatrice relative. Fathi ne pourra jamais en porter : non consommateur absolu.",
+      "explanation": "Sana est cliente de Nour, Walid d'un rival. Rim pourrait changer d'avis si on la rassurait : non consommatrice relative. Fathi ne pourra jamais en porter : non consommateur absolu.",
       "difficulty": 1
     },
     {
@@ -128,61 +128,94 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un moniteur d'auto-école conseille à ses élèves une marque de rétroviseur d'appoint. Il n'en achète pas et n'en vend pas. Quel est son rôle sur ce marché ?",
+      "type": "matching",
+      "prompt": "Autour d'un dentifrice pour enfants, quatre personnes interviennent. Associe chacune à son rôle.",
       "options": [
         {
-          "id": "a",
-          "text": "Distributeur du rétroviseur",
-          "misconceptionTag": "gestion.marche.information-mal-rattachee"
+          "id": "l1",
+          "text": "Le dentiste note le nom du dentifrice sur une feuille pour la famille"
         },
         {
-          "id": "b",
-          "text": "Prescripteur du rétroviseur"
+          "id": "l2",
+          "text": "La grand-mère règle le tube à la caisse"
         },
         {
-          "id": "c",
-          "text": "Acheteur du rétroviseur",
-          "misconceptionTag": "gestion.marche.information-mal-rattachee"
+          "id": "l3",
+          "text": "Lina, 6 ans, se brosse les dents avec"
         },
         {
-          "id": "d",
-          "text": "Concurrent du fabricant",
-          "misconceptionTag": "gestion.marche.information-mal-rattachee"
+          "id": "l4",
+          "text": "Le pharmacien commande des tubes et les propose à ses clients"
+        },
+        {
+          "id": "r1",
+          "text": "Consommateur"
+        },
+        {
+          "id": "r2",
+          "text": "Distributeur"
+        },
+        {
+          "id": "r3",
+          "text": "Prescripteur"
+        },
+        {
+          "id": "r4",
+          "text": "Acheteur"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Il recommande le produit à d'autres sans l'acheter : il est prescripteur. Un distributeur revend le produit et un concurrent en propose un rival.",
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Le dentiste oriente le choix : prescripteur. La grand-mère paie : acheteur. Lina utilise le produit : consommatrice. Le pharmacien le revend : distributeur.",
       "difficulty": 1
     },
     {
-      "prompt": "Une entreprise d'habillement découpe sa clientèle. Quel découpage repose sur un critère culturel ?",
+      "prompt": "Deux sœurs de 28 et 29 ans partagent la même maison à Sousse et gagnent autant. L'une court chaque matin et achète des tenues de sport ; l'autre n'en porte jamais. Quelle famille de critères sépare ces deux clientes ?",
       "options": [
         {
           "id": "a",
-          "text": "Les moins de 30 ans et les 30 ans et plus",
+          "text": "Des critères démographiques",
           "misconceptionTag": "gestion.marche.critere-de-segmentation-confondu"
         },
         {
           "id": "b",
-          "text": "Les foyers aux revenus faibles et les foyers aisés",
+          "text": "Des critères économiques",
           "misconceptionTag": "gestion.marche.critere-de-segmentation-confondu"
         },
         {
           "id": "c",
-          "text": "Les habitants du littoral et ceux de l'intérieur",
+          "text": "Des critères géographiques",
           "misconceptionTag": "gestion.marche.critere-de-segmentation-confondu"
         },
         {
           "id": "d",
-          "text": "Les personnes au mode de vie sportif ou sédentaire"
+          "text": "Des critères culturels"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le mode de vie est un critère culturel. L'âge est démographique, le revenu économique et la région géographique.",
+      "explanation": "Même sexe, âges voisins, même revenu, même adresse : seule leur façon de vivre les sépare. Le mode de vie est un critère culturel.",
       "difficulty": 1
     },
     {
-      "prompt": "Une laiterie de Sousse livre les villes du Sahel (Sousse, Monastir, Mahdia et leurs villages), et aucune autre région. Quelle est l'étendue de son marché ?",
+      "prompt": "Une laiterie de Sousse livre les villes du Sahel (Sousse, Monastir, Mahdia et leurs villages), et rien ailleurs. Quelle est l'étendue de son marché ?",
       "options": [
         {
           "id": "a",

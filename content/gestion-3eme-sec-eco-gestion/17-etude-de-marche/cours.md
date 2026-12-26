@@ -28,7 +28,7 @@ Le mot a aussi deux sens. **Au sens large**, c'est l'ensemble des acheteurs actu
 | 4 D               | 500              | 200               |
 
 1. À 3 D, l'offre égale la demande : 3 D est le prix d'équilibre.
-2. À 4 D, 500 − 200 = 300 caisses ne trouvent pas preneur : les vendeurs sont poussés à baisser le prix.
+2. À 4 D, 500 − 200 = 300 caisses ne trouvent pas preneur : les vendeurs sont poussés à baisser le prix. Seules 200 caisses se vendent : la recette est de 200 × 4 = 800 D.
 3. À 2 D, il manque des caisses : les acheteurs sont prêts à payer davantage.
 
 :::
@@ -62,7 +62,7 @@ Pour un bien, les personnes d'une population se rangent en quatre cases :
 - le **marché de l'entreprise** : ses propres clients ;
 - le **marché de la concurrence** : les clients des vendeurs rivaux ;
 - les **non consommateurs relatifs** : ils n'achètent pas aujourd'hui, mais pourraient le faire (prix trop élevé, produit inconnu, pas de point de vente) ;
-- les **non consommateurs absolus** : ils ne peuvent pas consommer ce produit, même si on agit.
+- les **non consommateurs absolus** : ils ne consommeront jamais ce produit, même si on agit (maladie, conviction, impossibilité).
 
 Les deux dernières définitions sont les définitions usuelles. Le **marché actuel de la profession** réunit les deux premières cases. Le **marché théorique total de la profession** réunit les trois premières. La **profession** désigne ici l'entreprise et ses concurrents.
 :::
@@ -129,7 +129,7 @@ Que doit-elle faire avant de dépenser ?
 ::: definition
 L'**étude de marché** est l'analyse quantitative et qualitative de l'offre et de la demande d'un bien ou d'un service. L'analyse **quantitative** mesure (combien d'acheteurs, quelles quantités, quelles sommes). L'analyse **qualitative** cherche à comprendre (pourquoi on achète ou on refuse, ce qu'on apprécie).
 
-Son but est d'obtenir des informations pour guider les **décisions commerciales**, des décisions qui engagent l'entreprise envers ses **partenaires** (fournisseurs, distributeurs, banque). Elle débute par une **étude documentaire** : on exploite d'abord des informations déjà écrites (statistiques, revues, dossiers de l'entreprise).
+Son but est d'obtenir des informations pour guider les **décisions commerciales**, des décisions qui engagent l'entreprise envers ses **partenaires** (fournisseurs, distributeurs, banque). La recherche d'informations débute par une **étude documentaire** : on exploite d'abord des informations déjà écrites (statistiques, revues, dossiers de l'entreprise).
 :::
 
 L'étude augmente les chances de conquérir un marché, sans promettre la réussite.
@@ -168,7 +168,7 @@ Dans quel ordre doit-il mener son étude ?
 Une étude de marché se déroule en quatre phases :
 
 - la **définition de l'étude** : on en délimite l'objet (quel produit, quel public, quelle zone) et les informations à recueillir ;
-- la **collecte des données** : on réunit les informations (les données) ;
+- la **collecte des données** : on réunit les informations (les données), en commençant par l'étude documentaire, puis en cherchant ce qui manque sur le terrain ;
 - l'**analyse des données** : on les classe, on les compare, on les interprète ;
 - la **rédaction du rapport** : on écrit les résultats et les conclusions.
 :::
@@ -240,7 +240,7 @@ On cherche des informations sur :
 - les **autres intervenants** : les **distributeurs** (commerçants qui revendent le produit) et les **guides d'opinion**, qui renseignent sur les avis ou les orientent (exemple du manuel : les sondages, c'est-à-dire des questions posées à un groupe de personnes) ;
 - la **concurrence** : nombre de rivaux, zone couverte, stratégies, résultats.
 
-Un **prescripteur** est une personne qui conseille ou recommande un produit à d'autres, sans forcément l'acheter.
+Trois rôles se distinguent. Le **consommateur** utilise le produit. L'**acheteur** le paie. Le **prescripteur** le conseille ou le recommande à d'autres, sans forcément l'acheter. Une même personne peut tenir plusieurs rôles : pour un livre scolaire, le parent est l'acheteur et l'élève le consommateur.
 :::
 
 Un **besoin** naît d'un sentiment d'insatisfaction : il pousse à agir. Une fois bien satisfait, il ne pousse plus à acheter davantage pour le moment. Seuls les besoins non satisfaits, ou mal satisfaits, restent une source de motivation.
@@ -280,12 +280,10 @@ Le **plan de marchéage**, ou marketing, est l'ensemble des décisions prises po
 
 | Question                              | Ce qu'on décide                                                      | Politique          |
 | ------------------------------------- | -------------------------------------------------------------------- | ------------------ |
-| Quel produit lancer ?                 | caractéristiques, nom, marque, qualité, garantie                     | politique produit  |
+| Quel produit lancer ?                 | caractéristiques, nom, marque, qualité, garantie                     | politique du produit |
 | À quel prix ?                         | prix de base, réductions, conditions de paiement, tarifs selon le cas | politique des prix |
-| Comment le faire connaître ?          | publicité (attirer l'acheteur), promotion (pousser le produit)       | promotion          |
+| Comment le faire connaître ?          | publicité (attirer l'acheteur), promotion (pousser le produit)       | politique de promotion |
 | Quand et comment le distribuer ?      | les intermédiaires à utiliser                                        | distribution       |
-
-Un **grossiste** achète en grandes quantités pour revendre à d'autres commerçants ; un **détaillant** vend au consommateur.
 :::
 
 ::: exemple La fromagerie Baya décide
@@ -327,6 +325,8 @@ Les critères de segmentation sont divers :
 - **économiques** : revenu, pouvoir d'achat ;
 - **culturels** : religion, éducation, mode de vie ;
 - **géographiques** : situation géographique, caractéristiques régionales.
+
+D'autres critères existent, comme l'occupation (étudiant, salarié, retraité).
 
 La **typologie** suit le chemin inverse : la segmentation part de la population totale et la divise ; la typologie part des consommateurs et regroupe ceux qui ont les mêmes caractéristiques en types les plus nombreux possibles.
 :::

@@ -27,7 +27,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une équipe a interrogé 300 personnes sur « les boissons ». Au moment d'exploiter les réponses, elle découvre que les uns ont parlé de jus, d'autres de café, et que le public visé n'était pas fixé. Quelle phase a été manquée ?",
+      "prompt": "Une équipe a interrogé 300 personnes sur « les boissons ». Au moment d'exploiter les réponses, elle découvre que les uns ont parlé de jus, d'autres de café. Chaque enquêteur avait choisi lui-même son produit et les personnes à interroger. Quelle phase a été manquée ?",
       "options": [
         {
           "id": "a",
@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "Les âges diffèrent, donc il faut forcément trois segments"
+          "text": "Les trois âges différents imposent trois segments"
         },
         {
           "id": "c",
@@ -88,7 +88,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une limonaderie observe la consommation moyenne par mois.\n• Femmes : 6,2 bouteilles ; hommes : 6 bouteilles\n• Moins de 25 ans : 10 bouteilles ; 25 ans et plus : 3 bouteilles\n• Nord : 6 bouteilles ; Sud : 6,3 bouteilles\nQuel critère est le plus utile pour segmenter ?",
+      "prompt": "Une limonaderie observe la consommation moyenne par mois.\n• Femmes : 6,2 bouteilles ; hommes : 6 bouteilles\n• Moins de 25 ans : 10 bouteilles ; 25 ans et plus : 3 bouteilles\n• Nord : 6 bouteilles ; Sud : 6,3 bouteilles\n• Revenus faibles : 5,8 bouteilles ; revenus élevés : 6,4 bouteilles\nQuel critère est le plus utile pour segmenter ?",
       "options": [
         {
           "id": "a",
@@ -106,36 +106,36 @@
         },
         {
           "id": "d",
-          "text": "Le nom de la marque bue",
+          "text": "Le niveau de revenu",
           "misconceptionTag": "gestion.marche.critere-de-segmentation-confondu"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les quantités changent fortement avec l'âge (10 contre 3) et très peu avec le sexe ou la région : seul l'âge sépare des comportements différents.",
+      "explanation": "Les quantités changent fortement avec l'âge (10 contre 3) et très peu avec le sexe, la région ou le revenu : seul l'âge sépare des comportements différents.",
       "difficulty": 3
     },
     {
-      "prompt": "Une enquête sur les foyers d'une ville donne ceci.\n• 96 % ont un réfrigérateur et s'en disent satisfaits.\n• 58 % n'arrivent pas à garder leur eau fraîche en déplacement.\n• 91 % ont une télévision qui leur suffit.\n• 89 % ont un four qui répond à leurs attentes.\nSur quel besoin un fabricant a-t-il le plus de chances de provoquer des achats ?",
+      "prompt": "Une enquête porte sur 1 000 foyers. Pour chaque besoin : foyers mal satisfaits, puis part de ces foyers prête à payer une solution.\n• Rangement des vêtements : 700, dont 30 %\n• Cuisson des plats : 120, dont 90 %\n• Éclairage du jardin : 400, dont 60 %\n• Eau fraîche en déplacement : 580, dont 50 %\nQuel besoin offre le plus d'acheteurs possibles ?",
       "options": [
         {
           "id": "a",
-          "text": "La conservation des aliments à la maison"
+          "text": "Le rangement des vêtements dans la chambre"
         },
         {
           "id": "b",
-          "text": "Le divertissement devant un écran à la maison"
+          "text": "La cuisson des plats pour toute la famille"
         },
         {
           "id": "c",
-          "text": "La cuisson des plats dans un four familial"
+          "text": "L'éclairage du jardin après le coucher du soleil"
         },
         {
           "id": "d",
-          "text": "Le maintien de l'eau fraîche hors du foyer"
+          "text": "Le transport de l'eau fraîche hors du foyer"
         }
       ],
       "correctOption": "d",
-      "explanation": "Un besoin bien satisfait pousse peu à acheter. L'eau fraîche hors du foyer reste mal satisfaite pour 58 % des foyers : c'est là que la motivation subsiste.",
+      "explanation": "Rangement : 700 × 0,30 = 210. Cuisson : 120 × 0,90 = 108. Éclairage : 400 × 0,60 = 240. Eau fraîche : 580 × 0,50 = 290 foyers. Ni le besoin le plus répandu ni la part la plus forte ne suffisent : il faut les deux.",
       "difficulty": 3
     }
   ]
