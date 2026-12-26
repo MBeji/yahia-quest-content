@@ -6,5 +6,5 @@
 - **Polynômes** : terme à terme ; P″ = (P′)′ puis P⁽³⁾ ; une fonction rationnelle est dérivable sur son ensemble de définition.
 - **Variations** : sur un intervalle, f′ ≥ 0 équivaut à f croissante, f′ ≤ 0 à f décroissante, f′ nulle à f constante.
 - **Courbe de f′** : son signe donne les variations de f ; ses points d'ordonnée m donnent les tangentes de coefficient directeur m. f paire donne f′ impaire, f impaire donne f′ paire.
-- **Extremums** : sur un intervalle ouvert, extremum local ⇒ f′(x₀) = 0 ; f′ qui s'annule en changeant de signe ⇒ extremum local.
+- **Extremums** : f dérivable sur un intervalle ouvert : extremum local en x₀ ⇒ f′(x₀) = 0 ; f′ qui s'annule en changeant de signe ⇒ extremum local.
 - **Optimisation** : choisir la variable et son intervalle, exprimer la grandeur, dériver, dresser le tableau, conclure avec l'unité.
