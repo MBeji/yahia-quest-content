@@ -1,0 +1,123 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : le centre caché",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé direct : A(4 ; 3), B(3 ; 5), C(0 ; 5), D(−2 ; 4). Une rotation envoie A sur C et B sur D. Calculer la somme des coordonnées de son centre.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "AB⃗(−1 ; 2) et CD⃗(−2 ; −1) : l'angle est π/2. Avec Ω(a ; b), ΩC⃗ = (−(3 − b) ; 4 − a), soit −a = b − 3 et 5 − b = 4 − a. On trouve a = 1 et b = 2, de somme 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, ABCD et AEFG sont des carrés directs de même sommet A, avec AB = 6 et AE = 4. M, N, P, Q sont les milieux de [BD], [DE], [EG], [GB]. On fait tourner AEFG autour de A. Quelle est l'aire maximale du quadrilatère MNPQ ?",
+      "answerKey": {
+        "value": 25
+      },
+      "explanation": "MN = BE/2 et NP = DG/2 (milieux). R(A ; π/2) envoie B sur D et E sur G, donc [BE] sur [DG] avec un quart de tour : MNPQ est un carré de côté BE/2. BE est maximal quand A est entre B et E : BE = 10, donc l'aire vaut 5² = 25.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan orienté, [AB] est un segment. M décrit le demi-cercle de diamètre [AB] de la figure, privé de A et B, et N est le point de la demi-droite [BM) tel que BN = AM. J est le milieu de ce demi-cercle, E le point tel que ABE soit rectangle isocèle en B, du même côté que J. Quel ensemble décrit N ?\n<svg viewBox=\"0 0 260 229\"><title>Demi-cercle de diamètre [AB] passant par J, point M et point N sur la demi-droite [BM)</title><polyline points=\"192.9,188.9 192.4,180.7 191.1,172.6 189.0,164.6 186.1,157.0 182.3,149.6 177.9,142.7 172.7,136.4 166.9,130.5 160.5,125.4 153.6,120.9 146.2,117.1 138.6,114.2 130.6,112.1 122.5,110.8 114.3,110.4 106.1,110.8 97.9,112.1 90.0,114.2 82.3,117.1 75.0,120.9 68.1,125.4 61.7,130.5 55.9,136.4 50.7,142.7 46.2,149.6 42.5,157.0 39.6,164.6 37.4,172.6 36.1,180.7 35.7,188.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"35.7\" y1=\"188.9\" x2=\"192.9\" y2=\"188.9\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"35.7\" y1=\"188.9\" x2=\"64.9\" y2=\"127.8\" stroke=\"#6d28d9\" stroke-width=\"1.6\"/><line x1=\"192.9\" y1=\"188.9\" x2=\"64.9\" y2=\"127.8\" stroke=\"#6d28d9\" stroke-width=\"1.6\"/><line x1=\"192.9\" y1=\"188.9\" x2=\"192.9\" y2=\"31.8\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"35.7\" cy=\"188.9\" r=\"3\" fill=\"#0f172a\"/><text x=\"26.7\" y=\"203.9\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">A</text><circle cx=\"192.9\" cy=\"188.9\" r=\"3\" fill=\"#0f172a\"/><text x=\"200.9\" y=\"203.9\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">B</text><circle cx=\"114.3\" cy=\"110.4\" r=\"3\" fill=\"#0f172a\"/><text x=\"124.3\" y=\"103.4\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">J</text><circle cx=\"192.9\" cy=\"31.8\" r=\"3\" fill=\"#0f172a\"/><text x=\"204.9\" y=\"35.8\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">E</text><circle cx=\"64.9\" cy=\"127.8\" r=\"3\" fill=\"#0f172a\"/><text x=\"55.9\" y=\"119.8\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">M</text><circle cx=\"131.7\" cy=\"159.7\" r=\"3\" fill=\"#0f6e56\"/><text x=\"132.7\" y=\"148.7\" font-size=\"14\" fill=\"#0f6e56\" text-anchor=\"middle\">N</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le demi-cercle de diamètre [BE] évitant J, sans B ni E",
+          "misconceptionTag": "math.geo.rotation-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Le demi-cercle de diamètre [BE] passant par J, sans B ni E"
+        },
+        {
+          "id": "c",
+          "text": "Le cercle entier de diamètre [BE], privé de B et E"
+        },
+        {
+          "id": "d",
+          "text": "Le demi-cercle de diamètre [AB] passant par J, sans A ni B"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(AM⃗, BN⃗) ≡ π/2 et BN = AM : R(J ; π/2) envoie A sur B et M sur N. N décrit l'image du demi-cercle : elle va de B à E, et elle passe par J, qui est fixe.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, ABC vérifie (AB⃗, AC⃗) ≡ π/6 [2π] et le pied de la hauteur issue de A est sur [BC], à la distance 4 de A. P décrit [BC] ; I et J sont les symétriques de P par rapport à (AB) et (AC). L'aire minimale de AIJ s'écrit k√3. Calculer k.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "J = S(AC)∘S(AB)(I) : J est l'image de I par R(A ; π/3), et AI = AP. AIJ est donc équilatéral de côté AP, d'aire AP²√3/4. AP est minimal au pied de la hauteur : 16√3/4 = 4√3, donc k = 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans le plan orienté, AIJ est isocèle en A avec (AI⃗, AJ⃗) ≡ 2π/3. Les cercles C de centre I et C′ de centre J passent par A et se recoupent en B. R = R(A ; 2π/3), M est un point de C distinct de A et B, et N = R(M). Coche les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "N appartient au cercle C′"
+        },
+        {
+          "id": "b",
+          "text": "Les points M, B et N sont alignés"
+        },
+        {
+          "id": "c",
+          "text": "MN = AM√3"
+        },
+        {
+          "id": "d",
+          "text": "MN = AM"
+        },
+        {
+          "id": "e",
+          "text": "La droite (BR(B)) est tangente au cercle C"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "R envoie I sur J et fixe A, donc C sur C′. Le triangle AMN a des côtés AM = AN et un angle de 2π/3, d'où MN = AM√3. Les angles inscrits donnent l'alignement de M, B, N, puis (BR(B)) tangente en B à C.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une application f du plan conserve les mesures des angles orientés. Un élève affirme : « f est donc une isométrie. » Que répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C'est vrai : conserver les angles impose de garder les longueurs"
+        },
+        {
+          "id": "b",
+          "text": "C'est vrai : toute application de ce type est une rotation"
+        },
+        {
+          "id": "c",
+          "text": "C'est faux : une homothétie de rapport 2 conserve ces angles"
+        },
+        {
+          "id": "d",
+          "text": "C'est faux : une symétrie axiale conserve aussi ces angles",
+          "misconceptionTag": "math.trig.angle-oriente-ordre-ignore"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'homothétie de rapport 2 multiplie les vecteurs par 2 : les angles sont conservés, les distances doublent. La symétrie axiale, elle, change les angles en leurs opposés.",
+      "difficulty": 3
+    }
+  ]
+}

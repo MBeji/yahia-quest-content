@@ -1,0 +1,141 @@
+{
+  "title": "⭐⭐⭐ Boss : Centres, angles et invariance",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans le plan orienté, ABC est équilatéral avec (AB⃗, AC⃗) ≡ π/3, et I est le symétrique de B par rapport à (AC). Une rotation d'angle π/3 envoie A sur C. Quel est son centre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point I"
+        },
+        {
+          "id": "b",
+          "text": "Le point B",
+          "misconceptionTag": "math.geo.rotation-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Le milieu de [AC]",
+          "misconceptionTag": "math.geo.rotation-centre-mediatrice-seule"
+        },
+        {
+          "id": "d",
+          "text": "Le centre de gravité de ABC",
+          "misconceptionTag": "math.geo.rotation-centre-mediatrice-seule"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "ACI est équilatéral comme ABC, avec IA = IC et (IA⃗, IC⃗) ≡ π/3. Depuis B, l'angle (BA⃗, BC⃗) vaut −π/3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, R est une rotation d'angle 4π/7. La droite D a pour image D′, et D′ a pour image D″. L'angle aigu entre D et D″ s'écrit kπ/7. Calculer k.",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "D″ est l'image de D par la composée R∘R, d'angle 8π/7. Deux droites se repèrent à π près : 8π/7 − π = π/7, donc k = 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, une rotation d'angle θ envoie A sur A′ et B sur B′, avec AB = 4, AB⃗.A′B⃗′ = −8 et dét(AB⃗, A′B⃗′) = −8√3. La mesure principale de θ s'écrit kπ/3. Calculer k.",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "A′B′ = 4. On a cos θ = −8/16 = −1/2 et sin θ = −8√3/16 = −√3/2. Donc θ = −2π/3 et k = −2.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "ABC est un triangle équilatéral du plan orienté, de centre O, et R est la rotation de centre O qui envoie A sur B. Coche les ensembles globalement invariants par R.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le triangle ABC"
+        },
+        {
+          "id": "b",
+          "text": "L'ensemble formé des quatre points O, A, B, C"
+        },
+        {
+          "id": "c",
+          "text": "Le quadrilatère OABC (côtés [OA], [AB], [BC], [CO])"
+        },
+        {
+          "id": "d",
+          "text": "Le segment [AB]"
+        },
+        {
+          "id": "e",
+          "text": "Le cercle circonscrit à ABC"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "R envoie A sur B, B sur C, C sur A et fixe O. Le triangle, les quatre points et le cercle sont conservés. Le quadrilatère devient OBCA, qui n'a pas les mêmes côtés, et [AB] devient [BC].",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct, on pose A(0 ; 0) et I(4 ; 0). Le point M décrit le cercle de centre I et de rayon 2, et N est tel que AMN soit équilatéral avec (AM⃗, AN⃗) ≡ π/3. Quel ensemble décrit N ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cercle de centre (2 ; −2√3) et de rayon 2",
+          "misconceptionTag": "math.geo.rotation-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Le cercle de centre (2 ; 2√3) et de rayon 2"
+        },
+        {
+          "id": "c",
+          "text": "Le cercle de centre (4 ; 0) et de rayon 2",
+          "misconceptionTag": "math.geo.rotation-vecteur-suppose-inchange"
+        },
+        {
+          "id": "d",
+          "text": "Le cercle de centre (2 ; 2√3) et de rayon 4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "N est l'image de M par R(A ; π/3). L'image du cercle a le même rayon, 2, et pour centre l'image de I : (4 cos π/3 ; 4 sin π/3) = (2 ; 2√3).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans la figure, ABC est un triangle tel que la mesure principale de (BA⃗, BC⃗) est négative. ABFG et BCDE sont des carrés extérieurs au triangle. Quelle rotation permet de prouver que (AE) ⊥ (CF) et AE = CF ?\n<svg viewBox=\"0 0 270 311\"><title>Triangle ABC avec les carrés ABFG et BCDE construits à l'extérieur</title><line x1=\"152.1\" y1=\"63.1\" x2=\"111.0\" y2=\"152.1\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"111.0\" y1=\"152.1\" x2=\"248.0\" y2=\"152.1\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"248.0\" y1=\"152.1\" x2=\"152.1\" y2=\"63.1\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"152.1\" y1=\"63.1\" x2=\"111.0\" y2=\"152.1\" stroke=\"#64748b\" stroke-width=\"1.2\"/><line x1=\"111.0\" y1=\"152.1\" x2=\"22.0\" y2=\"111.0\" stroke=\"#64748b\" stroke-width=\"1.2\"/><line x1=\"22.0\" y1=\"111.0\" x2=\"63.1\" y2=\"22.0\" stroke=\"#64748b\" stroke-width=\"1.2\"/><line x1=\"63.1\" y1=\"22.0\" x2=\"152.1\" y2=\"63.1\" stroke=\"#64748b\" stroke-width=\"1.2\"/><line x1=\"111.0\" y1=\"152.1\" x2=\"248.0\" y2=\"152.1\" stroke=\"#64748b\" stroke-width=\"1.2\"/><line x1=\"248.0\" y1=\"152.1\" x2=\"248.0\" y2=\"289.1\" stroke=\"#64748b\" stroke-width=\"1.2\"/><line x1=\"248.0\" y1=\"289.1\" x2=\"111.0\" y2=\"289.1\" stroke=\"#64748b\" stroke-width=\"1.2\"/><line x1=\"111.0\" y1=\"289.1\" x2=\"111.0\" y2=\"152.1\" stroke=\"#64748b\" stroke-width=\"1.2\"/><line x1=\"111.0\" y1=\"289.1\" x2=\"152.1\" y2=\"63.1\" stroke=\"#6d28d9\" stroke-width=\"2\"/><line x1=\"248.0\" y1=\"152.1\" x2=\"22.0\" y2=\"111.0\" stroke=\"#0f6e56\" stroke-width=\"2\"/><circle cx=\"152.1\" cy=\"63.1\" r=\"3\" fill=\"#0f172a\"/><text x=\"155.1\" y=\"53.1\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">A</text><circle cx=\"111.0\" cy=\"152.1\" r=\"3\" fill=\"#0f172a\"/><text x=\"107.0\" y=\"171.1\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">B</text><circle cx=\"248.0\" cy=\"152.1\" r=\"3\" fill=\"#0f172a\"/><text x=\"260.0\" y=\"152.1\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">C</text><circle cx=\"22.0\" cy=\"111.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"10.0\" y=\"115.0\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">F</text><circle cx=\"63.1\" cy=\"22.0\" r=\"3\" fill=\"#0f172a\"/><text x=\"57.1\" y=\"14.0\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">G</text><circle cx=\"111.0\" cy=\"289.1\" r=\"3\" fill=\"#0f172a\"/><text x=\"107.0\" y=\"306.1\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">E</text><circle cx=\"248.0\" cy=\"289.1\" r=\"3\" fill=\"#0f172a\"/><text x=\"256.0\" y=\"304.1\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">D</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "R(B ; −π/2), qui envoie E sur C et A sur F",
+          "misconceptionTag": "math.geo.rotation-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "R(A ; π/2), qui envoie E sur C et A sur F"
+        },
+        {
+          "id": "c",
+          "text": "R(B ; π/2), qui envoie E sur C et A sur F"
+        },
+        {
+          "id": "d",
+          "text": "R(B ; π), qui envoie E sur C et A sur F"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "BE = BC et BA = BF, avec (BE⃗, BC⃗) ≡ (BA⃗, BF⃗) ≡ π/2. Donc R(B ; π/2) transforme [EA] en [CF].",
+      "difficulty": 3
+    }
+  ]
+}

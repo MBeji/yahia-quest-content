@@ -160,7 +160,7 @@ L'angle orienté (u⃗, v⃗) a une seule mesure dans ]−π, π] : c'est sa **m
 Pour la trouver, on ajoute ou on retire un multiple de **2π**. Sa valeur absolue est la mesure de l'angle géométrique formé par les deux vecteurs. Elle est positive si l'on tourne dans le sens direct, négative dans le sens indirect.
 
 ::: figure De u⃗ à v⃗ : on lit 7π/6 en tournant dans le sens direct, et la mesure principale −5π/6 dans le sens indirect
-<svg viewBox="0 0 260 200"><title>Mesure principale négative : on tourne de v vers le bas, dans le sens indirect</title><circle cx="130.0" cy="105.0" r="70.0" fill="none" stroke="#0f172a" stroke-width="1.2"/><line x1="130.0" y1="105.0" x2="200.0" y2="105.0" stroke="#6d28d9" stroke-width="2"/><path d="M 200.0 105.0 L 191.8 108.7 L 191.8 101.3 Z" fill="#6d28d9"/><line x1="130.0" y1="105.0" x2="69.4" y2="140.0" stroke="#b45309" stroke-width="2"/><path d="M 69.4 140.0 L 74.7 132.7 L 78.3 139.1 Z" fill="#b45309"/><path d="M 158.0 105.0 A 28.0 28.0 0 0 1 105.8 119.0" fill="none" stroke="#0f6e56" stroke-width="2.5"/><path d="M 105.8 119.0 L 112.2 123.7 L 106.6 127.0 Z" fill="#0f6e56"/><path d="M 176.0 105.0 A 46.0 46.0 0 1 0 90.2 128.0" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M 90.2 128.0 L 83.7 123.3 L 89.3 120.0 Z" fill="#0f172a"/><circle cx="130.0" cy="105.0" r="3" fill="#0f172a"/><text x="120.0" y="99.9" font-size="14" fill="#0f172a" text-anchor="middle">O</text><text x="214.0" y="109.9" font-size="14" fill="#6d28d9" text-anchor="middle">u</text><line x1="209.0" y1="98.4" x2="219.0" y2="98.4" stroke="#6d28d9" stroke-width="1.2"/><path d="M 220.0 98.4 L 216.3 100.1 L 216.3 96.8 Z" fill="#6d28d9"/><text x="57.3" y="151.9" font-size="14" fill="#b45309" text-anchor="middle">v</text><line x1="52.3" y1="140.4" x2="62.3" y2="140.4" stroke="#b45309" stroke-width="1.2"/><path d="M 63.3 140.4 L 59.6 142.1 L 59.6 138.8 Z" fill="#b45309"/><text x="150.0" y="152.6" font-size="13" fill="#0f6e56" text-anchor="middle">−5π/6</text><text x="130.0" y="52.5" font-size="13" fill="#0f172a" text-anchor="middle">7π/6</text></svg>
+<svg viewBox="0 0 260 200"><title>Mesure principale négative : on tourne de u à v par le bas, dans le sens indirect</title><circle cx="130.0" cy="105.0" r="70.0" fill="none" stroke="#0f172a" stroke-width="1.2"/><line x1="130.0" y1="105.0" x2="200.0" y2="105.0" stroke="#6d28d9" stroke-width="2"/><path d="M 200.0 105.0 L 191.8 108.7 L 191.8 101.3 Z" fill="#6d28d9"/><line x1="130.0" y1="105.0" x2="69.4" y2="140.0" stroke="#b45309" stroke-width="2"/><path d="M 69.4 140.0 L 74.7 132.7 L 78.3 139.1 Z" fill="#b45309"/><path d="M 158.0 105.0 A 28.0 28.0 0 0 1 105.8 119.0" fill="none" stroke="#0f6e56" stroke-width="2.5"/><path d="M 105.8 119.0 L 112.2 123.7 L 106.6 127.0 Z" fill="#0f6e56"/><path d="M 176.0 105.0 A 46.0 46.0 0 1 0 90.2 128.0" fill="none" stroke="#0f172a" stroke-width="1.6"/><path d="M 90.2 128.0 L 83.7 123.3 L 89.3 120.0 Z" fill="#0f172a"/><circle cx="130.0" cy="105.0" r="3" fill="#0f172a"/><text x="120.0" y="99.9" font-size="14" fill="#0f172a" text-anchor="middle">O</text><text x="214.0" y="109.9" font-size="14" fill="#6d28d9" text-anchor="middle">u</text><line x1="209.0" y1="98.4" x2="219.0" y2="98.4" stroke="#6d28d9" stroke-width="1.2"/><path d="M 220.0 98.4 L 216.3 100.1 L 216.3 96.8 Z" fill="#6d28d9"/><text x="57.3" y="151.9" font-size="14" fill="#b45309" text-anchor="middle">v</text><line x1="52.3" y1="140.4" x2="62.3" y2="140.4" stroke="#b45309" stroke-width="1.2"/><path d="M 63.3 140.4 L 59.6 142.1 L 59.6 138.8 Z" fill="#b45309"/><text x="150.0" y="152.6" font-size="13" fill="#0f6e56" text-anchor="middle">−5π/6</text><text x="130.0" y="52.5" font-size="13" fill="#0f172a" text-anchor="middle">7π/6</text></svg>
 :::
 
 ::: propriete
@@ -301,7 +301,7 @@ Où se trouvent tous les points M tels que (MA⃗, MB⃗) ≡ θ [2π] ?
 **Théorème.** Soit A et B distincts, θ ≠ kπ, et T un point tel que (AT⃗, AB⃗) ≡ θ [2π]. Il existe un seul cercle passant par A et B et tangent à (AT) en A. L'ensemble des points M tels que (MA⃗, MB⃗) ≡ θ [2π] est l'un des deux arcs orientés A͡B ou B͡A de ce cercle, **privé de A et de B**.
 :::
 
-Si θ = 0 [2π], les vecteurs MA⃗ et MB⃗ sont de même sens : M est sur la droite (AB), hors du segment [AB]. Si θ = π [2π], M est sur le segment [AB], privé de A et B.
+Si θ ≡ 0 [2π], les vecteurs MA⃗ et MB⃗ sont de même sens : M est sur la droite (AB), hors du segment [AB]. Si θ ≡ π [2π], M est sur le segment [AB], privé de A et B.
 
 Quatre points A, B, M, N avec (MA⃗, MB⃗) ≡ (NA⃗, NB⃗) [2π], cette mesure n'étant pas un multiple de π, sont donc **cocycliques** : ils sont sur un même cercle.
 
@@ -314,7 +314,7 @@ Quatre points A, B, M, N avec (MA⃗, MB⃗) ≡ (NA⃗, NB⃗) [2π], cette mes
 1. On trace la demi-droite [AT) telle que (AT⃗, AB⃗) ≡ π/4 [2π].
 2. Le centre O est sur la médiatrice de [AB] et sur la perpendiculaire en A à (AT).
 3. On a (OA⃗, OB⃗) ≡ 2 × π/4 ≡ π/2 [2π] : le triangle OAB est rectangle en O.
-4. On garde l'arc dont un point M vérifie bien π/4, et non π/4 − π.
+4. On garde l'arc situé, par rapport à (AB), du côté opposé à T. Sur l'autre arc, on trouverait π/4 − π.
 
 :::
 

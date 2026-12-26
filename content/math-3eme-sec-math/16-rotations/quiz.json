@@ -1,0 +1,145 @@
+{
+  "title": "Quiz : Rotations",
+  "questions": [
+    {
+      "prompt": "Dans le plan orienté, R est une rotation d'angle 19π/5. Quelle affirmation est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est indirecte : sa mesure principale est −π/5"
+        },
+        {
+          "id": "b",
+          "text": "Elle est directe : sa mesure principale est 19π/5",
+          "misconceptionTag": "math.trig.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "c",
+          "text": "Elle est directe : sa mesure principale est 4π/5",
+          "misconceptionTag": "math.trig.reduction-par-multiple-impair-de-pi"
+        },
+        {
+          "id": "d",
+          "text": "Elle est directe : sa mesure principale est π/5",
+          "misconceptionTag": "math.geo.rotation-sens-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "19π/5 − 4π = −π/5, qui est dans ]−π, π]. La mesure principale est négative : la rotation est indirecte.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une rotation envoie les points O, A, B sur O′, A′, B′. On sait que OA⃗.OB⃗ = −7. Calculer O′A⃗′.O′B⃗′.",
+      "answerKey": {
+        "value": -7
+      },
+      "explanation": "Toute rotation conserve le produit scalaire : O′A⃗′.O′B⃗′ = OA⃗.OB⃗ = −7.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans le plan orienté, R et R′ sont deux rotations de même centre O. R a pour angle 2π/5 et R′∘R a pour angle −4π/5. Quelle est la mesure principale de l'angle de R′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2π/5",
+          "misconceptionTag": "math.geo.composee-rotations-angles-mal-combines"
+        },
+        {
+          "id": "b",
+          "text": "4π/5"
+        },
+        {
+          "id": "c",
+          "text": "−4π/5",
+          "misconceptionTag": "math.geo.composee-rotations-angles-mal-combines"
+        },
+        {
+          "id": "d",
+          "text": "−6π/5",
+          "misconceptionTag": "math.trig.mesure-principale-hors-intervalle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les angles s'ajoutent : 2π/5 + θ′ ≡ −4π/5, donc θ′ ≡ −6π/5 ≡ 4π/5 [2π].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "R est une rotation d'angle 2π/5 ; A et B sont deux points distincts d'images A′ et B′. Quelle est la mesure principale de (AB⃗, B′A⃗′) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2π/5",
+          "misconceptionTag": "math.trig.vecteur-oppose-sans-pi"
+        },
+        {
+          "id": "b",
+          "text": "7π/5",
+          "misconceptionTag": "math.trig.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "c",
+          "text": "−3π/5"
+        },
+        {
+          "id": "d",
+          "text": "3π/5",
+          "misconceptionTag": "math.geo.rotation-sens-inverse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(AB⃗, A′B⃗′) ≡ 2π/5 et B′A⃗′ = −A′B⃗′, donc (AB⃗, B′A⃗′) ≡ 2π/5 + π ≡ 7π/5 ≡ −3π/5 [2π].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B, C, D sont quatre points avec A ≠ B et AB = CD. Une seule de ces conditions équivaut à l'existence d'une rotation envoyant A sur C et B sur D. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB⃗ = CD⃗",
+          "misconceptionTag": "math.geo.rotation-vecteur-suppose-inchange"
+        },
+        {
+          "id": "b",
+          "text": "(AB) ⊥ (CD)"
+        },
+        {
+          "id": "c",
+          "text": "AC = BD"
+        },
+        {
+          "id": "d",
+          "text": "AB⃗ ≠ CD⃗"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Si AB⃗ ≠ CD⃗, il existe une rotation et une seule. Si AB⃗ = CD⃗, c'est une translation. La perpendicularité suffit, mais elle n'est pas nécessaire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan orienté, ABCD est un rectangle non carré de centre O. Quelles rotations de centre O le laissent globalement invariant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'identité et la symétrie de centre O"
+        },
+        {
+          "id": "b",
+          "text": "L'identité seule, sans autre rotation",
+          "misconceptionTag": "math.geo.invariance-globale-point-par-point"
+        },
+        {
+          "id": "c",
+          "text": "Les quatre rotations d'angles kπ/2"
+        },
+        {
+          "id": "d",
+          "text": "Les rotations d'angles π/2 et −π/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le demi-tour échange les sommets opposés : le rectangle retombe sur lui-même. Un quart de tour échangerait longueur et largeur.",
+      "difficulty": 2
+    }
+  ]
+}
