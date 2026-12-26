@@ -124,3 +124,8 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 33. Un distracteur ne s'appuie jamais sur un fait vrai que le cours n'enseigne pas : l'élève ne pourrait pas l'écarter.
 34. Un graphique ne compare que des grandeurs de même nature (même durée, même base) ; sinon, un tableau avec la période.
 35. Un rapprochement entre deux documents fait par toi est signalé comme tel, et dit aussi ce qui les sépare.
+
+## Leçons de l'audit du chapitre 08
+
+36. Un `::: verifie` fait expliquer (pourquoi, comment, quelle différence), pas seulement citer un mot, une date ou un nom.
+37. Toute statistique porte sa période, dans le cours comme dans l'énoncé ; tout document visé par une consigne du manuel est traité (chiffres, carte ou texte).
