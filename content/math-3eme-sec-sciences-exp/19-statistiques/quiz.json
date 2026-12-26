@@ -25,7 +25,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "N = 24 : la médiane a pour rang [24/2] + 1 = 13. Les effectifs cumulés sont 3, 7, 12, 21, 24 : la 13ᵉ valeur est 3 ✓. 2 est la 12ᵉ valeur, 2,5 la demi-somme des deux valeurs centrales et 12 un effectif cumulé.",
+      "explanation": "N = 24 : la médiane a pour rang [24/2] + 1 = 13. Les effectifs cumulés sont 3, 7, 12, 21, 24 : la 13ᵉ valeur est 3 ✓. 2 est la 12ᵉ valeur, 2,5 la demi-somme des deux valeurs centrales et 12 = N/2 est un rang, pas une valeur.",
       "difficulty": 1
     },
     {
@@ -56,7 +56,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour 25 mesures xᵢ, on a calculé Σxᵢ = 150 et Σxᵢ² = 1 000.\nQuel est l'écart-type de cette série ?",
+      "prompt": "Pour 25 mesures, la somme des valeurs est 150 et la somme de leurs carrés est 1 000.\nQuel est l'écart-type de cette série ?",
       "options": [
         {
           "id": "a",
@@ -110,33 +110,33 @@
       "difficulty": 2
     },
     {
-      "prompt": "De 2010 à 2020, le loyer d'un local est multiplié par 1,6 ; de 2020 à 2024, il est multiplié par 0,75.\nAvec la base 100 en 2010, quel est son indice en 2024 ?",
+      "prompt": "De 2010 à 2020, le loyer d'un local est multiplié par 1,6. En 2024, son indice est 120, avec la base 100 en 2010.\nPar quel coefficient a-t-il été multiplié de 2020 à 2024 ?",
       "options": [
         {
           "id": "a",
-          "text": "135",
+          "text": "0,6",
           "misconceptionTag": "math.stat.ecart-d-indices-pris-pour-taux"
         },
         {
           "id": "b",
-          "text": "75"
+          "text": "1,92"
         },
         {
           "id": "c",
-          "text": "85",
-          "misconceptionTag": "math.stat.ecart-d-indices-pris-pour-taux"
+          "text": "1,33",
+          "misconceptionTag": "math.stat.coefficient-multiplicateur-a-l-envers"
         },
         {
           "id": "d",
-          "text": "120"
+          "text": "0,75"
         }
       ],
       "correctOption": "d",
-      "explanation": "Les coefficients se multiplient : 1,6 × 0,75 = 1,2, donc l'indice est 120 ✓. 135 ajoute +60 % et −25 %, 75 ne garde que le dernier coefficient et 85 retranche 75 de 160.",
+      "explanation": "L'indice de 2020 est 160 ; de 2020 à 2024, le coefficient est 120/160 = 0,75 ✓. 0,6 prend l'écart 160 − 120 = 40 pour une baisse de 40 %, 1,92 = 1,6 × 1,2 multiplie au lieu de diviser et 1,33 ≈ 160/120 inverse le quotient.",
       "difficulty": 2
     },
     {
-      "prompt": "120 élèves sont classés selon le transport (X) et le niveau (Y).\n\n| | 1ʳᵉ | 2ᵉ | 3ᵉ | total |\n|---|---|---|---|---|\n| bus | 32 | 25 | 18 | 75 |\n| vélo | 8 | 11 | 26 | 45 |\n| total | 40 | 36 | 44 | 120 |\n\nQuels sont les effectifs de la distribution marginale de Y ?",
+      "prompt": "120 élèves sont classés selon le transport (X) et le niveau (Y).\n\n| | 1ʳᵉ | 2ᵉ | 3ᵉ |\n|---|---|---|---|\n| bus | 32 | 25 | 18 |\n| vélo | 8 | 11 | 26 |\n\nQuels sont les effectifs de la distribution marginale de Y ?",
       "options": [
         {
           "id": "a",
@@ -159,7 +159,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La marginale de Y ne regarde que le niveau : on lit la ligne des totaux, 40 ; 36 ; 44 ✓. 75 ; 45 est la marginale de X ; les lignes « bus » et « vélo » ne décrivent qu'une partie des élèves.",
+      "explanation": "On additionne chaque colonne : 32 + 8 = 40, 25 + 11 = 36, 18 + 26 = 44 ✓. 75 ; 45, sommes des lignes, est la marginale de X ; les lignes « bus » et « vélo » ne décrivent qu'une partie des élèves.",
       "difficulty": 1
     }
   ]

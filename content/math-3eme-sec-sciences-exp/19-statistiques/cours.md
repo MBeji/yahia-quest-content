@@ -85,7 +85,7 @@ Une serre pèse 80 tomates et regroupe les masses en classes : [60 ; 80[, [80 ; 
 Comment estimer la médiane quand on n'a plus les masses une à une ?
 
 ::: definition
-Dans un **histogramme**, l'aire de chaque rectangle est proportionnelle à l'effectif de la classe. Si les amplitudes sont inégales, la hauteur est donc l'effectif **par unité d'amplitude**.
+Dans un **histogramme**, l'aire de chaque rectangle est proportionnelle à l'effectif de la classe. Si les amplitudes sont inégales, on prend donc pour hauteur l'effectif **par unité d'amplitude**.
 La **fréquence cumulée croissante** à la borne supérieure d'une classe est la part des valeurs inférieures à cette borne. Le **polygone des fréquences cumulées croissantes** relie ces points, en partant de 0 à la borne inférieure de la première classe.
 :::
 
@@ -285,6 +285,8 @@ La moyenne suit y = ax + b ; l'écart-type est multiplié par |a|, sans b.
 Une usine fabrique des milliers de billes d'acier, de diamètre moyen 12 mm et d'écart-type 0,05 mm.
 Peut-on dire combien sont nettement trop grosses, sans toutes les mesurer ?
 
+Le **polygone des effectifs** relie les points (centre de la classe ; effectif) d'une série en classes de même amplitude.
+
 ::: definition
 Une série de moyenne X̄ et d'écart-type σ est une **distribution normale** (ou gaussienne) lorsque son polygone des effectifs est tel qu'environ :
 - 68 % des effectifs sont dans [X̄ − σ ; X̄ + σ] ;
@@ -332,13 +334,13 @@ Le polygone a alors la forme d'une cloche symétrique par rapport à la moyenne.
 ::: exemple Les billes
 1. [11,95 ; 12,05] est [X̄ − σ ; X̄ + σ] : environ 68 % des billes.
 2. Hors de [11,90 ; 12,10] restent environ 5 %, partagés en deux : environ 2,5 % des billes dépassent 12,10 mm.
-3. Entre 11,95 et 12,10 : la moitié de 68 %, plus la moitié de 95 %, soit 34 + 47,5 = 81,5 %.
+3. Entre 11,95 et 12,10 : la moitié de 68 %, plus la moitié de 95 %, soit environ 34 + 47,5 = 81,5 %.
 :::
 
 Pour juger si des données suivent à peu près ce modèle, on regarde la forme du polygone, puis on compare les pourcentages observés dans les trois intervalles à 68, 95 et 99.
 
 ::: piege
-**Erreur : donner à un seul côté toute la part extérieure.** 5 % des billes sont hors de [11,90 ; 12,10], mais seulement environ 2,5 % sont au-dessus de 12,10.
+**Erreur : donner à un seul côté toute la part extérieure.** Environ 5 % des billes sont hors de [11,90 ; 12,10], mais seulement environ 2,5 % sont au-dessus de 12,10.
 :::
 
 ::: verifie À toi : du côté des petites billes
@@ -346,11 +348,11 @@ Quel pourcentage environ des billes mesure moins de 11,95 mm ?
 
 ---
 
-11,95 = X̄ − σ. Il reste 32 % hors de [11,95 ; 12,05], donc environ 16 % sous 11,95.
+11,95 = X̄ − σ. Il reste environ 32 % hors de [11,95 ; 12,05], donc environ 16 % sous 11,95.
 :::
 
 ::: retenir
-Pour une distribution normale : 68 %, 95 %, 99 % à un, deux, trois écarts-types ; le reste se partage en deux.
+Pour une distribution normale, environ : 68 %, 95 %, 99 % à un, deux, trois écarts-types ; le reste se partage en deux.
 :::
 
 ## 🎯 Comparer ce qui n'a pas la même échelle
@@ -370,6 +372,7 @@ Pour deux séries de même ordre de grandeur, on compare directement les σ (ou 
 2. Hedi vend 48 articles dans un magasin de moyenne 40 et d'écart-type 5 : z = 8/5 = 1,6.
 3. Salma en vend 108 dans un magasin de moyenne 90 et d'écart-type 15 : z = 18/15 = 1,2.
 4. Hedi se détache davantage, même en vendant moins.
+5. Pour les pains invendus, (Q₃ − Q₁)/m = 10/12 ≈ 83 % : dispersion forte autour de la médiane.
 :::
 
 Si l'on remplace toutes les valeurs par leur écart réduit, on obtient la **variable centrée réduite** : c'est y = ax + b avec a = 1/σ et b = −X̄/σ, donc sa moyenne est 0 et son écart-type 1.
@@ -415,19 +418,19 @@ L'**indice**, base 100 à une date choisie, est 100 × (valeur / valeur à cette
 <text x="38.0" y="38.0" text-anchor="end" font-size="11" fill="#0f172a">4000</text>
 <polyline points="44.0,92.4 132.7,70.5 221.3,48.6 310.0,61.7" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
 <circle cx="44.0" cy="92.4" r="3.8" fill="#1d4ed8"/>
-<text x="51.0" y="107.4" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">2400</text>
+<text x="51.0" y="107.4" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3">2400</text>
 <line x1="44.0" y1="180.0" x2="44.0" y2="184.0" stroke="#0f172a" stroke-width="1.4"/>
 <text x="44.0" y="197.0" text-anchor="middle" font-size="11" fill="#0f172a">2015</text>
 <circle cx="132.7" cy="70.5" r="3.8" fill="#1d4ed8"/>
-<text x="132.7" y="60.5" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">3000</text>
+<text x="132.7" y="60.5" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3">3000</text>
 <line x1="132.7" y1="180.0" x2="132.7" y2="184.0" stroke="#0f172a" stroke-width="1.4"/>
 <text x="132.7" y="197.0" text-anchor="middle" font-size="11" fill="#0f172a">2018</text>
 <circle cx="221.3" cy="48.6" r="3.8" fill="#1d4ed8"/>
-<text x="221.3" y="38.6" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">3600</text>
+<text x="221.3" y="38.6" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3">3600</text>
 <line x1="221.3" y1="180.0" x2="221.3" y2="184.0" stroke="#0f172a" stroke-width="1.4"/>
 <text x="221.3" y="197.0" text-anchor="middle" font-size="11" fill="#0f172a">2021</text>
 <circle cx="310.0" cy="61.7" r="3.8" fill="#1d4ed8"/>
-<text x="310.0" y="51.7" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">3240</text>
+<text x="310.0" y="51.7" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3">3240</text>
 <line x1="310.0" y1="180.0" x2="310.0" y2="184.0" stroke="#0f172a" stroke-width="1.4"/>
 <text x="310.0" y="197.0" text-anchor="middle" font-size="11" fill="#0f172a">2024</text>
 <line x1="44.0" y1="180.0" x2="320.0" y2="180.0" stroke="#0f172a" stroke-width="1.4"/>
@@ -464,8 +467,8 @@ Entre deux dates, on divise : valeur d'arrivée par valeur de départ, ou indice
 
 ## 🔮 Série double : nuage et ajustement affine
 
-Sur 8 parcelles, on note la masse d'engrais x et la récolte y, en kg : (2 ; 5), (3 ; 7), (5 ; 8), (6 ; 12), (8 ; 13), (9 ; 16), (11 ; 18), (12 ; 21).
-Quelle récolte attendre avec 7 kg d'engrais ?
+Sur 8 parcelles, on note la masse d'engrais x et la récolte y, en kg : (3 ; 5), (4 ; 7), (6 ; 8), (7 ; 12), (9 ; 13), (10 ; 16), (12 ; 18), (13 ; 21).
+Quelle récolte attendre avec 8,6 kg d'engrais ?
 
 ::: definition
 Deux caractères observés ensemble sur une même population forment une **série double** (X, Y). Dans un tableau à double entrée, la **distribution marginale** de X (ou de Y) est la distribution de ce seul caractère : on la lit dans les totaux.
@@ -518,21 +521,21 @@ L'ordonnée du point de la droite d'abscisse x **estime** Y ; l'abscisse du poin
 <text x="33.0" y="63.7" text-anchor="end" font-size="11" fill="#0f172a">20</text>
 <line x1="36.0" y1="30.0" x2="40.0" y2="30.0" stroke="#0f172a" stroke-width="1.4"/>
 <text x="33.0" y="34.0" text-anchor="end" font-size="11" fill="#0f172a">24</text>
-<line x1="59.7" y1="182.0" x2="296.3" y2="48.5" stroke="#c2410c" stroke-width="1.8"/>
-<circle cx="79.4" cy="170.9" r="3.8" fill="#1d4ed8"/>
-<circle cx="99.1" cy="156.1" r="3.8" fill="#1d4ed8"/>
-<circle cx="138.6" cy="148.7" r="3.8" fill="#1d4ed8"/>
-<circle cx="158.3" cy="119.0" r="3.8" fill="#1d4ed8"/>
-<circle cx="197.7" cy="111.6" r="3.8" fill="#1d4ed8"/>
-<circle cx="217.4" cy="89.3" r="3.8" fill="#1d4ed8"/>
-<circle cx="256.9" cy="74.5" r="3.8" fill="#1d4ed8"/>
-<circle cx="276.6" cy="52.2" r="3.8" fill="#1d4ed8"/>
-<rect x="114.4" y="144.2" width="9" height="9" fill="#15803d"/>
-<text x="106.9" y="139.7" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">G₁</text>
-<rect x="173.5" y="110.8" width="9" height="9" fill="#15803d"/>
-<text x="168.0" y="105.3" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">G</text>
-<rect x="232.6" y="77.4" width="9" height="9" fill="#15803d"/>
-<text x="225.1" y="72.9" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">G₂</text>
+<line x1="59.7" y1="193.2" x2="296.3" y2="59.7" stroke="#c2410c" stroke-width="1.8"/>
+<circle cx="99.1" cy="170.9" r="3.8" fill="#1d4ed8"/>
+<circle cx="118.9" cy="156.1" r="3.8" fill="#1d4ed8"/>
+<circle cx="158.3" cy="148.7" r="3.8" fill="#1d4ed8"/>
+<circle cx="178.0" cy="119.0" r="3.8" fill="#1d4ed8"/>
+<circle cx="217.4" cy="111.6" r="3.8" fill="#1d4ed8"/>
+<circle cx="237.1" cy="89.3" r="3.8" fill="#1d4ed8"/>
+<circle cx="276.6" cy="74.5" r="3.8" fill="#1d4ed8"/>
+<circle cx="296.3" cy="52.2" r="3.8" fill="#1d4ed8"/>
+<rect x="134.1" y="144.2" width="9" height="9" fill="#15803d"/>
+<text x="126.6" y="139.7" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">G₁</text>
+<rect x="193.2" y="110.8" width="9" height="9" fill="#15803d"/>
+<text x="187.7" y="105.3" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">G</text>
+<rect x="252.4" y="77.4" width="9" height="9" fill="#15803d"/>
+<text x="244.9" y="72.9" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">G₂</text>
 <line x1="40.0" y1="208.0" x2="326.0" y2="208.0" stroke="#0f172a" stroke-width="1.4"/>
 <line x1="40.0" y1="208.0" x2="40.0" y2="20.0" stroke="#0f172a" stroke-width="1.4"/>
 <text x="178.0" y="242.0" text-anchor="middle" font-size="11" fill="#0f172a">x : engrais (kg)</text>
@@ -541,10 +544,10 @@ L'ordonnée du point de la droite d'abscisse x **estime** Y ; l'abscisse du poin
 :::
 
 ::: exemple Les huit parcelles
-1. Les quatre premiers points ont pour point moyen G₁(4 ; 8), les quatre derniers G₂(10 ; 17).
-2. Coefficient directeur : (17 − 8)/(10 − 4) = 1,5. L'équation est y = 1,5x + 2.
-3. G(7 ; 12,5) vérifie bien l'équation : 1,5 × 7 + 2 = 12,5.
-4. Pour x = 7, on estime une récolte de 12,5 kg.
+1. Les quatre premiers points ont pour point moyen G₁(5 ; 8), les quatre derniers G₂(11 ; 17).
+2. Coefficient directeur : (17 − 8)/(11 − 5) = 1,5. L'équation est y = 1,5x + 0,5.
+3. G(8 ; 12,5) vérifie bien l'équation : 1,5 × 8 + 0,5 = 12,5.
+4. Pour x = 8,6, on estime une récolte de 1,5 × 8,6 + 0,5 = 13,4 kg.
 :::
 
 ::: piege
@@ -554,11 +557,11 @@ L'ordonnée du point de la droite d'abscisse x **estime** Y ; l'abscisse du poin
 Un ajustement affine n'est raisonnable que si le nuage a une forme allongée, proche d'une droite. Les points n'ont pas à être sur la droite, et une estimation loin des données est fragile.
 
 ::: verifie À toi : lire à l'envers
-Avec la droite y = 1,5x + 2, quelle masse d'engrais estime-t-on pour une récolte de 26 kg ?
+Avec la droite y = 1,5x + 0,5, quelle masse d'engrais estime-t-on pour une récolte de 26 kg ?
 
 ---
 
-1,5x + 2 = 26 donne x = 16. Attention : 16 kg est au-delà des données, l'estimation est fragile.
+1,5x + 0,5 = 26 donne x = 17. Attention : 17 kg est au-delà des données, l'estimation est fragile.
 :::
 
 ::: retenir

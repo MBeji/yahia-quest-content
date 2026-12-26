@@ -32,12 +32,30 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Les durées d'une série, en minutes, ont pour variance 81. On les exprime en heures.\nQuel est alors l'écart-type, en heure ?",
-      "answerKey": {
-        "value": 0.15
-      },
-      "explanation": "En minutes, σ = √81 = 9. En heures, y = x/60, donc σ′ = 9/60 = 0,15 h ✓.",
+      "prompt": "À une épreuve de 120 minutes, les temps x passés par les élèves, en minutes, ont pour variance 81. Le temps restant de chacun, en heures, est y = (120 − x)/60.\nQuel est l'écart-type des temps restants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,15 h"
+        },
+        {
+          "id": "b",
+          "text": "−0,15 h",
+          "misconceptionTag": "math.stat.ecart-type-signe-du-coefficient"
+        },
+        {
+          "id": "c",
+          "text": "1,85 h",
+          "misconceptionTag": "math.stat.ecart-type-modifie-par-translation"
+        },
+        {
+          "id": "d",
+          "text": "1,35 h",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En minutes, σ = √81 = 9. Ici a = −1/60, donc σ′ = |a| × 9 = 9/60 = 0,15 h ✓. −0,15 garde le signe de a, 1,85 = (120 − 9)/60 ajoute le terme constant et 1,35 = 81/60 part de la variance.",
       "difficulty": 2
     },
     {
@@ -73,7 +91,7 @@
         {
           "id": "a",
           "text": "882",
-          "misconceptionTag": "math.stat.coefficient-multiplicateur-a-l-envers"
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
         },
         {
           "id": "b",
