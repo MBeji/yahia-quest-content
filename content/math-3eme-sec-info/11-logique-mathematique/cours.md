@@ -107,7 +107,9 @@ Que peut-on affirmer de lui ?
 ::: definition
 La **négation** de p est la proposition notée **non p**, vraie quand p est fausse et fausse quand p est vraie.
 
-Dans un ensemble E, si A = {x ∈ E ; p(x)}, le **complémentaire** de A est A̅ = {x ∈ E ; non p(x)}.
+Écrire A = {x ∈ E ; p(x)}, c'est définir A **en compréhension** ; donner la liste de ses éléments, c'est le définir **en extension**.
+
+Le **complémentaire** de A dans E est A̅ = {x ∈ E ; non p(x)}.
 :::
 
 | p | non p |
@@ -156,13 +158,15 @@ Deux interrupteurs I et J commandent une lampe L. Dans le montage 1 ils sont en 
 Dans quels cas la lampe s'allume-t-elle ?
 
 ::: definition
+Un **connecteur logique** associe à deux propositions une troisième proposition.
+
 La **conjonction** p ∧ q, lue « p et q », est vraie seulement si p et q sont vraies.
 
 La **disjonction** p ∨ q, lue « p ou q », est fausse seulement si p et q sont fausses.
 :::
 
 ::: figure Série (les deux doivent être fermés) et dérivation (un seul suffit)
-<svg viewBox="0 0 520 200"><title>Deux montages : en série à gauche, en dérivation à droite</title><line x1="20" y1="50" x2="20" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="20" y1="160" x2="121" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="121" y1="147" x2="121" y2="173" stroke="#0f172a" stroke-width="1.8"/><line x1="129" y1="153" x2="129" y2="167" stroke="#0f172a" stroke-width="4"/><text x="125" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">pile</text><line x1="129" y1="160" x2="230" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="230" y1="50" x2="230" y2="92" stroke="#0f172a" stroke-width="1.8"/><circle cx="230" cy="105" r="13" fill="#ffffff" stroke="#0f6e56" stroke-width="2.4"/><line x1="221" y1="96" x2="239" y2="114" stroke="#0f6e56" stroke-width="1.8"/><line x1="221" y1="114" x2="239" y2="96" stroke="#0f6e56" stroke-width="1.8"/><text x="210" y="110" text-anchor="end" font-size="13" font-weight="700" fill="#0f6e56">L</text><line x1="230" y1="118" x2="230" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="20" y1="50" x2="60" y2="50" stroke="#0f172a" stroke-width="1.8"/><circle cx="60" cy="50" r="3" fill="#0f172a"/><circle cx="100" cy="50" r="3" fill="#0f172a"/><line x1="60" y1="50" x2="94" y2="34" stroke="#b45309" stroke-width="2.4"/><text x="80" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">I</text><line x1="100" y1="50" x2="150" y2="50" stroke="#0f172a" stroke-width="1.8"/><circle cx="150" cy="50" r="3" fill="#0f172a"/><circle cx="190" cy="50" r="3" fill="#0f172a"/><line x1="150" y1="50" x2="184" y2="34" stroke="#b45309" stroke-width="2.4"/><text x="170" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">J</text><line x1="190" y1="50" x2="230" y2="50" stroke="#0f172a" stroke-width="1.8"/><text x="125" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Montage 1</text><line x1="280" y1="50" x2="280" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="280" y1="160" x2="381" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="381" y1="147" x2="381" y2="173" stroke="#0f172a" stroke-width="1.8"/><line x1="389" y1="153" x2="389" y2="167" stroke="#0f172a" stroke-width="4"/><text x="385" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">pile</text><line x1="389" y1="160" x2="490" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="490" y1="50" x2="490" y2="92" stroke="#0f172a" stroke-width="1.8"/><circle cx="490" cy="105" r="13" fill="#ffffff" stroke="#0f6e56" stroke-width="2.4"/><line x1="481" y1="96" x2="499" y2="114" stroke="#0f6e56" stroke-width="1.8"/><line x1="481" y1="114" x2="499" y2="96" stroke="#0f6e56" stroke-width="1.8"/><text x="470" y="110" text-anchor="end" font-size="13" font-weight="700" fill="#0f6e56">L</text><line x1="490" y1="118" x2="490" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="280" y1="50" x2="340" y2="50" stroke="#0f172a" stroke-width="1.8"/><circle cx="340" cy="50" r="3" fill="#0f172a"/><line x1="440" y1="50" x2="490" y2="50" stroke="#0f172a" stroke-width="1.8"/><circle cx="440" cy="50" r="3" fill="#0f172a"/><line x1="340" y1="28" x2="340" y2="86" stroke="#0f172a" stroke-width="1.8"/><line x1="440" y1="28" x2="440" y2="86" stroke="#0f172a" stroke-width="1.8"/><line x1="340" y1="28" x2="370" y2="28" stroke="#0f172a" stroke-width="1.8"/><circle cx="370" cy="28" r="3" fill="#0f172a"/><circle cx="410" cy="28" r="3" fill="#0f172a"/><line x1="370" y1="28" x2="404" y2="12" stroke="#b45309" stroke-width="2.4"/><text x="390" y="8" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">I</text><line x1="410" y1="28" x2="440" y2="28" stroke="#0f172a" stroke-width="1.8"/><line x1="340" y1="86" x2="370" y2="86" stroke="#0f172a" stroke-width="1.8"/><circle cx="370" cy="86" r="3" fill="#0f172a"/><circle cx="410" cy="86" r="3" fill="#0f172a"/><line x1="370" y1="86" x2="404" y2="70" stroke="#b45309" stroke-width="2.4"/><text x="390" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">J</text><line x1="410" y1="86" x2="440" y2="86" stroke="#0f172a" stroke-width="1.8"/><text x="385" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Montage 2</text></svg>
+<svg viewBox="0 -8 520 208"><title>Deux montages : en série à gauche, en dérivation à droite</title><line x1="20" y1="50" x2="20" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="20" y1="160" x2="121" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="121" y1="147" x2="121" y2="173" stroke="#0f172a" stroke-width="1.8"/><line x1="129" y1="153" x2="129" y2="167" stroke="#0f172a" stroke-width="4"/><text x="125" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">pile</text><line x1="129" y1="160" x2="230" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="230" y1="50" x2="230" y2="92" stroke="#0f172a" stroke-width="1.8"/><circle cx="230" cy="105" r="13" fill="#ffffff" stroke="#0f6e56" stroke-width="2.4"/><line x1="221" y1="96" x2="239" y2="114" stroke="#0f6e56" stroke-width="1.8"/><line x1="221" y1="114" x2="239" y2="96" stroke="#0f6e56" stroke-width="1.8"/><text x="210" y="110" text-anchor="end" font-size="13" font-weight="700" fill="#0f6e56">L</text><line x1="230" y1="118" x2="230" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="20" y1="50" x2="60" y2="50" stroke="#0f172a" stroke-width="1.8"/><circle cx="60" cy="50" r="3" fill="#0f172a"/><circle cx="100" cy="50" r="3" fill="#0f172a"/><line x1="60" y1="50" x2="94" y2="34" stroke="#b45309" stroke-width="2.4"/><text x="80" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">I</text><line x1="100" y1="50" x2="150" y2="50" stroke="#0f172a" stroke-width="1.8"/><circle cx="150" cy="50" r="3" fill="#0f172a"/><circle cx="190" cy="50" r="3" fill="#0f172a"/><line x1="150" y1="50" x2="184" y2="34" stroke="#b45309" stroke-width="2.4"/><text x="170" y="30" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">J</text><line x1="190" y1="50" x2="230" y2="50" stroke="#0f172a" stroke-width="1.8"/><text x="125" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Montage 1</text><line x1="280" y1="50" x2="280" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="280" y1="160" x2="381" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="381" y1="147" x2="381" y2="173" stroke="#0f172a" stroke-width="1.8"/><line x1="389" y1="153" x2="389" y2="167" stroke="#0f172a" stroke-width="4"/><text x="385" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">pile</text><line x1="389" y1="160" x2="490" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="490" y1="50" x2="490" y2="92" stroke="#0f172a" stroke-width="1.8"/><circle cx="490" cy="105" r="13" fill="#ffffff" stroke="#0f6e56" stroke-width="2.4"/><line x1="481" y1="96" x2="499" y2="114" stroke="#0f6e56" stroke-width="1.8"/><line x1="481" y1="114" x2="499" y2="96" stroke="#0f6e56" stroke-width="1.8"/><text x="470" y="110" text-anchor="end" font-size="13" font-weight="700" fill="#0f6e56">L</text><line x1="490" y1="118" x2="490" y2="160" stroke="#0f172a" stroke-width="1.8"/><line x1="280" y1="50" x2="340" y2="50" stroke="#0f172a" stroke-width="1.8"/><circle cx="340" cy="50" r="3" fill="#0f172a"/><line x1="440" y1="50" x2="490" y2="50" stroke="#0f172a" stroke-width="1.8"/><circle cx="440" cy="50" r="3" fill="#0f172a"/><line x1="340" y1="28" x2="340" y2="86" stroke="#0f172a" stroke-width="1.8"/><line x1="440" y1="28" x2="440" y2="86" stroke="#0f172a" stroke-width="1.8"/><line x1="340" y1="28" x2="370" y2="28" stroke="#0f172a" stroke-width="1.8"/><circle cx="370" cy="28" r="3" fill="#0f172a"/><circle cx="410" cy="28" r="3" fill="#0f172a"/><line x1="370" y1="28" x2="404" y2="12" stroke="#b45309" stroke-width="2.4"/><text x="390" y="8" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">I</text><line x1="410" y1="28" x2="440" y2="28" stroke="#0f172a" stroke-width="1.8"/><line x1="340" y1="86" x2="370" y2="86" stroke="#0f172a" stroke-width="1.8"/><circle cx="370" cy="86" r="3" fill="#0f172a"/><circle cx="410" cy="86" r="3" fill="#0f172a"/><line x1="370" y1="86" x2="404" y2="70" stroke="#b45309" stroke-width="2.4"/><text x="390" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">J</text><line x1="410" y1="86" x2="440" y2="86" stroke="#0f172a" stroke-width="1.8"/><text x="385" y="192" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Montage 2</text></svg>
 :::
 
 Si p vaut 1 quand I est fermé et q vaut 1 quand J est fermé, la lampe du montage 1 suit p ∧ q et celle du montage 2 suit p ∨ q.
@@ -272,12 +276,12 @@ L'implication n'est fausse que dans la deuxième ligne : p vraie et q fausse. El
 1. p : « tu as la moyenne », q : « tu reçois un clavier ». La promesse est trahie seulement si p est vraie et q fausse.
 2. Sans moyenne, avec ou sans cadeau, elle n'est pas trahie : p fausse rend p ⇒ q vraie.
 3. La négation de p ⇒ q est non ((non p) ∨ q), soit p ∧ (non q) par Morgan.
-4. Contraposée : « si tu n'as pas de clavier, tu n'as pas eu la moyenne ».
+4. Contraposée : « si tu ne reçois pas de clavier, tu n'as pas la moyenne ».
 
 :::
 
 ::: piege Prendre la réciproque pour la contraposée
-**Erreur : de « si x = 3 alors x² = 9 » conclure « si x² = 9 alors x = 3 ».** Cela tente car la phrase paraît symétrique. La réciproque est fausse (x = −3). La contraposée, « si x² ≠ 9 alors x ≠ 3 », est vraie.
+**Erreur : de « si x = 3 alors x² = 9 » conclure « si x² = 9 alors x = 3 ».** Cela tente car la phrase paraît symétrique. La réciproque est fausse (x = −3). La contraposée, « si x² ≠ 9 alors x ≠ 3 », est vraie. Autre erreur : dire p ⇒ q fausse quand p est fausse ; elle est alors vraie.
 :::
 
 ::: methode Démontrer une implication
@@ -363,26 +367,26 @@ Pour une partie A de E, la **fonction caractéristique** 1_A associe à x le nom
 | 0 | 1 | 0 | 1 | 1 |
 | 0 | 0 | 0 | 0 | 1 |
 
-La colonne du produit est celle de ∧, la colonne suivante celle de ∨, la dernière celle de la négation de 1_A.
+Avec p : « x ∈ A » et q : « x ∈ B », la colonne du produit est celle de p ∧ q, la suivante celle de p ∨ q, la dernière celle de non p.
 
 ::: exemple Retrouver une loi de Morgan
-1. 1_{A∩B} = 1_A × 1_B et 1_{A∪B} = 1_A + 1_B − 1_A × 1_B.
+1. 1_(A∩B) = 1_A × 1_B et 1_(A∪B) = 1_A + 1_B − 1_A × 1_B.
 2. Le complémentaire vérifie 1_A̅ = 1 − 1_A.
 3. Pour A̅ ∩ B̅ : (1 − 1_A)(1 − 1_B) = 1 − 1_A − 1_B + 1_A × 1_B.
-4. C'est 1 − 1_{A∪B} : A̅ ∩ B̅ est le complémentaire de (A ∪ B).
+4. C'est 1 − 1_(A∪B) : A̅ ∩ B̅ est le complémentaire de (A ∪ B).
 
 :::
 
 ::: piege Additionner sans retirer le double
-**Erreur : 1_{A∪B} = 1_A + 1_B.** Cela tente car « réunion » évoque « somme ». Pour un x dans les deux, on trouverait 2, impossible pour une fonction qui ne vaut que 0 ou 1.
+**Erreur : 1_(A∪B) = 1_A + 1_B.** Cela tente car « réunion » évoque « somme ». Pour un x dans les deux, on trouverait 2, impossible pour une fonction qui ne vaut que 0 ou 1.
 :::
 
 ::: propriete
-A ⊂ B équivaut à 1_A ≤ 1_B, et A = B équivaut à 1_A = 1_B. Cas limites : 1_E vaut toujours 1 et 1_Ø vaut toujours 0.
+A ⊂ B équivaut à 1_A ≤ 1_B, et A = B équivaut à 1_A = 1_B. Cas limites : 1_E vaut toujours 1 et 1_Ø vaut toujours 0. Pour compter les éléments de A ∪ B, on ajoute de même ceux de A et ceux de B, puis on retire ceux de A ∩ B, comptés deux fois.
 :::
 
 ::: verifie
-Si 1_A(x) = 1 et 1_B(x) = 0, que valent 1_{A∩B}(x) et 1_{A∪B}(x) ?
+Si 1_A(x) = 1 et 1_B(x) = 0, que valent 1_(A∩B)(x) et 1_(A∪B)(x) ?
 
 ---
 

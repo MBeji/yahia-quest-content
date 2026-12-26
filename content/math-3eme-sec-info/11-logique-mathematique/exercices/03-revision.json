@@ -20,7 +20,8 @@
       "options": [
         {
           "id": "a",
-          "text": "x ≠ 5 ⇒ x² ≠ 25"
+          "text": "x ≠ 5 ⇒ x² ≠ 25",
+          "misconceptionTag": "math.log.implication-et-reciproque-confondues"
         },
         {
           "id": "b",
@@ -36,7 +37,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Avec p : x² ≠ 25 et q : x ≠ 5, la contraposée est non q ⇒ non p, soit x = 5 ⇒ x² = 25. La formule x ≠ 5 ⇒ x² ≠ 25 est la réciproque (fausse : x = −5) ; les autres ne nient pas correctement les deux parties.",
+      "explanation": "Avec p : x² ≠ 25 et q : x ≠ 5, la contraposée est non q ⇒ non p, soit x = 5 ⇒ x² = 25. La formule x ≠ 5 ⇒ x² ≠ 25 est la réciproque (fausse : x = −5). « x² = 25 ⇒ x = 5 » nie les deux parties sans les échanger. « x = 5 ⇒ x² ≠ 25 » les échange, mais oublie de nier x² ≠ 25.",
       "difficulty": 2
     },
     {
@@ -44,7 +45,8 @@
       "options": [
         {
           "id": "a",
-          "text": "Il n'est pas rapide ou pas précis"
+          "text": "Il n'est pas rapide ou pas précis",
+          "misconceptionTag": "math.log.negation-et-ou-non-echanges"
         },
         {
           "id": "b",
@@ -52,7 +54,7 @@
         },
         {
           "id": "c",
-          "text": "Il est lent ou imprécis"
+          "text": "Il est à la fois rapide et précis"
         },
         {
           "id": "d",
@@ -60,7 +62,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Par les lois de Morgan, non (p ∨ q) a la même valeur que (non p) ∧ (non q) : ni rapide ni précis. « Pas rapide ou pas précis » est la négation du « et » : un robot rapide mais imprécis la vérifie tout en vérifiant la phrase initiale.",
+      "explanation": "Par les lois de Morgan, non (p ∨ q) a la même valeur que (non p) ∧ (non q) : ni rapide ni précis. « Pas rapide ou pas précis » est la négation du « et » : un robot rapide mais imprécis la vérifie tout en vérifiant la phrase initiale. « À la fois rapide et précis » remplace le « ou » par « et » sans rien nier.",
       "difficulty": 2
     },
     {
@@ -128,7 +130,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Un multiple de 6 s'écrit 6k = 3 × (2k) : l'implication p(n) ⇒ q(n) est vraie, donc A ⊂ B. La réciproque est fausse (n = 3 est dans B et pas dans A), d'où ni B ⊂ A ni A = B ; et 6 est dans les deux ensembles.",
+      "explanation": "Un multiple de 6 s'écrit 6k = 3 × (2k) : l'implication « n multiple de 6 ⇒ n multiple de 3 » est vraie, donc A ⊂ B. La réciproque est fausse (n = 3 est dans B et pas dans A), d'où ni B ⊂ A ni A = B ; et 6 est dans les deux ensembles.",
       "difficulty": 2
     },
     {
@@ -137,15 +139,17 @@
         {
           "id": "a",
           "text": "x ≤ −2 ou x > 3",
-          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+          "misconceptionTag": "math.log.negation-inegalite"
         },
         {
           "id": "b",
-          "text": "x < −2 et x ≥ 3"
+          "text": "x < −2 et x ≥ 3",
+          "misconceptionTag": "math.log.negation-et-ou-non-echanges"
         },
         {
           "id": "c",
-          "text": "x < −2 ou x > 3"
+          "text": "x < −2 ou x > 3",
+          "misconceptionTag": "math.log.negation-inegalite"
         },
         {
           "id": "d",
