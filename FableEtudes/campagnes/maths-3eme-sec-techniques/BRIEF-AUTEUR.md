@@ -56,3 +56,12 @@ Réponse finale courte : notions, nombre de questions, taux de clé la plus long
 - **Exemple qui masque un coefficient** (w = −1, a = 1) : prends une valeur qui montre le rôle du coefficient.
 - **Explication** : aucun rang (« les deux dernières ») ; une même lettre ne désigne pas deux objets dans une section.
 - `01-pratique` : difficulté 1, 50 / 10, comme les chapitres 01 à 04.
+
+## Constats des audits 07 et 08
+
+- **Rejouer le cours est le défaut le plus fréquent** : aucune question ne reprend un exemple, un `::: verifie` ou une phrase du cours avec d'autres nombres. Avant de rendre, mets chaque question face aux exemples et `::: verifie` de sa section, une par une : la démarche ou la donnée de départ doit changer.
+- Compare aussi aux **missions d'examen** du Bac (`content/math-bac-techniques/`), pas seulement aux quiz et exercices.
+- **Une étiquette par erreur réelle** : pour chaque distracteur, écris le calcul fautif qui le donne ; l'étiquette nomme cette erreur-là. Pas d'étiquette passe-partout.
+- Chaque piège de `coursePitfalls` est exécuté par au moins un distracteur étiqueté.
+- Une clé ne doit pas se trouver en testant un cas simple (n = 0) ni en écartant des options que l'énoncé interdit.
+- Une règle s'énonce avec sa condition, dans le cours et dans le résumé.

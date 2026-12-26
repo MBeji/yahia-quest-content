@@ -1,0 +1,184 @@
+{
+  "title": "⭐ Pratique : valeurs, coordonnées, équations",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "x est un réel tel que sin x = 0,3. Calcule cos 2x.",
+      "answerKey": {
+        "value": 0.82
+      },
+      "explanation": "cos²x = 1 − sin²x = 0,91. Donc cos 2x = cos²x − sin²x = 0,91 − 0,09 = 0,82.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quels sont tous les réels x tels que tan x = tan(π/5) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = π/5 + 2kπ, k ∈ ℤ",
+          "misconceptionTag": "math.trig.periode-des-solutions-fausse"
+        },
+        {
+          "id": "b",
+          "text": "x = −π/5 + kπ, k ∈ ℤ"
+        },
+        {
+          "id": "c",
+          "text": "x = π/5 + 2kπ ou x = 4π/5 + 2kπ, k ∈ ℤ",
+          "misconceptionTag": "math.trig.periode-des-solutions-fausse"
+        },
+        {
+          "id": "d",
+          "text": "x = π/5 + kπ, k ∈ ℤ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "tan x = tan(π/5) si et seulement si x = π/5 + kπ, avec k ∈ ℤ, car la tangente a pour période π.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé direct (O, i⃗, j⃗), le point M a pour coordonnées cartésiennes (−2√3, 2). Quelles sont ses coordonnées polaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4, π/6)",
+          "misconceptionTag": "math.trig.argument-polaire-sur-un-seul-rapport"
+        },
+        {
+          "id": "b",
+          "text": "(4, 5π/6)"
+        },
+        {
+          "id": "c",
+          "text": "(4, −π/6)",
+          "misconceptionTag": "math.trig.argument-polaire-sur-un-seul-rapport"
+        },
+        {
+          "id": "d",
+          "text": "(4, −5π/6)",
+          "misconceptionTag": "math.trig.argument-polaire-sur-un-seul-rapport"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "r = √(12 + 4) = 4. Puis cos θ = −√3/2 < 0 et sin θ = 1/2 > 0 : M est dans le deuxième quadrant, donc θ = 5π/6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une base orthonormée directe, on donne u⃗(3, −1) et v⃗(2, 4). Que vaut dét(u⃗, v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "2",
+          "misconceptionTag": "math.geo.determinant-confondu-avec-produit-scalaire"
+        },
+        {
+          "id": "c",
+          "text": "−14",
+          "misconceptionTag": "math.trig.angle-oriente-ordre-ignore"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "dét(u⃗, v⃗) = xy′ − yx′ = 3 × 4 − (−1) × 2 = 14.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une base orthonormée directe, on donne u⃗(2, 0) et v⃗(−3, 3√3). Quel est le couple (cos(u⃗, v⃗), sin(u⃗, v⃗)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(√3/2, −1/2)",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        },
+        {
+          "id": "b",
+          "text": "(−1/2, −√3/2)",
+          "misconceptionTag": "math.trig.angle-oriente-ordre-ignore"
+        },
+        {
+          "id": "c",
+          "text": "(−1/2, √3/2)"
+        },
+        {
+          "id": "d",
+          "text": "(−6, 6√3)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "‖u⃗‖ = 2 et ‖v⃗‖ = 6. u⃗.v⃗ = −6, donc le cosinus vaut −6/12 = −1/2. dét(u⃗, v⃗) = 6√3, donc le sinus vaut √3/2.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque équation à l'ensemble de ses solutions dans ℝ (k ∈ ℤ).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "cos x = 1"
+        },
+        {
+          "id": "l2",
+          "text": "cos x = −1"
+        },
+        {
+          "id": "l3",
+          "text": "sin x = 1"
+        },
+        {
+          "id": "l4",
+          "text": "sin x = −1"
+        },
+        {
+          "id": "r3",
+          "text": "x = π/2 + 2kπ"
+        },
+        {
+          "id": "r1",
+          "text": "x = 2kπ"
+        },
+        {
+          "id": "r4",
+          "text": "x = −π/2 + 2kπ"
+        },
+        {
+          "id": "r2",
+          "text": "x = π + 2kπ"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Sur le cercle trigonométrique, chacune de ces valeurs extrêmes est atteinte en un seul point : (1, 0), (−1, 0), (0, 1) ou (0, −1).",
+      "difficulty": 1
+    }
+  ]
+}

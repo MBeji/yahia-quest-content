@@ -1,0 +1,147 @@
+{
+  "title": "⭐ Pratique : Images par une rotation",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct (O ; i⃗, j⃗), une rotation de centre O envoie A(2 ; 5) sur A′(5 ; −2). Quelle est la mesure principale de son angle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/2",
+          "misconceptionTag": "math.geo.rotation-sens-inverse"
+        },
+        {
+          "id": "b",
+          "text": "−π/4"
+        },
+        {
+          "id": "c",
+          "text": "−π/2"
+        },
+        {
+          "id": "d",
+          "text": "π"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour θ = −π/2, X′ = Y et Y′ = −X : A(2 ; 5) donne bien (5 ; −2). Le quart de tour direct donnerait (−5 ; 2).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé direct, on considère Ω(2 ; 1) et M(5 ; 3). Calculer l'ordonnée de l'image de M par la rotation de centre Ω et d'angle −π/2.",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "ΩM⃗(3 ; 2). Pour −π/2, ΩM⃗′ = (2 ; −3). Donc M′(4 ; −2) : l'ordonnée vaut −2.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans le plan orienté, ABCD est un carré de centre O avec (AB⃗, AD⃗) ≡ π/2 [2π]. Associe à chaque point son image.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "R(O ; π/2)(B)"
+        },
+        {
+          "id": "l2",
+          "text": "R(A ; π/2)(B)"
+        },
+        {
+          "id": "l3",
+          "text": "R(B ; π/2)(C)"
+        },
+        {
+          "id": "l4",
+          "text": "R(O ; −π/2)(C)"
+        },
+        {
+          "id": "r1",
+          "text": "A"
+        },
+        {
+          "id": "r2",
+          "text": "B"
+        },
+        {
+          "id": "r3",
+          "text": "C"
+        },
+        {
+          "id": "r4",
+          "text": "D"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Le quart de tour direct de centre O envoie B sur C. De centre A, il envoie B sur D ; de centre B, C sur A. Le quart de tour indirect de centre O envoie C sur B.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, R est la rotation de centre O et d'angle π/3, et A ≠ O. On pose A₀ = A et Aₙ₊₁ = R(Aₙ). Donner l'entier n, compris entre 0 et 5, tel que A₂₀₂₆ = Aₙ.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Six rotations de π/3 font un tour : les points se répètent tous les 6 indices. Or 2026 = 6 × 337 + 4, donc n = 4.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une rotation envoie A sur A′(−2 ; 3) et B sur B′(6 ; −1). Le point G est le barycentre de (A, 1) et (B, 3). Calculer l'abscisse de l'image de G.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "L'image de G est le barycentre de (A′, 1) et (B′, 3) : son abscisse est (−2 + 3 × 6) / 4 = 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan orienté, D est une droite ne passant pas par O, H le projeté orthogonal de O sur D, et H′ l'image de H par une rotation R de centre O. Quelle droite est R(D) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La parallèle à la droite D passant par H′",
+          "misconceptionTag": "math.geo.rotation-vecteur-suppose-inchange"
+        },
+        {
+          "id": "b",
+          "text": "La perpendiculaire à la droite D en H′"
+        },
+        {
+          "id": "c",
+          "text": "La droite (HH′) joignant H à son image"
+        },
+        {
+          "id": "d",
+          "text": "La perpendiculaire à (OH′) passant par H′"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'orthogonalité est conservée : (OH) ⊥ D devient (OH′) ⊥ R(D). Et R(D) passe par H′.",
+      "difficulty": 2
+    }
+  ]
+}

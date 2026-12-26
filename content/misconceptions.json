@@ -106,6 +106,124 @@
       "ar": "تحسب النهاية من جهة واحدة: للدالة نهاية عند x₀ إذا تساوت النهايتان على اليمين وعلى اليسار"
     }
   },
+  "math.suite.recurrence-et-explicite-confondues": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu remplaces le terme précédent par le rang n : dans une récurrence, c'est le terme Uₙ qu'on réinjecte",
+      "en": "You plug in the rank n instead of the previous term",
+      "ar": "تعوّض الحدّ السابق بالرتبة n"
+    }
+  },
+  "math.suite.rang-ou-nombre-de-termes-decale": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te décales d'un rang : vérifie le premier indice, l'écart des rangs et le nombre de termes (les deux bouts comptent)",
+      "en": "You are off by one in ranks or in the number of terms",
+      "ar": "تخطئ برتبة واحدة أو في عدد الحدود"
+    }
+  },
+  "math.suite.initialisation-oubliee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus à partir de l'hérédité seule : sans initialisation vraie, la récurrence ne prouve rien",
+      "en": "You conclude from the inductive step alone, without a true base case",
+      "ar": "تستنتج من الوراثة وحدها دون التحقّق من الحالة الأولى"
+    }
+  },
+  "math.suite.somme-infinie-sans-condition-sur-raison": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu appliques premier/(1 − q) sans vérifier que −1 < q < 1",
+      "en": "You use first/(1 − q) without checking −1 < q < 1",
+      "ar": "تطبّق قانون المجموع اللانهائي دون التحقّق من شرط الأساس"
+    }
+  },
+  "math.suite.limite-auxiliaire-prise-pour-celle-de-u": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu t'arrêtes à la suite auxiliaire : reviens à Uₙ avant de conclure",
+      "en": "You stop at the auxiliary sequence instead of going back to Uₙ",
+      "ar": "تتوقّف عند المتتالية المساعدة ولا ترجع إلى Uₙ"
+    }
+  },
+  "math.suite.terme-suivant-et-terme-plus-un-confondus": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds Uₙ₊₁ (ou la propriété au rang n + 1) avec Uₙ + 1 : remplace n par n + 1 partout",
+      "en": "You confuse the next term Uₙ₊₁ with Uₙ + 1",
+      "ar": "تخلط بين الحدّ الموالي و Uₙ + 1"
+    }
+  },
+  "math.suite.cas-de-la-raison-mal-choisi": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes de cas pour la raison : situe-la par rapport à −1, 0 et 1",
+      "en": "You pick the wrong case for the ratio: locate it relative to −1, 0 and 1",
+      "ar": "تختار حالة خاطئة للأساس: قارنه بـ −1 و 0 و 1"
+    }
+  },
+  "math.suite.arithmetique-geometrique-confondues": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds ajouter la même quantité (arithmétique) et multiplier par le même nombre (géométrique)",
+      "en": "You confuse arithmetic and geometric sequences",
+      "ar": "تخلط بين المتتالية الحسابية والهندسية"
+    }
+  },
+  "math.prob.applications-base-exposant-inverses": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu échanges la base et l'exposant : dans nᵖ, p compte les objets qui reçoivent un choix, n les choix possibles",
+      "en": "You swap base and exponent: in nᵖ, p counts the objects that get a choice, n the possible choices",
+      "ar": "تبادل بين الأساس والأسّ: في nᵖ يمثّل p عدد الأشياء التي تختار وn عدد الاختيارات"
+    },
+    "competency": "math.prob.denombrement-issues"
+  },
+  "math.prob.intersection-non-retranchee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu additionnes p(A) et p(B) sans retrancher p(A ∩ B) : les cas communs sont comptés deux fois",
+      "en": "You add p(A) and p(B) without subtracting p(A ∩ B): common outcomes are counted twice",
+      "ar": "تجمع p(A) و p(B) دون طرح p(A ∩ B): الحالات المشتركة تُحسب مرّتين"
+    },
+    "competency": "math.prob.frequence-et-chance"
+  },
+  "math.prob.contraire-au-moins-mal-forme": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes de contraire avec « au moins » : le contraire de « au moins un » est « aucun »",
+      "en": "You get the complement of \"at least\" wrong: the opposite of \"at least one\" is \"none\"",
+      "ar": "تخطئ في الحدث المضادّ لـ«على الأقلّ»: مضادّ «واحد على الأقلّ» هو «لا شيء»"
+    },
+    "competency": "math.prob.frequence-et-chance"
+  },
+  "math.prob.un-seul-ordre-compte": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ne comptes qu'un seul ordre : quand l'ordre compte, il faut ajouter les ordres inversés ou toutes les places possibles",
+      "en": "You count only one order: when order matters, add the reversed orders or every possible position",
+      "ar": "تحسب ترتيبًا واحدًا فقط: عندما يكون الترتيب مهمًّا يجب إضافة بقيّة الترتيبات"
+    },
+    "competency": "math.prob.denombrement-issues"
+  },
+  "math.prob.difference-sans-intersection": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu calcules p(A − B) comme p(A) − p(B) : on ne retire de A que la partie commune, p(A ∩ B)",
+      "en": "You compute p(A − B) as p(A) − p(B): only the common part, p(A ∩ B), is removed from A",
+      "ar": "تحسب p(A − B) على أنّه p(A) − p(B): لا يُطرح من A إلّا الجزء المشترك p(A ∩ B)"
+    },
+    "competency": "math.prob.frequence-et-chance"
+  },
+  "math.prob.cas-comptes-plusieurs-fois": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu fixes un élément favorable puis tu choisis les autres sans restriction : des cas sont comptés plusieurs fois",
+      "en": "You fix one favourable item and then pick the others freely: some outcomes are counted several times",
+      "ar": "تثبّت عنصرًا ملائمًا ثمّ تختار البقيّة دون قيد: تُحسب بعض الحالات أكثر من مرّة"
+    },
+    "competency": "math.prob.denombrement-issues"
+  },
   "math.deriv.facteur-interne-oublie": {
     "subject": "math",
     "labels": {
@@ -25918,6 +26036,126 @@
       "fr": "Tu calcules mal les réductions : la remise s'applique au brut, puis l'escompte au net commercial",
       "en": "You compute reductions wrongly: the trade discount applies to the gross amount, then the cash discount to the net",
       "ar": "تخطئ في احتساب التخفيضات: الحطيطة على المبلغ الخام ثم الخصم على الصافي التجاري"
+    }
+  },
+  "math.trig.angle-associe-mal-applique": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes d'angle associé : place M et son symétrique sur le cercle, puis lis le signe et vérifie si l'abscisse et l'ordonnée s'échangent",
+      "en": "You misapply an associated angle: place the point and its image on the circle, then read the sign and check whether x and y swap",
+      "ar": "تخطئ في الزاوية المرتبطة: عيّن النقطة ونظيرتها على الدائرة ثم اقرأ الإشارة وتحقّق هل يتبادل الفاصلة والترتيب"
+    }
+  },
+  "math.trig.formule-addition-mal-appliquee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu appliques mal une formule de transformation : cos(a − b) = cos a cos b + sin a sin b, et le cosinus d'une somme n'est pas la somme des cosinus",
+      "en": "You misapply an addition formula: cos(a − b) = cos a cos b + sin a sin b, and the cosine of a sum is not the sum of cosines",
+      "ar": "تطبّق دستور التحويل بشكل خاطئ: cos(a − b) = cos a cos b + sin a sin b وجيب تمام المجموع ليس مجموع جيوب التمام"
+    }
+  },
+  "math.trig.periode-des-solutions-fausse": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes de période dans les solutions : tan a = tan b donne a = b + kπ, alors que sinus et cosinus donnent 2kπ",
+      "en": "You use the wrong period in the solutions: tan a = tan b gives a = b + kπ, while sine and cosine give 2kπ",
+      "ar": "تخطئ في دورة الحلول: tan a = tan b تعطي a = b + kπ بينما الجيب وجيب التمام يعطيان 2kπ"
+    }
+  },
+  "math.trig.argument-polaire-sur-un-seul-rapport": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu choisis θ avec un seul rapport : en coordonnées polaires, les signes de cos θ et de sin θ doivent convenir tous les deux",
+      "en": "You pick the polar angle from a single ratio: the signs of both cos θ and sin θ must match",
+      "ar": "تختار θ اعتمادا على نسبة واحدة: في الإحداثيات القطبية يجب أن تتوافق إشارتا cos θ و sin θ معا"
+    }
+  },
+  "math.trig.decalage-equation-mauvais-sens": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu décales dans le mauvais sens : si x₀ est solution de sin x = α, c'est x₀ − a qui est solution de sin(x + a) = α",
+      "en": "You shift the wrong way: if x0 solves sin x = α, then x0 − a solves sin(x + a) = α",
+      "ar": "تزيح في الاتجاه الخاطئ: إذا كان x₀ حلا للمعادلة sin x = α فإن x₀ − a هو حل للمعادلة sin(x + a) = α"
+    }
+  },
+  "math.geo.rotation-sens-inverse": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu tournes dans le mauvais sens : un angle positif tourne dans le sens direct, contraire aux aiguilles d'une montre",
+      "en": "You rotate the wrong way: a positive angle turns in the direct sense, anticlockwise",
+      "ar": "تدير في الاتجاه الخاطئ : الزاوية الموجبة تدور في الاتجاه المباشر، عكس عقارب الساعة"
+    }
+  },
+  "math.geo.rotation-centre-mediatrice-seule": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu choisis le centre sans vérifier l'angle : sur la médiatrice de [AA′], il faut aussi (OA⃗, OA⃗′) ≡ θ",
+      "en": "You pick the centre without checking the angle: on the bisector of [AA′], you also need (OA, OA′) ≡ θ",
+      "ar": "تختار المركز دون التحقق من الزاوية : على الموسط العمودي لـ [AA′] يجب أيضا (OA⃗, OA⃗′) ≡ θ"
+    }
+  },
+  "math.geo.rotation-vecteur-suppose-inchange": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu traites la rotation comme une translation : un vecteur et son image font l'angle θ, ils ne restent pas égaux",
+      "en": "You treat a rotation like a translation: a vector and its image make the angle θ, they do not stay equal",
+      "ar": "تعامل الدوران كأنه انسحاب : الشعاع وصورته يكوّنان الزاوية θ ولا يبقيان متساويين"
+    }
+  },
+  "math.geo.composee-rotations-angles-mal-combines": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu combines mal les angles d'une composée : pour deux rotations de même centre, les angles s'ajoutent",
+      "en": "You combine the angles of a composition wrongly: for rotations with the same centre, angles add",
+      "ar": "تخطئ في تركيب الزوايا : لدورانين لهما نفس المركز تُجمع الزاويتان"
+    }
+  },
+  "math.geo.invariance-globale-point-par-point": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds globalement invariant et fixe point par point : les points peuvent changer de place, la figure doit seulement se retrouver",
+      "en": "You confuse globally invariant with fixed point by point: points may move, only the figure as a whole must stay",
+      "ar": "تخلط بين الشكل الصامد إجمالا والصامد نقطة بنقطة : يمكن للنقاط أن تتحرك ويكفي أن يعود الشكل نفسه"
+    }
+  },
+  "math.cplx.conjugue-confondu": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds z et son conjugué : z̄ = a − ib change le signe de la partie imaginaire",
+      "en": "You confuse z with its conjugate: z̄ = a − ib flips the sign of the imaginary part",
+      "ar": "تخلط بين z ومرافقه : z̄ = a − ib يغيّر إشارة الجزء التخيلي"
+    }
+  },
+  "math.cplx.carre-negatif-sans-i": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies i : pour α < 0, les solutions de z² = α sont i√|α| et −i√|α|",
+      "en": "You forget i: for α < 0, the solutions of z² = α are i√|α| and −i√|α|",
+      "ar": "تنسى i : إذا كان α < 0 فحلّا المعادلة z² = α هما i√|α| و −i√|α|"
+    }
+  },
+  "math.cplx.centre-cercle-signe": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu lis le centre avec le mauvais signe : |z − a| = r a pour centre le point d'affixe a",
+      "en": "You read the centre with the wrong sign: |z − a| = r is centred at the point with affix a",
+      "ar": "تقرأ المركز بإشارة خاطئة : مركز |z − a| = r هو النقطة ذات اللاحقة a"
+    }
+  },
+  "math.cplx.rayon-coefficient-non-factorise": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies de diviser le rayon : factorise le coefficient de z, |cz − d| = |c| |z − d/c|",
+      "en": "You forget to divide the radius: factor out the coefficient of z, |cz − d| = |c| |z − d/c|",
+      "ar": "تنسى قسمة الشعاع : أخرج معامل z عاملا مشتركا، |cz − d| = |c| |z − d/c|"
+    }
+  },
+  "math.cplx.module-negatif": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu laisses tomber le signe moins : un module est positif, et le signe moins ajoute π à l'argument",
+      "en": "You drop the minus sign: a modulus is positive, and the minus adds π to the argument",
+      "ar": "تُسقط إشارة الطرح : الطويلة موجبة وإشارة الطرح تضيف π إلى العمدة"
     }
   },
   "math.esp.plans-perpendiculaires-toute-droite": {
