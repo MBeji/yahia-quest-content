@@ -151,20 +151,20 @@
     },
     {
       "type": "numeric",
-      "prompt": "À l'aide de l'algorithme d'Euclide, calcule 2 024 ∧ 748.",
+      "prompt": "Combien les entiers 2 024 et 748 ont-ils de diviseurs communs dans ℕ ?",
       "answerKey": {
-        "value": 44
+        "value": 6
       },
-      "explanation": "2 024 = 748 × 2 + 528 ; 748 = 528 × 1 + 220 ; 528 = 220 × 2 + 88 ; 220 = 88 × 2 + 44 ; 88 = 44 × 2 + 0. Le dernier reste non nul est 44.",
-      "difficulty": 1
+      "explanation": "Les diviseurs communs sont les diviseurs du PGCD. Par l'algorithme d'Euclide : 2 024 = 748 × 2 + 528 ; 748 = 528 + 220 ; 528 = 220 × 2 + 88 ; 220 = 88 × 2 + 44 ; 88 = 44 × 2. Les diviseurs de 44 sont 1, 2, 4, 11, 22 et 44 : il y en a 6.",
+      "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Écris l'entier 109 (écriture décimale) dans le système de numération à base 4. Donne la suite des chiffres obtenue.",
+      "prompt": "Combien de chiffres comporte l'écriture de l'entier 1 000 dans le système de numération à base 4 ?",
       "answerKey": {
-        "value": 1231
+        "value": 5
       },
-      "explanation": "109 = 4 × 27 + 1 ; 27 = 4 × 6 + 3 ; 6 = 4 × 1 + 2 ; le dernier quotient est 1. On lit de ce quotient vers le premier reste : 1231.",
+      "explanation": "Avec k chiffres, le premier étant non nul, on écrit en base 4 les entiers de 4ᵏ⁻¹ à 4ᵏ − 1. Or 4⁴ = 256 ≤ 1 000 < 4⁵ = 1 024 : il faut 5 chiffres.",
       "difficulty": 2
     }
   ]

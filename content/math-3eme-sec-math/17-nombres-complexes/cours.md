@@ -77,7 +77,7 @@ Le produit zz̄ = a² + b² est réel. Si z ≠ 0, on multiplie donc 1/z, en hau
 Pour z = a + ib non nul : 1/z = (a − ib)/(a² + b²). Donc ℜe(1/z) = a/(a² + b²) et ℑm(1/z) = −b/(a² + b²).
 :::
 
-On note z⁻ⁿ = 1/zⁿ. Par exemple, i⁻³ = 1/i³ = 1/(−i) = i.
+Pour z non nul et n entier naturel, on note z⁻ⁿ = 1/zⁿ. Par exemple, i⁻³ = 1/i³ = 1/(−i) = i.
 
 ::: exemple Un quotient
 1. (4 + i)/(2 − 3i) : on multiplie en haut et en bas par 2 + 3i.

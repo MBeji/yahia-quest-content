@@ -265,6 +265,7 @@ Quand se rallumeront-ils ensemble ?
 **Propriétés** — Soit a et b dans ℕ*.
 - Si b divise a, alors a ∨ b = a.
 - Pour tout k de ℕ*, (ka) ∨ (kb) = k(a ∨ b).
+- Les multiples communs de a et b sont les multiples de a ∨ b.
 - **(a ∧ b) × (a ∨ b) = ab.**
 :::
 

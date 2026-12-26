@@ -8,27 +8,27 @@
   "questions": [
     {
       "type": "ordering",
-      "prompt": "On note Pₙ la propriété « 6 divise 7ⁿ − 1 », pour n dans ℕ. Range les étapes de la démonstration par récurrence.",
+      "prompt": "Soit a et b dans ℕ et c dans ℕ*, tels que c divise a et ne divise pas b. Range les étapes qui démontrent que c ne divise pas a + b.",
       "options": [
         {
           "id": "a",
-          "text": "On retranche 1 et on factorise : 7ⁿ⁺¹ − 1 = 6(7k + 1), donc Pₙ₊₁ est vraie"
+          "text": "Or, par hypothèse, c ne divise pas b : on a une contradiction"
         },
         {
           "id": "b",
-          "text": "P₀ est vraie, car 7⁰ − 1 = 0 et 0 est divisible par 6"
+          "text": "On raisonne par l'absurde : on suppose que c divise a + b"
         },
         {
           "id": "c",
-          "text": "On conclut : pour tout entier naturel n, 6 divise 7ⁿ − 1"
+          "text": "La supposition est fausse : c ne divise pas a + b"
         },
         {
           "id": "d",
-          "text": "On multiplie les deux membres par 7 : 7ⁿ⁺¹ = 42k + 7"
+          "text": "c divise donc la différence (a + b) − a, c'est-à-dire b"
         },
         {
           "id": "e",
-          "text": "On suppose Pₙ vraie pour un entier n : il existe k dans ℕ tel que 7ⁿ = 6k + 1"
+          "text": "Par hypothèse, c divise aussi a, et l'on a a + b ≥ a"
         }
       ],
       "answerKey": {
@@ -40,8 +40,8 @@
           "c"
         ]
       },
-      "explanation": "On initialise au rang 0, on suppose Pₙ pour un entier n, on construit 7ⁿ⁺¹ à partir de cette hypothèse, on fait apparaître le facteur 6, puis on conclut par le principe de récurrence.",
-      "difficulty": 1
+      "explanation": "On suppose le contraire du résultat, on utilise que c divise a, on soustrait pour atteindre b, on constate la contradiction avec l'hypothèse, puis on conclut.",
+      "difficulty": 2
     },
     {
       "type": "numeric",
@@ -138,16 +138,16 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quel est le PPCM des entiers 391 et 493 ?",
+      "prompt": "Quel est le plus petit multiple commun aux entiers 391 et 493 qui soit supérieur à 20 000 ?",
       "options": [
         {
           "id": "a",
-          "text": "17",
+          "text": "20 009",
           "misconceptionTag": "math.arith.pgcd-ppcm-confondus"
         },
         {
           "id": "b",
-          "text": "884"
+          "text": "34 017"
         },
         {
           "id": "c",
@@ -155,11 +155,11 @@
         },
         {
           "id": "d",
-          "text": "11 339"
+          "text": "22 678"
         }
       ],
       "correctOption": "d",
-      "explanation": "Algorithme d'Euclide : 493 = 391 × 1 + 102 ; 391 = 102 × 3 + 85 ; 102 = 85 × 1 + 17 ; 85 = 17 × 5. Donc 391 ∧ 493 = 17 et 391 ∨ 493 = 391 × 493 ÷ 17 = 11 339.",
+      "explanation": "493 = 391 + 102 ; 391 = 102 × 3 + 85 ; 102 = 85 + 17 ; 85 = 17 × 5. Donc 391 ∧ 493 = 17 et 391 ∨ 493 = 391 × 493 ÷ 17 = 11 339. Les multiples communs sont les multiples de 11 339 : le premier qui dépasse 20 000 est 22 678.",
       "difficulty": 2
     },
     {
