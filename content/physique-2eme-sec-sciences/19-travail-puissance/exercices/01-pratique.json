@@ -1,0 +1,129 @@
+{
+  "title": "Pratique ⭐ : Qui travaille, et combien ?",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une force constante de 120 N fournit un travail de 900 J pendant que son point d'application parcourt 15 m en ligne droite. Quel est, en degrés, l'angle entre la force et le déplacement ? On donne cos 30° ≈ 0,87 ; cos 45° ≈ 0,71 ; cos 60° = 0,50.",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 0.5,
+        "unit": "°"
+      },
+      "explanation": "Sans biais, le travail serait 120 × 15 = 1 800 J. Or il vaut 900 J : cos α = 900 / 1 800 = 0,50, donc α = 60°.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une grue descend lentement une charge accrochée à un câble vertical. Comment sont les travaux de la tension du câble et du poids de la charge ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tension : moteur ; poids : résistant",
+          "misconceptionTag": "phys.travail.poids-signe"
+        },
+        {
+          "id": "b",
+          "text": "Tension : moteur ; poids : moteur",
+          "misconceptionTag": "phys.travail.poids-signe"
+        },
+        {
+          "id": "c",
+          "text": "Tension : résistant ; poids : résistant",
+          "misconceptionTag": "phys.travail.poids-signe"
+        },
+        {
+          "id": "d",
+          "text": "Tension : résistant ; poids : moteur"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le déplacement est vers le bas. La tension est vers le haut (α = 180°) : travail résistant. Le poids est vers le bas (α = 0°) : travail moteur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un wagon parcourt 40 m sur des rails. Trois forces s'exercent sur lui : 500 N vers l'avant, 300 N vers l'arrière et 800 N perpendiculaire aux rails. Calcule la somme de leurs travaux, en J.",
+      "answerKey": {
+        "value": 8000,
+        "tolerance": 10,
+        "unit": "J"
+      },
+      "explanation": "Vers l'avant : 500 × 40 = 20 000 J. Vers l'arrière : −300 × 40 = −12 000 J. La force perpendiculaire ne travaille pas. Somme : 8000 J.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre forces constantes agissent sur un chariot qui avance en ligne droite. L'angle est celui qu'elles font avec le déplacement. Laquelle fournit le plus grand travail ? (cos 30° ≈ 0,87 ; cos 60° = 0,50)",
+      "options": [
+        {
+          "id": "a",
+          "text": "La force de 100 N, à 60°",
+          "misconceptionTag": "phys.travail.angle-cosinus"
+        },
+        {
+          "id": "b",
+          "text": "La force de 80 N, à 30°"
+        },
+        {
+          "id": "c",
+          "text": "La force de 60 N, à 0°",
+          "misconceptionTag": "phys.travail.angle-cosinus"
+        },
+        {
+          "id": "d",
+          "text": "La force de 150 N, à 90°",
+          "misconceptionTag": "phys.ec.travail-normale-non-nul"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour un même déplacement, on compare ‖F⃗‖ × cos α : 100 × 0,50 = 50 N ; 80 × 0,87 ≈ 70 N ; 60 N ; 150 × 0 = 0. La force de 80 N à 30° l'emporte.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur développe une puissance moyenne de 1,5 kW pendant 2 min. Quel travail fournit-il, en kJ ?",
+      "answerKey": {
+        "value": 180,
+        "tolerance": 1,
+        "unit": "kJ"
+      },
+      "explanation": "W = 𝒫 × Δt, avec 𝒫 = 1 500 W et Δt = 120 s : W = 180 000 J = 180 kJ.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un même sac subit quatre déplacements. Range les travaux de son poids, du plus petit (nombre algébrique) au plus grand.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il descend de 1 m à bout de corde"
+        },
+        {
+          "id": "b",
+          "text": "Il monte de 3 m avec une poulie"
+        },
+        {
+          "id": "c",
+          "text": "Il descend de 4 m par un toboggan long de 10 m"
+        },
+        {
+          "id": "d",
+          "text": "Il parcourt 50 m sur un chariot, au sol plat"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le travail du poids ne dépend que du dénivelé : montée de 3 m (négatif), trajet horizontal (nul), descente de 1 m, puis descente de 4 m.",
+      "difficulty": 2
+    }
+  ]
+}

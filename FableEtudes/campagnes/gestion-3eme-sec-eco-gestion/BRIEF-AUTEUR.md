@@ -90,3 +90,20 @@ Chapitre 01 (audit du 2026-12-25) :
 7. **Une étiquette** se pose seulement si l'erreur décrite mène à CETTE option ; chaque `::: piege` devrait avoir un distracteur étiqueté.
 8. **Difficulté 3** = deux étapes ou un document à interpréter ; une définition reconnue vaut 1 ou 2. L'énoncé ne renvoie jamais au
    « manuel », que l'élève n'a pas sous les yeux.
+
+Chapitres 03 et 04 (audits du 2026-12-25) : **le défaut dominant reste la question qui rejoue le cours** (17 MAJOR sur 22). D'où :
+
+9. **Plan avant rédaction.** Écris d'abord, dans ton scratchpad, un tableau de 30 lignes : question → notion → situation → inconnue →
+   exemple, piège ou `verifie` du cours le plus proche → ce qui change **en plus** des noms et des nombres (inconnue inversée, document à
+   lire, erreur à trouver, cas limite, deux notions combinées). Si la dernière colonne est vide, change la question avant de l'écrire.
+   Donne ce tableau dans ton compte rendu.
+10. **Entre fichiers du chapitre** : pas deux questions sur le même cas, et aucune question dont l'énoncé donne la réponse d'une autre.
+11. **Avec la terminale** : ouvre les questions des chapitres voisins de `content/gestion-bac-eco-gestion/` (lecture seule) ; pas la même
+    question rechiffrée.
+12. **Rien n'est testé qui ne soit montré** : chaque opération, taux inversé (TTC → HT) ou cas (facture à deux taux) demandé a son exemple
+    dans le cours, avec une autre inconnue.
+13. **Une seule lecture par énoncé** : précise qui, combien, et comptant ou à crédit. « Chèque reçu d'un client » ne dit pas si la vente est
+    d'aujourd'hui.
+14. **Varie** le nombre de réponses justes des `multi`, et répartis les clés sur a, b, c, d.
+15. **Critères et définitions** : vérifie qu'un critère du cours n'exclut pas un cas que le cours classe dedans. Reprends toute la partie
+    « À retenir » de la fiche.

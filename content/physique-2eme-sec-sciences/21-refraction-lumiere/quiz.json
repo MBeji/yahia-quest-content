@@ -1,0 +1,116 @@
+{
+  "title": "Test de compréhension ⭐ : La réfraction de la lumière",
+  "questions": [
+    {
+      "prompt": "Un même pinceau arrive de l’air sous i₁ = 60° sur trois liquides. On mesure i₂ = 35° dans X, 41° dans Y et 33° dans Z. Lequel est le plus réfringent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le liquide X"
+        },
+        {
+          "id": "b",
+          "text": "Le liquide Y",
+          "misconceptionTag": "phys.opt.refringence-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Le liquide Z"
+        },
+        {
+          "id": "d",
+          "text": "Aucun : même incidence"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n = sin i₁ / sin i₂ avec le même sin i₁ : l’angle de réfraction le plus petit donne l’indice le plus grand, donc Z.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un laser passe de l’air dans l’eau (indice 1,33). Le rayon incident fait 40° avec la surface de l’eau. Quel est l’angle de réfraction i₂, en degrés (au dixième) ?",
+      "answerKey": {
+        "value": 35.2,
+        "tolerance": 0.2,
+        "unit": "°"
+      },
+      "explanation": "La normale est perpendiculaire à la surface : i₁ = 90 − 40 = 50°. sin i₂ = sin 50° / 1,33 = 0,576, soit i₂ ≈ 35,2°.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un rayon venu de l’air sous 30° d’incidence est réfracté à 19° dans un bloc de verre. On envoie ensuite, depuis le verre, un rayon qui fait 71° avec la surface, au même point. Que devient-il dans l’air ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il sort à 30° de la normale"
+        },
+        {
+          "id": "b",
+          "text": "Il sort à 19° de la normale"
+        },
+        {
+          "id": "c",
+          "text": "Il est totalement réfléchi",
+          "misconceptionTag": "phys.opt.angle-mesure-depuis-surface"
+        },
+        {
+          "id": "d",
+          "text": "Il sort à 12° de la normale"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec la normale, ce rayon fait 90 − 71 = 19°. Par le retour inverse de la lumière, il refait le trajet à l’envers et sort à 30° de la normale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut fabriquer une fibre optique avec deux verres. Dans l’air, l’angle limite vaut 38° pour le verre A et 42° pour le verre B. Quel montage permet de guider la lumière dans le cœur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux ordres conviennent"
+        },
+        {
+          "id": "b",
+          "text": "Le verre B aux deux places"
+        },
+        {
+          "id": "c",
+          "text": "B au cœur et A en gaine",
+          "misconceptionTag": "phys.opt.refringence-inversee"
+        },
+        {
+          "id": "d",
+          "text": "A au cœur et B en gaine"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "sin i_ℓ = 1/n : le plus petit angle limite correspond à l’indice le plus grand, donc A est plus réfringent que B. La réflexion totale à la limite cœur-gaine exige que le cœur soit le plus réfringent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un pinceau de lumière blanche arrive perpendiculairement à une face d’un prisme de verre et ressort dans l’air par une autre face, inclinée. Où les couleurs se séparent-elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l’entrée seulement"
+        },
+        {
+          "id": "b",
+          "text": "À la sortie seulement"
+        },
+        {
+          "id": "c",
+          "text": "À l’entrée et à la sortie"
+        },
+        {
+          "id": "d",
+          "text": "Dans tout le verre, qui les crée",
+          "misconceptionTag": "phys.opt.prisme-cree-couleurs"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les couleurs sont déjà toutes dans la lumière blanche. Sous incidence normale, aucune n’est déviée, quel que soit son indice : elles restent ensemble dans le verre. À la sortie, l’incidence n’est plus nulle : chaque indice donne son propre angle dans l’air.",
+      "difficulty": 2
+    }
+  ]
+}
