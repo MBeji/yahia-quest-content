@@ -1,0 +1,116 @@
+{
+  "title": "🧿 Pratique ⭐ : Premiers comptes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un ensemble E a 50 éléments. A et B sont deux parties de E telles que A ∪ B = E, card A = 31 et card B = 27.\nCombien d'éléments compte A ∩ B ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "card(A ∪ B) = card A + card B − card(A ∩ B) donne 50 = 31 + 27 − card(A ∩ B). Donc card(A ∩ B) = 58 − 50 = 8 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un mot de passe est formé de 6 caractères, chacun égal à 0 ou à 1 ; les répétitions sont permises et l'ordre compte.\nCombien de mots de passe commencent par 1 et finissent par 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "64",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "32",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "8",
+          "misconceptionTag": "math.prob.denombrement-puissance-mal-orientee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le premier et le dernier caractère sont imposés ; les 4 autres sont libres : 2⁴ = 16 ✓. 64 ignore les deux conditions, 32 n'en garde qu'une et 8 calcule 4 × 2 au lieu de 2⁴.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On aligne 6 photos différentes sur un mur. Les 2 photos de mariage doivent occuper les deux extrémités.\nCombien d'alignements sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "48"
+        },
+        {
+          "id": "b",
+          "text": "24",
+          "misconceptionTag": "math.prob.denombrement-ordre-ignore"
+        },
+        {
+          "id": "c",
+          "text": "120",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "720",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les 2 photos de mariage se placent aux extrémités de 2! = 2 façons, puis les 4 autres au milieu de 4! = 24 façons : 2 × 24 = 48 ✓. 24 oublie d'échanger les deux photos, 120 n'en fixe qu'une et 720 ignore la condition.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une infirmière doit visiter, dans un ordre qu'elle fixe, 3 villages différents choisis parmi 9.\nCombien de tournées ordonnées peut-elle préparer ?",
+      "answerKey": {
+        "value": 504
+      },
+      "explanation": "L'ordre compte et aucun village n'est visité deux fois : A₉³ = 9 × 8 × 7 = 504 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sans calculer les factorielles, quelle égalité est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₂₀¹⁸ = C₁₈²"
+        },
+        {
+          "id": "b",
+          "text": "C₂₀¹⁸ = A₂₀²",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "c",
+          "text": "C₂₀¹⁸ = C₂₀²"
+        },
+        {
+          "id": "d",
+          "text": "C₂₀¹⁸ = C₂₀⁹"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par symétrie, C₂₀¹⁸ = C₂₀²⁰⁻¹⁸ = C₂₀² ✓, soit 190. C₁₈² = 153 change n, A₂₀² = 380 compte les ordres et C₂₀⁹ divise p par 2.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On place 11 points distincts sur un cercle.\nCombien de triangles peut-on tracer en prenant 3 de ces points pour sommets ?",
+      "answerKey": {
+        "value": 165
+      },
+      "explanation": "Trois points distincts d'un cercle ne sont jamais alignés, et l'ordre des sommets ne compte pas : C₁₁³ = (11 × 10 × 9)/(3 × 2 × 1) = 165 ✓.",
+      "difficulty": 1
+    }
+  ]
+}

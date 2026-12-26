@@ -1,0 +1,140 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le maître des plans",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Repère orthonormé. M(1 ; 1 ; m) et 𝒫 : 2x − 2y + z − 5 = 0. La distance de M à 𝒫 vaut 4 pour deux valeurs de m. Quelle est la plus grande ?",
+      "answerKey": {
+        "value": 17
+      },
+      "explanation": "La perpendiculaire par M : x = 1 + 2t ; y = 1 − 2t ; z = m + t coupe 𝒫 pour t = (5 − m)/9. La distance |t| × 3 = |m − 5|/3 vaut 4 si m = 17 ou m = −7 : la plus grande est 17 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère, 𝒟 : x = 1 + α ; y = 2α ; z = 4 et 𝒟′ : x = 0 ; y = 1 + t ; z = −t sont non coplanaires. Quel plan contient 𝒟 et est parallèle à 𝒟′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x − y − z + 1 = 0"
+        },
+        {
+          "id": "b",
+          "text": "2x − y − z + 2 = 0"
+        },
+        {
+          "id": "c",
+          "text": "2x + y − z + 2 = 0",
+          "misconceptionTag": "math.vec.determinant-signe-oublie"
+        },
+        {
+          "id": "d",
+          "text": "2x − y − z = 0",
+          "misconceptionTag": "math.esp.constante-equation-mal-calculee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Directions (1 ; 2 ; 0) et (0 ; 1 ; −1), point (1 ; 0 ; 4) : dét = −2(x − 1) + y + (z − 4) = 0, soit 2x − y − z + 2 = 0 ✓. 2x − y − z + 1 = 0 passe par un point de 𝒟′ : il contient 𝒟′ et non 𝒟.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Repère orthonormé d'origine O. A(2 ; 0 ; 0), B(0 ; 2 ; 0) et C(0 ; 0 ; 1). Quelle est la distance de O au plan (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/3",
+          "misconceptionTag": "math.esp.parametre-pris-pour-distance"
+        },
+        {
+          "id": "b",
+          "text": "2/3",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "c",
+          "text": "√6/3"
+        },
+        {
+          "id": "d",
+          "text": "√6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(ABC) : x + y + 2z − 2 = 0. La perpendiculaire x = t ; y = t ; z = 2t le coupe pour t = 1/3, donc OH = (1/3)√6 = √6/3 ✓. 1/3 est le paramètre, 2/3 est OH², et √6 est la longueur du vecteur normal.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans un repère, coche toutes les représentations paramétriques (α, β ∈ ℝ) du plan x + y + z − 3 = 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 3 − α − β ; y = α ; z = β"
+        },
+        {
+          "id": "b",
+          "text": "x = 1 + α ; y = 1 − α + β ; z = 1 − β"
+        },
+        {
+          "id": "c",
+          "text": "x = 2 + α ; y = 2 − α + β ; z = 2 − β"
+        },
+        {
+          "id": "d",
+          "text": "x = 1 + α − β ; y = 1 − α + β ; z = 1"
+        },
+        {
+          "id": "e",
+          "text": "x = α ; y = β ; z = 3 + α + β"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Il faut x + y + z = 3 pour tous α, β, avec deux directions non colinéaires. Avec x = 2 + α la somme vaut 6 ; avec z = 3 + α + β elle dépend de α et β ; x = 1 + α − β ; y = 1 − α + β ; z = 1 ne décrit qu'une droite.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Repère orthonormé. 𝒟 : {x + y − z = 1 ; x − y + z = 3} et M(5 ; 1 ; 4). On note H le projeté orthogonal de M sur 𝒟. Calcule MH².",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "𝒟 : x = 2 ; y = t ; z = 1 + t. Le plan par M perpendiculaire à 𝒟 est y + z − 5 = 0, d'où t = 2 et H(2 ; 2 ; 3). MH² = 9 + 1 + 1 = 11 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Repère orthonormé. 𝒟 : x = t ; y = 1 + t ; z = 2 − t, A(2 ; 1 ; 0) et B(4 ; 3 ; 2). Quel point M de 𝒟 vérifie MA = MB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−3 ; −2 ; 5)",
+          "misconceptionTag": "math.esp.constante-equation-mal-calculee"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; 2 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(3 ; 4 ; −1)"
+        },
+        {
+          "id": "d",
+          "text": "(6 ; 7 ; −4)",
+          "misconceptionTag": "math.esp.constante-equation-mal-calculee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M est dans le plan médiateur de [AB] : x + y + z − 6 = 0. Sur 𝒟 : t + 3 = 6, donc t = 3 et M(3 ; 4 ; −1) ✓. (3 ; 2 ; 1), milieu de [AB], n'est pas sur 𝒟 ; (−3 ; −2 ; 5) oublie la constante du plan, et (6 ; 7 ; −4) le fait passer par B.",
+      "difficulty": 3
+    }
+  ]
+}
