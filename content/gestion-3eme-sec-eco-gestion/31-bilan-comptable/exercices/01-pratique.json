@@ -1,0 +1,203 @@
+{
+  "title": "🎯 Mission pratique ⭐ : Lire un bilan",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "La pâtisserie Miel-d'Orange fait le point sur sa situation. Coche les ressources.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le salaire d'un vendeur, gagné mais pas encore versé"
+        },
+        {
+          "id": "b",
+          "text": "La somme qu'elle a prêtée à son livreur"
+        },
+        {
+          "id": "c",
+          "text": "Les bénéfices passés qu'elle a gardés"
+        },
+        {
+          "id": "d",
+          "text": "Le sucre livré, à payer dans un mois"
+        },
+        {
+          "id": "e",
+          "text": "Les billets placés dans sa caisse"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Une ressource est une origine de fonds : une somme encore due (salaire, sucre) ou un bénéfice gardé. Le prêt au livreur est une créance et les billets sont de l'argent détenu : ce sont des emplois.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "L'atelier Verre-Saphir établit son bilan au 30/06/N. Coche les montants qu'on peut y lire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme retirée de la banque de janvier à juin"
+        },
+        {
+          "id": "b",
+          "text": "Ce qui reste à rembourser sur un emprunt"
+        },
+        {
+          "id": "c",
+          "text": "Les salaires versés pendant le mois de juin"
+        },
+        {
+          "id": "d",
+          "text": "Le résultat obtenu depuis le début de l'exercice"
+        },
+        {
+          "id": "e",
+          "text": "La TVA due à l'État et pas encore versée"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Le bilan montre la situation au 30 juin : la dette d'emprunt restante, la TVA encore due et, dans les capitaux propres, le résultat de l'exercice à cette date. Les retraits et les salaires versés sont des mouvements d'une période.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "La blanchisserie Vapeur-Lilas dresse son actif. Associe chaque élément à sa rubrique.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Le droit d'exploiter un procédé de lavage, acheté pour dix ans"
+        },
+        {
+          "id": "l2",
+          "text": "Des actions d'un fabricant de lessive, gardées des années pour peser sur ses choix"
+        },
+        {
+          "id": "l3",
+          "text": "Des actions achetées pour être revendues dans un mois"
+        },
+        {
+          "id": "l4",
+          "text": "Les factures que des hôtels n'ont pas encore payées"
+        },
+        {
+          "id": "r1",
+          "text": "Placement et autres actifs financiers"
+        },
+        {
+          "id": "r2",
+          "text": "Immobilisations incorporelles"
+        },
+        {
+          "id": "r3",
+          "text": "Clients et comptes rattachés"
+        },
+        {
+          "id": "r4",
+          "text": "Immobilisations financières"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Le droit d'exploiter un procédé n'a pas de forme physique : incorporel. Des actions gardées longtemps sont une immobilisation financière ; achetées pour une revente rapide, ce sont des placements. Les factures impayées des hôtels sont des créances sur les clients.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "À la fin de l'année, la briqueterie Terre-Vermeille relève :\n• emprunt remboursable dans 6 ans : 20 000 D ;\n• dû aux fournisseurs : 7 400 D ;\n• dû au personnel et à la CNSS : 2 100 D ;\n• découvert bancaire : 900 D ;\n• dû par les clients : 5 000 D.\nQuel est le total des passifs courants, en D ?",
+      "answerKey": {
+        "value": 10400,
+        "unit": "D"
+      },
+      "explanation": "Passifs courants : 7 400 + 2 100 + 900 = 10 400 D. L'emprunt à 6 ans est non courant. La somme due par les clients est un actif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Au bilan d'une agence de voyages, la ligne nette du matériel de bureau affiche 8 400 D. Les amortissements de ce matériel sont de 5 600 D. Quelle est sa valeur brute ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 800 D",
+          "misconceptionTag": "gestion.bilan.brut-net-confondus"
+        },
+        {
+          "id": "b",
+          "text": "8 400 D",
+          "misconceptionTag": "gestion.bilan.brut-net-confondus"
+        },
+        {
+          "id": "c",
+          "text": "14 000 D"
+        },
+        {
+          "id": "d",
+          "text": "5 600 D"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Valeur brute = valeur nette + amortissements = 8 400 + 5 600 = 14 000 D.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le 2 janvier N, une cafétéria achète une machine à café 18 000 D hors TVA. Elle l'amortit en linéaire sur 6 ans. Quelle est l'annuité de l'année N+2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 000 D"
+        },
+        {
+          "id": "b",
+          "text": "2 000 D",
+          "misconceptionTag": "gestion.bilan.amortissement-mal-calcule"
+        },
+        {
+          "id": "c",
+          "text": "9 000 D",
+          "misconceptionTag": "gestion.bilan.amortissement-mal-calcule"
+        },
+        {
+          "id": "d",
+          "text": "1 080 D",
+          "misconceptionTag": "gestion.bilan.amortissement-mal-calcule"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En linéaire, l'annuité est la même chaque année : 18 000 ÷ 6 = 3 000 D. 9 000 D est le cumul de trois annuités.",
+      "difficulty": 1
+    }
+  ]
+}

@@ -7,30 +7,51 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "La librairie Page-Turquoise doit 2 700 D à l'éditeur Encre-Fauve. La gérante signe un écrit : « Je paierai 2 700 D à Encre-Fauve le 30 juin. » Quel est cet effet, et quel rôle y tient la librairie ?",
+      "type": "matching",
+      "prompt": "L'éditeur Encre-Fauve adresse à sa cliente, la librairie Page-Turquoise, cette lettre de change : « Veuillez payer 2 700 D à la papeterie Rame-Safran le 30 juin. » Associe chaque entreprise à son rôle.",
       "options": [
         {
-          "id": "a",
-          "text": "Une lettre de change, dont elle est le tireur",
-          "misconceptionTag": "gestion.financement.effet-roles-confondus"
+          "id": "l1",
+          "text": "L'éditeur Encre-Fauve"
         },
         {
-          "id": "b",
-          "text": "Une lettre de change, dont elle est le tiré",
-          "misconceptionTag": "gestion.financement.effet-roles-confondus"
+          "id": "l2",
+          "text": "La librairie Page-Turquoise"
         },
         {
-          "id": "c",
-          "text": "Un billet à ordre, dont elle est le souscripteur"
+          "id": "l3",
+          "text": "La papeterie Rame-Safran"
         },
         {
-          "id": "d",
-          "text": "Un billet à ordre, dont elle est le bénéficiaire",
-          "misconceptionTag": "gestion.financement.effet-roles-confondus"
+          "id": "r1",
+          "text": "Tireur"
+        },
+        {
+          "id": "r2",
+          "text": "Tiré"
+        },
+        {
+          "id": "r3",
+          "text": "Bénéficiaire"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Le client s'engage lui-même à payer : c'est un billet à ordre et il en est le souscripteur. L'éditeur est le bénéficiaire. Dans une lettre de change, c'est le fournisseur qui donne l'ordre de payer.",
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "L'éditeur donne l'ordre : il est le tireur. La librairie doit payer : elle est le tiré. La papeterie recevra la somme : elle est le bénéficiaire, qui n'est pas forcément le tireur.",
       "difficulty": 1
     },
     {
@@ -61,12 +82,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "La coopérative Huile-Saphir place 7 200 D à 8 % l'an, à intérêt simple, du 20 janvier au 10 avril 2028, année bissextile. L'année commerciale a 360 jours ; le 20 janvier n'est pas compté, le 10 avril l'est. Quelle est la valeur acquise, au millime près, en D ?",
+      "prompt": "La coopérative Huile-Saphir a placé une somme à 8 % l'an, à intérêt simple, du 20 janvier au 10 avril 2028, année bissextile. Elle en a tiré 129,600 D d'intérêt. L'année commerciale a 360 jours ; le 20 janvier n'est pas compté, le 10 avril l'est. Quel capital avait-elle placé, en D ?",
       "answerKey": {
-        "value": 7329.6,
+        "value": 7200,
         "unit": "D"
       },
-      "explanation": "Jours : janvier 11, février 29, mars 31, avril 10, soit 81 jours. Intérêt : 7 200 × 8 × 81 ÷ 36 000 = 129,600 D. Valeur acquise : 7 200 + 129,600 = 7 329,600 D.",
+      "explanation": "Jours : janvier 11, février 29, mars 31, avril 10, soit 81 jours. Capital : 129,600 × 36 000 ÷ (8 × 81) = 7 200 D.",
       "difficulty": 2
     },
     {

@@ -1,0 +1,183 @@
+{
+  "title": "Test de compréhension ⭐ : Le bilan comptable",
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Le fleuriste Pétale-d'Ambre range son actif de haut en bas selon la liquidité croissante. Classe ces quatre éléments, du haut vers le bas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les billets dans la caisse"
+        },
+        {
+          "id": "b",
+          "text": "Le terrain de la serre"
+        },
+        {
+          "id": "c",
+          "text": "La facture qu'un hôtel paiera dans dix jours"
+        },
+        {
+          "id": "d",
+          "text": "Les pots de fleurs à vendre en magasin"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "On commence par ce qui devient le moins vite de l'argent. Le terrain est gardé durablement. Les pots doivent d'abord être vendus. La facture n'attend plus que le paiement. Les billets sont déjà de l'argent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La savonnerie Mousse-d'Olive doit 8 000 D à ses fournisseurs au bilan du 31/12/N-1, et 8 000 D au bilan du 31/12/N. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aucun achat à crédit n'a été fait pendant l'année N",
+          "misconceptionTag": "gestion.bilan.date-periode-confondues"
+        },
+        {
+          "id": "b",
+          "text": "La dette de la fin N-1 n'a pas été payée pendant N"
+        },
+        {
+          "id": "c",
+          "text": "La somme due est la même à ces deux dates seulement"
+        },
+        {
+          "id": "d",
+          "text": "Les achats à crédit de l'année N valent 8 000 D",
+          "misconceptionTag": "gestion.bilan.date-periode-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le bilan donne la situation à une date. Entre les deux dates, la savonnerie a pu payer l'ancienne dette et en contracter d'autres : le bilan ne le dit pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le garage Pignon-Bleu dresse son bilan. Coche les éléments qui sont des actifs non courants.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pont qui soulève les voitures à réparer"
+        },
+        {
+          "id": "b",
+          "text": "Une voiture achetée pour être revendue"
+        },
+        {
+          "id": "c",
+          "text": "Des actions d'un grossiste de pneus, gardées depuis des années pour le contrôler"
+        },
+        {
+          "id": "d",
+          "text": "La facture de réparation qu'un client paiera dans 30 jours"
+        },
+        {
+          "id": "e",
+          "text": "Le droit d'utiliser une méthode de diagnostic, acheté pour cinq ans"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le pont (corporel), les actions gardées longtemps (financier) et le droit d'utilisation (incorporel) restent durablement. La voiture à revendre est un stock. La facture est une créance sur un client : actif courant.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La maroquinerie Cuir-Safran prépare son bilan. Coche les situations qui conduisent à constater une provision.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa machine à coudre s'use un peu plus à chaque sac"
+        },
+        {
+          "id": "b",
+          "text": "Un client en difficulté risque de ne payer qu'une partie de sa facture"
+        },
+        {
+          "id": "c",
+          "text": "Le terrain de l'atelier a pris de la valeur"
+        },
+        {
+          "id": "d",
+          "text": "Ses actions d'une tannerie ont baissé, mais peuvent remonter"
+        },
+        {
+          "id": "e",
+          "text": "Elle a promis de réparer gratuitement ses sacs pendant un an et prévoit des retours"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "La provision couvre une perte ou une charge probable : le client douteux, les actions en baisse et les réparations promises. L'usure de la machine est définitive : c'est un amortissement. Une hausse de valeur n'est pas une perte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au bilan de la tannerie Peau-Dorée, on lit :\n• Emprunts : 60 000 D en N et 75 000 D en N-1 ;\n• Concours bancaires : 9 000 D en N et 2 000 D en N-1.\nQue montre l'ensemble de ces deux lignes de N-1 à N ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une baisse de 8 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Une hausse de 8 000 D"
+        },
+        {
+          "id": "c",
+          "text": "Une baisse de 22 000 D"
+        },
+        {
+          "id": "d",
+          "text": "Une baisse de 15 000 D"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En N-1 : 75 000 + 2 000 = 77 000 D. En N : 60 000 + 9 000 = 69 000 D. La baisse est de 8 000 D : l'emprunt a diminué de 15 000 D, le découvert a augmenté de 7 000 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les associés de la menuiserie Cèdre-Safrané ont apporté 50 000 D à la création, sans rien ajouter ni retirer depuis. Au 31/12/N, les réserves sont de 4 000 D et l'année N se termine par une perte de 6 500 D. Que lit-on à la ligne Capital social ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "43 500 D",
+          "misconceptionTag": "gestion.bilan.resultat-mal-integre"
+        },
+        {
+          "id": "b",
+          "text": "50 000 D"
+        },
+        {
+          "id": "c",
+          "text": "47 500 D",
+          "misconceptionTag": "gestion.bilan.resultat-mal-integre"
+        },
+        {
+          "id": "d",
+          "text": "54 000 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le capital social reste égal aux apports : 50 000 D. Les réserves et la perte ont leurs propres lignes. 47 500 D est le total des capitaux propres avant affectation.",
+      "difficulty": 2
+    }
+  ]
+}

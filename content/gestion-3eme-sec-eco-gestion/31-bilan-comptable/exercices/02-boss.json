@@ -1,0 +1,110 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Les bilans à reconstruire",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le studio photo Lumière-Cobalt ouvre :\n• les associés déposent 40 000 D en banque ;\n• la banque prête 15 000 D, versés sur le compte ;\n• un matériel de 22 000 D est payé par banque ;\n• des cadres à vendre, 6 000 D, sont achetés à crédit ;\n• 500 D sont retirés de la banque pour la caisse ;\n• un assistant est recruté à 800 D par mois, non encore payé.\nQuel est alors le total du bilan, en D ?",
+      "answerKey": {
+        "value": 61000,
+        "unit": "D"
+      },
+      "explanation": "Ressources : apport 40 000 + emprunt 15 000 + fournisseur 6 000 = 61 000 D. L'achat payé par banque et le retrait changent la composition de l'actif, pas son total. Le recrutement ne change rien.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fonderie Braise-d'Argent relève au 31/12/N :\n• immobilisations incorporelles : brut 12 000 D, amortissements 4 000 D ;\n• immobilisations corporelles : brut 90 000 D, amortissements 35 000 D ;\n• immobilisations financières : brut 20 000 D, provisions 3 000 D ;\n• autres actifs non courants : 2 500 D ;\n• stocks : brut 15 000 D, provisions 1 000 D.\nQuel est le total des actifs non courants, en D ?",
+      "answerKey": {
+        "value": 82500,
+        "unit": "D"
+      },
+      "explanation": "Nets : 8 000 + 55 000 + 17 000 + 2 500 = 82 500 D. Les stocks sont des actifs courants. Les amortissements et les provisions se retirent.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au 31/12/N, l'entreprise de meubles Chêne-Indigo a :\n• constructions : brut 80 000 D, amortissements 20 000 D ;\n• camion : brut 30 000 D, amortissements 12 000 D ;\n• stocks : brut 14 000 D, provisions 2 000 D ;\n• clients : 9 000 D ; caisse : 1 000 D ;\n• capital social : 70 000 D ; réserves : 5 000 D ;\n• perte de l'exercice : 3 000 D ;\n• emprunts : 18 000 D ; fournisseurs : 6 000 D ;\n• concours bancaires : montant effacé.\nQuel est le montant des concours bancaires, en D ?",
+      "answerKey": {
+        "value": 4000,
+        "unit": "D"
+      },
+      "explanation": "Actifs nets : 60 000 + 18 000 + 12 000 + 9 000 + 1 000 = 100 000 D. Capitaux propres : 70 000 + 5 000 − 3 000 = 72 000 D. Autres dettes : 18 000 + 6 000 = 24 000 D. Concours bancaires : 100 000 − 72 000 − 24 000 = 4 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La fabrique de bougies Cire-Pourpre n'a vendu aucune immobilisation et n'a pris aucun nouvel emprunt en N. Ses bilans donnent (N-1, puis N) :\n• corporelles brutes : 80 000 D, puis 80 000 D ;\n• amortissements des corporelles : 28 000 D, puis 36 000 D ;\n• incorporelles brutes : 10 000 D, puis 16 000 D ;\n• amortissements des incorporelles : 4 000 D, puis 6 000 D ;\n• capital social : 60 000 D, puis 60 000 D ;\n• réserves : 5 000 D, puis 9 000 D ;\n• emprunts : 50 000 D, puis 42 000 D.\nCoche les affirmations justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des immobilisations corporelles ont été achetées en N"
+        },
+        {
+          "id": "b",
+          "text": "L'annuité des corporelles en N est de 8 000 D"
+        },
+        {
+          "id": "c",
+          "text": "La valeur nette des incorporelles a augmenté de 4 000 D"
+        },
+        {
+          "id": "d",
+          "text": "Les associés ont apporté 4 000 D de plus au capital"
+        },
+        {
+          "id": "e",
+          "text": "L'entreprise a remboursé 8 000 D d'emprunt"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le brut des corporelles ne bouge pas : aucun achat. Leur annuité est 36 000 − 28 000 = 8 000 D. Incorporelles nettes : 6 000 puis 10 000 D. Le capital n'a pas changé : la hausse porte sur les réserves. L'emprunt baisse de 8 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une clinique vétérinaire achète un appareil de radiographie 45 000 D hors TVA, le 2 janvier d'une année, et l'amortit en linéaire sur 5 ans. Au bilan d'un 31 décembre ultérieur, sa valeur nette est de 18 000 D. Combien d'annuités ont été constatées ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "annuités"
+      },
+      "explanation": "Annuité : 45 000 ÷ 5 = 9 000 D. Amortissements cumulés : 45 000 − 18 000 = 27 000 D. Nombre d'annuités : 27 000 ÷ 9 000 = 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un stagiaire dresse le bilan d'une poissonnerie. Son total à droite dépasse son total à gauche de 4 000 D. L'entreprise a une perte de 2 000 D, un découvert de 3 000 D et une provision de 1 000 D sur ses stocks. Une seule erreur explique l'écart. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La perte a été laissée en dehors des capitaux propres",
+          "misconceptionTag": "gestion.bilan.resultat-mal-integre"
+        },
+        {
+          "id": "b",
+          "text": "Le découvert a été inscrit deux fois dans les passifs"
+        },
+        {
+          "id": "c",
+          "text": "La provision a été retirée deux fois des stocks"
+        },
+        {
+          "id": "d",
+          "text": "La perte a été ajoutée aux capitaux propres"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ajouter 2 000 D au lieu de les retirer crée un écart de 2 × 2 000 = 4 000 D. Oublier la perte donnerait 2 000 D d'écart, doubler le découvert 3 000 D, retirer deux fois la provision 1 000 D.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le retraitement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le bilan comptable d'une corderie totalise 150 000 D (actifs nets). Ses passifs courants sont de 40 000 D. À l'actif, les amortissements sont de 28 000 D et la provision sur stocks de 2 000 D ; il n'y a aucune autre correction. Quel est le total des ressources stables au bilan fonctionnel, en D ?",
+      "answerKey": {
+        "value": 140000,
+        "unit": "D"
+      },
+      "explanation": "Capitaux propres + passifs non courants = 150 000 − 40 000 = 110 000 D. On ajoute les corrections de l'actif, 28 000 + 2 000 = 30 000 D : 140 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une conserverie dresse ses deux bilans au même 31 décembre. Le total du bilan comptable est de 198 000 D et celui du bilan fonctionnel de 236 000 D. Les amortissements sont de 31 000 D et la provision sur stocks de 2 500 D. La seule autre correction de l'actif est une provision sur clients. Quel est son montant, en D ?",
+      "answerKey": {
+        "value": 4500,
+        "unit": "D"
+      },
+      "explanation": "L'écart entre les deux totaux est égal à toutes les corrections de l'actif : 236 000 − 198 000 = 38 000 D. Provision sur clients : 38 000 − 31 000 − 2 500 = 4 500 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Bilan comptable d'une menuiserie, en D :\n• actifs non courants nets : 73 000 ; actifs courants nets : 47 000 ;\n• capitaux propres : 55 000 ; passifs non courants : 25 000 ; passifs courants : 40 000.\nUn stagiaire présente ce bilan fonctionnel, qui ne s'équilibre pas :\n• emplois stables : 90 000 ; actifs courants : 50 000 ;\n• ressources stables : 80 000 ; passifs courants : 40 000.\nQuelle est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les ressources stables n'ont pas reçu 20 000 D de corrections"
+        },
+        {
+          "id": "b",
+          "text": "Les emplois stables devaient rester à leur net de 73 000 D",
+          "misconceptionTag": "gestion.bilan.valeur-nette-au-fonctionnel"
+        },
+        {
+          "id": "c",
+          "text": "Les actifs courants devaient rester à leur net de 47 000 D",
+          "misconceptionTag": "gestion.bilan.valeur-nette-au-fonctionnel"
+        },
+        {
+          "id": "d",
+          "text": "Les passifs courants devaient recevoir les 20 000 D qui manquent",
+          "misconceptionTag": "gestion.bilan.masse-mal-choisie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les emplois sont bien en brut : 90 000 − 73 000 = 17 000 D et 50 000 − 47 000 = 3 000 D de corrections. Ces 20 000 D vont dans les ressources stables : 100 000 D, et le total atteint 140 000 D des deux côtés.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une briqueterie présente à l'actif de son bilan comptable :\n• immobilisations incorporelles : 4 000 D nets (amortissements 2 000 D) ;\n• immobilisations corporelles : 51 000 D nets (amortissements 29 000 D) ;\n• immobilisations financières : 9 000 D nets (provision 1 000 D) ;\n• autres actifs non courants : 3 000 D ;\n• placements à court terme : 5 000 D.\nQuel est le total des emplois stables au bilan fonctionnel, en D ?",
+      "answerKey": {
+        "value": 99000,
+        "unit": "D"
+      },
+      "explanation": "Valeurs brutes : 6 000 + 80 000 + 10 000 = 96 000 D, plus 3 000 D d'autres actifs non courants : 99 000 D. Les placements à court terme sont des actifs courants.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une distillerie compare deux bilans fonctionnels. Coche les événements qui, à eux seuls, augmentent le total de ses emplois stables.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une année d'amortissement de plus sur ses alambics"
+        },
+        {
+          "id": "b",
+          "text": "L'achat d'un alambic neuf, payé par chèque"
+        },
+        {
+          "id": "c",
+          "text": "L'achat à crédit de fleurs à distiller le mois suivant"
+        },
+        {
+          "id": "d",
+          "text": "La baisse d'une provision sur ses immobilisations financières"
+        },
+        {
+          "id": "e",
+          "text": "L'achat d'actions qu'elle compte garder plusieurs années"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Les emplois stables sont en valeurs brutes : un amortissement ou une provision ne les change pas. Seules de nouvelles immobilisations les augmentent : l'alambic (corporelle) et les actions gardées (financière). Les fleurs sont un stock.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une chaudronnerie a ce bilan comptable, en D :\n• matériel : 50 000 nets, après 34 000 d'amortissements ;\n• stocks : 34 000 nets, après 4 000 de provision ;\n• liquidités : 20 000 ;\n• capitaux propres : 42 000 ;\n• emprunt à long terme : 16 000 ;\n• fournisseurs : 46 000.\nRange les quatre masses de son bilan fonctionnel, de la plus grande à la plus petite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Actifs courants"
+        },
+        {
+          "id": "b",
+          "text": "Emplois stables"
+        },
+        {
+          "id": "c",
+          "text": "Passifs courants"
+        },
+        {
+          "id": "d",
+          "text": "Ressources stables"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Ressources stables : 42 000 + 16 000 + 34 000 + 4 000 = 96 000 D. Emplois stables : 50 000 + 34 000 = 84 000 D. Actifs courants : 34 000 + 4 000 + 20 000 = 58 000 D. Passifs courants : 46 000 D. Les deux totaux font 142 000 D.",
+      "difficulty": 3
+    }
+  ]
+}

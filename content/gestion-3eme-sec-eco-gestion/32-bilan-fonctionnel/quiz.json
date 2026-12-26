@@ -1,0 +1,171 @@
+{
+  "title": "Test de compréhension ⭐ : Le bilan fonctionnel",
+  "questions": [
+    {
+      "prompt": "Une verrerie dispose seulement de son bilan comptable. Quatre personnes l'interrogent. Pour quelle question faut-il d'abord établir le bilan fonctionnel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que valent aujourd'hui les fours, une fois leur usure déduite ?",
+          "misconceptionTag": "gestion.bilan.valeur-nette-au-fonctionnel"
+        },
+        {
+          "id": "b",
+          "text": "Les ressources durables couvrent-elles les achats de fours ?"
+        },
+        {
+          "id": "c",
+          "text": "Que peut-on espérer encaisser des clients, pertes déduites ?",
+          "misconceptionTag": "gestion.bilan.valeur-nette-au-fonctionnel"
+        },
+        {
+          "id": "d",
+          "text": "Quelle somme l'entreprise doit-elle encore à ses fournisseurs ?"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comparer les investissements et leur financement exige les valeurs d'origine et un classement par cycle : c'est le rôle du bilan fonctionnel. La valeur après usure, la créance après provision et la dette fournisseurs se lisent déjà sur le bilan comptable.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une savonnerie relève cinq mouvements d'argent. Coche ceux qui appartiennent au cycle d'exploitation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'encaissement d'un prêt bancaire remboursable sur cinq ans"
+        },
+        {
+          "id": "b",
+          "text": "Le paiement de l'huile achetée pour fabriquer le savon"
+        },
+        {
+          "id": "c",
+          "text": "Le paiement d'une cuve neuve, destinée à servir dix ans"
+        },
+        {
+          "id": "d",
+          "text": "L'encaissement de la facture d'un épicier qui a reçu du savon"
+        },
+        {
+          "id": "e",
+          "text": "L'apport en argent d'un nouvel associé au capital"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Acheter la matière et encaisser le client sont des mouvements de l'exploitation, qui se répètent sans cesse. La cuve relève de l'investissement ; le prêt et l'apport relèvent du financement.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boulangerie a acheté une camionnette 45 000 D (sans TVA) il y a trois ans. Elle l'a amortie de 9 000 D à la fin de chacune des trois années. Pour quel montant la camionnette figure-t-elle dans les emplois stables du bilan fonctionnel, en D ?",
+      "answerKey": {
+        "value": 45000,
+        "unit": "D"
+      },
+      "explanation": "Les emplois stables sont inscrits à leur valeur brute, c'est-à-dire d'origine : 45 000 D. La valeur nette, 45 000 − 27 000 = 18 000 D, est celle du bilan comptable.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Au bilan comptable d'une tannerie, les passifs non courants portent une ligne « Provisions : 4 000 D », pour un litige qui durera plusieurs années. Que devient cette somme au bilan fonctionnel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle entre deux fois dans les ressources stables de la tannerie",
+          "misconceptionTag": "gestion.bilan.provision-du-passif-comptee-deux-fois"
+        },
+        {
+          "id": "b",
+          "text": "Elle est retirée des actifs courants, comme une perte probable"
+        },
+        {
+          "id": "c",
+          "text": "Elle entre une seule fois dans les ressources stables"
+        },
+        {
+          "id": "d",
+          "text": "Elle passe dans les passifs courants, avec les autres dettes",
+          "misconceptionTag": "gestion.bilan.masse-mal-choisie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Cette provision du passif est déjà comprise dans les passifs non courants, donc dans les ressources stables. Seules les provisions déduites à l'actif sont à y ajouter.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Un fabricant de jouets établit son bilan fonctionnel. Associe chaque élément à la masse qui le reçoit.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Le brevet d'un jouet, acheté pour de longues années"
+        },
+        {
+          "id": "l2",
+          "text": "La provision qui réduit la valeur du stock"
+        },
+        {
+          "id": "l3",
+          "text": "Les jouets terminés, en magasin, à leur valeur brute"
+        },
+        {
+          "id": "l4",
+          "text": "Les cotisations CNSS à verser le mois prochain"
+        },
+        {
+          "id": "r1",
+          "text": "Emplois stables"
+        },
+        {
+          "id": "r2",
+          "text": "Ressources stables"
+        },
+        {
+          "id": "r3",
+          "text": "Actifs courants"
+        },
+        {
+          "id": "r4",
+          "text": "Passifs courants"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "Le brevet est une immobilisation incorporelle : emploi stable. La provision sur stock est une correction de l'actif : ressource stable. Le stock reste un actif courant. La CNSS due bientôt est un passif courant.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La mercerie Bouton-Opale relève à son bilan comptable du 31 décembre :\n• capital : 60 000 D ;\n• réserves : 8 000 D ;\n• résultat de l'exercice (bénéfice) : 5 000 D ;\n• emprunt à long terme : 20 000 D ;\n• dettes fournisseurs : 14 000 D ;\n• amortissements des immobilisations : 17 000 D ;\n• provision sur clients : 2 000 D.\nQuel est le total de ses ressources stables au bilan fonctionnel, en D ?",
+      "answerKey": {
+        "value": 112000,
+        "unit": "D"
+      },
+      "explanation": "Capitaux propres : 60 000 + 8 000 + 5 000 = 73 000 D. On ajoute l'emprunt (20 000) puis les amortissements et la provision de l'actif (19 000) : 112 000 D. Les fournisseurs restent en passifs courants.",
+      "difficulty": 2
+    }
+  ]
+}

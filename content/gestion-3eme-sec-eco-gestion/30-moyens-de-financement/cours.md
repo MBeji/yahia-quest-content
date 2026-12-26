@@ -301,11 +301,11 @@ On écrit « le découvert de 2 000 D augmente nos ressources pour toujours ». 
 :::
 
 ::: verifie
-Un commerce passe en débit deux jours par mois, avant un virement certain. De quel concours s'agit-il ?
+Qu'ont en commun la facilité de caisse et le découvert bancaire ?
 
 ---
 
-D'une facilité de caisse.
+Ce sont deux crédits de trésorerie, qui autorisent un compte débiteur.
 :::
 
 ::: retenir
