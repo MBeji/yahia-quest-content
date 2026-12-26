@@ -32,3 +32,14 @@ for f in [f"{d}/cours.md", f"{d}/resume.md", f"{d}/quiz.json"] + sorted(glob.glo
     c = [x for x in re.findall(r"«\s*([^»]{12,})»", v) if norm(x) not in F]
     if n: print(os.path.basename(f), "nombres absents de la fiche :", *n)
     for x in c: print(os.path.basename(f), "citation absente de la fiche :", x[:140])
+
+# options presque identiques dans une même question (mots communs / mots de la plus courte >= 0.8)
+import glob as _g, json as _j, sys as _s
+for _f in sorted(_g.glob(f"content/histoire-geo-bac/{_s.argv[1]}/quiz.json") + _g.glob(f"content/histoire-geo-bac/{_s.argv[1]}/exercices/*.json")):
+    for _i, _q in enumerate(_j.load(open(_f, encoding="utf-8")).get("questions", []), 1):
+        _o = [(o["id"], set(o["text"].split())) for o in _q.get("options") or [] if isinstance(o, dict) and "text" in o]
+        for _a in range(len(_o)):
+            for _b in range(_a + 1, len(_o)):
+                _m = min(len(_o[_a][1]), len(_o[_b][1]))
+                if _m >= 3 and len(_o[_a][1] & _o[_b][1]) / _m >= 0.8:
+                    print("OPTIONS PROCHES", _f.split("/")[-1], "q", _i, _o[_a][0], _o[_b][0])
