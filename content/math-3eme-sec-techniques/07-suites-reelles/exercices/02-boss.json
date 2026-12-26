@@ -1,0 +1,165 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le gardien du rang n",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Soit Uₙ = −5 × 0,8ⁿ pour tout n ∈ ℕ. Quel est le sens de variation de U ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Strictement décroissante",
+          "misconceptionTag": "math.num.ordre-des-negatifs-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Strictement croissante"
+        },
+        {
+          "id": "c",
+          "text": "Non monotone",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "Croissante, non strictement"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Uₙ₊₁ − Uₙ = −5 × 0,8ⁿ × (0,8 − 1) = 0,8ⁿ > 0. Le rapport vaut 0,8 < 1, mais les termes sont négatifs : le sens s'inverse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "U₀ = 10 et Uₙ₊₁ = −0,5Uₙ + 6. La solution de −0,5x + 6 = x est 4. Comment sont rangés U₀, U₁, U₂ et 4 sur l'axe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "U₁ < U₂ < 4 < U₀",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "U₂ < U₁ < 4 < U₀",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "4 < U₂ < U₁ < U₀",
+          "misconceptionTag": "math.suite.cas-de-la-raison-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "U₁ < 4 < U₂ < U₀"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "U₁ = 1 et U₂ = 5,5. Comme la raison −0,5 est négative, les termes passent d'un côté à l'autre de 4 en s'en rapprochant : c'est une spirale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On a U₀ = 4 et Uₙ₊₁ = 2Uₙ − 3, et Vₙ = Uₙ − 3 est géométrique. Que vaut U₀ + U₁ + … + U₉ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1053"
+        },
+        {
+          "id": "b",
+          "text": "1050",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "c",
+          "text": "1023",
+          "misconceptionTag": "math.suite.limite-auxiliaire-prise-pour-celle-de-u"
+        },
+        {
+          "id": "d",
+          "text": "1026"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Vₙ = 2ⁿ, donc Uₙ = 2ⁿ + 3. La somme des dix termes vaut (2¹⁰ − 1) + 10 × 3 = 1053.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est le plus petit entier n₀ tel que 3ⁿ ≥ 10n pour tout n ≥ n₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "b",
+          "text": "1",
+          "misconceptionTag": "math.suite.initialisation-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "3",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'inégalité est vraie au rang 0, fausse aux rangs 1, 2 et 3 (27 < 30), vraie au rang 4 (81 ≥ 40). L'hérédité vaut déjà pour n ≥ 1, car 3ⁿ⁺¹ ≥ 30n ≥ 10n + 10 : on initialise à 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On étudie Uₙ₊₁ = (4Uₙ − 2)/(Uₙ + 1), avec U₀ = 3 et Uₙ > 2, à l'aide de Vₙ = (Uₙ − 2)/(Uₙ − 1). Étape 1 : Vₙ₊₁ = (Uₙ₊₁ − 2)/(Uₙ₊₁ − 1). Étape 2 : Vₙ₊₁ = (2Uₙ − 4)/(3Uₙ − 3). Étape 3 : Vₙ₊₁ = (2/3)Vₙ. Étape 4 : V tend vers 0, donc U aussi. Quelle est la première étape fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'étape 1"
+        },
+        {
+          "id": "b",
+          "text": "L'étape 2"
+        },
+        {
+          "id": "c",
+          "text": "L'étape 3"
+        },
+        {
+          "id": "d",
+          "text": "L'étape 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "4Uₙ − 2 − 2(Uₙ + 1) = 2Uₙ − 4 et 4Uₙ − 2 − (Uₙ + 1) = 3Uₙ − 3 : la raison 2/3 est juste, et V tend vers 0. Mais Uₙ = (2 − Vₙ)/(1 − Vₙ) tend vers 2, et non vers 0 : l'erreur est à l'étape 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle fraction est égale à 2,3181818… (le bloc 18 se répète) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "51/22"
+        },
+        {
+          "id": "b",
+          "text": "24/11"
+        },
+        {
+          "id": "c",
+          "text": "273/110",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "d",
+          "text": "772/333"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2,3181818… = 2,3 + 0,018/(1 − 0,01) = 23/10 + 18/990 = 23/10 + 1/55 = 51/22.",
+      "difficulty": 3
+    }
+  ]
+}
