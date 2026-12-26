@@ -118,3 +118,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 30. Une accusation ou un qualificatif (« رجل موسكو ») est attribué à celui qui le prononce dans le manuel (presse des colons, résident général, parti), pas à « السلطات » en général.
 31. Une série chiffrée se donne avec toutes les années utiles : pas de tendance tirée de deux points si une année intermédiaire la dément.
 32. Chaque figure est commentée dans le cours (ce qu'on y lit, ce qu'on en conclut).
+
+## Leçons de l'audit du chapitre 07
+
+33. Un distracteur ne s'appuie jamais sur un fait vrai que le cours n'enseigne pas : l'élève ne pourrait pas l'écarter.
+34. Un graphique ne compare que des grandeurs de même nature (même durée, même base) ; sinon, un tableau avec la période.
+35. Un rapprochement entre deux documents fait par toi est signalé comme tel, et dit aussi ce qui les sépare.
