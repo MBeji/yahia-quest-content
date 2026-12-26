@@ -120,3 +120,12 @@ Chapitres 09 à 13 :
 - **Chaque lettre d'un énoncé est définie dans l'énoncé** (hauteurs, rₙ, G et G′).
 - **Un symbole d'un chapitre ultérieur** (n!, card) est défini avant usage, et une même lettre ne désigne pas deux choses.
 - Quand la règle du manuel diffère de celle de 2ᵉ (médiane), dis-le à l'élève et rappelle la règle dans l'énoncé.
+
+Chapitres 14 à 16 :
+
+- **Les `::: verifie` se recalculent par script comme les questions**, sens des rotations et des angles compris (ch. 16 : un sens inversé,
+  seul point bloquant de la campagne à ce jour).
+- **Deux options d'un QCM ne désignent jamais le même objet** : ensembles de solutions modulo kπ ou 2kπ, angles, fractions, vecteurs.
+- **« Admis » se dit seulement de ce que le manuel admet** ; si la preuve est annoncée, elle est dans le chapitre, et courte.
+- L'énoncé ne donne pas la réponse, même sous une autre lettre ou une autre écriture ; une donnée inutile est un indice, retire-la.
+- Un `::: verifie` ne reprend ni les nombres d'une question ni ceux d'un exemple.
