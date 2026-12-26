@@ -33,3 +33,10 @@ Tu écris UN chapitre, seul, sans sous-agent, sans git. Corpus : `/home/user/yah
 1. Re-résous tout à l'aveugle, dans un ordre différent. 2. Depuis `/home/user/engine` (en parallèle) : `npm run -s content:check` ; `npm run -s content:qa:strict -- --subject math-3eme-sec-info 2>&1 | grep -A3 "<slug>"` ; `npm run -s content:figures:check 2>&1 | tail -5` ; `npm run -s content:tranche -- --subject math-3eme-sec-info --chapters <NN> --fresh --strict-lessons`. 3. `npx prettier --write content/math-3eme-sec-info/<slug>/**/*.json`, et `--check` seul sur les `.md` (corrige à la main). Relance l'étape 2 après toute retouche. Des erreurs dans le chapitre d'un autre auteur ne te concernent pas.
 
 Rapport (≤ 20 lignes) : fichiers, nombre de questions, taux de clé la plus longue, résultats des gates, écarts à la fiche et doutes.
+
+## Défauts trouvés par les audits (à ne pas refaire)
+- Deux distracteurs qui disent la même chose (équivalents logiques ou synonymes) : ils s'éliminent ensemble.
+- Un mot technique employé dans un exercice mais jamais défini dans le cours.
+- Une explication qui attribue à un distracteur une erreur qui n'est pas la sienne : refaire l'erreur et vérifier qu'elle donne bien ce texte.
+- Une hypothèse implicite dans un problème (règle du jeu, tirage, domaine) : l'écrire dans l'énoncé.
+- Une étiquette de figure coupée par le bord : garder une marge dans le viewBox et regarder le rendu.
