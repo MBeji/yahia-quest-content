@@ -1,0 +1,128 @@
+{
+  "title": "⭐ Compréhension : Trigonométrie",
+  "questions": [
+    {
+      "prompt": "Un angle mesure 150 grades. Quelle est sa mesure en radians ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5π/6"
+        },
+        {
+          "id": "b",
+          "text": "3π/4"
+        },
+        {
+          "id": "c",
+          "text": "3π/8"
+        },
+        {
+          "id": "d",
+          "text": "3π/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec a/π = c/200, on a a = 150π/200 = 3π/4. 5π/6 traite les grades comme des degrés, 3π/8 divise par 400 et 3π/2 divise par 100.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un arc orienté a pour mesure −3π. Quelle est sa mesure principale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "−π",
+          "misconceptionTag": "math.trig.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "c",
+          "text": "π"
+        },
+        {
+          "id": "d",
+          "text": "−3π"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "−3π + 4π = π, qui appartient à ]−π, π]. −π est bien congru à −3π, mais il est exclu de l'intervalle ; −3π n'y est pas non plus. 0 correspond au point opposé.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour tout réel x, lequel de ces réels a toujours le même sinus que x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π − x"
+        },
+        {
+          "id": "b",
+          "text": "−x",
+          "misconceptionTag": "math.trig.parite-sin-cos-confondue"
+        },
+        {
+          "id": "c",
+          "text": "π + x"
+        },
+        {
+          "id": "d",
+          "text": "π/2 − x",
+          "misconceptionTag": "math.trig.angles-associes-sin-cos-echanges"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "sin(π − x) = sin x. On a sin(−x) = −sin x, sin(π + x) = −sin x et sin(π/2 − x) = cos x, qui n'est pas toujours égal à sin x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un réel a vérifie cos²a = 3/4. Que vaut cos 2a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1/2"
+        },
+        {
+          "id": "b",
+          "text": "1/4"
+        },
+        {
+          "id": "c",
+          "text": "3/4"
+        },
+        {
+          "id": "d",
+          "text": "1/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "cos 2a = 2cos²a − 1 = 3/2 − 1 = 1/2. −1/2 calcule 1 − 2cos²a, 1/4 est sin²a et 3/4 confond cos 2a avec cos²a.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quels sont les réels de ]−π, π] pour lesquels tg x n'existe pas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{−π/2 ; π/2}"
+        },
+        {
+          "id": "b",
+          "text": "{0 ; π}"
+        },
+        {
+          "id": "c",
+          "text": "{−π/2 ; 0 ; π/2}"
+        },
+        {
+          "id": "d",
+          "text": "{π/2 ; π}"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "tg x = sin x / cos x existe quand cos x ≠ 0. Dans ]−π, π], cos x = 0 pour x = −π/2 et x = π/2. Les réels 0 et π annulent le sinus : la tangente y vaut 0.",
+      "difficulty": 2
+    }
+  ]
+}

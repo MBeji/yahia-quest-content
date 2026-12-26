@@ -1,0 +1,214 @@
+{
+  "title": "⭐⭐ Révision : Formules et arcs",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque expression à l'écriture qui lui est égale pour tout réel x.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "cos(x + 5π)"
+        },
+        {
+          "id": "l2",
+          "text": "sin(x − 7π/2)"
+        },
+        {
+          "id": "l3",
+          "text": "cos(x − 3π/2)"
+        },
+        {
+          "id": "l4",
+          "text": "sin(3π − x)"
+        },
+        {
+          "id": "r1",
+          "text": "sin x"
+        },
+        {
+          "id": "r2",
+          "text": "−sin x"
+        },
+        {
+          "id": "r3",
+          "text": "−cos x"
+        },
+        {
+          "id": "r4",
+          "text": "cos x"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "On retire des tours complets. cos(x + 5π) = cos(x + π) = −cos x. sin(x − 7π/2) = sin(x + π/2) = cos x. cos(x − 3π/2) = cos(x + π/2) = −sin x. sin(3π − x) = sin(π − x) = sin x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un cercle trigonométrique, on connaît deux mesures :\nmes(AB⌢) ≡ 3π/4 [2π]\nmes(AC⌢) ≡ −2π/3 [2π]\nQuelle est la mesure principale de BC⌢ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−17π/12",
+          "misconceptionTag": "math.trig.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "b",
+          "text": "π/12"
+        },
+        {
+          "id": "c",
+          "text": "7π/12"
+        },
+        {
+          "id": "d",
+          "text": "−7π/12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par Chasles, mes(BC⌢) ≡ mes(AC⌢) − mes(AB⌢) = −2π/3 − 3π/4 = −17π/12. On ajoute 2π : 7π/12. −17π/12 n'est pas principale, π/12 additionne les deux mesures et −7π/12 donne l'arc CB⌢.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un réel x vérifie sin x + cos x = 1/5.\nCalcule sin 2x.\nDonne une valeur décimale.",
+      "answerKey": {
+        "value": -0.96
+      },
+      "explanation": "On élève au carré : sin²x + cos²x + 2 sin x cos x = 1/25, soit 1 + sin 2x = 0,04. Donc sin 2x = −0,96.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout réel x, à quoi est égale l'expression suivante ?\n8 sin²x cos²x",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − cos 4x"
+        },
+        {
+          "id": "b",
+          "text": "1 + cos 4x"
+        },
+        {
+          "id": "c",
+          "text": "2 − 2 cos 4x"
+        },
+        {
+          "id": "d",
+          "text": "1 − cos 2x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "8 sin²x cos²x = 2 (2 sin x cos x)² = 2 sin²2x. Avec sin²a = (1 − cos 2a)/2 pour a = 2x, on obtient 1 − cos 4x. 2 − 2 cos 4x oublie de diviser par 2, 1 − cos 2x ne double pas l'angle et 1 + cos 4x est la formule du cosinus carré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux réels a et b de ]0, π/2[ vérifient tg a = 2 et tg b = 3.\nQue vaut a + b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/4"
+        },
+        {
+          "id": "b",
+          "text": "π/2"
+        },
+        {
+          "id": "c",
+          "text": "5π/4"
+        },
+        {
+          "id": "d",
+          "text": "3π/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "tg(a + b) = (2 + 3)/(1 − 6) = −1. Or a + b appartient à ]0, π[, donc a + b = 3π/4. π/4 oublie le signe moins, 5π/4 a la bonne tangente avec le signe opposé et sort de ]0, π[, π/2 n'a pas de tangente.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range les étapes de la résolution, dans IR, de l'inéquation sin x ≤ 1/2.",
+      "options": [
+        {
+          "id": "c",
+          "text": "On colorie l'arc situé sous ces points"
+        },
+        {
+          "id": "e",
+          "text": "On ajoute 2kπ aux deux bornes"
+        },
+        {
+          "id": "a",
+          "text": "On résout sin x = 1/2 : π/6 et 5π/6"
+        },
+        {
+          "id": "d",
+          "text": "On lit cet arc : de 5π/6 à 13π/6"
+        },
+        {
+          "id": "b",
+          "text": "On place ces deux points sur le cercle"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "L'équation associée fournit les bornes, qu'on place sur le cercle. L'arc sous la droite d'ordonnée 1/2 va, dans le sens direct, de 5π/6 à 13π/6. On ajoute enfin 2kπ, k ∈ ℤ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions, dans ]−π, π], de l'inéquation suivante ?\n4cos²x − 3 ≤ 0",
+      "options": [
+        {
+          "id": "a",
+          "text": "[π/6, 5π/6]"
+        },
+        {
+          "id": "b",
+          "text": "[−5π/6, −π/6] ∪ [π/6, 5π/6]"
+        },
+        {
+          "id": "c",
+          "text": "[−π/6, π/6]",
+          "misconceptionTag": "math.trig.arc-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "[−2π/3, −π/3] ∪ [π/3, 2π/3]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'inéquation s'écrit −√3/2 ≤ cos x ≤ √3/2. Sur le cercle, ce sont les points entre les deux droites verticales : en haut [π/6, 5π/6] et en bas [−5π/6, −π/6]. [π/6, 5π/6] oublie le bas, [−π/6, π/6] donne des cosinus trop grands, et le dernier ensemble restant utilise les angles de cosinus ±1/2.",
+      "difficulty": 3
+    }
+  ]
+}

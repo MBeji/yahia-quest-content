@@ -1,0 +1,140 @@
+{
+  "title": "⚔️ Boss ⭐⭐⭐ : Le maître du cercle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un point mobile part de I et parcourt le cercle trigonométrique dans le sens indirect, à vitesse constante : un tour en 12 secondes.\nM est sa position après 100 secondes.\nQuelle est la mesure principale de l'arc orienté IM⌢ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2π/3"
+        },
+        {
+          "id": "b",
+          "text": "−50π/3",
+          "misconceptionTag": "math.trig.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "c",
+          "text": "4π/3",
+          "misconceptionTag": "math.trig.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "d",
+          "text": "−2π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En une seconde, la mesure varie de −2π/12 = −π/6. Après 100 s, le trajet mesure −50π/3, et −50π/3 + 16π = −2π/3. 2π/3 oublie le sens indirect, −50π/3 et 4π/3 sont hors de ]−π, π].",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux points A et B d'un rivage rectiligne sont distants de 4 km. L'îlot I₁ est sur la perpendiculaire au rivage en A, l'îlot I₂ sur la perpendiculaire en B, du même côté.\nOn a mesuré :\ntg(ABI₁) = 0,75\ntg(BAI₂) = 1,5\nQuelle distance, en km, sépare les deux îlots ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "AI₁ = AB × tg(ABI₁) = 3 km et BI₂ = AB × tg(BAI₂) = 6 km. Les deux perpendiculaires sont parallèles : l'écart en hauteur vaut 3 km et l'écart horizontal 4 km. La distance vaut √(16 + 9) = 5 km.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un réel x de ]π, 3π/2[ vérifie tg x = 2.\nQuel est le couple (cos x ; sin x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(√5/5 ; 2√5/5)",
+          "misconceptionTag": "math.trig.quadrant-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "(−√5/5 ; −2√5/5)"
+        },
+        {
+          "id": "c",
+          "text": "(−2√5/5 ; −√5/5)"
+        },
+        {
+          "id": "d",
+          "text": "(√5/5 ; −2√5/5)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "cos²x = 1/(1 + tg²x) = 1/5, et cos x < 0 sur cet intervalle : cos x = −√5/5. Puis sin x = tg x × cos x = −2√5/5. (√5/5 ; 2√5/5) oublie les signes, (−2√5/5 ; −√5/5) échange les deux valeurs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des réels x de ]−π, π] qui vérifient à la fois les deux conditions suivantes ?\n2 cos x + 1 < 0 et sin x ≥ 0",
+      "options": [
+        {
+          "id": "a",
+          "text": "]2π/3, π]"
+        },
+        {
+          "id": "b",
+          "text": "]2π/3, 4π/3[",
+          "misconceptionTag": "math.trig.bornes-hors-de-l-intervalle"
+        },
+        {
+          "id": "c",
+          "text": "[π/3, π]"
+        },
+        {
+          "id": "d",
+          "text": "]−π, −2π/3[",
+          "misconceptionTag": "math.trig.arc-mal-choisi"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "cos x < −1/2 donne l'arc ]2π/3, 4π/3[, soit, dans ]−π, π], les réels ]−π, −2π/3[ ∪ ]2π/3, π]. Le sinus positif garde ]2π/3, π]. ]2π/3, 4π/3[ oublie le sinus et sort de l'intervalle, ]−π, −2π/3[ a un sinus négatif et [π/3, π] utilise un mauvais angle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les réels a et b vérifient :\ncos a = 4/5 avec a ∈ ]0, π/2[\nsin b = 5/13 avec b ∈ ]π/2, π[\nQue vaut cos(a − b) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "63/65",
+          "misconceptionTag": "math.trig.quadrant-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "−63/65",
+          "misconceptionTag": "math.trig.formule-addition-mal-signee"
+        },
+        {
+          "id": "c",
+          "text": "−33/65"
+        },
+        {
+          "id": "d",
+          "text": "33/65"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "sin a = 3/5 et cos b = −12/13, car b est dans le deuxième quadrant. cos(a − b) = (4/5)(−12/13) + (3/5)(5/13) = −48/65 + 15/65 = −33/65. 63/65 prend cos b = 12/13, −63/65 calcule cos(a + b) et 33/65 change le signe du résultat.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose :\nS = cos²(π/7) + cos²(5π/14)\nP = tg(π/7) × tg(5π/14)\nCalcule S + P.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "5π/14 = π/2 − π/7, donc cos(5π/14) = sin(π/7) et S = cos²(π/7) + sin²(π/7) = 1. De plus tg(π/2 − x) = cos x / sin x = 1/tg x, donc P = 1. Ainsi S + P = 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux cercles sont tangents extérieurement. La droite D leur est tangente, en A₁ et A₂. La droite des centres (O₁O₂) coupe D en P sous un angle géométrique de π/6.\nLe petit cercle, de centre O₁, a un rayon de 3 cm.\nQuel est, en cm, le rayon du grand cercle ?",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "Dans les triangles rectangles PA₁O₁ et PA₂O₂ : PO₁ = R₁/sin(π/6) = 6 et PO₂ = R₂/sin(π/6) = 2R₂. Les cercles sont tangents, donc PO₂ − PO₁ = R₁ + R₂ : 2R₂ − 6 = 3 + R₂, d'où R₂ = 9 cm.",
+      "difficulty": 3
+    }
+  ]
+}
