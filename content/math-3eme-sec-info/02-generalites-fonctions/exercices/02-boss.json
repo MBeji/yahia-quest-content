@@ -32,11 +32,11 @@
     },
     {
       "type": "ordering",
-      "prompt": "Pour x > −4, on pose f(x) = (2x + 1)/(x + 4). Range les étapes qui prouvent que f est strictement croissante sur ]−4 ; +∞[.",
+      "prompt": "Pour x > −4, on pose :\nf(x) = (2x + 1)/(x + 4) = 2 − 7/(x + 4)\nRange les étapes qui prouvent que f est strictement croissante sur ]−4 ; +∞[.",
       "options": [
         {
           "id": "c",
-          "text": "On en tire 1/(x₁ + 4) > 1/(x₂ + 4)"
+          "text": "On prend les inverses : 1/(x₁ + 4) > 1/(x₂ + 4)"
         },
         {
           "id": "e",
@@ -44,21 +44,21 @@
         },
         {
           "id": "a",
-          "text": "On écrit f(x) = 2 − 7/(x + 4)"
+          "text": "On prend x₁ < x₂ dans ]−4 ; +∞["
         },
         {
           "id": "d",
-          "text": "On multiplie par −7 : l'ordre s'inverse"
+          "text": "On multiplie par −7 : −7/(x₁ + 4) < −7/(x₂ + 4)"
         },
         {
           "id": "b",
-          "text": "Pour −4 < x₁ < x₂ : 0 < x₁ + 4 < x₂ + 4"
+          "text": "On ajoute 4 : 0 < x₁ + 4 < x₂ + 4"
         }
       ],
       "answerKey": {
         "order": ["a", "b", "c", "d", "e"]
       },
-      "explanation": "On transforme d'abord f, puis on part de x₁ < x₂ : les dénominateurs sont positifs, leurs inverses sont rangés à l'envers ; multiplier par −7 remet l'ordre dans le bon sens, ajouter 2 le conserve.",
+      "explanation": "On part de x₁ < x₂ : les dénominateurs sont positifs, leurs inverses sont rangés à l'envers ; multiplier par −7 remet l'ordre dans le bon sens, ajouter 2 le conserve.",
       "difficulty": 2
     },
     {
@@ -146,7 +146,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "La courbe de la fonction suivante admet I(3 ; 2) pour centre de symétrie, a et b étant des réels :\nf(x) = (ax + 1)/(x + b)\nOn suppose 3a + 1 ≠ 0. Donne la valeur de a + b.",
+      "prompt": "La courbe de la fonction suivante admet I(3 ; 2) pour centre de symétrie, a et b étant des réels :\nf(x) = (ax + 1)/(x + b)\nDonne la valeur de a + b.",
       "answerKey": {
         "value": -1
       },
