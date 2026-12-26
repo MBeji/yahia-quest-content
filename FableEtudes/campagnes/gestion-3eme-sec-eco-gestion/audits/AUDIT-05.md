@@ -143,3 +143,21 @@ fournisseur à la conception d'un agenda ».
 ## Après correction
 
 17 QCM, clés a 4, b 5, c 4, d 4. Longueurs proposées (M3, M4, m1) mesurées par script : aucune clé strictement la plus longue.
+
+## Revérification (2026-12-26)
+
+**Verdict : LIVRABLE**, une fois les étiquettes fusionnées. 0 BLOCKER, 0 MAJOR, 2 MINOR facultatifs.
+
+- **Points de l'audit** : B1, M1 à M7 et m1 à m9 constatés dans les fichiers.
+- **Questions** : les questions remplacées ou retouchées, refaites depuis l'extraction sans clés, donnent les clés posées. Calculs refaits
+  par script : 60 vitres ; 890 D ; 1 680 D ; 14 700 D ; 8,2 D. Explications justes, étiquettes cohérentes avec leurs options.
+- **Écarts de l'auteur acceptés** : question des vitres en tête de la révision ; « Prévision des besoins annuels » ; valeurs sans espace.
+- **Forme** : 17 QCM, clé strictement la plus longue 0/17, la plus courte 2/17, clés a 4, b 5, c 4, d 4. `multi` : 3, 3, 2, 3 et 2 réponses justes.
+- **Doublons avec 06 et 07** (énoncés relus, version du jour) : aucun. `06/03-revision` Q4 a changé de sujet ; le doublon de M6 a disparu.
+- **Figure du § 2** : rendue et regardée ; les six flèches sont visibles et atteignent leur cadre, la légende correspond au dessin.
+- **Gates** : `content:check` et `content:figures:check` sortent en 0. `content:qa:strict` sort en 1 ; pour ce chapitre, uniquement 19
+  messages « not declared », à lever par la fusion de `etiquettes/05.json`.
+
+MINOR facultatifs : **r1.** `04-defi` Q2, explication : « 1680 D » voisine avec « 24 000 D » et « 2 880 D » ; écrire « 1 680 D » si le contrôle
+le permet. **r2.** `cours.md` § 4 : la phrase sur la remise de 10 % arrive sans lien ; commencer par « Chez un fournisseur unique, une
+remise de 10 %… ».

@@ -112,3 +112,17 @@ prochain achat. »
 - `01-pratique` Q3 (relance corrective) : proche de l'exemple du § 1, mais sens inversé, d1, seule question sur les relances.
 - `01-pratique` Q6 : ajoute la comparaison avec la commande à l'exemple du camion. `03-revision` Q1 et Q6, `04-defi` Q1 et Q4 : inconnue nouvelle.
 - Après correction : 11 `numeric`, 11 QCM ; aucune clé la plus longue ; positions inchangées.
+
+## Revérification
+
+2026-12-26, après correction par l'auteur ; relu dans les fichiers, chapitre non modifié par l'auditeur. **Verdict : LIVRABLE.**
+
+- **MAJOR 11/11 corrigés** : M1 (tableau des réductions, étape 1 du calcul, résumé), M2 à M10 (questions), M11 (exemple du pétrin), plus la phrase
+  « 10 % : on divise par 1,10 » dans le cours et le résumé. **MINOR 9/9 corrigés.** Aucune contradiction nouvelle.
+- **Questions remplacées ou modifiées, résolues avant lecture des clés**, calculs par script : quiz Q1 c, Q2 d, Q5 4 140 ; boss Q3 1 593, Q5 15,
+  Q6 c ; révision Q3 4 000 ; défi Q2 100, Q3 b et d. 9 clés sur 9 confirmées, explications justes. Les autres questions chiffrées restent justes.
+- **Forme** : clé la plus longue 0/11 ; la plus courte 4/11 ; positions a 2, b 4, c 3, d 2.
+- **Gates** : `content:check` et `content:figures:check` sans remarque sur ce chapitre ; `content:tranche` vert. `content:qa:strict` : les « not
+  declared » attendus avant fusion des étiquettes, et 3 avertissements « canonical value not echoed » (quiz Q5, boss Q3, révision Q3). Ces trois
+  valeurs sont bien dans l'explication, écrites avec l'espace des milliers : faux positifs, à garder.
+- **Reste à faire hors chapitre** : fusionner `etiquettes/07.json` dans `content/misconceptions.json`, sinon `content:qa:strict` reste rouge.
