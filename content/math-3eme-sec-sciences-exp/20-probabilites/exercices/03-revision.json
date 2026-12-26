@@ -1,0 +1,208 @@
+{
+ "title": "🔁 Révision ⭐⭐ : Choisir le modèle",
+ "difficulty": 2,
+ "mode": "practice",
+ "xpReward": 75,
+ "rewardCoins": 15,
+ "displayOrder": 3,
+ "questions": [
+  {
+   "type": "matching",
+   "prompt": "Une urne contient 5 boules rouges et 3 noires. On tire 2 boules au hasard.\nAssocie à chaque situation la probabilité de l'événement.",
+   "options": [
+    {
+     "id": "l1",
+     "text": "Avec remise : deux rouges"
+    },
+    {
+     "id": "l2",
+     "text": "Sans remise : deux rouges"
+    },
+    {
+     "id": "l3",
+     "text": "Simultanément : une de chaque couleur"
+    },
+    {
+     "id": "l4",
+     "text": "Avec remise : une de chaque couleur"
+    },
+    {
+     "id": "r1",
+     "text": "5/14"
+    },
+    {
+     "id": "r2",
+     "text": "25/64"
+    },
+    {
+     "id": "r3",
+     "text": "15/32"
+    },
+    {
+     "id": "r4",
+     "text": "15/28"
+    }
+   ],
+   "answerKey": {
+    "pairs": [
+     [
+      "l1",
+      "r2"
+     ],
+     [
+      "l2",
+      "r1"
+     ],
+     [
+      "l3",
+      "r4"
+     ],
+     [
+      "l4",
+      "r3"
+     ]
+    ]
+   },
+   "explanation": "Avec remise : (5/8)² = 25/64, et une de chaque couleur 2 × 5/8 × 3/8 = 15/32. Sans remise : 5/8 × 4/7 = 5/14. Simultanément : C₅¹ × C₃¹/C₈² = 15/28.",
+   "difficulty": 2
+  },
+  {
+   "type": "multi",
+   "prompt": "On lance un dé équilibré à 8 faces numérotées de 1 à 8. A : « nombre pair » ; B : « nombre au plus égal à 3 » ; C : « 5 ou 7 ».\nCoche toutes les affirmations exactes.",
+   "options": [
+    {
+     "id": "a",
+     "text": "A et C sont incompatibles."
+    },
+    {
+     "id": "b",
+     "text": "C est le contraire de A."
+    },
+    {
+     "id": "c",
+     "text": "p(A ∪ B) = p(A) + p(B)."
+    },
+    {
+     "id": "d",
+     "text": "p(A ∪ C) = 3/4."
+    },
+    {
+     "id": "e",
+     "text": "Le contraire de B a la probabilité 5/8."
+    }
+   ],
+   "answerKey": {
+    "correct": [
+     "a",
+     "d",
+     "e"
+    ]
+   },
+   "explanation": "A = {2 ; 4 ; 6 ; 8} et C = {5 ; 7} n'ont rien en commun, donc p(A ∪ C) = 4/8 + 2/8 = 3/4 ; le contraire de B = {4 ; 5 ; 6 ; 7 ; 8} a la probabilité 5/8. C n'est pas le contraire de A, qui est {1 ; 3 ; 5 ; 7}. A et B ont le 2 en commun, donc on ne peut pas simplement additionner.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "Un contrôleur examine 6 ampoules. E est l'événement « au moins deux ampoules sont défectueuses ».\nQuel est le contraire de E ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "Aucune n'est défectueuse",
+     "misconceptionTag": "math.prob.contraire-au-moins-un-mal-nie"
+    },
+    {
+     "id": "b",
+     "text": "Une seule est défectueuse"
+    },
+    {
+     "id": "c",
+     "text": "Au plus une est défectueuse"
+    },
+    {
+     "id": "d",
+     "text": "Au moins deux sont correctes"
+    }
+   ],
+   "correctOption": "c",
+   "explanation": "Le contraire contient tous les cas où E est faux : 0 ou 1 ampoule défectueuse, soit « au plus une » ✓. « Aucune » oublie le cas d'une seule, « une seule » oublie le cas zéro, et « au moins deux correctes » peut se réaliser en même temps que E.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "Dans un club de 7 membres, dont Salma et Aziz, on tire au sort simultanément une équipe de 3.\nQuelle est la probabilité que Salma en fasse partie mais pas Aziz ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "2/7"
+    },
+    {
+     "id": "b",
+     "text": "1/7"
+    },
+    {
+     "id": "c",
+     "text": "3/7",
+     "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+    },
+    {
+     "id": "d",
+     "text": "12/49"
+    }
+   ],
+   "correctOption": "a",
+   "explanation": "card E = C₇³ = 35. Salma est prise, Aziz écarté : on choisit les 2 autres parmi 5, soit C₅² = 10. p = 10/35 = 2/7 ✓. 3/7 oublie d'écarter Aziz, 1/7 = 5/35 compte les équipes qui ont les deux et 12/49 = 3/7 × 4/7 multiplie comme si le tirage de Salma n'influait pas sur celui d'Aziz.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "La boîte 1 contient 1 feutre rouge et 1 vert ; la boîte 2 contient 1 rouge et 3 verts. On choisit une boîte au hasard, puis un feutre au hasard dans cette boîte.\nQuelle est la probabilité d'avoir un feutre rouge ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1/3",
+     "misconceptionTag": "math.prob.equiprobabilite-supposee"
+    },
+    {
+     "id": "b",
+     "text": "1/8",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+    },
+    {
+     "id": "c",
+     "text": "1/4",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+    },
+    {
+     "id": "d",
+     "text": "3/8"
+    }
+   ],
+   "correctOption": "d",
+   "explanation": "Chemin par la boîte 1 : 1/2 × 1/2 = 1/4 ; par la boîte 2 : 1/2 × 1/4 = 1/8. Somme : 3/8 ✓. 1/3 suppose les 6 feutres équiprobables, ce que le choix préalable d'une boîte empêche ; 1/4 et 1/8 ne gardent chacun qu'un des deux chemins.",
+   "difficulty": 2
+  },
+  {
+   "prompt": "On lance 5 fois de suite une pièce équilibrée.\nQuelle est la probabilité d'obtenir exactement 2 fois « face » ?",
+   "options": [
+    {
+     "id": "a",
+     "text": "1/32",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+    },
+    {
+     "id": "b",
+     "text": "5/16"
+    },
+    {
+     "id": "c",
+     "text": "1/6",
+     "misconceptionTag": "math.prob.equiprobabilite-supposee"
+    },
+    {
+     "id": "d",
+     "text": "2/5"
+    }
+   ],
+   "correctOption": "b",
+   "explanation": "Chaque suite de 5 résultats a la probabilité 1/32, et les places des 2 « face » se choisissent de C₅² = 10 façons : p = 10/32 = 5/16 ✓. 1/32 ne compte qu'un chemin, 1/6 prend pour équiprobables les 6 nombres de « face » possibles et 2/5 divise 2 par 5.",
+   "difficulty": 2
+  }
+ ]
+}
