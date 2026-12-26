@@ -7,7 +7,7 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Une force constante de 40 N, qui déplace une caisse de 15 m, fournit un travail de 300 J. Quel angle géométrique fait-elle avec le déplacement ?",
+      "prompt": "Une force constante de 40 N, qui déplace une caisse de 15 m, fournit un travail de 300√2 J. Quel angle géométrique fait-elle avec le déplacement ?",
       "options": [
         {
           "id": "a",
@@ -16,47 +16,48 @@
         },
         {
           "id": "b",
-          "text": "π/3"
+          "text": "π/4"
         },
         {
           "id": "c",
-          "text": "2π/3",
+          "text": "3π/4",
           "misconceptionTag": "math.vec.ps-signe-oublie"
         },
         {
           "id": "d",
-          "text": "π/4"
+          "text": "π/3",
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
         }
       ],
       "correctOption": "b",
-      "explanation": "300 = 40 × 15 × cos θ donne cos θ = 1/2, donc θ = π/3.",
+      "explanation": "300√2 = 40 × 15 × cos θ donne cos θ = √2/2, donc θ = π/4. L'angle 3π/4 donnerait un travail négatif.",
       "difficulty": 1
     },
     {
-      "prompt": "ABCD est un losange de côté 4 avec BAD^ = π/3. Que vaut AB⃗.BC⃗ ?",
+      "prompt": "ABCD est un losange de côté 6 avec BAD^ = π/3. Que vaut AB⃗.BC⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "−8",
+          "text": "−18",
           "misconceptionTag": "math.vec.ps-origines-differentes"
         },
         {
           "id": "b",
-          "text": "16",
+          "text": "36",
           "misconceptionTag": "math.vec.ps-cosinus-oublie"
         },
         {
           "id": "c",
-          "text": "8√3",
+          "text": "18√3",
           "misconceptionTag": "math.geo.cosinus-sinus-confondus"
         },
         {
           "id": "d",
-          "text": "8"
+          "text": "18"
         }
       ],
       "correctOption": "d",
-      "explanation": "Dans le losange, BC⃗ = AD⃗. Donc AB⃗.BC⃗ = AB⃗.AD⃗ = 4 × 4 × cos (π/3) = 8. L'angle ABC^ du losange n'est pas l'angle des deux vecteurs.",
+      "explanation": "Dans le losange, BC⃗ = AD⃗. Donc AB⃗.BC⃗ = AB⃗.AD⃗ = 6 × 6 × cos (π/3) = 18. L'angle ABC^ du losange n'est pas l'angle des deux vecteurs.",
       "difficulty": 1
     },
     {
@@ -116,7 +117,7 @@
       "options": [
         {
           "id": "a",
-          "text": "(−5 ; 3)"
+          "text": "(−10 ; 6)"
         },
         {
           "id": "b",
@@ -124,15 +125,16 @@
         },
         {
           "id": "c",
-          "text": "(5 ; −3)"
+          "text": "(6 ; 10)",
+          "misconceptionTag": "math.vec.ps-coordonnees-croisees"
         },
         {
           "id": "d",
-          "text": "(−3 ; 5)"
+          "text": "(6 ; −10)"
         }
       ],
       "correctOption": "b",
-      "explanation": "3 × 10 + (−5) × 6 = 0. Les autres produits scalaires valent −30, 30 et −34 : aucun n'est nul.",
+      "explanation": "3 × 10 + (−5) × 6 = 0. Le vecteur (6 ; −10) vaut 2u⃗ : il est colinéaire à u⃗. Pour (−10 ; 6), le produit vaut −60 ; pour (6 ; 10), il vaut −32.",
       "difficulty": 1
     },
     {

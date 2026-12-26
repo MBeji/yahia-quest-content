@@ -7,57 +7,56 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Dans ABC, AB = 4, AC = 6 et Â = 2π/3. Une copie écrit : « BC² = 16 + 36 − 2 × 4 × 6 × 1/2 = 28 ». Quel jugement est juste ?",
+      "prompt": "Dans ABC, AB = 4, AC = 10 et Â = 2π/3. Une copie écrit : « BC² = 16 + 100 − 2 × 4 × 10 × 1/2 = 76 ». Quel jugement est juste ?",
       "options": [
         {
           "id": "a",
-          "text": "La copie est juste : BC² = 28",
+          "text": "La copie est juste : BC² = 76",
           "misconceptionTag": "math.vec.ps-signe-oublie"
         },
         {
           "id": "b",
-          "text": "cos Â vaut −1/2, donc BC² = 76"
+          "text": "cos Â vaut −1/2, donc BC² = 156"
         },
         {
           "id": "c",
-          "text": "Le facteur 2 est en trop : BC² = 40",
+          "text": "Le facteur 2 est en trop : BC² = 96",
           "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
         },
         {
           "id": "d",
-          "text": "Il faut ajouter 2 × 24 : BC² = 100",
-          "misconceptionTag": "math.vec.ps-cosinus-oublie"
+          "text": "Il faut ajouter 2 × 40 : BC² = 196"
         }
       ],
       "correctOption": "b",
-      "explanation": "cos (2π/3) = −1/2, donc BC² = 16 + 36 + 24 = 76. La copie a pris le cosinus de π/3.",
+      "explanation": "cos (2π/3) = −1/2, donc BC² = 16 + 100 + 40 = 156. La copie a pris le cosinus de π/3.",
       "difficulty": 2
     },
     {
-      "prompt": "Lequel de ces couples (e₁⃗, e₂⃗), donné dans une base orthonormée, est une base orthonormée ?",
+      "prompt": "Dans une base orthonormée, e₁⃗(5/13 ; −12/13). Pour quel vecteur e₂⃗ le couple (e₁⃗, e₂⃗) est-il une base orthonormée ?",
       "options": [
         {
           "id": "a",
-          "text": "(0,6 ; 0,8) et (−0,8 ; 0,6)"
+          "text": "(12 ; 5)",
+          "misconceptionTag": "math.vec.base-orthonormee-une-seule-condition"
         },
         {
           "id": "b",
-          "text": "(0,6 ; 0,8) et (0,8 ; 0,6)",
+          "text": "(12/13 ; −5/13)",
           "misconceptionTag": "math.vec.base-orthonormee-une-seule-condition"
         },
         {
           "id": "c",
-          "text": "(1 ; 1) et (1 ; −1)",
-          "misconceptionTag": "math.vec.base-orthonormee-une-seule-condition"
+          "text": "(12/13 ; 5/13)"
         },
         {
           "id": "d",
-          "text": "(0,6 ; 0,8) et (−0,6 ; 0,8)",
+          "text": "(5/13 ; 12/13)",
           "misconceptionTag": "math.vec.base-orthonormee-une-seule-condition"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Il faut des normes égales à 1 et un produit scalaire nul : seul le couple (0,6 ; 0,8) et (−0,8 ; 0,6) vérifie les deux, car −0,48 + 0,48 = 0. Le couple (1 ; 1), (1 ; −1) est orthogonal, mais de norme √2.",
+      "correctOption": "c",
+      "explanation": "e₁⃗ est de norme 1. Il faut ‖e₂⃗‖ = 1 et e₁⃗.e₂⃗ = 0 : (12/13 ; 5/13) convient, car 60/169 − 60/169 = 0. Le vecteur (12 ; 5) est orthogonal à e₁⃗, mais de norme 13.",
       "difficulty": 2
     },
     {
@@ -146,7 +145,7 @@
         },
         {
           "id": "b",
-          "text": "u⃗ = v⃗"
+          "text": "u⃗ et v⃗ forment un angle aigu"
         },
         {
           "id": "c",

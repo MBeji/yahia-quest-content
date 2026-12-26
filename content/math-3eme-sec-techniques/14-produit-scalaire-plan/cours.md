@@ -57,6 +57,7 @@ Quelle partie de AC⃗ compte pour le mouvement le long du rail ?
 A ≠ B, et H est le **projeté orthogonal** de C sur (AB). Alors AB⃗.AC⃗ = AB⃗.AH⃗, donc :
 AB⃗.AC⃗ = AB × AH si AB⃗ et AH⃗ sont de même sens ;
 AB⃗.AC⃗ = −AB × AH s'ils sont de sens contraires.
+Cas limite : si H = A, alors AB⃗.AC⃗ = 0.
 :::
 
 ::: figure H est du côté de B dans le dessin de gauche, du côté opposé dans celui de droite
@@ -133,7 +134,7 @@ On développe comme avec des réels, et u⃗² vaut ‖u⃗‖². Orthogonaux : 
 
 ## 📐 Le troisième côté d'un triangle
 
-Une grue a un mât AB de 5 m et une flèche AC de 8 m, qui fait 60° avec le mât. Un câble relie B à C.
+Une grue a un mât AB de 7 m et une flèche AC de 15 m, qui fait 60° avec le mât. Un câble relie B à C.
 Quelle longueur de câble faut-il, sans angle droit dans le triangle ?
 
 ::: propriete
@@ -142,14 +143,14 @@ a² = b² + c² − 2bc cos Â.
 On a aussi b² = a² + c² − 2ac cos B̂ et c² = a² + b² − 2ab cos Ĉ.
 :::
 
-::: figure Le mât de 5 m et la flèche de 8 m enferment l'angle de 60° : le câble [BC] mesure 7 m
-<svg viewBox="0 0 320 240"><title>Grue : mât AB de 5 m, flèche AC de 8 m faisant 60 degrés avec le mât, câble BC</title><line x1="20" y1="215" x2="300" y2="215" stroke="#94a3b8" stroke-width="2"/><line x1="60" y1="215" x2="60" y2="65" stroke="#0f172a" stroke-width="4"/><line x1="60" y1="215" x2="267.8" y2="95.0" stroke="#d97706" stroke-width="4"/><line x1="60" y1="65" x2="267.8" y2="95.0" stroke="#0f6e56" stroke-width="2"/><polyline points="91.2,197.0 90.7,196.2 90.2,195.4 89.7,194.6 89.1,193.8 88.6,193.1 88.0,192.3 87.4,191.6 86.8,190.9 86.1,190.2 85.5,189.5 84.8,188.9 84.1,188.2 83.4,187.6 82.7,187.0 81.9,186.4 81.2,185.9 80.4,185.3 79.6,184.8 78.8,184.3 78.0,183.8 77.2,183.4 76.3,182.9 75.5,182.5 74.6,182.1 73.8,181.7 72.9,181.4 72.0,181.1 71.1,180.8 70.2,180.5 69.3,180.2 68.4,180.0 67.5,179.8 66.6,179.6 65.6,179.4 64.7,179.3 63.8,179.2 62.8,179.1 61.9,179.0 60.9,179.0 60.0,179.0" fill="none" stroke="#0f172a" stroke-width="2.2"/><circle cx="60" cy="215" r="3.8" fill="#0f172a"/><circle cx="60" cy="65" r="3.8" fill="#0f172a"/><circle cx="267.8" cy="95.0" r="3.8" fill="#0f172a"/><text x="46" y="232" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="46" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="281.8" y="95.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><text x="40" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">5 m</text><text x="182" y="175" text-anchor="middle" font-size="13" font-weight="700" fill="#d97706" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">8 m</text><text x="162" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">7 m</text><text x="96" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">60°</text></svg>
+::: figure Le mât de 7 m et la flèche de 15 m enferment l'angle de 60° : le câble [BC] mesure 13 m
+<svg viewBox="0 0 320 250"><title>Grue : mât AB de 7 m, flèche AC de 15 m faisant 60 degrés avec le mât, câble BC</title><line x1="10" y1="225" x2="310" y2="225" stroke="#94a3b8" stroke-width="2"/><line x1="50" y1="225" x2="50" y2="106" stroke="#0f172a" stroke-width="4"/><line x1="50" y1="225" x2="270.8" y2="97.5" stroke="#d97706" stroke-width="4"/><line x1="50" y1="106" x2="270.8" y2="97.5" stroke="#0f6e56" stroke-width="2"/><polyline points="81.2,207.0 80.2,205.4 79.1,203.8 78.0,202.3 76.8,200.9 75.5,199.5 74.1,198.2 72.7,197.0 71.2,195.9 69.6,194.8 68.0,193.8 66.3,192.9 64.6,192.1 62.9,191.4 61.1,190.8 59.3,190.2 57.5,189.8 55.6,189.4 53.8,189.2 51.9,189.0 50.0,189.0" fill="none" stroke="#0f172a" stroke-width="2.2"/><circle cx="50" cy="225" r="3.8" fill="#0f172a"/><circle cx="50" cy="106" r="3.8" fill="#0f172a"/><circle cx="270.8" cy="97.5" r="3.8" fill="#0f172a"/><text x="36" y="242" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="36" y="104" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="284.8" y="101.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><text x="28" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">7 m</text><text x="176" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#d97706" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">15 m</text><text x="162" y="88" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">13 m</text><text x="86" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">60°</text></svg>
 :::
 
 ::: exemple La longueur du câble, puis le chemin inverse
 
 1. BC⃗ = AC⃗ − AB⃗, donc BC² = AC² − 2AB⃗.AC⃗ + AB² : c'est l'origine de la formule.
-2. BC² = 64 + 25 − 2 × 8 × 5 × 1/2 = 49 : le câble mesure 7 m.
+2. BC² = 225 + 49 − 2 × 15 × 7 × 1/2 = 169 : le câble mesure 13 m.
 3. Inversement, pour a = 7, b = 5, c = 3 : cos Â = (25 + 9 − 49)/(2 × 5 × 3) = −1/2, donc Â = 2π/3.
 
 :::
@@ -191,6 +192,10 @@ Les coordonnées s'obtiennent aussi par produit scalaire : x = u⃗.i⃗ et y = 
 Si u⃗ et v⃗ sont non nuls et la base directe : sin (u⃗, v⃗)^ = dét(u⃗, v⃗)/(‖u⃗‖ × ‖v⃗‖), avec dét(u⃗, v⃗) = xy′ − yx′.
 :::
 
+::: figure Les vecteurs de coordonnées (√3 ; 1) et (1 ; √3) sont lus dans le repère ; l'angle de u⃗ vers v⃗ reste à calculer
+<svg viewBox="0 0 250 225"><title>Deux vecteurs de même origine O dans un repère orthonormé</title><line x1="15" y1="190" x2="235" y2="190" stroke="#94a3b8" stroke-width="1.5"/><line x1="50" y1="215" x2="50" y2="30" stroke="#94a3b8" stroke-width="1.5"/><line x1="171.2" y1="120" x2="171.2" y2="190" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="120" y1="68.8" x2="50" y2="68.8" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="120" y1="186" x2="120" y2="194" stroke="#0f172a" stroke-width="1.6"/><line x1="46" y1="120" x2="54" y2="120" stroke="#0f172a" stroke-width="1.6"/><line x1="50" y1="190" x2="171.2" y2="120" stroke="#d97706" stroke-width="2.4"/><path d="M171.2 120 L164.5 128.5 L160.5 121.5 z" fill="#d97706"/><line x1="50" y1="190" x2="120" y2="68.8" stroke="#0f6e56" stroke-width="2.4"/><path d="M120 68.8 L118.5 79.5 L111.5 75.5 z" fill="#0f6e56"/><polyline points="91.6,166.0 90.7,164.6 89.8,163.2 88.8,161.8 87.8,160.4 86.8,159.1 85.7,157.9 84.5,156.7 83.3,155.5 82.1,154.3 80.9,153.2 79.6,152.2 78.2,151.2 76.8,150.2 75.4,149.3 74.0,148.4" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="50" cy="190" r="3.8" fill="#0f172a"/><text x="37" y="206" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="120" y="208" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text><text x="37" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text><text x="171.2" y="208" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">√3</text><text x="33" y="73.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">√3</text><text x="97" y="147" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">?</text><text x="188" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#d97706" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u</text><path d="M182 108 H193 M190 105 L194 108 L190 111" fill="none" stroke="#d97706" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="136" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">v</text><path d="M130 52 H141 M138 49 L142 52 L138 55" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+:::
+
 ::: exemple Un angle, puis une nouvelle base
 On prend u⃗(√3 ; 1) et v⃗(1 ; √3) dans un repère orthonormé direct.
 
@@ -229,7 +234,7 @@ Un **vecteur normal** à une droite D est un vecteur non nul orthogonal à la di
 ::: propriete
 u⃗ ≠ 0⃗ et OA⃗ = u⃗. La ligne de niveau k de M ↦ u⃗.OM⃗ est la droite perpendiculaire à (OA) en H, avec OH = |k|/‖u⃗‖.
 H est sur [OA) si k ≥ 0, et sur la demi-droite opposée si k < 0.
-En repère orthonormé, la droite ax + by + c = 0 admet n⃗(a ; b) pour vecteur normal.
+En repère orthonormé, la droite ax + by + c = 0, avec (a ; b) ≠ (0 ; 0), admet n⃗(a ; b) pour vecteur normal.
 :::
 
 ::: figure Tous les points M de D ont le même projeté H sur (OA), donc la même valeur de OA⃗.OM⃗ = 10
@@ -238,9 +243,10 @@ En repère orthonormé, la droite ax + by + c = 0 admet n⃗(a ; b) pour vecteur
 
 ::: exemple Droite, distance, hauteur
 
-1. Droite passant par A(1 ; 3) de vecteur normal n⃗(2 ; −1) : AM⃗.n⃗ = 0, soit 2(x − 1) − (y − 3) = 0, donc 2x − y + 1 = 0.
-2. Distance de B(4 ; −1) à cette droite : pour M sur la droite, BM⃗.n⃗ = 2(x − 4) − (y + 1) = −1 − 9 = −10. Avec H le projeté de B : BH × √5 = 10, donc BH = 2√5.
-3. Dans ABC avec A(2 ; 5), B(0 ; 1) et C(6 ; 3), la hauteur issue de A vérifie AM⃗.BC⃗ = 0, soit 6(x − 2) + 2(y − 5) = 0, donc 3x + y − 11 = 0.
+1. Sur le tapis, ‖u⃗‖ = √5 et k = 10 : OH = 10/√5 = 2√5. Comme 10 > 0, H est sur [OA) ; toutes les pièces cherchées sont sur la perpendiculaire à (OA) en H.
+2. Droite passant par A(1 ; 3) de vecteur normal n⃗(2 ; −1) : AM⃗.n⃗ = 0, soit 2(x − 1) − (y − 3) = 0, donc 2x − y + 1 = 0.
+3. Distance de B(4 ; −1) à cette droite : pour M sur la droite, BM⃗.n⃗ = 2(x − 4) − (y + 1) = −1 − 9 = −10. Avec H le projeté de B : BH × √5 = 10, donc BH = 2√5.
+4. Dans ABC avec A(2 ; 5), B(0 ; 1) et C(6 ; 3), la hauteur issue de A vérifie AM⃗.BC⃗ = 0, soit 6(x − 2) + 2(y − 5) = 0, donc 3x + y − 11 = 0.
 
 :::
 
@@ -262,7 +268,7 @@ Vecteurs normaux (3 ; 5) et (10 ; −6) : 30 − 30 = 0. Oui.
 :::
 
 ::: retenir
-u⃗.OM⃗ = k décrit une droite de vecteur normal u⃗.
+Pour u⃗ ≠ 0⃗, u⃗.OM⃗ = k décrit une droite de vecteur normal u⃗.
 :::
 
 ## ⭕ La ligne de niveau MA⃗.MB⃗ = k
@@ -317,6 +323,8 @@ Où peut-il se trouver ?
 Quand on connaît une relation entre MA² et MB², on écrit MA² = MA⃗².
 - **Différence** : I milieu de [AB], MA² − MB² = 2 AB⃗.IM⃗ : la ligne de niveau est une droite.
 - **Somme pondérée** : si α + β ≠ 0 et G barycentre de (A, α) et (B, β), alors αMA² + βMB² = (α + β)MG² + αGA² + βGB².
+
+Pour αMA² + βMB² = m, on isole MG² = (m − αGA² − βGB²)/(α + β). Si ce nombre est strictement positif, c'est un cercle de centre G ; s'il est nul, le seul point G ; s'il est strictement négatif, l'ensemble est vide.
 :::
 
 ::: methode
@@ -324,6 +332,8 @@ Pour MA/MB = k, avec k > 0, k ≠ 1 et M ≠ B :
 1. écrire MA² − k²MB² = 0 ;
 2. choisir un repère orthonormé commode, ou un barycentre ;
 3. reconnaître le cercle obtenu.
+
+Cas limite : pour k = 1, MA = MB donne la médiatrice de [AB].
 :::
 
 ::: figure L'ensemble MA = 2 MB est le cercle de centre Ω et de rayon 2 ; A est loin, B est à l'intérieur
@@ -335,6 +345,7 @@ Pour MA/MB = k, avec k > 0, k ≠ 1 et M ≠ B :
 1. MA = 2MB équivaut à MA² = 4MB². Dans le repère où A(0 ; 0) et B(3 ; 0) : x² + y² = 4((x − 3)² + y²).
 2. On réduit : x² + y² − 8x + 12 = 0, soit (x − 4)² + y² = 4 : cercle de centre Ω(4 ; 0) et de rayon 2.
 3. AB = 6 et MA² + 2MB² = 36 : G barycentre de (A, 1) et (B, 2) donne GA = 4 et GB = 2. Alors 3MG² + 16 + 8 = 36, donc MG = 2 : cercle de centre G et de rayon 2.
+4. Avec 18 au lieu de 36, 3MG² = 18 − 24 = −6 : impossible, l'ensemble est vide.
 
 :::
 

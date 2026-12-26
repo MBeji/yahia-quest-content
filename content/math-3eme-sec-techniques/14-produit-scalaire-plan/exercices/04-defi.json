@@ -84,12 +84,12 @@
       "difficulty": 3
     },
     {
-      "prompt": "Les côtés d'un triangle ABC vérifient a² = b² + c² + bc, avec a = BC, b = AC et c = AB. Que vaut l'angle Â ?",
+      "prompt": "Les côtés d'un triangle ABC vérifient (b + c)² − a² = (2 + √3)bc, avec a = BC, b = AC et c = AB. Que vaut l'angle Â ?",
       "options": [
         {
           "id": "a",
           "text": "π/3",
-          "misconceptionTag": "math.vec.ps-signe-oublie"
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
         },
         {
           "id": "b",
@@ -97,67 +97,70 @@
         },
         {
           "id": "c",
-          "text": "5π/6"
+          "text": "5π/6",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
         },
         {
           "id": "d",
           "text": "2π/3"
         }
       ],
-      "correctOption": "d",
-      "explanation": "En comparant avec a² = b² + c² − 2bc cos Â, on lit −2 cos Â = 1, donc cos Â = −1/2 et Â = 2π/3.",
+      "correctOption": "b",
+      "explanation": "On développe : b² + c² + 2bc − a² = (2 + √3)bc, donc b² + c² − a² = √3 bc. Or b² + c² − a² = 2bc cos Â : cos Â = √3/2 et Â = π/6.",
       "difficulty": 3
     },
     {
-      "prompt": "u⃗ et v⃗ sont de norme 1 et ‖u⃗ + v⃗‖ = √3. Quel est l'angle géométrique des deux vecteurs ?",
+      "prompt": "Dans une base orthonormée directe, ‖u⃗‖ = 2, ‖v⃗‖ = 3, u⃗.v⃗ = −3 et dét(u⃗, v⃗) = −3√3. Quelle est la mesure principale de (u⃗, v⃗) ?",
       "options": [
         {
           "id": "a",
-          "text": "0",
-          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+          "text": "2π/3",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
         },
         {
           "id": "b",
-          "text": "π/3"
-        },
-        {
-          "id": "c",
-          "text": "2π/3",
+          "text": "−π/3",
           "misconceptionTag": "math.vec.ps-signe-oublie"
         },
         {
+          "id": "c",
+          "text": "−5π/6",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        },
+        {
           "id": "d",
-          "text": "π/6"
+          "text": "−2π/3"
         }
       ],
-      "correctOption": "b",
-      "explanation": "3 = 1 + 2u⃗.v⃗ + 1 donne u⃗.v⃗ = 1/2. Comme les normes valent 1, le cosinus vaut 1/2 : l'angle est π/3.",
+      "correctOption": "d",
+      "explanation": "cos (u⃗, v⃗)^ = −3/6 = −1/2 et sin (u⃗, v⃗)^ = −3√3/6 = −√3/2 : la mesure principale est −2π/3. Le cosinus seul laisse le choix entre 2π/3 et −2π/3 ; le signe du déterminant tranche.",
       "difficulty": 3
     },
     {
-      "prompt": "Dans un repère orthonormé, A(−2 ; 0) et B(2 ; 0). Pour quels réels k la droite 3x + 4y = k a-t-elle un seul point M tel que MA⃗.MB⃗ = 21 ?",
+      "prompt": "On donne AB = 10. Pour quel réel k les conditions MA⃗.MB⃗ = k et MA² + MB² = 122 définissent-elles le même cercle ?",
       "options": [
         {
           "id": "a",
-          "text": "k = −5 ou k = 5",
-          "misconceptionTag": "math.vec.projection-norme-oubliee"
+          "text": "−11",
+          "misconceptionTag": "math.alg.carre-difference-signes"
         },
         {
           "id": "b",
-          "text": "k = −5√21 ou k = 5√21",
-          "misconceptionTag": "math.vec.lieu-cercle-rayon-mal-lu"
+          "text": "11"
         },
         {
           "id": "c",
-          "text": "k = −25 ou k = 25"
+          "text": "36",
+          "misconceptionTag": "math.vec.lieu-cercle-rayon-mal-lu"
         },
         {
           "id": "d",
-          "text": "k = 25 seulement"
+          "text": "22",
+          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
         }
       ],
-      "correctOption": "c",
-      "explanation": "MA⃗.MB⃗ = OM² − 4 = 21 : cercle de centre O et de rayon 5. La droite est à la distance |k|/5 de O ; elle touche le cercle en un seul point quand |k|/5 = 5, soit k = −25 ou k = 25.",
+      "correctOption": "b",
+      "explanation": "Avec O milieu de [AB], MA² + MB² = 2MO² + 25 + 25 = 122 donne MO² = 36 : cercle de centre O et de rayon 6. Alors k = MO² − 5² = 36 − 25 = 11. La valeur 36 est MO², et non MA⃗.MB⃗.",
       "difficulty": 3
     }
   ]
