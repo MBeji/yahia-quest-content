@@ -1,0 +1,132 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : Cap sur la Lune",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un corps tourne au bout d’un fil dans un plan horizontal. Le fil casse ; on néglige l’air. Décris sa trajectoire vue de dessus, puis vue de côté.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dessus : droite prolongeant le fil ; côté : courbe vers le bas"
+        },
+        {
+          "id": "b",
+          "text": "Dessus : droite tangente au cercle ; côté : droite horizontale"
+        },
+        {
+          "id": "c",
+          "text": "Dessus : droite tangente au cercle ; côté : courbe vers le bas"
+        },
+        {
+          "id": "d",
+          "text": "Dessus : suite du même cercle ; côté : courbe vers le bas"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le corps part avec sa vitesse, tangente au cercle. Vu de dessus il avance tout droit ; seul le poids agit, verticalement, donc vu de côté sa trajectoire s’incurve.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un astronaute et son équipement ont une masse de 120 kg. Quelle masse faudrait-il leur ajouter pour que, sur la Lune (‖g⃗‖ = 1,6 N·kg⁻¹), l’ensemble pèse autant que les 120 kg sur Terre (‖g⃗‖ = 9,8 N·kg⁻¹), en kg ?",
+      "answerKey": {
+        "value": 615,
+        "tolerance": 1,
+        "unit": "kg"
+      },
+      "explanation": "Poids sur Terre : 120 × 9,8 = 1 176 N. Sur la Lune il faut 1 176 / 1,6 = 735 kg, soit 615 kg de plus.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois satellites tournent autour de la Terre sur des cercles. S₁ et S₂ ont une masse de 500 kg, S₃ une masse de 900 kg. S₁ et S₃ sont sur la même orbite ; celle de S₂ est plus grande. Comment se classent les attractions F₁, F₂, F₃ qu’ils subissent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F₃ > F₂ > F₁"
+        },
+        {
+          "id": "b",
+          "text": "F₃ > F₁ > F₂"
+        },
+        {
+          "id": "c",
+          "text": "F₁ = F₃ > F₂"
+        },
+        {
+          "id": "d",
+          "text": "F₂ > F₃ > F₁"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "S₃ est à la même distance que S₁ avec une masse plus grande : F₃ > F₁. S₂ a la masse de S₁ mais est plus loin : F₁ > F₂.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur la droite Terre-Lune, à un point donné entre les deux, un vaisseau subit une attraction de 2,9 N de la part de la Terre et de 25,0 N de la part de la Lune. Quelle est l’intensité de la somme de ces deux forces, en N (au dixième) ?",
+      "answerKey": {
+        "value": 22.1,
+        "tolerance": 0.1,
+        "unit": "N"
+      },
+      "explanation": "Entre les deux astres, les deux forces ont des sens opposés : la somme vaut 25,0 − 2,9 = 22,1 N, dirigée vers la Lune.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La planète X a une masse plus grande et un rayon plus petit que la planète Y. On transporte une caisse de la surface de Y à la surface de X. Qu’arrive-t-il à la caisse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son poids et sa masse augmentent tous les deux",
+          "misconceptionTag": "phys.grav.masse-poids-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Son poids diminue, sa masse ne change pas",
+          "misconceptionTag": "phys.grav.distance-surface-au-lieu-des-centres"
+        },
+        {
+          "id": "c",
+          "text": "On ne peut rien dire sur son poids",
+          "misconceptionTag": "phys.grav.comparaison-un-seul-facteur"
+        },
+        {
+          "id": "d",
+          "text": "Son poids augmente, sa masse ne change pas"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur X, la masse attirante est plus grande et la distance au centre plus petite : les deux effets vont dans le même sens. La masse de la caisse ne dépend pas du lieu.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un port a la Lune à sa verticale : la mer y est haute. Douze heures plus tard, en supposant que la Lune n’a pas bougé, où est ce port et quel est l’état de la mer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À l’opposé de la Lune, et la mer est haute"
+        },
+        {
+          "id": "b",
+          "text": "À l’opposé de la Lune, et la mer est basse",
+          "misconceptionTag": "phys.grav.maree-un-seul-bourrelet"
+        },
+        {
+          "id": "c",
+          "text": "À un quart de tour de la Lune, et la mer est basse"
+        },
+        {
+          "id": "d",
+          "text": "De nouveau face à la Lune, et la mer est haute"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En 12 h la Terre fait un demi-tour : le port est du côté opposé à la Lune, où se trouve le second bourrelet.",
+      "difficulty": 3
+    }
+  ]
+}
