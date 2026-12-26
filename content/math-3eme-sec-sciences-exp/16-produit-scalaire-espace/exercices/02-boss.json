@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "ABCDEFGH est un parallélépipède : AB = 4, AD = 3, AE = 5, BÂD = 90°, BÂE = 120° et DÂE = 60°. Calcule AG².",
+      "prompt": "ABCDEFGH est un parallélépipède : AB = 4, AD = 3, AE = 5, BÂD = 90°, BÂE = 120° et DÂE = 60°. Calcule DF².",
       "answerKey": {
-        "value": 45
+        "value": 15
       },
-      "explanation": "AB⃗ · AD⃗ = 0, AB⃗ · AE⃗ = −10 et AD⃗ · AE⃗ = 7,5. AG² = 16 + 9 + 25 + 2 × (0 − 10 + 7,5) = 45 ✓.",
+      "explanation": "DF⃗ = AB⃗ − AD⃗ + AE⃗, avec AB⃗ · AD⃗ = 0, AB⃗ · AE⃗ = −10 et AD⃗ · AE⃗ = 7,5. DF² = 16 + 9 + 25 + 2 × (0 − 10 − 7,5) = 15 ✓.",
       "difficulty": 2
     },
     {
@@ -70,7 +70,8 @@
         },
         {
           "id": "d",
-          "text": "Le plan passant par G et normal à GC⃗, avec AG⃗ = (2/3)AB⃗"
+          "text": "Le plan passant par G et normal à GC⃗, avec AG⃗ = (2/3)AB⃗",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
         }
       ],
       "correctOption": "c",
@@ -104,35 +105,35 @@
           "b"
         ]
       },
-      "explanation": "Dans le repère orthonormé porté par trois arêtes d'un cube d'arête 1, (ACF) a pour vecteur normal (1 ; −1 ; −1). Les plans (BDH), (ABG), (ACG) et (ABC) ont pour vecteurs normaux (1 ; 1 ; 0), (0 ; −1 ; 1), (−1 ; 1 ; 0) et (0 ; 0 ; 1) : seuls les produits scalaires avec les deux premiers sont nuls.",
+      "explanation": "BH⃗ est orthogonal à AC⃗ et à AF⃗ : il est normal à (ACF). Les plans (BDH) et (ABG), qui contient H, contiennent la droite (BH) : ils sont perpendiculaires à (ACF) ✓. BD⃗ est normal à (ACG) et AE⃗ à (ABC), et aucun des deux n'est orthogonal à BH⃗.",
       "difficulty": 3
     },
     {
-      "prompt": "Dans un repère orthonormé, A(1 ; 0 ; −1), u⃗(1 ; 2 ; 2) et B(3 ; 3 ; 4). Quelle est la distance de B à la droite 𝒟(A, u⃗) ?",
+      "prompt": "Dans un repère orthonormé, A(1 ; 0 ; −1), B(3 ; 3 ; 4) et C(5 ; 8 ; 7). Quelle est l'aire du triangle ABC ?",
       "options": [
         {
           "id": "a",
-          "text": "√38",
+          "text": "6√38",
           "misconceptionTag": "math.ps.projete-mal-utilise"
         },
         {
           "id": "b",
-          "text": "6",
+          "text": "36",
           "misconceptionTag": "math.ps.projete-mal-utilise"
         },
         {
           "id": "c",
-          "text": "√2"
+          "text": "6√2"
         },
         {
           "id": "d",
-          "text": "2",
+          "text": "12",
           "misconceptionTag": "math.vec.distance-sans-racine"
         }
       ],
       "correctOption": "c",
-      "explanation": "AB⃗(2 ; 3 ; 5) et AB⃗ · u⃗ = 18 donnent t = 18/9 = 2, puis H(3 ; 4 ; 3). BH⃗(0 ; 1 ; −1), donc BH = √2 ✓. √38 est AB, 6 est AH, et 2 est BH².",
-      "difficulty": 2
+      "explanation": "AC⃗(4 ; 8 ; 8) a pour norme 12. Le projeté H de B sur (AC) vérifie AH⃗ = tAC⃗ avec t = 72/144 = 1/2, donc H(3 ; 4 ; 3) et BH = √2. L'aire vaut 12 × √2/2 = 6√2 ✓. 6√38 prend AB pour hauteur, 36 prend AH, et 12 prend BH² au lieu de BH.",
+      "difficulty": 3
     }
   ]
 }

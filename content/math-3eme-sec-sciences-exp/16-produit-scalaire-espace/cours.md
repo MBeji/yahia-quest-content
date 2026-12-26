@@ -51,16 +51,16 @@ Les trois points O, A, B tiennent toujours dans un plan : on y retrouve le produ
 </svg>
 :::
 
-::: exemple Un tétraèdre régulier d'arête 4
+::: exemple Un tétraèdre régulier d'arête 4, puis un cube
 
 1. AB⃗ · AC⃗ = 4 × 4 × cos 60° = 8.
 2. AB⃗ · AB⃗ = 16, et (1/4)AB⃗ est un vecteur unitaire.
-3. Pour AB⃗ · BC⃗, on reporte AB⃗ à l'origine B : BK⃗ = AB⃗, avec K au-delà de B. L'angle de BK⃗ et BC⃗ vaut 180° − 60° = 120°, donc AB⃗ · BC⃗ = 4 × 4 × (−0,5) = −8.
+3. Dans un cube ABCDEFGH d'arête 3, on cherche AE⃗ · GB⃗. On a GC⃗ = −AE⃗, et l'angle CĜB vaut 45°. L'angle de AE⃗ et GB⃗ vaut donc 180° − 45° = 135°, et AE⃗ · GB⃗ = 3 × 3√2 × (−√2/2) = −9.
 
 :::
 
 ::: piege
-**Erreur : lire l'angle de la face sans regarder les origines.** L'angle AB̂C vaut 60°, mais c'est celui de BA⃗ et BC⃗. L'angle de AB⃗ et BC⃗ vaut 120° : le produit est −8, et non 8.
+**Erreur : lire l'angle sans regarder les origines.** L'angle CĜB vaut 45°, mais c'est celui de GC⃗ et GB⃗. L'angle de AE⃗ et GB⃗ vaut 135° : le produit est −9, et non 9.
 :::
 
 ::: verifie À toi : deux arêtes d'un tétraèdre
@@ -105,18 +105,18 @@ On développe comme un produit ordinaire. Pour trois vecteurs, il y a trois carr
 :::
 
 ::: verifie À toi : développer
-‖u⃗‖ = 3, ‖v⃗‖ = 2 et u⃗ · v⃗ = −4. Calcule (u⃗ + 2v⃗) · (u⃗ − v⃗).
+‖v⃗‖ = 2, u⃗ · v⃗ = 2, u⃗ · w⃗ = −3 et v⃗ · w⃗ = 1. Calcule (u⃗ + v⃗) · (v⃗ − 2w⃗).
 
 ---
 
-(u⃗ + 2v⃗) · (u⃗ − v⃗) = ‖u⃗‖² + u⃗ · v⃗ − 2‖v⃗‖² = 9 − 4 − 8 = −3.
+(u⃗ + v⃗) · (v⃗ − 2w⃗) = u⃗ · v⃗ − 2 u⃗ · w⃗ + ‖v⃗‖² − 2 v⃗ · w⃗ = 2 + 6 + 4 − 2 = 10.
 :::
 
 ::: retenir
 Le produit scalaire se développe comme un produit ; ‖u⃗ ± v⃗‖² = ‖u⃗‖² + ‖v⃗‖² ± 2 u⃗ · v⃗.
 :::
 
-## 📏 Les inégalités de Cauchy Schwarz et de Minkowski
+## 📏 Les inégalités de Cauchy-Schwarz et de Minkowski
 
 Un drone parcourt 300 m en ligne droite, puis 400 m dans une autre direction de l'espace.
 À quelle distance maximale de son départ peut-il se trouver ?
@@ -124,9 +124,11 @@ Un drone parcourt 300 m en ligne droite, puis 400 m dans une autre direction de 
 ::: propriete
 Pour tous vecteurs u⃗ et v⃗ :
 
-- |u⃗ · v⃗| ≤ ‖u⃗‖ × ‖v⃗‖ (**inégalité de Cauchy Schwarz**), avec égalité si, et seulement si, u⃗ et v⃗ sont colinéaires ;
+- |u⃗ · v⃗| ≤ ‖u⃗‖ × ‖v⃗‖ (**inégalité de Cauchy-Schwarz**), avec égalité si, et seulement si, u⃗ et v⃗ sont colinéaires ;
 - ‖u⃗ + v⃗‖ ≤ ‖u⃗‖ + ‖v⃗‖ (**inégalité de Minkowski**), avec égalité si, et seulement si, u⃗ et v⃗ sont colinéaires de même sens, ou l'un des deux est nul.
 :::
+
+Le drone est au plus à 300 + 400 = 700 m de son départ, quand il garde la même direction et le même sens.
 
 ::: figure Le chemin direct u + v n’est pas plus long que le détour u puis v
 <svg viewBox="0 0 340 150">
@@ -148,7 +150,7 @@ La seconde découle de la première : ‖u⃗ + v⃗‖² = ‖u⃗‖² + ‖v�
 ::: exemple Encadrer une norme
 ‖u⃗‖ = 5 et ‖v⃗‖ = 3.
 
-1. Cauchy Schwarz : −15 ≤ u⃗ · v⃗ ≤ 15.
+1. Cauchy-Schwarz : −15 ≤ u⃗ · v⃗ ≤ 15.
 2. ‖u⃗ + v⃗‖² = 34 + 2 u⃗ · v⃗, donc 4 ≤ ‖u⃗ + v⃗‖² ≤ 64.
 3. Ainsi 2 ≤ ‖u⃗ + v⃗‖ ≤ 8.
 
@@ -183,6 +185,8 @@ Pour u⃗ et v⃗ non nuls, les droites 𝒟(A, u⃗) et 𝒟′(B, v⃗) sont *
 
 ::: propriete
 Soit O, A, B trois points de l'espace, avec A ≠ O, et H le projeté orthogonal de B sur la droite (OA). Alors OA⃗ · OB⃗ = OA⃗ · OH⃗.
+
+Si H est le projeté orthogonal de B sur 𝒟(A, u⃗), alors AH⃗ = t u⃗ avec t = (AB⃗ · u⃗)/‖u⃗‖², car AB⃗ · u⃗ = AH⃗ · u⃗ = t‖u⃗‖².
 :::
 
 ::: figure Dans le cube, (BG) est à angle droit avec (AB) : B est le projeté orthogonal de G sur (AB)
@@ -260,14 +264,14 @@ Un mât est planté sur une esplanade. Une équerre le dit perpendiculaire à un
 Cela suffit-il pour affirmer qu'il est droit ?
 
 ::: definition
-Un vecteur non nul n⃗ est **normal** au plan 𝒫 lorsque la droite 𝒟(A, n⃗) est orthogonale à 𝒫.
+Soit A un point de l'espace. Un vecteur non nul n⃗ est **normal** au plan 𝒫 lorsque la droite 𝒟(A, n⃗) est orthogonale à 𝒫.
 :::
 
 ::: propriete
 - n⃗ (non nul) est normal au plan 𝒫(O, u⃗, v⃗) si, et seulement si, n⃗ · u⃗ = 0 et n⃗ · v⃗ = 0.
 - Par un point A passe un unique plan de vecteur normal n⃗.
 - Deux vecteurs non nuls sont normaux à un même plan si, et seulement si, ils sont colinéaires.
-- Si n⃗ est normal à 𝒫 et u⃗ (non nul) vérifie u⃗ · n⃗ = 0, la droite 𝒟(A, u⃗) est parallèle à 𝒫, ou contenue dans 𝒫 lorsque A est dans 𝒫.
+- Si n⃗ est normal à 𝒫 et u⃗ (non nul) vérifie u⃗ · n⃗ = 0, la droite 𝒟(A, u⃗) est parallèle à 𝒫 ; elle est contenue dans 𝒫 lorsque A est dans 𝒫.
 :::
 
 ::: figure Le vecteur AG est orthogonal à deux directions du plan (BDE), en vert
@@ -348,7 +352,9 @@ Soit n⃗ et n′⃗ des vecteurs normaux aux plans 𝒫 et 𝒫′. Les plans s
 En particulier, si 𝒫 contient une droite orthogonale à 𝒫′, alors 𝒫 et 𝒫′ sont perpendiculaires.
 :::
 
-::: figure Cube : les plans ABGH (bleu) et CDEF (orange) se coupent suivant la droite en pointillés noirs
+La porte contient l'axe des gonds, vertical donc orthogonal au sol : elle lui est perpendiculaire dans toutes ses positions.
+
+::: figure Cube : les plans ABGH (bleu) et CDEF (orange) se coupent suivant la droite qui joint les centres des faces ADHE et BCGF
 <svg viewBox="0 0 300 230">
 <title>Cube ABCDEFGH coupé par les deux plans diagonaux ABGH et CDEF</title>
 <polygon points="251.7,166.5 111.7,166.5 45.0,65.0 185.0,65.0" fill="#b45309" fill-opacity="0.2" stroke="none"/>
@@ -455,7 +461,7 @@ Dans un repère **orthonormé**, avec u⃗(x ; y ; z), v⃗(x′ ; y′ ; z′),
 <line x1="105.0" y1="232.0" x2="105.0" y2="202.0" stroke="#1d4ed8" stroke-width="2.4"/>
 <polygon points="207.9,27.2 207.0,37.9 199.8,34.3" fill="#b45309"/>
 <polygon points="135.0,232.0 125.0,236.0 125.0,228.0" fill="#1d4ed8"/>
-<polygon points="119.3,223.8 112.6,232.2 108.6,225.3" fill="#1d4ed8"/>
+<polygon points="119.3,223.8 116.0,228.0 114.0,224.6" fill="#1d4ed8"/>
 <polygon points="105.0,202.0 109.0,212.0 101.0,212.0" fill="#1d4ed8"/>
 <circle cx="105.0" cy="232.0" r="3.2" fill="#0f172a"/>
 <text x="95.0" y="246.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text>
@@ -490,6 +496,10 @@ i⃗(0 ; 0,6 ; 0,8) est unitaire et v⃗(0 ; 5 ; 0).
 
 :::
 
+::: exemple Le pied d'une perpendiculaire
+Dans un repère orthonormé, A(0 ; 1 ; 2), u⃗(2 ; 1 ; −2), B(4 ; 4 ; 3). AB⃗(4 ; 3 ; 1) donne t = 9/9 = 1, donc H(2 ; 2 ; 0). La longueur BH vaut √17.
+:::
+
 ::: piege
 **Erreur : appliquer xx′ + yy′ + zz′ dans n'importe quelle base.** Soit i⃗ et j⃗ unitaires formant un angle de 60°. Alors ‖i⃗ + j⃗‖² = 1 + 1 + 2 × 0,5 = 3, et non 1² + 1² = 2.
 :::
@@ -515,7 +525,6 @@ Quel angle font-ils : 90°, comme on le croirait, ou autre chose ?
 - Pour u⃗ et v⃗ non nuls, le cosinus de leur angle vaut (u⃗ · v⃗)/(‖u⃗‖ × ‖v⃗‖).
 - Pour A ≠ B, l'ensemble des points M tels que MA = MB est le **plan médiateur** de [AB] : il passe par le milieu de [AB] et AB⃗ en est un vecteur normal.
 - Si G est le barycentre de (A, a) et (B, b), avec a + b ≠ 0, alors aMA⃗ + bMB⃗ = (a + b)MG⃗.
-- Le projeté orthogonal H de B sur 𝒟(A, u⃗) vérifie AH⃗ = t u⃗, avec t = (AB⃗ · u⃗)/‖u⃗‖².
 - Volume d'une pyramide : (aire de la base × hauteur)/3, la hauteur étant portée par un vecteur normal à la base.
 :::
 
@@ -532,10 +541,6 @@ Cube d'arête 1, repère (A, AB⃗, AD⃗, AE⃗), centre O(0,5 ; 0,5 ; 0,5).
 
 ::: exemple Un ensemble de points
 A, B, C, D sont les sommets d'un tétraèdre, I et J les milieux de [AB] et [CD]. La condition ‖MA⃗ + MB⃗‖ = ‖MC⃗ + MD⃗‖ s'écrit 2MI = 2MJ : c'est le plan médiateur de [IJ] (I et J sont distincts).
-:::
-
-::: exemple Le pied d'une perpendiculaire
-A(0 ; 1 ; 2), u⃗(2 ; 1 ; −2), B(4 ; 4 ; 3). AB⃗(4 ; 3 ; 1) donne t = 9/9 = 1, donc H(2 ; 2 ; 0). La distance de B à la droite est BH = √17.
 :::
 
 ::: figure L’octaèdre IJKLMN a pour sommets les centres des six faces du cube
@@ -586,11 +591,11 @@ A(0 ; 1 ; 2), u⃗(2 ; 1 ; −2), B(4 ; 4 ; 3). AB⃗(4 ; 3 ; 1) donne t = 9/9 =
 <circle cx="148.3" cy="45.8" r="3.2" fill="#0f6e56"/>
 <text x="148.3" y="38.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">J</text>
 <circle cx="115.0" cy="135.0" r="3.2" fill="#0f6e56"/>
-<text x="105.0" y="131.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">K</text>
+<text x="127.0" y="130.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">K</text>
 <circle cx="218.3" cy="115.8" r="3.2" fill="#0f6e56"/>
 <text x="230.3" y="119.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">L</text>
 <circle cx="181.7" cy="96.5" r="3.2" fill="#0f6e56"/>
-<text x="191.7" y="90.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">M</text>
+<text x="168.0" y="114.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">M</text>
 <circle cx="78.3" cy="115.8" r="3.2" fill="#0f6e56"/>
 <text x="67.3" y="119.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">N</text>
 </svg>
@@ -598,7 +603,7 @@ A(0 ; 1 ; 2), u⃗(2 ; 1 ; −2), B(4 ; 4 ; 3). AB⃗(4 ; 3 ; 1) donne t = 9/9 =
 
 ::: exemple Le volume de cet octaèdre, cube d'arête 6
 
-1. KLMN est un carré horizontal : KL⃗(3 ; 3 ; 0) et LM⃗(−3 ; 3 ; 0) sont orthogonaux et de même norme 3√2. Son aire vaut 18.
+1. KLMN est un carré horizontal : KL⃗(3 ; 3 ; 0) = NM⃗ et LM⃗(−3 ; 3 ; 0) sont orthogonaux et de même norme 3√2. Son aire vaut 18.
 2. (IJ) est verticale, donc normale à ce carré : chaque pyramide a pour hauteur 3.
 3. Volume : 2 × (18 × 3)/3 = 36.
 

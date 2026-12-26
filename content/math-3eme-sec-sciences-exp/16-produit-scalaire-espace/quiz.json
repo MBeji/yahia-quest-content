@@ -11,7 +11,8 @@
         },
         {
           "id": "b",
-          "text": "98"
+          "text": "98",
+          "misconceptionTag": "math.vec.distance-sans-racine"
         },
         {
           "id": "c",
@@ -19,7 +20,8 @@
         },
         {
           "id": "d",
-          "text": "196"
+          "text": "196",
+          "misconceptionTag": "math.vec.distance-sans-racine"
         }
       ],
       "correctOption": "c",
@@ -27,30 +29,31 @@
       "difficulty": 1
     },
     {
-      "prompt": "ABCDEFGH est un cube d'arête 4. Que vaut EF⃗ · CA⃗ ?",
+      "prompt": "ABCDEFGH est un cube d'arête 2. Que vaut AF⃗ · BG⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "16",
-          "misconceptionTag": "math.ps.angle-entre-vecteurs-mal-pris"
-        },
-        {
-          "id": "b",
-          "text": "−16"
-        },
-        {
-          "id": "c",
-          "text": "−16√2",
+          "text": "8",
           "misconceptionTag": "math.ps.cosinus-oublie"
         },
         {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "−4",
+          "misconceptionTag": "math.ps.angle-entre-vecteurs-mal-pris"
+        },
+        {
           "id": "d",
-          "text": "0"
+          "text": "0",
+          "misconceptionTag": "math.ps.orthogonalite-mal-interpretee"
         }
       ],
       "correctOption": "b",
-      "explanation": "EF⃗ = AB⃗ et CA⃗ = −AC⃗. Le projeté de C sur (AB) est B, donc AB⃗ · AC⃗ = 16 et EF⃗ · CA⃗ = −16 ✓. 16 oublie le sens de CA⃗ ; −16√2 multiplie les longueurs sans le cosinus ; des droites qui ne se coupent pas ne sont pas pour autant orthogonales.",
-      "difficulty": 1
+      "explanation": "BG⃗ = AH⃗, et le triangle AFH est équilatéral de côté 2√2 : AF⃗ · AH⃗ = 2√2 × 2√2 × 1/2 = 4 ✓. 8 oublie le cosinus ; −4 prend l'angle supplémentaire ; des droites non sécantes ne sont pas pour autant orthogonales.",
+      "difficulty": 2
     },
     {
       "prompt": "‖u⃗‖ = 3 et ‖v⃗‖ = 4. Quel réel ne peut pas être la valeur de u⃗ · v⃗ ?",
@@ -74,7 +77,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Par Cauchy Schwarz, −12 ≤ u⃗ · v⃗ ≤ 12 : la valeur −13 est impossible ✓. −12 est atteinte par deux vecteurs colinéaires de sens contraires, 0 par deux vecteurs orthogonaux.",
+      "explanation": "Par Cauchy-Schwarz, −12 ≤ u⃗ · v⃗ ≤ 12 : la valeur −13 est impossible ✓. −12 est atteinte par deux vecteurs colinéaires de sens contraires, 0 par deux vecteurs orthogonaux. De même, 11 est compris entre −12 et 12.",
       "difficulty": 1
     },
     {
@@ -147,7 +150,8 @@
         },
         {
           "id": "d",
-          "text": "11"
+          "text": "11",
+          "misconceptionTag": "math.num.racine-distribuee-sur-somme"
         }
       ],
       "correctOption": "c",
@@ -168,8 +172,7 @@
         },
         {
           "id": "c",
-          "text": "Aucune droite de 𝒫 n'est parallèle à une droite de 𝒫′",
-          "misconceptionTag": "math.esp.plans-perpendiculaires-toute-droite"
+          "text": "𝒫 et 𝒫′ ont un vecteur normal en commun"
         },
         {
           "id": "d",
@@ -178,7 +181,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Un vecteur normal n′⃗ de 𝒫′ est orthogonal à un vecteur normal de 𝒫 : il dirige des droites de 𝒫, qui sont orthogonales à 𝒫′ ✓. L'intersection des deux plans est une droite de 𝒫 et de 𝒫′ : elle contredit les trois autres phrases.",
+      "explanation": "Un vecteur normal n′⃗ de 𝒫′ est orthogonal à un vecteur normal de 𝒫 : il dirige des droites de 𝒫, qui sont orthogonales à 𝒫′ ✓. L'intersection des deux plans est une droite de 𝒫 et de 𝒫′ : elle n'est orthogonale ni à elle-même ni à 𝒫′. Un vecteur normal commun rendrait les plans parallèles.",
       "difficulty": 2
     },
     {
@@ -196,7 +199,8 @@
         },
         {
           "id": "c",
-          "text": "9"
+          "text": "9",
+          "misconceptionTag": "math.num.racine-distribuee-sur-somme"
         },
         {
           "id": "d",
