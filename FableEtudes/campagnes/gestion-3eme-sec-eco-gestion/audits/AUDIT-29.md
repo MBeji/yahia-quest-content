@@ -212,3 +212,44 @@ Somme disponible ÷ total des trois mêmes charges, après une soustraction : tr
 
 Clés calculées par script ; erreurs attendues appliquées, aucune ne redonne la clé ; longueurs des deux QCM mesurées (clé jamais la plus longue) ; chaque question comparée aux exemples, pièges et `verifie`, et aux autres questions du chapitre.
 Clés des QCM après correction : a 3, b 2, c 3, d 2. Les textes proposés n'ont pas été passés dans `content:check` : à faire après la pose.
+
+## Contre-audit (2026-12-26, second auditeur en contexte vierge)
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, 3 MINOR (retouches de texte, à poser avant la livraison ; aucune clé ne change).
+
+### Vérifié
+
+- 30 questions résolues avant lecture des clés, calculs par script : 30 clés sur 30 identiques. 0 clé strictement la plus longue sur 10 QCM (a 3, b 2, c 3, d 2).
+- M1 à M7 et m1 à m7 sont posés (m8 ne demandait rien).
+- **`quiz` Q1 (texte de l'auteur)** : une seule réponse. Le client paie avant le fournisseur dans c seulement (50 < 60) ; écarts dans a, b, d : 30, 30 et 15 jours d'avance. a et d sont de vraies erreurs (vente prise pour l'encaissement ;
+  délai du fournisseur cru suffisant). La question demande de comparer des dates : elle ne se devine pas d'emblée. Il manque seulement une phrase au cours (C1).
+- **« Investissements + plus fort besoin cumulé »** : juste, puisque l'investissement payé au départ abaisse tous les cumuls du même montant ; la condition « dès le départ » est dans le cours, l'exemple (34 000 D) et le résumé.
+  `04-defi` Q2 donne la date de paiement, tous les soldes et le capital de départ : 64 000 + 26 000 − 85 000 = 5 000 D, seule réponse.
+- **TVA** : chaque énoncé dont un montant sert au calcul dit « sans TVA ». `04-defi` Q3 cite une machine de 80 000 D sans le dire, mais ce montant n'entre dans aucun calcul.
+- **Leçon 30** : solde, cumul, encaissement, décaissement, charge, devis, au comptant, immobilisation, actions, durée à financer et les cinq stocks sont définis dans le cours.
+- **Doublons** (04, 13, 14, 28, Bac) : aucun. Le plus proche est le Bac 28, `04-defi` Q4 (besoin maximal), où les encaissements sont donnés ; `02-boss` Q2 demande d'abord de les dater. Figures rendues : lisibles et justes.
+- `01-pratique` Q1 (même piège que les matelas) et `02-boss` Q5 (cible des tuiles) restent acceptables : la première teste si les sacs livrés et impayés comptent encore, la seconde change l'inconnue.
+
+### C1 (MINOR). `cours.md`, « La durée à financer » : le délai du fournisseur n'est jamais relié à l'avance
+
+`quiz` Q1 repose sur lui, mais la définition ne traite que l'achat payé à la réception. Ajouter à la fin de la définition, après « ajoute 0 jour. » :
+
+```markdown
+Si le fournisseur accorde un délai, l'argent n'est avancé qu'à partir du jour où on le paie.
+```
+
+(Aucune formule n'est ajoutée : la borne « pas de BFR » est respectée. La phrase ne donne pas la réponse, il faut encore comparer avec le paiement du client.)
+
+### C2 (MINOR). `cours.md`, « Le besoin de financement de l'exploitation » : « Il grandit » ne renvoie plus à rien
+
+La phrase « Une **charge** est… » a été insérée entre « L'argent immobilisé » et « Il grandit ». Remplacer le dernier paragraphe de la définition par :
+
+```markdown
+L'argent immobilisé est celui que l'entreprise a **dépensé** (les charges engagées : matières, salaires, autres frais), pas le prix de vente. Une **charge** est une dépense consommée par l'activité. L'argent immobilisé grandit avec l'activité : plus de stocks et plus de clients à attendre.
+```
+
+### C3 (MINOR). `01-pratique` Q1 : « paie chaque sac de farine 40 D de charges » se lit mal
+
+Première phrase de l'énoncé, le reste inchangé (clé 9 600) :
+
+« Pour une minoterie de Kairouan, chaque sac de farine demande 40 D de charges, déjà payées, et se vend 65 D. »

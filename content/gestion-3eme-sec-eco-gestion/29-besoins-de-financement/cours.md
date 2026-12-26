@@ -221,7 +221,7 @@ Voici le sens usuel de chaque stock :
 
 Il faut financer les stocks tant qu'ils restent dans les magasins ou les ateliers. Il faut aussi financer le **cycle de commercialisation** : les biens sont partis, mais le client n'a pas encore payé.
 
-L'argent immobilisé est celui que l'entreprise a **dépensé** (les charges engagées : matières, salaires, autres frais), pas le prix de vente. Une **charge** est une dépense consommée par l'activité. Il grandit avec l'activité : plus de stocks et plus de clients à attendre.
+L'argent immobilisé est celui que l'entreprise a **dépensé** (les charges engagées : matières, salaires, autres frais), pas le prix de vente. Une **charge** est une dépense consommée par l'activité. L'argent immobilisé grandit avec l'activité : plus de stocks et plus de clients à attendre.
 :::
 
 ::: exemple Un lot de matelas
@@ -255,7 +255,7 @@ Chez le fabricant de tuiles Toit-Safran, l'argile attend, puis devient tuile, qu
 Pendant combien de jours faut-il avancer l'argent ?
 
 ::: definition
-Quand les achats sont payés dès leur réception, la **durée à financer** du cycle d'exploitation va de ce paiement à l'encaissement du client. On additionne : stockage des matières + fabrication + stockage des produits finis + délai de paiement des clients. Sans fabrication, il reste le stockage des marchandises et le délai des clients. Un client qui paie **au comptant** (tout de suite, à la vente) ajoute 0 jour.
+Quand les achats sont payés dès leur réception, la **durée à financer** du cycle d'exploitation va de ce paiement à l'encaissement du client. On additionne : stockage des matières + fabrication + stockage des produits finis + délai de paiement des clients. Sans fabrication, il reste le stockage des marchandises et le délai des clients. Un client qui paie **au comptant** (tout de suite, à la vente) ajoute 0 jour. Si le fournisseur accorde un délai, l'argent n'est avancé qu'à partir du jour où on le paie.
 :::
 
 ::: figure La durée à financer des tuiles : quatre temps mis bout à bout

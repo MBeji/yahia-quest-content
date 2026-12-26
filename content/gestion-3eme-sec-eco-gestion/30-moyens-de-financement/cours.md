@@ -19,7 +19,7 @@ Quelle somme son activité lui laisse-t-elle ?
 
 La **capacité d'autofinancement (CAF)** est la différence entre les encaissements (entrées d'argent) et les décaissements (sorties) **issus de l'activité** : **CAF = encaissements − décaissements**. Une somme prêtée ou apportée par un associé ne vient pas de l'activité : elle n'y entre pas.
 
-Un **dividende** est la part du bénéfice (le gain) versée aux associés ; on parle de **bénéfice distribué**. L'**autofinancement** est ce qui reste de la CAF à l'entreprise : **Autofinancement = CAF − dividendes**.
+Un **dividende** est la part du bénéfice (le gain) versée aux associés ; on parle de **bénéfice distribué**. La part gardée forme les **bénéfices non distribués**. L'**autofinancement** est ce qui reste de la CAF à l'entreprise : **Autofinancement = CAF − dividendes**.
 :::
 
 ::: figure D'où vient l'argent d'un investissement : une source interne et deux sources externes
@@ -168,7 +168,7 @@ Qui finance son stock en attendant ?
 ::: definition
 L'exploitation crée aussi des besoins : achats, salaires et loyers sont souvent payés avant que les ventes rapportent. Les principaux moyens sont le **crédit fournisseurs**, l'**escompte commercial** et les **concours bancaires**.
 
-Le **crédit fournisseurs** est le **délai de paiement** que le fournisseur accorde à son client, en général de **30 à 90 jours** selon les secteurs et les produits, **à compter de la livraison**. En principe, il finance le stock chez le client. La **créance** du fournisseur (la somme qu'on lui doit) prend deux formes : une **facture à échéance** ou un **effet de commerce**. L'**échéance** est la date à laquelle il faut payer.
+Le **crédit fournisseurs** est le **délai de paiement** que le fournisseur accorde à son client, en général de **30 à 90 jours** selon les secteurs et les produits, **à compter de la livraison**. Payer **comptant**, c'est au contraire payer tout de suite. En principe, il finance le stock chez le client. La **créance** du fournisseur (la somme qu'on lui doit) prend deux formes : une **facture à échéance** ou un **effet de commerce**. L'**échéance** est la date à laquelle il faut payer.
 
 C'est une source de financement très répandue, pour le client. Le fournisseur, lui, attend son argent.
 :::
