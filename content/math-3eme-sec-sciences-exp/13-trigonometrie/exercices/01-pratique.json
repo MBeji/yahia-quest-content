@@ -33,30 +33,29 @@
       "difficulty": 1
     },
     {
-      "prompt": "θ vérifie sin θ = −2/7 et cos θ > 0. Que vaut cos θ ?",
+      "prompt": "Lequel de ces couples peut être (cos θ ; sin θ) pour un réel θ ?",
       "options": [
         {
           "id": "a",
-          "text": "3√5/7"
+          "text": "(−√5/3 ; 2/3)"
         },
         {
           "id": "b",
-          "text": "−3√5/7",
-          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
-        },
-        {
-          "id": "c",
-          "text": "5/7",
+          "text": "(1/3 ; 2/3)",
           "misconceptionTag": "math.geo.identite-trigo-sans-carres"
         },
         {
-          "id": "d",
-          "text": "45/49",
+          "id": "c",
+          "text": "(5/9 ; 4/9)",
           "misconceptionTag": "math.geo.pythagore-racine-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "(√5/2 ; −1/2)"
         }
       ],
       "correctOption": "a",
-      "explanation": "cos²θ = 1 − 4/49 = 45/49. Comme cos θ > 0, cos θ = √45/7 = 3√5/7.",
+      "explanation": "Il faut cos²θ + sin²θ = 1 : 5/9 + 4/9 = 1 ✓. (1/3 ; 2/3) et (5/9 ; 4/9) ont pour somme 1, mais pas leurs carrés ; pour (√5/2 ; −1/2), c'est la différence des carrés qui vaut 1.",
       "difficulty": 1
     },
     {
@@ -95,7 +94,8 @@
         },
         {
           "id": "b",
-          "text": "(12 ; −π/6)"
+          "text": "(12 ; −π/6)",
+          "misconceptionTag": "math.trig.angle-polaire-mauvais-quadrant"
         },
         {
           "id": "c",
@@ -146,7 +146,7 @@
         },
         {
           "id": "b",
-          "text": "x = 6π/7 + kπ",
+          "text": "x = 8π/7 + 2kπ",
           "misconceptionTag": "math.trig.famille-de-solutions-oubliee"
         },
         {
@@ -160,7 +160,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "tan a = tan b si et seulement si a = b + kπ : x = π/7 + kπ.",
+      "explanation": "tan a = tan b si et seulement si a = b + kπ : x = π/7 + kπ. Avec 2kπ, on ne garde qu'un point sur les deux points opposés du cercle.",
       "difficulty": 1
     }
   ]

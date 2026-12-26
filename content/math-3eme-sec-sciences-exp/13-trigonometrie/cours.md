@@ -10,7 +10,7 @@ Une nacelle tourne sur une grande roue de rayon 1.
 Après avoir tourné de θ radians, à quelle abscisse et à quelle hauteur se trouve-t-elle par rapport au centre ?
 
 ::: definition
-Soit θ un réel et M le point du cercle trigonométrique tel que (i⃗, OM⃗) ≡ θ [2π]. Le **cosinus** de θ, noté cos θ, est l'**abscisse** de M ; le **sinus** de θ, noté sin θ, est son **ordonnée**.
+Soit θ un réel et M le point du cercle trigonométrique tel que (i⃗, OM⃗)^ ≡ θ [2π]. Le **cosinus** de θ, noté cos θ, est l'**abscisse** de M ; le **sinus** de θ, noté sin θ, est son **ordonnée**.
 :::
 
 ::: figure Le point M a pour abscisse cos θ (en bleu) et pour ordonnée sin θ (en orange)
@@ -133,7 +133,7 @@ Si M correspond à θ, son symétrique par rapport à (O, i⃗) correspond à �
 :::
 
 ::: piege
-**Erreur : garder le nom et le signe au hasard.** Avec π/2, cosinus et sinus s'échangent : cos(π/2 + x) vaut −sin x, et non −cos x ni sin x. Contrôle rapide avec x = π/6 : le point est au deuxième quart, son abscisse est négative.
+**Erreur : garder le nom et le signe au hasard.** Avec π/2, cosinus et sinus s'échangent : cos(π/2 + x) vaut −sin x, et non −cos x ni sin x. Contrôle avec x = π/6 : cos(2π/3) = −1/2, et c'est bien −sin(π/6) ; −cos(π/6) vaudrait −√3/2.
 :::
 
 ::: verifie À toi : deux termes
@@ -192,11 +192,11 @@ Valeurs utiles : tan 0 = 0, tan π/6 = √3/3, tan π/4 = 1, tan π/3 = √3.
 
 :::
 
-::: exemple On connaît tan θ = 2 avec cos θ > 0
+::: exemple On connaît tan θ = 3 avec cos θ < 0
 
-1. tan θ = 2 signifie sin θ = 2 cos θ.
-2. Alors cos²θ + 4cos²θ = 1, donc cos²θ = 1/5.
-3. cos θ > 0 : cos θ = √5/5, puis sin θ = 2√5/5.
+1. tan θ = 3 signifie sin θ = 3 cos θ.
+2. Alors cos²θ + 9cos²θ = 1, donc cos²θ = 1/10.
+3. cos θ < 0 : cos θ = −√10/10, puis sin θ = −3√10/10.
 
 :::
 
@@ -261,7 +261,7 @@ x = r cos θ, y = r sin θ, r = √(x² + y²), cos θ = x/r et sin θ = y/r.
 :::
 
 ::: piege
-**Erreur : trouver θ avec le seul quotient y/x.** Pour M(−1 ; −1), y/x = 1 fait penser à π/4. Or cos θ et sin θ sont négatifs : θ = −3π/4.
+**Erreur : trouver θ avec le seul quotient y/x.** Pour M(−√3 ; −1), y/x = √3/3 fait penser à π/6. Or cos θ et sin θ sont négatifs : θ = −5π/6.
 :::
 
 ::: verifie À toi : dans l'autre sens
@@ -282,14 +282,14 @@ Un arpenteur connaît les coordonnées de trois bornes A, B, C.
 Peut-il obtenir l'angle en A et l'aire du terrain sans instrument ?
 
 ::: definition
-Pour u⃗ et v⃗ non nuls, cos(u⃗, v⃗) et sin(u⃗, v⃗) désignent le cosinus et le sinus d'une mesure quelconque de l'angle orienté (u⃗, v⃗).
+Pour u⃗ et v⃗ non nuls, cos(u⃗, v⃗)^ et sin(u⃗, v⃗)^ désignent le cosinus et le sinus d'une mesure quelconque de l'angle orienté (u⃗, v⃗).
 :::
 
 ::: propriete
 Dans une base orthonormée directe, avec u⃗(x ; y) et v⃗(x′ ; y′) non nuls :
 
 - u⃗·v⃗ = xx′ + yy′ et dét(u⃗, v⃗) = xy′ − yx′ ;
-- cos(u⃗, v⃗) = u⃗·v⃗ / (‖u⃗‖ ‖v⃗‖) et sin(u⃗, v⃗) = dét(u⃗, v⃗) / (‖u⃗‖ ‖v⃗‖).
+- cos(u⃗, v⃗)^ = u⃗·v⃗ / (‖u⃗‖ ‖v⃗‖) et sin(u⃗, v⃗)^ = dét(u⃗, v⃗) / (‖u⃗‖ ‖v⃗‖).
 
 L'aire du triangle ABC est (1/2)|dét(AB⃗, AC⃗)| ; l'aire du parallélogramme ABDC, construit sur AB⃗ et AC⃗, est |dét(AB⃗, AC⃗)|.
 :::
@@ -298,7 +298,7 @@ L'aire du triangle ABC est (1/2)|dét(AB⃗, AC⃗)| ; l'aire du parallélogramm
 
 1. u⃗·v⃗ = 2 + 3 = 5 et dét(u⃗, v⃗) = 2×3 − 1×1 = 5.
 2. ‖u⃗‖‖v⃗‖ = √5×√10 = 5√2.
-3. cos = sin = 5/(5√2) = √2/2 : (u⃗, v⃗) ≡ π/4 [2π].
+3. cos = sin = 5/(5√2) = √2/2 : (u⃗, v⃗)^ ≡ π/4 [2π].
 
 :::
 
@@ -337,7 +337,7 @@ L'aire du triangle ABC est (1/2)|dét(AB⃗, AC⃗)| ; l'aire du parallélogramm
 :::
 
 ::: verifie À toi : u⃗(3 ; −1) et v⃗(1 ; 2)
-Calcule dét(u⃗, v⃗) et donne le signe de sin(u⃗, v⃗).
+Calcule dét(u⃗, v⃗) et donne le signe de sin(u⃗, v⃗)^.
 
 ---
 
@@ -395,12 +395,12 @@ Cela vient de la formule de cos(x − φ). Comme un cosinus varie de −1 à 1, 
 **Erreur : distribuer le cosinus.** cos(a + b) n'est pas cos a + cos b : avec a = b = π/2, le premier vaut −1 et la somme vaut 0. De même sin 2a n'est pas 2 sin a.
 :::
 
-::: verifie À toi : sin x − cos x
-Écris sin x − cos x sous la forme r cos(x − φ) avec r > 0.
+::: verifie À toi : −cos x − sin x
+Écris −cos x − sin x sous la forme r cos(x − φ) avec r > 0.
 
 ---
 
-c = −1, d = 1, r = √2, cos φ = −√2/2 et sin φ = √2/2 : √2 cos(x − 3π/4).
+c = −1, d = −1, r = √2, cos φ = sin φ = −√2/2, φ = −3π/4 : √2 cos(x + 3π/4).
 :::
 
 ::: retenir
@@ -532,5 +532,5 @@ sin x = −1/2 pour x = −π/6 et x = −5π/6 ; S = ]−π ; −5π/6] ∪ [�
 :::
 
 ::: retenir
-Frontières, arc, puis lecture dans l'intervalle demandé ; on garde les bornes si l'inégalité est large et l'expression définie.
+Frontières, arc, puis lecture dans l'intervalle demandé ; on garde une borne si l'inégalité est large, l'expression définie et la borne dans l'intervalle demandé.
 :::
