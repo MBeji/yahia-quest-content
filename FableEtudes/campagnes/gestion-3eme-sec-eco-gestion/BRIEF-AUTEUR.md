@@ -131,3 +131,6 @@ Chapitres 05 à 07 (audits du 2026-12-26), 31 MAJOR dont une vingtaine de rejeux
     un même calcul.
 26. **Un nom de marque inventé peut exister** : prends un mot composé peu probable, ou « une marque », et évite les prénoms seuls et les mots courants
     (Nakhla est une vraie marque de tabac). **La réponse ne doit pas se trouver sans le cours** : si le bon sens ou un mot de l'énoncé suffit, refais.
+27. **Test du voisin** (13 majeurs au 20) : pour chaque question, demande-toi si une personne qui n'a pas lu le cours trouve la réponse avec l'énoncé
+    seul (mot répété dans la clé, distracteurs absurdes, situation qui se nomme elle-même). Si oui, refais-la : chaque distracteur est une
+    erreur qu'un élève fait vraiment. Relis aussi les ⛔ de la fiche avant d'écrire un calcul.
