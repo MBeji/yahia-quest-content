@@ -1,0 +1,130 @@
+{
+  "questions": [
+    {
+      "prompt": "On veut démontrer par récurrence qu'une propriété Pₙ est vraie pour tout entier n ≥ 3. Quel rang faut-il vérifier au départ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rang n = 0",
+          "misconceptionTag": "math.suite.recurrence-sans-initialisation"
+        },
+        {
+          "id": "b",
+          "text": "Le rang n = 4"
+        },
+        {
+          "id": "c",
+          "text": "Le rang n = 3"
+        },
+        {
+          "id": "d",
+          "text": "Le rang n = 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La récurrence part du premier rang annoncé : on vérifie P₃, puis on montre que Pₙ entraîne Pₙ₊₁ pour n ≥ 3. Partir de n = 4 laisse P₃ sans preuve ; les rangs 0 et 1 sont en dehors de ce qu'on veut démontrer.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle égalité est la division euclidienne de 200 par 23 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "200 = 23 × 8 + 16"
+        },
+        {
+          "id": "b",
+          "text": "200 = 23 × 7 + 39",
+          "misconceptionTag": "math.arith.reste-superieur-au-diviseur"
+        },
+        {
+          "id": "c",
+          "text": "200 = 23 × 9 − 7"
+        },
+        {
+          "id": "d",
+          "text": "200 = 23 × 6 + 62",
+          "misconceptionTag": "math.arith.reste-superieur-au-diviseur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut 0 ≤ r < 23 : 200 = 23 × 8 + 16. Les restes 39 et 62 dépassent le diviseur, et −7 est négatif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sachant que 98 = 14 × 7, que vaut 14 ∧ 98 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "98",
+          "misconceptionTag": "math.arith.pgcd-ppcm-confondus"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "1372"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "14 divise 98, donc 14 ∧ 98 = 14. La valeur 98 est 14 ∨ 98, le PPCM.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux entiers naturels ont pour PGCD 6 et pour PPCM 72. L'un des deux vaut 18.\nQuel est l'autre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "54"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le produit des deux nombres vaut (a ∧ b) × (a ∨ b) = 6 × 72 = 432, donc l'autre vaut 432 ÷ 18 = 24. Répondre 12 divise le PPCM par le PGCD ; 4 divise 72 par 18 sans tenir compte du PGCD ; 54 soustrait 18 de 72.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Lequel de ces entiers est premier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "97"
+        },
+        {
+          "id": "b",
+          "text": "91",
+          "misconceptionTag": "math.arith.test-primalite-incomplet"
+        },
+        {
+          "id": "c",
+          "text": "87"
+        },
+        {
+          "id": "d",
+          "text": "119",
+          "misconceptionTag": "math.arith.test-primalite-incomplet"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "97 n'est divisible ni par 2, 3, 5 ni 7, et 11² > 97 : il est premier. En revanche 91 = 7 × 13, 87 = 3 × 29 et 119 = 7 × 17.",
+      "difficulty": 2
+    }
+  ]
+}
