@@ -1,0 +1,107 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Compter autrement",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On partage 9 élèves en trois groupes de 3. Les groupes n'ont ni nom ni numéro : seule la composition compte. Combien de partages différents existe-t-il ?",
+      "answerKey": {
+        "value": 280
+      },
+      "explanation": "Avec des groupes numérotés : C₉³ × C₆³ × C₃³ = 84 × 20 × 1 = 1680. Sans numéros, les 3! = 6 façons de permuter les groupes donnent le même partage : 1680/6 = 280.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un escalier a 9 marches. À chaque pas, on monte d'une marche ou de deux marches. L'ordre des pas compte. De combien de façons peut-on atteindre exactement la neuvième marche ?",
+      "answerKey": {
+        "value": 55
+      },
+      "explanation": "Avec k pas doubles, il reste 9 − 2k pas simples, soit 9 − k pas. On choisit la place des doubles : C₉₋ₖᵏ. Pour k de 0 à 4 : 1 + 8 + 21 + 20 + 5 = 55.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Calcule la somme 3C₇¹ + 3²C₇² + 3³C₇³ + … + 3⁷C₇⁷.",
+      "answerKey": {
+        "value": 16383
+      },
+      "explanation": "La formule du binôme donne (1 + 3)⁷ = C₇⁰ + 3C₇¹ + … + 3⁷C₇⁷. La somme demandée n'a pas le premier terme, égal à 1 : elle vaut 4⁷ − 1 = 16383.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "On note E l'ensemble des entiers de 1 à 8. Coche toutes les affirmations exactes sur les parties de E.",
+      "options": [
+        {
+          "id": "a",
+          "text": "E a 256 parties, ∅ et E compris"
+        },
+        {
+          "id": "b",
+          "text": "128 parties contiennent le nombre 1"
+        },
+        {
+          "id": "c",
+          "text": "247 parties ont au moins deux éléments"
+        },
+        {
+          "id": "d",
+          "text": "64 parties contiennent à la fois 1 et 2"
+        },
+        {
+          "id": "e",
+          "text": "336 parties ont exactement trois éléments"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "E a 2⁸ = 256 parties. Avec 1 imposé, il reste à choisir une partie des 7 autres : 128. Avec 1 et 2 imposés : 2⁶ = 64. Au moins deux éléments : 256 − 1 − 8 = 247. Trois éléments : C₈³ = 56.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Parmi 10 élèves, on forme une équipe non vide, de taille libre, puis on désigne son capitaine parmi ses membres. Combien de couples (équipe, capitaine) peut-on former ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10240",
+          "misconceptionTag": "math.prob.denombrement-cas-compte-deux-fois"
+        },
+        {
+          "id": "b",
+          "text": "1023"
+        },
+        {
+          "id": "c",
+          "text": "5110"
+        },
+        {
+          "id": "d",
+          "text": "5120"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Choisis d'abord le capitaine : 10 choix. Les 9 autres sont pris ou non : 2⁹ = 512 équipes. Total : 5120. C'est aussi la somme des k × C₁₀ᵏ, égale à 10 × 2⁹.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un jeu de 32 cartes (4 couleurs de 8 cartes, un as par couleur), on tire 4 cartes simultanément : c'est une main. Combien de mains contiennent exactement un as et exactement deux cœurs ?",
+      "answerKey": {
+        "value": 2793
+      },
+      "explanation": "Avec l'as de cœur : un autre cœur (7 choix) et 2 cartes ni as ni cœur parmi 21, soit 7 × 210 = 1470. Sans lui : un autre as (3 choix), 2 cœurs parmi 7 (21 choix), 1 carte parmi les 21, soit 1323. Total : 2793.",
+      "difficulty": 3
+    }
+  ]
+}

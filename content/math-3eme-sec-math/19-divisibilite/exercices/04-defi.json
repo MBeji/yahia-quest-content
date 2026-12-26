@@ -1,0 +1,119 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : Les secrets des entiers",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un entier naturel s'écrit xy en base 7 et yx en base 9, où x et y sont deux chiffres avec x non nul. Quelle est son écriture décimale ?",
+      "answerKey": {
+        "value": 31
+      },
+      "explanation": "7x + y = 9y + x donne 3x = 4y. Comme 3 ∧ 4 = 1, x = 4k et y = 3k. Avec 1 ≤ x ≤ 6, on a k = 1 : x = 4, y = 3, et l'entier vaut 7 × 4 + 3 = 31.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On cherche un multiple non nul de 12 dont l'écriture décimale ne contient que des 0 et des 1. Quel raisonnement prouve qu'il en existe un ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Parmi 1, 11, …, les 12 premiers, l'un d'eux a forcément pour reste 0 par 12"
+        },
+        {
+          "id": "b",
+          "text": "Parmi 1, 11, …, les 13 premiers, la somme de deux d'entre eux convient"
+        },
+        {
+          "id": "c",
+          "text": "Parmi 1, 11, …, les 13 premiers, la différence de deux d'entre eux convient"
+        },
+        {
+          "id": "d",
+          "text": "Parmi 1, 11, …, les 12 premiers, le produit de deux d'entre eux convient"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il n'y a que 12 restes possibles : parmi 13 entiers, deux ont le même reste, donc 12 divise leur différence. Celle-ci s'écrit avec des 1 suivis de 0. Les nombres 1, 11, 111… sont impairs, leurs produits aussi : aucun n'est multiple de 12. La somme de deux d'entre eux se termine par 2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien y a-t-il de couples (a, b) d'entiers naturels non nuls tels que a < b et (a ∨ b) − (a ∧ b) = 143 ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Avec d = a ∧ b, a = da′, b = db′ et a′ ∧ b′ = 1, on obtient d(a′b′ − 1) = 143 = 11 × 13. Les cas d = 1, 11, 13, 143 donnent a′b′ = 144, 14, 12, 2. Couples premiers entre eux avec a′ < b′ : 2, 2, 2 et 1. Total : 7.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Parmi ces expressions, lesquelles sont divisibles par 6 pour tout entier naturel n ? Coche-les toutes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "n(n + 1)(2n + 1)"
+        },
+        {
+          "id": "b",
+          "text": "n³ + 5n"
+        },
+        {
+          "id": "c",
+          "text": "n(n + 2)(n + 4)"
+        },
+        {
+          "id": "d",
+          "text": "n²(n + 1)"
+        },
+        {
+          "id": "e",
+          "text": "n³ + 3n"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "n(n + 1)(2n + 1) est pair, et les restes de n par 3 (0, 1 ou 2) rendent toujours un facteur multiple de 3. n³ + 5n = (n − 1)n(n + 1) + 6n pour n ≥ 1, et 0 pour n = 0. Pour n = 1, les trois autres valent 15, 2 et 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour tout entier naturel n non nul, on pose Qₙ = (n + 1)(n + 2) … (2n), produit de n entiers consécutifs. Pour démontrer que 2ⁿ divise Qₙ, quelle relation faut-il utiliser ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qₙ₊₁ = 2(2n + 1) × Qₙ"
+        },
+        {
+          "id": "b",
+          "text": "Qₙ₊₁ = (2n + 1) × Qₙ"
+        },
+        {
+          "id": "c",
+          "text": "Qₙ₊₁ = 2(n + 1) × Qₙ"
+        },
+        {
+          "id": "d",
+          "text": "Qₙ₊₁ = (2n + 1)(2n + 2) × Qₙ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Qₙ₊₁ = (n + 2) … (2n) × (2n + 1) × (2n + 2). Le facteur n + 1 a disparu : Qₙ₊₁ = Qₙ × (2n + 1)(2n + 2) ÷ (n + 1) = 2(2n + 1) × Qₙ. Si 2ⁿ divise Qₙ, alors 2ⁿ⁺¹ divise Qₙ₊₁.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On applique l'algorithme d'Euclide à deux entiers naturels a et b, avec a > b. Il s'arrête à la troisième division (reste nul), les quotients successifs sont 3, 1 et 4, et a ∧ b = 15. Trouve a.",
+      "answerKey": {
+        "value": 285
+      },
+      "explanation": "Le dernier reste non nul est 15. La troisième division donne r₁ = 4 × 15 = 60. La deuxième donne b = 1 × 60 + 15 = 75. La première donne a = 3 × 75 + 60 = 285.",
+      "difficulty": 3
+    }
+  ]
+}
