@@ -26461,5 +26461,133 @@
       "ar": "تعتبر الوسيط هو البعد: الطول يساوي |t| مضروبًا في معيار الشعاع الموجّه"
     },
     "competency": "math.esp.solides-espace"
+  },
+  "gestion.ecriture.achat-vente-inverses": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les comptes de l'achat (607, 4366, 401) et ceux de la vente (707, 4367, 411) : cherche d'abord qui établit la facture",
+      "en": "You mix up purchase accounts (607, 4366, 401) and sales accounts (707, 4367, 411): first find who issues the invoice",
+      "ar": "تخلط بين حسابات الشراء (607 و4366 و401) وحسابات البيع (707 و4367 و411): ابحث أوّلا عمّن أصدر الفاتورة"
+    }
+  },
+  "gestion.ecriture.remise-facture-enregistree": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu enregistres la remise d'une facture de doit, alors que seul le net commercial s'écrit",
+      "en": "You record the trade discount of an invoice, although only the net amount is entered",
+      "ar": "تسجّل الحطيطة الواردة بفاتورة البيع، والحال أنّ الصافي التجاري وحده يُسجَّل"
+    }
+  },
+  "gestion.ecriture.escompte-mal-place": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu te trompes sur l'escompte : 65 au débit chez le fournisseur, 75 au crédit chez le client",
+      "en": "You misplace the cash discount: debit 65 at the supplier, credit 75 at the customer",
+      "ar": "تُخطئ في تسجيل الخصم: الحساب 65 مدين عند المزوّد و75 دائن عند الحريف"
+    }
+  },
+  "gestion.ecriture.tva-mal-imputee": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu traites mal la TVA : elle va au 4366 ou au 4367, jamais dans le produit, et ne porte pas sur les emballages consignés",
+      "en": "You mishandle VAT: it goes to 4366 or 4367, is not income, and does not apply to returnable packaging",
+      "ar": "تُخطئ في معالجة الأداء على القيمة المضافة: يُسجَّل بالحساب 4366 أو 4367 وليس إيرادا ولا يُطبَّق على اللفائف المسترجعة"
+    }
+  },
+  "gestion.ecriture.consignation-avance-mal-imputee": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu imputes mal un emballage consigné ou une avance : 4096 et 4091 chez le client, 4196 et 4191 chez le fournisseur",
+      "en": "You post returnable packaging or an advance wrongly: 4096 and 4091 for the customer, 4196 and 4191 for the supplier",
+      "ar": "تُخطئ في حساب اللفائف أو التسبقة: 4096 و4091 عند الحريف، و4196 و4191 عند المزوّد"
+    }
+  },
+  "gestion.ecriture.avoir-dans-le-sens-de-la-facture": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu écris une facture d'avoir dans le même sens qu'une facture de doit, alors qu'elle l'inverse",
+      "en": "You record a credit note in the same direction as an invoice, although it reverses it",
+      "ar": "تسجّل فاتورة الإنقاص في نفس اتّجاه فاتورة البيع، والحال أنّها تعكسه"
+    }
+  },
+  "gestion.stock.consommation-a-l-usage": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu attends qu'un produit soit utilisé pour le dire consommé, alors que pour le gestionnaire il l'est dès qu'il sort du stock",
+      "en": "You wait until a product is used to call it consumed, although for the stock manager it is consumed once it leaves stock",
+      "ar": "تنتظر استعمال المنتوج لتعتبره مستهلكا، والحال أنه عند المتصرف في المخزون مستهلك منذ خروجه منه"
+    }
+  },
+  "gestion.stock.documents-de-mouvement-confondus": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les bons : regarde le sens du mouvement et d'où il vient ou va (fournisseur, service interne, client)",
+      "en": "You mix up the stock notes: check the direction of the movement and where it comes from or goes (supplier, department, customer)",
+      "ar": "تخلط بين الأذون: انظر إلى اتجاه الحركة ومصدرها أو وجهتها (مزود، مصلحة داخلية، حريف)"
+    }
+  },
+  "gestion.stock.cump-mal-compose": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu composes mal le CUMP : valeur totale du stock initial et des achats, divisée par la quantité totale correspondante",
+      "en": "You build the weighted average unit cost wrongly: total value of opening stock and purchases divided by the matching total quantity",
+      "ar": "تحتسب الكلفة المتوسطة المرجحة خطأ: قيمة المخزون الأولي والمشتريات مقسومة على الكمية الجملية الموافقة"
+    }
+  },
+  "gestion.stock.quantite-annoncee-au-lieu-de-reelle": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu prends la quantité annoncée ou demandée, alors que la fiche porte la quantité réellement entrée ou sortie",
+      "en": "You take the announced or requested quantity, although the stock card records what actually came in or went out",
+      "ar": "تعتمد الكمية المعلنة أو المطلوبة، والحال أن بطاقة المخزون تسجل الكمية التي دخلت أو خرجت فعلا"
+    }
+  },
+  "gestion.stock.niveaux-confondus": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les niveaux : au stock minimum on commande, le stock de sécurité sert seulement aux imprévus",
+      "en": "You mix up stock levels: you reorder at the minimum stock, the safety stock only covers the unexpected",
+      "ar": "تخلط بين مستويات المخزون: عند المخزون الأدنى تطلب، ومخزون الأمان للطوارئ فقط"
+    }
+  },
+  "gestion.stock.frais-mal-classes": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu classes mal un frais : commander relève de la passation, détenir de la possession, manquer de la rupture",
+      "en": "You misclassify a cost: ordering is order cost, holding is carrying cost, running out is shortage cost",
+      "ar": "تصنف التكلفة خطأ: الطلب تكلفة تمرير الطلبية، والاحتفاظ تكلفة الحيازة، والنفاد تكلفة الانقطاع"
+    }
+  },
+  "gestion.production.rebut-mal-calcule": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu comptes mal les rebuts : le taux porte sur la quantité fabriquée, et chaque unité rebutée a aussi coûté",
+      "en": "You miscount scrap: the rate applies to the quantity made, and every scrapped unit also cost money",
+      "ar": "تخطئ في احتساب الفضلات: النسبة تحسب من الكمية المصنوعة، وكل وحدة معيبة لها كلفة أيضا"
+    }
+  },
+  "gestion.production.tolerance-mal-appliquee": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu appliques mal la tolérance : on l'ajoute et on la retire de la valeur visée, bornes comprises",
+      "en": "You misapply the tolerance: add it to and subtract it from the target value, bounds included",
+      "ar": "تخطئ في تطبيق هامش السماح: يضاف إلى القيمة المستهدفة ويطرح منها، والحدان مقبولان"
+    }
+  },
+  "gestion.production.delai-incomplet": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu oublies une partie du temps : l'attente, les rebuts et le dernier jour entamé comptent dans le délai",
+      "en": "You forget part of the time: waiting, scrap and the last started day all count in the lead time",
+      "ar": "تنسى جزءا من الوقت: الانتظار والفضلات واليوم الأخير المشروع فيه تحتسب في الأجل"
+    }
+  },
+  "gestion.production.objectif-confondu": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les objectifs : la quantité compte les unités, la qualité la conformité, le délai la date, le coût la dépense",
+      "en": "You mix up the objectives: quantity counts units, quality conformity, lead time the date, cost the spending",
+      "ar": "تخلط بين الأهداف: الكمية تعدّ الوحدات، والجودة المطابقة، والأجل التاريخ، والكلفة المصاريف"
+    }
   }
 }
