@@ -89,3 +89,11 @@ Hors M4 et M5 (et les données de m10), rien d'identique ni de seulement re-chif
 - `content:check`, `check-figures`, débordement de texte (0 sur 7 figures), prettier : verts. `content:tranche --strict-lessons --strict-longest` : clé la plus longue 0/16, positions 4-4-4-4, 0 paire proche, 0 gabarit avec les chapitres 01 à 18.
 - `content:qa:strict` : 0 erreur, aucun avertissement sur le sujet.
 - Les 7 SVG ont été rendus et regardés avant et après correction. Aucune balise HTML hors SVG.
+
+## Contre-vérification (dépôt réel, après application)
+**Conforme, rien de cassé.** Le dossier est identique, fichier par fichier, à la version d'avant audit passée par le script, à une phrase près.
+- **Écart voulu (m5)** : « Sur un chemin courbe, les **frottements** ne sont pas une force constante : leur direction change avec le mouvement. » Accepté, et meilleur que la formulation de l'audit : la négation ne porte plus que sur le chemin courbe, donc ne contredit plus l'exemple rectiligne qui suit.
+- **Questions remplacées, relues et re-résolues** : quiz n° 4 (300 N, c), quiz n° 5 (nul, frottement absent, d), révision n° 1 (300 J, b), défi n° 5 (104 kW, b). Clés et explications justes.
+- **« La caisse freinée »** : 30 × 6,0 × (−1) = −180 J, juste.
+- **Figures** : rendu identique au pixel près à celui contrôlé pendant l'audit. Les 5 étiquettes de `etiquettes/19.json` sont inchangées dans le registre.
+- `content:check`, `content:qa:strict` (0 erreur, aucun avertissement sur le sujet), `content:tranche --strict-lessons --strict-longest` (clé la plus longue 0/16, 0 paire proche), `check-figures` et prettier : verts.

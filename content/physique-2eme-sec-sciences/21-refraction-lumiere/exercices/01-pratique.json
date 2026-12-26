@@ -1,0 +1,117 @@
+{
+  "title": "Pratique ⭐ : La règle brisée",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un pinceau passe de l’air dans le benzène (indice 1,50) avec i₁ = 50°. De quel angle, en degrés (au dixième), est-il dévié par rapport à sa direction initiale ?",
+      "answerKey": {
+        "value": 19.3,
+        "tolerance": 0.2,
+        "unit": "°"
+      },
+      "explanation": "sin i₂ = sin 50° / 1,50 = 0,511, soit i₂ ≈ 30,7°. Le rayon se rapproche de la normale : la déviation vaut 50 − 30,7 = 19,3°.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le rayon rouge arrive de l’eau sur la surface de l’air sous 30°. Parmi les quatre rayons numérotés, lequel est le rayon réfracté ?\n<svg viewBox=\"0 0 340 244\"><title>Un rayon dans l’eau et quatre propositions de rayon dans l’air</title><rect x=\"20\" y=\"130\" width=\"300\" height=\"110\" fill=\"#dbeafe\" stroke=\"none\" stroke-width=\"1\"/><path d=\"M20 130 L320 130\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M170 12 L170 238\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><path d=\"M117.5 220.9 L170 130\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.2\"/><path d=\"M148.9 166.6 L147.3 177.2 L140.4 173.2 Z\" fill=\"#b91c1c\" stroke=\"#b91c1c\" stroke-width=\"0.5\"/><path d=\"M170 170 A40 40 0 0 1 150 164.6\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.4\"/><path d=\"M170 130 L207.5 37.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M200 55.8 L199.9 66.6 L192.5 63.6 Z\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"0.5\"/><path d=\"M170 130 L220 43.4\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M210 60.7 L208.5 71.4 L201.5 67.4 Z\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"0.5\"/><path d=\"M170 130 L236.5 55.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M223.2 70.3 L219.5 80.4 L213.6 75.1 Z\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"0.5\"/><path d=\"M170 130 L103.5 55.3\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M116.8 70.3 L126.4 75.1 L120.5 80.4 Z\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"0.5\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"155\" y=\"186\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f6e56\">30°</text><text x=\"40\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">air</text><text x=\"40\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">eau</text><text x=\"212.7\" y=\"24.3\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\">1</text><text x=\"227\" y=\"31.3\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\">2</text><text x=\"245.8\" y=\"44.9\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\">3</text><text x=\"94.2\" y=\"44.9\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\">4</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rayon 1",
+          "misconceptionTag": "phys.opt.sens-deviation-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Le rayon 2"
+        },
+        {
+          "id": "c",
+          "text": "Le rayon 3"
+        },
+        {
+          "id": "d",
+          "text": "Le rayon 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En sortant de l’eau, le rayon passe de l’autre côté de la normale et s’en écarte : sin i₂ = 1,33 × sin 30° = 0,665, soit environ 42°.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un élève mesure des couples d’angles de l’air vers un verre d’indice 1,52. L’une des quatre mesures est fausse. Laquelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "i₁ = 20° et i₂ = 13°"
+        },
+        {
+          "id": "b",
+          "text": "i₁ = 40° et i₂ = 25°"
+        },
+        {
+          "id": "c",
+          "text": "i₁ = 60° et i₂ = 35°"
+        },
+        {
+          "id": "d",
+          "text": "i₁ = 80° et i₂ = 55°"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On compare chaque fois sin i₁ / sin i₂ à 1,52. Les trois premières donnent environ 1,5 ; la dernière donne 1,20. On devrait lire environ 40° pour 80°.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pinceau passe de l’air dans un liquide : pour i₁ = 50°, on mesure i₂ = 30°. Quel est l’angle limite de ce liquide dans l’air, en degrés (au dixième) ?",
+      "answerKey": {
+        "value": 40.7,
+        "tolerance": 0.3,
+        "unit": "°"
+      },
+      "explanation": "n = sin 50° / sin 30° = 1,53. Puis sin i_ℓ = 1/n = 0,653, soit i_ℓ ≈ 40,7°.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un plongeur, sous l’eau, regarde obliquement une lampe placée dans l’air, sur le quai. Dans quelle direction la voit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus près de la verticale qu’elle ne l’est"
+        },
+        {
+          "id": "b",
+          "text": "Plus près de l’horizontale qu’elle ne l’est",
+          "misconceptionTag": "phys.opt.sens-deviation-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Exactement dans sa direction réelle"
+        },
+        {
+          "id": "d",
+          "text": "Sous l’eau, comme dans un miroir"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En entrant dans l’eau, le rayon se rapproche de la normale, donc de la verticale. Le plongeur prolonge ce rayon redressé : la lampe lui paraît plus haute, plus près de la verticale.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pinceau passe de l’air dans une résine. Pour i₁ = 30°, on lit i₂ = 20°. Quelle valeur de i₂, en degrés (au dixième), lira-t-on pour i₁ = 75° ?",
+      "answerKey": {
+        "value": 41.4,
+        "tolerance": 0.3,
+        "unit": "°"
+      },
+      "explanation": "n = sin 30° / sin 20° = 1,46. Alors sin i₂ = sin 75° / 1,46 = 0,661, soit i₂ ≈ 41,4°. Une règle de trois sur les angles donnerait 50°, à tort.",
+      "difficulty": 2
+    }
+  ]
+}

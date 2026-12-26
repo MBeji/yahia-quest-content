@@ -1,0 +1,122 @@
+{
+  "title": "Test de compréhension ⭐ : La réfraction de la lumière",
+  "questions": [
+    {
+      "prompt": "Un même pinceau arrive de l’air sous i₁ = 60° sur trois liquides. On mesure i₂ = 35° dans X, 41° dans Y et 33° dans Z. Lequel est le plus réfringent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le liquide X"
+        },
+        {
+          "id": "b",
+          "text": "Le liquide Y",
+          "misconceptionTag": "phys.opt.refringence-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Le liquide Z"
+        },
+        {
+          "id": "d",
+          "text": "Aucun : même incidence"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n = sin i₁ / sin i₂ avec le même sin i₁ : l’angle de réfraction le plus petit donne l’indice le plus grand, donc Z.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un laser passe de l’air dans l’eau (indice 1,33). Le rayon incident fait 40° avec la surface de l’eau. Quel est l’angle de réfraction i₂, en degrés (au dixième) ?",
+      "answerKey": {
+        "value": 35.2,
+        "tolerance": 0.2,
+        "unit": "°"
+      },
+      "explanation": "La normale est perpendiculaire à la surface : i₁ = 90 − 40 = 50°. sin i₂ = sin 50° / 1,33 = 0,576, soit i₂ ≈ 35,2°.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un rayon venu de l’air sous 30° d’incidence est réfracté à 19° dans un bloc de verre. On envoie ensuite, depuis le verre, un rayon qui fait 71° avec la surface, au même point. Que devient-il dans l’air ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il sort à 30° de la normale"
+        },
+        {
+          "id": "b",
+          "text": "Il sort à 19° de la normale",
+          "misconceptionTag": "phys.opt.refraction-crue-r-egal-i"
+        },
+        {
+          "id": "c",
+          "text": "Il est totalement réfléchi",
+          "misconceptionTag": "phys.opt.angle-mesure-depuis-surface"
+        },
+        {
+          "id": "d",
+          "text": "Il sort à 12° de la normale",
+          "misconceptionTag": "phys.opt.sens-deviation-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec la normale, ce rayon fait 90 − 71 = 19°. Par le retour inverse de la lumière, il refait le trajet à l’envers et sort à 30° de la normale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans lequel de ces cas la lumière est-elle totalement réfléchie par la surface eau-air (indice de l’eau : 1,33) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De l’air vers l’eau, sous i₁ = 60°",
+          "misconceptionTag": "phys.opt.reflexion-totale-depuis-air"
+        },
+        {
+          "id": "b",
+          "text": "De l’eau vers l’air, sous i₁ = 30°",
+          "misconceptionTag": "phys.opt.reflexion-totale-sans-angle-critique"
+        },
+        {
+          "id": "c",
+          "text": "De l’air vers l’eau, sous i₁ = 85°",
+          "misconceptionTag": "phys.opt.reflexion-totale-depuis-air"
+        },
+        {
+          "id": "d",
+          "text": "De l’eau vers l’air, sous i₁ = 60°"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut partir du milieu le plus réfringent, l’eau, et dépasser l’angle limite : sin i_ℓ = 1/1,33 donne 48,8°. Seul 60° depuis l’eau convient.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un faisceau formé seulement de lumière rouge et de lumière violette traverse un prisme de verre et atteint un écran. Qu’observe-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deux taches, le rouge étant plus dévié",
+          "misconceptionTag": "phys.opt.ordre-couleurs-inverse"
+        },
+        {
+          "id": "b",
+          "text": "Deux taches, le violet le plus dévié"
+        },
+        {
+          "id": "c",
+          "text": "Une seule tache, de couleur mélangée",
+          "misconceptionTag": "phys.opt.refraction-independante-couleur"
+        },
+        {
+          "id": "d",
+          "text": "Une bande continue du rouge au violet",
+          "misconceptionTag": "phys.opt.prisme-cree-couleurs"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le prisme sépare les couleurs présentes sans en créer : deux taches. L’indice du violet est le plus grand, c’est lui le plus dévié.",
+      "difficulty": 2
+    }
+  ]
+}
