@@ -1,0 +1,151 @@
+{
+  "title": "⭐⭐⭐⭐ Élite : Le défi des directions",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Trois vecteurs non nuls u⃗, v⃗, w⃗ sont tels que u⃗.v⃗, v⃗.w⃗ et w⃗.u⃗ sont tous non nuls. Les réels x, y, z vérifient :\nxu⃗ + v⃗ est orthogonal à w⃗,\nyv⃗ + w⃗ est orthogonal à u⃗,\nzw⃗ + u⃗ est orthogonal à v⃗.\nQue vaut le produit xyz ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "−3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x (u⃗.w⃗) + v⃗.w⃗ = 0 donne x = −(v⃗.w⃗)/(u⃗.w⃗). De même y = −(w⃗.u⃗)/(v⃗.u⃗) et z = −(u⃗.v⃗)/(w⃗.v⃗). Dans le produit, les trois produits scalaires se simplifient et il reste (−1)³ = −1. La réponse 1 perd un signe ; −3 ajoute les trois signes moins au lieu de les multiplier.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "ABC est un triangle dont l'angle en A est aigu et O le milieu de [BC]. À l'extérieur du triangle, on construit BAM et CAN, rectangles isocèles en A.\nCoche toutes les égalités vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB⃗.AN⃗ = AC⃗.AM⃗"
+        },
+        {
+          "id": "b",
+          "text": "AM⃗.AN⃗ = AB⃗.AC⃗"
+        },
+        {
+          "id": "c",
+          "text": "AO⃗.MN⃗ = 0"
+        },
+        {
+          "id": "d",
+          "text": "BN⃗.CM⃗ = 0"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "AB⃗.AN⃗ et AC⃗.AM⃗ ont les mêmes longueurs AB × AC et le même angle Â + 90°. L'angle MAN mesure 180° − Â, donc AM⃗.AN⃗ = −AB⃗.AC⃗ : la deuxième égalité est fausse. Avec AO⃗ = (AB⃗ + AC⃗)/2 et MN⃗ = AN⃗ − AM⃗, on obtient AO⃗.MN⃗ = 0. Enfin BN⃗ = AN⃗ − AB⃗ et CM⃗ = AM⃗ − AC⃗ donnent BN⃗.CM⃗ = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A et B vérifient AB = 2. Le point G est défini par 2GA⃗ = 3GB⃗, et l'on pose pour tout point M :\nf(M) = 2MA² − 3MB²\nQuel est l'ensemble des points M tels que f(M) = 8 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cercle de centre G, de rayon 4"
+        },
+        {
+          "id": "b",
+          "text": "Le cercle de centre G, de rayon √32"
+        },
+        {
+          "id": "c",
+          "text": "Le cercle de centre B, de rayon 4"
+        },
+        {
+          "id": "d",
+          "text": "L'ensemble vide : aucun point M"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit MA⃗ = MG⃗ + GA⃗ et MB⃗ = MG⃗ + GB⃗ : les termes en MG⃗ disparaissent car 2GA⃗ − 3GB⃗ = 0⃗, et f(M) = −MG² + f(G). Ici GA = 6 et GB = 4, donc f(G) = 72 − 48 = 24. f(M) = 8 donne MG² = 16. Le rayon √32 vient de MG² = 24 + 8, où le signe devant MG² est faux. Le centre est G, pas B, et l'ensemble n'est pas vide puisque 16 > 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "P est un point intérieur au rectangle ABCD. On donne PA = 9, PB = 7 et PC = 2.\nCalcule PD.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Soit O le centre : les diagonales [AC] et [BD] ont même milieu et même longueur. La médiane donne PA² + PC² = 2PO² + AC²/2 et PB² + PD² = 2PO² + BD²/2. Donc 81 + 4 = 49 + PD², soit PD² = 36 et PD = 6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(2 ; 1) et D : 12x − 5y + 1 = 0.\nDeux droites perpendiculaires à D sont à la distance 3 de A. Elles ont pour équation 5x + 12y + c = 0.\nQuelles sont les valeurs de c ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "c = −19 ou c = −25"
+        },
+        {
+          "id": "b",
+          "text": "c = −17 ou c = 61"
+        },
+        {
+          "id": "c",
+          "text": "c = 17 ou c = −61"
+        },
+        {
+          "id": "d",
+          "text": "c = 17 ou c = −17"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La distance de A est |5 × 2 + 12 × 1 + c|/13 = 3, donc |22 + c| = 39 : c = 17 ou c = −61. Sans le dénominateur 13 on trouve −19 et −25 ; les signes opposés −17 et 61 résolvent |c − 22| = 39.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé, on donne\nD₁ : 3x + 4y − 2 = 0\nD₂ : 4x − 3y + 9 = 0\nQuelles sont les abscisses des points de l'axe des abscisses situés à égale distance de D₁ et D₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/3 et −9/4"
+        },
+        {
+          "id": "b",
+          "text": "11 et 1"
+        },
+        {
+          "id": "c",
+          "text": "−11 et 1"
+        },
+        {
+          "id": "d",
+          "text": "−11 et −1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "M(x ; 0) : |3x − 2|/5 = |4x + 9|/5. Alors 3x − 2 = 4x + 9, soit x = −11, ou 3x − 2 = −(4x + 9), soit x = −1. Les valeurs 2/3 et −9/4 annulent chacune une seule distance : ce sont les points où D₁ et D₂ coupent l'axe.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "ABCD est un trapèze rectangle en A et en B, avec AB = 12 et AD = 4 ; les côtés [AD] et [BC] sont perpendiculaires à (AB). O est le milieu de [AB].\nPour quelle longueur BC l'angle COD est-il droit ?",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "OD⃗ = OA⃗ + AD⃗ et OC⃗ = OB⃗ + BC⃗. Comme OA⃗.BC⃗ = 0 et AD⃗.OB⃗ = 0 : OD⃗.OC⃗ = OA⃗.OB⃗ + AD⃗.BC⃗ = −36 + 4 × BC. Ce produit est nul pour BC = 9.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "title": "Révision ⭐⭐ : Modules et arguments",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Pour quel réel x le nombre (x + 2i)(3 − i) est-il imaginaire pur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = −2/3"
+        },
+        {
+          "id": "b",
+          "text": "x = 2/3",
+          "misconceptionTag": "math.cplx.i-carre-signe"
+        },
+        {
+          "id": "c",
+          "text": "x = 6",
+          "misconceptionTag": "math.cplx.reel-et-imaginaire-pur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "x = −2",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le produit vaut (3x + 2) + i(6 − x). La partie réelle est nulle pour x = −2/3 ; le produit vaut alors 20i/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un nombre complexe z non nul quelconque, que vaut |5i z̄/z| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5i",
+          "misconceptionTag": "math.cplx.module-confondu-avec-le-nombre"
+        },
+        {
+          "id": "b",
+          "text": "5|z|²",
+          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "25",
+          "misconceptionTag": "math.cplx.module-racine-oubliee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le module traverse produit et quotient : |5i z̄/z| = |5i| × |z̄|/|z|. Or |z̄| = |z| et |5i| = √(5²) = 5, donc le résultat est 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des points M(z) tels que arg(z̄) = π/3 + 2kπ, k ∈ ℤ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La demi-droite d'angle π/3, sans O",
+          "misconceptionTag": "math.cplx.argument-symetrie-confondue"
+        },
+        {
+          "id": "b",
+          "text": "La demi-droite d'angle −π/3, sans O"
+        },
+        {
+          "id": "c",
+          "text": "La demi-droite d'angle 2π/3, sans O",
+          "misconceptionTag": "math.cplx.argument-symetrie-confondue"
+        },
+        {
+          "id": "d",
+          "text": "La droite entière d'angle −π/3",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "arg(z̄) = −arg(z), donc arg(z) = −π/3 à 2π près : une demi-droite d'origine O, privée de O.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la forme [r, θ] de sin π/7 + i cos π/7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[1, π/7]",
+          "misconceptionTag": "math.cplx.forme-trigo-cos-sin-echanges"
+        },
+        {
+          "id": "b",
+          "text": "[1, −π/7]",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9π/14]",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        },
+        {
+          "id": "d",
+          "text": "[1, 5π/14]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "sin π/7 = cos(π/2 − π/7) et cos π/7 = sin(π/2 − π/7). Le module est 1 et l'argument π/2 − π/7 = 5π/14 : c'est [1, 5π/14].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les affixes de u⃗ et de v⃗ ont pour arguments 3π/4 et −2π/3. Quelle est la mesure principale de (u⃗, v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−7π/12",
+          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+        },
+        {
+          "id": "b",
+          "text": "−17π/12",
+          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+        },
+        {
+          "id": "c",
+          "text": "7π/12"
+        },
+        {
+          "id": "d",
+          "text": "π/12",
+          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(u⃗, v⃗)^ = arg(z_v⃗) − arg(z_u⃗) = −2π/3 − 3π/4 = −17π/12. En ajoutant 2π, on obtient 7π/12.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A et B ont pour affixes 2 − i et −1 + i. A est entre B et C, et AC = 2AB. Quelle est l'affixe de C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 − 5i"
+        },
+        {
+          "id": "b",
+          "text": "−4 + 3i",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+        },
+        {
+          "id": "c",
+          "text": "5 − 3i"
+        },
+        {
+          "id": "d",
+          "text": "6 − 4i",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(AB⃗, AC⃗)^ = π et AC/AB = 2 : le quotient (z_C − z_A)/(z_B − z_A) vaut [2, π] = −2. Donc z_C − z_A = −2(−3 + 2i) = 6 − 4i, affixe de AC⃗, et z_C = (2 − i) + (6 − 4i) = 8 − 5i.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "title": "Compréhension ⭐ : La porte des angles",
+  "questions": [
+    {
+      "prompt": "Parmi ces équations, laquelle n'a aucune solution dans ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos x = −1",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "b",
+          "text": "sin x = π/4",
+          "misconceptionTag": "math.trig.valeur-non-remarquable-jugee-impossible"
+        },
+        {
+          "id": "c",
+          "text": "cos x = π/2"
+        },
+        {
+          "id": "d",
+          "text": "sin x = −0,9",
+          "misconceptionTag": "math.trig.valeur-non-remarquable-jugee-impossible"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "π/2 vaut environ 1,57 : il dépasse 1, donc aucun cosinus ne l'atteint. En revanche −1, π/4 (environ 0,79) et −0,9 sont dans [−1 ; 1].",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Les solutions d'une équation ont pour images, sur C, les points d'angles π/5 et 4π/5. Quelle est cette équation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sin x = sin(π/5)"
+        },
+        {
+          "id": "b",
+          "text": "cos x = cos(π/5)",
+          "misconceptionTag": "math.trig.famille-cos-sin-confondues"
+        },
+        {
+          "id": "c",
+          "text": "cos x = cos(4π/5)",
+          "misconceptionTag": "math.trig.famille-cos-sin-confondues"
+        },
+        {
+          "id": "d",
+          "text": "tan x = tan(π/5)",
+          "misconceptionTag": "math.trig.periode-des-solutions-errone"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "π/5 et 4π/5 = π − π/5 ont la même ordonnée : c'est la règle de sin x = sin(π/5). Avec le cosinus on aurait deux points d'angles opposés, avec la tangente deux points diamétralement opposés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Lequel de ces réels est solution de tan x = −√3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4π/3",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "b",
+          "text": "7π/3",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "c",
+          "text": "11π/6",
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+        },
+        {
+          "id": "d",
+          "text": "8π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "tan x = tan(−π/3) donne x = −π/3 + kπ ; avec k = 3, on obtient 8π/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un tour, [0 ; 2π[, pour quels x a-t-on cos x ≥ √3/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; π/3] ∪ [5π/3 ; 2π[",
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+        },
+        {
+          "id": "b",
+          "text": "[0 ; π/6] ∪ [11π/6 ; 2π["
+        },
+        {
+          "id": "c",
+          "text": "[π/6 ; 11π/6]",
+          "misconceptionTag": "math.trig.inequation-arc-errone"
+        },
+        {
+          "id": "d",
+          "text": "[0 ; π/6]",
+          "misconceptionTag": "math.trig.solutions-intervalle-mal-comptees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'égalité a lieu en π/6 et 11π/6 ; l'arc à droite passe par A, donc dans [0 ; 2π[ il est en deux morceaux : [0 ; π/6] ∪ [11π/6 ; 2π[.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie écrit : « cos 2x = cos x équivaut à 2x = x + 2kπ. » Quelle famille a-t-elle oubliée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x = π − x + 2kπ",
+          "misconceptionTag": "math.trig.famille-cos-sin-confondues"
+        },
+        {
+          "id": "b",
+          "text": "2x = −x + 2kπ"
+        },
+        {
+          "id": "c",
+          "text": "2x = x + π + 2kπ",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "d",
+          "text": "2x = −x + kπ",
+          "misconceptionTag": "math.trig.periode-des-solutions-errone"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux cosinus sont égaux quand les angles sont égaux ou opposés, à 2kπ près : il manque 2x = −x + 2kπ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose t = cos x dans une équation du second degré. Quelles racines en t donnent exactement une solution x dans [0 ; 2π[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t = −1 et t = 2"
+        },
+        {
+          "id": "b",
+          "text": "t = 0 et t = 3",
+          "misconceptionTag": "math.trig.solutions-seconde-famille-oubliee"
+        },
+        {
+          "id": "c",
+          "text": "t = −1 et t = 1",
+          "misconceptionTag": "math.trig.solutions-intervalle-mal-comptees"
+        },
+        {
+          "id": "d",
+          "text": "t = 1/2 et t = −2",
+          "misconceptionTag": "math.trig.solutions-seconde-famille-oubliee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une racine hors de [−1 ; 1] ne donne aucun x : 2, 3 et −2 sont rejetées. Sur un tour, cos x = −1 n'a que la solution π. Les racines 0 et 1/2 donnent chacune deux solutions ; −1 et 1 en donnent deux ensemble, π et 0.",
+      "difficulty": 2
+    }
+  ]
+}

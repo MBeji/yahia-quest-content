@@ -1,0 +1,128 @@
+{
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie, pour x ≠ −d/c, par\nf(x) = (ax + b)/(cx + d)\navec c ≠ 0 et ad − bc < 0. Que peut-on affirmer sur ses variations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f décroît sur la réunion des deux intervalles",
+          "misconceptionTag": "math.der.monotonie-sur-une-reunion"
+        },
+        {
+          "id": "b",
+          "text": "f décroît sur chacun des deux intervalles"
+        },
+        {
+          "id": "c",
+          "text": "f croît sur chacun des deux intervalles"
+        },
+        {
+          "id": "d",
+          "text": "f croît puis décroît sur chaque intervalle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dérivée (ad − bc)/(cx + d)² est strictement négative : f décroît sur ]−∞ ; −d/c[ et sur ]−d/c ; +∞[, pris séparément. On ne peut pas réunir les deux intervalles, et f′ ne change jamais de signe à l'intérieur de l'un d'eux.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "T = 5 est une période d'une fonction f définie sur IR. Lequel de ces réels est à coup sûr aussi une période de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5/2"
+        },
+        {
+          "id": "b",
+          "text": "26"
+        },
+        {
+          "id": "c",
+          "text": "−15"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si T est une période, nT en est une pour tout entier n ≠ 0 : −15 = (−3) × 5 convient. La moitié d'une période, ou une période augmentée d'un réel quelconque, n'est pas forcément une période.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Que présente la courbe de la fonction suivante en son point d'abscisse 3 ?\nf(x) = √(6 − 2x)",
+      "options": [
+        {
+          "id": "a",
+          "text": "une demi-tangente verticale vers le haut"
+        },
+        {
+          "id": "b",
+          "text": "une demi-tangente verticale vers le bas"
+        },
+        {
+          "id": "c",
+          "text": "une demi-tangente horizontale à gauche"
+        },
+        {
+          "id": "d",
+          "text": "une tangente de coefficient directeur −2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(3) = 0 et f est définie pour x ≤ 3. Le taux f(x)/(x − 3) tend vers −∞ à gauche de 3 : f n'est pas dérivable en 3 et la demi-tangente est verticale. Comme f(x) ≥ 0, elle est dirigée vers le haut. Le réel −2 est le coefficient de x sous la racine, pas une pente.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la plus petite période strictement positive de la fonction suivante ?\nx ↦ cos(5 − 6x)",
+      "options": [
+        {
+          "id": "a",
+          "text": "2π/5",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "b",
+          "text": "12π",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "c",
+          "text": "π/6"
+        },
+        {
+          "id": "d",
+          "text": "π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La période de cos(ax + b) est 2π/|a|, ici avec a = −6 : 2π/6 = π/3. Le réel 2π/5 prend b à la place de a, 12π multiplie par |a| au lieu de diviser et π/6 oublie le 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On a tracé la courbe de x ↦ cos 3x sur un intervalle de longueur 2π/3. Par quelles translations, k décrivant Z, obtient-on toute la courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "de vecteurs (3k) i⃗"
+        },
+        {
+          "id": "b",
+          "text": "de vecteurs (6kπ) i⃗",
+          "misconceptionTag": "math.fn.periode-mal-calculee"
+        },
+        {
+          "id": "c",
+          "text": "de vecteurs (2kπ/3) i⃗"
+        },
+        {
+          "id": "d",
+          "text": "de vecteurs (2kπ/3) j⃗"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fonction a pour période 2π/3 : la courbe se répète horizontalement, donc par les translations de vecteurs (2kπ/3) i⃗. Une translation dirigée par j⃗ déplacerait la courbe verticalement, et 6kπ correspond à la période 2π multipliée par 3 au lieu d'être divisée.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "title": "⭐ Premières dérivées",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque fonction à l'ensemble sur lequel elle est dérivable, d'après les formules usuelles.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "√(3x − 12)"
+        },
+        {
+          "id": "l2",
+          "text": "√(15 − 3x)"
+        },
+        {
+          "id": "l3",
+          "text": "1/x"
+        },
+        {
+          "id": "l4",
+          "text": "x² − 8x + 1"
+        },
+        {
+          "id": "r1",
+          "text": "IR"
+        },
+        {
+          "id": "r2",
+          "text": "]−∞ ; 5["
+        },
+        {
+          "id": "r3",
+          "text": "IR*"
+        },
+        {
+          "id": "r4",
+          "text": "]4 ; +∞["
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r4"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "√(3x − 12) : 3x − 12 > 0 donne x > 4. √(15 − 3x) : 15 − 3x > 0 donne x < 5. 1/x est dérivable sur IR* et un polynôme sur IR.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction suivante, définie sur IR.\nf(x) = 4 − x²/6 + x√5\nQuelle est sa dérivée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = √5 − x/6"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 4 − x/3 + √5"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = √5 − x/3"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = x/(2√5) − x/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La constante 4 disparaît, −x²/6 donne −2x/6 = −x/3 et x√5 = √5 × x donne √5. √5 est un nombre, pas une fonction de x ; dans √5 − x/6, le facteur 2 venu de x² manque.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit g la fonction suivante, définie sur IR.\ng(x) = 1/(x² − 4x + 7)\nQuelle est sa dérivée g′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4 − 2x)/(x² − 4x + 7)²"
+        },
+        {
+          "id": "b",
+          "text": "1/(2x − 4)",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "c",
+          "text": "(2x − 4)/(x² − 4x + 7)²"
+        },
+        {
+          "id": "d",
+          "text": "−1/(x² − 4x + 7)²",
+          "misconceptionTag": "math.ana.derivee-interieure-oubliee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(1/u)′ = −u′/u² avec u′ = 2x − 4 : g′(x) = (4 − 2x)/(x² − 4x + 7)². Dériver le dénominateur seul donne 1/(2x − 4) ; oublier le signe − ou le facteur u′ donne les deux autres erreurs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour dériver la fonction suivante, une copie écrit le calcul qui suit.\nf(x) = (5x + 2)/(x² + 3)\nCopie : au numérateur\n5(x² + 3) + (5x + 2) × 2x\npuis, au dénominateur, (x² + 3)².\nQuelle correction faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Garder x² + 3 sans carré au dénominateur"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer la dérivée 5 de 5x + 2 par 5x"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer la dérivée 2x de x² + 3 par 2x + 3"
+        },
+        {
+          "id": "d",
+          "text": "Soustraire les deux produits du numérateur"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La formule est (f′g − fg′)/g² : il faut 5(x² + 3) − (5x + 2) × 2x. Le carré au dénominateur est juste, et les dérivées 5 et 2x le sont aussi.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose, pour x > 0, la fonction suivante.\nf(x) = (x² + 3)√x\nCalcule f′(4). Donne une valeur décimale.",
+      "answerKey": {
+        "value": 20.75
+      },
+      "explanation": "(fg)′ = f′g + fg′ : f′(x) = 2x√x + (x² + 3)/(2√x). En 4 : 2 × 4 × 2 + 19/4 = 16 + 4,75 = 20,75.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est dérivable sur IR et on connaît sa dérivée :\nf′(x) = (3 − x)(x² + 1)\nSur quel ensemble f est-elle croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[3 ; +∞[",
+          "misconceptionTag": "math.ana.variations-lues-hors-signe-derivee"
+        },
+        {
+          "id": "b",
+          "text": "]−∞ ; 3]"
+        },
+        {
+          "id": "c",
+          "text": "[−1 ; 3]"
+        },
+        {
+          "id": "d",
+          "text": "IR"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x² + 1 est toujours positif : f′ a le signe de 3 − x, positif pour x ≤ 3. Sur [3 ; +∞[, f′ est négative ; x² + 1 ne s'annule pas en −1.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "On étudie f(x) = x² − 10x + 7 sur IR. Range les étapes de la recherche de son minimum.",
+      "options": [
+        {
+          "id": "c",
+          "text": "La dérivée est négative avant 5, positive après"
+        },
+        {
+          "id": "a",
+          "text": "On calcule la dérivée : 2x − 10"
+        },
+        {
+          "id": "e",
+          "text": "On conclut : le minimum est f(5) = −18"
+        },
+        {
+          "id": "d",
+          "text": "Le tableau montre que f descend, puis monte"
+        },
+        {
+          "id": "b",
+          "text": "On résout : la dérivée est nulle en 5"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "On dérive, on cherche le zéro de la dérivée, on étudie son signe de part et d'autre, on en déduit le tableau, puis le minimum f(5) = 25 − 50 + 7 = −18.",
+      "difficulty": 2
+    }
+  ]
+}

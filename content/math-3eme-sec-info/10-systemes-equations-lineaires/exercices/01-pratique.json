@@ -1,0 +1,165 @@
+{
+  "title": "⭐ Facile : Deux ou trois inconnues, premiers pas",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "On résout dans IR × IR, par substitution :\ny = 3x − 5\n4x + 2y = 20\nQuelle est la valeur de y dans la solution ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "4x + 2(3x − 5) = 20 donne 10x = 30, soit x = 3, puis y = 3 × 3 − 5 = 4. La question porte sur y, pas sur x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La matrice complète d'un système d'inconnues x et y est (3 −1 | 7 / 0 2 | 4). Quel est son couple solution (x ; y) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 2)"
+        },
+        {
+          "id": "b",
+          "text": "(11/3 ; 4)",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        },
+        {
+          "id": "c",
+          "text": "(5/3 ; 2)"
+        },
+        {
+          "id": "d",
+          "text": "(2 ; 3)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La deuxième ligne dit 2y = 4, donc y = 2. La première dit 3x − 2 = 7, donc x = 3. Le couple (11/3 ; 4) prend y = 4 sans diviser par 2 ; (5/3 ; 2) écrit 3x = 7 − 2 ; (2 ; 3) échange x et y.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour le système suivant, calculer le déterminant Δx.\n4x + 3y = 2\nx − 5y = 12",
+      "answerKey": {
+        "value": -46
+      },
+      "explanation": "Le second membre remplace la colonne de x : Δx = |2 3 / 12 −5| = 2 × (−5) − 3 × 12 = −46.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel triplet (x ; y ; z) est la solution du système suivant ?\nx + y + z = 6\n2x − y = 3\ny + 3z = 10",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 ; 3 ; 0)"
+        },
+        {
+          "id": "b",
+          "text": "(0 ; 4 ; 2)"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; 1 ; 3)"
+        },
+        {
+          "id": "d",
+          "text": "(−1 ; −5 ; 5)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(2 ; 1 ; 3) vérifie 2 + 1 + 3 = 6, 4 − 1 = 3 et 1 + 9 = 10. Chacun des autres triplets vérifie deux équations seulement : (3 ; 3 ; 0) échoue à la troisième, (0 ; 4 ; 2) à la deuxième, (−1 ; −5 ; 5) à la première.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "On résout par substitution le système :\nx + 4y = 14\n3x − 2y = 0\nRanger les étapes dans l'ordre, chacune utilisant la précédente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obtenir 14y = 42"
+        },
+        {
+          "id": "b",
+          "text": "Écrire x = 14 − 4y"
+        },
+        {
+          "id": "c",
+          "text": "En tirer y = 3"
+        },
+        {
+          "id": "d",
+          "text": "Calculer x = 2"
+        },
+        {
+          "id": "e",
+          "text": "Remplacer x dans la seconde équation"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "e", "a", "c", "d"]
+      },
+      "explanation": "La première équation donne x = 14 − 4y. Remplacé dans la seconde : 42 − 12y − 2y = 0, soit 14y = 42. Donc y = 3, puis x = 14 − 12 = 2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Les droites D et D′ représentent les deux équations d'un système.\n<svg viewBox=\"0 0 300 270\"><title>Droites D et D′ d&#x27;un système de deux équations</title><line x1=\"16\" y1=\"201.1\" x2=\"284\" y2=\"201.1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"96.4\" y1=\"254\" x2=\"96.4\" y2=\"16\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"284,201.1 277,197.6 277,204.6\" fill=\"#0f172a\"/><polygon points=\"96.4,16 92.9,23 99.9,23\" fill=\"#0f172a\"/><line x1=\"16\" y1=\"198.1\" x2=\"16\" y2=\"204.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"16\" y=\"215.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−3</text><line x1=\"42.8\" y1=\"198.1\" x2=\"42.8\" y2=\"204.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"42.8\" y=\"215.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"69.6\" y1=\"198.1\" x2=\"69.6\" y2=\"204.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"69.6\" y=\"215.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"123.2\" y1=\"198.1\" x2=\"123.2\" y2=\"204.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"123.2\" y=\"215.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"150\" y1=\"198.1\" x2=\"150\" y2=\"204.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"150\" y=\"215.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"176.8\" y1=\"198.1\" x2=\"176.8\" y2=\"204.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"176.8\" y=\"215.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"203.6\" y1=\"198.1\" x2=\"203.6\" y2=\"204.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"203.6\" y=\"215.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"230.4\" y1=\"198.1\" x2=\"230.4\" y2=\"204.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"230.4\" y=\"215.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"257.2\" y1=\"198.1\" x2=\"257.2\" y2=\"204.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"257.2\" y=\"215.1\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"93.4\" y1=\"254\" x2=\"99.4\" y2=\"254\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"90.4\" y=\"258\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"93.4\" y1=\"227.6\" x2=\"99.4\" y2=\"227.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"90.4\" y=\"231.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"93.4\" y1=\"174.7\" x2=\"99.4\" y2=\"174.7\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"90.4\" y=\"178.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"93.4\" y1=\"148.2\" x2=\"99.4\" y2=\"148.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"90.4\" y=\"152.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"93.4\" y1=\"121.8\" x2=\"99.4\" y2=\"121.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"90.4\" y=\"125.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"93.4\" y1=\"95.3\" x2=\"99.4\" y2=\"95.3\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"90.4\" y=\"99.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"93.4\" y1=\"68.9\" x2=\"99.4\" y2=\"68.9\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"90.4\" y=\"72.9\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"93.4\" y1=\"42.4\" x2=\"99.4\" y2=\"42.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"90.4\" y=\"46.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><text x=\"280\" y=\"194.1\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"104.4\" y=\"24\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><line x1=\"42.8\" y1=\"16\" x2=\"284\" y2=\"254\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/><line x1=\"58.9\" y1=\"206.4\" x2=\"284\" y2=\"95.3\" stroke=\"#b45309\" stroke-width=\"1.8\"/><text x=\"108.4\" y=\"53\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><text x=\"257.2\" y=\"96.6\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D′</text></svg>\nQuel est ce système ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + y = 5 et 2x − y = −1"
+        },
+        {
+          "id": "b",
+          "text": "x − y = 5 et x − 2y = −1"
+        },
+        {
+          "id": "c",
+          "text": "x − y = 5 et 2x − y = −1"
+        },
+        {
+          "id": "d",
+          "text": "x + y = 5 et x − 2y = −1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "D passe par (0 ; 5) et (5 ; 0) : c'est x + y = 5, alors que x − y = 5 passe par (0 ; −5). D′ passe par (−1 ; 0) et (3 ; 2) : ces points vérifient x − 2y = −1, mais (3 ; 2) ne vérifie pas 2x − y = −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux équations lient les réels x et y :\n6x − 4y = 10\n−9x + 6y = −15\nQuelle écriture décrit tous les couples qui les vérifient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(x ; (3x + 5)/2), x ∈ IR}"
+        },
+        {
+          "id": "b",
+          "text": "{(x ; (3x − 5)/2), x ∈ IR}"
+        },
+        {
+          "id": "c",
+          "text": "{(x ; (5 − 3x)/2), x ∈ IR}"
+        },
+        {
+          "id": "d",
+          "text": "{(x ; (2x − 5)/3), x ∈ IR}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La seconde équation est la première multipliée par −3/2 : on la supprime. De 6x − 4y = 10 on tire y = (3x − 5)/2, avec x quelconque. Les trois autres ensembles viennent d'une erreur en isolant y : signe de 5, signe des deux termes, coefficients 2 et 3 échangés.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sami et Lina ont chacun des jetons.\nSi Sami donne 4 jetons à Lina, ils en ont autant l'un que l'autre.\nSi Lina donne 4 jetons à Sami, Sami en a deux fois plus que Lina.\nCombien de jetons Sami a-t-il au départ ?",
+      "answerKey": {
+        "value": 28
+      },
+      "explanation": "Soit x les jetons de Sami et y ceux de Lina. Le premier échange donne x − 4 = y + 4, soit x = y + 8. Le second donne x + 4 = 2(y − 4), soit y + 12 = 2y − 8. Donc y = 20 et x = 28. Contrôle : 24 et 24, puis 32 et 16. Répondre 20 donne les jetons de Lina.",
+      "difficulty": 2
+    }
+  ]
+}
