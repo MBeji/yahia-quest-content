@@ -29,7 +29,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "P₀ est fausse (3), P₁ aussi (7). Comme 5ⁿ a toujours pour reste 1 dans la division par 4, 5ⁿ + 2 a pour reste 3 : Pₙ n'est jamais vraie. L'hérédité sans premier rang vérifié ne prouve rien.",
+      "explanation": "P₀ est fausse (3), P₁ aussi (7). Comme 5ⁿ a toujours pour reste 1 dans la division par 4, 5ⁿ + 2 a pour reste 3 : Pₙ n'est jamais vraie. Le passage de n à n + 1, sans premier rang vérifié, ne prouve rien.",
       "difficulty": 1
     },
     {
@@ -61,7 +61,7 @@
           "d"
         ]
       },
-      "explanation": "Initialisation, hypothèse au rang n, transformation qui fait apparaître 7ⁿ − 1, puis conclusion : 6 divise les deux termes de 7(7ⁿ − 1) + 6.",
+      "explanation": "On vérifie le rang 0, on suppose la propriété au rang n, puis on fait apparaître 7ⁿ − 1 et on conclut : 6 divise les deux termes de 7(7ⁿ − 1) + 6.",
       "difficulty": 2
     },
     {
@@ -95,7 +95,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On remplace par les restes : 9² + 7 = 88 = 13 × 6 + 10. Le reste est 10. La valeur 88 dépasse le diviseur ; 3 est le reste de a² seul, ou celui de a + b.",
+      "explanation": "On remplace par les restes : 9² + 7 = 88 = 13 × 6 + 10. Le reste est 10. La valeur 88 dépasse le diviseur ; 3 est le reste de a² seul, ou celui de a + b. Répondre 12 calcule 2 × 9 + 7 = 25 : a² n'est pas 2a.",
       "difficulty": 2
     },
     {
@@ -128,7 +128,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "(a ∧ b)(a ∨ b) = ab : il faut mémoriser le produit avant que la boucle modifie a et b, puis le diviser par le PGCD, contenu dans b. Après la boucle, a*b n'est plus le produit saisi ; a ne contient pas en général le PGCD.",
+      "explanation": "(a ∧ b)(a ∨ b) = ab : il faut mémoriser le produit avant que la boucle modifie a et b, puis le diviser par le PGCD, contenu dans b. Après la boucle, a*b n'est plus le produit saisi ; a contient un multiple du PGCD, plus grand que lui ; a+b n'est pas le produit.",
       "difficulty": 2
     },
     {
@@ -152,7 +152,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "On factorise : n × 3n et n × (3n + 1), donc le PGCD vaut n × (3n ∧ (3n + 1)). Deux entiers consécutifs sont premiers entre eux : il reste n.",
+      "explanation": "On factorise : n × 3n et n × (3n + 1), donc le PGCD vaut n × (3n ∧ (3n + 1)). Un diviseur commun de 3n et 3n + 1 divise leur différence, 1 : ils sont premiers entre eux, et il reste n. Répondre 1 oublie le facteur commun n ; 3n ne divise pas n(3n + 1).",
       "difficulty": 2
     },
     {

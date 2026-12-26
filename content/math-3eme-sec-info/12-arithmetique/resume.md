@@ -7,4 +7,4 @@
 - **Premiers entre eux** : a ∧ b = 1. **Gauss** : si de plus a divise bc, alors a divise c. Avec d = a ∧ b, a = da′ et b = db′ : a′ ∧ b′ = 1.
 - **PPCM** a ∨ b : plus petit multiple commun non nul ; (a ∧ b)(a ∨ b) = ab, et a ∧ b = (a + b) ∧ (a ∨ b).
 - **Nombres premiers** : n > 1 est composé s'il a un diviseur premier p avec p² ≤ n ; il existe une infinité de premiers.
-- **Décomposition** en facteurs premiers : unique ; petits exposants communs pour le PGCD, grands exposants pour le PPCM, exposants pairs pour un carré parfait.
+- **Décomposition** en facteurs premiers : unique à l'ordre près ; elle fait apparaître les diviseurs communs, et un carré parfait n'a que des exposants pairs.

@@ -103,7 +103,7 @@ a est le **dividende**, b le **diviseur**, q le **quotient** et r le **reste**.
 ::: figure 157 tombe juste après 156 = 12 × 13 : le quotient est 13 et le reste est l'écart, 1
 <svg viewBox="0 0 440 130">
 <line x1="20" y1="65" x2="425" y2="65" stroke="#0f172a" stroke-width="2"/><line x1="40" y1="57" x2="40" y2="73" stroke="#0f172a" stroke-width="2"/><text x="40" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">144</text><text x="40" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">12 × 12</text><line x1="220" y1="57" x2="220" y2="73" stroke="#0f172a" stroke-width="2"/><text x="220" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">156</text><text x="220" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">12 × 13</text><line x1="400" y1="57" x2="400" y2="73" stroke="#0f172a" stroke-width="2"/><text x="400" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">168</text><text x="400" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">12 × 14</text>
-<circle cx="235" cy="65" r="5" fill="#b45309"/><text x="235" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">a = 157</text><text x="257" y="32" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">reste 1</text>
+<circle cx="235" cy="65" r="5" fill="#b45309"/><text x="235" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">a = 157</text><text x="235" y="25" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">reste 1</text>
 </svg>
 :::
 
@@ -163,7 +163,7 @@ Soit a et b deux entiers naturels non nuls. Leur **plus grand commun diviseur**,
 :::
 
 ::: propriete
-Si a divise b, alors a ∧ b = a. Un entier d divise a et b si, et seulement si, d divise a ∧ b. Pour tout entier naturel k non nul, ka ∧ kb = k(a ∧ b).
+Si a divise b, alors a ∧ b = a : la première division donne déjà un reste nul. Un entier d divise a et b si, et seulement si, d divise a ∧ b. Pour tout entier naturel k non nul, ka ∧ kb = k(a ∧ b).
 
 En Turbo Pascal, avec a > b > 0, b contient le PGCD à la sortie de cette boucle :
 
@@ -252,7 +252,7 @@ a ∨ b, **plus petit commun multiple** de a et b non nuls, est le plus petit de
 
 ::: figure Le premier instant non nul commun aux deux suites de multiples est 96
 <svg viewBox="0 0 440 130">
-<line x1="40.0" y1="40" x2="420.0" y2="40" stroke="#0f6e56" stroke-width="2"/><line x1="40.0" y1="90" x2="420.0" y2="90" stroke="#b45309" stroke-width="2"/><line x1="404.79999999999995" y1="25" x2="404.79999999999995" y2="105" stroke="#475569" stroke-width="1"/>
+<line x1="40.0" y1="40" x2="420.0" y2="40" stroke="#0f6e56" stroke-width="2"/><line x1="40.0" y1="90" x2="420.0" y2="90" stroke="#b45309" stroke-width="2"/><line x1="404.79999999999995" y1="40" x2="404.79999999999995" y2="90" stroke="#475569" stroke-width="1"/>
 <circle cx="40" cy="40" r="5" fill="#0f6e56"/><text x="40" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">0</text><circle cx="131.2" cy="40" r="5" fill="#0f6e56"/><text x="131.2" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">24</text><circle cx="222.4" cy="40" r="5" fill="#0f6e56"/><text x="222.4" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">48</text><circle cx="313.6" cy="40" r="5" fill="#0f6e56"/><text x="313.6" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">72</text><circle cx="404.8" cy="40" r="5" fill="#0f6e56"/><text x="404.8" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#0f6e56">96</text>
 <circle cx="40" cy="90" r="5" fill="#b45309"/><text x="40" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">0</text><circle cx="161.6" cy="90" r="5" fill="#b45309"/><text x="161.6" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">32</text><circle cx="283.2" cy="90" r="5" fill="#b45309"/><text x="283.2" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">64</text><circle cx="404.8" cy="90" r="5" fill="#b45309"/><text x="404.8" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">96</text>
 </svg>
@@ -314,7 +314,7 @@ Deux premiers **jumeaux** diffèrent de 2, comme 11 et 13. Tout premier p > 3 s'
 :::
 
 ::: methode
-**Crible d'Ératosthène** : on écrit les entiers à partir de 2, on garde le premier non barré et on barre ses autres multiples, puis on recommence. Jusqu'à 30, il suffit de traiter 2, 3 et 5, car 7² > 30 ; il reste 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
+**Crible d'Ératosthène** : on écrit les entiers à partir de 2, on garde le plus petit entier non barré et on barre ses autres multiples, puis on recommence avec le suivant non barré. Jusqu'à 30, il suffit de traiter 2, 3 et 5, car 7² > 30 ; il reste 2, 3, 5, 7, 11, 13, 17, 19, 23, 29.
 :::
 
 ::: piege Conclure sur quelques essais
@@ -341,7 +341,7 @@ Comment les faire apparaître d'un seul coup d'œil ?
 ::: definition
 **Théorème (admis).** Tout entier n ≥ 2 est un produit de nombres premiers, unique à l'ordre des facteurs près.
 
-Si un nombre premier p divise ab, alors p divise a ou p divise b.
+**Autre théorème.** Si un nombre premier p divise ab, alors p divise a ou p divise b.
 
 :::
 

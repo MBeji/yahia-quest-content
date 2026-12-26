@@ -41,6 +41,30 @@
       "difficulty": 2
     },
     {
+      "prompt": "p est un nombre premier strictement supérieur à 3.\nQuel est le reste de la division euclidienne de p² par 24 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p = 6k + 1 ou 6k + 5. Dans le premier cas p² − 1 = 12k(3k + 1) ; dans le second p² − 1 = 12(k + 1)(3k + 2). Les deux produits après 12 sont pairs, donc 24 divise p² − 1 : le reste est 1. Avec p = 5 : 25 = 24 + 1.",
+      "difficulty": 2
+    },
+    {
       "type": "numeric",
       "prompt": "La somme de deux entiers naturels vaut 132 et leur plus petit commun multiple vaut 216.\nQuel est le plus grand des deux ?",
       "answerKey": {
@@ -95,30 +119,6 @@
         "value": 11
       },
       "explanation": "4356 = 2² × 3² × 11² = 66². Donc n(n + 1)/2 = 66, soit n(n + 1) = 132 = 11 × 12 : n = 11.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "p est un nombre premier strictement supérieur à 3.\nQuel est le reste de la division euclidienne de p² par 24 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "5"
-        },
-        {
-          "id": "b",
-          "text": "13"
-        },
-        {
-          "id": "c",
-          "text": "7"
-        },
-        {
-          "id": "d",
-          "text": "1"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "p = 6k + 1 ou 6k + 5. Dans le premier cas p² − 1 = 12k(3k + 1) ; dans le second p² − 1 = 12(k + 1)(3k + 2). Les deux produits après 12 sont pairs, donc 24 divise p² − 1 : le reste est 1. Avec p = 5 : 25 = 24 + 1.",
       "difficulty": 3
     }
   ]
