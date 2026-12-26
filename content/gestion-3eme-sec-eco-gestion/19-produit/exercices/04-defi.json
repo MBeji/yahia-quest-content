@@ -18,12 +18,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une huilerie veut vendre ce flacon en libre-service :\n• sa base étroite le fait tomber et il ne tient pas en rayon ;\n• son verre épais résiste quand les clients le prennent ;\n• sa forme et sa couleur le font reconnaître de loin ;\n• son étiquette, rédigée dans une langue inconnue ici, déroute les clients ;\n• ses dessins évoquent des coutumes étrangères au pays et donnent une image confuse.\nOn contrôle quatre exigences : placement en rayon, résistance à la manipulation, repérage, bonne image dans la langue et les habitudes locales. Combien sont respectées ?",
+      "prompt": "Une huilerie teste un flacon dans un magasin en libre-service :\n• sur 100 flacons posés debout, 30 tombent sans qu'on les touche ;\n• sur 500 flacons pris en main, 1 seul est abîmé ;\n• sur 10 clients qui cherchent cette huile, 9 vont droit vers elle ;\n• sur 10 clients interrogés, 8 croient, à ses dessins, voir un produit d'entretien.\nChaque ligne contrôle une des quatre exigences du libre-service. Combien sont respectées ?",
       "answerKey": {
         "value": 2,
         "unit": "exigences"
       },
-      "explanation": "Respectées : la résistance à la manipulation et le repérage. Le placement échoue (il tombe) ; l'image échoue à cause de la langue et des dessins. Soit 2 exigences.",
+      "explanation": "Respectées : la résistance à la manipulation (1 sur 500) et le repérage (9 sur 10). Le placement en rayon échoue, car 30 flacons tombent. L'image échoue, car les dessins trompent. Soit 2 exigences.",
       "difficulty": 3
     },
     {
@@ -87,30 +87,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une école de Siliana achète un photocopieur. Elle exige que ses agents apprennent à l'utiliser et qu'une panne soit réparée sous deux jours pendant trois ans. Les quatre modèles conviennent. Quelle offre choisir ?",
+      "prompt": "Une école de Siliana écrit à un vendeur de photocopieurs : « Nous avons déjà choisi le modèle et notre camion viendra le prendre. Mais personne ici ne sait s'en servir, et l'ancien est resté deux mois en panne. » Quels sont les deux services à lui proposer ?",
       "options": [
         {
           "id": "a",
-          "text": "Formation à la livraison, puis réparation sous dix jours pendant trois ans",
-          "misconceptionTag": "gestion.produit.service-mal-situe"
+          "text": "Le conseil et la livraison"
         },
         {
           "id": "b",
-          "text": "Formation à la livraison, puis réparation sous deux jours pendant trois ans"
+          "text": "La formation et la maintenance"
         },
         {
           "id": "c",
-          "text": "Démonstration au magasin, puis réparation sous deux jours pendant un an",
-          "misconceptionTag": "gestion.produit.service-mal-situe"
+          "text": "La livraison et la maintenance"
         },
         {
           "id": "d",
-          "text": "Notice détaillée à la livraison, puis réparation sous deux jours pendant trois ans",
-          "misconceptionTag": "gestion.produit.service-mal-situe"
+          "text": "La formation et le conseil"
         }
       ],
       "correctOption": "b",
-      "explanation": "Il faut réunir les deux conditions : une formation des agents et une réparation rapide pendant toute la durée. Une notice ou une démonstration n'est pas la formation demandée ; dix jours ou un an ne suffisent pas.",
+      "explanation": "Le modèle est choisi : le conseil est inutile. L'école vient le prendre : la livraison aussi. Ses agents ont besoin d'une formation, et la crainte de la panne appelle la maintenance.",
       "difficulty": 3
     },
     {
@@ -119,11 +116,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Une famille achète une glacière pour ses sorties"
+          "text": "Une famille achète un congélateur prévu pour durer dix ans"
         },
         {
           "id": "b",
-          "text": "Un café achète une machine à expresso pour servir ses clients"
+          "text": "Un chauffeur de taxi achète une voiture pour transporter ses clients"
         },
         {
           "id": "c",
@@ -131,11 +128,11 @@
         },
         {
           "id": "d",
-          "text": "Un café paie une société pour laver ses vitres"
+          "text": "Ce chauffeur de taxi achète une autre voiture pour ses enfants"
         },
         {
           "id": "e",
-          "text": "Un atelier achète une machine à coudre pour ses ouvriers"
+          "text": "Une couturière achète une machine pour les robes qu'elle vend"
         }
       ],
       "answerKey": {
@@ -144,7 +141,7 @@
           "e"
         ]
       },
-      "explanation": "La machine à expresso et la machine à coudre sont des biens durables qui servent à produire. La glacière satisfait le besoin d'une famille. La farine disparaît dans la production. Le lavage est un service.",
+      "explanation": "Il faut deux conditions : un bien durable, acheté pour produire. Le taxi et la machine les remplissent. Le congélateur et la seconde voiture durent, mais servent à une famille. La farine sert à produire, mais disparaît aussitôt.",
       "difficulty": 3
     },
     {

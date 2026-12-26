@@ -132,6 +132,8 @@ Elle se divise en **lignes** (ou familles). Chaque ligne regroupe des variantes,
 - **Profondeur** d'une ligne : le nombre de ses variantes.
 
 Le nombre total de références est la somme des profondeurs.
+
+Ne la confonds pas avec la gamme de fabrication, qui décrit les opérations d'un atelier.
 :::
 
 ::: figure La largeur se lit en colonnes, la profondeur d'une ligne dans sa colonne
@@ -156,6 +158,7 @@ Le nombre total de références est la somme des profondeurs.
 <text x="60" y="93">moderne</text>
 <text x="170" y="93">moderne</text>
 <text x="60" y="131">de cuisine</text>
+<text x="60" y="156">Profondeur : 3</text>
 <text x="170" y="176">Largeur : 3 lignes</text>
 </g>
 </svg>
@@ -200,10 +203,10 @@ Le **nom générique** désigne la sorte de produit, quel que soit le fabricant 
 **Fidéliser**, c'est amener le client à racheter régulièrement.
 :::
 
-::: exemple Le jus « Nakhla »
+::: exemple Le jus « Palmoria »
 
 1. « Jus d'orange » : le nom générique, que tous les fabricants peuvent écrire.
-2. « Nakhla » : le nom de marque.
+2. « Palmoria » : le nom de marque.
 3. Le dessin d'un palmier : un signe figuratif. Les trois notes entendues à la radio : un signe sonore.
 4. La cliente reconnaît ces signes et rachète : la marque aide à la fidéliser.
 
@@ -235,7 +238,7 @@ Le **conditionnement** est la première enveloppe du produit, celle qui le conti
 
 L'**emballage** enveloppe le produit déjà conditionné : il ajoute une protection et facilite la manutention, le transport et le stockage.
 
-L'**étiquette** est la carte d'identité du produit : elle donne les informations essentielles.
+L'**étiquette** est la carte d'identité du produit : elle donne les informations essentielles (nom, quantité, composition, date limite).
 
 Le **design** travaille l'apparence du conditionnement pour lui donner une personnalité conforme à l'image recherchée.
 
@@ -252,7 +255,7 @@ Dans le langage courant, on dit souvent « emballage » pour les deux ; dans ce 
 <g font-size="12" fill="#0f172a" text-anchor="middle">
 <text x="170" y="29">Emballage : le carton</text>
 <text x="170" y="61">Conditionnement : la bouteille</text>
-<text x="170" y="107">Produit : l'eau de fleur</text>
+<text x="170" y="107">Produit : l'eau parfumée</text>
 </g>
 </svg>
 :::
@@ -285,7 +288,7 @@ Le papier imprimé est le conditionnement ; la boîte de 50 est l'emballage.
 :::
 
 ::: retenir
-Conditionnement : contenir et parler au client. Emballage : protéger et transporter.
+Conditionnement : contenir, parler au client et porter l'image voulue. Emballage : protéger et transporter.
 :::
 
 ## 🤝 Qualité et services connexes
@@ -304,6 +307,8 @@ Les **services connexes** sont les services qui accompagnent un produit et aiden
 | avant la vente         | horaires, parking, disponibilité, information, conseil, choix         |
 | pendant la vente       | démonstration, essai, notice, formation, livraison, installation, crédit |
 | après la vente         | conseils d'usage, pièces détachées, garantie, maintenance, entretien  |
+
+La livraison et l'installation terminent la vente : on les range ici pendant la vente. Beaucoup d'entreprises les confient à leur service après-vente.
 
 La **garantie contre les vices cachés** couvre les défauts que l'acheteur ne pouvait pas voir à l'achat.
 

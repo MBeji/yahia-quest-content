@@ -184,7 +184,7 @@ Lecture des colonnes :
 | chimie (`chimie-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 (publiés le 2026-12-22) | — pas d'examen national | — |
 | chimie (`chimie-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ✅ 15/15 | — pas d'examen national | — (réponses imprimées fausses listées au §6 de la fiche) |
 | chimie (`chimie-3eme-sec-math`) | ✅ validée R-7 (2026-12-19) | ✅ 12/12 | — pas d'examen national | — (réponses imprimées fausses listées au §6 de la fiche) |
-| mathematiques (`math-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-25) | 15/19 | — pas d'examen national | écrire les chapitres restants (en cours : `wip/math-3eme-sec-techniques`) |
+| mathematiques (`math-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-25) | 17/19 | — pas d'examen national | écrire les chapitres restants (en cours : `wip/math-3eme-sec-techniques`) |
 | physique (`physique-3eme-sec-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 13/13 (publiés le 2026-12-23) | — pas d'examen national | — (p.277 du manuel = doublon de p.276, page à retrouver si possible) |
 | physique (`physique-3eme-sec-info`) | ✅ validée R-7 (2026-12-19) | ✅ 16/16 (publiés le 2026-12-23) | — pas d'examen national | — |
 | mathematiques (`math-3eme-sec-info`) | ✅ validée R-7 (2026-12-26) | ✅ 15/15 | — pas d'examen national | — |
@@ -194,7 +194,7 @@ Lecture des colonnes :
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |
-| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 14/33 | — pas d'examen national | écrire les 19 chapitres restants (campagne en cours) |
+| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 16/33 | — pas d'examen national | écrire les 17 chapitres restants (campagne en cours) |
 
 ### 4ᵉ année secondaire — baccalauréat (6 sections)
 

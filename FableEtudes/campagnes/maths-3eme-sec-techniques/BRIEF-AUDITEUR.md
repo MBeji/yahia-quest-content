@@ -16,3 +16,7 @@ Scripts et images dans `/tmp/claude-0/s/353442659350/scratchpad/audit-<slug>/`. 
 
 Rapport écrit dans `/home/user/yahia-quest-content/FableEtudes/campagnes/maths-3eme-sec-techniques/audits/<slug>.md` : verdict « peut partir » / « ne part pas » (un BLOCKER ou un MAJOR reste) ; questions re-résolues, clés fausses ; constats BLOCKER / MAJOR / MINOR avec fichier, question, défaut, **correction prête à appliquer** (vérifiée : longueurs, pas de nouvelle fuite). Pas de liste des questions correctes. En revérification : ajoute une section « Revérification » et ne juge que les points corrigés et les questions réécrites.
 Réponse finale courte : verdict, nombres, BLOCKER et MAJOR en une ligne chacun.
+
+## Tes propres remplacements (constats des chapitres 13 à 17)
+
+Plusieurs corrections d'auditeur ont introduit elles-mêmes un rejeu du cours. Avant de rendre, relis chaque question et chaque ajout au cours que tu proposes face à **tous** les exemples, pièges, cas limites et `::: verifie` du cours corrigé, et face aux autres questions du chapitre.

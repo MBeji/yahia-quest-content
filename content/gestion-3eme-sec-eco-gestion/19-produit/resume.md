@@ -22,7 +22,7 @@ Signe matériel (nom, symbole, dessin, son, couleur) qui identifie et distingue 
 
 ## Conditionnement et emballage
 
-Conditionnement : première enveloppe, « vendeur silencieux ». Emballage : protection, manutention, transport, stockage. L'étiquette informe ; le design donne une personnalité. En libre-service : facile à placer, résistant à la manipulation, repérable, bonne image dans la langue locale.
+Conditionnement : première enveloppe, « vendeur silencieux », qui porte l'image voulue. Emballage : protection, manutention, transport, stockage. L'étiquette informe ; le design donne une personnalité. En libre-service : facile à placer, résistant à la manipulation, repérable, bonne image dans la langue locale.
 
 ## Qualité et services
 
