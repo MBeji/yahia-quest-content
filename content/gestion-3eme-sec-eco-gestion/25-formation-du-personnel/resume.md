@@ -22,4 +22,4 @@ CNFCPP : **ristourne sur la TFP** (déduction partielle ou totale) ; aide pour l
 
 ## Effet sur la production
 
-Cumul = cumul précédent + production de la période. Production d'une période = cumul − cumul précédent. Écart = cumul avec − cumul sans. Sur le tas = apprendre par la pratique, sans programme.
+Cumul = cumul précédent + production de la période. Production d'une période = cumul − cumul précédent. Écart = cumul avec − cumul sans. Rythme de croisière = production par période quand elle ne change plus. Sur le tas = apprendre par la pratique, sans programme.

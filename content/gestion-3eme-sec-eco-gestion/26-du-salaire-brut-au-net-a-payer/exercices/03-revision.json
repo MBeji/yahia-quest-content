@@ -8,12 +8,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "À la savonnerie Jasminor, l'horaire normal du mois est de 200 heures. Un conditionneur a été absent 10 heures. Il a reçu un brut de 602 D, qui comprend son salaire de base diminué de l'absence et une indemnité de transport de 32 D, non touchée par l'absence. Quel est son salaire de base pour un mois complet, en D ?",
+      "prompt": "Une société de Sousse attribue à un chef des ventes un logement de fonction, évalué à 200 D par mois. Son salaire de base (850 D) et ses primes (90 D) ne changent pas. La cotisation CNSS salariale est de 7,75 % du salaire brut (donnée de l'exercice). De combien augmente la cotisation retenue sur sa paie chaque mois, en D ?",
       "answerKey": {
-        "value": 600,
+        "value": 15.5,
         "unit": "D"
       },
-      "explanation": "Base versée : 602 − 32 = 570 D. Part travaillée : 190 ÷ 200 = 0,95. Base entière : 570 ÷ 0,95 = 600 D.",
+      "explanation": "L'avantage en nature entre dans le salaire brut, qui augmente de 200 D. La cotisation porte sur tout le brut : elle augmente de 200 × 0,0775 = 15,500 D. La base et les primes étaient déjà comptées.",
       "difficulty": 2
     },
     {
@@ -51,43 +51,42 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un magasin de Kairouan (commerce) a 2 975 D de charges salariales pour le mois. Données : CNSS patronale 16 %, TFP 2 %, FOPROLOS 1 %. Quelle est sa cotisation patronale à la CNSS, en D ?",
+      "prompt": "Une usine accorde à une ouvrière une prime de 200 D. Données de l'exercice : CNSS salariale 7,75 %, CNSS patronale 16 %, TFP 1 %, FOPROLOS 1 %. On ne tient pas compte de l'IRPP. Quel est l'écart, en D, entre ce que cette prime coûte à l'usine et ce que l'ouvrière en reçoit ?",
       "options": [
         {
           "id": "a",
-          "text": "193,750",
+          "text": "20,500",
           "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
         },
         {
           "id": "b",
-          "text": "400"
+          "text": "47,500"
         },
         {
           "id": "c",
-          "text": "475",
-          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+          "text": "51,500"
         },
         {
           "id": "d",
-          "text": "476",
-          "misconceptionTag": "gestion.paie.base-de-calcul-mal-choisie"
+          "text": "83,500",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Charges = brut × 1,19, donc brut = 2 975 ÷ 1,19 = 2 500 D. Cotisation patronale : 2 500 × 0,16 = 400 D. 475 D serait l'ensemble des charges ajoutées au brut.",
+      "correctOption": "c",
+      "explanation": "Coût pour l'usine : 200 × 1,18 = 236 D. Reçu par l'ouvrière : 200 − 200 × 0,0775 = 184,500 D. Écart : 51,500 D. Les 47,500 D ne comptent que la CNSS et oublient les deux taxes.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans une usine au régime de 40 heures par semaine, une fiche de pointage porte : lundi 10 h, mardi 10 h, mercredi 10 h, jeudi 0 h (absence), vendredi 8 h, samedi 0 h. Combien d'heures supplémentaires cette semaine compte-t-elle ?",
+      "prompt": "Dans une usine au régime de 40 heures par semaine, une fiche de pointage porte : lundi 10 h, mardi 10 h, mercredi 10 h, jeudi 0 h (absence), vendredi 8 h, samedi 4 h. Combien d'heures supplémentaires cette semaine compte-t-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "Aucune"
+          "text": "Aucune",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
         },
         {
           "id": "b",
-          "text": "2 heures",
-          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+          "text": "2 heures"
         },
         {
           "id": "c",
@@ -100,8 +99,8 @@
           "misconceptionTag": "gestion.paie.heures-mal-majorees"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Total de la semaine : 38 heures, sous les 40 heures. Le décompte se fait sur la semaine et non journée par journée.",
+      "correctOption": "b",
+      "explanation": "Total de la semaine : 42 heures, donc 42 − 40 = 2 heures supplémentaires. Le décompte se fait sur la semaine, ni par journée ni selon le jour.",
       "difficulty": 2
     },
     {
@@ -141,12 +140,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un représentant d'une fabrique de peintures a un salaire brut de 930 D, formé d'un salaire de base de 600 D, d'une indemnité de transport de 50 D et d'une commission de 2 % sur ses ventes du mois. Quel est le montant de ses ventes, en D ?",
+      "prompt": "Un représentant hésite entre deux contrats. Contrat A : 700 D de salaire de base, sans commission. Contrat B : 460 D de salaire de base et une commission de 3 % de ses ventes. Les deux ajoutent 40 D d'indemnité de transport. Pour quel montant de ventes du mois les deux salaires bruts sont-ils égaux, en D ?",
       "answerKey": {
-        "value": 14000,
+        "value": 8000,
         "unit": "D"
       },
-      "explanation": "Commission : 930 − 600 − 50 = 280 D. Ventes : 280 ÷ 0,02 = 14 000 D.",
+      "explanation": "L'indemnité est la même des deux côtés. La commission doit combler l'écart de base : 700 − 460 = 240 D. Ventes : 240 ÷ 0,03 = 8 000 D.",
       "difficulty": 2
     }
   ]

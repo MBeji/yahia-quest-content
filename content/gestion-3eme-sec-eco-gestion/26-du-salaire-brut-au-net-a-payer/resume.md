@@ -17,6 +17,7 @@ Base due après absence = base × (horaire − absence) ÷ horaire.
 
 ## Retenues (taux du manuel, datés)
 
+- CNSS : secteur privé ; CNRPS : fonction publique.
 - CNSS salariale : 7,75 % = 0,0775 du brut ; patronale : 16 % = 0,16.
 - Imposable = brut − cotisation salariale. À l'envers : brut = imposable ÷ 0,9225.
 - IRPP : 90 % de l'imposable annuel, moins les déductions, barème par tranches, puis ÷ nombre de paies.
@@ -26,7 +27,11 @@ Base due après absence = base × (horaire − absence) ÷ horaire.
 - Salaire net = brut − CNSS − IRPP.
 - Net à payer = imposable − IRPP − avances et acomptes − cessions et oppositions.
 - Avance : retenue limitée à 1/10 du salaire dû.
+- Acompte : part du mois versée plus tôt. Avance : prêt de l'employeur.
+- Saisie-arrêt : demandée par un créancier. Cession : autorisée par le salarié.
 
 ## Employeur
 
 Charges salariales = brut + cotisation patronale + TFP (1 % industrie, 2 % commerce) + FOPROLOS (1 %). CNSS : deux parts, au plus tard le 15 du mois qui suit le trimestre. IRPP : retenu puis versé au Trésor.
+
+Charges sociales facultatives : cantine, œuvres sociales, selon un accord.

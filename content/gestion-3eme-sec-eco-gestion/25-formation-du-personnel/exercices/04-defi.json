@@ -25,8 +25,7 @@
         },
         {
           "id": "b",
-          "text": "La formation a échoué, puisque le total de la recrue formée reste plus bas",
-          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+          "text": "La formation a échoué, puisque le total de la recrue formée reste plus bas"
         },
         {
           "id": "c",
@@ -35,8 +34,7 @@
         },
         {
           "id": "d",
-          "text": "La recrue formée a perdu son avance, puisque son cumul est inférieur",
-          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+          "text": "La recrue formée a perdu son avance, puisque son cumul est inférieur"
         }
       ],
       "correctOption": "a",
@@ -53,11 +51,11 @@
         },
         {
           "id": "b",
-          "text": "« Le stage imposé par une école chez nous est continu, car il a lieu ici. »"
+          "text": "« Le stage imposé par une école relève de la formation continue, car il a lieu ici. »"
         },
         {
           "id": "c",
-          "text": "« Les cours du soir de nos salariés sont initiaux, car on y apprend. »"
+          "text": "« Les cours du soir de nos salariés relèvent de la formation initiale, car on y apprend. »"
         },
         {
           "id": "d",
@@ -79,91 +77,91 @@
       "difficulty": 3
     },
     {
-      "prompt": "Donnée de l'exercice (dispositif d'une date passée), trois aides : la ristourne sur la TFP, l'aide liée aux investissements technologiques et le PRONAFOC. Une société a déjà utilisé toute la ristourne que lui permet sa TFP. Elle doit former à une ligne robotisée qu'elle vient d'acheter, et former ses magasiniers à tenir les fiches de stock, sans technologie nouvelle. Quel choix est juste ?",
+      "prompt": "Donnée de l'exercice (dispositif d'une date passée), trois aides : la ristourne sur la TFP, l'aide liée aux investissements technologiques et le PRONAFOC. Une société paie la TFP, mais ce montant est loin de couvrir ses besoins de formation. Elle veut former ses ouvriers à conduire la ligne robotisée qu'elle vient d'acheter, et ses magasiniers à tenir les fiches de stock. Quel choix est juste ?",
       "options": [
         {
           "id": "a",
-          "text": "Aide technologique pour la ligne, PRONAFOC pour les magasiniers"
-        },
-        {
-          "id": "b",
           "text": "PRONAFOC pour la ligne, aide technologique pour les magasiniers",
           "misconceptionTag": "gestion.formation.aide-mal-choisie"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Aide technologique pour les deux, puisque la société a investi",
           "misconceptionTag": "gestion.formation.aide-mal-choisie"
         },
         {
+          "id": "c",
+          "text": "Aide technologique pour la ligne, PRONAFOC pour les magasiniers"
+        },
+        {
           "id": "d",
-          "text": "Une nouvelle ristourne pour les deux, puisque la société paie la TFP",
+          "text": "La ristourne seule pour les deux, puisque la société paie la TFP",
           "misconceptionTag": "gestion.formation.aide-mal-choisie"
         }
       ],
-      "correctOption": "a",
-      "explanation": "La formation liée à la ligne robotisée relève de l'investissement technologique. Les fiches de stock n'y sont pas liées et la TFP est déjà utilisée : le PRONAFOC complète la ristourne.",
+      "correctOption": "c",
+      "explanation": "La formation liée à la ligne robotisée relève de l'investissement technologique. Les fiches de stock n'y sont pas liées et la TFP ne suffit pas : le PRONAFOC complète la ristourne.",
       "difficulty": 3
     },
     {
-      "prompt": "Une société de Bizerte doit former 25 agents de saisie. Elle veut qu'ils s'exercent ensemble, sur ses propres dossiers, et les agents refusent les séances après le travail. Quelle formule répond à ces trois conditions ?",
+      "prompt": "Une société de Bizerte a inscrit ses 25 agents de saisie à un séminaire, en cinq groupes. Dans chaque salle, il y avait des salariés d'autres sociétés, et les exercices portaient sur des dossiers inventés. Tous connaissent maintenant le logiciel, mais ils se trompent encore sur les dossiers de la société. Quel changement traite la cause ?",
       "options": [
         {
           "id": "a",
-          "text": "Des cours du soir dans un institut de la ville",
+          "text": "Refaire ce séminaire inter-entreprises, avec un autre formateur",
           "misconceptionTag": "gestion.formation.forme-continue-confondue"
         },
         {
           "id": "b",
-          "text": "Une formation à distance, suivie seul par chaque agent"
+          "text": "Refaire ce séminaire inter-entreprises, dans un hôtel de Bizerte",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
         },
         {
           "id": "c",
-          "text": "Un séminaire intra-entreprise tenu en journée"
+          "text": "Commander un séminaire intra-entreprise, tenu dans un hôtel"
         },
         {
           "id": "d",
-          "text": "Un séminaire inter-entreprises en journée",
+          "text": "Inscrire les agents à des cours du soir, dans un institut public",
           "misconceptionTag": "gestion.formation.forme-continue-confondue"
         }
       ],
       "correctOption": "c",
-      "explanation": "Les trois conditions sont : ensemble, sur les dossiers de la société, en journée. Seul le séminaire réservé au personnel de la société les réunit toutes.",
+      "explanation": "Un séminaire ouvert à plusieurs sociétés ne peut pas porter sur les dossiers d'une seule. L'intra-entreprise est organisé pour elle, avec ses cas. Changer de formateur, de lieu ou d'heure laisse la cause en place.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "Un an après une formation des tisserands, un rapport note :\n• commandes livrées à temps : de 86 % à 97 % ;\n• tapis à refaire : de 12 à 5 par mois ;\n• bénéfice en hausse, l'année où un métier à tisser plus rapide a aussi été acheté.\nLe rapport ne dit rien sur les tisserands eux-mêmes. Coche les conclusions que ces faits permettent.",
+      "prompt": "Un an après une formation, un atelier de tapis note :\n• heures de formation : 40 par tisserand, contre 10 l'année d'avant ;\n• tapis à refaire : de 12 à 5 par mois ;\n• métiers à tisser : remplacés le mois de la formation, sauf un ancien gardé pour les essais ;\n• tisserands : même poste ; sur l'ancien métier, ils réussissent le point serré, qu'ils y rataient avant.\nCoche les conclusions que ces faits permettent.",
       "options": [
         {
           "id": "a",
-          "text": "Les délais et la qualité, deux résultats économiques, se sont améliorés"
+          "text": "Le progrès obtenu est quatre fois plus grand que l'année d'avant"
         },
         {
           "id": "b",
-          "text": "La hausse du bénéfice vient entièrement de la formation"
+          "text": "Les tisserands se sont perfectionnés"
         },
         {
           "id": "c",
-          "text": "La hausse du bénéfice peut avoir plusieurs causes, dont le nouveau métier à tisser"
+          "text": "Les tisserands se sont reconvertis, puisque leurs outils ont changé"
         },
         {
           "id": "d",
-          "text": "Il faut d'autres informations pour savoir si les tisserands sont satisfaits"
+          "text": "La baisse des tapis à refaire peut aussi venir des nouveaux métiers à tisser"
         },
         {
           "id": "e",
-          "text": "Un objectif social est atteint, puisque le bénéfice augmente"
+          "text": "La qualité des tapis est un résultat social, car elle dépend des tisserands"
         }
       ],
       "answerKey": {
         "correct": [
-          "a",
-          "c",
+          "b",
           "d"
         ]
       },
-      "explanation": "Les deux premiers chiffres sont économiques. Le bénéfice monte aussi avec la nouvelle machine. Rien ici ne renseigne sur la satisfaction ou la situation des tisserands.",
+      "explanation": "Les heures mesurent l'effort, pas le progrès. Même poste et lacune comblée sur l'ancien métier : ils se sont perfectionnés, pas reconvertis. La qualité est un résultat économique ; les machines neuves peuvent aussi l'expliquer.",
       "difficulty": 3
     }
   ]

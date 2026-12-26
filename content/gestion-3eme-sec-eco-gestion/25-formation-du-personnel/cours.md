@@ -62,7 +62,7 @@ Une formation **réussie** répond à la fois aux attentes de l'entreprise et à
 :::
 
 ::: exemple Le bilan de l'usine de plastique
-Le **coût de la non-qualité** est la dépense causée par les défauts : pièces jetées ou à refaire. L'**absentéisme**, ce sont les absences au travail.
+Le **coût de la non-qualité** est la dépense causée par les défauts : pièces jetées ou à refaire.
 
 | Constat après la formation | Objectif servi |
 |---|---|
@@ -183,7 +183,7 @@ Elle peut se faire dans l'entreprise, ou dans un établissement de formation, pu
 :::
 
 ::: exemple Trois parcours à l'hôtellerie de Djerba
-1. Sami, jeune, se forme chez un boulanger de l'hôtel pour obtenir une qualification : apprentissage.
+1. Sami, jeune, se forme auprès d'un boulanger de l'hôtel pour obtenir une qualification : apprentissage.
 2. Ines a cours au centre hôtelier une partie de la semaine et travaille en salle le reste : alternance.
 3. Le programme de l'école de Mariem exige un mois en cuisine en fin d'année : stage obligatoire.
 

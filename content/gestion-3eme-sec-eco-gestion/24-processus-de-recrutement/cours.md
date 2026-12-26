@@ -59,6 +59,7 @@ La confiserie Dar-Louz compte 30 ouvriers spécialisés. Il en partira 4. Un ouv
 1. Ouvriers disponibles : 30 − 4 − 1 + 3 = 28.
 2. Ouvriers à recruter : 33 − 28 = 5.
 3. Au même moment, les employés seront 9 pour 8 postes : 1 est en trop. Ce surplus ne compte pas comme un ouvrier spécialisé.
+4. Contrôle : effectif du début + entrées − sorties = effectif de la fin. Ici, 30 + 3 − 5 = 28 (les 5 sorties : 4 départs et 1 promotion).
 
 :::
 
@@ -315,6 +316,8 @@ La sélection finit par le choix du candidat. La signature du **contrat de trava
 
 - L'**accueil** présente le site, les personnes et les activités du service.
 - L'**intégration** est le temps d'apprentissage et de familiarisation avec les tâches, les procédures (les façons de faire prévues) et les relations de travail.
+
+Le mot « intégration » a donc deux sens : la troisième phase tout entière, et, dans cette phase, le temps d'apprentissage qui complète l'accueil.
 
 On peut remettre au nouveau salarié un **livret d'accueil** (un guide de l'entreprise) et le **règlement intérieur**. L'intégration se fait avec une **période d'essai** : à sa fin, le recruté est gardé ou non.
 

@@ -24,7 +24,8 @@ Départ, mutation, promotion, réorganisation, création de poste. Le responsabl
 - **Interne** : salariés en place. **Externe** : personnes extérieures.
 - Moyens : annonces, réseaux d'écoles et d'anciens, bureau d'emploi, cabinets, relations, approche directe, candidatures spontanées.
 - **Lettre** : poste voulu et motivation. **CV** : parcours.
-- Tri, tests (aptitude physique, intelligence, personnalité), essai, entretien. Chaque méthode a une limite.
+- Tri, tests (aptitude physique, intelligence, personnalité), essai, entretien. Chaque méthode a une limite : le certificat ne juge pas la qualité du travail, le diplôme ne montre pas la pratique, l'essai ne montre pas le potentiel, l'attestation et l'entretien peuvent être subjectifs.
+- Annonce : l'entreprise, le poste, le candidat, la rémunération, comment répondre.
 
 ## Intégration
 

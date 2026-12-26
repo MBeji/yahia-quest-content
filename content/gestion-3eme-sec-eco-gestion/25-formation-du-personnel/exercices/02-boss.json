@@ -11,8 +11,7 @@
       "options": [
         {
           "id": "a",
-          "text": "La semaine 2",
-          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+          "text": "La semaine 2"
         },
         {
           "id": "b",
@@ -20,13 +19,11 @@
         },
         {
           "id": "c",
-          "text": "La semaine 4",
-          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+          "text": "La semaine 4"
         },
         {
           "id": "d",
-          "text": "La semaine 5",
-          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+          "text": "La semaine 5"
         }
       ],
       "correctOption": "b",
@@ -49,7 +46,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Leur espoir d'une meilleure situation est satisfait"
+          "text": "Leur situation s'améliore, puisque leur travail est mieux fait"
         },
         {
           "id": "b",
@@ -118,7 +115,7 @@
         },
         {
           "id": "c",
-          "text": "La société peut déduire de sa TFP une partie ou la totalité, selon un barème"
+          "text": "La société peut obtenir une déduction, partielle ou totale, sur sa TFP"
         },
         {
           "id": "d",
@@ -126,7 +123,7 @@
         },
         {
           "id": "e",
-          "text": "L'aide liée à la technologie paie les salaires du voisin"
+          "text": "L'aide liée à la technologie rembourse une partie du prix du procédé"
         },
         {
           "id": "f",
@@ -140,33 +137,34 @@
           "f"
         ]
       },
-      "explanation": "L'aide technologique dépend de l'investissement, pas de l'absence de TFP. La ristourne suppose une TFP payée. L'artisan relève du PRONAFOC, et l'aide de la société ne va pas au voisin.",
+      "explanation": "L'aide technologique dépend de l'investissement, pas de l'absence de TFP. La ristourne suppose une TFP payée. L'artisan relève du PRONAFOC, et l'aide porte sur la formation, pas sur l'achat.",
       "difficulty": 3
     },
     {
-      "prompt": "Le service de paie d'une société est supprimé ; ses trois employées passeront à l'accueil des clients. La direction leur propose un stage pour mieux maîtriser le logiciel de paie. Quelle critique est juste ?",
+      "prompt": "Un hôtel ferme son service de paie. Trois salariées de l'hôtel sont formées :\n• Amel quitte la paie pour la réception et suit un stage d'accueil ;\n• Basma reste en cuisine et suit un cours sur les plats sans gluten, qu'elle rate souvent ;\n• Chiraz est à la lingerie, veut en devenir la responsable et suit un stage sur le seul emploi des nouveaux détachants.\nQuel jugement est exact ?",
       "options": [
         {
           "id": "a",
-          "text": "Il faut une formation initiale, réservée aux personnes sans emploi",
-          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+          "text": "La formation de Chiraz la perfectionne, sans préparer la promotion voulue"
         },
         {
           "id": "b",
-          "text": "Le stage convient, car elles perfectionnent des compétences déjà acquises",
+          "text": "La formation d'Amel la perfectionne, sans la préparer au poste qui l'attend",
           "misconceptionTag": "gestion.formation.attente-salarie-confondue"
         },
         {
           "id": "c",
-          "text": "Il faut plutôt les préparer à l'accueil, qui sera leur emploi"
+          "text": "La formation de Basma la reconvertit, alors qu'elle garde son emploi",
+          "misconceptionTag": "gestion.formation.attente-salarie-confondue"
         },
         {
           "id": "d",
-          "text": "Le stage convient à condition d'être suivi hors de la société"
+          "text": "Les trois formations répondent à ce que chaque salariée attend",
+          "misconceptionTag": "gestion.formation.attente-salarie-confondue"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Elles changent d'emploi : il faut les reconvertir vers l'accueil. Mieux maîtriser la paie sert un emploi qu'elles quittent, où que le stage ait lieu.",
+      "correctOption": "a",
+      "explanation": "Amel change d'emploi : son stage la reconvertit. Basma garde le sien et comble une lacune : elle se perfectionne. Chiraz veut monter, mais son stage améliore seulement son travail actuel.",
       "difficulty": 3
     }
   ]

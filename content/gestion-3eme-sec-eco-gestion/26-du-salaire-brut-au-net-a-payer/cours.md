@@ -59,7 +59,7 @@ Rémunération : contrepartie du travail ; revenu pour le salarié, coût pour l
 
 ## 🧱 Les éléments du salaire brut
 
-La menuiserie Boisazur promet 800 D à un vendeur. À la fin du mois, son total est différent.
+La menuiserie Boisazur promet 520 D de base à un vendeur. À la fin du mois, son total est différent.
 Quelles sommes peuvent s'ajouter, ou se retirer ?
 
 ::: definition
@@ -182,7 +182,7 @@ Une **cotisation sociale** est une somme versée à un organisme qui protège le
 
 La part du salarié est **retenue à la source** : l'employeur la prélève avant de payer, puis la reverse.
 
-Le **salaire imposable** est la somme sur laquelle on part pour calculer l'impôt :
+Le **salaire imposable** est la somme dont on part pour calculer l'impôt :
 
 Salaire imposable = salaire brut − cotisation salariale
 :::
@@ -312,40 +312,40 @@ Le **net à payer** est la somme réellement versée au salarié. Les autres ret
 :::
 
 ::: figure Du brut au net à payer : chaque flèche retire une retenue
-<svg viewBox="0 0 360 270">
+<svg viewBox="0 0 360 285">
 <g fill="#0f6e56" fill-opacity="0.12" stroke="#0f172a" stroke-width="1.5">
 <rect x="20" y="10" width="150" height="34" rx="6"/>
 <rect x="20" y="85" width="150" height="34" rx="6"/>
 <rect x="20" y="160" width="150" height="34" rx="6"/>
-<rect x="20" y="225" width="150" height="34" rx="6"/>
+<rect x="20" y="240" width="150" height="34" rx="6"/>
 </g>
 <g stroke="#0f6e56" stroke-width="2">
 <path d="M95 44 L95 76" fill="none"/>
 <path d="M95 119 L95 151" fill="none"/>
-<path d="M95 194 L95 216" fill="none"/>
+<path d="M95 194 L95 231" fill="none"/>
 </g>
 <g fill="#0f6e56">
 <path d="M95 85 L90 75 L100 75 Z"/>
 <path d="M95 160 L90 150 L100 150 Z"/>
-<path d="M95 225 L90 215 L100 215 Z"/>
+<path d="M95 240 L90 230 L100 230 Z"/>
 </g>
 <g font-size="12" fill="#0f172a" text-anchor="middle">
 <text x="95" y="32">Salaire brut</text>
 <text x="95" y="107">Salaire imposable</text>
 <text x="95" y="182">Salaire net</text>
-<text x="95" y="247">Net à payer</text>
+<text x="95" y="262">Net à payer</text>
 </g>
 <g font-size="12" fill="#0f172a" text-anchor="start">
 <text x="115" y="69">moins la CNSS</text>
 <text x="115" y="144">moins l'IRPP</text>
-<text x="115" y="204">moins avances, acomptes,</text>
-<text x="115" y="218">cessions, oppositions</text>
+<text x="115" y="213">moins avances, acomptes,</text>
+<text x="115" y="228">cessions, oppositions</text>
 </g>
 </svg>
 :::
 
 ::: exemple La paie d'un soudeur
-Brut 1 000 D ; CNSS 7,75 % ; IRPP donné : 112,500 D ; acompte 100 D ; opposition 60 D.
+Brut 1 000 D ; CNSS 7,75 % ; IRPP : 112,500 D (montant donné, sans calcul par le barème) ; acompte 100 D ; opposition 60 D.
 
 1. Imposable : 1 000 − 77,500 = 922,500 D.
 2. Salaire net : 922,500 − 112,500 = 810 D.

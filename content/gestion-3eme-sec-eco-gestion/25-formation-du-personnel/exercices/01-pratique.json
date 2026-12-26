@@ -7,12 +7,11 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Une chaudronnerie de Sfax a besoin de soudeurs débutants. Elle n'a ni formateur ni place libre dans son atelier. Quelle solution reste une formation initiale ?",
+      "prompt": "Une chaudronnerie de Sfax a besoin de soudeurs débutants. Elle n'a ni formateur ni place libre dans son atelier. Quelle solution est possible et donne une formation initiale ?",
       "options": [
         {
           "id": "a",
-          "text": "Les prendre en apprentissage auprès de ses soudeurs, à l'atelier",
-          "misconceptionTag": "gestion.formation.mode-initial-confondu"
+          "text": "Les prendre en apprentissage auprès de ses soudeurs, à l'atelier"
         },
         {
           "id": "b",
@@ -34,58 +33,67 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une banque de Sousse loue une salle dans un hôtel de Hammamet. Elle y réunit trente de ses agents avec un formateur. De quelle formation s'agit-il ?",
+      "prompt": "Une banque réunit trente de ses agents dans un hôtel, avec son propre formateur. Dix places restent vides. Quelle décision en ferait un séminaire inter-entreprises ?",
       "options": [
         {
           "id": "a",
-          "text": "Intra-entreprise, car seuls ses agents y participent"
-        },
-        {
-          "id": "b",
-          "text": "Inter-entreprises, car la salle est hors de la banque",
+          "text": "Faire venir le formateur d'un cabinet extérieur",
           "misconceptionTag": "gestion.formation.forme-continue-confondue"
         },
         {
+          "id": "b",
+          "text": "Proposer ces places à des agents d'autres banques"
+        },
+        {
           "id": "c",
-          "text": "Inter-entreprises, car le formateur vient de dehors",
+          "text": "Tenir la séance dans un centre de formation",
           "misconceptionTag": "gestion.formation.forme-continue-confondue"
         },
         {
           "id": "d",
-          "text": "Intra-entreprise, car la banque paie elle-même la salle"
+          "text": "Proposer ces places aux agents de ses autres agences",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Intra veut dire réservé au personnel d'une seule entreprise. Le lieu, le formateur et le payeur ne changent pas cela.",
+      "correctOption": "b",
+      "explanation": "Inter-entreprises : des salariés de plusieurs entreprises sont dans la salle. Une autre agence appartient à la même banque. Le lieu et le formateur ne changent rien.",
       "difficulty": 1
     },
     {
       "type": "matching",
-      "prompt": "Une imprimerie installe une chaîne numérique. Trois salariés demandent alors une formation. Associe chacun à son attente.",
+      "prompt": "Une imprimerie a formé son personnel. Associe chaque constat à ce que la formation a apporté à l'entreprise.",
       "options": [
         {
           "id": "l1",
-          "text": "Hatem garde sa presse, mais hésite devant ses nouvelles commandes à écran"
+          "text": "Les graphistes maîtrisent la version du logiciel sortie ce mois-ci"
         },
         {
           "id": "l2",
-          "text": "Le massicot manuel disparaît : Olfa passera au service des devis"
+          "text": "Un conducteur arrête la presse sans attendre le chef dès qu'un tirage est pâle"
         },
         {
           "id": "l3",
-          "text": "Fares, qui maîtrise déjà la chaîne, veut en devenir le responsable"
+          "text": "La même équipe termine les commandes deux fois plus vite qu'avant"
+        },
+        {
+          "id": "l4",
+          "text": "Moins de salariés parlent de partir ; plusieurs proposent des idées"
         },
         {
           "id": "r1",
-          "text": "Se perfectionner"
+          "text": "Connaissances actualisées"
         },
         {
           "id": "r2",
-          "text": "Se reconvertir"
+          "text": "Personnel plus responsable"
         },
         {
           "id": "r3",
-          "text": "Améliorer sa situation"
+          "text": "Personnel plus performant"
+        },
+        {
+          "id": "r4",
+          "text": "Personnel plus motivé"
         }
       ],
       "answerKey": {
@@ -101,44 +109,48 @@
           [
             "l3",
             "r3"
+          ],
+          [
+            "l4",
+            "r4"
           ]
         ]
       },
-      "explanation": "Hatem garde son emploi et comble un manque. Olfa change d'emploi. Fares vise un poste plus élevé.",
+      "explanation": "Actualiser, c'est mettre à jour. Être responsable, c'est prendre en charge son travail. Être performant, c'est produire mieux. Être motivé, c'est avoir envie de bien faire.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Dans un atelier de poterie, on compare deux recrues. Sans formation, le cumul à la fin de la 3e semaine est de 45 pièces. Avec formation, la recrue a fait 0 pièce en semaine 1, 22 en semaine 2 et 34 en semaine 3. Combien de pièces la recrue formée a-t-elle produites de plus au total ?",
+      "prompt": "Un atelier de poterie compare deux recrues. Voici l'écart des cumuls (avec formation − sans formation) à la fin de chaque semaine :\n• semaine 1 : −6 pièces ;\n• semaine 2 : −9 pièces ;\n• semaine 3 : −4 pièces ;\n• semaine 4 : 3 pièces.\nPendant quelle semaine la recrue formée a-t-elle produit, pour la première fois, plus que l'autre ?",
       "answerKey": {
-        "value": 11,
-        "unit": "pièces"
+        "value": 3,
+        "unit": "(numéro de semaine)"
       },
-      "explanation": "Cumul avec formation : 0 + 22 + 34 = 56. Écart : 56 − 45 = 11 pièces.",
-      "difficulty": 1
+      "explanation": "L'écart bouge avec la différence de la semaine. Semaine 2 : −9 − (−6) = −3, elle produit moins. Semaine 3 : −4 − (−9) = 5, elle produit 5 pièces de plus. Son cumul ne passe devant qu'en semaine 4.",
+      "difficulty": 2
     },
     {
-      "prompt": "Une usine de confitures forme ses ouvrières pour rendre le personnel plus responsable. Quel comportement montre le mieux que ce but est atteint ?",
+      "prompt": "Quatre ateliers changent quelque chose. Dans lequel ce changement ne crée-t-il aucun besoin de formation ?",
       "options": [
         {
           "id": "a",
-          "text": "Une ouvrière remplit plus de bocaux quand son chef la surveille"
+          "text": "Il garde ses presses, désormais réglées par un écran tactile"
         },
         {
           "id": "b",
-          "text": "Une ouvrière reçoit une prime pour ses bons résultats du mois"
+          "text": "Il garde ses machines, et chaque ouvrier les règle à la place du chef"
         },
         {
           "id": "c",
-          "text": "Une ouvrière arrive à l'heure pour éviter un avertissement"
+          "text": "Il garde ses machines, et les ouvriers, jusque-là fixes, changent de poste"
         },
         {
           "id": "d",
-          "text": "Une ouvrière vérifie ses bocaux et corrige seule son réglage"
+          "text": "Il remplace sa presse usée par une neuve, qui se conduit comme l'ancienne"
         }
       ],
       "correctOption": "d",
-      "explanation": "Être responsable, c'est prendre en charge son travail : contrôler et corriger sans attendre le chef. La vitesse sous surveillance, la prime et la crainte ne le montrent pas.",
+      "explanation": "Une machine neuve qui se conduit comme l'ancienne ne demande rien de nouveau. Une technologie nouvelle ou une autre organisation du travail demandent des compétences nouvelles, même sans achat.",
       "difficulty": 1
     },
     {

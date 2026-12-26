@@ -35,7 +35,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une infirmière d'une clinique privée reçoit 537,500 D de net à payer. Sa paie porte une retenue d'IRPP de 70,500 D, un acompte de 90 D et une opposition de 40 D. La cotisation CNSS salariale est de 7,75 % du brut (donnée de l'exercice). Quel est son salaire brut, en D ?",
+      "prompt": "Une infirmière d'une clinique privée reçoit 537,500 D de net à payer. Sa paie porte une retenue d'IRPP de 70,500 D (montant donné), un acompte de 90 D et une opposition de 40 D. La cotisation CNSS salariale est de 7,75 % du brut (donnée de l'exercice). Quel est son salaire brut, en D ?",
       "answerKey": {
         "value": 800,
         "unit": "D"
@@ -89,7 +89,7 @@
         {
           "id": "b",
           "text": "647,280",
-          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+          "misconceptionTag": "gestion.paie.base-de-calcul-mal-choisie"
         },
         {
           "id": "c",
@@ -130,7 +130,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un comptable débutant traite la paie d'un magasinier : brut 1 000 D, IRPP 90 D, avance à retenir 100 D, CNSS salariale 7,75 %. Il écrit :\n• cotisation CNSS : 69,750 D ;\n• net à payer : 1 000 − 69,750 − 90 − 100 = 740,250 D.\nQuelle est son erreur ?",
+      "prompt": "Un comptable débutant traite la paie d'un magasinier : brut 1 000 D, IRPP 90 D (montant donné), avance à retenir 100 D, CNSS salariale 7,75 %. Il écrit :\n• cotisation CNSS : 69,750 D ;\n• net à payer : 1 000 − 69,750 − 90 − 100 = 740,250 D.\nQuelle est son erreur ?",
       "options": [
         {
           "id": "a",
@@ -138,7 +138,7 @@
         },
         {
           "id": "b",
-          "text": "Il a retranché l'avance une fois de trop en calculant le net à payer",
+          "text": "Il a retranché l'avance du net à payer au lieu du salaire net",
           "misconceptionTag": "gestion.paie.net-et-net-a-payer-confondus"
         },
         {
@@ -153,7 +153,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "69,750 D est 7,75 % de 900 D, soit 1 000 − 100. La cotisation porte sur le brut entier : 77,500 D, et le net à payer est 732,500 D.",
+      "explanation": "69,750 D est 7,75 % de 900 D, soit 1 000 − 100. La cotisation porte sur le brut entier : 77,500 D, et le net à payer est 732,500 D. Ôter l'avance du net à payer est juste.",
       "difficulty": 3
     }
   ]

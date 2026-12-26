@@ -234,3 +234,74 @@ Explication : « Le certificat renseigne sur l'emploi tenu, et il contredit le C
 Quiz Q2, pratique Q3, boss Q3 et Q4, révision Q1, défi Q1 et Q5 : situation neuve, une seule réponse. Les 8 notions couvrent l'À retenir et la Synthèse ;
 aucune notion ⛔ (types de contrat, durée d'essai, coûts chiffrés, notation pondérée) n'est enseignée ni testée. Aucune erreur imprimée recopiée.
 Les remplacements ont été relus contre le cours, les autres questions du chapitre et celles du 23 et du Bac ; ils n'ont pas été relus par un tiers.
+
+## Contre-audit
+
+2026-12-26, second auditeur en contexte vierge. 30 questions résolues sans les clés, avant la lecture de ce rapport : **30 clés sur 30 retrouvées**,
+calculs par script. Les 18 MAJOR et les 12 MINOR ci-dessus sont traités dans le chapitre.
+
+**Verdict : NON LIVRABLE en l'état. 0 BLOCKER, 5 MAJOR, 4 MINOR.** Il devient LIVRABLE dès que les cinq retouches C1 à C5 (avec les deux ajouts au cours
+qu'elles demandent) sont posées telles quelles et que les gates passent.
+
+### MAJOR
+
+**C1. `02-boss` Q3 : seconde réponse défendable.** Le cours et la figure nomment « Intégration » la troisième phase entière, accueil compris. Les options a et b
+étant des morceaux des deux premières phases, « L'intégration » se lit comme la troisième phase : la réponse devient vraie. On garde la clé **c**.
+
+Énoncé : « Chez un transporteur, une nouvelle employée est mise à son poste dès son arrivée. Une collègue lui apprend les procédures avec soin. Un mois après, elle ignore encore à quoi sert son service, où se trouvent les archives et qui sont les autres salariés. Quel moment de la troisième phase du recrutement a été sauté ? »
+
+- a La définition de poste
+- b La période d'essai
+- c L'accueil
+- d L'apprentissage du poste (étiquette `accueil-integration-confondus`)
+
+Explication : « La troisième phase commence par l'accueil : on présente le site, les personnes et les activités du service. C'est ce qui a manqué. L'apprentissage des procédures a bien eu lieu, et la définition de poste relève de la première phase. »
+
+Ajout au `cours.md`, « Du contrat à l'intégration », dans la définition, juste après la puce « L'**intégration** est le temps d'apprentissage… » (paragraphe séparé par une ligne vide) :
+« Le mot « intégration » a donc deux sens : la troisième phase tout entière, et, dans cette phase, le temps d'apprentissage qui complète l'accueil. »
+
+**C2. `02-boss` Q4 : rejeu de l'exemple de la confiserie, avec le même résultat.** Exemple : 30 − 4 − 1 + 3 = 28, puis 33 − 28 = **5**. Question : 16 − 5 + 2 = 13,
+puis 18 − 13 = **5**. Même suite d'étapes, même inconnue ; le surplus d'une autre catégorie est aussi dans l'exemple. On change l'inconnue. `numeric`, clé **6**, unité « ouvriers ».
+
+Énoncé : « Dans une fabrique de meubles, le montage est passé de 20 à 19 ouvriers en un an. Pendant cette année, 3 ouvriers y sont arrivés de la peinture, par mutation, et 4 ont été recrutés à l'extérieur. Parmi les ouvriers sortis du montage, 2 sont devenus magasiniers dans la fabrique ; les autres ont quitté la fabrique. Combien d'ouvriers du montage ont quitté la fabrique ? »
+
+Explication : « Entrées : 3 + 4 = 7. Sorties du montage : 20 + 7 − 19 = 8. Deux de ces 8 ouvriers ont seulement changé de poste, par mutation : 8 − 2 = 6 ont quitté la fabrique. »
+
+Ajout au `cours.md`, exemple « Combien de personnes chercher à la confiserie ? », en étape 4 :
+« 4. Contrôle : effectif du début + entrées − sorties = effectif de la fin. Ici, 30 + 3 − 5 = 28 (les 5 sorties : 4 départs et 1 promotion). »
+
+**C3. `04-defi` Q5 : se compte sans le cours.** L'énoncé dit deux fois « à l'extérieur », et la réponse est 2. On décrit les arrivées par leur moyen, que l'élève doit
+classer en interne ou externe. `numeric`, clé **2** (inchangée), unité « personnes ».
+
+Énoncé : « Une société a rempli trois postes de chef vides :\n• le premier avec un ouvrier de la maison, dont l'ancien poste est supprimé ;\n• le deuxième avec une technicienne de la maison ; un magasinier en place prend le poste de technicien, et l'auteur d'une candidature spontanée devient magasinier ;\n• le troisième grâce à une approche directe.\nAucun autre poste n'a changé. Combien de personnes nouvelles sont entrées dans la société ? »
+
+Explication : « L'ouvrier, la technicienne et le magasinier étaient déjà salariés : ils changent seulement de poste. L'auteur de la candidature spontanée et la personne contactée par approche directe viennent de l'extérieur : 2 entrées. »
+
+**C4. `quiz` Q5 : clé mal lisible.** « Lamia vient d'un poste proche, car l'équipe l'est » : on ne sait pas ce que l'équipe « est ». Énoncé, clé **d**, étiquettes et
+explication inchangés. Options :
+
+- a Karim convient mieux, car il a porté le titre exact
+- b Lamia dirige mieux, car son équipe était bien plus grande
+- c Les deux se valent, car chacun a dirigé une équipe
+- d Lamia vient d'un poste plus proche, car de taille voisine
+
+**C5. `01-pratique` Q2 : la clé recopie une phrase du cours** (« Les conditions de travail permettent de préciser les qualités physiques… »), et la fin de l'énoncé y conduit
+seule. Doute de l'auteur confirmé. On retire cette fin : il faut reconnaître chaque rubrique derrière un fait. Options et clé **c** inchangées.
+
+Énoncé : « Fiche du poste de magasinier d'une librairie de Kairouan :\n• magasinier, service des stocks, dépend du gérant ;\n• garder les rayons fournis ;\n• recevoir et ranger les livres, préparer les colis ;\n• un chariot et un lecteur de codes.\nQuelle rubrique manque à cette fiche ? »
+
+Explication : « Le gérant est le chef dont le poste dépend, garder les rayons fournis est la mission, le chariot et le lecteur sont les moyens. Rien ne dit les horaires, la posture ou les charges portées : ce sont les conditions de travail. »
+
+### MINOR
+
+- **c1. `quiz` Q6** : même double sens du mot « intégration ». Clés b, d, options et explication inchangées. Énoncé : « Une réceptionniste a commencé il y a dix jours dans un hôtel de Djerba. Son accueil est terminé. Coche les faits qui montrent que son intégration avance. »
+- **c2. `03-revision` Q1** : tâches et conditions se séparent trop facilement. Option f : « Il sort les gâteaux du four » (fausse : c'est une action, malgré la chaleur). Clés b, c, e inchangées. Explication : « Les horaires, la posture, la chaleur et le bruit sont les conditions : elles aident à préciser les qualités physiques et de caractère. Préparer, décorer ou sortir les gâteaux du four sont des actions, donc des tâches. »
+- **c3. `resume.md`, « Campagne et sélection »** : au moins cinq questions portent sur les limites des méthodes, que le résumé ne donne pas. Remplacer « Chaque méthode a une limite. » par « Chaque méthode a une limite : le certificat ne juge pas la qualité du travail, le diplôme ne montre pas la pratique, l'essai ne montre pas le potentiel, l'attestation et l'entretien peuvent être subjectifs. »
+- **c4. `resume.md`** : ajouter, sous « Campagne et sélection », « Annonce : l'entreprise, le poste, le candidat, la rémunération, comment répondre. » (testé en pratique Q6).
+
+### Doutes de l'auteur et points contrôlés
+
+- **Quiz Q4** : à garder. La situation reprend une phrase du cours, mais demande de la replacer dans l'ordre des étapes ; une seule réponse tient, puisque les 45 candidats reçoivent leur première réponse.
+- **Gestion prévisionnelle du personnel** : pas de question à ajouter. C'est une phrase de la notion « Exprimer le besoin », déjà testée ; le but de la GPEC est au Bac (chapitre 16, quiz Q1) et la démarche complète est ⛔.
+- **Autres questions (23)** : une seule réponse défendable, notion enseignée, ni rejeu ni doublon avec le 23 ou le Bac.
+- **Textes de remplacement ci-dessus** : passés aux mêmes épreuves (calculs par script, distracteurs défendus, comparaison au cours, au 23 et au Bac). Aucune clé n'y est strictement la plus longue, sauf si une option est modifiée. Personne d'autre ne les a relus.
