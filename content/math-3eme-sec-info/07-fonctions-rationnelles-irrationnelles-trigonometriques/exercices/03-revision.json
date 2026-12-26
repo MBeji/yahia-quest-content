@@ -7,19 +7,20 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Dans un tableur, A2 contient un réel x proche de 0, avec x ≠ 0. On saisit en B2 puis en C2 les formules suivantes.\n=SIN(2*(A2+PI()/2)-PI()/3)\n=(B2-SIN(2*PI()/3))/A2\nDe quel nombre C2 s'approche-t-il quand A2 tend vers 0 ?",
+      "prompt": "Dans un tableur, A2 contient un réel x proche de 0, avec x ≠ 0. On saisit en B2 puis en C2 les formules suivantes.\n=COS(3*(A2+PI()/6)+PI()/3)\n=(B2-COS(5*PI()/6))/A2\nDe quel nombre C2 s'approche-t-il quand A2 tend vers 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "−1"
+          "text": "−3/2"
         },
         {
           "id": "b",
-          "text": "1"
+          "text": "3/2",
+          "misconceptionTag": "math.der.signe-derivee-cosinus"
         },
         {
           "id": "c",
-          "text": "−2"
+          "text": "−3√3/2"
         },
         {
           "id": "d",
@@ -28,7 +29,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "C2 calcule le taux d'accroissement en π/2 de g(x) = sin(2x − π/3). Sa limite est g′(π/2) = 2 cos(2π/3) = 2 × (−1/2) = −1. La réponse −1/2 oublie le facteur 2 de la dérivée, et −2 ignore le cosinus de 2π/3.",
+      "explanation": "C2 calcule le taux d'accroissement en π/6 de g(x) = cos(3x + π/3), car g(π/6) = cos(5π/6). Sa limite est g′(π/6) = −3 sin(5π/6) = −3 × 1/2 = −3/2. Le nombre 3/2 oublie le signe − de la dérivée du cosinus, −1/2 oublie le facteur 3 et −3√3/2 vient de 3 cos(5π/6), où l'on a gardé le cosinus au lieu de passer au sinus.",
       "difficulty": 2
     },
     {
@@ -64,7 +65,7 @@
       "options": [
         {
           "id": "l1",
-          "text": "4x − 1 sur 2x + 6"
+          "text": "10x − 1 sur 2x + 6"
         },
         {
           "id": "l2",
@@ -80,7 +81,7 @@
         },
         {
           "id": "r1",
-          "text": "y = 2"
+          "text": "y = 5"
         },
         {
           "id": "r2",
@@ -103,7 +104,7 @@
           ["l4", "r4"]
         ]
       },
-      "explanation": "Degré 1 sur degré 1 : y = a/c, soit 4/2 = 2 puis −3/1 = −3. Degré 2 sur degré 1 : on divise. 2x² − x + 1 = (x + 1)(2x − 3) + 4 donne y = 2x − 3 ; x² + 4x = (x + 1)(x + 3) − 3 donne y = x + 3.",
+      "explanation": "Degré 1 sur degré 1 : y = a/c, soit 10/2 = 5 puis −3/1 = −3. Degré 2 sur degré 1 : on divise. 2x² − x + 1 = (x + 1)(2x − 3) + 4 donne y = 2x − 3 ; x² + 4x = (x + 1)(x + 3) − 3 donne y = x + 3.",
       "difficulty": 2
     },
     {
@@ -160,28 +161,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Sur chaque intervalle où cos x/(1 − sin x) est définie, quelle est sa dérivée ?",
+      "prompt": "Sur chaque intervalle où sin x/(1 + cos x) est définie, quelle est sa dérivée ?",
       "options": [
         {
           "id": "a",
-          "text": "−1/(1 − sin x)"
+          "text": "−1/(1 + cos x)"
         },
         {
           "id": "b",
-          "text": "sin x/cos x",
+          "text": "−cos x/sin x",
           "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
         },
         {
           "id": "c",
-          "text": "1/(1 − sin x)"
+          "text": "1/(1 + cos x)"
         },
         {
           "id": "d",
-          "text": "1/(1 − sin x)²"
+          "text": "1/(1 + cos x)²"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le numérateur de la dérivée est (−sin x)(1 − sin x) − cos x × (−cos x) = 1 − sin x, car sin²x + cos²x = 1. Il se simplifie avec (1 − sin x)² : la dérivée est 1/(1 − sin x). Dériver séparément le haut et le bas donne sin x/cos x.",
+      "explanation": "Le numérateur de la dérivée est cos x (1 + cos x) − sin x × (−sin x) = cos x + 1, car cos²x + sin²x = 1. Il se simplifie avec (1 + cos x)² : la dérivée est 1/(1 + cos x). Dériver séparément le haut et le bas donne −cos x/sin x.",
       "difficulty": 2
     }
   ]

@@ -7,28 +7,27 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "On considère la fonction suivante, définie pour x ≠ −2.\nf(x) = (x² + 3x + 6)/(x + 2)\nPour quels réels m l'équation f(x) = m n'a-t-elle aucune solution ?",
+      "prompt": "Dans [0 ; 2π], quel est l'ensemble des solutions de l'inéquation suivante ?\ncos(x/2 + π/4) < 0",
       "options": [
         {
           "id": "a",
-          "text": "m ∈ ]−5 ; 3["
+          "text": "]π/2 ; 2π]"
         },
         {
           "id": "b",
-          "text": "m ∈ ]−4 ; 0[",
-          "misconceptionTag": "math.ana.extremum-valeur-et-antecedent-confondus"
+          "text": "[0 ; π/2["
         },
         {
           "id": "c",
-          "text": "m ∈ [−5 ; 3]"
+          "text": "]π/2 ; 5π/4]"
         },
         {
           "id": "d",
-          "text": "m ∈ ]−∞ ; −5["
+          "text": "]π/4 ; 2π]"
         }
       ],
       "correctOption": "a",
-      "explanation": "f(x) = x + 1 + 4/(x + 2) et f′(x) = x(x + 4)/(x + 2)². Le maximum local vaut f(−4) = −5 et le minimum local f(0) = 3. f prend toutes les valeurs de ]−∞ ; −5] et de [3 ; +∞[ : aucune solution pour m strictement entre −5 et 3. L'intervalle ]−4 ; 0[ donne les abscisses des extremums, et les bornes −5 et 3, atteintes, sont à exclure.",
+      "explanation": "On pose X = x/2 + π/4. Quand x décrit [0 ; 2π], X décrit [π/4 ; 5π/4]. Sur cet intervalle, cos X < 0 pour X ∈ ]π/2 ; 5π/4]. Alors x/2 > π/4, soit x > π/2 : l'ensemble est ]π/2 ; 2π]. Garder ]π/2 ; 5π/4], c'est donner les valeurs de X et non celles de x ; ]π/4 ; 2π] oublie de multiplier par 2 ; sur [0 ; π/2[, le cosinus est positif.",
       "difficulty": 2
     },
     {
@@ -109,7 +108,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "f′(x) = 2 cos(2x − π/3). L'équation f′(x) = 1 s'écrit cos(2x − π/3) = 1/2, soit 2x − π/3 = −π/3, π/3 ou 5π/3 puisque 2x − π/3 décrit [−π/3 ; 5π/3]. D'où x = 0, π/3 ou π. En π/6, π/2 et 2π/3, la pente vaut 2, −1 puis −2 : aucune de ces listes ne convient. Ne garder que π/3 oublie les deux solutions situées aux bornes.",
+      "explanation": "f′(x) = 2 cos(2x − π/3). L'équation f′(x) = 1 s'écrit cos(2x − π/3) = 1/2, soit 2x − π/3 = −π/3, π/3 ou 5π/3 puisque 2x − π/3 décrit [−π/3 ; 5π/3]. D'où x = 0, π/3 ou π. En π/6, π/2 et 2π/3, la pente vaut 2, −1 puis −2 : ces réels ne conviennent pas. Il ne faut pas oublier 0 et π, situés aux bornes.",
       "difficulty": 3
     },
     {

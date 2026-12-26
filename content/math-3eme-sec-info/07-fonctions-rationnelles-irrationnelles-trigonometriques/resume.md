@@ -8,4 +8,4 @@
 - **Périodicité** : T ≠ 0 avec x + T ∈ D et f(x + T) = f(x) ; la période est la plus petite positive ; 2π/|a| pour sin(ax + b) et cos(ax + b), a ≠ 0.
 - **Dérivées** : a cos(ax + b) pour le sinus, −a sin(ax + b) pour le cosinus ; 1 + tg²x = 1/cos²x pour tg x, hors π/2 + kπ.
 - **Limites en 0** : sin(ax)/x et tg(ax)/x tendent vers a ; (1 − cos x)/x vers 0 ; (1 − cos x)/x² vers 1/2.
-- **Étude** : travailler sur une période, lire le signe de f′, puis translater de kT i⃗.
+- **Étude** : travailler sur une période, lire le signe de f′, puis translater de kT i⃗ ; pour le signe de f, poser X = ax + b et suivre l'intervalle décrit par X.
