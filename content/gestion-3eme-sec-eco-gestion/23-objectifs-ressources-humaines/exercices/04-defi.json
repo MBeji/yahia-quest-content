@@ -1,0 +1,155 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le conseil au directeur",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Quatre faits relevés dans une laiterie, dans le désordre :\n• deux débutants, engagés depuis peu, se trompent souvent au réglage ;\n• les trois techniciens habiles qu'ils remplacent ont démissionné ;\n• le réglage ralentit maintenant toute la laiterie ;\n• les lettres de départ disent : « cinq ans au même geste ».\nQuel objectif, manqué avant tout départ, explique les autres faits ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trouver en quantité, car trois postes se sont vidés",
+          "misconceptionTag": "gestion.rh.objectifs-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Faire progresser, car les trois n'avançaient plus"
+        },
+        {
+          "id": "c",
+          "text": "Trouver en qualité, car les débutants se trompent",
+          "misconceptionTag": "gestion.rh.objectifs-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Garder, car les trois techniciens ont démissionné",
+          "misconceptionTag": "gestion.rh.objectifs-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Tout part des cinq ans au même geste : sans progression, les techniciens partent. Des débutants les remplacent, se trompent, et le réglage devient le goulot d'étranglement. Le départ est une conséquence, pas l'origine.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une société a 25 postes de technicien, tous occupés. Deux titulaires ne conviennent pas encore. Quatre autres, compétents, pensaient partir : deux restent, deux s'en vont et ne sont pas remplacés. L'un des deux premiers apprend ce qui lui manque. Après ces changements, combien de postes n'ont pas de titulaire qui convient ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "postes"
+      },
+      "explanation": "Il reste 1 titulaire qui ne convient pas (2 − 1) et 2 postes vides (les départs non remplacés). Total : 3 postes. Les deux personnes restées gardent leur poste.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une entreprise perd chaque année 10 personnes, dont 4 très compétentes. Elle teste deux plans :\n• plan X : 4 départs par an, dont les mêmes 4 très compétentes ;\n• plan Y : 8 départs par an, dont 1 très compétente.\nQuel plan sert le mieux le deuxième objectif de la fonction Ressources Humaines ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plan Y, puisqu'il retient 3 des 4 personnes très compétentes"
+        },
+        {
+          "id": "b",
+          "text": "Le plan X, puisqu'il divise bien plus le nombre total de départs"
+        },
+        {
+          "id": "c",
+          "text": "Le plan X, puisqu'il laisse l'effectif le plus complet en fin d'année",
+          "misconceptionTag": "gestion.rh.objectifs-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Les deux plans, puisque chacun fait baisser le nombre de départs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le deuxième objectif est de garder les meilleurs éléments. Avec X, aucune des 4 n'est retenue ; avec Y, 3 le sont, même si le total des départs baisse moins.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Portrait d'une société de 30 postes :\n• 30 titulaires, dont un que les clients refusent pour ses erreurs ;\n• les déclarations sociales partent toujours à temps ;\n• deux jeunes très doués font la même tâche depuis quatre ans ;\n• aucun départ depuis deux ans.\nCoche les constats exacts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les effectifs suffisent en quantité, mais pas tout à fait en qualité"
+        },
+        {
+          "id": "b",
+          "text": "Il manque une personne en quantité, car un titulaire ne convient pas"
+        },
+        {
+          "id": "c",
+          "text": "La mission d'administrer est assurée pour les déclarations"
+        },
+        {
+          "id": "d",
+          "text": "L'objectif de faire progresser est atteint, puisque personne ne part"
+        },
+        {
+          "id": "e",
+          "text": "L'absence de départs ne prouve pas que tous les objectifs sont atteints"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "30 titulaires pour 30 postes : la quantité y est, la qualité manque sur un poste. Les déclarations relèvent d'administrer. Les deux jeunes n'avancent pas : garder ne suffit pas à faire progresser.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une imprimerie a deux besoins. Chaque décembre, il lui faut 5 personnes de plus pour les calendriers. Et une presse numérique remplace pour toujours l'ancienne : il faudra 2 conducteurs. Les 2 conducteurs actuels peuvent apprendre à la conduire. Quel plan ajuste le mieux les ressources aux emplois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Engager 7 permanents, capables de faire les deux travaux"
+        },
+        {
+          "id": "b",
+          "text": "Engager 7 saisonniers, qui reviendront chaque décembre"
+        },
+        {
+          "id": "c",
+          "text": "Préparer les 2 conducteurs et 5 renforts pour décembre"
+        },
+        {
+          "id": "d",
+          "text": "Engager 2 conducteurs et garder 5 renforts toute l'année"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Décembre est une fluctuation : des renforts passagers suffisent. La presse est une mutation technologique : on fait progresser les 2 conducteurs. Les autres plans laissent un surplus ou un poste mal tenu.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le patron d'une agence de voyages de Hammamet raisonne en quatre phrases :\n① « Nos cinq nouveaux postes sont pourvus : la quantité est atteinte. »\n② « L'un des cinq ne parle pas l'italien, que son poste exige : la qualité ne l'est pas. »\n③ « Notre conseillère est partie chez un rival, une autre aussi bonne la remplace : l'objectif de garder est atteint. »\n④ « Un guide arrivé il y a un an apprend tout très vite : son potentiel est fort. »\nQuelle phrase est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La phrase ①"
+        },
+        {
+          "id": "b",
+          "text": "La phrase ②"
+        },
+        {
+          "id": "c",
+          "text": "La phrase ③"
+        },
+        {
+          "id": "d",
+          "text": "La phrase ④"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La remplaçante répond à l'objectif de trouver. Garder veut dire que la conseillère compétente serait restée dans l'agence.",
+      "difficulty": 3
+    }
+  ]
+}
