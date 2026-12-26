@@ -1,0 +1,167 @@
+{
+  "title": "Compréhension ⭐ : Les vecteurs de l'espace",
+  "questions": [
+    {
+      "prompt": "A, B et C ne sont pas alignés et D est le point tel que AD⃗ = AB⃗ + AC⃗. Laquelle de ces égalités est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "BC⃗ = AD⃗",
+          "misconceptionTag": "math.vec.parallelogramme-sommets-mal-ordonnes"
+        },
+        {
+          "id": "b",
+          "text": "CD⃗ = BA⃗",
+          "misconceptionTag": "math.vec.chasles-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "BD⃗ = AC⃗"
+        },
+        {
+          "id": "d",
+          "text": "BD⃗ = DC⃗",
+          "misconceptionTag": "math.vec.milieu-sans-moitie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "BD⃗ = BA⃗ + AD⃗ = BA⃗ + AB⃗ + AC⃗ = AC⃗. De même CD⃗ = AB⃗, et non BA⃗. Les segments [AD] et [BC] ne sont que les diagonales du parallélogramme obtenu.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "u⃗ est un vecteur non nul de l'espace. Pour quels réels m a-t-on (m² − 4m)u⃗ = 0⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 0 ou m = 4"
+        },
+        {
+          "id": "b",
+          "text": "m = 4 seulement",
+          "misconceptionTag": "math.alg.division-par-inconnue-perd-solution"
+        },
+        {
+          "id": "c",
+          "text": "m = −4 seulement",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "d",
+          "text": "m = 0 ou m = −4",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme u⃗ ≠ 0⃗, il faut m² − 4m = 0, soit m(m − 4) = 0 : m = 0 ou m = 4. Diviser par m ferait perdre la solution 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "a⃗, b⃗, c⃗ sont trois vecteurs quelconques et ABCD un tétraèdre. Lequel de ces triplets est toujours formé de vecteurs coplanaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a⃗, b⃗ et a⃗ + c⃗",
+          "misconceptionTag": "math.vec.coplanarite-jugee-sur-l-ecriture"
+        },
+        {
+          "id": "b",
+          "text": "AB⃗, AC⃗ et AD⃗",
+          "misconceptionTag": "math.vec.coplanarite-jugee-sur-l-ecriture"
+        },
+        {
+          "id": "c",
+          "text": "AB⃗, BC⃗ et CD⃗",
+          "misconceptionTag": "math.vec.coplanarite-jugee-sur-l-ecriture"
+        },
+        {
+          "id": "d",
+          "text": "a⃗, 2a⃗ et b⃗"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "2a⃗ = 2 × a⃗ + 0 × b⃗ : le triplet est coplanaire quels que soient a⃗ et b⃗. Dans un tétraèdre, A, B, C et D ne sont pas coplanaires, donc AB⃗, AC⃗, AD⃗ ne le sont pas, ni AB⃗, BC⃗, CD⃗. Le triplet a⃗, b⃗, a⃗ + c⃗ ne l'est que dans des cas particuliers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "(i⃗, j⃗, k⃗) est une base. u⃗ = (x + 1)i⃗ + (y − 1)j⃗ + 2k⃗ et v⃗ = 3i⃗ + 2j⃗ + zk⃗ sont égaux. Quel est le triplet (x, y, z) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4, 1, 2)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "(2, 3, 2)"
+        },
+        {
+          "id": "c",
+          "text": "(2, 1, 2)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "d",
+          "text": "(4, 3, 2)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les coordonnées dans une base sont uniques : x + 1 = 3, y − 1 = 2 et z = 2. D'où (x, y, z) = (2, 3, 2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "I(2, 0, −1) est le milieu de [AB] et A(5, −3, 4). Quelles sont les coordonnées de B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(8, −6, 9)",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-inversees"
+        },
+        {
+          "id": "b",
+          "text": "(7/2, −3/2, 3/2)",
+          "misconceptionTag": "math.vec.symetrique-confondu-avec-milieu"
+        },
+        {
+          "id": "c",
+          "text": "(−1, 3, −6)"
+        },
+        {
+          "id": "d",
+          "text": "(−3, 3, −5)",
+          "misconceptionTag": "math.vec.chasles-relais-incomplet"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "xI = (xA + xB)/2 donne xB = 2xI − xA : B(4 − 5, 0 + 3, −2 − 4) = (−1, 3, −6). Le triplet (−3, 3, −5) est celui de AI⃗ et (7/2, −3/2, 3/2) le milieu de [AI].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A(2, 0, 1), B(5, −1, 3) et C(0, 4, −2). Pour lequel de ces points D la droite (CD) est-elle parallèle à (AB) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "D(−6, 6, −6)"
+        },
+        {
+          "id": "b",
+          "text": "D(−6, 2, −4)",
+          "misconceptionTag": "math.vec.chasles-relais-incomplet"
+        },
+        {
+          "id": "c",
+          "text": "D(3, 3, 1)",
+          "misconceptionTag": "math.vec.colinearite-un-seul-determinant"
+        },
+        {
+          "id": "d",
+          "text": "D(3, −5, 4)",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(3, −1, 2). Avec D(−6, 6, −6), CD⃗ = (−6, 2, −4) = −2AB⃗. Le triplet (−6, 2, −4) est −2AB⃗, sans repartir de C. Pour (3, 3, 1), CD⃗ = (3, −1, 3) : la cote ne suit pas.",
+      "difficulty": 2
+    }
+  ]
+}
