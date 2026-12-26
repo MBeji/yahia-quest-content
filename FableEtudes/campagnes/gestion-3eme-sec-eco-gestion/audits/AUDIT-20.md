@@ -178,3 +178,27 @@ Explication, première phrase : « L'annonce des jouets atteint les personnes ch
 
 13 QCM (positions a 3, b 4, c 3, d 3), 7 `multi`, 6 `numeric`, 4 `matching`. Longueurs des options proposées vérifiées par script : clé la plus longue 0/13.
 Nouvelles clés chiffrées vérifiées par script : 31 000 ; 15 ; 8 000. Relancer `extraire.py 20-communication --mesure` et `content:check`.
+
+## Revérification (2026-12-26)
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR ; 4 retouches MINOR ci-dessous, conseillées et non bloquantes.
+
+Limite : les textes de remplacement viennent de cet auditeur. Leur relecture n'est donc pas celle d'un œil neuf ; une retouche (r1) corrige d'ailleurs un de ses textes.
+
+- **Points de l'audit** : les 13 MAJOR et les 11 MINOR sont appliqués, contrôlés un à un dans les fichiers. Les cinq prénoms et « Hamdi » ont disparu.
+- **Clés** : les 30 questions relues sans clés, 30 clés retrouvées. Calculs refaits par script, dont les trois nouveaux : 31 000 ; 15 ; 8 000.
+- **Seconde lecture** : aucune défendable dans les 13 questions reprises. Défi Q6 : chaque campagne n'a plus qu'une erreur possible.
+- **Sans le cours** : 12 des 13 demandent une notion du cours ou un calcul. Le quiz Q6 reste facile à deviner (r1).
+- **Mesures** : 13 QCM, clé la plus longue 0/13, la plus courte 4/13, positions a 3, b 4, c 3, d 3. `content:check` passe ; `figures:check` : rien ;
+  `qa:strict` : étiquettes à fusionner et 4 « not echoed » (faux positifs, leçon 22).
+
+Retouches :
+
+- **r1. `quiz` Q6 : « que les maçons n'ouvrent jamais » désigne la cible.** Énoncé : remplacer « dans une revue nationale de décoration, que les maçons n'ouvrent
+  jamais » par « dans une revue destinée aux décorateurs d'hôtels ». Explication : remplacer « Mais les acheteurs, les maçons, ne lisent pas cette revue : la
+  cible n'est pas touchée. » par « Mais la revue s'adresse à des décorateurs, alors que les acheteurs sont des maçons : la cible n'est pas la bonne. »
+- **r2. `cours.md`, exemple de la société de papeterie, étape 4 : le passage du pourcentage au nombre décimal n'est plus expliqué** (il l'était dans l'étape 5
+  supprimée), et le défi Q3 en a besoin. Écrire : « Retour, avec 20 % = 0,20 : ventes = part × marché = 0,20 × 360 000 = 72 000 D ; et marché = ventes ÷ part =
+  72 000 ÷ 0,20 = 360 000 D. »
+- **r3. `resume.md`, force de vente, après la formule de la part de marché** : « À l'envers : marché = ventes ÷ part, avec la part en décimal (20 % = 0,20). »
+- **r4. `cours.md`, choisir un média, accroche : « Un atelier de broderie brode » se répète.** Écrire : « Un atelier de broderie décore des robes aux couleurs vives. »

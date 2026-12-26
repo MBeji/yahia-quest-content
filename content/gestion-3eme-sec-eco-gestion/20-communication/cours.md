@@ -135,7 +135,7 @@ Publicité : communication non personnelle, support payé par un annonceur, vers
 
 ## 🗞️ Choisir un média
 
-Un atelier de broderie brode des robes aux couleurs vives. Il a un petit budget.
+Un atelier de broderie décore des robes aux couleurs vives. Il a un petit budget.
 Télévision, radio ou revue ?
 
 ::: definition
@@ -280,7 +280,7 @@ Ventes de la société : 90 000 D en N, 72 000 D en N+1. Ventes des concurrents 
 1. Évolution de la société : (72 000 − 90 000) ÷ 90 000 × 100 = − 20 %.
 2. Part en N : 90 000 ÷ 300 000 = 30 %. En N+1 : 72 000 ÷ 360 000 = 20 %.
 3. Le marché monte et la société recule. Le diagnostic montre des vendeurs mal formés : on les forme.
-4. Retour : ventes = part × marché = 0,20 × 360 000 = 72 000 D ; et marché = ventes ÷ part = 72 000 ÷ 0,20 = 360 000 D.
+4. Retour, avec 20 % = 0,20 : ventes = part × marché = 0,20 × 360 000 = 72 000 D ; et marché = ventes ÷ part = 72 000 ÷ 0,20 = 360 000 D.
 5. Encouragements décidés : une prime de 150 D (numéraire) et un week-end à Tabarka (nature).
 :::
 

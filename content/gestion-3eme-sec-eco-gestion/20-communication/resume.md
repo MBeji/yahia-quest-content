@@ -28,7 +28,7 @@ Effet rapide, provisoire, limité dans le temps, sur le comportement d'achat : d
 
 Les personnels qui administrent ou réalisent les ventes. Internes : vendeurs par téléphone, administrateurs de vente, correspondanciers. Externes : représentants, prospecteurs. Rôle : distribuer dans les délais les plus courts et au moindre coût. Encouragements en numéraire ou en nature.
 
-Part de marché = ventes de l'entreprise ÷ (ventes de l'entreprise + concurrents).
+Part de marché = ventes de l'entreprise ÷ (ventes de l'entreprise + concurrents). À l'envers : marché = ventes ÷ part, avec la part en décimal (20 % = 0,20).
 
 ## Le parrainage
 
