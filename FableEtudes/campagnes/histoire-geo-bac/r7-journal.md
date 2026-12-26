@@ -124,3 +124,10 @@
 - G15 (p. 173-183 vues) : traités et dates (doc 2), cartes des élargissements (p. 174) et de l'euro (p. 179) pays par pays, schémas (docs 5, 8), tableaux (docs 6, 9, 10, 13), encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Anomalies connues (16 pays / « plus de la moitié » hors zone, refus de 2004, 336 / 343,8 milliards) confirmées.
 - G15 docs 1, 3, 7, 11, 12, 16, 17 : idées résumées → texte intégral.
 - G15 Synthèse : retard de la politique étrangère : cause première = primauté de l'économie (p. 183), oubliée → ajoutée ; anomalies 10 et 11 complétées.
+- G16 (p. 184-194 vues, carte p. 185 agrandie pays par pays) : tableaux et graphiques (docs 1-3, 5, 7-10, 12, 15-17, 19), carte de l'Airbus, encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G16 docs 11, 13, 14, 18 : idées résumées → texte intégral.
+- G16 Synthèse : contresens « politiques nationales ⇒ immigration clandestine » → c'est le traitement du dossier qui se complique (p. 192). Anomalies 11 complétée, 12 et 13 ajoutées (221,8 millions « في سن الشغل » douteux, à ne pas interroger).
+- G16 : anomalies 14 à 16 ajoutées (PME et population active, « الصناعية », hausse de la R&D).
+- G17 (p. 195-206 toutes vues) : tableaux, cartes, encadrés, plan et chiffres du النصّ التأليفي conformes. Doc 4 : anomalie CONFIRMÉE à l'image (lignes nucléaire et renouvelables très probablement interverties ; quatre totaux = 100).
+- G17 docs 7, 13, 18, 19, 20 : idées résumées → texte intégral.
+- G17 : anomalie 1 complétée (Madrid : doc 19 « وطنية » contre « européenne » texte et carte ; la fiche la donnait pour concordante), 14 ajoutée ; Synthèse : centralisation parisienne = thèse du doc 20 ; « أطراف مشلولة » → « مهدّدة بالشلل ».
