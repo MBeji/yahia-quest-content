@@ -123,7 +123,7 @@ Que faut-il écrire et vérifier avant de lancer des milliers de lampes ?
 - Le **prototype** est un premier exemplaire, réalisé à partir du cahier des charges.
 - Les **essais** testent les performances du prototype.
 - Les **plans** sont les dessins définitifs du produit, avec ses dimensions.
-- La **nomenclature** est la liste des pièces composant le produit, avec leur code.
+- La **nomenclature** décompose le produit en éléments simples : c'est la liste des pièces qui le composent, avec leur code.
 
 :::
 
@@ -235,19 +235,20 @@ Où trouve-t-il tout ce qu'il doit faire ?
 Une **gamme de fabrication** est la liste des renseignements nécessaires pour réaliser une pièce, un sous-ensemble ou le produit lui-même : matières premières ou composants de base, mode opératoire, temps opératoire prévu, opérations de contrôle, etc.
 :::
 
-| Gamme de la poignée (matière : aluminium) |             |                  |                 |
-| ----------------------------------------- | ----------- | ---------------- | --------------- |
-| Opération                                 | Machine     | Outil            | Temps par pièce |
-| 1. Mouler                                 | Four        | Moule PG-2       | 6 min           |
-| 2. Ébarber (enlever les bavures)          | Touret      | Meule            | 2 min           |
-| 3. Contrôler                              | Établi      | Pied à coulisse  | 1 min           |
+Gamme de la poignée (matière : aluminium) :
 
-Le bureau des méthodes peut aussi dessiner le **déroulement** du travail, une forme par activité. Seule l'**opération** transforme le produit. Le **contrôle**, l'**attente**, le **transport** et le **stockage** prennent du temps sans le transformer.
+| Opération                        | Machine | Outil           | Temps par pièce |
+| -------------------------------- | ------- | --------------- | --------------- |
+| 1. Mouler                        | Four    | Moule PG-2      | 6 min           |
+| 2. Ébarber (enlever les bavures) | Touret  | Meule           | 2 min           |
+| 3. Contrôler                     | Établi  | Pied à coulisse | 1 min           |
 
-::: figure Déroulement d'un lot de poignées : une forme par type d'activité
+Le bureau des méthodes peut aussi dessiner le **déroulement** du travail, une forme par activité. Voici celui d'un autre produit de la fonderie, un lot d'anneaux. Seule l'**opération** transforme le produit. Le **contrôle**, l'**attente**, le **transport** et le **stockage** prennent du temps sans le transformer.
+
+::: figure Déroulement d'un lot d'anneaux : une forme par type d'activité
 <svg viewBox="0 0 300 260">
 <g stroke="#0f6e56" stroke-width="2">
-<path d="M70 42 L70 62 M70 86 L70 114 M70 138 L70 166 M70 184 L70 214"/>
+<path d="M70 42 L70 62 M70 86 L70 114 M70 138 L70 171 M70 179 L70 214"/>
 </g>
 <g fill="#0f6e56" fill-opacity="0.15" stroke="#0f172a" stroke-width="1.5">
 <ellipse cx="70" cy="28" rx="28" ry="14"/>
@@ -269,7 +270,7 @@ Le bureau des méthodes peut aussi dessiner le **déroulement** du travail, une 
 ::: exemple Lire le déroulement avant le stockage
 
 1. Minutes avant le stockage : 12 + 3 + 10 + 5 = 30 minutes.
-2. L'attente en représente 10 : 10 ÷ 30, soit environ un tiers.
+2. L'attente en représente 10 : 10 ÷ 30, soit un tiers.
 3. Le stockage se compte en jours : on ne l'ajoute pas aux minutes sans convertir.
 
 :::
@@ -299,7 +300,7 @@ Qui doit tout réunir au bon moment ?
 Le **bureau d'ordonnancement** vient après le bureau des méthodes. Il répond à : **que** fait-on, dans **quel ordre**, **avec qui** ? Il précise **quand** lancer, **qui** fabriquera, **où** et en **combien de temps**. Il gère à la fois les hommes et les moyens de production, et respecte les **délais**. Il organise la fabrication dans le temps et établit le **plan de production** (quoi produire, en quelle quantité, à quelle date).
 :::
 
-Un bon ordonnancement veille à ce que la matière, l'outillage, la machine et l'ouvrier soient prêts **en même temps**. Il vise un stock limité au nécessaire, des machines **saturées** (occupées le plus possible) et peu d'attente entre deux opérations.
+Un bon ordonnancement veille à ce que la matière, l'outillage, la machine et l'ouvrier soient prêts **en même temps**. Il vise un stock limité au nécessaire, des machines **saturées** (occupées le plus possible) et peu d'attente entre deux opérations. Les méthodes fixent l'ordre des opérations sur une pièce ; l'ordonnancement fixe l'ordre des travaux dans l'atelier.
 
 La **cadence** est la quantité à produire par unité de temps (par heure, par jour). Quand la production est **en continu**, sans arrêt comme dans une raffinerie de pétrole, les problèmes d'ordonnancement sont pratiquement inexistants.
 
@@ -344,7 +345,7 @@ Chez Confection Jlassi, le programme est prêt. Les ouvriers attendent pourtant 
 Avec quels papiers l'atelier commence-t-il ?
 
 ::: definition
-Une fois l'ordonnancement fait, le **lancement** déclenche la fabrication et remet à l'atelier les documents de travail :
+Une fois l'ordonnancement fait, le **lancement** déclenche la fabrication et remet à l'atelier les documents de travail, au sens usuel :
 
 - le **bon de travail** ordonne une opération précise : quel poste, quel lot, quand ;
 - le **bon de matière** permet de retirer du magasin les matières et les pièces ;

@@ -124,3 +124,5 @@ Chapitres 05 à 07 (audits du 2026-12-26), 31 MAJOR dont une vingtaine de rejeux
     « canonical value not echoed » qui en résulte est un faux positif : ne le contourne pas (ni « 3 000 D, soit 3000 D »).
 23. **`multi` : bonnes réponses dispersées** (jamais toutes en tête ; le moteur ne mélange pas les options), une au plus par chapitre dans
     l'ordre a, b, c. **Tableau, figure et texte d'un même exemple portent les mêmes nombres** : relis-les ensemble.
+24. **Aucun tableau Markdown dans un énoncé, une option ou une explication** : le moteur l'affiche avec ses barres. Donne les données en
+    lignes « • … » séparées par un saut de ligne. Les tableaux restent permis dans `cours.md`.

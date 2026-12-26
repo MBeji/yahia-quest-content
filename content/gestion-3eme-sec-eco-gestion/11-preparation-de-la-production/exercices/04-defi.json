@@ -18,7 +18,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Le cahier des charges d'un tabouret pliant exige : poids de 1,2 kg au plus, charge supportée de 80 kg au moins, coût de revient de 30 D au plus, pliage en 5 secondes au plus. Le prototype pèse 1,2 kg, supporte 95 kg, se plie en 4 secondes, et son coût est évalué à 31,500 D. Coche tous les jugements exacts.",
+      "prompt": "Le cahier des charges d'un tabouret pliant exige : poids de 1,2 kg au plus, charge supportée de 80 kg au moins, pliage en 5 secondes au plus, coût de revient de 30 D au plus (données de l'exercice). Le prototype suit cette nomenclature.\n\n| Pièce | Quantité | Poids d'une pièce |\n| ----- | -------- | ----------------- |\n| Assise | 1 | 0,480 kg |\n| Pied | 4 | 0,160 kg |\n| Traverse | 2 | 0,060 kg |\n\nAux essais, il supporte 95 kg et se plie en 4 secondes. Son coût est évalué à 29,500 D. Coche tous les jugements exacts.",
       "options": [
         {
           "id": "a",
@@ -43,38 +43,37 @@
       ],
       "answerKey": {
         "correct": [
-          "a",
           "b",
-          "c"
+          "c",
+          "d"
         ]
       },
-      "explanation": "1,2 kg respecte la limite « au plus », 95 kg dépasse le minimum et 4 secondes sont sous la limite. Le coût de 31,500 D dépasse 30 D : il faut retoucher le projet avant de l'arrêter.",
+      "explanation": "Poids : 0,480 + 4 × 0,160 + 2 × 0,060 = 1,240 kg, au-dessus de 1,2 kg. Charge, pliage et coût respectent leur limite. Une exigence manque : il faut retoucher le projet avant de l'arrêter.",
       "difficulty": 3
     },
     {
-      "prompt": "Une usine de stylos veut baisser le coût de fabrication du capuchon sans rien changer au produit ni aux fournisseurs. Quatre propositions sont faites. Laquelle relève du bureau des méthodes et répond à cette demande ?",
+      "prompt": "Un capuchon de stylo se fabrique par lots de 2 000. Réglage : 60 min par lot. Ensuite, chaque moulage dure 0,5 min et donne 2 capuchons. Pour payer moins d'heures de machine, le bureau des méthodes étudie quatre propositions, une seule à la fois. Laquelle donne le temps total le plus court pour 2 000 capuchons ?",
       "options": [
         {
           "id": "a",
-          "text": "Remplacer le plastique du capuchon par un autre",
-          "misconceptionTag": "gestion.preparation.roles-des-bureaux-confondus"
+          "text": "Un réglage plus simple, réduit à 30 min pour le lot"
         },
         {
           "id": "b",
-          "text": "Avancer d'une semaine le lancement du prochain lot",
-          "misconceptionTag": "gestion.preparation.roles-des-bureaux-confondus"
+          "text": "Un moulage plus rapide, réduit à 0,45 min"
         },
         {
           "id": "c",
-          "text": "Mouler quatre capuchons à la fois au lieu de deux"
+          "text": "Un moule de 4 capuchons, avec un moulage de 0,8 min"
         },
         {
           "id": "d",
-          "text": "Acheter la matière chez un vendeur moins cher"
+          "text": "Deux lots de 1 000, avec un moulage réduit à 0,38 min",
+          "misconceptionTag": "gestion.preparation.temps-mal-compte"
         }
       ],
       "correctOption": "c",
-      "explanation": "Mouler quatre capuchons à la fois change le mode opératoire et réduit le temps par pièce, donc le coût. Changer le plastique change le produit, changer de vendeur touche les achats, et avancer la date ne réduit aucun temps.",
+      "explanation": "Aujourd'hui : 60 + 1 000 × 0,5 = 560 min. Réglage réduit : 530 min. Moulage à 0,45 min : 510 min. Moule de 4 : 60 + 500 × 0,8 = 460 min. Deux lots : 2 × 60 + 1 000 × 0,38 = 500 min, car chaque lot demande son réglage.",
       "difficulty": 3
     },
     {
@@ -98,7 +97,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Voici l'avancement d'un lot de 200 chaises ce soir, compté en chaises.\n\n| Poste | À traiter | Traité |\n| ----- | --------- | ------ |\n| Découpe | 200 | 200 |\n| Perçage | 200 | 200 |\n| Peinture | 200 | 140 |\n| Montage | 200 | 0 |\n\nLa peinture est arrêtée jusqu'à après-demain. Le montage utilise seulement des pièces peintes. Que peut programmer le lancement au montage pour demain ?",
+      "prompt": "Voici l'avancement d'un lot de 200 chaises ce soir, compté en chaises.\n\n| Poste | À traiter | Traité |\n| ----- | --------- | ------ |\n| Découpe | 200 | 200 |\n| Perçage | 200 | 200 |\n| Peinture | 200 | 140 |\n| Montage | 200 | 0 |\n\nLa peinture est arrêtée jusqu'à après-demain. Le montage utilise seulement des pièces peintes. Combien de chaises peut-on lancer au montage demain ?",
       "options": [
         {
           "id": "a",

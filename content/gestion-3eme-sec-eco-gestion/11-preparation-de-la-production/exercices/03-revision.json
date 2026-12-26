@@ -76,31 +76,31 @@
         },
         {
           "id": "b",
-          "text": "La gamme de fabrication des pieds"
-        },
-        {
-          "id": "c",
-          "text": "L'évaluation du coût de revient de la table"
-        },
-        {
-          "id": "d",
-          "text": "Les bons de matière des prochains lots"
-        },
-        {
-          "id": "e",
           "text": "La facture des pieds en bois déjà reçus"
         },
         {
-          "id": "f",
+          "id": "c",
+          "text": "La gamme de fabrication des pieds"
+        },
+        {
+          "id": "d",
+          "text": "L'évaluation du coût de revient de la table"
+        },
+        {
+          "id": "e",
           "text": "La fiche suiveuse d'un lot livré le mois dernier"
+        },
+        {
+          "id": "f",
+          "text": "Les bons de matière des prochains lots"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "b",
           "c",
-          "d"
+          "d",
+          "f"
         ]
       },
       "explanation": "La nomenclature commande la production : la pièce change, donc ses opérations, son coût et les matières à sortir du magasin changent aussi. La facture et la fiche d'un lot déjà livré concernent le passé.",
@@ -108,7 +108,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Un atelier monte des cadres photo par l'arrière : la vitre est posée dans le cadre assemblé, puis la photo sur la vitre, puis le fond en carton. Remets les opérations dans l'ordre.",
+      "prompt": "Un cadre photo se monte par l'arrière, une fois ses baguettes collées. La photo se trouve entre la vitre et le fond en carton, qui ferme l'arrière. Remets les opérations dans l'ordre.",
       "options": [
         {
           "id": "a",
@@ -160,7 +160,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Voici le déroulement d'un lot de bougies. Seules les opérations transforment le produit.\n\n<svg viewBox=\"0 0 300 248\"><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><ellipse cx=\"50\" cy=\"24\" rx=\"28\" ry=\"14\"/></g><text x=\"92\" y=\"29\" font-size=\"12\" fill=\"#0f172a\">Opération : couler (15 min)</text><path d=\"M50 40 L50 56\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><path d=\"M30 60 L54 60 C78 60 78 84 54 84 L30 84 Z\"/></g><text x=\"92\" y=\"77\" font-size=\"12\" fill=\"#0f172a\">Attente (22 min)</text><path d=\"M50 88 L50 104\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><path d=\"M30 116 L54 116 L54 110 L74 120 L54 130 L54 124 L30 124 Z\"/></g><text x=\"92\" y=\"125\" font-size=\"12\" fill=\"#0f172a\">Transport (6 min)</text><path d=\"M50 136 L50 152\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><ellipse cx=\"50\" cy=\"168\" rx=\"28\" ry=\"14\"/></g><text x=\"92\" y=\"173\" font-size=\"12\" fill=\"#0f172a\">Opération : décorer (9 min)</text><path d=\"M50 184 L50 200\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><rect x=\"26\" y=\"204\" width=\"48\" height=\"24\"/></g><text x=\"92\" y=\"221\" font-size=\"12\" fill=\"#0f172a\">Contrôle (4 min)</text></svg>\n\nCombien de minutes le lot passe-t-il sans être transformé ?",
+      "prompt": "Voici le déroulement d'un lot de bougies.\n\n<svg viewBox=\"0 0 300 248\"><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><ellipse cx=\"50\" cy=\"24\" rx=\"28\" ry=\"14\"/></g><text x=\"92\" y=\"29\" font-size=\"12\" fill=\"#0f172a\">Opération : couler (15 min)</text><path d=\"M50 40 L50 56\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><path d=\"M30 60 L54 60 C78 60 78 84 54 84 L30 84 Z\"/></g><text x=\"92\" y=\"77\" font-size=\"12\" fill=\"#0f172a\">Attente (22 min)</text><path d=\"M50 88 L50 104\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><path d=\"M30 116 L54 116 L54 110 L74 120 L54 130 L54 124 L30 124 Z\"/></g><text x=\"92\" y=\"125\" font-size=\"12\" fill=\"#0f172a\">Transport (6 min)</text><path d=\"M50 136 L50 152\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><ellipse cx=\"50\" cy=\"168\" rx=\"28\" ry=\"14\"/></g><text x=\"92\" y=\"173\" font-size=\"12\" fill=\"#0f172a\">Opération : décorer (9 min)</text><path d=\"M50 184 L50 200\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><rect x=\"26\" y=\"204\" width=\"48\" height=\"24\"/></g><text x=\"92\" y=\"221\" font-size=\"12\" fill=\"#0f172a\">Contrôle (4 min)</text></svg>\n\nCombien de minutes le lot passe-t-il sans être transformé ?",
       "answerKey": {
         "value": 32,
         "unit": "min"

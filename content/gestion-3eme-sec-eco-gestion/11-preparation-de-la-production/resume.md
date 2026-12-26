@@ -21,6 +21,7 @@ Déroulement des phases qui transforment une idée de produit en produit prêt �
 
 - Réunit au même moment matière, outillage, machine et ouvrier ; respecte les délais.
 - Établit le plan de production.
+- Cadence : quantité à produire par unité de temps.
 - Machines nécessaires = cadence voulue ÷ cadence d'une machine, arrondie au supérieur.
 - Peu de problèmes d'ordonnancement en production continue.
 

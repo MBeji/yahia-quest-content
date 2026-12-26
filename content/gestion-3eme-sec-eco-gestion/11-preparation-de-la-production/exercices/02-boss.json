@@ -18,29 +18,29 @@
     },
     {
       "type": "ordering",
-      "prompt": "Un seul four doit cuire trois commandes, l'une après l'autre, à partir du début du jour 1. P dure 4 jours et doit être finie à la fin du jour 9. Q dure 2 jours, pour la fin du jour 3. R dure 3 jours, pour la fin du jour 6. Range les commandes pour que les trois dates soient tenues.",
+      "prompt": "Une seule presse doit faire trois commandes, l'une après l'autre, à partir du début du jour 1. Une commande commencée n'est jamais interrompue. G dure 2 jours, pour la fin du jour 8 ; sa matière est là. E dure 3 jours, pour la fin du jour 7 ; sa matière est là. F dure 2 jours, pour la fin du jour 4, mais sa matière n'arrive qu'au début du jour 3. Range les commandes pour que les trois dates soient tenues.",
       "options": [
         {
           "id": "a",
-          "text": "Commande P"
+          "text": "Commande E"
         },
         {
           "id": "b",
-          "text": "Commande Q"
+          "text": "Commande F"
         },
         {
           "id": "c",
-          "text": "Commande R"
+          "text": "Commande G"
         }
       ],
       "answerKey": {
         "order": [
-          "b",
           "c",
+          "b",
           "a"
         ]
       },
-      "explanation": "Q d'abord finit au jour 2 (limite 3). R finit ensuite au jour 5 (limite 6). P finit au jour 9 (limite 9). Tout autre ordre met au moins une commande en retard.",
+      "explanation": "F ne peut occuper que les jours 3 et 4. Avant elle, il reste 2 jours : seule G y tient. E suit, des jours 5 à 7. Commencer par F laisse la presse vide 2 jours, et la dernière commande finit au jour 9, en retard.",
       "difficulty": 3
     },
     {
@@ -85,45 +85,45 @@
       "options": [
         {
           "id": "a",
-          "text": "Le bon des montants couvre exactement le lot"
-        },
-        {
-          "id": "b",
-          "text": "Avec ces bons, on ne complète que 24 étagères"
-        },
-        {
-          "id": "c",
-          "text": "Il manque 30 tablettes sur le bon de matière"
-        },
-        {
-          "id": "d",
           "text": "Il manque 40 taquets sur le bon de matière"
         },
         {
-          "id": "e",
+          "id": "b",
+          "text": "Le bon des montants couvre exactement le lot"
+        },
+        {
+          "id": "c",
+          "text": "Avec ces bons, on ne complète que 24 étagères"
+        },
+        {
+          "id": "d",
           "text": "Les trois bons suffisent pour les 30 étagères"
+        },
+        {
+          "id": "e",
+          "text": "Il manque 30 tablettes sur le bon de matière"
         }
       ],
       "answerKey": {
         "correct": [
-          "a",
           "b",
-          "c"
+          "c",
+          "e"
         ]
       },
       "explanation": "Besoins : 60 montants, 150 tablettes, 600 taquets. Les montants sont exacts, il manque 30 tablettes et il y a 40 taquets de trop. Avec 120 tablettes, on complète 120 ÷ 5 = 24 étagères.",
       "difficulty": 3
     },
     {
-      "prompt": "Une usine lance une nouvelle porte. Le prototype essayé porte 3 charnières. Les bons de matière reprennent les quantités inscrites dans les documents du projet : le magasin remet 2 charnières par porte, comme les bons le demandent. La gamme et le programme sont justes. Quel document faut-il corriger, et qui le fait ?",
+      "prompt": "Une usine lance une nouvelle porte. Le prototype, qui a réussi ses essais, porte 3 charnières. Les bons de matière reprennent les quantités inscrites dans les documents du projet : le magasin remet 2 charnières par porte, comme les bons le demandent. La gamme et le programme sont justes. Quel document faut-il corriger, et qui le fait ?",
       "options": [
         {
           "id": "a",
-          "text": "La nomenclature, par le bureau des études"
+          "text": "La nomenclature, par les études"
         },
         {
           "id": "b",
-          "text": "La gamme, par le bureau des méthodes",
+          "text": "La gamme, par les méthodes",
           "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
         },
         {

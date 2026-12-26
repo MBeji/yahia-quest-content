@@ -55,7 +55,7 @@ La papeterie Ben Salem vend surtout ses cahiers à la rentrée. Elle ne peut pas
 Comment être prête à temps ?
 
 ::: definition
-La **production sur stock**, ou **en série**, consiste à fabriquer un grand nombre d'articles identiques, dont la conception et les caractéristiques sont **définitivement établies**. On **produit puis on vend**. C'est le cas courant. Une pièce isolée fabriquée sans commande est aussi sur stock : le critère reste la commande.
+La **production sur stock**, ou **en série**, consiste à fabriquer un grand nombre d'articles identiques, dont la conception et les caractéristiques sont **définitivement établies**. On **produit puis on vend**. Le grand nombre est le cas courant, pas une condition : une pièce isolée fabriquée sans commande est aussi sur stock, car le critère reste la commande.
 
 - Les quantités et les moyens (hommes, machines, matières, énergie) sont fixés d'avance, selon la demande prévisionnelle.
 - La fabrication est découpée en **opérations élémentaires et répétitives**, refaites pour chaque article.

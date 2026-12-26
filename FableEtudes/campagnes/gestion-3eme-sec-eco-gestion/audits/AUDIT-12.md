@@ -140,3 +140,22 @@ quantité, ni la longueur du délai ne changent le mode. »
 ## Après correction
 
 13 QCM, 12 `numeric`, 5 `multi`, 0 `ordering` ; positions a 3, b 3, c 4, d 3. Les cinq étiquettes restent utilisées.
+
+## Revérification (2026-12-26, après correction)
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, 2 retouches MINOR facultatives. Gates non lancés par l'auditeur.
+
+- M1 à M10 et MINOR 1, 2, 4 à 10 : vérifiés dans les fichiers, appliqués. Figure rendue de nouveau : « Fabrication » a sa marge.
+- Questions remplacées, résolues sans les clés puis recalculées par script : pratique Q5 `b` (200, puis −100), pratique Q6 `60`, boss Q1 `630`,
+  boss Q6 `b`, révision Q1 `4`, Q2 `c`, Q5 `d`, Q6 `930`. **Les 8 clés concordent**, explications justes, étiquettes menant à leur option.
+- Mesures : 13 QCM, 12 `numeric`, 5 `multi` ; clé la plus longue 0/13, la plus courte 1/13 ; positions a 3, b 3, c 4, d 3.
+- Seconde lecture cherchée dans chaque énoncé réécrit : aucune ne change la réponse. Les deux précisions de l'auteur sont justes : sans la première,
+  des brosses vendables le mois suivant donneraient « Mai » ; la seconde évite un stock de meubles déjà commandés.
+- Boss Q6 : le registre en puces est le bon choix. Le lecteur affiche un énoncé ligne à ligne et **ne rend pas les tableaux Markdown**
+  (`renderLines`, `src/components/ui/svg-figure.tsx` du moteur) : le tableau proposé en M10 se serait affiché avec ses barres.
+- MINOR 3 reste au coordinateur : boss Q2 « 3000 par mois » et défi Q6 « 1395 tabourets ».
+
+Retouches facultatives :
+1. `cours.md` § 2 : après « On **produit puis on vend**. », « C'est le cas courant. » ne dit pas quoi. Écrire « Le grand nombre est le cas courant, pas
+   une condition : une pièce isolée fabriquée sans commande est aussi sur stock, car le critère reste la commande. »
+2. `04-defi` Q5, explication : « 10 jours pour fabriquer et livrer, contre 21 acceptés » au lieu de « … livrer pour 21 acceptés ».
