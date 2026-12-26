@@ -1,6 +1,6 @@
 # AUDIT-23 — 23-pression-atmospherique (T22)
 
-**Verdict : publiable après application du script.** 0 BLOCKER · 2 MAJOR · 13 MINOR. Clés fausses : 0/29 (29 questions résolues à l'aveugle, puis comparées).
+**Verdict : publiable après application du script.** 0 BLOCKER · 2 MAJOR · 12 MINOR (m9 retiré, voir la contre-vérification). Clés fausses : 0/29 (29 questions résolues à l'aveugle, puis comparées).
 Script (idempotent, dossier du chapitre seulement, aucune étiquette touchée) : `python3 /tmp/claude-0/s/082605847149/scratchpad/audit-23/applique.py`. Il porte toutes les corrections ci-dessous. Il a été essayé sur une copie ; le chapitre réel n'est pas modifié.
 
 ## MAJOR
@@ -15,7 +15,7 @@ Explication : « H sépare les deux surfaces libres du mercure. Le sommet du tub
 Réponse 800 hPa ; le cours dit que la cabine est maintenue à « une pression de l'ordre de 800 hPa ». Remplacement : pression extérieure **240 hPa**, résultante **4 240 N**, même hublot de 800 cm². Clé **770 hPa** (± 3).
 Explication : « La différence de pression vaut 4 240 / 0,0800 = 53 000 Pa = 530 hPa, et la cabine est à la plus forte pression : 240 + 530 = 770 hPa. »
 
-## MINOR (tous dans le script)
+## MINOR (tous dans le script ; m9 à ne pas appliquer)
 - m1. Pratique n° 1 : clé de loin la plus courte (9 signes contre 28 à 46) et distracteurs seuls justifiés. Options : « Il gonfle peu à peu », « Il se dégonfle », « Il garde le même volume », « Il s'aplatit sur son support ».
 - m2. Pratique n° 5 : clé la plus longue (62 contre 61). Option c : « L'air appuie alors aussi sur le dessus de l'eau ».
 - m3. Quiz n° 4 : l'explication finit par « …vers le nord-ouest, comme la flèche 1. » L'avertissement de `qa:strict` disparaît.
@@ -24,7 +24,7 @@ Explication : « La différence de pression vaut 4 240 / 0,0800 = 53 000 Pa = 53
 - m6. Défi n° 2 : rien ne disait que les 90 cm restent constants. Ajout « en gardant ces 90 cm hors du mercure de la cuvette ».
 - m7. Défi n° 3 : la réponse n'est sûre que si le tube n'est pas plein. Ajout « il reste toujours du vide au sommet ».
 - m8. Cours, figure de la membrane : flèches verticales sur une surface courbe, alors que la propriété voisine dit « normales ». Les quatre flèches latérales sont redressées.
-- m9. Cours § 1 : l'erreur « le vide aspire », déclarée dans `coursePitfalls`, n'était nommée nulle part. Encadré `piege` ajouté.
+- m9. **Retiré, constat faux** : le cours § 1 portait déjà un encadré `piege` « le vide aspire ». L'encadré ajouté par le script faisait doublon.
 - m10. Figure de l'anéroïde : trait pointillé non expliqué ; légende complétée.
 - m11. Figure de la station : les deux points à gauche n'étaient pas expliqués ; légende complétée (pluie légère et continue, d'après la fiche).
 - m12. Piège du code : « 10 » ou « 9 » sans dire comment choisir, alors que quatre questions en dépendent. Ajout « on choisit la pression la plus proche de 1000 hPa ».
@@ -54,3 +54,14 @@ Explication : « La différence de pression vaut 4 240 / 0,0800 = 53 000 Pa = 53
 - `content:tranche --strict-lessons --strict-longest` : clé la plus longue 0/13, positions a 3 · b 4 · c 3 · d 3, 2 paires proches (justifiées ci-dessus).
 - Toutes les figures rendues et regardées, avant et après. Aucune balise HTML hors SVG.
 - `prettier --check` signale `cours.md`, `03-revision.json` et `04-defi.json`, avant comme après correction. Ne pas lancer `--write` sur `cours.md` : il décale les `:::` de fermeture.
+
+## Contre-vérification (dépôt réel, après application par l'auteur)
+**Verdict : publiable. Rien à corriger.**
+- **Fidélité** : le script, rejoué sur une copie jetable, ne donne qu'une différence avec le dépôt : l'encadré de m9. Tout le reste est appliqué à l'identique. Ne pas relancer le script sur le chapitre : il remettrait le doublon.
+- **m9 : à écarter, erreur de l'auditeur.** Le début du § 1 avait été lu dans une sortie tronquée, qui cachait l'exemple du décimètre carré et l'encadré « dire que le vide “aspire” ». Ces lignes sont maintenant lues : calcul juste (1,0·10³ N, poids d'environ 100 kg), encadré exact.
+- **Questions modifiées, re-résolues** : quiz n° 4 a ; pratique n° 1 a, n° 2 b (74 cm), n° 5 c ; boss n° 2 770 hPa ; révision n° 2 120 m, n° 5 2,5 h ; défi n° 2 32,4°, n° 3 a, c, e. Toutes conformes aux clés.
+- **Paires proches, gardées toutes les deux** :
+  - `01-pratique#3` ↔ `02-boss#4` (0,47) : la première tire H d'une pression connue (988 hPa → 741 mm), le sommet du tube étant vide. La seconde cherche la pression de l'air resté au sommet (80 hPa) : il faut voir que p_B n'est plus nulle et partir de l'écart entre deux hauteurs. Inconnue et raisonnement différents.
+  - `01-pratique#3` ↔ `03-revision#2` (0,46) : la seconde part de deux lectures en mm, en tire un écart de pression, puis une hauteur de tour (120 m) avec la règle 1 hPa pour 10 m. La première s'arrête à une seule conversion, dans l'autre sens. Le score vient surtout des constantes ρ et ‖g⃗‖ et du mot « baromètre à mercure », communs aux énoncés.
+- **Figures** : les 14 rendues de nouveau, identiques à celles de la copie corrigée déjà regardée.
+- **Contrôles sur le dépôt réel** : `content:check` vert ; `content:qa:strict` 0 erreur, aucun avertissement sur ce chapitre ; figures vertes, 0 débordement ; clé la plus longue 0/13, positions 3-4-3-3.
