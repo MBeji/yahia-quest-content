@@ -147,27 +147,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Ce programme doit afficher Cₙᵖ :\nr := 1;\nfor i := 1 to p do\n  (instruction manquante)\nwriteln(r);\nQuelle instruction complète la boucle ?",
+      "prompt": "Ce programme calcule Cₙᵖ d'une autre façon que le cours :\nr := 1;\nfor i := 1 to p do\n  r := r * (n - p + i) div i;\nwriteln(r);\nOn l'exécute avec n = 9 et p = 4. Que vaut r juste après le tour i = 3 ?",
       "options": [
         {
           "id": "a",
-          "text": "r := r * (n - p + 1) div i"
+          "text": "84"
         },
         {
           "id": "b",
-          "text": "r := r * i div (n - i + 1)"
+          "text": "126"
         },
         {
           "id": "c",
-          "text": "r := r * (n - i + 1) div i"
+          "text": "56"
         },
         {
           "id": "d",
-          "text": "r := r + (n - i + 1) div i"
+          "text": "21"
         }
       ],
       "correctOption": "c",
-      "explanation": "Après le tour i, r doit valoir Cₙⁱ = Cₙⁱ⁻¹ × (n − i + 1) / i. Avec n − p + 1, le même facteur est repris à chaque tour ; r * i div (n − i + 1) inverse le quotient ; r + … additionne au lieu de multiplier.",
+      "explanation": "Ici n − p = 5. Tour 1 : 1 × 6 div 1 = 6 ; tour 2 : 6 × 7 div 2 = 21 ; tour 3 : 21 × 8 div 3 = 56. 21 s'arrête un tour trop tôt ; 126 = C₉⁴ est la valeur finale, après le tour 4 ; 84 = C₉³ est ce que donnerait le programme du cours après 3 tours.",
       "difficulty": 3
     }
   ]
