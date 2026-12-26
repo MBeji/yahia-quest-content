@@ -1,0 +1,213 @@
+{
+  "title": "Test de compréhension ⭐ : Produit scalaire dans l'espace",
+  "questions": [
+    {
+      "prompt": "On sait que u⃗ · u⃗ = 49 et que v⃗ = −2u⃗. Que vaut ‖v⃗‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−14",
+          "misconceptionTag": "math.vec.norme-signe-du-coefficient"
+        },
+        {
+          "id": "b",
+          "text": "98"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "196"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "‖u⃗‖² = 49 donne ‖u⃗‖ = 7, puis ‖v⃗‖ = |−2| × 7 = 14 ✓. Une norme n'est jamais négative ; 98 double u⃗ · u⃗ sans prendre la racine, et 196 est le carré de la norme de v⃗.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "ABCDEFGH est un cube d'arête 4. Que vaut EF⃗ · CA⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16",
+          "misconceptionTag": "math.ps.angle-entre-vecteurs-mal-pris"
+        },
+        {
+          "id": "b",
+          "text": "−16"
+        },
+        {
+          "id": "c",
+          "text": "−16√2",
+          "misconceptionTag": "math.ps.cosinus-oublie"
+        },
+        {
+          "id": "d",
+          "text": "0",
+          "misconceptionTag": "math.esp.droites-non-coplanaires-crues-secantes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "EF⃗ = AB⃗ et CA⃗ = −AC⃗. Le projeté de C sur (AB) est B, donc AB⃗ · AC⃗ = 16 et EF⃗ · CA⃗ = −16 ✓. 16 oublie le sens de CA⃗ ; −16√2 multiplie les longueurs sans le cosinus ; des droites qui ne se coupent pas ne sont pas pour autant orthogonales.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "‖u⃗‖ = 3 et ‖v⃗‖ = 4. Quel réel ne peut pas être la valeur de u⃗ · v⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−12",
+          "misconceptionTag": "math.ps.cauchy-schwarz-sens-ignore"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "−13"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Par Cauchy Schwarz, −12 ≤ u⃗ · v⃗ ≤ 12 : la valeur −13 est impossible ✓. −12 est atteinte par deux vecteurs colinéaires de sens contraires, 0 par deux vecteurs orthogonaux.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un cube ABCDEFGH, quelle arête est portée par une droite orthogonale à (AB) et non sécante avec elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[CG]"
+        },
+        {
+          "id": "b",
+          "text": "[CD]",
+          "misconceptionTag": "math.ps.orthogonalite-mal-interpretee"
+        },
+        {
+          "id": "c",
+          "text": "[EF]",
+          "misconceptionTag": "math.ps.orthogonalite-mal-interpretee"
+        },
+        {
+          "id": "d",
+          "text": "[BF]",
+          "misconceptionTag": "math.esp.droites-non-coplanaires-crues-secantes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "CG⃗ = AE⃗ et AB⃗ · AE⃗ = 0 ; les droites (AB) et (CG) ne se coupent pas ✓. (CD) et (EF) sont parallèles à (AB), et (BF) lui est perpendiculaire mais la coupe en B.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un cube ABCDEFGH, quel vecteur est normal au plan (ACG) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB⃗",
+          "misconceptionTag": "math.esp.perpendiculaire-au-plan-deux-secantes"
+        },
+        {
+          "id": "b",
+          "text": "BD⃗"
+        },
+        {
+          "id": "c",
+          "text": "AE⃗"
+        },
+        {
+          "id": "d",
+          "text": "BG⃗"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le plan (ACG) est dirigé par AC⃗ et AE⃗. BD⃗ = AD⃗ − AB⃗ est orthogonal aux deux ✓. AB⃗ est orthogonal à AE⃗ mais pas à AC⃗ ; AE⃗ est un vecteur du plan ; BG⃗ n'est orthogonal ni à AC⃗ ni à AE⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne A(1 ; −2 ; 3) et B(3 ; 1 ; −3) dans un repère orthonormé. Calcule la distance AB.",
+      "options": [
+        {
+          "id": "a",
+          "text": "49",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "b",
+          "text": "√17",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗(2 ; 3 ; −6), donc AB = √(4 + 9 + 36) = 7 ✓. 49 oublie la racine, √17 additionne les coordonnées au lieu de les soustraire, et 11 ajoute les valeurs absolues 2, 3 et 6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Les plans 𝒫 et 𝒫′ sont perpendiculaires. Quelle affirmation est vraie à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque droite de 𝒫 est orthogonale à chaque droite de 𝒫′",
+          "misconceptionTag": "math.esp.plans-perpendiculaires-toute-droite"
+        },
+        {
+          "id": "b",
+          "text": "𝒫 contient au moins une droite orthogonale à 𝒫′"
+        },
+        {
+          "id": "c",
+          "text": "Aucune droite de 𝒫 n'est parallèle à une droite de 𝒫′",
+          "misconceptionTag": "math.esp.plans-perpendiculaires-toute-droite"
+        },
+        {
+          "id": "d",
+          "text": "Toute droite du plan 𝒫 est orthogonale au plan 𝒫′",
+          "misconceptionTag": "math.esp.plans-perpendiculaires-toute-droite"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un vecteur normal n′⃗ de 𝒫′ est orthogonal à un vecteur normal de 𝒫 : il dirige des droites de 𝒫, qui sont orthogonales à 𝒫′ ✓. L'intersection des deux plans est une droite de 𝒫 et de 𝒫′ : elle contredit les trois autres phrases.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCDEFGH est un cube d'arête 2. Dans le repère (A, AB⃗, AD⃗, AE⃗), G a pour coordonnées (1 ; 1 ; 1). Que vaut la longueur AG ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3",
+          "misconceptionTag": "math.ps.formule-hors-base-orthonormee"
+        },
+        {
+          "id": "b",
+          "text": "12",
+          "misconceptionTag": "math.vec.distance-sans-racine"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2√3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ce repère est orthogonal mais pas orthonormé : les vecteurs de base ont pour norme 2. AG² = 4 + 4 + 4 = 12, donc AG = 2√3 ✓. √3 applique la formule comme dans un repère orthonormé, 12 est le carré de AG, et 6 ajoute les trois arêtes.",
+      "difficulty": 2
+    }
+  ]
+}
