@@ -1,0 +1,128 @@
+{
+  "title": "⭐ Facile : Lire les mesures",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Voici les valeurs mesurées sur des résistances. 98 Ω : 3 pièces ; 99 Ω : 8 ; 100 Ω : 14 ; 101 Ω : 17 ; 102 Ω : 5. Quel est le mode de cette série ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "102 Ω",
+          "misconceptionTag": "math.stat.mode-et-valeur-maximale-confondus"
+        },
+        {
+          "id": "b",
+          "text": "101 Ω"
+        },
+        {
+          "id": "c",
+          "text": "100 Ω",
+          "misconceptionTag": "math.stat.mode-mediane-confondus"
+        },
+        {
+          "id": "d",
+          "text": "17 Ω"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le mode est la valeur d'effectif maximal : 17 pièces mesurent 101 Ω. Le nombre 17 est un effectif, 102 Ω la plus grande valeur.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On relève six cotes, en mm : 24,97 ; 25,04 ; 24,95 ; 25,01 ; 25,06 ; 24,99. Quelle est l'étendue de la série, en mm ? Saisir un nombre.",
+      "answerKey": {
+        "value": 0.11
+      },
+      "explanation": "L'étendue est la plus grande valeur moins la plus petite : 25,06 − 24,95 = 0,11 mm, quel que soit l'ordre des relevés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'écart type des diamètres d'un lot de goujons vaut 0,07 mm. Quelle est la variance de cette série ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,07 mm²",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "b",
+          "text": "0,0049 mm²"
+        },
+        {
+          "id": "c",
+          "text": "0,14 mm²"
+        },
+        {
+          "id": "d",
+          "text": "0,0007 mm²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Puisque σ est la racine carrée de la variance, V = σ² = 0,07² = 0,0049 mm².",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans ce tableau, X est en lignes et Y en colonnes.\n\n| X \\ Y | y₁ | y₂ | y₃ |\n| --- | --- | --- | --- |\n| x₁ | 7 | 12 | 3 |\n| x₂ | 5 | 9 | 4 |\n| x₃ | 2 | 8 | 10 |\n\nQuelle notation désigne l'effectif écrit 8 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n₂₃",
+          "misconceptionTag": "math.stat.lignes-et-colonnes-inversees"
+        },
+        {
+          "id": "b",
+          "text": "n₃."
+        },
+        {
+          "id": "c",
+          "text": "n.₂"
+        },
+        {
+          "id": "d",
+          "text": "n₃₂"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le 8 est à la ligne de x₃ et à la colonne de y₂ : c'est n₃₂. Les notations n₃. et n.₂ sont des totaux de ligne et de colonne, et n₂₃ vaut ici 4.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des câbles sont classés par section X (lignes) et couleur Y (colonnes).\n\n| X \\ Y | rouge | bleu | noir |\n| --- | --- | --- | --- |\n| 1,5 mm² | 9 | 11 | 8 |\n| 2,5 mm² | 16 | 20 | 16 |\n\nQuelle est la fréquence marginale, en pourcentage, de la section 1,5 mm² ? Saisir un nombre.",
+      "answerKey": {
+        "value": 35
+      },
+      "explanation": "La ligne 1,5 mm² totalise 9 + 11 + 8 = 28 câbles sur 80, soit 100 × 28/80 = 35 %.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Cinq essais donnent les couples (charge en kg ; allongement en mm) : (1 ; 2,1), (2 ; 3,9), (3 ; 6,2), (4 ; 7,8), (5 ; 10,1). Que montre le nuage de points ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des points presque alignés, qui montent"
+        },
+        {
+          "id": "b",
+          "text": "Des points presque alignés, qui descendent"
+        },
+        {
+          "id": "c",
+          "text": "Des points exactement alignés"
+        },
+        {
+          "id": "d",
+          "text": "Des points dispersés, sans tendance"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Quand la charge augmente de 1 kg, l'allongement augmente d'environ 2 mm, avec de petits écarts : les points montent presque en ligne droite, sans être exactement alignés.",
+      "difficulty": 1
+    }
+  ]
+}

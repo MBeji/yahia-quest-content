@@ -1,0 +1,106 @@
+{
+  "title": "Compréhension ⭐ : Le contrôle qualité",
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Sur des tôles, on compte 1, 2 ou 3 rayures. Les effectifs sont : 4 tôles à 1 rayure, k tôles à 2 rayures, 9 tôles à 3 rayures. La moyenne vaut 2,25. Que vaut k ? Saisir un nombre.",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "La moyenne donne (4 + 2k + 27)/(13 + k) = 2,25, soit 31 + 2k = 29,25 + 2,25k. Donc 0,25k = 1,75 et k = 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux machines coupent des tiges. Leurs longueurs ont la même moyenne, 120 mm ; l'écart type vaut 0,04 mm pour la machine A et 0,15 mm pour la machine B. Laquelle est la plus régulière ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La machine A"
+        },
+        {
+          "id": "b",
+          "text": "La machine B"
+        },
+        {
+          "id": "c",
+          "text": "Les deux sont aussi régulières"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut rien dire"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'écart type mesure l'étalement autour de la moyenne : plus il est petit, plus les longueurs sont resserrées. La moyenne commune ne dit rien de la régularité.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un histogramme d'amplitude unité 2, la classe [40 ; 48[ a un rectangle de hauteur 6. Quel est son effectif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6",
+          "misconceptionTag": "math.stat.histogramme-amplitude-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "48"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "h = n × u/a donne n = h × a/u = 6 × 8/2 = 24. La hauteur 6 n'est pas l'effectif, car la classe est quatre fois plus large que l'unité.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un tableau à double entrée d'effectif total 80, la fréquence en pourcentage p₃₁ vaut 15 %. Combien d'individus vérifient à la fois X = x₃ et Y = y₁ ? Saisir un nombre.",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "p₃₁ = 100 n₃₁/n, donc n₃₁ = 15 × 80/100 = 12.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un nuage est formé des points (1 ; 7), (3 ; 11), (5 ; k) et (7 ; 19). Son point moyen est G(4 ; 13). Que vaut k ? Saisir un nombre.",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "L'ordonnée de G est la moyenne des ordonnées : (7 + 11 + k + 19)/4 = 13, donc 37 + k = 52 et k = 15.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La droite d'équation y = 2,5x + 4 passe par le point moyen G d'un nuage. L'ordonnée de G est 34. Quelle est son abscisse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "13,6"
+        },
+        {
+          "id": "c",
+          "text": "15,2"
+        },
+        {
+          "id": "d",
+          "text": "89",
+          "misconceptionTag": "math.vec.coordonnees-point-inversees"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "G est sur la droite : 34 = 2,5x + 4, donc 2,5x = 30 et x = 12. Calculer 2,5 × 34 + 4 revient à prendre l'ordonnée pour l'abscisse.",
+      "difficulty": 2
+    }
+  ]
+}
