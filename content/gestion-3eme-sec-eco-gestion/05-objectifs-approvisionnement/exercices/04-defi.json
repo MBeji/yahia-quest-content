@@ -1,0 +1,122 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le dossier de l'approvisionnement",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Voici la matrice d'une entreprise, avec quatre achats placés en A, B, C et D. Selon la matrice, quel achat appelle un partenariat, puis lequel appelle des sources à l'étranger ?\n\n<svg viewBox=\"0 0 320 220\"><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"><rect x=\"80\" y=\"40\" width=\"200\" height=\"140\"/><path d=\"M180 40 L180 180 M80 110 L280 110\"/></g><g font-size=\"18\" font-weight=\"700\" fill=\"#0f6e56\" text-anchor=\"middle\"><text x=\"130\" y=\"82\">A</text><text x=\"230\" y=\"82\">B</text><text x=\"130\" y=\"152\">C</text><text x=\"230\" y=\"152\">D</text></g><g font-size=\"12\" fill=\"#0f172a\" text-anchor=\"middle\"><text x=\"180\" y=\"20\">Profit espéré</text><text x=\"130\" y=\"35\">Fort</text><text x=\"230\" y=\"35\">Faible</text><text x=\"60\" y=\"79\">Fort</text><text x=\"60\" y=\"149\">Faible</text><text x=\"180\" y=\"208\">Vertical : risques d'approvisionnement</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "A, puis C",
+          "misconceptionTag": "gestion.approvisionnement.matrice-axes-mal-lus"
+        },
+        {
+          "id": "b",
+          "text": "B, puis D"
+        },
+        {
+          "id": "c",
+          "text": "D, puis B",
+          "misconceptionTag": "gestion.approvisionnement.matrice-axes-mal-lus"
+        },
+        {
+          "id": "d",
+          "text": "C, puis D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le partenariat va avec un risque fort et un profit faible : B. L'internationalisation va avec un risque faible et un profit faible : D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une société achète 1 200 cartouches d'encre par an, à 20 D l'une. Un fabricant unique lui accorderait 12 % de remise. Si elle partage ses achats entre trois fabricants, chacun ne lui accorde que 5 %. Combien de D par an paie-t-elle en plus pour ne pas dépendre d'un seul fabricant ?",
+      "answerKey": {
+        "value": 1680,
+        "unit": "D"
+      },
+      "explanation": "Achats bruts : 1 200 × 20 = 24 000 D. Remise unique : 2 880 D. Remise à trois : 1 200 D. L'écart est de 1 680 D par an : c'est le prix d'une dépendance plus faible.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine exige au plus 3 % de pièces défectueuses et aucun retard de plus de 2 jours, puis prend le moins cher. X : 4,200 D la pièce, 32 défauts sur 800, retard maximal 1 jour. Y : 4,600 D, 10 sur 500, 5 jours. Z : 4,900 D, 8 sur 400, 1 jour. W : 5,100 D, 2 sur 200, aucun retard. Quel est le montant d'une commande de 3 000 pièces au fournisseur retenu, en D ?",
+      "answerKey": {
+        "value": 14700,
+        "unit": "D"
+      },
+      "explanation": "X : 4 % de défauts, écarté. Y : retard de 5 jours, écarté. Z (2 %) et W (1 %) conviennent ; Z est le moins cher : 3 000 × 4,900 = 14700 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Après un changement de fournisseur, une briqueterie paie son argile moins cher. Depuis, les briques cassées augmentent et l'atelier s'arrête faute de livraison. Quel jugement est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réussite est complète, puisque le coût d'achat a baissé",
+          "misconceptionTag": "gestion.approvisionnement.prix-seul-critere"
+        },
+        {
+          "id": "b",
+          "text": "La production y gagne, mais le système financier y perd"
+        },
+        {
+          "id": "c",
+          "text": "Le prix a primé sur la qualité et la continuité"
+        },
+        {
+          "id": "d",
+          "text": "La flexibilité a été favorisée au détriment du prix d'achat"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le coût d'achat baisse, ce qui sert le système financier, mais la production souffre : déchets et arrêts. Le prix a été obtenu aux dépens de la qualité et de la continuité des livraisons.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un fabricant de vélos signe un contrat : prix supérieur de 12 % aux concurrents ; quantités modifiables avec une semaine de préavis ; pénalité si une livraison dépasse la date fixée. Coche tous les objectifs que ces clauses servent directement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La flexibilité"
+        },
+        {
+          "id": "b",
+          "text": "La qualité"
+        },
+        {
+          "id": "c",
+          "text": "Les délais"
+        },
+        {
+          "id": "d",
+          "text": "Le prix d'achat"
+        },
+        {
+          "id": "e",
+          "text": "La sécurité des entrepôts"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Les quantités modifiables servent la flexibilité et la pénalité sert les délais. Un prix plus élevé ne prouve pas une meilleure qualité, et rien ne concerne l'entrepôt.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un confectionneur paie 10,400 D le mètre de tissu local, livré. Un vendeur étranger ferait supporter 1,300 D de transport et 0,900 D de droits de douane par mètre (données de l'exercice). Jusqu'à quel prix affiché du mètre l'offre étrangère ne coûte-t-elle pas plus que l'offre locale, en D ?",
+      "answerKey": {
+        "value": 8.2,
+        "unit": "D"
+      },
+      "explanation": "Frais ajoutés : 1,300 + 0,900 = 2,200 D. Prix affiché maximal : 10,400 − 2,200 = 8,2 D.",
+      "difficulty": 3
+    }
+  ]
+}
