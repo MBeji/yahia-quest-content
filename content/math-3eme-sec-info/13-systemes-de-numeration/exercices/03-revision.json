@@ -1,0 +1,183 @@
+{
+  "title": "⭐⭐ Révision : Bits, octets et puissances",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Lesquelles de ces écritures désignent le nombre qui vaut 30 en base dix ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(11110)ᵈᵉᵘˣ"
+        },
+        {
+          "id": "b",
+          "text": "(30)ʰᵘⁱᵗ"
+        },
+        {
+          "id": "c",
+          "text": "(36)ʰᵘⁱᵗ"
+        },
+        {
+          "id": "d",
+          "text": "(1111)ᵈᵉᵘˣ"
+        },
+        {
+          "id": "e",
+          "text": "(1E)ˢᵉⁱᶻᵉ"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "(11110)ᵈᵉᵘˣ = 16 + 8 + 4 + 2 = 30 ; (36)ʰᵘⁱᵗ = 3×8 + 6 = 30 ; (1E)ˢᵉⁱᶻᵉ = 16 + 14 = 30. En revanche (30)ʰᵘⁱᵗ = 24 et (1111)ᵈᵉᵘˣ = 15.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est le développement de 346 suivant les puissances de 8 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4×8² + 11×8 + 2",
+          "misconceptionTag": "math.arith.reste-superieur-au-diviseur"
+        },
+        {
+          "id": "b",
+          "text": "5×8² + 3×8 + 2"
+        },
+        {
+          "id": "c",
+          "text": "5×8³ + 3×8² + 2×8",
+          "misconceptionTag": "math.base.puissance-decalee"
+        },
+        {
+          "id": "d",
+          "text": "2×8² + 3×8 + 5",
+          "misconceptionTag": "math.base.restes-lus-a-l-envers"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "346 = 8×43 + 2, puis 43 = 8×5 + 3, et 5 < 8 : 346 = 5×8² + 3×8 + 2. La somme 4×8² + 11×8 + 2 vaut bien 346, mais son coefficient 11 n'est pas strictement plus petit que 8. 5×8³ + … décale les puissances et 2×8² + 3×8 + 5 range les restes dans l'ordre du calcul.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Quelle est la valeur en base dix de (B2)ˢᵉⁱᶻᵉ ?",
+      "answerKey": {
+        "value": 178
+      },
+      "explanation": "B vaut 11 : (B2)ˢᵉⁱᶻᵉ = 11×16 + 2 = 176 + 2 = 178.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chiffre est effacé dans l'égalité suivante.\n(1□3)ʰᵘⁱᵗ = (73)ˢᵉⁱᶻᵉ\nQuel chiffre faut-il écrire à la place de □ ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "On éclate (73)ˢᵉⁱᶻᵉ en blocs de quatre : 0111 0011, soit 1110011. Par blocs de trois depuis la droite : 1 · 110 · 011, c'est-à-dire 1, 6 et 3. Le chiffre effacé est 6. Contrôle : 64 + 48 + 3 = 115 = 7 × 16 + 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec a > 3, quelle est l'écriture en base a du nombre 3a² + 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "320"
+        },
+        {
+          "id": "b",
+          "text": "032"
+        },
+        {
+          "id": "c",
+          "text": "3002"
+        },
+        {
+          "id": "d",
+          "text": "302"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "3a² + 2 = 3×a² + 0×a + 2 : les chiffres sont 3, 0 et 2, soit (302)ᵃ. L'écriture 320 vaut 3a² + 2a, 032 vaut 3a + 2 et 3002 vaut 3a³ + 2. Le terme en a, absent, garde sa place avec un 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le code ASCII du caractère 'R' est 82. Quelle est son écriture en base deux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1010010"
+        },
+        {
+          "id": "b",
+          "text": "0100101",
+          "misconceptionTag": "math.base.restes-lus-a-l-envers"
+        },
+        {
+          "id": "c",
+          "text": "10000010"
+        },
+        {
+          "id": "d",
+          "text": "1010100"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "82 = 64 + 16 + 2, soit (1010010)ᵈᵉᵘˣ, sept chiffres. 0100101 lit les restes dans l'ordre des divisions ; 10000010 convertit les chiffres 8 et 2 comme de l'hexadécimal ; 1010100 vaut 84.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Un octet est un paquet de huit bits. Associer chaque octet à son écriture hexadécimale.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "10110100"
+        },
+        {
+          "id": "l2",
+          "text": "01001011"
+        },
+        {
+          "id": "l3",
+          "text": "11010010"
+        },
+        {
+          "id": "l4",
+          "text": "00101101"
+        },
+        {
+          "id": "r1",
+          "text": "D2"
+        },
+        {
+          "id": "r2",
+          "text": "2D"
+        },
+        {
+          "id": "r3",
+          "text": "B4"
+        },
+        {
+          "id": "r4",
+          "text": "4B"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "Chaque moitié de quatre bits donne un chiffre : 1011 0100 → B4 ; 0100 1011 → 4B ; 1101 0010 → D2 ; 0010 1101 → 2D. L'ordre des deux moitiés compte : B4 et 4B sont deux octets différents.",
+      "difficulty": 2
+    }
+  ]
+}
