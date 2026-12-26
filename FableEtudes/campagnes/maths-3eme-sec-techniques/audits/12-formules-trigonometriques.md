@@ -209,3 +209,28 @@ Défi Q1, options et explication (clé b inchangée) :
 - **m7 — `01-pratique.json` Q4, explication** : « Les justes écritures des autres sont −sin x, sin x et −cos x » suppose l'ordre des options, qui est mélangé. Remplacer par : « π/2 − x échange sinus et cosinus sans signe : sin(π/2 − x) = cos x. Les autres égalités se corrigent ainsi : cos(π/2 + x) = −sin x, sin(π − x) = sin x et cos(π + x) = −cos x. »
 - **m8 — `03-revision.json` Q5** : 5/3 est le quotient renversé, sans étiquette. Ajouter `"misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"`.
 - **m9 — `cours.md`, « La tangente » (facultatif)** : après le cas limite, ajouter : « La **cotangente**, vue en 2ème année, est le rapport inverse : cotan x = cos x / sin x, pour x ≠ kπ, k ∈ ℤ. »
+
+## Revérification
+
+**Verdict : peut partir** (0 BLOCKER, 0 MAJOR, 1 MINOR de mise en forme).
+
+Contrôle fait sur les fichiers en place, limité aux points corrigés et aux questions réécrites.
+
+- **Application** : les 4 MAJOR et les 9 MINOR (cotangente comprise) sont en place. Les JSON, comparés champ par champ à la version corrigée testée au premier passage, n'ont aucune différence ; `cours.md` n'en diffère que par une ligne vide avant la phrase sur la cotangente. `resume.md` et `chapter.json` sont inchangés.
+- **Questions touchées** (quiz Q2 ; pratique Q4 ; boss Q1 et Q5 ; révision Q5 et Q6 ; défi Q1 et Q3) : clés justes, une seule bonne option, explications conformes à la clé. L'exemple, les cas limites et les phrases ajoutés au cours sont exacts, conditions d'existence comprises.
+- **Figures** : les 4 figures retouchées du cours et celle de boss Q1 rendues dans Chrome et regardées. Étiquettes dégagées, cercle entier, droite passant bien par O et T, réponse non marquée.
+- **Rejeu d'un passage du cours** : aucun. Les cas les plus proches de l'exemple « Lire une formule à l'envers » (cos t + sin t) :
+  - quiz Q5 : autres coefficients, aucune mise en facteur, formule de la somme et non de la différence ;
+  - révision Q4 : reconnaissance directe, sans mise en facteur ;
+  - révision Q6 : même expression cos x + sin x, mais le geste est l'élévation au carré ;
+  - défi Q4 : il faut d'abord développer v₂, puis mettre √3 en facteur.
+  - Par ailleurs, défi Q3 utilise le résultat du `::: verifie` sin(x − π/2) = −cos x, mais y enchaîne la duplication ; défi Q2 et Q6 appliquent les formules à des angles à identifier.
+- **Gates** : `content:qa:strict` et `content:tranche --strict-lessons` verts ; clé strictement la plus longue 1/27 ; 0 paire proche.
+
+### MINOR
+
+- **m10 — les 5 fichiers JSON** : `prettier --check` les signale. Sur `quiz.json`, le seul écart est le saut de ligne final manquant. Lancer `prettier --write` sur les cinq avant le commit.
+
+## Clôture
+
+m10 (Prettier) appliqué ; contrôles relancés à la livraison. Verdict : **peut partir**.
