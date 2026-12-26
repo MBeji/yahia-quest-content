@@ -227,7 +227,8 @@ C₇² = (7 × 6)/2 = 21.
 
 ## 🔺 Symétrie, relation de Pascal
 
-Choisir 8 élèves parmi 10, ou désigner les 2 qui restent : est-ce le même travail ?
+Un professeur veut envoyer 8 élèves sur 10 au musée.
+Choisir les 8 qui partent ou les 2 qui restent : est-ce le même travail ?
 
 ::: propriete
 Pour 0 ≤ p ≤ n : Cₙⁿ⁻ᵖ = Cₙᵖ.
