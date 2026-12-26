@@ -266,3 +266,61 @@ Explication : « La remplaçante répond à l'objectif de trouver. Garder veut d
 20 QCM, 5 `numeric`, 4 `multi`, 1 `matching`, soit 10 questions hors QCM (8 demandées). Clés des QCM : a 5, b 5, c 6, d 4 ; aucune clé strictement la plus
 longue parmi les QCM proposés. Notions qui gagnent une question : qualification et compétence, conciliation du social et de l'économique, finalités.
 Relancer `extraire.py --mesure` après la pose.
+
+## Contre-audit
+
+2026-12-26, second auditeur, contexte vierge, chapitre relu après correction. **Verdict : NON LIVRABLE en l'état ; LIVRABLE dès que C1 à C5 sont posées.**
+0 BLOCKER, 5 MAJOR, 1 MINOR facultatif.
+
+- **Résolution à l'aveugle** : 30 clés sur 30 retrouvées, calculs refaits par script (9 ; 5 ; 3 ; 52 ; 2).
+- **Rejeux** : la formule du rendement est appliquée dans l'exemple Caséor, la pratique Q6 en cherche la hausse : pas de rejeu. L'exemple du four neuf n'est pas rejoué.
+- **Doublons** : quiz Q2 et boss Q5 (C1) ; aucun avec le chapitre 24 ni avec la terminale. Les chapitres 25 à 27 n'existent pas encore : rien ici n'anticipe leur matière.
+- **Cours et résumé** : justes et fidèles ; « À retenir » couvert ; tout ce qui est testé est enseigné. **Figure** rendue : juste, lisible.
+- **Premier audit** : M1 à M23 et m1 à m11 traités ; les écarts de l'auteur sont justes, sauf le quiz Q3 (c6), où ils ramènent les mots de la clé dans l'énoncé.
+- **Mesures** : 20 QCM, clé la plus longue 1/20 (révision Q4) ; positions a 5, b 5, c 6, d 4 ; 5 `numeric`, 4 `multi`, 1 `matching`. `qa:strict` : étiquettes non fusionnées seulement.
+
+### MAJOR
+
+**C1. `quiz` Q2 : doublon du boss Q5, et l'énoncé élimine deux options.** Dans les deux, un expert part avec son savoir-faire. Ici, « les presses et le compte en banque n'ont pas
+changé » écarte d'emblée le technique et le financier. Garder le boss Q5 ; remplacer le quiz Q2 (mcq, d2, clé **a**) :
+« Une huilerie de Mahdia vend une presse. Avec toute la somme reçue, elle fait apprendre à ses ouvriers un nouveau réglage, qu'ils maîtrisent ensuite. Entre le début et la fin,
+quel capital a augmenté, et lequel a baissé ? »
+- a « L'humain ; le technique a baissé »
+- b « Le technique ; l'humain a baissé »
+- c « Le financier ; le technique a baissé »
+- d « L'humain ; le financier a baissé »
+
+Explication : « Une presse de moins : le capital technique baisse. Un savoir-faire de plus : le capital humain augmente. L'argent est entré puis ressorti : le capital financier n'a pas
+changé. » Étiquette `capitaux-confondus` sur b, c et d.
+
+**C2. `02-boss` Q1 : se lit sans le cours, et une seule étape pour d3.** « Le bénéfice augmente », « épuisés » : la réponse est écrite. Séparer les ventes du bénéfice
+(mcq, d3, clé **d**) :
+« Bilan d'une année dans une usine :
+• les ventes augmentent de 10 % ;
+• les charges augmentent encore plus, et le bénéfice baisse ;
+• chaque ouvrier a obtenu les horaires qu'il demandait ;
+• deux conflits entre ateliers ont été réglés.
+Quelle lecture est exacte ? »
+- a « Finalité financière servie, finalité sociale en recul »
+- b « Les deux finalités servies, car les ventes augmentent »
+- c « Les deux finalités en recul, car le bénéfice baisse »
+- d « Finalité sociale servie, finalité financière en recul »
+
+Explication : « La finalité financière est le profit, pas les ventes : le bénéfice baisse, elle recule. Les horaires obtenus et les conflits réglés répondent aux besoins des personnes :
+la finalité sociale est servie. »
+
+**C3. `03-revision` Q4 : l'option c se défend.** Le cours place la motivation dans le capital humain : verser une prime pour avoir des salariés contents, c'est aussi optimiser la
+ressource. Option c : « « Supprimons les primes : chaque vendeur coûtera moins cher » ». Clé d, étiquettes et explication inchangées.
+
+**C4. `04-defi` Q1 : l'option d se défend.** Le cours range les « perspectives » dans la politique qui sert à garder : cinq ans au même geste, c'est donc aussi un échec de cet objectif.
+Dernière phrase : « Quel objectif, manqué avant tout départ, explique les autres faits ? » Options, clé b, étiquettes et explication inchangées.
+
+**C5. `04-defi` Q2 : l'erreur redonne la clé (leçon 21).** Un élève qui recopie les « deux titulaires » du début, sans suivre aucun changement, trouve 2. Remplacer la phrase des
+quatre autres : « Quatre autres, compétents, pensaient partir : deux restent, deux s'en vont et ne sont pas remplacés. » Clé **3**. Explication : « Il reste 1 titulaire qui ne convient
+pas (2 − 1) et 2 postes vides (les départs non remplacés). Total : 3 postes. Les deux personnes restées gardent leur poste. »
+(Sans aucun changement : 2 ; apprentissage oublié : 4.)
+
+### MINOR (facultatif)
+
+- **c6. `quiz` Q3 : la clé (« ajuster les personnes aux postes ») reprend l'énoncé** (« les personnes qui occuperont ces postes »). Deuxième phrase : « Elle prépare dès maintenant leur
+  remplacement. »
