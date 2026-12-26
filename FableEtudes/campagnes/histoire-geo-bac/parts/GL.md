@@ -56,7 +56,7 @@
 43. **قدرة تنافسيّة** : تعبّر عن طاقة المؤسّسة الاقتصاديّة على مواجهة المنافسة في الأسواق الداخليّة والخارجيّة.
 44. **قرية كونيّة** : مصطلح اعتمد لوصف وضع العالم حاليّا نتيجة تقلّص المسافات بين الأماكن والسكّان من جرّاء سرعة وآنيّة الاتّصال والإعلام التي ضمنتها تكنولوجيات الإعلام والاتّصال الحديثة.
 45. **قرية سياحيّة مندمجة (village touristique intégré)** : هي منطقة سياحة مهيّأة تستهدف صنفا معيّنا ومتجانسا من السيّاح ولها مشهد مميّز شبيه بالمشهد الحضري. تتميّز القرية السياحيّة بتنوّع تجهيزاتها وبضخامتها وتوفّر للسائح كلّ ما يحتاجه من خدمات ممّا يجعلها في بعض الحالات منعزلة عن المحيط المجاور لها.
-46. **قطب تكنولوجي/ تكنوبول** : منطقة مهيّأة (مبانئ [sic]، مساحات خضراء وغابيّة، مشاهد طبيعيّة) تضمّ عدّة مؤسّسات ومحلاّت صناعيّة تنتمي إلى صناعات التكنولوجيا العالية (صناعات الذروة) ومراكز بحث وتدريس جامعي، ومحاضن للمؤسّسات الناشئة (مثال سيليكون فالي، الطريق 28 ببسطن [sic]...).
+46. **قطب تكنولوجي/ تكنوبول** : منطقة مهيّأة (مبانئ [sic]، مساحات خضراء وغابيّة، مشاهد طبيعيّة) تضمّ عدّة مؤسّسات ومحلاّت صناعيّة تنتمي إلى صناعات التكنولوجيا العالية (صناعات الذروة) ومراكز بحث وتدريس جامعي، ومحاضن للمؤسّسات الناشئة (مثال سيليكون فالي، الطريق 28 [sic, cf. anomalies] ببسطن [sic]...).
 47. **قوّة عالميّة عظمى** : بلد يملك كلّ مقوّمات القوّة (الشساعة، نجاعة الهياكل والتنظيم، جودة الرصيد البشري..) ومظاهر القوّة الاقتصاديّة والنفوذ المالي والنقدي والجغراسياسي (الثقافي، الإيديولوجي، العسكري)
 48. **قوّة اقتصاديّة عالميّة** : بلد– مثل اليابان وألمانيا– يملك جلّ مقوّمات القوّة (الشساعة، نجاعة الهياكل والتنظيم، جودة الرصيد البشري..) ومظاهر القوّة الاقتصاديّة والنفوذ المالي والنقدي لكنّ نفوذه الجغراسياسي محدود أو ضعيف.
 49. **قوّة متوسّطة** : بلد – مثل فرنسا والمملكة المتّحدة– يملك بعض مقوّمات القوّة (الشساعة، نجاعة الهياكل والتنظيم، جودة الرصيد البشري..) ومظاهر القوّة الاقتصاديّة والنفوذ المالي والنقدي لكنّ نفوذه الجغراسياسي شهد تقلّصا عمّا كان عليه قبل بداية القرن العشرين.
@@ -99,13 +99,13 @@
 (Fin de la liste, p. 317.)
 
 ### Synthèse
-**Usage** : 80 entrées (l'entrée 9 a 4 sous-rubriques). Ce sont les définitions officielles à reprendre dans les chapitres : mondialisation et système-monde (6-8, 23, 40, 41, 44, 67, 68), entreprises et finance (2, 25, 31, 32, 63, 64, 66, 70, 72, 74), technologies (15, 17, 18, 24, 36-38, 42, 46, 65), transports (35, 39, 76), Union européenne (1, 5, 9, 30, 51-55), puissances et villes (20-22, 47-50, 69), Brésil et pays émergents (10, 11, 19, 50, 57, 62, 78, 80), Sahel et pays les moins avancés (3, 4, 26), tourisme (27-29, 45), groupes de négociation (56-60). (Regroupement du lecteur.)
+**Usage** : 80 entrées (l'entrée 9 a 4 sous-rubriques). Ce sont les définitions officielles à reprendre dans les chapitres : mondialisation et système-monde (6-8, 23, 40, 41, 44, 67, 68), entreprises et finance (2, 25, 31, 32, 63, 64, 66, 70, 72, 74), technologies (15, 17, 18, 24, 36-38, 42, 46, 65), transports (35, 39, 76), Union européenne (1, 5, 9, 30, 51-55), puissances et villes (20-22, 47-50, 69), Brésil et pays émergents (10, 11, 19, 50, 57, 62, 78, 80), Sahel et pays les moins avancés (3, 4, 26), tourisme (27-29, 45), groupes de négociation (56-60), revenus, prix et croissance (12-14, 16, 71, 77), industrie et production (33, 34, 79), États-Unis et après-guerre (20, 61), travail et mobilité (73, 75). (Regroupement du lecteur.)
 
-**Confusions possibles** : **حاضرة** (la ville) ≠ **حوضرة** (le processus) ≠ **ميغالوبوليس** ; **تنّينات** (Corée du Sud, Singapour, Hong Kong, Taïwan) ≠ **نمور** (Indonésie, Malaisie, Thaïlande, Philippines) ; **بلدان صناعيّة جديدة** (années 1970) ≠ **بلدان صاعدة** (terme des années 1990) ; **قوّة عظمى** / **اقتصاديّة عالميّة** / **متوسّطة** / **إقليميّة** ; **ناتج قومي** ≠ **ناتج داخلي** ; **نموّ** ≠ **تنمية** ; ici **G 20** = groupe agricole mené par le Brésil (Cancún, 2003).
+**Confusions possibles** : **حاضرة** (la ville) ≠ **حوضرة** (le processus) ≠ **ميغالوبوليس** ; **تنّينات** (Corée du Sud, Singapour, Hong Kong, Taïwan) ≠ **نمور** (Indonésie, Malaisie, Thaïlande, Philippines) ; **بلدان صناعيّة جديدة** (années 1970) ≠ **بلدان صاعدة** (terme des années 1990) ; **قوّة عظمى** / **اقتصاديّة عالميّة** / **متوسّطة** / **إقليميّة** ; **ناتج قومي** (n° 71 : agents nationaux, sur le territoire et à l'étranger) ≠ **ناتج داخلي** (sans entrée ici) ; **نموّ** ≠ **تنمية** ; ici **G 20** = groupe agricole mené par le Brésil (Cancún, 2003).
 
 **Anomalies**
 1. N° 3 : seuil **750 $** (2005) ; p. 271 : **900 $**. Citer le seuil avec sa page, ou ne pas l'interroger.
-2. N° 4 : « **8** دول », mais 7 sont nommés.
+2. N° 4 : « **8** دول », mais 7 sont nommés : ne pas interroger la liste ni le nombre.
 3. N° 11 : « **عشرين** بلدا » ; 9 + 4 + 6 + Russie + 1 = 21 (calculé), sauf si la Russie compte dans les 6.
 4. N° 19 : dragons en croissance dans les années **1980** ; n° 10 : nouveaux pays industriels dans les années **1970**.
 5. N° 16 : article sur le second mot seulement ; la définition joint hausse des prix et baisse de la monnaie.
@@ -114,3 +114,7 @@
 8. N° 62 et 68 : « أنشأت », n° 72 « أنشأ », pour la voix passive. N° 46 : « مبانئ », « بسطن ». N° 67 : « الحوجز ». N° 69 : « حضّر ».
 9. Ordre alphabétique : « حزام الشمس » est placé avant « حاضرة ».
 10. « الفقر المدقع », marqué \* p. 281, n’a pas d’entrée ici.
+11. N° 46 : « الطريق **28** » à Boston ; le manuel écrit ailleurs **128** (fiches G07 et G12). Retenir 128.
+12. N° 3 : **33** pays africains sur 50 ; la définition de la fiche G06 en compte **34** sur 50. Ne pas interroger ce nombre.
+13. N° 61 : plan Marshall « لمساعدة أوروبا **واليابان** » ; le cours d'histoire (H09, p. 167) ne parle que des pays d'Europe occidentale. Ne pas interroger le Japon.
+14. N° 8 : l'ouverture se mesure ici par les **exportations** rapportées au produit **national** ; garder cette définition telle quelle.

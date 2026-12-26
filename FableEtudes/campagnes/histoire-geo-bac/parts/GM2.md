@@ -64,7 +64,7 @@
 |---|---|---|---|
 | الزيادة المطلقة | ق س ن – ق س إ | الإنتاج سنة 2006 = 500 مليون طنّ، سنة 2000 = 200 مليون طنّ ؛ 500-200 = 300 مليون طنّ | 220 |
 | الزيادة النسبيّة الجمليّة | ((ق س ن – ق س إ) / ق س إ) X 100 | ((500 - 200) / 200) X 100 = 150 % | 220 |
-| معدل نسبة النمو السنوي خلال الفترة | (ن√(ق س ن / ق س إ)) - 1 … X 100 | (دون مثال) | 220 |
+| معدل نسبة النمو السنوي خلال الفترة | 1- (ن√(ق س ن / ق س إ)) X 100 [sic] (الصيغة المتماسكة : ((ن√(ق س ن / ق س إ)) - 1) X 100، انظر الشذوذ 2) | (دون مثال) | 220 |
 | مؤشّر السنة النهائيّة (مقارنة بالمؤشّر القاعدي لسنة الانطلاق) | (ق س ن / ق س إ) X 100 | 2000 = 200 مليون طنّ = مؤشّر قاعدي 100 ؛ 2006 = 500 مليون طنّ ؛ (500/200) X 100 = 250. « ويعني ذلك أنّ إنتاج سنة 2006 يساوي مرّتين ونصف إنتاج سنة 2000. » | 221 |
 | ضارب التغيّر | 1 + ((ق س ن - ق س إ) / ق س إ) X 100 [sic] | 1 + ((500 - 200) / 200) X 100 = 2.5 [sic]. « ويعني ذلك أنّ إنتاج سنة 2000 تضاعف مرّتين ونصف » | 221 |
 | حاصل الميزان التجاري | قيمة الصادرات – قيمة الواردات | **فائض** عندما يكون إيجابيّا : 420 – 380 = 40 مليار دولار ؛ **عاجز** عندما يكون سلبيّا : 380 – 420 = –40 مليار دولار | 221 |
@@ -199,7 +199,7 @@
 
 **Anomalies**
 1. ⚠️ p. 221, « ضارب التغيّر » : le « X 100 » imprimé est **faux** (1 + 1,5 × 100 = 151, non 2,5) ; formule cohérente avec le résultat imprimé : 1 + (ق س ن - ق س إ)/ق س إ = 2,5. Ne pas reprendre la formule imprimée.
-2. ⚠️ p. 220, croissance annuelle : le « -1 » est imprimé hors parenthèse, du côté du signe égal ; lecture cohérente : (racine − 1) × 100. Deux symboles pour la durée (« م » et « ن »). À écrire avec le « −1 » avant la multiplication, en le signalant.
+2. ⚠️ p. 220, croissance annuelle : la formule imprimée est **fausse** : le « -1 » est hors parenthèse, collé au signe égal, et seule la racine est multipliée par 100 ; lecture cohérente : (racine − 1) × 100. Deux symboles pour la durée (« م » et « ن »). À écrire avec le « −1 » avant la multiplication, en le signalant.
 3. p. 219 : histogramme, l'année **1980** imprimée deux fois ; la seconde est 1990 d'après la série. Total du diagramme circulaire : 99,7 %.
 4. p. 221 : « إنتاج سنة 2000 تضاعف مرّتين ونصف » : le sens est « multiplié par 2,5 ».
 5. ⚠️ Doc 3 (p. 226) : PIB 8826 + 399 = 9225, tableau : **9335** ; PIB par habitant de l'UE à 25 : **23190**, calcul 9335/455 ≈ 20500 ; population 379,4 + 75,1 = 454,5 (≈ 455). Ne pas interroger la ligne « 25 عضوا » pour le PIB.
@@ -207,4 +207,6 @@
 7. Doc 4 : agriculture + politiques structurelles = 16644 sur 40160 : le reste n'est pas détaillé ; « حصّة » désigne ici un montant (millions d'euros), non un %.
 8. Doc 5 : « عدد 635634 » : deux numéros accolés (635-634) ; note : l'UE n'existait pas sous ce nom en 1973 (المجموعة الاقتصادية الأوروبية, G15).
 9. p. 220 : « متتاليينّ » et espaces parasites : fonte ; p. 223 : « التباطؤ … تزايد انحدار خطّ المنحنى » : formulation ambiguë (pente plus forte ou aplatissement), ne pas en faire une question.
-10. p. 218 : le dossier annonce la carte dans le المحور الثالث (p. 228 : « ملفّ منهجي تقييمي : قراءة الخريطة الجغرافيّة وإنجازها »).
+10. p. 221, « نسبة التبعيّة النفطيّة » = importations / consommation ; G17 doc 6 (p. 197) divise par (consommation **+ stock**). Préciser la formule donnée dans tout calcul.
+11. p. 219 : « بإعتماد مائويّة » : le mot « نسب » manque. L'exemple à plusieurs courbes compare des catégories (total, défense, civil, théorique), non « des régions ou des pays » comme l'annonce la phrase.
+12. p. 218 : le dossier annonce la carte dans le المحور الثالث (p. 228 : « ملفّ منهجي تقييمي : قراءة الخريطة الجغرافيّة وإنجازها »).
