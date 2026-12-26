@@ -1,0 +1,159 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : L'audit de l'atelier",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un atelier a fabriqué 150 tabourets. Prévu par tabouret : 4 D de matières ; 1,5 h de travail à 6 D ; 3 D d'autres frais. Le réel donne 660 D de matières et 480 D d'autres frais, et l'heure de travail a été payée 6,300 D. Combien d'heures de travail au maximum pouvaient être payées sans que le coût réel total dépasse le coût prévu ?",
+      "answerKey": {
+        "value": 200,
+        "unit": "h"
+      },
+      "explanation": "Prévu : 150 × (4 + 9 + 3) = 2 400 D. Reste pour le travail : 2 400 − 660 − 480 = 1 260 D. Heures : 1 260 ÷ 6,300 = 200 h, au lieu des 225 h prévues au taux de 6 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine de fusibles contrôle un lot de 5 000 pièces.\n• Contrôle des dimensions, à 100 % : 0,050 D par pièce\n• Essai de rupture, sur un échantillon de 2 % du lot : 0,300 D par essai, et chaque pièce essayée, qui a coûté 1,200 D, est détruite\nQuel est le coût total de ce contrôle, en D, pièces détruites comprises ?",
+      "answerKey": {
+        "value": 400,
+        "unit": "D"
+      },
+      "explanation": "Dimensions : 5 000 × 0,050 = 250 D. Échantillon : 2 % de 5 000 = 100 pièces. Essai et pièces détruites : 100 × (0,300 + 1,200) = 150 D. Total : 400 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La direction veut agir d'abord sur le défaut qui coûte le plus. Relevé du mois :\n• découpe : 20 pièces rebutées, qui ont coûté 15 D chacune\n• couture : 80 pièces retouchées, à 2 D la retouche\n• teinture : 35 pièces vendues 6 D moins cher\n• finition : 50 pièces retouchées, à 3 D la retouche\nPar quel atelier commencer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La couture, qui a le plus de pièces touchées"
+        },
+        {
+          "id": "b",
+          "text": "La teinture, où chaque pièce perd 6 D de prix"
+        },
+        {
+          "id": "c",
+          "text": "La découpe, pour 300 D de pertes dans le mois"
+        },
+        {
+          "id": "d",
+          "text": "La finition, qui retouche 50 pièces par mois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Découpe : 20 × 15 = 300 D. Couture : 160 D. Teinture : 210 D. Finition : 150 D. Le nombre de pièces ne suffit pas : il faut chiffrer chaque défaut.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise vend un article 10 D HTVA.\n• Unité 1 : coût de revient 8,200 D ; elle vendrait 39 000 articles\n• Unité 2 : coût de production 6,800 D et charges de distribution 0,600 D par article\nQuelle quantité minimale l'unité 2 doit-elle vendre pour obtenir un résultat global au moins égal à celui de l'unité 1 ?",
+      "answerKey": {
+        "value": 27000,
+        "unit": "articles"
+      },
+      "explanation": "Unité 1 : (10 − 8,200) × 39 000 = 70 200 D. Unité 2 : revient 7,400 D, résultat unitaire 2,600 D. Quantité : 70 200 ÷ 2,600 = 27 000 articles.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Quatre commandes ont chacune un problème. Associe chaque dossier à la correction qui vise sa cause.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Cuir prévu : 500 m² à 30 D. Payé : 500 m² à 34 D"
+        },
+        {
+          "id": "l2",
+          "text": "Cuir prévu : 500 m² à 30 D. Payé : 580 m² à 30 D"
+        },
+        {
+          "id": "l3",
+          "text": "Couture : 200 h prévues, 238 h réelles, ouvriers nouveaux"
+        },
+        {
+          "id": "l4",
+          "text": "Cuir et heures conformes, mais machine arrêtée trois jours"
+        },
+        {
+          "id": "r1",
+          "text": "Revoir la découpe pour réduire les chutes"
+        },
+        {
+          "id": "r2",
+          "text": "Organiser un entretien régulier des machines"
+        },
+        {
+          "id": "r3",
+          "text": "Renégocier le prix ou changer de fournisseur"
+        },
+        {
+          "id": "r4",
+          "text": "Former les ouvriers à la méthode de travail"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Dossier 1 : seul le prix a changé. Dossier 2 : seule la quantité consommée. Dossier 3 : le temps réel dépasse le temps standard avec des débutants. Dossier 4 : la panne fait perdre de la capacité.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un atelier a fabriqué 400 boîtes. Coût prévu par boîte : 5 D de matières, 3 D de travail, 2 D d'autres frais. Coûts réels : matières 2 200 D, travail 1 100 D, autres frais 860 D. Avec écart = réel − prévu (positif : défavorable), coche toutes les lignes fausses du rapport suivant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Travail : écart de + 100 D, défavorable"
+        },
+        {
+          "id": "b",
+          "text": "Autres frais : écart de + 60 D, défavorable"
+        },
+        {
+          "id": "c",
+          "text": "Matières : écart de − 200 D, favorable"
+        },
+        {
+          "id": "d",
+          "text": "Écart global : − 160 D, favorable"
+        },
+        {
+          "id": "e",
+          "text": "Coût réel par boîte : 10,400 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Prévu : 2 000 D, 1 200 D et 800 D. Travail : − 100 D, favorable. Matières : + 200 D, défavorable. Global : 4 160 − 4 000 = + 160 D, défavorable. Les autres frais et le coût de 4 160 ÷ 400 = 10,400 D sont justes.",
+      "difficulty": 3
+    }
+  ]
+}

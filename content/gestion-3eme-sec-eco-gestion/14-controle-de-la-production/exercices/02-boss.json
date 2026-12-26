@@ -1,0 +1,100 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des écarts",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La confection Zitouni avait prévu 200 tabliers, mais le client a réduit sa commande : 180 tabliers ont été fabriqués.\nPrévu par tablier : 2 m de tissu à 8 D ; 0,5 h de travail à 6 D ; 4 D d'autres frais.\nRéel pour les 180 : 380 m de tissu à 7,800 D ; 85 h à 6 D ; 800 D d'autres frais.\nAvec écart = réel − prévu (positif : défavorable), quel est l'écart global du coût de production, en D ?",
+      "answerKey": {
+        "value": 134,
+        "unit": "D"
+      },
+      "explanation": "Prévu pour 180 : 180 × (16 + 3 + 4) = 4 140 D. Réel : 2 964 + 510 + 800 = 4 274 D. Écart : + 134 D, défavorable. Avec le prévu de 200 tabliers, le résultat aurait paru favorable à tort.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La fabrique Ouni a produit la quantité prévue. Elle relève :\n• matières : prévu 1 500 D ; réel 1 850 D\n• main-d'œuvre : prévu 900 D ; réel 600 D\n• autres frais : prévu 400 D ; réel 350 D\nAvec écart = réel − prévu (positif : défavorable), que doit conclure le contrôleur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'écart global est nul : aucun élément ne demande d'explication",
+          "misconceptionTag": "gestion.controle.ecart-favorable-sans-suite"
+        },
+        {
+          "id": "b",
+          "text": "Seules les matières sont à expliquer : les deux baisses sont des gains",
+          "misconceptionTag": "gestion.controle.ecart-favorable-sans-suite"
+        },
+        {
+          "id": "c",
+          "text": "L'écart global est de 700 D : les trois différences s'additionnent"
+        },
+        {
+          "id": "d",
+          "text": "Le total est respecté, mais les trois écarts sont à expliquer"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Écarts : + 350 D, − 300 D et − 50 D, soit un total nul. Ces écarts se compensent mais ne disparaissent pas : chacun a une cause à trouver, qu'il soit favorable ou non.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fabrique de savon a produit 60 caisses. La norme prévoit 3 kg d'huile par caisse à 5 D le kg. Elle a réellement consommé 165 kg. L'écart sur l'huile (réel − prévu) est de + 90 D, donc défavorable. Quel a été le prix réel du kg d'huile, en D ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "D"
+      },
+      "explanation": "Prévu : 60 × 3 × 5 = 900 D. Réel : 900 + 90 = 990 D. Prix réel : 990 ÷ 165 = 6,000 D le kg.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une ferronnerie doit fabriquer 400 supports. La gamme fixe un temps standard de 0,25 h par support. Après 80 h de travail, 250 supports sont prêts. L'atelier continue au même rythme réel. Avec écart = réel − prévu (positif : défavorable), quel sera l'écart de temps pour les 400 supports, en heures ?",
+      "answerKey": {
+        "value": 28,
+        "unit": "h"
+      },
+      "explanation": "Rythme réel : 80 ÷ 250 = 0,32 h par support. Temps réel total : 400 × 0,32 = 128 h. Temps alloué : 400 × 0,25 = 100 h. Écart : + 28 h, défavorable.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier de sacs classe les défauts du mois. Une retouche coûte 3 D par sac. Un sac rebuté a coûté 14 D à produire. Un sac déclassé est vendu 18 D au lieu de 25 D.\n• fil fragile (origine : matière) : 40 sacs retouchés\n• toile tachée à la livraison (origine : matière) : 15 sacs déclassés\n• couture de travers (origine : main-d'œuvre) : 30 sacs retouchés\n• toile trouée (origine : matière) : 6 sacs rebutés\nQuel est le coût des défauts dus à la matière première, en D ?",
+      "answerKey": {
+        "value": 309,
+        "unit": "D"
+      },
+      "explanation": "Retouches : 40 × 3 = 120 D. Déclassés : 15 × (25 − 18) = 105 D. Rebuts : 6 × 14 = 84 D. Total : 309 D. La couture de travers vient de la main-d'œuvre.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une entreprise vend un article 9 D HTVA et compare deux unités de production.\n• Unité 1 : coût de revient 7,200 D ; 10 000 articles vendus par an\n• Unité 2 : coût de revient 6,900 D ; 8 000 articles vendus par an\nQuelle unité donne le meilleur résultat global, et de combien ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'unité 1, de 1 200 D de plus"
+        },
+        {
+          "id": "b",
+          "text": "L'unité 2, de 0,300 D de plus"
+        },
+        {
+          "id": "c",
+          "text": "L'unité 1, de 3 600 D de plus"
+        },
+        {
+          "id": "d",
+          "text": "L'unité 2, de 1 200 D de plus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Unité 1 : (9 − 7,200) × 10 000 = 18 000 D. Unité 2 : (9 − 6,900) × 8 000 = 16 800 D. L'unité 1 rapporte 1 200 D de plus, malgré un coût unitaire plus élevé.",
+      "difficulty": 3
+    }
+  ]
+}
