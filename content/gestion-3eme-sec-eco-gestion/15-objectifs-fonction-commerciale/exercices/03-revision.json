@@ -7,27 +7,29 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Un fabricant de ventilateurs suit son marché, en appareils :\n• N-3 : offre 30 000, demande 50 000\n• N-2 : offre 45 000, demande 52 000\n• N-1 : offre 60 000, demande 55 000\n• N : offre 70 000, demande 58 000\nÀ partir de quelle année produire sans étudier la demande l'expose-t-il à un marché qui ne peut plus tout absorber ?",
+      "prompt": "Une société montre le dessin d'une lampe à 200 personnes et leur donne son prix : 180 la trouvent belle, 10 disent qu'elles l'achèteraient. L'atelier peut en fabriquer 5 000. Que conclure avant de produire ?",
       "options": [
         {
           "id": "a",
-          "text": "N-3"
+          "text": "La demande est forte, car 180 personnes aiment la lampe"
         },
         {
           "id": "b",
-          "text": "N-2"
+          "text": "La demande est inconnue tant que rien n'est fabriqué",
+          "misconceptionTag": "gestion.commercial.produire-avant-d-etudier"
         },
         {
           "id": "c",
-          "text": "N-1"
+          "text": "La demande est faible, car 10 personnes l'achèteraient"
         },
         {
           "id": "d",
-          "text": "N"
+          "text": "La demande est de 5 000 lampes, comme la capacité",
+          "misconceptionTag": "gestion.commercial.produire-avant-d-etudier"
         }
       ],
       "correctOption": "c",
-      "explanation": "En N-3 et N-2, la demande dépasse l'offre : c'est la pénurie. En N-1, l'offre (60 000) dépasse pour la première fois la demande (55 000) : une partie de la production peut rester invendue.",
+      "explanation": "La demande est ce que les clients veulent acheter, pas ce qu'ils trouvent beau : 10 personnes sur 200. La capacité de l'atelier ne dit rien des clients, et la demande s'étudie avant de fabriquer.",
       "difficulty": 2
     },
     {
@@ -36,23 +38,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Hôtel : prix 14 D, coût de revient 12,500 D"
+          "text": "Hôtel : 20 tabliers pour 250 D, coût de revient 12 D l'un"
         },
         {
           "id": "b",
-          "text": "École : prix 9 D, coût de revient 9 D"
+          "text": "École : 30 tabliers pour 270 D, coût de revient 9 D l'un"
         },
         {
           "id": "c",
-          "text": "Clinique : prix 16 D, coût de revient 17,200 D"
+          "text": "Clinique : 10 tabliers pour 160 D, coût de revient 17,200 D l'un"
         },
         {
           "id": "d",
-          "text": "Café : prix 11,500 D, coût de revient 11 D"
+          "text": "Café : 40 tabliers pour 460 D, coût de revient 11 D l'un"
         },
         {
           "id": "e",
-          "text": "Usine : prix 8 D, coût de revient 8,300 D"
+          "text": "Usine : 50 tabliers pour 400 D, coût de revient 8,300 D l'un"
         }
       ],
       "answerKey": {
@@ -61,31 +63,31 @@
           "d"
         ]
       },
-      "explanation": "Une vente est rentable quand le prix dépasse le coût de revient : l'hôtel (+1,500 D) et le café (+0,500 D). L'école ne laisse aucun bénéfice ; la clinique et l'usine font perdre.",
+      "explanation": "Prix d'un tablier = prix de la commande ÷ quantité. Hôtel : 12,500 D pour un coût de 12 D. Café : 11,500 D pour 11 D. L'école paie 9 D, juste le coût : aucun bénéfice. La clinique (16 D) et l'usine (8 D) paient moins que le coût.",
       "difficulty": 2
     },
     {
-      "prompt": "Un stagiaire classe quatre décisions d'un fabricant de sacs. Quel classement est faux ?",
+      "prompt": "Un fabricant de réveils hésite entre quatre projets. Lequel cherche à provoquer un besoin ?",
       "options": [
         {
           "id": "a",
-          "text": "Coudre une fermeture qui casse moins : satisfaire un besoin"
+          "text": "Un réveil plus sonore, après des plaintes de clients"
         },
         {
           "id": "b",
-          "text": "Ajouter une lampe que nul n'attendait : provoquer un besoin"
+          "text": "Un réveil à gros chiffres, réclamé par des personnes âgées"
         },
         {
           "id": "c",
-          "text": "Faire le grand sac exigé par les clients : provoquer un besoin"
+          "text": "Un réveil qui sent le café, idée née à l'atelier"
         },
         {
           "id": "d",
-          "text": "Imaginer un sac qui se change en siège : provoquer un besoin"
+          "text": "Un réveil silencieux, demandé dans plusieurs boutiques"
         }
       ],
       "correctOption": "c",
-      "explanation": "Des clients qui exigent de grands sacs ont déjà ce besoin : le fabricant le satisfait. On provoque un besoin quand on propose ce que personne ne demandait, comme la lampe ou le sac-siège.",
+      "explanation": "Personne n'a demandé un réveil parfumé : le fabricant espère créer cette envie. Les plaintes et les demandes montrent des besoins qui existent déjà ; y répondre, c'est les satisfaire.",
       "difficulty": 2
     },
     {
@@ -104,7 +106,7 @@
       "options": [
         {
           "id": "l1",
-          "text": "Proposer ses glaces aux cantines d'une ville voisine"
+          "text": "Exporter ses bûches glacées vers un pays voisin"
         },
         {
           "id": "l2",
@@ -116,7 +118,7 @@
         },
         {
           "id": "l4",
-          "text": "Répondre avec soin à chaque client mécontent"
+          "text": "Renforcer les contrôles d'hygiène pour rassurer les familles"
         },
         {
           "id": "r1",
@@ -124,7 +126,7 @@
         },
         {
           "id": "r2",
-          "text": "Inspirer confiance aux clients"
+          "text": "Améliorer l'image de marque"
         },
         {
           "id": "r3",
@@ -155,7 +157,7 @@
           ]
         ]
       },
-      "explanation": "Aller vers des cantines ouvre un débouché. La glace sans lait répond à un besoin. Le pot offert pousse à acheter plus. L'attention aux mécontents renforce l'image de marque.",
+      "explanation": "Exporter ouvre un débouché. La glace sans lait répond à un besoin. Le pot offert pousse à acheter plus. Une hygiène mieux contrôlée renforce l'image de marque.",
       "difficulty": 2
     },
     {

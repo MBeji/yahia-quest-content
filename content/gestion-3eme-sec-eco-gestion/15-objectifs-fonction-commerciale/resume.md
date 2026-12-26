@@ -15,6 +15,7 @@ La fonction commerciale organise la communication et l'échange entre l'entrepri
 
 - Bénéfice unitaire = prix de vente − coût de revient.
 - Chiffre d'affaires = quantité × prix de vente.
+- Bénéfice total = bénéfice unitaire × quantité vendue.
 - Bénéfice en % : dire sur quoi (prix de vente ou coût de revient).
 - Part de marché = ventes de l'entreprise ÷ ventes de tout le marché × 100.
 

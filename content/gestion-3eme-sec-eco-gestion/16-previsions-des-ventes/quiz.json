@@ -113,13 +113,29 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Un détaillant achète une lampe 32 D HT. Il veut une marge commerciale égale à 20 % du prix de vente HT. Quel prix de vente HT prévoit-il, en D ?",
-      "answerKey": {
-        "value": 40,
-        "unit": "D"
-      },
-      "explanation": "Le coût d'achat représente 100 % − 20 % = 80 % du prix de vente. Prix = 32 ÷ 0,80 = 40 D. Vérification : marge 8 D, soit 8 ÷ 40 = 20 %.",
+      "prompt": "Un détaillant d'articles de plage prévoit sa saison, prix et coûts d'achat HT à la pièce. Quel article lui apportera la plus grande marge commerciale totale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaises : 300 pièces, achat 20 D, vente 24 D",
+          "misconceptionTag": "gestion.commercial.vente-jugee-sans-benefice"
+        },
+        {
+          "id": "b",
+          "text": "Parasols : 100 pièces, achat 30 D, vente 45 D"
+        },
+        {
+          "id": "c",
+          "text": "Glacières : 40 pièces, achat 50 D, vente 80 D"
+        },
+        {
+          "id": "d",
+          "text": "Nattes : 500 pièces, achat 10 D, vente 12 D",
+          "misconceptionTag": "gestion.commercial.vente-jugee-sans-benefice"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Marge totale = (prix de vente − coût d'achat) × quantité. Chaises : 1 200 D. Parasols : 1 500 D. Glacières : 1 200 D. Nattes : 1 000 D. Les parasols l'emportent, sans la plus grande quantité ni la plus grande marge à la pièce.",
       "difficulty": 2
     }
   ]

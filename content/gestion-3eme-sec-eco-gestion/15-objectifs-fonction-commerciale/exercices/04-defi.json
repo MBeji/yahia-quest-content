@@ -18,12 +18,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une marque de jus a vendu 72 000 bouteilles sur un marché de 480 000. L'an prochain, le marché attendu est de 600 000 bouteilles et la marque veut gagner 2 points de part de marché. Combien de bouteilles de plus que cette année doit-elle vendre ?",
+      "prompt": "Une laiterie vend chaque mois 10 000 bouteilles de lait, avec 0,200 D de bénéfice par bouteille. Elle ajoute à sa gamme un pot de 25 cl : coût de revient 0,350 D, prix de vente 0,450 D. Elle vend alors 12 000 pots par mois, mais seulement 7 000 bouteilles, car des clients sont passés au pot. De combien de D son bénéfice total mensuel a-t-il augmenté ?",
       "answerKey": {
-        "value": 30000,
-        "unit": "bouteilles"
+        "value": 600,
+        "unit": "D"
       },
-      "explanation": "Part actuelle : 72 000 ÷ 480 000 = 15 %. Part visée : 17 %. Ventes visées : 600 000 × 17 % = 102 000 bouteilles. En plus : 102 000 − 72 000 = 30 000 bouteilles.",
+      "explanation": "Pots : (0,450 − 0,350) × 12 000 = 1 200 D de plus. Bouteilles : 3 000 de moins, soit 3 000 × 0,200 = 600 D de moins. Hausse : 1 200 − 600 = 600 D.",
       "difficulty": 3
     },
     {
@@ -53,63 +53,61 @@
     },
     {
       "type": "multi",
-      "prompt": "Une boutique de vêtements pour enfants réunit ces notes : son bureau des ventes signale que la taille 6 ans manque souvent ; des clientes réclament contre des boutons qui tombent ; la presse spécialisée annonce la mode du lin. Coche toutes les décisions qui répondent à l'une de ces informations.",
+      "prompt": "Une boutique de vêtements pour enfants retient un article à deux conditions : le besoin est signalé par une information externe, et la vente est rentable. Coche tous les articles retenus.",
       "options": [
         {
           "id": "a",
-          "text": "Commander davantage d'articles en taille 6 ans"
+          "text": "Robe en 6 ans : demandes notées par ses vendeuses ; prix 35 D, coût de revient 28 D"
         },
         {
           "id": "b",
-          "text": "Baisser le prix de tous les articles en coton"
+          "text": "Veste en lin : mode annoncée par la presse du métier ; prix 48 D, coût de revient 41 D"
         },
         {
           "id": "c",
-          "text": "Exiger de l'atelier des boutons mieux cousus"
+          "text": "Cape de pluie : succès vu chez un concurrent ; prix 30 D, coût de revient 31,500 D"
         },
         {
           "id": "d",
-          "text": "Ouvrir un rayon de cartables et de trousses"
+          "text": "Bonnet large : réclamations reçues en caisse ; prix 12 D, coût de revient 9 D"
         },
         {
           "id": "e",
-          "text": "Essayer quelques modèles en lin la saison prochaine"
+          "text": "Pyjama doux : document d'un syndicat professionnel ; prix 26 D, coût de revient 22 D"
         }
       ],
       "answerKey": {
         "correct": [
-          "a",
-          "c",
+          "b",
           "e"
         ]
       },
-      "explanation": "La taille manquante appelle plus d'articles en 6 ans, les réclamations une meilleure couture et la mode annoncée un essai en lin. Aucune note ne parle du prix du coton ni de fournitures scolaires.",
+      "explanation": "La presse, le concurrent et le syndicat professionnel sont des sources externes ; les vendeuses et les réclamations sont internes. Parmi les trois articles restants, la cape se vend sous son coût de revient. Il reste la veste (+7 D) et le pyjama (+4 D).",
       "difficulty": 3
     },
     {
-      "prompt": "La marque de café Bahri vendait 90 000 paquets sur un marché de 600 000. L'année suivante, elle en vend 84 000 sur un marché de 500 000. Que devient sa place sur le marché ?",
+      "prompt": "La marque de café Bahri vendait 90 000 paquets sur un marché de 600 000. L'année suivante, elle en vend 84 000 et ses concurrents réunis 416 000. Que devient sa place sur le marché ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle recule, car la marque a vendu 6 000 paquets de moins",
-          "misconceptionTag": "gestion.commercial.part-de-marche-selon-les-ventes"
+          "text": "Elle recule : sa part passe de 15 % à 14 %"
         },
         {
           "id": "b",
-          "text": "Elle progresse, car sa part passe de 15 % à 16,8 %"
+          "text": "Elle progresse : sa part passe de 15 % à 16,8 %"
         },
         {
           "id": "c",
-          "text": "Elle recule, car le marché a perdu 100 000 paquets",
-          "misconceptionTag": "gestion.commercial.part-de-marche-selon-les-ventes"
+          "text": "Elle progresse : sa part passe de 15 % à 20,2 %"
         },
         {
           "id": "d",
-          "text": "Elle reste stable, car ses ventes et le marché baissent"
+          "text": "Elle recule : ses ventes passent de 90 000 à 84 000",
+          "misconceptionTag": "gestion.commercial.part-de-marche-selon-les-ventes"
         }
       ],
       "correctOption": "b",
-      "explanation": "Part avant : 90 000 ÷ 600 000 = 15 %. Part après : 84 000 ÷ 500 000 = 16,8 %. Les ventes baissent moins vite que le marché : la part gagne 1,8 point.",
+      "explanation": "Nouveau marché : 84 000 + 416 000 = 500 000 paquets. Part avant : 90 000 ÷ 600 000 = 15 %. Part après : 84 000 ÷ 500 000 = 16,8 %. Diviser par les seules ventes des concurrents donnerait 20,2 %, et garder l'ancien marché 14 %.",
       "difficulty": 3
     },
     {

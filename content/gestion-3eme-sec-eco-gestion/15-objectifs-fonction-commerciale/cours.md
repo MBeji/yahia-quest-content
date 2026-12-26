@@ -65,7 +65,7 @@ On écrit « mon produit est bon, les clients viendront ». Cela tente, car la q
 :::
 
 ::: verifie
-Un tailleur ne coud aucune veste sans avoir reçu une commande. Un fabricant coud 2 000 vestes puis cherche des magasins. Lequel risque le plus d'invendus ?
+Un tailleur demande aux boutiques quelles vestes elles prendront, puis il coud. Un fabricant coud 2 000 vestes puis cherche des magasins. Lequel risque le plus d'invendus ?
 
 ---
 
@@ -123,7 +123,7 @@ La **clientèle** est l'ensemble des clients. Un **besoin** est un manque que le
 Pour connaître la clientèle, l'entreprise réunit des informations.
 
 - Les **informations internes** viennent de l'entreprise elle-même : bureau des ventes, réclamations reçues.
-- Les **informations externes** viennent de dehors : presse spécialisée, documents des syndicats professionnels, observation des **concurrents** (ceux qui vendent des produits proches).
+- Les **informations externes** viennent de dehors : presse spécialisée, documents des syndicats professionnels (groupements d'entreprises d'un même métier), observation des **concurrents** (ceux qui vendent des produits proches).
 
 Elle surveille aussi la mode et l'évolution des habitudes des consommateurs.
 
@@ -171,6 +171,7 @@ Coût de revient : 60 D. Avant : 100 ventilateurs à 90 D. Après : 130 ventilat
 1. Chiffre d'affaires : 100 × 90 = 9 000 D, puis 130 × 85 = 11 050 D.
 2. Bénéfice total : 100 × 30 = 3 000 D, puis 130 × 25 = 3 250 D.
 3. Avant la baisse, les 30 D de bénéfice unitaire font 33,33 % du prix de vente (30 ÷ 90) et 50 % du coût de revient (30 ÷ 60).
+4. En sens inverse, pour un autre article : une lampe coûte 40 D et le bénéfice voulu est 25 % de ce coût. Bénéfice : 40 × 25 % = 10 D. Prix : 40 + 10 = 50 D.
 
 :::
 
@@ -199,13 +200,14 @@ Que peut-elle ajouter, et comment mesurer le résultat ?
 La **gamme** est l'ensemble des produits et des formats qu'une entreprise propose. Elle peut **élargir** la gamme existante (un nouveau format, un lot de 3 boîtes) ou **créer** d'autres produits qui répondent mieux aux besoins. Le **marché** d'un produit réunit ici toutes les ventes de ce produit. La **part de marché** en quantité = ventes de l'entreprise ÷ ventes de tout le marché × 100. Le marché comprend les ventes de l'entreprise et celles des concurrents.
 :::
 
-La même relation se lit dans l'autre sens : ventes de l'entreprise = marché × part ; marché = ventes de l'entreprise ÷ part. L'écart entre deux parts se dit en **points** : de 10 % à 13 %, la part gagne 3 points.
+La même relation se lit dans l'autre sens, avec la part écrite en nombre décimal (12 % = 12 ÷ 100 = 0,12) : ventes de l'entreprise = marché × part ; marché = ventes de l'entreprise ÷ part. L'écart entre deux parts se dit en **points** : de 10 % à 13 %, la part gagne 3 points.
 
 ::: exemple La part de marché de la laiterie
 
 1. L'an dernier : 300 000 bouteilles vendues sur un marché de 2 000 000. Part : 15 %.
 2. Cette année : 360 000 bouteilles sur 3 000 000. Part : 12 %.
 3. La laiterie vend plus, mais sa part perd 3 points : le marché a grandi plus vite qu'elle.
+4. En sens inverse : avec 12 % d'un marché de 200 000 bouteilles, on en vend 200 000 × 0,12 = 24 000.
 
 :::
 
