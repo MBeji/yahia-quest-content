@@ -115,3 +115,20 @@ Aucun distracteur n'est vrai. Les valeurs proposées en M1, M2, M3 et m2 ont ét
 - Figures : 60° et le rapport 4/3 exacts ; parallélogramme 3/2 à 60° ; angle droit du carré au bon point ; H à la verticale de B dans les deux
   cas ; AH = 2 pour AB = 5 ; cercle de rayon 3 pour AB = 4 ; pratique Q3 à l'échelle (6, 2, 5) ; graduation de la révision Q6 exacte.
   Aucune étiquette superposée, aucune clé révélée.
+
+## Contre-vérification (2026-12-25)
+
+**Verdict : CONFORME.** Les 5 MAJOR et les 10 MINOR sont corrigés, constaté sur les fichiers. Aucune retouche faite par l'auditeur.
+
+- **Clés et étiquettes** : les 12 QCM et les 2 `multi` relus un par un après déplacement des options ; chaque clé désigne la bonne valeur,
+  chaque étiquette (quiz Q1, pratique Q1 et Q3, boss Q6, révision Q5) est sur le distracteur que l'erreur produit. Répartition : 3 a, 3 b,
+  3 c, 3 d ; quiz Q6 = a, c, e ; défi Q5 = b, c, e. Aucune explication ne cite une option par son rang. Les cinq `coursePitfalls` sont
+  toutes portées.
+- **Recalcul par coordonnées** : boss Q4 (seul π/3 annule le produit) ; révision Q2 = −10 ; révision Q6, abscisse de H entre −2 et 2, donc
+  de P à Q ; défi Q2, MB = 8 sur une corde qui n'est plus un diamètre. Explications justes ; aucun distracteur vrai.
+- **M4** : (MA⃗ − kMB⃗) = (1 − k) MG⃗, (MA⃗ + kMB⃗) = (1 + k) MG'⃗ et les places de G et G' vérifiées en calcul littéral. Pour k = 2 et AB = 6 :
+  AG = 12, AG' = 4, d'où AC = 8 et r = 4. L'élève peut faire le défi Q4 avec le seul cours.
+- **Cours et résumé** : m1, m6, m7, m8, m10 posés, cohérents entre eux. Les 8 figures sont identiques à celles de l'audit.
+- **Clé strictement la plus longue** : 0/12 ; la plus courte : 1/12 (boss Q3, un caractère d'écart, sans portée).
+- **Gates** : `content:check`, `content:figures:check` et `content:tranche` passent. `content:qa:strict` sort en 1 (26 erreurs), aucune ligne
+  sur le chapitre 13.
