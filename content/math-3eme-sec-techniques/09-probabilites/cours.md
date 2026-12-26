@@ -246,20 +246,20 @@ Un tirage **simultané** de p objets parmi n est une partie : il y en a Cₙᵖ,
 
 ::: methode
 1. Justifier l'équiprobabilité ; le nombre de cas possibles Cₙᵖ est le dénominateur.
-2. Décrire l'évènement A et son contraire Ā ; choisir celui qui demande le moins de cas.
+2. Décrire l'évènement A et son contraire Ā ; choisir le plus simple à compter.
 3. Calculer p(A) = card A / card Ω, ou p(A) = 1 − p(Ā).
 :::
 
 ::: verifie À toi : des contacts oxydés
-Parmi 5 contacts, 2 sont oxydés. On en contrôle 2, choisis simultanément au hasard. Quelle est la probabilité de n'en trouver aucun d'oxydé ?
+Parmi 8 contacts, 2 sont oxydés. On en contrôle 2, choisis simultanément au hasard. Quelle est la probabilité d'en trouver au moins un d'oxydé ?
 
 ---
 
-Les C₅² = 10 choix sont équiprobables. « Aucun » : les deux sont pris parmi les 3 bons, C₃² = 3 cas. p = 3/10.
+Les C₈² = 28 choix sont équiprobables. Le contraire est « aucun » : les deux sont pris parmi les 6 bons, C₆² = 15 cas. p = 1 − 15/28 = 13/28.
 :::
 
 ::: retenir
-Tirage simultané : p = cas favorables / Cₙᵖ ; si le contraire a moins de cas, p(A) = 1 − p(Ā).
+Tirage simultané : p = cas favorables / Cₙᵖ ; si le contraire est plus simple à compter, p(A) = 1 − p(Ā).
 :::
 
 ## 🔢 Tirages successifs : avec ou sans remise

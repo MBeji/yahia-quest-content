@@ -234,3 +234,44 @@ La clé est la seule inégalité face à trois égalités ; en outre p(A ∪ B) 
 - Exhaustivité : la fiche est couverte ; la coquille p(A) < p(B) du manuel est bien corrigée en ≤.
 - Expérience : résumé en huit puces, dans l'ordre du cours.
 - Illustration : quatre figures exactes, là où elles servent.
+
+## Revérification (2026-12-26)
+
+**Verdict : peut partir** (0 BLOCKER, 0 MAJOR). Restent 3 MINOR dans la section 6 ; corrections ci-dessous, nombres recalculés, gates non relancés avec elles.
+
+- **Corrections contrôlées sur les fichiers** : la version d'avant audit (commit `52cc3ddf4`), corrigée par script avec les correctifs de ce rapport, a été comparée au chapitre actuel. Les 30 questions sont identiques à l'attendu ; les 4 MAJOR et les 8 MINOR sont appliqués. Les seuls écarts sont dans la section 6 du cours, la puce « Tirage simultané » du résumé et `coursePitfalls`.
+- **Questions réécrites** (quiz Q2 et Q4, pratique Q5, boss Q2 et Q5, défi Q1) : re-résolues, **0 clé fausse** ; aucune ne reprend les données d'un exemple ou d'un `::: verifie`.
+- Gates relancés sur le chapitre actuel : `content:check`, `content:qa:strict`, `content:figures:check` et Prettier (JSON) à 0 erreur ; `content:tranche --strict-lessons` vert, clé la plus longue 0/27, 0 paire proche.
+
+### Section 6, « Tirage simultané : quotient et évènement contraire »
+
+- Le comptage n'est plus refait : le rappel renvoie au 08, et ni le piège ni la méthode ne doublent les siens. Le titre dit ce que la section apporte.
+- Calculs justes : 28/55, 41/55, 54/55, et 27/55 pour l'erreur. Le diagnostic est exact : 1 − 112/220 = (56 + 48 + 4)/220 garde « aucune » et perd « deux » et « trois ».
+
+**MINOR 1 — critère du contraire inexact** (méthode, point 2, et `::: retenir`). « Celui qui demande le moins de cas » n'est pas la bonne raison : on prend le contraire quand il est plus **simple** à compter, même s'il contient plus de cas. Les corrections du chapitre le font : boss Q5 (9 cas contre 7) et défi Q6 pour k = 2 (28 contre 17). La formule « s'il a moins de cas » venait de la première version de ce rapport.
+- Méthode, point 2 : « 2. Décrire l'évènement A et son contraire Ā ; choisir le plus simple à compter. »
+- Retenir : « Tirage simultané : p = cas favorables / Cₙᵖ ; si le contraire est plus simple à compter, p(A) = 1 − p(Ā). »
+
+**MINOR 2 — aucune question n'exécute le nouveau piège.** L'étiquette `math.prob.contraire-au-moins-mal-forme` n'est portée que par pratique Q1, sans l'option « exactement une ». Dans `01-pratique.json` Q1, remplacer l'option d :
+- texte : « Exactement une soudure est défectueuse » (étiquette inchangée) ;
+- explication : « « Au moins une » signifie 1, 2, 3 ou 4 soudures défectueuses ; « exactement une » n'est qu'un de ces cas. Le seul cas restant est 0 : aucune soudure n'est défectueuse. »
+
+La clé reste b et n'est pas la plus longue.
+
+**MINOR 3 — la vérification n'emploie pas le contraire**, que le titre et le piège mettent en avant ; de plus, ses nombres (2 et 3 objets, 2 tirés) reviennent dans l'exemple « Le gain ». Remplacer :
+
+::: verifie À toi : des contacts oxydés
+Parmi 8 contacts, 2 sont oxydés. On en contrôle 2, choisis simultanément au hasard. Quelle est la probabilité d'en trouver au moins un d'oxydé ?
+
+---
+
+Les C₈² = 28 choix sont équiprobables. Le contraire est « aucun » : les deux sont pris parmi les 6 bons, C₆² = 15 cas. p = 1 − 15/28 = 13/28.
+:::
+
+### `coursePitfalls`
+
+La liste est juste : les cinq étiquettes correspondent à sept des huit pièges du cours (contraire : sections 1 et 6 ; équiprobabilité : 2 et 5 ; différence : 3 ; intersection : 4 ; un seul ordre : 7), et chacune a un distracteur. Retirer `math.prob.cas-comptes-plusieurs-fois` est correct : le cours 09 ne montre plus cette erreur, le 08 la montre avant, et les distracteurs de pratique Q4, boss Q2 et boss Q5 la gardent. Le piège de la section 8 (garder toutes les solutions en n) a une étiquette au registre, `math.alg.solution-hors-contrainte-gardee`, mais aucun distracteur ne la porte : défi Q5 a deux solutions valables, l'erreur ne peut pas s'y faire. Ne pas la déclarer en l'état (contrôle C-5) ; ce n'est pas un défaut bloquant.
+
+## Clôture
+
+Les 3 MINOR de la revérification sont appliqués tels quels ; contrôles relancés à la livraison. Verdict : **peut partir**.
