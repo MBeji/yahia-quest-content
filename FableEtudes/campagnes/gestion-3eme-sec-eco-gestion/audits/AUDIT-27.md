@@ -327,3 +327,75 @@ Les calculs aux taux CNSS restent à 5 (`quiz` Q4, `01-pratique` Q3, `02-boss` Q
 
 Chaque valeur est recalculée par script, avec ses valeurs d'erreur ; aucune clé n'est strictement la plus longue. Chaque texte est relu contre les exemples, pièges et `verifie` du cours, contre le 26 et contre la terminale.
 Après pose : QCM a 3, b 5, c 4, d 3 ; 15 questions hors QCM ; `multi` à 2, 2, 3, 3 et 4 réponses justes, dans des ordres différents.
+
+## Contre-audit (2026-12-26, second auditeur en contexte vierge)
+
+**Verdict : NON LIVRABLE en l'état ; LIVRABLE dès la pose des retouches C1 et C2, sans nouvel audit.** 0 BLOCKER, 2 MAJOR, 1 MINOR.
+
+### Vérifié
+
+- 30 questions résolues avant comparaison (calculs par script) : 30 clés sur 30 identiques, y compris les textes réécrits. (La clé de `quiz` Q1 a été aperçue par accident au premier affichage ; elle se défend sans elle.)
+- Écritures du cours équilibrées, soldes d'Argilève et état de paie recalculés. Clé la plus longue : 0 QCM sur 15.
+- Points de l'audit : M1 à M12 et MINOR 1 à 11 sont posés, sauf les MINOR 5 et 6, laissés au choix de l'auteur et acceptables.
+- **M2, `quiz` Q3** (« Quelle opération le soldera ? ») : une seule réponse. Seul le paiement du tiers débite le 427 ; une retenue de plus le crédite ; l'impôt débite le 432, le salaire le 425.
+- **M7, `02-boss` Q6** : une seule réponse. Le 425 est à zéro (retenues + virement = brut), le 421 garde 200 D au débit.
+- **`quiz` Q5** : quatre combinaisons charge / dette, une seule vraie ; la part salariale est aussi dans le brut du 64, donc « deux fois » vaut pour toute la somme.
+- **Figures** rendues en image : flèches de la figure 2 jointives, aucun texte superposé.
+- **`04-defi` Q1** : majorations sur quatre semaines à 3 D l'heure, comme au Bac (`19`, `09-examen` Q5), mais avec CNSS, IRPP, acompte et virement en plus : ce n'est pas un simple rechiffrage, on garde.
+
+### C1 (MAJOR). `cours.md`, étape 3, et `resume.md` : « solde », « soldé » employés sans définition
+
+Onze questions reposent sur ces mots (`quiz` Q3, Q5 ; `01-pratique` Q4, Q5 ; `02-boss` Q3, Q5, Q6 ; `03-revision` Q2, Q6 ; `04-defi` Q5, Q6). Le 03 définit « compte débiteur » et « compte créditeur », aucun chapitre
+ne définit « solde » ni « soldé », et le cours du 27 n'emploie jamais « débiteur » ni « créditeur ».
+
+`cours.md`, définition de l'étape 3 : remplacer « Après cette écriture, le solde du 425 est le **reste à payer** au personnel. » par :
+
+```markdown
+Le **solde** d'un compte est l'écart entre le total de son débit et le total de son crédit. Le compte est **débiteur** si le débit est le plus grand, **créditeur** si c'est le crédit. Si les deux totaux sont égaux, le solde est nul : le compte est **soldé**.
+
+Après l'écriture des retenues, le solde créditeur du 425 est le **reste à payer** au personnel.
+```
+
+`cours.md`, exemple « Les retenues d'Argilève », remplacer le point 3 par :
+
+```markdown
+3. Le 425 porte 2 400 au crédit et 411 au débit : il est créditeur de 2 400 − 411 = 1 989 D, le reste à payer.
+4. Le 421 porte 80 au débit et 80 au crédit : il est soldé.
+```
+
+`resume.md`, section « Contrôles », remplacer « Débits = crédits. » par :
+
+```markdown
+Débits = crédits. Solde d'un compte : écart entre son débit et son crédit ; débiteur si le débit est le plus grand, créditeur si c'est le crédit, soldé si l'écart est nul.
+```
+
+### C2 (MAJOR). `01-pratique` Q3 : doublon de `quiz` Q4
+
+Oui, c'est un doublon : même inconnue (total débité au 64), même dernière étape (brut + part patronale). Q3 est la fin de `quiz` Q4, et le même calcul que `gestion-bac-eco-gestion/19`, `01-pratique` Q8 (bruts + charges de
+l'employeur). `quiz` Q4, plus riche, reste. Remplacer Q3 (numeric, **345**) par une question sur le 432, dont aucune question ne calcule l'évolution sur deux mois :
+
+```json
+{
+  "type": "numeric",
+  "prompt": "La société Laineclaire enregistre sa paie à la fin de chaque mois. Fin mai, son compte 432 est à zéro.\n• Retenues de juin : CNSS 217 D, IRPP 240 D\n• Retenues de juillet : CNSS 232,500 D, IRPP 255 D\nLe 10 juillet, elle ne verse au Trésor que 150 D. Quel est le solde créditeur du compte 432 au 31 juillet, après la paie de juillet, en D ?",
+  "answerKey": {
+    "value": 345,
+    "unit": "D"
+  },
+  "explanation": "Le 432 reçoit au crédit l'IRPP retenu : 240 + 255 = 495 D. Le versement au Trésor le débite de 150 D. Solde : 495 − 150 = 345 D au crédit. La CNSS va au 453.",
+  "difficulty": 2
+}
+```
+
+Erreurs vérifiées par script : 255 (reliquat de juin oublié), 495 (versement oublié), 405 (juin oublié et versement ajouté), 794,500 (CNSS comptée au 432) ; aucune ne redonne 345. Aucun exemple, piège ni `verifie` ne suit cette chaîne ;
+`01-pratique` Q5 porte sur le 453 et cherche l'ancien solde. Le nombre de questions `numeric` ne change pas.
+
+### C3 (MINOR, à poser avec les autres). `04-defi` Q5 : options a et d écartées par l'énoncé
+
+« Toutes les écritures de paie sont passées correctement » exclut une part patronale « enregistrée deux fois » et des parts mal « calculées » : c'est le défaut que M11 voulait corriger. Énoncé, options b et c, clé **c** inchangés.
+
+- Option a, sans étiquette : « La société a versé deux fois la part patronale »
+- Option d, étiquette `gestion.paie.base-de-calcul-mal-choisie` gardée : « La société a versé 23,75 % des salaires imposables »
+- Explication : « Part retenue : 16 000 × 0,0775 = 1 240 D ; part patronale : 2 560 D. Le solde créditeur égale la part retenue : elle n'a pas été versée. Oublier la part patronale laisserait 2 560 D. Verser 23,75 % des salaires imposables ne laisserait que 294,500 D. Verser deux fois la part patronale rendrait le 453 débiteur de 1 320 D. »
+
+Les options b et c restent à égalité les plus longues : la clé n'est pas strictement la plus longue.

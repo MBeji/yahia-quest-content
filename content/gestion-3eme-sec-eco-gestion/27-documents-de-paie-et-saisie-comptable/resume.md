@@ -33,4 +33,4 @@ CNSS : chaque trimestre, au plus tard le 15 du mois suivant. IRPP : le 10 du moi
 
 ## Contrôles
 
-Débits = crédits. Après les retenues, solde du 425 = reste à payer. Part patronale ÷ 0,16 = brut (au taux de 16 %) ; total CNSS ÷ 0,2375 = brut (avec 7,75 % et 16 %).
+Débits = crédits. Solde d'un compte : écart entre son débit et son crédit ; débiteur si le débit est le plus grand, créditeur si c'est le crédit, soldé si l'écart est nul. Après les retenues, solde du 425 = reste à payer. Part patronale ÷ 0,16 = brut (au taux de 16 %) ; total CNSS ÷ 0,2375 = brut (avec 7,75 % et 16 %).

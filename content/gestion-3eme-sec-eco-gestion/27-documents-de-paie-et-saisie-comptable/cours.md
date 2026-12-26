@@ -234,7 +234,9 @@ On **débite le 425** du total des retenues et on crédite un compte par retenue
 | avances et acomptes retenus | 421 |
 | oppositions et cessions | 427 |
 
-Après cette écriture, le solde du 425 est le **reste à payer** au personnel.
+Le **solde** d'un compte est l'écart entre le total de son débit et le total de son crédit. Le compte est **débiteur** si le débit est le plus grand, **créditeur** si c'est le crédit. Si les deux totaux sont égaux, le solde est nul : le compte est **soldé**.
+
+Après l'écriture des retenues, le solde créditeur du 425 est le **reste à payer** au personnel.
 :::
 
 ::: figure Ce que devient la dette envers le personnel : quatre retenues et un reste à payer
@@ -278,7 +280,8 @@ CNSS salariale 7,75 % de 2 400 D = 186 D ; IRPP 95 D (montant donné) ; acompte 
 
 1. Total des retenues : 186 + 95 + 80 + 50 = 411 D.
 2. Débit 425 : 411. Crédit 453 : 186 ; 432 : 95 ; 421 : 80 ; 427 : 50.
-3. Reste à payer : 2 400 − 411 = 1 989 D. Le 421 est soldé : 80 au débit, 80 au crédit.
+3. Le 425 porte 2 400 au crédit et 411 au débit : il est créditeur de 2 400 − 411 = 1 989 D, le reste à payer.
+4. Le 421 porte 80 au débit et 80 au crédit : il est soldé.
 
 :::
 
