@@ -1,0 +1,105 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : L'inventaire du gestionnaire",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Chez un couturier, 500 m de lin sortis dans le mois sont évalués à 5 250 D, au CUMP de fin de période. Au départ, il y avait 300 m pour 2 700 D. Le seul achat porte sur 400 m : brut 5 000 D, remise 10 %, puis un port hors taxe que l'encre a effacé. La TVA se récupère. À combien s'élevait ce port, en D ?",
+      "answerKey": {
+        "value": 150,
+        "unit": "D"
+      },
+      "explanation": "CUMP = 5 250 ÷ 500 = 10,500 D. Valeur totale : 700 × 10,500 = 7 350 D. Coût de l'achat : 7 350 − 2 700 = 4 650 D. Net commercial : 5 000 − 500 = 4 500 D. Port : 4 650 − 4 500 = 150 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fiche de stock d'une droguerie affiche 230 bidons. On y trouve deux erreurs. Un bon de réception de 60 bidons reçus et 54 acceptés a été porté pour 60. Un bon de sortie de 12 bidons a été inscrit en entrée. L'inventaire compte 195 bidons. Une fois la fiche corrigée, combien de bidons manquent encore ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "bidons"
+      },
+      "explanation": "Réception : 6 bidons de trop. Sortie inscrite en entrée : il faut retirer 12, puis encore 12, soit 24. Fiche corrigée : 230 − 6 − 24 = 200. Il manque 200 − 195 = 5 bidons.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une crémerie a 120 pots de yaourt. Son stock maximum est de 500 pots et elle en vend 15 par jour. Un fournisseur offre 10 % de remise à partir de 900 pots, qui se périment 20 jours après la livraison. Quelle décision est la plus raisonnable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accepter, car la remise fait baisser le coût de chaque pot acheté"
+        },
+        {
+          "id": "b",
+          "text": "Refuser, car le maximum serait dépassé et des pots se perdraient"
+        },
+        {
+          "id": "c",
+          "text": "Accepter, car ce gros stock éloigne la rupture pendant des semaines"
+        },
+        {
+          "id": "d",
+          "text": "Refuser, car il faut d'abord vider le stock avant de commander"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec 120 + 900 = 1 020 pots, le maximum de 500 est largement dépassé. En 20 jours, la crémerie ne vend que 300 pots : une grande partie des pots se périmerait. La remise ne compense pas. On peut commander sans vider le stock.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une menuiserie tient deux fiches. Matières : 500 planches au départ, 200 reçues, 320 envoyées à l'atelier. Chaque armoire demande 8 planches, et toutes les planches envoyées deviennent des armoires finies, rangées au magasin. Produits finis : 12 armoires au départ, puis 37 vendues. Quel est le stock final d'armoires ?",
+      "answerKey": {
+        "value": 15,
+        "unit": "armoires"
+      },
+      "explanation": "L'atelier fabrique 320 ÷ 8 = 40 armoires. Elles entrent au stock des produits finis : 12 + 40 − 37 = 15 armoires. Les 500 planches et les 200 reçues concernent la fiche des matières.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un article au CUMP de fin de période : stock initial 100 kg à 10 D ; le 5, sortie de 50 kg ; le 12, achat de 100 kg à 14 D. Aucun autre mouvement. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La sortie du 5 est évaluée à 600 D"
+        },
+        {
+          "id": "b",
+          "text": "La sortie du 5 est évaluée à 500 D"
+        },
+        {
+          "id": "c",
+          "text": "Le stock final vaut 1 800 D"
+        },
+        {
+          "id": "d",
+          "text": "Le CUMP est de 12 D le kilo"
+        },
+        {
+          "id": "e",
+          "text": "Une sortie de 80 kg le 5 changerait le CUMP"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "CUMP = (1 000 + 1 400) ÷ 200 = 12 D, même pour la sortie du 5 : elle vaut 600 D. Stock final : 150 kg, soit 1 800 D. Les sorties ne modifient pas le CUMP, qui ne dépend que du stock initial et des achats.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un torréfacteur a 100 kg de café valant 1 000 D, et son stock maximum est de 500 kg. Il commande la plus grande quantité permise, à 12,500 D le kilo, et la reçoit avant toute sortie. Il n'y a pas d'autre achat. Ensuite, il sort 380 kg. Au CUMP de fin de période, quelle est la valeur du stock final, en D ?",
+      "answerKey": {
+        "value": 1440,
+        "unit": "D"
+      },
+      "explanation": "Quantité commandée = 500 − 100 = 400 kg, soit 5 000 D. CUMP = (1 000 + 5 000) ÷ 500 = 12 D. Stock final = 500 − 380 = 120 kg, soit 120 × 12 = 1 440 D, ou 1440.",
+      "difficulty": 3
+    }
+  ]
+}

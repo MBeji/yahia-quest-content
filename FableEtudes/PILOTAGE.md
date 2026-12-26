@@ -194,7 +194,7 @@ Lecture des colonnes :
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |
-| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 7/33 | — pas d'examen national | écrire les 26 chapitres restants (campagne en cours) |
+| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 10/33 | — pas d'examen national | écrire les 23 chapitres restants (campagne en cours) |
 
 ### 4ᵉ année secondaire — baccalauréat (6 sections)
 
