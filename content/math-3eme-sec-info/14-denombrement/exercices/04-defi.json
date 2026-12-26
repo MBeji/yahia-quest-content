@@ -1,0 +1,143 @@
+{
+  "title": "🔥 Défi ⭐⭐⭐⭐ : Le coffre des combinaisons",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un code d'accès est formé de trois chiffres distincts choisis de 1 à 9, suivis de deux lettres choisies parmi A, B, C et D.\nCombien de codes contiennent le chiffre 7 et deux lettres différentes ?",
+      "answerKey": {
+        "value": 2016
+      },
+      "explanation": "Le 7 occupe une des 3 places, les deux autres chiffres sont 8 puis 7 choix : 3 × 8 × 7 = 168. Lettres différentes : 4 × 3 = 12. Total 168 × 12 = 2016.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une urne contient 3 boules rouges et n boules noires, toutes numérotées différemment. On tire successivement deux boules, avec remise. Le nombre de tirages donnant deux boules de même couleur est 58.\nQue vaut n ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Deux rouges : 3² = 9 tirages ; deux noires : n² tirages. Donc 9 + n² = 58, soit n² = 49 et n = 7.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trouver l'entier n non nul tel que :\nCₙ⁰ + 3Cₙ¹ + 9Cₙ² + … + 3ⁿCₙⁿ = 4096",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "La somme est le développement de (1 + 3)ⁿ = 4ⁿ. Comme 4096 = 4⁶, on a n = 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre jetons numérotés de 1 à 4 sont placés, un par case, dans quatre cases numérotées de 1 à 4.\nDans combien de placements exactement un jeton est-il dans la case portant son numéro ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On choisit le jeton bien placé : 4 façons. Les trois autres doivent tous être mal placés : 2 façons (chacun prend la case d'un autre, dans un sens ou dans l'autre). Total 4 × 2 = 8. 9 compte les placements sans aucun jeton bien placé ; 6 = 3! oublie la condition sur les autres ; 12 prend 3 façons pour les trois restants.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On forme une équipe d'un gardien (parmi 2), de 2 défenseurs (parmi 5), de 2 milieux (parmi 4) et d'un attaquant (parmi 3). Yassine est défenseur et Omar est milieu ; ils ne doivent pas jouer ensemble.\nCombien d'équipes sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "360"
+        },
+        {
+          "id": "b",
+          "text": "72"
+        },
+        {
+          "id": "c",
+          "text": "288"
+        },
+        {
+          "id": "d",
+          "text": "108"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sans condition : 2 × C₅² × C₄² × 3 = 360. Équipes avec les deux : 2 × C₄¹ × C₃¹ × 3 = 72. D'où 360 − 72 = 288. 360 ignore la condition ; 72 compte les équipes interdites ; 108 retire Yassine et Omar, qui peuvent pourtant jouer chacun sans l'autre.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "n est un entier, n ≥ 3. Cocher toutes les égalités vraies pour tout n et tout p tel que 2 ≤ p ≤ n − 1.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pCₙᵖ = nCₙ₋₁ᵖ⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "Aₙᵖ = p × Cₙᵖ"
+        },
+        {
+          "id": "c",
+          "text": "Cₙᵖ + Cₙᵖ⁺¹ = Cₙ₊₁ᵖ⁺¹"
+        },
+        {
+          "id": "d",
+          "text": "Cₙᵖ + Cₙᵖ⁺¹ = Cₙ₊₁ᵖ"
+        },
+        {
+          "id": "e",
+          "text": "Aₙᵖ = n × Aₙ₋₁ᵖ⁻¹"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "pCₙᵖ = nCₙ₋₁ᵖ⁻¹ est vraie ; la relation de Pascal donne Cₙ₊₁ᵖ⁺¹ (et non Cₙ₊₁ᵖ) ; Aₙᵖ = n × (n − 1) × … = nAₙ₋₁ᵖ⁻¹. Enfin Aₙᵖ = p! × Cₙᵖ, et non p × Cₙᵖ (faux dès que p = 3).",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Pour n ≥ 2, on veut démontrer que C₁¹ + C₂¹ + … + Cₙ¹ = Cₙ₊₁². Ranger les étapes dans l'ordre logique.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Additionner ces égalités : les termes intermédiaires se simplifient"
+        },
+        {
+          "id": "b",
+          "text": "Écrire la relation de Pascal : Cₖ¹ = Cₖ₊₁² − Cₖ², pour k ≥ 2"
+        },
+        {
+          "id": "c",
+          "text": "Dans l'égalité issue de l'addition, remplacer C₂² par 1 = C₁¹ et passer ce terme à gauche"
+        },
+        {
+          "id": "d",
+          "text": "L'appliquer successivement à k = 2, 3, …, n"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "c"]
+      },
+      "explanation": "Pascal donne Cₖ₊₁² = Cₖ² + Cₖ¹. En additionnant pour k de 2 à n, il reste C₂¹ + … + Cₙ¹ = Cₙ₊₁² − C₂². Comme C₂² = 1 = C₁¹, on obtient l'égalité.",
+      "difficulty": 3
+    }
+  ]
+}

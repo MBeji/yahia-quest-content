@@ -1,0 +1,231 @@
+{
+  "title": "⭐ Exercice : Les premières serrures",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Pour n non nul, on pose Sₙ la somme suivante :\n1/(1×3) + 1/(3×5) + … + 1/((2n−1)(2n+1))\nCalcule S₁, S₂ et S₃. Quelle formule peut-on conjecturer pour Sₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/(2n + 1)"
+        },
+        {
+          "id": "b",
+          "text": "n/(2n + 1)"
+        },
+        {
+          "id": "c",
+          "text": "n/(n + 2)",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "d",
+          "text": "n/(4n − 1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "S₁ = 1/3, S₂ = 1/3 + 1/15 = 2/5 et S₃ = 2/5 + 1/35 = 3/7 : on conjecture n/(2n + 1), qu'il reste à démontrer par récurrence. n/(n + 2) et n/(4n − 1) ne donnent juste que pour S₁ ; 1/(2n + 1) oublie le numérateur n.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sans calculer les sommes, laquelle est divisible par 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "99999 + 205"
+        },
+        {
+          "id": "b",
+          "text": "66666 + 401"
+        },
+        {
+          "id": "c",
+          "text": "33333 + 303"
+        },
+        {
+          "id": "d",
+          "text": "12000 + 500"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "3 divise 33333 et 303 = 3 × 101, donc il divise leur somme. Dans les trois autres, 3 divise le premier terme mais pas le second : il ne divise donc pas la somme.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La calculatrice affiche :\n8765432 ÷ 12345 ≈ 710,0390\nQuel est le reste de la division euclidienne de 8765432 par 12345 ?",
+      "answerKey": {
+        "value": 482
+      },
+      "explanation": "Le quotient est la partie entière, 710. Le reste vaut 8765432 − 12345 × 710 = 482, et il est bien inférieur à 12345.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associer chaque couple à son PGCD.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "45 et 60"
+        },
+        {
+          "id": "l2",
+          "text": "64 et 40"
+        },
+        {
+          "id": "l3",
+          "text": "33 et 35"
+        },
+        {
+          "id": "l4",
+          "text": "24 et 72"
+        },
+        {
+          "id": "r1",
+          "text": "24"
+        },
+        {
+          "id": "r2",
+          "text": "1"
+        },
+        {
+          "id": "r3",
+          "text": "15"
+        },
+        {
+          "id": "r4",
+          "text": "8"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "45 ∧ 60 = 15 et 64 ∧ 40 = 8 par l'algorithme d'Euclide ; 33 et 35 n'ont aucun facteur premier commun, leur PGCD vaut 1 ; 24 divise 72, leur PGCD vaut 24.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Quels couples sont formés d'entiers premiers entre eux ? Coche toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "21 et 40"
+        },
+        {
+          "id": "b",
+          "text": "39 et 52"
+        },
+        {
+          "id": "c",
+          "text": "50 et 63"
+        },
+        {
+          "id": "d",
+          "text": "77 et 91"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "21 = 3 × 7 et 40 = 2³ × 5 n'ont rien en commun, de même que 50 = 2 × 5² et 63 = 3² × 7. En revanche 39 ∧ 52 = 13 et 77 ∧ 91 = 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que vaut 84 ∨ 126 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "42",
+          "misconceptionTag": "math.arith.pgcd-ppcm-confondus"
+        },
+        {
+          "id": "b",
+          "text": "10584"
+        },
+        {
+          "id": "c",
+          "text": "210"
+        },
+        {
+          "id": "d",
+          "text": "252"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "84 ∧ 126 = 42, donc 84 ∨ 126 = 84 × 126 ÷ 42 = 252. La valeur 42 est le PGCD ; 10584 est le produit, multiple commun mais pas le plus petit ; 210 est la somme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est la décomposition de 2520 en produit de facteurs premiers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2³ × 3² × 5 × 7"
+        },
+        {
+          "id": "b",
+          "text": "2² × 3² × 7 × 10"
+        },
+        {
+          "id": "c",
+          "text": "2² × 3² × 5 × 7"
+        },
+        {
+          "id": "d",
+          "text": "2³ × 3² × 5 × 11"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "2520 = 8 × 315 = 2³ × 3² × 5 × 7. Avec 10, un facteur n'est pas premier ; 2² × 3² × 5 × 7 vaut 1260 et 2³ × 3² × 5 × 11 vaut 3960.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des entiers naturels n qui divisent n + 15 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{3 ; 5 ; 15}"
+        },
+        {
+          "id": "b",
+          "text": "{1 ; 3 ; 5 ; 15 ; 30}"
+        },
+        {
+          "id": "c",
+          "text": "{1 ; 3 ; 5 ; 15}"
+        },
+        {
+          "id": "d",
+          "text": "{15 ; 30 ; 45}"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "n divise n, donc n divise n + 15 si et seulement s'il divise 15 : {1 ; 3 ; 5 ; 15}. 30 ne divise pas 45. {15 ; 30 ; 45} confond multiples et diviseurs de 15, et il ne faut pas oublier 1.",
+      "difficulty": 2
+    }
+  ]
+}

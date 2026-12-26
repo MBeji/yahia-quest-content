@@ -1,0 +1,168 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : le maître des tirages",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un trousseau compte 6 clés semblables, dont 2 ouvrent une armoire électrique. On les essaie au hasard, sans reprendre une clé déjà essayée. Quelle est la probabilité que l'armoire s'ouvre pour la première fois au troisième essai ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/27",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "b",
+          "text": "1/2",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "1/5"
+        },
+        {
+          "id": "d",
+          "text": "1/3"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les essais forment des arrangements équiprobables : 6 × 5 × 4 = 120. Deux mauvaises clés puis une bonne : 4 × 3 × 2 = 24. p = 24/120 = 1/5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un tiroir contient 3 tournevis plats et 4 cruciformes. On en prend 3 simultanément, au hasard. Quelle est la probabilité d'avoir au moins deux tournevis plats ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12/35",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "13/35"
+        },
+        {
+          "id": "c",
+          "text": "3/7",
+          "misconceptionTag": "math.prob.cas-comptes-plusieurs-fois"
+        },
+        {
+          "id": "d",
+          "text": "22/35",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il y a C₇³ = 35 prises équiprobables. Exactement deux plats : C₃² × C₄¹ = 12 ; trois : C₃³ = 1. p = 13/35. La valeur 12/35 oublie le cas de trois plats.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On lance deux dés cubiques équilibrés. Quelle est la probabilité que les deux numéros obtenus diffèrent exactement de 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/9",
+          "misconceptionTag": "math.prob.un-seul-ordre-compte"
+        },
+        {
+          "id": "b",
+          "text": "2/9"
+        },
+        {
+          "id": "c",
+          "text": "1/6",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "d",
+          "text": "5/18"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les 36 couples sont équiprobables. Écart 2 : (1, 3), (2, 4), (3, 5), (4, 6) et les quatre couples inversés, soit 8 cas. p = 8/36 = 2/9. Les écarts de 0 à 5 ne sont pas équiprobables.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On tire simultanément 2 jetons parmi 10 jetons indiscernables au toucher, numérotés de 1 à 10. Quelle est la probabilité que les deux numéros soient tous deux pairs, ou tous deux supérieurs à 6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16/45",
+          "misconceptionTag": "math.prob.intersection-non-retranchee"
+        },
+        {
+          "id": "b",
+          "text": "1/45",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "14/45"
+        },
+        {
+          "id": "d",
+          "text": "1/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il y a C₁₀² = 45 tirages équiprobables. Deux pairs : C₅² = 10. Deux numéros parmi 7, 8, 9, 10 : C₄² = 6. Le tirage {8, 10} est commun. p = (10 + 6 − 1)/45 = 1/3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une roue bien équilibrée a quatre secteurs égaux, marqués 0, 0, 2 et 5 : ce sont des gains en dinars. On la fait tourner deux fois ; X est la somme des deux gains. Quelle est la probabilité de l'évènement « X ≥ 5 » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9/16",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "1/2",
+          "misconceptionTag": "math.prob.cas-comptes-plusieurs-fois"
+        },
+        {
+          "id": "c",
+          "text": "7/16"
+        },
+        {
+          "id": "d",
+          "text": "1/4",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il y a 4² = 16 couples de secteurs équiprobables. Sans aucun 5, X vaut au plus 2 + 2 = 4 : cela fait 3 × 3 = 9 couples. p = 1 − 9/16 = 7/16. La valeur 1/4 est celle de « X = 5 ».",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une urne contient 2 boules vertes et 3 blanches, indiscernables au toucher. On tire successivement et avec remise 3 boules. Quelle est la probabilité que les trois boules n'aient PAS toutes la même couleur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18/25"
+        },
+        {
+          "id": "b",
+          "text": "117/125"
+        },
+        {
+          "id": "c",
+          "text": "7/25",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "9/10",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec remise, il y a 5³ = 125 suites équiprobables. Trois vertes : 8 cas ; trois blanches : 27 cas. p = 1 − 35/125 = 90/125 = 18/25.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -153,7 +153,7 @@ Que faut-il écrire et vérifier avant de lancer des milliers de lampes ?
 :::
 
 ::: piege Prendre le prototype pour le premier produit à vendre
-On écrit « le prototype est prêt, on le livre au client ». Cela tente, car il ressemble au produit. Mais il sert à essayer : on le corrige tant que les essais ne sont pas bons.
+On écrit « le prototype est prêt, on le livre au client ». Cela tente, car il ressemble au produit. Mais il sert à essayer : c'est sur lui qu'on mesure les performances du produit.
 :::
 
 ::: verifie

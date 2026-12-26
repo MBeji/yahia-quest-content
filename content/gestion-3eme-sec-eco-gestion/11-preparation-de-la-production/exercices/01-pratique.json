@@ -21,8 +21,7 @@
         },
         {
           "id": "c",
-          "text": "Demander à l'ordonnancement d'avancer le lancement",
-          "misconceptionTag": "gestion.preparation.roles-des-bureaux-confondus"
+          "text": "Demander à l'ordonnancement d'avancer le lancement"
         },
         {
           "id": "d",
@@ -30,7 +29,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Le prototype sert justement à tester les performances. Tant que les essais ne sont pas bons, on corrige et on essaie encore, avant d'arrêter les plans et la nomenclature définitifs.",
+      "explanation": "Les essais testent les performances avant le projet définitif. Tant que les essais ne sont pas bons, on corrige et on essaie encore, avant d'arrêter les plans et la nomenclature définitifs.",
       "difficulty": 1
     },
     {
@@ -68,29 +67,13 @@
       "difficulty": 1
     },
     {
-      "prompt": "Voici la gamme d'un pied de table.\n\n| Opération | Machine | Outil | Temps par pièce |\n| --------- | ------- | ----- | --------------- |\n| 1. Scier | Scie à ruban | Lame 12 | 2 min |\n| 2. Tourner | Tour à bois | Gouge | 7 min |\n| 3. Poncer | Ponceuse | Bande fine | 3 min |\n\nL'atelier pose quatre questions. À laquelle cette gamme ne répond-elle pas ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Avec quel outil faut-il tourner le pied ?"
-        },
-        {
-          "id": "b",
-          "text": "Sur quelle machine faut-il poncer le pied ?",
-          "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
-        },
-        {
-          "id": "c",
-          "text": "Combien de temps faut-il pour scier un pied ?",
-          "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
-        },
-        {
-          "id": "d",
-          "text": "Quel jour le lot de pieds sera-t-il fabriqué ?"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "La gamme donne les opérations, les machines, les outils et les temps. Le jour de fabrication est fixé par l'ordonnancement : il ne figure pas dans ce document.",
+      "type": "numeric",
+      "prompt": "Voici la gamme d'un pied de table.\n\n| Opération | Machine | Outil | Temps par pièce |\n| --------- | ------- | ----- | --------------- |\n| 1. Scier | Scie à ruban | Lame 12 | 2 min |\n| 2. Tourner | Tour à bois | Gouge | 7 min |\n| 3. Poncer | Ponceuse | Bande fine | 3 min |\n\nUn seul ouvrier fait les trois opérations sur un pied, puis passe au pied suivant. Les machines sont déjà réglées et il n'attend jamais. Combien de pieds termine-t-il en 2 heures ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "pieds"
+      },
+      "explanation": "Un pied demande 2 + 7 + 3 = 12 minutes. En 2 heures, soit 120 minutes, l'ouvrier termine 120 ÷ 12 = 10 pieds.",
       "difficulty": 1
     },
     {
@@ -131,7 +114,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un imprimé porte : « Poste 4, perçage. Lot 22, 60 portes. À exécuter le 5 mai. Temps alloué : 3 heures. » Il est remis à l'ouvrier avant le travail. De quel document s'agit-il ?",
+      "prompt": "Un imprimé porte : « Poste 4, perçage. Lot 22, 60 portes. À exécuter le 5 mai. Temps alloué : 3 heures. » De quel document s'agit-il ?",
       "options": [
         {
           "id": "a",

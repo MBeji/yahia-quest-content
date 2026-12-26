@@ -1,0 +1,174 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître des possibles",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Parmi les 32 cartes d'un jeu, 4 sont des as. Une main de 5 cartes est un ensemble sans ordre.\nQuelle expression compte les mains contenant au moins un as ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C₄¹ × C₃₁⁴"
+        },
+        {
+          "id": "b",
+          "text": "C₃₂⁵ − C₂₈⁵"
+        },
+        {
+          "id": "c",
+          "text": "C₄¹ × C₂₈⁴"
+        },
+        {
+          "id": "d",
+          "text": "C₃₂⁵ − C₂₈⁴"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le contraire de « au moins un as » est « aucun as » : 5 cartes parmi les 28 autres. D'où C₃₂⁵ − C₂₈⁵. C₄¹ × C₃₁⁴ compte plusieurs fois les mains ayant plusieurs as ; C₄¹ × C₂₈⁴ ne compte que les mains à un seul as ; C₃₂⁵ − C₂₈⁴ retranche des mains de 4 cartes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un jeu de 32 cartes contient 4 couleurs de 8 cartes chacune, dont un as, un roi, une dame et un valet. Une main est un ensemble de cartes, sans ordre.\nCombien de mains de 4 cartes contiennent au moins deux rois ?",
+      "answerKey": {
+        "value": 2381
+      },
+      "explanation": "Total C₃₂⁴ = 35960. Aucun roi : C₂₈⁴ = 20475. Exactement un roi : 4 × C₂₈³ = 4 × 3276 = 13104. Au moins deux : 35960 − 20475 − 13104 = 2381.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Avec les chiffres 0, 1, 2, 3, 4 et 5, on écrit des nombres de trois chiffres tous différents.\nCombien de ces nombres sont pairs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "60",
+          "misconceptionTag": "math.prob.denombrement-zero-en-tete-compte"
+        },
+        {
+          "id": "b",
+          "text": "90",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "c",
+          "text": "52"
+        },
+        {
+          "id": "d",
+          "text": "100"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Si le dernier chiffre est 0 : 5 × 4 = 20 nombres. S'il est 2 ou 4 : le premier chiffre n'est ni 0 ni ce chiffre (4 choix), puis 4 choix, soit 2 × 4 × 4 = 32. Total 52. Répondre 60 (3 × 5 × 4) laisse 0 en tête ; 100 est le total des nombres à chiffres différents, pairs ou non ; 90 (5 × 6 × 3) permet la répétition.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur le quadrillage, on va de A à B en se déplaçant seulement vers la droite ou vers le haut, le long des lignes.\n<svg viewBox=\"0 0 280 180\"><title>Quadrillage de cinq cases sur trois avec les points A, B et C</title><line x1=\"30\" y1=\"150\" x2=\"30\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"74\" y1=\"150\" x2=\"74\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"118\" y1=\"150\" x2=\"118\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"162\" y1=\"150\" x2=\"162\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"206\" y1=\"150\" x2=\"206\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"250\" y1=\"150\" x2=\"250\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"30\" y1=\"150\" x2=\"250\" y2=\"150\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"30\" y1=\"110\" x2=\"250\" y2=\"110\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"30\" y1=\"70\" x2=\"250\" y2=\"70\" stroke=\"#475569\" stroke-width=\"1.2\"/><line x1=\"30\" y1=\"30\" x2=\"250\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1.2\"/><circle cx=\"30\" cy=\"150\" r=\"4.5\" fill=\"#1d4ed8\"/><text x=\"18\" y=\"166\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text><circle cx=\"250\" cy=\"30\" r=\"4.5\" fill=\"#1d4ed8\"/><text x=\"262\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">B</text><circle cx=\"118\" cy=\"110\" r=\"4.5\" fill=\"#1d4ed8\"/><text x=\"128\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">C</text></svg>\nCombien de chemins ne passent pas par C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "56"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "46"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "De A à B : 8 pas dont 3 vers le haut, C₈³ = 56 chemins. Par C : de A à C, C₃¹ = 3 ; de C à B, C₅² = 10 ; soit 3 × 10 = 30. Sans passer par C : 56 − 30 = 26. 30 compte ceux qui passent par C ; 46 retranche seulement les 10 fins de chemin ; 56 oublie la condition.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un polygone convexe a 35 diagonales.\nCombien a-t-il de sommets ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "Deux sommets définissent un côté ou une diagonale : Cₙ² − n = n(n − 3)/2 diagonales. n(n − 3) = 70 donne n = 10 (10 × 7 = 70).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est le coefficient de x³ dans le développement suivant ?\n(2x − 1)⁵",
+      "options": [
+        {
+          "id": "a",
+          "text": "80"
+        },
+        {
+          "id": "b",
+          "text": "−80"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "40"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le terme en x³ est C₅² (2x)³ (−1)² = 10 × 8x³ = 80x³. −80 se trompe sur le signe de (−1)² ; 10 oublie 2³ ; 40 élève 2 au carré au lieu du cube.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Six tâches différentes sont exécutées l'une après l'autre. La tâche A doit passer avant B et avant C (B et C dans un ordre quelconque entre elles).\nCombien d'ordres conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "120"
+        },
+        {
+          "id": "b",
+          "text": "360"
+        },
+        {
+          "id": "c",
+          "text": "720"
+        },
+        {
+          "id": "d",
+          "text": "240"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On choisit les 3 places de A, B, C : C₆³ = 20. A prend la première de ces places, B et C les deux autres (2 façons). Les 3 autres tâches : 3! = 6. Total 20 × 2 × 6 = 240. 120 fixe aussi l'ordre de B et C ; 360 impose seulement A avant B ; 720 ignore la contrainte.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Ce programme calcule Cₙᵖ d'une autre façon que le cours :\nr := 1;\nfor i := 1 to p do\n  r := r * (n - p + i) div i;\nwriteln(r);\nOn l'exécute avec n = 9 et p = 4. Que vaut r juste après le tour i = 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "84"
+        },
+        {
+          "id": "b",
+          "text": "126"
+        },
+        {
+          "id": "c",
+          "text": "56"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ici n − p = 5. Tour 1 : 1 × 6 div 1 = 6 ; tour 2 : 6 × 7 div 2 = 21 ; tour 3 : 21 × 8 div 3 = 56. 21 s'arrête un tour trop tôt ; 126 = C₉⁴ est la valeur finale, après le tour 4 ; 84 = C₉³ est ce que donnerait le programme du cours après 3 tours.",
+      "difficulty": 3
+    }
+  ]
+}

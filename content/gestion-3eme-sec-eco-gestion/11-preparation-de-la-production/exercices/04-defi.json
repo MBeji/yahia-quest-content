@@ -98,23 +98,23 @@
       "difficulty": 3
     },
     {
-      "prompt": "La fiche suiveuse d'un lot de 200 chaises est arrêtée ce soir.\n\n| Poste | À traiter | Traité |\n| ----- | --------- | ------ |\n| Découpe | 200 | 200 |\n| Perçage | 200 | 200 |\n| Peinture | 200 | 140 |\n| Montage | 200 | 0 |\n\nLa peinture est arrêtée jusqu'à après-demain. Le montage utilise seulement des pièces peintes. Que peut programmer le lancement au montage pour demain ?",
+      "prompt": "Voici l'avancement d'un lot de 200 chaises ce soir, compté en chaises.\n\n| Poste | À traiter | Traité |\n| ----- | --------- | ------ |\n| Découpe | 200 | 200 |\n| Perçage | 200 | 200 |\n| Peinture | 200 | 140 |\n| Montage | 200 | 0 |\n\nLa peinture est arrêtée jusqu'à après-demain. Le montage utilise seulement des pièces peintes. Que peut programmer le lancement au montage pour demain ?",
       "options": [
         {
           "id": "a",
-          "text": "Au plus 60 chaises, les pièces qui restent à peindre"
+          "text": "Au plus 60 chaises, soit les pièces qui restent encore à peindre"
         },
         {
           "id": "b",
-          "text": "Au plus 140 chaises, les pièces déjà passées à la peinture"
+          "text": "Au plus 140 chaises, soit les pièces déjà passées à la peinture"
         },
         {
           "id": "c",
-          "text": "Les 200 chaises, puisque toutes les pièces sont percées"
+          "text": "Les 200 chaises, puisque toutes les pièces sont déjà percées"
         },
         {
           "id": "d",
-          "text": "Aucune chaise, tant que le lot entier n'est pas peint"
+          "text": "Aucune chaise, tant que le lot entier n'est pas passé à la peinture"
         }
       ],
       "correctOption": "b",

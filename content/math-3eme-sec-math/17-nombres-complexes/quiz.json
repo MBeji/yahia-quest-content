@@ -1,0 +1,188 @@
+{
+  "title": "Quiz : Nombres complexes",
+  "questions": [
+    {
+      "prompt": "On pose a = 2i et b = 3 − i, puis z = a + ib. Quelle est la partie réelle de z ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1",
+          "misconceptionTag": "math.cplx.i-carre-mal-reduit"
+        },
+        {
+          "id": "b",
+          "text": "2i"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Ici a et b ne sont pas réels : on calcule z = 2i + 3i − i² = 1 + 5i. La partie réelle est 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), M est le point d'affixe z = 2 + 3i. Associe à chaque affixe la position de son image.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "z̄"
+        },
+        {
+          "id": "l2",
+          "text": "−z"
+        },
+        {
+          "id": "l3",
+          "text": "−z̄"
+        },
+        {
+          "id": "r3",
+          "text": "Symétrique de M par rapport à l'axe (O, v⃗)"
+        },
+        {
+          "id": "r1",
+          "text": "Symétrique de M par rapport à l'axe (O, u⃗)"
+        },
+        {
+          "id": "r2",
+          "text": "Symétrique de M par rapport au point O"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "z̄ = 2 − 3i change l'ordonnée ; −z = −2 − 3i change les deux coordonnées ; −z̄ = −2 + 3i change l'abscisse.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la valeur de i⁻⁹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "i"
+        },
+        {
+          "id": "b",
+          "text": "−i"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "−1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "i⁴ = 1, donc i⁻⁹ = i⁻¹² × i³ = i³ = −i. On peut aussi écrire i⁻⁹ = 1/i⁹ = 1/i = −i.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelles sont les deux solutions, dans ℂ, de l'équation z² = −45 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{−3√5 ; 3√5}",
+          "misconceptionTag": "math.cplx.carre-negatif-sans-i"
+        },
+        {
+          "id": "b",
+          "text": "{−5i√3 ; 5i√3}",
+          "misconceptionTag": "math.num.racine-extraction-facteur-inversee"
+        },
+        {
+          "id": "c",
+          "text": "{−9i√5 ; 9i√5}"
+        },
+        {
+          "id": "d",
+          "text": "{−3i√5 ; 3i√5}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "α = −45 est négatif : les solutions sont i√45 et −i√45, avec √45 = 3√5.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche tous les nombres imaginaires purs.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 + i)²"
+        },
+        {
+          "id": "b",
+          "text": "(2 − 5i) − (2 + 5i)"
+        },
+        {
+          "id": "c",
+          "text": "(3i)²"
+        },
+        {
+          "id": "d",
+          "text": "(5 + i)(5 − i)"
+        },
+        {
+          "id": "e",
+          "text": "i⁷"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "(1 + i)² = 2i, (2 − 5i) − (2 + 5i) = −10i et i⁷ = −i sont imaginaires purs. (3i)² = −9 et (5 + i)(5 − i) = 26 sont réels.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle est une écriture trigonométrique de z = −5(cos(π/7) + i sin(π/7)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5(cos(8π/7) + i sin(8π/7))"
+        },
+        {
+          "id": "b",
+          "text": "5(cos(π/7) + i sin(π/7))",
+          "misconceptionTag": "math.cplx.module-negatif"
+        },
+        {
+          "id": "c",
+          "text": "5(cos(6π/7) + i sin(6π/7))"
+        },
+        {
+          "id": "d",
+          "text": "5(cos(−π/7) + i sin(−π/7))"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "−1 = cos π + i sin π. On multiplie : le module est 5 et l'argument π/7 + π = 8π/7.",
+      "difficulty": 2
+    }
+  ]
+}

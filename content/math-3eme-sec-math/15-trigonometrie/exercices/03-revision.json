@@ -1,0 +1,152 @@
+{
+  "title": "⭐⭐ Révision : formules et aires",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Quelle est la valeur maximale, sur ℝ, de 5 cos x − 12 sin x ?",
+      "answerKey": {
+        "value": 13
+      },
+      "explanation": "5 cos x − 12 sin x = 13 cos(x − φ), avec cos φ = 5/13 et sin φ = −12/13. Le maximum vaut donc √(5² + 12²) = 13.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On sait que cos(π/4) = √2/2. Quelle est la valeur exacte de cos(π/8) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√(2 − √2)/2",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        },
+        {
+          "id": "b",
+          "text": "(2 + √2)/4"
+        },
+        {
+          "id": "c",
+          "text": "√(2 + √2)/2"
+        },
+        {
+          "id": "d",
+          "text": "√2/4",
+          "misconceptionTag": "math.trig.formule-addition-mal-appliquee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "cos 2a = cos²a − sin²a = 2 cos²a − 1. Donc cos²(π/8) = (1 + √2/2)/2 = (2 + √2)/4. Comme cos(π/8) > 0, cos(π/8) = √(2 + √2)/2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé direct (O, i⃗, j⃗), on donne A(1, 2), B(5, 3) et C(2, t), avec t > 3. L'aire du triangle ABC vaut 9,5 unités d'aire. Calcule t.",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "AB⃗(4, 1) et AC⃗(1, t − 2), donc dét(AB⃗, AC⃗) = 4(t − 2) − 1 = 4t − 9, positif car t > 3. L'aire vaut la moitié : 4t − 9 = 19, donc t = 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quel est l'ensemble des solutions, dans ]−π, π], de l'équation cos(x + π/3) = −1/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "{−π/3 ; π}",
+          "misconceptionTag": "math.trig.decalage-equation-mauvais-sens"
+        },
+        {
+          "id": "b",
+          "text": "{−π ; π/3}"
+        },
+        {
+          "id": "c",
+          "text": "{π/3}",
+          "misconceptionTag": "math.trig.antecedent-symetrique-oublie"
+        },
+        {
+          "id": "d",
+          "text": "{π/3 ; π}"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x + π/3 = 2π/3 + 2kπ ou x + π/3 = −2π/3 + 2kπ. On obtient x = π/3 + 2kπ ou x = −π + 2kπ. Dans ]−π, π], le second donne π.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les égalités vraies pour tout réel x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos(π/2 + x) = −sin x"
+        },
+        {
+          "id": "b",
+          "text": "sin(π/2 + x) = −cos x"
+        },
+        {
+          "id": "c",
+          "text": "cos 2x = 1 − 2 sin²x"
+        },
+        {
+          "id": "d",
+          "text": "cos 2x = 2 cos x"
+        },
+        {
+          "id": "e",
+          "text": "sin(x − π) = −sin x"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "sin(π/2 + x) = cos x. De plus cos 2x = cos²x − sin²x = 1 − 2 sin²x. L'égalité cos 2x = 2 cos x est fausse en x = 0. Enfin sin(x − π) = sin(x + π) = −sin x.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Dans un repère orthonormé direct (O, i⃗, j⃗), cinq points sont donnés par leurs coordonnées polaires. Range-les dans l'ordre croissant de leurs abscisses.",
+      "options": [
+        {
+          "id": "s5",
+          "text": "(3, 0)"
+        },
+        {
+          "id": "s3",
+          "text": "(2, π/3)"
+        },
+        {
+          "id": "s1",
+          "text": "(4, 2π/3)"
+        },
+        {
+          "id": "s4",
+          "text": "(2√2, −π/4)"
+        },
+        {
+          "id": "s2",
+          "text": "(5, π/2)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5"
+        ]
+      },
+      "explanation": "L'abscisse vaut r cos θ. On trouve dans l'ordre : −2, 0, 1, 2 et 3.",
+      "difficulty": 2
+    }
+  ]
+}
