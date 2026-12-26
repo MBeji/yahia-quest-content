@@ -131,7 +131,7 @@ On n'ajoute pas la résolution générale sur IR : elle appartient au chapitre 8
 - **m3. `03-revision.json` n° 3** : « 4x − 1 sur 2x + 6 » reprend le `::: verifie` du cours ((4x − 1)/(2x − 6), même réponse y = 2). l1 → « 10x − 1 sur 2x + 6 », r1 → « y = 5 », explication « soit 4/2 = 2 puis » → « soit 10/2 = 5 puis ».
 - **m4. `02-boss.json` n° 5, explication** : « la pente vaut 2, −1 puis −2 : aucune de ces listes ne convient. Ne garder que π/3 oublie les deux solutions situées aux bornes. » → « la pente vaut 2, −1 puis −2 : ces réels ne conviennent pas. Il ne faut pas oublier 0 et π, situés aux bornes. » (aucune option ne garde π/3 seul).
 - **m5. `quiz.json` n° 3** : « 25 + 1 » et « 5 + 1/5 » sont des sommes non effectuées, de forme étrange. → « 26 » et « 8 ».
-- **m6. `04-defi.json`** : aucune question de difficulté 4, contre une dans les défis 03 à 06. n° 6 (aire constante) : `"difficulty": 3` → `4`.
+- **m6 (RETIRÉ, erreur de l'auditeur : voir Contre-vérification). `04-defi.json`** : aucune question de difficulté 4, contre une dans les défis 03 à 06. n° 6 (aire constante) : `"difficulty": 3` → `4`.
 - **m7. `04-defi.json` n° 2** : plus petite valeur de AM², voisin du ch. 06 défi n° 1 (distance minimale d'un point à y = x²). Courbe, réduction et type de réponse diffèrent : **gardé**.
 - **m8. `cours.md`** : les 5 figures sont des `<svg>` nus, sans légende ; tous les autres chapitres du sujet emploient `::: figure <légende>`. Encadrer chacune par `::: figure …` et `:::` (ligne vide autour du bloc), avec, dans l'ordre :
   1. `::: figure La courbe suit ses asymptotes x = −1 et y = 3, qui se coupent en I`
@@ -187,3 +187,19 @@ r.courbe(lambda x: math.sin(2*x+P/6),0,P,n=240)
 r.point(P/6,1,c=O); r.point(2*P/3,-1,c=O)
 open(o+'n3.svg','w').write(r.svg())
 ```
+
+## Contre-vérification
+
+Portée : le diff depuis `2cf3ea6aa`, et lui seul.
+
+- **m6 retiré, à tort demandé** : `schema.ts` ligne 713 borne la difficulté d'une question à 1-3 ; seul l'exercice va jusqu'à 4 (ligne 1043). Aucun défi du sujet n'a de question à 4 : j'avais compté la difficulté de l'exercice. L'auteur a eu raison de ne pas l'appliquer.
+- **Questions remplacées ou retouchées** : clés recalculées par sympy, toutes justes et uniques. Pratique n° 5 (−6, 9 et 3), pratique n° 6 (−2), boss n° 1 (]π/2 ; 2π]), révision n° 1 (−3/2), n° 3 (y = 5), n° 6 (1/(1 + cos x)), quiz n° 2 (−15). Boss n° 5 : explication corrigée. Aucune clé n'est l'option la plus longue.
+- **Erreurs citées** : chacune redonne son distracteur (révision n° 1 : 3/2, −1/2, −3√3/2 ; révision n° 6 : −cos x/sin x ; boss n° 1 : ]π/2 ; 5π/4] et ]π/4 ; 2π]).
+- **Quiz réordonné** : difficultés 1, 1, 2, 2, 2 ; clés et explications ont suivi leur question.
+- **Cours et résumé** : exemples √(3x + 3) et sin(2x + π/6), pièges, rappels de signe et méthode X = ax + b justes ; rien du chapitre 8 n'est exigé.
+- **Déjà résolu dans un cours ?** Non, pour aucun remplacement (recherche dans tous les `content/math-*`, écritures équivalentes comprises). Les plus proches sont cos(x − π/6) > 0 et cos(x − π/6) ≤ 0 (3ᵉ math ch. 15, sciences exp. ch. 13) : autres données, sans coefficient de x, sur IR.
+- **Figures** : les 7 du chapitre regardées en PNG, justes, lisibles, légendes conformes, 5 blocs `::: figure` pour 5 dessins du cours.
+- **`coursePitfalls`** : chaque étiquette est portée par un distracteur, et chaque étiquette portée est listée.
+- **375 px** : 255 éléments mesurés, 0 débordement. Les autres gates n'ont pas été lancés ici.
+
+**Verdict : PUBLIABLE**, sous réserve des gates de la CI. Aucun défaut restant.
