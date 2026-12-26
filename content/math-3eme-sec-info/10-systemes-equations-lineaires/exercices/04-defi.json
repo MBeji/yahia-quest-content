@@ -1,0 +1,94 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : Paramètres et problèmes croisés",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Pour m ≠ 6, le système suivant a une seule solution (x ; y).\nmx + 3y = 5\n2x + y = 1\nPour quelle valeur de m cette solution vérifie-t-elle x = y ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "Si x = y, la seconde équation donne 3x = 1, soit x = y = 1/3. La première donne m/3 + 1 = 5, donc m = 12. Avec les déterminants : Δx = 2 et Δy = m − 10, qui sont égaux pour m = 12.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Ce système a une infinité de solutions :\n2x − 3y = −5\nαx + 6y = β\nQuelles sont les valeurs de (α ; β) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−4 ; −10)"
+        },
+        {
+          "id": "b",
+          "text": "(4 ; 10)"
+        },
+        {
+          "id": "c",
+          "text": "(−4 ; 10)"
+        },
+        {
+          "id": "d",
+          "text": "(4 ; −10)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut Δ = 12 + 3α = 0, soit α = −4. La seconde équation doit alors être la première multipliée par −2 : β = 10. Avec (−4 ; −10) il n'y a aucune solution ; avec α = 4, Δ ≠ 0 et la solution est unique.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour tout x différent de 2, f(x) = ax + b + c/(x − 2). La courbe de f passe par les points (0 ; −3), (3 ; 6) et (4 ; 5).\nCalculer f(10).",
+      "answerKey": {
+        "value": 9.5
+      },
+      "explanation": "b − c/2 = −3, 3a + b + c = 6 et 4a + b + c/2 = 5. La résolution donne a = 1, b = −1 et c = 4. Donc f(10) = 10 − 1 + 4/8 = 9,5.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trois pompes A, B, C remplissent un bassin, chacune avec un débit constant. A et B ensemble mettent 12 min ; B et C, 15 min ; A et C, 20 min.\nCombien de minutes la pompe A met-elle seule ?",
+      "answerKey": {
+        "value": 30
+      },
+      "explanation": "Avec x, y, z les parts du bassin remplies en une minute : x + y = 1/12, y + z = 1/15 et x + z = 1/20. La somme des trois donne x + y + z = 1/10. Donc x = 1/10 − 1/15 = 1/30 : A met 30 min.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une caissière rend 20 dinars avec exactement 12 pièces ou billets de 1, 2 et 5 dinars.\nOn note x, y, z leurs nombres, entiers naturels. Combien de triplets (x ; y ; z) conviennent ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "x + y + z = 12 et x + 2y + 5z = 20. Par différence y + 4z = 8, donc y = 8 − 4z et x = 4 + 3z. Comme y ≥ 0, z vaut 0, 1 ou 2 : trois triplets.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Trois cercles de centres A, B, C sont tangents extérieurement deux à deux, avec :\nAB = 13 ; BC = 14 ; AC = 15\nQuels sont les rayons (r ; s ; t) des cercles de centres A, B, C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(14 ; 12 ; 16)"
+        },
+        {
+          "id": "b",
+          "text": "(13/2 ; 7 ; 15/2)"
+        },
+        {
+          "id": "c",
+          "text": "(6 ; 8 ; 7)"
+        },
+        {
+          "id": "d",
+          "text": "(7 ; 6 ; 8)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour deux cercles tangents extérieurement, la distance des centres est la somme des rayons : r + s = 13, s + t = 14, r + t = 15. La somme vaut r + s + t = 21, d'où r = 7, s = 6, t = 8. Le triplet (14 ; 12 ; 16) oublie de diviser par 2 ; (13/2 ; 7 ; 15/2) prend la moitié de chaque côté ; (6 ; 8 ; 7) permute les rayons.",
+      "difficulty": 3
+    }
+  ]
+}

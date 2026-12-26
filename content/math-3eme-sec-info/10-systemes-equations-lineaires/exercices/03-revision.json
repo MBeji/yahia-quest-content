@@ -1,0 +1,183 @@
+{
+  "title": "⭐⭐ Moyen : Pivot, programme et changements d'inconnue",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Dans le système suivant, on effectue L₂ ← 2L₂ − 5L₁.\n2x − 3y = 4\n5x + y = 27\nQuelle est la nouvelle équation L₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−13y = 34"
+        },
+        {
+          "id": "b",
+          "text": "17y = 54"
+        },
+        {
+          "id": "c",
+          "text": "17y = 34"
+        },
+        {
+          "id": "d",
+          "text": "17y = 74"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2L₂ : 10x + 2y = 54. 5L₁ : 10x − 15y = 20. La différence donne 17y = 34. L'égalité −13y = 34 soustrait mal −15y ; 17y = 54 oublie de retrancher 20 ; 17y = 74 ajoute 20.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Au cours d'un pivot à trois inconnues, les deux premières lignes sont déjà en forme triangulaire. Associer chaque troisième ligne (a b c | k) à sa conséquence.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "(0 0 2 | 0)"
+        },
+        {
+          "id": "l2",
+          "text": "(0 0 0 | 2)"
+        },
+        {
+          "id": "l3",
+          "text": "(0 0 0 | 0)"
+        },
+        {
+          "id": "r1",
+          "text": "z vaut zéro"
+        },
+        {
+          "id": "r2",
+          "text": "aucune solution"
+        },
+        {
+          "id": "r3",
+          "text": "ligne à supprimer"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
+        ]
+      },
+      "explanation": "(0 0 2 | 0) se lit 2z = 0, donc z = 0. (0 0 0 | 2) se lit 0 = 2, qui est faux. (0 0 0 | 0) se lit 0 = 0, toujours vrai : la ligne n'apporte rien.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour quelle valeur du réel k ce système à deux inconnues a-t-il une solution ?\nx + y = 5\n2x − y = 4\nx − 3y = k",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "Les deux premières équations donnent x = 3 et y = 2. La troisième doit être vérifiée aussi : k = 3 − 6 = −3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans ce programme Pascal, a, b, e sont les nombres de la première équation et c, d, f ceux de la seconde.\ndelta := a*d - b*c;\ndx := ......;\ndy := a*f - c*e;\nQuelle expression complète la ligne de dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e*d + f*b",
+          "misconceptionTag": "math.alg.determinant-signe-ou-ordre"
+        },
+        {
+          "id": "b",
+          "text": "a*e - c*f"
+        },
+        {
+          "id": "c",
+          "text": "e*b - f*d"
+        },
+        {
+          "id": "d",
+          "text": "e*d - f*b"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Δx remplace la colonne de x par le second membre : |e b / f d| = ed − fb. L'expression e*d + f*b additionne les produits en croix ; a*e − c*f garde la colonne de x ; e*b − f*d multiplie chaque second membre par le mauvais coefficient.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La matrice complète d'un système, après le pivot, est :\n(1 2 −1 | 4 / 0 3 1 | 5 / 0 0 0 | 0)\nCocher les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2/3 ; 5/3 ; 0) est une solution"
+        },
+        {
+          "id": "b",
+          "text": "(4 ; 5/3 ; 0) est une solution"
+        },
+        {
+          "id": "c",
+          "text": "Il y a une infinité de solutions"
+        },
+        {
+          "id": "d",
+          "text": "La dernière ligne impose z = 0"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Il reste x + 2y − z = 4 et 3y + z = 5 pour trois inconnues : z est libre. Pour z = 0 : y = 5/3 et x = 4 − 10/3 = 2/3. Le triplet (4 ; 5/3 ; 0) oublie le terme 2y. La ligne 0 = 0 n'impose rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Résoudre dans IR² :\nx² + 3y = 13\n2x² − y = 5",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(2 ; 3) ; (−2 ; 3)}"
+        },
+        {
+          "id": "b",
+          "text": "{(2 ; 3)}"
+        },
+        {
+          "id": "c",
+          "text": "{(4 ; 3)}",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "{(4 ; 3) ; (−4 ; 3)}"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec X = x² : X + 3y = 13 et 2X − y = 5 donnent X = 4 et y = 3. Puis x² = 4 donne x = 2 ou x = −2. Le couple (4 ; 3) donne X à la place de x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout x différent de 1 et de −2, on a :\n(5x + 4)/((x − 1)(x + 2))\n= a/(x − 1) + b/(x + 2)\nQuelles sont les valeurs de (a ; b) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; 3)"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; 2)"
+        },
+        {
+          "id": "c",
+          "text": "(1 ; 4)"
+        },
+        {
+          "id": "d",
+          "text": "(7 ; −2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au même dénominateur, le numérateur est a(x + 2) + b(x − 1). On identifie : a + b = 5 et 2a − b = 4, d'où a = 3 et b = 2. Les trois autres couples ont aussi a + b = 5, mais ne donnent pas 4 pour 2a − b.",
+      "difficulty": 2
+    }
+  ]
+}
