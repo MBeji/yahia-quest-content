@@ -70,30 +70,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quel est l'ensemble des solutions dans [0 ; 2π[ de 2cos²x + √3 cos x = 0 ?",
+      "prompt": "Une copie résout 2cos²x + √3 cos x = 0 sur [0 ; 2π[ en divisant par cos x, et trouve {5π/6 ; 7π/6}. Quelles solutions a-t-elle perdues ?",
       "options": [
         {
           "id": "a",
-          "text": "{5π/6 ; 7π/6}",
-          "misconceptionTag": "math.trig.division-par-facteur-perd-solutions"
+          "text": "0 et π",
+          "misconceptionTag": "math.trig.famille-cos-sin-confondues"
         },
         {
           "id": "b",
-          "text": "{π/2 ; 5π/6 ; 7π/6 ; 3π/2}"
+          "text": "π/2 et 3π/2"
         },
         {
           "id": "c",
-          "text": "{π/6 ; π/2 ; 3π/2 ; 11π/6}",
-          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+          "text": "π/2 seulement",
+          "misconceptionTag": "math.trig.solutions-seconde-famille-oubliee"
         },
         {
           "id": "d",
-          "text": "{π/2 ; 2π/3 ; 4π/3 ; 3π/2}",
-          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+          "text": "aucune solution",
+          "misconceptionTag": "math.trig.division-par-facteur-perd-solutions"
         }
       ],
       "correctOption": "b",
-      "explanation": "cos x (2cos x + √3) = 0 : cos x = 0 donne π/2 et 3π/2 ; cos x = −√3/2 donne 5π/6 et 7π/6.",
+      "explanation": "Diviser par cos x suppose cos x ≠ 0. Or cos x = 0 vérifie l'équation de départ : on perd π/2 et 3π/2. Il fallait factoriser cos x (2cos x + √3) = 0.",
       "difficulty": 3
     },
     {

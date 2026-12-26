@@ -311,11 +311,11 @@ Sur la figure, les points de l'arc supérieur vont de π/6 à 5π/6 : ce sont le
 
 :::
 
-::: exemple Avec un argument double : sin 2x ≥ √3/2 dans [0 ; π]
+::: exemple Avec un argument décalé : sin(x + π/6) ≥ √3/2 dans [0 ; π]
 
-1. On pose X = 2x, qui décrit [0 ; 2π].
-2. sin X ≥ √3/2 donne X ∈ [π/3 ; 2π/3].
-3. En divisant par 2 : S = [π/6 ; π/3].
+1. On pose X = x + π/6, qui décrit [π/6 ; 7π/6].
+2. Sur cet intervalle, sin X ≥ √3/2 donne X ∈ [π/3 ; 2π/3].
+3. En retirant π/6 : S = [π/6 ; π/2].
 
 :::
 
