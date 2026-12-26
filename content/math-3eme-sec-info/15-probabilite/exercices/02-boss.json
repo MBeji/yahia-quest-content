@@ -1,0 +1,122 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître des tirages",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un dé est pipé : les faces 1, 2 et 3 ont la même probabilité, et chacune des faces 4, 5 et 6 est deux fois plus probable que la face 1. Quelle est la probabilité d'obtenir un numéro pair ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "b",
+          "text": "2/3"
+        },
+        {
+          "id": "c",
+          "text": "5/9"
+        },
+        {
+          "id": "d",
+          "text": "4/9"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec x pour chacune des faces 1, 2, 3 et 2x pour les autres : 3x + 6x = 1, donc x = 1/9. p(pair) = p(2) + p(4) + p(6) = 1/9 + 2/9 + 2/9 = 5/9. La valeur 1/2 oublie que le dé est pipé, 2/3 est la probabilité de {4 ; 5 ; 6}, 4/9 ne garde que les faces 4 et 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une trousse contient 6 stylos bleus, 4 noirs et 2 verts, indiscernables au toucher. On en prend 3 à la fois. Quelle est la probabilité d'avoir un stylo de chaque couleur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "48/220"
+        },
+        {
+          "id": "b",
+          "text": "48/1320",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "c",
+          "text": "48/1728"
+        },
+        {
+          "id": "d",
+          "text": "12/220",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "card(E) = C₁₂³ = 220 et les cas favorables sont 6 × 4 × 2 = 48 : p = 48/220 = 12/55. La valeur 48/1320 divise par A₁₂³ = 1 320, ordre compté en bas seulement. La valeur 48/1728 divise par 12³, comme un tirage avec remise, pour un seul ordre. La valeur 12/220 ajoute 6 + 4 + 2 = 12 au lieu de multiplier.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec ce programme, on tire deux boules d'une urne de m boules blanches et n boules noires. La réponse 's' signifie sans remise, et le résultat est la probabilité que les deux boules soient de même couleur.\n\nvar m, n : integer; rep : char; p : real;\nbegin\n  readln(m, n, rep);\n  if rep = 's' then\n    p := (m*(m-1) + n*(n-1)) / ((m+n)*(m+n-1))\n  else\n    p := (m*m + n*n) / ((m+n)*(m+n));\n  writeln(p);\nend.\n\nOn saisit m = 3, n = 2 et rep = 's'. Quelle valeur est affichée ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.4
+      },
+      "explanation": "La branche « sans remise » calcule (3 × 2 + 2 × 1)/(5 × 4) = 8/20 = 0,4. L'autre branche (avec remise) aurait donné (9 + 4)/25 = 0,52.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un sac contient 3 jetons blancs et 2 noirs. On en tire un sans le remettre. S'il est blanc, on ajoute 2 jetons noirs dans le sac ; s'il est noir, on ajoute 1 jeton blanc. On tire alors un second jeton. Quelle est la probabilité d'obtenir un jeton de chaque couleur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "64/105",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "b",
+          "text": "3/5"
+        },
+        {
+          "id": "c",
+          "text": "2/5"
+        },
+        {
+          "id": "d",
+          "text": "18/25"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Blanc (3/5) : le sac contient 2 blancs et 4 noirs, puis noir avec 4/6. Noir (2/5) : le sac contient 4 blancs et 1 noir, puis blanc avec 4/5. p = 3/5 × 4/6 + 2/5 × 4/5 = 2/5 + 8/25 = 18/25. La valeur 64/105 laisse le premier jeton dans le sac, 3/5 oublie les jetons ajoutés, 2/5 ne compte que « blanc puis noir ».",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une urne contient 2 boules rouges et 4 noires. Aya et Badr tirent à tour de rôle une boule, sans remise, Aya en premier. Le premier qui tire une rouge gagne et le jeu s'arrête. Quelle est la probabilité qu'Aya gagne ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.6
+      },
+      "explanation": "Aya gagne au 1ᵉʳ tirage (2/6 = 1/3), au 3ᵉ après deux noires (4/6 × 3/5 × 2/4 = 1/5), ou au 5ᵉ après quatre noires (4/6 × 3/5 × 2/4 × 1/3 × 1 = 1/15). Total : 1/3 + 1/5 + 1/15 = 3/5 = 0,6.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Tu dois gagner deux parties de suite sur trois, jouées contre Sami et Nour en changeant d'adversaire à chaque fois. Tu bats Sami avec la probabilité 0,3 et Nour avec la probabilité 0,6, les parties étant indépendantes. L'ordre choisi est Sami, Nour, Sami.\nQuelle est la probabilité de réussir ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.306
+      },
+      "explanation": "Il faut gagner les parties 1 et 2, ou les parties 2 et 3. Parties 1 et 2 gagnées : 0,3 × 0,6 = 0,18. Sinon, partie 1 perdue puis parties 2 et 3 gagnées : 0,7 × 0,6 × 0,3 = 0,126. Total : 0,306. La deuxième partie doit donc toujours être gagnée.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une urne contient 2 boules rouges et 3 vertes. On tire une boule, on la remet en ajoutant k boules de la même couleur, puis on tire une deuxième boule. La probabilité d'obtenir deux boules rouges est 1/4. Combien vaut k ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Premier tirage rouge : 2/5. L'urne contient alors 2 + k rouges sur 5 + k boules. L'égalité 2/5 × (2 + k)/(5 + k) = 1/4 donne 8(2 + k) = 5(5 + k), soit 3k = 9 et k = 3. Vérification : 2/5 × 5/8 = 1/4.",
+      "difficulty": 3
+    }
+  ]
+}

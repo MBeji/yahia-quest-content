@@ -1,0 +1,131 @@
+{
+  "title": "Test de compréhension ⭐ : Probabilité",
+  "questions": [
+    {
+      "prompt": "Laquelle de ces opérations est une expérience aléatoire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diviser 2 026 par 7 et lire le reste",
+          "misconceptionTag": "math.prob.experience-deterministe-prise-pour-aleatoire"
+        },
+        {
+          "id": "b",
+          "text": "Tirer au hasard un nom dans une urne"
+        },
+        {
+          "id": "c",
+          "text": "Mesurer un côté puis doubler la mesure",
+          "misconceptionTag": "math.prob.experience-deterministe-prise-pour-aleatoire"
+        },
+        {
+          "id": "d",
+          "text": "Trier une liste de notes par ordre croissant",
+          "misconceptionTag": "math.prob.experience-deterministe-prise-pour-aleatoire"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On ne peut pas prévoir le nom qui sortira de l'urne : le résultat est soumis au hasard. Le reste d'une division, le double d'une mesure et la liste triée sont entièrement déterminés par les données.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On lance deux dés équilibrés et on ajoute les deux numéros. Quel événement est certain ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme vaut au moins 13",
+          "misconceptionTag": "math.prob.evenement-certain-et-impossible-confondus"
+        },
+        {
+          "id": "b",
+          "text": "La somme vaut au plus 11"
+        },
+        {
+          "id": "c",
+          "text": "La somme vaut au moins 3"
+        },
+        {
+          "id": "d",
+          "text": "La somme vaut au moins 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La plus petite somme est 1 + 1 = 2 : « au moins 2 » est toujours réalisé. « Au moins 13 » est impossible, « au plus 11 » échoue pour (6 ; 6) et « au moins 3 » échoue pour (1 ; 1).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Les issues a, b, c et d ont pour probabilités :\np(a) = 0,1 ; p(b) = 0,4 ; p(c) = 0,2 ; p(d) = 0,3\nQue vaut p(A) pour A = {b ; d} ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,7"
+        },
+        {
+          "id": "b",
+          "text": "0,5",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "c",
+          "text": "0,12"
+        },
+        {
+          "id": "d",
+          "text": "0,3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "p(A) est la somme des probabilités de ses issues : 0,4 + 0,3 = 0,7. La valeur 0,5 compte 2 issues sur 4 comme si elles étaient équiprobables, 0,12 multiplie au lieu d'ajouter, 0,3 ne garde que d.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un sac contient 5 billes blanches et 7 billes noires, indiscernables au toucher. On en tire une. Quelle est la probabilité qu'elle soit blanche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5/7"
+        },
+        {
+          "id": "b",
+          "text": "1/2",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "c",
+          "text": "5/12"
+        },
+        {
+          "id": "d",
+          "text": "7/12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les 12 billes ont la même chance : p = 5/12. La valeur 5/7 divise par le nombre de noires, 1/2 traite les deux couleurs comme équiprobables, 7/12 est la probabilité de tirer une noire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On fait tourner deux roues indépendantes. La première s'arrête sur « gagné » avec la probabilité 1/5, la seconde avec la probabilité 3/4. Quelle est la probabilité de gagner aux deux roues ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "19/20"
+        },
+        {
+          "id": "b",
+          "text": "3/20"
+        },
+        {
+          "id": "c",
+          "text": "4/9"
+        },
+        {
+          "id": "d",
+          "text": "11/20"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les expériences sont indépendantes : on multiplie, 1/5 × 3/4 = 3/20. La valeur 19/20 additionne les deux probabilités, 4/9 additionne les numérateurs et les dénominateurs, 11/20 est la différence 3/4 − 1/5.",
+      "difficulty": 2
+    }
+  ]
+}

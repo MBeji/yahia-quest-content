@@ -1,0 +1,160 @@
+{
+  "title": "🏆 Défi élite ⭐⭐⭐⭐ : La fin des illusions",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un drone à quatre moteurs reste en vol si au moins deux moteurs fonctionnent. Chaque moteur tombe en panne avec la probabilité 0,2, indépendamment des autres.\nQuelle est la probabilité que le drone reste en vol ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.9728
+      },
+      "explanation": "Il tombe si aucun moteur ne fonctionne (0,2⁴ = 0,0016) ou un seul (4 × 0,8 × 0,2³ = 0,0256). Total : 0,0272, donc il reste en vol avec 1 − 0,0272 = 0,9728.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une usine produit 5 % de composants défectueux. On en prélève 20, avec remise. Quelle est la probabilité, arrondie au millième, qu'un seul soit défectueux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,019"
+        },
+        {
+          "id": "b",
+          "text": "0,377"
+        },
+        {
+          "id": "c",
+          "text": "0,358"
+        },
+        {
+          "id": "d",
+          "text": "0,642"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un ordre précis a la probabilité 0,05 × 0,95¹⁹ ≈ 0,0189 ; le défectueux peut occuper 20 places : 20 × 0,0189 ≈ 0,377. La valeur 0,019 oublie ces 20 places, 0,358 est « aucun défectueux » (0,95²⁰), 0,642 « au moins un ».",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boîte contient 2 jetons gagnants et 3 perdants. On tire au plus deux fois : si le premier jeton est gagnant, on s'arrête ; sinon on le remet et on tire à nouveau. Quelle est la probabilité de tirer un jeton gagnant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "21/25"
+        },
+        {
+          "id": "b",
+          "text": "6/25"
+        },
+        {
+          "id": "c",
+          "text": "16/25"
+        },
+        {
+          "id": "d",
+          "text": "7/10",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Gagnant tout de suite : 2/5. Sinon, perdant puis gagnant : 3/5 × 2/5 = 6/25. Total : 16/25. La valeur 21/25 = 1 − (2/5)² calcule « au moins un perdant », 6/25 oublie le premier succès, 7/10 compte sans remettre le jeton (2/5 + 3/5 × 2/4).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On lance une pièce équilibrée n fois. Quel est le plus petit entier n pour lequel la probabilité d'obtenir au moins une fois pile dépasse 0,99 ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "p = 1 − (1/2)ⁿ. Il faut (1/2)ⁿ < 0,01, soit 2ⁿ > 100. Or 2⁶ = 64 ne suffit pas et 2⁷ = 128 convient : n = 7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois amis choisissent chacun au hasard, indépendamment, l'un des 4 parfums d'une boutique. Quelle est la probabilité qu'ils prennent exactement deux parfums différents ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9/16"
+        },
+        {
+          "id": "b",
+          "text": "3/8"
+        },
+        {
+          "id": "c",
+          "text": "1/16"
+        },
+        {
+          "id": "d",
+          "text": "1/3",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "4³ = 64 choix. Un seul parfum : 4. Trois parfums différents : A₄³ = 24. Exactement deux : 64 − 4 − 24 = 36, soit 9/16. La valeur 3/8 est « trois différents », 1/16 « un seul », 1/3 suppose équiprobables les trois cas : un, deux ou trois parfums.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une équipe de 8 personnes, on tire au sort deux jours de suite qui range la salle, avec les mêmes chances pour chacun et sans tenir compte des jours précédents. La probabilité qu'au moins une fille soit désignée est 7/16. Combien y a-t-il de filles dans l'équipe ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Aucune fille en deux jours : (g/8)², où g est le nombre de garçons, et 1 − (g/8)² = 7/16. Donc (g/8)² = 9/16, g/8 = 3/4, g = 6. Il y a 8 − 6 = 2 filles.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une boîte contient 4 jetons rouges numérotés de 1 à 4 et 4 jetons verts numérotés de 1 à 4. On en tire 4 à la fois. Quelle est la probabilité que les quatre numéros soient différents ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/105",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        },
+        {
+          "id": "b",
+          "text": "1/35"
+        },
+        {
+          "id": "c",
+          "text": "3/32"
+        },
+        {
+          "id": "d",
+          "text": "8/35"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "card(E) = C₈⁴ = 70. Pour chaque numéro de 1 à 4, on choisit la couleur : 2⁴ = 16 cas. p = 16/70 = 8/35. La valeur 1/105 divise 16 par A₈⁴ = 1 680, ordre compté en bas seulement ; 1/35 ne garde que les deux tirages d'une seule couleur ; 3/32 est la probabilité 4!/4⁴ d'avoir quatre numéros différents en tirant avec remise parmi 4 numéros.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un examen compte 5 questions d'algorithmique, 3 de réseaux et 4 de bases de données. On en tire 3 à la fois au hasard. Quelle est la probabilité d'avoir au moins une question de réseaux et exactement une de bases de données ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18/55"
+        },
+        {
+          "id": "b",
+          "text": "3/11"
+        },
+        {
+          "id": "c",
+          "text": "28/55"
+        },
+        {
+          "id": "d",
+          "text": "21/55"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une question de bases de données (4 choix) et 2 autres parmi les 8 questions restantes, dont au moins une de réseaux : C₈² − C₅² = 28 − 10 = 18. Cas favorables : 4 × 18 = 72, donc p = 72/220 = 18/55. La valeur 28/55 compte 4 × 28 sans imposer de réseaux, 3/11 impose exactement une question de réseaux (3 × 4 × 5 = 60), et 21/55 (4 × 3 × 7 = 84) compte deux fois les tirages à deux questions de réseaux.",
+      "difficulty": 3
+    }
+  ]
+}

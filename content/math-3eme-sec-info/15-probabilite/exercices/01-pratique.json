@@ -1,0 +1,175 @@
+{
+  "title": "Premiers tirages ⭐ : les chances en main",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Quatre élèves notent leurs lancers d'une pièce. Qui a obtenu la plus grande fréquence de pile ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dorra : 33 piles sur 60",
+          "misconceptionTag": "math.prob.chance-comparee-sur-effectif-brut"
+        },
+        {
+          "id": "b",
+          "text": "Amine : 27 piles sur 45"
+        },
+        {
+          "id": "c",
+          "text": "Chedi : 21 piles sur 30"
+        },
+        {
+          "id": "d",
+          "text": "Baya : 32 piles sur 64"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les fréquences sont 21/30 = 0,7 ; 33/60 = 0,55 ; 27/45 = 0,6 ; 32/64 = 0,5. La plus grande est celle de Chedi. Dorra a le plus grand nombre de piles, mais sur deux fois plus de lancers.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On simule des lancers avec la touche Random : un chiffre pair vaut P, un chiffre impair vaut F. La calculatrice affiche successivement 0,582 puis 0,147 puis 0,360. Combien de P obtient-on parmi les neuf chiffres ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les chiffres sont 5, 8, 2, 1, 4, 7, 3, 6, 0. Les chiffres pairs sont 8, 2, 4, 6 et 0 : on obtient 5 fois P (0 est pair).",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "On lance un dé à huit faces numérotées de 1 à 8. Associe chaque événement à l'ensemble de ses issues.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "« multiple de 3 »"
+        },
+        {
+          "id": "l2",
+          "text": "« pair et supérieur à 5 »"
+        },
+        {
+          "id": "l3",
+          "text": "« au plus 2 ou au moins 7 »"
+        },
+        {
+          "id": "l4",
+          "text": "contraire de « multiple de 3 »"
+        },
+        {
+          "id": "r1",
+          "text": "{3 ; 6}"
+        },
+        {
+          "id": "r2",
+          "text": "{6 ; 8}"
+        },
+        {
+          "id": "r3",
+          "text": "{1 ; 2 ; 7 ; 8}"
+        },
+        {
+          "id": "r4",
+          "text": "{1 ; 2 ; 4 ; 5 ; 7 ; 8}"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Les multiples de 3 sont 3 et 6. Le « et » garde les pairs au-delà de 5 : 6 et 8. Le « ou » réunit {1 ; 2} et {7 ; 8}. Le contraire prend toutes les autres faces que 3 et 6.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un sac contient des jetons de tailles différentes, numérotés de 20 à 25. Voici la probabilité de tirer chacun :\np(20) = 0,1 ; p(21) = 0,25 ; p(22) = 0,15 ; p(23) = 0,2 ; p(24) = 0,05 ; p(25) = 0,25\nQuelle est la probabilité que le numéro soit pair ou multiple de 5 ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.55
+      },
+      "explanation": "Les numéros pairs ou multiples de 5 sont 20, 22, 24 et 25 : 0,1 + 0,15 + 0,05 + 0,25 = 0,55. Le 20 est pair et multiple de 5 : on ne le compte qu'une fois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un lycée, on interroge un élève au hasard. Il aime l'informatique avec la probabilité 0,45, et aime à la fois l'informatique et les mathématiques avec la probabilité 0,12. Quelle est la probabilité qu'il aime l'informatique mais pas les mathématiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,55"
+        },
+        {
+          "id": "b",
+          "text": "0,33"
+        },
+        {
+          "id": "c",
+          "text": "0,57"
+        },
+        {
+          "id": "d",
+          "text": "0,88"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les élèves qui aiment l'informatique se partagent en ceux qui aiment aussi les mathématiques et les autres : 0,45 − 0,12 = 0,33. La valeur 0,55 est le contraire de « aime l'informatique », 0,57 additionne 0,45 et 0,12, 0,88 est le contraire de « les deux ».",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux voitures s'engagent au hasard dans deux voies différentes d'un péage de quatre voies alignées. Les couples de voies sont équiprobables. Quelle est la probabilité qu'elles soient côte à côte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "3/8",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "c",
+          "text": "1/4"
+        },
+        {
+          "id": "d",
+          "text": "3/4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il y a A₄² = 12 couples de voies différentes, dont 6 voisins : (1 ; 2), (2 ; 3), (3 ; 4) et leurs inversés. p = 6/12 = 1/2. La valeur 3/8 compte 16 couples comme si la même voie pouvait servir deux fois, 1/4 ne garde que 3 couples voisins sur 12, 3/4 divise les 3 paires de voies voisines par le nombre de voies.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un feu reste vert 30 s, orange 5 s et rouge 25 s à chaque cycle. Un automobiliste arrive à un moment au hasard à deux feux de ce type, indépendants. Quelle est la probabilité qu'il trouve les deux feux rouges ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5/12"
+        },
+        {
+          "id": "b",
+          "text": "1/9",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "c",
+          "text": "49/144"
+        },
+        {
+          "id": "d",
+          "text": "25/144"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un feu est rouge avec la probabilité 25/60 = 5/12. Les deux feux sont indépendants : 5/12 × 5/12 = 25/144. La valeur 1/9 suppose que les trois couleurs sont équiprobables, 49/144 est la probabilité de ne trouver aucun feu rouge, et 5/12 ne tient compte que d'un feu.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Le carnet du hasard",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "On tire un jeton parmi des jetons numérotés de 1 à 12. On pose A « pair », B « impair », C « multiple de 5 » et D « au plus 12 ». Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A et B sont contraires"
+        },
+        {
+          "id": "b",
+          "text": "A et C sont incompatibles"
+        },
+        {
+          "id": "c",
+          "text": "D est l'événement certain"
+        },
+        {
+          "id": "d",
+          "text": "B et C sont incompatibles"
+        },
+        {
+          "id": "e",
+          "text": "C est élémentaire"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "A et B n'ont aucune issue commune et couvrent les 12 numéros : ils sont contraires. D contient les 12 numéros : il est certain. A ∩ C = {10} et B ∩ C = {5} ne sont pas vides, et C = {5 ; 10} a deux issues : il n'est pas élémentaire.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On lance trois fois un dé à quatre faces, équilibré, numérotées de 1 à 4. Quelle est la probabilité d'obtenir au moins un 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "27/64"
+        },
+        {
+          "id": "b",
+          "text": "37/64"
+        },
+        {
+          "id": "c",
+          "text": "3/4"
+        },
+        {
+          "id": "d",
+          "text": "1/64"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "« Aucun 4 » a la probabilité (3/4)³ = 27/64, donc « au moins un » vaut 1 − 27/64 = 37/64. La valeur 27/64 est « aucun 4 », 3/4 fait 3 × 1/4, et 1/64 est « trois fois 4 ».",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Une urne contient 4 boules rouges et 6 bleues. On en tire deux. Associe chaque situation à sa probabilité.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "simultané : deux rouges"
+        },
+        {
+          "id": "l2",
+          "text": "avec remise : deux rouges"
+        },
+        {
+          "id": "l3",
+          "text": "sans remise : rouge puis bleue"
+        },
+        {
+          "id": "l4",
+          "text": "avec remise : rouge puis bleue"
+        },
+        {
+          "id": "r1",
+          "text": "2/15"
+        },
+        {
+          "id": "r2",
+          "text": "4/25"
+        },
+        {
+          "id": "r3",
+          "text": "4/15"
+        },
+        {
+          "id": "r4",
+          "text": "6/25"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "C₄²/C₁₀² = 6/45 = 2/15. Avec remise : 4/10 × 4/10 = 4/25. Sans remise, rouge puis bleue : 4/10 × 6/9 = 4/15. Avec remise : 4/10 × 6/10 = 6/25.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On range au hasard quatre clés numérotées dans quatre crochets numérotés, une clé par crochet. Quelle est la probabilité que deux clés seulement soient à leur place ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "3/8"
+        },
+        {
+          "id": "c",
+          "text": "1/6"
+        },
+        {
+          "id": "d",
+          "text": "1/4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il y a 4! = 24 rangements. On choisit les deux clés bien placées (C₄² = 6) ; les deux autres doivent être échangées (1 façon). p = 6/24 = 1/4. La valeur 1/2 laisse les deux autres libres (12/24), 3/8 est la probabilité qu'aucune clé ne soit à sa place, 1/6 ne choisit qu'une paire sur six avec une seule clé fixée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La première boîte contient les jetons 1, 2, 3 ; la seconde les jetons 0, 1, 2. On tire un jeton de chaque boîte et on multiplie les deux numéros. Quelle est la probabilité d'obtenir le produit 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/9"
+        },
+        {
+          "id": "b",
+          "text": "1/6",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "c",
+          "text": "1/9"
+        },
+        {
+          "id": "d",
+          "text": "1/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les 9 couples sont équiprobables. Le produit 2 vient de (1 ; 2) et (2 ; 1) : p = 2/9. La valeur 1/6 suppose équiprobables les six produits possibles 0, 1, 2, 3, 4, 6 ; 1/9 ne garde qu'un couple ; 1/3 compte le couple (3 ; 0) en plus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un sac contient des jetons : deux marqués −2, trois marqués 1 et un marqué 4, indiscernables au toucher. On en tire deux à la fois. Quelle est la probabilité que leur somme soit 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/5"
+        },
+        {
+          "id": "b",
+          "text": "2/15"
+        },
+        {
+          "id": "c",
+          "text": "1/3"
+        },
+        {
+          "id": "d",
+          "text": "5/36",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il y a C₆² = 15 tirages. Somme 2 : deux jetons 1 (C₃² = 3 tirages) ou un −2 et le 4 (2 tirages). p = 5/15 = 1/3. La valeur 1/5 oublie −2 + 4, 2/15 oublie 1 + 1, et 5/36 compte 36 couples ordonnés en bas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une urne contient 3 boules blanches et 7 noires. On tire trois fois une boule, en la remettant après chaque tirage. Quelle est la probabilité d'avoir exactement deux blanches ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.189
+      },
+      "explanation": "Un ordre précis (blanche, blanche, noire) a la probabilité 0,3 × 0,3 × 0,7 = 0,063. La boule noire peut sortir en première, deuxième ou troisième position : 3 × 0,063 = 0,189.",
+      "difficulty": 2
+    }
+  ]
+}
