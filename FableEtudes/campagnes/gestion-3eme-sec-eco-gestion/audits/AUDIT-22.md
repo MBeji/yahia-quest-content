@@ -211,3 +211,52 @@ les 32 lits acceptés. Faire signer le double et facturer après son retour sont
 10 QCM (positions a 3, b 2, c 3, d 2), 11 `multi`, 9 `numeric`. Options proposées mesurées par script : aucune clé strictement la plus longue. Nouvelles valeurs vérifiées
 par script : 27, 29, 1 860, 880, et 32 dans le cours. Relancer `extraire.py 22-execution-et-suivi-des-ventes --mesure` et `content:check`.
 Limite : les textes de remplacement viennent de cet auditeur ; un autre œil doit les relire.
+
+## Contre-audit
+
+2026-12-26, second auditeur, contexte vierge, chapitre relu après correction. **Verdict : NON LIVRABLE en l'état ; LIVRABLE dès que C1 à C5 sont posées.**
+1 BLOCKER, 4 MAJOR, 4 MINOR facultatifs.
+
+- **Résolution à l'aveugle** : 30 clés sur 30 retrouvées, calculs refaits par script. Mais la révision Q5 a une seconde réponse vraie, et le défi Q4 se discute.
+- **Les deux doutes de l'auteur sont confirmés** : C2 (révision Q4) et C3 (défi Q6).
+- **Cours et résumé** : justes, fidèles à la source, exemples et `verifie` recalculés ; tout ce qui est testé est enseigné. **Figures** (2) rendues : justes, lisibles.
+- **Premier audit** : B1, B2, M1 à M9 et les MINOR sont traités. M8 a créé un rejeu (C5) : l'étape ajoutée au cours est la solution du défi Q2.
+- **Mesures** : 10 QCM, clé la plus longue 0/10, la plus courte 2/10 ; positions a 3, b 2, c 3, d 2. `qa:strict` : étiquettes non fusionnées et le faux positif « 712.5 ».
+
+### BLOCKER
+
+**C1. `03-revision` Q5 : l'option b répond aussi à la question.** Refuser les deux conditions ne dépasse aucun butoir : c'est donc une réponse possible « sans dépasser ses
+butoirs ». Dernière phrase de l'énoncé : « Quelle réponse respecte ses deux butoirs et laisse une chance de conclure la vente ? » Options et clé d inchangées.
+Explication : « Chaque condition a son butoir. Le prix de 1 170 D respecte le sien ; le délai de 45 jours dépasse 30 jours et doit être renégocié. Tout refuser ferait perdre
+un prix qui convient. »
+
+### MAJOR
+
+**C2. `03-revision` Q4 (doute confirmé) : la clé est une excuse inventée.** L'appareil est tombé, et une autre option dit que la notice est claire. La source demande de
+« prendre à son compte des torts », pas d'affirmer un fait faux. Option b : « « Cette casse est à notre charge : nous l'échangeons. » » (55 caractères, ni la plus longue
+ni la plus courte). Énoncé, autres options, étiquettes et clé b inchangés. Explication : « L'employé met la casse au compte de l'entreprise et échange, sans reproche.
+Échanger en rappelant la faute l'humilie ; exiger une preuve ou défendre la notice, c'est chercher à avoir raison. »
+
+**C3. `04-defi` Q6 (doute confirmé) : l'option b se défend comme erreur.** Avec un transporteur, le bon de livraison n'est pas le bon document ; en faire signer le double
+prolonge donc la faute de l'option c. Option b : « La signature demandée au client après son contrôle ». Clés a, c, e inchangées. Fin de l'explication : « Faire signer le
+client après son contrôle et facturer au retour du double sont corrects. »
+
+**C4. `04-defi` Q4 : l'option b se défend.** Corriger une porte qui se déforme satisfait le boulanger, donc renforce aussi le lien. Énoncé : « Un vendeur de fours à pain
+attend trois apports de son service après-vente : un lien avec la clientèle, une meilleure image, des produits améliorés. Coche les actions qui servent directement le
+premier apport, le lien. » Options, clés a, c et explication inchangées.
+
+**C5. `04-defi` Q2 : rejoue l'étape 5 de l'exemple « Quatorze boîtes »** (livraison + stock gardé + sortie − stock). Garder le cours, qui doit montrer l'inverse, et ajouter
+une étape. Fin de l'énoncé : « Il veut encore 6 bouilloires en stock après la seconde livraison. Les bouilloires arrivent par cartons entiers de 3. Combien de cartons, au moins,
+doit-il faire entrer le 12 mai ? » Unité « cartons », clé **10**. Explication : « Après la première livraison : 22 − 20 = 2. Pour le 14, il faut 25 + 6 = 31. Entrée
+nécessaire : 31 − 2 = 29 bouilloires. 29 ÷ 3 = 9,67 : 9 cartons n'en apportent que 27, il en faut 10. »
+(Erreurs vérifiées : stock restant oublié 11 ; stock gardé oublié 8 ; arrondi vers le bas 9.)
+
+### MINOR (facultatifs)
+
+- **c6. `02-boss` Q1 se devine** : « un réglage qui ne convient pas » appelle les conseils. Troisième ligne : « • 26 pertes de puissance : machine en bon état, remise en
+  route sans pièce ni outil. » Option d : « L'échange des pièces, avec plus de stock ». Clé c inchangée. Explication, deuxième phrase : « Les 26 autres appels viennent de
+  machines sans défaut : c'est leur emploi qu'il faut expliquer. » (inchangée).
+- **c7. `02-boss` Q6, option b : « comme preuve » ne dit pas de quoi.** « La signature du transporteur au départ suffit à prouver la livraison au client ».
+- **c8. `02-boss` Q5 : l'avoir ne dit pas HT ou TTC.** « une facture d'avoir de 150 D TTC ».
+- **c9. `01-pratique` Q6 : même énoncé et même secteur que la pratique Q8 de la terminale** (`15-execution-suivi-ventes`), options différentes. Énoncé : « Un magasin vend des
+  congélateurs et des fours. Coche toutes les actions qui relèvent de son service après-vente. »

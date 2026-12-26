@@ -18,12 +18,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Le 2 mai, un fournisseur a 22 bouilloires. Il accepte deux commandes : 20 bouilloires à livrer le 10 mai et 25 à livrer le 14 mai. Une seule entrée est possible, le 12 mai, et il n'y a aucun autre mouvement. Il veut encore 6 bouilloires en stock après la seconde livraison. Combien de bouilloires, au moins, doit-il faire entrer le 12 mai ?",
+      "prompt": "Le 2 mai, un fournisseur a 22 bouilloires. Il accepte deux commandes : 20 bouilloires à livrer le 10 mai et 25 à livrer le 14 mai. Une seule entrée est possible, le 12 mai, et il n'y a aucun autre mouvement. Il veut encore 6 bouilloires en stock après la seconde livraison. Les bouilloires arrivent par cartons entiers de 3. Combien de cartons, au moins, doit-il faire entrer le 12 mai ?",
       "answerKey": {
-        "value": 29,
-        "unit": "bouilloires"
+        "value": 10,
+        "unit": "cartons"
       },
-      "explanation": "Après la première livraison : 22 − 20 = 2. Pour le 14, il faut 25 + 6 = 31. Entrée nécessaire : 31 − 2 = 29.",
+      "explanation": "Après la première livraison : 22 − 20 = 2. Pour le 14, il faut 25 + 6 = 31. Entrée nécessaire : 31 − 2 = 29 bouilloires. 29 ÷ 3 = 9,67 : 9 cartons n'en apportent que 27, il en faut 10.",
       "difficulty": 3
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Un vendeur de fours à pain veut que son service après-vente renforce le lien avec sa clientèle. Coche les actions qui renforcent ce lien.",
+      "prompt": "Un vendeur de fours à pain attend trois apports de son service après-vente : un lien avec la clientèle, une meilleure image, des produits améliorés. Coche les actions qui servent directement le premier apport, le lien.",
       "options": [
         {
           "id": "a",
@@ -90,7 +90,7 @@
         },
         {
           "id": "b",
-          "text": "Le double du bon présenté à la signature du client"
+          "text": "La signature demandée au client après son contrôle"
         },
         {
           "id": "c",
@@ -112,7 +112,7 @@
           "e"
         ]
       },
-      "explanation": "Le stock se vérifie avant l'accusé, qui engage : 40 lits étaient promis pour 34 prévus. Avec un transporteur, il faut un bon d'expédition. On facture les 32 lits acceptés. Faire signer le double et facturer après son retour sont corrects.",
+      "explanation": "Le stock se vérifie avant l'accusé, qui engage : 40 lits étaient promis pour 34 prévus. Avec un transporteur, il faut un bon d'expédition. On facture les 32 lits acceptés. Faire signer le client après son contrôle et facturer au retour du double sont corrects.",
       "difficulty": 3
     }
   ]
