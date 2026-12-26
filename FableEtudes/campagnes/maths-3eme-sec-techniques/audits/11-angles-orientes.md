@@ -223,3 +223,18 @@ Pour une lettre centrée en (x ; y) : `<path d="M(x−6) (y−14) H(x+5) M(x+2) 
 - **[sic] du manuel** (p.197 deux fois, p.199, p.203) : aucun repris ; le repère indirect est bien défini avec k2π.
 - **Doublons** : comparaison avec 09-rotations, 14-trigonometrie et 20-geometrie-du-triangle de 2ème, avec les complexes du Bac technique (chapitres 10 et 11, missions comprises) et avec les fonctions circulaires de 3ème : aucun doublon de tâche. La seule parenté du quiz Q3 est décrite en M1.
 - **Bornes** : rien hors programme, aucune notation [2π]. L'écriture k2π pour le repère, k.2π ailleurs, est celle du manuel.
+
+## Revérification
+
+**Verdict : peut partir** (0 BLOCKER, 0 MAJOR, 0 MINOR restant). Jugé sur les fichiers tels qu'ils sont, points corrigés et questions réécrites seulement. L'auteur a réordonné `02-boss.json` ; l'ancienne Q6 y est restée en Q6.
+
+- **M1 à M4** : les cinq questions de remplacement (quiz Q3, pratique Q5, boss Q6, défi Q3 et Q5) sont en place. Clés et distracteurs recalculés en sympy : une seule réponse juste à chaque fois, explications justes.
+- **Rejeu du cours** : chacune a été mise face aux exemples, pièges et `::: verifie` de sa section, aucune n'en rejoue un.
+  - Quiz Q3 part de l'angle géométrique et demande une mesure possible.
+  - Pratique Q5 demande la relation entre les vecteurs.
+  - Défi Q3 demande de trouver un cercle non centré en O, avec [AB] vertical.
+  - Boss Q6 se sert de Chasles comme étape, pour conclure sur la nature d'un triangle.
+  - Défi Q5 pose le problème inverse de la vérification « deux rotations égales », avec deux solutions.
+- **M5, M6, m4** : quatre figures touchées, rendues et regardées. « Les mesures » : 60° et spirale de 420°. « Chasles » : 135°, 90° et 225°. Symétrie : axe Δ, dessin et titre. Repère : flèches de i⃗ et j⃗ visibles. Sens justes, légendes fidèles, aucun chevauchement. Les cinq autres figures sont inchangées.
+- **m1, m2, m3, m5 à m8** : appliqués. La phrase sur ^ précède désormais le premier emploi de AOM^.
+- **Contrôles** : `content:check`, `content:qa:strict`, `content:figures:check`, `content:tranche --strict-lessons` et Prettier (JSON) verts ; clé strictement la plus longue 3/26, 0 paire proche.

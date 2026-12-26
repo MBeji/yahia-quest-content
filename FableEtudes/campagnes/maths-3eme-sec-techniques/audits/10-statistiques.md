@@ -14,7 +14,7 @@ Les numéros de question sont ceux des fichiers actuels.
 
 - **Bienaymé-Tchebychev** : juste. « Au moins 75 % dans [X̄ − 2σ, X̄ + 2σ] » est vrai pour toute série, intervalle fermé. « Avec un seul σ, aucun pourcentage minimal » est vrai aussi : avec N valeurs −1, N valeurs 1 et une valeur 0, il ne reste que 1/(2N + 1) des valeurs dans l'intervalle.
 - **Moyenne / médiane** : le cours n'énonce aucune comparaison générale. Rien à corriger.
-- **Quartiles** : la règle « première valeur dont le cumul atteint n/4 » est annoncée comme une convention, et c'est celle du cours de 2ème. Elle ne diverge de « dépasse » (exercice résolu du manuel) que si un cumul vaut exactement n/4 ou 3n/4. Révision Q1 (n = 11) donne 47 et 52 avec les deux règles, et avec la médiane des moitiés.
+- **Quartiles** : la règle « première valeur dont le cumul atteint n/4 » est annoncée comme une convention, et c'est celle du cours de 2ème. Elle ne diverge de « dépasse » (exercice résolu du manuel) que si un cumul vaut exactement n/4 ou 3n/4. Révision Q1 (n = 11) donne 47 et 52 avec les deux règles, et avec la médiane des moitiés sans la médiane. (Rectifié en revérification : d'autres conventions donnent Q₃ = 51,5 ; voir r1.)
 - **Médiane en classes** : c'est là que deux règles divergent (n/2 ou (n + 1)/2) ; voir B1 et M1.
 - **Arrondis et tolérance** : les 10 réponses numériques sont exactes (7 ; 12 ; 15 ; 0,11 ; 35 ; 52 ; 30 ; 25 ; 26 ; 114), comme la nouvelle de M2 (17). Aucun arrondi à demander, aucune tolérance à ajouter.
 - **Défi Q3** : acceptable. Le cours dit que les polygones se coupent à n/2 ; la question part de l'ordonnée pour retrouver n, puis passe au complément. Aucun exemple ne le fait.
@@ -113,3 +113,29 @@ Pratique Q5 et Révision Q2 la demandent. Le cours donne la formule sans exemple
 ## Doublons : lecture complète
 
 Comparé, question par question, au cours, au quiz et aux quatre exercices du chapitre 16 du Bac, à ses trois missions d'examen (2009, 2012, 2018), et au chapitre 19 de 2ème. Seul M2 est un doublon.
+
+## Revérification
+
+**Verdict : peut partir.** 0 BLOCKER, 0 MAJOR, 1 MINOR facultatif (r1). Numéros de question : ceux des fichiers corrigés.
+
+Fichiers relus tels qu'ils sont, sans se fier à la déclaration d'application. Ils sont identiques, octet pour octet, à la copie corrigée pendant l'audit : B1, M1 à M4 et m1 à m9 sont en place, m10 ne demandait rien.
+
+- **B1 (boss Q4)** : le niveau n/2 est écrit dans l'énoncé, k = 30 est la seule solution.
+- **M1** : la méthode ne se contredit plus.
+- **M2 (boss Q6)** : 17 par les deux chemins (droite, puis ordonnées 14 et 26 pondérées) ; une seule réponse. L'étape 4 de l'exemple du cours vérifie que G est sur (G₁G₂) ; la question s'en sert pour trouver une ordonnée, avec d'autres données : elle ne le rejoue pas.
+- **M3 (révision Q2)** : 5 est la seule option défendable. Ni l'exemple (tableau d'effectifs) ni le `::: verifie` (médiane de 8 valeurs) ne sont rejoués. Voir r1.
+- **M4** : règle, exemple (0,46 par les deux voies) et résumé justes.
+- **Défi Q3 (option « 4 »)** : médiane 3, rangs 25 et 26 ; 4 est le mode marginal. Une seule réponse.
+- **m1 à m9** : ordre des options, clés, étiquettes, rampes, phrases du cours et figures conformes.
+
+Gates sur les fichiers réels : `content:check`, `content:qa:strict`, `content:figures:check`, `content:tranche --strict-lessons` et Prettier (JSON) verts ; clé la plus longue 2/20 ; clés a 4, b 6, c 7, d 3 ; 0 paire proche.
+
+### r1 (MINOR, facultatif) — révision Q2 : 4,5 avec d'autres conventions
+
+La remarque de l'auteur est juste, et l'audit initial avait affirmé trop vite que les règles s'accordaient. Avec la médiane comptée dans chaque moitié, ou le QUARTILE d'un tableur, Q₃ = 51,5 et la boîte mesure 4,5. Ce n'est pas une deuxième réponse juste : 4,5 n'est pas proposé, aucune convention usuelle ne donne 10, 6 ou 1, et le cours énonce sa règle.
+
+Pour supprimer l'écart, remplacer la dernière donnée 51 par 52 dans l'énoncé, et dans l'explication la série rangée par « 45, 46, 47, 47, 48, 49, 50, 52, 52, 53, 55 ». Toutes ces conventions donnent alors Q₁ = 47, Q₃ = 52 et 5 ; les distracteurs 10, 6 et 1, la clé et le reste de l'explication ne changent pas.
+
+## Clôture
+
+r1 appliqué tel quel. Verdict : **peut partir**.
