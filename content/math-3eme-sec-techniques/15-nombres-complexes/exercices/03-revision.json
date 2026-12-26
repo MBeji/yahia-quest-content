@@ -34,30 +34,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour un nombre complexe z non nul quelconque, que vaut |3i z̄/z| ?",
+      "prompt": "Pour un nombre complexe z non nul quelconque, que vaut |5i z̄/z| ?",
       "options": [
         {
           "id": "a",
-          "text": "3i",
+          "text": "5i",
           "misconceptionTag": "math.cplx.module-confondu-avec-le-nombre"
         },
         {
           "id": "b",
-          "text": "3|z|²",
+          "text": "5|z|²",
           "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
         },
         {
           "id": "c",
-          "text": "3"
+          "text": "5"
         },
         {
           "id": "d",
-          "text": "9",
+          "text": "25",
           "misconceptionTag": "math.cplx.module-racine-oubliee"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le module traverse produit et quotient : |3i z̄/z| = |3i| × |z̄|/|z|. Or |z̄| = |z| et |3i| = √(3²) = 3, donc le résultat est 3.",
+      "explanation": "Le module traverse produit et quotient : |5i z̄/z| = |5i| × |z̄|/|z|. Or |z̄| = |z| et |5i| = √(5²) = 5, donc le résultat est 5.",
       "difficulty": 2
     },
     {
@@ -142,28 +142,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "A et B ont pour affixes 2 − i et −1 + i. Lequel de ces points est sur la droite (AB) ?",
+      "prompt": "A et B ont pour affixes 2 − i et −1 + i. A est entre B et C, et AC = 2AB. Quelle est l'affixe de C ?",
       "options": [
         {
           "id": "a",
-          "text": "C(8 − 5i)"
+          "text": "8 − 5i"
         },
         {
           "id": "b",
-          "text": "D(−6 + 4i)"
+          "text": "−4 + 3i",
+          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
         },
         {
           "id": "c",
-          "text": "E(−2 − 7i)",
-          "misconceptionTag": "math.cplx.reel-et-imaginaire-pur-confondus"
+          "text": "5 − 3i"
         },
         {
           "id": "d",
-          "text": "F(4 − 2i)"
+          "text": "6 − 4i",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         }
       ],
       "correctOption": "a",
-      "explanation": "z_B − z_A = −3 + 2i et z_C − z_A = (8 − 5i) − (2 − i) = 6 − 4i = −2(−3 + 2i) : le quotient vaut −2, un réel, donc A, B et C sont alignés. Pour E, le quotient vaut 2i : (AE) est perpendiculaire à (AB).",
+      "explanation": "(AB⃗, AC⃗)^ = π et AC/AB = 2 : le quotient (z_C − z_A)/(z_B − z_A) vaut [2, π] = −2. Donc z_C − z_A = −2(−3 + 2i) = 6 − 4i, affixe de AC⃗, et z_C = (2 − i) + (6 − 4i) = 8 − 5i.",
       "difficulty": 2
     }
   ]

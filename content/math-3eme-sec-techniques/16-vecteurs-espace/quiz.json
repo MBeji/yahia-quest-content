@@ -1,0 +1,167 @@
+{
+  "title": "Compréhension ⭐ : Les vecteurs de l'espace",
+  "questions": [
+    {
+      "prompt": "E, F, G et H sont quatre points non alignés tels que EF⃗ = GH⃗. Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "EFGH est un parallélogramme",
+          "misconceptionTag": "math.vec.parallelogramme-sommets-mal-ordonnes"
+        },
+        {
+          "id": "b",
+          "text": "[EG] et [FH] ont même milieu",
+          "misconceptionTag": "math.vec.parallelogramme-sommets-mal-ordonnes"
+        },
+        {
+          "id": "c",
+          "text": "EFHG est un parallélogramme"
+        },
+        {
+          "id": "d",
+          "text": "E = G et F = H",
+          "misconceptionTag": "math.vec.egalite-exige-meme-origine"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "EF⃗ = GH⃗ signifie que [EH] et [FG] ont même milieu : ce sont les diagonales de EFHG, qui est donc un parallélogramme. Des vecteurs égaux peuvent avoir des origines différentes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "u⃗ est un vecteur non nul de l'espace. Pour quels réels m a-t-on (m² − 4m)u⃗ = 0⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 0 ou m = 4"
+        },
+        {
+          "id": "b",
+          "text": "m = 4 seulement",
+          "misconceptionTag": "math.alg.division-par-inconnue-perd-solution"
+        },
+        {
+          "id": "c",
+          "text": "m = 0 seulement",
+          "misconceptionTag": "math.alg.produit-nul-une-seule-solution"
+        },
+        {
+          "id": "d",
+          "text": "m = −2 ou m = 2",
+          "misconceptionTag": "math.alg.distribution-partielle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme u⃗ ≠ 0⃗, il faut m² − 4m = 0, soit m(m − 4) = 0 : m = 0 ou m = 4. Diviser par m ferait perdre la solution 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "a⃗, b⃗, c⃗ sont trois vecteurs quelconques et ABCD un tétraèdre. Lequel de ces triplets est toujours formé de vecteurs coplanaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a⃗, b⃗ et a⃗ + c⃗",
+          "misconceptionTag": "math.vec.coplanarite-jugee-sur-l-ecriture"
+        },
+        {
+          "id": "b",
+          "text": "AB⃗, AC⃗ et AD⃗",
+          "misconceptionTag": "math.vec.coplanarite-jugee-sur-l-ecriture"
+        },
+        {
+          "id": "c",
+          "text": "AB⃗, BC⃗ et CD⃗",
+          "misconceptionTag": "math.vec.coplanarite-jugee-sur-l-ecriture"
+        },
+        {
+          "id": "d",
+          "text": "a⃗, 2a⃗ et b⃗"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "2a⃗ = 2 × a⃗ + 0 × b⃗ : le triplet est coplanaire quels que soient a⃗ et b⃗. Dans un tétraèdre, AB⃗, AC⃗, AD⃗ et AB⃗, BC⃗, CD⃗ ne sont pas coplanaires, même si leurs vecteurs ne sont pas deux à deux colinéaires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "(i⃗, j⃗, k⃗) est une base. u⃗ = (x + 1)i⃗ + (y − 1)j⃗ + 2k⃗ et v⃗ = 3i⃗ + 2j⃗ + zk⃗ sont égaux. Quel est le triplet (x, y, z) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4, 1, 2)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "b",
+          "text": "(2, 3, 2)"
+        },
+        {
+          "id": "c",
+          "text": "(2, 1, 2)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "d",
+          "text": "(4, 3, 2)",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les coordonnées dans une base sont uniques : x + 1 = 3, y − 1 = 2 et z = 2. D'où (x, y, z) = (2, 3, 2).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "I(2, 0, −1) est le milieu de [AB] et A(5, −3, 4). Quelles sont les coordonnées de B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(8, −6, 9)",
+          "misconceptionTag": "math.vec.symetrie-regle-confondue"
+        },
+        {
+          "id": "b",
+          "text": "(7/2, −3/2, 3/2)",
+          "misconceptionTag": "math.vec.symetrique-confondu-avec-milieu"
+        },
+        {
+          "id": "c",
+          "text": "(−1, 3, −6)"
+        },
+        {
+          "id": "d",
+          "text": "(−3, 3, −5)",
+          "misconceptionTag": "math.vec.milieu-sans-moitie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "xI = (xA + xB)/2 donne xB = 2xI − xA : B(4 − 5, 0 + 3, −2 − 4) = (−1, 3, −6). Le triplet (−3, 3, −5) est celui de AI⃗ et (7/2, −3/2, 3/2) le milieu de [AI].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère, A(1, 0, 2) et B(3, 1, 1). Lequel de ces points appartient à la droite (AB) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−3, −2, 4)"
+        },
+        {
+          "id": "b",
+          "text": "(5, 2, 1)",
+          "misconceptionTag": "math.vec.colinearite-un-seul-determinant"
+        },
+        {
+          "id": "c",
+          "text": "(5, 1, 5)",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        },
+        {
+          "id": "d",
+          "text": "(−1, −1, 1)",
+          "misconceptionTag": "math.vec.colinearite-un-seul-determinant"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(2, 1, −1). Pour M(−3, −2, 4), AM⃗ = (−4, −2, 2) = −2AB⃗. Les autres points ne vérifient la proportionnalité que sur une partie des coordonnées, ou viennent d'une somme à la place d'une différence.",
+      "difficulty": 2
+    }
+  ]
+}

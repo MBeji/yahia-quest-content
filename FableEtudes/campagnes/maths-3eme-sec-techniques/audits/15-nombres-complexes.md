@@ -254,3 +254,130 @@ Numéros de questions : ceux du fichier actuel, avant le déplacement de m5.
   - « Représenter », définition : finir par « L'affixe d'un vecteur u⃗(a ; b) est z_u⃗ = a + ib : M et OM⃗ ont donc la même affixe. »
 - **m7 — `cours.md`, `::: verifie` « un carré »** : (1 + 2i)² est la donnée de Bac 10 révision Q1. Énoncé : « Écrire (3 + i)² sous forme algébrique. » Réponse : « (3 + i)² = 9 + 6i + i² = 9 + 6i − 1 = 8 + 6i. »
 - **m8 — `resume.md`, conditions** : première puce, finir par « si et seulement si a = a′ et b = b′ (a, b, a′, b′ réels). » ; septième puce, écrire « = [r, θ] avec r > 0 ; pour r′ > 0, [r, θ][r′, θ′] = … ».
+
+## Revérification
+
+**Verdict : ne part pas encore** (0 BLOCKER, 1 MAJOR, 2 MINOR). Une fois r1 à r3 appliqués, le chapitre peut partir : ces versions sont déjà contrôlées, un simple `diff` avec la copie suffit.
+
+Contrôle fait sur les fichiers en place, limité aux points corrigés et aux questions réécrites.
+
+- **Application** : les sept fichiers corrigés et `chapter.json` sont identiques à ma copie du premier passage (`diff -r` vide). M1 à M5 et m1 à m8 sont donc en place ; les deux figures refaites sont celles que j'avais rendues et regardées.
+- **Clés** des questions réécrites : justes, une seule bonne option.
+- **Rejeu** : chaque question comparée aux exemples, pièges, cas limites et `::: verifie`, ajouts au cours compris. Un rejeu net, r1, et un léger, r2. Cas proches gardés :
+  - défi Q1 : combine deux exemples (signe négatif, puissance) avec un paramètre, aucun ne donne la démarche entière ;
+  - défi Q2 : l'angle droit n'est pas au sommet du quotient, il faut former un second quotient ;
+  - défi Q3 : la mise en facteur est au cours, mais il faut trouver le centre et diviser le rayon ;
+  - défi Q5 : l'exemple majore une distance ; ici on minore, après avoir lu le cercle ;
+  - quiz Q5 : sens inverse du cercle du cours.
+
+### MAJOR
+
+**r1 — `03-revision.json` Q6 : rejoue « Trois points alignés ».** L'auteur a raison : c'est un défaut de mon remplacement M5, qui refait calculer un quotient pour constater qu'il est réel. Sa proposition est retenue : elle va de la position au quotient. Ce n'est pas non plus l'exemple du parallélogramme (il faut trouver le facteur −2). J'ai seulement rattaché l'explication à l'argument π et au module 2, pour que le critère du chapitre reste testé :
+
+```json
+{
+  "prompt": "A et B ont pour affixes 2 − i et −1 + i. A est entre B et C, et AC = 2AB. Quelle est l'affixe de C ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "8 − 5i"
+    },
+    {
+      "id": "b",
+      "text": "−4 + 3i",
+      "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+    },
+    {
+      "id": "c",
+      "text": "5 − 3i"
+    },
+    {
+      "id": "d",
+      "text": "6 − 4i",
+      "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+    }
+  ],
+  "correctOption": "a",
+  "explanation": "(AB⃗, AC⃗)^ = π et AC/AB = 2 : le quotient (z_C − z_A)/(z_B − z_A) vaut [2, π] = −2. Donc z_C − z_A = −2(−3 + 2i) = 6 − 4i, affixe de AC⃗, et z_C = (2 − i) + (6 − 4i) = 8 − 5i.",
+  "difficulty": 2
+}
+```
+
+### MINOR
+
+**r2 — `03-revision.json` Q2.** Rejeu léger : l'exemple écrit |3i| sans en donner la valeur, mais le piège du début écrit (3i)² et 9, qui est ici un distracteur. Proposition de l'auteur retenue :
+
+```json
+{
+  "prompt": "Pour un nombre complexe z non nul quelconque, que vaut |5i z̄/z| ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "5i",
+      "misconceptionTag": "math.cplx.module-confondu-avec-le-nombre"
+    },
+    {
+      "id": "b",
+      "text": "5|z|²",
+      "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+    },
+    {
+      "id": "c",
+      "text": "5"
+    },
+    {
+      "id": "d",
+      "text": "25",
+      "misconceptionTag": "math.cplx.module-racine-oubliee"
+    }
+  ],
+  "correctOption": "c",
+  "explanation": "Le module traverse produit et quotient : |5i z̄/z| = |5i| × |z̄|/|z|. Or |z̄| = |z| et |5i| = √(5²) = 5, donc le résultat est 5.",
+  "difficulty": 2
+}
+```
+
+**r3 — `04-defi.json` Q5 : √153.** Aucune étiquette du registre ne convient, et l'option laisse la clé 9 être la plus petite valeur, dans une question qui demande la plus petite. Remplacer l'option a ; énoncé et explication inchangés :
+
+```json
+{
+  "prompt": "Un point M(z) parcourt le cercle d'équation |z − 5 + 12i| = 4. Quelle est la plus petite valeur de |z| ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "5",
+      "misconceptionTag": "math.geo.rayon-et-diametre-confondus"
+    },
+    {
+      "id": "b",
+      "text": "9"
+    },
+    {
+      "id": "c",
+      "text": "13",
+      "misconceptionTag": "math.num.valeur-absolue-somme-additive"
+    },
+    {
+      "id": "d",
+      "text": "17",
+      "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+    }
+  ],
+  "correctOption": "b",
+  "explanation": "Le centre Ω a pour affixe 5 − 12i, donc OΩ = √(25 + 144) = 13. L'inégalité triangulaire donne 13 ≤ |z| + 4, soit |z| ≥ 9. La valeur 9 est atteinte au point du cercle situé sur [OΩ] ; 17 est la plus grande valeur.",
+  "difficulty": 3
+}
+```
+
+### Étiquettes manquantes
+
+- Révision Q6 : D(−6 + 4i) et F(4 − 2i) disparaissent avec r1. Dans la nouvelle version, −4 + 3i place C du côté de B (`math.angle.demi-tour-et-tour-confondus`) et 6 − 4i est l'affixe de AC⃗ (`math.alg.reponse-a-l-autre-inconnue`). 5 − 3i oublie le facteur 2 : rien ne convient, la laisser sans étiquette.
+- Défi Q5 : voir r3 ; 5 = 13 − 8 retranche le diamètre (`math.geo.rayon-et-diametre-confondus`).
+- Défi Q2, « Il est équilatéral », aussi sans étiquette : ajouter `math.geo.classement-triangle-par-cotes-errone` (les côtés n'ont pas été comparés).
+- Pratique Q1, 8 − 14i : reste sans étiquette (m2).
+
+**Contrôle** : r1, r2, r3 et l'étiquette de défi Q2 ont été passés ensemble dans les contrôles sur la copie hors dépôt : `content:check`, `content:qa:strict`, `content:tranche --strict-lessons`, `content:figures:check` et Prettier verts ; clé la plus longue 3/30, 0 paire proche.
+
+## Clôture
+
+r1 à r3 et l'étiquette de `04-defi` Q2 reprises de la copie corrigée ; fichiers identiques à la copie. Verdict : **peut partir**.
