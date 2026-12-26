@@ -187,7 +187,7 @@ Pour tous réels a et b :
 - cos 2a = cos²a − sin²a et sin 2a = 2 sin a cos a.
 :::
 
-Pourquoi ? Prends OA⃗(cos a, sin a) et OB⃗(cos b, sin b), de norme 1. L'angle (OA⃗, OB⃗) vaut b − a. Le produit scalaire donne cos(b − a) = cos(a − b). Le déterminant donne sin(b − a), l'opposé de sin(a − b). Remplace ensuite b par −b, puis b par a.
+Pourquoi ? Prends OA⃗(cos a, sin a) et OB⃗(cos b, sin b), de norme 1. L'angle (OA⃗, OB⃗) vaut b − a. Le produit scalaire donne cos(b − a) = cos(a − b). Le déterminant donne sin(b − a), l'opposé de sin(a − b). Remplace b par −b : tu as cos(a + b) et sin(a + b). Dans ces deux formules, b = a donne cos 2a et sin 2a.
 
 ::: exemple Calculer cos(π/12)
 

@@ -59,3 +59,21 @@ par script. Tous les exemples et `::: verifie` du cours le sont aussi.
 - **Périmètre.** Aucune anticipation du 16 ni du 17. Ni tan(a ± b), ni linéarisation, ni arccos. Le losange (défi Q3) et le triangle
   équilatéral (défi Q5) viennent du manuel, p.66 et p.58-59.
 - **Forme.** Clé la plus longue 0/14, la plus courte 2/14. Étiquettes présentes dans `misconceptions.json` et conformes aux distracteurs.
+
+## Contre-vérification
+
+**Verdict : CONFORME.** Les 3 MAJOR et les 8 MINOR sont traités, contrôlés sur les fichiers. Reste : 0 BLOCKER, 0 MAJOR, 0 MINOR. Une
+correction de l'auditeur (preuve des formules, ci-dessous).
+
+- **M1** : pratique Q2 c remplacée, étiquette juste ; seul d est exact et complet. Options recalculées comme ensembles et deux à deux
+  différentes pour pratique Q2, boss Q2 et Q6, révision Q4, défi Q6.
+- **M2** : révision Q3, 4t − 9 = 19 donne t = 7 ; l'autre racine, −5/2, est exclue par t > 3. Explication juste, plus de doublon avec la 2ᵉ.
+- **M3** : tan(10π/3) = √3, et le quiz Q4 n'est plus donné.
+- **m1, preuve** : produit scalaire et déterminant refaits en calcul formel, justes ; les cinq lignes de formules sont couvertes. La dernière phrase,
+  « puis b par a », ne disait pas dans quelle formule : l'auditeur l'a précisée (b par −b pour a + b, puis b = a dans ces formules).
+- **m2, figure de la tangente** (rendue) : cercle centré en O, tangente verticale en I, M sur le cercle et sur [OT], tan θ = 0,7 à l'échelle.
+  Étiquettes lisibles, rien ne se touche, légende conforme.
+- **m3, m4, m6, m7** : textes posés et justes. **m5** (rendu) : « r » et « −1/2 » sont dégagés.
+- **m8** : pratique Q3, M(−2√3, 2) donne r = 4 et θ = 5π/6 ; chaque distracteur redonne un autre point, étiquettes justes.
+- **Gates** : `content:check`, `content:figures:check` et `content:qa:strict` sortent en 0. `content:tranche` : clé la plus longue 0/14 ;
+  mêmes six paires proches qu'à l'audit, déjà lues et justifiées.

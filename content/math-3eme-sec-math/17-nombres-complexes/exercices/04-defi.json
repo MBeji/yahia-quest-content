@@ -1,0 +1,138 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : le plan des complexes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), quel est l'ensemble des points M d'affixe z tels que z² + 2z̄ soit un réel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réunion de l'axe (O, v⃗) et de la droite d'équation y = 1"
+        },
+        {
+          "id": "b",
+          "text": "La réunion de l'axe (O, v⃗) et de la droite d'équation x = 1"
+        },
+        {
+          "id": "c",
+          "text": "La réunion de l'axe (O, u⃗) et de la droite d'équation x = 1"
+        },
+        {
+          "id": "d",
+          "text": "La réunion de l'axe (O, u⃗) et de la droite d'équation x = −1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec z = x + iy : la partie imaginaire de z² + 2z̄ vaut 2xy − 2y = 2y(x − 1). Elle est nulle si et seulement si y = 0 ou x = 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien de nombres complexes z = a + ib, avec a et b entiers relatifs, vérifient z × z̄ = 25 ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "zz̄ = a² + b² = 25. Les couples sont (±5, 0), (0, ±5), (±3, ±4) et (±4, ±3) : 2 + 2 + 4 + 4 = 12.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose j = (−1 + i√3)/2 et a = 2 − 2i. Dans le plan complexe rapporté à un repère orthonormé direct, A, B et C ont pour affixes a, aj et aj². L'aire du triangle ABC s'écrit k√3. Calcule k.",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "j a pour module 1 et pour argument 2π/3 : A, B, C sont sur le cercle de centre O et de rayon |a| = 2√2, à un tiers de tour les uns des autres. ABC est équilatéral de côté 2√2 × √3 = 2√6. Son aire est 24 × √3/4 = 6√3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quels sont les nombres complexes z non nuls tels que |z| = |1/z| = |1 − z| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3/2 + (1/2)i et √3/2 − (1/2)i"
+        },
+        {
+          "id": "b",
+          "text": "−1/2 + (√3/2)i et −1/2 − (√3/2)i"
+        },
+        {
+          "id": "c",
+          "text": "1/2 + (1/2)i et 1/2 − (1/2)i"
+        },
+        {
+          "id": "d",
+          "text": "1/2 + (√3/2)i et 1/2 − (√3/2)i"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "|z| = 1/|z| donne |z| = 1 ; alors |z − 1| = 1. Les points cherchés sont sur les cercles de rayon 1 centrés aux points d'affixes 0 et 1. Avec z = x + iy : x² + y² = (x − 1)² + y² donne x = 1/2, puis y = ±√3/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), à tout point M d'affixe z on associe le point M′ d'affixe i z̄. Quelle transformation envoie M sur M′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La symétrie orthogonale d'axe la droite y = −x"
+        },
+        {
+          "id": "b",
+          "text": "La symétrie orthogonale d'axe la droite y = x"
+        },
+        {
+          "id": "c",
+          "text": "La rotation de centre O et d'angle de mesure π/2",
+          "misconceptionTag": "math.cplx.conjugue-confondu"
+        },
+        {
+          "id": "d",
+          "text": "La symétrie centrale de centre le point O"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec z = x + iy : i z̄ = i(x − iy) = y + ix. M(x, y) a pour image M′(y, x) : les coordonnées sont échangées.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "z est un nombre complexe de module 1, avec z ≠ −1. On pose Z = (z − 1)/(z + 1). Remets dans l'ordre la preuve que ℜe(Z) = 0.",
+      "options": [
+        {
+          "id": "s3",
+          "text": "On multiplie en haut et en bas par z : Z̄ = (1 − z)/(1 + z)."
+        },
+        {
+          "id": "s5",
+          "text": "On conclut : Z + Z̄ = 0, donc la partie réelle de Z est nulle."
+        },
+        {
+          "id": "s1",
+          "text": "On applique le conjugué au quotient : Z̄ = (z̄ − 1)/(z̄ + 1)."
+        },
+        {
+          "id": "s4",
+          "text": "On reconnaît l'opposé du nombre de départ : Z̄ = −Z."
+        },
+        {
+          "id": "s2",
+          "text": "Comme zz̄ = 1, on remplace z̄ par 1/z dans ce quotient."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5"
+        ]
+      },
+      "explanation": "On conjugue, on utilise z̄ = 1/z, on simplifie, puis on compare Z̄ à Z. Comme Z + Z̄ = 2ℜe(Z), on conclut.",
+      "difficulty": 3
+    }
+  ]
+}

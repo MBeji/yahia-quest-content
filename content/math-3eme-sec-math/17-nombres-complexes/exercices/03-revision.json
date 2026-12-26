@@ -1,0 +1,149 @@
+{
+  "title": "⭐⭐ Révision : Conjugué, module, argument",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Quel nombre complexe z vérifie z + 2z̄ = 9 − 4i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 + 4i"
+        },
+        {
+          "id": "b",
+          "text": "3 − 4i",
+          "misconceptionTag": "math.cplx.conjugue-confondu"
+        },
+        {
+          "id": "c",
+          "text": "3 − (4/3)i"
+        },
+        {
+          "id": "d",
+          "text": "9 + 4i"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec z = x + iy (x, y réels) : z + 2z̄ = 3x − iy. Donc 3x = 9 et −y = −4, soit z = 3 + 4i.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), les points A, B et C ont pour affixes −1 + 2i, 3 − i et 5 + 4i. Le point D est tel que ABCD soit un parallélogramme. Calcule la partie imaginaire de l'affixe de D.",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "AD⃗ = BC⃗, donc z_D = z_A + z_C − z_B = (−1 + 2i) + (2 + 5i) = 1 + 7i.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "z désigne un nombre complexe non nul quelconque. Coche les expressions qui sont réelles pour tout z ≠ 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "z + z̄"
+        },
+        {
+          "id": "b",
+          "text": "z − z̄"
+        },
+        {
+          "id": "c",
+          "text": "z² + (z̄)²"
+        },
+        {
+          "id": "d",
+          "text": "(z − z̄)²"
+        },
+        {
+          "id": "e",
+          "text": "z/z̄"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Avec z = a + ib : z + z̄ = 2a, z² + (z̄)² = 2a² − 2b² et (z − z̄)² = −4b² sont réels. z − z̄ = 2ib et z/z̄ ne le sont pas toujours : pour z = 1 + i, z/z̄ = i.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), quelle est une équation de l'ensemble des points M d'affixe z tels que |z − 4| = |z − 2i| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 2x + 3"
+        },
+        {
+          "id": "b",
+          "text": "y = 2x − 3"
+        },
+        {
+          "id": "c",
+          "text": "y = −2x + 5"
+        },
+        {
+          "id": "d",
+          "text": "y = −0,5x + 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C'est la médiatrice de [BC], avec B(4, 0) et C(0, 2). Avec z = x + iy : (x − 4)² + y² = x² + (y − 2)², soit y = 2x − 3.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Range ces nombres complexes dans l'ordre croissant de leurs modules.",
+      "options": [
+        {
+          "id": "s4",
+          "text": "−2 + 4i"
+        },
+        {
+          "id": "s1",
+          "text": "(1 + i)³"
+        },
+        {
+          "id": "s5",
+          "text": "3(i − √3)"
+        },
+        {
+          "id": "s3",
+          "text": "3 − 3i"
+        },
+        {
+          "id": "s2",
+          "text": "(1 + i√2)²"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5"
+        ]
+      },
+      "explanation": "Les modules valent 2√2 ≈ 2,83 ; 3 ; 3√2 ≈ 4,24 ; 2√5 ≈ 4,47 et 6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le nombre z, non nul, a pour argument 2π/9. La mesure principale d'un argument de −2iz s'écrit kπ/18. Calcule k.",
+      "answerKey": {
+        "value": -5
+      },
+      "explanation": "−2i = 2(cos(−π/2) + i sin(−π/2)). Les arguments s'ajoutent : 2π/9 − π/2 = −5π/18.",
+      "difficulty": 2
+    }
+  ]
+}
