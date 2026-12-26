@@ -29,30 +29,30 @@
       "difficulty": 1
     },
     {
-      "prompt": "u⃗ et v⃗ ne sont pas colinéaires et (u⃗ ∧ v⃗).w⃗ = 0. Que peut-on affirmer dans tous les cas ?",
+      "prompt": "Base orthonormée directe : u⃗(1, 2, 1), v⃗(t, 4, 2) et w⃗(3, t, 2), où t est un réel. Pour quels réels t ces trois vecteurs sont-ils coplanaires ?",
       "options": [
         {
           "id": "a",
-          "text": "w⃗ s'écrit αu⃗ + βv⃗, avec α et β réels"
+          "text": "t = 2 ou t = 4"
         },
         {
           "id": "b",
-          "text": "w⃗ est colinéaire à u⃗ ou colinéaire à v⃗",
+          "text": "t = 2 seulement",
           "misconceptionTag": "math.vec.coplanaires-exige-deux-colineaires"
         },
         {
           "id": "c",
-          "text": "w⃗ est orthogonal à u⃗ et orthogonal à v⃗",
-          "misconceptionTag": "math.vec.vectoriel-nul-orthogonalite-confondue"
+          "text": "t = −4 ou t = 2",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
         },
         {
           "id": "d",
-          "text": "w⃗ est forcément le vecteur nul 0⃗"
+          "text": "t = 4 seulement"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le produit mixte est nul : les trois vecteurs sont coplanaires. Comme u⃗ et v⃗ ne sont pas colinéaires, w⃗ est une combinaison linéaire des deux. Par exemple 3u⃗ − 2v⃗ convient, sans être nul ni colinéaire à u⃗ ou à v⃗.",
-      "difficulty": 1
+      "explanation": "u⃗ ∧ v⃗ = (0, t − 2, 4 − 2t), donc (u⃗ ∧ v⃗).w⃗ = t(t − 2) + 2(4 − 2t) = (t − 2)(t − 4), nul pour t = 2 ou t = 4. Pour t = 2, u⃗ et v⃗ sont colinéaires ; pour t = 4, aucun couple ne l'est, et les trois vecteurs sont pourtant coplanaires.",
+      "difficulty": 2
     },
     {
       "prompt": "ABCDEFGH est un cube d'arête 1 et le repère (A, AB⃗, AD⃗, AE⃗) est orthonormé direct. Quel vecteur est égal à AC⃗ ∧ AE⃗ ?",

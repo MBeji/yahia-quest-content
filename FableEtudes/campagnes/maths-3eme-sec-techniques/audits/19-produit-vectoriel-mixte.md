@@ -342,3 +342,156 @@ Légende : « À gauche un repère direct ; à droite un repère indirect, où j
 - **Figures** : les 4 rendues dans Chromium ; droites, angles droits et traits cachés exacts, aucun U+20D7 dans un `<text>`. Défauts : m10, m11 ; manque : m9.
 - **Doublons 16, 17, 18** : M2 (17), M5 (18) ; rien avec le 16.
 - **Doublons Bac** : questions, quiz et missions d'examen des chapitres 12 et 13 lus (24 missions, toutes au 13) ; dans les autres chapitres, recherche du signe ∧ et du produit mixte, sans résultat. Cours du 13 lu jusqu'à la sphère, qui est hors programme ici ; cours du 12 non relu. Doublons : M2, M3, M4. Gardés : défi Q1 / 13 défi Q4 (là-bas la distance, ici le paramètre) ; boss Q3 et quiz Q6 / 13 boss Q5. **2ème Sciences de l'informatique** : aucun produit vectoriel.
+
+## Revérification
+
+**Verdict : ne part pas en l'état** (0 BLOCKER, 2 MAJOR, 2 MINOR) ; **peut partir dès que R1 à R4 sont posées.** Numéros ci-dessous : ceux des fichiers en place, après le tri.
+
+Comparaison avec la copie corrigée du premier passage : cours (figures comprises), résumé et `chapter.json` identiques ; les 30 questions sont celles de la copie, seul l'ordre change dans le quiz et la révision. M1 à M7 et m1 à m12 sont donc toutes en place. **M1** contrôlé dans les deux `::: retenir` et dans le résumé : « du parallélogramme » et « du parallélépipède » sont écrits ; la hauteur de la perpendiculaire commune est bien celle d'un parallélépipède. Contrôles verts sur les fichiers en place.
+
+Mon premier passage avait lui-même laissé ou créé des rejeux : R1 vient de ma question, R2 et R3 étaient jugés recevables à tort.
+
+### R1 — MAJOR — `quiz.json` Q2 : rejoue le piège du produit mixte
+
+Constat de l'auteur confirmé. Sa proposition est juste (produits mixtes 0, −10, 75), mais elle refait le `::: verifie` « coplanaires ? » avec d'autres nombres, et sa quatrième option n'est pas un vecteur. Autre remplacement : un paramètre annule le produit de deux façons, et la réponse « t = 2 seulement » exécute exactement le piège.
+
+```json
+{
+  "prompt": "Base orthonormée directe : u⃗(1, 2, 1), v⃗(t, 4, 2) et w⃗(3, t, 2), où t est un réel. Pour quels réels t ces trois vecteurs sont-ils coplanaires ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "t = 2 ou t = 4"
+    },
+    {
+      "id": "b",
+      "text": "t = 2 seulement",
+      "misconceptionTag": "math.vec.coplanaires-exige-deux-colineaires"
+    },
+    {
+      "id": "c",
+      "text": "t = −4 ou t = 2",
+      "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+    },
+    {
+      "id": "d",
+      "text": "t = 4 seulement"
+    }
+  ],
+  "correctOption": "a",
+  "explanation": "u⃗ ∧ v⃗ = (0, t − 2, 4 − 2t), donc (u⃗ ∧ v⃗).w⃗ = t(t − 2) + 2(4 − 2t) = (t − 2)(t − 4), nul pour t = 2 ou t = 4. Pour t = 2, u⃗ et v⃗ sont colinéaires ; pour t = 4, aucun couple ne l'est, et les trois vecteurs sont pourtant coplanaires.",
+  "difficulty": 2
+}
+```
+
+### R2 — MAJOR — `03-revision.json` Q1 : rejoue le piège « deuxième coordonnée »
+
+Proposition de l'auteur retenue, avec deux retouches : la clé reste en b (positions équilibrées), et l'option « L'abscisse et l'ordonnée » porte l'étiquette du piège (l'élève qui inverse la deuxième coordonnée croit l'ordonnée fausse aussi).
+
+```json
+{
+  "prompt": "Pour u⃗(2, 1, 3) et v⃗(1, −1, 2), dans une base orthonormée directe, une copie donne u⃗ ∧ v⃗ = (−1, −1, −3). Qu'est-ce qui est faux ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "L'ordonnée seulement"
+    },
+    {
+      "id": "b",
+      "text": "L'abscisse seulement"
+    },
+    {
+      "id": "c",
+      "text": "La cote seulement"
+    },
+    {
+      "id": "d",
+      "text": "L'abscisse et l'ordonnée",
+      "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+    }
+  ],
+  "correctOption": "b",
+  "explanation": "L'abscisse vaut 1 × 2 − 3 × (−1) = 5 : la copie a perdu un signe. L'ordonnée 3 × 1 − 2 × 2 = −1 et la cote 2 × (−1) − 1 × 1 = −3 sont justes.",
+  "difficulty": 1
+}
+```
+
+### R3 — MINOR — `03-revision.json` Q3 : refait la dernière étape de « Deux rails parallèles » (aire divisée par la base)
+
+Il faut maintenant choisir la bonne base :
+
+```json
+{
+  "prompt": "Dans le triangle ABC, AB = 6, AC = 10 et ‖AB⃗ ∧ AC⃗‖ = 30. Quelle est la distance de B à la droite (AC) ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "3"
+    },
+    {
+      "id": "b",
+      "text": "6",
+      "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+    },
+    {
+      "id": "c",
+      "text": "5",
+      "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+    },
+    {
+      "id": "d",
+      "text": "30",
+      "misconceptionTag": "math.vec.distance-droite-sans-diviser-par-la-norme"
+    }
+  ],
+  "correctOption": "a",
+  "explanation": "30 est l'aire du parallélogramme construit sur AB⃗ et AC⃗. On cherche la hauteur issue de B : la base est AC = 10, et la hauteur vaut 30/10 = 3. Diviser par AB = 6 donnerait la distance de C à (AB).",
+  "difficulty": 2
+}
+```
+
+### R4 — MINOR — `04-defi.json` Q3 : trois des quatre options (√61, √21, √41) sont celles de 18 boss Q3, version figée
+
+La tâche diffère (ici l'aire donne l'angle) ; seules les données changent :
+
+```json
+{
+  "prompt": "Dans le triangle ABC, AB = 3, AC = 8, l'aire vaut 6√3 et l'angle en A est obtus. Que vaut BC ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "√97"
+    },
+    {
+      "id": "b",
+      "text": "7",
+      "misconceptionTag": "math.vec.ps-signe-oublie"
+    },
+    {
+      "id": "c",
+      "text": "√85",
+      "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+    },
+    {
+      "id": "d",
+      "text": "√73"
+    }
+  ],
+  "correctOption": "a",
+  "explanation": "6√3 = (1/2) × 3 × 8 × sin Â donne sin Â = √3/2, donc Â = 2π/3. Alors BC² = 9 + 64 − 2 × 3 × 8 × (−1/2) = 97.",
+  "difficulty": 3
+}
+```
+
+### Points tranchés
+
+- **Défi Q6 / 18 défi Q4** : gardée. Même idée de minimum, mais une aire par produit vectoriel d'un côté, une somme de carrés de distances de l'autre.
+- **Pratique Q3** : gardée. Sens inverse de l'exemple du moment, autres données, inconnue différente.
+- **Rejeu** : les 30 questions relues une par une face aux exemples, pièges, cas limites et `::: verifie` du cours. Après R1 à R3, aucune n'en rejoue un. Quiz Q6, boss Q3, révision Q4 et défi Q1 partent du résultat pour trouver la donnée ; quiz Q1 et Q3 demandent un choix ou une somme que le cours ne fait pas.
+- **Chapitre 18, version actuelle** : boss Q3 → R4 ; révision Q3 (point d'une droite) sans rapport avec le 19. Aucun autre doublon.
+
+**Contrôle des corrections.** R1 à R4 ont été appliquées ensemble sur une copie hors dépôt refaite à partir des fichiers en place, tris compris : `/tmp/claude-0/s/353442659350/scratchpad/audit-19-produit-vectoriel-mixte/copie/engine/content/math-3eme-sec-techniques/19-produit-vectoriel-mixte/` (script `/tmp/claude-0/s/353442659350/scratchpad/audit-19-produit-vectoriel-mixte/fix2.py`). `content:check`, `content:qa:strict`, `content:figures:check`, `content:tranche --strict-lessons` et Prettier verts ; clé la plus longue 3/30, la plus courte 5/30 ; clés a 8 · b 8 · c 7 · d 7 ; 0 paire proche. Clés et distracteurs étiquetés recalculés ; les huit pièges de `coursePitfalls` ont chacun au moins un distracteur. Les quatre questions ont été relues face au cours et aux 26 autres. Seuls `quiz.json`, `03-revision.json` et `04-defi.json` changent.
+
+## Clôture
+
+R1 à R4 reprises de la copie corrigée, calculs refaits à part ; fichiers identiques à la copie. Verdict : **peut partir**.
