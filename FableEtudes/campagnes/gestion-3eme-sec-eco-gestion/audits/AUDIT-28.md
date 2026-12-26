@@ -5,7 +5,7 @@
 les défauts sont presque tous dans les questions (rejeu du cours, énoncé qui donne la clé).
 
 Mesures : 19 QCM, 9 `multi`, 2 `matching`. Clé la plus longue 0/19, la plus courte 2/19 ; positions a 5, b 4, c 5, d 5.
-`content:check` et `qa:strict` : seules les étiquettes « not declared » apparaissent dans les lignes lues pour ce chapitre ; `figures:check` : rien.
+`content:check` et `qa:strict` : rien d'autre que les étiquettes « not declared » (fusion à venir) ; `figures:check` : rien.
 
 ## Points demandés
 
@@ -112,7 +112,7 @@ Remplacer (mcq, d3, clé **d**) : « Une laiterie a déterminé la somme à dép
 - a Le local de la nouvelle cuve devra être aménagé
 - b Le lait sera acheté en quantité double chaque semaine
 - c L'emballage occupera deux ouvriers de plus
-- d Le prêt viendra d'une banque aux intérêts plus faibles
+- d Le prêt viendra d'une banque aux intérêts plus bas
 
 Explication : « Le local, le lait et les salaires ajoutent des sommes à dépenser. Un intérêt plus faible rend les fonds moins coûteux, sans changer ce que le projet doit acheter et payer. » Étiquette : `besoin-mal-delimite` sur a, b, c.
 
@@ -142,7 +142,7 @@ Remplacer (mcq, d2, clé **a**) : « Une école de langues de Sfax encaisse tout
 
 - a Ses fonds ne sont pas assurés régulièrement
 - b Ses fonds de septembre sont en excès
-- c Son activité n'est pas assez rentable
+- c Son activité n'est pas assez rentable sur l'année
 - d Ses fonds lui coûtent trop d'intérêts
 
 Explication : « L'argent suffit sur l'année, mais il manque en mai : la fonction financière doit assurer les fonds régulièrement. La somme de septembre n'est pas un excès, car elle doit couvrir les mois suivants. » Étiquette : `exces-et-manque-mal-juges` sur b ; `objectifs-confondus` sur c, d.
