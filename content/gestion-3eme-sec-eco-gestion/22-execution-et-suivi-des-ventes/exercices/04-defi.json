@@ -1,0 +1,119 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le stratège de la vente",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le 1er juillet, un dépôt a 18 bidons. Stock minimum : 10.\nMouvements prévus :\n• 4 juillet : entrée de 20 ;\n• 6 juillet : sortie de 24 ;\n• 9 juillet : entrée de 30 ;\n• 12 juillet : sortie de 5 ;\n• 15 juillet : entrée de 10.\nUn client veut 36 bidons en une seule fois, sans que le stock descende sous le minimum après sa livraison. La livraison se fait après les mouvements du jour. À partir de quel jour de juillet est-elle possible ?",
+      "answerKey": {
+        "value": 15,
+        "unit": "(jour de juillet)"
+      },
+      "explanation": "Il faut un stock d'au moins 36 + 10 = 46. Stocks : 18 ; 38 le 4 ; 14 le 6 ; 44 le 9 ; 39 le 12 ; 49 le 15. Seul le 15 convient.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le 2 mai, un fournisseur a 22 bouilloires. Il accepte deux commandes : 20 bouilloires à livrer le 10 mai et 25 à livrer le 14 mai. Une seule entrée est possible, le 12 mai, et il n'y a aucun autre mouvement. Il veut encore 6 bouilloires en stock après la seconde livraison. Les bouilloires arrivent par cartons entiers de 3. Combien de cartons, au moins, doit-il faire entrer le 12 mai ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "cartons"
+      },
+      "explanation": "Après la première livraison : 22 − 20 = 2. Pour le 14, il faut 25 + 6 = 31. Entrée nécessaire : 31 − 2 = 29 bouilloires. 29 ÷ 3 = 9,67 : 9 cartons n'en apportent que 27, il en faut 10.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au 30 avril, le compte d'un client montre : factures de doit 4 200 D et 2 600 D, avoir de 300 D, règlements 3 000 D. Une autre commande de 900 D est acceptée, pas encore facturée. Tous les montants sont TTC. Règle de l'entreprise : le reste dû, augmenté des commandes acceptées non facturées, ne dépasse pas 5 000 D. Quel montant maximal, en D, peut avoir une nouvelle commande ?",
+      "answerKey": {
+        "value": 600,
+        "unit": "D"
+      },
+      "explanation": "Reste dû : 4 200 + 2 600 − 300 − 3 000 = 3 500 D. Avec la commande acceptée : 4 400 D. Il reste 5 000 − 4 400 = 600 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un vendeur de fours à pain attend trois apports de son service après-vente : un lien avec la clientèle, une meilleure image, des produits améliorés. Coche les actions qui servent directement le premier apport, le lien.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Noter sur la fiche du boulanger les heures de cuisson relevées en visite"
+        },
+        {
+          "id": "b",
+          "text": "Changer à l'usine l'acier d'une porte qui se déforme"
+        },
+        {
+          "id": "c",
+          "text": "Revoir le boulanger chaque trimestre pour contrôler son four"
+        },
+        {
+          "id": "d",
+          "text": "Publier dans un journal une annonce sur le nouveau modèle"
+        },
+        {
+          "id": "e",
+          "text": "Réclamer au boulanger le paiement d'une facture échue"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le lien passe par le contact régulier avec l'acheteur et par les informations sur l'usage, portées au fichier. Changer l'acier améliore le produit ; l'annonce et la relance ne sont pas du service après-vente.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un vendeur propose une machine à 3 000 D. Son butoir : conserver au moins 2 700 D après la remise et après le coût des services offerts. Le client demande l'installation gratuite, qui coûte 120 D, et une remise. Quel taux de remise maximal, en % des 3 000 D, peut-il accorder ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "%"
+      },
+      "explanation": "Marge : 3 000 − 2 700 = 300 D. Installation : 120 D. Reste pour la remise : 180 D, soit 180 ÷ 3 000 = 0,06 = 6 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dossier de vente d'un fabricant de lits de Monastir :\n• 3 mai : il reçoit un bon de commande de 40 lits pour le 20 mai ;\n• 5 mai : il envoie son accusé de réception ;\n• 6 mai : il calcule le stock prévu au 20 mai, 34 lits ;\n• 20 mai : un transporteur livre 34 lits, avec un bon de livraison ;\n• le même jour : le client en accepte 32, en refuse 2 et signe le double du bon ;\n• 21 mai : le double signé revient ; le fabricant facture 34 lits.\nCoche les erreurs du fabricant.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le calcul du stock fait après l'accusé de réception"
+        },
+        {
+          "id": "b",
+          "text": "La signature demandée au client après son contrôle"
+        },
+        {
+          "id": "c",
+          "text": "Le document qui accompagne les lits du transporteur"
+        },
+        {
+          "id": "d",
+          "text": "La facture établie après le retour du double signé"
+        },
+        {
+          "id": "e",
+          "text": "La quantité de lits portée sur la facture"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le stock se vérifie avant l'accusé, qui engage : 40 lits étaient promis pour 34 prévus. Avec un transporteur, il faut un bon d'expédition. On facture les 32 lits acceptés. Faire signer le client après son contrôle et facturer au retour du double sont corrects.",
+      "difficulty": 3
+    }
+  ]
+}

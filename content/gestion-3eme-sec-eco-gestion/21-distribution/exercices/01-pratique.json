@@ -1,0 +1,161 @@
+{
+  "title": "🎯 Pratique ⭐ : Le chemin du produit",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Range ces quatre ventes, de celle qui a le moins d'intermédiaires à celle qui en a le plus.",
+      "options": [
+        {
+          "id": "w",
+          "text": "Le savon quitte l'atelier pour un grossiste ; un demi-grossiste le lui achète et le vend à un détaillant, où va le client"
+        },
+        {
+          "id": "x",
+          "text": "Le potier emballe un plat, le confie à un transporteur loué, qui le porte chez le client"
+        },
+        {
+          "id": "y",
+          "text": "L'usine de jus vend à un grossiste ; le détaillant se sert chez lui et vend au client"
+        },
+        {
+          "id": "z",
+          "text": "La boulangerie livre elle-même une épicerie, où le client achète son pain"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "x",
+          "z",
+          "y",
+          "w"
+        ]
+      },
+      "explanation": "On compte les commerçants qui revendent : aucun pour le plat (le transporteur ne revend rien), un pour le pain, deux pour le jus, trois pour le savon.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un commerçant de Kairouan a un magasin de 185 m². Il veut l'agrandir, et qu'il reste une petite surface. Combien de m² peut-il ajouter au plus ?",
+      "answerKey": {
+        "value": 65,
+        "unit": "m²"
+      },
+      "explanation": "Une petite surface va jusqu'à 250 m². 250 − 185 = 65 m².",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un circuit de savon, Amel vend à Badr, Chiheb vend à Dalel, Dalel vend à Amel et Badr vend aux familles. Chiheb fabrique le savon. Qui est le demi-grossiste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amel"
+        },
+        {
+          "id": "b",
+          "text": "Badr"
+        },
+        {
+          "id": "c",
+          "text": "Chiheb"
+        },
+        {
+          "id": "d",
+          "text": "Dalel"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La chaîne est : Chiheb (producteur) → Dalel (grossiste) → Amel (demi-grossiste) → Badr (détaillant) → familles. Amel achète au grossiste et revend au détaillant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle phrase emploie correctement l'expression « appareil commercial » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'appareil commercial d'une laiterie réunit les canaux où passe son lait"
+        },
+        {
+          "id": "b",
+          "text": "L'appareil commercial d'une épicerie réunit les articles qu'elle propose"
+        },
+        {
+          "id": "c",
+          "text": "L'appareil commercial d'une ville réunit les produits qu'on y vend"
+        },
+        {
+          "id": "d",
+          "text": "L'appareil commercial d'une ville réunit ses épiceries et ses grossistes"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'appareil commercial est constitué des différentes formes d'entreprises commerciales. Les canaux d'une laiterie forment son réseau ; les articles d'une épicerie forment son assortiment.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un fabricant de Monastir étudie la distribution de son chauffe-eau. Coche les faits qui relèvent de la contrainte liée aux clients.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La pose chez l'acheteur demande un technicien qualifié"
+        },
+        {
+          "id": "b",
+          "text": "Dans le pays, les foyers à équiper sont très éparpillés"
+        },
+        {
+          "id": "c",
+          "text": "Un rival propose déjà ses modèles aux ménages en grandes surfaces"
+        },
+        {
+          "id": "d",
+          "text": "Un foyer ne remplace son appareil que tous les dix ans"
+        },
+        {
+          "id": "e",
+          "text": "La loi impose un contrôle avant tout branchement chez le client"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "La dispersion des foyers et leur fréquence d'achat concernent les clients. La pose concerne le produit, le rival les concurrents, la loi la réglementation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle entreprise a un réseau formé de deux canaux différents ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle vend à des épiciers de Sfax et à des épiciers de Gabès, qui revendent",
+          "misconceptionTag": "gestion.distribution.reseau-canal-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Elle vend à un grossiste du nord et à un grossiste du sud, qui fournissent des détaillants",
+          "misconceptionTag": "gestion.distribution.reseau-canal-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Elle vend à des hypermarchés qui revendent et à un grossiste qui fournit des épiciers"
+        },
+        {
+          "id": "d",
+          "text": "Elle livre des hypermarchés avec ses camions et avec un transporteur loué",
+          "misconceptionTag": "gestion.distribution.reseau-canal-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut deux chemins de longueurs ou d'intermédiaires différents : ici, court par les hypermarchés et long par le grossiste. Changer de ville ou de véhicule ne crée pas un canal.",
+      "difficulty": 2
+    }
+  ]
+}
