@@ -65,27 +65,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = x³ + 3x² − x − 2, de courbe (C), et T la tangente à (C) au point d'inflexion. Sur quel intervalle (C) est-elle strictement au-dessus de T ?",
+      "prompt": "Pour quels réels m la droite y = mx coupe-t-elle la courbe de la fonction suivante en exactement trois points ?\nf(x) = x³ − 4x²",
       "options": [
         {
           "id": "a",
-          "text": "]−1 ; +∞["
+          "text": "]−4 ; +∞["
         },
         {
           "id": "b",
-          "text": "]−∞ ; −1["
+          "text": "[−4 ; 0[ ∪ ]0 ; +∞["
         },
         {
           "id": "c",
-          "text": "]1 ; +∞["
+          "text": "]−4 ; 0[ ∪ ]0 ; +∞["
         },
         {
           "id": "d",
-          "text": "]−∞ ; 1["
+          "text": "]−∞ ; 0[ ∪ ]0 ; +∞["
         }
       ],
-      "correctOption": "a",
-      "explanation": "f″(x) = 6x + 6 : l'inflexion est en −1, avec f(−1) = 1 et f′(−1) = −4, d'où T : y = −4x − 3. f(x) − (−4x − 3) = (x + 1)³, positif pour x > −1. Les intervalles bornés par 1 viennent d'une erreur de signe sur l'abscisse d'inflexion.",
+      "correctOption": "c",
+      "explanation": "x³ − 4x² = mx s'écrit x(x² − 4x − m) = 0 : 0 est solution. Il faut deux autres solutions, non nulles, de x² − 4x = m. La parabole y = x² − 4x a pour sommet (2 ; −4) : il y en a deux si m > −4. Pour m = 0, l'une d'elles est 0, d'où l'exclusion ; garder ]−4 ; +∞[ l'oublie. Pour m = −4, on n'a que x = 0 et x = 2. Exclure seulement 0 oublie la condition m > −4.",
       "difficulty": 3
     },
     {

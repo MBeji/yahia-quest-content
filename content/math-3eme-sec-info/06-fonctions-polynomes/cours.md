@@ -8,7 +8,7 @@ Amine part à pied à 5 km/h. Salma part du même endroit une demi-heure plus ta
 Sur la même route, à quel instant le rejoint-elle ?
 
 ::: definition
-Une fonction est **affine par intervalles** si, sur chacun des intervalles d'un découpage, f(x) = ax + b. La valeur absolue en donne : |u| = u si u ≥ 0 et |u| = −u si u ≤ 0.
+Une fonction est **affine par intervalles** si, sur chacun des intervalles d'un découpage, f(x) = ax + b, avec a et b qui peuvent changer d'un intervalle à l'autre. La valeur absolue en donne : |u| = u si u ≥ 0 et |u| = −u si u ≤ 0.
 
 :::
 
@@ -35,13 +35,13 @@ c(t) = 15(t − 0,5) si t ≥ 0,5
 :::
 
 ::: propriete
-Au raccord, on vérifie la continuité (mêmes valeurs des deux côtés), puis la dérivabilité (mêmes nombres dérivés à gauche et à droite). Ici f est continue en 2, mais f′_g(2) = −1 et f′_d(2) = 3 : la courbe a un point anguleux.
+Au raccord, on vérifie la continuité (mêmes valeurs des deux côtés), puis la dérivabilité (mêmes nombres dérivés à gauche et à droite). Ici f est continue en 2, mais f′_g(2) = −1 et f′_d(2) = 3 : la courbe a en A deux demi-tangentes de directions différentes.
 
 En repère orthonormé, les droites y = ax + b et y = a′x + b′ sont parallèles si a = a′, et orthogonales si a × a′ = −1.
 :::
 
 ::: verifie
-La courbe de x ↦ |x − 3| est-elle dérivable en 3 ?
+La fonction f : x ↦ |x − 3| est-elle dérivable en 3 ?
 
 ---
 
@@ -58,7 +58,7 @@ Un jet d'eau dessine un arc. Une parabole a un point le plus haut ou le plus bas
 Comment le trouver sans tracer point par point ?
 
 ::: definition
-Soient a ≠ 0, b, c des réels et f(x) = ax² + bx + c sur IR. Sa courbe (C) est une **parabole**. f est dérivable et f′(x) = 2ax + b.
+Soient a ≠ 0, b, c des réels et f(x) = ax² + bx + c sur IR. Sa courbe (C), dans un repère orthogonal, est une **parabole**. f est dérivable et f′(x) = 2ax + b.
 
 :::
 
@@ -80,7 +80,7 @@ Soient a ≠ 0, b, c des réels et f(x) = ax² + bx + c sur IR. Sa courbe (C) es
 
 S( −b/(2a) ; (4ac − b²)/(4a) )
 
-Pour a > 0, S est le point le plus bas ; pour a < 0, le plus haut. Si a = 1, (C) est l'image de la parabole y = x² par la translation de vecteur OS. Dans le repère (S, i⃗, j⃗), l'équation est Y = aX².
+Pour a > 0, S est le point le plus bas ; pour a < 0, le plus haut. Si a = 1, (C) est l'image de la parabole y = x² par la translation de vecteur OS. Dans le repère (S, i⃗, j⃗), l'équation est Y = aX². Si S a pour coordonnées (p ; q), alors X = x − p et Y = y − q, donc y = a(x − p)² + q.
 :::
 
 ::: piege Lire le signe de l'abscisse à l'envers
@@ -109,7 +109,7 @@ Les courbes de x ↦ −f(x), x ↦ |f(x)| et x ↦ f(x) + k sont **déduites** 
 
 :::
 
-::: figure En tirets la courbe (C) de f, en trait plein celle de la valeur absolue de f
+::: figure En tirets la courbe (C) de f, en trait plein celle de la valeur absolue de f ; elles sont confondues hors de [1 ; 3]
 <svg viewBox="0 0 300 230"><title>Courbes de f (tirets) et de la valeur absolue de f (trait plein)</title><line x1="16" y1="148" x2="284" y2="148" stroke="#0f172a" stroke-width="1.6"/><line x1="60.7" y1="214" x2="60.7" y2="16" stroke="#0f172a" stroke-width="1.6"/><polygon points="284,148 277,144.5 277,151.5" fill="#0f172a"/><polygon points="60.7,16 57.2,23 64.2,23" fill="#0f172a"/><line x1="105.3" y1="145" x2="105.3" y2="151" stroke="#0f172a" stroke-width="1.3"/><text x="105.3" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text><line x1="150" y1="145" x2="150" y2="151" stroke="#0f172a" stroke-width="1.3"/><text x="150" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><line x1="194.7" y1="145" x2="194.7" y2="151" stroke="#0f172a" stroke-width="1.3"/><text x="194.7" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">3</text><line x1="239.3" y1="145" x2="239.3" y2="151" stroke="#0f172a" stroke-width="1.3"/><text x="239.3" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">4</text><line x1="57.7" y1="181" x2="63.7" y2="181" stroke="#0f172a" stroke-width="1.3"/><text x="54.7" y="185" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">−1</text><line x1="57.7" y1="115" x2="63.7" y2="115" stroke="#0f172a" stroke-width="1.3"/><text x="54.7" y="119" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">1</text><line x1="57.7" y1="82" x2="63.7" y2="82" stroke="#0f172a" stroke-width="1.3"/><text x="54.7" y="86" text-anchor="end" font-size="11" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">2</text><text x="280" y="141" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">x</text><text x="68.7" y="24" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">y</text><polyline points="51.7,21.3 53.7,27.6 55.7,33.8 57.6,39.9 59.6,45.8 61.6,51.6 63.5,57.3 65.5,62.9 67.5,68.3 69.4,73.6 71.4,78.8 73.4,83.8 75.3,88.7 77.3,93.5 79.2,98.2 81.2,102.7 83.2,107.1 85.1,111.4 87.1,115.6 89.1,119.6 91,123.5 93,127.3 95,130.9 96.9,134.4 98.9,137.8 100.9,141.1 102.8,144.2 104.8,147.2 106.8,150.1 108.7,152.8 110.7,155.4 112.7,157.9 114.6,160.3 116.6,162.5 118.6,164.6 120.5,166.6 122.5,168.5 124.5,170.2 126.4,171.8 128.4,173.3 130.3,174.6 132.3,175.8 134.3,176.9 136.2,177.9 138.2,178.7 140.2,179.4 142.1,180 144.1,180.4 146.1,180.7 148,180.9 150,181 152,180.9 153.9,180.7 155.9,180.4 157.9,180 159.8,179.4 161.8,178.7 163.8,177.9 165.7,176.9 167.7,175.8 169.7,174.6 171.6,173.3 173.6,171.8 175.5,170.2 177.5,168.5 179.5,166.6 181.4,164.6 183.4,162.5 185.4,160.3 187.3,157.9 189.3,155.4 191.3,152.8 193.2,150.1 195.2,147.2 197.2,144.2 199.1,141.1 201.1,137.8 203.1,134.4 205,130.9 207,127.3 209,123.5 210.9,119.6 212.9,115.6 214.9,111.4 216.8,107.1 218.8,102.7 220.8,98.2 222.7,93.5 224.7,88.7 226.6,83.8 228.6,78.8 230.6,73.6 232.5,68.3 234.5,62.9 236.5,57.3 238.4,51.6 240.4,45.8 242.4,39.9 244.3,33.8 246.3,27.6 248.3,21.3" fill="none" stroke="#475569" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/><polyline points="51.7,21.3 52.7,24.5 53.7,27.6 54.7,30.7 55.7,33.8 56.6,36.9 57.6,39.9 58.6,42.9 59.6,45.8 60.6,48.7 61.6,51.6 62.5,54.5 63.5,57.3 64.5,60.1 65.5,62.9 66.5,65.6 67.5,68.3 68.4,71 69.4,73.6 70.4,76.2 71.4,78.8 72.4,81.3 73.4,83.8 74.3,86.3 75.3,88.7 76.3,91.2 77.3,93.5 78.3,95.9 79.2,98.2 80.2,100.5 81.2,102.7 82.2,105 83.2,107.1 84.2,109.3 85.1,111.4 86.1,113.5 87.1,115.6 88.1,117.6 89.1,119.6 90.1,121.6 91,123.5 92,125.4 93,127.3 94,129.1 95,130.9 96,132.7 96.9,134.4 97.9,136.1 98.9,137.8 99.9,139.5 100.9,141.1 101.8,142.7 102.8,144.2 103.8,145.7 104.8,147.2 105.8,147.3 106.8,145.9 107.7,144.5 108.7,143.2 109.7,141.8 110.7,140.6 111.7,139.3 112.7,138.1 113.6,136.9 114.6,135.7 115.6,134.6 116.6,133.5 117.6,132.4 118.6,131.4 119.5,130.3 120.5,129.4 121.5,128.4 122.5,127.5 123.5,126.6 124.5,125.8 125.4,125 126.4,124.2 127.4,123.4 128.4,122.7 129.4,122 130.3,121.4 131.3,120.8 132.3,120.2 133.3,119.6 134.3,119.1 135.3,118.6 136.2,118.1 137.2,117.7 138.2,117.3 139.2,116.9 140.2,116.6 141.2,116.3 142.1,116 143.1,115.8 144.1,115.6 145.1,115.4 146.1,115.3 147.1,115.1 148,115.1 149,115 150,115 151,115 152,115.1 152.9,115.1 153.9,115.3 154.9,115.4 155.9,115.6 156.9,115.8 157.9,116 158.8,116.3 159.8,116.6 160.8,116.9 161.8,117.3 162.8,117.7 163.8,118.1 164.7,118.6 165.7,119.1 166.7,119.6 167.7,120.2 168.7,120.8 169.7,121.4 170.6,122 171.6,122.7 172.6,123.4 173.6,124.2 174.6,125 175.5,125.8 176.5,126.6 177.5,127.5 178.5,128.4 179.5,129.4 180.5,130.3 181.4,131.4 182.4,132.4 183.4,133.5 184.4,134.6 185.4,135.7 186.4,136.9 187.3,138.1 188.3,139.3 189.3,140.6 190.3,141.8 191.3,143.2 192.3,144.5 193.2,145.9 194.2,147.3 195.2,147.2 196.2,145.7 197.2,144.2 198.2,142.7 199.1,141.1 200.1,139.5 201.1,137.8 202.1,136.1 203.1,134.4 204,132.7 205,130.9 206,129.1 207,127.3 208,125.4 209,123.5 209.9,121.6 210.9,119.6 211.9,117.6 212.9,115.6 213.9,113.5 214.9,111.4 215.8,109.3 216.8,107.1 217.8,105 218.8,102.7 219.8,100.5 220.8,98.2 221.7,95.9 222.7,93.5 223.7,91.2 224.7,88.7 225.7,86.3 226.6,83.8 227.6,81.3 228.6,78.8 229.6,76.2 230.6,73.6 231.6,71 232.5,68.3 233.5,65.6 234.5,62.9 235.5,60.1 236.5,57.3 237.5,54.5 238.4,51.6 239.4,48.7 240.4,45.8 241.4,42.9 242.4,39.9 243.4,36.9 244.3,33.8 245.3,30.7 246.3,27.6 247.3,24.5 248.3,21.3" fill="none" stroke="#0f6e56" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><polyline points="16,131.5 17.3,131.5 18.7,131.5 20,131.5 21.4,131.5 22.7,131.5 24,131.5 25.4,131.5 26.7,131.5 28.1,131.5 29.4,131.5 30.7,131.5 32.1,131.5 33.4,131.5 34.8,131.5 36.1,131.5 37.4,131.5 38.8,131.5 40.1,131.5 41.5,131.5 42.8,131.5 44.1,131.5 45.5,131.5 46.8,131.5 48.2,131.5 49.5,131.5 50.8,131.5 52.2,131.5 53.5,131.5 54.9,131.5 56.2,131.5 57.5,131.5 58.9,131.5 60.2,131.5 61.6,131.5 62.9,131.5 64.2,131.5 65.6,131.5 66.9,131.5 68.3,131.5 69.6,131.5 70.9,131.5 72.3,131.5 73.6,131.5 75,131.5 76.3,131.5 77.6,131.5 79,131.5 80.3,131.5 81.7,131.5 83,131.5 84.3,131.5 85.7,131.5 87,131.5 88.4,131.5 89.7,131.5 91,131.5 92.4,131.5 93.7,131.5 95.1,131.5 96.4,131.5 97.7,131.5 99.1,131.5 100.4,131.5 101.8,131.5 103.1,131.5 104.4,131.5 105.8,131.5 107.1,131.5 108.5,131.5 109.8,131.5 111.1,131.5 112.5,131.5 113.8,131.5 115.2,131.5 116.5,131.5 117.8,131.5 119.2,131.5 120.5,131.5 121.9,131.5 123.2,131.5 124.5,131.5 125.9,131.5 127.2,131.5 128.6,131.5 129.9,131.5 131.2,131.5 132.6,131.5 133.9,131.5 135.3,131.5 136.6,131.5 137.9,131.5 139.3,131.5 140.6,131.5 142,131.5 143.3,131.5 144.6,131.5 146,131.5 147.3,131.5 148.7,131.5 150,131.5 151.3,131.5 152.7,131.5 154,131.5 155.4,131.5 156.7,131.5 158,131.5 159.4,131.5 160.7,131.5 162.1,131.5 163.4,131.5 164.7,131.5 166.1,131.5 167.4,131.5 168.8,131.5 170.1,131.5 171.4,131.5 172.8,131.5 174.1,131.5 175.5,131.5 176.8,131.5 178.1,131.5 179.5,131.5 180.8,131.5 182.2,131.5 183.5,131.5 184.8,131.5 186.2,131.5 187.5,131.5 188.9,131.5 190.2,131.5 191.5,131.5 192.9,131.5 194.2,131.5 195.6,131.5 196.9,131.5 198.2,131.5 199.6,131.5 200.9,131.5 202.3,131.5 203.6,131.5 204.9,131.5 206.3,131.5 207.6,131.5 209,131.5 210.3,131.5 211.6,131.5 213,131.5 214.3,131.5 215.7,131.5 217,131.5 218.3,131.5 219.7,131.5 221,131.5 222.4,131.5 223.7,131.5 225,131.5 226.4,131.5 227.7,131.5 229.1,131.5 230.4,131.5 231.7,131.5 233.1,131.5 234.4,131.5 235.8,131.5 237.1,131.5 238.4,131.5 239.8,131.5 241.1,131.5 242.5,131.5 243.8,131.5 245.1,131.5 246.5,131.5 247.8,131.5 249.2,131.5 250.5,131.5 251.8,131.5 253.2,131.5 254.5,131.5 255.9,131.5 257.2,131.5 258.5,131.5 259.9,131.5 261.2,131.5 262.6,131.5 263.9,131.5 265.2,131.5 266.6,131.5 267.9,131.5 269.3,131.5 270.6,131.5 271.9,131.5 273.3,131.5 274.6,131.5 276,131.5 277.3,131.5 278.6,131.5 280,131.5 281.3,131.5 282.7,131.5 284,131.5" fill="none" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/><text x="262.1" y="125.5" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">y = 0,5</text><text x="150" y="196" text-anchor="middle" font-size="11" font-weight="700" fill="#475569" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">(C)</text></svg>
 :::
 
@@ -127,7 +127,7 @@ Les courbes de x ↦ −f(x), x ↦ |f(x)| et x ↦ f(x) + k sont **déduites** 
 :::
 
 ::: methode
-−f : symétrie d'axe (O, i⃗). f + k : translation de vecteur k·j⃗. Résoudre f(x) ≤ g(x) : chercher où (C) est sous (C′). Pour un système y ≥ f(x) et y ≤ x, on hachure les points au-dessus de (C) et au-dessous de la droite. Cas limite : m < 0, l'équation |f(x)| = m n'a aucune solution.
+−f : symétrie d'axe (O, i⃗), l'axe des abscisses. f + k : translation de vecteur k·j⃗. Résoudre f(x) ≤ g(x) : chercher où (C) est au-dessous de la courbe (C′) de g, points communs compris. Pour un système y ≥ f(x) et y ≤ x, on hachure les points au-dessus de (C) et au-dessous de la droite. Cas limite : m < 0, l'équation |f(x)| = m n'a aucune solution.
 :::
 
 ::: verifie
@@ -144,7 +144,7 @@ Par la translation de vecteur −5·j⃗ : chaque ordonnée diminue de 5, les ab
 
 ## 🧩 Équations du troisième degré
 
-On cherche les x qui annulent x³ − 2x² − 5x + 6. Aucune formule connue.
+On cherche les x qui annulent x³ − 2x² − 5x + 6. Aucune formule n'est au programme.
 Comment faire tomber le degré ?
 
 ::: definition
@@ -249,7 +249,7 @@ Comment tracer sa courbe et compter les solutions de f(x) = α ?
 
 ::: exemple L'étude, étape par étape
 
-1. En −∞ et +∞, f a la limite de −x³ : +∞ puis −∞. Et f(x)/x tend vers −∞ : branches paraboliques de direction (O, j⃗).
+1. En −∞ et +∞, f a la limite de −x³ : +∞ puis −∞. Et f(x)/x tend vers −∞ : branches paraboliques de direction (y'Oy), c'est-à-dire celle de l'axe (O, j⃗).
 2. f′(x) = −3x(x − 2) : minimum local −1 en 0, maximum local 3 en 2.
 3. f″(x) = −6x + 6 change de signe en 1 : I(1 ; 1) est un point d'inflexion.
 4. f(2 − x) = 2 − f(x) pour tout x : I est centre de symétrie.
@@ -258,7 +258,7 @@ Comment tracer sa courbe et compter les solutions de f(x) = α ?
 :::
 
 ::: propriete
-Si f est continue et strictement monotone sur un intervalle J, et α dans l'image f(J), alors f(x) = α a une solution et une seule dans J. Ici, f(x) = α a une solution si α < −1 ou α > 3, deux si α = −1 ou α = 3, trois si −1 < α < 3.
+On lit le tableau flèche par flèche. Sur un intervalle où f est strictement monotone, une valeur α est prise au plus une fois. Comme f est continue, toutes les valeurs situées entre les deux bouts de la flèche sont prises. Ici, f(x) = α a une solution si α < −1 ou α > 3, deux si α = −1 ou α = 3, trois si −1 < α < 3.
 
 Le point I(a ; b) est centre de symétrie si, pour tout x de D : 2a − x ∈ D et f(2a − x) = 2b − f(x).
 :::
@@ -272,11 +272,11 @@ Combien f(x) = 3 a-t-elle de solutions ?
 
 ---
 
-Deux : x = 2 (le maximum local) et un réel de la première branche décroissante, avant 0.
+Deux : x = 2 (le maximum local) et x = −1, car f(−1) = 1 + 3 − 1 = 3.
 :::
 
 ::: retenir
-Sur chaque intervalle strictement monotone, α n'est pris qu'une fois.
+Sur chaque intervalle strictement monotone, α est pris au plus une fois.
 :::
 
 ## 🧮 Les équations bicarrées
@@ -329,7 +329,7 @@ Voici f(x) = x⁴ − 6x² + 8.
 Sa courbe a-t-elle une symétrie qui divise le travail par deux ?
 
 ::: definition
-Une fonction polynôme **bicarrée** s'écrit ax⁴ + bx² + c, avec a ≠ 0. Elle est **paire** : (O, j⃗) est un axe de symétrie de (C). On l'étudie sur IR₊.
+Une fonction polynôme **bicarrée** s'écrit ax⁴ + bx² + c, avec a ≠ 0. Elle est **paire** : (O, j⃗), l'axe des ordonnées, est un axe de symétrie de (C). On l'étudie sur IR₊.
 
 :::
 
@@ -344,14 +344,14 @@ Une fonction polynôme **bicarrée** s'écrit ax⁴ + bx² + c, avec a ≠ 0. El
 ::: exemple L'étude sur IR₊, puis la symétrie
 
 1. f′(x) = 4x(x² − 3) : sur IR₊, f décroît jusqu'à √3 puis croît, avec f(√3) = −1.
-2. En +∞, f et f(x)/x tendent vers +∞ : branche parabolique de direction (O, j⃗).
+2. En +∞, f et f(x)/x tendent vers +∞ : branche parabolique de direction (y'Oy).
 3. f″(x) = 12(x² − 1) change de signe en 1 : I(1 ; 3), et par symétrie J(−1 ; 3), sont des points d'inflexion.
 4. En I, f′(1) = −8 : tangente y = −8x + 11. En J, par symétrie, y = 8x + 11.
 
 :::
 
 ::: piege Oublier la moitié gauche
-**Erreur : annoncer un seul minimum.** Le minimum global −1 est atteint en √3 et en −√3 ; 8 est un maximum local en 0.
+**Erreur : dire que le minimum est atteint en un seul point.** Le minimum global −1 est atteint en √3 et en −√3 ; 8 est un maximum local en 0.
 :::
 
 ::: propriete
