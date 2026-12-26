@@ -57,7 +57,7 @@ Comment chiffrer cet étalement ?
 
 ::: definition
 L'**étendue** est l'écart entre la plus grande et la plus petite valeur. L'**écart interquartile** Q₃ − Q₁ mesure la dispersion des 50 % centraux.
-La **variance** est V(X) = (1/n) Σ nᵢxᵢ² − X̄², et l'**écart type** σ(X) = √V(X).
+La **variance** est V(X) = (1/n) Σ nᵢxᵢ² − X̄², et l'**écart type** σ(X) = √V(X). La variance est aussi la moyenne des carrés des écarts à X̄.
 :::
 
 Le **diagramme en boîte** place sur un axe le minimum, Q₁, Mₑ, Q₃ et le maximum.
@@ -81,8 +81,8 @@ Le **diagramme en boîte** place sur un axe le minimum, Q₁, Mₑ, Q₃ et le m
 :::
 
 ::: propriete
-Plus σ est petit, plus les valeurs sont resserrées autour de X̄. Pour toute série, au moins 75 % des valeurs sont dans [X̄ − 2σ, X̄ + 2σ].
-Avec un seul σ, aucun pourcentage minimal n'est garanti : on compte.
+Plus σ est petit, plus les valeurs sont resserrées autour de X̄. Pour toute série, au moins 75 % des valeurs sont dans [X̄ − 2σ, X̄ + 2σ], et au moins 88 % dans [X̄ − 3σ, X̄ + 3σ].
+Avec un seul σ, aucun pourcentage minimal n'est garanti : environ 68 % est un repère pour une série continue et symétrique, en forme de cloche ; sinon, on compte.
 :::
 
 ::: verifie À toi : une variance
@@ -108,7 +108,7 @@ La durée de vie de 60 ventilateurs, en milliers d'heures, est relevée par clas
 Comment dessiner un histogramme qui ne trompe pas ?
 
 ::: definition
-Dans un **histogramme**, l'aire de chaque rectangle est proportionnelle à l'effectif. On choisit une amplitude unité u ; la hauteur du rectangle d'une classe d'amplitude a et d'effectif n est **h = n × u/a**. La **classe modale** est celle de plus grande hauteur.
+Dans un **histogramme**, l'aire de chaque rectangle est proportionnelle à l'effectif. On choisit une amplitude unité u ; la hauteur du rectangle d'une classe d'amplitude a et d'effectif n est **h = n × u/a**. La **classe modale** est celle de plus grande hauteur ; si les amplitudes sont égales, c'est celle de plus grand effectif.
 :::
 
 Pour la moyenne et la variance, chaque classe est remplacée par son **centre**, demi-somme de ses bornes.
@@ -120,7 +120,7 @@ Pour la moyenne et la variance, chaque classe est remplacée par son **centre**,
 ::: exemple Les 60 ventilateurs
 
 1. Avec u = 5, les hauteurs sont 9×5/10 = 4,5 ; 12 ; 18 ; 21×5/20 = 5,25.
-2. La classe modale est [25 ; 30[, la plus haute. À l'inverse, sa hauteur 18 redonne son effectif : 18×5/5 = 18.
+2. La classe modale est [25 ; 30[, la plus haute. À l'inverse, la hauteur 5,25 de [30 ; 50[ redonne son effectif : 5,25×20/5 = 21.
 3. Centres : 15 ; 22,5 ; 27,5 ; 40. X̄ = (135 + 270 + 495 + 840)/60 = 29 milliers d'heures.
 4. V(X) = 55312,5/60 − 29² = 80,875, donc σ(X) ≈ 8,99 (arrondi à 0,01).
 
@@ -164,7 +164,7 @@ Le **polygone des effectifs cumulés croissants** joint les points (borne supér
 ::: exemple Médiane et quartiles des ventilateurs
 
 1. n/2 = 30 est entre les cumuls 21 et 39 : la médiane est dans [25 ; 30[.
-2. On suppose les valeurs réparties régulièrement dans la classe : Mₑ = 25 + (30 − 21)/(39 − 21) × 5 = 27,5.
+2. On suppose les valeurs réparties régulièrement dans la classe : Mₑ = 25 + (30 − 21)/(39 − 21) × 5 = 27,5 milliers d'heures.
 3. n/4 = 15 : Q₁ = 20 + (15 − 9)/12 × 5 = 22,5.
 4. 3n/4 = 45 : Q₃ = 30 + (45 − 39)/21 × 20 ≈ 35,71 (arrondi à 0,01). C'est la durée dépassée par 25 % des ventilateurs, car 75 % sont en dessous.
 
@@ -179,7 +179,7 @@ Le **polygone des effectifs cumulés croissants** joint les points (borne supér
 2. Interpoler : borne inférieure + (niveau − cumul précédent)/effectif de la classe × amplitude.
 3. Dans l'autre sens, à une valeur donnée, la même proportion donne l'effectif cumulé.
 
-Les polygones croissant et décroissant se coupent à la hauteur n/2, à l'abscisse Mₑ.
+Les polygones croissant et décroissant se coupent toujours à la hauteur n/2. L'abscisse de ce point est Mₑ si l'on prend le niveau n/2 ; au niveau (n + 1)/2, la médiane lue est légèrement plus grande.
 :::
 
 ::: verifie À toi : une médiane
@@ -239,7 +239,7 @@ Toujours les 50 pompes : on veut maintenant le nombre moyen de pannes, sans teni
 Où trouver la série de X seul ?
 
 ::: definition
-L'**effectif marginal** nᵢ. (« nᵢ point ») est la somme de la ligne i ; n.ⱼ (« n point j ») est la somme de la colonne j. Les **fréquences marginales** sont fᵢ. = nᵢ./n et f.ⱼ = n.ⱼ/n. La **distribution marginale** de X est la liste des xᵢ avec les nᵢ. ; de même pour Y.
+L'**effectif marginal** nᵢ. (« nᵢ point ») est la somme de la ligne i ; n.ⱼ (« n point j ») est la somme de la colonne j. Les **fréquences marginales** sont fᵢ. = nᵢ./n et f.ⱼ = n.ⱼ/n : ce sont aussi les sommes des fréquences fᵢⱼ de la ligne i, ou de la colonne j. La **distribution marginale** de X est la liste des xᵢ avec les nᵢ. ; de même pour Y.
 :::
 
 Sur le tableau des pompes, les lignes donnent 23, 20, 7 et les colonnes 21, 17, 12.
@@ -250,6 +250,7 @@ Sur le tableau des pompes, les lignes donnent 23, 20, 7 et les colonnes 21, 17, 
 2. X̄ = (0×23 + 1×20 + 2×7)/50 = 0,68 panne.
 3. V(X) = (0×23 + 1×20 + 4×7)/50 − 0,68² = 0,96 − 0,4624 = 0,4976.
 4. σ(X) ≈ 0,71 (arrondi à 0,01). Si X est donné en classes, on utilise les centres.
+5. Fréquence marginale de « 0 panne » : f₁. = 23/50 = 0,46, soit 46 %. En sommant les fréquences de la ligne, on retrouve 0,30 + 0,12 + 0,04 = 0,46.
 
 :::
 
@@ -284,7 +285,7 @@ Quand X et Y sont **quantitatifs**, les points Mᵢ(xᵢ, yᵢ) forment le **nua
 :::
 
 ::: figure Les points montent presque en ligne droite : la résistance augmente avec la température
-<svg viewBox="0 0 350 232"><title>Nuage des cinq points température et résistance, avec le point moyen G de coordonnées 30 et 112</title><line x1="50.0" y1="190.0" x2="325.0" y2="190.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="194.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">100</text><line x1="50.0" y1="157.5" x2="325.0" y2="157.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="161.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">105</text><line x1="50.0" y1="125.0" x2="325.0" y2="125.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="129.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">110</text><line x1="50.0" y1="92.5" x2="325.0" y2="92.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="96.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">115</text><line x1="50.0" y1="60.0" x2="325.0" y2="60.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="64.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">120</text><line x1="50.0" y1="27.5" x2="325.0" y2="27.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="31.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">125</text><text x="50.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">0</text><text x="100.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">10</text><text x="150.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">20</text><text x="200.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">30</text><text x="250.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">40</text><text x="300.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">50</text><line x1="50.0" y1="190.0" x2="330.0" y2="190.0" stroke="#0f172a" stroke-width="1.5"/><line x1="50.0" y1="190.0" x2="50.0" y2="22.0" stroke="#0f172a" stroke-width="1.5"/><text x="30.0" y="14.0" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">Y (Ω)</text><text x="188.0" y="224.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">température X (°C)</text><circle cx="100.0" cy="164.0" r="4" fill="#2563eb"/><circle cx="150.0" cy="138.0" r="4" fill="#2563eb"/><circle cx="200.0" cy="118.5" r="4" fill="#2563eb"/><circle cx="250.0" cy="86.0" r="4" fill="#2563eb"/><circle cx="300.0" cy="53.5" r="4" fill="#2563eb"/><circle cx="200.0" cy="112.0" r="5" fill="#b91c1c"/><text x="208.0" y="128.0" text-anchor="start" font-size="11" font-weight="700" fill="#b91c1c">G(30 ; 112)</text></svg>
+<svg viewBox="0 0 350 232"><title>Nuage des cinq points température et résistance, avec le point moyen G de coordonnées 30 et 112</title><line x1="50.0" y1="190.0" x2="325.0" y2="190.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="194.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">100</text><line x1="50.0" y1="157.5" x2="325.0" y2="157.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="161.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">105</text><line x1="50.0" y1="125.0" x2="325.0" y2="125.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="129.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">110</text><line x1="50.0" y1="92.5" x2="325.0" y2="92.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="96.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">115</text><line x1="50.0" y1="60.0" x2="325.0" y2="60.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="64.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">120</text><line x1="50.0" y1="27.5" x2="325.0" y2="27.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="31.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">125</text><text x="50.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">0</text><text x="100.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">10</text><text x="150.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">20</text><text x="200.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">30</text><text x="250.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">40</text><text x="300.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">50</text><line x1="50.0" y1="190.0" x2="330.0" y2="190.0" stroke="#0f172a" stroke-width="1.5"/><line x1="50.0" y1="190.0" x2="50.0" y2="22.0" stroke="#0f172a" stroke-width="1.5"/><text x="30.0" y="14.0" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">Y (Ω)</text><text x="188.0" y="224.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">température X (°C)</text><circle cx="100.0" cy="164.0" r="4" fill="#2563eb"/><circle cx="150.0" cy="138.0" r="4" fill="#2563eb"/><circle cx="200.0" cy="118.5" r="4" fill="#2563eb"/><circle cx="250.0" cy="86.0" r="4" fill="#2563eb"/><circle cx="300.0" cy="53.5" r="4" fill="#2563eb"/><circle cx="200.0" cy="112.0" r="3" fill="#b91c1c"/><text x="208.0" y="128.0" text-anchor="start" font-size="11" font-weight="700" fill="#b91c1c">G(30 ; 112)</text></svg>
 :::
 
 ::: exemple Placer G
@@ -322,7 +323,7 @@ On peut aussi couper le nuage en deux sous-nuages, de points moyens G₁ et G₂
 :::
 
 ::: figure La droite (G₁G₂) traverse le nuage et passe par G
-<svg viewBox="0 0 350 232"><title>La droite delta d'équation y égale 0,4 x plus 100 passe par G1, G et G2 au milieu du nuage</title><line x1="50.0" y1="190.0" x2="325.0" y2="190.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="194.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">100</text><line x1="50.0" y1="157.5" x2="325.0" y2="157.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="161.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">105</text><line x1="50.0" y1="125.0" x2="325.0" y2="125.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="129.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">110</text><line x1="50.0" y1="92.5" x2="325.0" y2="92.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="96.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">115</text><line x1="50.0" y1="60.0" x2="325.0" y2="60.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="64.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">120</text><line x1="50.0" y1="27.5" x2="325.0" y2="27.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="31.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">125</text><text x="50.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">0</text><text x="100.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">10</text><text x="150.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">20</text><text x="200.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">30</text><text x="250.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">40</text><text x="300.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">50</text><line x1="50.0" y1="190.0" x2="330.0" y2="190.0" stroke="#0f172a" stroke-width="1.5"/><line x1="50.0" y1="190.0" x2="50.0" y2="22.0" stroke="#0f172a" stroke-width="1.5"/><text x="30.0" y="14.0" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">Y (Ω)</text><text x="188.0" y="224.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">température X (°C)</text><line x1="50.0" y1="190.0" x2="325.0" y2="47.0" stroke="#0f6e56" stroke-width="2"/><circle cx="100.0" cy="164.0" r="4" fill="#2563eb"/><circle cx="150.0" cy="138.0" r="4" fill="#2563eb"/><circle cx="200.0" cy="118.5" r="4" fill="#2563eb"/><circle cx="250.0" cy="86.0" r="4" fill="#2563eb"/><circle cx="300.0" cy="53.5" r="4" fill="#2563eb"/><circle cx="125.0" cy="151.0" r="5" fill="#d97706"/><text x="129.0" y="169.0" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">G₁</text><circle cx="250.0" cy="86.0" r="5" fill="#d97706"/><text x="242.0" y="77.0" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">G₂</text><circle cx="200.0" cy="112.0" r="5" fill="#b91c1c"/><text x="194.0" y="103.0" text-anchor="end" font-size="12" font-weight="700" fill="#b91c1c">G</text><text x="325.0" y="41.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56">Δ</text></svg>
+<svg viewBox="0 0 350 232"><title>La droite delta d'équation y égale 0,4 x plus 100 passe par G1, G et G2 au milieu du nuage</title><line x1="50.0" y1="190.0" x2="325.0" y2="190.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="194.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">100</text><line x1="50.0" y1="157.5" x2="325.0" y2="157.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="161.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">105</text><line x1="50.0" y1="125.0" x2="325.0" y2="125.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="129.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">110</text><line x1="50.0" y1="92.5" x2="325.0" y2="92.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="96.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">115</text><line x1="50.0" y1="60.0" x2="325.0" y2="60.0" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="64.0" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">120</text><line x1="50.0" y1="27.5" x2="325.0" y2="27.5" stroke="#e2e8f0" stroke-width="1"/><text x="42.0" y="31.5" text-anchor="end" font-size="10" font-weight="700" fill="#0f172a">125</text><text x="50.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">0</text><text x="100.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">10</text><text x="150.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">20</text><text x="200.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">30</text><text x="250.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">40</text><text x="300.0" y="205.0" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">50</text><line x1="50.0" y1="190.0" x2="330.0" y2="190.0" stroke="#0f172a" stroke-width="1.5"/><line x1="50.0" y1="190.0" x2="50.0" y2="22.0" stroke="#0f172a" stroke-width="1.5"/><text x="30.0" y="14.0" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">Y (Ω)</text><text x="188.0" y="224.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">température X (°C)</text><line x1="50.0" y1="190.0" x2="325.0" y2="47.0" stroke="#0f6e56" stroke-width="2"/><circle cx="100.0" cy="164.0" r="4" fill="#2563eb"/><circle cx="150.0" cy="138.0" r="4" fill="#2563eb"/><circle cx="200.0" cy="118.5" r="4" fill="#2563eb"/><circle cx="250.0" cy="86.0" r="4" fill="#2563eb"/><circle cx="300.0" cy="53.5" r="4" fill="#2563eb"/><circle cx="125.0" cy="151.0" r="5" fill="#d97706"/><text x="129.0" y="169.0" text-anchor="start" font-size="12" font-weight="700" fill="#0f172a">G₁</text><circle cx="250.0" cy="86.0" r="5" fill="#d97706"/><text x="242.0" y="77.0" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">G₂</text><circle cx="200.0" cy="112.0" r="3" fill="#b91c1c"/><text x="194.0" y="103.0" text-anchor="end" font-size="12" font-weight="700" fill="#b91c1c">G</text><text x="325.0" y="41.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56">Δ</text></svg>
 :::
 
 ::: exemple Deux constructions

@@ -43,6 +43,32 @@
       "difficulty": 2
     },
     {
+      "prompt": "ABC est isocèle de sommet principal A et (CA⃗, CB⃗)^ = 2π/7. Quelle est la mesure principale de (AB⃗, AC⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3π/7"
+        },
+        {
+          "id": "b",
+          "text": "4π/7",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "5π/7"
+        },
+        {
+          "id": "d",
+          "text": "−3π/7",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les angles à la base sont égaux : (BC⃗, BA⃗)^ = 2π/7. La somme des trois mesures vaut π, donc (AB⃗, AC⃗)^ = π − 4π/7 = 3π/7.",
+      "difficulty": 2
+    },
+    {
       "prompt": "[Ox), [Oy), [Oz) vérifient (ox⃗, oy⃗)^ = π/9 et (ox⃗, oz⃗)^ = 5π/9. Par la symétrie d'axe Δ, elles deviennent [O′x′), [O′y′), [O′z′). Quelle est la mesure principale de (o′y′⃗, o′z′⃗) ?",
       "options": [
         {
@@ -68,32 +94,6 @@
       "correctOption": "b",
       "explanation": "Chasles : (oy⃗, oz⃗)^ = 5π/9 − π/9 = 4π/9. La symétrie orthogonale change cette mesure en son opposée.",
       "difficulty": 3
-    },
-    {
-      "prompt": "ABC est isocèle de sommet principal A et (CA⃗, CB⃗)^ = 2π/7. Quelle est la mesure principale de (AB⃗, AC⃗) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "3π/7"
-        },
-        {
-          "id": "b",
-          "text": "4π/7",
-          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
-        },
-        {
-          "id": "c",
-          "text": "5π/7"
-        },
-        {
-          "id": "d",
-          "text": "−3π/7",
-          "misconceptionTag": "math.angle.sens-orientation-inverse"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Les angles à la base sont égaux : (BC⃗, BA⃗)^ = 2π/7. La somme des trois mesures vaut π, donc (AB⃗, AC⃗)^ = π − 4π/7 = 3π/7.",
-      "difficulty": 2
     },
     {
       "prompt": "A et B sont tels que AB = 4. Le point M vérifie (MA⃗, MB⃗)^ = k.2π, k ∈ ℤ, et MA = 3 × MB. Que vaut MB ?",
@@ -122,30 +122,29 @@
       "difficulty": 3
     },
     {
-      "prompt": "(OA⃗, OM⃗)^ = 47π/6 et (OA⃗, ON⃗)^ = −19π/3, à 2π près. Quelle est la mesure principale de (OM⃗, ON⃗) ?",
+      "prompt": "M et N sont sur un cercle de centre O passant par A, avec (OA⃗, OM⃗)^ = 47π/6 et (OA⃗, ON⃗)^ = −17π/2. Que peut-on dire du triangle OMN ?",
       "options": [
         {
           "id": "a",
-          "text": "π/6",
+          "text": "Équilatéral, et (OM⃗, ON⃗)^ = π/3",
           "misconceptionTag": "math.angle.ordre-du-couple-ignore"
         },
         {
           "id": "b",
-          "text": "5π/6",
-          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+          "text": "Rectangle isocèle, et (OM⃗, ON⃗)^ = π/2"
         },
         {
           "id": "c",
-          "text": "−π/6"
+          "text": "Équilatéral, et (OM⃗, ON⃗)^ = −π/3"
         },
         {
           "id": "d",
-          "text": "11π/6",
-          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+          "text": "Rectangle isocèle, et (OM⃗, ON⃗)^ = −π/2",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         }
       ],
       "correctOption": "c",
-      "explanation": "Chasles : (OM⃗, ON⃗)^ = (OA⃗, ON⃗)^ − (OA⃗, OM⃗)^ = −19π/3 − 47π/6 = −85π/6. En ajoutant 7 × 2π, on trouve −π/6.",
+      "explanation": "Mesures principales : −π/6 pour (OA⃗, OM⃗) et −π/2 pour (OA⃗, ON⃗). Chasles donne (OM⃗, ON⃗)^ = −π/2 + π/6 = −π/3. Comme OM = ON, le triangle OMN est équilatéral. −π/2 mesure (OA⃗, ON⃗), non (OM⃗, ON⃗).",
       "difficulty": 3
     }
   ]

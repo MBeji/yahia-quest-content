@@ -25,11 +25,12 @@
         },
         {
           "id": "b",
-          "text": "Il est rectangle en A et (AB⃗, AC⃗) est direct"
+          "text": "Son angle en C est obtus et (CA⃗, CB⃗) est direct"
         },
         {
           "id": "c",
-          "text": "Il est isocèle en C et (CA⃗, CB⃗) est direct"
+          "text": "Son angle en C est obtus et (CA⃗, CB⃗) est indirect",
+          "misconceptionTag": "math.angle.sens-orientation-inverse"
         },
         {
           "id": "d",
@@ -37,33 +38,33 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "(CA⃗, CB⃗)^ = π − π/5 − 3π/10 = π/2 : angle droit direct en C. Les angles en A et B diffèrent, le triangle n'est pas isocèle en C.",
+      "explanation": "(CA⃗, CB⃗)^ = π − π/5 − 3π/10 = π/2 : angle droit direct en C. Le signe + de π/2 donne le sens direct.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé direct, A(−5 ; 0) et B(5 ; 0). Quel point M vérifie (MA⃗, MB⃗)^ = −π/2 + k.2π, k ∈ ℤ ?",
+      "prompt": "Dans un repère orthonormé direct, A(2 ; 6) et B(2 ; −4). Quel point M vérifie (MA⃗, MB⃗)^ = −π/2 + k.2π, k ∈ ℤ ?",
       "options": [
         {
           "id": "a",
-          "text": "M(3 ; 4)",
+          "text": "M(6 ; 4)",
           "misconceptionTag": "math.angle.sens-orientation-inverse"
         },
         {
           "id": "b",
-          "text": "M(3 ; −4)"
+          "text": "M(−2 ; 4)"
         },
         {
           "id": "c",
-          "text": "M(3 ; 0)",
+          "text": "M(2 ; 3)",
           "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
         },
         {
           "id": "d",
-          "text": "M(4 ; −4)"
+          "text": "M(−2 ; 5)"
         }
       ],
       "correctOption": "b",
-      "explanation": "M(3 ; −4) est à la distance 5 de O, donc sur le cercle de diamètre [AB], sous la droite (AB) : l'angle droit y est indirect. M(3 ; 4) donne π/2, M(3 ; 0) donne π, et M(4 ; −4) est hors du cercle.",
+      "explanation": "Le cercle de diamètre [AB] a pour centre (2 ; 1) et pour rayon 5 ; M(−2 ; 4) est dessus. De ce côté, MA⃗ monte vers la droite et MB⃗ descend : on tourne dans le sens indirect. M(6 ; 4) donne π/2, M(2 ; 3) donne π, et M(−2 ; 5) est hors du cercle.",
       "difficulty": 3
     },
     {
@@ -93,30 +94,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "[Ox), [Oy), [Oz) vérifient (ox⃗, oy⃗)^ = 17π/6 et (oz⃗, oy⃗)^ = −11π/4. Quel est l'angle géométrique xOz^ ?",
+      "prompt": "[Ox), [Oy), [Oz) vérifient (ox⃗, oy⃗)^ = (oy⃗, oz⃗)^ + k.2π et (ox⃗, oz⃗)^ = −π/2 + k′.2π, avec k et k′ entiers. Quelles sont les mesures principales possibles de (ox⃗, oy⃗) ?",
       "options": [
         {
           "id": "a",
-          "text": "5π/12"
+          "text": "−π/4 ou 3π/4"
         },
         {
           "id": "b",
-          "text": "π/12",
-          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+          "text": "−π/4 seulement"
         },
         {
           "id": "c",
-          "text": "7π/12",
-          "misconceptionTag": "math.angle.demi-tour-et-tour-confondus"
+          "text": "−π/4 ou 7π/4",
+          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
         },
         {
           "id": "d",
-          "text": "19π/12",
-          "misconceptionTag": "math.angle.mesure-principale-hors-intervalle"
+          "text": "−π/4 ou π/4"
         }
       ],
       "correctOption": "a",
-      "explanation": "(ox⃗, oz⃗)^ = 17π/6 + 11π/4 = 67π/12. On retire 3 × 2π : −5π/12, donc xOz^ = 5π/12.",
+      "explanation": "Soit α une mesure de (ox⃗, oy⃗). Chasles donne 2α = −π/2 + n.2π, donc α = −π/4 + nπ, n ∈ ℤ. Dans ]−π, π], on trouve −π/4 et 3π/4. Avec 3π/4, la somme 3π/2 est bien une mesure de (ox⃗, oz⃗).",
       "difficulty": 3
     },
     {
