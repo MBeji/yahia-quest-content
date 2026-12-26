@@ -1,0 +1,111 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le prévisionniste",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un fleuriste a vendu 8 000 D en janvier, 9 000 D en février et 10 000 D en mars. Il prévoit ensuite 20 % de croissance d'un mois à l'autre, d'avril à juin. De quel pourcentage le total du deuxième trimestre dépasserait-il celui du premier, en % arrondi au centième ?",
+      "answerKey": {
+        "value": 61.78,
+        "unit": "%",
+        "tolerance": 0.005
+      },
+      "explanation": "Premier trimestre : 27 000 D. Avril 12 000, mai 14 400, juin 17 280 : total 43 680 D. Taux : (43 680 − 27 000) ÷ 27 000 × 100 = 61,78 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier a vendu 200 000 D en N-1, puis 4 % de plus en N. Pour N+1, il vise 30 % de plus qu'en N-1. Quel taux d'accroissement doit-il réaliser de N à N+1, en % ?",
+      "answerKey": {
+        "value": 25,
+        "unit": "%"
+      },
+      "explanation": "N : 200 000 × 1,04 = 208 000 D. Objectif N+1 : 200 000 × 1,30 = 260 000 D. Taux : (260 000 − 208 000) ÷ 208 000 × 100 = 25 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une marque d'huile détient 8 % d'un marché de 3 000 000 D. L'an prochain, le marché atteindra 3 600 000 D et elle veut y vendre 378 000 D. De quel pourcentage sa part de marché doit-elle augmenter (hausse relative, et non en points), en % avec deux décimales ?",
+      "answerKey": {
+        "value": 31.25,
+        "unit": "%",
+        "tolerance": 0.005
+      },
+      "explanation": "Part visée : 378 000 ÷ 3 600 000 = 10,5 %. Hausse relative : (10,5 − 8) ÷ 8 × 100 = 31,25 %. L'écart est de 2,5 points, mais ce n'est pas la hausse relative.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine de jus prévoit N+1 à partir des cartons vendus en N par ses représentants :\n• Lotfi : 2 000 cartons, prévu +10 %\n• Sonia : 3 000 cartons, prévu +5 %\n• Karim : 1 000 cartons, prévu −20 %\nChaque carton se vendra 15 D HT. Quel est le chiffre d'affaires HT prévu pour N+1, en D ?",
+      "answerKey": {
+        "value": 92250,
+        "unit": "D"
+      },
+      "explanation": "Lotfi : 2 200 cartons ; Sonia : 3 150 ; Karim : 800. Total : 6 150 cartons. Valeur : 6 150 × 15 = 92 250 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société compare les ventes HT de deux représentants :\n• Ali : 50 000 D en N-1, 60 000 D en N\n• Sami : 20 000 D en N-1, 28 000 D en N\nQuelle conclusion est exacte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ali progresse plus vite et il gagne plus de dinars",
+          "misconceptionTag": "gestion.commercial.taux-montant-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Sami progresse plus vite, mais Ali gagne plus de dinars"
+        },
+        {
+          "id": "c",
+          "text": "Sami progresse plus vite et il gagne plus de dinars"
+        },
+        {
+          "id": "d",
+          "text": "Ali progresse plus vite, mais Sami gagne plus de dinars"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Gains : 10 000 D pour Ali, 8 000 D pour Sami. Taux : 10 000 ÷ 50 000 = 20 % pour Ali, 8 000 ÷ 20 000 = 40 % pour Sami. Le plus gros gain n'est pas le taux le plus fort.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une société d'eaux minérales prépare une prévision en janvier N :\n• Trois vendeurs annoncent 5 000, 4 000 et 3 000 packs pour l'année N.\n• Le service commercial fait le total dès leur réception : 12 000 packs.\n• Les spécialistes ajoutent 10 %, car une publicité est prévue : 13 200 packs.\n• La direction décide avec ce chiffre d'une usine qui ouvrira en N+4.\nCoche tous les défauts de cette démarche.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les spécialistes ont tenu compte de la publicité"
+        },
+        {
+          "id": "b",
+          "text": "Les chiffres des vendeurs n'ont pas été vérifiés"
+        },
+        {
+          "id": "c",
+          "text": "Les vendeurs ont été consultés avant les spécialistes"
+        },
+        {
+          "id": "d",
+          "text": "L'horizon de la prévision ne convient pas à la décision"
+        },
+        {
+          "id": "e",
+          "text": "Les 10 % sont mal ajoutés au total des vendeurs"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Il manque l'ajustement : le total est fait sans vérification. Une prévision de l'année N est à court terme, une usine pour N+4 demande du long terme. Consulter d'abord les vendeurs et étudier la publicité sont des étapes normales, et 12 000 × 1,10 donne bien 13 200.",
+      "difficulty": 3
+    }
+  ]
+}

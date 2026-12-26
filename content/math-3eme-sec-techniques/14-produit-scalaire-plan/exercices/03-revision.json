@@ -1,0 +1,165 @@
+{
+  "title": "Révision ⭐⭐ : Le contrôle de l'atelier",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Dans ABC, AB = 5, AC = 2√3 et Â = 5π/6. Une copie écrit : « BC² = 25 + 12 − 2 × 5 × 2√3 × √3/2 = 7 ». Quel jugement est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La copie est juste : BC² = 7",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "cos Â vaut −√3/2, donc BC² = 67"
+        },
+        {
+          "id": "c",
+          "text": "Le facteur 2 est en trop : BC² = 22",
+          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+        },
+        {
+          "id": "d",
+          "text": "Il faut ajouter 15 : BC² = 52",
+          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "cos (5π/6) = −√3/2, donc BC² = 25 + 12 + 30 = 67. La copie a pris le cosinus de π/6. Ajouter 15 corrige le signe mais perd le facteur 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une base orthonormée, e₁⃗(5/13 ; −12/13). Pour quel vecteur e₂⃗ le couple (e₁⃗, e₂⃗) est-il une base orthonormée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(12 ; 5)",
+          "misconceptionTag": "math.vec.base-orthonormee-une-seule-condition"
+        },
+        {
+          "id": "b",
+          "text": "(12/13 ; −5/13)",
+          "misconceptionTag": "math.vec.base-orthonormee-une-seule-condition"
+        },
+        {
+          "id": "c",
+          "text": "(12/13 ; 5/13)"
+        },
+        {
+          "id": "d",
+          "text": "(5/13 ; 12/13)",
+          "misconceptionTag": "math.vec.base-orthonormee-une-seule-condition"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "e₁⃗ est de norme 1. Il faut ‖e₂⃗‖ = 1 et e₁⃗.e₂⃗ = 0 : (12/13 ; 5/13) convient, car 60/169 − 60/169 = 0. Le vecteur (12 ; 5) est orthogonal à e₁⃗, mais de norme 13.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(1 ; 1), B(4 ; 2) et C(0 ; 3). Quelle est la nature de l'angle géométrique BAC^ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aigu",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "Droit"
+        },
+        {
+          "id": "c",
+          "text": "Obtus"
+        },
+        {
+          "id": "d",
+          "text": "Plat"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗(3 ; 1) et AC⃗(−1 ; 2) : AB⃗.AC⃗ = −3 + 2 = −1. Le produit est négatif et les vecteurs ne sont pas colinéaires : l'angle est obtus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne AB = 4. Pour quel réel k l'ensemble des points M tels que MA⃗.MB⃗ = k est-il un cercle de rayon 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "9",
+          "misconceptionTag": "math.vec.lieu-cercle-rayon-mal-lu"
+        },
+        {
+          "id": "c",
+          "text": "−7",
+          "misconceptionTag": "math.geo.rayon-et-diametre-confondus"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "a = 2 et le rayon vaut √(a² + k) : 4 + k = 9 donne k = 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne AB = 4 et G le barycentre de (A, 3) et (B, 1). Pour quel réel k l'ensemble des points M tels que 3MA² + MB² = k se réduit-il au point G ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "3MA² + MB² = 4MG² + 3GA² + GB², avec GA = 1 et GB = 3 : 4MG² + 12. L'ensemble est réduit à G quand k = 12.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux vecteurs non nuls vérifient ‖u⃗ + v⃗‖ = ‖u⃗ − v⃗‖. Que peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "‖u⃗‖ = ‖v⃗‖",
+          "misconceptionTag": "math.alg.difference-carres-confondue"
+        },
+        {
+          "id": "b",
+          "text": "u⃗ et v⃗ forment un angle aigu"
+        },
+        {
+          "id": "c",
+          "text": "u⃗ et v⃗ sont colinéaires"
+        },
+        {
+          "id": "d",
+          "text": "u⃗ et v⃗ sont orthogonaux"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les carrés scalaires donnent u⃗² + 2u⃗.v⃗ + v⃗² = u⃗² − 2u⃗.v⃗ + v⃗², donc u⃗.v⃗ = 0. L'égalité des normes traduirait, elle, (u⃗ + v⃗).(u⃗ − v⃗) = 0.",
+      "difficulty": 2
+    }
+  ]
+}

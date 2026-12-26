@@ -1,0 +1,167 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : La trajectoire calculée",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "AB = 8, O est le milieu de [AB] et M décrit une droite située à la distance 5 de O. Quelle est la plus petite valeur de MA⃗.MB⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−16"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "−39",
+          "misconceptionTag": "math.geo.rayon-et-diametre-confondus"
+        },
+        {
+          "id": "d",
+          "text": "41",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "MA⃗.MB⃗ = OM² − 16. Sur la droite, la plus petite valeur de OM est 5, d'où 25 − 16 = 9. La valeur −16 supposerait M en O, qui n'est pas sur la droite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On donne AB = 3. Pour quels réels k l'ensemble des points M tels que MA² − 2MB² = k est-il vide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k < 18",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "b",
+          "text": "k > 54"
+        },
+        {
+          "id": "c",
+          "text": "k > 18"
+        },
+        {
+          "id": "d",
+          "text": "k < 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "G, barycentre de (A, 1) et (B, −2), vérifie GA = 6 et GB = 3. Alors MA² − 2MB² = −MG² + 36 − 18 = 18 − MG². L'égalité à k exige MG² = 18 − k : impossible si k > 18.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A et B sont tels que AB = 15. À quelles distances de A se trouvent les points M de la droite (AB) tels que MA = 4MB ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 et 20"
+        },
+        {
+          "id": "b",
+          "text": "10 et 30",
+          "misconceptionTag": "math.vec.rapport-distances-non-eleve-au-carre"
+        },
+        {
+          "id": "c",
+          "text": "3 et 5",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "12 seulement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec l'abscisse x comptée à partir de A vers B : x² = 16(x − 15)², donc x = 4(x − 15) ou x = −4(x − 15), soit x = 20 ou x = 12. MA² = 4MB² donnerait 10 et 30.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les côtés d'un triangle ABC vérifient (b + c)² − a² = (2 + √3)bc, avec a = BC, b = AC et c = AB. Que vaut l'angle Â ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π/3",
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+        },
+        {
+          "id": "b",
+          "text": "π/6"
+        },
+        {
+          "id": "c",
+          "text": "5π/6",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "d",
+          "text": "2π/3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On développe : b² + c² + 2bc − a² = (2 + √3)bc, donc b² + c² − a² = √3 bc. Or b² + c² − a² = 2bc cos Â : cos Â = √3/2 et Â = π/6.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une base orthonormée directe, ‖u⃗‖ = 2, ‖v⃗‖ = 3, u⃗.v⃗ = −3 et dét(u⃗, v⃗) = −3√3. Quelle est la mesure principale de (u⃗, v⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2π/3",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "b",
+          "text": "−π/3",
+          "misconceptionTag": "math.vec.ps-signe-oublie"
+        },
+        {
+          "id": "c",
+          "text": "−5π/6",
+          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+        },
+        {
+          "id": "d",
+          "text": "−2π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "cos (u⃗, v⃗)^ = −3/6 = −1/2 et sin (u⃗, v⃗)^ = −3√3/6 = −√3/2 : la mesure principale est −2π/3. Le cosinus seul laisse le choix entre 2π/3 et −2π/3 ; le signe du déterminant tranche.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On donne AB = 10. Pour quel réel k les conditions MA⃗.MB⃗ = k et MA² + MB² = 122 définissent-elles le même cercle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−11",
+          "misconceptionTag": "math.alg.carre-difference-signes"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "36",
+          "misconceptionTag": "math.vec.lieu-cercle-rayon-mal-lu"
+        },
+        {
+          "id": "d",
+          "text": "22",
+          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec O milieu de [AB], MA² + MB² = 2MO² + 25 + 25 = 122 donne MO² = 36 : cercle de centre O et de rayon 6. Alors k = MO² − 5² = 36 − 25 = 11. La valeur 36 est MO², et non MA⃗.MB⃗.",
+      "difficulty": 3
+    }
+  ]
+}

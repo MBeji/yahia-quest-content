@@ -1,0 +1,126 @@
+{
+  "questions": [
+    {
+      "prompt": "On considère les deux équations suivantes.\n3y − x = 4\n2x = 7\nEn rangeant les inconnues dans l'ordre x puis y, comment s'écrit la matrice complète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3 −1 | 4 / 2 0 | 7)"
+        },
+        {
+          "id": "b",
+          "text": "(−1 3 | 4 / 2 0 | 7)"
+        },
+        {
+          "id": "c",
+          "text": "(−1 3 | 4 / 0 2 | 7)"
+        },
+        {
+          "id": "d",
+          "text": "(1 3 | 4 / 2 0 | 7)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On range les inconnues dans l'ordre x, y : −x + 3y = 4 et 2x + 0y = 7. La matrice (3 −1 | 4 / 2 0 | 7) garde l'ordre d'écriture y, x ; (−1 3 | 4 / 0 2 | 7) place le coefficient de 2x sous y ; (1 3 | 4 / 2 0 | 7) perd le signe moins.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Parmi ces opérations sur un système de deux équations L₁ et L₂, laquelle ne donne pas toujours un système équivalent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L₁ ↔ L₂"
+        },
+        {
+          "id": "b",
+          "text": "L₂ ← −3L₂"
+        },
+        {
+          "id": "c",
+          "text": "L₂ ← 0 × L₂"
+        },
+        {
+          "id": "d",
+          "text": "L₂ ← L₂ − 5L₁"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Multiplier par 0 remplace L₂ par 0 = 0 : son information disparaît. Échanger les équations, multiplier par un réel non nul comme −3, ou ajouter un multiple non nul de L₁ conservent les solutions.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour un système (S) de deux équations à deux inconnues, chacune ayant un coefficient non nul, on trouve Δ = 0 et Δx = 3. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(S) n'a aucune solution"
+        },
+        {
+          "id": "b",
+          "text": "(S) a une seule solution"
+        },
+        {
+          "id": "c",
+          "text": "(S) a une infinité de solutions"
+        },
+        {
+          "id": "d",
+          "text": "(S) a exactement deux solutions"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Δ = 0 exclut la solution unique, et Δx ≠ 0 donne S = ∅. L'infinité de solutions demande Δx = Δy = 0. Deux droites n'ont jamais exactement deux points communs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces matrices est triangulaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 1 0 / 0 4 1 / 3 0 5)"
+        },
+        {
+          "id": "b",
+          "text": "(0 1 3 / 2 0 1 / 4 5 0)"
+        },
+        {
+          "id": "c",
+          "text": "(2 0 3 / 1 4 0 / 0 0 5)"
+        },
+        {
+          "id": "d",
+          "text": "(2 1 3 / 0 4 1 / 0 0 5)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut trois zéros groupés en bas à gauche, ou en haut à droite. Seule (2 1 3 / 0 4 1 / 0 0 5) remplit cette condition. Les autres n'ont ni l'une ni l'autre de ces deux formes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le déterminant Δ du système suivant vaut 9.\nax + 6y = 1\n2x + 3y = 5\nQuelle est la valeur du réel a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a = −1",
+          "misconceptionTag": "math.alg.determinant-signe-ou-ordre"
+        },
+        {
+          "id": "b",
+          "text": "a = 1",
+          "misconceptionTag": "math.alg.determinant-signe-ou-ordre"
+        },
+        {
+          "id": "c",
+          "text": "a = 4"
+        },
+        {
+          "id": "d",
+          "text": "a = 7"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Δ = 3a − 6 × 2 = 3a − 12. L'égalité 3a − 12 = 9 donne a = 7. La valeur −1 vient de 3a + 12 = 9, qui additionne les produits en croix ; 1 vient de 12 − 3a = 9, où l'ordre est inversé ; pour a = 4, Δ est nul.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Prévisions en situation",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Trois vendeurs annoncent 900, 750 et 600 robinets. Deux d'entre eux ont compté la même commande d'un promoteur, qui ne sera livrée qu'une fois. Le service la retire une fois du total. Les spécialistes ajoutent ensuite 5 % pour une publicité et retiennent 2 205 robinets. De combien de robinets est la commande du promoteur ?",
+      "answerKey": {
+        "value": 150,
+        "unit": "robinets"
+      },
+      "explanation": "Avant la publicité : 2 205 ÷ 1,05 = 2 100. Total annoncé : 900 + 750 + 600 = 2 250. Commande comptée deux fois : 2 250 − 2 100 = 150 robinets.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une parfumerie vend deux rayons :\n• Parfums : 300 000 D en N-1, 330 000 D en N\n• Savons : 100 000 D en N-1, 90 000 D en N\nElle prévoit que chaque rayon gardera son taux en N+1. Quel chiffre d'affaires total prévoit-elle pour N+1, en D ?",
+      "answerKey": {
+        "value": 444000,
+        "unit": "D"
+      },
+      "explanation": "Parfums : +10 %, soit 363 000 D. Savons : −10 %, soit 81 000 D. Total : 444 000 D. Appliquer au total son taux global de 5 % donnerait un autre résultat.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fabricant de cartables a les factures de ses trois dernières rentrées. Quelle information, croisée avec ces factures, réduit le mieux l'aléa de sa prévision ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les bons de livraison des cartables déjà facturés",
+          "misconceptionTag": "gestion.commercial.indicateur-unique"
+        },
+        {
+          "id": "b",
+          "text": "La moyenne des ventes de ces trois rentrées",
+          "misconceptionTag": "gestion.commercial.indicateur-unique"
+        },
+        {
+          "id": "c",
+          "text": "Les encaissements tirés de ces mêmes ventes",
+          "misconceptionTag": "gestion.commercial.indicateur-unique"
+        },
+        {
+          "id": "d",
+          "text": "Le nombre d'élèves qu'attendent les écoles"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Livraisons, moyenne et encaissements redisent les mêmes ventes passées. Le nombre d'élèves attendus vient de dehors et porte sur l'avenir : c'est un indicateur différent, donc un vrai croisement.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Prévision de vente, en quantités, d'un menuisier :\n• Amine : 100 chaises et 40 tables\n• Rania : 80 chaises et 60 tables\nUne chaise se vendra 30 D et une table 90 D. Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les chaises apportent plus de dinars que les tables"
+        },
+        {
+          "id": "b",
+          "text": "Amine et Rania ont le même nombre d'articles prévu"
+        },
+        {
+          "id": "c",
+          "text": "Rania a le plus grand montant de ventes prévu"
+        },
+        {
+          "id": "d",
+          "text": "Les tables apportent 1 800 D de plus que les chaises"
+        },
+        {
+          "id": "e",
+          "text": "Le chiffre d'affaires total prévu est de 14 400 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Quantités : 140 pour chacun. Montants : Amine 6 600 D, Rania 7 800 D, total 14 400 D. Chaises : 180 × 30 = 5 400 D ; tables : 100 × 90 = 9 000 D, soit 3 600 D de plus.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un détaillant prévoit de vendre 120 radios. Il les achète 40 D HT pièce et sa marge commerciale représente 30 % du coût d'achat. Quelle marge commerciale totale prévoit-il, en D ?",
+      "answerKey": {
+        "value": 1440,
+        "unit": "D"
+      },
+      "explanation": "Marge par radio : 40 × 30 % = 12 D. Marge totale : 12 × 120 = 1 440 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une société connaît ses ventes HT et sa part du marché national pour quatre articles. Range les articles du marché national le plus grand au plus petit, en dinars.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Poêle : ventes 120 000 D, part de marché 12 %"
+        },
+        {
+          "id": "b",
+          "text": "Marmite : ventes 90 000 D, part de marché 5 %"
+        },
+        {
+          "id": "c",
+          "text": "Plateau : ventes 200 000 D, part de marché 25 %"
+        },
+        {
+          "id": "d",
+          "text": "Théière : ventes 60 000 D, part de marché 4 %"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Marché = ventes ÷ part. Marmite : 1 800 000 D ; théière : 1 500 000 D ; poêle : 1 000 000 D ; plateau : 800 000 D. Les plus grosses ventes de la société ne désignent pas le plus grand marché.",
+      "difficulty": 2
+    }
+  ]
+}
