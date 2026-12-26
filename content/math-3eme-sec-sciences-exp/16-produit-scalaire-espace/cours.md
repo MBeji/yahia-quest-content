@@ -9,7 +9,7 @@ Dans tout le chapitre, un **cube** ABCDEFGH (ou un pavé droit, un parallélépi
 ## 🔺 Définir le produit scalaire dans l'espace
 
 On construit la charpente d'un tétraèdre régulier : six barres de même longueur, soit quatre faces équilatérales.
-Deux barres issues de A ne sont pas sur le sol de la même façon que les autres : comment mesurer « l'angle » de deux vecteurs de l'espace ?
+Les barres partent dans des directions qui ne tiennent pas toutes dans un même plan : comment mesurer « l'angle » de deux vecteurs de l'espace ?
 
 ::: definition
 Soit u⃗ et v⃗ deux vecteurs non nuls, O un point, A et B les points tels que OA⃗ = u⃗ et OB⃗ = v⃗, et α la mesure en radians de l'angle géométrique AÔB. Le **produit scalaire** de u⃗ par v⃗ est le réel
