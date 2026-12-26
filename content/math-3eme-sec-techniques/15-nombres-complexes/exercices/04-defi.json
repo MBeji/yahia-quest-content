@@ -7,57 +7,56 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Soit x un réel tel que x < 1, et z = (x − 1)(cos π/4 + i sin π/4). Quelle est la forme [r, θ] de z ?",
+      "prompt": "Soit x un réel tel que x < 1, et z = (x − 1)(cos π/4 + i sin π/4). Quelle est la forme [r, θ] de z³ ?",
       "options": [
         {
           "id": "a",
-          "text": "[x − 1, π/4]",
+          "text": "[(x − 1)³, 3π/4]",
           "misconceptionTag": "math.cplx.forme-trigo-module-negatif"
         },
         {
           "id": "b",
-          "text": "[1 − x, −3π/4]"
+          "text": "[(1 − x)³, −π/4]"
         },
         {
           "id": "c",
-          "text": "[1 − x, π/4]",
+          "text": "[(1 − x)³, 3π/4]",
           "misconceptionTag": "math.cplx.argument-symetrie-confondue"
         },
         {
           "id": "d",
-          "text": "[1 − x, −π/4]",
-          "misconceptionTag": "math.cplx.argument-symetrie-confondue"
+          "text": "[(1 − x)³, −3π/4]",
+          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
         }
       ],
       "correctOption": "b",
-      "explanation": "x − 1 < 0, donc z = (1 − x) × (−1) × [1, π/4]. Comme −1 = [1, π], z = [1 − x, 5π/4] = [1 − x, −3π/4].",
+      "explanation": "x − 1 < 0, donc z = [1 − x, π/4 + π] = [1 − x, −3π/4]. On élève le module au cube et on triple l'argument : z³ = [(1 − x)³, −9π/4] = [(1 − x)³, −π/4].",
       "difficulty": 3
     },
     {
-      "prompt": "A, B et C ont pour affixes 2i, √3 + i et √3 + 3i. Que peut-on affirmer du triangle ABC ?",
+      "prompt": "Les points A, B et C vérifient (z_C − z_A)/(z_B − z_A) = 1 + i√3. Que peut-on affirmer du triangle ABC ?",
       "options": [
         {
           "id": "a",
-          "text": "Équilatéral, (AB⃗, AC⃗)^ = −π/3",
-          "misconceptionTag": "math.angle.ordre-du-couple-ignore"
+          "text": "Il est équilatéral"
         },
         {
           "id": "b",
-          "text": "Aplati, (AB⃗, AC⃗)^ = 0",
-          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+          "text": "Il est rectangle en A",
+          "misconceptionTag": "math.cplx.reel-et-imaginaire-pur-confondus"
         },
         {
           "id": "c",
-          "text": "Isocèle en A, (AB⃗, AC⃗)^ = π/6",
-          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+          "text": "Il est rectangle en C",
+          "misconceptionTag": "math.frac.numerateur-denominateur-inverses"
         },
         {
           "id": "d",
-          "text": "Équilatéral, (AB⃗, AC⃗)^ = π/3"
+          "text": "Il est rectangle en B"
         }
       ],
       "correctOption": "d",
-      "explanation": "(z_C − z_A)/(z_B − z_A) = (√3 + i)/(√3 − i) = (1 + i√3)/2 = [1, π/3] : AC = AB et l'angle vaut π/3.",
+      "explanation": "1 + i√3 = [2, π/3] : AC = 2AB et l'angle en A vaut π/3, donc le triangle n'est pas équilatéral. En retranchant 1 : (z_C − z_B)/(z_B − z_A) = i√3, imaginaire pur. Ainsi (BC) ⊥ (AB), et l'angle droit est en B.",
       "difficulty": 3
     },
     {
@@ -101,7 +100,7 @@
         },
         {
           "id": "c",
-          "text": "Le point O et le cercle de centre O et de rayon 2",
+          "text": "Le point O seulement",
           "misconceptionTag": "math.num.puissance-confondue-avec-produit"
         },
         {
@@ -115,30 +114,29 @@
       "difficulty": 3
     },
     {
-      "prompt": "On pose Z = (−1 + i√3)(1 + i). Que vaut cos(arg(Z)) ?",
+      "prompt": "Un point M(z) parcourt le cercle d'équation |z − 5 + 12i| = 4. Quelle est la plus petite valeur de |z| ?",
       "options": [
         {
           "id": "a",
-          "text": "(√6 − √2)/4",
-          "misconceptionTag": "math.cplx.forme-trigo-cos-sin-echanges"
+          "text": "√153"
         },
         {
           "id": "b",
-          "text": "−(√6 + √2)/4"
+          "text": "9"
         },
         {
           "id": "c",
-          "text": "−(√3 + 1)/2",
-          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+          "text": "13",
+          "misconceptionTag": "math.num.valeur-absolue-somme-additive"
         },
         {
           "id": "d",
-          "text": "−(√6 − √2)/4",
-          "misconceptionTag": "math.vec.quadrant-signes-confondus"
+          "text": "17",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         }
       ],
       "correctOption": "b",
-      "explanation": "Z = [2, 2π/3] × [√2, π/4] = [2√2, 11π/12]. Or Z = (−1 − √3) + i(√3 − 1), donc cos(11π/12) = (−1 − √3)/(2√2) = −(√6 + √2)/4.",
+      "explanation": "Le centre Ω a pour affixe 5 − 12i, donc OΩ = √(25 + 144) = 13. L'inégalité triangulaire donne 13 ≤ |z| + 4, soit |z| ≥ 9. La valeur 9 est atteinte au point du cercle situé sur [OΩ] ; 17 est la plus grande valeur.",
       "difficulty": 3
     },
     {

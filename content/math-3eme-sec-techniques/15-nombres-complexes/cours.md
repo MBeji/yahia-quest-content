@@ -45,11 +45,11 @@ Les propriétés des opérations de ℝ restent vraies dans ℂ, avec i² = −1
 :::
 
 ::: verifie À toi : un carré
-Écrire (1 + 2i)² sous forme algébrique.
+Écrire (3 + i)² sous forme algébrique.
 
 ---
 
-(1 + 2i)² = 1 + 4i + 4i² = 1 + 4i − 4 = −3 + 4i.
+(3 + i)² = 9 + 6i + i² = 9 + 6i − 1 = 8 + 6i.
 :::
 
 ::: retenir
@@ -112,7 +112,7 @@ Un traceur déplace son stylet sur une plaque. Chaque position a deux coordonné
 Comment traduire des points et des déplacements par des nombres complexes ?
 
 ::: definition
-Au point M(a ; b) on associe z = a + ib, son **affixe**, notée z_M ; M est le **point image** de z, noté M(z). L'affixe d'un vecteur u⃗(a ; b) est z_u⃗ = a + ib.
+Au point M(a ; b) on associe z = a + ib, son **affixe**, notée z_M ; M est le **point image** de z, noté M(z). L'affixe d'un vecteur u⃗(a ; b) est z_u⃗ = a + ib : M et OM⃗ ont donc la même affixe.
 :::
 
 ::: figure Le conjugué donne le symétrique par rapport à (O, i⃗), l'opposé donne le symétrique par rapport à O
@@ -178,14 +178,14 @@ Pour deux points M et N, MN = |z_N − z_M|. On a toujours |z̄| = |z| et |−z|
 
 :::
 
-::: figure Vert : les points tels que |z − 2 + i| = 3 ; orange : les points tels que |z − 2| = |z − 4i|
-<svg viewBox="0 0 340 322"><title>Le cercle de centre A d’affixe 2 − i et de rayon 3, et la médiatrice du segment [BC] avec B d’affixe 2 et C d’affixe 4i</title><line x1="14.0" y1="188.0" x2="326.0" y2="188.0" stroke="#94a3b8" stroke-width="1.4"/><path d="M326.0 188.0 L317.7 184.5 L317.7 191.5 Z" fill="#94a3b8"/><line x1="110.0" y1="317.0" x2="110.0" y2="20.0" stroke="#94a3b8" stroke-width="1.4"/><path d="M110.0 20.0 L106.5 28.3 L113.5 28.3 Z" fill="#94a3b8"/><line x1="140.0" y1="192.0" x2="140.0" y2="184.0" stroke="#0f172a" stroke-width="1.4"/><line x1="106.0" y1="158.0" x2="114.0" y2="158.0" stroke="#0f172a" stroke-width="1.4"/><circle cx="170.0" cy="218.0" r="90.0" fill="none" stroke="#0f6e56" stroke-width="2.2"/><line x1="20.0" y1="188.0" x2="308.0" y2="44.0" stroke="#d97706" stroke-width="2.2"/><line x1="170.0" y1="188.0" x2="110.0" y2="68.0" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/><circle cx="170.0" cy="218.0" r="4" fill="#0f172a"/><circle cx="170.0" cy="188.0" r="4" fill="#0f172a"/><circle cx="110.0" cy="68.0" r="4" fill="#0f172a"/><line x1="170.0" y1="218.0" x2="260.0" y2="218.0" stroke="#0f6e56" stroke-width="1.6"/><text x="101.0" y="202.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">O</text><text x="140.0" y="204.0" text-anchor="middle" font-size="11" font-weight="400" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">1</text><text x="101.0" y="162.0" text-anchor="middle" font-size="11" font-weight="400" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">i</text><text x="182.0" y="226.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">A</text><text x="178.0" y="180.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">B</text><text x="98.0" y="64.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">C</text><text x="224.0" y="234.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">3</text></svg>
+::: figure Vert : les points tels que |z − 4 + 2i| = 2 ; orange : les points tels que |z − 2| = |z − 4i|
+<svg viewBox="0 0 340 322"><title>Le cercle de centre A d’affixe 4 − 2i et de rayon 2, et la médiatrice du segment [BC] avec B d’affixe 2 et C d’affixe 4i</title><line x1="14.0" y1="188.0" x2="326.0" y2="188.0" stroke="#94a3b8" stroke-width="1.4"/><path d="M326.0 188.0 L317.7 184.5 L317.7 191.5 Z" fill="#94a3b8"/><line x1="110.0" y1="317.0" x2="110.0" y2="20.0" stroke="#94a3b8" stroke-width="1.4"/><path d="M110.0 20.0 L106.5 28.3 L113.5 28.3 Z" fill="#94a3b8"/><line x1="140.0" y1="192.0" x2="140.0" y2="184.0" stroke="#0f172a" stroke-width="1.4"/><line x1="106.0" y1="158.0" x2="114.0" y2="158.0" stroke="#0f172a" stroke-width="1.4"/><circle cx="230.0" cy="248.0" r="60.0" fill="none" stroke="#0f6e56" stroke-width="2.2"/><line x1="20.0" y1="188.0" x2="308.0" y2="44.0" stroke="#d97706" stroke-width="2.2"/><line x1="170.0" y1="188.0" x2="110.0" y2="68.0" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 4"/><circle cx="230.0" cy="248.0" r="4" fill="#0f172a"/><circle cx="170.0" cy="188.0" r="4" fill="#0f172a"/><circle cx="110.0" cy="68.0" r="4" fill="#0f172a"/><line x1="230.0" y1="248.0" x2="290.0" y2="248.0" stroke="#0f6e56" stroke-width="1.6"/><text x="101.0" y="202.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">O</text><text x="140.0" y="204.0" text-anchor="middle" font-size="11" font-weight="400" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">1</text><text x="101.0" y="162.0" text-anchor="middle" font-size="11" font-weight="400" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">i</text><text x="217.0" y="253.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">A</text><text x="178.0" y="180.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">B</text><text x="98.0" y="64.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">C</text><text x="260.0" y="264.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">2</text></svg>
 :::
 
 ::: exemple Reconnaître deux ensembles
-Sur la figure, A a pour affixe 2 − i, B a pour affixe 2 et C a pour affixe 4i.
+Sur la figure, A a pour affixe 4 − 2i, B a pour affixe 2 et C a pour affixe 4i.
 
-1. |z − 2 + i| = |z − (2 − i)| est la distance AM. La condition AM = 3 donne le cercle de centre A et de rayon 3.
+1. |z − 4 + 2i| = |z − (4 − 2i)| est la distance AM. La condition AM = 2 donne le cercle de centre A et de rayon 2.
 2. |z − 2| = |z − 4i| signifie BM = CM : M est sur la médiatrice de [BC].
 3. Avec z = x + iy : (x − 2)² + y² = x² + (y − 4)², soit x − 2y + 3 = 0.
 
@@ -347,7 +347,7 @@ Pour r > 0, r′ > 0 et n ∈ ℕ* :
 [r, θ] × [r′, θ′] = [rr′, θ + θ′] ; 1/[r, θ] = [1/r, −θ] ; [r, θ]/[r′, θ′] = [r/r′, θ − θ′] ; [r, θ]ⁿ = [rⁿ, nθ].
 :::
 
-Les égalités entre arguments s'entendent à 2π près.
+Pour z et z′ non nuls, on a donc, à 2π près : arg(z z′) = arg(z) + arg(z′) ; arg(1/z) = −arg(z) ; arg(z/z′) = arg(z) − arg(z′) ; arg(zⁿ) = n arg(z).
 
 ::: exemple Une puissance
 Calculer (1 + i)¹⁰.
@@ -395,25 +395,25 @@ Plus généralement, pour des vecteurs non nuls u⃗ et v⃗ : arg(z_v⃗/z_u⃗
 
 Le module du même quotient vaut AC/AB : le quotient est [AC/AB, (AB⃗, AC⃗)^].
 
-::: figure De AB⃗ à AC⃗, on tourne d'un quart de tour dans le sens direct, et les deux longueurs sont égales
-<svg viewBox="0 0 340 240"><title>Le triangle ABC avec A d’affixe 1 + i, B d’affixe 4 + 2i et C d’affixe 4i, rectangle et isocèle en A</title><line x1="79.6" y1="200.0" x2="335.8" y2="200.0" stroke="#94a3b8" stroke-width="1.4"/><path d="M335.8 200.0 L327.5 196.5 L327.5 203.5 Z" fill="#94a3b8"/><line x1="130.0" y1="225.2" x2="130.0" y2="6.8" stroke="#94a3b8" stroke-width="1.4"/><path d="M130.0 6.8 L126.5 15.1 L133.5 15.1 Z" fill="#94a3b8"/><line x1="172.0" y1="204.0" x2="172.0" y2="196.0" stroke="#0f172a" stroke-width="1.4"/><line x1="126.0" y1="158.0" x2="134.0" y2="158.0" stroke="#0f172a" stroke-width="1.4"/><line x1="298.0" y1="116.0" x2="130.0" y2="32.0" stroke="#94a3b8" stroke-width="1.6"/><line x1="172.0" y1="158.0" x2="298.0" y2="116.0" stroke="#0f6e56" stroke-width="2.4"/><path d="M298.0 116.0 L289.0 115.3 L291.2 121.9 Z" fill="#0f6e56"/><line x1="172.0" y1="158.0" x2="130.0" y2="32.0" stroke="#d97706" stroke-width="2.4"/><path d="M130.0 32.0 L129.3 41.0 L135.9 38.8 Z" fill="#d97706"/><polyline points="198.6,149.1 198.2,148.1 197.8,147.1 197.3,146.1 196.9,145.1 196.3,144.1 195.8,143.2 195.2,142.3 194.5,141.4 193.9,140.5 193.2,139.7 192.4,138.8 191.6,138.1 190.8,137.3 190.0,136.6 189.2,135.9 188.3,135.2 187.4,134.6 186.4,134.0 185.5,133.5 184.5,133.0 183.5,132.5 182.5,132.1 181.5,131.7 180.5,131.3 179.4,131.0 178.3,130.7 177.3,130.5 176.2,130.3 175.1,130.2 174.0,130.1 172.9,130.0 171.8,130.0 170.7,130.0 169.6,130.1 168.5,130.2 167.4,130.4 166.3,130.6 165.3,130.8 164.2,131.1 163.1,131.4" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M163.1 131.4 L171.0 132.9 L169.2 126.2 Z" fill="#0f172a"/><circle cx="172.0" cy="158.0" r="4" fill="#0f172a"/><circle cx="298.0" cy="116.0" r="4" fill="#0f172a"/><circle cx="130.0" cy="32.0" r="4" fill="#0f172a"/><text x="121.0" y="214.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">O</text><text x="172.0" y="216.0" text-anchor="middle" font-size="11" font-weight="400" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">1</text><text x="121.0" y="162.0" text-anchor="middle" font-size="11" font-weight="400" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">i</text><text x="168.0" y="178.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">A</text><text x="312.0" y="120.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">B</text><text x="144.0" y="28.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">C</text></svg>
+::: figure De AB⃗ à AC⃗, on tourne d'un quart de tour dans le sens indirect, et AC vaut une fois et demie AB
+<svg viewBox="0 0 300 246"><title>Le triangle ABC avec A d’affixe −2 + i, B d’affixe 3i et C d’affixe 1 − 2i, rectangle en A</title><line x1="40.0" y1="135.0" x2="280.0" y2="135.0" stroke="#94a3b8" stroke-width="1.4"/><path d="M280.0 135.0 L271.7 138.5 L271.7 131.5 Z" fill="#94a3b8"/><line x1="156.0" y1="238.0" x2="156.0" y2="8.0" stroke="#94a3b8" stroke-width="1.4"/><path d="M156.0 8.0 L159.5 16.3 L152.5 16.3 Z" fill="#94a3b8"/><line x1="192.0" y1="139.0" x2="192.0" y2="131.0" stroke="#0f172a" stroke-width="1.4"/><line x1="152.0" y1="99.0" x2="160.0" y2="99.0" stroke="#0f172a" stroke-width="1.4"/><line x1="156.0" y1="27.0" x2="192.0" y2="207.0" stroke="#94a3b8" stroke-width="1.6"/><line x1="84.0" y1="99.0" x2="156.0" y2="27.0" stroke="#0f6e56" stroke-width="2.4"/><path d="M156.0 27.0 L152.6 35.3 L147.7 30.4 Z" fill="#0f6e56"/><line x1="84.0" y1="99.0" x2="192.0" y2="207.0" stroke="#d97706" stroke-width="2.4"/><path d="M192.0 207.0 L183.7 203.6 L188.6 198.7 Z" fill="#d97706"/><polyline points="102.4,80.6 103.3,81.6 104.2,82.6 105.0,83.7 105.8,84.8 106.5,86.0 107.2,87.2 107.8,88.4 108.3,89.7 108.7,91.0 109.1,92.3 109.4,93.6 109.7,94.9 109.9,96.3 110.0,97.6 110.0,99.0 110.0,100.4 109.9,101.7 109.7,103.1 109.4,104.4 109.1,105.7 108.7,107.0 108.3,108.3 107.8,109.6 107.2,110.8 106.5,112.0 105.8,113.2 105.0,114.3 104.2,115.4 103.3,116.4 102.4,117.4" fill="none" stroke="#0f172a" stroke-width="2"/><path d="M102.4 117.4 L105.3 108.9 L110.5 113.6 Z" fill="#0f172a"/><circle cx="84.0" cy="99.0" r="4" fill="#0f172a"/><circle cx="156.0" cy="27.0" r="4" fill="#0f172a"/><circle cx="192.0" cy="207.0" r="4" fill="#0f172a"/><text x="166.0" y="151.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">O</text><text x="198.0" y="151.0" text-anchor="middle" font-size="11" font-weight="400" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">1</text><text x="145.0" y="103.0" text-anchor="middle" font-size="11" font-weight="400" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">i</text><text x="70.0" y="103.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">A</text><text x="170.0" y="31.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">B</text><text x="207.0" y="212.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">C</text></svg>
 :::
 
-::: exemple Un triangle rectangle isocèle
-On prend A(1 + i), B(4 + 2i) et C(4i), comme sur la figure.
+::: exemple Un triangle rectangle
+On prend A(−2 + i), B(3i) et C(1 − 2i), comme sur la figure.
 
-1. z_B − z_A = 3 + i et z_C − z_A = −1 + 3i.
-2. Or −1 + 3i = i(3 + i) : le quotient vaut i = [1, π/2].
-3. (AB⃗, AC⃗)^ = π/2 et AC = AB : le triangle est rectangle isocèle en A.
+1. z_B − z_A = 2 + 2i et z_C − z_A = 3 − 3i.
+2. Le quotient vaut (3 − 3i)/(2 + 2i) = (3 − 3i)(2 − 2i)/8 = −12i/8 = −3i/2 = [3/2, −π/2].
+3. (AB⃗, AC⃗)^ = −π/2 et AC = (3/2) AB : le triangle est rectangle en A, sans être isocèle.
 
 :::
 
 ::: exemple Trois points alignés
-On prend R(−1 + 2i), S(1 + 3i) et T(5 + 5i).
+On prend R(−1 + 3i), S(1 − i) et T(4 − 7i).
 
-1. z_S − z_R = 2 + i et z_T − z_R = 6 + 3i.
-2. Le quotient vaut 3, un réel non nul : son argument est 0.
-3. R, S et T sont alignés, et RT = 3 RS.
+1. z_S − z_R = 2 − 4i et z_T − z_R = 5 − 10i.
+2. Le quotient vaut 5/2, un réel strictement positif : son argument est 0.
+3. R, S et T sont alignés, et RT = (5/2) RS.
 
 :::
 

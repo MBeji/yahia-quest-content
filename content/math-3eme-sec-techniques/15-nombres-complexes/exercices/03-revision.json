@@ -34,30 +34,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour un nombre complexe z non nul quelconque, que vaut |z̄/z| ?",
+      "prompt": "Pour un nombre complexe z non nul quelconque, que vaut |3i z̄/z| ?",
       "options": [
         {
           "id": "a",
-          "text": "0",
-          "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
+          "text": "3i",
+          "misconceptionTag": "math.cplx.module-confondu-avec-le-nombre"
         },
         {
           "id": "b",
-          "text": "|z|²",
+          "text": "3|z|²",
           "misconceptionTag": "math.cplx.modules-et-arguments-melanges"
         },
         {
           "id": "c",
-          "text": "1"
+          "text": "3"
         },
         {
           "id": "d",
-          "text": "−1",
-          "misconceptionTag": "math.num.valeur-absolue-negative"
+          "text": "9",
+          "misconceptionTag": "math.cplx.module-racine-oubliee"
         }
       ],
       "correctOption": "c",
-      "explanation": "|z̄/z| = |z̄|/|z| = |z|/|z| = 1. Un module n'est jamais négatif.",
+      "explanation": "Le module traverse produit et quotient : |3i z̄/z| = |3i| × |z̄|/|z|. Or |z̄| = |z| et |3i| = √(3²) = 3, donc le résultat est 3.",
       "difficulty": 2
     },
     {
@@ -98,7 +98,7 @@
         {
           "id": "b",
           "text": "[1, −π/7]",
-          "misconceptionTag": "math.cplx.forme-trigo-cos-sin-echanges"
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
         },
         {
           "id": "c",
@@ -142,30 +142,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les vecteurs u⃗ et v⃗ ont pour affixes 3 − i et −2 + 4i. Quelle est l'affixe de 2u⃗ − v⃗ ?",
+      "prompt": "A et B ont pour affixes 2 − i et −1 + i. Lequel de ces points est sur la droite (AB) ?",
       "options": [
         {
           "id": "a",
-          "text": "8 − 6i"
+          "text": "C(8 − 5i)"
         },
         {
           "id": "b",
-          "text": "4 + 2i",
-          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+          "text": "D(−6 + 4i)"
         },
         {
           "id": "c",
-          "text": "8 + 2i",
-          "misconceptionTag": "math.alg.moins-devant-parenthese"
+          "text": "E(−2 − 7i)",
+          "misconceptionTag": "math.cplx.reel-et-imaginaire-pur-confondus"
         },
         {
           "id": "d",
-          "text": "5 − 5i",
-          "misconceptionTag": "math.alg.coefficient-non-divise"
+          "text": "F(4 − 2i)"
         }
       ],
       "correctOption": "a",
-      "explanation": "z = 2(3 − i) − (−2 + 4i) = 6 − 2i + 2 − 4i = 8 − 6i.",
+      "explanation": "z_B − z_A = −3 + 2i et z_C − z_A = (8 − 5i) − (2 − i) = 6 − 4i = −2(−3 + 2i) : le quotient vaut −2, un réel, donc A, B et C sont alignés. Pour E, le quotient vaut 2i : (AE) est perpendiculaire à (AB).",
       "difficulty": 2
     }
   ]
