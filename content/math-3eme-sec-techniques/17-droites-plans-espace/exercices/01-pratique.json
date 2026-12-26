@@ -1,0 +1,135 @@
+{
+  "title": "Mise en route ⭐ : Les premiers repères",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un câble tendu passe par A(1, 5, 8) et B(2, 3, 6), puis rejoint le sol, plan de cote 0. Quelle est l'abscisse du point d'arrivée au sol ? Saisir un nombre.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "AB⃗(1, −2, −2), donc (AB) : x = 1 + α ; y = 5 − 2α ; z = 8 − 2α. Au sol, z = 0 donne α = 4, puis x = 1 + 4 = 5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "D : x = 1 + 2α ; y = −α ; z = 3 + α. Laquelle de ces représentations est aussi celle de D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 3 + 4β ; y = −1 + 2β ; z = 4 + 2β",
+          "misconceptionTag": "math.vec.produit-reel-signe-ignore"
+        },
+        {
+          "id": "b",
+          "text": "x = 3 − 4β ; y = −1 + 2β ; z = 4 − 2β"
+        },
+        {
+          "id": "c",
+          "text": "x = 2 + β ; y = −1 ; z = 1 + 3β",
+          "misconceptionTag": "math.esp.point-et-directeur-echanges"
+        },
+        {
+          "id": "d",
+          "text": "x = 1 + 2β ; y = −β ; z = 3 − β",
+          "misconceptionTag": "math.vec.colinearite-un-seul-determinant"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(−4, 2, −2) = −2×(2, −1, 1), et le point (3, −1, 4) est sur D pour α = 1. Les autres écritures ont un vecteur qui n'est pas colinéaire à (2, −1, 1).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une pièce doit être posée sur l'arête commune aux cloisons x + y − z − 2 = 0 et 2x − y + z − 7 = 0. Lequel de ces emplacements convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1, 1, 0)",
+          "misconceptionTag": "math.esp.une-seule-equation-cartesienne"
+        },
+        {
+          "id": "b",
+          "text": "(2, 0, 3)",
+          "misconceptionTag": "math.esp.une-seule-equation-cartesienne"
+        },
+        {
+          "id": "c",
+          "text": "(4, 2, 1)",
+          "misconceptionTag": "math.esp.une-seule-equation-cartesienne"
+        },
+        {
+          "id": "d",
+          "text": "(3, 1, 2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(3, 1, 2) vérifie les deux : 3 + 1 − 2 − 2 = 0 et 6 − 1 + 2 − 7 = 0. Les autres points n'en vérifient qu'une : la première pour (1, 1, 0), la seconde pour (2, 0, 3) et (4, 2, 1).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une rainure tracée dans le plan (O, i⃗, j⃗) suit la droite d'équation y = 2x de ce plan. Comment décrire cette droite dans l'espace ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y − 2x = 0",
+          "misconceptionTag": "math.esp.equation-a-deux-inconnues-prise-pour-une-droite"
+        },
+        {
+          "id": "b",
+          "text": "y + 2x = 0"
+        },
+        {
+          "id": "c",
+          "text": "y − 2x = 0 et z = 0"
+        },
+        {
+          "id": "d",
+          "text": "y + 2x = 0 et z = 0",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Dans l'espace, y − 2x = 0 est l'équation d'un plan. La rainure est aussi dans le plan (O, i⃗, j⃗), où z = 0 : il faut les deux équations, y − 2x = 0 et z = 0.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le plan 2x − y + 3z + d = 0 passe par A(4, 1, −2). Quelle est la valeur du réel d ? Saisir un nombre.",
+      "answerKey": {
+        "value": -1
+      },
+      "explanation": "8 − 1 − 6 + d = 0 donne d = −1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le toit d'un hangar est le plan P : x + 2y − 2z − 1 = 0. Lequel de ces câbles lui est parallèle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 4 + 2α ; y = 1 + α ; z = 1 + 2α"
+        },
+        {
+          "id": "b",
+          "text": "x = 1 + α ; y = 3 + 2α ; z = 2 − 2α",
+          "misconceptionTag": "math.esp.coefficients-pris-pour-vecteur-du-plan"
+        },
+        {
+          "id": "c",
+          "text": "x = 2 + α ; y = 1 + α ; z = 2 + α",
+          "misconceptionTag": "math.esp.point-et-directeur-echanges"
+        },
+        {
+          "id": "d",
+          "text": "x = 3 + α ; y = 1 + α ; z = 2 − α",
+          "misconceptionTag": "math.esp.parallelisme-teste-sur-un-point"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On teste les coefficients de α : pour (2, 1, 2), 2 + 2×1 − 2×2 = 0 : le câble qui passe par (4, 1, 1) est parallèle à P. Le câble x = 3 + α ; y = 1 + α ; z = 2 − α a un point dans P, (3, 1, 2), mais 1 + 2 + 2 = 5 ≠ 0 : il coupe P.",
+      "difficulty": 1
+    }
+  ]
+}

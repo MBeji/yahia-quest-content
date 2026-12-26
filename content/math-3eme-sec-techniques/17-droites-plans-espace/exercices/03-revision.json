@@ -1,0 +1,118 @@
+{
+  "title": "Révision ⭐⭐ : Le plan de l'atelier",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "P : x + y − z − 4 = 0 et Q : 2x − y + 3z − 2 = 0. Leur droite commune traverse le plan (O, j⃗, k⃗) en un point. Quelle est l'ordonnée de ce point ? Saisir un nombre.",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Avec x = 0 : y − z = 4 et −y + 3z = 2. En ajoutant, 2z = 6, donc z = 3 et y = 7.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une verrière occupe le plan P : x = 3 + α + β ; y = 1 + α − β ; z = 2 + 2α + β. Un mât suit l'axe (O, k⃗). À quelle cote traverse-t-il la verrière ? Saisir un nombre.",
+      "answerKey": {
+        "value": -3
+      },
+      "explanation": "Sur l'axe, α + β = −3 et α − β = −1, donc α = −2 et β = −1. Alors z = 2 − 4 − 1 = −3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "D : x − y = 0 et z − 2 = 0. D′ : y − 1 = 0 et x + z − 4 = 0. Quelle est leur position relative ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sécantes en (1, 1, 2)",
+          "misconceptionTag": "math.esp.troisieme-equation-non-verifiee"
+        },
+        {
+          "id": "b",
+          "text": "Sécantes en (1, 1, 3)",
+          "misconceptionTag": "math.esp.troisieme-equation-non-verifiee"
+        },
+        {
+          "id": "c",
+          "text": "Non coplanaires"
+        },
+        {
+          "id": "d",
+          "text": "Strictement parallèles",
+          "misconceptionTag": "math.esp.droites-non-coplanaires-crues-secantes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "D est dirigée par (1, 1, 0) et D′ par (1, 0, −1) : non colinéaires. Un point commun aurait x = y = 1 et z = 2, mais x + z = 3 ≠ 4 : aucun point commun.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un faisceau laser suit D : x = 1 + α ; y = α ; z = 2α et frappe une paroi d'équations paramétriques x = β + γ ; y = β ; z = 1 + γ. À quelle hauteur z se fait l'impact ? Saisir un nombre.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Le plan a pour équation x − y − z + 1 = 0. En reportant D : 1 + α − α − 2α + 1 = 0, donc α = 1 et z = 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Δ passe par B(2, 0, 5) et est parallèle à la droite x + y − 3 = 0 et y − z + 1 = 0. Quelle est sa représentation paramétrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 2 − α ; y = α ; z = 5 + α"
+        },
+        {
+          "id": "b",
+          "text": "x = 2 + α ; y = α ; z = 5",
+          "misconceptionTag": "math.esp.coefficients-pris-pour-vecteur-du-plan"
+        },
+        {
+          "id": "c",
+          "text": "x = 2 + α ; y = α ; z = 5 + α",
+          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+        },
+        {
+          "id": "d",
+          "text": "x = −1 + 2α ; y = 1 ; z = 1 + 5α",
+          "misconceptionTag": "math.esp.point-et-directeur-echanges"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec y = t, la droite donnée est x = 3 − t ; z = 1 + t : son vecteur directeur est (−1, 1, 1). La parallèle par B est x = 2 − α ; y = α ; z = 5 + α.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux rails strictement parallèles suivent D : x = 1 + α ; y = α ; z = 0 et D′ : x = 2 + 2β ; y = 3 + 2β ; z = 2. Quel couple de vecteurs dirige le plan qui les contient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1, 1, 0) et (2, 2, 0)",
+          "misconceptionTag": "math.esp.vecteurs-colineaires-pris-pour-plan"
+        },
+        {
+          "id": "b",
+          "text": "(1, 1, 0) et (1, 3, 2)"
+        },
+        {
+          "id": "c",
+          "text": "(1, 1, 0) et (2, 3, 2)",
+          "misconceptionTag": "math.esp.point-pris-pour-vecteur"
+        },
+        {
+          "id": "d",
+          "text": "(1, 1, 0) et (3, 3, 2)",
+          "misconceptionTag": "math.vec.coordonnees-vecteur-somme-au-lieu-de-difference"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les directions des deux droites sont colinéaires : une seule ne suffit pas. On ajoute le vecteur qui va de A(1, 0, 0) sur D à B(2, 3, 2) sur D′, soit AB⃗(1, 3, 2).",
+      "difficulty": 2
+    }
+  ]
+}
