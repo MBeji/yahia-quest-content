@@ -1,0 +1,87 @@
+- H01 p. 8 (doc. 2) : zone d'influence italienne absente de « ما تبيّنه » → ajout « نفوذ إيطالي في جنوب غرب الأناضول ».
+- H01 p. 10 : titre imprimé du point méthode absent → « منهجية قراءة الخريطة التاريخيّة وشرحها ».
+- H01 anomalies : remarque extérieure au manuel sur la date d'ouverture de la conférence retirée ; guerre sous-marine p. 7 / p. 11 ajoutée.
+- H02 p. 29 : « تعبئة إيديولوجية أو 6 الأممية الثالثة الشيوعية بموسكو 1919 سياسية » (légende du doc. 6 mêlée au texte) → « تعبئة إيديولوجية أو سياسية » ; titre du point méthode ajouté.
+- H02 p. 28/25/34/324 : bornes divergentes de la guerre civile (1918-1920 / 1918-1921) ajoutées aux anomalies.
+- H03 p. 52/54 : contradiction du manuel non relevée (taux de réescompte relevé p. 52, baissé p. 54, pour le même but « garder les capitaux ») → ajoutée aux anomalies.
+- H03 p. 48 (doc. 1 et 3) : flèche 3 → « الجباية » manquante dans les deux schémas → ajoutée.
+- H03 p. 57 (doc. 2) : creux anglais de 1925-26, plus profond que celui de 1931-32, non signalé → ajouté.
+- H03 p. 47/54 : chômeurs français 1932, 0.347 million / 400 000 → ajouté aux anomalies ; remarque extérieure (années d'élection) retirée.
+- H04 p. 62 : statut de Fiume contradictoire entre la carte (doc. 1) et la notice (doc. 3), non relevé → ajouté aux anomalies.
+- H04 p. 68 : 700 000 morts italiens contre 530 000 (p. 6) / 580 000 (p. 12), non relevé → ajouté aux anomalies ; liste des « responsables » différente p. 61 / p. 68 ajoutée.
+- H04 p. 65 : lecture « Kozi » confirmée au zoom, `[?]` retiré ; p. 59 et p. 75 : rubrique « للإبحار » omise → signalée (H03, H04).
+- H05 (p. 76-97 vues à l'image ; prose comparée mot à mot à la couche texte) : prose, dates et tableaux conformes.
+- H05 Synthèse 2 : la Sarre rangée parmi les échecs du الأمن الجماعي → retirée (p. 81/91 : référendum conforme au traité).
+- H05 Synthèse : « cause directe » (absent du manuel), « نقائص سلم 1919 », « apogée », et lien « guerre hors du sol américain → hégémonie économique » (non établi) → termes et liens du manuel (p. 90, 92, 93).
+- H05 anomalies ajoutées : الجمعية العامّة p. 89/94, محكمة العدل p. 89/94, ندوة جنيف p. 80/90, pertes américaines p. 86/93, pertes italiennes p. 78/6/12, Anschluss 13/15 مارس p. 82 ; rubrique « للإبحار » p. 97.
+- H06 (p. 98-117 vues à l'image, texte intégral comparé mot à mot) : prose, tableaux et total p. 105 conformes.
+- H06 p. 107 doc. 6 : résumé avec fragments → citation intégrale (la nuance « دون أن يحتاجوا لمساعدة اتّحاد النّقابات الفرنسيّة » manquait).
+- H06 Synthèse : « مجلس تشريعي تونسي » → « مجلس أكبر … بيده السلطة التشريعيّة » (p. 102, 110) ; « خيبة مبادئ ويلسن » → « تجاهل مبدإ حقّ الشعوب » (p. 110) ; « rattachement refusé » (non dit) → opposition de l'اتّحاد (p. 114) ; وفد الأربعين ajouté.
+- H06 anomalies ajoutées : cause et date de la révision du programme (p. 103/111), naissance du الحزب التّونسي (p. 102/110), sécheresse (p. 108/113).
+- H07 (p. 118-137 vues à l'image ; texte intégral comparé mot à mot) : chiffres, dates et الخلاصة conformes.
+- H07 p. 120 doc. 2, p. 123 doc. 6, p. 125 doc. 5 : résumés mêlés de fragments → citations intégrales (p. 123 : « الاعتراف بهم » → « الاعتراف بحزبهم » ; « الفئات التونسية المتطوّرة » manquait). P. 122 doc. 1, p. 125 doc. 6, p. 126 doc. 5 : coupes du lecteur, présentées comme celles du manuel, rétablies.
+- H07 Synthèse : « climat / marchés » → « عوامل طبيعية » / « ضيق السوق » ; chaînes de causes resserrées sur les étapes du manuel (quotas p. 128, scission p. 132, 8 et 9 avril p. 134).
+- H08 (p. 138-149 vues à l'image ; zooms cartes et frise) : tableaux, courbe, chiffres, dates, المذكرة (16 points) et الخلاصة conformes.
+- H08 p. 139, 140 doc. 3, 141 doc. 8, 142 doc. 2, 144 doc. 2, 145 docs 6 et 8 : résumés → citations intégrales (manquait notamment « ضحيّة التّفكير في نجاح القضيّة التونسيّة », l'argument de la « حرب خاطفة » de بن سليمان).
+- H08 culture générale retirée : Montoire (anomalie p. 142), massacres d'Algérie (Bornes).
+- H08 Synthèse : « commissions d'armistice » → « لجان ألمانية وإيطالية » ; causalités inventées retirées : التقسيط ← ارتفاع الأسعار (p. 146) ; خلع الباي ← توحّد الصفوف (le manuel : « لم تضعف... بل توحّدت », p. 147).
+- H09 (p. 150-175 vues à l'image) : الخلاصة (7 pages), tableau مارشال, frises et cartes conformes. P. 150-151 = présentation du محور الثاني, déjà rangée en tête de la fiche.
+- H09 p. 159 **récupérée** (flux PDF resynchronisé, rendu puis lu à l'image) : titre « أطوار الحرب الكورية (1950-1953) », doc. 4 « أزمة الصواريخ السّوفياتيّة بكوبا (1962) » et les 4 التعليمات, que la fiche donnait pour perdus. Légendes des cartes toujours manquantes [?].
+- H09 p. 162 **récupérée** : titre « النّزاعات الطرفيّة », texte « حرب فيتنام (1963-1973) » ; numéros rectifiés (فيتنام doc. 2 → 3 ; أمريكا اللاتينية وإفريقيا doc. 3 → 2 ; renvois inversés p. 163).
+- H09 docs p. 154 (1, 3), 155 (4, 5), 156 (1), 158 (1, 2), 160 (1, 2, 4), 161 (5, 7), 164 (1), 165 (7) : résumés → citations intégrales. Oublis p. 162 (المغرب ← الصحراء الغربية), p. 163 (photo أ), p. 174 (2 entrées) ajoutés.
+- H09 Synthèse : chaîne « الاحتواء ← جدانوف ← القطيعة » → « الاحتواء ← القطيعة », جدانوف étant la réponse (p. 166) ; culture générale retirée (FNI/INF, « date admise » de ترومان).
+- H10 (p. 176-199 vues à l'image ; texte comparé mot à mot dans les deux sens) : الخلاصة (8 pages), tableaux et chiffres conformes ; 3 mots collés rétablis.
+- H10 docs p. 177, 178 (3, 4), 179 (9, 10), 180 (1, 2, 4, 5), 181 (6, 7, 9), 182 (1, 3), 183 (4, 6), 184 (2, 3), 185 (6, 8), 187 (8, 10, 12), 188 (2, 3, 4), 189 (5, 7) et point de méthode p. 189 : résumés mêlés de fragments → citations intégrales.
+- H10 p. 184 carte : listes relues au zoom ; ناميبيا (الثورة الخضراء), عمان, et les pays « لم تحقق التنمية » nommés ajoutés.
+- H10 Synthèse, causes : « المضاربات والتضخّم » en chaîne unique → deux effets distincts (p. 191) ; déséquilibres soviétiques → تباطؤ (le manuel, p. 192), pas « نقص المواد الاستهلاكية » ; frontières coloniales données comme un facteur parmi d'autres (p. 194).
+- H10 culture générale retirée (1994 au Rwanda, Concorde franco-britannique, navette) ; anomalies ajoutées : M./A. ALBERT, كونكورد 1969/1973, « 1997 » p. 186, axe p. 183, coquilles.
+- H11 (p. 200-217 vues à l'image ; texte comparé mot à mot dans les deux sens) : الخلاصة (5 pages), frise, carte d'Asie et liste p. 215 conformes.
+- H11 p. 207 **récupérée** (flux resynchronisé à l'octet 187 412, décodé jusqu'à la fin) : titre, légende « طرق الحصول على الاستقلال » (4 catégories) et dates de toute la carte d'Afrique, donnés pour perdus. Reste inconnue : la couleur d'une partie des pays.
+- H11 docs p. 200, 202 (1, 2, 3, 5, 6), 203 (7, 9, 10), 204 (1), 205 (5, 6, 7), 208 (1, 2, 3), 209 (4, 5, 6) : résumés mêlés de fragments → citations intégrales.
+- H11 Synthèse, causes : « تحجّر ← مواجهة » (non établi) → « سياسات مختلفة ← تنوّع حركات التحرر » (p. 212) ; chaîne « تجمّع الملكيات ← تفقير ← الغضب » resserrée sur p. 211 ; باندونغ dédoublé (p. 213 / 214).
+- H11 culture générale retirée (OUA 1963, statut de l'Afrique du Sud en 1961) ; anomalies ajoutées : التشاد 1956/1960, bornes de la vague asiatique (p. 201, 210, 212) et africaine (1951, 1993), ليبيا « مفاوضات ».
+- H12 (p. 218-235 vues à l'image ; texte comparé mot à mot dans les deux sens) : الخلاصة (6 pages), frise, tableaux des partis (p. 221, 222) et vote de 1962 (5 975 511 / 16584) conformes.
+- H12 docs p. 218, 219, 220 (2), 221 (3, 6), 222 (1, 2), 223 (4, 5, 6, 7), 224 (1, 2, 3), 225 (4, 5, 6), 226 (1, 2, 3, 4), 227 (5, 6, 8, 9, 10), bibliographie p. 235 : résumés mêlés de fragments → citations intégrales.
+- H12 Synthèse : cessez-le-feu « 18-19 mars » → 18 mars (le 19 est la date du journal, p. 227) ; ساقية سيدي يوسف n'est plus donnée pour cause unique du تدويل (p. 233) ; Rif : menace aussi la présence française (p. 229) ; causes de 1945 (Algérie), 1947-49 (Libye), 1952-55 (Maroc) resserrées sur le texte.
+- H12 culture générale retirée (naissance de بن باديس « 1889 ») ; commentaire « aucune promesse d'indépendance » sorti du doc 2 p. 222 ; anomalies ajoutées : بيان 1943 numéroté 1-3-4, تجمّع/جمعية, شبه العسكري/العسكري, bornes de la carte p. 218, noms.
+- H13 (p. 236-251 vues à l'image, plus les définitions p. 320, 322-325 ; texte comparé mot à mot dans les deux sens) : الخلاصة, cartes, tableaux (p. 237, 239, 242, 243), frise et notes conformes ; voix du manuel et opinions citées bien séparées.
+- H13 docs 6 et 9 (p. 239), 5 (p. 240) : passages coupés → texte intégral ; guillemets ajoutés dans le doc 9 retirés.
+- H13 اللاسامية (p. 325) : une parenthèse de la définition remplacée par « (...) » → rétablie, avec la consigne de ne pas la reprendre ni l'interroger.
+- H13 Synthèse : « الصهيونية ≠ اليهودية » (non écrit par le manuel) → définitions des p. 324-325 et citation p. 247 ; causes du الكتاب الأبيض, de منظمة التحرير et de 1982 resserrées ; « rapport Peel » → « بيرس » tel qu'imprimé.
+- H13 anomalies ajoutées : بن غوريون/بن غريون, noms de فتح et de الجبهة الديمقراطية, 31 % + 70 %, 87835 en 1916 « في ظلّ الانتداب », نهر الأردن 1964, coquilles ; six données du manuel paraissent douteuses (p. 242, 243, 245, 247, 249) : à ne pas interroger (doute du relecteur, non vérifié sur source).
+- H14 (p. 252-271 vues à l'image, zooms caricature et frise ; texte comparé mot à mot dans les deux sens, notices p. 318-321 comprises) : الخلاصة (5 pages), documents, tableaux et frise conformes.
+- H14 p. 271 : article de حشاد réduit à des « idées » → texte intégral. P. 256 (doc. 1) : titres des sous-tableaux أ et ج abrégés → complets.
+- H14 Synthèse : « تونسة القطاعات » et « الخلاف البورقيبي اليوسفي » (termes absents du manuel) → termes du manuel ; causes du discours de Mendès France (chaîne non établie) → les deux liens du manuel (p. 261, p. 268) ; « قبول التفاوض » → « اقتناع... بضرورة التفاوض » (p. 267).
+- H14 anomalies ajoutées : « بعضها » / « معظم » الإضرابات (p. 266/258), deux versions de la motion de ليلة القدر (p. 252/258).
+- H15 (p. 272-285 vues à l'image, zoom de la frise ; texte comparé mot à mot dans les deux sens) : الخلاصة (4 pages), tableaux (p. 275, 276, 278, 279) et frise conformes.
+- H15 p. 278 (doc. 3) : phrase coupée par le lecteur « (...) » dans le discours de Kairouan → texte intégral ; p. 277 (doc. 6) : « texte identique à la p. 281 » (inexact : « معركة » et non « اعتداء ») → texte intégral.
+- H15 Synthèse, causes : « التشتّت → التوحيد » (non établi) retirée ; « ولمعالجة هذا الوضع » (p. 282) ajoutée.
+- H15 anomalies ajoutées : ساقية سيدي يوسف « معركة » / « اعتداء » ; مجلّة الجنسية datée du 26 janvier 1956 mais attribuée à دولة الاستقلال.
+- H16 (p. 286-304 vues à l'image, zooms de la frise p. 287 et des journaux p. 295 ; texte comparé mot à mot dans les deux sens) : الخلاصة (6 pages), tableaux et séries chiffrées (décimales relues à l'image, sommes des colonnes p. 292, 299, 302 vérifiées), point de méthode p. 293 et frise conformes ; anomalie ‰ de la p. 302 confirmée (45,1 - 15 = 30,1 ‰ = 3,01 %).
+- H16 Synthèse, causes : « نشر التّعليم → اتّساع المعارضة » (contresens : le manuel l'impute au maintien du النّظام الأحادي, p. 298) → deux liens distincts ; 26 جانفي 1978 rattaché au تصدّع التّحالف (p. 298) ; termes « حمائية », « فشل المعالجة » → mots du manuel.
+- H16 p. 298 : un [sic] injustifié (tiret manquant) retiré. Anomalies ajoutées : الأمّية 1956 (85 / 84,7 / 84 %), auteurs de la tentative de 1962, 114 mois de نويرة expliqués.
+- HM1 (p. 306-310 vues à l'image, comparées mot à mot dans les deux sens) : aucun écart de texte ; note sur la décimale de « 3,7 » (p. 310) corrigée d'après l'image.
+- HM2 (p. 311-316 vues à l'image, graphique p. 313 agrandi) : texte et corrigé conformes ; « 10000 » → « 10.000 » (p. 313) ; production ≈ 99 en 1930 ajoutée aux lectures estimées ; anomalie « سيرينالي » / SIRINELLI (p. 314/313) ajoutée.
+- HL (p. 317-325 vues à l'image, 318-325 agrandies ; 62 notices et 49 entrées comptées) : texte conforme ; اللاسامية non touchée. Anomalies : حزب الشعب الجزائري 1936 (p. 321) / مارس 1937 (p. 228) ajoutée ; deux données douteuses signalées (الشابي, ريغن) ; « الأدغم à confronter à H16 » retirée après contrôle (dates concordantes, p. 290, 298).
+
+## Relecture R-7 géographie, axe 1 (G01 à G06, GM1) — tout à l'image
+- G00 p. 4 (introduction de l'axe) : texte et tableau des horaires conformes.
+- G01 (p. 5-15 vues, carte p. 5 agrandie) : tous les tableaux, courbes et chiffres (doc 1 à 6, 10, 11, 14) et le النصّ التأليفي conformes ; aucun chiffre faux.
+- G01 docs 7, 8, 12, 15 : idées résumées → texte intégral.
+- G01 Synthèse, causes : « hausse du revenu ⇒ tourisme de masse » → deux liens distincts (p. 12 / p. 13) ; « attentats » → 11 سبتمبر ; renvois au glossaire (GL) ajoutés ; anomalies 12 (tsunami 2004) et 13 (doc 15) ajoutées.
+- G02 (p. 16-30 vues, cartes p. 18 et 22, caricature et doc 15 agrandis) : tableaux, étiquettes, estimations du doc 18 et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G02 docs 3, 5, 8, 10, 11, 16, 20 : idées résumées → texte intégral.
+- G02 [sic] injustifiés retirés : « وتبذّت » (défaut de police pour نّ → « وتبنّت », p. 18), « 0 7% » (= 70 %, p. 28), « الثولثة » (terme du manuel, p. 28 et 30 : poids des services, à ne pas confondre avec الثالوث ; note ajoutée au vocabulaire).
+- G02 النصّ : deux idées oubliées ajoutées (p. 27 rôle du مؤتمر الأمم المتّحدة للتجارة ; p. 28 origine de l'intra-régional).
+- G02 Synthèse : chaîne « soutien agricole ⇒ Cancún ⇒ suspension de Doha » → deux liens distincts (p. 27 / p. 28). Anomalies ajoutées : 10 % par an (≈ 7,9 % d'après doc 1), « الثلث » des services du Nord, chronologie du doc 11, logique du doc 3, tracé orange du doc 6.
+- G03 (p. 31-43 vues, cartes p. 38 et 39 agrandies) : tableaux, histogrammes, définitions et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G03 docs 5, 6, 7, 10, 13, 14 : idées résumées → texte intégral.
+- G03 Synthèse : « 3 D » (terme étranger au manuel) → les trois termes du manuel ; « échec du refus des années 70 » → abandon de la position hostile (p. 37, 42) ; « zones d'influence ⇒ aide » → coïncidence (p. 43) ; remarque sur l'Éco-gestion retirée. P. 41 : « أحد أهمّ مصادر التمويل الخارجي » ajouté.
+- G04 (p. 44-55 vues) : tableaux, courbe du doc 5 (14 valeurs), estimations des docs 7 et 10 et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G04 docs 1, 3, 4, 6, 9, 13, 14, 18, 20 : idées résumées → texte intégral. النصّ p. 55 : deux idées oubliées ajoutées. Synthèse : opinion du doc 13 distinguée du texte du manuel (p. 54).
+- G05 (p. 56-71 vues, cartes p. 57 et 59 agrandies) : tableaux, cartes, graphiques et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Substantiel : p. 66-67, les « trois quarts » de la R-D étaient attribués à la triade ; le manuel les attribue aux pays développés, triade en tête → corrigé (texte et anomalie 3).
+- G05 docs 5, 8, 9, 11, 14, 16, 17, 18, 20, 21, 22 et encadrés p. 57 et 65 : idées résumées → texte intégral. 18 titres abrégés du النصّ rétablis. Synthèse : genèse de la nouvelle DIT alignée sur l'encadré p. 60. Les 13 anomalies vérifiées à l'image et maintenues.
+- G03 doc 6 : [sic] posé après « أو الجباية ».
+- G06 (p. 72-80 vues, carte p. 72 et docs 4-5 agrandis) : tableaux, étiquettes du doc 3, définitions et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Anomalie du doc 3 confirmée : cinq barres (Nobel, R-D, PIB, exportations, population) ne suivent pas leur étiquette ; se fier aux étiquettes.
+- G06 docs 4, 5, 7, 8, 10, 12, 14 (et son encadré), 16 : idées résumées → texte intégral. Carte : liste des NPI précisée (Thaïlande colorée en IDH moyen). 3 titres rétablis. Synthèse : trois causalités (États-Unis, Japon, pétrole) ramenées à ce que dit le manuel. Anomalies 9 et 10 complétées.
+- GM1 (p. 81-85 vues) : méthode, durées (30 / 60 / 10 min), définitions et tableaux conformes. Deux phrases d'introduction oubliées et trois titres rétablis ; une remarque de notre cru retirée (« et » de comparaison / de relation).

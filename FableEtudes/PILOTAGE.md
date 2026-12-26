@@ -209,6 +209,7 @@ Lecture des colonnes :
 | arabe, tronc commun (`arabe-bac` × 5 sections) | ✅ validée R-7 (2026-12-25) | ✅ 16/16 | ✅ 22 sujets 2009-2019 transcrits · ✅ 22 missions sur 22 (ch.02, 04 à 07, 09 à 15) | sessions 2020 et suivantes absentes du Drive ; corrigés non lus, origine à établir |
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ✅ 41 sujets 2009-2019 transcrits (22 communs, 19 de la section techniques) · 41 missions d'étude de texte (ch.01-03, 05, 06), publiées le 2026-12-24 | essais sans mission (production écrite) ; sessions 2020 et suivantes absentes du Drive ; techniques : contrôle 2012 (PDF tronqué) et principale 2017 absentes ; la fiche (`suivi/bac-math.json`) déclare les 5 sujets, l'outil d'état ne lit pas d'un niveau à l'autre |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
+| histoire-geographie (`histoire-geo-bac` × 2 sections : Lettres, Économie-gestion) | 🟡 complète (R-7 faite pour l'histoire, en cours pour la géographie) | 4/44 | source à fournir : aucun sujet officiel au Drive | écrire les 40 chapitres restants (campagne en cours) |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ✅ 43 sujets 2009-2019 transcrits (22 d'algorithmique, 21 de bases de données) · 84 missions d'algorithmique dans 9 chapitres, publiées | épreuve Bases de données sans mission (matière sans fiche ni chapitre) ; sessions 2020 et suivantes absentes du Drive ; aucune étiquette d'erreur d'informatique au registre |
 | mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ✅ 31 sujets 2009-2024 transcrits · 124 missions sur 124 | — (session de contrôle 2024 absente à la source) |
 | mathematiques (`math-bac-info`) | ✅ validée R-7 | 13/13 | ✅ 30 sujets 2009-2023 transcrits · 121 missions | — ; ch.04, 07 et 11 portent 11 à 14 notions (question ouverte) |
@@ -234,7 +235,7 @@ l'autre :
 | --- | --- | --- | --- |
 | Bac Économie et gestion | économie | aucun manuel au Drive | source à fournir |
 | 3ᵉ sec. Économie et gestion | économie | aucun manuel au Drive | source à fournir |
-| Tous niveaux | matières non recensées (histoire-géographie, éducation civique, technologie du collège, etc.) | manifestes `programmes-officiels/manifest/` | fiche à ouvrir ; `oeuvresARattacher` de `programme:etat` compte 113 manuels du CNP sans fiche |
+| Tous niveaux | matières non recensées (histoire-géographie hors 1ʳᵉ secondaire et Bac Lettres / Économie-gestion, éducation civique, technologie du collège, etc.) | manifestes `programmes-officiels/manifest/` | fiche à ouvrir ; `oeuvresARattacher` de `programme:etat` compte 113 manuels du CNP sans fiche |
 
 Les matières annexes (musique, dessin, EPS, 3ᵉ langue) ne sont pas traitées (`campagne` étape 1).
 
@@ -333,6 +334,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 2ᵉ secondaire Sciences : physique (consignes, notes de lecture, relectures R-7, audits) | `campagnes/physique-2eme-sec-sciences/` |
 | 2ᵉ secondaire Sciences : SVT (consignes, notes de lecture, relectures R-7) | `campagnes/svt-2eme-sec-sciences/` |
 | Bac Lettres : arabe (décodeur, consignes, journal R-7, routage des sujets) | `campagnes/arabe-bac-lettres/` |
+| Bac Lettres et Économie-gestion : histoire-géographie (consignes, relectures R-7, audits) | `campagnes/histoire-geo-bac/` |
 | Bac, tronc commun : arabe (rapports d'audit par chapitre et par lot de missions) | `campagnes/arabe-bac/` |
 | Bac Lettres : missions d'examen de philosophie (rapports d'audit par chapitre) | `campagnes/philosophie-bac-lettres/` |
 | Bac, cinq sections : philosophie (briefs, relectures R-7, routage des examens, audits) | `campagnes/philosophie-bac-sections/` |
