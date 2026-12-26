@@ -245,7 +245,7 @@ Une fiche de sacs de chaux montre : stock initial 18, entrées 50, stock final 2
 :::
 
 ::: piege Porter la quantité annoncée
-Un bon d'entrée indique 48 sacs reçus et 45 acceptés : on écrit 48, le premier nombre du bon. Cela tente, car 48 sacs sont bien arrivés. Mais 3 sacs repartent. La fiche porte la quantité qui entre ou sort réellement : ici 45.
+Un bon de réception indique 48 sacs reçus et 45 acceptés : on écrit 48, le premier nombre du bon. Cela tente, car 48 sacs sont bien arrivés. Mais 3 sacs repartent. La fiche porte la quantité qui entre ou sort réellement : ici 45.
 :::
 
 ::: verifie
