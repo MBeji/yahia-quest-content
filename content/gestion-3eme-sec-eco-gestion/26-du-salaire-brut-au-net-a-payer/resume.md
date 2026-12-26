@@ -8,6 +8,8 @@ Contrepartie d'un travail pour le compte d'un employeur : **revenu** pour le sal
 
 Base (selon poste et qualification) + majorations + primes + commissions + indemnités + avantages en nature. Éléments annuels : congés payés, treizième mois, prime de fin d'année, intéressement.
 
+Prime : liée aux résultats ou à la conduite du salarié. Indemnité : liée au poste, à l'horaire ou à des frais.
+
 Base due après absence = base × (horaire − absence) ÷ horaire.
 
 ## Heures supplémentaires (par semaine)
