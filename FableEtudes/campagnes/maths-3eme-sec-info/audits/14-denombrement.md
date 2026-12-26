@@ -65,3 +65,17 @@ Ici quatre jetons dans quatre cases, exactement un bien placé (8) ; au chapitre
 ## Verdict
 
 **À corriger avant livraison** : B1 et M1. m1 conseillé, m2 au choix. 34 questions re-résolues : 1 BLOCKER, 1 MAJOR, 3 MINOR.
+
+## Contre-vérification
+
+Comparaison `e4a3c37f7` (version auditée) → `8060011fb`, limitée aux endroits modifiés.
+
+- **B1 — résolu.** d renvoie à b, a renvoie aux égalités de d, c renvoie au résultat de a : sur les 24 ordres, un seul respecte ces renvois, b, d, a, c, qui est la clé.
+- **M1 — résolu.** Révision n° 5 (numérotés de 1 à 8) : 55 ; défi n° 2 (toutes numérotées différemment) : n = 7. Révision n° 4 était déjà numérotée. Dans le cours, la règle « on les compte comme s'ils étaient numérotés » précède l'exemple, le piège et le `::: verifie` sur l'urne de 3 blanches et 2 noires : 6, 12, 12 et 7 restent justes.
+- **m1 — résolu.** Figure rendue et regardée : l'en-tête est détaché de la première ligne, rien n'est coupé.
+- **m2 — résolu.** Boss n° 8 : r vaut 6, 21, 56, 126 ; la clé 56 est juste et unique, l'explication est exacte.
+- **Quiz — correct.** « Combien de parties » passe en 3ᵉ position : difficultés 1, 1, 1, 2, 2 ; contenu et clé inchangés.
+- **m3** : rien à changer ici ; la question à revoir est au chapitre 15 (non recontrôlé).
+- Gates relancés : `content:check`, `content:figures:check`, `content:tranche` verts ; rien de signalé par `content:qa:strict` sur ce chapitre.
+
+**Verdict : PUBLIABLE.** Aucun défaut nouveau dans les endroits modifiés.
