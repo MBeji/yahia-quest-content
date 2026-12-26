@@ -1,0 +1,123 @@
+{
+  "title": "Pratique ⭐ : Reconnaître les réserves",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un dynamomètre étiré possède 750 mJ d'énergie potentielle élastique. On le laisse se détendre un peu : il cède 0,30 J à un mobile. Quelle énergie élastique lui reste-t-il, en mJ ?",
+      "answerKey": {
+        "value": 450,
+        "tolerance": 1,
+        "unit": "mJ"
+      },
+      "explanation": "0,30 J = 300 mJ. Il reste 750 − 300 = 450 mJ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour comprimer de 5 cm deux ressorts à spires non jointives, il faut 10 N pour le ressort A et 25 N pour le ressort B. Ainsi comprimés, lequel stocke le plus d'énergie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le ressort A, plus facile à comprimer",
+          "misconceptionTag": "phys.ep.facteur-oublie"
+        },
+        {
+          "id": "b",
+          "text": "Le ressort B, car il est plus raide"
+        },
+        {
+          "id": "c",
+          "text": "Aucun : la déformation est la même",
+          "misconceptionTag": "phys.ep.facteur-oublie"
+        },
+        {
+          "id": "d",
+          "text": "Impossible à dire sans leur longueur à vide"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "‖T⃗‖ = K·d : à 5 cm, B exerce une tension plus grande, donc sa raideur est plus grande. À déformation égale, E_pe croît avec K : B en stocke plus.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Voici quatre ressorts comprimés (raideur ; déformation). Range-les de la plus petite énergie élastique à la plus grande.",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 N·m⁻¹ ; 5 cm"
+        },
+        {
+          "id": "b",
+          "text": "40 N·m⁻¹ ; 2 cm"
+        },
+        {
+          "id": "c",
+          "text": "100 N·m⁻¹ ; 8 cm"
+        },
+        {
+          "id": "d",
+          "text": "40 N·m⁻¹ ; 5 cm"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "c"]
+      },
+      "explanation": "E_pe croît avec K et avec d. À 40 N·m⁻¹ : 2 cm puis 5 cm. À 5 cm : 40 N·m⁻¹ puis 100 N·m⁻¹. À 100 N·m⁻¹ : 5 cm puis 8 cm.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une petite voiture à ressort remonté démarre au pied d'une rampe et s'immobilise plus haut, ressort détendu. Frottements négligés. Quel bilan est correct entre ces deux instants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La perte de E_pe égale le gain de E_pp"
+        },
+        {
+          "id": "b",
+          "text": "La perte de E_pe égale le gain de E_c",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        },
+        {
+          "id": "c",
+          "text": "La perte de E_c égale le gain de E_pp",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        },
+        {
+          "id": "d",
+          "text": "La perte de E_pp égale le gain de E_pe",
+          "misconceptionTag": "phys.ep.formes-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La voiture est immobile au départ et à l'arrivée : E_c = 0 les deux fois. L'énergie cédée par le ressort se retrouve sous forme de pesanteur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le sol est le niveau de référence. Combien de ces cinq systèmes possèdent une énergie potentielle non nulle, élastique ou de pesanteur ?\nSystème 1 : un élastique tendu entre deux piquets, au ras du sol.\nSystème 2 : {bille, Terre}, la bille roule sur le sol.\nSystème 3 : un gaz comprimé dans un cylindre posé au sol.\nSystème 4 : un ressort non déformé, posé au sol.\nSystème 5 : {brique, Terre}, la brique est immobile sur un toit.",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0.1,
+        "unit": "systèmes"
+      },
+      "explanation": "Systèmes 1 et 3 : un élastique tendu et un gaz comprimé sont déformés, ils ont de l'énergie élastique. Système 5 : la brique est en altitude, il a de l'énergie de pesanteur. Le 2 n'a que de l'énergie cinétique ; le 4 n'a ni déformation ni altitude. Total : 3 systèmes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un jouet lance une bille vers le haut. Au départ, le ressort comprimé possède 0,60 J, la bille est immobile au niveau de référence. Un peu plus haut, le ressort, pas encore détendu, a 0,15 J et E_pp vaut 0,20 J. Sans frottement, quelle est alors l'énergie cinétique de la bille, en J ?",
+      "answerKey": {
+        "value": 0.25,
+        "tolerance": 0.005,
+        "unit": "J"
+      },
+      "explanation": "E_M = 0,60 J est conservée. Il faut retirer les deux énergies potentielles : E_c = 0,60 − 0,15 − 0,20 = 0,25 J.",
+      "difficulty": 2
+    }
+  ]
+}

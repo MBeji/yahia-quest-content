@@ -1,0 +1,153 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : L'arpenteur des angles",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans le triangle ABC, AB = 4, AC = 7 et la médiane [AI] issue de A mesure 3,5. Calcule BC.",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "AB² + AC² = 2AI² + BC²/2 donne 16 + 49 = 24,5 + BC²/2, donc BC² = 81 et BC = 9 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "‖u⃗‖ = 4, ‖v⃗‖ = 5 et ‖u⃗ − v⃗‖ = 6. Que vaut ‖u⃗ + v⃗‖ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9",
+          "misconceptionTag": "math.ps.norme-somme-additionnee"
+        },
+        {
+          "id": "b",
+          "text": "√5"
+        },
+        {
+          "id": "c",
+          "text": "√46"
+        },
+        {
+          "id": "d",
+          "text": "√118"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Règle du parallélogramme : ‖u⃗ + v⃗‖² = 2 × (16 + 25) − 36 = 46 ✓. √5 oublie de doubler 16 + 25, √118 ajoute 36 au lieu de le retrancher, 9 ajoute les normes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "x et y sont des réels tels que x² + y² = 4. Quelle est la plus grande valeur de 3x + 4y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "3x + 4y = u⃗ · v⃗ avec u⃗ (3 ; 4) de norme 5 et v⃗ (x ; y) de norme 2. Par Cauchy-Schwarz, 3x + 4y ≤ 10, atteint pour x = 6/5 et y = 8/5 ✓. 14 prend x = y = 2, qui ne vérifie pas x² + y² = 4 ; 8 ne garde qu'un terme ; 20 utilise x² + y² à la place de la norme.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "AB = 10. Pour quelle valeur de k l'ensemble des points M tels que MA² + MB² = k est-il un cercle de rayon 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "68"
+        },
+        {
+          "id": "b",
+          "text": "59",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        },
+        {
+          "id": "c",
+          "text": "56",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        },
+        {
+          "id": "d",
+          "text": "118",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "MA² + MB² = 2IM² + AB²/2 = 2 × 9 + 50 = 68 ✓, avec I milieu de [AB]. 59 oublie de doubler IM², 56 prend le rayon 3 à la place de son carré, 118 garde AB² entier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "AB = 8 et I est le milieu de [AB]. Quel est l'ensemble des points M tels que MA² − MB² = −32 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cercle de centre I et de rayon 4",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        },
+        {
+          "id": "b",
+          "text": "La perpendiculaire à (AB) au milieu de [IB]",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        },
+        {
+          "id": "c",
+          "text": "La perpendiculaire à (AB) passant par A",
+          "misconceptionTag": "math.ps.ligne-de-niveau-mal-identifiee"
+        },
+        {
+          "id": "d",
+          "text": "La perpendiculaire à (AB) au milieu de [AI]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "MA² − MB² = 2 IM⃗ · AB⃗ = −32 : le projeté H vérifie IH⃗ · AB⃗ = −16, donc IH = 2 vers A. C'est la perpendiculaire à (AB) au milieu de [AI] ✓. Vers B, le signe est faux ; par A, on a oublié le facteur 2.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "ABC est un triangle sans angle droit et H est le point de concours de ses hauteurs. Sélectionne toutes les égalités vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "HA⃗ · BC⃗ = 0"
+        },
+        {
+          "id": "b",
+          "text": "HA⃗ · AB⃗ = 0"
+        },
+        {
+          "id": "c",
+          "text": "HA⃗ · HB⃗ = HA⃗ · HC⃗"
+        },
+        {
+          "id": "d",
+          "text": "HC⃗ · AB⃗ = 0"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "(HA) et (HC) sont des hauteurs : HA⃗ · BC⃗ = 0 et HC⃗ · AB⃗ = 0. De plus HA⃗ · HB⃗ − HA⃗ · HC⃗ = HA⃗ · CB⃗ = 0, donc les deux produits sont égaux. HA⃗ · AB⃗ = 0 dirait que (AH) est perpendiculaire à (AB) : alors (AB) serait parallèle à (BC), impossible.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Faire le bilan",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un pendule de 1,0 m, attaché en O, est lâché sans vitesse à 50 cm au-dessus de son point le plus bas. Un clou, placé à 30 cm sous O sur la verticale, arrête le haut du fil. Sans frottement, quand la boule est au plus haut de l'autre côté, à combien de centimètres sous le niveau du clou se trouve-t-elle ?",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "Au plus haut la boule retrouve son altitude de départ, 50 cm au-dessus du bas, soit 100 − 50 = 50 cm sous O. Le clou est à 30 cm sous O : elle est 20 cm sous lui.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un sauteur à l'élastique tombe d'un pont. Quand l'élastique commence à se tendre, E_c = 9,0 kJ. De cet instant au point le plus bas, où le sauteur s'arrête, E_pp diminue encore de 11 kJ. Sans frottement, quelle énergie élastique possède alors l'élastique, en kJ ?",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0.2,
+        "unit": "kJ"
+      },
+      "explanation": "Quand il se tend, l'élastique ne possède encore rien. Au point le plus bas, E_c = 0 : les 9,0 kJ de E_c et les 11 kJ perdus par E_pp sont dans l'élastique, soit 20 kJ.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un ressort comprimé lance un chariot, non attaché, vers le haut d'une rampe sans frottement. On recommence avec un chariot plus lourd : même ressort, même compression, même départ, pris pour référence. Que dire du point où ce second chariot s'arrête ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E_pp plus grande, à la même altitude",
+          "misconceptionTag": "phys.ep.conservation-condition"
+        },
+        {
+          "id": "b",
+          "text": "E_pp plus grande, à une altitude plus haute",
+          "misconceptionTag": "phys.ep.conservation-condition"
+        },
+        {
+          "id": "c",
+          "text": "Même E_pp, à la même altitude",
+          "misconceptionTag": "phys.ep.facteur-oublie"
+        },
+        {
+          "id": "d",
+          "text": "Même E_pp, à une altitude plus basse"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le ressort cède la même énergie dans les deux cas. À l'arrêt, E_c = 0 : toute cette énergie est devenue E_pp, qui est donc la même. Comme E_pp croît avec la masse et avec l'altitude, le chariot plus lourd atteint cette valeur moins haut.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un corps suspendu à un ressort vertical non déformé est lâché sans vitesse. Jusqu'au point le plus bas, où il s'arrête un instant, le ressort gagne 0,80 J. À mi-chemin, E_pp a diminué de la moitié de sa diminution totale et le ressort possède 0,20 J. Sans frottement, que vaut E_c à mi-chemin, en J ?",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.005,
+        "unit": "J"
+      },
+      "explanation": "Aux deux extrémités E_c = 0 : la diminution totale de E_pp égale le gain du ressort, 0,80 J. À mi-chemin, E_pp a perdu 0,40 J, dont 0,20 J dans le ressort : E_c = 0,40 − 0,20 = 0,2 J.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Avec la table pour référence, Sami trouve E_pp = +12 J en A et −8,0 J en B pour un même système. Rim choisit une autre référence et trouve +3,0 J en B et +17 J en C. Quelle valeur Sami trouve-t-il en C, en J ?",
+      "answerKey": {
+        "value": 6,
+        "tolerance": 0.1,
+        "unit": "J"
+      },
+      "explanation": "La variation de B à C est la même pour les deux : 17 − 3,0 = 14 J. Pour Sami, E_pp en C vaut donc −8,0 + 14 = 6 J. La valeur en A ne sert pas.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Quatre corps munis de la même pointe d'acier sont lâchés sans vitesse au-dessus de planches identiques (masse ; hauteur de chute ; lieu). On néglige l'air ; la pesanteur est plus faible sur la Lune. Range les essais de l'empreinte la moins profonde à la plus profonde.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 kg ; 1 m ; Terre"
+        },
+        {
+          "id": "b",
+          "text": "1 kg ; 1 m ; Lune"
+        },
+        {
+          "id": "c",
+          "text": "2 kg ; 1,5 m ; Terre"
+        },
+        {
+          "id": "d",
+          "text": "2 kg ; 1 m ; Lune"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "c"]
+      },
+      "explanation": "Plus E_pp est grande au départ, plus l'empreinte est profonde. Un seul facteur change à chaque étape : sur la Lune à 1 m, 1 kg puis 2 kg ; à 2 kg et 1 m, la Lune puis la Terre ; à 2 kg sur la Terre, 1 m puis 1,5 m.",
+      "difficulty": 3
+    }
+  ]
+}
