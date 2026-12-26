@@ -85,3 +85,30 @@
 - G06 (p. 72-80 vues, carte p. 72 et docs 4-5 agrandis) : tableaux, étiquettes du doc 3, définitions et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Anomalie du doc 3 confirmée : cinq barres (Nobel, R-D, PIB, exportations, population) ne suivent pas leur étiquette ; se fier aux étiquettes.
 - G06 docs 4, 5, 7, 8, 10, 12, 14 (et son encadré), 16 : idées résumées → texte intégral. Carte : liste des NPI précisée (Thaïlande colorée en IDH moyen). 3 titres rétablis. Synthèse : trois causalités (États-Unis, Japon, pétrole) ramenées à ce que dit le manuel. Anomalies 9 et 10 complétées.
 - GM1 (p. 81-85 vues) : méthode, durées (30 / 60 / 10 min), définitions et tableaux conformes. Deux phrases d'introduction oubliées et trois titres rétablis ; une remarque de notre cru retirée (« et » de comparaison / de relation).
+
+## Relecture R-7 géographie, États-Unis (p. 86-87, G07 à G12) — tout à l'image (170 dpi, agrandi si besoin)
+- P. 86-87 (dans G07) : textes et tableaux des horaires conformes.
+- G07 (p. 88-103 vues) : tableaux et graphiques (docs 1, 2, 4-8, 10, 11, 13, 15, 18, 19, 21, 25), cartes p. 90, 94, 96 et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G07 docs 14, 17, 26 : idées résumées → texte intégral ; [sic] injustifié sur « المنتفعون » (doc 26) retiré.
+- G07 doc 20 : trois villes « مستفيدة من التحويل » oubliées ajoutées. النصّ : cause des quotas textiles de 2005 (p. 101), but des maquiladoras (p. 101), « الصناعات المتطوّرة » (p. 101) ajoutés ; « تبدو ... مناقضة » (p. 103) rétabli.
+- G07 Synthèse : « externalisation » → mots du manuel ; quotas de 2005 et mutation des ceintures rattachés à leurs causes exactes ; confusions doc 13 / doc 15 et 13.5 % / 21,8 % ajoutées. Anomalies : riz ; graphies.
+- G08 (p. 104-113 vues) : tableaux, graphique, cartes et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G08 docs 6, 7, 12, 13 : idées résumées → texte intégral. Carte p. 109 : stations de surveillance ajoutées. النصّ : liens oubliés ajoutés (dollar et compétitivité des autres économies, bourses, diffusion auprès des élites, buts des axes 1 et 2, p. 111-113).
+- G08 Synthèse : contresens corrigé (l'affaiblissement de l'ONU est une cause de la contestation, non son effet, p. 113) ; « unilatéralisme » n'est pas la cause donnée ; chaîne des importations alignée sur p. 110. Anomalies 12 et 13 ajoutées, 2 complétée.
+- G09 (p. 114-123 vues) : courbe, histogramme, diagramme, tableaux (docs 1-6, 8, 13-16, 18), encadrés, carte p. 118 et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G09 docs 7, 9, 11 : idées résumées → texte intégral (« البراغمائيّة » [sic]).
+- G09 p. 122 : « نسبة التحرّكيّة المجاليّة » dite sans définition → définition du glossaire (GL n° 73). Phrase d'introduction du I-2 ajoutée. Anomalie 3 complétée (28 millions 1950-2005 / doc 2), 11 complétée, 12 (coquilles) ajoutée ; Synthèse conforme, une confusion ajoutée (PIB par habitant / revenu).
+- G10 (p. 124-133 vues) : tableaux (docs 8, 10, 16, 17), graphiques (docs 6, 7, 15, 18), schéma du doc 12, encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G10 docs 1, 2, 3, 4, 5, 9, 11, 13, 14 : idées résumées → texte intégral.
+- G10 p. 131 : [sic] injustifié sur « أواسط الثمانينات » retiré (les 1978 du doc 5 ne concernent que l'aérien).
+- G10 Synthèse : le déficit et la dette viennent du soutien de l'État dans son ensemble, non des seules aides agricoles ; complexe militaro-industriel issu des politiques étrangère et de défense, renforcé depuis la guerre froide ; flexibilité → croissance ; « droit à l'échec » (terme étranger au manuel) retiré ; remarque sur l'Éco-gestion (ajout) retirée.
+- G10 anomalies 11 (docs 15-17 / texte) et 12 (coquilles) ajoutées, 7 complétée ; deux phrases d'introduction oubliées ajoutées (III-1, III-2-أ).
+- G11 (p. 134-142 vues) : tableaux (docs 7, 8, 11), graphique (doc 4), cartes (docs 2, 3, 6, 9, 10, 14 : chaque date et chaque ville) et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G11 docs 1, 5, 12, 13 : idées résumées → texte intégral (répétition imprimée du doc 12 signalée).
+- G11 doc 14 : troisième flèche de migration interne : vers le Sud-Est, non « la Floride ».
+- G11 Synthèse : « dépendance énergétique » (terme étranger) → recours à l'importation ; ONU à New York (non dite ici) → formule du manuel ; lien climat → fleuves ajouté.
+- G11 anomalie 1 complétée, 12 et 13 ajoutées.
+- G12 (p. 143-150 vues) : cartes (docs 1, 2, 13 : villes, classes de taille et de croissance), graphiques (docs 3, 4), tableau (doc 10), schéma (doc 11), définitions, encadrés et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G12 docs 5, 7, 8, 9, 12 : idées résumées → texte intégral.
+- G12 Synthèse : « universités ⇒ innovation ⇒ reconversion » (causalité non établie) → les industries de remplacement font sortir de la crise ; les universités portent l'innovation. Chicago retirée des exclusions (absente des docs de la leçon).
+- G12 anomalies : 4 complétée (Yale aussi mal située), 13 complétée (« الاقتصاي », trois aéroports de New York).
