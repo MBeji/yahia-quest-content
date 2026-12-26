@@ -269,7 +269,7 @@ Pour un produit, on rassemble tout dans un membre, on factorise, puis chaque fac
 **Erreur : diviser les deux membres de 2 sin x cos x = sin x par sin x.** Elle tente parce que le calcul devient court. Mais on perd les solutions où sin x = 0, ici 0 et π : on factorise au lieu de diviser.
 :::
 
-Cas limite : avec t = tan x, aucune racine n'est rejetée, car une tangente prend toutes les valeurs réelles. Ainsi tan²x = 3 donne tan x = √3 ou tan x = −√3, donc x = π/3 + kπ ou x = −π/3 + kπ.
+Cas limite : avec t = tan x, aucune racine n'est rejetée, car une tangente prend toutes les valeurs réelles. Ainsi tan²x = √3 tan x donne tan x (tan x − √3) = 0, donc x = kπ ou x = π/3 + kπ.
 
 ::: verifie À toi : 2sin²x + sin x − 1 = 0
 Résoudre dans ℝ.

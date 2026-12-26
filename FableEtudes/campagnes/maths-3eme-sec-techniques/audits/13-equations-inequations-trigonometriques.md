@@ -365,3 +365,103 @@ Donner les valeurs interdites, puis résoudre dans ℝ.
 
 - **m8 — `cours.md`, figure de la tangente** : le fond blanc des étiquettes O et π/3 coupe la droite et le cercle. Remplacer `<text x="139.0" y="185.0"` par `<text x="163.0" y="187.0"`, et `<text x="174.0" y="98.7"` par `<text x="213.0" y="104.0"`.
 - **m9 — les fichiers modifiés** : passer `prettier --write` avant la livraison.
+
+## Revérification
+
+**Verdict : ne part pas** (0 BLOCKER, 3 MAJOR, 0 MINOR). Les trois viennent des corrections proposées au premier passage, pas de leur application.
+
+Contrôle fait sur les fichiers en place, limité aux points corrigés et aux questions réécrites.
+
+- **Application** : M1 à M7 et m1 à m9 sont en place. Les sept fichiers sont identiques à la copie corrigée testée au premier passage.
+- **Clés** : questions réécrites re-calculées, clés justes, une seule bonne réponse chacune. Les ajouts au cours sont mathématiquement exacts. Chaque piège de `coursePitfalls` reste exécuté par un distracteur.
+- **Figures** : celle de la tangente et celle de révision Q4 rendues et regardées ; exactes, étiquettes dégagées, réponse non marquée.
+- **Contrôles** : `content:check`, `content:qa:strict`, `content:figures:check`, `content:tranche --strict-lessons` et Prettier verts ; clé la plus longue 3/27 ; 0 paire proche.
+- **Rejeu, questions sans défaut** : boss Q1 (le cas limite de M4 rejette aussi cos x = 0, mais dans un produit, pas entre deux tangentes) ; boss Q5 (trinôme à résoudre) ; révision Q1, Q4, Q5 et Q6 ; défi Q4 ; pratique Q2, qui applique la règle π − α sans reprendre d'exemple.
+
+### R1 — MAJOR — `cours.md`, cas limite ajouté par M5 : donne la réponse de quiz Q3
+
+« tan x = −√3, donc x = −π/3 + kπ » est la résolution demandée par quiz Q3. Garder le quiz et remplacer dans le cours :
+
+```md
+Ainsi tan²x = 3 donne tan x = √3 ou tan x = −√3, donc x = π/3 + kπ ou x = −π/3 + kπ.
+```
+
+par :
+
+```md
+Ainsi tan²x = √3 tan x donne tan x (tan x − √3) = 0, donc x = kπ ou x = π/3 + kπ.
+```
+
+### R2 — MAJOR — `exercices/02-boss.json` Q4 : reprend le calcul d'un piège
+
+sin 3x = 1 mène à 3x = π/2 + 2kπ, donc x = π/6 + 2kπ/3 : c'est mot pour mot le piège de « Comparer deux angles ». Remplacer la question :
+
+```json
+{
+  "prompt": "Le produit cos x cos 3x est égal à cos x pour certains réels de ]0 ; 2π[. Lesquels ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "{2π/3 ; 4π/3}",
+      "misconceptionTag": "math.trig.division-par-facteur-perd-solutions"
+    },
+    {
+      "id": "b",
+      "text": "{π/2 ; 2π/3 ; 4π/3 ; 3π/2}"
+    },
+    {
+      "id": "c",
+      "text": "{2π/3 ; π ; 4π/3}",
+      "misconceptionTag": "math.trig.famille-cos-sin-confondues"
+    },
+    {
+      "id": "d",
+      "text": "{π/3 ; π/2 ; π ; 3π/2 ; 5π/3}",
+      "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+    }
+  ],
+  "correctOption": "b",
+  "explanation": "cos x (cos 3x − 1) = 0. cos x = 0 donne π/2 et 3π/2. cos 3x = 1 donne x = 2kπ/3, soit 2π/3 et 4π/3 dans ]0 ; 2π[. Diviser par cos x ferait perdre π/2 et 3π/2.",
+  "difficulty": 3
+}
+```
+
+### R3 — MAJOR — `quiz.json` Q6 : la réponse est une phrase du cours
+
+Une fois 5/2 rejeté, il reste cos x = −1, dont le cours écrit la solution « x = π + 2kπ » dans ses cas particuliers. De plus aucun distracteur ne teste l'oubli du rejet. Remplacer la question :
+
+```json
+{
+  "prompt": "On pose t = cos x dans une équation du second degré. Quelles racines en t donnent exactement une solution x dans [0 ; 2π[ ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "t = −1 et t = 2"
+    },
+    {
+      "id": "b",
+      "text": "t = 0 et t = 3",
+      "misconceptionTag": "math.trig.solutions-seconde-famille-oubliee"
+    },
+    {
+      "id": "c",
+      "text": "t = −1 et t = 1",
+      "misconceptionTag": "math.trig.solutions-intervalle-mal-comptees"
+    },
+    {
+      "id": "d",
+      "text": "t = 1/2 et t = −2",
+      "misconceptionTag": "math.trig.solutions-seconde-famille-oubliee"
+    }
+  ],
+  "correctOption": "a",
+  "explanation": "Une racine hors de [−1 ; 1] ne donne aucun x : 2, 3 et −2 sont rejetées. Sur un tour, cos x = −1 n'a que la solution π. Les racines 0 et 1/2 donnent chacune deux solutions ; −1 et 1 en donnent deux ensemble, π et 0.",
+  "difficulty": 2
+}
+```
+
+**Contrôle de R1 à R3** : appliquées ensemble sur une copie hors dépôt, passées à Prettier ; `content:check`, `content:qa:strict`, `content:figures:check` et `content:tranche --strict-lessons` verts, clé la plus longue 3/27, 0 paire proche. Clés recalculées, et textes relus face aux exemples, pièges, cas limites et `::: verifie` du cours : aucun rejeu.
+
+## Clôture
+
+R1 à R3 reprises de la copie corrigée, clés recalculées numériquement à part ; fichiers identiques à la copie. Verdict : **peut partir**.
