@@ -2,28 +2,30 @@
   "title": "Test de compréhension ⭐ : Droites et plans par le calcul",
   "questions": [
     {
-      "prompt": "Laquelle de ces représentations (α ∈ ℝ) décrit la droite passant par A(0 ; 5 ; −2), de vecteur directeur u⃗(3 ; 0 ; −4) ?",
+      "prompt": "Laquelle de ces droites (α ∈ ℝ) passe par le point P(5 ; 1 ; 4) ?",
       "options": [
         {
           "id": "a",
-          "text": "x = 3 ; y = 5α ; z = −4 − 2α",
-          "misconceptionTag": "math.esp.point-et-directeur-confondus"
+          "text": "x = 3 + α ; y = α − 1 ; z = 2α − 1",
+          "misconceptionTag": "math.vec.colinearite-rapport-partiel"
         },
         {
           "id": "b",
-          "text": "x = 3α ; y = 5 + α ; z = −2 − 4α"
+          "text": "x = 6 − α ; y = 1 + 3α ; z = 5 − α",
+          "misconceptionTag": "math.vec.colinearite-rapport-partiel"
         },
         {
           "id": "c",
-          "text": "x = 3α ; y = 5 ; z = −2 − 4α"
+          "text": "x = 1 + 2α ; y = 3 − α ; z = α + 2"
         },
         {
           "id": "d",
-          "text": "x = 3α ; y = −5 ; z = 2 − 4α"
+          "text": "x = α ; y = α − 2 ; z = α + 1",
+          "misconceptionTag": "math.vec.colinearite-rapport-partiel"
         }
       ],
       "correctOption": "c",
-      "explanation": "Les termes constants sont les coordonnées de A, les coefficients de α celles de u⃗ : x = 0 + 3α, y = 5 + 0 × α, z = −2 − 4α ✓. Échanger A et u⃗ décrit une autre droite.",
+      "explanation": "Avec α = 2 dans x = 1 + 2α ; y = 3 − α ; z = α + 2 : x = 5, y = 3 − 2 = 1 et z = 4 ✓. Dans les trois autres systèmes, une même valeur de α donne deux des coordonnées de P, mais pas la troisième.",
       "difficulty": 1
     },
     {
@@ -50,34 +52,33 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Il faut deux vecteurs non colinéaires : (1 ; 1 ; 3) et (1 ; −1 ; 0) ne le sont pas ✓. Dans les autres systèmes, les coefficients de β sont proportionnels à ceux de α : on obtient une droite.",
+      "explanation": "Il faut deux vecteurs non colinéaires : (1 ; 1 ; 3) et (1 ; −1 ; 0), coefficients de α et de β autour du point (2 ; 1 ; 0), ne le sont pas ✓. Dans les autres systèmes, les coefficients de β sont proportionnels à ceux de α : on obtient une droite.",
       "difficulty": 1
     },
     {
-      "prompt": "Dans un repère cartésien, quelle est une équation du plan passant par A(0 ; 1 ; 1), dirigé par u⃗(1 ; 0 ; 1) et v⃗(0 ; 1 ; 2) ?",
+      "prompt": "Dans un repère cartésien (O, i⃗, j⃗, k⃗), quelle est une équation du plan qui contient l'axe (O, k⃗) et le point A(2 ; 3 ; 0) ?",
       "options": [
         {
           "id": "a",
-          "text": "x − 2y − z + 3 = 0",
+          "text": "3x + 2y = 0",
           "misconceptionTag": "math.vec.determinant-signe-oublie"
         },
         {
           "id": "b",
-          "text": "x + 2y − z − 1 = 0"
+          "text": "3x − 2y = 0"
         },
         {
           "id": "c",
-          "text": "x + 2y − z + 1 = 0",
-          "misconceptionTag": "math.esp.constante-equation-mal-calculee"
+          "text": "3x − 2y − z = 0"
         },
         {
           "id": "d",
-          "text": "y + z − 2 = 0",
+          "text": "2x + 3y − 13 = 0",
           "misconceptionTag": "math.esp.point-et-directeur-confondus"
         }
       ],
       "correctOption": "b",
-      "explanation": "dét(AM⃗, u⃗, v⃗) = −x − 2(y − 1) + (z − 1) = 0, soit x + 2y − z − 1 = 0 ✓. Un signe moins oublié donne x − 2y − z + 3 = 0, et +1 ne convient pas en A ; y + z − 2 = 0 prend A pour vecteur.",
+      "explanation": "dét(OM⃗, OA⃗, k⃗) = 3x − 2y = 0 ✓. 3x + 2y = 0 oublie un signe moins ; 3x − 2y − z = 0 ne contient pas la direction k⃗ ; 2x + 3y − 13 = 0 prend OA⃗ pour vecteur normal et ne contient pas O.",
       "difficulty": 2
     },
     {
@@ -85,12 +86,12 @@
       "options": [
         {
           "id": "a",
-          "text": "Elle est strictement parallèle à 𝒫",
-          "misconceptionTag": "math.vec.paralleles-confondues-oubliees"
+          "text": "Elle est entièrement incluse dans 𝒫"
         },
         {
           "id": "b",
-          "text": "Elle est entièrement incluse dans 𝒫"
+          "text": "Elle est strictement parallèle à 𝒫",
+          "misconceptionTag": "math.vec.paralleles-confondues-oubliees"
         },
         {
           "id": "c",
@@ -103,7 +104,7 @@
           "misconceptionTag": "math.esp.appartenance-et-inclusion-confondues"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "explanation": "En remplaçant : 1 + 2t − 3t + 3 + t − 4 = 0 pour tout réel t, donc 𝒟 est incluse dans 𝒫 ✓. Les deux points cités sont bien communs, mais tous les autres le sont aussi.",
       "difficulty": 2
     },
@@ -128,7 +129,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "(1 ; −1 ; 1) et (1 ; −1 ; −1) ne sont pas proportionnels : les deux plans se coupent suivant une droite ✓. Dans les autres systèmes les triplets le sont : ensemble vide ou plan entier.",
+      "explanation": "Pour {x − y + z = 0 ; x − y − z = 2}, les triplets (1 ; −1 ; 1) et (1 ; −1 ; −1) ne sont pas proportionnels : les plans se coupent suivant une droite ✓. Dans les autres systèmes les triplets le sont : ensemble vide ou plan entier.",
       "difficulty": 1
     },
     {
@@ -145,12 +146,12 @@
       "options": [
         {
           "id": "a",
-          "text": "2x − 4y + 6z + 5 = 0",
-          "misconceptionTag": "math.esp.paralleles-et-perpendiculaires-confondus"
+          "text": "x + 2y + z − 4 = 0"
         },
         {
           "id": "b",
-          "text": "x + 2y + z − 4 = 0"
+          "text": "2x − 4y + 6z + 5 = 0",
+          "misconceptionTag": "math.esp.paralleles-et-perpendiculaires-confondus"
         },
         {
           "id": "c",
@@ -162,7 +163,7 @@
           "text": "x − 2y − 3z + 1 = 0"
         }
       ],
-      "correctOption": "b",
+      "correctOption": "a",
       "explanation": "(1 ; −2 ; 3) · (1 ; 2 ; 1) = 1 − 4 + 3 = 0 ✓. Les normales colinéaires donnent un plan parallèle, ou 𝒫 lui-même ; pour x − 2y − 3z + 1 = 0 le produit vaut −4.",
       "difficulty": 2
     },
