@@ -11,13 +11,12 @@ Auditeur en contexte vierge. Fiche : `parts/14.md`. Calculs et rendu : `/tmp/cla
   `calc.py`, par coordonnées complexes pour les questions de géométrie (sens compris), en fractions exactes pour les réductions modulo 2π.
 - **Forme** : 14 QCM ; clé strictement la plus longue 0, la plus courte 0 ; positions a 3, b 3, c 4, d 4.
 - **Cours** : définitions, théorèmes, exemples et `::: verifie` recalculés, justes. Encadrés du manuel tous présents ; 8 notions (le maximum).
-- **Figures** : les 6 du cours et celle du boss rendues et regardées. Sens des 7 arcs fléchés relu dans le SVG et conforme ; (AT) est bien
+- **Figures** : les 6 du cours et celle du boss rendues et regardées. Sens des 8 arcs fléchés relu dans le SVG et conforme ; (AT) est bien
   tangente en A ; (AT⃗, AB⃗) et (MA⃗, MB⃗) valent π/3 sur la figure du lieu ; l'angle au centre vaut le double de l'angle inscrit ; −5π/6 et 7π/6
   sont justes. La figure du boss ne donne pas la clé. Seul défaut : m3.
-- **Gates** : lancés sur une copie du corpus de maths sans les chapitres 13 et 15, car le 15 n'a pas encore de `cours.md` et arrête les gates dans
-  l'arbre réel. `content:figures:check` passe. `content:check` et `content:qa:strict` échouent sur cette copie : elle ne contient que les
-  matières de maths, et les erreurs lues viennent des matières absentes ; aucune ligne ne cite le chapitre 14. `content:overflow:check` non lancé
-  (navigateur de Playwright absent). **Les gates complets restent à passer une fois le 15 écrit.**
+- **Gates** (arbre réel, 26/12) : `content:check` et `content:figures:check` passent. `content:qa:strict` : 21 erreurs, toutes au chapitre 15
+  (étiquettes pas encore fusionnées), aucune ligne sur le 14. `content:overflow:check` non lancé (navigateur de Playwright absent).
+- **Méthode, limites** : quiz Q3 et Q6, boss Q6 et révision Q3 (reconnaissance directe) résolues à la main, sans script.
 
 ## Points à juger
 
@@ -30,7 +29,8 @@ Auditeur en contexte vierge. Fiche : `parts/14.md`. Calculs et rendu : `/tmp/cla
   même point) ; la seconde demande un angle à la base et son signe dans un triangle indirect. Données, geste et piège diffèrent.
 - **Doublons, question par question** : 2ᵉ sciences, chapitres 09, 14 et 20 ; bac, 11 et 12. Un cas (M1). Le plus proche ensuite est
   `math-bac-math/12`, quiz Q6 (symétrie, π/3 donne −π/3) face à pratique Q5 : même propriété, mais ici l'ordre des vecteurs change aussi et
-  la réponse redevient positive. Admissible. Rien dans les chapitres 08 et 13 de la 3ᵉ.
+  la réponse redevient positive. Admissible. Rien dans les chapitres 08, 13 et 15 de la 3ᵉ. Pour les missions d'examen
+  du bac, comparaison sur la question posée, sans relire toutes leurs options.
 - **Reprise du manuel** : défi Q4 suit l'activité 6 p.41 (EFGH, dét(EF⃗, EH⃗)) avec d'autres longueurs et un angle obtus. Admissible : manuel
   officiel, cité dans `sources[]`.
 - **Anticipations** : aucune. Pas de cosinus ni de sinus d'un angle orienté, pas de dét = ‖u⃗‖‖v⃗‖ sin, pas de xy′ − x′y, pas de « [π] », pas de
