@@ -1,0 +1,189 @@
+{
+  "title": "⭐⭐ Révision : La forge d'Euclide",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Soit Pₙ la propriété « 4 divise 5ⁿ + 2 ». On démontre que, pour tout n, si Pₙ est vraie alors Pₙ₊₁ est vraie. Qu'en est-il réellement de Pₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est vraie à tout rang",
+          "misconceptionTag": "math.suite.recurrence-sans-initialisation"
+        },
+        {
+          "id": "b",
+          "text": "Elle est vraie dès le rang 1",
+          "misconceptionTag": "math.suite.recurrence-sans-initialisation"
+        },
+        {
+          "id": "c",
+          "text": "Elle est fausse à tout rang"
+        },
+        {
+          "id": "d",
+          "text": "Elle est vraie au seul rang 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "P₀ est fausse (3), P₁ aussi (7). Comme 5ⁿ a toujours pour reste 1 dans la division par 4, 5ⁿ + 2 a pour reste 3 : Pₙ n'est jamais vraie. Le passage de n à n + 1, sans premier rang vérifié, ne prouve rien.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remettre dans l'ordre la preuve par récurrence de « 6 divise 7ⁿ − 1 pour tout n ∈ IN ».",
+      "options": [
+        {
+          "id": "c",
+          "text": "Or 7ⁿ⁺¹ − 1 = 7(7ⁿ − 1) + 6"
+        },
+        {
+          "id": "a",
+          "text": "Au rang 0 : 7⁰ − 1 = 0, divisible par 6"
+        },
+        {
+          "id": "d",
+          "text": "Donc 6 divise 7ⁿ⁺¹ − 1, et la propriété est vraie pour tout n"
+        },
+        {
+          "id": "b",
+          "text": "Supposons que 6 divise 7ⁿ − 1 pour un entier n"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "On vérifie le rang 0, on suppose la propriété au rang n, puis on fait apparaître 7ⁿ − 1 et on conclut : 6 divise les deux termes de 7(7ⁿ − 1) + 6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On réduit la fraction suivante à sa forme irréductible p/q :\n3465/4095\nQue vaut p + q ?",
+      "answerKey": {
+        "value": 24
+      },
+      "explanation": "4095 = 3465 + 630, 3465 = 630 × 5 + 315, 630 = 315 × 2 : le PGCD est 315. La fraction vaut 11/13, donc p + q = 24.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans la division par 13, a a pour reste 9 et b a pour reste 7.\nQuel est le reste de a² + b dans la division par 13 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "88",
+          "misconceptionTag": "math.arith.reste-superieur-au-diviseur"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On remplace par les restes : 9² + 7 = 88 = 13 × 6 + 10. Le reste est 10. La valeur 88 dépasse le diviseur ; 3 est le reste de a² seul, ou celui de a + b. Répondre 12 calcule 2 × 9 + 7 = 25 : a² n'est pas 2a.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux entiers naturels non nuls a et b vérifient :\n8a = 5b et a ∧ b = 14\nQue vaut a + b ?",
+      "answerKey": {
+        "value": 182
+      },
+      "explanation": "5 divise 8a et 5 ∧ 8 = 1, donc a = 5k (Gauss), puis b = 8k. Comme 5k ∧ 8k = k, on a k = 14 : a = 70, b = 112 et a + b = 182.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Ce programme Turbo Pascal calcule le PGCD de a et b, avec a > b > 0 :\nr := a mod b;\nwhile r <> 0 do begin a := b; b := r; r := a mod b; end;\nwriteln(b);\nComment lui faire aussi afficher le PPCM des deux nombres saisis ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p := a+b avant la boucle, puis writeln(p div b)"
+        },
+        {
+          "id": "b",
+          "text": "p := a*b après la boucle, puis writeln(p div b)"
+        },
+        {
+          "id": "c",
+          "text": "p := a*b avant la boucle, puis writeln(p div a)"
+        },
+        {
+          "id": "d",
+          "text": "p := a*b avant la boucle, puis writeln(p div b)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(a ∧ b)(a ∨ b) = ab : il faut mémoriser le produit avant que la boucle modifie a et b, puis le diviser par le PGCD, contenu dans b. Après la boucle, a*b n'est plus le produit saisi ; a contient un multiple du PGCD, plus grand que lui ; a+b n'est pas le produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour n entier naturel non nul, que vaut le PGCD suivant ?\n3n² ∧ n(3n + 1)",
+      "options": [
+        {
+          "id": "a",
+          "text": "n"
+        },
+        {
+          "id": "b",
+          "text": "3n"
+        },
+        {
+          "id": "c",
+          "text": "n²"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On factorise : n × 3n et n × (3n + 1), donc le PGCD vaut n × (3n ∧ (3n + 1)). Un diviseur commun de 3n et 3n + 1 divise leur différence, 1 : ils sont premiers entre eux, et il reste n. Répondre 1 oublie le facteur commun n ; 3n ne divise pas n(3n + 1).",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "a et b sont des entiers naturels. Quelles implications sont vraies pour toutes leurs valeurs ? Coche-les.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si 6 divise ab, alors 6 divise a ou b"
+        },
+        {
+          "id": "b",
+          "text": "Si 7 divise ab, alors 7 divise a ou b"
+        },
+        {
+          "id": "c",
+          "text": "Si 4 divise 3b, alors 4 divise b"
+        },
+        {
+          "id": "d",
+          "text": "Si 4 divise 6b, alors 4 divise b"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "7 est premier : s'il divise ab, il divise a ou b. 4 est premier avec 3 : par Gauss, 4 divise b. Contre-exemples : 6 divise 2 × 3 sans diviser 2 ni 3 ; 4 divise 6 × 2 sans diviser 2.",
+      "difficulty": 2
+    }
+  ]
+}
