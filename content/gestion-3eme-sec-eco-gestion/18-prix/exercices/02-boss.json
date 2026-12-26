@@ -1,0 +1,112 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le tarif à défendre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Deux vendeurs proposent un prix pour le même sac, dont le coût de revient est de 48 D. Nadia veut un bénéfice de 20 % du coût de revient. Sami veut un bénéfice de 20 % du prix de vente HT. La TVA est de 18 %. De combien le prix TTC de Sami dépasse-t-il celui de Nadia, en D ?",
+      "answerKey": {
+        "value": 2.832,
+        "unit": "D"
+      },
+      "explanation": "Nadia : 48 × 1,20 = 57,600 D HT. Sami : 48 ÷ 0,80 = 60 D HT. Écart HT : 2,400 D. Écart TTC : 2,400 × 1,18 = 2,832 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pharmacie vend une crème 39 D HT. Sa marge représente 30 % de son coût d'achat. La société qui la lui fournit prend une marge de 20 % de son propre coût. Quel est ce coût pour la société, en D ?",
+      "answerKey": {
+        "value": 25,
+        "unit": "D"
+      },
+      "explanation": "Coût d'achat de la pharmacie, qui est le prix de la société : 39 ÷ 1,30 = 30 D. Coût de la société : 30 ÷ 1,20 = 25 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un magasin suit les ventes d'un ventilateur, prix HT :\n• Mars : 30 D, 400 pièces\n• Avril : 27 D, 520 pièces\n• Mai : 27 D, 640 pièces, avec un second point de vente ouvert ce mois-là\n• Juin : 27 D, 640 pièces\nLes autres conditions ne changent pas. Quelle lecture est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La hausse de mars à juin vient entièrement de la baisse du prix"
+        },
+        {
+          "id": "b",
+          "text": "Le chiffre d'affaires d'avril recule avec la baisse du prix",
+          "misconceptionTag": "gestion.prix.chiffre-d-affaires-sur-un-seul-sens"
+        },
+        {
+          "id": "c",
+          "text": "La hausse de mai ne s'explique pas par un nouveau changement de prix"
+        },
+        {
+          "id": "d",
+          "text": "Le chiffre d'affaires de juin recule, car la quantité stagne"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En mai, le prix reste à 27 D : la hausse vient d'une autre cause, ici le point de vente. Le mois d'avril monte de 12 000 à 14 040 D. Juin reste au niveau de mai.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une confiserie vend une boîte 16 D HT ; chaque boîte lui revient à 11 D, hors publicité. Sans publicité, elle vend 700 boîtes par mois ; avec, 900. La campagne coûte 4 800 D, répartis à parts égales sur 8 mois. Combien la campagne ajoute-t-elle au bénéfice d'un mois, une fois sa part retirée, en D ?",
+      "answerKey": {
+        "value": 400,
+        "unit": "D"
+      },
+      "explanation": "Boîtes en plus : 200. Gain : 200 × (16 − 11) = 1 000 D. Part mensuelle de la campagne : 4 800 ÷ 8 = 600 D. Supplément net : 1 000 − 600 = 400 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une tannerie vend un portefeuille 22 D, comme son concurrent. Son coût de revient passe de 18 à 21 D. Ses clients ne veulent pas payer plus de 23 D. Coche les analyses justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "À 22 D, chaque portefeuille laisse encore 1 D de bénéfice"
+        },
+        {
+          "id": "b",
+          "text": "La hausse du coût oblige à vendre désormais 25 D",
+          "misconceptionTag": "gestion.prix.fixe-sur-un-seul-element"
+        },
+        {
+          "id": "c",
+          "text": "À 25 D, le prix dépasserait ce que les clients acceptent"
+        },
+        {
+          "id": "d",
+          "text": "Réduire le coût de revient redonnerait de la marge à 22 D"
+        },
+        {
+          "id": "e",
+          "text": "Le prix du concurrent garantit un bénéfice suffisant",
+          "misconceptionTag": "gestion.prix.fixe-sur-un-seul-element"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "22 − 21 = 1 D. Un prix de 25 D dépasse la limite de 23 D des clients. Baisser le coût élargit la marge sans changer le prix. Le coût n'impose pas seul le prix, et le tarif du rival ne garantit rien à la tannerie.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une radio est vendue 25 D HT et revient à 19 D. Le commerçant veut accorder une remise sur le prix de 25 D sans vendre sous le coût de revient. Quel est le taux de remise maximal, en % ?",
+      "answerKey": {
+        "value": 24,
+        "unit": "%"
+      },
+      "explanation": "La remise ne peut pas dépasser 25 − 19 = 6 D. Elle porte sur le prix de 25 D : 6 ÷ 25 = 0,24, soit 24 %.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Le prix sous tous les angles",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Le taux de TVA est de 18 %. Classe ces quatre offres d'un même article, de la moins chère à la plus chère pour un particulier qui paie la TVA.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Boutique A : 50 D TTC"
+        },
+        {
+          "id": "b",
+          "text": "Boutique B : 40 D HT, sans remise"
+        },
+        {
+          "id": "c",
+          "text": "Boutique C : 52 D TTC, puis remise de 5 %"
+        },
+        {
+          "id": "d",
+          "text": "Boutique D : 45 D HT, puis remise de 10 %"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "Prix TTC payés : B = 40 × 1,18 = 47,200 D ; D = 45 × 0,90 × 1,18 = 47,790 D ; C = 52 × 0,95 = 49,400 D ; A = 50 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une marque présente ses sacs cousus main comme haut de gamme, dans une vitrine luxueuse. Elle les vend pourtant au prix des sacs en plastique. Quel problème ce prix pose-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il empêche la marque de calculer son coût de revient",
+          "misconceptionTag": "gestion.prix.fixe-sur-un-seul-element"
+        },
+        {
+          "id": "b",
+          "text": "Il réserve les sacs à une clientèle trop restreinte",
+          "misconceptionTag": "gestion.prix.strategie-mal-reconnue"
+        },
+        {
+          "id": "c",
+          "text": "Il oblige la marque à vendre ses sacs avec d'autres",
+          "misconceptionTag": "gestion.prix.strategie-mal-reconnue"
+        },
+        {
+          "id": "d",
+          "text": "Il contredit le reste de la politique commerciale"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Produit, vitrine et prix doivent dire la même chose. Un prix très bas peut faire douter de la qualité annoncée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une chemiserie a vendu 800 chemises à un prix moyen de 35 D HT. Parmi elles, 300 ont été vendues 40 D HT et toutes les autres à un même prix. Quel est cet autre prix HT, en D ?",
+      "answerKey": {
+        "value": 32,
+        "unit": "D"
+      },
+      "explanation": "Chiffre d'affaires total : 800 × 35 = 28 000 D. Part à 40 D : 300 × 40 = 12 000 D. Reste : 16 000 D pour 500 chemises, soit 32 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fabricant vend une machine à café 60 D, alors qu'elle lui revient à 70 D. Ses capsules sont les seules qu'elle accepte : chaque acheteur en prend 200, avec 0,150 D de bénéfice par capsule. Quel bénéfice le fabricant tire-t-il d'un acheteur, en D ?",
+      "answerKey": {
+        "value": 20,
+        "unit": "D"
+      },
+      "explanation": "Sur la machine : 60 − 70 = −10 D. Sur les capsules : 200 × 0,150 = 30 D. Ensemble : 20 D. La vente liée se juge sur le tout.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une conserverie relève de 10 % le prix de ses boîtes. Son coût de revient et sa qualité ne changent pas, et son concurrent garde son tarif. Coche les effets à attendre ou à craindre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le coût de revient d'une boîte augmentera aussi"
+        },
+        {
+          "id": "b",
+          "text": "Le bénéfice sur chaque boîte vendue augmentera"
+        },
+        {
+          "id": "c",
+          "text": "Des clients peuvent passer chez le concurrent"
+        },
+        {
+          "id": "d",
+          "text": "Le chiffre d'affaires total montera à coup sûr",
+          "misconceptionTag": "gestion.prix.chiffre-d-affaires-sur-un-seul-sens"
+        },
+        {
+          "id": "e",
+          "text": "La quantité de boîtes vendues peut diminuer"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le gain par boîte monte, puisque le coût est stable. Face à un rival moins cher, des clients peuvent partir et la quantité baisser. Le total des ventes dépend alors du prix et de la quantité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une chaise revient à 60 D. L'entreprise veut un bénéfice égal à 25 % du prix de vente HT. Un élève propose 75 D HT. Que dire de sa réponse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est juste, car 25 % de 60 D font bien 15 D",
+          "misconceptionTag": "gestion.prix.base-du-taux-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Elle est fausse, car il fallait trouver 80 D HT"
+        },
+        {
+          "id": "c",
+          "text": "Elle est fausse, car il fallait trouver 45 D HT",
+          "misconceptionTag": "gestion.prix.base-du-taux-confondue"
+        },
+        {
+          "id": "d",
+          "text": "Elle est fausse, car il fallait trouver 88,500 D HT",
+          "misconceptionTag": "gestion.prix.ht-ttc-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le taux porte sur le prix de vente : le coût vaut 75 % du prix. 60 ÷ 0,75 = 80 D, et 80 − 60 = 20 D, soit bien 25 % de 80 D. L'élève a pris 25 % sur le coût.",
+      "difficulty": 2
+    }
+  ]
+}

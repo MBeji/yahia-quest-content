@@ -1,0 +1,153 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le juste prix",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une montre est affichée 70,800 D TTC (TVA 18 %) et revient au magasin à 46 D. Il en vend 300 par mois. Avec une remise de 10 % sur ce prix, il en vendrait 500. De combien son bénéfice total mensuel varierait-il, en D ? Mets un signe moins s'il baisse.",
+      "answerKey": {
+        "value": -200,
+        "unit": "D"
+      },
+      "explanation": "Avant : 70,800 ÷ 1,18 = 60 D HT, bénéfice 14 D, total 300 × 14 = 4 200 D. Après : 60 × 0,90 = 54 D HT, bénéfice 8 D, total 500 × 8 = 4 000 D. Variation : −200 D, malgré les ventes en hausse.",
+      "difficulty": 4
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fabricant veut que son jouet soit vendu en magasin 42,480 D TTC au plus (TVA 18 %). Le magasin garde une marge de 20 % de son prix de vente HT. Le fabricant veut un bénéfice de 25 % de son coût de revient. Quel coût de revient ne doit-il pas dépasser, en D ?",
+      "answerKey": {
+        "value": 23.04,
+        "unit": "D"
+      },
+      "explanation": "Prix HT en magasin : 42,480 ÷ 1,18 = 36 D. Prix du fabricant : 36 × 0,80 = 28,800 D. Coût maximal : 28,800 ÷ 1,25 = 23,040 D.",
+      "difficulty": 4
+    },
+    {
+      "prompt": "Une usine de sirop étudie trois prix HT par carton :\n• 20 D : 1 000 cartons vendus\n• 23 D : 850 cartons vendus\n• 27 D : 500 cartons vendus\nUn carton revient à 15 D si elle en vend au moins 800, sinon à 17 D. Parmi ces trois prix, lequel sert la conquête du marché, et lequel la rentabilité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Conquête : 20 D ; rentabilité : 27 D",
+          "misconceptionTag": "gestion.prix.fixe-sur-un-seul-element"
+        },
+        {
+          "id": "b",
+          "text": "Conquête : 20 D ; rentabilité : 23 D"
+        },
+        {
+          "id": "c",
+          "text": "Conquête : 27 D ; rentabilité : 23 D",
+          "misconceptionTag": "gestion.prix.strategie-mal-reconnue"
+        },
+        {
+          "id": "d",
+          "text": "Conquête : 23 D ; rentabilité : 20 D",
+          "misconceptionTag": "gestion.prix.strategie-mal-reconnue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Bénéfices : 1 000 × 5 = 5 000 D ; 850 × 8 = 6 800 D ; 500 × 10 = 5 000 D. Le plus grand volume est à 20 D, le plus grand bénéfice à 23 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un magasin fait passer un article de 13 D à 11 D HT. Les ventes mensuelles montent de 10 000 à 14 000 pièces et la pièce revient toujours à 9 D. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le chiffre d'affaires mensuel a augmenté de 24 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Le bénéfice sur chaque pièce a été divisé par deux"
+        },
+        {
+          "id": "c",
+          "text": "Le bénéfice total a augmenté comme les quantités vendues",
+          "misconceptionTag": "gestion.prix.chiffre-d-affaires-sur-un-seul-sens"
+        },
+        {
+          "id": "d",
+          "text": "Le bénéfice total mensuel a diminué de 12 000 D"
+        },
+        {
+          "id": "e",
+          "text": "Il faudrait 20 000 pièces pour retrouver l'ancien bénéfice"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Chiffre d'affaires : 130 000 puis 154 000 D. Bénéfice unitaire : 4 puis 2 D. Bénéfice total : 40 000 puis 28 000 D. Pour retrouver 40 000 D à 2 D la pièce, il faut 20 000 pièces.",
+      "difficulty": 4
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une coopérative compare le bénéfice par unité de quatre produits. Le taux de TVA est de 18 %. Classe-les du bénéfice le plus élevé au plus faible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Miel : coût de revient 40 D, bénéfice de 25 % de ce coût"
+        },
+        {
+          "id": "b",
+          "text": "Huile : prix de vente 60 D HT, bénéfice de 20 % de ce prix"
+        },
+        {
+          "id": "c",
+          "text": "Savon : prix de vente 82,600 D TTC, coût de revient 61 D"
+        },
+        {
+          "id": "d",
+          "text": "Tapis : prix de 55 D HT remisé de 10 %, coût de revient 35 D"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Tapis : 55 × 0,90 − 35 = 14,500 D. Huile : 20 % de 60 = 12 D. Miel : 25 % de 40 = 10 D. Savon : 82,600 ÷ 1,18 − 61 = 9 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un parfumeur artisanal veut suivre une stratégie d'écrémage. Son flacon revient à 30 D et les parfums courants se vendent de 35 à 38 D. Sa clientèle aisée recherche le haut de gamme et accepte jusqu'à 70 D. Quelle décision est cohérente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vendre 36 D, en boutiques spécialisées, avec un flacon soigné",
+          "misconceptionTag": "gestion.prix.strategie-mal-reconnue"
+        },
+        {
+          "id": "b",
+          "text": "Vendre 29 D, en boutiques spécialisées, avec un flacon soigné",
+          "misconceptionTag": "gestion.prix.fixe-sur-un-seul-element"
+        },
+        {
+          "id": "c",
+          "text": "Vendre 65 D, en boutiques spécialisées, avec un flacon soigné"
+        },
+        {
+          "id": "d",
+          "text": "Vendre 65 D, en vrac au marché, avec un flacon ordinaire",
+          "misconceptionTag": "gestion.prix.strategie-mal-reconnue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'écrémage demande un prix élevé, accepté par la cible, et un produit et une distribution qui le justifient. 36 D s'aligne sur le courant, 29 D vend à perte et le vrac contredit le haut de gamme.",
+      "difficulty": 3
+    }
+  ]
+}
