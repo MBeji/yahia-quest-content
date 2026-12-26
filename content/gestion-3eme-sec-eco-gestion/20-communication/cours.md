@@ -46,11 +46,9 @@ L'**image de marque** est l'idée que le public se fait de l'entreprise ou de sa
 
 Pour une entreprise, la communication peut avoir plusieurs buts :
 
-| But                                        | Exemple                                        |
-| ------------------------------------------ | ---------------------------------------------- |
-| transmettre des informations               | annoncer une nouvelle adresse                  |
-| développer une bonne image de marque       | montrer le soin apporté à la fabrication       |
-| influencer le comportement de l'acheteur   | annoncer un cadeau pour tout achat ce samedi   |
+- transmettre des informations ;
+- développer une bonne image de marque ;
+- influencer le comportement de l'acheteur potentiel.
 
 Les quatre moyens les plus utilisés sont la publicité, la promotion des ventes, la force de vente et le parrainage.
 
