@@ -82,7 +82,7 @@ x = x₀ + αa + βa′ ; y = y₀ + αb + βb′ ; z = z₀ + αc + βc′, ave
 :::
 
 ::: figure Deux paramètres : on avance de αu puis de βv
-<svg viewBox="0 0 340 200">
+<svg viewBox="0 0 340 215">
 <title>Plan passant par A, dirigé par u et v : le point M vérifie AM = 2u + 1,5v</title>
 <polygon points="36.0,185.4 238.8,162.0 331.4,38.6 128.6,62.0" fill="#0f6e56" fill-opacity="0.12"/>
 <line x1="36.0" y1="185.4" x2="238.8" y2="162.0" stroke="#64748b" stroke-width="1.3"/>
@@ -184,7 +184,7 @@ Une équation multipliée par un réel non nul décrit le même plan. Pour dessi
 </svg>
 :::
 
-Et pour les directions : un vecteur (α ; β ; γ) dirige le plan quand aα + bβ + cγ = 0 (la constante d disparaît dans la différence de deux points du plan).
+Et pour les directions : un vecteur **non nul** (α ; β ; γ) dirige le plan quand aα + bβ + cγ = 0 (la constante d disparaît dans la différence de deux points du plan).
 
 ::: piege
 **Erreur : oublier d, ou la trouver avec le mauvais signe.** Le point connu doit vérifier l'équation : pour 2x − y + z + d = 0 passant par (1 ; 0 ; 1), on a 3 + d = 0, donc d = −3 et non 3.
@@ -219,7 +219,7 @@ Sont-elles parallèles pour autant ?
 
 - u⃗ et v⃗ colinéaires : parallèles ; confondues si B est sur 𝒟, strictement parallèles sinon ;
 - sinon, dét(AB⃗, u⃗, v⃗) = 0 : sécantes (coplanaires) ;
-- sinon, dét(AB⃗, u⃗, v⃗) ≠ 0 : **non coplanaires**.
+- sinon, dét(AB⃗, u⃗, v⃗) ≠ 0 : **non coplanaires** : aucun plan ne les contient toutes les deux.
 
 ::: figure Cube : (AB) et (EF) sont parallèles ; (AB) et (CG) ne sont ni parallèles ni sécantes
 <svg viewBox="0 0 280 220">
@@ -270,6 +270,15 @@ Le plan qui contient 𝒟(A, u⃗) et qui est parallèle à 𝒟′(B, v⃗), lo
 :::
 
 Pour chercher le point commun à deux droites, on donne un **nom différent** à chaque paramètre, on résout deux équations, puis on contrôle la troisième.
+
+::: exemple Deux droites sécantes
+𝒟 : x = 1 + α ; y = 2 − α ; z = α et 𝒟′ : x = t ; y = −1 + t ; z = 3 − t.
+
+1. (1 ; −1 ; 1) et (1 ; 1 ; −1) ne sont pas colinéaires.
+2. 1 + α = t et 2 − α = −1 + t donnent α = 1 et t = 2.
+3. Cotes : α = 1 et 3 − t = 1 ✓. Elles sont sécantes en (2 ; 1 ; 1).
+
+:::
 
 ::: piege
 **Erreur : « non parallèles, donc sécantes ».** Vrai dans le plan, pas dans l'espace : deux droites peuvent être non coplanaires.
@@ -414,11 +423,11 @@ Repère orthonormé : ax + by + cz + d = 0 a pour vecteur normal (a ; b ; c) ; p
 Les étages d'un immeuble sont parallèles entre eux et les cloisons sont perpendiculaires au plancher.
 Que disent les équations de ces positions ?
 
-Le repère est orthonormé ; n⃗ et n′⃗ sont des vecteurs normaux à 𝒫 et 𝒬.
+Le repère est orthonormé ; n⃗ et n′⃗ sont des vecteurs normaux à 𝒫 et 𝒬. Le plan médiateur de [AB] est l'ensemble des points M tels que MA = MB (chapitre 16).
 
 | Position | Condition |
 |---|---|
-| 𝒫 et 𝒬 parallèles (ou confondus) | n⃗ et n′⃗ colinéaires |
+| 𝒫 et 𝒬 parallèles (éventuellement confondus) | n⃗ et n′⃗ colinéaires |
 | 𝒫 et 𝒬 perpendiculaires | n⃗ · n′⃗ = 0 |
 | plan médiateur de [AB], A ≠ B | passe par le milieu de [AB], normal à AB⃗ |
 
@@ -453,7 +462,7 @@ Parallèles : normales colinéaires. Perpendiculaires : n⃗ · n′⃗ = 0. Mé
 Un ballon est tenu au-dessus d'une pente plane.
 Quelle est la plus petite longueur de corde qui le relierait au sol ?
 
-La droite passant par A et perpendiculaire à 𝒫 est dirigée par un vecteur normal n⃗ de 𝒫. Elle perce 𝒫 en H, le **projeté orthogonal** de A sur 𝒫. La longueur AH est la **distance de A au plan** : pour tout autre point K de 𝒫, AK > AH.
+La droite passant par A et perpendiculaire à 𝒫 est dirigée par un vecteur normal n⃗ de 𝒫. Elle perce 𝒫 en H, le **projeté orthogonal** de A sur 𝒫. La longueur AH est la **distance de A au plan** : pour tout autre point K de 𝒫, AK > AH. Le **symétrique** de A par rapport à 𝒫 est le point A′ tel que H soit le milieu de [AA′].
 
 ::: figure Le triangle AHK est rectangle en H
 <svg viewBox="0 0 340 200">
@@ -483,11 +492,11 @@ La méthode : écrire la droite (AH), remplacer dans l'équation du plan pour tr
 Pour un point A et une droite 𝒟 : le plan passant par A et perpendiculaire à 𝒟 (son vecteur normal est un directeur de 𝒟) coupe 𝒟 en H. AH est la **distance de A à la droite**.
 
 ::: exemple Distance d'un point à un plan
-𝒫 : 2x − y + 2z − 1 = 0 et A(5 ; −1 ; 4), repère orthonormé.
+𝒫 : x + 2y − 2z + 4 = 0 et A(4 ; 3 ; −2), repère orthonormé.
 
-1. (AH) : x = 5 + 2t ; y = −1 − t ; z = 4 + 2t.
-2. Dans 𝒫 : 2(5 + 2t) − (−1 − t) + 2(4 + 2t) − 1 = 18 + 9t = 0, donc t = −2.
-3. H(1 ; 1 ; 0), et AH = |−2| × ‖n⃗‖ = 2 × 3 = 6.
+1. (AH) : x = 4 + t ; y = 3 + 2t ; z = −2 − 2t.
+2. Dans 𝒫 : (4 + t) + 2(3 + 2t) − 2(−2 − 2t) + 4 = 18 + 9t = 0, donc t = −2.
+3. H(2 ; −1 ; 2), et AH = |−2| × ‖n⃗‖ = 2 × 3 = 6.
 
 :::
 

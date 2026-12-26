@@ -215,7 +215,7 @@ La **variance** est V = (n₁x₁² + … + n_p x_p²)/N − X̄².
 L'**écart-type** est σ = √V. Pour des classes, xᵢ est le **centre** de la classe.
 :::
 
-À chaque paramètre de position correspond un paramètre de dispersion : au **mode** (ou à la classe modale) l'**étendue** (plus grande valeur moins plus petite), à la médiane l'écart interquartile, à la moyenne la variance et l'écart-type.
+À chaque paramètre de position correspond un paramètre de dispersion : au **mode** (la valeur la plus fréquente) correspond l'**étendue** (plus grande valeur moins plus petite), à la médiane l'écart interquartile, à la moyenne la variance et l'écart-type.
 
 ::: exemple Les 20 matchs
 1. X̄ = (0 × 4 + 1 × 7 + 2 × 5 + 3 × 3 + 4 × 1)/20 = 30/20 = 1,5 but.
@@ -415,7 +415,7 @@ L'**indice**, base 100 à une date choisie, est 100 × (valeur / valeur à cette
 <text x="38.0" y="38.0" text-anchor="end" font-size="11" fill="#0f172a">4000</text>
 <polyline points="44.0,92.4 132.7,70.5 221.3,48.6 310.0,61.7" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
 <circle cx="44.0" cy="92.4" r="3.8" fill="#1d4ed8"/>
-<text x="44.0" y="82.4" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">2400</text>
+<text x="51.0" y="107.4" text-anchor="start" font-size="11" font-weight="700" fill="#0f172a">2400</text>
 <line x1="44.0" y1="180.0" x2="44.0" y2="184.0" stroke="#0f172a" stroke-width="1.4"/>
 <text x="44.0" y="197.0" text-anchor="middle" font-size="11" fill="#0f172a">2015</text>
 <circle cx="132.7" cy="70.5" r="3.8" fill="#1d4ed8"/>
@@ -565,4 +565,4 @@ Avec la droite y = 1,5x + 2, quelle masse d'engrais estime-t-on pour une récolt
 G₁, G et G₂ sont alignés ; on estime avec l'équation de (G₁G₂), si le nuage est allongé.
 :::
 
-> 🏆 Tu sais résumer une série, comparer deux séries et estimer à partir d'un nuage. Au quiz, rappelle-toi : la médiane est la valeur de rang [N/2] + 1.
+> 🏆 Tu sais résumer une série, comparer deux séries et estimer à partir d'un nuage.
