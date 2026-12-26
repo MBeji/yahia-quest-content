@@ -8,12 +8,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une usine fabrique des plateaux X et des coffrets Y. Un X passe 30 minutes à l'atelier 1 seulement. Un Y passe 12 minutes à l'atelier 1 puis 15 minutes à l'atelier 2. Capacités : 800 h par jour à l'atelier 1 et 240 h par jour à l'atelier 2, sur 25 jours par mois. Combien de plateaux X par mois mettent les deux ateliers en plein emploi ?",
+      "prompt": "Une usine fabrique des plateaux X et des coffrets Y. Un X passe 30 minutes à l'atelier 1 seulement. Un Y passe 24 minutes à l'atelier 1 puis 30 minutes à l'atelier 2. Capacités : 800 h par jour à l'atelier 1 et 240 h par jour à l'atelier 2, sur 25 jours par mois. Combien de plateaux X par mois mettent les deux ateliers en plein emploi ?",
       "answerKey": {
         "value": 30400,
         "unit": "plateaux"
       },
-      "explanation": "Capacités mensuelles : 800 × 25 = 20 000 h et 240 × 25 = 6 000 h. Atelier 2 : 0,25 Y = 6 000, donc Y = 24 000. Atelier 1 : 0,5 X + 0,2 × 24 000 = 20 000, donc 0,5 X = 15 200 et X = 30 400.",
+      "explanation": "Capacités mensuelles : 800 × 25 = 20 000 h et 240 × 25 = 6 000 h. Atelier 2 : 0,5 Y = 6 000, donc Y = 12 000. Atelier 1 : 0,5 X + 0,4 × 12 000 = 20 000, donc 0,5 X = 15 200 et X = 30 400.",
       "difficulty": 3
     },
     {
@@ -28,17 +28,17 @@
     },
     {
       "type": "numeric",
-      "prompt": "Il manque 400 nappes pour livrer à la date promise, que le client refuse de changer. Les heures supplémentaires en donnent au plus 250, avec un surcoût de 3 D par nappe. Un sous-traitant peut en livrer à temps jusqu'à 400, avec un surcoût de 4,500 D par nappe. Reporter la livraison coûterait 900 D de pénalité. Quel est le surcoût minimal, en D, pour tenir la promesse ?",
+      "prompt": "Il manque 400 nappes pour livrer à la date promise. Les heures supplémentaires en donnent au plus 250, avec un surcoût de 3 D par nappe. Un sous-traitant peut en livrer à temps jusqu'à 400, avec un surcoût de 4,500 D par nappe. Reporter la livraison coûterait 900 D de pénalité. Quel est le surcoût minimal, en D, pour tenir la promesse ?",
       "answerKey": {
         "value": 1425,
         "unit": "D"
       },
-      "explanation": "Le report est refusé. On prend d'abord la solution la moins chère : 250 × 3 = 750 D. Puis on sous-traite le reste : 150 × 4,500 = 675 D. Total : 1 425 D.",
+      "explanation": "Reporter ne tient pas la promesse. On prend d'abord la solution la moins chère : 250 × 3 = 750 D. Puis on sous-traite le reste : 150 × 4,500 = 675 D. Total : 1 425 D.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "Bilan d'une commande de 1 200 lampes. Fabriquées : 1 250, dont 62 défectueuses. Rebut admis : au plus 5 % des lampes fabriquées. Livraison promise le 20, faite le 19, avec toutes les lampes bonnes. Dépense totale : 14 256 D. Coût prévu par lampe bonne : 11,500 D. Coche tous les objectifs atteints.",
+      "prompt": "Bilan d'une commande de 1 200 lampes. Fabriquées : 1 250, dont 62 défectueuses. Rebut admis : au plus 5 % des lampes fabriquées. Livraison promise le 20, faite le 19, avec les seules lampes bonnes. Dépense totale : 14 256 D. Coût prévu par lampe bonne : 11,500 D. Coche tous les objectifs atteints.",
       "options": [
         {
           "id": "a",
@@ -68,16 +68,16 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un atelier fabrique d'abord la commande A, puis la commande B. A : 970 pièces bonnes, à livrer dans 25 jours. B : 1 552 pièces bonnes, à livrer dans 40 jours, comptés depuis le même départ. Le taux de rebut est de 3 % des pièces fabriquées. Quelle cadence journalière entière minimale permet de tenir les deux dates ?",
+      "prompt": "Un atelier fabrique d'abord la commande A, puis la commande B. A : 970 pièces bonnes, à livrer dans 12 jours. B : 1 552 pièces bonnes, à livrer dans 40 jours, comptés depuis le même départ. Le taux de rebut est de 3 % des pièces fabriquées. L'atelier garde la plus petite cadence journalière entière qui permet de livrer A à temps. Avec combien de jours d'avance la commande B sera-t-elle prête ?",
       "answerKey": {
-        "value": 65,
-        "unit": "pièces par jour"
+        "value": 9,
+        "unit": "jours"
       },
-      "explanation": "À fabriquer : A = 970 ÷ 0,97 = 1 000 ; B = 1 552 ÷ 0,97 = 1 600. Pour A : 1 000 ÷ 25 = 40 par jour. Pour A puis B en 40 jours : 2 600 ÷ 40 = 65. La cadence la plus exigeante est 65.",
+      "explanation": "À fabriquer : A = 970 ÷ 0,97 = 1 000 ; B = 1 552 ÷ 0,97 = 1 600. Cadence : 1 000 ÷ 12 = 83,3, donc 84 pièces par jour. A puis B : 2 600 ÷ 84 = 30,95, donc B est prête le 31ᵉ jour. Avance : 40 − 31 = 9 jours.",
       "difficulty": 3
     },
     {
-      "prompt": "Deux machines font le même gobelet. La machine M dépense 4,700 D par gobelet fabriqué, avec 6 % de rebut. La machine N dépense 4,802 D, avec 2 % de rebut. Les rebuts sont jetés et la qualité des bons est identique. Laquelle choisir pour le coût ?",
+      "prompt": "Deux machines font le même gobelet. La machine M dépense 4,700 D par gobelet fabriqué ; 6 % des gobelets fabriqués sont rebutés. La machine N dépense 4,802 D par gobelet fabriqué ; 2 % sont rebutés. Les rebuts sont jetés et la qualité des bons est identique. Laquelle choisir pour le coût ?",
       "options": [
         {
           "id": "a",
@@ -86,7 +86,8 @@
         },
         {
           "id": "b",
-          "text": "N, car son taux de rebut est plus bas, quel que soit son prix"
+          "text": "M, car ses rebuts ne coûtent rien une fois jetés",
+          "misconceptionTag": "gestion.production.rebut-mal-calcule"
         },
         {
           "id": "c",
@@ -94,12 +95,12 @@
         },
         {
           "id": "d",
-          "text": "M, car sa dépense par gobelet bon est de 4,982 D",
+          "text": "N, car sa dépense par gobelet bon est de 4,898 D",
           "misconceptionTag": "gestion.production.rebut-mal-calcule"
         }
       ],
       "correctOption": "c",
-      "explanation": "M : 4,700 ÷ 0,94 = 5 D par gobelet bon. N : 4,802 ÷ 0,98 = 4,900 D. N est moins chère. Le taux de rebut seul ne suffit pas : il faut calculer le coût.",
+      "explanation": "Pour 100 gobelets, M dépense 470 D pour 94 bons, soit 5 D l'un. N dépense 480,200 D pour 98 bons, soit 4,900 D l'un. N coûte moins cher. Multiplier par 1,02 est faux : le taux porte sur les gobelets fabriqués.",
       "difficulty": 3
     }
   ]

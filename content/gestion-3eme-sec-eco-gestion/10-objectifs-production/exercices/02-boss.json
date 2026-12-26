@@ -8,12 +8,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une menuiserie doit livrer 1 164 armoires. Son taux de rebut est de 3 % des armoires fabriquées. Chaque armoire fabriquée consomme 5 charnières, vendues par boîtes entières de 500. Combien de boîtes faut-il prévoir ?",
+      "prompt": "Un client commande 1 200 armoires. La menuiserie a 6 000 charnières et ne peut pas en racheter. Chaque armoire fabriquée en consomme 5. Le taux de rebut est de 3 % des armoires fabriquées, et les charnières des armoires rebutées sont perdues. Combien d'armoires bonnes manquera-t-il pour livrer toute la commande ?",
       "answerKey": {
-        "value": 12,
-        "unit": "boîtes"
+        "value": 36,
+        "unit": "armoires"
       },
-      "explanation": "Armoires à fabriquer : 1 164 ÷ 0,97 = 1 200. Charnières : 1 200 × 5 = 6 000. Boîtes : 6 000 ÷ 500 = 12.",
+      "explanation": "Armoires fabriquées au plus : 6 000 ÷ 5 = 1 200. Rebuts : 3 % de 1 200 = 36. Il reste 1 164 armoires bonnes : il en manque 36.",
       "difficulty": 3
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "La découpe d'un atelier dispose de 600 heures par mois. Il doit y fabriquer 500 étagères de 45 minutes chacune et 750 coffrets. Aujourd'hui un coffret prend 24 minutes, ce qui est trop. Quel temps maximal par coffret, en minutes, permet de tout faire sans dépasser la capacité ?",
+      "prompt": "La découpe d'un atelier dispose de 600 heures par mois. Il doit y fabriquer 500 étagères de 45 minutes chacune et 750 coffrets. Quel temps maximal par coffret, en minutes, permet de tout faire sans dépasser la capacité ?",
       "answerKey": {
         "value": 18,
         "unit": "minutes"
@@ -55,7 +55,8 @@
         },
         {
           "id": "d",
-          "text": "Les sacs sont prêts avec 7 jours de retard"
+          "text": "Les sacs sont prêts avec 1 jour d'avance",
+          "misconceptionTag": "gestion.production.delai-incomplet"
         }
       ],
       "correctOption": "c",
@@ -98,12 +99,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Des canettes doivent contenir 33 cl avec une tolérance de 4 ml en plus ou en moins. L'inspecteur relève : 32,5 cl ; 334 ml ; 33,5 cl ; 326 ml ; 0,324 L ; 33,2 cl. Combien de canettes ne sont pas conformes ?",
+      "prompt": "Des canettes doivent contenir 33 cl avec une tolérance de 4 ml en plus ou en moins, bornes comprises. La machine n'est pas parfaite : elle verse entre 3 ml de moins et 2 ml de plus que son réglage. Quel est le réglage le plus bas, en ml, qui garde toutes les canettes conformes ?",
       "answerKey": {
-        "value": 3,
-        "unit": "canettes"
+        "value": 329,
+        "unit": "ml"
       },
-      "explanation": "Intervalle : de 326 ml à 334 ml. En ml, les relevés sont 325, 334, 335, 326, 324 et 332. Il y a 3 canettes hors de l'intervalle : 325, 335 et 324.",
+      "explanation": "Intervalle accepté : de 326 à 334 ml. Au pire, la machine verse 3 ml de moins : il faut un réglage d'au moins 326 + 3 = 329 ml. Au plus, elle verse alors 331 ml, ce qui reste conforme.",
       "difficulty": 3
     }
   ]

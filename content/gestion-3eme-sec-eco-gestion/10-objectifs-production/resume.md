@@ -6,7 +6,7 @@ La production transforme des matières premières en produits finis, grâce aux 
 
 ## Quantité
 
-- Quantité à fabriquer = commande ÷ (1 − taux de rebut), arrondie à l'unité supérieure.
+- Quantité à fabriquer = commande ÷ (1 − taux de rebut), arrondie à l'unité supérieure (taux de rebut calculé sur la quantité fabriquée).
 - Combinaison technique : ce qu'il faut pour une unité (« Table = 4 pieds + 1 plateau »).
 - Contrainte : temps unitaire × quantité, somme ≤ capacité.
 - Plein emploi : les contraintes deviennent des égalités.
@@ -18,7 +18,7 @@ Respecter les spécifications ou normes mesurables, tolérance comprise : valeur
 
 ## Délai
 
-Durée = quantité ÷ cadence, plus l'attente. Solutions : heures supplémentaires, fractionnement, allongement du délai, stocks de sécurité, sous-traitance ; chacune a un risque.
+Durée = quantité ÷ cadence, arrondie au jour supérieur, plus l'attente. Solutions : heures supplémentaires, fractionnement, allongement du délai, stocks de sécurité, sous-traitance ; chacune a un risque.
 
 ## Coût
 

@@ -100,7 +100,7 @@ Combien faut-il en lancer ?
 :::
 
 ::: propriete
-Quand le taux de rebut porte sur la quantité fabriquée :
+Dans ce chapitre, on convient que le taux de rebut porte sur la quantité **fabriquée**. Alors :
 **quantité à fabriquer = quantité commandée ÷ (1 − taux de rebut)**.
 Si le résultat n'est pas entier, on arrondit à l'unité **supérieure**.
 :::
@@ -110,6 +110,7 @@ Si le résultat n'est pas entier, on arrondit à l'unité **supérieure**.
 1. Les bonnes tables représentent 95 % des tables lancées : 570 ÷ 0,95 = 600 tables à fabriquer.
 2. Pieds : 600 × 4 = 2 400. Plateaux : 600 × 1 = 600.
 3. Contrôle : 5 % de 600 = 30 tables rebutées, et 600 − 30 = 570.
+4. Pour 500 tables : 500 ÷ 0,95 = 526,3 ; il faut en lancer 527.
 
 :::
 
