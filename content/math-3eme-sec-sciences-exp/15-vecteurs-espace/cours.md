@@ -470,7 +470,7 @@ Oui : EG⃗ = AB⃗ + AD⃗, donc {EG⃗, AB⃗, AD⃗} est liée. E n'est pas d
 :::
 
 ::: retenir
-v⃗, w⃗ non colinéaires : 𝒟(A, u⃗) ∥ 𝒫(B, v⃗, w⃗) ⇔ {u⃗, v⃗, w⃗} liée. Deux plans : il faut deux familles liées.
+u⃗ ≠ 0⃗, v⃗ et w⃗ non colinéaires : 𝒟(A, u⃗) ∥ 𝒫(B, v⃗, w⃗) ⇔ {u⃗, v⃗, w⃗} liée. Deux plans : il faut deux familles liées.
 :::
 
 ## 📍 Bases, repères et coordonnées
