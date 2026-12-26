@@ -15,7 +15,7 @@ Le repère (O, i⃗, j⃗, k⃗) est **direct** s'il voit j⃗ à sa gauche, **i
 L'espace ℰ est **orienté** lorsqu'il est muni d'un repère direct.
 :::
 
-::: figure À gauche un repère direct ; à droite un repère indirect, où j⃗ est passé de l'autre côté
+::: figure À gauche un repère direct ; à droite un repère indirect, où j⃗ est passé de l'autre côté ; i⃗ vient vers toi
 <svg viewBox="0 0 340 176"><title>Deux repères : à gauche le repère direct, à droite le repère indirect, où le vecteur j est de l'autre côté</title><line x1="65" y1="108" x2="34.9" y2="130.9" stroke="#0f6e56" stroke-width="2.4"/><path d="M28.5 135.8 L34.6 125.5 L40 132.7 z" fill="#0f6e56"/><line x1="65" y1="108" x2="119" y2="108" stroke="#b45309" stroke-width="2.4"/><path d="M127 108 L116 112.5 L116 103.5 z" fill="#b45309"/><line x1="65" y1="108" x2="65" y2="38.5" stroke="#0f172a" stroke-width="2.4"/><path d="M65 30.5 L69.5 41.5 L60.5 41.5 z" fill="#0f172a"/><circle cx="65" cy="108" r="3.2" fill="#0f172a"/><text x="17.5" y="143.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">i</text><path d="M11.5 129.8 H22.5 M19.5 126.8 L23.5 129.8 L19.5 132.8" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="137" y="113" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">j</text><path d="M131 99 H142 M139 96 L143 99 L139 102" fill="none" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="78" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">k</text><path d="M72 26.5 H83 M80 23.5 L84 26.5 L80 29.5" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="54" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="65" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">direct</text><line x1="285" y1="108" x2="254.9" y2="130.9" stroke="#0f6e56" stroke-width="2.4"/><path d="M248.5 135.8 L254.6 125.5 L260 132.7 z" fill="#0f6e56"/><line x1="285" y1="108" x2="231" y2="108" stroke="#b45309" stroke-width="2.4"/><path d="M223 108 L234 103.5 L234 112.5 z" fill="#b45309"/><line x1="285" y1="108" x2="285" y2="38.5" stroke="#0f172a" stroke-width="2.4"/><path d="M285 30.5 L289.5 41.5 L280.5 41.5 z" fill="#0f172a"/><circle cx="285" cy="108" r="3.2" fill="#0f172a"/><text x="237.5" y="143.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">i</text><path d="M231.5 129.8 H242.5 M239.5 126.8 L243.5 129.8 L239.5 132.8" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="213" y="113" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">j</text><path d="M207 99 H218 M215 96 L219 99 L215 102" fill="none" stroke="#b45309" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="298" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">k</text><path d="M292 26.5 H303 M300 23.5 L304 26.5 L300 29.5" fill="none" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="296" y="105" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">O</text><text x="285" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">indirect</text></svg>
 :::
 
@@ -112,7 +112,7 @@ Faut-il reprendre toute la géométrie ?
 ::: propriete
 (Propriétés admises) Pour tous vecteurs et tout réel a :
 u⃗ ∧ v⃗ = −(v⃗ ∧ u⃗) ; u⃗ ∧ (av⃗) = (au⃗) ∧ v⃗ = a(u⃗ ∧ v⃗) ;
-u⃗ ∧ (v⃗ + w⃗) = u⃗ ∧ v⃗ + u⃗ ∧ w⃗ ; (u⃗ + v⃗) ∧ w⃗ = u⃗ ∧ w⃗ + v⃗ ∧ w⃗.
+u⃗ ∧ (v₁⃗ + v₂⃗) = u⃗ ∧ v₁⃗ + u⃗ ∧ v₂⃗ ; (u₁⃗ + u₂⃗) ∧ v⃗ = u₁⃗ ∧ v⃗ + u₂⃗ ∧ v⃗.
 :::
 
 ::: exemple Développer
@@ -150,6 +150,8 @@ Dans une base orthonormée directe, pour u⃗(x, y, z) et v⃗(x′, y′, z′)
 $$ u⃗ ∧ v⃗ (yz′ − zy′ ; zx′ − xz′ ; xy′ − yx′) $$
 :::
 
+Dans toute la suite du chapitre, les coordonnées sont données dans un repère orthonormé **direct** (O, i⃗, j⃗, k⃗) : dans un repère orthonormé indirect, ces trois formules donneraient l'opposé de u⃗ ∧ v⃗.
+
 ::: methode
 On écrit x, y, z, x, y sur une colonne et x′, y′, z′, x′, y′ à côté. On ignore la première ligne, puis on fait trois produits en croix successifs : lignes (y, z), (z, x), (x, y).
 :::
@@ -184,7 +186,7 @@ Calculer u⃗ ∧ v⃗ pour u⃗(0, 2, 1) et v⃗(4, −1, 0).
 
 ## 📐 Aires, alignement et distances
 
-Un panneau triangulaire ABC doit être peint. On connaît ses sommets, pas ses hauteurs.
+Une plaque triangulaire ABC doit être découpée. On connaît ses sommets, pas ses hauteurs.
 Comment obtenir son aire ?
 
 ::: propriete
@@ -196,7 +198,7 @@ A, B et C sont alignés si et seulement si AB⃗ ∧ AC⃗ = 0⃗.
 <svg viewBox="0 0 290 175"><title>Parallélogramme ABDC de base AB et de hauteur h, partagé par la diagonale BC en deux triangles de même aire</title><path d="M30 150 L210 150 L90 46.1 Z" fill="#b45309" fill-opacity="0.16" stroke="none"/><line x1="30" y1="150" x2="210" y2="150" stroke="#0f172a" stroke-width="1.6"/><line x1="210" y1="150" x2="270" y2="46.1" stroke="#0f172a" stroke-width="1.6"/><line x1="270" y1="46.1" x2="90" y2="46.1" stroke="#0f172a" stroke-width="1.6"/><line x1="90" y1="46.1" x2="30" y2="150" stroke="#0f172a" stroke-width="1.6"/><line x1="210" y1="150" x2="90" y2="46.1" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="90" y1="46.1" x2="90" y2="150" stroke="#0f6e56" stroke-width="2" stroke-dasharray="5 4"/><line x1="90" y1="140" x2="100" y2="140" stroke="#0f172a" stroke-width="1.2"/><line x1="100" y1="140" x2="100" y2="150" stroke="#0f172a" stroke-width="1.2"/><circle cx="30" cy="150" r="3.2" fill="#0f172a"/><circle cx="210" cy="150" r="3.2" fill="#0f172a"/><circle cx="90" cy="46.1" r="3.2" fill="#0f172a"/><circle cx="270" cy="46.1" r="3.2" fill="#0f172a"/><circle cx="90" cy="150" r="3.2" fill="#0f172a"/><text x="20" y="164" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="216" y="166" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><text x="82" y="39.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><text x="280" y="42.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text><text x="90" y="167" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">H</text><text x="103" y="110" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">h</text></svg>
 :::
 
-::: exemple Le panneau
+::: exemple La plaque
 A(0, 1, −1), B(2, 4, 5) et C(6, 3, −4), repère orthonormé direct.
 
 1. AB⃗(2, 3, 6) et AC⃗(6, 2, −3).
@@ -227,7 +229,7 @@ AB⃗(2, −1, 1) et AC⃗(6, −3, 3) = 3AB⃗ : AB⃗ ∧ AC⃗ = 0⃗, les tr
 :::
 
 ::: retenir
-Parallélogramme : la norme. Triangle : la moitié. Hauteur : aire divisée par la base.
+Parallélogramme : la norme. Triangle : la moitié. Hauteur du parallélogramme : son aire divisée par la base.
 :::
 
 ## 🗺️ Plan et côté d'un plan
@@ -239,6 +241,10 @@ Comment savoir si un point M est balayé, ou de quel côté il se trouve ?
 u⃗ et v⃗ non colinéaires, P le plan passant par A qu'ils dirigent, N le point tel que AN⃗ = u⃗ ∧ v⃗.
 M ∈ P si et seulement si (u⃗ ∧ v⃗).AM⃗ = 0.
 Si ce réel est positif, M est du même côté de P que N ; s'il est négatif, de l'autre côté.
+:::
+
+::: figure AN⃗ = u⃗ ∧ v⃗ et H est le projeté de M sur (AN) : ici H est du côté de N, donc (u⃗ ∧ v⃗).AM⃗ = AN × AH est positif
+<svg viewBox="0 0 340 190"><title>Plan P passant par A, dirigé par u et v ; N est au-dessus de P avec AN égal à u vectoriel v, et M se projette en H sur la droite (AN), du côté de N</title><path d="M108.8 97.4 L9.8 173.9 L226.8 173.9 L325.8 97.4 Z" fill="#0f6e56" fill-opacity="0.12" stroke="#64748b" stroke-width="1.3"/><line x1="125" y1="128" x2="89.5" y2="155.4" stroke="#0f6e56" stroke-width="2.4"/><path d="M83.2 160.3 L89.2 150.0 L94.7 157.1 z" fill="#0f6e56"/><line x1="125" y1="128" x2="185.2" y2="128.0" stroke="#0f6e56" stroke-width="2.4"/><path d="M193.2 128 L182.2 132.5 L182.2 123.5 z" fill="#0f6e56"/><line x1="125" y1="128" x2="125.0" y2="31.0" stroke="#b45309" stroke-width="2.4"/><path d="M125 23.0 L129.5 34.0 L120.5 34.0 z" fill="#b45309"/><line x1="125" y1="62.0" x2="251.6" y2="55.2" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="125" y1="128" x2="251.6" y2="55.2" stroke="#0f172a" stroke-width="1.6"/><line x1="125" y1="72.2" x2="136.3" y2="71.6" stroke="#0f172a" stroke-width="1.2"/><line x1="136.3" y1="71.6" x2="136.3" y2="61.4" stroke="#0f172a" stroke-width="1.2"/><circle cx="125" cy="128" r="3.2" fill="#0f172a"/><circle cx="251.6" cy="55.2" r="3.2" fill="#0f172a"/><circle cx="125" cy="62.0" r="3.2" fill="#0f172a"/><circle cx="125" cy="23.0" r="3.2" fill="#b45309"/><text x="113" y="124" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><text x="112" y="29.0" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">N</text><text x="112" y="67.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">H</text><text x="264.6" y="60.2" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">M</text><text x="69.2" y="164.3" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">u</text><path d="M63.2 150.3 H74.2 M71.2 147.3 L75.2 150.3 L71.2 153.3" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="206.2" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#0f6e56" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">v</text><path d="M200.2 120 H211.2 M208.2 117 L212.2 120 L208.2 123" fill="none" stroke="#0f6e56" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><text x="214.8" y="166.9" text-anchor="middle" font-size="13" font-weight="700" fill="#64748b" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">P</text></svg>
 :::
 
 ::: exemple Le plan du laser
@@ -256,11 +262,11 @@ A(2, 0, 1), u⃗(1, 1, 0), v⃗(0, 2, 1).
 :::
 
 ::: verifie À toi : un plan par trois points
-P(0, 1, 0), Q(1, 1, 2), R(2, 0, 0). Équation du plan (PQR).
+E(0, 1, 0), F(1, 1, 2), G(2, 0, 0). Équation du plan (EFG).
 
 ---
 
-PQ⃗(1, 0, 2), PR⃗(2, −1, 0), PQ⃗ ∧ PR⃗(2, 4, −1). On écrit 2x + 4(y − 1) − z = 0, soit 2x + 4y − z − 4 = 0.
+EF⃗(1, 0, 2), EG⃗(2, −1, 0), EF⃗ ∧ EG⃗(2, 4, −1). On écrit 2x + 4(y − 1) − z = 0, soit 2x + 4y − z − 4 = 0.
 :::
 
 ::: retenir
@@ -317,7 +323,7 @@ Le volume du tétraèdre ABDE est V/6.
 :::
 
 ::: figure La base a pour aire ‖AB⃗ ∧ AD⃗‖ et h est la hauteur : V = aire de la base × h
-<svg viewBox="0 0 300 256"><title>Parallélépipède ABCDEFGH construit sur AB, AD et AE, avec en pointillés la hauteur h abaissée de E sur la base ABCD</title><path d="M95 185 L44.6 223.4 L107.8 236.2 L158.2 197.8 Z" fill="#0f6e56" fill-opacity="0.16" stroke="none"/><line x1="95" y1="185" x2="44.6" y2="223.4" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="95" y1="185" x2="158.2" y2="197.8" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="95" y1="185" x2="118.2" y2="37.8" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="118.2" y1="37.8" x2="67.8" y2="76.2" stroke="#0f172a" stroke-width="1.6"/><line x1="118.2" y1="37.8" x2="181.4" y2="50.6" stroke="#0f172a" stroke-width="1.6"/><line x1="158.2" y1="197.8" x2="107.8" y2="236.2" stroke="#0f172a" stroke-width="1.6"/><line x1="158.2" y1="197.8" x2="181.4" y2="50.6" stroke="#0f172a" stroke-width="1.6"/><line x1="181.4" y1="50.6" x2="131" y2="89" stroke="#0f172a" stroke-width="1.6"/><line x1="44.6" y1="223.4" x2="107.8" y2="236.2" stroke="#0f172a" stroke-width="1.6"/><line x1="44.6" y1="223.4" x2="67.8" y2="76.2" stroke="#0f172a" stroke-width="1.6"/><line x1="67.8" y1="76.2" x2="131" y2="89" stroke="#0f172a" stroke-width="1.6"/><line x1="107.8" y1="236.2" x2="131" y2="89" stroke="#0f172a" stroke-width="1.6"/><line x1="118.2" y1="37.8" x2="118.2" y2="197.8" stroke="#b45309" stroke-width="2.2" stroke-dasharray="5 4"/><circle cx="118.2" cy="197.8" r="3.2" fill="#b45309"/><circle cx="95" cy="185" r="3.2" fill="#0f172a"/><text x="85" y="181" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><circle cx="44.6" cy="223.4" r="3.2" fill="#0f172a"/><text x="36.6" y="237.4" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><circle cx="107.8" cy="236.2" r="3.2" fill="#0f172a"/><text x="117.8" y="249.2" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><circle cx="158.2" cy="197.8" r="3.2" fill="#0f172a"/><text x="170.2" y="197.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text><circle cx="118.2" cy="37.8" r="3.2" fill="#0f172a"/><text x="112.2" y="29.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">E</text><circle cx="67.8" cy="76.2" r="3.2" fill="#0f172a"/><text x="55.8" y="80.2" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">F</text><circle cx="131" cy="89" r="3.2" fill="#0f172a"/><text x="141" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">G</text><circle cx="181.4" cy="50.6" r="3.2" fill="#0f172a"/><text x="189.4" y="42.6" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">H</text><text x="127.2" y="117.8" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">h</text></svg>
+<svg viewBox="0 0 300 256"><title>Parallélépipède ABCDEFGH construit sur AB, AD et AE, avec en pointillés la hauteur h abaissée de E sur la base ABCD</title><path d="M95 185 L44.6 223.4 L107.8 236.2 L158.2 197.8 Z" fill="#0f6e56" fill-opacity="0.16" stroke="none"/><line x1="95" y1="185" x2="44.6" y2="223.4" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="95" y1="185" x2="158.2" y2="197.8" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="95" y1="185" x2="118.2" y2="37.8" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4"/><line x1="118.2" y1="37.8" x2="67.8" y2="76.2" stroke="#0f172a" stroke-width="1.6"/><line x1="118.2" y1="37.8" x2="181.4" y2="50.6" stroke="#0f172a" stroke-width="1.6"/><line x1="158.2" y1="197.8" x2="107.8" y2="236.2" stroke="#0f172a" stroke-width="1.6"/><line x1="158.2" y1="197.8" x2="181.4" y2="50.6" stroke="#0f172a" stroke-width="1.6"/><line x1="181.4" y1="50.6" x2="131" y2="89" stroke="#0f172a" stroke-width="1.6"/><line x1="44.6" y1="223.4" x2="107.8" y2="236.2" stroke="#0f172a" stroke-width="1.6"/><line x1="44.6" y1="223.4" x2="67.8" y2="76.2" stroke="#0f172a" stroke-width="1.6"/><line x1="67.8" y1="76.2" x2="131" y2="89" stroke="#0f172a" stroke-width="1.6"/><line x1="107.8" y1="236.2" x2="131" y2="89" stroke="#0f172a" stroke-width="1.6"/><line x1="118.2" y1="37.8" x2="118.2" y2="197.8" stroke="#b45309" stroke-width="2.2" stroke-dasharray="5 4"/><circle cx="118.2" cy="197.8" r="3.2" fill="#b45309"/><circle cx="95" cy="185" r="3.2" fill="#0f172a"/><text x="85" y="181" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">A</text><circle cx="44.6" cy="223.4" r="3.2" fill="#0f172a"/><text x="36.6" y="237.4" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">B</text><circle cx="107.8" cy="236.2" r="3.2" fill="#0f172a"/><text x="117.8" y="249.2" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">C</text><circle cx="158.2" cy="197.8" r="3.2" fill="#0f172a"/><text x="170.2" y="197.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">D</text><circle cx="118.2" cy="37.8" r="3.2" fill="#0f172a"/><text x="112.2" y="29.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">E</text><circle cx="67.8" cy="76.2" r="3.2" fill="#0f172a"/><text x="55.8" y="80.2" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">F</text><circle cx="131" cy="89" r="3.2" fill="#0f172a"/><text x="141" y="101" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">G</text><circle cx="181.4" cy="50.6" r="3.2" fill="#0f172a"/><text x="189.4" y="42.6" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">H</text><text x="128" y="72" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round">h</text></svg>
 :::
 
 ::: exemple La trémie
@@ -331,7 +337,7 @@ Repère orthonormé direct, unité le mètre : AB⃗(3, 0, 0), AD⃗(1, 2, 0), A
 
 Deux droites non coplanaires D(A, u⃗) et D′(A′, u′⃗) ont une **perpendiculaire commune** (HH′), avec H ∈ D et H′ ∈ D′. La longueur HH′ se lit comme une hauteur : celle du parallélépipède construit sur u⃗, u′⃗ et AA′⃗, dont la base est portée par u⃗ et u′⃗.
 
-::: exemple Deux câbles
+::: exemple Deux tiges
 D passe par A(0, 0, 0), dirigée par u⃗(1, 0, 0) ; D′ passe par A′(1, 2, 3), dirigée par u′⃗(0, 1, 1).
 
 1. u⃗ ∧ u′⃗(0, −1, 1), de norme √2.
@@ -353,7 +359,7 @@ OA⃗ ∧ OB⃗(1, −2, 6) et m = 1 + 0 + 12 = 13 : V = 13/6.
 :::
 
 ::: retenir
-Parallélépipède : |m|. Tétraèdre : |m|/6. Hauteur : volume divisé par l'aire de la base.
+Parallélépipède : |m|. Tétraèdre : |m|/6. Hauteur du parallélépipède : son volume divisé par l'aire de la base.
 :::
 
 > 🏆 Tu sais orienter l'espace, calculer un produit vectoriel et en tirer aires, plans et volumes. Le programme de géométrie de l'année est bouclé.

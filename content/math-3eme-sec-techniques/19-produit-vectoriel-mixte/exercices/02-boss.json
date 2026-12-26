@@ -85,54 +85,53 @@
       "difficulty": 2
     },
     {
-      "prompt": "AB⃗(1, 1, 0) et AC⃗(0, 1, 1), repère orthonormé direct. Pour quel réel m une droite dirigée par w⃗(m, 1, 2) est-elle parallèle au plan (ABC) ?",
+      "prompt": "Repère orthonormé direct. Un levier tourne autour de O. En A, avec OA⃗(2, 1, 0), agit F⃗(0, 0, 3) ; en B, avec OB⃗(−4, −2, 0), agit F′⃗(0, 0, m). Pour quel réel m la somme des deux moments en O est-elle nulle ?",
       "options": [
         {
           "id": "a",
-          "text": "m = −3",
-          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+          "text": "m = −3/2"
         },
         {
           "id": "b",
-          "text": "m = 3"
+          "text": "m = 6"
         },
         {
           "id": "c",
-          "text": "m = −1"
+          "text": "m = 3/2"
         },
         {
           "id": "d",
-          "text": "m = −4"
+          "text": "m = 3"
         }
       ],
       "correctOption": "c",
-      "explanation": "AB⃗ ∧ AC⃗ = (1, −1, 1) est normal au plan. La droite lui est parallèle quand m − 1 + 2 = 0, soit m = −1.",
+      "explanation": "OA⃗ ∧ F⃗ = (3, −6, 0) et OB⃗ ∧ F′⃗ = (−2m, 4m, 0). La somme (3 − 2m, −6 + 4m, 0) est nulle pour m = 3/2 : deux fois plus loin de O, il faut une force deux fois plus petite.",
       "difficulty": 2
     },
     {
-      "prompt": "D passe par A(1, 0, 0), dirigée par u⃗(1, 1, 0) ; D′ passe par B(0, 2, h), dirigée par v⃗(0, 1, 1). Pour quel réel h sont-elles sécantes ?",
+      "prompt": "Repère orthonormé direct. P est le plan passant par A(2, 1, 0), de vecteurs directeurs u⃗(1, 0, 1) et v⃗(0, 1, 2). Pour quels réels t le point B(3, 1, t) est-il du même côté de P que O ?",
       "options": [
         {
           "id": "a",
-          "text": "h = 2",
-          "misconceptionTag": "math.esp.point-pris-pour-vecteur"
+          "text": "t < 1"
         },
         {
           "id": "b",
-          "text": "h = −1",
-          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+          "text": "t > 5",
+          "misconceptionTag": "math.esp.point-pris-pour-vecteur"
         },
         {
           "id": "c",
-          "text": "h = −3"
+          "text": "t < 5",
+          "misconceptionTag": "math.esp.point-pris-pour-vecteur"
         },
         {
           "id": "d",
-          "text": "h = 3"
+          "text": "t > 1"
         }
       ],
       "correctOption": "d",
-      "explanation": "u⃗ ∧ v⃗ = (1, −1, 1) n'est pas nul et AB⃗(−1, 2, h). Les droites sont coplanaires, donc ici sécantes, quand (u⃗ ∧ v⃗).AB⃗ = h − 3 = 0.",
+      "explanation": "u⃗ ∧ v⃗ = (−1, −2, 1). Avec AO⃗(−2, −1, 0), le produit (u⃗ ∧ v⃗).AO⃗ vaut 2 + 2 = 4, positif. Avec AB⃗(1, 0, t), il vaut t − 1, qui doit être positif aussi : t > 1.",
       "difficulty": 3
     },
     {
