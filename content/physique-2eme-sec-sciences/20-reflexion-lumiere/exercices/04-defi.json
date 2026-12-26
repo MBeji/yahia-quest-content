@@ -1,0 +1,91 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Le jeu des miroirs",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Les rayons du Soleil arrivent en faisant 40° avec le sol horizontal. On veut les renvoyer verticalement vers le bas, au fond d'un puits, avec un miroir plan. Quel angle, en degrés, le miroir doit-il faire avec l'horizontale ?",
+      "answerKey": {
+        "value": 65,
+        "tolerance": 0.5,
+        "unit": "°"
+      },
+      "explanation": "Le rayon incident remonté vers le Soleil fait 40° au-dessus de l'horizontale, le rayon réfléchi est à 90° sous l'horizontale : 130° entre eux. La normale est leur bissectrice, à 65° de chacun, donc à 25° sous l'horizontale. Le miroir, perpendiculaire à la normale, fait 65° avec l'horizontale.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un laser doit toucher (M₁) puis (M₂), deux miroirs inclinés de 35° l'un sur l'autre, et revenir ensuite exactement sur sa trace. Quel angle, en degrés, le pinceau incident doit-il faire avec la surface de (M₁) ?",
+      "answerKey": {
+        "value": 55,
+        "tolerance": 0.5,
+        "unit": "°"
+      },
+      "explanation": "Pour revenir sur lui-même, le pinceau frappe le second miroir perpendiculairement. Dans le triangle formé avec les miroirs, il fait 180° − 90° − 35° = 55° avec (M₁). Comme r = i, le pinceau incident fait lui aussi 55° avec (M₁) ; son angle d'incidence est de 35°.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une petite lampe S est entre deux miroirs perpendiculaires, à 30 cm du premier et à 40 cm du second. Quelle distance, en cm, sépare S de l'image obtenue après deux réflexions successives ?",
+      "answerKey": {
+        "value": 100,
+        "tolerance": 0.5,
+        "unit": "cm"
+      },
+      "explanation": "Les deux réflexions donnent l'image symétrique de S par rapport à l'arête commune. L'arête est à √(30² + 40²) = 50 cm de S, donc la distance vaut 100 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Tu es debout à 1,0 m d'un miroir mural. Derrière toi, à 3,0 m du miroir, un mur haut de 2,8 m lui fait face. Quelle hauteur minimale de miroir, en m, permet de voir ce mur entier (on ignore ce que ta tête cache) ?",
+      "answerKey": {
+        "value": 0.7,
+        "tolerance": 0.01,
+        "unit": "m"
+      },
+      "explanation": "L'image du mur est à 3,0 m derrière le miroir, donc à 4,0 m de ton œil ; le miroir est à 1,0 m. Par Thalès, la portion utile vaut 2,8 × 1,0 / 4,0 = 0,7 m.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Samir se tient entre deux miroirs perpendiculaires et lève la main droite. S₁ et S₂ sont les images données par chaque miroir seul, S₃ celle qui provient de deux réflexions successives. Quelles images lèvent leur main droite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les images S₁ et S₂, pas S₃"
+        },
+        {
+          "id": "b",
+          "text": "L'image S₃, pas S₁ ni S₂"
+        },
+        {
+          "id": "c",
+          "text": "Les trois images S₁, S₂, S₃",
+          "misconceptionTag": "phys.opt.symetrie-plan-miroir-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "Aucune des images S₁, S₂, S₃",
+          "misconceptionTag": "phys.opt.symetrie-plan-miroir-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une réflexion échange la droite et la gauche : S₁ et S₂ lèvent la main gauche. La seconde réflexion annule cette inversion : S₃ lève la main droite.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un faisceau conique convergent vise un point situé 30 cm derrière un miroir plan, son axe perpendiculaire au miroir. Sur le miroir, la tache a 6,0 cm de diamètre. Quel est, en cm, le diamètre de la tache sur un petit écran placé à 10 cm devant le miroir, sur le trajet réfléchi (on ignore l'ombre de l'écran) ?",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.05,
+        "unit": "cm"
+      },
+      "explanation": "Les rayons réfléchis convergent en un point réel à 30 cm devant le miroir. À 10 cm du miroir, on est à 20 cm de ce point : le diamètre vaut 6,0 × 20 / 30 = 4 cm.",
+      "difficulty": 3
+    }
+  ]
+}

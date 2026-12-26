@@ -24407,5 +24407,757 @@
       "en": "You miscalculate the gap between two bodies moving in opposite directions: their displacements add up",
       "ar": "تخطئ في حساب البعد بين جسمين يتحرّكان في اتجاهين متعاكسين: يجب جمع انتقاليهما"
     }
+  },
+  "phys.hydro.force-pressante-mal-orientee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu orientes mal la force pressante : elle est perpendiculaire à la paroi et dirigée du liquide vers l'extérieur",
+      "en": "You misdirect the pressing force: it is perpendicular to the wall and points from the liquid outwards",
+      "ar": "تخطئ في اتجاه القوّة الضاغطة: هي عموديّة على الجدار وموجّهة من السائل نحو الخارج"
+    }
+  },
+  "phys.hydro.pression-selon-quantite-de-liquide": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu fais dépendre la pression de la forme du récipient ou du poids de liquide contenu : seuls comptent ρ, ‖g⃗‖ et la profondeur",
+      "en": "You make the pressure depend on the container shape or the weight of liquid: only ρ, ‖g⃗‖ and depth matter",
+      "ar": "تربط الضغط بشكل الإناء أو بوزن السائل: لا يؤثّر إلّا ρ و‖g⃗‖ والعمق"
+    }
+  },
+  "phys.hydro.longueur-prise-pour-h": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends pour h une autre longueur que la bonne : h est la distance verticale entre les plans horizontaux des deux points",
+      "en": "You use the wrong length for h: h is the vertical distance between the horizontal planes of the two points",
+      "ar": "تأخذ طولا آخر مكان h: h هو المسافة الرأسيّة بين المستويين الأفقيّين للنقطتين"
+    }
+  },
+  "phys.hydro.pression-atmospherique-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies la pression de l'air au-dessus du liquide : ρ·‖g⃗‖·h n'est que la différence avec la surface libre",
+      "en": "You forget the air pressure above the liquid: ρ·‖g⃗‖·h is only the difference from the free surface",
+      "ar": "تنسى ضغط الهواء فوق السائل: ρ·‖g⃗‖·h ليس إلّا الفرق مع السطح الحرّ"
+    }
+  },
+  "phys.hydro.force-transmise-telle-quelle": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que le liquide transmet la force telle quelle : il transmet la variation de pression, et la force suit la section",
+      "en": "You think the liquid transmits the force unchanged: it transmits the pressure change, and the force follows the area",
+      "ar": "تظنّ أنّ السائل ينقل القوّة كما هي: إنّه ينقل تغيّر الضغط، والقوّة تتبع مساحة المقطع"
+    }
+  },
+  "phys.pouss.poussee-depend-poids": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que la poussée dépend du poids ou de la matière du solide : elle dépend du volume immergé et du liquide",
+      "en": "You think the buoyant force depends on the weight or material of the solid: it depends on the immersed volume and the liquid",
+      "ar": "تظن أن دافعة أرخميدس تتعلق بثقل الجسم أو بمادته: هي تتعلق بالحجم المغمور وبالسائل"
+    }
+  },
+  "phys.pouss.volume-immerge-confondu": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends le volume entier du solide à la place du volume immergé, le seul qui déplace du liquide",
+      "en": "You use the whole volume of the solid instead of the immersed volume, the only part that displaces liquid",
+      "ar": "تأخذ حجم الجسم كله عوض الحجم المغمور، وهو وحده الذي يزيح السائل"
+    }
+  },
+  "phys.pouss.flottant-poussee-superieure": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que la poussée sur un corps qui flotte dépasse son poids ou change avec le liquide : au repos elle égale le poids",
+      "en": "You think the buoyant force on a floating body exceeds its weight or changes with the liquid: at rest it equals the weight",
+      "ar": "تظن أن الدافعة على جسم طاف تفوق ثقله أو تتغير بتغير السائل: عند السكون تساوي الثقل"
+    }
+  },
+  "phys.pouss.poussee-depend-profondeur": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que la poussée augmente avec la profondeur : entièrement immergé, le solide subit la même poussée partout",
+      "en": "You think the buoyant force grows with depth: once fully immersed, the solid feels the same force everywhere",
+      "ar": "تظن أن الدافعة تزداد مع العمق: الجسم المغمور كليا يخضع لنفس الدافعة أينما كان"
+    }
+  },
+  "phys.pouss.centre-confondu-gravite": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu places toujours la poussée au centre de gravité du solide : elle s'applique au centre de gravité du liquide déplacé",
+      "en": "You always apply the buoyant force at the solid's centre of gravity: it acts at the centre of gravity of the displaced liquid",
+      "ar": "تطبق الدافعة دائما في مركز ثقل الجسم: هي تطبق في مركز ثقل السائل المزاح"
+    }
+  },
+  "phys.pouss.liquide-dense-enfonce-plus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois qu'un flotteur s'enfonce davantage dans un liquide plus dense : il lui faut au contraire moins de volume immergé",
+      "en": "You think a float sinks deeper in a denser liquid: it actually needs less immersed volume",
+      "ar": "تظن أن الطافي ينغمر أكثر في سائل أكثر كثافة: بل يكفيه حجم مغمور أصغر"
+    }
+  },
+  "math.suites.indice-et-terme-confondus": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds l'indice et le terme : uₙ₊₁ s'obtient en remplaçant n par n + 1 partout, ce n'est pas uₙ + 1",
+      "en": "You confuse index and term: uₙ₊₁ is obtained by replacing n with n + 1 everywhere, it is not uₙ + 1",
+      "ar": "تخلط بين الرتبة والحد : نحصل على uₙ₊₁ بتعويض n بـ n + 1 في كل موضع وليس هو uₙ + 1"
+    }
+  },
+  "math.suites.variations-jugees-sur-les-premiers-termes": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu conclus à partir des premiers termes : une propriété d'une suite se démontre pour tout n",
+      "en": "You conclude from the first terms: a property of a sequence must be proved for every n",
+      "ar": "تستنتج من الحدود الأولى : خاصية المتتالية يجب إثباتها بالنسبة إلى كل n"
+    }
+  },
+  "math.suites.bornee-d-un-seul-cote": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu dis bornée (ou non majorée) avec un seul côté : bornée signifie à la fois majorée et minorée",
+      "en": "You judge boundedness from one side only: bounded means bounded above and below",
+      "ar": "تحكم من جهة واحدة : المتتالية المحدودة هي المحدودة من الأعلى ومن الأسفل معا"
+    }
+  },
+  "math.suites.variations-geometrique-raison-seule": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu lis les variations sur la seule raison : il faut aussi le signe du premier terme, et une raison négative empêche la monotonie",
+      "en": "You read the variations from the ratio alone: the sign of the first term matters, and a negative ratio rules out monotonicity",
+      "ar": "تقرأ تغيرات المتتالية من الأساس وحده : علامة الحد الأول مهمة، وأساس سالب يمنع الرتابة"
+    }
+  },
+  "math.suites.bornee-crue-convergente": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu crois qu'une suite bornée converge : ((−1)ⁿ) est bornée et n'a pas de limite",
+      "en": "You think a bounded sequence converges: ((−1)ⁿ) is bounded and has no limit",
+      "ar": "تظن أن كل متتالية محدودة متقاربة : ((−1)ⁿ) محدودة وليست لها نهاية"
+    }
+  },
+  "math.suites.limite-puissance-mal-lue": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu juges la limite de qⁿ au signe de q : il faut situer q par rapport à −1 et 1",
+      "en": "You judge the limit of qⁿ by the sign of q: locate q relative to −1 and 1",
+      "ar": "تحكم على نهاية qⁿ حسب علامة q : يجب مقارنة q بـ −1 و1"
+    }
+  },
+  "math.suites.comparaison-mauvais-sens": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu compares dans le mauvais sens : pour obtenir +∞, il faut minorer par une suite qui tend vers +∞",
+      "en": "You compare the wrong way: to get +∞, bound from below by a sequence tending to +∞",
+      "ar": "تقارن في الاتجاه الخاطئ : للحصول على +∞ يجب التصغير بمتتالية تؤول إلى +∞"
+    }
+  },
+  "math.suites.somme-jugee-par-ses-termes": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu déduis la limite d'une somme de la limite du terme ajouté : des termes qui tendent vers 0 peuvent donner une somme non nulle ou infinie",
+      "en": "You deduce the limit of a sum from the limit of its added term: terms tending to 0 can give a nonzero or infinite sum",
+      "ar": "تستنتج نهاية المجموع من نهاية الحد المضاف : حدود تؤول إلى 0 قد تعطي مجموعا غير منعدم أو لانهائيا"
+    }
+  },
+  "math.suites.limite-auxiliaire-pour-limite": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu donnes la limite de la suite auxiliaire vₙ pour celle de uₙ : avec uₙ = vₙ + α, il reste à ajouter α",
+      "en": "You give the limit of the auxiliary sequence vₙ for that of uₙ: with uₙ = vₙ + α you still have to add α",
+      "ar": "تعطي نهاية المتتالية المساعدة vₙ على أنها نهاية uₙ : بما أن uₙ = vₙ + α يجب إضافة α"
+    }
+  },
+  "math.stat.mediane-demi-somme-au-lieu-du-rang": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu fais la demi-somme des deux valeurs centrales : ici la médiane est la valeur de rang [N/2] + 1 de la série rangée",
+      "en": "You average the two central values: here the median is the value of rank [N/2] + 1 in the sorted series",
+      "ar": "تحسب معدّل القيمتين الوسطيتين: الموسّط هنا هو القيمة ذات الرتبة [N/2] + 1 في السلسلة المرتّبة"
+    }
+  },
+  "math.stat.rang-quartile-sans-plus-un": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu prends la valeur de rang [N/4], [N/2] ou [3N/4] : il faut ajouter 1 à cette partie entière",
+      "en": "You take the value of rank [N/4], [N/2] or [3N/4]: you must add 1 to that integer part",
+      "ar": "تأخذ القيمة ذات الرتبة [N/4] أو [N/2] أو [3N/4]: يجب إضافة 1 إلى هذا الجزء الصحيح"
+    }
+  },
+  "math.stat.normale-queue-non-partagee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu attribues à un seul côté toute la part hors de l'intervalle : la cloche est symétrique, elle se partage en deux moitiés",
+      "en": "You give one side the whole share outside the interval: the bell curve is symmetric, so it splits into two halves",
+      "ar": "تنسب إلى جهة واحدة كلّ النسبة خارج المجال: المنحنى متناظر فتُقسم إلى نصفين"
+    }
+  },
+  "math.stat.normale-intervalle-mal-choisi": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu confonds les trois intervalles de la distribution normale : 68 % à un écart type, 95 % à deux, 99 % à trois",
+      "en": "You mix up the three normal-distribution intervals: 68% within one standard deviation, 95% within two, 99% within three",
+      "ar": "تخلط بين مجالات التوزيع الطبيعي الثلاثة: 68% لانحراف معياري واحد و95% لاثنين و99% لثلاثة"
+    }
+  },
+  "math.stat.dispersions-comparees-sans-rapporter": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu compares des écarts bruts de séries d'ordres de grandeur différents : rapporte chaque écart à la médiane ou à la moyenne",
+      "en": "You compare raw spreads of series with different orders of magnitude: divide each spread by the median or the mean",
+      "ar": "تقارن تشتّتا خاما لسلسلتين مختلفتي رتبة المقدار: اقسم كلّ تشتّت على الموسّط أو المعدّل"
+    }
+  },
+  "math.stat.ecart-d-indices-pris-pour-taux": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu soustrais deux indices pour obtenir un pourcentage d'évolution entre deux dates : il faut diviser les indices",
+      "en": "You subtract two index numbers to get the percentage change between two dates: you must divide the indices",
+      "ar": "تطرح مؤشّرين للحصول على نسبة التطوّر بين تاريخين: يجب قسمة المؤشّرين"
+    }
+  },
+  "phys.ec.source-convertisseur-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds la source d'énergie (le réservoir) et le convertisseur qui en tire la force motrice",
+      "en": "You confuse the energy source (the reservoir) with the converter that turns it into a driving force",
+      "ar": "تخلط بين مصدر الطاقة (الخزّان) والمحوّل الذي يستخرج منه القوة المحرّكة"
+    }
+  },
+  "phys.ec.un-seul-facteur": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu ne regardes qu'un seul facteur : l'énergie cinétique dépend à la fois de la masse et de la vitesse",
+      "en": "You look at one factor only: kinetic energy depends on both mass and speed",
+      "ar": "تنظر إلى عامل واحد فقط: الطاقة الحركية تتعلّق بالكتلة وبالسرعة معا"
+    }
+  },
+  "phys.ec.partie-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies qu'un solide peut avoir de l'énergie cinétique de translation, de rotation ou les deux : un centre immobile n'empêche pas la rotation",
+      "en": "You forget that a solid may have translational kinetic energy, rotational kinetic energy or both: a fixed centre does not prevent rotation",
+      "ar": "تنسى أنّ للجسم الصلب طاقة حركية انتقالية أو دورانية أو كليهما: ثبات المركز لا يمنع الدوران"
+    }
+  },
+  "phys.ec.energie-disparue": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois que l'énergie cinétique perdue disparaît : elle est transférée ailleurs, par un choc ou par chaleur",
+      "en": "You think lost kinetic energy vanishes: it is transferred elsewhere, by a collision or as heat",
+      "ar": "تظنّ أنّ الطاقة الحركية المفقودة تختفي: إنّها تنتقل بتصادم أو بالحرارة"
+    }
+  },
+  "phys.ec.motrice-resistante-confondues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds force motrice et force résistante : la première fait augmenter l'énergie cinétique, la seconde la fait diminuer",
+      "en": "You confuse driving and resisting forces: the first increases kinetic energy, the second decreases it",
+      "ar": "تخلط بين القوة المحرّكة والقوة المقاومة: الأولى تزيد الطاقة الحركية والثانية تنقصها"
+    }
+  },
+  "phys.ep.formes-confondues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les formes d'énergie mécanique : la vitesse donne la cinétique, la déformation l'élastique, l'altitude celle de pesanteur",
+      "en": "You confuse the forms of mechanical energy: speed gives kinetic, deformation elastic, altitude gravitational potential energy",
+      "ar": "تخلط بين أشكال الطاقة الميكانيكية: السرعة تعطي الحركية والتشوّه المرونية والارتفاع طاقة الوضع الثقالية"
+    }
+  },
+  "phys.ep.facteur-oublie": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies un facteur de l'énergie potentielle : masse, altitude et pesanteur, ou bien raideur et déformation",
+      "en": "You forget a factor of potential energy: mass, altitude and gravity, or else stiffness and deformation",
+      "ar": "تنسى أحد عوامل طاقة الوضع: الكتلة والارتفاع والثقالة، أو الصلابة والتشوّه"
+    }
+  },
+  "phys.ep.reference-absolue": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu donnes à l'énergie potentielle de pesanteur une valeur absolue : son zéro se choisit, seules ses variations comptent",
+      "en": "You give gravitational potential energy an absolute value: its zero is chosen, only its changes matter",
+      "ar": "تعطي طاقة الوضع الثقالية قيمة مطلقة: صفرها اختياري ولا تهمّ إلا تغيّراتها"
+    }
+  },
+  "phys.ep.conservation-condition": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes sur la conservation : l'énergie mécanique reste constante seulement sans frottement ni action extérieure",
+      "en": "You misjudge conservation: mechanical energy stays constant only without friction or external action",
+      "ar": "تخطئ في شرط الانحفاظ: الطاقة الميكانيكية لا تبقى ثابتة إلا دون احتكاك ودون تأثير خارجي"
+    }
+  },
+  "math.suite.convergence-mal-comprise": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes sur la convergence : les termes finissent aussi près qu'on veut d'un seul réel ; être borné ne suffit pas, et la limite n'a pas à être atteinte",
+      "en": "You misread convergence: the terms end up as close as wanted to a single real number; being bounded is not enough and the limit need not be reached",
+      "ar": "تخطئ في فهم التقارب: الحدود تقترب بقدر ما نريد من عدد وحيد، ولا يكفي أن تكون المتتالية محدودة ولا يشترط أن تبلغ النهاية"
+    }
+  },
+  "math.suite.operation-limite-mal-appliquee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu appliques mal les opérations sur les limites : vérifie chaque terme, chaque signe et les hypothèses de la règle",
+      "en": "You misapply the limit rules: check every term, every sign and the assumptions of the rule",
+      "ar": "تطبّق خطأً العمليات على النهايات: تثبّت من كل حدّ ومن كل إشارة ومن شروط القاعدة"
+    }
+  },
+  "math.suite.majoration-non-concluante": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu tires d'une inégalité plus qu'elle ne dit : vérifie son sens, puis la limite de la borne",
+      "en": "You draw more from an inequality than it says: check its direction, then the limit of the bound",
+      "ar": "تستنتج من المتباينة أكثر مما تقول: تثبّت من اتجاهها ثم من نهاية الحدّ المقارن به"
+    }
+  },
+  "math.suite.limite-qn-mal-classee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu classes mal qⁿ : compare q à 1 et à −1, pas seulement à son signe",
+      "en": "You misclassify qⁿ: compare q with 1 and −1, not just its sign",
+      "ar": "تخطئ في نهاية qⁿ: قارن q بالعددين 1 و −1 ولا تكتف بإشارته"
+    }
+  },
+  "math.suite.point-fixe-pris-pour-limite": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu prends α pour la limite sans regarder la raison a : il faut |a| < 1, ou u₀ = α",
+      "en": "You take α as the limit without looking at the ratio a: you need |a| < 1, or u₀ = α",
+      "ar": "تعتبر α هي النهاية دون النظر إلى الأساس a: يلزم |a| < 1 أو u₀ = α"
+    }
+  },
+  "math.suite.somme-limite-mal-calculee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu calcules mal la limite d'une somme géométrique : repère le premier terme, la raison, et vérifie que |q| < 1",
+      "en": "You miscompute the limit of a geometric sum: find the first term and the ratio, and check that |q| < 1",
+      "ar": "تخطئ في نهاية مجموع هندسي: حدّد الحدّ الأول والأساس وتثبّت من أن |q| < 1"
+    }
+  },
+  "math.ps.angle-entre-vecteurs-mal-pris": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu prends un angle qui n'est pas celui des deux vecteurs placés à la même origine : le signe du produit scalaire change",
+      "en": "You take an angle that is not the one between the two vectors drawn from the same origin: the sign of the dot product changes",
+      "ar": "تأخذ زاوية ليست زاوية الشعاعين من نفس المبدأ: تتغيّر إشارة الجداء السلمي"
+    }
+  },
+  "math.ps.cosinus-oublie": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu multiplies les longueurs sans le cosinus de l'angle",
+      "en": "You multiply the lengths without the cosine of the angle",
+      "ar": "تضرب الطولين دون جيب تمام الزاوية"
+    }
+  },
+  "math.ps.norme-somme-additionnee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ajoutes les normes : ‖u + v‖² contient le double produit 2 u · v",
+      "en": "You add the norms: ‖u + v‖² contains the double product 2 u · v",
+      "ar": "تجمع المعيارين: يحتوي ‖u + v‖² على الجداء المضاعف"
+    }
+  },
+  "math.ps.orthogonalite-mal-interpretee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu tires d'une orthogonalité ce qu'elle ne dit pas : un produit scalaire nul signifie un angle droit ou un vecteur nul",
+      "en": "You read into orthogonality more than it says: a zero dot product means a right angle or a zero vector",
+      "ar": "تستنتج من التعامد ما لا يعنيه: جداء سلمي منعدم يعني زاوية قائمة أو شعاعًا منعدمًا"
+    }
+  },
+  "math.ps.projete-mal-utilise": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu projettes mal : on prend la longueur du projeté, avec le signe moins s'il est du côté opposé",
+      "en": "You misuse the projection: take the projected length, with a minus sign if it lies on the opposite side",
+      "ar": "تخطئ في الإسقاط: نأخذ طول المسقط بإشارة سالبة إن كان في الجهة المقابلة"
+    }
+  },
+  "math.ps.cauchy-schwarz-sens-ignore": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu oublies la valeur absolue : le produit scalaire va de −‖u‖‖v‖ à ‖u‖‖v‖",
+      "en": "You forget the absolute value: the dot product ranges from −‖u‖‖v‖ to ‖u‖‖v‖",
+      "ar": "تنسى القيمة المطلقة: يتراوح الجداء السلمي بين −‖u‖‖v‖ و ‖u‖‖v‖"
+    }
+  },
+  "math.ps.expression-analytique-melangee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu mélanges les composantes : u · v = xx′ + yy′",
+      "en": "You mix up the components: u · v = xx′ + yy′",
+      "ar": "تخلط بين الإحداثيات: u · v = xx′ + yy′"
+    }
+  },
+  "math.ps.relation-mediane-coefficient": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes de coefficient dans la relation de la médiane : AB · AC = AI² − BC²/4",
+      "en": "You use the wrong coefficient in the median relation: AB · AC = AI² − BC²/4",
+      "ar": "تخطئ في معامل علاقة المتوسط: AB · AC = AI² − BC²/4"
+    }
+  },
+  "math.ps.ligne-de-niveau-mal-identifiee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu identifies mal la ligne de niveau : vérifie sa nature, sa position et son rayon à partir du milieu",
+      "en": "You misidentify the level line: check its nature, position and radius from the midpoint",
+      "ar": "تخطئ في تحديد خط المستوى: تحقّق من طبيعته وموضعه وشعاعه انطلاقًا من المنتصف"
+    }
+  },
+  "math.geo.angle-oriente-sens-inverse": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu te trompes de sens : un angle orienté change de signe quand on tourne dans l'autre sens ou quand on échange les deux vecteurs",
+      "en": "You mix up the direction: an oriented angle changes sign when you turn the other way or swap the two vectors",
+      "ar": "تخطئ في الاتجاه: تتغيّر إشارة الزاوية الموجّهة عندما ندور في الاتجاه المعاكس أو نبدّل المتجهين"
+    }
+  },
+  "math.geo.angle-modulo-pi-au-lieu-de-2pi": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu ajoutes ou retires un demi-tour (π) au lieu de tours entiers (2π)",
+      "en": "You add or remove a half turn (π) instead of full turns (2π)",
+      "ar": "تضيف أو تطرح نصف دورة (π) بدل دورات كاملة (2π)"
+    }
+  },
+  "math.geo.mesure-hors-de-l-intervalle-demande": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu donnes une mesure juste mais hors de l'intervalle demandé : la mesure principale est dans ]−π ; π]",
+      "en": "You give a correct measure outside the required interval: the principal measure lies in ]−π ; π]",
+      "ar": "تعطي قيسا صحيحا خارج المجال المطلوب: القيس الرئيسي ينتمي إلى ]−π ; π]"
+    }
+  },
+  "math.geo.vecteur-oppose-demi-tour-mal-applique": {
+    "subject": "math",
+    "labels": {
+      "fr": "Opposer un seul vecteur ajoute π à l'angle ; tu oublies ce demi-tour ou tu l'ajoutes à tort",
+      "en": "Negating a single vector adds π to the angle; you forget that half turn or add it wrongly",
+      "ar": "معاكسة متجه واحد تضيف π إلى الزاوية: تنسى نصف الدورة هذه أو تضيفها خطأً"
+    }
+  },
+  "math.geo.chasles-angles-mal-enchaines": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu additionnes ou soustrais des angles sans les enchaîner : dans Chasles, le second vecteur de l'un est le premier de l'autre",
+      "en": "You add or subtract angles without chaining them: in Chasles, the second vector of one is the first of the next",
+      "ar": "تجمع أو تطرح الزوايا دون تسلسل: في علاقة شال يكون المتجه الثاني للأولى هو الأول للثانية"
+    }
+  },
+  "math.geo.congruence-divisee-sans-le-modulo": {
+    "subject": "math",
+    "labels": {
+      "fr": "En divisant par 2, divise aussi le tour : 2x ≡ a [2π] donne x = a/2 + kπ",
+      "en": "When dividing by 2, divide the full turn too: 2x ≡ a [2π] gives x = a/2 + kπ",
+      "ar": "عند قسمة موافقة على 2 اقسم المقياس أيضا: 2x ≡ a [2π] تعطي x = a/2 + kπ"
+    }
+  },
+  "math.geo.lieu-arc-mal-choisi": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu prends le mauvais arc, ou tout le cercle : sur un arc l'angle vaut θ, sur l'autre θ + π",
+      "en": "You take the wrong arc, or the whole circle: on one arc the angle equals θ, on the other θ + π",
+      "ar": "تختار القوس الخطأ أو الدائرة كلها: على قوس تساوي الزاوية θ وعلى الآخر θ + π"
+    }
+  },
+  "math.geo.determinant-et-produit-scalaire-confondus": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu calcules le déterminant avec l'angle du produit scalaire : il faut d'abord tourner le premier vecteur d'un quart de tour",
+      "en": "You compute the determinant with the dot-product angle: first rotate the first vector by a quarter turn",
+      "ar": "تحسب المحدّدة بزاوية الجداء السلّمي: أدر المتجه الأول ربع دورة أولا"
+    }
+  },
+  "math.geo.symetrie-et-translation-orientation-confondues": {
+    "subject": "math",
+    "labels": {
+      "fr": "Une symétrie axiale oppose les angles et arcs orientés, une translation les conserve",
+      "en": "A reflection negates oriented angles and arcs, a translation preserves them",
+      "ar": "التناظر المحوري يعاكس الزوايا والأقواس الموجّهة والانسحاب يحافظ عليها"
+    }
+  },
+  "math.suite.regle-infini-ou-inverse-mal-appliquee": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu appliques mal une règle avec l'infini : regarde le signe de chaque facteur, et retiens que 1/uₙ → 0 va avec uₙ → +∞ ou −∞ selon le signe de uₙ",
+      "en": "You misapply a rule with infinity: look at the sign of each factor, and remember that 1/uₙ → 0 goes with uₙ → +∞ or −∞ depending on the sign of uₙ",
+      "ar": "تطبّق خطأً قاعدة مع اللانهاية: انظر إلى إشارة كلّ عامل، وتذكّر أنّ 1/uₙ → 0 يقابل uₙ → +∞ أو −∞ حسب إشارة uₙ"
+    }
+  },
+  "math.suite.alpha-mal-calcule": {
+    "subject": "math",
+    "labels": {
+      "fr": "Tu calcules mal α : résous α = aα + b, soit α = b/(1 − a), en gardant les signes",
+      "en": "You miscompute α: solve α = aα + b, that is α = b/(1 − a), keeping the signs",
+      "ar": "تخطئ في حساب α: حلّ المعادلة α = aα + b، أي α = b/(1 − a)، مع المحافظة على الإشارات"
+    }
+  },
+  "phys.th.temperature-energie-confondues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds température et énergie thermique : la température renseigne sur l'agitation des particules, elle ne mesure pas une quantité d'énergie",
+      "en": "You confuse temperature with thermal energy: temperature tells how agitated the particles are, it does not measure an amount of energy",
+      "ar": "تخلط بين درجة الحرارة والطاقة الحرارية: درجة الحرارة تعبّر عن اضطراب الجسيمات ولا تقيس كمية من الطاقة"
+    }
+  },
+  "phys.th.palier-ignore": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois qu'un transfert change toujours la température : pendant le changement d'état d'un corps pur, elle reste constante",
+      "en": "You think a transfer always changes the temperature: during the change of state of a pure substance it stays constant",
+      "ar": "تظنّ أنّ كلّ انتقال للطاقة يغيّر درجة الحرارة: أثناء تغيّر حالة جسم نقي تبقى ثابتة"
+    }
+  },
+  "phys.th.modes-confondus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les modes de transfert : conduction sans transport de matière, convection avec transport dans un fluide, rayonnement à travers le vide",
+      "en": "You confuse the transfer modes: conduction without transport of matter, convection with transport in a fluid, radiation through vacuum",
+      "ar": "تخلط بين طرق انتقال الطاقة: التوصيل دون انتقال للمادة، والحمل بانتقالها في مائع، والإشعاع عبر الفراغ"
+    }
+  },
+  "phys.th.sens-transfert-inverse": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes de sens : spontanément, l'énergie passe par chaleur du corps le plus chaud vers le corps le plus froid",
+      "en": "You get the direction wrong: energy flows spontaneously as heat from the hotter body to the colder one",
+      "ar": "تخطئ في الاتجاه: تنتقل الطاقة تلقائيا بالحرارة من الجسم الأسخن إلى الجسم الأبرد"
+    }
+  },
+  "phys.th.macro-micro-confondues": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu confonds les énergies macroscopiques (mouvement et position d'ensemble) et microscopiques (agitation et interactions des particules)",
+      "en": "You confuse macroscopic energies (motion and position of the whole) with microscopic ones (agitation and interactions of particles)",
+      "ar": "تخلط بين الطاقات العيانية (حركة الجسم ككلّ وموضعه) والمجهرية (اضطراب الجسيمات وتأثيراتها المتبادلة)"
+    }
+  },
+  "phys.th.conversion-totale": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois la conversion totale dans les deux sens : le frottement convertit intégralement, un moteur thermique seulement en partie",
+      "en": "You think conversion is complete both ways: friction converts everything, a heat engine only part of it",
+      "ar": "تظنّ أنّ التحويل كامل في الاتجاهين: الاحتكاك يحوّل كلّ الطاقة أمّا المحرّك الحراري فجزءا منها فقط"
+    }
+  },
+  "phys.travail.angle-cosinus": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu oublies le cosinus ou tu prends le mauvais angle : le travail d'une force constante est ‖F⃗‖ × ‖AB⃗‖ × cos α, avec α entre le déplacement et la force",
+      "en": "You forget the cosine or take the wrong angle: the work of a constant force is ‖F⃗‖ × ‖AB⃗‖ × cos α, with α between the displacement and the force",
+      "ar": "تنسى جيب التمام أو تأخذ الزاوية الخطأ: عمل قوة ثابتة هو ‖F⃗‖ × ‖AB⃗‖ × cos α، حيث α الزاوية بين الانتقال والقوة"
+    }
+  },
+  "phys.travail.poids-signe": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu te trompes de signe : le travail du poids est moteur (positif) quand le corps descend et résistant (négatif) quand il monte, et une force opposée au déplacement résiste",
+      "en": "You get the sign wrong: the work of the weight is positive when the body goes down and negative when it goes up, and a force opposing the displacement resists",
+      "ar": "تخطئ في الإشارة: عمل الثقل محرّك (موجب) عند النزول ومقاوم (سالب) عند الصعود، والقوة المعاكسة للانتقال قوة مقاومة"
+    }
+  },
+  "phys.travail.longueur-du-trajet": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu prends la longueur du trajet : pour une force constante comme le poids, seules comptent les positions de départ et d'arrivée",
+      "en": "You use the length of the path: for a constant force such as the weight, only the start and end positions matter",
+      "ar": "تعتمد طول المسار: بالنسبة إلى قوة ثابتة كالثقل، لا يهمّ إلا موضعا الانطلاق والوصول"
+    }
+  },
+  "phys.travail.machine-cree-travail": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu crois qu'une machine simple change le travail comme elle change la force : au mieux elle le transmet en entier, jamais davantage",
+      "en": "You think a simple machine changes work as it changes force: at best it passes all of it on, never more",
+      "ar": "تظنّ أن الآلة البسيطة تغيّر العمل كما تغيّر القوة: في أحسن الحالات تنقله كاملا، ولا تزيد عليه أبدا"
+    }
+  },
+  "phys.travail.rendement-inverse": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu appliques le rendement à l'envers ou tu l'oublies : ρ = W_restitué / W_reçu, il faut fournir plus que ce que la machine restitue",
+      "en": "You apply the efficiency backwards or forget it: ρ = W_out / W_in, you must supply more than the machine gives back",
+      "ar": "تطبّق المردود بالمقلوب أو تنساه: ρ = العمل المسترجع / العمل المقبول، ويجب أن تقدّم أكثر مما تعيده الآلة"
+    }
+  },
+  "phys.opt.symetrie-plan-miroir-oubliee": {
+    "subject": "phys",
+    "labels": {
+      "fr": "Tu ne prends pas le symétrique par rapport au plan du miroir : l'image n'est ni une copie glissée ni retournée de haut en bas, droite et gauche seules sont échangées face à un miroir vertical",
+      "en": "You do not reflect in the plane of the mirror: the image is neither a shifted copy nor turned upside down; facing a vertical mirror only left and right are swapped",
+      "ar": "لا تأخذ المناظر بالنسبة إلى مستوى المرآة: الصورة ليست نسخة منقولة ولا مقلوبة من الأعلى إلى الأسفل، فأمام مرآة رأسية يتبادل اليمين واليسار فقط"
+    }
+  },
+  "gestion.organisation.statut-public-exclut-entreprise": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu crois qu'un organisme public ne peut pas être une entreprise, alors qu'il en est une s'il vend sa production sur le marché",
+      "en": "You think a public body cannot be an enterprise, although it is one if it sells its output on the market",
+      "ar": "تظنّ أنّ الهيكل العمومي لا يكون مؤسّسة، والحال أنّه مؤسّسة إذا باع إنتاجه في السوق"
+    }
+  },
+  "gestion.organisation.categorie-selon-l-apparence": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu classes une organisation d'après son apparence au lieu de son but : profit, but non lucratif ou service public",
+      "en": "You classify an organisation by its appearance instead of its purpose: profit, non-profit or public service",
+      "ar": "تصنّف المنظمة حسب مظهرها لا حسب هدفها: الربح أو غاية غير ربحية أو المرفق العام"
+    }
+  },
+  "gestion.environnement.micro-macro-confondus": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds micro et macro-environnement : le micro est proche et direct, le macro est général, quelle que soit la taille de l'acteur",
+      "en": "You mix up the micro and macro environment: micro is close and direct, macro is general, whatever the actor's size",
+      "ar": "تخلط بين المحيط الجزئي والمحيط الكلّي: الأوّل قريب ومباشر والثاني عامّ مهما كان حجم الطرف"
+    }
+  },
+  "gestion.environnement.influence-a-sens-unique": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu crois que l'influence va dans un seul sens, alors que l'entreprise et son environnement agissent l'un sur l'autre",
+      "en": "You think influence goes one way only, although the enterprise and its environment act on each other",
+      "ar": "تظنّ أنّ التأثير في اتجاه واحد، والحال أنّ المؤسّسة ومحيطها يؤثّر كلّ منهما في الآخر"
+    }
+  },
+  "gestion.decision.qualite-d-information-confondue": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les qualités d'une information : disponible, pertinente, fiable, précise et récente désignent cinq choses différentes",
+      "en": "You confuse the qualities of information: available, relevant, reliable, precise and recent mean five different things",
+      "ar": "تخلط بين خصائص المعلومة: متوفّرة وملائمة وموثوقة ودقيقة وحديثة خمسة أمور مختلفة"
+    }
+  },
+  "gestion.decision.impact-selon-le-montant": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu juges l'impact d'une décision à son montant, alors qu'il dépend de la durée pendant laquelle elle engage l'entreprise",
+      "en": "You judge a decision's impact by its amount, although it depends on how long it commits the enterprise",
+      "ar": "تقيس أثر القرار بمبلغه، والحال أنّه يتحدّد بالمدّة التي يُلزم فيها المؤسّسة"
+    }
+  },
+  "gestion.cycle.fin-a-la-vente": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu arrêtes le cycle d'exploitation à la vente, alors qu'il se termine à l'encaissement du client",
+      "en": "You end the operating cycle at the sale, whereas it ends when the customer's payment is collected",
+      "ar": "تُنهي دورة الاستغلال عند البيع، بينما تنتهي عند قبض ثمنه من الحريف"
+    }
+  },
+  "gestion.cycle.transformation-mal-placee": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu te trompes sur la transformation : le cycle commercial revend en l'état, seul le cycle industriel fabrique",
+      "en": "You misplace the transformation: a trading cycle resells goods as they are, only an industrial cycle manufactures",
+      "ar": "تُخطئ في موضع التحويل: الدورة التجارية تعيد البيع على الحالة، والدورة الصناعية وحدها تصنع"
+    }
+  },
+  "gestion.cycle.nature-selon-le-vendeur": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu donnes à un bien la nature qu'il a chez le vendeur, alors qu'elle dépend de ce que l'acheteur en fait",
+      "en": "You give goods the nature they have for the seller, whereas it depends on what the buyer does with them",
+      "ar": "تمنح السلعة طبيعتها عند البائع، بينما تتحدّد بما يفعله بها المشتري"
+    }
+  },
+  "gestion.cycle.credits-inverses": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu inverses les deux crédits : on obtient le crédit fournisseurs (dette), on accorde le crédit clients (créance)",
+      "en": "You swap the two credits: supplier credit is received (a debt), customer credit is granted (a receivable)",
+      "ar": "تعكس القرضين: قرض المزوّد تحصل عليه (دين)، وقرض الحريف تمنحه (مستحقّ)"
+    }
+  },
+  "gestion.cycle.surplus-incomplet": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu calcules mal le surplus : il vaut les encaissements des ventes moins toutes les dépenses engagées",
+      "en": "You compute the surplus wrongly: it is sales receipts minus all the expenditure incurred",
+      "ar": "تُخطئ في حساب الفائض النقدي: هو مقبوضات المبيعات ناقص كلّ المصاريف المبذولة"
+    }
+  },
+  "gestion.flux.emploi-ressource-inverses": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu inverses emploi et ressource : l'origine de la valeur est la ressource, sa destination est l'emploi",
+      "en": "You swap use and source: where value comes from is the source, where it goes is the use",
+      "ar": "تعكس الاستعمال والمورد: مصدر القيمة هو المورد ووجهتها هي الاستعمال"
+    }
+  },
+  "gestion.flux.reel-financier-confondus": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds flux réel et flux financier : biens et services sont réels, monnaie, chèque et virement sont financiers",
+      "en": "You mix up real and financial flows: goods and services are real, cash, cheques and transfers are financial",
+      "ar": "تخلط بين التدفّق الحقيقي والمالي: السلع والخدمات حقيقية، والنقود والشيك والتحويل مالية"
+    }
+  },
+  "gestion.flux.credit-traite-comme-comptant": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu fais circuler l'argent le jour d'une opération à crédit, alors qu'il faut inscrire Clients ou Fournisseurs jusqu'au règlement",
+      "en": "You move money on the day of a credit transaction, whereas Customers or Suppliers must be recorded until payment",
+      "ar": "تُحرّك النقود يوم العملية الآجلة، والحال أنّه يجب تسجيل الحرفاء أو المزوّدين إلى حين الدفع"
+    }
+  },
+  "gestion.flux.reglement-pris-pour-achat": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu enregistres de nouveau l'achat ou la vente au moment du règlement, alors qu'il éteint seulement la dette ou la créance",
+      "en": "You record the purchase or sale again at payment time, whereas payment only clears the debt or the receivable",
+      "ar": "تسجّل الشراء أو البيع من جديد عند الدفع، والحال أنّ الدفع يُطفئ الدين أو المستحقّ فقط"
+    }
+  },
+  "gestion.compte.debit-credit-inverses": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu places l'emploi au crédit ou la ressource au débit, alors que l'emploi va au débit et la ressource au crédit",
+      "en": "You put a use on the credit side or a source on the debit side, whereas uses are debited and sources credited",
+      "ar": "تضع الاستعمال في الدائن أو المورد في المدين، والحال أنّ الاستعمال مدين والمورد دائن"
+    }
+  },
+  "gestion.flux.argent-pris-pour-charge-ou-produit": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu appelles charge ou produit toute sortie ou entrée d'argent : un bien durable, un emprunt ou un apport restent provisoires",
+      "en": "You call every payment or receipt an expense or income: a lasting asset, a loan or a contribution stay temporary",
+      "ar": "تعتبر كلّ خروج أو دخول للنقود عبئًا أو إيرادًا: الأصل الدائم والقرض والمساهمة تبقى مؤقّتة"
+    }
+  },
+  "gestion.investissement.charge-prise-pour-immobilisation": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds charge et investissement : un bien consommé ou revendu relève de l'exploitation, un bien gardé des années pour l'activité est un investissement",
+      "en": "You confuse expenses and investment: goods used up or resold are operating items, goods kept for years to run the business are investments",
+      "ar": "تخلط بين العبء والاستثمار: ما يُستهلك أو يُعاد بيعه من الاستغلال، وما يُحتفظ به سنوات للنشاط استثمار"
+    }
+  },
+  "gestion.investissement.nature-confondue": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les natures : matériel pour un bien physique, immatériel sans substance physique, financier pour des titres ou des prêts",
+      "en": "You mix up the types: tangible for a physical asset, intangible without physical substance, financial for securities or loans",
+      "ar": "تخلط بين أنواع الاستثمار: المادي شيء ملموس، واللامادي دون وجود مادي، والمالي أوراق مالية أو قروض"
+    }
+  },
+  "gestion.investissement.objectif-confondu": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu confonds les objectifs : remplacer maintient, moderniser vise le moindre coût, la capacité fait produire plus, la création sert à démarrer",
+      "en": "You confuse the purposes: replacement maintains, modernisation lowers cost, capacity produces more, creation starts the business",
+      "ar": "تخلط بين أهداف الاستثمار: التعويض يحافظ، والتحديث يخفّض الكلفة، وطاقة الإنتاج تزيد الحجم، والإنشاء للانطلاق"
+    }
+  },
+  "gestion.investissement.cout-acquisition-mal-compose": {
+    "subject": "gestion",
+    "labels": {
+      "fr": "Tu composes mal le coût d'acquisition : net commercial plus les frais accessoires, sans les dépenses d'usage comme la vignette",
+      "en": "You build the acquisition cost wrongly: net price plus incidental costs, without running expenses such as the road tax",
+      "ar": "تُخطئ في تركيب كلفة الاقتناء: الصافي التجاري مع المصاريف الإضافية، دون مصاريف الاستعمال مثل معلوم الجولان"
+    }
   }
 }
