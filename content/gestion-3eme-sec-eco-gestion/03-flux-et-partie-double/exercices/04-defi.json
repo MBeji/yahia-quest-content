@@ -1,0 +1,124 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Remonter la piste des comptes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La librairie Hadded achète 40 cartables à 25 D l'un. Elle paie 40 % par chèque à la livraison et le reste un mois plus tard, par chèque aussi. Elle paie 60 D de transport en espèces. Quel total est inscrit au crédit du compte Banque après les deux règlements, en D ?",
+      "answerKey": {
+        "value": 1000,
+        "unit": "D"
+      },
+      "explanation": "Achat : 40 × 25 = 1 000 D. Premier chèque : 40 % de 1 000 = 400 D. Second chèque : 600 D. Total crédité à la Banque : 1 000 D. Le transport, payé en espèces, touche la Caisse.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier de reliure achète tout chez le même fournisseur : 2 400 D de cuir à crédit, puis 1 600 D de carton, payé pour moitié en espèces et pour moitié à crédit. Il règle ensuite les trois quarts du cuir par chèque. Combien doit-il encore à ce fournisseur, en D ?",
+      "answerKey": {
+        "value": 1400,
+        "unit": "D"
+      },
+      "explanation": "Crédit de Fournisseurs : 2 400 + 800 (moitié du carton) = 3 200 D. Débit : 3/4 × 2 400 = 1 800 D. Reste dû : 3 200 − 1 800 = 1 400 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Après la journée, la caisse d'un kiosque contient 460 D. Dans la journée : 720 D de ventes encaissées en espèces, 390 D de journaux payés en espèces, 150 D déposés de la caisse à la banque, et 200 D de boissons reçues à crédit. Combien contenait la caisse au début, en D ?",
+      "answerKey": {
+        "value": 280,
+        "unit": "D"
+      },
+      "explanation": "Entrées : 720 D. Sorties : 390 + 150 = 540 D. L'achat à crédit ne touche pas la caisse. Début + 720 − 540 = 460, donc début = 460 − 180 = 280 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Chez un grossiste en huile, deux comptes en T portent la même opération : 950 D au débit du compte Fournisseurs et 950 D au crédit du compte Banque. Quelle opération est-ce ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un achat d'huile de 950 D payé par chèque",
+          "misconceptionTag": "gestion.flux.reglement-pris-pour-achat"
+        },
+        {
+          "id": "b",
+          "text": "Un achat d'huile de 950 D obtenu à crédit"
+        },
+        {
+          "id": "c",
+          "text": "Un chèque de 950 D reçu d'un fournisseur",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+        },
+        {
+          "id": "d",
+          "text": "Un chèque de 950 D pour éteindre une dette"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La banque est créditée : l'argent en sort. Fournisseurs est débité : la dette diminue. C'est donc un règlement. Un achat aurait débité un compte d'achats.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un traiteur ouvre ses comptes ce mois : il apporte 8 000 D en banque ; il achète à crédit 1 100 D de denrées ; il achète un réfrigérateur 2 500 D par chèque ; il encaisse 1 900 D de repas en espèces. Coche toutes les affirmations justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le compte Banque est débiteur"
+        },
+        {
+          "id": "b",
+          "text": "Le total des débits de tous les comptes est de 12 400 D"
+        },
+        {
+          "id": "c",
+          "text": "Les charges s'élèvent à 3 600 D"
+        },
+        {
+          "id": "d",
+          "text": "Le compte Fournisseurs est créditeur"
+        },
+        {
+          "id": "e",
+          "text": "L'apport de 8 000 D est un produit"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "Banque : 8 000 au débit, 2 500 au crédit, donc débitrice. Débits : 8 000 + 1 100 + 2 500 + 1 900 = 13 500 D. Fournisseurs a 1 100 D au crédit seul. La charge est de 1 100 D (le réfrigérateur dure) et l'apport est une ressource provisoire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un stagiaire dresse quatre inscriptions pour un magasin de tissus. Laquelle contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vente livrée, à payer dans un mois : débit Clients ; crédit Ventes"
+        },
+        {
+          "id": "b",
+          "text": "Emprunt versé sur le compte : débit Banque ; crédit Emprunts"
+        },
+        {
+          "id": "c",
+          "text": "Chèque réglant une vente à crédit : débit Banque ; crédit Ventes"
+        },
+        {
+          "id": "d",
+          "text": "Espèces déposées à la banque : débit Banque ; crédit Caisse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le chèque du client règle une vente déjà inscrite : on débite la Banque et on crédite Clients, qui éteint la créance. Créditer Ventes compterait la vente deux fois. Les trois autres inscriptions sont justes.",
+      "difficulty": 3
+    }
+  ]
+}
