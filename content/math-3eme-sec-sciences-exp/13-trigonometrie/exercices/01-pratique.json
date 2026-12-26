@@ -12,7 +12,7 @@
         {
           "id": "a",
           "text": "Le point A",
-          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
         },
         {
           "id": "b",
@@ -60,57 +60,56 @@
       "difficulty": 1
     },
     {
-      "prompt": "Que vaut tan(23π/6) ?",
+      "prompt": "Parmi ces quatre réels, un seul n'a pas la même tangente que les autres. Lequel ?",
       "options": [
         {
           "id": "a",
-          "text": "√3/3",
+          "text": "π/5"
+        },
+        {
+          "id": "b",
+          "text": "6π/5",
+          "misconceptionTag": "math.trig.angle-associe-mal-transforme"
+        },
+        {
+          "id": "c",
+          "text": "−π/5"
+        },
+        {
+          "id": "d",
+          "text": "−4π/5",
+          "misconceptionTag": "math.trig.angle-associe-mal-transforme"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "6π/5 = π/5 + π et −4π/5 = π/5 − π ont la tangente de π/5. Celle de −π/5 est son opposée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit M(2√3 ; −2) et N le point tel que ON⃗ = −3 OM⃗.\nQuelles sont les coordonnées polaires de N ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(12 ; π/6)",
           "misconceptionTag": "math.trig.angle-associe-mal-transforme"
         },
         {
           "id": "b",
-          "text": "−√3",
-          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+          "text": "(12 ; −π/6)"
         },
         {
           "id": "c",
-          "text": "−√3/3"
-        },
-        {
-          "id": "d",
-          "text": "−1/2"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "La tangente se répète tous les π : 23π/6 − 4π = −π/6, et tan(−π/6) = −tan(π/6) = −√3/3.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quelles sont les coordonnées polaires de M(2√3 ; −2) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "(4 ; π/6)",
+          "text": "(12 ; −5π/6)",
           "misconceptionTag": "math.trig.angle-polaire-mauvais-quadrant"
         },
         {
-          "id": "b",
-          "text": "(4 ; −π/3)",
-          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
-        },
-        {
-          "id": "c",
-          "text": "(16 ; −π/6)",
-          "misconceptionTag": "math.geo.pythagore-racine-oubliee"
-        },
-        {
           "id": "d",
-          "text": "(4 ; −π/6)"
+          "text": "(12 ; 5π/6)"
         }
       ],
       "correctOption": "d",
-      "explanation": "r = √(12 + 4) = 4, cos θ = √3/2 et sin θ = −1/2, donc θ = −π/6.",
-      "difficulty": 1
+      "explanation": "OM = 4 et l'angle de M est −π/6. Le coefficient −3 multiplie la distance par 3 et ajoute π : N(12 ; 5π/6).",
+      "difficulty": 2
     },
     {
       "prompt": "Pour tout réel x, à quoi est égale l'expression suivante ?\ncos 5x cos 2x + sin 5x sin 2x",

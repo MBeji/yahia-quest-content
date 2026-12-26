@@ -7,56 +7,54 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Dans un repère orthonormé direct : A(−1 ; 2), B(4 ; 0), C(1 ; 5).\nQuelle est l'aire du triangle ABC ?",
+      "prompt": "Dans un repère orthonormé direct : A(1 ; 1), B(3 ; 2) et C(1 ; y).\nQuel est l'ensemble des réels y pour lesquels l'aire du triangle ABC vaut 10 ?",
       "options": [
         {
           "id": "a",
-          "text": "19",
+          "text": "{11}"
+        },
+        {
+          "id": "b",
+          "text": "{−4 ; 6}",
           "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
         },
         {
-          "id": "b",
-          "text": "11/2"
-        },
-        {
           "id": "c",
-          "text": "19/2"
+          "text": "{−9 ; 11}"
         },
         {
           "id": "d",
-          "text": "2",
-          "misconceptionTag": "math.geo.determinant-et-produit-scalaire-confondus"
+          "text": "{−11 ; 9}"
         }
       ],
       "correctOption": "c",
-      "explanation": "AB⃗(5 ; −2), AC⃗(2 ; 3), donc dét = 5×3 − (−2)×2 = 19. L'aire du triangle est la moitié de |dét| : 19/2.",
+      "explanation": "AB⃗(2 ; 1) et AC⃗(0 ; y − 1), donc dét = 2(y − 1) et l'aire vaut |y − 1|. |y − 1| = 10 donne y = 11 ou y = −9.",
       "difficulty": 2
     },
     {
-      "prompt": "Laquelle de ces expressions est égale, pour tout réel x, à l'expression suivante ?\n√3 sin x − cos x",
+      "prompt": "Pour quel réel x de ]−π ; π] l'expression suivante prend-elle sa plus grande valeur ?\n√3 sin x − cos x",
       "options": [
         {
           "id": "a",
-          "text": "2 cos(x − 2π/3)"
+          "text": "2π/3"
         },
         {
           "id": "b",
-          "text": "2 cos(x − π/3)",
+          "text": "π/3",
           "misconceptionTag": "math.trig.signe-hors-du-quadrant"
         },
         {
           "id": "c",
-          "text": "2 cos(x + 2π/3)",
+          "text": "−π/3",
           "misconceptionTag": "math.trig.dephasage-sens-inverse"
         },
         {
           "id": "d",
-          "text": "2 cos(x + π/6)",
-          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+          "text": "π/2"
         }
       ],
       "correctOption": "a",
-      "explanation": "c = −1 (coefficient de cos x), d = √3, donc r = 2, cos φ = −1/2 et sin φ = √3/2 : φ = 2π/3. L'expression vaut 2cos(x − 2π/3).",
+      "explanation": "√3 sin x − cos x = 2cos(x − 2π/3), car cos φ = −1/2 et sin φ = √3/2. Le maximum 2 est atteint quand x − 2π/3 = 0.",
       "difficulty": 2
     },
     {
@@ -118,7 +116,7 @@
         {
           "id": "a",
           "text": "2 cos x",
-          "misconceptionTag": "math.geo.valeurs-remarquables-confondues"
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
         },
         {
           "id": "b",

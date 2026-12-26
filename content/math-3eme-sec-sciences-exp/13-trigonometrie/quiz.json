@@ -2,30 +2,30 @@
   "title": "Test de compréhension ⭐ : Trigonométrie",
   "questions": [
     {
-      "prompt": "Quel est le couple (cos(29π/6) ; sin(29π/6)) ?",
+      "prompt": "Lequel de ces réels vérifie les deux égalités suivantes ?\ncos x = −√3/2 et sin x = 1/2",
       "options": [
         {
           "id": "a",
-          "text": "(√3/2 ; 1/2)",
+          "text": "31π/6",
           "misconceptionTag": "math.trig.signe-hors-du-quadrant"
         },
         {
           "id": "b",
-          "text": "(−1/2 ; √3/2)",
-          "misconceptionTag": "math.geo.cosinus-sinus-confondus"
+          "text": "25π/6",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
         },
         {
           "id": "c",
-          "text": "(−√3/2 ; 1/2)"
+          "text": "29π/6"
         },
         {
           "id": "d",
-          "text": "(√3/2 ; −1/2)",
-          "misconceptionTag": "math.geo.angle-modulo-pi-au-lieu-de-2pi"
+          "text": "35π/6",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
         }
       ],
       "correctOption": "c",
-      "explanation": "29π/6 − 4π = 5π/6, au deuxième quart : abscisse négative, ordonnée positive. Le couple est (−√3/2 ; 1/2).",
+      "explanation": "On retire 4π à 29π/6 : il reste 5π/6, au deuxième quart, d'abscisse −√3/2 et d'ordonnée 1/2.",
       "difficulty": 1
     },
     {
@@ -56,29 +56,28 @@
       "difficulty": 1
     },
     {
-      "prompt": "M a pour coordonnées polaires (6 ; −3π/4). Quelles sont ses coordonnées cartésiennes ?",
+      "prompt": "A et B ont pour coordonnées polaires A(2 ; π/6) et B(2 ; −π/2).\nQuelle est la distance AB ?",
       "options": [
         {
           "id": "a",
-          "text": "(3√2 ; −3√2)",
-          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+          "text": "2"
         },
         {
           "id": "b",
-          "text": "(−√2/2 ; −√2/2)"
+          "text": "4"
         },
         {
           "id": "c",
-          "text": "(−3√2 ; 3√2)",
-          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
+          "text": "12",
+          "misconceptionTag": "math.geo.pythagore-racine-oubliee"
         },
         {
           "id": "d",
-          "text": "(−3√2 ; −3√2)"
+          "text": "2√3"
         }
       ],
       "correctOption": "d",
-      "explanation": "x = 6cos(−3π/4) = 6 × (−√2/2) = −3√2 et y = 6sin(−3π/4) = −3√2.",
+      "explanation": "A(√3 ; 1) et B(0 ; −2). Donc AB² = 3 + 9 = 12 et AB = 2√3.",
       "difficulty": 1
     },
     {
@@ -135,29 +134,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé direct, u⃗(√3 ; 1) et v⃗(0 ; 2).\nQuelle est la mesure principale de (u⃗, v⃗) ?",
+      "prompt": "u⃗ et v⃗ sont tels que ‖u⃗‖ ‖v⃗‖ = 12, u⃗·v⃗ = −6 et dét(u⃗, v⃗) = 6√3.\nQuelle est la mesure principale de (u⃗, v⃗) ?",
       "options": [
         {
           "id": "a",
-          "text": "−π/3",
+          "text": "−2π/3",
           "misconceptionTag": "math.geo.angle-oriente-sens-inverse"
         },
         {
           "id": "b",
-          "text": "π/6",
-          "misconceptionTag": "math.geo.determinant-et-produit-scalaire-confondus"
+          "text": "π/3",
+          "misconceptionTag": "math.trig.signe-hors-du-quadrant"
         },
         {
           "id": "c",
-          "text": "−π/6"
+          "text": "−π/6",
+          "misconceptionTag": "math.geo.determinant-et-produit-scalaire-confondus"
         },
         {
           "id": "d",
-          "text": "π/3"
+          "text": "2π/3"
         }
       ],
       "correctOption": "d",
-      "explanation": "‖u⃗‖ = ‖v⃗‖ = 2, u⃗·v⃗ = 2 et dét(u⃗, v⃗) = √3 × 2 − 1 × 0 = 2√3. Donc cos = 1/2 et sin = √3/2 : l'angle vaut π/3.",
+      "explanation": "cos = −6/12 = −1/2 et sin = 6√3/12 = √3/2 : le point est au deuxième quart et l'angle vaut 2π/3.",
       "difficulty": 2
     }
   ]
