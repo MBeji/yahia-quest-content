@@ -1,0 +1,149 @@
+{
+  "title": "Révision ⭐⭐ : La boîte à formules",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Calculer E = cos(2π/3) + sin(7π/6) + tan(3π/4).",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "cos(2π/3) = −1/2 (deuxième quart), sin(7π/6) = −1/2 (troisième quart) et tan(3π/4) = −1. La somme vaut E = −2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour x ≠ π/2 + kπ, à quoi est égal (1 − cos²x)(1 + tan²x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "sin²x"
+        },
+        {
+          "id": "c",
+          "text": "tan²x"
+        },
+        {
+          "id": "d",
+          "text": "1/cos²x"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1 − cos²x = sin²x et 1 + tan²x = 1/cos²x : le produit est sin²x/cos²x = tan²x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout réel x, on ajoute sin x, sin(x + π), sin(x + 2π), et ainsi de suite jusqu'à sin(x + 6π). Que vaut cette somme de sept termes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7 sin x",
+          "misconceptionTag": "math.trig.angle-associe-signe-errone"
+        },
+        {
+          "id": "b",
+          "text": "sin x"
+        },
+        {
+          "id": "c",
+          "text": "−sin x",
+          "misconceptionTag": "math.trig.angle-associe-signe-errone"
+        },
+        {
+          "id": "d",
+          "text": "0",
+          "misconceptionTag": "math.trig.angle-associe-signe-errone"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "sin(x + kπ) = (−1)ᵏ sin x : les termes alternent de sin x à −sin x. Six s'annulent deux à deux et il reste le septième, sin x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La somme de produits cos 7x cos 4x + sin 7x sin 4x se contracte en un seul terme. Lequel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos 11x",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "b",
+          "text": "sin 3x",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "c",
+          "text": "sin 11x",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "d",
+          "text": "cos 3x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "C'est la formule de cos(a − b) avec a = 7x et b = 4x : on obtient cos 3x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne tan a = 1/4 et tan(a + b) = 1, toutes ces tangentes existant. Que vaut tan b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/5"
+        },
+        {
+          "id": "b",
+          "text": "3/4",
+          "misconceptionTag": "math.trig.addition-distribuee"
+        },
+        {
+          "id": "c",
+          "text": "1",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "d",
+          "text": "5/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec t = tan b : (1/4 + t)/(1 − t/4) = 1, d'où 1/4 + t = 1 − t/4 et t = 3/5. La réponse 3/4 retranche seulement les tangentes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On sait que cos x + sin x = 6/5. Que vaut sin 2x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "11/50",
+          "misconceptionTag": "math.trig.duplication-coefficient-errone"
+        },
+        {
+          "id": "b",
+          "text": "1/5",
+          "misconceptionTag": "math.geo.identite-trigo-sans-carres"
+        },
+        {
+          "id": "c",
+          "text": "11/25"
+        },
+        {
+          "id": "d",
+          "text": "61/25"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le carré donne cos²x + sin²x + 2 sin x cos x = 36/25, soit 1 + sin 2x = 36/25 : sin 2x = 11/25. On s'arrête à 11/50 si l'on oublie le facteur 2.",
+      "difficulty": 2
+    }
+  ]
+}

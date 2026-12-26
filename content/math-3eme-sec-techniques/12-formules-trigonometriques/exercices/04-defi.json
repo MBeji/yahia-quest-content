@@ -1,0 +1,151 @@
+{
+  "title": "Défi élite ⭐⭐⭐⭐ : Le banc triphasé",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On donne tan(a/2) = 2/3. Que vaut cos a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12/13",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        },
+        {
+          "id": "b",
+          "text": "5/13"
+        },
+        {
+          "id": "c",
+          "text": "5/9"
+        },
+        {
+          "id": "d",
+          "text": "4/3",
+          "misconceptionTag": "math.trig.duplication-coefficient-errone"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec t = tan(a/2) : cos a = (1 − t²)/(1 + t²) = (5/9)/(13/9) = 5/13. Le nombre 12/13 est sin a.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux vibrations se superposent : sin 5x + sin x. Quelle mise sous forme de produit est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 sin 5x cos x",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "b",
+          "text": "2 cos 3x sin 2x",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "c",
+          "text": "2 sin 3x cos 2x"
+        },
+        {
+          "id": "d",
+          "text": "sin 6x",
+          "misconceptionTag": "math.trig.addition-distribuee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec a + b = 5x et a − b = x, on a a = 3x et b = 2x. La formule sin(a + b) + sin(a − b) = 2 sin a cos b donne 2 sin 3x cos 2x.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On donne cos a = −4/5 avec a ∈ ]π/2 ; π[. Calculer sin(2a − π/2), sous forme décimale.",
+      "answerKey": {
+        "value": -0.28
+      },
+      "explanation": "sin(2a − π/2) = −sin(π/2 − 2a) = −cos 2a. Or cos 2a = 2 × 16/25 − 1 = 7/25, donc le résultat est −7/25 = −0,28.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux tensions valent v₁ = cos t et v₂ = cos(t − 2π/3). Quelle est l'écriture de v₁ − v₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√3 cos(t − π/6)",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "b",
+          "text": "√3 cos(t + π/3)",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "c",
+          "text": "√3 sin(t + π/6)",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        },
+        {
+          "id": "d",
+          "text": "√3 cos(t + π/6)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "v₂ = −(1/2) cos t + (√3/2) sin t, donc v₁ − v₂ = (3/2) cos t − (√3/2) sin t = √3 (cos t cos(π/6) − sin t sin(π/6)) = √3 cos(t + π/6).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour les x où le quotient existe, à quoi est égal (1 − cos 2x + sin 2x)/(1 + cos 2x + sin 2x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/tan x",
+          "misconceptionTag": "math.trig.linearisation-facteur-ou-signe"
+        },
+        {
+          "id": "b",
+          "text": "tan x"
+        },
+        {
+          "id": "c",
+          "text": "tan 2x"
+        },
+        {
+          "id": "d",
+          "text": "(1 + tan x)/(1 − tan x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le numérateur vaut 2 sin²x + 2 sin x cos x = 2 sin x (sin x + cos x) et le dénominateur 2 cos²x + 2 sin x cos x = 2 cos x (cos x + sin x). Le quotient est tan x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La puissance instantanée p(t) = cos t × cos(t − π/3) s'écrit p(t) = m + n cos(2t − π/3). Quel est le couple (m ; n) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/2 ; 1/2)",
+          "misconceptionTag": "math.trig.linearisation-facteur-ou-signe"
+        },
+        {
+          "id": "b",
+          "text": "(1/4 ; 1)",
+          "misconceptionTag": "math.trig.linearisation-facteur-ou-signe"
+        },
+        {
+          "id": "c",
+          "text": "(1/4 ; 1/2)"
+        },
+        {
+          "id": "d",
+          "text": "(1/2 ; 1)",
+          "misconceptionTag": "math.trig.linearisation-facteur-ou-signe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En ajoutant cos(a + b) et cos(a − b) : 2 cos a cos b = cos(a + b) + cos(a − b). Ainsi p(t) = (1/2) cos(2t − π/3) + (1/2) cos(π/3), soit m = 1/4 et n = 1/2.",
+      "difficulty": 3
+    }
+  ]
+}

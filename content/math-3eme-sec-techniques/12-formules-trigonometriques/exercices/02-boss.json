@@ -1,0 +1,155 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître des angles",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "La droite (OM) coupe la tangente au cercle en A au point T(1 ; −√3), et M est à gauche de l'axe (OB). Quel réel de [0 ; 2π[ est associé à M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5π/3",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "b",
+          "text": "5π/6",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        },
+        {
+          "id": "c",
+          "text": "11π/6",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "d",
+          "text": "2π/3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "tan x = −√3 et cos x < 0 : M est au deuxième quart, donc x = π − π/3 = 2π/3. Le réel 5π/3 a la même tangente mais correspond au point opposé, à droite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout réel x, simplifier : sin(x + π) + cos(−x) + sin(x − 2π) + cos(π − x).",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 cos x",
+          "misconceptionTag": "math.trig.angle-associe-signe-errone"
+        },
+        {
+          "id": "b",
+          "text": "2 sin x",
+          "misconceptionTag": "math.trig.angle-associe-signe-errone"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "−2 sin x",
+          "misconceptionTag": "math.trig.angle-associe-signe-errone"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les quatre termes valent −sin x, cos x, sin x et −cos x : leur somme est 0. Le terme sin(x − 2π) vaut sin x car un tour ne change rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un capteur est calé sept quarts de tour en arrière. Qu'obtient-on en réduisant cos(x − 7π/2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−sin x"
+        },
+        {
+          "id": "b",
+          "text": "sin x",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        },
+        {
+          "id": "c",
+          "text": "cos x",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        },
+        {
+          "id": "d",
+          "text": "−cos x",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On ajoute deux tours : x − 7π/2 + 4π = x + π/2. Donc cos(x − 7π/2) = cos(x + π/2) = −sin x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne sin a = 3/5 avec a ∈ ]π/2 ; π[, et cos b = 5/13 avec b ∈ ]3π/2 ; 2π[. Que vaut cos(a + b) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−56/65",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "b",
+          "text": "16/65"
+        },
+        {
+          "id": "c",
+          "text": "56/65",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "d",
+          "text": "−16/65",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les quarts de cercle donnent cos a = −4/5 et sin b = −12/13. Alors cos(a + b) = (−4/5)(5/13) − (3/5)(−12/13) = −20/65 + 36/65 = 16/65.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur [0 ; π[, pour quels x l'écriture tan(x + π/4) = (1 + tan x)/(1 − tan x) n'a-t-elle PAS de sens ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = π/2 seulement",
+          "misconceptionTag": "math.trig.tangente-conditions-oubliees"
+        },
+        {
+          "id": "b",
+          "text": "x = π/4 seulement",
+          "misconceptionTag": "math.trig.tangente-conditions-oubliees"
+        },
+        {
+          "id": "c",
+          "text": "x = π/4 ou x = π/2"
+        },
+        {
+          "id": "d",
+          "text": "x = π/2 ou x = 3π/4",
+          "misconceptionTag": "math.trig.tangente-conditions-oubliees"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "tan x exige x ≠ π/2. Le membre de gauche exige x + π/4 ≠ π/2, soit x ≠ π/4, valeur qui annule aussi 1 − tan x. En 3π/4, les deux membres valent 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On donne sin a = 1/4. Calculer cos 4a, sous forme décimale exacte ou arrondie au millième.",
+      "answerKey": {
+        "value": 0.53125,
+        "tolerance": 0.001
+      },
+      "explanation": "cos 2a = 1 − 2 × 1/16 = 7/8, puis cos 4a = 2 × (7/8)² − 1 = 98/64 − 1 = 17/32, soit 0,53125.",
+      "difficulty": 3
+    }
+  ]
+}

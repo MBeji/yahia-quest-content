@@ -1,0 +1,166 @@
+{
+  "title": "Compréhension ⭐ : Le tour du cercle",
+  "questions": [
+    {
+      "prompt": "Un réel α de [0 ; 2π] vérifie cos α > 0 et sin α < 0. À quel intervalle appartient-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]0 ; π/2[",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "b",
+          "text": "]π/2 ; π[",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "c",
+          "text": "]π ; 3π/2[",
+          "misconceptionTag": "math.trig.signe-du-quadrant-ignore"
+        },
+        {
+          "id": "d",
+          "text": "]3π/2 ; 2π["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une abscisse positive et une ordonnée négative placent M à droite et sous l'axe : c'est le quatrième quart, ]3π/2 ; 2π[.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour lequel de ces réels x le nombre tan x n'existe-t-il PAS ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "π",
+          "misconceptionTag": "math.trig.tangente-conditions-oubliees"
+        },
+        {
+          "id": "b",
+          "text": "−3π/2"
+        },
+        {
+          "id": "c",
+          "text": "2π",
+          "misconceptionTag": "math.trig.tangente-conditions-oubliees"
+        },
+        {
+          "id": "d",
+          "text": "3π",
+          "misconceptionTag": "math.trig.tangente-conditions-oubliees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "tan x n'existe pas quand cos x = 0 : c'est le cas pour −3π/2 = π/2 − 2π. En π, 2π et 3π le sinus est nul et le cosinus non, la tangente vaut 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le point associé à x avance de sept demi-tours sur le cercle. Que devient son abscisse cos(x + 7π) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos x",
+          "misconceptionTag": "math.trig.angle-associe-signe-errone"
+        },
+        {
+          "id": "b",
+          "text": "−cos x"
+        },
+        {
+          "id": "c",
+          "text": "sin x",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        },
+        {
+          "id": "d",
+          "text": "−sin x",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "7 est impair : cos(x + 7π) = (−1)⁷ cos x = −cos x. Six demi-tours ramènent au départ, le septième change le signe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le point M associé à α a pour coordonnées (0,28 ; 0,96). Quelles sont les coordonnées du point associé à α + π/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−0,96 ; 0,28)"
+        },
+        {
+          "id": "b",
+          "text": "(0,96 ; 0,28)",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        },
+        {
+          "id": "c",
+          "text": "(−0,28 ; −0,96)",
+          "misconceptionTag": "math.trig.angle-associe-signe-errone"
+        },
+        {
+          "id": "d",
+          "text": "(0,96 ; −0,28)",
+          "misconceptionTag": "math.trig.quart-de-tour-echange-ou-signe-errone"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "cos(α + π/2) = −sin α = −0,96 et sin(α + π/2) = cos α = 0,28. Le couple (0,96 ; 0,28) correspond à π/2 − α.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Réduis à une seule ligne trigonométrique l'expression (1/2) cos a − (√3/2) sin a.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos(a − π/3)",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "b",
+          "text": "cos(a + π/6)",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        },
+        {
+          "id": "c",
+          "text": "cos(a + π/3)"
+        },
+        {
+          "id": "d",
+          "text": "sin(a + π/3)",
+          "misconceptionTag": "math.trig.addition-signe-ou-appariement-errone"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "cos(π/3) = 1/2 et sin(π/3) = √3/2, donc l'expression est cos a cos(π/3) − sin a sin(π/3) = cos(a + π/3).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un signal s'écrit 1 − 2 sin²(3x). Quelle écriture sans carré lui correspond ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos 3x",
+          "misconceptionTag": "math.trig.duplication-coefficient-errone"
+        },
+        {
+          "id": "b",
+          "text": "cos 6x"
+        },
+        {
+          "id": "c",
+          "text": "2 cos 3x",
+          "misconceptionTag": "math.trig.duplication-coefficient-errone"
+        },
+        {
+          "id": "d",
+          "text": "sin 6x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La formule cos 2a = 1 − 2 sin²a, avec a = 3x, donne cos 6x : l'angle du résultat est le double de celui du carré.",
+      "difficulty": 2
+    }
+  ]
+}
