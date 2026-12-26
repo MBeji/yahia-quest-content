@@ -107,3 +107,23 @@ et « un vendeur moins cher »), et avancer une date ne baisse aucun coût. Rien
 - **Gates** : `content:check`, `content:qa:strict` et `content:figures:check`, sorties filtrées sur ce chapitre : seulement
   les « not declared » attendus avant la fusion de `etiquettes/11.json`. `content:tranche` vert.
 - Les remplacements M3, M5 et M6 ont été vérifiés par script.
+
+## Revérification
+
+2026-12-26, après correction par l'auteur ; relu dans les fichiers, chapitre non modifié par l'auditeur. **Verdict : LIVRABLE**, sans retouche.
+
+- **MAJOR** : M1 à M6 corrigés. Clés des `multi` : a c e ; b d ; b c e ; a c d f ; b c d.
+- **MINOR** : 1 à 9, 11 et 12 corrigés ; 10 et 13 non appliqués, acceptés.
+- **Questions remplacées, résolues avant lecture des clés** (calculs par script) : pratique Q6 d ; boss Q2 G, F, E (seul ordre valable sur 6) ; défi Q2
+  b c d (1,240 kg) ; défi Q3 c. 4 clés sur 4 confirmées, explications justes. Les énoncés retouchés (boss Q6, révision Q3 et Q5, défi Q6) gardent
+  leur clé.
+- **Écart de M6 accepté, et meilleur que ma proposition** : à 0,38 min, l'option d vaut 500 min, et 440 si l'on ne compte qu'un réglage. L'erreur passe
+  donc sous la clé (460) et mène à d ; avec 0,4 min, elle donnait une égalité.
+- **Six énoncés en lignes « • »** : défaut que mon premier passage n'avait pas vu. Quiz Q3, pratique Q3, boss Q4, boss Q5 et défi Q6 comparés à leur
+  ancien tableau, défi Q2 au texte de M5 : toutes les données y sont. Dans le code du moteur (`svg-figure.tsx`, `renderLines`), chaque ligne
+  devient un bloc : la liste s'affiche ligne par ligne. Aucune barre `|` ne reste dans les énoncés.
+- **Figure de la gamme**, rendue en image : trait continu jusqu'à la flèche « Transport », rien ne se touche ; elle porte sur un lot d'anneaux et ne
+  contredit plus le tableau de la poignée, dont l'en-tête est réparé.
+- **Forme** : clé la plus longue 0/12, la plus courte 1/12 ; positions a 3, b 2, c 3, d 4.
+- **Gates** : `content:check` et `content:figures:check` sans autre remarque sur ce chapitre que les étiquettes ; `content:tranche` vert.
+  `content:qa:strict` sort en erreur, uniquement pour des étiquettes « not declared » : fusionner `etiquettes/11.json` avant de livrer.
