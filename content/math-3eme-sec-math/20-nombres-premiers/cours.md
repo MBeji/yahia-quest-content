@@ -56,7 +56,7 @@ Essayer tous les diviseurs de 2 à 396 serait bien long.
 **Critère** — Un entier naturel n > 1 est composé si, et seulement si, il admet un diviseur premier p tel que p ≤ √n.
 :::
 
-Preuve : si n est composé, soit p son plus petit diviseur premier et n = pm. On a m > 1, et m divise n, donc m ≥ p. Ainsi p² ≤ pm = n. Réciproquement, un tel p vérifie 1 < p ≤ √n < n : n est composé.
+Preuve : si n est composé, soit p son plus petit diviseur distinct de 1 : il est premier. On écrit n = pm. On a m > 1, et m divise n, donc m ≥ p. Ainsi p² ≤ pm = n. Réciproquement, un tel p vérifie 1 < p ≤ √n < n : n est composé.
 
 Le **crible d'Ératosthène** utilise cette idée. On écrit les entiers à partir de 2. On garde le premier nombre non barré et on barre ses autres multiples, puis on recommence. Jusqu'à 50, il suffit de traiter 2, 3, 5 et 7, car √50 < 8.
 
@@ -175,7 +175,7 @@ Comment écrire tous ses diviseurs sans en oublier ?
 **Deux nombres premiers** — Soit p et q premiers distincts, a et b dans ℕ. Les diviseurs de pᵃ × qᵇ sont les pⁱ × qʲ, avec 0 ≤ i ≤ a et 0 ≤ j ≤ b. Il y en a (a + 1)(b + 1), et leur somme est le produit des sommes relatives à pᵃ et à qᵇ.
 :::
 
-La liste vient de l'unicité de la décomposition. Pour la somme S = 1 + p + … + pᵃ, on calcule pS − S = pᵃ⁺¹ − 1.
+La liste vient de l'unicité de la décomposition. Pour la somme S = 1 + p + … + pᵃ, on calcule pS − S = pᵃ⁺¹ − 1. Pour pᵃ × qᵇ, on développe (1 + p + … + pᵃ)(1 + q + … + qᵇ) : chaque diviseur pⁱ × qʲ apparaît une seule fois.
 
 ::: figure Les diviseurs de 72 : une puissance de 2 (colonne) multipliée par une puissance de 3 (ligne)
 <svg viewBox="0 0 330 170"><title>Grille des diviseurs de 72, produits d’une puissance de 2 par une puissance de 3</title><text x="110" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">1</text><text x="166" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">2</text><text x="222" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">4</text><text x="278" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">8</text><text x="50" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">1</text><rect x="82" y="38" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="110" y="63" text-anchor="middle" font-size="13" fill="#0f172a">1</text><rect x="138" y="38" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="166" y="63" text-anchor="middle" font-size="13" fill="#0f172a">2</text><rect x="194" y="38" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="222" y="63" text-anchor="middle" font-size="13" fill="#0f172a">4</text><rect x="250" y="38" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="278" y="63" text-anchor="middle" font-size="13" fill="#0f172a">8</text><text x="50" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">3</text><rect x="82" y="78" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="110" y="103" text-anchor="middle" font-size="13" fill="#0f172a">3</text><rect x="138" y="78" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="166" y="103" text-anchor="middle" font-size="13" fill="#0f172a">6</text><rect x="194" y="78" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="222" y="103" text-anchor="middle" font-size="13" fill="#0f172a">12</text><rect x="250" y="78" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="278" y="103" text-anchor="middle" font-size="13" fill="#0f172a">24</text><text x="50" y="143" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">9</text><rect x="82" y="118" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="110" y="143" text-anchor="middle" font-size="13" fill="#0f172a">9</text><rect x="138" y="118" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="166" y="143" text-anchor="middle" font-size="13" fill="#0f172a">18</text><rect x="194" y="118" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="222" y="143" text-anchor="middle" font-size="13" fill="#0f172a">36</text><rect x="250" y="118" width="56" height="40" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.2"/><text x="278" y="143" text-anchor="middle" font-size="13" fill="#0f172a">72</text><text x="50" y="24" text-anchor="middle" font-size="13" fill="#0f172a">×</text></svg>
@@ -193,7 +193,7 @@ La liste vient de l'unicité de la décomposition. Pour la somme S = 1 + p + …
 > ⚠️ Piège classique : compter a × b diviseurs. L'exposant 0 est permis, il y a donc a + 1 choix pour i.
 
 ::: retenir
-On ajoute 1 à chaque exposant, puis on multiplie.
+Pour pᵃ : a + 1 diviseurs. Pour pᵃ × qᵇ : (a + 1)(b + 1).
 :::
 
 ::: verifie À toi : compter et additionner
@@ -247,7 +247,7 @@ Pour cacher un message, on remplace chaque lettre par une autre selon un calcul.
 Ce calcul permet-il toujours de retrouver le message ?
 
 ::: definition
-**Cryptage affine** — On numérote les lettres de A = 0 à Z = 25 et on fixe a et b dans ℕ. La lettre de rang x est remplacée par la lettre dont le rang y est le reste de la division euclidienne de ax + b par 26.
+**Cryptage affine** — On numérote les lettres de A = 0 à Z = 25 et on fixe a dans ℕ* et b dans ℕ. La lettre de rang x est remplacée par la lettre dont le rang y est le reste de la division euclidienne de ax + b par 26.
 :::
 
 ::: propriete

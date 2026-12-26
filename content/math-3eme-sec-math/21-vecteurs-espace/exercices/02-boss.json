@@ -1,0 +1,148 @@
+{
+  "title": "⭐⭐⭐ Boss : La forteresse cubique",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "ABCD est un tétraèdre. G est le centre de gravité de la face ABC et K celui de la face ABD. Quelle égalité est vraie ?\n\n<svg viewBox=\"0 0 270 205\"><title>Tétraèdre ABCD</title><line x1=\"120\" y1=\"22\" x2=\"30\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"22\" x2=\"150\" y2=\"188\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"22\" x2=\"238\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"150\" x2=\"150\" y2=\"188\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"188\" x2=\"238\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"30\" y1=\"150\" x2=\"238\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"120\" cy=\"22\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"30\" cy=\"150\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"150\" cy=\"188\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"238\" cy=\"128\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"120\" y=\"15\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"19\" y=\"156\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"150\" y=\"204\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"250\" y=\"133\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "GK⃗ = (1/3)CD⃗"
+        },
+        {
+          "id": "b",
+          "text": "GK⃗ = (1/3)DC⃗",
+          "misconceptionTag": "math.vec.chasles-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "GK⃗ = (1/2)CD⃗",
+          "misconceptionTag": "math.geo.centre-gravite-milieu-mediane"
+        },
+        {
+          "id": "d",
+          "text": "GK⃗ = (2/3)CD⃗"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Soit I le milieu de [AB] : IG⃗ = (1/3)IC⃗ et IK⃗ = (1/3)ID⃗. Donc GK⃗ = IK⃗ − IG⃗ = (1/3)CD⃗.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "ABCDEFGH est un cube : ABCD est la face du bas et E, F, G, H sont au-dessus de A, B, C, D. On pose BI⃗ = (1/5)BC⃗, CJ⃗ = (1/5)CD⃗ et GK⃗ = tGH⃗. Pour quel réel t les points F, I, J et K sont-ils coplanaires ?",
+      "answerKey": {
+        "value": 0.25
+      },
+      "explanation": "IJ⃗ = (4/5)BC⃗ + (1/5)CD⃗ et FK⃗ = FG⃗ + GK⃗ = BC⃗ + tCD⃗. FI⃗ sort du plan de la direction (BC⃗, CD⃗), car il a une composante verticale. Il faut donc FK⃗ colinéaire à IJ⃗ : FK⃗ = (5/4)IJ⃗, soit t = 0,25.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une base, P est le plan 𝒫(B, v⃗, w⃗) avec v⃗(1 ; 0 ; 2) et w⃗(0 ; 1 ; −1). Pour lequel de ces vecteurs u⃗ la droite 𝒟(A, u⃗) est-elle parallèle à P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u⃗(2 ; −3 ; 7)"
+        },
+        {
+          "id": "b",
+          "text": "u⃗(2 ; −3 ; 1)",
+          "misconceptionTag": "math.vec.colinearite-composantes-partielles"
+        },
+        {
+          "id": "c",
+          "text": "u⃗(2 ; 3 ; 7)",
+          "misconceptionTag": "math.vec.colinearite-composantes-partielles"
+        },
+        {
+          "id": "d",
+          "text": "u⃗(1 ; 1 ; 3)",
+          "misconceptionTag": "math.vec.colinearite-composantes-partielles"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut u⃗ = αv⃗ + βw⃗, soit (α ; β ; 2α − β). Pour (2 ; −3 ; 7) : α = 2, β = −3 et 2α − β = 7. Pour les autres, la troisième composante ne vaut pas 2α − β.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "ABCDEFGH est un parallélépipède : ABCD est la face du bas et E, F, G, H sont au-dessus de A, B, C, D. Sélectionne toutes les familles liées.",
+      "options": [
+        {
+          "id": "a",
+          "text": "{AB⃗, CG⃗, AF⃗}"
+        },
+        {
+          "id": "b",
+          "text": "{AC⃗, BF⃗, EH⃗}"
+        },
+        {
+          "id": "c",
+          "text": "{BD⃗, EG⃗, AB⃗}"
+        },
+        {
+          "id": "d",
+          "text": "{AG⃗, BH⃗, AB⃗}"
+        },
+        {
+          "id": "e",
+          "text": "{AC⃗, AF⃗, AH⃗}"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "CG⃗ = AE⃗ et AF⃗ = AB⃗ + AE⃗ : liée. BD⃗ et EG⃗ se décomposent sur AB⃗ et AD⃗ : liée. AG⃗ − BH⃗ = 2AB⃗ : liée. {AC⃗, BF⃗, EH⃗} = {AB⃗ + AD⃗, AE⃗, AD⃗} est libre, comme {AC⃗, AF⃗, AH⃗}.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère (O, i⃗, j⃗, k⃗), A(1 ; 2 ; 6) et B(3 ; 1 ; 2). La droite (AB) coupe le plan 𝒫(O, i⃗, j⃗) en M. Quelle est l'abscisse de M ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "AM⃗ = αAB⃗ avec AB⃗(2 ; −1 ; −4). M est dans le plan si sa cote est nulle : 6 − 4α = 0, soit α = 1,5. Alors x = 1 + 1,5 × 2 = 4.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "ABCDEFGH est un parallélépipède (E, F, G, H au-dessus de A, B, C, D) et I est le centre de gravité du triangle ACF. Remets dans l'ordre la preuve que B, I et H sont alignés.",
+      "options": [
+        {
+          "id": "c",
+          "text": "La parenthèse est nulle car I est le centre de gravité de ACF, donc BH⃗ = 3BI⃗."
+        },
+        {
+          "id": "a",
+          "text": "Dans le parallélépipède, la diagonale vérifie BH⃗ = BA⃗ + BC⃗ + BF⃗."
+        },
+        {
+          "id": "d",
+          "text": "Les vecteurs BH⃗ et BI⃗ sont colinéaires : B, I et H sont alignés."
+        },
+        {
+          "id": "b",
+          "text": "En intercalant I dans cette somme : BH⃗ = 3BI⃗ + (IA⃗ + IC⃗ + IF⃗)."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "On écrit d'abord la diagonale, puis on intercale I par Chasles. La somme IA⃗ + IC⃗ + IF⃗ s'annule, ce qui donne BH⃗ = 3BI⃗ et l'alignement.",
+      "difficulty": 3
+    }
+  ]
+}

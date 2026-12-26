@@ -1,0 +1,164 @@
+{
+  "title": "Test de compréhension ⭐ : Vecteurs de l'espace",
+  "questions": [
+    {
+      "prompt": "ABCDEFGH est un cube : ABCD est la face du bas et E, F, G, H sont au-dessus de A, B, C, D. Lequel de ces vecteurs est égal à HF⃗ ?\n\n<svg viewBox=\"0 0 270 205\"><title>Cube ABCDEFGH</title><line x1=\"42\" y1=\"178\" x2=\"172\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"172\" y1=\"178\" x2=\"234\" y2=\"136\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"234\" y1=\"136\" x2=\"104\" y2=\"136\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"104\" y1=\"136\" x2=\"42\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"42\" y1=\"66\" x2=\"172\" y2=\"66\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"172\" y1=\"66\" x2=\"234\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"234\" y1=\"24\" x2=\"104\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"104\" y1=\"24\" x2=\"42\" y2=\"66\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"42\" y1=\"178\" x2=\"42\" y2=\"66\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"172\" y1=\"178\" x2=\"172\" y2=\"66\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"234\" y1=\"136\" x2=\"234\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><line x1=\"104\" y1=\"136\" x2=\"104\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><circle cx=\"42\" cy=\"178\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"172\" cy=\"178\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"234\" cy=\"136\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"104\" cy=\"136\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"42\" cy=\"66\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"172\" cy=\"66\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"234\" cy=\"24\" r=\"3.2\" fill=\"#0f172a\"/><circle cx=\"104\" cy=\"24\" r=\"3.2\" fill=\"#0f172a\"/><text x=\"31\" y=\"190\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">A</text><text x=\"177\" y=\"193\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">B</text><text x=\"247\" y=\"140\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">C</text><text x=\"93\" y=\"133\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">D</text><text x=\"30\" y=\"66\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">E</text><text x=\"183\" y=\"79\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">F</text><text x=\"246\" y=\"21\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">G</text><text x=\"95\" y=\"17\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">H</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "DB⃗"
+        },
+        {
+          "id": "b",
+          "text": "BD⃗",
+          "misconceptionTag": "math.vec.chasles-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "AC⃗",
+          "misconceptionTag": "math.vec.egalite-longueur-seule"
+        },
+        {
+          "id": "d",
+          "text": "EG⃗",
+          "misconceptionTag": "math.vec.egalite-longueur-seule"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "HDBF est un parallélogramme (DH⃗ = BF⃗), donc HF⃗ = DB⃗. BD⃗ est son opposé. AC⃗ et EG⃗ ont la même norme que HF⃗, mais la direction de l'autre diagonale.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une base de l'espace, u⃗(2 ; −1 ; 3) et v⃗(1 ; 4 ; −2). Quelle est la troisième composante de 3u⃗ − 2v⃗ ?",
+      "answerKey": {
+        "value": 13
+      },
+      "explanation": "On calcule composante par composante : 3 × 3 − 2 × (−2) = 9 + 4 = 13.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère de l'espace, D est la droite 𝒟(A, u⃗), avec A(1 ; 0 ; 2) et u⃗(2 ; −1 ; 3). Lequel de ces points appartient à D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B(5 ; −2 ; 8)"
+        },
+        {
+          "id": "b",
+          "text": "C(5 ; −2 ; 5)",
+          "misconceptionTag": "math.vec.colinearite-composantes-partielles"
+        },
+        {
+          "id": "c",
+          "text": "E(2 ; −1 ; 3)",
+          "misconceptionTag": "math.vec.directeur-pris-pour-point"
+        },
+        {
+          "id": "d",
+          "text": "F(−1 ; 1 ; 1)",
+          "misconceptionTag": "math.vec.colinearite-composantes-partielles"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗(4 ; −2 ; 6) = 2u⃗. Pour C, AC⃗(4 ; −2 ; 3) : la troisième composante ne convient pas. E reprend les composantes de u⃗ sans partir de A. AF⃗(−2 ; 1 ; −1) n'est pas colinéaire à u⃗.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ABCD est un tétraèdre. Lequel de ces triplets est une base de 𝒲 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(AB⃗, AC⃗, AD⃗)"
+        },
+        {
+          "id": "b",
+          "text": "(AB⃗, AC⃗, BC⃗)",
+          "misconceptionTag": "math.vec.libre-jugee-deux-a-deux"
+        },
+        {
+          "id": "c",
+          "text": "(AB⃗, BD⃗, AD⃗)",
+          "misconceptionTag": "math.vec.libre-jugee-deux-a-deux"
+        },
+        {
+          "id": "d",
+          "text": "(DA⃗, DB⃗, AB⃗)",
+          "misconceptionTag": "math.vec.libre-jugee-deux-a-deux"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A, B, C, D ne sont pas coplanaires : (AB⃗, AC⃗, AD⃗) est une base. Les autres triplets sont liés : BC⃗ = AC⃗ − AB⃗, AD⃗ = AB⃗ + BD⃗ et AB⃗ = DB⃗ − DA⃗, même si leurs vecteurs sont deux à deux non colinéaires.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "ABCD est un tétraèdre et t, x, y, z sont des réels quelconques. Associe à chaque condition sur M l'ensemble décrit par M.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "AM⃗ = tAB⃗"
+        },
+        {
+          "id": "l2",
+          "text": "AM⃗ = AB⃗ + tAC⃗"
+        },
+        {
+          "id": "l3",
+          "text": "AM⃗ = xAB⃗ + yAC⃗"
+        },
+        {
+          "id": "l4",
+          "text": "AM⃗ = xAB⃗ + yAC⃗ + zAD⃗"
+        },
+        {
+          "id": "r1",
+          "text": "la droite (AB)"
+        },
+        {
+          "id": "r2",
+          "text": "la parallèle à (AC) passant par B"
+        },
+        {
+          "id": "r3",
+          "text": "le plan (ABC)"
+        },
+        {
+          "id": "r4",
+          "text": "l'espace tout entier"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "AM⃗ = tAB⃗ : droite (AB). AM⃗ = AB⃗ + tAC⃗ équivaut à BM⃗ = tAC⃗ : droite passant par B de vecteur directeur AC⃗. Deux vecteurs non colinéaires : plan (ABC). Une base : tout l'espace.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une base, u⃗(2 ; 0 ; 1), v⃗(1 ; 3 ; −1) et w⃗(0 ; 1 ; 4). Calcule det(u⃗, v⃗, w⃗).",
+      "answerKey": {
+        "value": 27
+      },
+      "explanation": "2 × (3 × 4 − (−1) × 1) − 0 + 1 × (1 × 1 − 3 × 0) = 2 × 13 + 1 = 27.",
+      "difficulty": 2
+    }
+  ]
+}
