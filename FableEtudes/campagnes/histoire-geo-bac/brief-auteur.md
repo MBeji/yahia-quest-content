@@ -79,3 +79,11 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 6. Le vocabulaire du patron (« حالة حدّية »…) ne paraît jamais dans le texte de l'élève.
 7. Un même piège sert une fois par chapitre, deux au plus. Aucune question ne rejoue un exemple résolu du cours.
 8. Un chiffre garde son périmètre exact (monde / Europe, année, unité). Une notion tient en 60 lignes.
+
+## Leçons de l'audit du chapitre 02
+
+9. Un « défi » (d3/d4) croise deux données, applique une notion à un cas neuf ou critique une thèse. Un rappel du cours n'est jamais un défi.
+10. Un même contenu s'interroge deux fois au plus sur tout le chapitre (quiz compris) ; l'ancrage d'une notion ne donne pas une réponse.
+11. Un schéma garde la hiérarchie et le sens de celui du manuel (sommet, base, flèches) et couvre toute la période du titre.
+12. Dans une question, deux options ne disent jamais la même chose en d'autres mots.
+13. Clé la plus longue : vise 10 à 15 %, pas le plafond de 20 %.

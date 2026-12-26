@@ -30,3 +30,8 @@
 - H09 p. 162 **récupérée** : titre « النّزاعات الطرفيّة », texte « حرب فيتنام (1963-1973) » ; numéros rectifiés (فيتنام doc. 2 → 3 ; أمريكا اللاتينية وإفريقيا doc. 3 → 2 ; renvois inversés p. 163).
 - H09 docs p. 154 (1, 3), 155 (4, 5), 156 (1), 158 (1, 2), 160 (1, 2, 4), 161 (5, 7), 164 (1), 165 (7) : résumés → citations intégrales. Oublis p. 162 (المغرب ← الصحراء الغربية), p. 163 (photo أ), p. 174 (2 entrées) ajoutés.
 - H09 Synthèse : chaîne « الاحتواء ← جدانوف ← القطيعة » → « الاحتواء ← القطيعة », جدانوف étant la réponse (p. 166) ; culture générale retirée (FNI/INF, « date admise » de ترومان).
+- H10 (p. 176-199 vues à l'image ; texte comparé mot à mot dans les deux sens) : الخلاصة (8 pages), tableaux et chiffres conformes ; 3 mots collés rétablis.
+- H10 docs p. 177, 178 (3, 4), 179 (9, 10), 180 (1, 2, 4, 5), 181 (6, 7, 9), 182 (1, 3), 183 (4, 6), 184 (2, 3), 185 (6, 8), 187 (8, 10, 12), 188 (2, 3, 4), 189 (5, 7) et point de méthode p. 189 : résumés mêlés de fragments → citations intégrales.
+- H10 p. 184 carte : listes relues au zoom ; ناميبيا (الثورة الخضراء), عمان, et les pays « لم تحقق التنمية » nommés ajoutés.
+- H10 Synthèse, causes : « المضاربات والتضخّم » en chaîne unique → deux effets distincts (p. 191) ; déséquilibres soviétiques → تباطؤ (le manuel, p. 192), pas « نقص المواد الاستهلاكية » ; frontières coloniales données comme un facteur parmi d'autres (p. 194).
+- H10 culture générale retirée (1994 au Rwanda, Concorde franco-britannique, navette) ; anomalies ajoutées : M./A. ALBERT, كونكورد 1969/1973, « 1997 » p. 186, axe p. 183, coquilles.
