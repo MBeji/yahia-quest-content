@@ -1,0 +1,168 @@
+{
+  "title": "Révision ⭐⭐ : De l'étagère à la fiche",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Un dépôt code chaque casier ainsi : la lettre de l'allée, puis le numéro du meuble, puis le numéro du niveau. Associe chaque article à son code.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "La peinture : allée B, meuble 2, niveau 3"
+        },
+        {
+          "id": "l2",
+          "text": "Les clous : allée C, meuble 3, niveau 1"
+        },
+        {
+          "id": "l3",
+          "text": "La colle : allée B, meuble 3, niveau 2"
+        },
+        {
+          "id": "r1",
+          "text": "B23"
+        },
+        {
+          "id": "r2",
+          "text": "C31"
+        },
+        {
+          "id": "r3",
+          "text": "B32"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "On écrit dans l'ordre allée, meuble, niveau : peinture B23, clous C31, colle B32. B23 et B32 ont les mêmes signes, mais désignent deux casiers différents.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Chez un grossiste en pneus, une sortie de 12 pneus est ordonnée. Le magasinier rédige le bon, sort les pneus et met à jour la fiche de stock, mais oublie la fiche casier. Tout était exact avant. Que constate-t-on ensuite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fiche casier affiche 12 pneus de moins que le casier n'en contient"
+        },
+        {
+          "id": "b",
+          "text": "La fiche de stock affiche 12 pneus de plus que le casier n'en contient"
+        },
+        {
+          "id": "c",
+          "text": "La fiche de stock affiche 12 pneus de moins que le casier n'en contient"
+        },
+        {
+          "id": "d",
+          "text": "La fiche casier affiche 12 pneus de plus que le casier n'en contient"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les pneus ont quitté le casier, mais la fiche casier n'a pas retiré les 12 : elle affiche 12 de trop. La fiche de stock, mise à jour, correspond au casier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une huilerie tient une fiche de stock des olives, sa matière première, et une fiche de stock de l'huile, son produit fini. Quel événement s'inscrit en sortie sur la fiche des olives ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'huile est vendue à un épicier"
+        },
+        {
+          "id": "b",
+          "text": "Les olives partent vers le pressoir"
+        },
+        {
+          "id": "c",
+          "text": "L'huile pressée arrive dans les cuves"
+        },
+        {
+          "id": "d",
+          "text": "Les olives arrivent de chez l'agriculteur"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les olives quittent le stock de matières pour l'atelier : c'est une sortie de la fiche des olives. Leur arrivée est une entrée. L'huile se suit sur la fiche des produits finis.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un commerçant a en stock initial 150 cafetières valant 2 100 D. Il en achète 250 : montant brut 4 000 D, remise 5 %, port 200 D HT. La TVA, à 18 % sur les cafetières et 10 % sur le port (données de l'exercice), est récupérable. Quel est le CUMP de fin de période, en D, à 3 décimales au plus ?",
+      "answerKey": {
+        "value": 15.25,
+        "unit": "D"
+      },
+      "explanation": "Net commercial = 4 000 − 5 % de 4 000 = 3 800 D. Coût d'achat = 3 800 + 200 = 4 000 D, sans la TVA. CUMP = (2 100 + 4 000) ÷ (150 + 250) = 6 100 ÷ 400 = 15,25 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Parmi ces dépenses d'un marchand de meubles, laquelle est un frais de possession du stock ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le timbre et l'appel pour envoyer une commande au fabricant",
+          "misconceptionTag": "gestion.stock.frais-mal-classes"
+        },
+        {
+          "id": "b",
+          "text": "Le trajet de l'acheteur pour discuter une nouvelle commande",
+          "misconceptionTag": "gestion.stock.frais-mal-classes"
+        },
+        {
+          "id": "c",
+          "text": "La prime d'assurance contre le feu des meubles en dépôt"
+        },
+        {
+          "id": "d",
+          "text": "La vente perdue quand le modèle demandé manque au dépôt",
+          "misconceptionTag": "gestion.stock.frais-mal-classes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'assurance couvre les meubles tant qu'ils sont détenus : c'est un frais de possession. L'envoi d'une commande et le trajet de l'acheteur sont des frais de passation. La vente perdue est un frais de rupture.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une quincaillerie a fixé, pour ses cadenas, un stock minimum de 90 et un stock de sécurité de 30. Le nouveau gérant ne commande que lorsqu'il reste 30 cadenas. Les ventes et le délai du fournisseur ne changent pas. Quelle conséquence risque-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réserve des imprévus sert déjà pendant une attente normale"
+        },
+        {
+          "id": "b",
+          "text": "La réserve des imprévus reste entière si le colis arrive à l'heure",
+          "misconceptionTag": "gestion.stock.niveaux-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Le stock maximum est dépassé à l'arrivée de chaque commande"
+        },
+        {
+          "id": "d",
+          "text": "Les frais de possession montent, car le stock reste plus haut"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En commandant à 30, il attend la livraison avec seulement la réserve de sécurité : elle est consommée pendant le délai normal, et il ne reste rien pour un retard. Son stock est plus bas qu'avant, pas plus haut.",
+      "difficulty": 2
+    }
+  ]
+}

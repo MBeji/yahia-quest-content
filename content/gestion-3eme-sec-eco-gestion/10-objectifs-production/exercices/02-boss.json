@@ -1,0 +1,110 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le chef de production",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une menuiserie doit livrer 1 164 armoires. Son taux de rebut est de 3 % des armoires fabriquées. Chaque armoire fabriquée consomme 5 charnières, vendues par boîtes entières de 500. Combien de boîtes faut-il prévoir ?",
+      "answerKey": {
+        "value": 12,
+        "unit": "boîtes"
+      },
+      "explanation": "Armoires à fabriquer : 1 164 ÷ 0,97 = 1 200. Charnières : 1 200 × 5 = 6 000. Boîtes : 6 000 ÷ 500 = 12.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un meuble demande 3 planches, 2 tiroirs et 1 porte. Par jour, l'usine peut faire 270 planches, 160 tiroirs et 95 portes, et assembler 120 meubles. Elle renforce l'atelier des tiroirs, qui passe à 220 par jour. Combien de meubles complets peut-elle alors sortir par jour ?",
+      "answerKey": {
+        "value": 90,
+        "unit": "meubles"
+      },
+      "explanation": "Planches : 270 ÷ 3 = 90 meubles. Tiroirs : 220 ÷ 2 = 110. Portes : 95. Assemblage : 120. L'atelier le plus limité est désormais celui des planches : 90 meubles.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La découpe d'un atelier dispose de 600 heures par mois. Il doit y fabriquer 500 étagères de 45 minutes chacune et 750 coffrets. Aujourd'hui un coffret prend 24 minutes, ce qui est trop. Quel temps maximal par coffret, en minutes, permet de tout faire sans dépasser la capacité ?",
+      "answerKey": {
+        "value": 18,
+        "unit": "minutes"
+      },
+      "explanation": "Étagères : 500 × 0,75 = 375 h. Heures restantes : 600 − 375 = 225 h. Temps par coffret : 225 ÷ 750 = 0,3 h, soit 18 minutes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un client veut 931 sacs dans 18 jours ouvrables. L'atelier termine d'abord une autre commande pendant 6 jours, puis fabrique 80 sacs par jour. Le taux de rebut est de 5 % des sacs fabriqués. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les sacs sont prêts avec 5 jours d'avance",
+          "misconceptionTag": "gestion.production.delai-incomplet"
+        },
+        {
+          "id": "b",
+          "text": "Les sacs sont prêts juste le 18ᵉ jour",
+          "misconceptionTag": "gestion.production.delai-incomplet"
+        },
+        {
+          "id": "c",
+          "text": "Les sacs sont prêts avec 1 jour de retard"
+        },
+        {
+          "id": "d",
+          "text": "Les sacs sont prêts avec 7 jours de retard"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À fabriquer : 931 ÷ 0,95 = 980 sacs. Durée : 980 ÷ 80 = 12,25, soit 13 jours. Avec les 6 jours d'attente : 19 jours, donc 1 jour de retard.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une usine doit trouver 240 cartables de plus avant vendredi soir, soit dans 5 jours. Le client exige la totalité vendredi. Coche toutes les solutions qui permettent de tenir la promesse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Faire 2 heures supplémentaires par jour pendant 5 jours, à 15 cartables par heure"
+        },
+        {
+          "id": "b",
+          "text": "Commander 300 cartables à un sous-traitant qui les livre en 4 jours"
+        },
+        {
+          "id": "c",
+          "text": "Livrer vendredi le reste de la commande et les 240 cartables lundi"
+        },
+        {
+          "id": "d",
+          "text": "Travailler 2 heures de plus par jour, à 15 à l'heure, et puiser 100 cartables dans le stock"
+        },
+        {
+          "id": "e",
+          "text": "Commander 240 cartables à un sous-traitant qui les livre en 7 jours"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Les heures supplémentaires seules donnent 2 × 5 × 15 = 150 cartables, trop peu. Avec 100 cartables du stock, on obtient 250. Le sous-traitant en 4 jours suffit. La livraison de lundi et le délai de 7 jours arrivent trop tard.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des canettes doivent contenir 33 cl avec une tolérance de 4 ml en plus ou en moins. L'inspecteur relève : 32,5 cl ; 334 ml ; 33,5 cl ; 326 ml ; 0,324 L ; 33,2 cl. Combien de canettes ne sont pas conformes ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "canettes"
+      },
+      "explanation": "Intervalle : de 326 ml à 334 ml. En ml, les relevés sont 325, 334, 335, 326, 324 et 332. Il y a 3 canettes hors de l'intervalle : 325, 335 et 324.",
+      "difficulty": 3
+    }
+  ]
+}

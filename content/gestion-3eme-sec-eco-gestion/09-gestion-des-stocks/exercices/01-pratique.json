@@ -1,0 +1,144 @@
+{
+  "title": "Mission ⭐ : Le magasinier débutant",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Un magasinier de parapharmacie reçoit un colis de gels et de crèmes. Coche les gestes qui font partie du rangement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Compter les tubes livrés et les comparer à la commande"
+        },
+        {
+          "id": "b",
+          "text": "Regarder sur l'ordinateur quelles étagères sont libres"
+        },
+        {
+          "id": "c",
+          "text": "Refuser un carton écrasé en inscrivant la raison du refus"
+        },
+        {
+          "id": "d",
+          "text": "Choisir l'armoire fraîche pour les produits sensibles"
+        },
+        {
+          "id": "e",
+          "text": "Noter sur la fiche : étagère 4, deuxième niveau"
+        },
+        {
+          "id": "f",
+          "text": "Relever chaque semaine l'humidité de la pièce"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Le rangement comprend la recherche du lieu adéquat, la note de l'emplacement et le suivi des places libres. Compter et refuser relèvent de la réception. Surveiller l'humidité relève de la conservation.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un vendeur de climatiseurs de Gabès fait venir ses appareils d'un fournisseur qui met deux mois à livrer. Il en garde plusieurs en dépôt pour servir ses clients le jour même. Quel service ce stock lui rend-il d'abord ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Disposer du produit sans attendre la livraison"
+        },
+        {
+          "id": "b",
+          "text": "Acheter à bas prix pour revendre à la hausse"
+        },
+        {
+          "id": "c",
+          "text": "Profiter d'une réduction sur le prix unitaire"
+        },
+        {
+          "id": "d",
+          "text": "Grouper un transport impossible par petites quantités"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le fournisseur met deux mois à livrer : le stock permet de servir tout de suite, sans attendre. L'énoncé ne parle ni de hausse des prix, ni de réduction, ni de contrainte de transport.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au 31 décembre, la fiche de stock d'un marchand de vélos affiche 87 vélos. Un bon de sortie de 5 vélos n'y a pas été reporté. L'inventaire compte 32 vélos en vitrine, 28 en réserve et 19 à l'entrepôt. Une fois le bon reporté, combien de vélos manquent encore sans explication ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "vélos"
+      },
+      "explanation": "La fiche corrigée affiche 87 − 5 = 82 vélos. L'inventaire compte 32 + 28 + 19 = 79 vélos. Il manque 82 − 79 = 3 vélos.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fiche de stock d'un article de droguerie commence avec 80 bidons le 1er mai. Mouvements : le 4, sortie de 25 ; le 9, entrée de 10 ; le 12, sortie de 20 ; le 18, sortie de 15 ; le 23, entrée de 40. La commande doit partir dès que le stock atteint 30 bidons ou passe en dessous. Quel jour de mai faut-il la passer ?",
+      "answerKey": {
+        "value": 18,
+        "unit": "(jour de mai)"
+      },
+      "explanation": "Existants : 80 − 25 = 55 le 4 ; 65 le 9 ; 45 le 12 ; 30 le 18. Le seuil de 30 bidons est atteint le 18 mai.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une pâtisserie de Sfax suit ses amandes en kilos. Stock initial : 100 kg à 20 D le kilo. Premier achat : 100 kg à 23 D le kilo. Second achat : 300 kg pour un coût d'achat total de 7 800 D. Quel est le CUMP de fin de période, en D le kilo ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "23,000",
+          "misconceptionTag": "gestion.stock.cump-mal-compose"
+        },
+        {
+          "id": "b",
+          "text": "24,200"
+        },
+        {
+          "id": "c",
+          "text": "25,250",
+          "misconceptionTag": "gestion.stock.cump-mal-compose"
+        },
+        {
+          "id": "d",
+          "text": "30,250",
+          "misconceptionTag": "gestion.stock.cump-mal-compose"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Valeur : 2 000 + 2 300 + 7 800 = 12 100 D. Quantité : 100 + 100 + 300 = 500 kg. CUMP = 12 100 ÷ 500 = 24,200 D. On ne fait pas la moyenne des prix, et le stock initial compte dans la valeur comme dans la quantité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans la réserve d'une papeterie, des ramettes ont gondolé sous une fenêtre qui laisse entrer la pluie depuis un mois. Personne ne l'avait vu, alors que les quantités des fiches sont justes. Quelle opération a manqué ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La mise à jour des fiches casiers après les sorties"
+        },
+        {
+          "id": "b",
+          "text": "Le comptage des ramettes au moment de leur arrivée"
+        },
+        {
+          "id": "c",
+          "text": "Le contrôle régulier des conditions de stockage"
+        },
+        {
+          "id": "d",
+          "text": "La rédaction des bons avant chaque sortie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La conservation exige de contrôler régulièrement les conditions de stockage. Les fiches et les comptages disent combien il y a, pas dans quel état se trouve le local.",
+      "difficulty": 1
+    }
+  ]
+}

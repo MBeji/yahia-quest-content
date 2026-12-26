@@ -1,0 +1,126 @@
+{
+  "title": "Test de compréhension ⭐ : Enregistrer les achats et les ventes",
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "La librairie El Fajr, à Sousse, a vécu six événements en octobre. Coche tous ceux pour lesquels elle passe une écriture au journal.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle envoie à un éditeur un bon de commande de manuels"
+        },
+        {
+          "id": "b",
+          "text": "Elle reçoit la facture des manuels livrés"
+        },
+        {
+          "id": "c",
+          "text": "Elle signe le bon de livraison présenté par le chauffeur"
+        },
+        {
+          "id": "d",
+          "text": "Elle remet à un autre éditeur un chèque d'avance sur commande"
+        },
+        {
+          "id": "e",
+          "text": "Elle reçoit une facture d'avoir pour des livres renvoyés"
+        },
+        {
+          "id": "f",
+          "text": "Elle remplit son bon de réception des cartons"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "La facture, le versement d'une avance et la facture d'avoir s'enregistrent. Le bon de commande, le bon de livraison et le bon de réception sont des flux d'information.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une facture de tissus porte en en-tête « Société Meriem Textiles » et la mention « Doit : Ben Amor Confection », paiement à 60 jours. Tu tiens le journal de Meriem Textiles. Quel compte débites-tu du net à payer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "607 Achats de marchandises",
+          "misconceptionTag": "gestion.ecriture.achat-vente-inverses"
+        },
+        {
+          "id": "b",
+          "text": "411 Clients"
+        },
+        {
+          "id": "c",
+          "text": "401 Fournisseurs d'exploitation",
+          "misconceptionTag": "gestion.ecriture.achat-vente-inverses"
+        },
+        {
+          "id": "d",
+          "text": "707 Ventes de marchandises"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Meriem Textiles établit la facture : elle vend, et Ben Amor lui doit la somme. On débite 411 Clients.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans le journal d'un marchand de meubles, l'écriture d'une facture de vente comporte une ligne au débit du compte 65 Charges financières. Que s'est-il passé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le marchand a obtenu un escompte de son fournisseur",
+          "misconceptionTag": "gestion.ecriture.escompte-mal-place"
+        },
+        {
+          "id": "b",
+          "text": "Le marchand a accordé une remise à son client",
+          "misconceptionTag": "gestion.ecriture.remise-facture-enregistree"
+        },
+        {
+          "id": "c",
+          "text": "Le marchand a accordé un escompte à son client"
+        },
+        {
+          "id": "d",
+          "text": "Le marchand a obtenu une remise de son fournisseur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur une vente, le 65 reçoit l'escompte accordé au client qui paie vite. Une remise de facture ne s'écrit pas, et un escompte obtenu irait au crédit du 75.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une papeterie de Bizerte achète à crédit. Facture : marchandises au net commercial 3 200 D (TVA 18 %), port facturé 150 D HT (TVA 10 %), emballages consignés 90 D, sans escompte. Quel montant, en D, débite-t-elle au compte 607 Achats de marchandises ?",
+      "answerKey": {
+        "value": 3350,
+        "unit": "D"
+      },
+      "explanation": "Coût d'achat : net commercial 3 200 + port HT 150 = 3 350 D. La TVA va au 4366 et les emballages au 4096.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La limonaderie Carthage a écrit une vente à crédit : 411 Clients débité de 1 920 D et 4367 Etat, TCA collectées crédité de 270 D. La TVA est de 18 % ; il n'y a ni port, ni escompte, ni avance. La facture comporte des emballages consignés. Quel montant, en D, figure au compte 4196 ?",
+      "answerKey": {
+        "value": 150,
+        "unit": "D"
+      },
+      "explanation": "Base de la TVA : 270 ÷ 0,18 = 1 500 D. Marchandises TTC : 1 770 D. Emballages consignés : 1 920 − 1 770 = 150 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un magasin de meubles a acheté à crédit pour 6 500 D de net commercial (TVA 18 %). Une semaine après la facture, le fournisseur lui accorde un rabais de 4 % sur ce net commercial et envoie un avoir. Le magasin n'a encore rien payé. Après la facture et l'avoir, quelle somme, en D, reste inscrite à son compte 401 pour ce fournisseur ?",
+      "answerKey": {
+        "value": 7363.2,
+        "unit": "D"
+      },
+      "explanation": "Facture : 6 500 + 1 170 = 7 670 D. Avoir : rabais 260 + TVA 46,800 = 306,800 D, débités au 401. Reste : 7 363,200 D.",
+      "difficulty": 2
+    }
+  ]
+}

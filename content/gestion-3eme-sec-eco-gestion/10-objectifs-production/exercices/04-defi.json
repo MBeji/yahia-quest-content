@@ -1,0 +1,106 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le dossier de la production",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une usine fabrique des plateaux X et des coffrets Y. Un X passe 30 minutes à l'atelier 1 seulement. Un Y passe 12 minutes à l'atelier 1 puis 15 minutes à l'atelier 2. Capacités : 800 h par jour à l'atelier 1 et 240 h par jour à l'atelier 2, sur 25 jours par mois. Combien de plateaux X par mois mettent les deux ateliers en plein emploi ?",
+      "answerKey": {
+        "value": 30400,
+        "unit": "plateaux"
+      },
+      "explanation": "Capacités mensuelles : 800 × 25 = 20 000 h et 240 × 25 = 6 000 h. Atelier 2 : 0,25 Y = 6 000, donc Y = 24 000. Atelier 1 : 0,5 X + 0,2 × 24 000 = 20 000, donc 0,5 X = 15 200 et X = 30 400.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise doit disposer de 1 000 corps de pompe et 4 000 joints bons. Si elle les fabrique, elle doit en produire 1 040 corps à 15 D et 4 200 joints à 0,500 D, rebuts compris. Si elle les achète, les joints coûtent 0,600 D, sans rebut. À quel prix d'achat d'un corps, en D, les deux solutions coûtent-elles autant ? L'assemblage est le même.",
+      "answerKey": {
+        "value": 15.3,
+        "unit": "D"
+      },
+      "explanation": "Fabriquer : 1 040 × 15 + 4 200 × 0,500 = 17 700 D. Acheter : 4 000 × 0,600 = 2 400 D de joints, plus 1 000 corps. Prix d'un corps : (17 700 − 2 400) ÷ 1 000 = 15,300 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Il manque 400 nappes pour livrer à la date promise, que le client refuse de changer. Les heures supplémentaires en donnent au plus 250, avec un surcoût de 3 D par nappe. Un sous-traitant peut en livrer à temps jusqu'à 400, avec un surcoût de 4,500 D par nappe. Reporter la livraison coûterait 900 D de pénalité. Quel est le surcoût minimal, en D, pour tenir la promesse ?",
+      "answerKey": {
+        "value": 1425,
+        "unit": "D"
+      },
+      "explanation": "Le report est refusé. On prend d'abord la solution la moins chère : 250 × 3 = 750 D. Puis on sous-traite le reste : 150 × 4,500 = 675 D. Total : 1 425 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Bilan d'une commande de 1 200 lampes. Fabriquées : 1 250, dont 62 défectueuses. Rebut admis : au plus 5 % des lampes fabriquées. Livraison promise le 20, faite le 19, avec toutes les lampes bonnes. Dépense totale : 14 256 D. Coût prévu par lampe bonne : 11,500 D. Coche tous les objectifs atteints.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La quantité commandée est livrée"
+        },
+        {
+          "id": "b",
+          "text": "Le rebut reste dans la limite admise"
+        },
+        {
+          "id": "c",
+          "text": "La date de livraison est respectée"
+        },
+        {
+          "id": "d",
+          "text": "Le coût par lampe bonne ne dépasse pas la prévision"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Lampes bonnes : 1 250 − 62 = 1 188, moins que 1 200. Rebut : 62 ÷ 1 250 × 100 = 4,96 %, sous 5 %. Le 19 précède le 20. Coût : 14 256 ÷ 1 188 = 12 D, plus que 11,500 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier fabrique d'abord la commande A, puis la commande B. A : 970 pièces bonnes, à livrer dans 25 jours. B : 1 552 pièces bonnes, à livrer dans 40 jours, comptés depuis le même départ. Le taux de rebut est de 3 % des pièces fabriquées. Quelle cadence journalière entière minimale permet de tenir les deux dates ?",
+      "answerKey": {
+        "value": 65,
+        "unit": "pièces par jour"
+      },
+      "explanation": "À fabriquer : A = 970 ÷ 0,97 = 1 000 ; B = 1 552 ÷ 0,97 = 1 600. Pour A : 1 000 ÷ 25 = 40 par jour. Pour A puis B en 40 jours : 2 600 ÷ 40 = 65. La cadence la plus exigeante est 65.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux machines font le même gobelet. La machine M dépense 4,700 D par gobelet fabriqué, avec 6 % de rebut. La machine N dépense 4,802 D, avec 2 % de rebut. Les rebuts sont jetés et la qualité des bons est identique. Laquelle choisir pour le coût ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M, car sa dépense par gobelet bon est de 4,700 D",
+          "misconceptionTag": "gestion.production.rebut-mal-calcule"
+        },
+        {
+          "id": "b",
+          "text": "N, car son taux de rebut est plus bas, quel que soit son prix"
+        },
+        {
+          "id": "c",
+          "text": "N, car sa dépense par gobelet bon est de 4,900 D"
+        },
+        {
+          "id": "d",
+          "text": "M, car sa dépense par gobelet bon est de 4,982 D",
+          "misconceptionTag": "gestion.production.rebut-mal-calcule"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M : 4,700 ÷ 0,94 = 5 D par gobelet bon. N : 4,802 ÷ 0,98 = 4,900 D. N est moins chère. Le taux de rebut seul ne suffit pas : il faut calculer le coût.",
+      "difficulty": 3
+    }
+  ]
+}

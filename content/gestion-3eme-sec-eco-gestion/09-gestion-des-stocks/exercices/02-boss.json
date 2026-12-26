@@ -1,0 +1,126 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le maître du stock",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une savonnerie a un stock initial de 200 litres d'huile valant 1 600 D. Bon de réception n° 7 : 520 litres reçus, 500 acceptés et facturés, coût d'achat 9,400 D le litre. Plus tard, bon de sortie n° 3 : 450 litres commandés par l'atelier, 420 livrés. Avec le CUMP de fin de période, quelle est la valeur de cette sortie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 360 D",
+          "misconceptionTag": "gestion.stock.cump-mal-compose"
+        },
+        {
+          "id": "b",
+          "text": "3 780 D"
+        },
+        {
+          "id": "c",
+          "text": "3 948 D",
+          "misconceptionTag": "gestion.stock.cump-mal-compose"
+        },
+        {
+          "id": "d",
+          "text": "4 050 D",
+          "misconceptionTag": "gestion.stock.quantite-annoncee-au-lieu-de-reelle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Entrée réelle : 500 litres, soit 500 × 9,400 = 4 700 D. CUMP = (1 600 + 4 700) ÷ (200 + 500) = 9 D. La sortie réelle est de 420 litres : 420 × 9 = 3 780 D. Le piège est de prendre les 450 litres commandés, ou de garder un seul des deux prix.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un marchand de ventilateurs a un stock initial de 80 ventilateurs à 25 D l'un. Il en achète 120 à 30 D l'un. Au CUMP de fin de période, son stock final vaut 1 400 D. Combien de ventilateurs sont sortis pendant la période ?",
+      "answerKey": {
+        "value": 150,
+        "unit": "ventilateurs"
+      },
+      "explanation": "CUMP = (2 000 + 3 600) ÷ 200 = 28 D. Stock final = 1 400 ÷ 28 = 50 ventilateurs. Sorties = 80 + 120 − 50 = 150 ventilateurs.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un magasin suit des fers à repasser. Stock initial : 40 à 35 D l'un. Achat : 60 à 40 D l'un. Sorties du mois : 25, puis 30. À l'inventaire de fin de mois, on compte 42 fers. Au CUMP de fin de période, quelle est la valeur des fers manquants, en D ?",
+      "answerKey": {
+        "value": 114,
+        "unit": "D"
+      },
+      "explanation": "CUMP = (1 400 + 2 400) ÷ 100 = 38 D. Stock selon la fiche = 100 − 25 − 30 = 45 fers. Manquants : 45 − 42 = 3 fers, soit 3 × 38 = 114 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Fiche de stock d'un article, minimum 50 : le 1er avril, 120 ; le 5, sortie 35, existant 85 ; le 11, sortie 20, existant 75 ; le 17, sortie 18, existant 57 ; le 22, sortie 9, existant 48. La colonne des existants contient une erreur de calcul qui se propage. La commande part dès que le stock atteint le minimum ou passe en dessous. À quelle date fallait-il commander ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le 5 avril"
+        },
+        {
+          "id": "b",
+          "text": "Le 11 avril"
+        },
+        {
+          "id": "c",
+          "text": "Le 17 avril"
+        },
+        {
+          "id": "d",
+          "text": "Le 22 avril"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le 11, 85 − 20 = 65 et non 75. Les existants justes sont donc 85, 65, 47 puis 38. Le stock passe sous 50 le 17 avril. Suivre la colonne fausse ferait attendre le 22.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour un article : stock minimum 100, stock de sécurité 40, stock maximum 300. Le 2 mai, il reste 260 unités. Le 9, il en sort 160. Le 12, il en sort 65. Le 16, il en entre 280. Coche les constats exacts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le 9 mai, il faut déclencher une commande"
+        },
+        {
+          "id": "b",
+          "text": "Le 9 mai, la réserve de sécurité est entamée"
+        },
+        {
+          "id": "c",
+          "text": "Le 12 mai, la réserve de sécurité est entamée"
+        },
+        {
+          "id": "d",
+          "text": "Le 12 mai, le stock est en rupture"
+        },
+        {
+          "id": "e",
+          "text": "Le 16 mai, le stock maximum est dépassé"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Existants : 100 le 9, 35 le 12, 315 le 16. À 100, le minimum est atteint. À 35, on est sous la sécurité de 40, mais il reste des unités : il n'y a pas rupture. À 315, le maximum de 300 est dépassé.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le stock maximum d'un marchand d'eau minérale est de 500 packs. Sa fiche affiche 210 packs. Un bon de sortie porte 100 packs commandés et 80 livrés. Le fournisseur ne vend que par palettes entières de 24 packs, et rien d'autre ne sortira avant la livraison. Combien de palettes peut-il commander au plus sans dépasser le maximum ?",
+      "answerKey": {
+        "value": 15,
+        "unit": "palettes"
+      },
+      "explanation": "Existant réel = 210 − 80 = 130 packs. Place disponible = 500 − 130 = 370 packs. 370 ÷ 24 ≈ 15,4 : on ne commande que 15 palettes entières, soit 360 packs.",
+      "difficulty": 3
+    }
+  ]
+}

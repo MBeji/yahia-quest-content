@@ -1,0 +1,111 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Achats, ventes et comptes",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La société Ksouri avait versé une avance de 700 D. Elle reçoit la facture : marchandises au net commercial 2 600 D (TVA 18 %), port 100 D HT (TVA 10 %), sans escompte. Elle écrit cette facture, avec le solde au 401. Quel est le total, en D, de la colonne « crédit » de l'écriture ?",
+      "answerKey": {
+        "value": 3178,
+        "unit": "D"
+      },
+      "explanation": "Débits : 607 = 2 700 et 4366 = 478, soit 3 178. Les crédits font le même total : 4091 = 700 et 401 = 2 478.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une cave à huile a consigné à un client 40 caisses à 5 D l'une sur sa facture. Le client en rapporte 30, et la cave établit un avoir. Après cet avoir, quel montant, en D, reste au compte 4196 Clients, dettes pour emballages consignés, pour ce client ?",
+      "answerKey": {
+        "value": 50,
+        "unit": "D"
+      },
+      "explanation": "Le 4196 avait été crédité de 200 D. L'avoir le débite de 30 × 5 = 150 D. Il reste 50 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le bazar Nour achète à la société Amira, sans port ni emballages, TVA 18 %. Au journal du bazar : 607 est débité de 2 300 D et 75 est crédité de 46 D. De quel montant, en D, Amira débite-t-elle son compte 411 Clients pour cette facture ?",
+      "answerKey": {
+        "value": 2659.72,
+        "unit": "D"
+      },
+      "explanation": "Net commercial 2 300 ; escompte 46 ; net financier 2 254. TVA : 405,720. Le 411 d'Amira porte le net à payer : 2 659,720 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Voici cinq opérations de la société Mabrouk. Coche toutes celles dont l'écriture, chez Mabrouk, comporte le compte 4096 Fournisseurs, créances pour emballages à rendre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle achète des boissons dans des casiers consignés"
+        },
+        {
+          "id": "b",
+          "text": "Elle vend des boissons dans des casiers consignés"
+        },
+        {
+          "id": "c",
+          "text": "Elle rend à son fournisseur des casiers consignés"
+        },
+        {
+          "id": "d",
+          "text": "Elle achète des boissons avec un port facturé"
+        },
+        {
+          "id": "e",
+          "text": "Elle verse une avance à son fournisseur de boissons"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le 4096 enregistre chez l'acheteur les emballages à rendre : débité à l'achat, crédité au retour. La vente utilise le 4196, l'avance le 4091.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boutique a acheté des nappes à 30 D HT l'une, avec une remise de 10 % sur la facture. Elle en renvoie quelques-unes, défectueuses. Pour ce retour, l'avoir lui fait créditer le 607 Achats de marchandises de 162 D. Combien de nappes a-t-elle renvoyées ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "nappes"
+      },
+      "explanation": "Une nappe est reprise au prix net : 30 − 3 = 27 D. 162 ÷ 27 = 6 nappes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une facture d'achat porte : marchandises 900 D, TVA 162 D, caisses consignées 50 D. Un employé écrit : débit 607 : 900, 4366 : 162, 4096 : 50 ; crédit 401 : 1 062. Les totaux ne sont pas égaux. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La TVA devait aussi porter sur les caisses consignées",
+          "misconceptionTag": "gestion.ecriture.tva-mal-imputee"
+        },
+        {
+          "id": "b",
+          "text": "Le 607 devait contenir les 50 D de caisses consignées",
+          "misconceptionTag": "gestion.ecriture.consignation-avance-mal-imputee"
+        },
+        {
+          "id": "c",
+          "text": "Le 4096 devait figurer au crédit et non au débit",
+          "misconceptionTag": "gestion.ecriture.consignation-avance-mal-imputee"
+        },
+        {
+          "id": "d",
+          "text": "Le 401 devait contenir les 50 D de caisses consignées"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le net à payer comprend les caisses : 900 + 162 + 50 = 1 112 D au 401. Les débits font alors le même total.",
+      "difficulty": 2
+    }
+  ]
+}
