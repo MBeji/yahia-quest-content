@@ -292,12 +292,12 @@ Commandé : 50 boîtes à 12 D. Accepté : 45. Facturé : 50 boîtes à 12 D, TV
 
 :::
 
-::: exemple Remonter du TTC au HT
-Une ligne porte seulement « 1 062 D TTC », avec une TVA de 18 %.
+::: exemple Remonter du net à payer à la remise
+Un net à payer de 1 112 D comprend 50 D d'emballages consignés. La TVA est de 18 %, le montant brut de 1 200 D, sans escompte ni port.
 
-1. Le TTC vaut le HT × 1,18.
-2. HT : 1 062 ÷ 1,18 = 900 D.
-3. TVA : 1 062 − 900 = 162 D.
+1. On retire d'abord les emballages, qui sont sans TVA : 1 112 − 50 = 1 062 D TTC.
+2. Le TTC vaut le HT × 1,18. Le net commercial est donc 1 062 ÷ 1,18 = 900 D.
+3. Remise : 1 200 − 900 = 300 D, soit 300 ÷ 1 200 = 25 % du brut.
 
 :::
 
