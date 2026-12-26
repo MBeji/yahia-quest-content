@@ -16,7 +16,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une usine produit 5 % de composants défectueux. On en prélève 20, avec remise. Quelle est la probabilité, arrondie au millième, qu'un seul soit défectueux ?",
+      "prompt": "Une usine produit 5 % de composants défectueux. On en prélève 20 au hasard, un par un, avec remise. Quelle est la probabilité, arrondie au millième, qu'un seul soit défectueux ?",
       "options": [
         {
           "id": "a",
@@ -40,7 +40,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une boîte contient 2 jetons gagnants et 3 perdants. On tire au plus deux fois : si le premier jeton est gagnant, on s'arrête ; sinon on le remet et on tire à nouveau. Quelle est la probabilité de tirer un jeton gagnant ?",
+      "prompt": "Une boîte contient 2 jetons gagnants et 3 perdants, indiscernables au toucher. On tire au plus deux fois : si le premier jeton est gagnant, on s'arrête ; sinon on le remet et on tire à nouveau. Quelle est la probabilité de tirer un jeton gagnant ?",
       "options": [
         {
           "id": "a",
@@ -66,15 +66,15 @@
     },
     {
       "type": "numeric",
-      "prompt": "On lance une pièce équilibrée n fois. Quel est le plus petit entier n pour lequel la probabilité d'obtenir au moins une fois pile dépasse 0,99 ?",
+      "prompt": "Dans ce programme, random(n) donne au hasard un entier de 0 à n − 1, tous avec la même chance, et les deux appels sont indépendants.\na := random(4);\nb := random(5);\nif a > b then writeln('gagné')\nelse writeln('perdu');\nQuelle est la probabilité que le programme affiche « gagné » ? Donne un nombre décimal.",
       "answerKey": {
-        "value": 7
+        "value": 0.3
       },
-      "explanation": "p = 1 − (1/2)ⁿ. Il faut (1/2)ⁿ < 0,01, soit 2ⁿ > 100. Or 2⁶ = 64 ne suffit pas et 2⁷ = 128 convient : n = 7.",
+      "explanation": "a va de 0 à 3 et b de 0 à 4 : 4 × 5 = 20 couples équiprobables. a > b donne 0 couple pour a = 0, 1 pour a = 1, 2 pour a = 2 et 3 pour a = 3, soit 6 couples. p = 6/20 = 0,3. Compter aussi les égalités donnerait 10/20 = 0,5.",
       "difficulty": 2
     },
     {
-      "prompt": "Trois amis choisissent chacun au hasard, indépendamment, l'un des 4 parfums d'une boutique. Quelle est la probabilité qu'ils prennent exactement deux parfums différents ?",
+      "prompt": "Trois amis choisissent chacun au hasard, indépendamment, l'un des 4 parfums d'une boutique, chaque parfum ayant la même chance. Quelle est la probabilité qu'ils prennent exactement deux parfums différents ?",
       "options": [
         {
           "id": "a",
@@ -108,7 +108,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une boîte contient 4 jetons rouges numérotés de 1 à 4 et 4 jetons verts numérotés de 1 à 4. On en tire 4 à la fois. Quelle est la probabilité que les quatre numéros soient différents ?",
+      "prompt": "Une boîte contient 4 jetons rouges numérotés de 1 à 4 et 4 jetons verts numérotés de 1 à 4, tous indiscernables au toucher. On en tire 4 à la fois. Quelle est la probabilité que les quatre numéros soient différents ?",
       "options": [
         {
           "id": "a",
@@ -133,7 +133,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un examen compte 5 questions d'algorithmique, 3 de réseaux et 4 de bases de données. On en tire 3 à la fois au hasard. Quelle est la probabilité d'avoir au moins une question de réseaux et exactement une de bases de données ?",
+      "prompt": "Un examen compte 5 questions d'algorithmique, 3 de réseaux et 4 de bases de données. Chacune est écrite sur un carton, les cartons étant indiscernables au toucher. On en tire 3 à la fois. Quelle est la probabilité d'avoir au moins une question de réseaux et exactement une de bases de données ?",
       "options": [
         {
           "id": "a",

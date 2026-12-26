@@ -32,7 +32,7 @@ Avec l'outil informatique, `random(2)` donne au hasard 0 ou 1. Ce programme comp
 randomize;
 s := 0;
 for i := 1 to 1000 do s := s + random(2);
-writeln(s / 1000);
+writeln(s / 1000 : 5 : 3);
 ```
 
 ::: piege Comparer des nombres bruts

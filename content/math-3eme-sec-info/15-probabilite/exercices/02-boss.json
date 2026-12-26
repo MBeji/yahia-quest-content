@@ -7,67 +7,64 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Un dé est pipé : les faces 1, 2 et 3 ont la même probabilité, et chacune des faces 4, 5 et 6 est deux fois plus probable que la face 1. Quelle est la probabilité d'obtenir un numéro pair ?",
+      "prompt": "Les issues d'une expérience aléatoire sont a, b, c et d. On sait que :\np({a ; b}) = 0,6 ; p({b ; c}) = 0,45 ; p(d) = 0,2\nQue vaut p(b) ?",
       "options": [
         {
           "id": "a",
-          "text": "1/2",
-          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+          "text": "0,15"
         },
         {
           "id": "b",
-          "text": "2/3"
+          "text": "0,2"
         },
         {
           "id": "c",
-          "text": "5/9"
+          "text": "0,25"
         },
         {
           "id": "d",
-          "text": "4/9"
+          "text": "0,35"
         }
       ],
       "correctOption": "c",
-      "explanation": "Avec x pour chacune des faces 1, 2, 3 et 2x pour les autres : 3x + 6x = 1, donc x = 1/9. p(pair) = p(2) + p(4) + p(6) = 1/9 + 2/9 + 2/9 = 5/9. La valeur 1/2 oublie que le dé est pipé, 2/3 est la probabilité de {4 ; 5 ; 6}, 4/9 ne garde que les faces 4 et 6.",
+      "explanation": "Le total vaut 1, donc p(a) + p(b) + p(c) = 1 − 0,2 = 0,8. Or 0,6 + 0,45 = 1,05 compte b deux fois : p(b) = 1,05 − 0,8 = 0,25. La valeur 0,15 est la différence 0,6 − 0,45, 0,2 est p(c) = 0,8 − 0,6, et 0,35 est p(a) = 0,8 − 0,45.",
       "difficulty": 2
     },
     {
-      "prompt": "Une trousse contient 6 stylos bleus, 4 noirs et 2 verts, indiscernables au toucher. On en prend 3 à la fois. Quelle est la probabilité d'avoir un stylo de chaque couleur ?",
+      "prompt": "Une trousse contient 6 stylos bleus, 4 noirs et 2 verts, indiscernables au toucher. On en prend 3 à la fois. Quelle est la probabilité que ces 3 stylos soient d'exactement deux couleurs ?",
       "options": [
         {
           "id": "a",
-          "text": "48/220"
+          "text": "37/55"
         },
         {
           "id": "b",
-          "text": "48/1320",
-          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+          "text": "12/55"
         },
         {
           "id": "c",
-          "text": "48/1728"
+          "text": "43/55"
         },
         {
           "id": "d",
-          "text": "12/220",
-          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+          "text": "49/55"
         }
       ],
       "correctOption": "a",
-      "explanation": "card(E) = C₁₂³ = 220 et les cas favorables sont 6 × 4 × 2 = 48 : p = 48/220 = 12/55. La valeur 48/1320 divise par A₁₂³ = 1 320, ordre compté en bas seulement. La valeur 48/1728 divise par 12³, comme un tirage avec remise, pour un seul ordre. La valeur 12/220 ajoute 6 + 4 + 2 = 12 au lieu de multiplier.",
+      "explanation": "card(E) = C₁₂³ = 220. Une seule couleur : C₆³ + C₄³ = 20 + 4 = 24 tirages. Trois couleurs : 6 × 4 × 2 = 48 tirages. Deux couleurs : 220 − 24 − 48 = 148, donc p = 148/220 = 37/55. La valeur 12/55 est celle de trois couleurs, 43/55 oublie d'enlever les tirages d'une seule couleur, 49/55 oublie d'enlever ceux de trois couleurs.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Avec ce programme, on tire deux boules d'une urne de m boules blanches et n boules noires. La réponse 's' signifie sans remise, et le résultat est la probabilité que les deux boules soient de même couleur.\n\nvar m, n : integer; rep : char; p : real;\nbegin\n  readln(m, n, rep);\n  if rep = 's' then\n    p := (m*(m-1) + n*(n-1)) / ((m+n)*(m+n-1))\n  else\n    p := (m*m + n*n) / ((m+n)*(m+n));\n  writeln(p);\nend.\n\nOn saisit m = 3, n = 2 et rep = 's'. Quelle valeur est affichée ? Donne un nombre décimal.",
+      "prompt": "Avec ce programme, on tire deux boules d'une urne de m boules blanches et n boules noires, indiscernables au toucher. La réponse 1 signifie sans remise, la réponse 2 avec remise. La valeur p est la probabilité que les deux boules soient de même couleur.\nreadln(m, n);\nreadln(rep);\nt := m + n;\na := m*(m-1) + n*(n-1);\nb := m*m + n*n;\nif rep = 1 then p := a/(t*(t-1))\nelse p := b/(t*t);\nwriteln(p:4:2);\nOn saisit 3 pour m, 2 pour n, puis la réponse 1. Quelle valeur est affichée ? Donne un nombre décimal.",
       "answerKey": {
         "value": 0.4
       },
-      "explanation": "La branche « sans remise » calcule (3 × 2 + 2 × 1)/(5 × 4) = 8/20 = 0,4. L'autre branche (avec remise) aurait donné (9 + 4)/25 = 0,52.",
+      "explanation": "Ici t = 5 et a = 3 × 2 + 2 × 1 = 8. La réponse 1 choisit la branche « sans remise » : p = 8/(5 × 4) = 0,4. La branche « avec remise » aurait donné (9 + 4)/25 = 0,52.",
       "difficulty": 2
     },
     {
-      "prompt": "Un sac contient 3 jetons blancs et 2 noirs. On en tire un sans le remettre. S'il est blanc, on ajoute 2 jetons noirs dans le sac ; s'il est noir, on ajoute 1 jeton blanc. On tire alors un second jeton. Quelle est la probabilité d'obtenir un jeton de chaque couleur ?",
+      "prompt": "Un sac contient 3 jetons blancs et 2 noirs ; tous les jetons, ajoutés compris, sont indiscernables au toucher. On en tire un sans le remettre. S'il est blanc, on ajoute 2 jetons noirs dans le sac ; s'il est noir, on ajoute 1 jeton blanc. On tire alors un second jeton. Quelle est la probabilité d'obtenir un jeton de chaque couleur ?",
       "options": [
         {
           "id": "a",
@@ -93,7 +90,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une urne contient 2 boules rouges et 4 noires. Aya et Badr tirent à tour de rôle une boule, sans remise, Aya en premier. Le premier qui tire une rouge gagne et le jeu s'arrête. Quelle est la probabilité qu'Aya gagne ? Donne un nombre décimal.",
+      "prompt": "Une urne contient 2 boules rouges et 4 noires, indiscernables au toucher. Aya et Badr tirent à tour de rôle une boule, sans remise, Aya en premier. Le premier qui tire une rouge gagne et le jeu s'arrête. Quelle est la probabilité qu'Aya gagne ? Donne un nombre décimal.",
       "answerKey": {
         "value": 0.6
       },
@@ -111,7 +108,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une urne contient 2 boules rouges et 3 vertes. On tire une boule, on la remet en ajoutant k boules de la même couleur, puis on tire une deuxième boule. La probabilité d'obtenir deux boules rouges est 1/4. Combien vaut k ?",
+      "prompt": "Une urne contient 2 boules rouges et 3 vertes ; toutes les boules, ajoutées comprises, sont indiscernables au toucher. On tire une boule, on la remet en ajoutant k boules de la même couleur, puis on tire une deuxième boule. La probabilité d'obtenir deux boules rouges est 1/4. Combien vaut k ?",
       "answerKey": {
         "value": 3
       },
