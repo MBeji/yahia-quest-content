@@ -69,3 +69,16 @@
 - G01 (p. 5-15 vues, carte p. 5 agrandie) : tous les tableaux, courbes et chiffres (doc 1 à 6, 10, 11, 14) et le النصّ التأليفي conformes ; aucun chiffre faux.
 - G01 docs 7, 8, 12, 15 : idées résumées → texte intégral.
 - G01 Synthèse, causes : « hausse du revenu ⇒ tourisme de masse » → deux liens distincts (p. 12 / p. 13) ; « attentats » → 11 سبتمبر ; renvois au glossaire (GL) ajoutés ; anomalies 12 (tsunami 2004) et 13 (doc 15) ajoutées.
+- G02 (p. 16-30 vues, cartes p. 18 et 22, caricature et doc 15 agrandis) : tableaux, étiquettes, estimations du doc 18 et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G02 docs 3, 5, 8, 10, 11, 16, 20 : idées résumées → texte intégral.
+- G02 [sic] injustifiés retirés : « وتبذّت » (défaut de police pour نّ → « وتبنّت », p. 18), « 0 7% » (= 70 %, p. 28), « الثولثة » (terme du manuel, p. 28 et 30 : poids des services, à ne pas confondre avec الثالوث ; note ajoutée au vocabulaire).
+- G02 النصّ : deux idées oubliées ajoutées (p. 27 rôle du مؤتمر الأمم المتّحدة للتجارة ; p. 28 origine de l'intra-régional).
+- G02 Synthèse : chaîne « soutien agricole ⇒ Cancún ⇒ suspension de Doha » → deux liens distincts (p. 27 / p. 28). Anomalies ajoutées : 10 % par an (≈ 7,9 % d'après doc 1), « الثلث » des services du Nord, chronologie du doc 11, logique du doc 3, tracé orange du doc 6.
+- G03 (p. 31-43 vues, cartes p. 38 et 39 agrandies) : tableaux, histogrammes, définitions et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G03 docs 5, 6, 7, 10, 13, 14 : idées résumées → texte intégral.
+- G03 Synthèse : « 3 D » (terme étranger au manuel) → les trois termes du manuel ; « échec du refus des années 70 » → abandon de la position hostile (p. 37, 42) ; « zones d'influence ⇒ aide » → coïncidence (p. 43) ; remarque sur l'Éco-gestion retirée. P. 41 : « أحد أهمّ مصادر التمويل الخارجي » ajouté.
+- G04 (p. 44-55 vues) : tableaux, courbe du doc 5 (14 valeurs), estimations des docs 7 et 10 et chiffres du النصّ التأليفي conformes ; aucun chiffre faux.
+- G04 docs 1, 3, 4, 6, 9, 13, 14, 18, 20 : idées résumées → texte intégral. النصّ p. 55 : deux idées oubliées ajoutées. Synthèse : opinion du doc 13 distinguée du texte du manuel (p. 54).
+- G05 (p. 56-71 vues, cartes p. 57 et 59 agrandies) : tableaux, cartes, graphiques et chiffres du النصّ التأليفي conformes ; aucun chiffre faux. Substantiel : p. 66-67, les « trois quarts » de la R-D étaient attribués à la triade ; le manuel les attribue aux pays développés, triade en tête → corrigé (texte et anomalie 3).
+- G05 docs 5, 8, 9, 11, 14, 16, 17, 18, 20, 21, 22 et encadrés p. 57 et 65 : idées résumées → texte intégral. 18 titres abrégés du النصّ rétablis. Synthèse : genèse de la nouvelle DIT alignée sur l'encadré p. 60. Les 13 anomalies vérifiées à l'image et maintenues.
+- G03 doc 6 : [sic] posé après « أو الجباية ».

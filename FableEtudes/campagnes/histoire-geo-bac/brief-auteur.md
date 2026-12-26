@@ -95,3 +95,11 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 16. Un distracteur ne s'élimine pas à sa seule forme (hors période, absurde, seul de son genre) : il faut savoir pour l'écarter.
 17. Le classement du manuel se garde (qui est rangé sous quel titre), surtout pour les partis et les régimes. Page ambiguë : pas de question.
 18. Pourcentage calculé : la valeur juste à une décimale (« 28,4 % »), pas « environ » mal arrondi ; « valeur » et « volume » distingués.
+
+## Leçons de l'audit du chapitre 04
+
+19. Question de méthode (plan, إشكالية) : vérifie que la clé couvre **exactement** le sujet donné, et qu'elle suit la partie du manuel qui y répond.
+20. Les documents exigés par les consignes et le bilan de la leçon (programmes de partis, traités, lois) sont dans le cours.
+21. Une série de chiffres se donne entière : une valeur omise qui changerait la lecture est une faute.
+22. L'énoncé ne contient pas la clé ; une traduction de ta main porte « (ترجمتنا) ».
+23. Frise : vérifie l'ordre mois par mois, pas seulement année par année.
