@@ -103,3 +103,12 @@ Chapitres 01 à 21 du sujet, `physique-1ere-sec`, le collège et `physique-3eme-
 - `content:check`, `content:qa:strict` (0 erreur ; son seul avertissement concerne le ch. 23), `check-figures`, débordement de texte (0 sur 17 figures), prettier : verts.
 - `content:tranche --strict-lessons --strict-longest` : clé la plus longue 0/21, positions a 5 · b 6 · c 5 · d 5, 0 paire proche, 0 gabarit.
 - Les 17 figures rendues et regardées. Aucune balise HTML hors SVG, aucun LaTeX, aucune formule de la force.
+
+## Contre-vérification
+
+**Verdict : conforme, chapitre prêt à livrer.** Le dossier du dépôt est identique, fichier par fichier, à la copie corrigée de l'audit ; les étiquettes de `etiquettes/22.json` sont au registre, inchangées.
+
+- **Questions remplacées ou retouchées, résolues de nouveau** : quiz n° 1 c et n° 3 b ; pratique n° 1 c, n° 3 c (3,0 kg ; 1,6 N·kg⁻¹) et n° 5 a ; boss n° 5 d et n° 6 b ; révision n° 1 (4) ; défi n° 1 b. Clés justes, une seule réponse possible.
+- **Défi n° 1, recalculé depuis la figure publiée** : angle entre la vitesse et la direction de la cible, 0° en N, 180° en Q, 90° en M et en P.
+- **Figures** : les 17, rendues depuis le dépôt, donnent les mêmes images que celles regardées pendant l'audit. Plus aucune flèche combinante dans un dessin.
+- **Contrôles sur le dépôt** : `content:check`, `content:qa:strict` (0 erreur), `content:tranche` (clé la plus longue 0/21, positions 5-6-5-5), `check-figures`, débordement (0 sur 17) et prettier verts ; aucune balise HTML hors SVG.
