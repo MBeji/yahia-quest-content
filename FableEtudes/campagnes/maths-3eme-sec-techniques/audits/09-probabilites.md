@@ -53,29 +53,30 @@ Même sac de 3 et 2 jetons, même tirage simultané de 2, même somme X : les pr
 
 ```json
 {
-  "prompt": "Un tiroir contient 4 tournevis plats et 6 cruciformes. On en prend 3 simultanément, au hasard. Quelle est la probabilité d'avoir au moins deux tournevis plats ?",
+  "prompt": "Un tiroir contient 3 tournevis plats et 4 cruciformes. On en prend 3 simultanément, au hasard. Quelle est la probabilité d'avoir au moins deux tournevis plats ?",
   "options": [
     {
       "id": "a",
-      "text": "1/30"
-    },
-    {
-      "id": "b",
-      "text": "3/10",
+      "text": "12/35",
       "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
     },
     {
+      "id": "b",
+      "text": "13/35"
+    },
+    {
       "id": "c",
-      "text": "1/3"
+      "text": "3/7",
+      "misconceptionTag": "math.prob.cas-comptes-plusieurs-fois"
     },
     {
       "id": "d",
-      "text": "2/5",
-      "misconceptionTag": "math.prob.cas-comptes-plusieurs-fois"
+      "text": "22/35",
+      "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
     }
   ],
-  "correctOption": "c",
-  "explanation": "Il y a C₁₀³ = 120 prises équiprobables. Exactement deux plats : C₄² × C₆¹ = 36 ; trois : C₄³ = 4. p = 40/120 = 1/3. La valeur 3/10 oublie le cas de trois plats.",
+  "correctOption": "b",
+  "explanation": "Il y a C₇³ = 35 prises équiprobables. Exactement deux plats : C₃² × C₄¹ = 12 ; trois : C₃³ = 1. p = 13/35. La valeur 12/35 oublie le cas de trois plats.",
   "difficulty": 2
 }
 ```
@@ -223,8 +224,8 @@ La clé est la seule inégalité face à trois égalités ; en outre p(A ∪ B) 
 
 - **Ambiguïté des énoncés** : chaque tirage dit son mode (simultané, successif, avec ou sans remise) et chaque comptage son mot (exactement, au moins, plus petit k). L'équiprobabilité est toujours fondée (au hasard, équilibré). Les seuls défauts sont ceux relevés ci-dessus.
 - **Bornes de la fiche** : tout y est. La suite pₙ est dans le cours (expression, sens de variation, limite, terme p₃) et dans défi Q3 (limite) ; la recherche de n est dans le cours (n = 6) et dans défi Q5 (deux solutions) ; défi Q6 cherche k. Rien d'exclu : ni conditionnelle, ni indépendance, ni arbre pondéré, ni « variable aléatoire », « loi » ou « espérance ». Le sens de variation de (pₙ) n'est testé par aucune question ; ce n'est pas un défaut.
-- **Corpus de probabilités** : comparaison lexicale des 30 énoncés avec tous les fichiers de questions des matières `math*`, puis lecture des énoncés de Bac Techniques 14 et 15 et des chapitres de probabilités des autres sections de Bac. **Aucun doublon avec `math-bac-techniques`**, missions d'examen comprises. Lecture partielle, énoncés longs tronqués ou fin de liste non lue : Bac Mathématiques (missions au-delà de la 14ᵉ), Bac Économie et gestion (mission 17 et fin de la 16), Bac Sciences expérimentales 16 (comparaison lexicale seule).
-- **Parallèles gardés** : boss Q1 / Bac Économie et gestion boss Q4 (premier succès au troisième essai, ex. 17 du manuel, autres nombres, autre section) ; révision Q2 / Bac Techniques 15, examen 2014 contrôle (deux défauts, mais « exactement un » n'y est pas demandé) ; défi Q3 / Bac Sciences expérimentales 15 défi Q6 (limite de pₙ, ex. 29 du manuel, autre tirage) ; révision Q4 / ex. 26 du manuel ; défi Q2 / 08 défi Q5 (jeu de 32 cartes, réunion contre comptage) ; piège des LED / piège du 08 (même erreur, probabilité puis comptage).
+- **Corpus de probabilités** : comparaison lexicale des 30 énoncés avec tous les fichiers de questions des matières `math*`, puis lecture des énoncés de probabilités et de variables aléatoires des cinq sections de Bac (Techniques 14 et 15, Sciences expérimentales 15 et 16, Mathématiques 18, Informatique 13, Économie et gestion 09), missions d'examen comprises. **Aucun doublon avec `math-bac-techniques`.** Les nombres du nouveau boss Q2 évitent aussi l'urne 4 et 6 de l'examen 2022 contrôle (Sciences expérimentales 16).
+- **Parallèles gardés** : boss Q1 / Bac Économie et gestion boss Q4 et Bac Sciences expérimentales 16, examen 2016 contrôle (premier succès au n-ième essai, ex. 17 du manuel, autres nombres, autres sections) ; défi Q4 / Bac Mathématiques 18, devoir 17 (deux personnes nommées, autre partage, autre question) ; révision Q2 / Bac Techniques 15, examen 2014 contrôle (deux défauts, mais « exactement un » n'y est pas demandé) ; défi Q3 / Bac Sciences expérimentales 15 défi Q6 (limite de pₙ, ex. 29 du manuel, autre tirage) ; révision Q4 / ex. 26 du manuel ; défi Q2 / 08 défi Q5 (jeu de 32 cartes, réunion contre comptage) ; piège des LED / piège du 08 (même erreur, probabilité puis comptage).
 
 ## Cours, par axe
 

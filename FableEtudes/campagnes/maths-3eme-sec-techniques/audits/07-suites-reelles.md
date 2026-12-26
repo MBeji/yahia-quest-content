@@ -347,3 +347,17 @@ Boss Q1 et défi Q6 (somme de termes aUₙ + b) sont voisins des missions Bac 20
 - Exhaustivité : bornes ✅ couvertes, sauf M12 ; aucune notion ⛔.
 - Expérience : résumé dans l'ordre du cours, une puce par section.
 - Illustration : 5 figures exactes, légendes fidèles.
+
+## Revérification
+
+**Verdict : peut partir.** 0 BLOCKER, 0 MAJOR, 1 MINOR restant. Contrôle fait sur les fichiers en place, limité aux points corrigés et aux questions réécrites.
+
+- **Questions réécrites** (numéros des fichiers actuels : quiz Q5 ; pratique Q2, Q6 ; boss Q5 ; révision Q3, Q5 ; défi Q3, Q4) : re-résolues, calculs repris en fractions exactes, 0 clé fausse, une seule réponse juste à chaque fois.
+- **Rejeu du cours** : aucune de ces huit questions ne reprend un exemple ou un `::: verifie`, ajouts compris (foret à 15 mm, Σ, limite d'une suite arithmétique). Trois s'appuient sur un **piège**, ce qui est leur but : révision Q3 (premier/(1 − q) avec q > 1, autre signe et autre réponse que 1 + 2 + 4 + …), boss Q5 (limite de V donnée pour celle de U), pratique Q6 (initialisation).
+- **M8** : toutes les étiquettes du tableau sont en place, option par option. **M9** : le piège est exécuté par révision Q3, b et c.
+- **M10, M11** : les quatre options de révision Q6 donnent U₀ = 1 et se séparent au plus tard au rang 2 ; 7/8 est dans ]−1, 1[.
+- **M12, m1 à m5, m7** : en place et justes ; difficultés croissantes dans les cinq fichiers ; foret recalculé, 57 mm et 288.
+- **Figures** : tracés inchangés dans l'escalier et la spirale, seules les lettres ont bougé. La spirale est nette.
+- **Gates** : `content:check`, `content:qa:strict`, `content:tranche --strict-lessons`, `content:figures:check` et Prettier (JSON) à 0 erreur ; clé la plus longue 0/30 ; clés a 8, b 5, c 7, d 10. Le candidat gabarit signalé (révision Q3 et `02-notion-limite` défi Q1) est un faux positif : tâches différentes.
+
+**MINOR restant (m8)** — escalier : le halo de Δ coupe encore la droite D, car D passe juste sous la lettre. Dans ce seul SVG, remplacer `<text x="265.0" y="20.0" text-anchor="start"` par `<text x="238.0" y="20.0" text-anchor="end"` : Δ passe à gauche des deux droites (rendu vérifié). Non bloquant.
