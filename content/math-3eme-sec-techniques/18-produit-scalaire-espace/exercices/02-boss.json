@@ -61,29 +61,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "ABCD est un tétraèdre régulier d'arête 8, I et J les milieux de [AB] et [CD]. Quelle est la longueur IJ ?",
+      "prompt": "Dans un tétraèdre ABCD, les droites (AB) et (CD) sont orthogonales. On donne AB = 5, AC = 8, AD = 6 et BAC^ = π/3. Que vaut BD ?",
       "options": [
         {
           "id": "a",
-          "text": "4√3",
+          "text": "√61",
           "misconceptionTag": "math.alg.carre-somme-sans-double-produit"
         },
         {
           "id": "b",
-          "text": "4√2"
+          "text": "√21"
         },
         {
           "id": "c",
-          "text": "8√2"
+          "text": "√31",
+          "misconceptionTag": "math.geo.segment-mal-choisi"
         },
         {
           "id": "d",
-          "text": "4√6",
-          "misconceptionTag": "math.vec.ps-signe-oublie"
+          "text": "√41",
+          "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
         }
       ],
       "correctOption": "b",
-      "explanation": "IJ⃗ = (1/2)(AC⃗ + AD⃗ − AB⃗). Les produits AC⃗.AD⃗, AC⃗.AB⃗ et AD⃗.AB⃗ valent 32. Donc IJ² = (1/4)(3 × 64 + 2 × (32 − 32 − 32)) = 32 et IJ = 4√2.",
+      "explanation": "AB⃗.CD⃗ = AB⃗.AD⃗ − AB⃗.AC⃗ = 0, donc AB⃗.AD⃗ = AB⃗.AC⃗ = 5 × 8 × 1/2 = 20. Or BD⃗ = AD⃗ − AB⃗, donc BD² = 36 − 2 × 20 + 25 = 21 et BD = √21. La valeur √31 suppose à tort que BAD^ vaut aussi π/3.",
       "difficulty": 3
     },
     {

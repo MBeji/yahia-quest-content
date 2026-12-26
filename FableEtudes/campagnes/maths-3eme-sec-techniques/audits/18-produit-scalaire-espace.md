@@ -284,3 +284,101 @@ Révision Q5 le demande. À la fin de la `::: propriete` : « Le **symétrique**
 ### m7 — `quiz.json` Q5 : difficulté 2 pour une lecture directe de la définition
 
 Mettre `"difficulty": 1`. Le quiz garde ainsi une question facile, la nouvelle Q1 étant de difficulté 2.
+
+## Revérification
+
+**Verdict : ne part pas en l'état** (0 BLOCKER, 2 MAJOR : R1 et R2). **Peut partir dès que les deux questions ci-dessous sont remplacées** ; aucune autre correction n'est demandée.
+
+Contrôle fait sur les fichiers en place, comparés à la première copie corrigée. M1 à M6 et m1 à m7 y sont toutes, au caractère près dans le cours ; les 30 questions n'ont changé que d'ordre (quiz et boss triés par difficulté). Contrôles verts, clé la plus longue 1/30, 0 paire proche. Numéros ci-dessous : ceux d'après le tri.
+
+Les 30 questions ont été remises face à chaque exemple, piège, cas limite et `::: verifie` du cours corrigé. Deux rejouent le cours : R1, et R2 que le premier passage avait manquée.
+
+### R1 (MAJOR) — `02-boss.json` Q3 (longueur IJ) : refait l'exemple du renfort
+
+L'auteur a raison : même solide, même décomposition sur les arêtes issues de A, même carré multiplié par 1/4. **Sa proposition n'est pas retenue** : clé et leurres sont exacts, mais elle rejoue le même exemple de plus près. Celui-ci calcule déjà un produit arête–médiane (étape 2), puis la longueur d'une médiane (étape 3), les deux étapes qui donnent −16 et 4√3 ; et CB⃗.AD⃗ = 0 est la conclusion de l'exemple des arêtes opposées. Remplacer par une question qui part de l'orthogonalité de deux arêtes pour trouver une longueur, et garde le piège du double produit oublié, testé nulle part ailleurs :
+
+```json
+{
+  "prompt": "Dans un tétraèdre ABCD, les droites (AB) et (CD) sont orthogonales. On donne AB = 5, AC = 8, AD = 6 et BAC^ = π/3. Que vaut BD ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "√61",
+      "misconceptionTag": "math.alg.carre-somme-sans-double-produit"
+    },
+    {
+      "id": "b",
+      "text": "√21"
+    },
+    {
+      "id": "c",
+      "text": "√31",
+      "misconceptionTag": "math.geo.segment-mal-choisi"
+    },
+    {
+      "id": "d",
+      "text": "√41",
+      "misconceptionTag": "math.alg.double-produit-sans-facteur-2"
+    }
+  ],
+  "correctOption": "b",
+  "explanation": "AB⃗.CD⃗ = AB⃗.AD⃗ − AB⃗.AC⃗ = 0, donc AB⃗.AD⃗ = AB⃗.AC⃗ = 5 × 8 × 1/2 = 20. Or BD⃗ = AD⃗ − AB⃗, donc BD² = 36 − 2 × 20 + 25 = 21 et BD = √21. La valeur √31 suppose à tort que BAD^ vaut aussi π/3.",
+  "difficulty": 3
+}
+```
+
+Le tétraèdre existe : A(0, 0, 0), B(5, 0, 0), C(4, 4√3, 0), D(4, 0, 2√5).
+
+### R2 (MAJOR) — `03-revision.json` Q3 (u⃗.AM⃗ = −6) : refait l'exemple du panneau
+
+Même vecteur (2, −1, 2) que la normale de l'exemple et même développement 2(x − …) − (y − …) + 2(z − …) ; seule la constante change. Remplacer :
+
+```json
+{
+  "prompt": "Dans un repère orthonormé, on donne A(1, 3, 1) et u⃗(1, −2, 2). Quel point M de la droite D(A, u⃗) vérifie u⃗.AM⃗ = 18 ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "(7, −9, 13)",
+      "misconceptionTag": "math.vec.ps-norme-non-elevee-au-carre"
+    },
+    {
+      "id": "b",
+      "text": "(−1, 7, −3)",
+      "misconceptionTag": "math.vec.ps-signe-oublie"
+    },
+    {
+      "id": "c",
+      "text": "(2, −4, 4)",
+      "misconceptionTag": "math.vec.repere-origine-oubliee"
+    },
+    {
+      "id": "d",
+      "text": "(3, −1, 5)"
+    }
+  ],
+  "correctOption": "d",
+  "explanation": "M est sur D(A, u⃗) : AM⃗ = αu⃗, donc u⃗.AM⃗ = α‖u⃗‖² = 9α. L'égalité 9α = 18 donne α = 2, et M(1 + 2, 3 − 4, 1 + 4) = (3, −1, 5).",
+  "difficulty": 2
+}
+```
+
+### Boss Q5 (perpendiculaire à P, parallèle à D) : gardée
+
+L'exemple « cloison » part de deux plans, résout un système et impose un point. Ici l'une des données est une droite : il faut traduire « parallèle à D » par n⃗.u⃗ = 0, et deux leurres exécutent la confusion entre les critères. On teste quatre plans, on ne résout pas.
+
+### Autres voisinages examinés et gardés
+
+- Quiz Q1 applique la définition du vecteur normal et exécute le piège « n⃗ vecteur du plan » : question d'entrée, difficulté 1.
+- Révision Q5 prolonge la méthode de la caméra jusqu'au symétrique ; H y est un leurre, pas la réponse.
+- Boss Q1 et révision Q6 prennent un exemple à l'envers ; défi Q6 calcule les deux distances que l'exemple donne.
+- Pratique Q5 et révision Q4 emploient le critère D ⊥ P : la première choisit un plan, la seconde cherche un paramètre.
+- Révision Q2 exécute le piège des deux sécantes sur un autre cas : deux vecteurs colinéaires.
+
+### Contrôle
+
+Copie refaite à partir des fichiers en place, tris compris : `/tmp/claude-0/s/353442659350/scratchpad/audit-18-produit-scalaire-espace/copie/engine/content/math-3eme-sec-techniques/18-produit-scalaire-espace/`. Seuls `exercices/02-boss.json` et `exercices/03-revision.json` y diffèrent ; `/tmp/claude-0/s/353442659350/scratchpad/audit-18-produit-scalaire-espace/fix2.py` applique R1 et R2, contrôlées **ensemble**. `content:check`, `content:qa:strict`, `content:tranche --strict-lessons`, `content:figures:check` et Prettier (JSON) verts ; clé la plus longue 1/30, la plus courte 5/30 ; clés a 7 · b 8 · c 7 · d 8 ; 0 paire proche. Clés et leurres des deux questions recalculés avec sympy, puis relus face au cours et aux 28 autres questions. Le cours n'est pas modifié.
+
+## Clôture
+
+R1 et R2 reprises de la copie corrigée, calculs refaits à part ; fichiers identiques à la copie. Verdict : **peut partir**.
