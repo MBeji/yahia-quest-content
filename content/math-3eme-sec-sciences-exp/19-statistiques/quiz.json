@@ -1,0 +1,167 @@
+{
+  "title": "Test de compréhension ⭐ : Statistiques",
+  "questions": [
+    {
+      "prompt": "On a demandé à 24 élèves combien de livres ils ont lus pendant l'été.\n\n| livres | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| élèves | 3 | 4 | 5 | 9 | 3 |\n\nLa médiane est la valeur de rang [N/2] + 1. Quelle est la médiane de cette série ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2",
+          "misconceptionTag": "math.stat.rang-quartile-sans-plus-un"
+        },
+        {
+          "id": "b",
+          "text": "2,5",
+          "misconceptionTag": "math.stat.mediane-demi-somme-au-lieu-du-rang"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "12",
+          "misconceptionTag": "math.stat.quartile-lu-comme-rang"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "N = 24 : la médiane a pour rang [24/2] + 1 = 13. Les effectifs cumulés sont 3, 7, 12, 21, 24 : la 13ᵉ valeur est 3 ✓. 2 est la 12ᵉ valeur, 2,5 la demi-somme des deux valeurs centrales et 12 un effectif cumulé.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Cet histogramme donne les distances entre le domicile et le travail des employés d'une usine ; la hauteur est l'effectif par kilomètre.\n<svg viewBox=\"0 0 340 220\">\n<title>Histogramme à classes inégales : hauteurs 4, 6, 3 et 1 sur les classes de 0 à 5, 5 à 10, 10 à 20 et 20 à 40</title>\n<line x1=\"38.0\" y1=\"155.7\" x2=\"318.0\" y2=\"155.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<text x=\"31.0\" y=\"159.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1</text>\n<line x1=\"38.0\" y1=\"131.3\" x2=\"318.0\" y2=\"131.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<text x=\"31.0\" y=\"135.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">2</text>\n<line x1=\"38.0\" y1=\"107.0\" x2=\"318.0\" y2=\"107.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<text x=\"31.0\" y=\"111.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">3</text>\n<line x1=\"38.0\" y1=\"82.7\" x2=\"318.0\" y2=\"82.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<text x=\"31.0\" y=\"86.7\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">4</text>\n<line x1=\"38.0\" y1=\"58.3\" x2=\"318.0\" y2=\"58.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<text x=\"31.0\" y=\"62.3\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">5</text>\n<line x1=\"38.0\" y1=\"34.0\" x2=\"318.0\" y2=\"34.0\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/>\n<text x=\"31.0\" y=\"38.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">6</text>\n<rect x=\"38.0\" y=\"82.7\" width=\"35.0\" height=\"97.3\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<rect x=\"73.0\" y=\"34.0\" width=\"35.0\" height=\"146.0\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<rect x=\"108.0\" y=\"107.0\" width=\"70.0\" height=\"73.0\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<rect x=\"178.0\" y=\"155.7\" width=\"140.0\" height=\"24.3\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"38.0\" y1=\"180.0\" x2=\"328.0\" y2=\"180.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"38.0\" y1=\"180.0\" x2=\"38.0\" y2=\"24.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"38.0\" y1=\"180.0\" x2=\"38.0\" y2=\"184.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"38.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">0</text>\n<line x1=\"73.0\" y1=\"180.0\" x2=\"73.0\" y2=\"184.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"73.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text>\n<line x1=\"108.0\" y1=\"180.0\" x2=\"108.0\" y2=\"184.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"108.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">10</text>\n<line x1=\"143.0\" y1=\"180.0\" x2=\"143.0\" y2=\"184.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"143.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">15</text>\n<line x1=\"178.0\" y1=\"180.0\" x2=\"178.0\" y2=\"184.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"178.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">20</text>\n<line x1=\"213.0\" y1=\"180.0\" x2=\"213.0\" y2=\"184.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"213.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">25</text>\n<line x1=\"248.0\" y1=\"180.0\" x2=\"248.0\" y2=\"184.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"248.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">30</text>\n<line x1=\"283.0\" y1=\"180.0\" x2=\"283.0\" y2=\"184.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"283.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">35</text>\n<line x1=\"318.0\" y1=\"180.0\" x2=\"318.0\" y2=\"184.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"318.0\" y=\"197.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">40</text>\n<text x=\"178.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">Distance (km)</text>\n<text x=\"6.0\" y=\"14.0\" text-anchor=\"start\" font-size=\"11\" fill=\"#0f172a\">Effectif par kilomètre</text>\n</svg>\nCombien d'employés l'usine compte-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14",
+          "misconceptionTag": "math.stat.histogramme-hauteur-prise-pour-effectif"
+        },
+        {
+          "id": "b",
+          "text": "70",
+          "misconceptionTag": "math.stat.histogramme-hauteur-prise-pour-effectif"
+        },
+        {
+          "id": "c",
+          "text": "140",
+          "misconceptionTag": "math.stat.histogramme-hauteur-prise-pour-effectif"
+        },
+        {
+          "id": "d",
+          "text": "100"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque effectif est hauteur × amplitude : 4 × 5 = 20, 6 × 5 = 30, 3 × 10 = 30, 1 × 20 = 20, soit 100 employés ✓. 14 additionne les hauteurs ; 70 et 140 donnent à toutes les classes la même amplitude, 5 ou 10.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour 25 mesures xᵢ, on a calculé Σxᵢ = 150 et Σxᵢ² = 1 000.\nQuel est l'écart-type de cette série ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "c",
+          "text": "√40",
+          "misconceptionTag": "math.stat.variance-sans-soustraire-le-carre-de-la-moyenne"
+        },
+        {
+          "id": "d",
+          "text": "√34",
+          "misconceptionTag": "math.stat.variance-sans-soustraire-le-carre-de-la-moyenne"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "X̄ = 150/25 = 6 et la moyenne des carrés vaut 1 000/25 = 40. V = 40 − 6² = 4, donc σ = 2 ✓. 4 est la variance, √40 oublie de retrancher X̄² et √34 retranche X̄ au lieu de son carré.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des masses suivent une distribution normale. Environ 99 % d'entre elles sont entre 3,1 kg et 4,9 kg, intervalle centré sur la moyenne.\nQuel est l'écart-type ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,45 kg",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "0,3 kg"
+        },
+        {
+          "id": "c",
+          "text": "0,9 kg",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        },
+        {
+          "id": "d",
+          "text": "1,8 kg",
+          "misconceptionTag": "math.stat.normale-intervalle-mal-choisi"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À 99 % correspond [X̄ − 3σ ; X̄ + 3σ], de largeur 6σ. Ici 4,9 − 3,1 = 1,8, donc σ = 0,3 kg ✓. 0,45 divise par 4 (intervalle à 95 %), 0,9 par 2 (intervalle à 68 %) et 1,8 est la largeur entière.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "De 2010 à 2020, le loyer d'un local est multiplié par 1,6 ; de 2020 à 2024, il est multiplié par 0,75.\nAvec la base 100 en 2010, quel est son indice en 2024 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "135",
+          "misconceptionTag": "math.stat.ecart-d-indices-pris-pour-taux"
+        },
+        {
+          "id": "b",
+          "text": "75",
+          "misconceptionTag": "math.stat.indice-pris-pour-taux-d-evolution"
+        },
+        {
+          "id": "c",
+          "text": "85",
+          "misconceptionTag": "math.stat.ecart-d-indices-pris-pour-taux"
+        },
+        {
+          "id": "d",
+          "text": "120"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les coefficients se multiplient : 1,6 × 0,75 = 1,2, donc l'indice est 120 ✓. 135 ajoute +60 % et −25 %, 75 ne garde que le dernier coefficient et 85 retranche 75 de 160.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "120 élèves sont classés selon le transport (X) et le niveau (Y).\n\n| | 1ʳᵉ | 2ᵉ | 3ᵉ | total |\n|---|---|---|---|---|\n| bus | 32 | 25 | 18 | 75 |\n| vélo | 8 | 11 | 26 | 45 |\n| total | 40 | 36 | 44 | 120 |\n\nQuels sont les effectifs de la distribution marginale de Y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "75 ; 45",
+          "misconceptionTag": "math.stat.marginale-lignes-colonnes-confondues"
+        },
+        {
+          "id": "b",
+          "text": "32 ; 25 ; 18",
+          "misconceptionTag": "math.stat.marginale-lignes-colonnes-confondues"
+        },
+        {
+          "id": "c",
+          "text": "40 ; 36 ; 44"
+        },
+        {
+          "id": "d",
+          "text": "8 ; 11 ; 26",
+          "misconceptionTag": "math.stat.marginale-lignes-colonnes-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La marginale de Y ne regarde que le niveau : on lit la ligne des totaux, 40 ; 36 ; 44 ✓. 75 ; 45 est la marginale de X ; les lignes « bus » et « vélo » ne décrivent qu'une partie des élèves.",
+      "difficulty": 1
+    }
+  ]
+}

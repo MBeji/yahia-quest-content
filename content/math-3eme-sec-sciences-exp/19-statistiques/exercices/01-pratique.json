@@ -1,0 +1,154 @@
+{
+  "title": "⭐ Exercice : Résumer une série",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Temps de réponse, en secondes, de 10 élèves : 14, 9, 21, 11, 17, 8, 25, 12, 19, 10.\nQuelle est la valeur de Q₁, de rang [N/4] + 1 ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "Série rangée : 8, 9, 10, 11, 12, 14, 17, 19, 21, 25. [10/4] + 1 = 3 : Q₁ est la 3ᵉ valeur, donc Q₁ = 10 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Voici 12 temps, en secondes, rangés : 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 18, 20. La médiane est la valeur de rang [N/2] + 1.\n<svg viewBox=\"0 0 340 246\">\n<title>Quatre diagrammes en boite A, B, C et D sur le même axe gradué de 0 à 20</title>\n<line x1=\"68.0\" y1=\"30.0\" x2=\"138.0\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"264.0\" y1=\"30.0\" x2=\"320.0\" y2=\"30.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"68.0\" y1=\"22.0\" x2=\"68.0\" y2=\"38.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"320.0\" y1=\"22.0\" x2=\"320.0\" y2=\"38.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<rect x=\"138.0\" y=\"18.0\" width=\"126.0\" height=\"24\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"187.0\" y1=\"18.0\" x2=\"187.0\" y2=\"42.0\" stroke=\"#c2410c\" stroke-width=\"2.8\"/>\n<text x=\"16.0\" y=\"35.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">A</text>\n<line x1=\"68.0\" y1=\"76.0\" x2=\"138.0\" y2=\"76.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"264.0\" y1=\"76.0\" x2=\"320.0\" y2=\"76.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"68.0\" y1=\"68.0\" x2=\"68.0\" y2=\"84.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"320.0\" y1=\"68.0\" x2=\"320.0\" y2=\"84.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<rect x=\"138.0\" y=\"64.0\" width=\"126.0\" height=\"24\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"194.0\" y1=\"64.0\" x2=\"194.0\" y2=\"88.0\" stroke=\"#c2410c\" stroke-width=\"2.8\"/>\n<text x=\"16.0\" y=\"81.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">B</text>\n<line x1=\"68.0\" y1=\"122.0\" x2=\"110.0\" y2=\"122.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"236.0\" y1=\"122.0\" x2=\"320.0\" y2=\"122.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"68.0\" y1=\"114.0\" x2=\"68.0\" y2=\"130.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"320.0\" y1=\"114.0\" x2=\"320.0\" y2=\"130.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<rect x=\"110.0\" y=\"110.0\" width=\"126.0\" height=\"24\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"194.0\" y1=\"110.0\" x2=\"194.0\" y2=\"134.0\" stroke=\"#c2410c\" stroke-width=\"2.8\"/>\n<text x=\"16.0\" y=\"127.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">C</text>\n<line x1=\"68.0\" y1=\"168.0\" x2=\"138.0\" y2=\"168.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"292.0\" y1=\"168.0\" x2=\"320.0\" y2=\"168.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"68.0\" y1=\"160.0\" x2=\"68.0\" y2=\"176.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"320.0\" y1=\"160.0\" x2=\"320.0\" y2=\"176.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<rect x=\"138.0\" y=\"156.0\" width=\"154.0\" height=\"24\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<line x1=\"194.0\" y1=\"156.0\" x2=\"194.0\" y2=\"180.0\" stroke=\"#c2410c\" stroke-width=\"2.8\"/>\n<text x=\"16.0\" y=\"173.0\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">D</text>\n<line x1=\"40.0\" y1=\"206.0\" x2=\"330.0\" y2=\"206.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<polygon points=\"336,206 328,202 328,210\" fill=\"#0f172a\"/>\n<line x1=\"40.0\" y1=\"203.0\" x2=\"40.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"40.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">0</text>\n<line x1=\"68.0\" y1=\"203.0\" x2=\"68.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"68.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text>\n<line x1=\"96.0\" y1=\"203.0\" x2=\"96.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"96.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text>\n<line x1=\"124.0\" y1=\"203.0\" x2=\"124.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"124.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text>\n<line x1=\"152.0\" y1=\"203.0\" x2=\"152.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"152.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">8</text>\n<line x1=\"180.0\" y1=\"203.0\" x2=\"180.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"180.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">10</text>\n<line x1=\"208.0\" y1=\"203.0\" x2=\"208.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"208.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">12</text>\n<line x1=\"236.0\" y1=\"203.0\" x2=\"236.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"236.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">14</text>\n<line x1=\"264.0\" y1=\"203.0\" x2=\"264.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"264.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">16</text>\n<line x1=\"292.0\" y1=\"203.0\" x2=\"292.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"292.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">18</text>\n<line x1=\"320.0\" y1=\"203.0\" x2=\"320.0\" y2=\"209.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n<text x=\"320.0\" y=\"222.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">20</text>\n<text x=\"180.0\" y=\"238.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">Temps (s)</text>\n</svg>\nQuelle boite représente cette série ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La boite A",
+          "misconceptionTag": "math.stat.mediane-demi-somme-au-lieu-du-rang"
+        },
+        {
+          "id": "b",
+          "text": "La boite B"
+        },
+        {
+          "id": "c",
+          "text": "La boite C",
+          "misconceptionTag": "math.stat.rang-quartile-sans-plus-un"
+        },
+        {
+          "id": "d",
+          "text": "La boite D",
+          "misconceptionTag": "math.stat.rang-quartile-sans-plus-un"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Rangs 4, 7 et 10 : Q₁ = 7, m = 11, Q₃ = 16, extrêmes 2 et 20 ✓. A prend la demi-somme 10,5 ; C prend les valeurs de rangs 3 et 9 pour Q₁ et Q₃ ; D prend pour Q₃ la valeur de rang 11.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux séries de masses ont la même dispersion relative autour de leur moyenne, mesurée par σ/X̄. La série A a pour moyenne 40 g et pour écart-type 3 g ; la série B a pour moyenne 240 g.\nQuel est l'écart-type de la série B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 g",
+          "misconceptionTag": "math.stat.dispersions-comparees-sans-rapporter"
+        },
+        {
+          "id": "b",
+          "text": "203 g",
+          "misconceptionTag": "math.prop.additive-au-lieu-de-multiplicative"
+        },
+        {
+          "id": "c",
+          "text": "18 g"
+        },
+        {
+          "id": "d",
+          "text": "0,5 g",
+          "misconceptionTag": "math.num.grandeurs-inversement-proportionnelles"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "σ/X̄ = 3/40 = 7,5 % pour A. Pour B, σ = 0,075 × 240 = 18 g ✓. 3 g compare les écarts-types bruts, 203 g ajoute la différence des moyennes et 0,5 g fait varier σ à l'inverse de la moyenne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À un jeu, le nombre d'erreurs X des joueurs a pour moyenne 7,5 et pour écart-type 3. Le score de chacun est y = 50 − 4x.\nQuels sont la moyenne et l'écart-type des scores ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moyenne 20 et écart-type −12",
+          "misconceptionTag": "math.stat.ecart-type-signe-du-coefficient"
+        },
+        {
+          "id": "b",
+          "text": "Moyenne 20 et écart-type 38",
+          "misconceptionTag": "math.stat.ecart-type-modifie-par-translation"
+        },
+        {
+          "id": "c",
+          "text": "Moyenne 20 et écart-type 3",
+          "misconceptionTag": "math.stat.ecart-type-modifie-par-translation"
+        },
+        {
+          "id": "d",
+          "text": "Moyenne 20 et écart-type 12"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ȳ = 50 − 4 × 7,5 = 20 et σ′ = |−4| × 3 = 12 ✓. −12 garde le signe de a, 38 = 50 − 12 ajoute b à l'écart-type, et 3 croit que la transformation ne change pas la dispersion.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Le chiffre d'affaires d'une boutique, en milliers de dinars, vaut 200 en 2000, 300 en 2005, 420 en 2010 et 546 en 2015.\nRange les trois périodes de la plus faible à la plus forte hausse en pourcentage.",
+      "options": [
+        {
+          "id": "a",
+          "text": "De 2000 à 2005"
+        },
+        {
+          "id": "b",
+          "text": "De 2005 à 2010"
+        },
+        {
+          "id": "c",
+          "text": "De 2010 à 2015"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "b",
+          "a"
+        ]
+      },
+      "explanation": "Coefficients : 300/200 = 1,5 ; 420/300 = 1,4 ; 546/420 = 1,3. Les hausses sont donc 30 %, puis 40 %, puis 50 % ✓, alors que les écarts en dinars (100, 120, 126) se rangent dans l'autre sens.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On ajuste le nuage (1 ; 40), (2 ; 43), (3 ; 49), (4 ; 53), (5 ; 54), (6 ; 61) par la droite (G₁G₂), G₁ étant le point moyen des trois premiers points et G₂ celui des trois derniers.\nQuelle est son équation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 4x + 40",
+          "misconceptionTag": "math.fn.pente-ordonnee-origine-confondues"
+        },
+        {
+          "id": "b",
+          "text": "y = 4x + 36"
+        },
+        {
+          "id": "c",
+          "text": "y = 4x + 44",
+          "misconceptionTag": "math.fn.pente-ordonnee-origine-confondues"
+        },
+        {
+          "id": "d",
+          "text": "y = 0,25x + 43,5",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "G₁(2 ; 44) et G₂(5 ; 56). Coefficient directeur : (56 − 44)/(5 − 2) = 4, puis 44 = 4 × 2 + b donne b = 36 ✓. 40 et 44 sont des ordonnées de points, pas l'ordonnée à l'origine ; 0,25 est le quotient inversé.",
+      "difficulty": 2
+    }
+  ]
+}

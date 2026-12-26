@@ -1,0 +1,155 @@
+{
+  "title": "⭐⭐ Révision : Comparer et estimer",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Une série compte les valeurs 2, 4, 5, 7, 8, 10, 13. La médiane est la valeur de rang [N/2] + 1. Les quartiles sont les valeurs de rangs [N/4] + 1 et [3N/4] + 1.\nQuel changement conserve à la fois Q₁, la médiane et Q₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplacer la valeur 13 par 40"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer la valeur 2 par 12",
+          "misconceptionTag": "math.stat.mediane-lue-sans-ranger"
+        },
+        {
+          "id": "c",
+          "text": "Supprimer la valeur 13"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter 1 à chaque valeur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "N = 7 : Q₁, m, Q₃ sont aux rangs 2, 4, 6, soit 4, 7, 10. Avec 40 à la place de 13, ces rangs gardent les mêmes valeurs ✓. Avec 12 à la place de 2, la série rangée change ; sans 13, Q₃ devient 8 ; ajouter 1 décale les trois.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les durées d'une série, en minutes, ont pour variance 81. On les exprime en heures.\nQuel est alors l'écart-type, en heure ?",
+      "answerKey": {
+        "value": 0.15
+      },
+      "explanation": "En minutes, σ = √81 = 9. En heures, y = x/60, donc σ′ = 9/60 = 0,15 h ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une série est formée des valeurs 4, 10, 10, 16.\nQuel est l'écart réduit de la valeur 16 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6",
+          "misconceptionTag": "math.stat.ecart-reduit-mal-forme"
+        },
+        {
+          "id": "b",
+          "text": "1/3",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "c",
+          "text": "√2"
+        },
+        {
+          "id": "d",
+          "text": "8√2/3",
+          "misconceptionTag": "math.stat.ecart-reduit-mal-forme"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "X̄ = 10 et V = (36 + 0 + 0 + 36)/4 = 18, donc σ = 3√2. z = (16 − 10)/(3√2) = √2 ✓. 6 n'est pas divisé par σ, 1/3 divise par la variance et 8√2/3 = 16/(3√2) oublie de retrancher la moyenne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le nombre de visiteurs d'un musée a l'indice 84 en 2023, avec la base 100 en 2019. En 2023, il y a eu 1 050 visiteurs par semaine.\nCombien y en avait-il par semaine en 2019 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "882",
+          "misconceptionTag": "math.stat.coefficient-multiplicateur-a-l-envers"
+        },
+        {
+          "id": "b",
+          "text": "1 218",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "c",
+          "text": "1 134",
+          "misconceptionTag": "math.stat.indice-pris-pour-taux-d-evolution"
+        },
+        {
+          "id": "d",
+          "text": "1 250"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le coefficient de 2019 à 2023 est 0,84. On remonte en divisant : 1 050/0,84 = 1 250 ✓. 882 multiplie par 0,84, 1 218 ajoute 16 % de 1 050 et 1 134 ajoute 84 visiteurs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les âges des 40 adhérents d'une association sont groupés en classes.\n\n| âge (ans) | [20 ; 30[ | [30 ; 40[ | [40 ; 50[ | [50 ; 60[ |\n|---|---|---|---|---|\n| adhérents | 4 | 12 | 18 | 6 |\n\nQuelle estimation de Q₁ donne le polygone des fréquences cumulées croissantes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 ans",
+          "misconceptionTag": "math.stat.mediane-egale-centre-ou-borne-de-la-classe"
+        },
+        {
+          "id": "b",
+          "text": "35 ans"
+        },
+        {
+          "id": "c",
+          "text": "5 ans",
+          "misconceptionTag": "math.stat.interpolation-borne-inferieure-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "32,5 ans",
+          "misconceptionTag": "math.stat.interpolation-mal-posee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Fréquences cumulées aux bornes 30, 40, 50, 60 : 0,1 ; 0,4 ; 0,85 ; 1. La hauteur 0,25 est atteinte entre (30 ; 0,1) et (40 ; 0,4) : Q₁ = 30 + (0,15/0,30) × 10 = 35 ans ✓. 40 vient d'une borne ou de points placés aux centres, 5 est le seul décalage, et 32,5 prend 0,25 comme proportion du segment.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une série double est ajustée par la droite (G₁G₂). Sélectionne toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point moyen G du nuage est sur la droite d'ajustement"
+        },
+        {
+          "id": "b",
+          "text": "Chaque point du nuage est sur la droite d'ajustement"
+        },
+        {
+          "id": "c",
+          "text": "La droite permet d'estimer Y pour une valeur donnée de X"
+        },
+        {
+          "id": "d",
+          "text": "La droite est un bon résumé quelle que soit la forme du nuage"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La droite (G₁G₂) passe par G ✓ et l'ordonnée de son point d'abscisse x estime Y ✓. Les points du nuage sont seulement répartis autour d'elle, et elle résume mal un nuage qui n'est pas allongé.",
+      "difficulty": 2
+    }
+  ]
+}
