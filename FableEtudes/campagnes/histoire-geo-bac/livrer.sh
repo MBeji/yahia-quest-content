@@ -10,7 +10,7 @@ cd $S/liv; git checkout -q -f --detach origin/main; git clean -fdq content Fable
 for s in "$@"; do rm -rf content/histoire-geo-bac/$s; cp -r $REPO/content/histoire-geo-bac/$s content/histoire-geo-bac/; done
 rm -rf $D; cp -r $REPO/$D $D
 cp content/misconceptions.json $S/main.json; python3 $D/etiquettes-main.py $S/moi.json $S/main.json content/misconceptions.json
-python3 $D/assembler.py ${STATUT:-complete}
+python3 $D/assembler.py ${STATUT:-validee-r7}
 python3 - "$NB" <<'P'
 import re, sys
 p = "FableEtudes/PILOTAGE.md"; n = int(sys.argv[1]); s = open(p, encoding="utf-8").read()
