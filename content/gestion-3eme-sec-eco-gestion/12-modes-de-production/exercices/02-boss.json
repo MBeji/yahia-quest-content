@@ -1,0 +1,130 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le directeur d'atelier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La menuiserie Trad relève quatre lots de mars. Lot 1 : 120 chaises lancées le 2, commandées par une école le 9. Lot 2 : 45 bureaux commandés ferme le 4, lancés le 8 pour ce client. Lot 3 : 300 tabourets lancés le 5, sans commande. Lot 4 : 600 pupitres commandés ferme le 10, lancés le 15 pour ce client. Combien de meubles ont été produits sur commande ?",
+      "answerKey": {
+        "value": 645,
+        "unit": "meubles"
+      },
+      "explanation": "La fabrication a suivi une commande ferme pour les lots 2 et 4 : 45 + 600 = 645 meubles. Le lot 1 a été lancé avant la commande de l'école, et le lot 3 sans commande.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier fabrique des lampions sur stock, la même quantité chaque mois de janvier à août, puis rien en septembre. Il en vend 500 par mois de janvier à août et 20 000 en septembre. Sans stock au départ, il veut finir septembre sans aucun lampion. Combien doit-il en fabriquer par mois ?",
+      "answerKey": {
+        "value": 3000,
+        "unit": "lampions"
+      },
+      "explanation": "Ventes totales : 8 × 500 + 20 000 = 24 000 lampions. Répartis sur 8 mois de fabrication : 24 000 ÷ 8 = 3000 par mois.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une maison fabrique d'avance 1 000 robes à 22 D l'une. Elle en vend 850 à 35 D et solde les 150 autres à 17 D. Sur commande, elle n'aurait fabriqué que les 850 robes, à 26 D l'une, vendues 35 D. De combien, en D, le bénéfice sur stock aurait-il dépassé celui sur commande ?",
+      "answerKey": {
+        "value": 2650,
+        "unit": "D"
+      },
+      "explanation": "Sur stock : 850 × 35 + 150 × 17 = 32 300 D de recettes, moins 22 000 D, soit 10 300 D. Sur commande : 850 × (35 − 26) = 7 650 D. Écart : 2650 D. Les invendus ne suffisent pas ici à annuler l'avantage du coût.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un restaurant veut 40 chaises à sa couleur, le bleu, reçues dans 10 jours au plus, et paie le moins possible. Amel livre en 2 jours des chaises blanches de son stock, à 34 D. Les trois autres fabriquent en bleu après commande. Borj : 3 jours d'attente, 5 de fabrication, 1 de livraison, à 45 D. Cyrine : 5, 5 et 1 jours, à 36 D. Dorra : 2, 6 et 1 jours, à 47 D. Qui choisir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fournisseur Amel"
+        },
+        {
+          "id": "b",
+          "text": "Le fournisseur Cyrine"
+        },
+        {
+          "id": "c",
+          "text": "Le fournisseur Dorra"
+        },
+        {
+          "id": "d",
+          "text": "Le fournisseur Borj"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Amel n'offre pas la couleur. Borj demande 9 jours, Cyrine 11 et Dorra 9. Cyrine est trop lent. Entre Borj et Dorra, Borj est le moins cher.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une fabrique vend des rideaux de trois tailles standard, pris dans son stock. Elle décide de ne plus fabriquer qu'après commande, aux mesures de chaque fenêtre. Coche tous les effets qu'elle peut normalement attendre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moins d'argent bloqué dans des rideaux finis"
+        },
+        {
+          "id": "b",
+          "text": "Une attente plus longue pour le client"
+        },
+        {
+          "id": "c",
+          "text": "Un coût de fabrication plus élevé par rideau"
+        },
+        {
+          "id": "d",
+          "text": "Des rideaux mieux adaptés à chaque fenêtre"
+        },
+        {
+          "id": "e",
+          "text": "Des mesures fixées d'avance par les prévisions des ventes"
+        },
+        {
+          "id": "f",
+          "text": "Plus de rideaux finis qui se démodent en magasin"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Sur commande, il n'y a plus de stock de produits finis et le produit est adapté, mais il coûte plus cher et se fait attendre. Les mesures viennent alors du client, pas des prévisions, et rien ne s'accumule en magasin.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une fromagerie fabrique ses fromages d'avance, d'après les ventes prévues. Quel changement suffit à faire de cette fabrication une production sur commande ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Servir depuis sa réserve des bons de commande signés",
+          "misconceptionTag": "gestion.production.commande-sans-declenchement"
+        },
+        {
+          "id": "b",
+          "text": "Attendre un bon de commande signé avant chaque lancement"
+        },
+        {
+          "id": "c",
+          "text": "Lancer de plus petits lots, d'après des prévisions précises",
+          "misconceptionTag": "gestion.production.mode-selon-la-quantite"
+        },
+        {
+          "id": "d",
+          "text": "Coller le nom de l'acheteur sur des fromages déjà prêts"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Seul le déclenchement compte : la fabrication doit attendre la commande ferme. Servir une commande avec des fromages déjà faits, réduire les lots ou coller un nom ne change pas ce qui a lancé la fabrication.",
+      "difficulty": 3
+    }
+  ]
+}

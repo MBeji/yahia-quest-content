@@ -1,0 +1,198 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Chaque service à sa place",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Une usine de meubles relève quatre problèmes. Associe chacun au service qui doit le résoudre.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Dessinées ainsi, deux pièces ne peuvent pas s'emboîter"
+        },
+        {
+          "id": "l2",
+          "text": "Personne ne sait quelle mèche prendre ni par quoi commencer"
+        },
+        {
+          "id": "l3",
+          "text": "Deux lots réclament la même machine le même matin"
+        },
+        {
+          "id": "l4",
+          "text": "Le programme est fixé, mais le poste n'a reçu aucun bon pour démarrer"
+        },
+        {
+          "id": "r1",
+          "text": "Lancement"
+        },
+        {
+          "id": "r2",
+          "text": "Bureau d'ordonnancement"
+        },
+        {
+          "id": "r3",
+          "text": "Bureau des études"
+        },
+        {
+          "id": "r4",
+          "text": "Bureau des méthodes"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "La forme des pièces vient de la conception (études). L'outil et les étapes viennent des méthodes. La répartition des machines dans le temps vient de l'ordonnancement. La remise des bons vient du lancement.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le bureau des études remplace les pieds en bois d'une table par des pieds en métal, pour tous les prochains lots. Coche tout ce qui doit être revu.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La nomenclature de la table"
+        },
+        {
+          "id": "b",
+          "text": "La gamme de fabrication des pieds"
+        },
+        {
+          "id": "c",
+          "text": "L'évaluation du coût de revient de la table"
+        },
+        {
+          "id": "d",
+          "text": "Les bons de matière des prochains lots"
+        },
+        {
+          "id": "e",
+          "text": "La facture des pieds en bois déjà reçus"
+        },
+        {
+          "id": "f",
+          "text": "La fiche suiveuse d'un lot livré le mois dernier"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "La nomenclature commande la production : la pièce change, donc ses opérations, son coût et les matières à sortir du magasin changent aussi. La facture et la fiche d'un lot déjà livré concernent le passé.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un atelier monte des cadres photo par l'arrière : la vitre est posée dans le cadre assemblé, puis la photo sur la vitre, puis le fond en carton. Remets les opérations dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fermer l'arrière avec le fond en carton"
+        },
+        {
+          "id": "b",
+          "text": "Poser la vitre dans le cadre"
+        },
+        {
+          "id": "c",
+          "text": "Découper les quatre baguettes"
+        },
+        {
+          "id": "d",
+          "text": "Emballer le cadre terminé"
+        },
+        {
+          "id": "e",
+          "text": "Placer la photo sur la vitre"
+        },
+        {
+          "id": "f",
+          "text": "Coller les quatre baguettes en cadre"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "f",
+          "b",
+          "e",
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "On découpe avant de coller, et le cadre doit exister pour recevoir la vitre. La photo se pose sur la vitre, le fond la referme, puis on emballe le produit fini.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une presse fabrique trois lots séparés de 25 pièces chacun. Chaque lot demande un réglage de 20 minutes, puis 4 minutes par pièce. Quel est le temps de réalisation total, en heures ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "h"
+      },
+      "explanation": "Réglages : 3 × 20 = 60 minutes. Fabrication : 3 × 25 × 4 = 300 minutes. Total : 360 minutes, soit 360 ÷ 60 = 6 heures.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Voici le déroulement d'un lot de bougies. Seules les opérations transforment le produit.\n\n<svg viewBox=\"0 0 300 248\"><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><ellipse cx=\"50\" cy=\"24\" rx=\"28\" ry=\"14\"/></g><text x=\"92\" y=\"29\" font-size=\"12\" fill=\"#0f172a\">Opération : couler (15 min)</text><path d=\"M50 40 L50 56\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><path d=\"M30 60 L54 60 C78 60 78 84 54 84 L30 84 Z\"/></g><text x=\"92\" y=\"77\" font-size=\"12\" fill=\"#0f172a\">Attente (20 min)</text><path d=\"M50 88 L50 104\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><path d=\"M30 116 L54 116 L54 110 L74 120 L54 130 L54 124 L30 124 Z\"/></g><text x=\"92\" y=\"125\" font-size=\"12\" fill=\"#0f172a\">Transport (6 min)</text><path d=\"M50 136 L50 152\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><ellipse cx=\"50\" cy=\"168\" rx=\"28\" ry=\"14\"/></g><text x=\"92\" y=\"173\" font-size=\"12\" fill=\"#0f172a\">Opération : décorer (9 min)</text><path d=\"M50 184 L50 200\" stroke=\"#0f6e56\" stroke-width=\"2\"/><g fill=\"#0f6e56\" fill-opacity=\"0.15\" stroke=\"#0f172a\" stroke-width=\"1.5\"><rect x=\"26\" y=\"204\" width=\"48\" height=\"24\"/></g><text x=\"92\" y=\"221\" font-size=\"12\" fill=\"#0f172a\">Contrôle (4 min)</text></svg>\n\nCombien de minutes le lot passe-t-il sans être transformé ?",
+      "answerKey": {
+        "value": 30,
+        "unit": "min"
+      },
+      "explanation": "On garde l'attente, le transport et le contrôle : 20 + 6 + 4 = 30 minutes. Le coulage et la décoration transforment le produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le service commercial veut un réchaud pliant dont le coût de revient ne dépasse pas 45 D (donnée de l'exercice). Le bureau des études évalue le projet actuel à 52 D. Que doit-il faire avant toute fabrication ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Revoir les pièces et les matières pour revenir à 45 D"
+        },
+        {
+          "id": "b",
+          "text": "Transmettre le projet aux méthodes comme s'il était fini",
+          "misconceptionTag": "gestion.preparation.etapes-d-etude-inversees"
+        },
+        {
+          "id": "c",
+          "text": "Avancer la date de lancement pour vendre plus tôt",
+          "misconceptionTag": "gestion.preparation.roles-des-bureaux-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Porter la limite à 52 D dans le cahier des charges"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La condition fixée n'est pas respectée : le bureau des études cherche d'autres pièces ou matières. Changer seul la limite ne respecte pas la demande, et avancer la date ne change pas le coût.",
+      "difficulty": 2
+    }
+  ]
+}

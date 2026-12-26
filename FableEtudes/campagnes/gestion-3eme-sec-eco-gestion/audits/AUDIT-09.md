@@ -112,3 +112,19 @@ l'explication : « Le niveau où l'on commande est le stock minimum, pas la séc
 - **m9. `quiz` Q6** : lecture directe de deux définitions, plutôt d1 que d2.
 - **m10. `01-pratique` Q4 et `02-boss` Q4** ont la même inconnue (date de la commande). Le boss ajoute une erreur à trouver : acceptable.
 - **m11. `04-defi` Q5** : d découle de a et c, et a et b s'excluent. Remplacer d par « Le CUMP est de 12 D le kilo » (clés a, c, d inchangées).
+
+## Revérification (2026-12-26)
+
+**Verdict : LIVRABLE.** B1, B2, M1 à M8, m1 à m9 et m11 sont appliqués, constat fait dans les fichiers ; m10 est laissé, comme admis.
+
+- **Questions remplacées ou réécrites**, résolues avant lecture des clés, calculs par script : `quiz` Q3 d, Q4 a ; `01-pratique` Q5 b
+  (9 200 ÷ 250 = 36,800 ; juste : 23) ; `02-boss` Q6 19 ; `03-revision` Q5 c, Q6 a ; `04-defi` Q1 150, Q2 5, Q5 a c d. Toutes les clés concordent et
+  les explications sont à jour.
+- **Seconde lecture** cherchée dans chaque énoncé réécrit : aucune. `quiz` Q4 exclut le client (il n'est pas un service) et le retour de
+  l'atelier (service livreur) ; `02-boss` Q6 fixe l'état de la fiche ; `04-defi` Q1 place le port après la remise.
+- **Écarts de l'auteur** acceptés : option d raccourcie en m8, `04-defi` Q1 reformulé (mêmes données, clé 150).
+- **Figures** des niveaux et des circuits rendues en image : aucun texte traversé ni coupé, figure des niveaux conforme à la règle.
+- Clé strictement la plus longue 0/14. `content:check` et `content:figures:check` : rien ; `content:qa:strict` : seulement « not declared ».
+
+Une retouche facultative, non bloquante. `03-revision` Q5 : une vente perdue n'est pas une dépense. Énoncé : « Un stagiaire classe quatre frais
+liés au stock d'un marchand de meubles. Quel classement est faux ? » Options et clé inchangées.

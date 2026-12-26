@@ -1,0 +1,161 @@
+{
+  "title": "🛠️ Pratique ⭐ : Du dessin à l'atelier",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Les essais du prototype d'un siège auto pour enfant montrent que la sangle lâche sous un choc. Que faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arrêter les plans, puis corriger la sangle après la vente",
+          "misconceptionTag": "gestion.preparation.etapes-d-etude-inversees"
+        },
+        {
+          "id": "b",
+          "text": "Envoyer la nomenclature aux méthodes sans la changer",
+          "misconceptionTag": "gestion.preparation.etapes-d-etude-inversees"
+        },
+        {
+          "id": "c",
+          "text": "Demander à l'ordonnancement d'avancer le lancement",
+          "misconceptionTag": "gestion.preparation.roles-des-bureaux-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Corriger la conception, puis essayer un nouveau prototype"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le prototype sert justement à tester les performances. Tant que les essais ne sont pas bons, on corrige et on essaie encore, avant d'arrêter les plans et la nomenclature définitifs.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Une fabrique vend depuis deux ans une armoire. Elle décide quatre changements et une campagne. Coche tous les travaux qui reviennent au bureau des études.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplacer les charnières par un modèle plus solide"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer le fond en bois massif par un panneau moins cher"
+        },
+        {
+          "id": "c",
+          "text": "Rapprocher la perceuse du poste de montage des portes"
+        },
+        {
+          "id": "d",
+          "text": "Reporter à jeudi le montage du prochain lot"
+        },
+        {
+          "id": "e",
+          "text": "Refaire l'affiche qui présente l'armoire"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Changer une pièce pour améliorer la qualité ou réduire le coût d'un produit existant relève des études. La place de la perceuse relève des méthodes, la date du lot de l'ordonnancement, l'affiche du commercial.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Voici la gamme d'un pied de table.\n\n| Opération | Machine | Outil | Temps par pièce |\n| --------- | ------- | ----- | --------------- |\n| 1. Scier | Scie à ruban | Lame 12 | 2 min |\n| 2. Tourner | Tour à bois | Gouge | 7 min |\n| 3. Poncer | Ponceuse | Bande fine | 3 min |\n\nL'atelier pose quatre questions. À laquelle cette gamme ne répond-elle pas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avec quel outil faut-il tourner le pied ?"
+        },
+        {
+          "id": "b",
+          "text": "Sur quelle machine faut-il poncer le pied ?",
+          "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Combien de temps faut-il pour scier un pied ?",
+          "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Quel jour le lot de pieds sera-t-il fabriqué ?"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La gamme donne les opérations, les machines, les outils et les temps. Le jour de fabrication est fixé par l'ordonnancement : il ne figure pas dans ce document.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fraiseuse est disponible pendant 5 heures. On la règle une seule fois, pendant 30 minutes, puis chaque pièce d'un même lot demande 3 minutes. Combien de pièces au maximum peut-on fabriquer dans ces 5 heures ?",
+      "answerKey": {
+        "value": 90,
+        "unit": "pièces"
+      },
+      "explanation": "Disponible : 5 × 60 = 300 minutes. Après le réglage : 300 − 30 = 270 minutes. Nombre de pièces : 270 ÷ 3 = 90.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un atelier veut lancer un lot de coussins cette semaine, à partir d'un jour entier où tout est prêt. L'outillage est prêt depuis lundi. Le tissu arrive mardi matin. La découpeuse est en révision lundi et mardi. Le seul coupeur est absent mercredi et présent les autres jours. Quel est le premier jour possible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lundi",
+          "misconceptionTag": "gestion.preparation.moyens-non-reunis"
+        },
+        {
+          "id": "b",
+          "text": "Mardi",
+          "misconceptionTag": "gestion.preparation.moyens-non-reunis"
+        },
+        {
+          "id": "c",
+          "text": "Mercredi",
+          "misconceptionTag": "gestion.preparation.moyens-non-reunis"
+        },
+        {
+          "id": "d",
+          "text": "Jeudi"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il faut réunir tous les moyens le même jour. Lundi le tissu manque, mardi la machine est en révision, mercredi le coupeur est absent. Jeudi, tout est disponible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un imprimé porte : « Poste 4, perçage. Lot 22, 60 portes. À exécuter le 5 mai. Temps alloué : 3 heures. » Il est remis à l'ouvrier avant le travail. De quel document s'agit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "D'une gamme de fabrication",
+          "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
+        },
+        {
+          "id": "b",
+          "text": "D'un bon de matière",
+          "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
+        },
+        {
+          "id": "c",
+          "text": "D'une nomenclature",
+          "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
+        },
+        {
+          "id": "d",
+          "text": "D'un bon de travail"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ce document ordonne une opération précise à un poste, pour un lot et à une date : c'est un bon de travail. La gamme ne fixe ni le lot ni le jour, et le bon de matière sert à retirer des articles du magasin.",
+      "difficulty": 2
+    }
+  ]
+}

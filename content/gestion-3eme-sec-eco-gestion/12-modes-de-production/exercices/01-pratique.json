@@ -1,0 +1,154 @@
+{
+  "title": "🛠️ Pratique ⭐ : Reconnaître les deux modes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Un fabricant de chaises ne lance ce modèle qu'après une commande ferme. Il reçoit quatre messages. Lequel lui permet de lancer la fabrication ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "« Nous envisageons d'acheter deux cents chaises cet été. »"
+        },
+        {
+          "id": "b",
+          "text": "« Envoyez-nous votre tarif pour deux cents chaises. »"
+        },
+        {
+          "id": "c",
+          "text": "« Nous commandons deux cents chaises au prix convenu. »"
+        },
+        {
+          "id": "d",
+          "text": "« Nos clients pourraient demander deux cents chaises. »"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Seul le troisième message est un engagement d'acheter. Les autres annoncent une intention, demandent un prix ou font une prévision.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces fabrications se prête à une production en série, lancée avant de connaître les acheteurs ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La statue d'un savant voulue par une commune"
+        },
+        {
+          "id": "b",
+          "text": "La robe de mariée taillée aux mesures d'une cliente"
+        },
+        {
+          "id": "c",
+          "text": "Le bateau de pêche dessiné selon les plans d'un patron"
+        },
+        {
+          "id": "d",
+          "text": "La bouteille d'eau minérale vendue dans les épiceries"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La bouteille d'eau est un produit de grande consommation, identique pour tous. Les trois autres sont faits pour les besoins précis d'un client.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "La ferronnerie Jlassi fabrique ses portails uniquement sur commande. Coche tout ce qu'il est normal d'y trouver.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des barres de fer gardées en réserve"
+        },
+        {
+          "id": "b",
+          "text": "Des cahiers des charges remis par les clients"
+        },
+        {
+          "id": "c",
+          "text": "Des portails finis attendant un futur acheteur"
+        },
+        {
+          "id": "d",
+          "text": "Un planning des dates de livraison promises"
+        },
+        {
+          "id": "e",
+          "text": "Un nombre de portails fixé chaque mois d'après les ventes prévues"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "On peut stocker des matières et suivre les cahiers des charges et les dates promises. Des portails finis sans acheteur, ou un nombre fixé par les prévisions, relèvent de la production sur stock.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On annonce à une cliente qu'il faudra sept semaines pour fabriquer la cuisine dessinée pour elle. Elle renonce. Quel problème, et de quel mode de production, apparaît ici ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le délai, dans la production sur commande"
+        },
+        {
+          "id": "b",
+          "text": "Les invendus, dans la production sur stock"
+        },
+        {
+          "id": "c",
+          "text": "Le délai, dans la production sur stock",
+          "misconceptionTag": "gestion.production.avantage-de-l-autre-mode"
+        },
+        {
+          "id": "d",
+          "text": "Les invendus, dans la production sur commande"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La cuisine est faite pour elle, après sa demande : c'est la production sur commande. L'attente est trop longue : c'est le délai de livraison qui décourage l'achat.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine de brosses fabrique sur stock. Le 1er mai, elle a 400 brosses. Elle en fabrique 3 000 en mai et il lui en reste 900 le 31 mai. Aucune n'est perdue. Combien de brosses a-t-elle vendues en mai ?",
+      "answerKey": {
+        "value": 2500,
+        "unit": "brosses"
+      },
+      "explanation": "400 + 3 000 − vendues = 900, donc vendues = 3 400 − 900 = 2500 brosses.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une fabrique de sandales observe quatre faits. Lequel est une dépréciation de son stock ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des sandales sur mesure coûtent plus cher que les autres",
+          "misconceptionTag": "gestion.production.avantage-de-l-autre-mode"
+        },
+        {
+          "id": "b",
+          "text": "Des sandales restées en magasin se démodent et valent moins"
+        },
+        {
+          "id": "c",
+          "text": "Une cliente attend trois semaines ses sandales sur mesure",
+          "misconceptionTag": "gestion.production.avantage-de-l-autre-mode"
+        },
+        {
+          "id": "d",
+          "text": "Des sandales sont vendues le jour de leur mise en rayon"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La dépréciation est la perte de valeur d'un stock. Ici, les sandales invendues se démodent. Les autres faits concernent le coût, le délai ou une vente rapide.",
+      "difficulty": 1
+    }
+  ]
+}

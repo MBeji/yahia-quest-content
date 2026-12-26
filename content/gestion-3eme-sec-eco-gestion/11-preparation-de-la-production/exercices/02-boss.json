@@ -1,0 +1,145 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Le chef de l'ordonnancement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un atelier veut traiter 400 bocaux par heure. Il faut d'abord les remplir, puis les fermer. Il possède 3 remplisseuses de 90 bocaux par heure chacune et 3 capsuleuses de 130 bocaux par heure chacune. Combien de machines doit-il ajouter en tout, au minimum ?",
+      "answerKey": {
+        "value": 3,
+        "unit": "machines"
+      },
+      "explanation": "Remplisseuses : 400 ÷ 90 = 4,44, donc 5 ; il en manque 2. Capsuleuses : 400 ÷ 130 = 3,08, donc 4 ; il en manque 1. Total à ajouter : 3.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un seul four doit cuire trois commandes, l'une après l'autre, à partir du début du jour 1. P dure 4 jours et doit être finie à la fin du jour 9. Q dure 2 jours, pour la fin du jour 3. R dure 3 jours, pour la fin du jour 6. Range les commandes pour que les trois dates soient tenues.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Commande P"
+        },
+        {
+          "id": "b",
+          "text": "Commande Q"
+        },
+        {
+          "id": "c",
+          "text": "Commande R"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "Q d'abord finit au jour 2 (limite 3). R finit ensuite au jour 5 (limite 6). P finit au jour 9 (limite 9). Tout autre ordre met au moins une commande en retard.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le bureau des méthodes compare deux machines pour un lot réglé une seule fois. Machine 1 : réglage 15 minutes, puis 4 minutes par pièce. Machine 2 : réglage 75 minutes, puis 2,5 minutes par pièce. À partir de combien de pièces la machine 2 est-elle strictement plus rapide ?",
+      "answerKey": {
+        "value": 41,
+        "unit": "pièces"
+      },
+      "explanation": "Le réglage de la machine 2 coûte 60 minutes de plus. Chaque pièce y gagne 1,5 minute : 60 ÷ 1,5 = 40 pièces pour l'égalité. Elle est strictement plus rapide à partir de 41 pièces.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un lot de 40 pièces passe par quatre opérations. Chaque machine est réglée une fois.\n\n| Opération | Réglage | Temps par pièce |\n| --------- | ------- | --------------- |\n| Découper | 90 min | 0,5 min |\n| Plier | 5 min | 3 min |\n| Souder | 30 min | 2,5 min |\n| Peindre | 20 min | 2 min |\n\nQuelle opération occupe sa machine le plus longtemps pour ce lot ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Découper",
+          "misconceptionTag": "gestion.preparation.temps-mal-compte"
+        },
+        {
+          "id": "b",
+          "text": "Plier",
+          "misconceptionTag": "gestion.preparation.temps-mal-compte"
+        },
+        {
+          "id": "c",
+          "text": "Souder"
+        },
+        {
+          "id": "d",
+          "text": "Peindre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On ajoute le réglage au temps des 40 pièces. Découper : 90 + 20 = 110 min. Plier : 5 + 120 = 125 min. Souder : 30 + 100 = 130 min. Peindre : 20 + 80 = 100 min. Souder est la plus longue.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Voici la nomenclature d'une étagère.\n\n| Code | Pièce | Quantité par étagère |\n| ---- | ----- | -------------------- |\n| E-1 | Montant | 2 |\n| E-2 | Tablette | 5 |\n| E-3 | Taquet | 20 |\n\nPour un lot de 30 étagères, sans rebut et sans stock à l'atelier, les bons de matière demandent 60 montants, 120 tablettes et 640 taquets. Coche tous les constats exacts.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le bon des montants couvre exactement le lot"
+        },
+        {
+          "id": "b",
+          "text": "Avec ces bons, on ne complète que 24 étagères"
+        },
+        {
+          "id": "c",
+          "text": "Il manque 30 tablettes sur le bon de matière"
+        },
+        {
+          "id": "d",
+          "text": "Il manque 40 taquets sur le bon de matière"
+        },
+        {
+          "id": "e",
+          "text": "Les trois bons suffisent pour les 30 étagères"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Besoins : 60 montants, 150 tablettes, 600 taquets. Les montants sont exacts, il manque 30 tablettes et il y a 40 taquets de trop. Avec 120 tablettes, on complète 120 ÷ 5 = 24 étagères.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un atelier de portes, les bons de travail indiquent le poste et le jour de chaque lot. Les matières sont là. Pourtant, chacun perce à sa façon, avec des mèches différentes, et une porte sur deux est à refaire. Les plans et la nomenclature sont justes. Quel document manque, et qui doit le rédiger ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La gamme, par le bureau des méthodes"
+        },
+        {
+          "id": "b",
+          "text": "Le plan de production, par les méthodes",
+          "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
+        },
+        {
+          "id": "c",
+          "text": "La nomenclature, par le bureau des études",
+          "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le bon de matière, par le lancement",
+          "misconceptionTag": "gestion.preparation.documents-de-preparation-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le problème porte sur la façon de percer : étapes, outil, contrôle. C'est le contenu de la gamme de fabrication, rédigée par le bureau des méthodes. La nomenclature liste les pièces et elle est juste.",
+      "difficulty": 3
+    }
+  ]
+}
