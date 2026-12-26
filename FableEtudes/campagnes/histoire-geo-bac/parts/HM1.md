@@ -155,4 +155,4 @@
 
 **Bornes** : ✅ étapes, trois plans, parties de la rédaction, corrigé Allemagne. ⛔ aucun barème, aucune durée ni longueur n'est donnée p. 306–310. Rien n'est réservé à une section.
 
-**Anomalies** : « وبداية. القرن 20 » : point parasite (307) ; « دانتريغ » (308) contre « دانتزيغ » (310) ; « بأطور » pour « بأطوار » (309) ; « بين 14 و 1918 » : 1914 abrégé (310) ; hamza flottante (اشكاليّة / إشكاليّة ; أنقلترا / انقلترا) et shadda superflues (التّاليّة، قاسيّة، تسويّة) recopiées ; corps du corrigé en tirets, alors que la théorie demande un « تحرير مسترسل » (307, 309–310). Décimale imprimée au moyen d'une virgule arabe (« 3،7 »), rendue 3,7.
+**Anomalies** : « وبداية. القرن 20 » : point parasite (307) ; « دانتريغ » (308) contre « دانتزيغ » (310) ; « بأطور » pour « بأطوار » (309) ; « بين 14 و 1918 » : 1914 abrégé (310) ; hamza flottante (اشكاليّة / إشكاليّة ; أنقلترا / انقلترا) et shadda superflues (التّاليّة، قاسيّة، تسويّة) recopiées ; corps du corrigé en tirets, alors que la théorie demande un « تحرير مسترسل » (307, 309–310). Décimale : le signe de « 3,7 » est au bas de la ligne à l'image (point ou virgule, couche texte « ، »), rendue 3,7.
