@@ -53,3 +53,10 @@ for _f in ("cours.md", "resume.md"):
             if _n is None: _n = _c
             elif _c != _n: print("TABLEAU CASSÉ", _f, "ligne", _k, _c - 1, "cellules au lieu de", _n - 1)
         else: _n = None
+
+# lettres d'un autre alphabet (ni arabe ni latin) glissées dans le texte
+import unicodedata as _u, glob as _g
+for _f in _g.glob(f"content/histoire-geo-bac/{_s.argv[1]}/**/*.*", recursive=True):
+    for _k, _l in enumerate(open(_f, encoding="utf-8"), 1):
+        _x = {c for c in _l if c.isalpha() and not _u.name(c, "").startswith(("ARABIC", "LATIN"))}
+        if _x: print("ALPHABET ÉTRANGER", _f, "ligne", _k, _x)
