@@ -88,54 +88,65 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le registre du service après-vente d'un fabricant de cafetières compte 40 appels en un mois :\n• 27 clients ont versé l'eau dans le bac à café, car les deux ouvertures se ressemblent ;\n• 8 signalent une résistance grillée ;\n• 5 une peinture rayée.\nQuelle modification du produit exploite le mieux ce registre ?",
+      "type": "multi",
+      "prompt": "Un grossiste a livré 50 cartons à un hôtel, qui en a accepté 46. La facture, de 2 000 D TTC, a été acceptée. Le grossiste a ensuite envoyé une facture d'avoir de 150 D, puis l'hôtel a réglé 500 D.\nCoche les affirmations exactes.",
       "options": [
         {
           "id": "a",
-          "text": "Donner aux deux ouvertures des formes bien différentes"
+          "text": "L'avoir constate une créance du grossiste sur l'hôtel"
         },
         {
           "id": "b",
-          "text": "Monter une résistance plus solide sur tous les modèles"
+          "text": "La facture acceptée prouve que la vente est réalisée"
         },
         {
           "id": "c",
-          "text": "Appliquer une peinture plus résistante sur le boîtier"
+          "text": "L'hôtel doit encore 1 350 D au grossiste"
         },
         {
           "id": "d",
-          "text": "Ajouter en fin de notice la liste des pannes connues"
+          "text": "La facture devait compter les 50 cartons livrés"
+        },
+        {
+          "id": "e",
+          "text": "Le service commercial doit être informé des 500 D réglés"
         }
       ],
-      "correctOption": "a",
-      "explanation": "La cause la plus fréquente (27 appels sur 40) vient de la conception : les deux ouvertures se confondent. La modifier supprime la source de la majorité des appels.",
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "L'avoir est une dette du vendeur. La facture acceptée prouve la vente et porte les 46 cartons acceptés. Reste dû : 2 000 − 150 − 500 = 1 350 D. L'encaissement relève de la finance, qui informe le commercial.",
       "difficulty": 3
     },
     {
-      "prompt": "Journal d'un vendeur de fours :\n• lundi : il relit la fiche d'une boulangerie et se fixe un objectif ;\n• jeudi : il salue le boulanger, l'écoute, puis explique ce que le four apporte à son atelier ;\n• jeudi soir : le boulanger dit oui ; le vendeur classe le dossier et n'y revient plus.\nQuelle étape de la négociation manque ?",
+      "prompt": "Journal d'un vendeur de fours :\n• lundi : il salue un boulanger et l'écoute décrire son atelier ;\n• mercredi : il lui explique ce que tel four apporte à sa production ;\n• vendredi : le boulanger donne son accord ;\n• dix jours après : le vendeur l'appelle pour savoir s'il est satisfait.\nAucune autre action n'a été faite. Quelle étape de la négociation manque ?",
       "options": [
         {
           "id": "a",
-          "text": "La préparation",
+          "text": "L'argumentation",
           "misconceptionTag": "gestion.vente.negociation-mal-menee"
         },
         {
           "id": "b",
-          "text": "L'approche et l'accueil",
-          "misconceptionTag": "gestion.vente.negociation-mal-menee"
-        },
-        {
-          "id": "c",
           "text": "La conclusion",
           "misconceptionTag": "gestion.vente.negociation-mal-menee"
         },
         {
+          "id": "c",
+          "text": "Le suivi après la négociation",
+          "misconceptionTag": "gestion.vente.negociation-mal-menee"
+        },
+        {
           "id": "d",
-          "text": "Le suivi après la négociation"
+          "text": "La préparation"
         }
       ],
       "correctOption": "d",
-      "explanation": "La relecture de la fiche est la préparation, le salut l'accueil, l'explication l'argumentation et le oui la conclusion. Après, rien n'est suivi.",
+      "explanation": "L'écoute est l'accueil, l'explication l'argumentation, l'accord la conclusion et l'appel le suivi. Le vendeur n'a rien préparé avant de rencontrer le boulanger.",
       "difficulty": 3
     }
   ]
