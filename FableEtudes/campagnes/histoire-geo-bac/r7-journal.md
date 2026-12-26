@@ -3,3 +3,10 @@
 - H01 anomalies : remarque extérieure au manuel sur la date d'ouverture de la conférence retirée ; guerre sous-marine p. 7 / p. 11 ajoutée.
 - H02 p. 29 : « تعبئة إيديولوجية أو 6 الأممية الثالثة الشيوعية بموسكو 1919 سياسية » (légende du doc. 6 mêlée au texte) → « تعبئة إيديولوجية أو سياسية » ; titre du point méthode ajouté.
 - H02 p. 28/25/34/324 : bornes divergentes de la guerre civile (1918-1920 / 1918-1921) ajoutées aux anomalies.
+- H03 p. 52/54 : contradiction du manuel non relevée (taux de réescompte relevé p. 52, baissé p. 54, pour le même but « garder les capitaux ») → ajoutée aux anomalies.
+- H03 p. 48 (doc. 1 et 3) : flèche 3 → « الجباية » manquante dans les deux schémas → ajoutée.
+- H03 p. 57 (doc. 2) : creux anglais de 1925-26, plus profond que celui de 1931-32, non signalé → ajouté.
+- H03 p. 47/54 : chômeurs français 1932, 0.347 million / 400 000 → ajouté aux anomalies ; remarque extérieure (années d'élection) retirée.
+- H04 p. 62 : statut de Fiume contradictoire entre la carte (doc. 1) et la notice (doc. 3), non relevé → ajouté aux anomalies.
+- H04 p. 68 : 700 000 morts italiens contre 530 000 (p. 6) / 580 000 (p. 12), non relevé → ajouté aux anomalies ; liste des « responsables » différente p. 61 / p. 68 ajoutée.
+- H04 p. 65 : lecture « Kozi » confirmée au zoom, `[?]` retiré ; p. 59 et p. 75 : rubrique « للإبحار » omise → signalée (H03, H04).

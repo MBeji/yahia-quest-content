@@ -6,7 +6,10 @@ ici = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(ici + "/..
 statut = sys.argv[1] if len(sys.argv) > 1 else "complete"
 jour = datetime.date.today().isoformat()
 C = [l.rstrip("\n").split("\t") for l in open(ici + "/chapitres.tsv", encoding="utf-8")]
-lire = lambda n: open(f"{ici}/parts/{n}.md", encoding="utf-8").read().strip() + "\n"
+def lire(n):
+    q = f"{ici}/parts/{n}.md"
+    if not os.path.exists(q): print("section absente :", n); return ""
+    return open(q, encoding="utf-8").read().strip() + "\n"
 t = open(ici + "/entete-fiche.md", encoding="utf-8").read().replace("{STATUT}", statut).replace("{JOUR}", jour)
 t += "\n## 4. Chapitrage retenu\n\n| # | code | slug | notion | manuel (pages imprimées) |\n| --- | --- | --- | --- | --- |\n"
 t += "".join(f"| {i} | {c} | `{s}` | {n} | `{m}` · p. {p} |\n" for i, (c, s, n, m, p) in enumerate(C, 1))
