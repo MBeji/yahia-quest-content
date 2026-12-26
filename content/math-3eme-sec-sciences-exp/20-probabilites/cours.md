@@ -110,6 +110,7 @@ A ∩ B se lit « A et B » ; A ∪ B se lit « A ou B », c'est-à-dire A, B, o
 - Pour tout événement A : p(Ā) = 1 − p(A).
 - Pour tous événements A et B : p(A ∪ B) = p(A) + p(B) − p(A ∩ B).
 - Si A et B sont incompatibles : p(A ∪ B) = p(A) + p(B).
+- Si toutes les issues de A sont dans B (on note A ⊂ B) : p(A) ≤ p(B), car p(B) ajoute au moins les mêmes probabilités.
 :::
 
 ::: figure La bande représente toutes les maisons : la zone commune 0,21 est à la fois dans A et dans B
@@ -317,8 +318,8 @@ Quelle est la probabilité d'avoir au moins une réponse juste ? exactement deux
 **Erreur : additionner les chances de chaque essai.** 4 × 1/4 = 1 annoncerait une réussite certaine, alors que les 4 réponses peuvent être fausses. Autre confusion : le contraire de « au moins une juste » est « aucune juste », pas « toutes justes ».
 :::
 
-::: verifie À toi : des graines
-Trois graines germent indépendamment, chacune avec la probabilité 0,9. Quelle est la probabilité qu'exactement deux germent ?
+::: verifie À toi : des colis
+Trois colis arrivent à temps indépendamment les uns des autres, chacun avec la probabilité 0,9. Quelle est la probabilité qu'exactement deux arrivent à temps ?
 
 ---
 

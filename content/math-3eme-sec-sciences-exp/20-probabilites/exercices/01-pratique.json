@@ -20,24 +20,23 @@
    "options": [
     {
      "id": "a",
-     "text": "Le numéro est 15",
-     "misconceptionTag": "math.prob.evenement-certain-et-impossible-confondus"
+     "text": "Le numéro est 15"
     },
     {
      "id": "b",
-     "text": "Le numéro est 16"
+     "text": "Le numéro est inférieur à 16",
+     "misconceptionTag": "math.prob.evenement-certain-et-impossible-confondus"
     },
     {
      "id": "c",
-     "text": "Le numéro est inférieur à 16",
-     "misconceptionTag": "math.prob.evenement-certain-et-impossible-confondus"
+     "text": "Le numéro est 16"
     },
     {
      "id": "d",
      "text": "Le numéro est pair et premier"
     }
    ],
-   "correctOption": "b",
+   "correctOption": "c",
    "explanation": "Aucun jeton ne porte le numéro 16 : cet événement est l'ensemble vide ✓. « 15 » est un événement élémentaire, « inférieur à 16 » est certain et « pair et premier » est réalisé par le 2.",
    "difficulty": 1
   },
@@ -63,14 +62,14 @@
     },
     {
      "id": "c",
-     "text": "0,38"
+     "text": "0,65"
     },
     {
      "id": "d",
-     "text": "0,65"
+     "text": "0,38"
     }
    ],
-   "correctOption": "c",
+   "correctOption": "d",
    "explanation": "Incompatibles : p(A ∪ B) = 0,27 + 0,35 = 0,62, donc le contraire a la probabilité 1 − 0,62 = 0,38 ✓. 0,62 est p(A ∪ B), 0,73 le contraire de A seul et 0,65 le contraire de B seul.",
    "difficulty": 1
   },
@@ -79,8 +78,7 @@
    "options": [
     {
      "id": "a",
-     "text": "4/25",
-     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+     "text": "1/5"
     },
     {
      "id": "b",
@@ -88,42 +86,43 @@
     },
     {
      "id": "c",
-     "text": "1/5"
+     "text": "4/25",
+     "misconceptionTag": "math.prob.denombrement-cas-oublie"
     },
     {
      "id": "d",
      "text": "1/25"
     }
    ],
-   "correctOption": "c",
+   "correctOption": "a",
    "explanation": "Les carrés parfaits sont 1, 4, 9, 16 et 25 : 5 jetons sur 25, soit 1/5 ✓. 4/25 oublie l'un d'eux, 1/4 = 5/20 divise par le nombre des autres jetons et 1/25 est la probabilité d'un seul numéro.",
    "difficulty": 1
   },
   {
-   "prompt": "Une urne contient 2 boules vertes et 3 jaunes. On tire une boule, on la remet, puis on en tire une seconde, au hasard à chaque fois.\nQuelle est la probabilité de tirer deux vertes ?",
+   "prompt": "Une urne contient 4 boules bleues et 6 blanches. On tire au hasard une boule, on la remet, puis on en tire au hasard une seconde.\nQuelle est la probabilité de tirer deux bleues ?",
    "options": [
     {
      "id": "a",
-     "text": "0,80",
+     "text": "4/5",
      "misconceptionTag": "math.prob.somme-et-produit-inverses"
     },
     {
      "id": "b",
-     "text": "0,10",
-     "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+     "text": "4/25"
     },
     {
      "id": "c",
-     "text": "0,16"
+     "text": "2/15",
+     "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
     },
     {
      "id": "d",
-     "text": "0,40",
+     "text": "2/5",
      "misconceptionTag": "math.prob.denombrement-cas-oublie"
     }
    ],
-   "correctOption": "c",
-   "explanation": "Avec remise, les deux tirages sont indépendants : 0,4 × 0,4 = 0,16 ✓. 0,80 additionne le long du chemin, 0,10 = 2/5 × 1/4 retire la première boule et 0,40 ne tient compte que d'un tirage.",
+   "correctOption": "b",
+   "explanation": "Avec remise, les deux tirages sont indépendants : 2/5 × 2/5 = 4/25 ✓. 4/5 additionne le long du chemin, 2/15 = 4/10 × 3/9 retire la première boule et 2/5 ne tient compte que d'un tirage.",
    "difficulty": 1
   }
  ]

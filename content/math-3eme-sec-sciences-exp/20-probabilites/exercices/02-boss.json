@@ -42,11 +42,11 @@
     },
     {
      "id": "b",
-     "text": "0,343"
+     "text": "0,657"
     },
     {
      "id": "c",
-     "text": "0,657"
+     "text": "0,343"
     },
     {
      "id": "d",
@@ -54,7 +54,7 @@
      "misconceptionTag": "math.prob.denombrement-cas-oublie"
     }
    ],
-   "correctOption": "c",
+   "correctOption": "b",
    "explanation": "Aucun appel n'aboutit : 0,7³ = 0,343. Au moins un : 1 − 0,343 = 0,657 ✓. 0,900 = 3 × 0,3 additionne les chances, 0,343 est le contraire et 0,441 = 3 × 0,3 × 0,7² compte exactement un appel abouti.",
    "difficulty": 2
   },
@@ -63,12 +63,12 @@
    "options": [
     {
      "id": "a",
-     "text": "0,85",
-     "misconceptionTag": "math.prob.reunion-intersection-non-retranchee"
+     "text": "0,67"
     },
     {
      "id": "b",
-     "text": "0,67"
+     "text": "0,85",
+     "misconceptionTag": "math.prob.reunion-intersection-non-retranchee"
     },
     {
      "id": "c",
@@ -79,7 +79,7 @@
      "text": "0,49"
     }
    ],
-   "correctOption": "b",
+   "correctOption": "a",
    "explanation": "Filles : 36 + 74 = 110 ; demi-pensionnaires : 36 + 24 = 60 ; les deux : 36. Réunion : 110 + 60 − 36 = 134, soit 134/200 = 0,67 ✓. 0,85 = 170/200 compte deux fois les 36, 0,18 est « et » et 0,49 = 98/200 les retire deux fois.",
    "difficulty": 2
   },
@@ -138,12 +138,11 @@
    "difficulty": 3
   },
   {
-   "prompt": "Une archère touche la cible avec la probabilité 2/3 à chaque flèche, indépendamment des autres. Elle tire 4 flèches.\nQuelle est la probabilité qu'elle touche exactement 3 fois ?",
+   "prompt": "Une basketteuse réussit un lancer franc avec la probabilité 2/3, à chaque essai et indépendamment des autres. Elle tire 4 lancers.\nQuelle est la probabilité qu'elle en réussisse exactement 3 ?",
    "options": [
     {
      "id": "a",
-     "text": "8/81",
-     "misconceptionTag": "math.prob.un-seul-chemin-compte"
+     "text": "32/81"
     },
     {
      "id": "b",
@@ -151,15 +150,16 @@
     },
     {
      "id": "c",
-     "text": "32/81"
+     "text": "8/81",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
     },
     {
      "id": "d",
      "text": "16/81"
     }
    ],
-   "correctOption": "c",
-   "explanation": "Un chemin à 3 réussites : (2/3)³ × 1/3 = 8/81. La flèche manquée peut être l'une des 4, donc p = 4 × 8/81 = 32/81 ✓. 8/81 oublie ces 4 places, 16/27 compte « au moins 3 » et 16/81 « les 4 ».",
+   "correctOption": "a",
+   "explanation": "Un chemin à 3 réussites : (2/3)³ × 1/3 = 8/81. Le lancer manqué peut être l'un des 4, donc p = 4 × 8/81 = 32/81 ✓. 8/81 ne compte qu'un de ces 4 chemins, 16/27 compte « au moins 3 » et 16/81 « les 4 ».",
    "difficulty": 3
   }
  ]

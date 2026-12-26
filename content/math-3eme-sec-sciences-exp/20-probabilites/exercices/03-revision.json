@@ -111,18 +111,18 @@
     },
     {
      "id": "b",
-     "text": "Au plus une est défectueuse"
+     "text": "Une seule est défectueuse"
     },
     {
      "id": "c",
-     "text": "Une seule est défectueuse"
+     "text": "Au plus une est défectueuse"
     },
     {
      "id": "d",
      "text": "Au moins deux sont correctes"
     }
    ],
-   "correctOption": "b",
+   "correctOption": "c",
    "explanation": "Le contraire contient tous les cas où E est faux : 0 ou 1 ampoule défectueuse, soit « au plus une » ✓. « Aucune » oublie le cas d'une seule, « une seule » oublie le cas zéro, et « au moins deux correctes » peut se réaliser en même temps que E.",
    "difficulty": 2
   },
@@ -131,8 +131,7 @@
    "options": [
     {
      "id": "a",
-     "text": "3/7",
-     "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+     "text": "2/7"
     },
     {
      "id": "b",
@@ -140,42 +139,43 @@
     },
     {
      "id": "c",
-     "text": "2/7"
+     "text": "3/7",
+     "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
     },
     {
      "id": "d",
      "text": "12/49"
     }
    ],
-   "correctOption": "c",
+   "correctOption": "a",
    "explanation": "card E = C₇³ = 35. Salma est prise, Aziz écarté : on choisit les 2 autres parmi 5, soit C₅² = 10. p = 10/35 = 2/7 ✓. 3/7 oublie d'écarter Aziz, 1/7 = 5/35 compte les équipes qui ont les deux et 12/49 = 3/7 × 4/7 traite à tort les deux conditions comme indépendantes.",
    "difficulty": 2
   },
   {
-   "prompt": "La boîte 1 contient 2 feutres rouges et 3 verts ; la boîte 2 contient 3 rouges et 1 vert. On choisit une boîte au hasard, puis un feutre au hasard dans cette boîte.\nQuelle est la probabilité d'avoir un feutre rouge ?",
+   "prompt": "La boîte 1 contient 1 feutre rouge et 1 vert ; la boîte 2 contient 1 rouge et 3 verts. On choisit une boîte au hasard, puis un feutre au hasard dans cette boîte.\nQuelle est la probabilité d'avoir un feutre rouge ?",
    "options": [
     {
      "id": "a",
-     "text": "5/9",
+     "text": "1/3",
      "misconceptionTag": "math.prob.equiprobabilite-supposee"
     },
     {
      "id": "b",
-     "text": "23/40"
+     "text": "1/8",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
     },
     {
      "id": "c",
-     "text": "1/5",
+     "text": "1/4",
      "misconceptionTag": "math.prob.un-seul-chemin-compte"
     },
     {
      "id": "d",
-     "text": "3/10",
-     "misconceptionTag": "math.prob.somme-et-produit-inverses"
+     "text": "3/8"
     }
    ],
-   "correctOption": "b",
-   "explanation": "Chemin par la boîte 1 : 1/2 × 2/5 = 1/5 ; par la boîte 2 : 1/2 × 3/4 = 3/8. Somme : 23/40 ✓. 5/9 suppose les 9 feutres équiprobables, ce que le choix préalable d'une boîte empêche ; 1/5 ne garde qu'un chemin et 3/10 = 2/5 × 3/4 multiplie les deux boîtes.",
+   "correctOption": "d",
+   "explanation": "Chemin par la boîte 1 : 1/2 × 1/2 = 1/4 ; par la boîte 2 : 1/2 × 1/4 = 1/8. Somme : 3/8 ✓. 1/3 suppose les 6 feutres équiprobables, ce que le choix préalable d'une boîte empêche ; 1/4 et 1/8 ne gardent chacun qu'un des deux chemins.",
    "difficulty": 2
   },
   {
@@ -188,19 +188,19 @@
     },
     {
      "id": "b",
-     "text": "1/6",
-     "misconceptionTag": "math.prob.equiprobabilite-supposee"
+     "text": "5/16"
     },
     {
      "id": "c",
-     "text": "5/16"
+     "text": "1/6",
+     "misconceptionTag": "math.prob.equiprobabilite-supposee"
     },
     {
      "id": "d",
      "text": "2/5"
     }
    ],
-   "correctOption": "c",
+   "correctOption": "b",
    "explanation": "Chaque suite de 5 résultats a la probabilité 1/32, et les places des 2 « face » se choisissent de C₅² = 10 façons : p = 10/32 = 5/16 ✓. 1/32 ne compte qu'un chemin, 1/6 prend pour équiprobables les 6 nombres de « face » possibles et 2/5 divise 2 par 5.",
    "difficulty": 2
   }

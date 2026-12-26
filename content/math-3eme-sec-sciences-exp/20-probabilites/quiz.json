@@ -31,11 +31,11 @@
    "options": [
     {
      "id": "a",
-     "text": "Obtenir au moins 3"
+     "text": "Obtenir 5 ou 6"
     },
     {
      "id": "b",
-     "text": "Obtenir 5 ou 6"
+     "text": "Obtenir au moins 3"
     },
     {
      "id": "c",
@@ -46,7 +46,7 @@
      "text": "Obtenir 1 ou 5"
     }
    ],
-   "correctOption": "b",
+   "correctOption": "a",
    "explanation": "{5 ; 6} n'a aucune issue commune avec {1 ; 2} et laisse de côté 3 et 4 ✓. « Au moins 3 » est le contraire de A ; « pair » contient 2 et « 1 ou 5 » contient 1, donc ces deux événements ne sont pas incompatibles avec A.",
    "difficulty": 1
   },
@@ -85,7 +85,7 @@
     },
     {
      "id": "b",
-     "text": "0,35"
+     "text": "0,85"
     },
     {
      "id": "c",
@@ -93,10 +93,10 @@
     },
     {
      "id": "d",
-     "text": "0,85"
+     "text": "0,35"
     }
    ],
-   "correctOption": "b",
+   "correctOption": "d",
    "explanation": "p(A ∪ B) = 0,45 + 0,35 − 0,15 = 0,65, et « ni A ni B » est son contraire : 1 − 0,65 = 0,35 ✓. 0,20 = 1 − 0,80 ne retranche pas l'intersection, 0,65 oublie de passer au contraire et 0,85 est le contraire de « A et B ».",
    "difficulty": 2
   },
@@ -105,7 +105,7 @@
    "options": [
     {
      "id": "a",
-     "text": "1/18"
+     "text": "1/9"
     },
     {
      "id": "b",
@@ -114,41 +114,41 @@
     },
     {
      "id": "c",
-     "text": "1/9"
+     "text": "1/18"
     },
     {
      "id": "d",
      "text": "1/6"
     }
    ],
-   "correctOption": "c",
+   "correctOption": "a",
    "explanation": "Il y a 36 couples équiprobables. Ceux de produit 6 sont (1 ; 6), (6 ; 1), (2 ; 3) et (3 ; 2) : p = 4/36 = 1/9 ✓. 1/18 ne compte que deux de ces couples, 2/21 prend pour équiprobables les 21 paires sans ordre, qui ne le sont pas, et 1/6 compte six couples.",
    "difficulty": 2
   },
   {
-   "prompt": "Deux graines d'espèces différentes germent indépendamment, l'une avec la probabilité 0,7, l'autre avec la probabilité 0,4.\nQuelle est la probabilité qu'au moins une germe ?",
+   "prompt": "Deux graines d'espèces différentes germent indépendamment, l'une avec la probabilité 0,7, l'autre avec la probabilité 0,4.\nQuelle est la probabilité que les deux graines aient le même sort : germer toutes les deux, ou aucune ?",
    "options": [
     {
      "id": "a",
-     "text": "0,54",
-     "misconceptionTag": "math.prob.denombrement-cas-oublie"
+     "text": "0,28",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
     },
     {
      "id": "b",
-     "text": "0,72",
-     "misconceptionTag": "math.prob.contraire-au-moins-un-mal-nie"
+     "text": "0,46"
     },
     {
      "id": "c",
-     "text": "0,82"
+     "text": "0,18",
+     "misconceptionTag": "math.prob.un-seul-chemin-compte"
     },
     {
      "id": "d",
-     "text": "0,28"
+     "text": "0,54"
     }
    ],
-   "correctOption": "c",
-   "explanation": "Le contraire est « aucune ne germe » : 0,3 × 0,6 = 0,18, donc p = 1 − 0,18 = 0,82 ✓. 0,54 compte « exactement une », 0,28 est la probabilité que les deux germent et 0,72 = 1 − 0,28 prend « les deux » pour le contraire.",
+   "correctOption": "b",
+   "explanation": "Deux chemins conviennent. Les deux germent : 0,7 × 0,4 = 0,28. Aucune ne germe : 0,3 × 0,6 = 0,18. Somme : 0,46 ✓. 0,28 et 0,18 ne gardent qu'un chemin, et 0,54 est la probabilité du contraire : une seule des deux germe.",
    "difficulty": 2
   },
   {
@@ -161,7 +161,7 @@
     },
     {
      "id": "b",
-     "text": "7/30"
+     "text": "1/15"
     },
     {
      "id": "c",
@@ -170,10 +170,10 @@
     },
     {
      "id": "d",
-     "text": "1/15"
+     "text": "7/30"
     }
    ],
-   "correctOption": "b",
+   "correctOption": "d",
    "explanation": "Menthe d'abord : 7/10. Il reste alors 9 bonbons, dont 3 au citron : 7/10 × 3/9 = 7/30 ✓. 21/100 laisse le premier bonbon dans la coupe, 7/15 ajoute l'ordre « citron puis menthe » que la question exclut et 1/15 est la probabilité de deux citrons.",
    "difficulty": 2
   }
