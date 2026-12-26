@@ -13,7 +13,7 @@ Tu écris **un seul chapitre**, en entier et en un seul passage : `/home/user/ya
 3. Les chapitres déjà écrits de `content/math-3eme-sec-techniques/` : ne reprends pas leurs tâches ; ne suppose connu que ce qui vient avant toi, ou en 2ème.
 
 ## À écrire
-- `chapter.json` : `title` (titre — sous-titre), `description` (notions), `displayOrder` (ton numéro), `domain`, `manuel` {code `222351P00`, pages}, `sources` : 1) « Fiche du programme officiel (transcription CNP validée R-7) — content/programmes-officiels/programme/3eme-sec-techniques/mathematiques.md (§2.<n>, Chapitre <n> — <titre>, manuel 222351, p.X–Y) » ; 2) « Manuel élève officiel CNP « Mathématiques — 3ème année Secondaire Sciences Techniques », code 222351P00, chapitre « <titre> » (p.X–Y) ».
+- `chapter.json` : `title` (titre — sous-titre), `description` (notions), `displayOrder` (ton numéro), `domain` (ch.01–07 « Analyse » ; ch.08–10 « Probabilités et statistiques » ; ch.11–19 « Algèbre et géométrie »), `manuel` {code `222351P00`, pages}, `sources` : 1) « Fiche du programme officiel (transcription CNP validée R-7) — content/programmes-officiels/programme/3eme-sec-techniques/mathematiques.md (§2.<n>, Chapitre <n> — <titre>, manuel 222351, p.X–Y) » ; 2) « Manuel élève officiel CNP « Mathématiques — 3ème année Secondaire Sciences Techniques », code 222351P00, chapitre « <titre> » (p.X–Y) ».
 - `chapter.json` porte aussi `coursePitfalls` (voir les ch. 02 et 03 : étiquettes des pièges du cours).
 - `cours.md` au patron de notion : ancrer → nommer → voir → exemple résolu → erreur typique → règle → `::: verifie`, puis `::: retenir`. **8 notions au plus.** Ancrages pris si possible dans le domaine technique (électricité, mécanique), comme le manuel. Figures SVG exactes, **calculées par script**, pas dessinées à l'œil.
 - `resume.md` : une puce par notion, dans l'ordre du cours.
@@ -25,9 +25,19 @@ La bonne réponse n'est **strictement la plus longue** que dans **≤ 20 %** des
 ## Une tâche par question
 `content:tranche` liste les paires proches. Deux questions qui demandent la même chose avec d'autres nombres (« ensemble de définition de… », « que vaut lim… ») sont un doublon : change la **tâche** (sens inverse, erreur à repérer dans une copie, paramètre, lecture d'un tableau, situation technique). L'outil en rate : compare toi-même chaque question du quiz et des quatre exercices, deux à deux, ainsi qu'aux exemples du cours. Vise 0 paire dans ton chapitre et avec les chapitres frères, dès l'écriture.
 
+Constats des audits 01 et 02, à ne pas reproduire :
+- question qui reprend un exemple résolu ou un `::: verifie` du cours avec les mêmes données, décalées ou légèrement changées ;
+- piège du cours (`coursePitfalls`) que **aucun distracteur** n'exécute : chacun doit être testé quelque part ;
+- savoir-faire testé en boss ou en défi sans exemple résolu dans le cours ;
+- définition de l'encadré du manuel absente du cours (« strictement croissante ») alors qu'une question l'utilise ;
+- clé devinable en croisant les valeurs les plus fréquentes des options (couples de paramètres surtout) ;
+- deux distracteurs équivalents par symétrie ou parité.
+
 ## Défauts récurrents à éviter
 Cours qui se contredit ; règle en absolu ; hypothèse de théorème oubliée ; distracteur absurde, équivalent à la clé (forme non simplifiée !) ou synonyme d'un autre ; clé seule à porter une marque ; option « consensus » ; explication qui cite le rang d'une option ; question qui en révèle une autre ou rejoue un `::: verifie` ou un exemple du cours ; difficulté 3 sur du rappel ; notion testée non enseignée ; légende qui cite un repère absent du dessin ; valeur d'illustration non annoncée ; `misconceptionTag` qui ne dit pas l'erreur exécutée. Énoncé qui s'appuie sur une figure ou une courbe absente : décris-la en mots ou en tableau.
 Rendu : pas de liste dans une citation, pas de ligne `>` seule, pas de gras à cheval sur deux lignes, ligne vide entre un tableau et `:::`.
+
+Écritures communes à la matière : « lim x→2 f(x) » en ligne (jamais « lim(x→2) ») ; pas de `**gras**` dans un champ de question (refusé), une négation s'y écrit « PAS » ; intervalles et symboles comme dans la fiche.
 
 ## Vérifier, puis rendre
 - **Refais chaque clé par un script Python (sympy/fractions)** dans ton dossier `/tmp/claude-0/s/353442659350/scratchpad/<slug>/`, distracteurs compris : aucun n'est aussi juste.
@@ -37,3 +47,12 @@ Rendu : pas de liste dans une citation, pas de ligne `>` seule, pas de gras à c
 - N'utilise ni `content:gates`, ni `content:catalogue`, ni `content:build`.
 
 Réponse finale courte : notions, nombre de questions, taux de clé la plus longue, étiquettes ajoutées, doutes.
+
+## Constats des audits 04 à 06 (à éviter dès l'écriture)
+
+- **Doublons avec les autres sujets** : avant de rendre, compare chaque question à celles de `content/math-bac-techniques/` et `content/math-2eme-sec-sciences-info/` sur la même notion (même tâche, même fonction ou même réponse = à changer), et aux chapitres 3ème déjà écrits.
+- **Dernière question du Défi** : elle enchaîne au moins deux notions du chapitre, jamais une seule étape.
+- **Rien d'utilisé sans être enseigné** : tableau de valeurs, signe, équation ou identité dont une question a besoin figure au cours ou dans un chapitre antérieur (cite lequel).
+- **Exemple qui masque un coefficient** (w = −1, a = 1) : prends une valeur qui montre le rôle du coefficient.
+- **Explication** : aucun rang (« les deux dernières ») ; une même lettre ne désigne pas deux objets dans une section.
+- `01-pratique` : difficulté 1, 50 / 10, comme les chapitres 01 à 04.

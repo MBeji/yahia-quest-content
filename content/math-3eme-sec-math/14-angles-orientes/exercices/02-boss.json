@@ -1,0 +1,174 @@
+{
+  "title": "⭐⭐⭐ Boss : Triangles, cercles et lieux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans le plan orienté, ABC est un triangle isocèle en A tel que (AB⃗, AC⃗) ≡ −2π/7 [2π]. Quelle est la mesure principale de (BC⃗, BA⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−5π/14"
+        },
+        {
+          "id": "b",
+          "text": "5π/14",
+          "misconceptionTag": "math.trig.angle-oriente-ordre-ignore"
+        },
+        {
+          "id": "c",
+          "text": "−9π/14"
+        },
+        {
+          "id": "d",
+          "text": "−5π/7"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'angle géométrique en A vaut 2π/7, donc chaque angle à la base vaut (π − 2π/7)/2 = 5π/14. Le triangle tourne dans le sens indirect : (BC⃗, BA⃗) ≡ −5π/14.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, ABCD est un carré avec (AB⃗, AD⃗) ≡ π/2 [2π] et ABE est un triangle équilatéral intérieur au carré. La mesure principale de (ED⃗, EC⃗) s'écrit kπ/6. Calculer k. <svg viewBox=\"0 0 270 215\"><title>Carré ABCD et triangle équilatéral ABE construit à l'intérieur du carré</title><line x1=\"60.0\" y1=\"185.0\" x2=\"210.0\" y2=\"185.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"210.0\" y1=\"185.0\" x2=\"210.0\" y2=\"35.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"210.0\" y1=\"35.0\" x2=\"60.0\" y2=\"35.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"60.0\" y1=\"35.0\" x2=\"60.0\" y2=\"185.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"60.0\" y1=\"185.0\" x2=\"135.0\" y2=\"55.1\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><line x1=\"210.0\" y1=\"185.0\" x2=\"135.0\" y2=\"55.1\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><line x1=\"135.0\" y1=\"55.1\" x2=\"60.0\" y2=\"35.0\" stroke=\"#6d28d9\" stroke-width=\"1.8\"/><line x1=\"135.0\" y1=\"55.1\" x2=\"210.0\" y2=\"35.0\" stroke=\"#6d28d9\" stroke-width=\"1.8\"/><circle cx=\"60.0\" cy=\"185.0\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"210.0\" cy=\"185.0\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"210.0\" cy=\"35.0\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"60.0\" cy=\"35.0\" r=\"3\" fill=\"#0f172a\"/><circle cx=\"135.0\" cy=\"55.1\" r=\"3\" fill=\"#0f172a\"/><text x=\"47.0\" y=\"197.9\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">A</text><text x=\"223.0\" y=\"197.9\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">B</text><text x=\"223.0\" y=\"33.9\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">C</text><text x=\"47.0\" y=\"33.9\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">D</text><text x=\"135.0\" y=\"82.0\" font-size=\"14\" fill=\"#0f172a\" text-anchor=\"middle\">E</text></svg>",
+      "answerKey": {
+        "value": -5
+      },
+      "explanation": "ADE est isocèle en A avec DÂE = π/2 − π/3 = π/6, donc AÊD = 5π/12, et de même BÊC = 5π/12. Alors DÊC = 2π − π/3 − 5π/6 = 5π/6. De [ED) à [EC), on tourne dans le sens indirect : −5π/6, donc k = −5.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans le plan orienté, A et B sont sur un cercle de centre O, (AT) est la tangente en A et (AT⃗, AB⃗) ≡ 2π/9 [2π]. M désigne un point du cercle distinct de A et B. Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "(OA⃗, OB⃗) ≡ 4π/9 [2π]"
+        },
+        {
+          "id": "b",
+          "text": "Pour certains points M, (MA⃗, MB⃗) ≡ 2π/9 [2π]"
+        },
+        {
+          "id": "c",
+          "text": "Pour certains points M, (MA⃗, MB⃗) ≡ −7π/9 [2π]"
+        },
+        {
+          "id": "d",
+          "text": "Pour certains points M, (MA⃗, MB⃗) ≡ −2π/9 [2π]"
+        },
+        {
+          "id": "e",
+          "text": "(OA⃗, OB⃗) ≡ π/9 [2π]"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "(OA⃗, OB⃗) ≡ 2(AT⃗, AB⃗) ≡ 4π/9. Puis 2(MA⃗, MB⃗) ≡ 4π/9 : (MA⃗, MB⃗) vaut 2π/9 sur un arc et 2π/9 − π = −7π/9 sur l'autre.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans le plan orienté, (u⃗, v⃗) ≡ 35π/6 [2π] et (w⃗, v⃗) ≡ −19π/4 [2π]. Quelle est la mesure principale de (u⃗, w⃗) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−11π/12",
+          "misconceptionTag": "math.trig.chasles-angles-mal-enchaine"
+        },
+        {
+          "id": "b",
+          "text": "−5π/12",
+          "misconceptionTag": "math.trig.reduction-par-multiple-impair-de-pi"
+        },
+        {
+          "id": "c",
+          "text": "7π/12"
+        },
+        {
+          "id": "d",
+          "text": "5π/12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(u⃗, w⃗) ≡ (u⃗, v⃗) + (v⃗, w⃗) ≡ 35π/6 + 19π/4 = 127π/12. En retirant 10π = 120π/12, il reste 7π/12.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans le plan orienté, A et B sont deux points distincts. L'ensemble des points M tels que (MA⃗, MB⃗) ≡ 2π/3 [2π] est un arc d'un cercle de centre O. La mesure principale de (AB⃗, AO⃗) s'écrit kπ/6. Calculer k.",
+      "answerKey": {
+        "value": -1
+      },
+      "explanation": "(OA⃗, OB⃗) ≡ 2 × 2π/3 ≡ 4π/3 ≡ −2π/3 [2π]. Le triangle OAB est isocèle en O avec AÔB = 2π/3, donc ses angles en A et B valent π/6. Il tourne dans le sens indirect : (AB⃗, AO⃗) ≡ −π/6, donc k = −1.",
+      "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "A et B sont deux points distincts du plan orienté. Associe à chaque condition l'ensemble des points M, distincts de A et B, qui la vérifient.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "(MA⃗, MB⃗) = kπ, k ∈ ℤ"
+        },
+        {
+          "id": "l2",
+          "text": "(MA⃗, MB⃗) = π/2 + kπ, k ∈ ℤ"
+        },
+        {
+          "id": "l3",
+          "text": "(MA⃗, MB⃗) ≡ 0 [2π]"
+        },
+        {
+          "id": "l4",
+          "text": "(MA⃗, MB⃗) ≡ π [2π]"
+        },
+        {
+          "id": "r1",
+          "text": "le segment [AB] privé de A et B"
+        },
+        {
+          "id": "r2",
+          "text": "la droite (AB) privée du segment [AB]"
+        },
+        {
+          "id": "r3",
+          "text": "le cercle de diamètre [AB] privé de A et B"
+        },
+        {
+          "id": "r4",
+          "text": "la droite (AB) privée de A et B"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "kπ : les vecteurs sont colinéaires, M est sur (AB). π/2 + kπ : angle droit, cercle entier. 0 [2π] : MA⃗ et MB⃗ de même sens, M est hors du segment. π [2π] : sens opposés, M est entre A et B.",
+      "difficulty": 2
+    }
+  ]
+}

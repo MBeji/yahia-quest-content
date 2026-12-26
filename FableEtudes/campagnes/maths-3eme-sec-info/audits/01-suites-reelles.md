@@ -67,3 +67,20 @@ Méthode : 33 questions (5 quiz + 28) extraites sans clé ni explication, résol
 33 questions re-résolues ; 1 BLOCKER, 3 MAJOR, 11 MINOR.
 
 **Verdict : à corriger avant livraison** (B1 et M1 à M3 obligatoires). Contre-vérification à faire sur les questions réécrites. Les réponses des remplacements proposés ont été calculées par script.
+
+## Contre-vérification
+
+Périmètre : commit 5530d7830, endroits modifiés seulement. Les 11 questions demandées et `03-revision` n° 7 ont été recalculées par script à partir des énoncés. Limite : je connaissais déjà la plupart des réponses, car ces remplacements viennent de mon rapport ; ce n'est donc pas une vraie relecture à l'aveugle.
+
+**Clés : 12/12 justes et uniques.** quiz n° 2 → 26 ; n° 3 → (−1,2)ⁿ ; n° 4 → 5 × (1 − 2⁸)/(1 − 2) ; pratique n° 2 → 5 ; boss n° 1 → 25 ; n° 2 → 45 ; n° 4 → 3/4 ; n° 5 → 6 + 4 × (1/3)ⁿ ; défi n° 5 → 3 − (−1/2)ⁿ⁻² ; n° 6 → 22 480 ; n° 7 → 4n + 6 − (1/2)ⁿ ; révision n° 7 → 46/11. Chaque erreur citée redonne son distracteur.
+
+- **B1, M1, M3 : corrigés.** Relation uₙ = Sₙ − Sₙ₋₁ juste avec ses conditions : n ≥ 1 et u₀ = S₀ si la somme part de u₀ ; n ≥ 2 et u₁ = S₁ si elle part de u₁. Résumé conforme.
+- **m1 à m10 : corrigés.** Les trois figures retouchées, rendues et regardées, sont lisibles et vraies.
+- **m11 : appliqué.** Étiquette absente du chapitre ; les 9 restantes de `coursePitfalls` sont toutes portées.
+- **M2 : corrigé, mais un nouveau quasi-doublon apparaît (MAJOR, erreur de ma part).** Le remplacement que j'avais proposé reprend la tâche de `math-3eme-sec-math/09-suites-reelles/03-revision.json` n° 6 (u₀ et a donnés, b fixé par α, calculer u₂). Ce que j'avais écrit ci-dessus ne l'avait pas vu. Nouveau texte pour `04-defi.json` n° 6 :
+  - énoncé : `Une ville compte 25 000 habitants. Chaque année, 20 % des habitants partent et d nouveaux s'installent : pₙ₊₁ = 0,8pₙ + d. Au bout de 3 ans, elle compte 20 120 habitants.\nCalcule d.`
+  - valeur : `22480` → `3000`
+  - explication : `p₁ = 20 000 + d ; p₂ = 0,8p₁ + d = 16 000 + 1,8d ; p₃ = 0,8p₂ + d = 12 800 + 2,44d. L'égalité 12 800 + 2,44d = 20 120 donne d = 7320/2,44 = 3000. On écrit 3000 dans la case.`
+- **MINOR**, `cours.md`, ajout de M3. ancien : `la différence vaut pour n ≥ 2 et u₁ = S₁.` → nouveau : `cette relation est vraie pour n ≥ 2, et u₁ = S₁.`
+
+Gates relancés : `content:check`, `figures:check` et `content:tranche` verts (clé la plus longue 0/22) ; `qa:strict` : voir la ligne suivante.

@@ -1,0 +1,168 @@
+{
+  "title": "Test de compréhension ⭐ : Produit scalaire dans le plan",
+  "questions": [
+    {
+      "prompt": "ABC est un triangle équilatéral de côté 6. Que vaut AB⃗.BC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18",
+          "misconceptionTag": "math.vec.produit-scalaire-angle-mal-place"
+        },
+        {
+          "id": "b",
+          "text": "−18"
+        },
+        {
+          "id": "c",
+          "text": "36",
+          "misconceptionTag": "math.vec.produit-scalaire-sans-cosinus"
+        },
+        {
+          "id": "d",
+          "text": "−36"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les vecteurs AB⃗ et BC⃗ n'ont pas la même origine. On écrit AB⃗.BC⃗ = −BA⃗.BC⃗ = −6 × 6 × cos 60° = −18.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "u⃗ est un vecteur de norme 5. Calculer (−2u⃗).(3u⃗).",
+      "answerKey": {
+        "value": -150
+      },
+      "explanation": "(−2u⃗).(3u⃗) = −6 (u⃗.u⃗) = −6 × 5² = −150.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "A, B et C sont trois points distincts tels que AB⃗.AC⃗ < 0. À quel intervalle appartient l'angle géométrique BÂC (en radians) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0, π/2["
+        },
+        {
+          "id": "b",
+          "text": "]0, π/2]"
+        },
+        {
+          "id": "c",
+          "text": "]π/2, π]"
+        },
+        {
+          "id": "d",
+          "text": "[π/4, π/2]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗.AC⃗ = AB × AC × cos BÂC, avec AB > 0 et AC > 0. Le signe est celui du cosinus : il est négatif exactement sur ]π/2, π].",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une base orthonormée (i⃗, j⃗), on donne u⃗ = 4i⃗ − 3j⃗ et v⃗ = 2i⃗ + 5j⃗. Calculer u⃗.v⃗.",
+      "answerKey": {
+        "value": -7
+      },
+      "explanation": "u⃗.v⃗ = xx' + yy' = 4 × 2 + (−3) × 5 = 8 − 15 = −7.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "A et B sont deux points distincts. Associe chaque condition sur le point M à l'ensemble qu'elle décrit.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "AM⃗.AB⃗ = 0"
+        },
+        {
+          "id": "l2",
+          "text": "AM⃗.AB⃗ = AB²"
+        },
+        {
+          "id": "l3",
+          "text": "MA⃗.MB⃗ = 0"
+        },
+        {
+          "id": "l4",
+          "text": "MA² − MB² = 0"
+        },
+        {
+          "id": "r3",
+          "text": "Le cercle de diamètre [AB]"
+        },
+        {
+          "id": "r1",
+          "text": "La perpendiculaire à (AB) passant par A"
+        },
+        {
+          "id": "r4",
+          "text": "La médiatrice de [AB]"
+        },
+        {
+          "id": "r2",
+          "text": "La perpendiculaire à (AB) passant par B"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "AM⃗.AB⃗ = 0 : (AM) ⊥ (AB). AM⃗.AB⃗ = AB² : le projeté de M sur (AB) est B. MA⃗.MB⃗ = 0 : M voit [AB] sous un angle droit, ou M est en A ou en B. MA² = MB² : M est à égale distance de A et de B.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Parmi ces affirmations, lesquelles sont vraies pour tous les vecteurs u⃗ et v⃗ du plan ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u⃗.v⃗ = v⃗.u⃗"
+        },
+        {
+          "id": "b",
+          "text": "‖u⃗ + v⃗‖² = ‖u⃗‖² + ‖v⃗‖²"
+        },
+        {
+          "id": "c",
+          "text": "(3u⃗).(−v⃗) = −3 (u⃗.v⃗)"
+        },
+        {
+          "id": "d",
+          "text": "Si u⃗.v⃗ = 0, alors u⃗ = 0⃗ ou v⃗ = 0⃗"
+        },
+        {
+          "id": "e",
+          "text": "u⃗.u⃗ = ‖u⃗‖²"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La symétrie, (αu⃗).(βv⃗) = αβ(u⃗.v⃗) et u⃗.u⃗ = ‖u⃗‖² sont des propriétés du cours. Pour u⃗ = v⃗ = i⃗ (unitaire), ‖2i⃗‖² = 4 et non 2. Deux vecteurs non nuls d'une base orthonormée ont un produit scalaire nul.",
+      "difficulty": 2
+    }
+  ]
+}
