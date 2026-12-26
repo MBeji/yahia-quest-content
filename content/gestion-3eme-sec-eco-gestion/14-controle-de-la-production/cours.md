@@ -374,7 +374,7 @@ Dans les calculs par unité de ce chapitre :
 
 :::
 
-Dans le chapitre sur les processus, on réunissait toutes les dépenses, emballage et publicité compris, pour comparer des quantités. Ici, on sépare : l'emballage et la distribution s'ajoutent **après** la production. Selon l'entreprise, l'emballage peut être rangé autrement : l'énoncé le précise.
+Dans le chapitre sur les processus, on réunissait toutes les dépenses, emballage et publicité compris, sous le nom de coût de production, pour comparer des processus. Ici, on sépare : l'emballage et la distribution s'ajoutent **après** la production. Selon l'entreprise, l'emballage peut être rangé autrement : l'énoncé le précise.
 
 ::: exemple La bouteille de Ksouri
 Matières 0,700 D ; main-d'œuvre directe 0,200 D ; autres charges de production 0,300 D ; conditionnement 0,150 D ; distribution 0,250 D. Vente : 10 000 bouteilles.

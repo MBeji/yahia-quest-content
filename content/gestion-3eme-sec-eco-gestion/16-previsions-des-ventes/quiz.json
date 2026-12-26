@@ -53,28 +53,13 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une fabrique de sandales regroupe les prévisions de ses vendeurs. L'un annonce 900 paires, alors que sa région n'en a jamais acheté plus de 300 par an et que rien n'y a changé. Que faire de ce chiffre ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Le garder, car ce vendeur connaît bien ses clients",
-          "misconceptionTag": "gestion.commercial.prevision-sans-ajustement"
-        },
-        {
-          "id": "b",
-          "text": "Le vérifier avec ce vendeur, puis le corriger"
-        },
-        {
-          "id": "c",
-          "text": "Le supprimer, avec les ventes de toute sa région"
-        },
-        {
-          "id": "d",
-          "text": "Le doubler, pour couvrir les commandes imprévues"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Les données des vendeurs sont regroupées puis ajustées : un chiffre très éloigné des habitudes est vérifié et corrigé. Retirer la région ferait disparaître de vraies ventes.",
+      "type": "numeric",
+      "prompt": "Pour la prévision de juin, un représentant annonce 40 caisses de 12 bouteilles. Un second annonce 600 bouteilles, mais il a oublié la commande ferme d'un hôtel : 5 caisses de 12. Après ajustement et regroupement, combien de bouteilles sont prévues ?",
+      "answerKey": {
+        "value": 1140,
+        "unit": "bouteilles"
+      },
+      "explanation": "On exprime tout en bouteilles : 40 × 12 = 480. Le second chiffre est corrigé : 600 + 5 × 12 = 660. Regroupement : 480 + 660 = 1 140 bouteilles.",
       "difficulty": 2
     },
     {
@@ -102,30 +87,30 @@
       "difficulty": 1
     },
     {
-      "prompt": "Une prévision annonce pour juin : 400 matelas à Bizerte, 600 à Gabès et 500 à Gafsa. Comment est-elle présentée ?",
+      "prompt": "Le responsable d'un atelier de confitures doit commander les couvercles de juin. Chaque format de pot a son propre couvercle. Quelle prévision des ventes lui sert le mieux ?",
       "options": [
         {
           "id": "a",
-          "text": "En quantité, détaillée par région"
+          "text": "En quantité, détaillée par format"
         },
         {
           "id": "b",
-          "text": "En valeur, détaillée par région",
+          "text": "En valeur, détaillée par format",
           "misconceptionTag": "gestion.commercial.quantite-valeur-confondues"
         },
         {
           "id": "c",
-          "text": "En quantité, détaillée par produit"
+          "text": "En quantité, détaillée par région"
         },
         {
           "id": "d",
-          "text": "En valeur, détaillée par produit",
+          "text": "En valeur, détaillée par région",
           "misconceptionTag": "gestion.commercial.quantite-valeur-confondues"
         }
       ],
       "correctOption": "a",
-      "explanation": "Des nombres de matelas sont des quantités, sans dinars. Le détail suit trois villes : il est géographique. Il n'y a qu'un produit.",
-      "difficulty": 1
+      "explanation": "Il faut compter des pots, format par format, pour commander les bons couvercles. Des dinars ne disent pas combien de pots, et un détail par région ne dit pas quel format.",
+      "difficulty": 2
     },
     {
       "type": "numeric",

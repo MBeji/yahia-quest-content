@@ -18,38 +18,38 @@
     },
     {
       "type": "numeric",
-      "prompt": "Les ventes d'une parfumerie sont passées de 400 000 D en N-1 à 440 000 D en N. Elle prévoit de garder en N+1 le même taux d'accroissement. Quel chiffre d'affaires prévoit-elle pour N+1, en D ?",
+      "prompt": "Une parfumerie vend deux rayons :\n• Parfums : 300 000 D en N-1, 330 000 D en N\n• Savons : 100 000 D en N-1, 90 000 D en N\nElle prévoit que chaque rayon gardera son taux en N+1. Quel chiffre d'affaires total prévoit-elle pour N+1, en D ?",
       "answerKey": {
-        "value": 484000,
+        "value": 444000,
         "unit": "D"
       },
-      "explanation": "Taux de N : (440 000 − 400 000) ÷ 400 000 = 10 %. Prévision : 440 000 × 1,10 = 484 000 D. Ajouter encore 40 000 D donnerait un taux plus faible.",
+      "explanation": "Parfums : +10 %, soit 363 000 D. Savons : −10 %, soit 81 000 D. Total : 444 000 D. Appliquer au total son taux global de 5 % donnerait un autre résultat.",
       "difficulty": 2
     },
     {
-      "prompt": "Un fabricant de cartables prévoit la rentrée à partir de ses seules ventes de l'an passé. Quelle décision réduit le mieux l'aléa de sa prévision ?",
+      "prompt": "Un fabricant de cartables prépare la rentrée. Ses ventes passées annoncent une hausse, mais une enquête auprès des libraires annonce une baisse. Que doit faire la cellule de prévision ?",
       "options": [
         {
           "id": "a",
-          "text": "Remplacer les factures par l'avis d'un seul vendeur",
+          "text": "Garder l'enquête, qui est plus récente",
           "misconceptionTag": "gestion.commercial.indicateur-unique"
         },
         {
           "id": "b",
-          "text": "Reprendre les mêmes factures sur une période bien plus longue",
+          "text": "Garder les ventes passées, qui sont sûres",
           "misconceptionTag": "gestion.commercial.indicateur-unique"
         },
         {
           "id": "c",
-          "text": "Refaire le même calcul avec une seconde personne"
+          "text": "Garder le chiffre qui paraît le meilleur"
         },
         {
           "id": "d",
-          "text": "Ajouter l'avis des libraires et les effectifs des écoles"
+          "text": "Chercher la cause avec un autre indicateur"
         }
       ],
       "correctOption": "d",
-      "explanation": "Croiser plusieurs indicateurs réduit l'aléa : avis des libraires et effectifs s'ajoutent aux ventes passées. Les autres choix gardent une seule source.",
+      "explanation": "Deux indicateurs qui se contredisent signalent un changement possible : on les croise avec une autre information avant de décider. En écarter un sans raison laisse l'aléa entier.",
       "difficulty": 2
     },
     {

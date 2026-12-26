@@ -120,3 +120,23 @@ conformes : c'est le prix du mètre (11,200 D) ou de l'heure (6,720 D) qui a mon
     mérite `ecart-favorable-sans-suite`. L'autocontrôle, enseigné, n'est testé nulle part (sans gravité : complément du manuel).
 
 Après corrections, positions des clés QCM : a 3, b 3, c 4, d 3 ; aucune clé strictement la plus longue dans les options proposées.
+
+## Revérification (2026-12-26)
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, 3 retouches MINOR conseillées, aucune ne change une clé.
+
+M1 à M6 et m1 à m10 relus dans les fichiers : tous posés, seul l'autocontrôle reste non testé (accepté). Les questions remplacées ou
+réécrites sont re-résolues avant lecture des clés, et les 28 QCM, `numeric` et `multi` recomparés par script : 28 sur 28 ; les 2
+`matching` vérifiés à la main. Révision Q4 donne bien 150 h. Explications et étiquettes conformes aux nouvelles options. Clé la plus
+longue 0/13, la plus courte 5/13 ; positions a 3, b 3, c 4, d 3. `content:check` passe ; `qa:strict` : étiquettes à fusionner et le « not
+echoed » connu (défi Q4) ; `figures:check` : rien.
+
+Seconde lecture cherchée dans chaque énoncé réécrit : aucune ne rend une autre réponse juste. Retouches de texte :
+
+- **R1. `cours.md`, notion 8** (ma formule de M1 était incomplète : le chapitre 13 emploie le NOM « coût de production » pour ce total, et
+  il compare des processus). Remplacer la première phrase par : « Dans le chapitre sur les processus, on réunissait toutes les dépenses,
+  emballage et publicité compris, sous le nom de coût de production, pour comparer des processus. »
+- **R2. `03-revision` Q6, option d** : « plus court pour les ouvriers » peut se lire comme un horaire réduit (l'option reste fausse).
+  Écrire : « Un temps de travail plus court par article ».
+- **R3. `03-revision` Q4**, première phrase plus lisible : « Dans une entreprise, une erreur de saisie dans la gamme indique 1,2 h par pièce
+  au poste de perçage, au lieu de 0,2 h. »

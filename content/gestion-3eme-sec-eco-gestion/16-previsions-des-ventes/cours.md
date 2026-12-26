@@ -309,6 +309,7 @@ Deux hausses à ne pas confondre : « la part augmente de 20 % » la multiplie p
 2. Sur un autre produit, la société vend 120 000 D d'un marché national de 800 000 D : part de marché 15 %.
 3. Elle prévoit d'augmenter cette part de 20 % : 15 × 1,20 = 18 %. Sur le même marché : 800 000 × 18 % = 144 000 D.
 4. 20 points de plus auraient donné 35 %.
+5. Un concurrent vend 60 000 D et détient 12 % d'un autre marché : ce marché vaut 60 000 ÷ 0,12 = 500 000 D.
 
 :::
 

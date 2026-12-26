@@ -8,12 +8,13 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un fleuriste a vendu 10 000 D en mars et prévoit 20 % de croissance d'un mois à l'autre jusqu'en juin. Un stagiaire calcule juin en ajoutant à mars trois fois 20 % de mars. De combien de dinars sa prévision de juin est-elle trop faible ?",
+      "prompt": "Un fleuriste a vendu 8 000 D en janvier, 9 000 D en février et 10 000 D en mars. Il prévoit ensuite 20 % de croissance d'un mois à l'autre, d'avril à juin. De quel pourcentage le total du deuxième trimestre dépasserait-il celui du premier, en % arrondi au centième ?",
       "answerKey": {
-        "value": 1280,
-        "unit": "D"
+        "value": 61.78,
+        "unit": "%",
+        "tolerance": 0.005
       },
-      "explanation": "Avril : 12 000 D ; mai : 14 400 D ; juin : 17 280 D. Le stagiaire trouve 10 000 + 3 × 2 000 = 16 000 D. Écart : 17 280 − 16 000 = 1 280 D.",
+      "explanation": "Premier trimestre : 27 000 D. Avril 12 000, mai 14 400, juin 17 280 : total 43 680 D. Taux : (43 680 − 27 000) ÷ 27 000 × 100 = 61,78 %.",
       "difficulty": 3
     },
     {
@@ -28,12 +29,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une marque d'huile détient 8 % d'un marché de 3 000 000 D. Elle prévoit d'augmenter sa part de 25 % (hausse relative, et non en points), sur un marché qui atteindra 3 600 000 D. Quel chiffre d'affaires prévoit-elle, en D ?",
+      "prompt": "Une marque d'huile détient 8 % d'un marché de 3 000 000 D. L'an prochain, le marché atteindra 3 600 000 D et elle veut y vendre 360 000 D. De quel pourcentage sa part de marché doit-elle augmenter (hausse relative, et non en points) ?",
       "answerKey": {
-        "value": 360000,
-        "unit": "D"
+        "value": 25,
+        "unit": "%"
       },
-      "explanation": "Nouvelle part : 8 % × 1,25 = 10 %. Chiffre d'affaires : 3 600 000 × 10 % = 360 000 D. Le marché actuel de 3 000 000 D ne sert pas au calcul demandé.",
+      "explanation": "Part visée : 360 000 ÷ 3 600 000 = 10 %. Hausse relative : (10 − 8) ÷ 8 × 100 = 25 %. L'écart est de 2 points, mais ce n'est pas la hausse relative.",
       "difficulty": 3
     },
     {
@@ -47,29 +48,29 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une savonnerie compare ses ventes HT :\n• N-1 : savon dur 60 000 D, savon liquide 40 000 D\n• N : savon dur 66 000 D, savon liquide 84 000 D\nQuelle conclusion est exacte pour le savon dur ?",
+      "prompt": "Une société compare les ventes HT de deux représentants :\n• Ali : 50 000 D en N-1, 60 000 D en N\n• Sami : 20 000 D en N-1, 28 000 D en N\nQuelle conclusion est exacte ?",
       "options": [
         {
           "id": "a",
-          "text": "Ses ventes baissent et sa part des ventes baisse",
-          "misconceptionTag": "gestion.commercial.part-montant-confondus"
+          "text": "Ali progresse plus vite et il gagne plus de dinars",
+          "misconceptionTag": "gestion.commercial.taux-montant-confondus"
         },
         {
           "id": "b",
-          "text": "Ses ventes montent mais sa part des ventes baisse"
+          "text": "Sami progresse plus vite, mais Ali gagne plus de dinars"
         },
         {
           "id": "c",
-          "text": "Ses ventes montent et sa part des ventes monte",
-          "misconceptionTag": "gestion.commercial.part-montant-confondus"
+          "text": "Sami progresse plus vite et il gagne plus de dinars",
+          "misconceptionTag": "gestion.commercial.taux-montant-confondus"
         },
         {
           "id": "d",
-          "text": "Ses ventes baissent mais sa part des ventes monte"
+          "text": "Ali progresse plus vite, mais Sami gagne plus de dinars"
         }
       ],
       "correctOption": "b",
-      "explanation": "Ventes : de 60 000 à 66 000 D, en hausse. Part : 60 000 ÷ 100 000 = 60 %, puis 66 000 ÷ 150 000 = 44 %. Le total monte plus vite que le savon dur.",
+      "explanation": "Gains : 10 000 D pour Ali, 8 000 D pour Sami. Taux : 10 000 ÷ 50 000 = 20 % pour Ali, 8 000 ÷ 20 000 = 40 % pour Sami. Le plus gros gain n'est pas le taux le plus fort.",
       "difficulty": 3
     },
     {
