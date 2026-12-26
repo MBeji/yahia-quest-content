@@ -66,3 +66,20 @@ Aucun.
 ## Verdict
 
 36 questions re-résolues, 36 clés justes. 0 BLOCKER, 6 MAJOR, 7 MINOR. **À corriger (M1 à M6) avant publication**, puis contre-vérification des points modifiés.
+
+## Contre-vérification (2026-12-26)
+
+Périmètre : le commit `fa5ea47bf` (« ch.11 corrigé après audit ») comparé à son parent, soit les seuls endroits modifiés. Le `git diff` du mandat était vide, les corrections étant déjà commitées.
+
+- **M1 à M6 : appliqués et justes.** Les 3 figures ont été rendues de nouveau : la lettre I est entière partout.
+- **m1 à m7 : appliqués et justes.**
+- **Clé unique dans les questions retouchées.**
+  - `04-defi` n° 8 : les 3 répartitions possibles (N,N), (N,B), (B,N) énumérées avec la règle « doit parler dès qu'il sait ». Seule « Si A portait le blanc, B parlerait » est vraie ; les trois autres implications sont fausses. L'explication reste exacte.
+  - `01-pratique` n° 3 : les 4 lignes de la table comparées ; seule r = p ∨ q suit le montage. p ⇒ q et p ⇔ q allument bien la lampe avec I et J ouverts, comme le dit l'explication.
+  - `01-pratique` n° 7 : seule « au plus 19 » est la négation de n ≥ 20.
+  - `03-revision` n° 3 : seule « ni rapide ni précis » convient.
+- **Étiquettes : 16 options portent une `math.log.*`**, toutes présentes au registre et conformes à l'erreur que produit l'option. Les 4 `coursePitfalls` sont chacun portés par au moins un distracteur.
+- **Cours** : « en compréhension », « en extension », « connecteur logique », le comptage de A ∪ B et la contraposée sont justes. L'auteur a aussi ajouté une phrase non demandée au piège de l'implication (« dire p ⇒ q fausse quand p est fausse ; elle est alors vraie ») : elle est juste.
+- Non refait ici : les gates (`content:check`, `content:qa:strict`, `content:tranche`).
+
+**Verdict : PUBLIABLE.** 0 BLOCKER, 0 MAJOR, 0 MINOR restant, sous réserve des gates verts.
