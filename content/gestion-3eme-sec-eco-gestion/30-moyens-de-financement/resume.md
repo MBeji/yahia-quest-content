@@ -8,5 +8,5 @@
 - **Effets** : traite (tireur, tiré, bénéficiaire) ; billet à ordre (souscripteur, bénéficiaire). Acceptation, domiciliation, endossement.
 - **Escompte commercial** : vendre l'effet à la banque avant l'échéance.
 - **Concours bancaires** : facilité de caisse (courte) ; découvert (plus long, chèques au-delà de la provision jusqu'à un montant fixé).
-- **Intérêt simple** : C × t × n ÷ 36 000 (jours), ÷ 1 200 (mois), ÷ 100 (années). Année de 360 jours ; départ non compté, arrivée comptée. C' = C + I.
+- **Intérêt simple** : C × t × n ÷ 36 000 (jours), ÷ 1 200 (mois), ÷ 100 (années). Année de 360 jours ; départ non compté, arrivée comptée. C' = C + I. Inverses : C = I × 36 000 ÷ (t × n) ; t = I × 36 000 ÷ (C × n) ; n = I × 36 000 ÷ (C × t) ; 1 200 avec des mois.
 - **Escompte d'un effet** : E = A × t × n ÷ 36 000 ; valeur actuelle = A − E ; agio = E + commissions HT + TVA sur les commissions ; valeur nette = A − agio.

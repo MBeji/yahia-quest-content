@@ -85,7 +85,7 @@ Le **capital social** est l'ensemble des sommes et des biens apportés à la soc
 - **apport en nature** : un associé apporte un bien (terrain, véhicule) ;
 - **inscription au capital de bénéfices déjà gardés** dans l'entreprise.
 
-Seul l'apport en **numéraire** met à la disposition de l'entreprise de l'**argent nouveau**.
+Seul l'apport en **numéraire** met à la disposition de l'entreprise de l'**argent nouveau**. C'est lui qui compte comme financement externe.
 
 Le capital joue un **double rôle** : c'est une **ressource stable** (elle reste durablement) pour financer les investissements ; c'est aussi une **garantie** pour les prêteurs, car il n'est pas remboursé aux associés, sauf à la **dissolution** (la fin) de la société. Les **capitaux propres** (le capital et les bénéfices gardés) déterminent ainsi la **capacité d'emprunt** : ce que l'entreprise peut se faire prêter.
 :::
@@ -126,12 +126,16 @@ Un **emprunt** (ou **crédit**) est une opération par laquelle un ou plusieurs 
 - d'un **intérêt** périodique, le prix payé au prêteur, calculé sur le capital **restant à rembourser** ;
 - du **remboursement** du capital, par fractions successives ou en une fois à la fin.
 
+Ici, le **capital** est la somme prêtée, à ne pas confondre avec le capital social.
+
 L'emprunt se décrit par **cinq paramètres** : le montant, la durée, le taux d'intérêt (le prix en pourcentage par an), le nombre de prêteurs, le mode de remboursement.
 
 | Crédit d'investissement | Durée      | Qui prête                                                                                                             |
 | ----------------------- | ---------- | --------------------------------------------------------------------------------------------------------------------- |
 | À moyen terme           | 2 à 7 ans  | une seule banque ou plusieurs prêteurs                                                                                |
 | À long terme            | 7 à 20 ans | des institutions financières spécialisées, comme la banque de développement des PME (petites et moyennes entreprises) |
+
+La durée de 7 ans marque la limite : elle figure dans les deux lignes.
 
 :::
 
@@ -216,7 +220,7 @@ Un **effet de commerce** est un document qui constate une créance payable à é
 - **Domiciliation** : l'effet est payable à la banque du client.
 - **Endossement** : la signature au dos qui transmet la propriété de l'effet, par exemple à une banque.
 
-Le bénéficiaire peut garder l'effet jusqu'à l'échéance et l'encaisser (remise **à l'encaissement**), ou le vendre avant à sa banque : c'est la **remise à l'escompte**, ou **escompte commercial**. La banque devient propriétaire et se fait payer par le tiré à l'échéance. Cela est possible dès l'émission de l'effet.
+Le bénéficiaire peut garder l'effet jusqu'à l'échéance et l'encaisser (remise **à l'encaissement** ; la banque ne retient alors que des frais), ou le vendre avant à sa banque : c'est la **remise à l'escompte**, ou **escompte commercial**. La banque devient propriétaire et se fait payer par le tiré à l'échéance. Cela est possible dès l'émission de l'effet.
 :::
 
 ::: figure La circulation d'une traite remise à l'escompte par le fournisseur
@@ -239,7 +243,7 @@ Le bénéficiaire peut garder l'effet jusqu'à l'échéance et l'encaisser (remi
 </g>
 <g font-size="11" fill="#0f172a" text-anchor="middle">
 <text x="180" y="24">(1) tire la traite</text>
-<text x="180" y="68">(2) accepte et renvoie</text>
+<text x="180" y="82">(2) accepte et renvoie</text>
 <text x="112" y="120">(3) escompte</text>
 <text x="180" y="188">(4) compensation</text>
 <text x="240" y="126">(5) avis de débit</text>
@@ -292,7 +296,7 @@ Une banque peut proposer un découvert **permanent** (il reste ouvert pendant to
 La banque propose un découvert égal à 5 % du chiffre d'affaires mensuel, qui est de 40 000 D.
 
 1. Montant autorisé : 40 000 × 0,05 = 2 000 D.
-2. La pépinière paie des intérêts sur ce qu'elle utilise, au taux convenu.
+2. La pépinière paie des intérêts sur ce qu'elle utilise, au taux convenu ; ils se calculent comme un intérêt simple (section suivante).
 
 :::
 
@@ -318,7 +322,7 @@ La coopérative Miel-d'Ardoise place de l'argent pour quelques semaines.
 Combien rapporte-t-il ?
 
 ::: definition
-L'**intérêt simple** est le revenu d'un capital **prêté ou placé** à court terme. Il dépend du **capital C**, de la **durée** et du **taux t** (l'intérêt de 100 D pendant un an). Dans les formules, t s'écrit en nombre : 8 pour 8 %.
+L'**intérêt simple** est le revenu d'un capital **prêté ou placé** à court terme (en général, un an au plus). Il dépend du **capital C**, de la **durée** et du **taux t** (l'intérêt de 100 D pendant un an). Dans les formules, t s'écrit en nombre : 8 pour 8 %.
 
 | Durée    | Formule                |
 | -------- | ---------------------- |
@@ -350,6 +354,22 @@ La coopérative place 5 000 D à 9 % l'an, du 10 janvier au 5 mars 2027 (année 
 
 1. Durée : 4 000 D à 9 % ont rapporté 45 D. n = 45 × 36 000 ÷ (4 000 × 9) = 45 jours.
 2. Taux : 6 000 D ont rapporté 60 D en 80 jours. t = 60 × 36 000 ÷ (6 000 × 80) = 4,5, soit 4,5 %.
+
+:::
+
+::: exemple Retrouver un capital, avec des mois
+Un placement de 4 mois à 6 % l'an a rapporté 50 D. La durée est en mois : on prend 1 200.
+
+1. Capital : C = 50 × 1 200 ÷ (6 × 4) = 2 500 D.
+2. Contrôle : 2 500 × 6 × 4 ÷ 1 200 = 50 D.
+
+:::
+
+::: exemple Trouver une date d'échéance
+Une somme est due 75 jours après le 8 octobre.
+
+1. Octobre : 31 − 8 = 23 jours. Novembre : 30 jours. Total : 53.
+2. Il reste 75 − 53 = 22 jours en décembre. Échéance : le 22 décembre.
 
 :::
 
