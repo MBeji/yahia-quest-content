@@ -1,0 +1,197 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Le carnet du hasard",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 70,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "On tire un jeton parmi des jetons numérotés de 1 à 12. On pose A « pair », B « impair », C « multiple de 5 » et D « au plus 12 ». Coche toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A et B sont contraires"
+        },
+        {
+          "id": "b",
+          "text": "A et C sont incompatibles"
+        },
+        {
+          "id": "c",
+          "text": "D est l'événement certain"
+        },
+        {
+          "id": "d",
+          "text": "B et C sont incompatibles"
+        },
+        {
+          "id": "e",
+          "text": "C est élémentaire"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "A et B n'ont aucune issue commune et couvrent les 12 numéros : ils sont contraires. D contient les 12 numéros : il est certain. A ∩ C = {10} et B ∩ C = {5} ne sont pas vides, et C = {5 ; 10} a deux issues : il n'est pas élémentaire.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On lance trois fois un dé à quatre faces, équilibré, numérotées de 1 à 4. Quelle est la probabilité d'obtenir au moins un 4 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "27/64"
+        },
+        {
+          "id": "b",
+          "text": "37/64"
+        },
+        {
+          "id": "c",
+          "text": "3/4"
+        },
+        {
+          "id": "d",
+          "text": "1/64"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "« Aucun 4 » a la probabilité (3/4)³ = 27/64, donc « au moins un » vaut 1 − 27/64 = 37/64. La valeur 27/64 est « aucun 4 », 3/4 fait 3 × 1/4, et 1/64 est « trois fois 4 ».",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Une urne contient 4 boules rouges et 5 bleues, indiscernables au toucher. On en tire deux. Associe chaque situation à sa probabilité.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "simultané : deux rouges"
+        },
+        {
+          "id": "l2",
+          "text": "avec remise : deux rouges"
+        },
+        {
+          "id": "l3",
+          "text": "sans remise : rouge puis bleue"
+        },
+        {
+          "id": "l4",
+          "text": "avec remise : rouge puis bleue"
+        },
+        {
+          "id": "r1",
+          "text": "1/6"
+        },
+        {
+          "id": "r2",
+          "text": "16/81"
+        },
+        {
+          "id": "r3",
+          "text": "5/18"
+        },
+        {
+          "id": "r4",
+          "text": "20/81"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "C₄²/C₉² = 6/36 = 1/6. Avec remise : 4/9 × 4/9 = 16/81. Sans remise, rouge puis bleue : 4/9 × 5/8 = 5/18. Avec remise : 4/9 × 5/9 = 20/81.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un sac contient six jetons numérotés de 1 à 6, indiscernables au toucher. On en tire trois, l'un après l'autre, sans remise. Quelle est la probabilité que les trois numéros sortent dans l'ordre croissant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/20"
+        },
+        {
+          "id": "b",
+          "text": "5/54",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "c",
+          "text": "1/120"
+        },
+        {
+          "id": "d",
+          "text": "1/6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "card(E) = A₆³ = 120. Chaque choix de trois numéros donne un seul ordre croissant : C₆³ = 20 cas favorables. p = 20/120 = 1/6. La valeur 1/120 ne compte qu'un tirage favorable, 1/20 divise 1 par le nombre de choix de trois numéros, 5/54 divise 20 par 6³ = 216, comme avec remise.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La première boîte contient les jetons 1, 2, 3 ; la seconde les jetons 0, 1, 2. On tire au hasard un jeton de chaque boîte, tous étant indiscernables au toucher, et on multiplie les deux numéros. Quelle est la probabilité d'obtenir le produit 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/9"
+        },
+        {
+          "id": "b",
+          "text": "1/6",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "c",
+          "text": "1/9"
+        },
+        {
+          "id": "d",
+          "text": "1/3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les 9 couples sont équiprobables. Le produit 2 vient de (1 ; 2) et (2 ; 1) : p = 2/9. La valeur 1/6 suppose équiprobables les six produits possibles 0, 1, 2, 3, 4, 6 ; 1/9 ne garde qu'un couple ; 1/3 est la probabilité de tirer le jeton 2 dans une seule boîte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un sac contient des jetons : deux marqués −2, trois marqués 1 et un marqué 4, indiscernables au toucher. On en tire deux à la fois. Quelle est la probabilité que leur somme soit 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/5"
+        },
+        {
+          "id": "b",
+          "text": "2/15"
+        },
+        {
+          "id": "c",
+          "text": "1/3"
+        },
+        {
+          "id": "d",
+          "text": "1/6",
+          "misconceptionTag": "math.prob.tirage-simultane-et-successif-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il y a C₆² = 15 tirages. Somme 2 : deux jetons 1 (C₃² = 3 tirages) ou un −2 et le 4 (2 tirages). p = 5/15 = 1/3. La valeur 1/5 oublie −2 + 4, 2/15 oublie 1 + 1, et 1/6 divise les 5 tirages par A₆² = 30, ordre compté en bas seulement.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La touche Random affiche trois chiffres après la virgule, choisis au hasard de 0 à 9, indépendamment les uns des autres. Quelle est la probabilité que le plus grand de ces trois chiffres soit au plus égal à 6 ? Donne un nombre décimal.",
+      "answerKey": {
+        "value": 0.343
+      },
+      "explanation": "Le plus grand est au plus 6 quand les trois chiffres sont au plus 6. Il y a 7 chiffres de 0 à 6, donc chacun convient avec la probabilité 7/10. Par indépendance : 0,7 × 0,7 × 0,7 = 0,343. Oublier le 0 donnerait 0,6³ = 0,216.",
+      "difficulty": 2
+    }
+  ]
+}
