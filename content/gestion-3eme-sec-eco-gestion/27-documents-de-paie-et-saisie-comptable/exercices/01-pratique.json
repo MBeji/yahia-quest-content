@@ -70,30 +70,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "À la paie d'avril, on retient 50 D à une caissière pour rembourser une avance. Quel compte est crédité de ces 50 D ?",
+      "prompt": "À la paie d'avril, on retient à une caissière 50 D sur une avance reçue et 30 D au profit de son créancier. Quels comptes sont crédités de ces sommes ?",
       "options": [
         {
           "id": "a",
-          "text": "427",
+          "text": "421 pour 80 D, et aucun montant au 427",
           "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
         },
         {
           "id": "b",
-          "text": "425",
-          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+          "text": "421 pour 50 D, puis 427 pour 30 D"
         },
         {
           "id": "c",
-          "text": "421"
+          "text": "427 pour 50 D, puis 421 pour 30 D",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
         },
         {
           "id": "d",
-          "text": "532",
-          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+          "text": "425 pour 80 D, et aucun au compte 421",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
         }
       ],
-      "correctOption": "c",
-      "explanation": "La retenue d'avance se crédite au 421 (avances et acomptes), qui diminue la créance sur la salariée. Le 425 est débité, et aucun argent ne sort.",
+      "correctOption": "b",
+      "explanation": "La retenue d'avance se crédite au 421, celle au profit du créancier au 427. Le 425 est débité du total, 80 D.",
       "difficulty": 1
     },
     {
@@ -111,8 +111,8 @@
       "options": [
         {
           "id": "a",
-          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus",
-          "text": "Le dû au personnel baisse et la charge est comptée double"
+          "text": "Le dû au personnel baisse et la charge est comptée double",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
         },
         {
           "id": "b",
@@ -126,7 +126,6 @@
         },
         {
           "id": "d",
-          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus",
           "text": "Le dû au personnel baisse à tort et la charge manque"
         }
       ],

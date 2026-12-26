@@ -11,7 +11,7 @@
         },
         {
           "id": "b",
-          "text": "Sur son bulletin, un salarié peut connaître le total des cotisations patronales"
+          "text": "Une somme payée par le seul employeur peut figurer sur le bulletin d'un salarié"
         },
         {
           "id": "c",
@@ -23,7 +23,7 @@
         },
         {
           "id": "e",
-          "text": "L'état de paie global reprend les mentions qui figurent sur les bulletins"
+          "text": "Le reste à payer d'un bulletin du mois doit se retrouver dans l'état de paie"
         }
       ],
       "answerKey": {
@@ -32,17 +32,17 @@
           "e"
         ]
       },
-      "explanation": "Le bulletin détaille la paie d'un salarié et indique le total patronal ; l'état de paie reprend ses mentions. La fiche individuelle ne remplace pas le bulletin et sert à la déclaration annuelle destinée à l'administration fiscale. Le livre de paie s'ajoute aux bulletins.",
+      "explanation": "Le bulletin peut indiquer le total des cotisations patronales ; l'état de paie reprend les mentions des bulletins. La fiche individuelle ne remplace pas le bulletin et sert à la déclaration annuelle destinée à l'administration fiscale. Le livre de paie s'ajoute aux bulletins.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "État de paie de mai de la confiserie Sucreline : salaires bruts 6 000 D ; CNSS salariale 465 D ; IRPP 310 D ; acomptes retenus 200 D ; reste à payer 5 025 D. Quel montant porte-t-on au débit du compte 64 pour la charge des salaires, avant la part patronale, en D ?",
+      "prompt": "État de paie de mai de la confiserie Sucreline, où la colonne des salaires bruts est effacée : CNSS salariale 465 D ; IRPP 310 D ; acomptes retenus 200 D ; reste à payer 5 025 D. Aucune autre retenue. Quel montant porte-t-on au débit du compte 64 pour la charge des salaires, avant la part patronale, en D ?",
       "answerKey": {
         "value": 6000,
         "unit": "D"
       },
-      "explanation": "La charge des salaires est le total des salaires bruts : 6 000 D. Les retenues ne la diminuent pas : elles partagent la somme due entre le personnel et d'autres bénéficiaires.",
+      "explanation": "On remonte au brut : 5 025 + 200 + 310 + 465 = 6 000 D. La charge des salaires est ce total : les retenues ne la diminuent pas.",
       "difficulty": 2
     },
     {
@@ -87,8 +87,8 @@
       "options": [
         {
           "id": "a",
-          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute",
-          "text": "La dette du 453 est soldée et la charge est seulement juste"
+          "text": "La dette du 453 est soldée et la charge est seulement juste",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
         },
         {
           "id": "b",
