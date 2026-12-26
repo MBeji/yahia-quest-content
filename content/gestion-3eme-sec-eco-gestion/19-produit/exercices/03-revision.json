@@ -34,27 +34,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Des essais montrent qu'une lessive de Sfax lave aussi bien que ses concurrentes. Pourtant, des clientes la jugent « faible » dès qu'elles voient son flacon terne. Que montre ce cas ?",
+      "prompt": "Des essais montrent qu'une lessive de Sfax lave aussi bien que ses concurrentes. Pourtant, des clientes la jugent « faible » et la laissent en rayon à cause de son flacon terne et mou. Sur quoi agir en priorité ?",
       "options": [
         {
           "id": "a",
-          "text": "La lessive a un défaut dans son fonctionnement"
+          "text": "Sur la formule qui lave le linge",
+          "misconceptionTag": "gestion.produit.caracteristiques-confondues"
         },
         {
           "id": "b",
-          "text": "L'image du produit dépasse ses qualités pratiques"
+          "text": "Sur l'aspect du flacon présenté"
         },
         {
           "id": "c",
-          "text": "La gamme de la lessive manque encore de profondeur"
+          "text": "Sur le nombre de parfums proposés",
+          "misconceptionTag": "gestion.produit.largeur-profondeur-confondues"
         },
         {
           "id": "d",
-          "text": "La lessive a besoin d'un service après la vente"
+          "text": "Sur la durée de la garantie offerte",
+          "misconceptionTag": "gestion.produit.service-mal-situe"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le lavage est bon : le jugement vient de ce que les clientes voient au premier regard. La perception du produit ne dépend pas seulement de ses caractéristiques pratiques.",
+      "explanation": "Le lavage est déjà bon. C'est le premier regard sur le flacon qui crée une mauvaise image du produit.",
       "difficulty": 2
     },
     {
@@ -86,64 +89,64 @@
     },
     {
       "type": "multi",
-      "prompt": "Une société de jus de Nabeul vend des briques d'un litre. Coche les éléments qui appartiennent à l'emballage, au sens donné à ce mot quand on le distingue du conditionnement.",
+      "prompt": "Un producteur de miel de Zaghouan vend son miel en pots. Coche les décisions qui modifient le conditionnement, au sens où on le distingue de l'emballage.",
       "options": [
         {
           "id": "a",
-          "text": "La brique qui contient le jus"
+          "text": "Remplacer le pot rond par un pot à six faces"
         },
         {
           "id": "b",
-          "text": "Le carton qui regroupe douze briques"
+          "text": "Entourer les piles de cartons d'un film solide"
         },
         {
           "id": "c",
-          "text": "L'étiquette imprimée sur la brique"
+          "text": "Imprimer un champ fleuri sur chacun des pots"
         },
         {
           "id": "d",
-          "text": "Le film qui entoure les cartons empilés"
+          "text": "Choisir des caisses plus rigides pour le camion"
         },
         {
           "id": "e",
-          "text": "La caisse qui sert à expédier les cartons"
+          "text": "Ajouter à chaque pot un bouchon doseur"
         }
       ],
       "answerKey": {
         "correct": [
-          "b",
-          "d",
+          "a",
+          "c",
           "e"
         ]
       },
-      "explanation": "Le carton, le film et la caisse enveloppent des briques déjà conditionnées et facilitent le stockage ou le transport. La brique est le conditionnement ; son étiquette l'identifie et informe.",
+      "explanation": "La forme du pot, son décor et son bouchon touchent l'enveloppe qui contient le miel. Le film et les caisses protègent des pots déjà conditionnés : c'est l'emballage.",
       "difficulty": 2
     },
     {
-      "prompt": "Pour les familles à petit budget, une usine veut vendre un biberon moins cher qui ne respecte pas la norme de sécurité. Sa directrice dit : « la qualité dépend de l'usage et du client ». Que lui répondre ?",
+      "prompt": "Une famille veut un biberon simple et peu cher. Parmi ces quatre modèles, lequel une usine sérieuse doit-elle lui proposer ?",
       "options": [
         {
           "id": "a",
-          "text": "Le respect de la norme reste un minimum obligatoire"
+          "text": "Un modèle à 4 D, sans option, conforme à la norme"
         },
         {
           "id": "b",
-          "text": "La norme ne vise que les modèles vendus les plus chers",
+          "text": "Un modèle à 3 D, sans option, non conforme à la norme",
           "misconceptionTag": "gestion.produit.qualite-sans-l-usage"
         },
         {
           "id": "c",
-          "text": "Un client peut y renoncer si le prix est bas",
+          "text": "Un modèle à 15 D, à chauffage, conforme à la norme",
           "misconceptionTag": "gestion.produit.qualite-sans-l-usage"
         },
         {
           "id": "d",
-          "text": "La qualité se juge seulement à la durée de vie",
+          "text": "Un modèle à 14 D, très décoré, non conforme à la norme",
           "misconceptionTag": "gestion.produit.qualite-sans-l-usage"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le niveau de qualité varie selon l'usage, mais toujours au-dessus d'un minimum : le respect des normes.",
+      "explanation": "Il faut respecter la norme, minimum obligatoire, puis répondre aux attentes de cette famille : simplicité et petit prix.",
       "difficulty": 2
     },
     {

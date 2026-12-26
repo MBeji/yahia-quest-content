@@ -240,7 +240,7 @@ On cherche des informations sur :
 - les **autres intervenants** : les **distributeurs** (commerçants qui revendent le produit) et les **guides d'opinion**, qui renseignent sur les avis ou les orientent (exemple du manuel : les sondages, c'est-à-dire des questions posées à un groupe de personnes) ;
 - la **concurrence** : nombre de rivaux, zone couverte, stratégies, résultats.
 
-Trois rôles se distinguent. Le **consommateur** utilise le produit. L'**acheteur** le paie. Le **prescripteur** le conseille ou le recommande à d'autres, sans forcément l'acheter. Une même personne peut tenir plusieurs rôles : pour un livre scolaire, le parent est l'acheteur et l'élève le consommateur.
+Trois rôles se distinguent. Le **consommateur** utilise le produit. L'**acheteur** le paie. Le **prescripteur** le conseille ou le recommande à d'autres, sans forcément l'acheter. Une même personne peut tenir plusieurs rôles, mais pas toujours : pour un livre scolaire, le parent est l'acheteur et l'élève le consommateur.
 :::
 
 Un **besoin** naît d'un sentiment d'insatisfaction : il pousse à agir. Une fois bien satisfait, il ne pousse plus à acheter davantage pour le moment. Seuls les besoins non satisfaits, ou mal satisfaits, restent une source de motivation.
