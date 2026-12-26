@@ -17,7 +17,7 @@
   graphique, à ne pas interroger. **Tout ce que la rubrique « Anomalies » d'une leçon cite est exclu des questions et des affirmations du
   cours.** Une note « à ma connaissance » du lecteur n'est pas une source.
 - Histoire, pages 159, 162 et 207 : le PDF du Drive est abîmé. Pages 159 et 162 récupérées en resynchronisant le flux (`pdf-abime/` du
-  journal de campagne), sauf les légendes des cartes de Corée, de Cuba et du Vietnam ; page 207 : voir la leçon H11.
+  journal de campagne), sauf les légendes des cartes de Corée, de Cuba et du Vietnam ; page 207 récupérée aussi, sauf la couleur d'une partie des pays de la carte.
 
 ## 1. Cadre
 

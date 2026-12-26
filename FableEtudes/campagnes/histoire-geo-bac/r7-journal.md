@@ -35,3 +35,17 @@
 - H10 p. 184 carte : listes relues au zoom ; ناميبيا (الثورة الخضراء), عمان, et les pays « لم تحقق التنمية » nommés ajoutés.
 - H10 Synthèse, causes : « المضاربات والتضخّم » en chaîne unique → deux effets distincts (p. 191) ; déséquilibres soviétiques → تباطؤ (le manuel, p. 192), pas « نقص المواد الاستهلاكية » ; frontières coloniales données comme un facteur parmi d'autres (p. 194).
 - H10 culture générale retirée (1994 au Rwanda, Concorde franco-britannique, navette) ; anomalies ajoutées : M./A. ALBERT, كونكورد 1969/1973, « 1997 » p. 186, axe p. 183, coquilles.
+- H11 (p. 200-217 vues à l'image ; texte comparé mot à mot dans les deux sens) : الخلاصة (5 pages), frise, carte d'Asie et liste p. 215 conformes.
+- H11 p. 207 **récupérée** (flux resynchronisé à l'octet 187 412, décodé jusqu'à la fin) : titre, légende « طرق الحصول على الاستقلال » (4 catégories) et dates de toute la carte d'Afrique, donnés pour perdus. Reste inconnue : la couleur d'une partie des pays.
+- H11 docs p. 200, 202 (1, 2, 3, 5, 6), 203 (7, 9, 10), 204 (1), 205 (5, 6, 7), 208 (1, 2, 3), 209 (4, 5, 6) : résumés mêlés de fragments → citations intégrales.
+- H11 Synthèse, causes : « تحجّر ← مواجهة » (non établi) → « سياسات مختلفة ← تنوّع حركات التحرر » (p. 212) ; chaîne « تجمّع الملكيات ← تفقير ← الغضب » resserrée sur p. 211 ; باندونغ dédoublé (p. 213 / 214).
+- H11 culture générale retirée (OUA 1963, statut de l'Afrique du Sud en 1961) ; anomalies ajoutées : التشاد 1956/1960, bornes de la vague asiatique (p. 201, 210, 212) et africaine (1951, 1993), ليبيا « مفاوضات ».
+- H12 (p. 218-235 vues à l'image ; texte comparé mot à mot dans les deux sens) : الخلاصة (6 pages), frise, tableaux des partis (p. 221, 222) et vote de 1962 (5 975 511 / 16584) conformes.
+- H12 docs p. 218, 219, 220 (2), 221 (3, 6), 222 (1, 2), 223 (4, 5, 6, 7), 224 (1, 2, 3), 225 (4, 5, 6), 226 (1, 2, 3, 4), 227 (5, 6, 8, 9, 10), bibliographie p. 235 : résumés mêlés de fragments → citations intégrales.
+- H12 Synthèse : cessez-le-feu « 18-19 mars » → 18 mars (le 19 est la date du journal, p. 227) ; ساقية سيدي يوسف n'est plus donnée pour cause unique du تدويل (p. 233) ; Rif : menace aussi la présence française (p. 229) ; causes de 1945 (Algérie), 1947-49 (Libye), 1952-55 (Maroc) resserrées sur le texte.
+- H12 culture générale retirée (naissance de بن باديس « 1889 ») ; commentaire « aucune promesse d'indépendance » sorti du doc 2 p. 222 ; anomalies ajoutées : بيان 1943 numéroté 1-3-4, تجمّع/جمعية, شبه العسكري/العسكري, bornes de la carte p. 218, noms.
+- H13 (p. 236-251 vues à l'image, plus les définitions p. 320, 322-325 ; texte comparé mot à mot dans les deux sens) : الخلاصة, cartes, tableaux (p. 237, 239, 242, 243), frise et notes conformes ; voix du manuel et opinions citées bien séparées.
+- H13 docs 6 et 9 (p. 239), 5 (p. 240) : passages coupés → texte intégral ; guillemets ajoutés dans le doc 9 retirés.
+- H13 اللاسامية (p. 325) : une parenthèse de la définition remplacée par « (...) » → rétablie, avec la consigne de ne pas la reprendre ni l'interroger.
+- H13 Synthèse : « الصهيونية ≠ اليهودية » (non écrit par le manuel) → définitions des p. 324-325 et citation p. 247 ; causes du الكتاب الأبيض, de منظمة التحرير et de 1982 resserrées ; « rapport Peel » → « بيرس » tel qu'imprimé.
+- H13 anomalies ajoutées : بن غوريون/بن غريون, noms de فتح et de الجبهة الديمقراطية, 31 % + 70 %, 87835 en 1916 « في ظلّ الانتداب », نهر الأردن 1964, coquilles ; six données du manuel paraissent douteuses (p. 242, 243, 245, 247, 249) : à ne pas interroger (doute du relecteur, non vérifié sur source).
