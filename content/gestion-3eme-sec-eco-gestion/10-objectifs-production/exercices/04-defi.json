@@ -68,12 +68,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un atelier fabrique d'abord la commande A, puis la commande B. A : 970 pièces bonnes, à livrer dans 12 jours. B : 1 552 pièces bonnes, à livrer dans 40 jours, comptés depuis le même départ. Le taux de rebut est de 3 % des pièces fabriquées. L'atelier garde la plus petite cadence journalière entière qui permet de livrer A à temps. Avec combien de jours d'avance la commande B sera-t-elle prête ?",
+      "prompt": "Un atelier fabrique d'abord la commande A, puis la commande B. A : 900 pièces bonnes, à livrer dans 8 jours. B : 1 440 pièces bonnes, à livrer dans 26 jours, comptés depuis le même départ. Le taux de rebut est de 10 % des pièces fabriquées. Quelle cadence journalière entière minimale permet de tenir les deux dates ?",
       "answerKey": {
-        "value": 9,
-        "unit": "jours"
+        "value": 125,
+        "unit": "pièces par jour"
       },
-      "explanation": "À fabriquer : A = 970 ÷ 0,97 = 1 000 ; B = 1 552 ÷ 0,97 = 1 600. Cadence : 1 000 ÷ 12 = 83,3, donc 84 pièces par jour. A puis B : 2 600 ÷ 84 = 30,95, donc B est prête le 31ᵉ jour. Avance : 40 − 31 = 9 jours.",
+      "explanation": "À fabriquer : A = 900 ÷ 0,90 = 1 000 ; B = 1 440 ÷ 0,90 = 1 600. Pour A : 1 000 ÷ 8 = 125 par jour. Pour A puis B en 26 jours : 2 600 ÷ 26 = 100. La date de A est la plus exigeante : 125 pièces par jour.",
       "difficulty": 3
     },
     {

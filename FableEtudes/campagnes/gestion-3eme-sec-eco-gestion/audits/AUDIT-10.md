@@ -96,3 +96,30 @@ soit 4,900 D l'un. N coûte moins cher. Multiplier par 1,02 est faux : le taux p
 - **Gates** : `content:check` et `content:figures:check` sans remarque sur ce chapitre. `content:qa:strict` : les « not declared » attendus avant la
   fusion des étiquettes, et des « canonical value not echoed » dus à l'espace des milliers ou aux 3 décimales (faux positifs).
   `content:tranche` vert.
+
+## Revérification
+
+2026-12-26, après correction par l'auteur ; relu dans les fichiers, chapitre non modifié par l'auditeur. **Verdict : NON LIVRABLE en l'état, pour une
+seule question, `04-defi` Q5.** Une fois le remplacement ci-dessous posé tel quel, le chapitre est LIVRABLE sans nouvel audit.
+
+**BLOCKER, `04-defi` Q5 (nouvelle version) : deux réponses défendables, 9 et 8.**
+- Clé 9 : A et B s'enchaînent dans la même journée, 2 600 ÷ 84 = 30,95, soit le 31ᵉ jour. Mais le cours (§ 5) arrondit chaque durée au jour
+  supérieur puis ajoute l'attente, comme `02-boss` Q4 : A 12 jours, B 1 600 ÷ 84 = 19,05, soit 20 jours ; 12 + 20 = 32, donc **8** jours d'avance.
+- Le raccourci × 1,03 redonne 9, et d'autres quantités n'y changeraient presque rien : la cadence vient de A avec le même taux que B, le
+  rebut se simplifie. Il faut changer l'inconnue. (Ma proposition M3, 14 jours et clé 72, avait le même défaut : × 1,03 y donnait aussi 72.)
+- Remplacer, d3 : « Un atelier fabrique d'abord la commande A, puis la commande B. A : 900 pièces bonnes, à livrer dans 8 jours. B : 1 440 pièces
+  bonnes, à livrer dans 26 jours, comptés depuis le même départ. Le taux de rebut est de 10 % des pièces fabriquées. Quelle cadence journalière
+  entière minimale permet de tenir les deux dates ? » Clé `125`, unité `pièces par jour`. Explication : « À fabriquer : A = 900 ÷ 0,90 = 1 000 ;
+  B = 1 440 ÷ 0,90 = 1 600. Pour A : 1 000 ÷ 8 = 125 par jour. Pour A puis B en 26 jours : 2 600 ÷ 26 = 100. La date de A est la plus exigeante :
+  125 pièces par jour. »
+- Vérifié par script : 125 dans les deux lectures (journée partagée ou non) ; × 1,10 donne 124, sans rebut 113, délai de A oublié 100.
+
+**Le reste est bon.**
+- **MAJOR** : M1, M2, M4, M5, M6, M7 corrigés ; M3 à reprendre. **MINOR** : 1 à 10 corrigés ; 11 non appliqué, accepté.
+- **Questions remplacées ou modifiées, résolues avant lecture des clés** : quiz Q5 a, Q6 a b d ; pratique Q2 b, Q6 1 800 ; boss Q1 36, Q3 18, Q4 c,
+  Q6 329 ; révision Q2 d ; défi Q1 30 400, Q3 1 425, Q4 b c, Q6 c. 13 clés sur 13 confirmées, explications justes.
+- **À savoir, non bloquant** : dans `02-boss` Q4, le raccourci × 1,05 (978 sacs) mène aussi à 19 jours. L'attente, le rebut oublié et le jour entamé
+  y sont bien discriminés ; le raccourci l'est par défi Q6, et par défi Q5 une fois remplacé.
+- **Forme** : clé la plus longue 0/12 ; la plus courte 1/12 ; positions a 3, b 3, c 4, d 2.
+- **Gates** : `content:check` et `content:figures:check` sans remarque sur ce chapitre ; `content:tranche` vert. `content:qa:strict` : les « not
+  declared » attendus avant la fusion de `etiquettes/10.json`, et 4 avertissements « not echoed » (faux positifs : espace des milliers, 3 décimales).
