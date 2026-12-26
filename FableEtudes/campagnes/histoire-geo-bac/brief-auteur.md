@@ -134,3 +134,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 
 38. Quand un fait est écarté parce que le manuel se contredit, le cours le dit en une phrase à l'élève (les deux versions, sans trancher) si une consigne du manuel le demande ; il n'en est jamais fait une question.
 39. Si le cours range un événement ailleurs que le manuel, il le signale. Quand le manuel donne deux points de vue sur un même événement (Est et Ouest, colonisateur et colonisé), le cours donne les deux.
+
+## Leçons de l'audit du chapitre 10
+
+40. Un chiffre du manuel se recoupe avec les autres leçons de la fiche (même grandeur, autre page) avant d'être enseigné : s'il est contredit, il ne devient ni affirmation ni question.
+41. Une date universellement établie (sciences, traités) que le manuel imprime autrement se donne juste, avec une phrase qui prévient l'élève ; la date d'un article cité n'est pas celle de l'événement.
+42. Toute notion ou personnalité listée dans les rubriques de fin de leçon du manuel est définie dans le cours.
