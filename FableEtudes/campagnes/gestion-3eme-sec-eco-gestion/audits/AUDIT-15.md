@@ -138,3 +138,25 @@ trois articles restants, la cape se vend sous son coût de revient. Il reste la 
 Refaire `extraire.py 15-objectifs-fonction-commerciale --mesure` : aucune clé proposée n'est la plus longue de sa question, et les positions restent a 3, b 4,
 c 3, d 3. Part de marché : 3 questions
 (quiz Q5, révision Q4, défi Q5). Relancer `content:check` et `qa:strict`.
+
+## Revérification (2026-12-26, même auditeur)
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, 3 retouches MINOR conseillées, non bloquantes.
+
+- **M1 à M10 : appliqués.** MINOR 1 à 4 et 7 à 10 : appliqués. MINOR 5 et 6 : laissés tels quels, accepté.
+- **Questions réécrites refaites depuis les énoncés, calculs par script** : quiz Q2 b ; boss Q2 0,750 D, Q3 b, Q4 3 700 D, Q5 d, Q6 b-d-e ; révision Q1 c,
+  Q2 a-d, Q3 c, Q5 (4 paires) ; défi Q2 600 D, Q4 b-e, Q5 b. Toutes conformes aux clés ; explications justes, étiquettes cohérentes.
+  (Je connaissais ces clés pour les avoir proposées : la preuve est le recalcul, pas l'aveugle.)
+- **Relation inverse de la part de marché** : juste. La part est écrite en décimal (0,12) avant les deux formules ; 200 000 × 0,12 = 24 000 ; révision Q4
+  s'y résout (54 000 ÷ 0,18 = 300 000). Nouvel exemple Hedi juste (40 + 10 = 50 D).
+- **Mesures** : clé la plus longue 0/13, la plus courte 4/13, positions a 3, b 4, c 3, d 3. `content:check` passe ; `qa:strict` ne sort que « not declared »
+  et « not echoed » ; `figures:check` ne signale rien. Ch. 16 relu dans son état du jour : aucun doublon avec les questions réécrites.
+
+Retouches conseillées :
+
+1. `02-boss` Q4 : « Combien de D aurait-elle économisés en tout » peut se lire sans déduire l'étude (4 200 D). Remplacer la dernière phrase par : « De combien
+   de D ses dépenses totales auraient-elles baissé, étude comprise ? » Clé 3700 et explication inchangées.
+2. `04-defi` Q2 : dire que le bénéfice par bouteille ne change pas. « mais seulement 7 000 bouteilles, car des clients sont passés au pot » devient « mais
+   seulement 7 000 bouteilles, au même bénéfice par bouteille, car des clients sont passés au pot ». Clé inchangée.
+3. `cours.md`, exemple de la laiterie, point 4 : le marché passe de 3 000 000 à 200 000 bouteilles sans le dire. « En sens inverse : avec 12 % » devient « En sens
+   inverse, pour une autre marque : avec 12 % ».

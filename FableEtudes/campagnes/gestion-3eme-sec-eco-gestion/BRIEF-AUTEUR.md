@@ -126,3 +126,6 @@ Chapitres 05 à 07 (audits du 2026-12-26), 31 MAJOR dont une vingtaine de rejeux
     l'ordre a, b, c. **Tableau, figure et texte d'un même exemple portent les mêmes nombres** : relis-les ensemble.
 24. **Aucun tableau Markdown dans un énoncé, une option ou une explication** : le moteur l'affiche avec ses barres. Donne les données en
     lignes « • … » séparées par un saut de ligne. Les tableaux restent permis dans `cours.md`.
+25. **Un taux défini « × 100 » s'emploie en décimal dans une formule** : écris « 12 % = 0,12 » avant tout « ventes ÷ part » ou « 1 + taux », dans le
+    cours ET le résumé. **Toute relation inverse testée est énoncée et montrée** dans un exemple du cours. Au plus 5 ou 6 questions sur 30 pour
+    un même calcul.
