@@ -100,7 +100,10 @@ sin i₁ = n · sin i₂, avec i₁ dans le premier milieu et i₂ dans le secon
 
 ## ↔️ Sens inverse et réfringence
 
-On retourne le demi-cylindre : la lumière entre par la face courbe et l’incidence se fait cette fois **dans le plexiglas**. Les couples d’angles sont ceux du tableau, **échangés** : 26° dans le plexiglas donne 40° dans l’air. C’est le **retour inverse** de la lumière.
+Sous l’eau, une lampe étanche envoie un pinceau vers la surface : il passe cette fois de l’eau à l’air.
+De quel côté va-t-il se briser, et avec quel indice le calculer ?
+
+On reprend le demi-cylindre et on le retourne : la lumière entre par la face courbe et l’incidence se fait **dans le plexiglas**. Les couples d’angles sont ceux du tableau, **échangés** : 26° dans le plexiglas donne 40° dans l’air. C’est le **retour inverse** de la lumière.
 
 ::: definition
 **Sens inverse** — Si l’indice est n dans un sens, il vaut **1/n** dans l’autre.
