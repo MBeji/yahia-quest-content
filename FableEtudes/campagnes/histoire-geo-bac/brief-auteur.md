@@ -241,3 +241,8 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 131. (audit 30) Une question posée sur une carte se vérifie aussi sur le croquis du cours : il ne doit pas montrer autre chose que la clé.
 132. (audit 30) L'étiquette d'une ville touche son propre symbole ; un symbole voisin sans nom est nommé dans le texte.
 133. (audit 30) L'année d'une source qui cite un discours n'est pas l'année du discours.
+134. (audit 31) Deux fourchettes ne se contredisent que si elles n'ont aucune valeur commune : chercher le recoupement avant d'annoncer une discordance à l'élève.
+135. (audit 31) Quand deux chiffres se contredisent, en chercher un troisième (part, total d'une autre leçon) qui départage, avant de dire lequel écarter.
+136. (audit 31) « دون ذكر السنة » se vérifie sur tous les documents de la leçon : un graphique peut dater le chiffre que le texte laisse sans année.
+137. (audit 31) Une question d'ordre exige des étapes successives dans le manuel ; deux rôles donnés ensemble à un même élément ne sont pas deux étapes.
+138. (audit 31) Croquis tiré d'une carte : calculer l'échelle sur trois points, puis contrôler chaque autre point et chaque extrémité de ligne avec elle.
