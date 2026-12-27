@@ -193,3 +193,4 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 83. (audit 21) Tout terme économique dont une question ou un document a besoin (البورصة, الفائدة, نسبة الصرف) s'explique en une ligne à un élève de Lettres, avec la définition du manuel si une autre leçon la donne.
 84. (audit 21) Une ligne ajoutée au cours peut rendre vrai un distracteur : relire les questions après chaque ajout.
 85. (contrôle du moteur) Jamais de « ← » entre deux nombres ou formules : il s'affiche à l'envers. Écrire « من … إلى … ».
+86. (géographie) Les fichiers de travail vont dans un sous-dossier du scratchpad propre au chapitre, jamais à sa racine.
