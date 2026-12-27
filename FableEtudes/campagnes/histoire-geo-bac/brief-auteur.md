@@ -163,3 +163,5 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 53. (audit 15) Une explication ne cite jamais le rang ni la lettre d'une option (« الأوّل », « الرابع ») : elle en reprend le contenu.
 54. (audit 15) Un désaccord du manuel avec lui-même s'explique à l'élève avec les deux chiffres et leurs contextes, jamais par un simple « chiffres variables ».
 55. (audit 15) Le défi ne rejoue ni un exemple résolu, ni un `::: piege`, ni une liste du cours : il apporte un document, un tri de preuves ou une comparaison que le cours n'a pas traités. Le commentaire d'un graphique cite toutes les valeurs, y compris les paliers.
+56. (audit 16) Un document que vise une consigne du manuel (tableau, série) figure dans le cours avec ses valeurs ; un terme testé (« نسبة التداين », « الحصيلة الهجرية ») y est défini.
+57. (audit 16) Au plus un quart des questions repose sur un calcul ; en d3, les quatre plans ou problématiques proposés touchent tous au sujet, et chacun a un défaut précis (partie manquante, période tronquée, rôles inversés).
