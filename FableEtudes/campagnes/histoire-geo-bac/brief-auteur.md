@@ -246,3 +246,8 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 136. (audit 31) « دون ذكر السنة » se vérifie sur tous les documents de la leçon : un graphique peut dater le chiffre que le texte laisse sans année.
 137. (audit 31) Une question d'ordre exige des étapes successives dans le manuel ; deux rôles donnés ensemble à un même élément ne sont pas deux étapes.
 138. (audit 31) Croquis tiré d'une carte : calculer l'échelle sur trois points, puis contrôler chaque autre point et chaque extrémité de ligne avec elle.
+139. (audit 32) Un reste à 100 n'est nommé (« الفلاحة ») que s'il est cohérent sur toutes les années du document et avec la valeur imprimée ailleurs.
+140. (audit 32) « المراتب الأولى » au pluriel veut dire les rangs de tête : un rang 2 ne le contredit pas.
+141. (audit 32) Un taux de groupe (viandes) se recalcule avec les effectifs de ses composantes avant d'être dit faux à cause d'une seule d'entre elles.
+142. (audit 32) Une phrase courte « produit, x % des exportations du monde » nomme toujours le vendeur : « للاتحاد 44% من صادرات الأدوية ».
+143. (audit 32) Une carte du manuel est vectorielle dans le PDF (`pdftocairo -svg`) : côtes, symboles et flèches s'y mesurent exactement.
