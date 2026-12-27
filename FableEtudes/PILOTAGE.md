@@ -46,7 +46,7 @@ Une **réservation** se lit sur les branches (`wip/<couple>`, PR ouvertes), jama
 
 ## 2. Tableau de suivi — niveau × matière × anciens examens
 
-État **mesuré le 2026-12-12** sur `main` (après privé#1068) par `npm run programme:etat -- --json`,
+État **mesuré le 2026-12-27** sur `main` (après privé#1534) par `npm run programme:etat -- --json`,
 les registres `sources-externes/web-*/gisement.json`, les transcriptions de
 `programmes-officiels/examens-nationaux/` et `mock-exams.json`. Pour le re-mesurer : même commande,
 depuis le moteur.
@@ -246,34 +246,32 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 **A. Anciens examens à exploiter** (sujets officiels → transcription → missions)
 
 - **Concours de 6ᵉ** : arabe, session 2025 seulement (`6web.edunet.tn/2025/arabe.pdf`, à prendre depuis un
-  poste) ; éducation islamique (matière à écrire d'abord).
-- **Baccalauréat, matière jamais exploitée** (sujets et corrigés officiels au Drive,
-  `examens-nationaux/bac/`) : mathématiques des sections Sciences de
-  l'informatique et Économie-gestion ; physique des quatre sections (pour l'informatique, les 22 sujets
-  2009-2019 sont déjà transcrits, seule leur partie chimie a ses missions) ; chimie de Sciences
-  expérimentales ; informatique ; technologie ; anglais.
-- **Baccalauréat, sessions restantes d'une matière déjà exploitée** : gestion 2020 et suivantes ;
-  mathématiques de Sciences expérimentales,
-  session principale 2015 (PDF illisible à la source).
+  poste). L'éducation islamique n'a pas d'épreuve au concours.
+- **Baccalauréat** : toutes les matières qui ont des sujets au Drive sont exploitées. Reste
+  l'histoire-géographie (Lettres, Économie-gestion) : **aucun sujet officiel au Drive**, source à fournir.
+- **Baccalauréat, sessions manquantes** : au-delà de 2019, seules les mathématiques sont exploitées ; les
+  autres matières notent ces sessions absentes du Drive, sauf la gestion, notée « non exploitée ».
+  Mathématiques de Sciences expérimentales, session principale 2015 : PDF illisible à la source. Épreuve Bases de données (section informatique) :
+  sujets transcrits, sans mission, faute de fiche et de chapitre.
 - **Épreuves blanches** : il n'en existe qu'en 9ᵉ (34 au registre). Aucune en 6ᵉ ni au Bac.
 
 **B. Chapitres à écrire**
 
 - 5ᵉ : mathématiques : mise à niveau de 02-05 et 12 sur la fiche (les 20 chapitres sont en place).
-- 2ᵉ secondaire Lettres : arabe 8 chapitres sur 13.
-- Matières entières : éducation islamique 6ᵉ, arabe et histoire-géographie de 1ʳᵉ secondaire, et les matières du tableau « sans fiche ni contenu ».
+- Matières entières : histoire-géographie de 1ʳᵉ secondaire, et les matières du tableau « sans fiche ni contenu ».
 
 **C. Fiches à compléter** (lecture du manuel ; tant qu'une fiche est partielle, les chapitres en
 place ne sont pas adossés au manuel page par page)
 
-- Primaire, 1ʳᵉ à 5ᵉ : toutes les matières, sauf l'arabe de 2ᵉ, l'éveil et les mathématiques de 5ᵉ.
+- Primaire, 1ʳᵉ à 5ᵉ : toutes les matières, sauf l'arabe de 2ᵉ ; et, en 5ᵉ, l'éducation islamique, l'éveil et les mathématiques.
 - 7ᵉ : arabe, anglais. 8ᵉ : anglais.
 - 9ᵉ : arabe (fiche partielle à dessein : manuel `101908` lu en entier, `101909` aux pages utiles).
-- 1ʳᵉ secondaire : arabe, histoire-géographie. 2ᵉ secondaire : arabe (Lettres).
+- 1ʳᵉ secondaire : histoire-géographie. 2ᵉ secondaire : arabe (Lettres), le théâtre des autres sections.
 
-**D. Sujets à rattacher à leur fiche** (étape A5.4, 18 sujets) : français et mathématiques
-(informatique) de 2ᵉ secondaire ; anglais de 3ᵉ secondaire (5 sections) ; anglais et français
-du Bac (4 ou 5 sections chacun).
+**D. Sujets à rattacher à leur fiche** (étape A5.4, 31 sujets au 2026-12-27) : 8 de 2ᵉ secondaire
+(anglais, français, mathématiques de la section informatique), 5 d'anglais de 3ᵉ secondaire, 18 du
+Bac (anglais, français, philosophie, arabe et histoire-géographie des sections qui partagent une
+fiche). Le contenu existe : seul le lien `sujets` de la fiche manque.
 
 **E. Défauts connus à corriger**
 
