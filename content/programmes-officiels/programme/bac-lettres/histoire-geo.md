@@ -2541,6 +2541,11 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ ce qui précède. ⛔ Le récit de la guerre froide (H09). Rien n'est marqué propre à une section dans le manuel.
 
 **Anomalies**
+- Production soviétique (p. 182) : la colonne « 1945 » donne pour l'électricité (48.3) et l'acier (18.3) les valeurs que la p. 31 donne pour 1940 : ne pas utiliser cette colonne.
+- « 89 % » de l'or mondial aux États-Unis en 1944 : contredit par la p. 86 (54,3 % en 1938, 60,2 % en 1945, calculés) : ne pas citer.
+- « 03/1976 » pour ندوة الجماييك : date de l'article cité ; ne garder que 1976.
+- Rouble : 5000 en avril 1994 contre 3500 pour l'année 1994 ; « 2300 % » daté 1993 : incohérents, ne pas interroger.
+- Structure de l'ADN datée 1954 : date établie 1953. « O.C.D.E » dite européenne. أرون « أفيون المثقفين » daté 1957 (paru en 1955).
 - تاتشر : « (1979-1980 ) » (p. 191) / 1979-1990 (p. 181). Garder 1990.
 - قاقارين : 12 أكتوبر 1961 (p. 186) / أفريل 1961 (H09, p. 169) / 1961 (p. 194). Garder avril ou l'année.
 - الأنترنات : 1991 (frise p. 177) / 1995 (p. 195). Ne pas interroger la date.

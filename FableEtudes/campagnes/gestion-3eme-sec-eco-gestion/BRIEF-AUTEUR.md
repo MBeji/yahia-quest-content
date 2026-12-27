@@ -139,3 +139,4 @@ Chapitres 05 à 07 (audits du 2026-12-26), 31 MAJOR dont une vingtaine de rejeux
     nom de… ». Un calcul n'y a sa place que si la source calcule ; une division sans notion ne compte pas comme question.
 29. **Une date, un mot (« convenu », « conclu ») peut ouvrir une seconde réponse** : après rédaction, défends chaque distracteur à voix haute ;
     s'il tient, change l'énoncé. Tout énoncé de prix dit HT ou TTC et la base du taux.
+30. **Tout mot technique d'une question est défini dans le cours** du chapitre (ou rappelé d'un mot s'il vient d'un chapitre précédent). Chapitre 27 : « solde » et « soldé » portaient onze questions et n'étaient définis nulle part. Avant de rendre : liste les mots techniques des énoncés et cherche chacun dans `cours.md`.
