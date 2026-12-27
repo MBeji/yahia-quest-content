@@ -160,3 +160,6 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 50. Un différend entre deux acteurs se présente avec les arguments de chacun, à longueur comparable : l'équilibre se mesure, il ne se déclare pas.
 51. Un fait que le manuel ne date pas n'est pas daté dans une question.
 52. Un contenu juridique ou historique que le manuel ne porte pas ne passe pas sous « شرح منّا » : cette mention est réservée au sens courant d'un mot.
+53. (audit 15) Une explication ne cite jamais le rang ni la lettre d'une option (« الأوّل », « الرابع ») : elle en reprend le contenu.
+54. (audit 15) Un désaccord du manuel avec lui-même s'explique à l'élève avec les deux chiffres et leurs contextes, jamais par un simple « chiffres variables ».
+55. (audit 15) Le défi ne rejoue ni un exemple résolu, ni un `::: piege`, ni une liste du cours : il apporte un document, un tri de preuves ou une comparaison que le cours n'a pas traités. Le commentaire d'un graphique cite toutes les valeurs, y compris les paliers.
