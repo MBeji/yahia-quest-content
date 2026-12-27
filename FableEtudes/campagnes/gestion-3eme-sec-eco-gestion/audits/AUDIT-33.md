@@ -160,3 +160,67 @@ Contrôle (FDR ; BFR) : a 10 ; 4. b −5 ; 2. c 15 ; 21. d 40 ; 28. Seul c convi
 ## Après correction
 
 9 QCM, 1 clé la plus longue (quiz Q5, 11 %) ; clés a 2, b 2, c 3, d 2 ; 21 questions hors QCM. Les textes proposés ont été recalculés par script et confrontés au cours, aux chapitres 29, 31 et 32 et aux chapitres 23 à 25 du Bac.
+
+## Contre-audit (2026-12-27, second auditeur, contexte vierge)
+
+**Verdict : NON LIVRABLE en l'état : 0 BLOCKER, 2 MAJOR, 7 MINOR.** Livrable dès que C1 et C2 sont posés ; les MINOR se posent dans le même passage.
+
+### Contrôlé et juste
+
+- 30 questions résolues avant lecture des clés : 30 sur 30 identiques. Calculs et équilibre des bilans refaits par script (boss Q5 : 164 000 ; défi Q2 : 240 000 puis 320 000 ; les quatre ateliers du défi Q3).
+- Les 6 MAJOR et 9 MINOR du premier audit sont traités.
+- **Questions refaites** : quiz Q1 et Q6, boss Q1 et Q6, défi Q1 et Q3, pratique Q1 ont une seule réponse, et l'erreur visée ne redonne pas la clé. Seule l'explication du défi Q3 est à retoucher (c1).
+- **Figure 2** (rendue en image) : le titre « Financement » convient, rien ne se touche. Figure 1 : voir c6.
+- **Quiz Q6 / révision Q5** : un seul raisonnement commun, payer par banque une dette d'exploitation (salaires, fournisseur). Aucun énoncé ne donne la réponse de l'autre. Retouche légère en c2.
+- Révision Q2 se trouve aussi par l'égalité des totaux (chapitre 32). Ce chemin est légitime à ce niveau : question gardée.
+
+### MAJOR
+
+**C1. `quiz` Q3 : rejoue la notion « Trois situations ».** Le cours ouvre sur « Fil-Corail a un FDR de 40 000 D et une TN de −6 000 D. Que peut-on en déduire ? », puis calcule BFR = 40 000 − (−6 000) = 46 000. Le quiz donne un FDR positif et une TN négative, et demande « ce qu'on peut affirmer » : même couple, même question, même calcul. L'inconnue devient le FDR, qui se révèle négatif. Clés **a, d** :
+
+```json
+{
+  "type": "multi",
+  "prompt": "La tonnellerie Douve-Pourpre a un besoin en fonds de roulement de 22 000 D et une trésorerie nette de −30 000 D. Coche ce qu'on peut affirmer.",
+  "options": [
+    { "id": "a", "text": "Ses emplois stables dépassent ses ressources stables de 8 000 D" },
+    { "id": "b", "text": "Son fonds de roulement est de 52 000 D" },
+    { "id": "c", "text": "Elle n'a plus un seul dinar en banque ni en caisse" },
+    { "id": "d", "text": "Sa trésorerie passif dépasse sa trésorerie actif" },
+    { "id": "e", "text": "Son exploitation dégage une ressource" }
+  ],
+  "answerKey": { "correct": ["a", "d"] },
+  "explanation": "FDR = BFR + TN = 22 000 − 30 000 = −8 000 D : les emplois stables dépassent les ressources stables. TN négative : la trésorerie passif dépasse la trésorerie actif, qui n'est pas forcément nulle. Le BFR est positif : l'exploitation demande de l'argent, elle n'en dégage pas.",
+  "difficulty": 2
+}
+```
+
+Poser avec elle la retouche c4 du cours, qui montre la relation FDR = BFR + TN.
+
+**C2. `02-boss` Q2 : double 31 boss Q3 et se passe du chapitre.** « Concours bancaires : montant effacé », tous les autres postes donnés : l'égalité des totaux suffit (170 + 40 + 35 + 4 − 200 − 28 = 21), comme au chapitre 31. Ni FDR, ni BFR, ni TN ne servent, et la difficulté 3 tombe. Sans la liste des postes, ce raccourci disparaît. Clé **21 000**, inchangée :
+
+```json
+{
+  "type": "numeric",
+  "prompt": "La ferblanterie Étain-Safran a au 31 décembre :\n• ressources stables : 200 000 D ;\n• emplois stables : 170 000 D ;\n• BFR : 35 000 D.\nElle laisse ensuite plus de temps à ses clients pour payer : ses créances montent de 12 000 D. Les autres postes du BFR, les ressources stables et les emplois stables ne changent pas. Elle veut garder 4 000 D de liquidités. De quel montant total de concours bancaires a-t-elle alors besoin, en D ?",
+  "answerKey": { "value": 21000, "unit": "D" },
+  "explanation": "FDR = 200 000 − 170 000 = 30 000 D. Nouveau BFR = 35 000 + 12 000 = 47 000 D. TN = 30 000 − 47 000 = −17 000 D. Trésorerie passif = trésorerie actif − TN = 4 000 + 17 000 = 21 000 D.",
+  "difficulty": 3
+}
+```
+
+Valeurs des erreurs : 9 000 (hausse oubliée), 17 000 (liquidités oubliées), 13 000 (liquidités retranchées). Aucune ne redonne la clé.
+
+### MINOR
+
+- **c1. `04-defi` Q3, explication** : elle cite les options par leur rang (« Le troisième », « Le deuxième »). Écrire : « Il faut un FDR positif, mais plus petit que le BFR, donc une TN négative. L'atelier qui a 60 d'emplois stables a FDR = 75 − 60 = 15 et TN = 4 − 10 = −6, donc un BFR de 21. Celui qui en a 70 a une TN négative, mais aussi un FDR négatif. Les deux autres ont une TN positive. »
+- **c2. `03-revision` Q5, option a** (voisine de la ligne « salaires » du quiz Q6) : « Encaisser par banque la facture ancienne d'un client ». Clés inchangées (b, c, e). Dernière phrase de l'explication : « Encaisser une créance ou vendre comptant le stock diminue le BFR. »
+- **c3. Cours, « Comparer deux années et agir »** : quiz Q6, révision Q5, défi Q4 et Q6 demandent de lire l'effet d'une opération, mais la méthode n'est écrite que dans l'étiquette d'erreur. Ajouter après « Un découvert plus élevé comble un manque, mais il ne change ni le FDR ni le BFR. », en paragraphe séparé : « Pour lire l'effet d'une opération, repère les postes touchés et la masse de chacun. Les postes stables jouent sur le FDR ; les postes courants hors trésorerie jouent sur le BFR. »
+- **c4. Cours, exemple « Le BFR de Fil-Corail », ligne 2** : FDR = BFR + TN est énoncée, jamais montrée (leçon 25). Écrire : « 2. Contrôle, en cherchant le FDR : BFR + TN = 46 000 + (−6 000) = 40 000 D. »
+- **c5. `quiz` Q5, explication** : « crédits de trésorerie » n'est pas défini dans ce chapitre (leçon 30). Fin de phrase : « rien ne finance le besoin du cycle d'exploitation, qui repose sur des concours bancaires. »
+- **c6. Figure 1** : « 148 000 » est écrit dans la partie verte, aussi haute que les 120 000 d'en face ; on peut lire 148 000 + 28 000. Remplacer `<text x="225" y="95">148 000</text>` par `<text x="225" y="95">148 000 en tout</text>`.
+- **c7. Cours, exemple « Un camion à la mercerie »** : la seule mercerie du cours, Fil-Corail, a un FDR de 40 000 D, et l'exemple en donne 50 000. Titre : « Un camion à la minoterie ».
+
+### Après retouches
+
+9 QCM inchangés dans leur forme : 1 clé la plus longue (quiz Q5, 11 %). 21 questions hors QCM. Les deux textes neufs ont été recalculés par script et confrontés au cours, aux chapitres 29, 31 et 32 et au Bac 25 et 27.
