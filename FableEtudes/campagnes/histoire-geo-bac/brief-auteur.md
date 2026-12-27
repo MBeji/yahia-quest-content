@@ -199,3 +199,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 89. (audit 22) Avant de dire « nord », « sud » ou « autour de » d'après une carte, repérer sa projection et le contour des pays : sur une carte centrée sur le pôle, le sud n'est pas en bas.
 90. (audit 22) Cercles proportionnels : donner les valeurs de la légende et vérifier que leurs surfaces suivent ces valeurs avant d'en tirer un rapport.
 91. (audit 22) Un chiffre du texte que ne porte aucun document de la leçon se donne à l'élève attribué au texte, avec cette précision ; il ne disparaît pas en silence.
+92. (audit 23) Un renvoi à une autre leçon nomme la leçon et la page (« درس الأدفاق المالية، ص 35 »), jamais « الفصل السابق » : l'ordre des chapitres trompe.
+93. (audit 23) Le texte de l'élève ne parle pas des choix de l'auteur (« لا نسأل », « لا نبني سؤالا ») : il dit quelle donnée ne pas employer, pourquoi, et quoi écrire à la place.
+94. (audit 23) Le nom abrégé d'un modèle garde son sens : « المعوّض للتوريد », jamais « نموذج التوريد ».
+95. (audit 23) Quand un document nomme un groupe de pays autrement que le glossaire (النمور pour les dragons), la question emploie le nom du cours et le cours signale l'écart.
+96. (audit 23) Un indicateur composite (IDH) se donne avec ses composantes, même si le manuel les tait ; deux éditions au calcul différent ne se comparent pas.
+97. (audit 23) Un « لأنّ » dans un `::: verifie` se contrôle comme une question : « كما أنّ » dans le document n'est pas une cause.
