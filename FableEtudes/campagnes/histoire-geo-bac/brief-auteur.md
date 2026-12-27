@@ -246,3 +246,19 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 136. (audit 31) « دون ذكر السنة » se vérifie sur tous les documents de la leçon : un graphique peut dater le chiffre que le texte laisse sans année.
 137. (audit 31) Une question d'ordre exige des étapes successives dans le manuel ; deux rôles donnés ensemble à un même élément ne sont pas deux étapes.
 138. (audit 31) Croquis tiré d'une carte : calculer l'échelle sur trois points, puis contrôler chaque autre point et chaque extrémité de ligne avec elle.
+139. (audit 32) Un reste à 100 n'est nommé (« الفلاحة ») que s'il est cohérent sur toutes les années du document et avec la valeur imprimée ailleurs.
+140. (audit 32) « المراتب الأولى » au pluriel veut dire les rangs de tête : un rang 2 ne le contredit pas.
+141. (audit 32) Un taux de groupe (viandes) se recalcule avec les effectifs de ses composantes avant d'être dit faux à cause d'une seule d'entre elles.
+142. (audit 32) Une phrase courte « produit, x % des exportations du monde » nomme toujours le vendeur : « للاتحاد 44% من صادرات الأدوية ».
+143. (audit 32) Une carte du manuel est vectorielle dans le PDF (`pdftocairo -svg`) : côtes, symboles et flèches s'y mesurent exactement.
+144. (audit 33) Quand plusieurs parts d'un même tableau ne concordent pas, calculer le total que chacune implique : les parts qui donnent le même total se confirment, et celle qui est seule est la suspecte, même si c'est celle du sujet de la leçon.
+145. (audit 33) Avant de soupçonner un chapitre publié à cause d'un chiffre d'une autre leçon, chercher le total mondial dans la leçon générale (أدفاق) : il départage les deux.
+146. (audit 33) Une expression que le manuel cite sans auteur ne reçoit pas d'auteur dans l'énoncé.
+147. (audit 33) Une question sur l'avis d'un auteur donne l'extrait dans l'énoncé, ou le cours donne la partie de l'avis qu'elle interroge, pas seulement une autre partie du même texte.
+148. (audit 34) Quand un nombre et une phrase du même paragraphe se contredisent, tester la phrase sur chaque année du document voisin : elle peut être restée juste pour une date antérieure, et la conduite est alors de dater, non de rejeter.
+149. (audit 34) Un pays éloigné que le manuel dessine dans un cadre garde ce cadre dans le croquis ; sans lui, sa position devient fausse.
+150. (audit 34) Sur une carte refaite, contrôler par calcul que chaque étiquette de pays, et chaque bout de trait, tombe dans son propre tracé ou touche son bord ; une étiquette de mer tombe dans l'eau.
+151. (audit 34) Une couleur corrigée par nous sur une carte (île, territoire absent de la légende) se dit à l'élève avec la couleur imprimée.
+152. (audit 34) Question d'ordre : une « transformation des années 90 » n'est pas une étape datable ; ne pas la placer à côté d'un événement de la même décennie.
+153. (audit 34) « Quels objectifs de telle politique » : les distracteurs viennent de la même politique ou du même thème, sinon le mot de l'énoncé désigne la clé.
+154. (audit 34) Une date juste ajoutée contre le manuel porte la mention « تصحيح منّا » et dit que le livre ne l'imprime pas.
