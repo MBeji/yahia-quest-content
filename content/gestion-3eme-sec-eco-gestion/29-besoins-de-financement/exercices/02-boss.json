@@ -1,0 +1,124 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Les dossiers à chiffrer",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un atelier de poterie a réuni 101 000 D, le montant exact de son devis d'extension (sans TVA) :\n• atelier de 500 m² à 80 D le m² ;\n• fours : 45 000 D ;\n• tours : 16 000 D.\nMais le m² coûte finalement 100 D, et l'installation des fours, oubliée, ajoute 5 000 D. Il garde les fours et les tours, et ne peut pas réunir plus. De combien de m² doit-il réduire l'atelier, en m² ?",
+      "answerKey": {
+        "value": 150,
+        "unit": "m²"
+      },
+      "explanation": "Reste pour l'atelier : 101 000 − 45 000 − 16 000 − 5 000 = 35 000 D. Surface possible : 35 000 ÷ 100 = 350 m². Réduction : 500 − 350 = 150 m².",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une librairie ouvre en janvier. Données, sans TVA (30 jours = un mois) :\n• achats de 8 000 D par mois dès janvier, payés à 30 jours ;\n• salaires de 6 000 D par mois, payés le mois même ;\n• loyer de 9 000 D, payé en janvier puis en avril, pour trois mois à chaque fois ;\n• ventes : février 10 000 D, mars 20 000 D, avril 30 000 D, encaissées à 60 jours.\nDe janvier à mai, quel est le plus fort besoin de financement cumulé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "56 000 D, à la fin d'avril"
+        },
+        {
+          "id": "b",
+          "text": "50 000 D, à la fin de mai",
+          "misconceptionTag": "gestion.besoins.cumul-mal-lu"
+        },
+        {
+          "id": "c",
+          "text": "47 000 D, à la fin d'avril"
+        },
+        {
+          "id": "d",
+          "text": "15 000 D, à la fin de janvier",
+          "misconceptionTag": "gestion.besoins.cumul-mal-lu"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Soldes : janvier −15 000 ; février −14 000 ; mars −14 000 ; avril 10 000 − 23 000 = −13 000 ; mai 20 000 − 14 000 = 6 000. Cumuls : −15 000, −29 000, −43 000, −56 000, −50 000. Le besoin le plus fort est de 56 000 D, fin avril.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour chaque table, un menuisier paie 45 D de bois à la réception, puis 25 D de salaire et 10 D d'autres charges pendant la fabrication. Il la vend 130 D (montants sans TVA). Aujourd'hui, il a :\n• le bois de 60 tables, pas encore commencées ;\n• 20 tables terminées, en magasin ;\n• 30 tables livrées, que les clients n'ont pas payées.\nQuelle somme est bloquée dans son exploitation, en D ?",
+      "answerKey": {
+        "value": 6700,
+        "unit": "D"
+      },
+      "explanation": "Pour les 60 tables à venir, seul le bois est payé : 60 × 45 = 2 700 D. Les 20 tables en magasin et les 30 tables livrées ont coûté chacune 45 + 25 + 10 = 80 D : 50 × 80 = 4 000 D. Total : 6 700 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une agence de publicité de Tunis achète :\n• une camionnette à 32 000 D, l'ancienne étant hors d'usage ;\n• un ordinateur à 1 500 D pour un graphiste recruté, car les commandes débordent ;\n• un appareil photo à 4 000 D, bien plus performant, qui réduit le coût de chaque photo, à la place d'un ancien qui fonctionne encore.\nMontants sans TVA. Coche les affirmations justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La camionnette, toute neuve, est une modernisation"
+        },
+        {
+          "id": "b",
+          "text": "L'ordinateur du graphiste relève de l'expansion"
+        },
+        {
+          "id": "c",
+          "text": "L'appareil photo, mis à la place de l'ancien, est un remplacement"
+        },
+        {
+          "id": "d",
+          "text": "Les trois achats créent un besoin de 37 500 D"
+        },
+        {
+          "id": "e",
+          "text": "L'ordinateur d'un salarié recruté est une création"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "La camionnette remplace un bien usé : remplacement. L'ordinateur augmente la capacité : expansion. L'ancien appareil n'est pas usé, le nouveau est plus performant : modernisation. L'entreprise existe déjà : rien ici n'est une création. Les besoins font 32 000 + 1 500 + 4 000 = 37 500 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une fabrique de sandales paie son cuir à la réception. Il reste 12 jours en stock, la fabrication dure 5 jours, les sandales restent 20 jours en magasin et les clients paient à 30 jours. La direction divise par deux le temps de stockage des sandales finies et veut une durée à financer de 45 jours. Quel délai peut-elle encore laisser à ses clients, en jours ?",
+      "answerKey": {
+        "value": 18,
+        "unit": "jours"
+      },
+      "explanation": "Stock des sandales : 20 ÷ 2 = 10 jours. Temps avant la vente : 12 + 5 + 10 = 27 jours. Délai possible : 45 − 27 = 18 jours.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Relevé d'un grossiste en électroménager :\n• année 1 : ventes 120 000 D, argent bloqué dans l'exploitation 30 000 D ;\n• année 2 : ventes 360 000 D, argent bloqué 90 000 D ;\n• année 3 : ventes 360 000 D, argent bloqué 130 000 D.\nMontants sans TVA ; les prix n'ont pas changé. Quelle cause peut expliquer la hausse de l'année 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des ventes élevées, qui font grandir le besoin d'année en année"
+        },
+        {
+          "id": "b",
+          "text": "Des marchandises gardées ou des clients attendus plus longtemps"
+        },
+        {
+          "id": "c",
+          "text": "L'achat d'un camion de livraison, qui servira des années"
+        },
+        {
+          "id": "d",
+          "text": "Des clients qui paient plus vite que pendant l'année 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En année 3, les ventes ne bougent pas, mais plus d'argent est bloqué : les stocks ou les sommes dues par les clients durent plus. Le camion est un investissement, et un paiement plus rapide réduirait le besoin.",
+      "difficulty": 3
+    }
+  ]
+}

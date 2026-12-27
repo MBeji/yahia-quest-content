@@ -1,0 +1,147 @@
+{
+  "title": "🧾 Quiz : documents et écritures de la paie",
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "La menuiserie Boisdune organise son service de paie. Coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fiche individuelle de salaire remplace le bulletin remis au salarié"
+        },
+        {
+          "id": "b",
+          "text": "Une somme payée par le seul employeur peut figurer sur le bulletin d'un salarié"
+        },
+        {
+          "id": "c",
+          "text": "Une entreprise qui tient un livre de paie est dispensée d'établir les bulletins"
+        },
+        {
+          "id": "d",
+          "text": "La fiche individuelle de salaire prépare la déclaration annuelle envoyée à la CNSS"
+        },
+        {
+          "id": "e",
+          "text": "Le reste à payer d'un bulletin du mois doit se retrouver dans l'état de paie"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Le bulletin peut indiquer le total des cotisations patronales ; l'état de paie reprend les mentions des bulletins. La fiche individuelle ne remplace pas le bulletin et sert à la déclaration annuelle destinée à l'administration fiscale. Le livre de paie s'ajoute aux bulletins.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "État de paie de mai de la confiserie Sucreline, où la colonne des salaires bruts est effacée : CNSS salariale 465 D ; IRPP 310 D ; acomptes retenus 200 D ; reste à payer 5 025 D. Aucune autre retenue. Quel montant porte-t-on au débit du compte 64 pour la charge des salaires, avant la part patronale, en D ?",
+      "answerKey": {
+        "value": 6000,
+        "unit": "D"
+      },
+      "explanation": "On remonte au brut : 5 025 + 200 + 310 + 465 = 6 000 D. La charge des salaires est ce total : les retenues ne la diminuent pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fin avril, le compte 427 de l'hôtel Sable-Corail est créditeur de 75 D. Quelle opération le soldera ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le versement de 75 D au créancier d'un salarié"
+        },
+        {
+          "id": "b",
+          "text": "Une retenue de 75 D de plus sur la paie d'un salarié",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        },
+        {
+          "id": "c",
+          "text": "Le versement au Trésor des 75 D d'impôt retenu",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le versement des 75 D de salaire à un salarié",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le 427 est crédité quand on retient une opposition ou une cession, et débité quand on paie le tiers. S'il reste créditeur, la retenue est faite et le tiers attend son argent.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour la paie de juin de l'imprimerie Encrevive, le compte 453 a reçu deux crédits : 325,500 D et 672 D. L'un vient de l'écriture des retenues, l'autre de celle des charges patronales. Données : CNSS salariale 7,75 % et patronale 16 % du salaire brut. Quel est le total porté au débit du compte 64 pour cette paie, en D ?",
+      "answerKey": {
+        "value": 4872,
+        "unit": "D"
+      },
+      "explanation": "La part patronale est la plus grande : 672 D. Salaires bruts : 672 ÷ 0,16 = 4 200 D (contrôle : 4 200 × 0,0775 = 325,500 D). Débit du 64 : 4 200 + 672 = 4 872 D. La part salariale est déjà dans le brut.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonderie Ferlumine vire à la CNSS les cotisations d'un trimestre, déjà toutes enregistrées au compte 453. Le comptable écrit : débit 64 ; crédit 532. Quelle est la conséquence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La charge est juste et la dette du 453 est soldée",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        },
+        {
+          "id": "b",
+          "text": "La charge est comptée deux fois et la dette reste au 453"
+        },
+        {
+          "id": "c",
+          "text": "La charge est juste et la dette passe au compte 425",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        },
+        {
+          "id": "d",
+          "text": "La charge est comptée deux fois et la dette au 453 est soldée",
+          "misconceptionTag": "gestion.ecriture.paie-reglement-mal-impute"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le versement éteint une dette : il fallait débiter le 453. En débitant le 64, on ajoute une seconde fois la charge et le 453 garde son solde créditeur.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La paie d'avril d'une miroiterie est calculée, mais rien n'est encore écrit au journal. On apprend qu'une opposition de 50 D frappe la paie d'un tailleur de verre. Coche ce que cette opposition modifie.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le total de la colonne « reste à payer » de l'état de paie"
+        },
+        {
+          "id": "b",
+          "text": "Le salaire imposable sur le bulletin du tailleur de verre"
+        },
+        {
+          "id": "c",
+          "text": "Le débit du compte 64 pour les salaires bruts du mois"
+        },
+        {
+          "id": "d",
+          "text": "Le débit du compte 425 dans l'écriture des retenues"
+        },
+        {
+          "id": "e",
+          "text": "Le crédit du compte 453 dans l'écriture des retenues"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "L'opposition se retire après le salaire imposable : le brut, la CNSS et l'imposable ne changent pas, donc ni le 64 ni le 453. Le reste à payer baisse de 50 D. L'écriture des retenues gagne 50 D : au débit du 425 et au crédit du 427.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "title": "⚔️ Boss ⭐⭐⭐ : Le contrôleur des écritures",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Paie d'un atelier : salaires bruts 4 000 D ; CNSS salariale 310 D ; IRPP 180 D ; acompte retenu 120 D ; aucune opposition ni cession. Écriture des retenues proposée :\n• débit 425 : 610\n• crédit 453 : 310\n• crédit 432 : 180\n• crédit 427 : 120\nOù est l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le débit du 425 devrait porter les 4 000 D de salaires bruts"
+        },
+        {
+          "id": "b",
+          "text": "Le crédit du 453 devrait ajouter la part patronale à cette ligne",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Le montant de 120 D devrait être crédité au compte 421"
+        },
+        {
+          "id": "d",
+          "text": "Le compte 425 devrait être crédité, et les trois autres débités",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un acompte retenu se crédite au 421. Le 427 est réservé aux oppositions et cessions. Le débit de 610 D est bien le total des retenues.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le journal de paie d'une savonnerie porte au crédit du 453, pour un mois, 1 140 D au total : retenue salariale de 7,75 % et part patronale de 16 %. La paie comporte aussi un IRPP de 228 D et un acompte de 200 D. Quel reste à payer doit-on au personnel, en D ?",
+      "answerKey": {
+        "value": 4000,
+        "unit": "D"
+      },
+      "explanation": "Brut : 1 140 ÷ 0,2375 = 4 800 D. Retenue salariale : 4 800 × 0,0775 = 372 D. Reste : 4 800 − 372 − 228 − 200 = 4 000 D. La part patronale n'est pas retenue.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Paie de septembre d'une société, toute enregistrée : bruts 5 000 D ; CNSS salariale 387,500 D ; IRPP 260 D ; opposition 150 D ; part patronale 800 D. Le 30 septembre, seul le reste à payer est viré. L'opposition sera payée le 5 octobre, l'IRPP le 10, la CNSS le 15. Au 30 septembre au soir, pour cette seule paie, coche les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La banque a déjà payé 5 000 D au titre de cette paie"
+        },
+        {
+          "id": "b",
+          "text": "Le compte 425 est soldé"
+        },
+        {
+          "id": "c",
+          "text": "Le compte 427 est soldé"
+        },
+        {
+          "id": "d",
+          "text": "Le compte 453 est créditeur de 1 187,500 D"
+        },
+        {
+          "id": "e",
+          "text": "Le compte 432 est créditeur de 260 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Reste viré : 5 000 − 387,500 − 260 − 150 = 4 202,500 D, ce qui solde le 425. Restent dus : 453 (387,500 + 800 = 1 187,500 D), 432 (260 D) et 427 (150 D).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "État de paie de trois salariés d'une fonderie. CNSS salariale : 7,75 % du brut.\n• Mouleur : brut 600 D, IRPP 20 D\n• Fondeur : brut 800 D, IRPP 45 D, acompte 100 D\n• Contremaître : brut 1 000 D, IRPP 70 D\nAucune autre retenue. Quel est le total de la colonne « reste à payer », en D ?",
+      "answerKey": {
+        "value": 1979,
+        "unit": "D"
+      },
+      "explanation": "Bruts : 2 400 D. CNSS : 2 400 × 0,0775 = 186 D. IRPP : 135 D. Acompte : 100 D. Reste : 2 400 − 186 − 135 − 100 = 1 979 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Paie d'une papeterie : bruts 3 000 D ; CNSS salariale 232,500 D ; IRPP 117,500 D ; opposition 90 D. Le reste à payer exact, 2 560 D, a été viré. Pourtant le 425 reste créditeur de 90 D. Quelle erreur l'explique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'opposition n'a pas été enregistrée avec les retenues"
+        },
+        {
+          "id": "b",
+          "text": "L'opposition a été enregistrée deux fois avec les retenues"
+        },
+        {
+          "id": "c",
+          "text": "La part patronale a été débitée au 425 avec les retenues",
+          "misconceptionTag": "gestion.paie.salarie-et-employeur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "L'acompte d'un salarié a été retenu en plus de l'opposition"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans l'écriture de l'opposition, le 425 n'est débité que de 350 D (CNSS et IRPP), puis de 2 560 D : il garde 90 D au crédit. Les trois autres erreurs le rendraient débiteur.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le 12 mars, un peintre reçoit en espèces un acompte de 200 D, bien enregistré ce jour-là. À la paie, l'acompte est oublié : il n'est pas retiré du reste à payer ni repris dans l'écriture des retenues, et ce reste est viré. Quel compte garde la trace de l'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le 425, débiteur de 200 D",
+          "misconceptionTag": "gestion.ecriture.paie-comptes-de-retenues-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Le 421, débiteur de 200 D"
+        },
+        {
+          "id": "c",
+          "text": "Le 421, créditeur de 200 D",
+          "misconceptionTag": "gestion.compte.debit-credit-inverses"
+        },
+        {
+          "id": "d",
+          "text": "Le 425, créditeur de 200 D",
+          "misconceptionTag": "gestion.ecriture.paie-retenue-oubliee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'acompte a été débité au 421, qui n'est jamais crédité : il garde 200 D au débit, car le peintre a reçu cette somme deux fois. Le 425 est soldé : les retenues et le virement font ensemble tout le brut.",
+      "difficulty": 3
+    }
+  ]
+}
