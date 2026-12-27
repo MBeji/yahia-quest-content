@@ -251,3 +251,7 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 141. (audit 32) Un taux de groupe (viandes) se recalcule avec les effectifs de ses composantes avant d'être dit faux à cause d'une seule d'entre elles.
 142. (audit 32) Une phrase courte « produit, x % des exportations du monde » nomme toujours le vendeur : « للاتحاد 44% من صادرات الأدوية ».
 143. (audit 32) Une carte du manuel est vectorielle dans le PDF (`pdftocairo -svg`) : côtes, symboles et flèches s'y mesurent exactement.
+144. (audit 33) Quand plusieurs parts d'un même tableau ne concordent pas, calculer le total que chacune implique : les parts qui donnent le même total se confirment, et celle qui est seule est la suspecte, même si c'est celle du sujet de la leçon.
+145. (audit 33) Avant de soupçonner un chapitre publié à cause d'un chiffre d'une autre leçon, chercher le total mondial dans la leçon générale (أدفاق) : il départage les deux.
+146. (audit 33) Une expression que le manuel cite sans auteur ne reçoit pas d'auteur dans l'énoncé.
+147. (audit 33) Une question sur l'avis d'un auteur donne l'extrait dans l'énoncé, ou le cours donne la partie de l'avis qu'elle interroge, pas seulement une autre partie du même texte.
