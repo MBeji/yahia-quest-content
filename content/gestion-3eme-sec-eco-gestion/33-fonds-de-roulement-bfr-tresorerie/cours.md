@@ -66,19 +66,18 @@ Un FDR **positif** est une **marge de sécurité** : une réserve de ressources 
 
 ::: figure Le FDR est la partie des ressources stables qui dépasse les emplois stables
 <svg viewBox="0 0 320 180">
-<rect x="50" y="30" width="100" height="80" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.2"/>
-<rect x="170" y="30" width="100" height="125" fill="#bbf7d0" stroke="#0f172a" stroke-width="1.2"/>
-<rect x="170" y="110" width="100" height="45" fill="#fde68a" stroke="#0f172a" stroke-width="1.2"/>
-<path d="M50 110 L170 110" fill="none" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="5 3"/>
+<rect x="35" y="30" width="120" height="108" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.2"/>
+<rect x="165" y="30" width="120" height="133" fill="#bbf7d0" stroke="#0f172a" stroke-width="1.2"/>
+<rect x="165" y="138" width="120" height="25" fill="#fde68a" stroke="#0f172a" stroke-width="1.2"/>
+<path d="M35 138 L165 138" fill="none" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="5 3"/>
 <g font-size="11" fill="#0f172a" text-anchor="middle">
-<text x="100" y="18" font-weight="700">Emplois</text>
-<text x="220" y="18" font-weight="700">Ressources</text>
-<text x="100" y="68">Emplois stables</text>
-<text x="100" y="83">120 000</text>
-<text x="220" y="68">Ressources stables</text>
-<text x="220" y="83">148 000</text>
-<text x="220" y="130" font-weight="700">FDR</text>
-<text x="220" y="145">28 000</text>
+<text x="95" y="18" font-weight="700">Emplois</text>
+<text x="225" y="18" font-weight="700">Ressources</text>
+<text x="95" y="80">Emplois stables</text>
+<text x="95" y="95">120 000</text>
+<text x="225" y="80">Ressources stables</text>
+<text x="225" y="95">148 000</text>
+<text x="225" y="154" font-weight="700">FDR : 28 000</text>
 </g>
 </svg>
 :::

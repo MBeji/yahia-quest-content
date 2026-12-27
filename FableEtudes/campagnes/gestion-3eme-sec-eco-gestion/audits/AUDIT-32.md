@@ -254,3 +254,43 @@ Un associé verse 10 000 D en banque à un atelier. Puis l'atelier paie 4 000 D 
 - **Pratique Q5** applique le `::: piege` à cinq corrections chiffrées : gardée.
 
 Après corrections : 9 QCM, clés a 2, b 3, c 2, d 2, 0 clé la plus longue ; toujours 14 `numeric`.
+
+---
+
+## Contre-audit (2026-12-27, second auditeur, contexte vierge)
+
+**Verdict : LIVRABLE.** 0 BLOCKER, 0 MAJOR, 3 MINOR (aucun ne bloque).
+
+### Vérifié
+
+- **30 clés sur 30** retrouvées avant lecture des clés, calculs refaits par script. Aucune seconde réponse défendable.
+- **Corrections du premier audit** : M1 à M6 et les MINOR sont dans le chapitre, parfois avec une rédaction de l'auteur, relue ici.
+- **Quiz Q5 (M2)** : les quatre effets sont distincts et justes. Parenté avec le défi Q4 du 31 acceptable : là-bas, on repère dans un bilan comptable les erreurs qui gardent l'égalité ; ici, on dit quel total est faux et dans quel sens, avec des erreurs propres au bilan fonctionnel (transfert oublié, provision du passif comptée deux fois).
+- **Pratique Q3 (M3)** : logiciel 9 000 D et clients 10 000 D changent ; fournisseurs, liquidités et résultat ne changent pas. L'option sur le résultat teste une vraie confusion.
+- **Quiz Q1 (m3)** : quatre options de même forme, une seule juste.
+- **Boss Q6, données changées** : comptable 104 000 D des deux côtés, fonctionnel 142 000 D. Ordre 86 000, 84 000, 58 000, 56 000. Oublier la provision des stocks change maintenant l'ordre (84 000, 82 000, 56 000, 54 000) : la réserve m5 est levée.
+- **Défi Q6, modifié hors audit** : quatre associations justes et uniques. Aucune n'est dans l'exemple neuf du cours (apport en banque, chèque au fournisseur).
+- **Exemple neuf (M6)** : juste, les deux totaux restent égaux après chaque opération.
+- **Accord avec le 31** : provision, seuil d'un an, résultat, « N-1 » et « Capital social » concordent. Reste « masse » (C1).
+- **Figure** rendue en image : lisible, rien ne se touche, « cycle court » est défini dans le texte.
+- **Doublons** : rien d'identique ni de simplement rechiffré avec 29, 30, 31 ni avec le Bac 02, 23, 25 et 26.
+
+### C1. MINOR : `cours.md`, « postes » n'est défini nulle part
+
+Les questions l'emploient (pratique Q3 et Q6, révision Q5), et la définition des masses s'appuie dessus. Le 31 parle maintenant de « groupes de lignes du bilan ». Remplacer « le bilan fonctionnel se lit par grandes **masses**, des blocs de postes. » par :
+
+« le bilan fonctionnel se lit par grandes **masses**, des groupes de **postes** (les lignes du bilan). »
+
+### C2. MINOR : `01-pratique` Q1, deux distracteurs disent la même chose
+
+« Rien, car sa valeur est devenue nulle » (b) et « 0 D dans les emplois stables » (d) sont synonymes : l'élève peut les écarter ensemble sans le cours. Remplacer l'option d, sans étiquette :
+
+`{ "id": "d", "text": "6 000 D dans les emplois stables" }`
+
+C'est l'erreur de celui qui ajoute les amortissements au prix d'achat. Même longueur que la clé a, inchangée. Ajouter à la fin de l'explication : « On ne les ajoute pas au prix d'achat : 3 000 D est déjà la valeur brute. »
+
+### C3. MINOR : `03-revision` Q5, mot douteux
+
+« Un apprenti comptable d'une mosaïcrie » : écrire « Un apprenti comptable d'un atelier de mosaïque ».
+
+Ces textes n'ont pas été passés dans les gates (chapitre non modifié).
