@@ -158,7 +158,7 @@ La partie droite du bilan contient :
 - les **capitaux propres** : ce qui revient aux propriétaires ;
 - les **passifs** : les **dettes** de l'entreprise, **non courantes** (à plus d'un an) ou **courantes** (à un an au plus) ; ce seuil est usuel.
 
-Le bilan comptable se lit par grandes **masses**, des blocs de postes : actifs non courants, actifs courants, capitaux propres, passifs non courants et passifs courants.
+Le bilan comptable se lit par grandes **masses**, des groupes de lignes du bilan : actifs non courants, actifs courants, capitaux propres, passifs non courants et passifs courants.
 :::
 
 | Rubrique                                            | Groupe              | Ce qu'elle contient                                                  |

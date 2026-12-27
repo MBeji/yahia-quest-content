@@ -44,7 +44,7 @@ Il décrit la composition du patrimoine à une date. Le retraitement sert à ana
 Bilan comptable retraité = bilan fonctionnel : une image du fonctionnement de l'entreprise.
 :::
 
-## 🔄 Trois cycles, quatre parties
+## 🔄 Trois cycles, quatre masses
 
 À la savonnerie Galet-Menthe, on achète une cuve, on emprunte, on achète de l'huile et on vend du savon.
 Ces opérations reviennent-elles au même rythme ?

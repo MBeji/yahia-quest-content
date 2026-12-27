@@ -5,7 +5,7 @@
 - **Bilan** : représentation, à une date donnée, de la situation financière (actifs, capitaux propres, passifs). Au moins une fois par an.
 - **Actifs non courants** (gardés plus d'un an) : immobilisations incorporelles, corporelles, financières, autres actifs non courants.
 - **Actifs courants** : stocks, clients, autres actifs courants, placements, liquidités.
-- **Capitaux propres** : capital social, réserves, autres, résultats reportés, résultat (bénéfice ajouté, perte retirée).
+- **Capitaux propres** : capital social, réserves, autres, résultats reportés, résultat (bénéfice ajouté, perte retirée). Total avant résultat, plus ou moins le résultat = total avant affectation.
 - **Passifs** (dettes) : non courants, à plus d'un an (emprunts, autres passifs financiers, provisions) ; courants, à un an au plus (fournisseurs, autres passifs courants, concours bancaires et autres passifs financiers, dont l'emprunt à rembourser dans l'année).
 - **Masses du bilan comptable** : actifs non courants, actifs courants, capitaux propres, passifs non courants, passifs courants.
 - **Brut − amortissements ou provisions = net.** Amortissement : perte irréversible. Provision (usuel) : perte ou charge probable, prévue d'avance.
