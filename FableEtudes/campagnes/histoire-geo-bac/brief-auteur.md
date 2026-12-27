@@ -284,3 +284,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 174. (audit 39) Quand deux nombres du manuel se contredisent et que rien ne départage, le cours dit les deux valeurs et ce qui reste vrai dans les deux cas ; il n'en déclare aucun faux.
 175. (audit 39) Un article de presse qui dit qu'un forum « vient de se former » peut dater une réunion et non la fondation : vérifier avant toute question d'ordre.
 176. (audit 39) « La moitié pour trois partenaires » se teste en calculant la part que le partenaire non isolé devrait avoir.
+177. (audit 40) Sur une carte refaite, une surface se trace en suivant les points du contour, jamais par morceaux posés dessus : un liseré oublié sur la côte se lit comme une classe de la légende.
+178. (audit 40) Un lieu que le livre nomme sans point reste sans point ; s'il en faut un, le prendre sur un autre panneau de la même figure, au même contour.
+179. (audit 40) Chaque carte du cours a sa phrase de lecture : contrôler carte par carte, une seule carte commentée ne vaut pas pour les autres.
+180. (audit 40) Un texte qui programme ou annonce ne prouve pas un résultat : la clé d'une question ne conclut pas à l'effet, elle peut au contraire demander ce que le texte ne prouve pas.
+181. (audit 40) Deux ratios au même numérateur (service de la dette sur le PIB et sur les exportations) donnent le rapport des dénominateurs : bonne question de défi, à calcul unique.
+182. (audit 40) Avant « شرح منّا », chercher aussi dans les tableaux du tome 1, pas seulement dans ses encadrés de définition.
