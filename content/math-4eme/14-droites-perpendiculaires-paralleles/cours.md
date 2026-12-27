@@ -29,7 +29,7 @@
 
 مُسْتَقِيمَانِ **مُتَقَاطِعَانِ** إِذَا الْتَقَيَا فِي **نُقْطَةٍ وَاحِدَةٍ** تُسَمَّى **نُقْطَةَ التَّقَاطُعِ**. مَهْمَا كَانَ مَيْلُهُمَا، إِنْ لَمْ يَكُونَا مُتَوَازِيَيْنِ فَإِنَّهُمَا يَتَقَاطَعَانِ فِي نُقْطَةٍ وَاحِدَةٍ لَا أَكْثَرَ.
 
-<svg viewBox="0 0 120 90"><line x1="15" y1="20" x2="105" y2="75" stroke="currentColor" stroke-width="2.5"/><line x1="15" y1="75" x2="105" y2="20" stroke="currentColor" stroke-width="2.5"/><circle cx="60" cy="47.5" r="3.5" fill="currentColor"/><text x="64" y="44" font-size="11" fill="currentColor">O</text></svg>
+<svg viewBox="0 0 120 90"><line x1="15" y1="20" x2="105" y2="75" stroke="currentColor" stroke-width="2.5"/><line x1="15" y1="75" x2="105" y2="20" stroke="currentColor" stroke-width="2.5"/><circle cx="60" cy="47.5" r="3.5" fill="currentColor"/><text x="60" y="38" text-anchor="middle" font-size="11" fill="currentColor">O</text></svg>
 
 الْمُسْتَقِيمَانِ فِي الشَّكْلِ مُتَقَاطِعَانِ فِي النُّقْطَةِ O. **مُلَاحَظَةٌ مُهِمَّةٌ:** لَيْسَ كُلُّ مُسْتَقِيمَيْنِ يَتَقَاطَعَانِ — الْمُتَوَازِيَانِ لَا يَلْتَقِيَانِ أَبَدًا، كَمَا سَنَرَى.
 
