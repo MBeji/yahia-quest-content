@@ -88,11 +88,19 @@ _مِثَالٌ: شُرُوقُ الشَّمْسِ وَغُرُوبُهَا حَ
 <svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
   <circle cx="75" cy="75" r="62" fill="#ffffff" stroke="#1f2937" stroke-width="4"/>
   <circle cx="75" cy="75" r="62" fill="none" stroke="#1f6f8c" stroke-width="2"/>
-  <g font-size="13" fill="#1f2937" stroke="none" font-weight="bold">
-    <text x="70" y="28">12</text>
-    <text x="118" y="80">3</text>
-    <text x="72" y="130">6</text>
-    <text x="26" y="80">9</text>
+  <g font-size="11" fill="#1f2937" stroke="none" font-weight="bold" text-anchor="middle">
+    <text x="75" y="30">12</text>
+    <text x="100" y="37">1</text>
+    <text x="117" y="54">2</text>
+    <text x="124" y="79">3</text>
+    <text x="117" y="103">4</text>
+    <text x="100" y="121">5</text>
+    <text x="75" y="128">6</text>
+    <text x="50" y="121">7</text>
+    <text x="33" y="104">8</text>
+    <text x="26" y="79">9</text>
+    <text x="33" y="54">10</text>
+    <text x="50" y="37">11</text>
   </g>
   <line x1="75" y1="75" x2="100" y2="75" stroke="#e0533a" stroke-width="6"/>
   <line x1="75" y1="75" x2="75" y2="34" stroke="#1f6f8c" stroke-width="3"/>
