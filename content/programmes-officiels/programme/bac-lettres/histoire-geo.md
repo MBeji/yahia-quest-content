@@ -4836,6 +4836,7 @@ Courbes (estimées, indice) : الانتاج الصناعي part de 100, encore 
 **Section** : rien de propre à Lettres ou Éco-gestion.
 
 **Anomalies**
+- (audit 19) 46 % est aussi hors de portée du doc 2 (Asie-Pacifique, Moyen-Orient, Amérique latine et Afrique font 37.2 %, Japon et Australie compris) ; le doc 4 est classé par touristes, donc « les dix premiers » de la p. 12 peuvent être une autre liste ; la légende du doc 2 n'explique pas l'épaisseur des flèches noires ; la p. 14 rattache « استنزاف مواردها » à la سياحة عادلة ; le glossaire (p. 315) définit فكّ التقنين et عولمة.
 1. Doc 11 (p. 9) : Amérique latine « 269 » milliers de chambres pour 7,0 % : la somme des lignes donne 18637, non 19690 ; la valeur manquante serait 1322 (6,7 %), et 1383 ferait 7,0 % : chiffre faux et pourcentages sans doute intervertis. Ne pas interroger ces deux lignes.
 2. Doc 14 (p. 10) : Best Western « 30477 » chambres pour 4048 hôtels au 7ᵉ rang : un chiffre semble manquer.
 3. Doc 12 (p. 9) : guerre du Golfe et « غرة فيفري 1989 » : date incompatible avec la guerre du Golfe (coquille probable) ; ne pas interroger.
