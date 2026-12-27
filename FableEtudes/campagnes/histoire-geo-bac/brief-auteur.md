@@ -180,3 +180,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 70. (géographie, audit 19) Un même calcul (valeur par tête, part, rang) ne sert qu'une fois par chapitre ; le défi critique une méthode ou une thèse plutôt que de refaire l'opération.
 71. (géographie, audit 19) Figure : flèches principales et secondaires dans la hiérarchie de la légende, flux internes compris ; aucune étiquette de valeur sur un axe ; ce qui n'est pas dessiné est dit dans le titre.
 72. Les images de rendu s'écrivent dans le scratchpad, jamais à la racine du dépôt.
+73. (audit 20) (géographie, audit 20) Un rythme se compare par un taux (annuel si les périodes n'ont pas la même durée), jamais par la hausse en valeur ; un exemple résolu ne commet pas l'erreur qu'une question du chapitre sanctionne.
+74. (audit 20) (géographie, audit 20) Quand un total ne tombe pas juste, dire aussi si la conclusion tient malgré l'écart (refaire le calcul dans le cas le plus défavorable).
+75. (audit 20) (géographie, audit 20) Schéma tiré d'une carte de flux : mesurer chaque flèche sur l'agrandissement et la ranger dans une classe de la légende ; deux flèches de classes différentes n'ont pas la même épaisseur.
+76. (audit 20) (géographie, audit 20) Un même nom de région peut couvrir deux ensembles d'un document à l'autre (آسيا avec ou sans le Japon) : le dire à l'élève.
+77. (audit 20) (géographie, audit 20) Un sigle d'organisation s'écrit une fois en toutes lettres en arabe ; chaque forme d'intégration porte l'exemple du manuel.
+78. (audit 20) (géographie, audit 20) Dans un énoncé, un total mondial et la part d'un groupe ne se collent pas dans la même parenthèse : « 61% من السلع (المجموع العالمي 12490) ».
