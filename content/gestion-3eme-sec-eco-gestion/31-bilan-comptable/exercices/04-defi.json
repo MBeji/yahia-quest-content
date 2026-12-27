@@ -1,0 +1,94 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le contrôle du comptable",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le 2 janvier N, la verrerie Souffle-d'Or achète un four 50 000 D hors TVA, amorti en linéaire. Fin N+5, le vendeur d'un four neuf à 70 000 D hors TVA reprend l'ancien à sa valeur nette. La verrerie ajoute un chèque de 62 600 D. TVA : 18 % (donnée de l'exercice). Ne tiens pas compte de la TVA à reverser. Sur combien d'années l'ancien four était-il amorti ?",
+      "answerKey": {
+        "value": 10,
+        "unit": "années"
+      },
+      "explanation": "Prix TTC du neuf : 70 000 × 1,18 = 82 600 D. Reprise, donc valeur nette de l'ancien : 82 600 − 62 600 = 20 000 D. Amortissements cumulés : 30 000 D en six années, soit 5 000 D par an. Durée : 50 000 ÷ 5 000 = 10 ans.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une imprimerie de cartes a une découpeuse achetée le 2 janvier N et amortie en linéaire. Ses bilans donnent sa valeur nette :\n• au 31/12/N+1 : 54 000 D ;\n• au 31/12/N+3 : 36 000 D.\nQuelle est sa valeur brute, en D ?",
+      "answerKey": {
+        "value": 72000,
+        "unit": "D"
+      },
+      "explanation": "Entre les deux bilans, deux annuités : (54 000 − 36 000) ÷ 2 = 9 000 D. Au 31/12/N+1, deux annuités sont déjà passées (N et N+1). Brut : 54 000 + 2 × 9 000 = 72 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au 31/12/N, on connaît du bilan de la sellerie Galop-d'Ambre :\n• capitaux propres avant résultat : 92 000 D ;\n• perte de l'exercice : 4 000 D ;\n• passifs non courants : 30 000 D ;\n• passifs courants : 22 000 D ;\n• actifs non courants : brut 150 000 D, amortissements 48 000 D, provisions 2 000 D.\nQuel est le total des actifs courants, en D ?",
+      "answerKey": {
+        "value": 40000,
+        "unit": "D"
+      },
+      "explanation": "Total du bilan : 92 000 − 4 000 + 30 000 + 22 000 = 140 000 D. Actifs non courants nets : 150 000 − 48 000 − 2 000 = 100 000 D. Actifs courants : 140 000 − 100 000 = 40 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Le bilan d'une fromagerie est juste. Un apprenti le recopie avec une erreur. Chaque erreur est prise seule. Coche celles qui laissent les deux totaux égaux entre eux.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les amortissements des cuves, 5 000 D, sont ajoutés à la valeur brute"
+        },
+        {
+          "id": "b",
+          "text": "Un achat de lait à crédit, encore en stock, n'est inscrit nulle part"
+        },
+        {
+          "id": "c",
+          "text": "Un emprunt de 9 000 D est inscrit à gauche, avec les créances"
+        },
+        {
+          "id": "d",
+          "text": "Le découvert, 1 000 D, est retiré de la caisse et effacé à droite"
+        },
+        {
+          "id": "e",
+          "text": "La provision sur les clients, 800 D, n'est pas retirée"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Sans l'achat de lait, le stock et la dette manquent : chaque côté baisse du même montant. Le découvert déplacé baisse aussi chaque côté de 1 000 D. Les autres erreurs rompent l'égalité : les cuves ajoutent 10 000 D à gauche seulement, les clients 800 D à gauche seulement, et l'emprunt passe d'un côté à l'autre. Deux totaux égaux ne prouvent donc pas que le bilan est juste.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au 31/12/N, le grossiste en jouets Toupie-Saphir relève :\n• marchandises : brut 26 000 D, provisions 1 500 D ;\n• clients : brut 14 000 D, provisions 2 000 D ;\n• brevet sur un jouet, acheté pour dix ans : 5 000 D ;\n• actions à revendre dans deux mois : 3 000 D ;\n• compte à la banque A : 4 000 D ; caisse : 600 D ;\n• découvert à la banque B : 1 100 D ;\n• camionnette : brut 30 000 D, amortissements 12 000 D.\nQuel est le total des actifs courants, en D ?",
+      "answerKey": {
+        "value": 44100,
+        "unit": "D"
+      },
+      "explanation": "24 500 + 12 000 + 3 000 + 4 000 + 600 = 44 100 D. Le brevet et la camionnette sont non courants. Le découvert est un passif : on ne le retire pas de l'actif.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une machine coûte 59 000 D TTC, TVA à 18 % comprise. Elle est achetée le 2 janvier N et amortie en linéaire sur 5 ans. Un élève prend à tort le prix TTC comme base. De combien surestime-t-il la valeur nette au 31/12/N+2, en D ?",
+      "answerKey": {
+        "value": 3600,
+        "unit": "D"
+      },
+      "explanation": "Base juste : 59 000 ÷ 1,18 = 50 000 D. Après trois annuités, il reste 2 annuités sur 5. Valeur nette juste : 2 × 10 000 = 20 000 D. Celle de l'élève : 2 × 11 800 = 23 600 D. Écart : 3 600 D.",
+      "difficulty": 3
+    }
+  ]
+}

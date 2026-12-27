@@ -1,0 +1,170 @@
+{
+  "title": "Test de compréhension ⭐ : L'équilibre financier",
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La fonderie Creuset-Saphir relève à son bilan comptable :\n• capitaux propres : 74 000 D ;\n• emprunt à long terme : 26 000 D ;\n• immobilisations : 88 000 D nets, après 32 000 D d'amortissements ;\n• stocks : 19 000 D nets, après une provision de 3 000 D.\nAucun autre poste n'a d'amortissement ni de provision. Il n'y a ni autre immobilisation, ni autre capital propre, ni autre dette à plus d'un an. Quel est son fonds de roulement au bilan fonctionnel, en D ?",
+      "answerKey": {
+        "value": 15000,
+        "unit": "D"
+      },
+      "explanation": "Emplois stables en brut : 88 000 + 32 000 = 120 000 D. Ressources stables : 74 000 + 26 000 + 32 000 (amortissements) + 3 000 (provision sur stocks) = 135 000 D. FDR = 135 000 − 120 000 = 15 000 D. La provision sur stocks est une ressource stable, même si le stock n'est pas un emploi stable.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La boutique Ruban-Turquoise vend seulement au comptant et paie ses fournisseurs à 60 jours. Au 31 décembre :\n• stocks : 8 000 D ;\n• dettes fournisseurs : 21 000 D ;\n• liquidités : 14 000 D.\nElle n'a aucun autre élément courant. Comment analyser son besoin en fonds de roulement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est positif : le stock de 8 000 D reste à payer par le fonds de roulement"
+        },
+        {
+          "id": "b",
+          "text": "Il est nul : sans créance sur les clients, l'exploitation ne demande rien"
+        },
+        {
+          "id": "c",
+          "text": "Il est négatif : les fournisseurs prêtent plus que le stock ne bloque"
+        },
+        {
+          "id": "d",
+          "text": "Il est négatif : la boutique doit donc utiliser un découvert bancaire",
+          "misconceptionTag": "gestion.equilibre.fdr-confondu-avec-tresorerie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "BFR = 8 000 − 21 000 = −13 000 D. Les liquidités sont la trésorerie : elles n'entrent pas dans le calcul. Les crédits des fournisseurs dépassent l'argent bloqué en stock : l'exploitation dégage une ressource au lieu d'un besoin.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La tonnellerie Douve-Pourpre a un besoin en fonds de roulement de 22 000 D et une trésorerie nette de −30 000 D. Coche ce qu'on peut affirmer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ses emplois stables dépassent ses ressources stables de 8 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Son fonds de roulement est de 52 000 D"
+        },
+        {
+          "id": "c",
+          "text": "Elle n'a plus un seul dinar en banque ni en caisse"
+        },
+        {
+          "id": "d",
+          "text": "Sa trésorerie passif dépasse sa trésorerie actif"
+        },
+        {
+          "id": "e",
+          "text": "Son exploitation dégage une ressource"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "FDR = BFR + TN = 22 000 − 30 000 = −8 000 D : les emplois stables dépassent les ressources stables. TN négative : la trésorerie passif dépasse la trésorerie actif, qui n'est pas forcément nulle. Le BFR est positif : l'exploitation demande de l'argent, elle n'en dégage pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "En un an, la vannerie Osier-Lapis a connu ces changements :\n• créances sur les clients : 14 000 D de plus ;\n• stocks : 3 000 D de moins ;\n• dettes fournisseurs : 8 000 D de plus ;\n• découvert bancaire : 5 000 D de plus ;\n• liquidités : 2 000 D de moins.\nLes autres postes courants n'ont pas bougé. De combien son BFR a-t-il augmenté, en D ?",
+      "answerKey": {
+        "value": 3000,
+        "unit": "D"
+      },
+      "explanation": "Seuls les postes courants hors trésorerie comptent. Créances : +14 000. Stocks : −3 000. Fournisseurs : ils se retranchent, donc −8 000. Variation = 14 000 − 3 000 − 8 000 = 3 000 D. Le découvert et les liquidités touchent la trésorerie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La sellerie Sangle-Cobalt a des ressources stables exactement égales à ses emplois stables. Son besoin en fonds de roulement est de 9 000 D. Quel diagnostic est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les emplois stables sont couverts, mais tout le BFR pèse sur la trésorerie"
+        },
+        {
+          "id": "b",
+          "text": "Les emplois stables sont couverts, donc la trésorerie nette reste à zéro",
+          "misconceptionTag": "gestion.equilibre.fdr-confondu-avec-tresorerie"
+        },
+        {
+          "id": "c",
+          "text": "Les emplois stables sont mal couverts, car il ne reste aucun excédent"
+        },
+        {
+          "id": "d",
+          "text": "Les emplois stables sont couverts, et la trésorerie nette vaut 9 000 D",
+          "misconceptionTag": "gestion.equilibre.soustraction-inversee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ressources stables égales aux emplois stables : FDR = 0, et la règle est respectée. TN = 0 − 9 000 = −9 000 D : rien ne finance le besoin du cycle d'exploitation, qui repose sur des concours bancaires.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "La brosserie Crin-d'Ambre étudie quatre opérations, prises chacune seule. Associe chaque opération à son effet sur son FDR, son BFR et sa trésorerie nette (TN) au bilan fonctionnel.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Acheter un véhicule, payé en totalité par un emprunt à long terme"
+        },
+        {
+          "id": "l2",
+          "text": "Verser par banque les salaires encore dus au personnel"
+        },
+        {
+          "id": "l3",
+          "text": "Rendre par banque sa part de capital à un associé qui part"
+        },
+        {
+          "id": "l4",
+          "text": "Revendre des placements à court terme à leur prix d'achat, l'argent arrivant en banque"
+        },
+        {
+          "id": "r1",
+          "text": "Le BFR baisse, la TN monte"
+        },
+        {
+          "id": "r2",
+          "text": "Le FDR et la TN baissent"
+        },
+        {
+          "id": "r3",
+          "text": "Aucun des trois ne change"
+        },
+        {
+          "id": "r4",
+          "text": "Le BFR monte, la TN baisse"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Le véhicule et l'emprunt ajoutent le même montant aux emplois et aux ressources stables. Payer les salaires réduit les autres passifs courants : le BFR monte. Rendre du capital réduit les ressources stables : le FDR baisse. Les placements comptent dans le BFR : les changer en argent le réduit.",
+      "difficulty": 2
+    }
+  ]
+}
