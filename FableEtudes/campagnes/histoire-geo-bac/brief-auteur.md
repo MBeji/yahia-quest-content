@@ -193,3 +193,24 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 83. (audit 21) Tout terme économique dont une question ou un document a besoin (البورصة, الفائدة, نسبة الصرف) s'explique en une ligne à un élève de Lettres, avec la définition du manuel si une autre leçon la donne.
 84. (audit 21) Une ligne ajoutée au cours peut rendre vrai un distracteur : relire les questions après chaque ajout.
 85. (contrôle du moteur) Jamais de « ← » entre deux nombres ou formules : il s'affiche à l'envers. Écrire « من … إلى … ».
+86. (géographie) Les fichiers de travail vont dans un sous-dossier du scratchpad propre au chapitre, jamais à sa racine.
+87. (audit 22) Deux valeurs à comparer ne s'écrivent jamais « 116/67 » : la barre garde l'ordre de gauche à droite sous un intitulé lu de droite à gauche. Écrire « 116 بالعالم المتقدّم و67 بالنامي ».
+88. (audit 22) « الفارق أوسع » précise toujours en points ou en rapport ; vérifier que la clé reste vraie dans l'autre lecture, ou changer la formule.
+89. (audit 22) Avant de dire « nord », « sud » ou « autour de » d'après une carte, repérer sa projection et le contour des pays : sur une carte centrée sur le pôle, le sud n'est pas en bas.
+90. (audit 22) Cercles proportionnels : donner les valeurs de la légende et vérifier que leurs surfaces suivent ces valeurs avant d'en tirer un rapport.
+91. (audit 22) Un chiffre du texte que ne porte aucun document de la leçon se donne à l'élève attribué au texte, avec cette précision ; il ne disparaît pas en silence.
+92. (audit 23) Un renvoi à une autre leçon nomme la leçon et la page (« درس الأدفاق المالية، ص 35 »), jamais « الفصل السابق » : l'ordre des chapitres trompe.
+93. (audit 23) Le texte de l'élève ne parle pas des choix de l'auteur (« لا نسأل », « لا نبني سؤالا ») : il dit quelle donnée ne pas employer, pourquoi, et quoi écrire à la place.
+94. (audit 23) Le nom abrégé d'un modèle garde son sens : « المعوّض للتوريد », jamais « نموذج التوريد ».
+95. (audit 23) Quand un document nomme un groupe de pays autrement que le glossaire (النمور pour les dragons), la question emploie le nom du cours et le cours signale l'écart.
+96. (audit 23) Un indicateur composite (IDH) se donne avec ses composantes, même si le manuel les tait ; deux éditions au calcul différent ne se comparent pas.
+97. (audit 23) Un « لأنّ » dans un `::: verifie` se contrôle comme une question : « كما أنّ » dans le document n'est pas une cause.
+98. (audit 25) Chapitre de méthode : si une autre leçon ou l'autre matière enseigne le même exercice autrement (ordre des étapes, brouillon ou copie), un tableau court dit ce qui change et cite les deux manuels.
+99. (audit 25) Un modèle rédigé se contrôle avec les consignes du cours lui-même : l'accroche élargit le sujet, la conclusion répond à chaque question de l'introduction, le plan suit chaque étape de la démarche citée.
+100. (audit 25) Un tableau à remplir du manuel garde toutes ses cases ; si une case contredit le texte, le cours le dit et donne la conduite à tenir.
+101. (audit 25) Une question sur le défaut d'une introduction ne contient qu'un défaut : les autres parties sont irréprochables.
+102. (audit 24) Une règle de lecture ajoutée au manuel (« critères cumulatifs », « à partir de », « au moins un ») se confronte aux données des autres leçons avant d'être enseignée : un seul contre-exemple imprimé l'interdit, même sous « نقرأ ».
+103. (audit 24) Une moyenne de groupe et des valeurs de pays dans un même tableau : vérifier qu'elles ont la même base (dollar courant ou parité de pouvoir d'achat) avant toute comparaison ; sinon le dire à l'élève.
+104. (audit 24) Un graphique contredit sur une de ses valeurs par une autre leçon se compare en entier : toutes les grandeurs communes aux deux documents, pas seulement celle déjà signalée.
+105. (audit 24) Une question d'ordre ne contient aucune étape que le manuel date mal, même si le cours corrige la date.
+106. (audit 24) Un défi « quelle preuve pour cette thèse » : au moins un distracteur porte sur le bon ensemble de pays et échoue pour une autre raison (moyenne qui cache les écarts, mauvaise grandeur).
