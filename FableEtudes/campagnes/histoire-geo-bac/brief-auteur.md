@@ -277,3 +277,16 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 167. (audit 36) Compter aussi les classes de la légende du manuel : une classe oubliée peut couper une ligne que le texte décrit comme continue.
 168. (audit 36) Deux catégories dont l'une contient l'autre dans la langue courante (plaine alluviale, plaine sédimentaire) ne s'opposent pas dans une question.
 169. (audit 36) Un SVG de carte s'écrit en coordonnées relatives entières, avec les attributs communs dans un `<g>` : le poids baisse de près de moitié sans changer le dessin.
+170. (audit 38) « La croissance ralentit » n'est jamais une phrase à juger sans dire si l'on parle de la hausse en unités ou du taux : les deux peuvent aller en sens contraire.
+171. (audit 38) Corriger une formule du manuel, c'est aussi dire si le résultat imprimé est bon, refaire le calcul entier et montrer comment l'obtenir sur la calculatrice.
+172. (audit 38) Un corrigé de coût financier distingue engagement, dépense et contribution versée, et donne le coût net quand le document permet de le calculer.
+173. (audit 39) Sur une carte refaite, chaque symbole de la légende reste sous l'intertitre du manuel : déplacé pour gagner de la place, il change de catégorie.
+174. (audit 39) Quand deux nombres du manuel se contredisent et que rien ne départage, le cours dit les deux valeurs et ce qui reste vrai dans les deux cas ; il n'en déclare aucun faux.
+175. (audit 39) Un article de presse qui dit qu'un forum « vient de se former » peut dater une réunion et non la fondation : vérifier avant toute question d'ordre.
+176. (audit 39) « La moitié pour trois partenaires » se teste en calculant la part que le partenaire non isolé devrait avoir.
+177. (audit 40) Sur une carte refaite, une surface se trace en suivant les points du contour, jamais par morceaux posés dessus : un liseré oublié sur la côte se lit comme une classe de la légende.
+178. (audit 40) Un lieu que le livre nomme sans point reste sans point ; s'il en faut un, le prendre sur un autre panneau de la même figure, au même contour.
+179. (audit 40) Chaque carte du cours a sa phrase de lecture : contrôler carte par carte, une seule carte commentée ne vaut pas pour les autres.
+180. (audit 40) Un texte qui programme ou annonce ne prouve pas un résultat : la clé d'une question ne conclut pas à l'effet, elle peut au contraire demander ce que le texte ne prouve pas.
+181. (audit 40) Deux ratios au même numérateur (service de la dette sur le PIB et sur les exportations) donnent le rapport des dénominateurs : bonne question de défi, à calcul unique.
+182. (audit 40) Avant « شرح منّا », chercher aussi dans les tableaux du tome 1, pas seulement dans ses encadrés de définition.
