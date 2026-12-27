@@ -71,7 +71,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le stagiaire de la quincaillerie Clou-Corail dispose de ce bilan fonctionnel, en D :\n• emplois stables : 100 000 ; ressources stables : 124 000 ;\n• stocks : 30 000 ; clients : 25 000 ; liquidités : 9 000 ;\n• fournisseurs : 20 000 ; autres passifs courants : 6 000 ; concours bancaires : 14 000.\nIl écrit : FDR = 24 000, BFR = 24 000, donc TN = 0. Quelle est son erreur ?",
+      "prompt": "Le stagiaire de la quincaillerie Clou-Corail dispose de ce bilan fonctionnel, en D :\n• emplois stables : 100 000 ; ressources stables : 124 000 ;\n• stocks : 30 000 ; clients : 25 000 ; liquidités : 9 000 ;\n• fournisseurs : 20 000 ; autres passifs courants : 6 000 ; concours bancaires : 14 000.\nIl écrit : FDR = 24 000, BFR = 41 000, donc TN = −17 000. Quelle est son erreur ?",
       "options": [
         {
           "id": "a",
@@ -80,20 +80,21 @@
         },
         {
           "id": "b",
-          "text": "La TN : elle se calcule en retranchant le FDR du BFR, et non l'inverse",
+          "text": "La TN : il fallait retrancher le FDR du BFR, et non le BFR du FDR",
           "misconceptionTag": "gestion.equilibre.soustraction-inversee"
         },
         {
           "id": "c",
-          "text": "Le BFR : il a gardé les liquidités et les concours bancaires dedans"
+          "text": "Le BFR : il a ajouté les autres passifs courants au lieu de les retrancher"
         },
         {
           "id": "d",
-          "text": "Le BFR : il fallait laisser de côté les autres passifs courants"
+          "text": "Le BFR : il a oublié de retrancher aussi les 14 000 D de concours bancaires",
+          "misconceptionTag": "gestion.equilibre.tresorerie-comptee-au-bfr"
         }
       ],
       "correctOption": "c",
-      "explanation": "Il a fait 64 000 − 40 000 avec les deux trésoreries. Le bon BFR est (30 000 + 25 000) − (20 000 + 6 000) = 29 000 D. TN = 24 000 − 29 000 = −5 000 D, ce que confirme 9 000 − 14 000.",
+      "explanation": "Il a fait 30 000 + 25 000 + 6 000 − 20 000 = 41 000. Le bon BFR est 55 000 − 26 000 = 29 000 D. TN = 24 000 − 29 000 = −5 000 D, ce que confirme 9 000 − 14 000.",
       "difficulty": 3
     },
     {

@@ -82,27 +82,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les immobilisations de la savonnerie Mousse-Cobalt sont toutes financées par des ressources stables de durée adaptée. Pourtant, ses deux gros clients ne peuvent pas la payer, et elle ne peut plus verser les salaires. Que montre ce cas ?",
+      "prompt": "La sellerie Sangle-Cobalt a des ressources stables exactement égales à ses emplois stables. Son besoin en fonds de roulement est de 9 000 D. Quel diagnostic est juste ?",
       "options": [
         {
           "id": "a",
-          "text": "Respecter la règle est utile, mais ne garantit pas la survie de l'entreprise"
+          "text": "Les emplois stables sont couverts, mais tout le BFR pèse sur la trésorerie"
         },
         {
           "id": "b",
-          "text": "La règle n'est pas respectée : les salaires font partie des emplois stables"
+          "text": "Les emplois stables sont couverts, donc la trésorerie nette reste à zéro",
+          "misconceptionTag": "gestion.equilibre.fdr-confondu-avec-tresorerie"
         },
         {
           "id": "c",
-          "text": "La règle n'est pas respectée : un client insolvable annule les ressources"
+          "text": "Les emplois stables sont mal couverts, car il ne reste aucun excédent"
         },
         {
           "id": "d",
-          "text": "Le fonds de roulement est forcément négatif dès qu'un client ne paie pas"
+          "text": "Les emplois stables sont couverts, et la trésorerie nette vaut 9 000 D",
+          "misconceptionTag": "gestion.equilibre.soustraction-inversee"
         }
       ],
       "correctOption": "a",
-      "explanation": "La règle porte sur le financement des emplois stables. Elle conditionne la pérennité, c'est-à-dire la survie durable, mais ne la garantit pas. Les salaires sont une charge de l'exploitation, et des clients insolvables pèsent sur le cycle d'exploitation.",
+      "explanation": "Ressources stables égales aux emplois stables : FDR = 0, et la règle est respectée. TN = 0 − 9 000 = −9 000 D : rien ne finance le besoin du cycle, qui repose sur des crédits de trésorerie.",
       "difficulty": 2
     },
     {

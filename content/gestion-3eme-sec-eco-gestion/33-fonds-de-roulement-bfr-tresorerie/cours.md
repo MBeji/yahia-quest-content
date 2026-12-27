@@ -37,11 +37,11 @@ On écrit « les ressources stables dépassent les emplois stables, chaque bien 
 :::
 
 ::: verifie
-Une usine a 70 000 D d'emplois stables et 70 000 D de ressources stables. La deuxième écriture de la règle est-elle respectée ?
+Un local servira 25 ans. Il est financé par un emprunt à rendre en 15 ans. La règle est-elle respectée ?
 
 ---
 
-Oui : les emplois stables sont tous couverts, car les ressources stables peuvent être égales. Mais il ne reste rien en plus pour l'exploitation.
+Non : le financement dure moins longtemps que le bien.
 :::
 
 ::: retenir
@@ -161,11 +161,11 @@ On écrit 45 000 − 30 000 = 15 000 D, avec les liquidités et les concours. Ce
 :::
 
 ::: verifie
-Un magasin a 30 000 D de stocks, 2 000 D de créances, 35 000 D de dettes fournisseurs et 6 000 D en caisse. Quel est son BFR ?
+Une usine a 40 000 D de stocks, 12 000 D de créances, 15 000 D de dettes fournisseurs, 7 000 D d'autres passifs courants et 5 000 D de concours bancaires. Quel est son BFR ?
 
 ---
 
-30 000 + 2 000 − 35 000 = −3 000 D. La caisse ne compte pas.
+40 000 + 12 000 − 15 000 − 7 000 = 30 000 D. Les concours bancaires ne comptent pas.
 :::
 
 ::: retenir
@@ -247,11 +247,11 @@ On écrit « le FDR est de 28 000 D, j'ai 28 000 D en banque ». Cela tente, car
 :::
 
 ::: verifie
-Un bureau de dessin a 2 500 D en banque et une facilité de caisse utilisée pour 4 000 D. Quelle est sa TN ?
+Un bureau de dessin a une TN positive et une facilité de caisse utilisée pour 4 000 D. Que sais-tu de ses liquidités ?
 
 ---
 
-2 500 − 4 000 = −1 500 D.
+Elles dépassent 4 000 D, puisque trésorerie actif moins trésorerie passif est positif.
 :::
 
 ::: retenir
@@ -329,6 +329,7 @@ N−1 : FDR 45 000 D, BFR 35 000 D. N : FDR 52 000 D, BFR 49 000 D.
 1. TN : 10 000 D en N−1, puis 3 000 D en N.
 2. Variations : FDR +7 000 D ; BFR +14 000 D ; TN 3 000 − 10 000 = −7 000 D.
 3. Le besoin a monté plus vite que le FDR.
+4. Question inverse : variation du BFR = variation du FDR − variation de la TN = 7 000 − (−7 000) = 14 000 D.
 
 :::
 
