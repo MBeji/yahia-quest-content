@@ -8,17 +8,17 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La coutellerie Lame-Turquoise avait une trésorerie nette de 8 000 D à la fin de N−1. À la fin de N, elle est de −5 000 D. Entre ces deux dates, ses ressources stables ont augmenté de 26 000 D et ses emplois stables de 20 000 D. De combien son besoin en fonds de roulement a-t-il augmenté, en D ?",
+      "prompt": "La coutellerie Lame-Turquoise avait une trésorerie nette de 8 000 D à la fin de N-1. À la fin de N, elle est de −5 000 D. Entre ces deux dates :\n• ressources stables : 26 000 D de plus ;\n• emplois stables : 20 000 D de plus ;\n• stocks : 7 000 D de plus ;\n• dettes fournisseurs : 4 000 D de plus.\nLes créances sur les clients sont le seul autre poste du BFR qui a changé. De combien ont-elles augmenté, en D ?",
       "answerKey": {
-        "value": 19000,
+        "value": 16000,
         "unit": "D"
       },
-      "explanation": "Variation du FDR : 26 000 − 20 000 = +6 000 D. Variation de la TN : −5 000 − 8 000 = −13 000 D. Variation du BFR = variation du FDR − variation de la TN = 6 000 − (−13 000) = 19 000 D.",
+      "explanation": "Variation du FDR : 26 000 − 20 000 = +6 000 D. Variation de la TN : −5 000 − 8 000 = −13 000 D. Variation du BFR : 6 000 − (−13 000) = +19 000 D. Or 19 000 = 7 000 (stocks) + créances − 4 000 (fournisseurs), donc créances = 16 000 D.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "La menuiserie Cèdre-Corail présente ses masses fonctionnelles, en D (fin N−1, puis fin N) :\n• emplois stables : 150 000, puis 210 000 ;\n• ressources stables : 180 000, puis 235 000 ;\n• actifs courants : 90 000, puis 110 000, dont liquidités 12 000, puis 3 000 ;\n• passifs courants : 60 000, puis 85 000, dont concours bancaires 4 000, puis 18 000.\nCoche les phrases justes.",
+      "prompt": "La charpenterie Poutre-Corail présente ses masses fonctionnelles, en D (fin N-1, puis fin N) :\n• emplois stables : 150 000, puis 210 000 ;\n• ressources stables : 180 000, puis 235 000 ;\n• actifs courants : 90 000, puis 110 000, dont liquidités 12 000, puis 3 000 ;\n• passifs courants : 60 000, puis 85 000, dont concours bancaires 4 000, puis 18 000.\nCoche les phrases justes.",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quatre ateliers présentent leur bilan fonctionnel, en milliers de dinars (ES : emplois stables ; AC : actifs courants ; RS : ressources stables ; PC : passifs courants ; TA et TP : trésoreries, comprises dans AC et PC). Lequel couvre ses emplois stables mais finance une partie de son BFR par des crédits de trésorerie ?",
+      "prompt": "Quatre ateliers présentent leur bilan fonctionnel, en milliers de dinars (ES : emplois stables ; AC : actifs courants ; RS : ressources stables ; PC : passifs courants ; TA et TP : trésoreries, comprises dans AC et PC). Lequel couvre ses emplois stables, alors que son FDR ne suffit pas à financer tout son BFR ?",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Il faut un FDR positif et une TN négative. Le troisième a FDR = 75 − 60 = 15 et TN = 4 − 10 = −6, donc un BFR de 21. Le deuxième a une TN négative, mais un FDR négatif. Les deux autres ont une TN positive.",
+      "explanation": "Il faut un FDR positif, mais plus petit que le BFR, donc une TN négative. Le troisième a FDR = 75 − 60 = 15 et TN = 4 − 10 = −6, donc un BFR de 21. Le deuxième a une TN négative, mais un FDR négatif. Les deux autres ont une TN positive.",
       "difficulty": 3
     },
     {

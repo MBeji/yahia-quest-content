@@ -4,7 +4,7 @@
 
 Tu sais établir un bilan fonctionnel. Voici comment le lire pour juger l'équilibre financier d'une entreprise.
 
-Rappel du chapitre précédent : au bilan fonctionnel, les actifs sont en **valeur brute** (avant amortissements et provisions). Les amortissements et provisions de l'actif figurent dans les ressources stables. Les quatre masses sont les **emplois stables**, les **actifs courants**, les **ressources stables** et les **passifs courants**.
+Rappel du chapitre précédent : au bilan fonctionnel, les actifs sont en **valeur brute** (avant amortissements et provisions). Les **ressources stables** réunissent les **capitaux propres** (capital, réserves, résultat), les passifs non courants (comme les emprunts à plus d'un an) et les amortissements et provisions de l'actif, y compris les provisions sur les stocks et les clients. Les quatre masses sont les **emplois stables**, les **actifs courants**, les **ressources stables** et les **passifs courants**.
 
 Les entreprises et les chiffres sont inventés pour s'entraîner. Les montants sont en dinars (D).
 
@@ -14,7 +14,7 @@ La boulangerie Fournil-Cobalt achète un four qui servira 10 ans. Sa banque lui 
 Le four aura-t-il rapporté de quoi rembourser à temps ?
 
 ::: definition
-L'**équilibre financier** est l'accord entre les emplois et les ressources. La **règle** de cet équilibre se dit de trois façons :
+L'**équilibre financier** est l'accord entre les emplois et les ressources. La **règle** de cet équilibre demande trois choses :
 
 - la durée de détention d'une immobilisation (un bien durable) est inférieure ou égale à la durée de disponibilité de son financement ;
 - les emplois stables sont financés par des ressources stables ;
@@ -122,7 +122,7 @@ Le **besoin en fonds de roulement (BFR)** mesure ce besoin :
 
 **BFR = actifs courants hors trésorerie actif − passifs courants hors trésorerie passif**
 
-La **trésorerie actif** est formée des **liquidités** (banque et caisse). La **trésorerie passif** est formée des **concours bancaires** : les crédits de courte durée de la banque, comme le **découvert** ou la **facilité de caisse** (le droit d'avoir un compte négatif, dans une limite). Les placements à court terme restent dans les actifs courants hors trésorerie.
+La **trésorerie actif** est formée des **liquidités** (banque et caisse). La **trésorerie passif** est formée des **concours bancaires** : les crédits à court terme de la banque, comme le **découvert** ou la **facilité de caisse** (le droit d'avoir un compte négatif, dans une limite). Les **placements** à court terme (des titres, comme des actions, achetés pour être revendus vite) restent dans les actifs courants hors trésorerie : ce n'est pas encore de l'argent en banque ou en caisse.
 
 Un BFR **négatif** signifie que les crédits obtenus dépassent l'argent bloqué : l'exploitation dégage une ressource.
 :::
@@ -134,7 +134,7 @@ Un BFR **négatif** signifie que les crédits obtenus dépassent l'argent bloqu�
 <rect x="170" y="30" width="110" height="55" fill="#fecaca" stroke="#0f172a" stroke-width="1.2"/>
 <g font-size="11" fill="#0f172a" text-anchor="middle">
 <text x="95" y="18" font-weight="700">Besoins</text>
-<text x="225" y="18" font-weight="700">Crédits obtenus</text>
+<text x="225" y="18" font-weight="700">Financement</text>
 <text x="95" y="90">Stocks,</text>
 <text x="95" y="105">créances</text>
 <text x="225" y="115">Fournisseurs,</text>
@@ -273,7 +273,7 @@ La relation **TN = FDR − BFR** donne trois situations :
 
 On peut retrouver chaque grandeur avec les deux autres : **BFR = FDR − TN** et **FDR = BFR + TN**.
 
-Le FDR et le BFR peuvent être négatifs. La comparaison reste la même.
+Le FDR et le BFR peuvent être négatifs. Compare-les de la même façon pour trouver la TN, puis interprète chaque signe à part : la troisième colonne du tableau suppose un FDR et un BFR positifs.
 :::
 
 ::: exemple Le BFR de Fil-Corail
@@ -305,7 +305,7 @@ L'imprimerie Encre-Saphir compare deux bilans : son FDR a monté, mais sa tréso
 Que faut-il changer ?
 
 ::: definition
-Une **variation** se calcule dans le sens du temps : **montant N − montant N−1** (N−1 est l'année précédente). Donc :
+Une **variation** se calcule dans le sens du temps : **montant N − montant N-1** (N-1 est l'année précédente). Donc :
 
 - variation du FDR = variation des ressources stables − variation des emplois stables ;
 - variation de la TN = variation du FDR − variation du BFR.
@@ -323,9 +323,9 @@ Un découvert plus élevé comble un manque, mais il ne change ni le FDR ni le B
 :::
 
 ::: exemple Deux années à l'imprimerie
-N−1 : FDR 45 000 D, BFR 35 000 D. N : FDR 52 000 D, BFR 49 000 D.
+N-1 : FDR 45 000 D, BFR 35 000 D. N : FDR 52 000 D, BFR 49 000 D.
 
-1. TN : 10 000 D en N−1, puis 3 000 D en N.
+1. TN : 10 000 D en N-1, puis 3 000 D en N.
 2. Variations : FDR +7 000 D ; BFR +14 000 D ; TN 3 000 − 10 000 = −7 000 D.
 3. Le besoin a monté plus vite que le FDR.
 4. Question inverse : variation du BFR = variation du FDR − variation de la TN = 7 000 − (−7 000) = 14 000 D.
@@ -342,7 +342,7 @@ FDR 50 000 D, BFR 30 000 D. Elle paie un camion 24 000 D avec l'argent en banque
 :::
 
 ::: piege Lire la variation à l'envers
-On écrit 10 000 − 3 000 = +7 000 D et l'on conclut à un progrès. Cela tente, car N−1 vient d'abord dans le temps. La variation est N moins N−1 : ici c'est une baisse.
+On écrit 10 000 − 3 000 = +7 000 D et l'on conclut à un progrès. Cela tente, car N-1 vient d'abord dans le temps. La variation est N moins N-1 : ici c'est une baisse.
 :::
 
 ::: verifie

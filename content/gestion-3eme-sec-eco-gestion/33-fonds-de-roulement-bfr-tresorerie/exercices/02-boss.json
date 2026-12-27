@@ -8,12 +8,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La marbrerie Veine-Pourpre relève au bilan fonctionnel :\n• ressources stables : 260 000 D ;\n• emplois stables : 215 000 D ;\n• trésorerie actif : 6 000 D ;\n• trésorerie passif : 19 000 D.\nQuel est son besoin en fonds de roulement, en D ?",
+      "prompt": "Un stagiaire étudie le bilan fonctionnel de la marbrerie Veine-Pourpre. Il relève :\n• FDR : 45 000 D ;\n• liquidités : 6 000 D ;\n• concours bancaires : 19 000 D.\nCes trois montants sont justes. Il calcule ensuite un BFR de 49 000 D, mais il a oublié d'y compter une créance. Tout le reste de son calcul est juste. Quel est le montant de cette créance, en D ?",
       "answerKey": {
-        "value": 58000,
+        "value": 9000,
         "unit": "D"
       },
-      "explanation": "FDR = 260 000 − 215 000 = 45 000 D. TN = 6 000 − 19 000 = −13 000 D. Comme TN = FDR − BFR, alors BFR = FDR − TN = 45 000 − (−13 000) = 58 000 D.",
+      "explanation": "TN par les trésoreries : 6 000 − 19 000 = −13 000 D. Le vrai BFR est FDR − TN = 45 000 + 13 000 = 58 000 D. Le stagiaire trouve 49 000 D : il manque 58 000 − 49 000 = 9 000 D de créance.",
       "difficulty": 3
     },
     {
@@ -99,12 +99,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "La matelasserie Ressort-Jade compare deux bilans comptables (fin N−1, puis fin N) :\n• capital : 90 000 D, puis 102 000 D ;\n• emprunt à long terme : 50 000 D, puis 42 000 D ;\n• immobilisations en valeur brute : 160 000 D, puis 180 000 D ;\n• amortissements de ces immobilisations : 45 000 D, puis 54 000 D.\nLes autres ressources stables et emplois stables n'ont pas changé. Quelle est la variation de son FDR (N − N−1), en D ? Mets le signe − si c'est une baisse.",
+      "prompt": "La matelasserie Ressort-Jade compare deux bilans comptables (fin N-1, puis fin N) :\n• capital : 90 000 D, puis 102 000 D ;\n• emprunt à long terme : 50 000 D, puis 42 000 D ;\n• immobilisations en valeur brute : 160 000 D, puis 180 000 D ;\n• amortissements de ces immobilisations : 45 000 D, puis 54 000 D ;\n• provision sur les stocks : 2 000 D, puis 5 000 D.\nLes autres ressources stables et emplois stables n'ont pas changé. Quelle est la variation de son FDR au bilan fonctionnel (N − N-1), en D ? Mets le signe − si c'est une baisse.",
       "answerKey": {
-        "value": -7000,
+        "value": -4000,
         "unit": "D"
       },
-      "explanation": "Ressources stables : +12 000 (capital) − 8 000 (emprunt) + 9 000 (amortissements) = +13 000 D. Emplois stables en brut : +20 000 D. Variation du FDR = 13 000 − 20 000 = −7 000 D.",
+      "explanation": "Ressources stables : +12 000 (capital) − 8 000 (emprunt) + 9 000 (amortissements) + 3 000 (provision sur stocks) = +16 000 D. Emplois stables en brut : +20 000 D. Variation du FDR = 16 000 − 20 000 = −4 000 D.",
       "difficulty": 3
     }
   ]

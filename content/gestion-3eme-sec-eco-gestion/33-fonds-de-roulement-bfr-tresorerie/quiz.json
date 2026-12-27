@@ -3,12 +3,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La fonderie Creuset-Saphir relève à son bilan comptable :\n• capitaux propres : 74 000 D ;\n• emprunt à long terme : 26 000 D ;\n• immobilisations : 88 000 D nets, après 32 000 D d'amortissements.\nIl n'y a ni autre emploi stable ni autre ressource stable. Quel est son fonds de roulement, en D ?",
+      "prompt": "La fonderie Creuset-Saphir relève à son bilan comptable :\n• capitaux propres : 74 000 D ;\n• emprunt à long terme : 26 000 D ;\n• immobilisations : 88 000 D nets, après 32 000 D d'amortissements ;\n• stocks : 19 000 D nets, après une provision de 3 000 D.\nAucun autre poste n'a d'amortissement ni de provision. Il n'y a ni autre immobilisation, ni autre capital propre, ni autre dette à plus d'un an. Quel est son fonds de roulement au bilan fonctionnel, en D ?",
       "answerKey": {
-        "value": 12000,
+        "value": 15000,
         "unit": "D"
       },
-      "explanation": "Au bilan fonctionnel, les immobilisations sont en brut : 88 000 + 32 000 = 120 000 D. Les ressources stables reçoivent les amortissements : 74 000 + 32 000 + 26 000 = 132 000 D. FDR = 132 000 − 120 000 = 12 000 D.",
+      "explanation": "Emplois stables en brut : 88 000 + 32 000 = 120 000 D. Ressources stables : 74 000 + 26 000 + 32 000 (amortissements) + 3 000 (provision sur stocks) = 135 000 D. FDR = 135 000 − 120 000 = 15 000 D. La provision sur stocks est une ressource stable, même si le stock n'est pas un emploi stable.",
       "difficulty": 2
     },
     {
@@ -16,7 +16,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Il est positif : un stock doit toujours être payé par le fonds de roulement"
+          "text": "Il est positif : le stock de 8 000 D reste à payer par le fonds de roulement"
         },
         {
           "id": "b",
@@ -109,50 +109,50 @@
     },
     {
       "type": "matching",
-      "prompt": "La brosserie Crin-d'Ambre étudie quatre décisions, prises chacune seule. Associe chaque décision à son effet.",
+      "prompt": "La brosserie Crin-d'Ambre étudie quatre opérations, prises chacune seule. Associe chaque opération à son effet sur son FDR, son BFR et sa trésorerie nette (TN) au bilan fonctionnel.",
       "options": [
         {
           "id": "l1",
-          "text": "Rembourser avant terme un emprunt à long terme, par banque"
+          "text": "Acheter un véhicule, payé en totalité par un emprunt à long terme"
         },
         {
           "id": "l2",
-          "text": "Constituer un gros stock d'avance, payé à découvert"
+          "text": "Verser par banque les salaires encore dus au personnel"
         },
         {
           "id": "l3",
-          "text": "Vendre un terrain inutile à sa valeur, payé par banque"
+          "text": "Rendre par banque sa part de capital à un associé qui part"
         },
         {
           "id": "l4",
-          "text": "Relancer les clients en retard et encaisser leurs factures"
+          "text": "Revendre des placements à court terme à leur prix d'achat, l'argent arrivant en banque"
         },
         {
           "id": "r1",
-          "text": "Le BFR baisse"
+          "text": "Le BFR baisse, la TN monte"
         },
         {
           "id": "r2",
-          "text": "Le FDR monte"
+          "text": "Le FDR et la TN baissent"
         },
         {
           "id": "r3",
-          "text": "Le BFR monte"
+          "text": "Aucun des trois ne change"
         },
         {
           "id": "r4",
-          "text": "Le FDR baisse"
+          "text": "Le BFR monte, la TN baisse"
         }
       ],
       "answerKey": {
         "pairs": [
           [
             "l1",
-            "r4"
+            "r3"
           ],
           [
             "l2",
-            "r3"
+            "r4"
           ],
           [
             "l3",
@@ -164,7 +164,7 @@
           ]
         ]
       },
-      "explanation": "Le FDR dépend des ressources et des emplois stables : rembourser un emprunt long le diminue, céder un terrain l'augmente. Le BFR dépend de l'exploitation : un stock plus gros le gonfle, des créances encaissées le réduisent.",
+      "explanation": "Le véhicule et l'emprunt ajoutent le même montant aux emplois et aux ressources stables. Payer les salaires réduit les autres passifs courants : le BFR monte. Rendre du capital réduit les ressources stables : le FDR baisse. Les placements comptent dans le BFR : les changer en argent le réduit.",
       "difficulty": 2
     }
   ]
