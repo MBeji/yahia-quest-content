@@ -205,3 +205,7 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 95. (audit 23) Quand un document nomme un groupe de pays autrement que le glossaire (النمور pour les dragons), la question emploie le nom du cours et le cours signale l'écart.
 96. (audit 23) Un indicateur composite (IDH) se donne avec ses composantes, même si le manuel les tait ; deux éditions au calcul différent ne se comparent pas.
 97. (audit 23) Un « لأنّ » dans un `::: verifie` se contrôle comme une question : « كما أنّ » dans le document n'est pas une cause.
+98. (audit 25) Chapitre de méthode : si une autre leçon ou l'autre matière enseigne le même exercice autrement (ordre des étapes, brouillon ou copie), un tableau court dit ce qui change et cite les deux manuels.
+99. (audit 25) Un modèle rédigé se contrôle avec les consignes du cours lui-même : l'accroche élargit le sujet, la conclusion répond à chaque question de l'introduction, le plan suit chaque étape de la démarche citée.
+100. (audit 25) Un tableau à remplir du manuel garde toutes ses cases ; si une case contredit le texte, le cours le dit et donne la conduite à tenir.
+101. (audit 25) Une question sur le défaut d'une introduction ne contient qu'un défaut : les autres parties sont irréprochables.
