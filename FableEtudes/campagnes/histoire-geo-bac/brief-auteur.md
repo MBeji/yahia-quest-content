@@ -186,3 +186,4 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 76. (audit 20) (géographie, audit 20) Un même nom de région peut couvrir deux ensembles d'un document à l'autre (آسيا avec ou sans le Japon) : le dire à l'élève.
 77. (audit 20) (géographie, audit 20) Un sigle d'organisation s'écrit une fois en toutes lettres en arabe ; chaque forme d'intégration porte l'exemple du manuel.
 78. (audit 20) (géographie, audit 20) Dans un énoncé, un total mondial et la part d'un groupe ne se collent pas dans la même parenthèse : « 61% من السلع (المجموع العالمي 12490) ».
+79. (audit 20) Exception à la règle « estimée » : un graphique du manuel sans valeurs imprimées peut être redessiné avec des valeurs lues à l'œil si le titre le dit, si seules les tendances sont commentées et si aucune question, aucun retenir ni résumé n'en dépend.
