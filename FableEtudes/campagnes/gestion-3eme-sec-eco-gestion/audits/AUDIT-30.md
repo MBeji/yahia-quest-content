@@ -201,3 +201,80 @@ Le cours doit dire que l'encaissement a un prix. Dans la définition des effets,
 
 Refaire `extraire.py --mesure`, `content:qa:strict` et le rendu de la figure 2. Les 3 questions remplacées gardent 8 QCM et la même répartition des clés.
 Je les ai relues contre le cours et les voisins, mais elles n'ont pas été passées dans les gates (chapitre non modifié).
+
+---
+
+## Contre-audit (2026-12-27, second auditeur, contexte vierge)
+
+**Verdict : NON LIVRABLE en l'état, pour une seule question ; LIVRABLE dès que C1 est posé.** 0 BLOCKER, 1 MAJOR, 3 MINOR.
+
+### Vérifié
+
+- **30 clés sur 30** retrouvées avant lecture des clés, calculs et dates refaits par script. Aucune seconde réponse défendable.
+- **Corrections du premier audit** : M1 à M4 et m1 à m9 sont dans le chapitre (m4 avec une autre phrase, juste) ; m10 ne demandait rien.
+- **Exemples neufs** : 50 × 1 200 ÷ (6 × 4) = 2 500 D ; 8 octobre + 75 jours = 22 décembre. Justes. Le second crée le rejeu C1.
+- **Révision Q5** : une seule réponse ; le cours relie bien salaires et achats à l'exploitation, et l'apport en numéraire à une ressource stable.
+- **Boss Q6** : intérêts de X : 4 800 D la première année, 800 D la sixième ; de Y : 4 800 D chaque année. L'option d de l'auteur est fausse sans ambiguïté, et c'est une vraie erreur d'élève : elle applique à Y la baisse vue chez Olive-d'Argent.
+- **Défi Q6** : une seule lecture. Avis 1 : 5 × 1,18 = 5,900 D, après l'échéance. Avis 2 : 87 jours avant l'échéance.
+- **Figure 2** rendue en image : aucun texte ne touche un cadre ni une flèche, sens conformes au manuel (p. 413). Figure 1 bonne.
+- **Doublons** : rien d'identique ni de simplement rechiffré avec les chapitres 28 et 29, ni avec le Bac 20, 22 et 24.
+- **Quiz Q6** est une application directe de la formule en mois. La ligne « Contrôle » de l'exemple neuf en montre le calcul, mais l'inconnue de l'exemple est le capital : gardé, une question de difficulté 1 peut appliquer une formule.
+
+### C1. MAJOR : `01-pratique` Q4 rejoue l'exemple neuf « Trouver une date d'échéance »
+
+Même inconnue, mêmes étapes (jours restants du mois, mois entier, reste). Le premier audit comptait sur le choix entre livraison et facture, mais l'énoncé donne la réponse : « 60 jours à compter de la livraison ». On garde l'exemple, dont boss Q2 a besoin, et on remplace la question (clé **d**, inchangée) :
+
+```json
+{
+  "prompt": "La quincaillerie Clou-Vermillon n'aura l'argent pour payer que le 5 juillet 2027. Quatre fournisseurs lui proposent les mêmes outils ; chaque délai court à compter de la livraison. Le jour de la livraison n'est pas compté et chaque mois a sa durée réelle. Quelle offre pourra-t-elle payer sans retard ?",
+  "options": [
+    {
+      "id": "a",
+      "text": "Livraison le 3 mai, délai de 60 jours"
+    },
+    {
+      "id": "b",
+      "text": "Livraison le 20 avril, délai de 75 jours",
+      "misconceptionTag": "gestion.financement.duree-mal-comptee"
+    },
+    {
+      "id": "c",
+      "text": "Livraison le 4 juin, délai de 30 jours"
+    },
+    {
+      "id": "d",
+      "text": "Livraison le 6 mai, délai de 60 jours"
+    }
+  ],
+  "correctOption": "d",
+  "explanation": "L'échéance doit tomber le 5 juillet ou après. Livraison le 6 mai : 25 jours en mai, 30 en juin, il en reste 5 : le 5 juillet, juste à temps. Les autres échéances tombent trop tôt : le 2 juillet pour le 3 mai, le 4 juillet pour le 20 avril et pour le 4 juin. Ni le délai le plus long ni la livraison la plus tardive ne suffit.",
+  "difficulty": 2
+}
+```
+
+Contrôlé par script : échéances 2, 4, 4 et 5 juillet. Des mois de 30 jours font passer l'offre b au 5 juillet : son étiquette est juste. Le délai le plus long (b) et la livraison la plus tardive (c) sont faux. La clé n'est ni la plus longue ni la seule plus courte (a a la même longueur).
+Ce qui change par rapport à l'exemple : une date limite à respecter et une offre à choisir. Boss Q2 cherche d'abord une durée à partir d'un intérêt : pas de doublon.
+
+### C2. MINOR : `02-boss` Q3, la période du taux n'est pas dite
+
+« taux 8 % », pour des offres de 1 à 3 mois, peut se lire comme un taux pour la durée. Dans les quatre puces, écrire « taux annuel » :
+
+- `• Banque Est : 7 % du chiffre d'affaires mensuel, 3 mois, permanent, taux annuel 8 % ;`
+- `• Banque Ouest : 15 000 D, 1 mois, occasionnel, taux annuel 7 % ;`
+- `• Banque Sud : 9 % du chiffre d'affaires mensuel, 2 mois, permanent, taux annuel 8 % ;`
+- `• Banque Nord : 12 500 D, 3 mois, occasionnel, taux annuel 6 %.`
+
+Clé (180) et explication inchangées.
+
+### C3. MINOR : `02-boss` Q4, étiquette de l'option d
+
+Aucun agio mal composé ne mène à l'effet de 6 000 D plutôt qu'aux autres ; on le choisit en négligeant les 90 jours. Retirer `misconceptionTag` de l'option **d** ; garder celle de l'option a (agio non retiré).
+
+### C4. MINOR : `resume.md`, deux points testés manquent
+
+Le résumé ne dit pas quels moyens financent l'exploitation (révision Q5), ni ce qu'est l'encaissement (révision Q2, défi Q6).
+
+- Ajouter avant la puce « Crédit fournisseurs » : `- **Exploitation (achats, salaires, loyers)** : crédit fournisseurs, escompte commercial, concours bancaires.`
+- Remplacer la puce « Escompte commercial » par : `- **Escompte commercial** : vendre l'effet à la banque avant l'échéance ; elle avance l'argent contre un intérêt. Remise **à l'encaissement** : la banque encaisse l'effet à l'échéance et ne retient que des frais.`
+
+Ces textes n'ont pas été passés dans les gates (chapitre non modifié).

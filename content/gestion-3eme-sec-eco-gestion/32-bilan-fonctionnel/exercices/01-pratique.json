@@ -45,37 +45,36 @@
     },
     {
       "type": "multi",
-      "prompt": "Une cimenterie artisanale prépare son bilan fonctionnel. Coche les éléments qu'elle classe dans les emplois stables.",
+      "prompt": "Une cimenterie artisanale part de son bilan comptable :\n• logiciel de pesage : 6 000 D nets (amortissements 3 000 D) ;\n• dettes fournisseurs : 7 000 D ;\n• liquidités : 4 000 D ;\n• clients : 9 000 D nets (provision 1 000 D) ;\n• résultat de l'exercice : 5 000 D.\nCoche les postes qui n'auront pas le même montant au bilan fonctionnel.",
       "options": [
         {
           "id": "a",
-          "text": "Des actions d'une autre société, gardées pour plusieurs années"
+          "text": "Le logiciel de pesage"
         },
         {
           "id": "b",
-          "text": "Des placements à court terme, à revendre dans quelques semaines"
+          "text": "Les dettes fournisseurs"
         },
         {
           "id": "c",
-          "text": "Le terrain sur lequel l'atelier est construit"
+          "text": "Les liquidités"
         },
         {
           "id": "d",
-          "text": "Le stock de sacs de gypse à transformer"
+          "text": "Les clients"
         },
         {
           "id": "e",
-          "text": "Des autres actifs non courants inscrits au bilan comptable"
+          "text": "Le résultat de l'exercice"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "c",
-          "e"
+          "d"
         ]
       },
-      "explanation": "Les emplois stables sont les actifs non courants : immobilisations financières (les actions gardées), corporelles (le terrain) et autres actifs non courants. Les placements à court terme et le stock sont des actifs courants.",
+      "explanation": "Le logiciel et les clients sont remis en valeur brute : 9 000 D et 10 000 D. Les liquidités et les dettes fournisseurs gardent leur montant. Le résultat aussi : les corrections rejoignent les ressources stables sans le modifier.",
       "difficulty": 1
     },
     {
@@ -88,7 +87,7 @@
         },
         {
           "id": "b",
-          "text": "La banque passe à 25 000 D, le reste étant déjà dépensé",
+          "text": "Les ressources perdent 25 000 D, les presses étant usées",
           "misconceptionTag": "gestion.bilan.amortissement-pris-pour-argent"
         },
         {
@@ -117,12 +116,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "La sellerie Boucle-Fauve relève à ses deux derniers bilans (fin N−1, puis fin N) :\n• fournisseurs : 18 000 D, puis 21 000 D ;\n• autres passifs courants : 4 500 D, puis 4 000 D ;\n• concours bancaires : 2 500 D, puis 6 000 D ;\n• emprunt à long terme : 30 000 D, puis 24 000 D ;\n• provision sur clients : 1 000 D, puis 1 800 D.\nDe combien les passifs courants du bilan fonctionnel ont-ils augmenté, en D ?",
+      "prompt": "Le bilan fonctionnel de la sellerie Boucle-Fauve s'équilibre et annonce 40 000 D de passifs courants. En le relisant, son gérant remarque que :\n• la provision sur clients, de 2 000 D, figure dans les passifs courants ;\n• les concours bancaires, de 5 000 D, figurent dans les ressources stables.\nTous les autres postes sont bien rangés. Quel est le montant juste des passifs courants, en D ?",
       "answerKey": {
-        "value": 6000,
+        "value": 43000,
         "unit": "D"
       },
-      "explanation": "Passifs courants : 18 000 + 4 500 + 2 500 = 25 000 D en N−1, puis 21 000 + 4 000 + 6 000 = 31 000 D en N. Hausse : 6 000 D. L'emprunt et la provision sont des ressources stables.",
+      "explanation": "La provision sur clients est une correction de l'actif : elle sort des passifs courants pour les ressources stables. Les concours bancaires sont une ressource à court terme : ils y entrent. 40 000 − 2 000 + 5 000 = 43 000 D. Le total des ressources ne change pas : le bilan s'équilibrait déjà, mais il était faux.",
       "difficulty": 2
     }
   ]

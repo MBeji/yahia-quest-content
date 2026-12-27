@@ -91,29 +91,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "La quincaillerie Clou-Vermillon reçoit des outils le 3 mai 2027 ; la facture arrive le 10 mai. Le fournisseur accorde 60 jours à compter de la livraison. Le jour de la livraison n'est pas compté et chaque mois a sa durée réelle. Quelle est l'échéance ?",
+      "prompt": "La quincaillerie Clou-Vermillon n'aura l'argent pour payer que le 5 juillet 2027. Quatre fournisseurs lui proposent les mêmes outils ; chaque délai court à compter de la livraison. Le jour de la livraison n'est pas compté et chaque mois a sa durée réelle. Quelle offre pourra-t-elle payer sans retard ?",
       "options": [
         {
           "id": "a",
-          "text": "Le 1er juillet 2027",
-          "misconceptionTag": "gestion.financement.duree-mal-comptee"
+          "text": "Livraison le 3 mai, délai de 60 jours"
         },
         {
           "id": "b",
-          "text": "Le 3 juillet 2027",
+          "text": "Livraison le 20 avril, délai de 75 jours",
           "misconceptionTag": "gestion.financement.duree-mal-comptee"
         },
         {
           "id": "c",
-          "text": "Le 9 juillet 2027"
+          "text": "Livraison le 4 juin, délai de 30 jours"
         },
         {
           "id": "d",
-          "text": "Le 2 juillet 2027"
+          "text": "Livraison le 6 mai, délai de 60 jours"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le délai part de la livraison : mai 28 jours (31 − 3), juin 30, soit 58 ; il reste 2 jours en juillet. Échéance : 2 juillet. Partir de la facture donnerait le 9 juillet.",
+      "explanation": "L'échéance doit tomber le 5 juillet ou après. Livraison le 6 mai : 25 jours en mai, 30 en juin, il en reste 5 : le 5 juillet, juste à temps. Les autres échéances tombent trop tôt : le 2 juillet pour le 3 mai, le 4 juillet pour le 20 avril et pour le 4 juin. Ni le délai le plus long ni la livraison la plus tardive ne suffit.",
       "difficulty": 2
     },
     {

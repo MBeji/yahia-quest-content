@@ -56,19 +56,19 @@ Un **cycle** est un enchaînement d'opérations. On en distingue trois :
 - **financement** : se procurer des ressources durables (apports des associés, emprunts) et les rembourser ;
 - **exploitation** : acheter, stocker, fabriquer, vendre et régler, sans cesse.
 
-L'investissement et le financement forment le **cycle long** (rotation à long terme). L'exploitation a une rotation à court terme.
+L'investissement et le financement forment le **cycle long** (rotation à long terme). L'exploitation a une rotation à court terme : on l'appelle ici le **cycle court**.
 
-Au bilan fonctionnel, on classe chaque élément selon le cycle auquel appartiennent ses recettes ou ses dépenses **d'origine** (l'argent qui entre ou sort à sa naissance). On obtient **quatre parties**, ou **grandes masses** :
+Au bilan fonctionnel, on classe chaque élément selon le cycle auquel appartiennent ses recettes ou ses dépenses **d'origine** (l'argent qui entre ou sort à sa naissance). Comme le bilan comptable, le bilan fonctionnel se lit par grandes **masses**, des blocs de postes. Il en a **quatre** :
 
 | Cycle          | Emplois         | Ressources         |
 | -------------- | --------------- | ------------------ |
 | Cycle long     | Emplois stables | Ressources stables |
 | Exploitation   | Actifs courants | Passifs courants   |
 
-**Stable** : présent dans l'entreprise, normalement, plus d'un an. **Courant** : normalement moins d'un an.
+**Stable** : présent dans l'entreprise, normalement, plus d'un an. **Courant** : normalement à un an au plus.
 :::
 
-::: figure Les quatre parties du bilan fonctionnel : le haut appartient au cycle long, le bas à l'exploitation
+::: figure Les quatre masses du bilan fonctionnel : le haut appartient au cycle long, le bas à l'exploitation
 <svg viewBox="0 0 360 215">
 <g stroke="#0f172a" stroke-width="1.5">
 <g fill="#0f6e56" fill-opacity="0.15"><rect x="60" y="34" width="140" height="80"/><rect x="200" y="34" width="140" height="80"/></g>
@@ -113,7 +113,7 @@ L'encaissement : exploitation. Le remboursement : financement.
 :::
 
 ::: retenir
-Investissement et financement : cycle long. Exploitation : courte rotation. Quatre parties au total.
+Investissement et financement : cycle long. Exploitation : courte rotation. Quatre masses au total.
 :::
 
 ## 🏭 Les emplois stables, à leur valeur d'origine
@@ -170,9 +170,9 @@ La conserverie Vague-Pourpre achète du thon à crédit, met des boîtes en stoc
 Où ranger tout cela ?
 
 ::: definition
-Les **actifs courants** sont liés au cycle d'exploitation, et leur présence est normalement inférieure à un an : **stocks**, **clients et comptes rattachés** (les sommes que les clients doivent), **autres actifs courants**, **placements** à court terme et **liquidités** (banque, caisse). On les prend aussi en **valeurs brutes**, sans déduire les provisions.
+Les **actifs courants** sont liés au cycle d'exploitation, et leur présence est normalement d'un an au plus : **stocks**, **clients et comptes rattachés** (les sommes que les clients doivent), **autres actifs courants**, **placements** à court terme et **liquidités** (banque, caisse). On les prend aussi en **valeurs brutes**, sans déduire les provisions.
 
-Les **passifs courants** sont les ressources détenues normalement moins d'un an : **fournisseurs et comptes rattachés**, **autres passifs courants** (salaires, impôts ou cotisations à verser) et **concours bancaires** (comme le découvert). Ils restent **inchangés** par rapport au bilan comptable.
+Les **passifs courants** sont les ressources détenues normalement à un an au plus : **fournisseurs et comptes rattachés**, **autres passifs courants** (salaires, impôts ou cotisations à verser) et **concours bancaires** (comme le découvert). Ils restent **inchangés** par rapport au bilan comptable.
 :::
 
 ::: exemple Les postes de Vague-Pourpre
@@ -207,19 +207,19 @@ Que met-on en face pour équilibrer ?
 ::: definition
 Les **ressources stables** sont les moyens de financement détenus normalement plus d'un an. Elles comprennent :
 
-- les **capitaux propres** : le **capital** (apports des associés), les **réserves** et les **résultats reportés** (bénéfices gardés des années passées) et le **résultat de l'exercice** : un **bénéfice** (gain de l'année), qui s'ajoute, ou une **perte**, qui se retire ;
+- les **capitaux propres** : le **capital social** (apports des associés), les **réserves** et les **résultats reportés** (bénéfices gardés des années passées) et le **résultat de l'exercice** : un **bénéfice** (gain de l'année), qui s'ajoute, ou une **perte**, qui se retire ;
 - les **amortissements et les provisions de l'actif**, transférés ici ;
 - les **passifs non courants** : les **emprunts**, les **autres passifs financiers** et les **provisions** inscrites au passif.
 
-Les amortissements et les provisions ont pour fonction de financer le renouvellement des immobilisations et de couvrir des risques de pertes. On les traite donc comme des ressources de financement.
+Les amortissements et les provisions ont pour fonction de financer le renouvellement des immobilisations et de couvrir des risques de pertes. On les traite donc comme des ressources de financement. Ce transfert est un changement de présentation : il ne crée ni argent ni nouvelle dette.
 
 Les amortissements et provisions déduits à l'actif sont appelés ici les **corrections de l'actif**.
 
-Une **provision du passif** est une somme prévue pour une dépense probable : elle est déjà dans les passifs non courants. Une **provision de l'actif** corrige un poste de l'actif : c'est elle qu'on transfère, même si elle porte sur des stocks ou des clients.
+Une **provision du passif** prévoit une charge ou un risque probable, comme un procès (ce n'est pas la provision d'un compte bancaire, qui est l'argent disponible sur ce compte). Elle est déjà dans les passifs non courants. Une **provision de l'actif** corrige un poste de l'actif : c'est elle qu'on transfère, même si elle porte sur des stocks ou des clients.
 :::
 
 ::: exemple Les ressources de Brume-Cobalt
-Capital 50 000 D, résultat de l'exercice 6 000 D, emprunt 20 000 D, amortissements 15 000 D, provision sur clients 1 000 D.
+Capital social 50 000 D, résultat de l'exercice 6 000 D, emprunt 20 000 D, amortissements 15 000 D, provision sur clients 1 000 D.
 
 1. Capitaux propres : 50 000 + 6 000 = 56 000 D.
 2. Corrections de l'actif : 15 000 + 1 000 = 16 000 D.
@@ -254,14 +254,14 @@ Le passage se fait en quatre gestes : prendre les actifs non courants en brut (*
 
 Contrôle : les deux totaux sont égaux, et **total fonctionnel = total du bilan comptable + amortissements et provisions de l'actif**. Si le bilan comptable ne porte aucune correction, les deux totaux sont les mêmes.
 
-On peut établir un bilan fonctionnel pour chaque année, N puis N−1 (la précédente), et comparer : **variation d'une masse = montant N − montant N−1**.
+On peut établir un bilan fonctionnel pour chaque année, N puis N-1 (la précédente), et comparer : **variation d'une masse = montant N − montant N-1**.
 :::
 
 Bilan comptable d'Enclume-Dorée au 31/12/N (en dinars) :
 
 | Actifs                         | Brut    | Amort. et prov. | Net     | Capitaux propres et passifs | Montant |
 | ------------------------------ | ------- | --------------- | ------- | --------------------------- | ------- |
-| Immobilisations incorporelles  | 8 000   | 2 000           | 6 000   | Capital                     | 60 000  |
+| Immobilisations incorporelles  | 8 000   | 2 000           | 6 000   | Capital social              | 60 000  |
 | Immobilisations corporelles    | 90 000  | 35 000          | 55 000  | Réserves                    | 5 000   |
 | Immobilisations financières    | 12 000  | 1 000           | 11 000  | Résultat de l'exercice      | 8 000   |
 | Autres actifs non courants     | 3 000   | —               | 3 000   | Emprunts                    | 25 000  |
@@ -288,9 +288,18 @@ Bilan comptable d'Enclume-Dorée au 31/12/N (en dinars) :
 :::
 
 ::: exemple Comparer deux années
-Les actifs courants d'un atelier valaient 40 000 D en N−1 et 52 000 D en N.
+Les actifs courants d'un atelier valaient 40 000 D en N-1 et 52 000 D en N.
 
 1. Variation : 52 000 − 40 000 = 12 000 D de plus.
+
+:::
+
+::: exemple L'effet d'une opération
+Un associé verse 10 000 D en banque à un atelier. Puis l'atelier paie 4 000 D à son fournisseur de fil, par chèque.
+
+1. L'apport : ressources stables +10 000 D (capital social), actifs courants +10 000 D (banque).
+2. Le chèque : actifs courants −4 000 D (banque), passifs courants −4 000 D (fournisseurs).
+3. Après chaque opération, les deux totaux restent égaux.
 
 :::
 
