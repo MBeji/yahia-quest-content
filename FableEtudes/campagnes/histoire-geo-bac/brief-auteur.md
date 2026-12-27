@@ -167,3 +167,5 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 57. (audit 16) Au plus un quart des questions repose sur un calcul ; en d3, les quatre plans ou problématiques proposés touchent tous au sujet, et chacun a un défaut précis (partie manquante, période tronquée, rôles inversés).
 58. (audit 17) Chapitre de méthode : un correcteur du bac accepte souvent plusieurs ordres, ouvertures ou problématiques. Chaque option fausse porte un défaut nommable (hors sujet, limite dépassée, partie absente) que l'explication cite ; sinon la question change.
 59. (audit 17) Le sujet modèle va jusqu'au développement rédigé (tableau, sous-parties, transitions, conclusion), et un énoncé donne tout fait venu d'une autre leçon.
+60. (audit 18) Une explication qui écarte une option en disant « seul le document 1 le mentionne » se vérifie sur les deux documents à l'image. Une citation dont l'auteur s'est rétracté se donne avec sa rétractation.
+61. (audit 18) Une réponse modèle s'appuie explicitement sur les documents (« الوثيقة 2 تبيّن… ») et finit par une conclusion en texte suivi.
