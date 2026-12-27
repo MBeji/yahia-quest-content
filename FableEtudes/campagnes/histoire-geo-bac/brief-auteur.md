@@ -268,3 +268,8 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 158. (audit 35) Un taux d'accroissement naturel n'est jamais appelé « naissances » : c'est un solde, naissances moins décès.
 159. (audit 35) Un sigle employé dans une question figure dans le cours sous la même forme, à côté du nom arabe.
 160. (audit 35) Un seuil légal imprimé comme une valeur exacte (« يبلغ 50 مليون ») se rend comme un plafond, avec « تصحيح منّا ».
+161. (audit 37) Dans un PDF vectoriel, la pointe d'une flèche est souvent un tracé séparé de sa tige : après extraction, compter les pointes sur l'image et sur le croquis.
+162. (audit 37) Les lettres d'une carte vectorielle deviennent des tracés : les retirer à l'extraction et réécrire le mot en texte, sinon il reste des signes illisibles.
+163. (audit 37) Une couleur de légende se compare à celle des surfaces dessinées, dans le croquis comme dans le manuel.
+164. (audit 37) Une même ville peut couvrir deux périmètres dans la même leçon : diviser le produit total par le produit par habitant donne la population visée, à comparer avec celle du tableau.
+165. (audit 37) Un fond et un bord au même tracé s'écrivent dans une seule balise `path` : le dessin est identique et le cours plus léger.
