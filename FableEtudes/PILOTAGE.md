@@ -194,7 +194,7 @@ Lecture des colonnes :
 | anglais (`english-…` × 6 sections) | ✅ complète | 9/9 | — pas d'examen national | rattacher 5 sujet(s) à cette fiche |
 | physique (`physique-3eme-sec-sciences-exp`) | ✅ validée R-7 | 13/13 | — pas d'examen national | — |
 | svt (`svt-3eme-sec-sciences-exp`) | ✅ validée R-7 | 17/17 | — pas d'examen national | — |
-| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 29/33 | — pas d'examen national | écrire les 4 chapitres restants (campagne en cours) |
+| gestion (`gestion-3eme-sec-eco-gestion`) | ✅ validée R-7 (2026-12-25) | 33/33 | — pas d'examen national | rien : matière complète |
 
 ### 4ᵉ année secondaire — baccalauréat (6 sections)
 
@@ -209,7 +209,7 @@ Lecture des colonnes :
 | arabe, tronc commun (`arabe-bac` × 5 sections) | ✅ validée R-7 (2026-12-25) | ✅ 16/16 | ✅ 22 sujets 2009-2019 transcrits · ✅ 22 missions sur 22 (ch.02, 04 à 07, 09 à 15) | sessions 2020 et suivantes absentes du Drive ; corrigés non lus, origine à établir |
 | francais (`french-…` × 5 sections) | ✅ complète | 7/7 | ✅ 41 sujets 2009-2019 transcrits (22 communs, 19 de la section techniques) · 41 missions d'étude de texte (ch.01-03, 05, 06), publiées le 2026-12-24 | essais sans mission (production écrite) ; sessions 2020 et suivantes absentes du Drive ; techniques : contrôle 2012 (PDF tronqué) et principale 2017 absentes ; la fiche (`suivi/bac-math.json`) déclare les 5 sujets, l'outil d'état ne lit pas d'un niveau à l'autre |
 | gestion (`gestion-bac-eco-gestion`) | ✅ validée R-7 | 29/29 | ✅ 22 sujets 2009-2019 · 114 missions | sessions 2020 et suivantes non exploitées |
-| histoire-geographie (`histoire-geo-bac` × 2 sections : Lettres, Économie-gestion) | ✅ validée R-7 (2026-12-26) | 10/44 | source à fournir : aucun sujet officiel au Drive | écrire les 34 chapitres restants (campagne en cours) |
+| histoire-geographie (`histoire-geo-bac` × 2 sections : Lettres, Économie-gestion) | ✅ validée R-7 (2026-12-26) | 13/44 | source à fournir : aucun sujet officiel au Drive | écrire les 31 chapitres restants (campagne en cours) |
 | informatique (`informatique-bac-info`) | ✅ validée R-7 | 10/10 | ✅ 43 sujets 2009-2019 transcrits (22 d'algorithmique, 21 de bases de données) · 84 missions d'algorithmique dans 9 chapitres, publiées | épreuve Bases de données sans mission (matière sans fiche ni chapitre) ; sessions 2020 et suivantes absentes du Drive ; aucune étiquette d'erreur d'informatique au registre |
 | mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ✅ 31 sujets 2009-2024 transcrits · 124 missions sur 124 | — (session de contrôle 2024 absente à la source) |
 | mathematiques (`math-bac-info`) | ✅ validée R-7 | 13/13 | ✅ 30 sujets 2009-2023 transcrits · 121 missions | — ; ch.04, 07 et 11 portent 11 à 14 notions (question ouverte) |

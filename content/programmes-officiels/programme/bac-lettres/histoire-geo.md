@@ -3,7 +3,7 @@
 > **Sources** : manuels élèves du CNP. Histoire : « كتاب التاريخ لتلاميذ السنة الرابعة من التعليم الثانوي، الآداب والاقتصاد
 > والتصرّف » (`207422P00`, 329 pages PDF). Géographie : « كتاب الجغرافيا » pour les mêmes sections (`206422P01`, 142 p. ; `206422P02`, 176 p.).
 > **Aucun guide de l'enseignant au corpus** : le programme est celui que les manuels mettent en œuvre et présentent (H00, G00).
-> **Statut** : `validee-r7` (2026-12-26), profondeur de génération. **Sujets** : `histoire-geo-bac-lettres`, `histoire-geo-bac-eco-gestion`, une seule
+> **Statut** : `validee-r7` (2026-12-27), profondeur de génération. **Sujets** : `histoire-geo-bac-lettres`, `histoire-geo-bac-eco-gestion`, une seule
 > source `content/histoire-geo-bac/` (compileTo). **Langue** : arabe.
 > **Anciens examens : source à fournir.** Le dossier Drive `examens-nationaux/bac` n'a aucun sujet d'histoire-géographie, ni pour
 > Lettres ni pour Économie-gestion (recherche du 2026-12-25). Aucune mission d'examen tant qu'ils manquent.
@@ -2807,6 +2807,8 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ ce qui précède ; استقلال ليبيا والمغرب والجزائر n'est ici que mentionné : détail en H12. ⛔ La question palestinienne n'est que citée (leçon à part). Rien n'est marqué propre à une section dans le manuel.
 
 **Anomalies**
+- Tunisie sur la carte p. 207 (« مواجهات عنيفة ») : pas une contradiction avec la خلاصة (p. 212) ; la p. 268 (H14) décrit une résistance armée dès le printemps 1952.
+- OUA datée 1960 (p. 214) : date établie 1963 ; ne pas interroger.
 - باندونغ : 18-24 أفريل, « أربعة وعشرين دولة » (p. 208) / « 15-24 أفريل », « 29 دولة » (p. 214). Garder 18-24 avril et 29 ; ne pas interroger le nombre.
 - منظمة الوحدة الإفريقية « سنة 1960 » (p. 214) : date douteuse, sans autre page pour la contrôler. Ne pas la reprendre ni l'interroger.
 - سيلان : 1948 (p. 212) / سريلنكا 1947 (carte p. 206). Garder 1948.
@@ -3036,6 +3038,8 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ ce qui précède. ⛔ L'indépendance de la Tunisie (leçon à part) : seuls les liens cités (حشاد، بورقيبة، ساقية سيدي يوسف، غار الدماء). L'évolution de la Libye après 1973. Rien n'est marqué propre à une section dans le manuel. Le vocabulaire (« ثورة », « العمليات الإرهابية » pour l'OAS, « حرب إبادة ») est celui du manuel.
 
 **Anomalies**
+- Ouverture des négociations d'Évian datée 12 mai 1961 : date établie 20 mai 1961. Traité de paix avec l'Italie daté 15 septembre 1947 : c'est l'entrée en vigueur ; signature le 10 février 1947. Ne pas interroger.
+- حزب الشعب : mars 1937 (leçon) contre 1936 (index p. 321) : retenir mars 1937.
 - إبعاد مصالي الحاج : 30 أفريل 1945 (p. 226) / 25 أفريل 1945 (p. 232). Ne pas interroger le jour.
 - استقلال الجزائر numéroté « 2- » au lieu de 3 (p. 232).
 - « مستويات أربعة » annoncés, trois développés (المسلّح، السياسي، الديبلوماسي) (p. 232).
@@ -3248,6 +3252,10 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ ce qui précède, jusqu'à 1993 et la phrase de conclusion sur 2000. ⛔ Tout événement postérieur à 2000, أوسلو 2 au-delà de la définition p. 323, le bilan chiffré des guerres (absent). Rien n'est marqué propre à une section. Aucun jugement ajouté ; les exercices interrogent dates, acteurs, textes, enchaînements écrits par le manuel, jamais une opinion.
 
 **Anomalies**
+- Pourcentages de la population juive (p. 239) : 28 et 31 % imprimés pour 1936 et 1946, 29.5 et 32.9 % d'après les effectifs : ne pas reprendre les pourcentages.
+- Résolution 3236 (p. 243) : le point 2 n'est pas reproduit.
+- Madrid : parrainage attribué à « روسيا » ; en octobre 1991 c'est encore l'Union soviétique.
+- فاس daté 1983 : sommet de septembre 1982. Camp David : accords de septembre 1978, traité de mars 1979.
 - دير ياسين : 245 tués (note p. 241) / 254 (p. 248). Ne pas interroger le nombre.
 - لاجئو لبنان : 104.000 (carte p. 237) / 120 ألف (p. 248). Ne pas interroger.
 - أوسلو : « سبتمبر 1933 » (p. 323) / سبتمبر 1993 (p. 245, 249, 250). Garder 1993.

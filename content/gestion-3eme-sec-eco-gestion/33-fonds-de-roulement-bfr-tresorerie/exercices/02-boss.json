@@ -1,0 +1,111 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Retrouver la pièce manquante",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un stagiaire étudie le bilan fonctionnel de la marbrerie Veine-Pourpre. Il relève :\n• FDR : 45 000 D ;\n• liquidités : 6 000 D ;\n• concours bancaires : 19 000 D.\nCes trois montants sont justes. Il calcule ensuite un BFR de 49 000 D, mais il a oublié d'y compter une créance. Tout le reste de son calcul est juste. Quel est le montant de cette créance, en D ?",
+      "answerKey": {
+        "value": 9000,
+        "unit": "D"
+      },
+      "explanation": "TN par les trésoreries : 6 000 − 19 000 = −13 000 D. Le vrai BFR est FDR − TN = 45 000 + 13 000 = 58 000 D. Le stagiaire trouve 49 000 D : il manque 58 000 − 49 000 = 9 000 D de créance.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La ferblanterie Étain-Safran a au 31 décembre :\n• ressources stables : 200 000 D ;\n• emplois stables : 170 000 D ;\n• BFR : 35 000 D.\nElle laisse ensuite plus de temps à ses clients pour payer : ses créances montent de 12 000 D. Les autres postes du BFR, les ressources stables et les emplois stables ne changent pas. Elle veut garder 4 000 D de liquidités. De quel montant total de concours bancaires a-t-elle alors besoin, en D ?",
+      "answerKey": {
+        "value": 21000,
+        "unit": "D"
+      },
+      "explanation": "FDR = 200 000 − 170 000 = 30 000 D. Nouveau BFR = 35 000 + 12 000 = 47 000 D. TN = 30 000 − 47 000 = −17 000 D. Trésorerie passif = trésorerie actif − TN = 4 000 + 17 000 = 21 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La poterie Argile-Saphir a un FDR de 62 000 D et un BFR de 44 000 D. Elle veut acheter un four de 40 000 D, sans TVA, payé par banque. Un emprunt à long terme, versé sur son compte, financera une partie de l'achat. Son BFR ne changera pas. Elle veut garder au moins 5 000 D de trésorerie nette. Quel est le plus petit emprunt possible, en D ?",
+      "answerKey": {
+        "value": 27000,
+        "unit": "D"
+      },
+      "explanation": "FDR nécessaire : BFR + TN voulue = 44 000 + 5 000 = 49 000 D. Après le four seul, le FDR serait de 62 000 − 40 000 = 22 000 D. L'emprunt doit ajouter 49 000 − 22 000 = 27 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La biscuiterie Épi-Turquoise a une trésorerie nette de −9 000 D. Chaque mesure est prise seule. Coche celles qui ramènent la trésorerie nette à zéro ou plus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Réduire les stocks de 5 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Faire apporter 10 000 D de capital par les associés"
+        },
+        {
+          "id": "c",
+          "text": "Porter le découvert autorisé à 20 000 D"
+        },
+        {
+          "id": "d",
+          "text": "Obtenir des fournisseurs un délai qui ajoute 12 000 D aux dettes"
+        },
+        {
+          "id": "e",
+          "text": "Faire payer les clients plus tôt : 4 000 D de créances en moins"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Il faut gagner au moins 9 000 D. Le capital ajoute 10 000 D au FDR. Le délai fournisseurs retire 12 000 D au BFR. Les stocks (5 000) et les clients (4 000) ne suffisent pas. Un découvert plus large autorise à s'endetter davantage : il ne change ni le FDR ni le BFR.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le stagiaire de la quincaillerie Clou-Corail dispose de ce bilan fonctionnel, en D :\n• emplois stables : 100 000 ; ressources stables : 124 000 ;\n• stocks : 30 000 ; clients : 25 000 ; liquidités : 9 000 ;\n• fournisseurs : 20 000 ; autres passifs courants : 6 000 ; concours bancaires : 14 000.\nIl écrit : FDR = 24 000, BFR = 41 000, donc TN = −17 000. Quelle est son erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le FDR : il fallait retrancher les ressources stables des emplois stables",
+          "misconceptionTag": "gestion.equilibre.soustraction-inversee"
+        },
+        {
+          "id": "b",
+          "text": "La TN : il fallait retrancher le FDR du BFR, et non le BFR du FDR",
+          "misconceptionTag": "gestion.equilibre.soustraction-inversee"
+        },
+        {
+          "id": "c",
+          "text": "Le BFR : il a ajouté les autres passifs courants au lieu de les retrancher"
+        },
+        {
+          "id": "d",
+          "text": "Le BFR : il a oublié de retrancher aussi les 14 000 D de concours bancaires",
+          "misconceptionTag": "gestion.equilibre.tresorerie-comptee-au-bfr"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il a fait 30 000 + 25 000 + 6 000 − 20 000 = 41 000. Le bon BFR est 55 000 − 26 000 = 29 000 D. TN = 24 000 − 29 000 = −5 000 D, ce que confirme 9 000 − 14 000.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La matelasserie Ressort-Jade compare deux bilans comptables (fin N-1, puis fin N) :\n• capital : 90 000 D, puis 102 000 D ;\n• emprunt à long terme : 50 000 D, puis 42 000 D ;\n• immobilisations en valeur brute : 160 000 D, puis 180 000 D ;\n• amortissements de ces immobilisations : 45 000 D, puis 54 000 D ;\n• provision sur les stocks : 2 000 D, puis 5 000 D.\nLes autres ressources stables et emplois stables n'ont pas changé. Quelle est la variation de son FDR au bilan fonctionnel (N − N-1), en D ? Mets le signe − si c'est une baisse.",
+      "answerKey": {
+        "value": -4000,
+        "unit": "D"
+      },
+      "explanation": "Ressources stables : +12 000 (capital) − 8 000 (emprunt) + 9 000 (amortissements) + 3 000 (provision sur stocks) = +16 000 D. Emplois stables en brut : +20 000 D. Variation du FDR = 16 000 − 20 000 = −4 000 D.",
+      "difficulty": 3
+    }
+  ]
+}
