@@ -214,3 +214,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 104. (audit 24) Un graphique contredit sur une de ses valeurs par une autre leçon se compare en entier : toutes les grandeurs communes aux deux documents, pas seulement celle déjà signalée.
 105. (audit 24) Une question d'ordre ne contient aucune étape que le manuel date mal, même si le cours corrige la date.
 106. (audit 24) Un défi « quelle preuve pour cette thèse » : au moins un distracteur porte sur le bon ensemble de pays et échoue pour une autre raison (moyenne qui cache les écarts, mauvaise grandeur).
+107. (audit 26) Avant d'enseigner ou d'interroger un rang mondial ou une part, chercher la même grandeur dans la leçon suivante du même pays : un « premier » peut y devenir « deuxième ».
+108. (audit 26) Quand un groupe composé (47 %) dépasse le « premier » (43 %), le retenir et le résumé disent que le premier est un ensemble unique et l'autre une addition.
+109. (audit 26) Signaler une erreur du manuel, c'est dire ce qui est imprimé, ce qui est juste et quoi écrire ; « ne l'utilise pas » ne suffit pas.
+110. (audit 26) Un schéma tiré d'une carte porte les repères qui permettent de se situer (mers, pays voisins, grands lacs).
+111. (audit 26) Un nombre de villes ou de symboles sur une carte ne mesure ni un volume ni une production.
+112. (audit 26) Un rapport calculé par nous (chiffre d'affaires par actif) se compare aussi aux autres pays du document avant de conclure, et dit ce qu'il ne mesure pas.
