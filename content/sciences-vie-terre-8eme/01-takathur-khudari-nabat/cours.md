@@ -28,7 +28,7 @@
 <svg viewBox="0 0 300 258">
 <title>أعضاء التكاثر الخضري الطبيعي</title>
 <line x1="40" y1="32" x2="152" y2="32" stroke="#d97706" stroke-width="1.4" stroke-dasharray="4 3"/>
-<g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="40" y="28" text-anchor="start" fill="#d97706" font-size="9">سطح التربة</text></g>
+<g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="136" y="44" text-anchor="start" fill="#d97706" font-size="9">سطح التربة</text></g>
 <path d="M 44 66 h 96" fill="none" stroke="#d97706" stroke-width="7" stroke-linecap="round"/>
 <line x1="62" y1="66" x2="62" y2="24" stroke="#0f6e56" stroke-width="2.4"/>
 <ellipse cx="62" cy="20" rx="5" ry="8" fill="#86efac" stroke="#0f6e56" stroke-width="1.6"/>

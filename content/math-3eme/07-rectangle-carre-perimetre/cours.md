@@ -8,7 +8,7 @@
 
 **الْمُسْتَطِيلُ** شَكْلٌ لَهُ **4 أَضْلَاعٍ** وَ**4 زَوَايَا قَائِمَةٍ** (كُلُّ زَوَايَاهُ قَائِمَةٌ). أَضْلَاعُهُ لَيْسَتْ كُلُّهَا مُتَسَاوِيَةً: **الْأَضْلَاعُ الْمُتَقَابِلَةُ مُتَسَاوِيَةٌ** فَقَطْ، فَلَهُ ضِلْعَانِ طَوِيلَانِ مُتَسَاوِيَانِ (**الطُّولُ**) وَضِلْعَانِ قَصِيرَانِ مُتَسَاوِيَانِ (**الْعَرْضُ**). الْبَابُ وَالْكِتَابُ مُسْتَطِيلَانِ.
 
-<svg viewBox="0 0 140 90" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="20" width="100" height="50" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 32 L32 32 L32 20" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70" y="14" font-size="11" fill="currentColor" text-anchor="middle">8 cm</text><text x="15" y="48" font-size="11" fill="currentColor" text-anchor="middle">4 cm</text></svg>
+<svg viewBox="0 0 140 90" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="20" width="100" height="50" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 32 L32 32 L32 20" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="70" y="14" font-size="11" fill="currentColor" text-anchor="middle">8 cm</text><text x="25" y="50" font-size="11" fill="currentColor">4 cm</text></svg>
 
 فِي هَذِهِ الصُّورَةِ: **الطُّولُ** = 8 cm وَ**الْعَرْضُ** = 4 cm، وَالزَّاوِيَةُ الْقَائِمَةُ مُعَلَّمَةٌ فِي الرُّكْنِ.
 
@@ -16,7 +16,7 @@
 
 **الْمُرَبَّعُ** شَكْلٌ لَهُ **4 أَضْلَاعٍ مُتَسَاوِيَةٍ** (كُلُّ الْأَضْلَاعِ لَهَا نَفْسُ الطُّولِ) وَ**4 زَوَايَا قَائِمَةٍ**. بَلَاطَةُ الْأَرْضِ مُرَبَّعٌ. يَكْفِي أَنْ تَعْرِفَ **ضِلْعًا وَاحِدًا** لِتَعْرِفَ كُلَّ أَضْلَاعِهِ.
 
-<svg viewBox="0 0 110 100" xmlns="http://www.w3.org/2000/svg"><rect x="25" y="20" width="60" height="60" fill="none" stroke="currentColor" stroke-width="2"/><path d="M25 32 L37 32 L37 20" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="55" y="14" font-size="11" fill="currentColor" text-anchor="middle">5 cm</text><text x="14" y="53" font-size="11" fill="currentColor" text-anchor="middle">5 cm</text></svg>
+<svg viewBox="0 0 110 100" xmlns="http://www.w3.org/2000/svg"><rect x="25" y="20" width="60" height="60" fill="none" stroke="currentColor" stroke-width="2"/><path d="M25 32 L37 32 L37 20" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="55" y="14" font-size="11" fill="currentColor" text-anchor="middle">5 cm</text><text x="30" y="54" font-size="11" fill="currentColor">5 cm</text></svg>
 
 هُنَا **الضِّلْعُ** = 5 cm، وَكُلُّ الْأَضْلَاعِ الْأَرْبَعَةِ طُولُهَا 5 cm.
 

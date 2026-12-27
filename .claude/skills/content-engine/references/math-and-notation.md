@@ -63,7 +63,7 @@ the precedent: Arabic prose around standard math. Never "arabize" the math itsel
   forme, qui décide.
 - **Arabic units in plain arithmetic are fine — don't fear them.** A quantity that repeats an
   Arabic-script unit across a linear chain (`10 مي + 2 مي + 2 مي = ؟`, `5 د + 200 مي`) renders
-  **correctly natively**: digits and the linear operators (`+ − × ÷ = % °`) anchor as LTR runs, so
+  **correctly natively**: digits and the linear operators (`+ − × ÷ =`) follow the sentence, so
   the browser orders the whole line right. The renderer (`src/shared/lib/bidi.ts`) deliberately
   leaves these alone; isolating them would _break_ them. So write money/measure sums the natural
   way — no tricks needed.
@@ -97,7 +97,11 @@ the precedent: Arabic prose around standard math. Never "arabize" the math itsel
   a bare quantity was drawn `kg 1,5` and `37 °C` came out `C° 37`). Write it the natural way, no
   direction marks. The unit list is **closed** (SI prefix + base unit, `min`, `h`, `°C`, `bar`…):
   an invented or transliterated unit is not recognised. Arabic-script units (`12 صم²`) are
-  untouched — see the bullet above on plain arithmetic.
+  untouched — see the bullet above on plain arithmetic. An angle (`90°`) is an atom too, since
+  2026-12-26: before, it was drawn `°90` in every Arabic sentence.
+- **An Arabic function name keeps its argument**: `جتا(30°) = √3/2`, `جا²(x) + جتا²(x) = 1`,
+  `م.م.ق(8 ; 12) = 4` — name, argument, sign, value, in reading order. The list is closed (جا، جتا، ظا،
+  م.م.ق، م.م.أ): glue the parenthesis to the name, never put a space before it.
 
 ## No LaTeX anywhere — the app has no math renderer
 
@@ -154,12 +158,27 @@ raw markup to the student, and inline `$…$` shows its dollar signs literally. 
   only about comma-separated **notation** inside brackets.)
 - Worked computations in explanations chain standard notation with `→` and end with the
   verification check: `2x = 8 → x = 4. تحقّق: 2(4) + 5 = 13 ✓`.
-- **Arrow between two Arabic words: `←`, never `→`.** An arrow is drawn exactly as written, in a
-  line that reads right to left: `عشب → أرنب` shows the rabbit pointing back at the grass, while
-  the lesson says the arrow goes to the eater. Write `عشب ← أرنب ← ثعلب`, `كيف؟ ← مسرعًا`. Only an
-  arrow **inside a formula** (digits or Latin letters next to it: `21 → 16,4`) keeps `→`, because
-  the renderer isolates it left to right. 257 corrected on 2026-12-26, some of which made a
-  food-chain question unanswerable. `content:qa` refuses it.
+- **Arrows: the direction follows what the arrow links.** An arrow is drawn exactly as written; only
+  its surroundings change direction.
+  - **An Arabic word on either side → `←`** (`⟸`, `⇐`): `عشب ← أرنب ← ثعلب`, `كيف؟ ← مسرعًا`,
+    `10 ← رقمٌ واحد`, `توازٍ ⟸ طاليس`. With `→` the arrow points back at the previous word: from the
+    rabbit to the grass, when the lesson says the arrow goes to the eater.
+  - **Numbers, Latin letters or formulas on both sides → `→`** (`⟹`, `⇒`): `1 → 2 → 4 → 8`,
+    `3x − 2 = 19 → 3x = 21`, `2Al + 3Cl₂ → 2AlCl₃`. The renderer isolates that run left-to-right, so
+    `1 ← 2 ← 4` would show 4 first.
+  - **An arrow that introduces a formula glued to the previous one reads badly either way** — use a
+    word: not `60 % من 70 ← 0,60 × 70 = 42` but `60 % من 70، أي 0,60 × 70 = 42`; not
+    `80 km/h ⟸ 320 ÷ 80 = 4` but `80 km/h: الزمن = 320 ÷ 80 = 4`.
+  - A chain stays on ONE source line: cut in two, its last arrow is judged as prose.
+  - **Exception, the `$$ … $$` block**: its first LETTER decides. Latin first, or no letter at all: it
+    is laid out left to right, so its `⇒`/`⟹` points right even beside an Arabic word
+    (`$$ IA = BC/2 ⇒ المثلث ABC قائم الزاوية $$`). Arabic first (`$$ إذا كان a = b فإنّ … $$`,
+    `$$ 1 د = 1000 مليم $$`): it reads right to left, like a sentence.
+  - **In a French or English sentence**: `←` only between two Arabic words; `→` as soon as one side
+    is Latin (`يسعى → fatha`).
+  - Never paste an invisible direction mark (U+200E, U+200F) next to a formula: it reverses the rule.
+    One use is legitimate: U+200F before a leading `...` (`‏... + 250 = 700`), never inside the
+    formula (`(90 − ... = 70)` needs none).
 
 ## Self-check before running QA
 

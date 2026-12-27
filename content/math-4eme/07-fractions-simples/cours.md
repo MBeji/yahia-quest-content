@@ -29,7 +29,7 @@
 
 <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M50 50 L50 10 A40 40 0 1 0 90 50 Z" fill="#d1d5db" stroke="currentColor" stroke-width="2"/><line x1="10" y1="50" x2="90" y2="50" stroke="currentColor" stroke-width="2"/><line x1="50" y1="10" x2="50" y2="90" stroke="currentColor" stroke-width="2"/></svg>
 
-3 أَجْزَاءٍ مُلَوَّنَةٍ مِنْ 4 ⟵ **3/4**.
+3 أَجْزَاءٍ مُلَوَّنَةٍ مِنْ 4: نَكْتُبُ **3/4**.
 
 > ⚠️ الْفَخُّ الشَّائِعُ: لَا تَقْلِبِ الْكَسْرَ! **الْبَسْطُ فَوْقُ** (مَا أَخَذْنَا) وَ**الْمَقَامُ تَحْتُ** (عَدَدُ الْأَجْزَاءِ كُلِّهَا). «جُزْءَانِ مِنْ 5» تُكْتَبُ 2/5، لَا 5/2.
 
