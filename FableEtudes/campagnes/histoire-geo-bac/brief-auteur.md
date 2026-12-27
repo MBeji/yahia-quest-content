@@ -194,3 +194,8 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 84. (audit 21) Une ligne ajoutée au cours peut rendre vrai un distracteur : relire les questions après chaque ajout.
 85. (contrôle du moteur) Jamais de « ← » entre deux nombres ou formules : il s'affiche à l'envers. Écrire « من … إلى … ».
 86. (géographie) Les fichiers de travail vont dans un sous-dossier du scratchpad propre au chapitre, jamais à sa racine.
+87. (audit 22) Deux valeurs à comparer ne s'écrivent jamais « 116/67 » : la barre garde l'ordre de gauche à droite sous un intitulé lu de droite à gauche. Écrire « 116 بالعالم المتقدّم و67 بالنامي ».
+88. (audit 22) « الفارق أوسع » précise toujours en points ou en rapport ; vérifier que la clé reste vraie dans l'autre lecture, ou changer la formule.
+89. (audit 22) Avant de dire « nord », « sud » ou « autour de » d'après une carte, repérer sa projection et le contour des pays : sur une carte centrée sur le pôle, le sud n'est pas en bas.
+90. (audit 22) Cercles proportionnels : donner les valeurs de la légende et vérifier que leurs surfaces suivent ces valeurs avant d'en tirer un rapport.
+91. (audit 22) Un chiffre du texte que ne porte aucun document de la leçon se donne à l'élève attribué au texte, avec cette précision ; il ne disparaît pas en silence.
