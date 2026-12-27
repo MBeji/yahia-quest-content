@@ -58,7 +58,7 @@ Un **cycle** est un enchaînement d'opérations. On en distingue trois :
 
 L'investissement et le financement forment le **cycle long** (rotation à long terme). L'exploitation a une rotation à court terme : on l'appelle ici le **cycle court**.
 
-Au bilan fonctionnel, on classe chaque élément selon le cycle auquel appartiennent ses recettes ou ses dépenses **d'origine** (l'argent qui entre ou sort à sa naissance). Comme le bilan comptable, le bilan fonctionnel se lit par grandes **masses**, des blocs de postes. Il en a **quatre** :
+Au bilan fonctionnel, on classe chaque élément selon le cycle auquel appartiennent ses recettes ou ses dépenses **d'origine** (l'argent qui entre ou sort à sa naissance). Comme le bilan comptable, le bilan fonctionnel se lit par grandes **masses**, des groupes de **postes** (les lignes du bilan). Il en a **quatre** :
 
 | Cycle          | Emplois         | Ressources         |
 | -------------- | --------------- | ------------------ |
