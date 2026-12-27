@@ -180,3 +180,16 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 70. (géographie, audit 19) Un même calcul (valeur par tête, part, rang) ne sert qu'une fois par chapitre ; le défi critique une méthode ou une thèse plutôt que de refaire l'opération.
 71. (géographie, audit 19) Figure : flèches principales et secondaires dans la hiérarchie de la légende, flux internes compris ; aucune étiquette de valeur sur un axe ; ce qui n'est pas dessiné est dit dans le titre.
 72. Les images de rendu s'écrivent dans le scratchpad, jamais à la racine du dépôt.
+73. (géographie, audit 20) Un rythme se compare par un taux (annuel si les périodes n'ont pas la même durée), jamais par la hausse en valeur ; un exemple résolu ne commet pas l'erreur qu'une question du chapitre sanctionne.
+74. (géographie, audit 20) Quand un total ne tombe pas juste, dire aussi si la conclusion tient malgré l'écart (refaire le calcul dans le cas le plus défavorable).
+75. (géographie, audit 20) Schéma tiré d'une carte de flux : mesurer chaque flèche sur l'agrandissement et la ranger dans une classe de la légende ; deux flèches de classes différentes n'ont pas la même épaisseur.
+76. (géographie, audit 20) Un même nom de région peut couvrir deux ensembles d'un document à l'autre (آسيا avec ou sans le Japon) : le dire à l'élève.
+77. (géographie, audit 20) Un sigle d'organisation s'écrit une fois en toutes lettres en arabe ; chaque forme d'intégration porte l'exemple du manuel.
+78. (géographie, audit 20) Dans un énoncé, un total mondial et la part d'un groupe ne se collent pas dans la même parenthèse : « 61% من السلع (المجموع العالمي 12490) ».
+79. (audit 20) Exception à la règle « estimée » : un graphique du manuel sans valeurs imprimées peut être redessiné avec des valeurs lues à l'œil si le titre le dit, si seules les tendances sont commentées et si aucune question, aucun retenir ni résumé n'en dépend.
+80. (audit 21) Un chiffre se donne avec l'ensemble de pays que son document nomme : « البلدان النامية وبلدان أوروبا الوسطى والشرقية » n'est pas « الجنوب ».
+81. (audit 21) Quand le cours dit avoir omis une ligne d'un tableau, il cite les valeurs, la raison, et toutes les lignes omises.
+82. (audit 21) L'épaisseur d'une flèche ou la taille d'un cercle se mesure contre la légende agrandie avant d'être classée ; le cours donne les valeurs de la légende.
+83. (audit 21) Tout terme économique dont une question ou un document a besoin (البورصة, الفائدة, نسبة الصرف) s'explique en une ligne à un élève de Lettres, avec la définition du manuel si une autre leçon la donne.
+84. (audit 21) Une ligne ajoutée au cours peut rendre vrai un distracteur : relire les questions après chaque ajout.
+85. (contrôle du moteur) Jamais de « ← » entre deux nombres ou formules : il s'affiche à l'envers. Écrire « من … إلى … ».
