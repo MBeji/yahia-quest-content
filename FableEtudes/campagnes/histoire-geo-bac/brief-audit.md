@@ -20,3 +20,5 @@ Chapitre `/home/user/yahia-quest-content/content/histoire-geo-bac/<slug>/`. **Tu
 Constats `BLOCKER` / `MAJOR` / `MINOR`, chacun avec fichier, question, défaut, page du manuel et **texte de remplacement prêt à appliquer**
 (longueur vérifiée). Rien sur ce qui est bon. Aucun git, aucun sous-agent. Rends en 12 lignes : verdict « peut partir » / « ne part pas »
 (BLOCKER ou MAJOR restant), questions re-résolues, données contrôlées, nombre de constats par niveau.
+
+**Résolution à l'aveugle** : relire les questions avec `python3 FableEtudes/campagnes/histoire-geo-bac/relire.py <slug> | sed 's/\*\([a-z]\) /\1 /g; /^ *=>/d'` (ni clé ni explication), répondre par écrit, et seulement ensuite ouvrir les clés.
