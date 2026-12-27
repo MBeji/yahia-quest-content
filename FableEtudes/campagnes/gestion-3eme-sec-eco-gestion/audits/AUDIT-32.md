@@ -31,7 +31,7 @@ Auditeur en contexte vierge. Source : `parts/29.md` (manuel p. 385-393).
 - **Répartition par calcul** : valeur d'origine des immobilisations 6 (quiz Q1 et Q3, pratique Q1, boss Q4, révision Q4, défi Q3), plafond atteint ; ressources stables 4 (quiz Q6, boss Q1, révision Q3 et Q6) ; écart des totaux ou somme des corrections 4 ; actifs courants nets 2 ; quatre masses 2.
 - **Bornes** : ni fonds de roulement, ni BFR, ni trésorerie nette, ni ratio, ni échéance à moins d'un an, ni effet escompté. Rien n'entame le 33.
 - **« À retenir »** du manuel : entièrement couvert, 6 notions.
-- **`qa:strict`** (lignes lues : quiz à révision Q5) : étiquettes non fusionnées et faux positif de l'espace des milliers. `figures:check` : rien. Figure rendue et regardée : lisible, rien ne se touche (voir m1).
+- **`qa:strict`** : étiquettes non fusionnées et faux positif de l'espace des milliers. `figures:check` : rien. Figure rendue et regardée : lisible, rien ne se touche (voir m1).
 
 ## MAJOR
 
@@ -176,7 +176,7 @@ Même addition (fournisseurs, dettes au personnel, découvert, emprunt en intrus
     "value": 43000,
     "unit": "D"
   },
-  "explanation": "La provision sur clients est une correction de l'actif : elle sort des passifs courants pour les ressources stables. Les concours bancaires sont une ressource à court terme : ils y entrent. 40 000 − 2 000 + 5 000 = 43 000 D. Le total des ressources ne change pas de la même somme : 3 000 D passent d'une masse à l'autre.",
+  "explanation": "La provision sur clients est une correction de l'actif : elle sort des passifs courants pour les ressources stables. Les concours bancaires sont une ressource à court terme : ils y entrent. 40 000 − 2 000 + 5 000 = 43 000 D. Le total des ressources ne change pas : le bilan s'équilibrait déjà, mais il était faux.",
   "difficulty": 2
 }
 ```
@@ -235,7 +235,7 @@ Un associé verse 10 000 D en banque à un atelier. Puis l'atelier paie 4 000 D 
 
 ## MINOR
 
-- **m1. Figure** : « cycle court » n'existe ni dans le texte ni dans le manuel. Remplacer les deux derniers `<text>` par `<text x="30" y="160" font-size="10">cycle</text>` et `<text x="30" y="178" font-size="9">d'exploit.</text>`, ou, plus simple et sans abréviation, ajouter au texte : « L'exploitation a une rotation à court terme : c'est le **cycle court**. » La seconde solution est préférable.
+- **m1. Figure** : « cycle court » n'existe ni dans le texte ni dans le manuel. Le définir dans le texte : « L'exploitation a une rotation à court terme : on l'appelle ici le **cycle court**. »
 - **m2. Pratique Q4, option b** : « La banque passe à 25 000 D, le reste étant déjà dépensé » est absurde avec 3 000 D en banque. Écrire « Les ressources perdent 25 000 D, les presses étant usées » (même étiquette, qui parle de « perte de ressources »). Longueurs : 54, 56, 55, 55.
 - **m3. Quiz Q1** : un bilan ne « compare » pas. Finir l'énoncé par « Que montre son bilan fonctionnel pour ces moulins ? » et écrire les options « 70 000 D en emplois stables, 45 000 D en ressources stables » (b, clé), « 25 000 D en emplois stables, rien en ressources stables » (a), « 70 000 D en emplois stables, rien en ressources stables » (c), « 25 000 D en emplois stables, 45 000 D en ressources stables » (d). Supprimer « Elle veut comparer cet investissement à son financement. » Clé et d : même longueur.
 - **m4. Révision Q4** : troisième question, après quiz Q3 et pratique Q1, où il suffit de recopier le prix d'achat ; proche du four d'Épi-Vermeil. Clé et distracteurs justes. Ne pas en ajouter une autre.
