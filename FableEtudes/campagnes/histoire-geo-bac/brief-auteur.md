@@ -262,3 +262,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 152. (audit 34) Question d'ordre : une « transformation des années 90 » n'est pas une étape datable ; ne pas la placer à côté d'un événement de la même décennie.
 153. (audit 34) « Quels objectifs de telle politique » : les distracteurs viennent de la même politique ou du même thème, sinon le mot de l'énoncé désigne la clé.
 154. (audit 34) Une date juste ajoutée contre le manuel porte la mention « تصحيح منّا » et dit que le livre ne l'imprime pas.
+155. (audit 35) Une série dont le périmètre n'est pas dit se compare, année par année, au tableau des élargissements ou des membres : une valeur commune ou bien encadrée révèle le nombre de pays, et un saut peut n'être qu'une entrée de membres.
+156. (audit 35) Un pourcentage qui ne tombe pas juste sur le total de son année se teste sur les totaux des années voisines et des autres périmètres avant d'être dit faux.
+157. (audit 35) Sur une carte refaite, contrôler que chaque pays du tableau a son propre tracé : un pays oublié prend la couleur de la mer sans qu'aucun contrôle ne le signale.
+158. (audit 35) Un taux d'accroissement naturel n'est jamais appelé « naissances » : c'est un solde, naissances moins décès.
+159. (audit 35) Un sigle employé dans une question figure dans le cours sous la même forme, à côté du nom arabe.
+160. (audit 35) Un seuil légal imprimé comme une valeur exacte (« يبلغ 50 مليون ») se rend comme un plafond, avec « تصحيح منّا ».
