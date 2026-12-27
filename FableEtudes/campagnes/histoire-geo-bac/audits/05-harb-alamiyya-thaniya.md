@@ -14,7 +14,7 @@ Pages relues à l'image : 76 à 97 (toutes). Figures rendues : 2, rien ne débor
 - **Pacte germano-soviétique.** Interrogé dans quiz Q5 et 04-defi Q6, et étape de quiz Q4 ; cité aussi dans les explications de 01-pratique Q2 et Q6. Après M1 et MINOR 7, seule quiz Q5 l'interroge.
 - **Sujet sensible : tenu, une définition à reprendre (M5).** Aucune thèse nazie, fasciste ou impériale n'est une clé ; chaque citation a son auteur (Hitler, Mussolini, Kingoro). Hiroshima et Nagasaki : la double raison
   (« التعجيل بإنهاء الحرب وتجريب السلاح النووي الجديد ») est au manuel, p. 93, et le cours l'attribue au livre. **À savoir** : le manuel ne nomme ni les victimes ni les auteurs du génocide ; le chapitre suit la règle
-  « mots du manuel ». Les nommer serait un choix de Mohamed, hors de portée de l'audit.
+  « mots du manuel ». Les nommer serait un choix de Mohamed, hors de portée de l'audit. **Tranché par Mohamed le 2026-12-27 : ne rien ajouter.**
 - **Doublons avec 01-04 : aucune question en double.** Deux formes reviennent au même rang (MINOR 7). L'or américain est aussi dans 01 (02-boss Q1, 04-defi Q2), avec d'autres années (1913-1921) et une autre tâche.
 
 ## MAJOR
