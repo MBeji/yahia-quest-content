@@ -154,3 +154,16 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 47. Un distracteur faux reste lu par l'élève : aucun ne contient une thèse haineuse, négationniste ou infamante, même pour la réfuter.
 48. Un calcul ne mélange pas deux ensembles différents (la surface d'un État et l'effectif d'un peuple) ; un pourcentage imprimé se recalcule sur les effectifs avant d'être repris.
 49. Un même fait ou tournant n'est interrogé que deux fois au plus dans le chapitre.
+
+## Leçons de l'audit du chapitre 14
+
+50. Un différend entre deux acteurs se présente avec les arguments de chacun, à longueur comparable : l'équilibre se mesure, il ne se déclare pas.
+51. Un fait que le manuel ne date pas n'est pas daté dans une question.
+52. Un contenu juridique ou historique que le manuel ne porte pas ne passe pas sous « شرح منّا » : cette mention est réservée au sens courant d'un mot.
+53. (audit 15) Une explication ne cite jamais le rang ni la lettre d'une option (« الأوّل », « الرابع ») : elle en reprend le contenu.
+54. (audit 15) Un désaccord du manuel avec lui-même s'explique à l'élève avec les deux chiffres et leurs contextes, jamais par un simple « chiffres variables ».
+55. (audit 15) Le défi ne rejoue ni un exemple résolu, ni un `::: piege`, ni une liste du cours : il apporte un document, un tri de preuves ou une comparaison que le cours n'a pas traités. Le commentaire d'un graphique cite toutes les valeurs, y compris les paliers.
+56. (audit 16) Un document que vise une consigne du manuel (tableau, série) figure dans le cours avec ses valeurs ; un terme testé (« نسبة التداين », « الحصيلة الهجرية ») y est défini.
+57. (audit 16) Au plus un quart des questions repose sur un calcul ; en d3, les quatre plans ou problématiques proposés touchent tous au sujet, et chacun a un défaut précis (partie manquante, période tronquée, rôles inversés).
+58. (audit 17) Chapitre de méthode : un correcteur du bac accepte souvent plusieurs ordres, ouvertures ou problématiques. Chaque option fausse porte un défaut nommable (hors sujet, limite dépassée, partie absente) que l'explication cite ; sinon la question change.
+59. (audit 17) Le sujet modèle va jusqu'au développement rédigé (tableau, sous-parties, transitions, conclusion), et un énoncé donne tout fait venu d'une autre leçon.
