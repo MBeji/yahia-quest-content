@@ -19,7 +19,7 @@
 :::
 
 ::: figure مقطع في زهرة: السّبلات والبتلات في الخارج، والأسدية حول المدقّة في الوسط
-<svg viewBox="0 0 340 260">
+<svg direction="rtl" viewBox="0 0 340 260">
 <line x1="170" y1="212" x2="170" y2="255" stroke="#15803d" stroke-width="6" stroke-linecap="round"/>
 <path d="M150 205 Q70 170 78 100 Q120 130 156 196 Z" fill="#f9a8d4" stroke="#0f172a" stroke-width="2"/>
 <path d="M190 205 Q270 170 262 100 Q220 130 184 196 Z" fill="#f9a8d4" stroke="#0f172a" stroke-width="2"/>

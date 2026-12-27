@@ -131,3 +131,12 @@ Chapitres 05 à 07 (audits du 2026-12-26), 31 MAJOR dont une vingtaine de rejeux
     un même calcul.
 26. **Un nom de marque inventé peut exister** : prends un mot composé peu probable, ou « une marque », et évite les prénoms seuls et les mots courants
     (Nakhla est une vraie marque de tabac). **La réponse ne doit pas se trouver sans le cours** : si le bon sens ou un mot de l'énoncé suffit, refais.
+27. **Test du voisin** (13 majeurs au 20) : pour chaque question, demande-toi si une personne qui n'a pas lu le cours trouve la réponse avec l'énoncé
+    seul (mot répété dans la clé, distracteurs absurdes, situation qui se nomme elle-même). Si oui, refais-la : chaque distracteur est une
+    erreur qu'un élève fait vraiment. Relis aussi les ⛔ de la fiche avant d'écrire un calcul.
+28. **Chapitre qualitatif (RH, commerce, finance)** : l'audit du 23 a rendu 23 majeurs, presque tous sur les questions. Une bonne question y part
+    d'une situation neuve et demande un **diagnostic** (quel objectif est manqué, quelle étape a sauté, quelle conséquence suit), jamais « quel est le
+    nom de… ». Un calcul n'y a sa place que si la source calcule ; une division sans notion ne compte pas comme question.
+29. **Une date, un mot (« convenu », « conclu ») peut ouvrir une seconde réponse** : après rédaction, défends chaque distracteur à voix haute ;
+    s'il tient, change l'énoncé. Tout énoncé de prix dit HT ou TTC et la base du taux.
+30. **Tout mot technique d'une question est défini dans le cours** du chapitre (ou rappelé d'un mot s'il vient d'un chapitre précédent). Chapitre 27 : « solde » et « soldé » portaient onze questions et n'étaient définis nulle part. Avant de rendre : liste les mots techniques des énoncés et cherche chacun dans `cours.md`.

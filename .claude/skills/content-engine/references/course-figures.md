@@ -113,17 +113,23 @@ Everything in `content-schema.md` § Figures applies. On top of it:
      reading right-to-left sees the phrase **reversed** — « 2 سا 40 د » (2 h 40) becomes « د 40 سا 2 ».
      In a single node the bidi algorithm orders it correctly, exactly like the course prose.
   2. **A pure math expression (`3x = 20 − 5 = 15`, `|−3| = 3`, `2⁴ = 16`, `3/4 × 2/3 = 6/12`) gets its
-     own node with `direction="ltr" unicode-bidi="isolate"` and NO Arabic inside** — so it renders
+     own node, with NO Arabic inside** (no attribute needed: `unicode-bidi` is stripped) — so it renders
      verbatim. Don't splice an Arabic word (« إذن ») into an isolated LTR node; split into two nodes.
-  3. **`text-anchor="end"`/`"start"` on Arabic anchors the _visual-opposite_ edge** (end ≈ visual-left),
-     so a side-label at a large `x` overflows off-canvas and gets clipped. Prefer `anchor="middle"`
-     positioned by centre, or move the text to the **caption**. A transformation that would overflow
-     horizontally (« 3 سا 75 د → 4 سا 15 د ») reads better as a **vertical** flow (arrow down + result
-     below).
+  3. **A figure is drawn left to right, in lessons as in questions** (engine, 2026-12-27; before,
+     a lesson figure inherited the page's right-to-left direction, every anchor was mirrored and 25
+     figures had their labels cut). So `text-anchor` means what it says: `start` (the default) puts
+     the LEFT edge of the label at `x`, `end` its right edge. Prefer `middle`. A figure that carries
+     `direction="rtl"` (on the `<svg>` or on one `<text>`) was drawn for the mirrored anchors: keep
+     the attribute, never copy it.
+     Each label then picks its own reading direction from its first letter: **start an Arabic label
+     with an Arabic word** (« الزاوية A محصورة بين [AB] و[AC] », never « A هي الزاوية… »). A label
+     without any letter (`9 − 4 = 5`) reads left to right.
+     A transformation that would overflow horizontally (« 3 سا 75 د ← 4 سا 15 د ») reads better as a
+     **vertical** flow (arrow down + result below).
      A number line (`مستقيم مدرّج`) is the one axis that stays **LTR by convention** — 0 at centre,
      negatives left, values increasing rightward — even in Arabic content; its tick numbers are isolated
-     LTR nodes. None of this is caught by any gate: **render the figure in a `dir="rtl"` container and
-     look at it before shipping.**
+     LTR nodes. None of this is caught by any gate: **render the figure in a `dir="ltr"` container
+     with `svg text { unicode-bidi: plaintext }` and look at it before shipping.**
 - **Label legibility over strokes**: give `<text>` a halo —
   `paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"`.
 - **THE FIGURE MUST BE TRUE.** A figure that contradicts its own statement is worse than no figure.

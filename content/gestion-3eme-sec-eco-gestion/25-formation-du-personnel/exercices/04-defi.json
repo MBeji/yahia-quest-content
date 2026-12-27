@@ -1,0 +1,168 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Le conseil en formation",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Deux recrues d'une boulangerie industrielle. Sans formation, le cumul à la fin de la 4e semaine est de 58 cartons. Avec formation, la recrue a fait 0, 14 et 26 cartons les trois premières semaines. Combien doit-elle en faire la 4e semaine pour avoir un cumul supérieur de 6 cartons à l'autre ?",
+      "answerKey": {
+        "value": 24,
+        "unit": "cartons"
+      },
+      "explanation": "Cumul visé : 58 + 6 = 64. Cumul après 3 semaines : 0 + 14 + 26 = 40. Semaine 4 : 64 − 40 = 24 cartons.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un atelier de reliure, deux recrues font, de la semaine 1 à la semaine 5 :\n• sans formation : 10, 16, 22, 26, 28 livres ;\n• avec formation : 0, 0, 20, 34, 40 livres.\nQue peut-on conclure à la fin de la semaine 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La recrue formée va plus vite, mais n'a pas rattrapé son retard total"
+        },
+        {
+          "id": "b",
+          "text": "La formation a échoué, puisque le total de la recrue formée reste plus bas"
+        },
+        {
+          "id": "c",
+          "text": "La recrue formée a rattrapé son retard dès la semaine 4, où elle passe devant",
+          "misconceptionTag": "gestion.formation.effet-lu-sur-une-periode"
+        },
+        {
+          "id": "d",
+          "text": "La recrue formée a perdu son avance, puisque son cumul est inférieur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Cumuls : 102 sans formation, 94 avec. La recrue formée fait plus par semaine depuis la semaine 4, mais il lui manque encore 8 livres : le suivi doit continuer.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Note d'un directeur. Coche les phrases fausses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "« Nos apprentis suivent une formation initiale, car ils apprennent un métier. »"
+        },
+        {
+          "id": "b",
+          "text": "« Le stage imposé par une école relève de la formation continue, car il a lieu ici. »"
+        },
+        {
+          "id": "c",
+          "text": "« Les cours du soir de nos salariés relèvent de la formation initiale, car on y apprend. »"
+        },
+        {
+          "id": "d",
+          "text": "« Le séjour d'études à Lyon de notre ingénieur est une formation continue, car il est en poste. »"
+        },
+        {
+          "id": "e",
+          "text": "« L'élève en alternance n'est pas en formation initiale, car elle est en entreprise. »"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le lieu ne décide pas : un stage d'école fait partie d'une formation initiale, comme l'alternance. Les salariés en activité suivent une formation continue, même s'ils apprennent.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Donnée de l'exercice (dispositif d'une date passée), trois aides : la ristourne sur la TFP, l'aide liée aux investissements technologiques et le PRONAFOC. Une société paie la TFP, mais ce montant est loin de couvrir ses besoins de formation. Elle veut former ses ouvriers à conduire la ligne robotisée qu'elle vient d'acheter, et ses magasiniers à tenir les fiches de stock. Quel choix est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "PRONAFOC pour la ligne, aide technologique pour les magasiniers",
+          "misconceptionTag": "gestion.formation.aide-mal-choisie"
+        },
+        {
+          "id": "b",
+          "text": "Aide technologique pour les deux, puisque la société a investi",
+          "misconceptionTag": "gestion.formation.aide-mal-choisie"
+        },
+        {
+          "id": "c",
+          "text": "Aide technologique pour la ligne, PRONAFOC pour les magasiniers"
+        },
+        {
+          "id": "d",
+          "text": "La ristourne seule pour les deux, puisque la société paie la TFP",
+          "misconceptionTag": "gestion.formation.aide-mal-choisie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La formation liée à la ligne robotisée relève de l'investissement technologique. Les fiches de stock n'y sont pas liées et la TFP ne suffit pas : le PRONAFOC complète la ristourne.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société de Bizerte a inscrit ses 25 agents de saisie à un séminaire, en cinq groupes. Dans chaque salle, il y avait des salariés d'autres sociétés, et les exercices portaient sur des dossiers inventés. Tous connaissent maintenant le logiciel, mais ils se trompent encore sur les dossiers de la société. Quel changement traite la cause ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Refaire ce séminaire inter-entreprises, avec un autre formateur",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+        },
+        {
+          "id": "b",
+          "text": "Refaire ce séminaire inter-entreprises, dans un hôtel de Bizerte",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Commander un séminaire intra-entreprise, tenu dans un hôtel"
+        },
+        {
+          "id": "d",
+          "text": "Inscrire les agents à des cours du soir, dans un institut public",
+          "misconceptionTag": "gestion.formation.forme-continue-confondue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un séminaire ouvert à plusieurs sociétés ne peut pas porter sur les dossiers d'une seule. L'intra-entreprise est organisé pour elle, avec ses cas. Changer de formateur, de lieu ou d'heure laisse la cause en place.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un an après une formation, un atelier de tapis note :\n• heures de formation : 40 par tisserand, contre 10 l'année d'avant ;\n• tapis à refaire : de 12 à 5 par mois ;\n• métiers à tisser : remplacés le mois de la formation, sauf un ancien gardé pour les essais ;\n• tisserands : même poste ; sur l'ancien métier, ils réussissent le point serré, qu'ils y rataient avant.\nCoche les conclusions que ces faits permettent.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le progrès obtenu est quatre fois plus grand que l'année d'avant"
+        },
+        {
+          "id": "b",
+          "text": "Les tisserands se sont perfectionnés"
+        },
+        {
+          "id": "c",
+          "text": "Les tisserands se sont reconvertis, puisque leurs outils ont changé"
+        },
+        {
+          "id": "d",
+          "text": "La baisse des tapis à refaire peut aussi venir des nouveaux métiers à tisser"
+        },
+        {
+          "id": "e",
+          "text": "La qualité des tapis est un résultat social, car elle dépend des tisserands"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Les heures mesurent l'effort, pas le progrès. Même poste et lacune comblée sur l'ancien métier : ils se sont perfectionnés, pas reconvertis. La qualité est un résultat économique ; les machines neuves peuvent aussi l'expliquer.",
+      "difficulty": 3
+    }
+  ]
+}

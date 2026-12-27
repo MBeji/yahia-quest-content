@@ -1,0 +1,207 @@
+{
+  "title": "🎯 Mission pratique ⭐ : Lire un bilan",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "La pâtisserie Miel-d'Orange fait le point sur sa situation au 31 décembre. Coche les ressources.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le salaire de décembre qu'elle doit encore à un vendeur"
+        },
+        {
+          "id": "b",
+          "text": "La somme qu'elle a prêtée à son livreur"
+        },
+        {
+          "id": "c",
+          "text": "Les bénéfices des années passées, que les associés lui ont laissés"
+        },
+        {
+          "id": "d",
+          "text": "Le sucre rangé pour les gâteaux de janvier"
+        },
+        {
+          "id": "e",
+          "text": "Les billets placés dans sa caisse"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Une ressource est l'origine d'une somme : ici, un salaire encore dû et des bénéfices laissés à l'entreprise. Le prêt au livreur est une créance, le sucre est un bien et les billets sont de l'argent détenu : ce sont des emplois.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "L'atelier Verre-Saphir établit son bilan au 30/06/N. Coche les montants qu'on peut y lire.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme retirée de la banque de janvier à juin"
+        },
+        {
+          "id": "b",
+          "text": "Ce qui reste à rembourser sur un emprunt"
+        },
+        {
+          "id": "c",
+          "text": "Les salaires versés pendant le mois de juin"
+        },
+        {
+          "id": "d",
+          "text": "Le résultat obtenu depuis le début de l'exercice"
+        },
+        {
+          "id": "e",
+          "text": "La TVA due à l'État et pas encore versée"
+        },
+        {
+          "id": "f",
+          "text": "L'argent présent dans la caisse ce jour-là"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e",
+          "f"
+        ]
+      },
+      "explanation": "Le bilan montre la situation au 30 juin : la dette d'emprunt restante, la TVA encore due, l'argent en caisse et, dans les capitaux propres, le résultat de l'exercice à cette date. Les retraits et les salaires versés sont des mouvements d'une période.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Le magasin d'informatique Clavier-Perle dresse son actif. Associe chaque élément à sa rubrique.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Les logiciels de jeu exposés en rayon"
+        },
+        {
+          "id": "l2",
+          "text": "Le logiciel qui tient les comptes du magasin"
+        },
+        {
+          "id": "l3",
+          "text": "L'ordinateur du bureau de la gérante"
+        },
+        {
+          "id": "l4",
+          "text": "La somme due par une école pour des ordinateurs livrés"
+        },
+        {
+          "id": "r1",
+          "text": "Clients et comptes rattachés"
+        },
+        {
+          "id": "r2",
+          "text": "Immobilisations corporelles"
+        },
+        {
+          "id": "r3",
+          "text": "Stocks"
+        },
+        {
+          "id": "r4",
+          "text": "Immobilisations incorporelles"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "C'est l'usage qui classe. Les logiciels en rayon sont à vendre : stocks. Le logiciel de comptes sert durablement et n'a pas de forme physique : incorporel. L'ordinateur de la gérante est un bien physique gardé : corporel. L'école doit une somme : c'est une créance sur un client.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "À la fin de l'année, la briqueterie Terre-Vermeille relève :\n• emprunt remboursable dans 6 ans : 20 000 D ;\n• dû aux fournisseurs : 7 400 D ;\n• dû au personnel et à la CNSS : 2 100 D ;\n• découvert bancaire : 900 D ;\n• dû par les clients : 5 000 D.\nQuel est le total des passifs courants, en D ?",
+      "answerKey": {
+        "value": 10400,
+        "unit": "D"
+      },
+      "explanation": "Passifs courants : 7 400 + 2 100 + 900 = 10 400 D. L'emprunt à 6 ans est non courant. La somme due par les clients est un actif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Au bilan d'une agence de voyages, la ligne nette du matériel de bureau affiche 8 400 D. Les amortissements de ce matériel sont de 5 600 D. Quelle est sa valeur brute ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 800 D",
+          "misconceptionTag": "gestion.bilan.brut-net-confondus"
+        },
+        {
+          "id": "b",
+          "text": "8 400 D",
+          "misconceptionTag": "gestion.bilan.brut-net-confondus"
+        },
+        {
+          "id": "c",
+          "text": "14 000 D"
+        },
+        {
+          "id": "d",
+          "text": "5 600 D"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Valeur brute = valeur nette + amortissements = 8 400 + 5 600 = 14 000 D.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le 2 janvier N, une cafétéria achète une machine à café 18 000 D hors TVA. Elle l'amortit en linéaire sur 6 ans. Quelle est l'annuité de l'année N+2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 000 D"
+        },
+        {
+          "id": "b",
+          "text": "2 000 D",
+          "misconceptionTag": "gestion.bilan.amortissement-mal-calcule"
+        },
+        {
+          "id": "c",
+          "text": "9 000 D",
+          "misconceptionTag": "gestion.bilan.amortissement-mal-calcule"
+        },
+        {
+          "id": "d",
+          "text": "1 080 D",
+          "misconceptionTag": "gestion.bilan.amortissement-mal-calcule"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En linéaire, l'annuité est la même chaque année : 18 000 ÷ 6 = 3 000 D. 9 000 D est le cumul de trois annuités.",
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : Le bureau des salaires",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une briqueterie paie chaque semaine, au régime de 40 heures (majoration de 25 % pour les heures 41 à 48, de 50 % au-delà). Un chargeur, à 4 D l'heure normale, a fait 51 heures. La CNSS salariale est de 7,75 %. Quel est son salaire imposable de la semaine, en D, arrondi au millime ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "188,190",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        },
+        {
+          "id": "b",
+          "text": "198,338",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        },
+        {
+          "id": "c",
+          "text": "201,105"
+        },
+        {
+          "id": "d",
+          "text": "218,000"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "40 × 4 = 160 ; 8 × 4 × 1,25 = 40 ; 3 × 4 × 1,5 = 18 ; brut 218 D. Cotisation : 218 × 0,0775 = 16,895 D. Imposable : 201,105 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une technicienne mariée, avec deux enfants à charge, a un brut mensuel de 1 400 D, payé 12 fois par an, et un acompte de 100 D à retenir ce mois-ci. Données : CNSS 7,75 % du brut ; base annuelle = 90 % de l'imposable annuel, moins 150 D (chef de famille), 90 D (premier enfant) et 75 D (deuxième) ; barème : 0 % jusqu'à 1 500 D, 15 % jusqu'à 5 000 D, 20 % jusqu'à 10 000 D, 25 % jusqu'à 20 000 D. Quel est son net à payer, en D, au millime ?",
+      "answerKey": {
+        "value": 988.725,
+        "unit": "D",
+        "tolerance": 0.001
+      },
+      "explanation": "Imposable : 1 400 − 108,500 = 1 291,500 D. Base : 15 498 × 0,9 − 315 = 13 633,200 D. Impôt : 525 + 1 000 + 3 633,200 × 0,25 = 2 433,300 D, soit 202,775 D par paie. Net à payer : 1 291,500 − 202,775 − 100 = 988,725 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine de chaussures (industrie) prévoit 2 124 D par mois de charges salariales pour un chef d'atelier. Données : CNSS patronale 16 %, TFP 1 %, FOPROLOS 1 %, CNSS salariale 7,75 %. Quel sera le salaire imposable mensuel de ce chef d'atelier, en D ?",
+      "answerKey": {
+        "value": 1660.5,
+        "unit": "D"
+      },
+      "explanation": "Charges salariales = brut × 1,18, donc brut = 2 124 ÷ 1,18 = 1 800 D. Imposable : 1 800 × 0,9225 = 1 660,500 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un stagiaire a préparé la paie d'un gardien : brut 800 D, CNSS salariale 7,75 %, IRPP 50 D (montant donné), acompte 100 D, et une avance de 400 D en cours de remboursement. Règle donnée : une retenue d'avance ne dépasse pas 1/10 du salaire dû. Coche les lignes fausses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "« TFP retenue sur la paie du gardien : 8 D »"
+        },
+        {
+          "id": "b",
+          "text": "« Cotisation CNSS retenue : 62 D »"
+        },
+        {
+          "id": "c",
+          "text": "« Salaire net : 588 D, l'acompte étant déduit »"
+        },
+        {
+          "id": "d",
+          "text": "« Salaire imposable : 738 D »"
+        },
+        {
+          "id": "e",
+          "text": "« Retenue sur l'avance ce mois-ci : 200 D »"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La TFP est à la charge de l'employeur. Salaire net : 738 − 50 = 688 D, l'acompte ne s'ôte que pour le net à payer. Une retenue de 200 D dépasse 1/10 d'un salaire de 800 D au plus.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise verse 13 paies égales par an à un dessinateur marié, sans enfant, dont le salaire imposable est de 600 D par paie. Données : base annuelle = 90 % de l'imposable annuel, moins 150 D (chef de famille) ; barème : 0 % jusqu'à 1 500 D, 15 % jusqu'à 5 000 D, 20 % jusqu'à 10 000 D. Quelle est la retenue d'IRPP par paie, en D, arrondie au millime ?",
+      "answerKey": {
+        "value": 69.154,
+        "unit": "D",
+        "tolerance": 0.001
+      },
+      "explanation": "Imposable annuel : 600 × 13 = 7 800 D. Base : 7 020 − 150 = 6 870 D. Impôt : 525 + 1 870 × 0,2 = 899 D. Par paie : 899 ÷ 13 = 69,154 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un atelier de reliure (régime de 40 heures, 25 % pour les heures 41 à 48, 50 % au-delà) a 10 heures de travail en plus cette semaine. Deux relieuses, payées 4 D l'heure, ont déjà chacune 40 heures. Option A : une seule fait les 10 heures. Option B : chacune en fait 5. Hors charges, quelle option coûte le moins à l'atelier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'option A, de 2 D"
+        },
+        {
+          "id": "b",
+          "text": "L'option B, de 2 D"
+        },
+        {
+          "id": "c",
+          "text": "Aucune : coût égal",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        },
+        {
+          "id": "d",
+          "text": "L'option B, de 10 D",
+          "misconceptionTag": "gestion.paie.heures-mal-majorees"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A : 8 × 4 × 1,25 + 2 × 4 × 1,5 = 52 D. B : 10 × 4 × 1,25 = 50 D. Partager évite la tranche à 50 %.",
+      "difficulty": 3
+    }
+  ]
+}

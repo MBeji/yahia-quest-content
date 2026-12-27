@@ -22,10 +22,10 @@
   </g>
   <g font-size="11" fill="currentColor" stroke="none">
     <text x="70" y="56">الْعَيْنُ</text>
-    <text x="22" y="118">الْأُذُنُ</text>
+    <text x="34" y="118" text-anchor="end">الْأُذُنُ</text>
     <text x="118" y="108">الْأَنْفُ</text>
     <text x="100" y="158">اللِّسَانُ</text>
-    <text x="196" y="112">الْيَدُ</text>
+    <text x="196" y="100">الْيَدُ</text>
   </g>
 </svg>
 

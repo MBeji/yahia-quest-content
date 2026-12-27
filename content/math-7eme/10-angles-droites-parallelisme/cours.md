@@ -89,7 +89,7 @@
 <path d="M 169.32 150 A 22 22 0 0 1 176 134.21" fill="none" stroke="#0f6e56" stroke-width="2.4"/>
 <g fill="#0f172a"><circle cx="103.97" cy="60" r="4"/><circle cx="191.32" cy="150" r="4"/></g>
 <g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="274" y="52" text-anchor="middle" fill="#0f172a" font-size="12">(d)</text><text x="274" y="142" text-anchor="middle" fill="#0f172a" font-size="12">(d′)</text><text x="91.97" y="52" text-anchor="middle" fill="#0f172a" font-size="13">A</text><text x="203.32" y="164" text-anchor="middle" fill="#0f172a" font-size="13">B</text><text x="255" y="190" text-anchor="middle" fill="#64748b" font-size="12">(Δ)</text><text x="232" y="46" text-anchor="middle" fill="#2563eb" font-size="14">F</text><text x="232" y="132" text-anchor="middle" fill="#2563eb" font-size="14">F</text><text x="150" y="96" text-anchor="middle" fill="#0f6e56" font-size="15">Z</text></g>
-<g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="140" y="218" text-anchor="middle" fill="#0f172a" font-size="10.5">F: متناظرتان متقايستان — Z: متبادلتان داخليًّا متقايستان</text></g>
+<g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="150" y="213" text-anchor="middle" fill="#0f172a" font-size="10.5">الحرف F: متناظرتان متقايستان</text><text x="150" y="227" text-anchor="middle" fill="#0f172a" font-size="10.5">الحرف Z: متبادلتان داخليًّا متقايستان</text></g>
 </svg>
 
 ## 🧮 التوصيفُ الزاويّ للتوازي: من الزوايا إلى التوازي، ومن التوازي إلى الزوايا
@@ -101,10 +101,10 @@
 **معيارُ التوازي** (من الزوايا إلى التوازي، وهو عكسُ الخاصّية السابقة): إذا كانت زاويتان متبادلتان داخليًّا متقايستَين (أو زاويتان متناظرتان متقايستَين) بالنسبة لمستقيمَين (d) و(d′) وقاطعٍ يقطعهما، فإنّ (d) ∥ (d′).
 
 **مثال محسوب (الاتّجاهُ المباشر)**: (d) ∥ (d′)، وقاطعٌ ينتج زاويةً متبادلةً داخليًّا عند A قياسُها 72°. ما قياسُ الزاوية المتبادلة لها عند B؟
-→ بما أنّ (d) ∥ (d′)، الزاويتان المتبادلتان داخليًّا متقايستان: القياسُ عند B = 72° أيضًا.
+← بما أنّ (d) ∥ (d′)، الزاويتان المتبادلتان داخليًّا متقايستان: القياسُ عند B = 72° أيضًا.
 
 **مثال محسوب (معيارُ التوازي)**: قاطعٌ يقطع (d) في A و(d′) في B، فينتج زاويةً متناظرةً عند A قياسُها 48°، وزاويةً متناظرةً عند B قياسُها 48° أيضًا. هل (d) ∥ (d′)؟
-→ الزاويتان المتناظرتان متقايستان (48° = 48°)، فحسب المعيار: (d) ∥ (d′). ✓
+← الزاويتان المتناظرتان متقايستان (48° = 48°)، فحسب المعيار: (d) ∥ (d′). ✓
 
 **حالةٌ خاصّة**: إذا كانت زاويتان متبادلتان داخليًّا قياسُ كلٍّ منهما 90°، فالمستقيمان متوازيان، والقاطعُ نفسُه عموديٌّ على كليهما (لأنّ كلَّ زاويةٍ قائمة).
 

@@ -1,0 +1,150 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Les dossiers du banquier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le stagiaire de la fonderie Bronze-Lilas annonce 52 000 D d'autofinancement pour l'année. Il a retranché 66 000 D de décaissements de 118 000 D d'encaissements. Or ces encaissements contiennent un prêt bancaire de 20 000 D, et ces décaissements contiennent 5 000 D de dividendes versés. Le reste vient de l'activité. Quel est le véritable autofinancement, en D ?",
+      "answerKey": {
+        "value": 32000,
+        "unit": "D"
+      },
+      "explanation": "CAF : (118 000 − 20 000) − (66 000 − 5 000) = 98 000 − 61 000 = 37 000 D. Autofinancement : 37 000 − 5 000 = 32 000 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société Cuivre-Pastel prête 9 000 D à 8 % l'an, à intérêt simple, le 3 avril 2027. Elle recevra 130 D d'intérêt. L'année commerciale a 360 jours ; le 3 avril n'est pas compté, le jour du remboursement l'est. À quelle date sera-t-elle remboursée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le 6 juin 2027",
+          "misconceptionTag": "gestion.financement.duree-mal-comptee"
+        },
+        {
+          "id": "b",
+          "text": "Le 7 juin 2027"
+        },
+        {
+          "id": "c",
+          "text": "Le 8 juin 2027",
+          "misconceptionTag": "gestion.financement.duree-mal-comptee"
+        },
+        {
+          "id": "d",
+          "text": "Le 10 juin 2027"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Durée : 130 × 36 000 ÷ (9 000 × 8) = 65 jours. Avril : 27 jours (30 − 3), mai 31, soit 58 ; il reste 7 jours en juin : le 7 juin.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le chiffre d'affaires mensuel de la société Grès-Nacré est de 150 000 D. Elle veut un découvert d'au moins 8 % de ce montant, pour au moins 2 mois, et permanent. Offres :\n• Banque Est : 7 % du chiffre d'affaires mensuel, 3 mois, permanent, taux annuel 8 % ;\n• Banque Ouest : 15 000 D, 1 mois, occasionnel, taux annuel 7 % ;\n• Banque Sud : 9 % du chiffre d'affaires mensuel, 2 mois, permanent, taux annuel 8 % ;\n• Banque Nord : 12 500 D, 3 mois, occasionnel, taux annuel 6 %.\nElle retient la seule offre conforme et utilise tout le montant pendant toute sa durée. Quels intérêts simples paiera-t-elle, en D ?",
+      "answerKey": {
+        "value": 180,
+        "unit": "D"
+      },
+      "explanation": "Il faut au moins 12 000 D, 2 mois et un découvert permanent : seule la Banque Sud convient. Montant : 150 000 × 0,09 = 13 500 D. Intérêts : 13 500 × 8 × 2 ÷ 1 200 = 180 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour payer une facture, l'imprimerie Presse-Corail doit recevoir au moins 5 900 D nets. Sa banque applique un taux d'escompte de 10 % l'an (année de 360 jours), 10 D de commission HT par effet et une TVA de 18 % sur la commission ; montants au millime. Lequel de ces effets, remis seul à l'escompte aujourd'hui, suffit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 900 D, à échéance dans 15 jours",
+          "misconceptionTag": "gestion.financement.agio-mal-compose"
+        },
+        {
+          "id": "b",
+          "text": "5 960 D, à échéance dans 60 jours"
+        },
+        {
+          "id": "c",
+          "text": "5 990 D, à échéance dans 30 jours"
+        },
+        {
+          "id": "d",
+          "text": "6 000 D, à échéance dans 90 jours"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Commission TTC : 11,800 D. Nets : 5 863,617 D pour l'effet de 5 900 D ; 5 848,867 D pour 5 960 D ; 5 928,283 D pour 5 990 D ; 5 838,200 D pour 6 000 D. Seul l'effet de 5 990 D atteint 5 900 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La tonnellerie Fût-Opale a une CAF de 40 000 D et verse 10 000 D de dividendes. Une machine de 100 000 D est à payer le mois prochain ; seul l'autofinancement de cette année est disponible. Le directeur dit : « L'autofinancement suffit : il ne coûte rien et revient chaque année. » Coche les réponses justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'autofinancement de cette année est de 30 000 D"
+        },
+        {
+          "id": "b",
+          "text": "La machine sera payée, car l'autofinancement reviendra l'an prochain"
+        },
+        {
+          "id": "c",
+          "text": "Il faudra trouver 70 000 D à l'extérieur"
+        },
+        {
+          "id": "d",
+          "text": "La part autofinancée évite d'emprunter cette somme à la banque"
+        },
+        {
+          "id": "e",
+          "text": "Supprimer les dividendes suffirait à payer la machine"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Autofinancement : 40 000 − 10 000 = 30 000 D, il manque 70 000 D. Ce qui reviendra plus tard ne paie pas le mois prochain. Même sans dividendes, la CAF (40 000 D) resterait trop petite.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La distillerie Néroli-Ardent compare deux prêts de 60 000 D sur 6 ans, à 8 % l'an. Les intérêts de l'année sont payés à la fin de chaque année.\n• Prêt X : 10 000 D de capital rendus à la fin de chaque année.\n• Prêt Y : tout le capital rendu à la fin de la sixième année.\nCoche les phrases justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seul le prêt X est un crédit à moyen terme"
+        },
+        {
+          "id": "b",
+          "text": "Les intérêts de la première année sont égaux pour X et Y"
+        },
+        {
+          "id": "c",
+          "text": "Avec X, le versement de la première année est de 10 000 D en tout"
+        },
+        {
+          "id": "d",
+          "text": "Avec Y, les intérêts diminuent d'une année à l'autre"
+        },
+        {
+          "id": "e",
+          "text": "Les intérêts de la sixième année sont plus élevés pour Y que pour X"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Les deux prêts durent 6 ans : moyen terme. La première année, l'entreprise doit 60 000 D dans les deux cas : mêmes intérêts, qui s'ajoutent aux 10 000 D de X. Avec Y, rien n'est rendu avant la fin : les intérêts ne baissent pas, et la sixième année ils portent encore sur 60 000 D, contre 10 000 D avec X.",
+      "difficulty": 3
+    }
+  ]
+}

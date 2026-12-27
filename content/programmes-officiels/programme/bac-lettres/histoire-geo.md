@@ -3,7 +3,7 @@
 > **Sources** : manuels élèves du CNP. Histoire : « كتاب التاريخ لتلاميذ السنة الرابعة من التعليم الثانوي، الآداب والاقتصاد
 > والتصرّف » (`207422P00`, 329 pages PDF). Géographie : « كتاب الجغرافيا » pour les mêmes sections (`206422P01`, 142 p. ; `206422P02`, 176 p.).
 > **Aucun guide de l'enseignant au corpus** : le programme est celui que les manuels mettent en œuvre et présentent (H00, G00).
-> **Statut** : `validee-r7` (2026-12-26), profondeur de génération. **Sujets** : `histoire-geo-bac-lettres`, `histoire-geo-bac-eco-gestion`, une seule
+> **Statut** : `validee-r7` (2026-12-27), profondeur de génération. **Sujets** : `histoire-geo-bac-lettres`, `histoire-geo-bac-eco-gestion`, une seule
 > source `content/histoire-geo-bac/` (compileTo). **Langue** : arabe.
 > **Anciens examens : source à fournir.** Le dossier Drive `examens-nationaux/bac` n'a aucun sujet d'histoire-géographie, ni pour
 > Lettres ni pour Économie-gestion (recherche du 2026-12-25). Aucune mission d'examen tant qu'ils manquent.
@@ -1780,6 +1780,9 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ ce qui précède. ⛔ Le sort des dirigeants après 1938 (H08), l'analyse littéraire de الشابي ou الحداد, les programmes sociaux français du Front populaire. Aucune mention propre à une section.
 
 **Anomalies**
+- الحزب الجديد : plus de 400 شعبة et 100000 adhérents en 1937 (p. 133) contre 135 et 70000 en mars 1938 (p. 257) : ne pas interroger ni calculer.
+- Dollar dévalué en « 1933 » (p. 128) contre janvier 1934 au chapitre H03 (1933 = fin de la convertibilité en or) : ne pas interroger la date.
+- Lieu de la manifestation du 8 avril 1938 (p. 127) : « السفارة » ou « الإقامة العامة » selon le document : ne pas interroger.
 - Peyrouton : « 1933-1936 » (p. 119), « أوت 1934-مارس 1936 » (p. 131), « 1934-1936 » (p. 131), mais lettre signée du « 24 أفريل 1934 » (p. 123) : le « أوت 1934 » est douteux ; ne pas interroger son arrivée.
 - Bureau de la CGTT au congrès du 27 جوان 1937 : « أربعة عشر عضوا » puis « سبعة عشر عضوا », même page 132.
 - Chômeurs de Tunis en 1935 : « 35000 » (p. 128) / « 30000 » sur 100000 (p. 131).
@@ -2539,6 +2542,11 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ ce qui précède. ⛔ Le récit de la guerre froide (H09). Rien n'est marqué propre à une section dans le manuel.
 
 **Anomalies**
+- Production soviétique (p. 182) : la colonne « 1945 » donne pour l'électricité (48.3) et l'acier (18.3) les valeurs que la p. 31 donne pour 1940 : ne pas utiliser cette colonne.
+- « 89 % » de l'or mondial aux États-Unis en 1944 : contredit par la p. 86 (54,3 % en 1938, 60,2 % en 1945, calculés) : ne pas citer.
+- « 03/1976 » pour ندوة الجماييك : date de l'article cité ; ne garder que 1976.
+- Rouble : 5000 en avril 1994 contre 3500 pour l'année 1994 ; « 2300 % » daté 1993 : incohérents, ne pas interroger.
+- Structure de l'ADN datée 1954 : date établie 1953. « O.C.D.E » dite européenne. أرون « أفيون المثقفين » daté 1957 (paru en 1955).
 - تاتشر : « (1979-1980 ) » (p. 191) / 1979-1990 (p. 181). Garder 1990.
 - قاقارين : 12 أكتوبر 1961 (p. 186) / أفريل 1961 (H09, p. 169) / 1961 (p. 194). Garder avril ou l'année.
 - الأنترنات : 1991 (frise p. 177) / 1995 (p. 195). Ne pas interroger la date.
@@ -2800,6 +2808,8 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ ce qui précède ; استقلال ليبيا والمغرب والجزائر n'est ici que mentionné : détail en H12. ⛔ La question palestinienne n'est que citée (leçon à part). Rien n'est marqué propre à une section dans le manuel.
 
 **Anomalies**
+- Tunisie sur la carte p. 207 (« مواجهات عنيفة ») : pas une contradiction avec la خلاصة (p. 212) ; la p. 268 (H14) décrit une résistance armée dès le printemps 1952.
+- OUA datée 1960 (p. 214) : date établie 1963 ; ne pas interroger.
 - باندونغ : 18-24 أفريل, « أربعة وعشرين دولة » (p. 208) / « 15-24 أفريل », « 29 دولة » (p. 214). Garder 18-24 avril et 29 ; ne pas interroger le nombre.
 - منظمة الوحدة الإفريقية « سنة 1960 » (p. 214) : date douteuse, sans autre page pour la contrôler. Ne pas la reprendre ni l'interroger.
 - سيلان : 1948 (p. 212) / سريلنكا 1947 (carte p. 206). Garder 1948.
@@ -3029,6 +3039,8 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ ce qui précède. ⛔ L'indépendance de la Tunisie (leçon à part) : seuls les liens cités (حشاد، بورقيبة، ساقية سيدي يوسف، غار الدماء). L'évolution de la Libye après 1973. Rien n'est marqué propre à une section dans le manuel. Le vocabulaire (« ثورة », « العمليات الإرهابية » pour l'OAS, « حرب إبادة ») est celui du manuel.
 
 **Anomalies**
+- Ouverture des négociations d'Évian datée 12 mai 1961 : date établie 20 mai 1961. Traité de paix avec l'Italie daté 15 septembre 1947 : c'est l'entrée en vigueur ; signature le 10 février 1947. Ne pas interroger.
+- حزب الشعب : mars 1937 (leçon) contre 1936 (index p. 321) : retenir mars 1937.
 - إبعاد مصالي الحاج : 30 أفريل 1945 (p. 226) / 25 أفريل 1945 (p. 232). Ne pas interroger le jour.
 - استقلال الجزائر numéroté « 2- » au lieu de 3 (p. 232).
 - « مستويات أربعة » annoncés, trois développés (المسلّح، السياسي، الديبلوماسي) (p. 232).
@@ -3241,6 +3253,10 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ ce qui précède, jusqu'à 1993 et la phrase de conclusion sur 2000. ⛔ Tout événement postérieur à 2000, أوسلو 2 au-delà de la définition p. 323, le bilan chiffré des guerres (absent). Rien n'est marqué propre à une section. Aucun jugement ajouté ; les exercices interrogent dates, acteurs, textes, enchaînements écrits par le manuel, jamais une opinion.
 
 **Anomalies**
+- Pourcentages de la population juive (p. 239) : 28 et 31 % imprimés pour 1936 et 1946, 29.5 et 32.9 % d'après les effectifs : ne pas reprendre les pourcentages.
+- Résolution 3236 (p. 243) : le point 2 n'est pas reproduit.
+- Madrid : parrainage attribué à « روسيا » ; en octobre 1991 c'est encore l'Union soviétique.
+- فاس daté 1983 : sommet de septembre 1982. Camp David : accords de septembre 1978, traité de mars 1979.
 - دير ياسين : 245 tués (note p. 241) / 254 (p. 248). Ne pas interroger le nombre.
 - لاجئو لبنان : 104.000 (carte p. 237) / 120 ألف (p. 248). Ne pas interroger.
 - أوسلو : « سبتمبر 1933 » (p. 323) / سبتمبر 1993 (p. 245, 249, 250). Garder 1993.
@@ -3561,6 +3577,8 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ 1945–20 mars 1956. ⛔ L'État après 1956 (H15, H16), le mouvement national avant 1938 au-delà des rappels, l'auteur de l'assassinat de 1961 (non dit). Rien n'est marqué propre à une section.
 
 **Anomalies**
+- الحزب الجديد : plus de 400 شعبة et 100000 adhérents en 1937 (p. 133) contre 135 et 70000 en mars 1938 (p. 257) : ne pas interroger ni calculer.
+- « الثريا » dite d'après-guerre (p. 256, 265) mais née en décembre 1943 (p. 256). Départ de la Fédération syndicale mondiale non daté (p. 267). Hached et la CGT : congrès de mars 1944 (p. 257), « 1941 » imprimé p. 269.
 - حشاد et la CGT : « حتّى 1941 » (p. 269) / retrait après le congrès de مارس 1944 (p. 257, 265). Ne pas interroger la date du départ ; interroger 20 جانفي 1946.
 - « مذكّرة 15 ديسمبر 1952 » (p. 270) : 1951 partout ailleurs (p. 260, 261, 267, 270).
 - استقلال المغرب : « الإعلان... (نوفمبر 1955) » (p. 268) / 2 مارس 1956 (p. 320), et point 1956 de la frise (p. 253). Ne pas interroger ici.
@@ -3796,6 +3814,7 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ 1956–1964. ⛔ L'évolution du régime et les expériences de développement (H16) ; le bilan chiffré de Bizerte (« مئات الشهداء والجرحى » seulement) ; tout avis religieux sur la polygamie. Rien n'est marqué propre à une section.
 
 **Anomalies**
+- Fête de Bizerte « 15 أكتوبر 1964 » (p. 277) contre décembre 1963 selon la presse tunisienne (recherche de l'auditeur, extraits) : pas de date en question. رمادة « 8 ماي 1958 » (p. 277, 281), commémorée le 25 mai : garder « ماي 1958 ». Union douanière : fin en 1959 (frise p. 273), absente de la p. 281. « 450 ألف » (p. 297) correspond aux 448904 élèves de 1959-1960 (p. 279), pas à 1956.
 - المنجي سليم, présidence de l'Assemblée générale : 20 سبتمبر 1951 (p. 281) / 20 سبتمبر 1961 (p. 275). Garder 1961.
 - 12000 موظف remplacés « بين 1956/1964 » (p. 275) / « بين 1956 و1960 » (p. 280). Ne pas interroger la période.
 - حذف المحاكم الفرنسية : 7 مارس 1957 (p. 275) / 01 جويلية 1957 (p. 278) ; la p. 280 donne la clé (اتّفاقية du 7 mars, application au 1er juillet).
@@ -4202,6 +4221,8 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ 1956–1987. ⛔ L'après 7 novembre 1987, le bilan humain de 1978 et de 1984 (non donné), le débat sur la validité du rapport médical, l'identité des signataires. Rien n'est marqué propre à une section.
 
 **Anomalies**
+- Durées des gouvernements (p. 290) : somme 379 mois, soit avril 1956 à novembre 1987 sans trou ; les 114 mois de نويرة vont donc jusqu'au printemps 1980, le texte l'arrête en janvier 1980.
+- Industrie : 40.3 % (investissements inscrits au plan décennal, p. 297) et 28 % (volume des investissements 1962-1972, p. 291) n'ont pas la même base : ne pas comparer.
 - إقرار الحزب الواحد : جانفي 1963 (p. 288) / « بداية من 2 مارس 1963 » (p. 296). Interroger l'année seulement.
 - نسبة التمدرس : « 22 % سنة 1956 » (p. 297) / à l'indépendance pas plus de « 29 % » (p. 283). Ne pas interroger ; 59,7 % en 1966 est sûr (p. 292, 297, 302).
 - نسبة الأمّية 46 % : « 1982 » (p. 300) / 1984 (p. 292). Garder le tableau.
@@ -4815,6 +4836,7 @@ Courbes (estimées, indice) : الانتاج الصناعي part de 100, encore 
 **Section** : rien de propre à Lettres ou Éco-gestion.
 
 **Anomalies**
+- (audit 19) 46 % est aussi hors de portée du doc 2 (Asie-Pacifique, Moyen-Orient, Amérique latine et Afrique font 37.2 %, Japon et Australie compris) ; le doc 4 est classé par touristes, donc « les dix premiers » de la p. 12 peuvent être une autre liste ; la légende du doc 2 n'explique pas l'épaisseur des flèches noires ; la p. 14 rattache « استنزاف مواردها » à la سياحة عادلة ; le glossaire (p. 315) définit فكّ التقنين et عولمة.
 1. Doc 11 (p. 9) : Amérique latine « 269 » milliers de chambres pour 7,0 % : la somme des lignes donne 18637, non 19690 ; la valeur manquante serait 1322 (6,7 %), et 1383 ferait 7,0 % : chiffre faux et pourcentages sans doute intervertis. Ne pas interroger ces deux lignes.
 2. Doc 14 (p. 10) : Best Western « 30477 » chambres pour 4048 hôtels au 7ᵉ rang : un chiffre semble manquer.
 3. Doc 12 (p. 9) : guerre du Golfe et « غرة فيفري 1989 » : date incompatible avec la guerre du Golfe (coquille probable) ; ne pas interroger.

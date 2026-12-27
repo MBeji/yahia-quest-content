@@ -1,0 +1,173 @@
+{
+  "title": "Test de compréhension ⭐ : Le bilan fonctionnel",
+  "questions": [
+    {
+      "prompt": "Une minoterie a des moulins inscrits au bilan comptable pour 25 000 D nets, après 45 000 D d'amortissements. Que montre son bilan fonctionnel pour ces moulins ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 000 D en emplois, aucun amortissement en ressources",
+          "misconceptionTag": "gestion.bilan.valeur-nette-au-fonctionnel"
+        },
+        {
+          "id": "b",
+          "text": "70 000 D en emplois, 45 000 D d'amortissements en ressources"
+        },
+        {
+          "id": "c",
+          "text": "70 000 D en emplois, aucun amortissement en ressources",
+          "misconceptionTag": "gestion.bilan.amortissements-oublies-des-ressources"
+        },
+        {
+          "id": "d",
+          "text": "25 000 D en emplois, 45 000 D d'amortissements en ressources",
+          "misconceptionTag": "gestion.bilan.valeur-nette-au-fonctionnel"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les moulins figurent à leur valeur d'origine, 25 000 + 45 000 = 70 000 D. Les 45 000 D d'amortissements sont transférés dans les ressources stables : les deux côtés montent ensemble.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une confiturerie relève cinq mouvements d'argent. Coche ceux qui appartiennent au cycle d'exploitation.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'encaissement d'un prêt bancaire remboursable sur cinq ans"
+        },
+        {
+          "id": "b",
+          "text": "Le paiement des abricots achetés pour la cuisson du jour"
+        },
+        {
+          "id": "c",
+          "text": "Le paiement d'un camion neuf, destiné à servir dix ans"
+        },
+        {
+          "id": "d",
+          "text": "L'encaissement de la facture d'un épicier qui a reçu des bocaux"
+        },
+        {
+          "id": "e",
+          "text": "L'apport en argent d'un nouvel associé au capital"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Acheter la matière et encaisser le client sont des mouvements de l'exploitation, qui se répètent sans cesse. Le camion relève de l'investissement ; le prêt et l'apport relèvent du financement.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une boulangerie a acheté une camionnette 45 000 D (sans TVA) il y a trois ans. Elle l'a amortie de 9 000 D à la fin de chacune des trois années. Pour quel montant la camionnette figure-t-elle dans les emplois stables du bilan fonctionnel, en D ?",
+      "answerKey": {
+        "value": 45000,
+        "unit": "D"
+      },
+      "explanation": "Les emplois stables sont inscrits à leur valeur brute, c'est-à-dire d'origine : 45 000 D. La valeur nette, 45 000 − 27 000 = 18 000 D, est celle du bilan comptable.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Deux ateliers ont chacun un bilan comptable de 90 000 D au total.\n• Atelier A : une provision de 6 000 D sur ses clients.\n• Atelier B : une provision de 6 000 D pour un litige (un désaccord porté en justice), au passif non courant.\nIls n'ont aucun amortissement ni aucune autre provision. Quel est le total de chaque bilan fonctionnel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atelier A : 96 000 D ; atelier B : 96 000 D",
+          "misconceptionTag": "gestion.bilan.provision-du-passif-comptee-deux-fois"
+        },
+        {
+          "id": "b",
+          "text": "Atelier A : 90 000 D ; atelier B : 96 000 D",
+          "misconceptionTag": "gestion.bilan.provision-du-passif-comptee-deux-fois"
+        },
+        {
+          "id": "c",
+          "text": "Atelier A : 96 000 D ; atelier B : 90 000 D"
+        },
+        {
+          "id": "d",
+          "text": "Atelier A : 90 000 D ; atelier B : 90 000 D",
+          "misconceptionTag": "gestion.bilan.provision-courante-mal-placee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La provision sur clients a été déduite à l'actif : on remet les clients en brut et on la transfère dans les ressources stables, 90 000 + 6 000 = 96 000 D. La provision pour litige est déjà dans les passifs non courants : rien ne s'ajoute, 90 000 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Quatre élèves établissent le même bilan fonctionnel. Chacun fait une seule erreur, le reste est juste. Associe chaque erreur à ce qu'elle provoque.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Il inscrit le matériel en net, mais transfère bien les amortissements"
+        },
+        {
+          "id": "l2",
+          "text": "Il met tous les actifs en brut, sans rien transférer en face"
+        },
+        {
+          "id": "l3",
+          "text": "Il ajoute la provision du passif aux corrections de l'actif"
+        },
+        {
+          "id": "l4",
+          "text": "Il range le découvert dans les ressources stables"
+        },
+        {
+          "id": "r1",
+          "text": "Les totaux sont égaux, mais deux masses sont fausses"
+        },
+        {
+          "id": "r2",
+          "text": "Le total des ressources est trop grand"
+        },
+        {
+          "id": "r3",
+          "text": "Le total des emplois est trop petit"
+        },
+        {
+          "id": "r4",
+          "text": "Le total des ressources est trop petit"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "Un matériel laissé en net diminue les emplois. Des corrections non transférées manquent aux ressources. La provision du passif, déjà dans les passifs non courants, est comptée deux fois. Le découvert passe d'une ressource à une autre : le total ne bouge pas, mais les ressources stables sont trop grandes et les passifs courants trop petits.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La mercerie Bouton-Opale relève à son bilan comptable du 31 décembre :\n• capital social : 60 000 D ;\n• réserves : 8 000 D ;\n• résultat de l'exercice (perte) : 5 000 D ;\n• emprunt à long terme : 20 000 D ;\n• provisions au passif non courant : 6 000 D ;\n• dettes fournisseurs : 14 000 D ;\n• amortissements des immobilisations : 17 000 D ;\n• provision sur clients : 2 000 D.\nQuel est le total de ses ressources stables au bilan fonctionnel, en D ?",
+      "answerKey": {
+        "value": 108000,
+        "unit": "D"
+      },
+      "explanation": "Capitaux propres : 60 000 + 8 000 − 5 000 = 63 000 D (la perte se retire). Passifs non courants : 20 000 + 6 000 = 26 000 D. Corrections de l'actif : 19 000 D. Total : 108 000 D. Les fournisseurs restent en passifs courants.",
+      "difficulty": 2
+    }
+  ]
+}

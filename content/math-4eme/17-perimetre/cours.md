@@ -18,7 +18,7 @@
 
 $$الْمُحِيطُ = مَجْمُوعُ أَطْوَالِ كُلِّ الْأَضْلَاعِ$$
 
-<svg viewBox="0 0 100 100"><polygon points="50,15 85,45 70,85 30,85 15,45" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="60" y="26" font-size="9" fill="currentColor">6 cm</text><text x="77" y="68" font-size="9" fill="currentColor">5 cm</text><text x="42" y="96" font-size="9" fill="currentColor">7 cm</text><text x="6" y="68" font-size="9" fill="currentColor">5 cm</text><text x="20" y="28" font-size="9" fill="currentColor">6 cm</text></svg>
+<svg viewBox="0 0 100 100"><polygon points="50,15 85,45 70,85 30,85 15,45" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="70" y="26" font-size="9" fill="currentColor">6 cm</text><text x="80" y="70" font-size="9" fill="currentColor">5 cm</text><text x="42" y="96" font-size="9" fill="currentColor">7 cm</text><text x="20" y="70" text-anchor="end" font-size="9" fill="currentColor">5 cm</text><text x="30" y="26" text-anchor="end" font-size="9" fill="currentColor">6 cm</text></svg>
 
 - _مِثَالٌ:_ مُضَلَّعٌ خُمَاسِيٌّ أَضْلَاعُهُ 6 cm وَ 5 cm وَ 7 cm وَ 5 cm وَ 6 cm: الْمُحِيطُ = 6 + 5 + 7 + 5 + 6 = **29 cm**.
 
@@ -50,7 +50,7 @@ $$مُحِيطُ الْمُرَبَّعِ = الضِّلْعُ × 4$$
 
 $$مُحِيطُ الْمُسْتَطِيلِ = (الطُّولُ + الْعَرْضُ) × 2$$
 
-<svg viewBox="0 0 100 100"><rect x="15" y="32" width="70" height="36" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="38" y="27" font-size="10" fill="currentColor">8 cm</text><text x="2" y="53" font-size="10" fill="currentColor">3 cm</text></svg>
+<svg viewBox="0 0 100 100"><rect x="15" y="32" width="70" height="36" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="38" y="27" font-size="10" fill="currentColor">8 cm</text><text x="19" y="53" font-size="10" fill="currentColor">3 cm</text></svg>
 
 - _مِثَالٌ:_ مُسْتَطِيلٌ طُولُهُ 8 cm وَعَرْضُهُ 3 cm: الْمُحِيطُ = (8 + 3) × 2 = 11 × 2 = **22 cm**. (وَهُوَ نَفْسُهُ 8 + 3 + 8 + 3 = 22 cm.)
 

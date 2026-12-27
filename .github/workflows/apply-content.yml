@@ -30,6 +30,10 @@ on:
         description: "n'applique rien : affiche le plan et sort (défaut = true)"
         type: boolean
         default: true
+      calcule_sur:
+        description: "SHA de `main` sur lequel la garde a dressé la liste des sujets (rempli par content-drift.yml ; vide à la main)"
+        type: string
+        default: ""
 
 # Jamais deux applications de contenu en parallèle sur la même base.
 concurrency:
@@ -463,8 +467,14 @@ jobs:
 
   # La garde referme alors l'issue `content-drift`. Job à part : pendant son étape finale,
   # `apply` compterait encore comme run actif. Elle ne republie que si `main` a avancé
-  # pendant ce run ; sinon elle constate seulement (un sujet qui resterait en retard
-  # bouclerait sans fin).
+  # depuis que la LISTE des sujets a été dressée ; sinon elle constate seulement (un sujet
+  # qui resterait en retard bouclerait sans fin).
+  #
+  # Le repère est le SHA de la liste, pas celui de ce run (2026-12-26). Un merge tombé entre
+  # le calcul de la garde et ce dispatch est déjà dans `github.sha`, mais pas dans la liste.
+  # Comparée à `github.sha`, la tête de `main` semblait donc publiée ; et la garde réveillée
+  # par ce merge s'était retirée, un run étant actif. Le sujet attendait le merge suivant ou
+  # le cron de 06:40. Pas de boucle : le passage suivant dresse sa liste sur la tête de `main`.
   reveil:
     name: Réveiller la garde « Contenu non publié »
     needs: apply
@@ -477,12 +487,12 @@ jobs:
       - name: Dispatcher content-drift
         env:
           GH_TOKEN: ${{ github.token }}
-          SHA_PUBLIE: ${{ github.sha }}
+          REPERE: ${{ github.event.inputs.calcule_sur || github.sha }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: |
           set -euo pipefail
           TETE="$(gh api "repos/${{ github.repository }}/commits/main" --jq .sha)"
           PUBLIER=false
-          if [ "${TETE}" != "${SHA_PUBLIE}" ] || [ "${DRY_RUN}" != "false" ]; then PUBLIER=true; fi
+          if [ "${TETE}" != "${REPERE}" ] || [ "${DRY_RUN}" != "false" ]; then PUBLIER=true; fi
           gh workflow run content-drift.yml --repo "${{ github.repository }}" --ref main -f publier="${PUBLIER}" \
             || echo "::warning title=Garde non réveillée::Le cron de 06:40 UTC reprendra."
