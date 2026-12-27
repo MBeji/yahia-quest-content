@@ -38,15 +38,15 @@
     },
     {
       "type": "multi",
-      "prompt": "La tonnellerie Douve-Pourpre a un fonds de roulement de +30 000 D et une trésorerie nette de −8 000 D. Coche ce qu'on peut affirmer.",
+      "prompt": "La tonnellerie Douve-Pourpre a un besoin en fonds de roulement de 22 000 D et une trésorerie nette de −30 000 D. Coche ce qu'on peut affirmer.",
       "options": [
         {
           "id": "a",
-          "text": "Son besoin en fonds de roulement est de 22 000 D"
+          "text": "Ses emplois stables dépassent ses ressources stables de 8 000 D"
         },
         {
           "id": "b",
-          "text": "Ses emplois stables sont couverts par des ressources stables"
+          "text": "Son fonds de roulement est de 52 000 D"
         },
         {
           "id": "c",
@@ -54,21 +54,20 @@
         },
         {
           "id": "d",
-          "text": "Son besoin en fonds de roulement est de 38 000 D"
+          "text": "Sa trésorerie passif dépasse sa trésorerie actif"
         },
         {
           "id": "e",
-          "text": "Sa trésorerie passif dépasse sa trésorerie actif"
+          "text": "Son exploitation dégage une ressource"
         }
       ],
       "answerKey": {
         "correct": [
-          "b",
-          "d",
-          "e"
+          "a",
+          "d"
         ]
       },
-      "explanation": "FDR positif : les ressources stables dépassent les emplois stables. BFR = FDR − TN = 30 000 + 8 000 = 38 000 D. TN négative : la trésorerie passif dépasse la trésorerie actif, qui n'est pas forcément nulle.",
+      "explanation": "FDR = BFR + TN = 22 000 − 30 000 = −8 000 D : les emplois stables dépassent les ressources stables. TN négative : la trésorerie passif dépasse la trésorerie actif, qui n'est pas forcément nulle. Le BFR est positif : l'exploitation demande de l'argent, elle n'en dégage pas.",
       "difficulty": 2
     },
     {
@@ -104,7 +103,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Ressources stables égales aux emplois stables : FDR = 0, et la règle est respectée. TN = 0 − 9 000 = −9 000 D : rien ne finance le besoin du cycle, qui repose sur des crédits de trésorerie.",
+      "explanation": "Ressources stables égales aux emplois stables : FDR = 0, et la règle est respectée. TN = 0 − 9 000 = −9 000 D : rien ne finance le besoin du cycle d'exploitation, qui repose sur des concours bancaires.",
       "difficulty": 2
     },
     {

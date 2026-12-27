@@ -76,7 +76,7 @@ Un FDR **positif** est une **marge de sécurité** : une réserve de ressources 
 <text x="95" y="80">Emplois stables</text>
 <text x="95" y="95">120 000</text>
 <text x="225" y="80">Ressources stables</text>
-<text x="225" y="95">148 000</text>
+<text x="225" y="95">148 000 en tout</text>
 <text x="225" y="154" font-weight="700">FDR : 28 000</text>
 </g>
 </svg>
@@ -278,7 +278,7 @@ Le FDR et le BFR peuvent être négatifs. Compare-les de la même façon pour tr
 
 ::: exemple Le BFR de Fil-Corail
 1. BFR = FDR − TN = 40 000 − (−6 000) = 46 000 D.
-2. Contrôle : 40 000 − 46 000 = −6 000 D.
+2. Contrôle, en cherchant le FDR : BFR + TN = 46 000 + (−6 000) = 40 000 D.
 3. Le FDR est positif, mais plus petit que le besoin.
 
 :::
@@ -320,6 +320,8 @@ Pour améliorer la trésorerie, on agit sur deux leviers :
 Un investissement payé sans nouvelle ressource stable diminue le FDR, donc la TN. Pour garder une TN voulue, il faut un FDR égal au **BFR + TN voulue**.
 
 Un découvert plus élevé comble un manque, mais il ne change ni le FDR ni le BFR.
+
+Pour lire l'effet d'une opération, repère les postes touchés et la masse de chacun. Les postes stables jouent sur le FDR ; les postes courants hors trésorerie jouent sur le BFR.
 :::
 
 ::: exemple Deux années à l'imprimerie
@@ -332,7 +334,7 @@ N-1 : FDR 45 000 D, BFR 35 000 D. N : FDR 52 000 D, BFR 49 000 D.
 
 :::
 
-::: exemple Un camion à la mercerie
+::: exemple Un camion à la minoterie
 FDR 50 000 D, BFR 30 000 D. Elle paie un camion 24 000 D avec l'argent en banque.
 
 1. FDR = 50 000 − 24 000 = 26 000 D. TN = 26 000 − 30 000 = −4 000 D.
