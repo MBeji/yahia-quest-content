@@ -192,3 +192,4 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 82. (audit 21) L'épaisseur d'une flèche ou la taille d'un cercle se mesure contre la légende agrandie avant d'être classée ; le cours donne les valeurs de la légende.
 83. (audit 21) Tout terme économique dont une question ou un document a besoin (البورصة, الفائدة, نسبة الصرف) s'explique en une ligne à un élève de Lettres, avec la définition du manuel si une autre leçon la donne.
 84. (audit 21) Une ligne ajoutée au cours peut rendre vrai un distracteur : relire les questions après chaque ajout.
+85. (contrôle du moteur) Jamais de « ← » entre deux nombres ou formules : il s'affiche à l'envers. Écrire « من … إلى … ».
