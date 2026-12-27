@@ -142,3 +142,15 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 42. Toute notion ou personnalité listée dans les rubriques de fin de leçon du manuel est définie dans le cours.
 
 43. Séparateur décimal : le point (48.3), partout ; jamais la virgule.
+
+## Leçons de l'audit du chapitre 12
+
+44. Une question « qu'est-ce qui a précédé / suivi / causé » : vérifier que chaque distracteur est faux dans la chronologie du cours, pas seulement moins bon.
+45. Un jour ou un mois que le manuel n'imprime pas n'est pas ajouté à une frise ou à un énoncé, même exact.
+46. Permuter les mêmes éléments (trois pays, trois dates) dans les quatre options ne fait pas un raisonnement : un d3 demande de croiser, comparer ou réfuter.
+
+## Leçons de l'audit du chapitre 13
+
+47. Un distracteur faux reste lu par l'élève : aucun ne contient une thèse haineuse, négationniste ou infamante, même pour la réfuter.
+48. Un calcul ne mélange pas deux ensembles différents (la surface d'un État et l'effectif d'un peuple) ; un pourcentage imprimé se recalcule sur les effectifs avant d'être repris.
+49. Un même fait ou tournant n'est interrogé que deux fois au plus dans le chapitre.
