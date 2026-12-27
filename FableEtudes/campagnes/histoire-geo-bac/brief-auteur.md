@@ -237,3 +237,7 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 127. (audit 29) Une part garantie par la loi et une part constatée une année donnée ne se présentent pas comme deux mesures de la même chose.
 128. (audit 29) La phrase de conclusion du cours (« dans la dissertation : A, puis B, puis C ») ne sert pas de clé à une question de plan : changer le sujet.
 129. (audit 29) Une page citée d'une autre leçon se vérifie à l'image : c'est la page du document, non celle du texte ou de la fiche voisine.
+130. (audit 30) Un contour de pays partagé par plusieurs figures se contrôle d'abord, sur trois repères et une ville intérieure : une erreur de côte fait d'une ville intérieure un port sur toutes les cartes.
+131. (audit 30) Une question posée sur une carte se vérifie aussi sur le croquis du cours : il ne doit pas montrer autre chose que la clé.
+132. (audit 30) L'étiquette d'une ville touche son propre symbole ; un symbole voisin sans nom est nommé dans le texte.
+133. (audit 30) L'année d'une source qui cite un discours n'est pas l'année du discours.
