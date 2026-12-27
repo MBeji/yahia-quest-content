@@ -209,3 +209,8 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 99. (audit 25) Un modèle rédigé se contrôle avec les consignes du cours lui-même : l'accroche élargit le sujet, la conclusion répond à chaque question de l'introduction, le plan suit chaque étape de la démarche citée.
 100. (audit 25) Un tableau à remplir du manuel garde toutes ses cases ; si une case contredit le texte, le cours le dit et donne la conduite à tenir.
 101. (audit 25) Une question sur le défaut d'une introduction ne contient qu'un défaut : les autres parties sont irréprochables.
+102. (audit 24) Une règle de lecture ajoutée au manuel (« critères cumulatifs », « à partir de », « au moins un ») se confronte aux données des autres leçons avant d'être enseignée : un seul contre-exemple imprimé l'interdit, même sous « نقرأ ».
+103. (audit 24) Une moyenne de groupe et des valeurs de pays dans un même tableau : vérifier qu'elles ont la même base (dollar courant ou parité de pouvoir d'achat) avant toute comparaison ; sinon le dire à l'élève.
+104. (audit 24) Un graphique contredit sur une de ses valeurs par une autre leçon se compare en entier : toutes les grandeurs communes aux deux documents, pas seulement celle déjà signalée.
+105. (audit 24) Une question d'ordre ne contient aucune étape que le manuel date mal, même si le cours corrige la date.
+106. (audit 24) Un défi « quelle preuve pour cette thèse » : au moins un distracteur porte sur le bon ensemble de pays et échoue pour une autre raison (moyenne qui cache les écarts, mauvaise grandeur).
