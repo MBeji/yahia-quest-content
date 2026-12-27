@@ -1,0 +1,207 @@
+{
+  "title": "Test de compréhension ⭐ : Le bilan comptable",
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Le fleuriste Pétale-d'Ambre range son actif de haut en bas selon la liquidité croissante. Classe ces quatre éléments, du haut vers le bas.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les billets dans la caisse"
+        },
+        {
+          "id": "b",
+          "text": "Le terrain de la serre"
+        },
+        {
+          "id": "c",
+          "text": "La facture qu'un hôtel paiera dans dix jours"
+        },
+        {
+          "id": "d",
+          "text": "Les pots de fleurs à vendre en magasin"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "c",
+          "a"
+        ]
+      },
+      "explanation": "On commence par ce qui devient le moins vite de l'argent. Le terrain est gardé durablement. Les pots doivent d'abord être vendus. La facture n'attend plus que le paiement. Les billets sont déjà de l'argent.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La savonnerie Mousse-d'Olive doit 8 000 D à ses fournisseurs au bilan du 31/12/N-1, et 8 000 D au bilan du 31/12/N. Le gérant conclut : « Nous n'avons payé aucun fournisseur en N. » Que vaut sa conclusion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est juste : un paiement aurait fait baisser le montant de N",
+          "misconceptionTag": "gestion.bilan.date-periode-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Elle est juste : tous les achats de N restent encore à payer",
+          "misconceptionTag": "gestion.bilan.date-periode-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Elle n'est pas prouvée : des achats ont pu remplacer les dettes payées"
+        },
+        {
+          "id": "d",
+          "text": "Elle n'est pas prouvée : la dette a pu être payée sans nouvel achat à crédit"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le bilan donne la dette à deux dates, pas les paiements entre elles. La savonnerie a pu payer 8 000 D, puis acheter de nouveau à crédit pour 8 000 D. Sans nouvel achat à crédit, un paiement aurait fait baisser le montant de N.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le garage Pignon-Bleu dresse son bilan. Coche les éléments qui sont des actifs non courants.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pont qui soulève les voitures à réparer"
+        },
+        {
+          "id": "b",
+          "text": "Une voiture achetée pour être revendue"
+        },
+        {
+          "id": "c",
+          "text": "Des actions d'un grossiste de pneus, gardées depuis des années pour le contrôler"
+        },
+        {
+          "id": "d",
+          "text": "La facture de réparation qu'un client paiera dans 30 jours"
+        },
+        {
+          "id": "e",
+          "text": "Le droit d'utiliser une méthode de diagnostic, acheté pour cinq ans"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "Le pont (corporel), les actions gardées longtemps (financier) et le droit d'utilisation (incorporel) restent durablement. La voiture à revendre est un stock. La facture est une créance sur un client : actif courant.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "La maroquinerie Cuir-Safran prépare son bilan. Associe chaque situation à son traitement.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Des ceintures démodées se vendront sans doute moins cher que leur coût"
+        },
+        {
+          "id": "l2",
+          "text": "Elle devra sans doute réparer gratuitement des sacs déjà vendus"
+        },
+        {
+          "id": "l3",
+          "text": "Son logiciel de caisse perd chaque année de la valeur, à mesure que de meilleurs logiciels le dépassent"
+        },
+        {
+          "id": "l4",
+          "text": "Le terrain de l'atelier vaut plus cher qu'à son achat"
+        },
+        {
+          "id": "r1",
+          "text": "Un amortissement, en moins de l'actif"
+        },
+        {
+          "id": "r2",
+          "text": "Aucune correction"
+        },
+        {
+          "id": "r3",
+          "text": "Une provision, en moins de l'actif"
+        },
+        {
+          "id": "r4",
+          "text": "Une provision, au passif"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Les ceintures risquent une perte probable : une provision réduit le stock. Les réparations sont une charge probable : la provision se place au passif. Le logiciel perd sa valeur avec le progrès technique, sans retour : amortissement. Le terrain n'a perdu aucune valeur : rien à retirer.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au bilan de la tannerie Peau-Dorée, on lit :\n• Emprunts : 60 000 D en N et 75 000 D en N-1 ;\n• Concours bancaires : 9 000 D en N et 2 000 D en N-1.\nQue montre l'ensemble de ces deux lignes de N-1 à N ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une baisse de 8 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Une hausse de 8 000 D"
+        },
+        {
+          "id": "c",
+          "text": "Une baisse de 22 000 D"
+        },
+        {
+          "id": "d",
+          "text": "Une baisse de 15 000 D"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En N-1 : 75 000 + 2 000 = 77 000 D. En N : 60 000 + 9 000 = 69 000 D. La baisse est de 8 000 D : l'emprunt a diminué de 15 000 D, le découvert a augmenté de 7 000 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Au bilan de la menuiserie Cèdre-Safrané au 31/12/N, on lit deux totaux :\n• capitaux propres avant résultat de l'exercice : 54 000 D ;\n• capitaux propres avant affectation : 47 500 D.\nQue montre l'écart entre ces deux totaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'année N a donné un bénéfice de 6 500 D",
+          "misconceptionTag": "gestion.bilan.resultat-mal-integre"
+        },
+        {
+          "id": "b",
+          "text": "L'année N a donné une perte de 6 500 D"
+        },
+        {
+          "id": "c",
+          "text": "Les associés ont repris 6 500 D de capital"
+        },
+        {
+          "id": "d",
+          "text": "L'entreprise a utilisé 6 500 D de réserves"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Entre ces deux totaux, une seule ligne : le résultat de l'exercice. 47 500 − 54 000 = −6 500 D : c'est une perte, qui se retire. Le capital et les réserves sont déjà comptés dans le premier total.",
+      "difficulty": 2
+    }
+  ]
+}

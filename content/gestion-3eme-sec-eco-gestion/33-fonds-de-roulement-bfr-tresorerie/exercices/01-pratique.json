@@ -1,0 +1,144 @@
+{
+  "title": "🛠️ Pratique ⭐ : Calculer et ranger",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "La blanchisserie Lin-Turquoise peut obtenir un emprunt remboursable en 7 ans. Elle étudie trois achats, pris chacun seul :\n• une essoreuse utilisable 5 ans ;\n• une presse utilisable 7 ans ;\n• une chaudière utilisable 12 ans.\nLesquels cet emprunt peut-il financer en respectant la règle de l'équilibre financier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La presse et la chaudière",
+          "misconceptionTag": "gestion.equilibre.regle-de-duree-inversee"
+        },
+        {
+          "id": "b",
+          "text": "L'essoreuse seulement"
+        },
+        {
+          "id": "c",
+          "text": "La chaudière seulement",
+          "misconceptionTag": "gestion.equilibre.regle-de-duree-inversee"
+        },
+        {
+          "id": "d",
+          "text": "L'essoreuse et la presse"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La durée de vie du bien doit être inférieure ou égale à celle du financement. 5 ans et 7 ans conviennent : l'égalité suffit. La chaudière sert 12 ans : l'emprunt serait à rembourser avant qu'elle ait fini de rapporter.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La boissellerie Copeau-Ivoire relève au 31 décembre :\n• stocks : 27 000 D nets, après une provision de 3 000 D ;\n• clients : 18 000 D nets, après une provision de 2 000 D ;\n• autres actifs courants : 4 000 D ;\n• placements à court terme : 5 000 D ;\n• liquidités : 7 000 D ;\n• fournisseurs : 21 000 D ;\n• autres passifs courants : 6 000 D ;\n• concours bancaires : 9 000 D ;\n• emprunt à long terme : 40 000 D.\nQuel est son BFR au bilan fonctionnel, en D ?",
+      "answerKey": {
+        "value": 32000,
+        "unit": "D"
+      },
+      "explanation": "Actifs courants hors trésorerie, en brut : 30 000 + 20 000 + 4 000 + 5 000 = 59 000 D. Passifs courants hors trésorerie : 21 000 + 6 000 = 27 000 D. BFR = 59 000 − 27 000 = 32 000 D. Liquidités et concours bancaires sont la trésorerie ; l'emprunt est une ressource stable.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La chandellerie Mèche-Lapis relève à son bilan fonctionnel :\n• compte à la banque du Nord : 2 400 D disponibles ;\n• caisse : 600 D ;\n• placements à court terme : 5 000 D ;\n• découvert à la banque du Sud : 4 500 D ;\n• facilité de caisse utilisée : 3 000 D ;\n• emprunt à long terme : 10 000 D.\nQuelle est sa trésorerie nette, en D ? Mets le signe − si elle est négative.",
+      "answerKey": {
+        "value": -4500,
+        "unit": "D"
+      },
+      "explanation": "Trésorerie actif : 2 400 + 600 = 3 000 D. Trésorerie passif : 4 500 + 3 000 = 7 500 D. TN = 3 000 − 7 500 = −4 500 D. Les placements restent dans les actifs courants hors trésorerie et l'emprunt est une ressource stable.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Au bilan fonctionnel de la verrerie Silex-Corail, les emplois stables dépassent les ressources stables de 30 000 D. Sans autre donnée, qu'affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa trésorerie nette est égale à −30 000 D",
+          "misconceptionTag": "gestion.equilibre.fdr-confondu-avec-tresorerie"
+        },
+        {
+          "id": "b",
+          "text": "Ses passifs courants dépassent ses actifs courants de 30 000 D"
+        },
+        {
+          "id": "c",
+          "text": "Son exercice s'est terminé par une perte de 30 000 D"
+        },
+        {
+          "id": "d",
+          "text": "Ses actifs courants dépassent ses passifs courants de 30 000 D",
+          "misconceptionTag": "gestion.equilibre.soustraction-inversee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "FDR = 0 − 30 000 = −30 000 D. Le bilan étant équilibré, le FDR se lit aussi par le bas : actifs courants − passifs courants. La trésorerie dépend aussi du BFR, que l'on ne connaît pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Quatre ateliers ont ces montants, en D :\n• Ambre : FDR 40 000 ; BFR 46 000 ;\n• Basalte : FDR −5 000 ; BFR −14 000 ;\n• Cèdre : FDR 22 000 ; BFR 19 000 ;\n• Dune : FDR 8 000 ; BFR 20 000.\nRange-les de la trésorerie nette la plus élevée à la plus faible.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Atelier Ambre"
+        },
+        {
+          "id": "b",
+          "text": "Atelier Basalte"
+        },
+        {
+          "id": "c",
+          "text": "Atelier Cèdre"
+        },
+        {
+          "id": "d",
+          "text": "Atelier Dune"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "c",
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "TN = FDR − BFR. Basalte : −5 000 + 14 000 = 9 000. Cèdre : 3 000. Ambre : −6 000. Dune : −12 000. Le plus grand FDR ne donne donc pas la meilleure trésorerie.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La confiturerie Coing-Saphir voit son exploitation changer. Coche les changements qui, pris seuls, augmentent son BFR.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les épiciers clients paient désormais comptant au lieu de 30 jours"
+        },
+        {
+          "id": "b",
+          "text": "Les fournisseurs de sucre exigent 15 jours au lieu de 45"
+        },
+        {
+          "id": "c",
+          "text": "La cuisson et la mise en pots passent de 20 jours à 8"
+        },
+        {
+          "id": "d",
+          "text": "Les pots terminés restent 3 mois en magasin au lieu d'un"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le BFR monte quand l'argent reste bloqué plus longtemps : moins de crédit des fournisseurs, ou un stock qui s'écoule plus lentement. Le paiement comptant des clients et une fabrication plus courte le réduisent.",
+      "difficulty": 1
+    }
+  ]
+}
