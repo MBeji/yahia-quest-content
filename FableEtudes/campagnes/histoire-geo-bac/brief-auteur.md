@@ -310,3 +310,11 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 200. (audit 44) Un nom de ville placé plus près du symbole voisin que du sien est une erreur de localisation, pas un défaut de présentation.
 201. (audit 44) Une copie modèle remplit chaque case du tableau guide du manuel, seuils compris, et décrit les rubriques dans l'ordre de la légende.
 202. (audit 44) Une règle de couleur enseignée (« l'eau en bleu ») peut rendre défendable un distracteur : relire les questions de couleur avec cette règle.
+203. (audit 43) Après l'extraction d'une carte, compter les symboles de chaque classe (avions, ports, gares) dans la figure et dans le manuel : un nombre différent est un BLOCKER.
+204. (audit 43) Avant d'écrire « أغلب » à propos d'une carte, comparer les surfaces de chaque couleur ; si l'encadré dit autre chose, attribuer chaque information à sa source.
+205. (audit 43) Un nom de ville est plus proche de son point que de tout autre : calculer la distance à tous les points de la carte.
+206. (audit 43) Une ligne de tableau écartée est nommée avec sa raison ; une ligne saine ne se retire pas en silence.
+207. (audit 43) Quand deux documents donnent un montant et sa part du produit, comparer les produits qu'ils impliquent avant de citer l'un ou l'autre.
+208. (audit 43) Avant d'appeler « تصحيح » une phrase du livre, chercher la lecture qui la rend juste ; si elle existe, écrire « شرح منّا ».
+209. (audit 43) Une cause absente du livre ne se comble pas par « لأنّ » : énoncer le fait seul.
+210. (audit 43) Une définition donnée dans une autre leçon du livre se cite avec sa page : chercher le terme dans toutes les fiches avant d'écrire « شرح منّا ».
