@@ -220,3 +220,8 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 110. (audit 26) Un schéma tiré d'une carte porte les repères qui permettent de se situer (mers, pays voisins, grands lacs).
 111. (audit 26) Un nombre de villes ou de symboles sur une carte ne mesure ni un volume ni une production.
 112. (audit 26) Un rapport calculé par nous (chiffre d'affaires par actif) se compare aussi aux autres pays du document avant de conclure, et dit ce qu'il ne mesure pas.
+113. (audit 27) « Premier » dans une leçon de pays : chercher si le manuel donne le même titre à un ensemble (Union européenne) ; écrire alors « أوّل بلد منفرد » et la valeur de l'ensemble.
+114. (audit 27) « Quel groupement comprend tels pays » : vérifier qu'aucun groupement plus large de la liste ne les comprend aussi ; sinon demander celui qui se limite à eux.
+115. (audit 27) Un titre de figure reprend le périmètre du document (biens, services ou « échanges » sans précision) sans rien y ajouter.
+116. (audit 27) Un mot qui met en doute l'intention (« بدعوى », « بحجّة ») est un jugement : seulement dans une citation attribuée.
+117. (audit 27) Une question ne demande pas de « prouver » une thèse politique : elle fait attribuer, comparer ou critiquer des documents.
