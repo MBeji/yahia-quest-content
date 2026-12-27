@@ -71,6 +71,7 @@
 **Bornes** : ✅ exercices de classement de sujets, remise en ordre d'étapes, repérage d'erreurs ; le sujet d'application s'appuie sur G01 à G04. ⛔ aucun corrigé ni barème imprimé : tout corrigé sera de notre rédaction. Les durées (30 + 60 min) sont celles du manuel ; l'épreuve réelle du bac n'est pas décrite ici.
 
 **Anomalies**
+- (audit 25) p. 85, le tableau range « صياغة المقدّمة » et « صياغة الخاتمة » dans مرحلة الإعداد, alors que la p. 82 n'y compte que quatre stations et que la p. 83 les fait rédiger directement sur la copie pendant le تحرير ; p. 82, « ظاهرة وعواملها » figure dans le type علاقات et recouvre le type explicatif ; p. 81-83, ordre inverse de celui du manuel d'histoire (207422P00 p. 306), qui place les connaissances avant la problématique et fait rédiger introduction et conclusion en entier sur la مسودّة ; p. 82, titre du quatrième type imprimé « القائم عل دراسة ».
 1. p. 84 : l'erreur à éviter « إرجاء تحرير نصّ الخاتمة إلى نهاية مدّة الاختبار حتّى لا يقع إهمالها » est mal construite (le « حتّى لا » justifie le conseil, pas l'erreur) ; sens : ne pas repousser la conclusion.
 2. p. 81-82 : premières lettres coupées dans le tableau ; « عل » pour « على », « ولاجتماعيّة، الاقتصاد », « التجارب التنمية ».
 3. « التفاوت في التقدّم في العالم » est donné comme sujet analytique, et ses facteurs seuls comme sujet explicatif (p. 82) : cohérent, mais à bien distinguer dans un exercice.
