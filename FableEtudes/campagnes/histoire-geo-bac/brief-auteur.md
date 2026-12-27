@@ -255,3 +255,10 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 145. (audit 33) Avant de soupçonner un chapitre publié à cause d'un chiffre d'une autre leçon, chercher le total mondial dans la leçon générale (أدفاق) : il départage les deux.
 146. (audit 33) Une expression que le manuel cite sans auteur ne reçoit pas d'auteur dans l'énoncé.
 147. (audit 33) Une question sur l'avis d'un auteur donne l'extrait dans l'énoncé, ou le cours donne la partie de l'avis qu'elle interroge, pas seulement une autre partie du même texte.
+148. (audit 34) Quand un nombre et une phrase du même paragraphe se contredisent, tester la phrase sur chaque année du document voisin : elle peut être restée juste pour une date antérieure, et la conduite est alors de dater, non de rejeter.
+149. (audit 34) Un pays éloigné que le manuel dessine dans un cadre garde ce cadre dans le croquis ; sans lui, sa position devient fausse.
+150. (audit 34) Sur une carte refaite, contrôler par calcul que chaque étiquette de pays, et chaque bout de trait, tombe dans son propre tracé ou touche son bord ; une étiquette de mer tombe dans l'eau.
+151. (audit 34) Une couleur corrigée par nous sur une carte (île, territoire absent de la légende) se dit à l'élève avec la couleur imprimée.
+152. (audit 34) Question d'ordre : une « transformation des années 90 » n'est pas une étape datable ; ne pas la placer à côté d'un événement de la même décennie.
+153. (audit 34) « Quels objectifs de telle politique » : les distracteurs viennent de la même politique ou du même thème, sinon le mot de l'énoncé désigne la clé.
+154. (audit 34) Une date juste ajoutée contre le manuel porte la mention « تصحيح منّا » et dit que le livre ne l'imprime pas.
