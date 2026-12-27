@@ -297,3 +297,10 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 187. (audit 41) Une phrase sur la couleur ou l'origine ne se cite jamais seule : prendre le passage qui porte l'argument de l'auteur.
 188. (audit 41) Un pourcentage calculé dans chaque groupe s'interroge d'abord sur sa base (part du groupe, non part du total), pas par un rapport entre groupes.
 189. (audit 41) Une pente qui change brusquement entre deux colonnes d'un tableau se compare à la phrase du texte sur le même sujet avant d'être enseignée.
+190. (audit 42) Deux tableaux qui portent les mêmes chiffres sous deux titres se départagent par une autre donnée de la leçon (courbe, population) avant d'écrire une question sur l'un d'eux.
+191. (audit 42) « لا يتعدّى » donne un plafond : une valeur plus basse dans un tableau ne le contredit pas.
+192. (audit 42) Un chiffre du texte sans année ne contredit pas un tableau daté : dire que l'année manque et citer le tableau.
+193. (audit 42) Une correction « منّا » cite d'abord ce que le livre imprime, avec la page, et dit si elle vient de l'extérieur.
+194. (audit 42) Le déplacement d'un peuple s'interroge par la cause que donne le manuel, jamais par le seul conflit.
+195. (audit 42) Sur une carte, une limite commune est tracée une fois, le bord du cadre n'est jamais tracé comme une côte, et le nom d'un voisin est posé dans son territoire ou retiré.
+196. (audit 42) Plus de dix nombres dans une phrase deviennent un tableau, vérifié à 390 px.
