@@ -231,3 +231,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 121. (audit 28) Deux pourcentages discordants sur les migrations : vérifier d'abord si l'un porte sur les arrivées et l'autre sur le solde.
 122. (audit 28) Un nombre négatif dans un texte ou une figure en arabe s'écrit en mots (« ناقص 2.7 », « تراجع بـ2.7% ») : le signe s'affiche du mauvais côté.
 123. (audit 28) Une précision ajoutée à une définition du glossaire porte sa propre page, hors de la mention « مصطلحات الكتاب ».
+124. (audit 29) Une question qui compare deux parties d'un schéma dont le total est contredit se teste dans le cas le plus défavorable : si l'écart peut inverser l'ordre, pas de question.
+125. (audit 29) La part d'un secteur dans le PIB se compare avec toutes les leçons du même pays avant d'écrire un distracteur du type « elle a doublé depuis ».
+126. (audit 29) Une discordance signalée à l'élève ne devient jamais la réponse d'une question, même pour critiquer un élève fictif.
+127. (audit 29) Une part garantie par la loi et une part constatée une année donnée ne se présentent pas comme deux mesures de la même chose.
+128. (audit 29) La phrase de conclusion du cours (« dans la dissertation : A, puis B, puis C ») ne sert pas de clé à une question de plan : changer le sujet.
+129. (audit 29) Une page citée d'une autre leçon se vérifie à l'image : c'est la page du document, non celle du texte ou de la fiche voisine.
