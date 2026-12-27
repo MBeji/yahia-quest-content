@@ -1,0 +1,153 @@
+{
+  "title": "🔁 Révision ⭐⭐ : Lire l'équilibre",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Coche les situations qui ne respectent pas la règle de l'équilibre financier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Des emplois stables de 80 000 D et des ressources stables de 95 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Un hangar utilisable 20 ans, payé avec un découvert bancaire"
+        },
+        {
+          "id": "c",
+          "text": "Un stock de farine acheté avec un crédit fournisseurs de 30 jours"
+        },
+        {
+          "id": "d",
+          "text": "Un camion utilisable 6 ans, payé avec un emprunt sur 4 ans"
+        },
+        {
+          "id": "e",
+          "text": "Des emplois stables de 120 000 D et des ressources stables de 110 000 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Un emploi stable demande une ressource stable qui dure au moins autant que lui : le découvert est à court terme, et l'emprunt de 4 ans finit avant le camion. 110 000 D ne couvrent pas 120 000 D. Le stock relève de l'exploitation.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La brosserie Crin-d'Argile a 175 000 D de ressources stables, 66 000 D d'actifs courants et 48 000 D de passifs courants au bilan fonctionnel. Quel est le montant de ses emplois stables, en D ?",
+      "answerKey": {
+        "value": 157000,
+        "unit": "D"
+      },
+      "explanation": "FDR par le bas : 66 000 − 48 000 = 18 000 D. Par le haut : FDR = ressources stables − emplois stables, donc emplois stables = 175 000 − 18 000 = 157 000 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La miroiterie Reflet-Jade a 18 000 D de liquidités, 18 000 D de découvert bancaire et un fonds de roulement de 25 000 D. Elle n'a pas d'autre élément de trésorerie. Quel est son besoin en fonds de roulement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 000 D, comme le fonds de roulement"
+        },
+        {
+          "id": "b",
+          "text": "0 D, puisque les deux trésoreries se compensent",
+          "misconceptionTag": "gestion.equilibre.fdr-confondu-avec-tresorerie"
+        },
+        {
+          "id": "c",
+          "text": "43 000 D, le découvert s'ajoutant au fonds de roulement",
+          "misconceptionTag": "gestion.equilibre.tresorerie-comptee-au-bfr"
+        },
+        {
+          "id": "d",
+          "text": "7 000 D, le découvert se retirant du fonds de roulement",
+          "misconceptionTag": "gestion.equilibre.tresorerie-comptee-au-bfr"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "TN = 18 000 − 18 000 = 0. Or TN = FDR − BFR, donc BFR = FDR = 25 000 D. C'est la trésorerie nette qui est nulle, pas le besoin.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Entre la fin de N−1 et la fin de N, chez le tissage Trame-Cobalt :\n• les ressources stables ont augmenté de 30 000 D ;\n• les emplois stables ont augmenté de 42 000 D ;\n• le BFR a diminué de 5 000 D.\nQuelle est la variation de sa trésorerie nette (N − N−1), en D ? Mets le signe − si c'est une baisse.",
+      "answerKey": {
+        "value": -7000,
+        "unit": "D"
+      },
+      "explanation": "Variation du FDR : 30 000 − 42 000 = −12 000 D. Variation de la TN = variation du FDR − variation du BFR = −12 000 − (−5 000) = −7 000 D. La baisse du BFR a amorti celle du FDR.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La pâtisserie Amande-Lapis envisage cinq opérations, prises chacune seule. Coche celles qui laissent son BFR inchangé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Payer par banque une dette envers un fournisseur"
+        },
+        {
+          "id": "b",
+          "text": "Recevoir sur son compte un emprunt sur 5 ans"
+        },
+        {
+          "id": "c",
+          "text": "Retirer des espèces de la banque pour la caisse"
+        },
+        {
+          "id": "d",
+          "text": "Vendre au comptant des marchandises à leur prix d'achat"
+        },
+        {
+          "id": "e",
+          "text": "Acheter à crédit des marchandises qui restent en stock"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "L'emprunt et le retrait ne touchent ni les stocks, ni les créances, ni les dettes d'exploitation. L'achat à crédit ajoute le même montant au stock et aux dettes. Payer le fournisseur augmente le BFR ; vendre comptant le stock le diminue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La cordonnerie Semelle-Saphir a un FDR de −12 000 D et un BFR de −30 000 D. Son gérant dit : « Ma trésorerie nette est positive, donc mon équilibre financier est assuré. » Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a raison : des liquidités disponibles suffisent à prouver l'équilibre",
+          "misconceptionTag": "gestion.equilibre.fdr-confondu-avec-tresorerie"
+        },
+        {
+          "id": "b",
+          "text": "Il a raison : un BFR négatif transforme le FDR négatif en FDR positif"
+        },
+        {
+          "id": "c",
+          "text": "Il a tort : sa trésorerie nette est en réalité négative de 42 000 D",
+          "misconceptionTag": "gestion.equilibre.soustraction-inversee"
+        },
+        {
+          "id": "d",
+          "text": "Il a tort : une partie de ses emplois stables est financée à court terme"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "TN = −12 000 − (−30 000) = +18 000 D : le calcul de la trésorerie est positif. Mais le FDR reste négatif : les ressources stables ne couvrent pas les emplois stables. La règle de l'équilibre financier n'est pas respectée.",
+      "difficulty": 2
+    }
+  ]
+}

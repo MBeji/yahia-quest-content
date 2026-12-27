@@ -1,0 +1,169 @@
+{
+  "title": "Test de compréhension ⭐ : L'équilibre financier",
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La fonderie Creuset-Saphir relève à son bilan comptable :\n• capitaux propres : 74 000 D ;\n• emprunt à long terme : 26 000 D ;\n• immobilisations : 88 000 D nets, après 32 000 D d'amortissements.\nIl n'y a ni autre emploi stable ni autre ressource stable. Quel est son fonds de roulement, en D ?",
+      "answerKey": {
+        "value": 12000,
+        "unit": "D"
+      },
+      "explanation": "Au bilan fonctionnel, les immobilisations sont en brut : 88 000 + 32 000 = 120 000 D. Les ressources stables reçoivent les amortissements : 74 000 + 32 000 + 26 000 = 132 000 D. FDR = 132 000 − 120 000 = 12 000 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La boutique Ruban-Turquoise vend seulement au comptant et paie ses fournisseurs à 60 jours. Au 31 décembre :\n• stocks : 8 000 D ;\n• dettes fournisseurs : 21 000 D ;\n• liquidités : 14 000 D.\nElle n'a aucun autre élément courant. Comment analyser son besoin en fonds de roulement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est positif : un stock doit toujours être payé par le fonds de roulement"
+        },
+        {
+          "id": "b",
+          "text": "Il est nul : sans créance sur les clients, l'exploitation ne demande rien"
+        },
+        {
+          "id": "c",
+          "text": "Il est négatif : les fournisseurs prêtent plus que le stock ne bloque"
+        },
+        {
+          "id": "d",
+          "text": "Il est négatif : la boutique doit donc utiliser un découvert bancaire",
+          "misconceptionTag": "gestion.equilibre.fdr-confondu-avec-tresorerie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "BFR = 8 000 − 21 000 = −13 000 D. Les liquidités sont la trésorerie : elles n'entrent pas dans le calcul. Les crédits des fournisseurs dépassent l'argent bloqué en stock : l'exploitation dégage une ressource au lieu d'un besoin.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La tonnellerie Douve-Pourpre a un fonds de roulement de +30 000 D et une trésorerie nette de −8 000 D. Coche ce qu'on peut affirmer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son besoin en fonds de roulement est de 22 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Ses emplois stables sont couverts par des ressources stables"
+        },
+        {
+          "id": "c",
+          "text": "Elle n'a plus un seul dinar en banque ni en caisse"
+        },
+        {
+          "id": "d",
+          "text": "Son besoin en fonds de roulement est de 38 000 D"
+        },
+        {
+          "id": "e",
+          "text": "Sa trésorerie passif dépasse sa trésorerie actif"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "FDR positif : les ressources stables dépassent les emplois stables. BFR = FDR − TN = 30 000 + 8 000 = 38 000 D. TN négative : la trésorerie passif dépasse la trésorerie actif, qui n'est pas forcément nulle.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "En un an, la vannerie Osier-Lapis a connu ces changements :\n• créances sur les clients : 14 000 D de plus ;\n• stocks : 3 000 D de moins ;\n• dettes fournisseurs : 8 000 D de plus ;\n• découvert bancaire : 5 000 D de plus ;\n• liquidités : 2 000 D de moins.\nLes autres postes courants n'ont pas bougé. De combien son BFR a-t-il augmenté, en D ?",
+      "answerKey": {
+        "value": 3000,
+        "unit": "D"
+      },
+      "explanation": "Seuls les postes courants hors trésorerie comptent. Créances : +14 000. Stocks : −3 000. Fournisseurs : ils se retranchent, donc −8 000. Variation = 14 000 − 3 000 − 8 000 = 3 000 D. Le découvert et les liquidités touchent la trésorerie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les immobilisations de la savonnerie Mousse-Cobalt sont toutes financées par des ressources stables de durée adaptée. Pourtant, ses deux gros clients ne peuvent pas la payer, et elle ne peut plus verser les salaires. Que montre ce cas ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Respecter la règle est utile, mais ne garantit pas la survie de l'entreprise"
+        },
+        {
+          "id": "b",
+          "text": "La règle n'est pas respectée : les salaires font partie des emplois stables"
+        },
+        {
+          "id": "c",
+          "text": "La règle n'est pas respectée : un client insolvable annule les ressources"
+        },
+        {
+          "id": "d",
+          "text": "Le fonds de roulement est forcément négatif dès qu'un client ne paie pas"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La règle porte sur le financement des emplois stables. Elle conditionne la pérennité, c'est-à-dire la survie durable, mais ne la garantit pas. Les salaires sont une charge de l'exploitation, et des clients insolvables pèsent sur le cycle d'exploitation.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "La brosserie Crin-d'Ambre étudie quatre décisions, prises chacune seule. Associe chaque décision à son effet.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Emprunter sur 5 ans et laisser l'argent en banque"
+        },
+        {
+          "id": "l2",
+          "text": "Payer une machine neuve avec l'argent en banque"
+        },
+        {
+          "id": "l3",
+          "text": "Obtenir de ses clients un paiement plus rapide"
+        },
+        {
+          "id": "l4",
+          "text": "Constituer un gros stock d'avance, payé à découvert"
+        },
+        {
+          "id": "r1",
+          "text": "Le BFR baisse"
+        },
+        {
+          "id": "r2",
+          "text": "Le FDR monte"
+        },
+        {
+          "id": "r3",
+          "text": "Le BFR monte"
+        },
+        {
+          "id": "r4",
+          "text": "Le FDR baisse"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Le FDR dépend des ressources et des emplois stables : l'emprunt long l'augmente, l'achat d'une machine sans nouvelle ressource le diminue. Le BFR dépend de l'exploitation : des créances plus faibles le réduisent, un stock plus gros l'augmente.",
+      "difficulty": 2
+    }
+  ]
+}

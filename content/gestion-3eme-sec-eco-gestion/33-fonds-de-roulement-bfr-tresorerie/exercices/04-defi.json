@@ -1,0 +1,150 @@
+{
+  "title": "🏆 Défi ⭐⭐⭐⭐ : Le diagnostic complet",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Au bilan fonctionnel de la coutellerie Lame-Turquoise :\n• ressources stables : 310 000 D ;\n• emplois stables : 268 000 D ;\n• stocks : 48 000 D ;\n• clients : 39 000 D ;\n• autres actifs courants : 3 000 D ;\n• liquidités : 5 000 D ;\n• autres passifs courants : 8 000 D ;\n• concours bancaires : 17 000 D ;\n• dettes fournisseurs : montant effacé.\nQuel est le montant des dettes fournisseurs, en D ?",
+      "answerKey": {
+        "value": 28000,
+        "unit": "D"
+      },
+      "explanation": "FDR = 310 000 − 268 000 = 42 000 D. TN = 5 000 − 17 000 = −12 000 D. BFR = 42 000 + 12 000 = 54 000 D. Or BFR = 48 000 + 39 000 + 3 000 − fournisseurs − 8 000, donc fournisseurs = 82 000 − 54 000 = 28 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La menuiserie Cèdre-Corail présente ses masses fonctionnelles, en D (fin N−1, puis fin N) :\n• emplois stables : 150 000, puis 210 000 ;\n• ressources stables : 180 000, puis 235 000 ;\n• actifs courants : 90 000, puis 110 000, dont liquidités 12 000, puis 3 000 ;\n• passifs courants : 60 000, puis 85 000, dont concours bancaires 4 000, puis 18 000.\nCoche les phrases justes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les nouvelles ressources stables couvrent tout le nouvel investissement"
+        },
+        {
+          "id": "b",
+          "text": "Le FDR a diminué de 5 000 D"
+        },
+        {
+          "id": "c",
+          "text": "Le BFR a diminué, ce qui a soulagé la trésorerie"
+        },
+        {
+          "id": "d",
+          "text": "La hausse du BFR pèse plus que la baisse du FDR sur la trésorerie"
+        },
+        {
+          "id": "e",
+          "text": "La trésorerie nette a diminué de 5 000 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "FDR : 30 000 puis 25 000, soit −5 000. BFR : (90 000 − 12 000) − (60 000 − 4 000) = 22 000, puis 107 000 − 67 000 = 40 000, soit +18 000. TN : +8 000 puis −15 000, soit −23 000. Les emplois stables montent de 60 000 et les ressources stables de 55 000 seulement.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quatre ateliers présentent leur bilan fonctionnel, en milliers de dinars (ES : emplois stables ; AC : actifs courants ; RS : ressources stables ; PC : passifs courants ; TA et TP : trésoreries, comprises dans AC et PC). Lequel couvre ses emplois stables mais finance une partie de son BFR par des crédits de trésorerie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ES 50 ; AC 30 ; RS 60 ; PC 20 ; TA 8 ; TP 2"
+        },
+        {
+          "id": "b",
+          "text": "ES 70 ; AC 40 ; RS 65 ; PC 45 ; TA 2 ; TP 9"
+        },
+        {
+          "id": "c",
+          "text": "ES 60 ; AC 50 ; RS 75 ; PC 35 ; TA 4 ; TP 10"
+        },
+        {
+          "id": "d",
+          "text": "ES 40 ; AC 60 ; RS 80 ; PC 20 ; TA 12 ; TP 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut un FDR positif et une TN négative. Le troisième a FDR = 75 − 60 = 15 et TN = 4 − 10 = −6, donc un BFR de 21. Le deuxième a une TN négative, mais un FDR négatif. Les deux autres ont une TN positive.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La tréfilerie Câble-Ambré a un FDR de 18 000 D et un BFR de 11 000 D. Elle construit un hangar de 30 000 D, payé entièrement grâce à un découvert bancaire. Coche les phrases justes après cette opération.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le FDR reste de 18 000 D, le découvert étant une nouvelle ressource"
+        },
+        {
+          "id": "b",
+          "text": "Le FDR devient −12 000 D"
+        },
+        {
+          "id": "c",
+          "text": "La trésorerie nette reste de 7 000 D"
+        },
+        {
+          "id": "d",
+          "text": "Le BFR reste de 11 000 D"
+        },
+        {
+          "id": "e",
+          "text": "La trésorerie nette devient −23 000 D"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Le hangar augmente les emplois stables de 30 000 D. Le découvert est une trésorerie passif, pas une ressource stable : FDR = 18 000 − 30 000 = −12 000 D. L'exploitation ne change pas : BFR = 11 000 D. TN = −12 000 − 11 000 = −23 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La cartonnerie Pli-Saphir a un FDR de 36 000 D et un BFR de 30 000 D. L'an prochain, ses ventes augmenteront de 50 % (soit 0,50), sans changer ses délais. On suppose que son BFR augmente dans la même proportion et que son FDR ne change pas. Quelle sera sa trésorerie nette, en D ? Mets le signe − si elle est négative.",
+      "answerKey": {
+        "value": -9000,
+        "unit": "D"
+      },
+      "explanation": "Nouveau BFR : 30 000 × (1 + 0,50) = 45 000 D. TN = 36 000 − 45 000 = −9 000 D. Une activité plus forte bloque plus d'argent : l'entreprise passe à découvert alors qu'elle vend plus.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La sparterie Alfa-Lapis utilise 15 000 D de découvert bancaire et laisse toute la somme sur un autre compte à elle. Aucune autre opération n'a lieu. Que deviennent son FDR, son BFR et sa trésorerie nette ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seule la trésorerie nette monte, de 15 000 D",
+          "misconceptionTag": "gestion.equilibre.effet-operation-mal-lu"
+        },
+        {
+          "id": "b",
+          "text": "Les trois montants restent les mêmes"
+        },
+        {
+          "id": "c",
+          "text": "Seule la trésorerie nette baisse, de 15 000 D",
+          "misconceptionTag": "gestion.equilibre.effet-operation-mal-lu"
+        },
+        {
+          "id": "d",
+          "text": "Le FDR et la trésorerie nette montent de 15 000 D",
+          "misconceptionTag": "gestion.equilibre.effet-operation-mal-lu"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La trésorerie actif monte de 15 000 D et la trésorerie passif aussi : leur différence ne change pas. Aucun poste stable ni poste d'exploitation n'est touché, donc ni le FDR ni le BFR ne bougent.",
+      "difficulty": 3
+    }
+  ]
+}
