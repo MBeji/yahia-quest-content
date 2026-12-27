@@ -273,3 +273,7 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 163. (audit 37) Une couleur de légende se compare à celle des surfaces dessinées, dans le croquis comme dans le manuel.
 164. (audit 37) Une même ville peut couvrir deux périmètres dans la même leçon : diviser le produit total par le produit par habitant donne la population visée, à comparer avec celle du tableau.
 165. (audit 37) Un fond et un bord au même tracé s'écrivent dans une seule balise `path` : le dessin est identique et le cours plus léger.
+166. (audit 36) Sur une carte refaite, compter les symboles de chaque classe et comparer au PDF vectoriel : un symbole en trop est un lieu inventé.
+167. (audit 36) Compter aussi les classes de la légende du manuel : une classe oubliée peut couper une ligne que le texte décrit comme continue.
+168. (audit 36) Deux catégories dont l'une contient l'autre dans la langue courante (plaine alluviale, plaine sédimentaire) ne s'opposent pas dans une question.
+169. (audit 36) Un SVG de carte s'écrit en coordonnées relatives entières, avec les attributs communs dans un `<g>` : le poids baisse de près de moitié sans changer le dessin.
