@@ -204,6 +204,7 @@
 **Bornes** : ✅ les étapes, dans l'ordre et les mots du manuel. ⛔ aucun corrigé, aucun barème, aucune durée d'épreuve n'est imprimé : ne pas les inventer. Contenu utile aux deux sujets : G19-G21 (Brésil), G22-G23 (Sahel). **Section** : rien de propre à une section.
 
 **Anomalies**
+- (audit 44) (audit 44) p. 307, l'échelle « 50 كم » ne se corrige pas non plus en 500 : de la côte du Sénégal à l'est du Tchad, les échelles des p. 278 et 291 donnent environ 6900 et 4900 km, pour environ 4500 en réalité (connaissance extérieure) ; p. 307, du riz aussi près de l'embouchure du Sénégal ; p. 261, carte sans année, à ne pas dater de 2006 ; p. 266-267, le Nord et le Centre-Ouest forment ensemble « البرازيل الريادي », alors que la p. 261 classe le Nord parmi les « أطراف كامنة » ; p. 300, aucune zone pour 400 à 800 mm ; le fond du Brésil p. 311 n'est pas celui des p. 231 et 261, tout report de l'un à l'autre se calcule.
 1. P. 304 : petite échelle « أكثر من 1/500.000 » et moyenne « إلى أكثر من 1/500,000 » : il s'agit du **dénominateur** (au-delà de 500 000) ; pris à la lettre, « plus de 1/500 000 » dit l'inverse. Les bornes se touchent, et rien n'est dit entre 1/50 000 et 1/100 000.
 2. P. 304 : « ثلاثة أنواع من المقاييس : » annonce le tableau, placé après deux autres puces.
 3. Lettres : p. 304 et 306, deux « **ب** » ; le titre أ annonce aussi les types, traités en ب. P. 311-312 : أ puis **ج** : pas de ب.

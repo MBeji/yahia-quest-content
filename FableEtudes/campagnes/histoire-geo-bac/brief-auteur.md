@@ -304,3 +304,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 194. (audit 42) Le déplacement d'un peuple s'interroge par la cause que donne le manuel, jamais par le seul conflit.
 195. (audit 42) Sur une carte, une limite commune est tracée une fois, le bord du cadre n'est jamais tracé comme une côte, et le nom d'un voisin est posé dans son territoire ou retiré.
 196. (audit 42) Plus de dix nombres dans une phrase deviennent un tableau, vérifié à 390 px.
+197. (audit 44) Reporter une flèche d'une carte à une autre se fait par calcul sur des repères communs (extrémités du contour, villes), puis on contrôle son rapport aux autres signes : ce qu'elle traverse, où elle s'arrête, si elle reste dans le pays.
+198. (audit 44) Une carte modèle d'un chapitre de méthode se contrôle avec les règles du chapitre lui-même : légende complète, symboles identiques, noms lisibles, couleur logique.
+199. (audit 44) Une échelle fausse ne se remplace pas par celle d'une carte voisine avant d'avoir mesuré la même distance sur les deux et sur une troisième.
+200. (audit 44) Un nom de ville placé plus près du symbole voisin que du sien est une erreur de localisation, pas un défaut de présentation.
+201. (audit 44) Une copie modèle remplit chaque case du tableau guide du manuel, seuils compris, et décrit les rubriques dans l'ordre de la légende.
+202. (audit 44) Une règle de couleur enseignée (« l'eau en bleu ») peut rendre défendable un distracteur : relire les questions de couleur avec cette règle.
