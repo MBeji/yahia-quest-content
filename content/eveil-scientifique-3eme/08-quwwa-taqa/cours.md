@@ -26,7 +26,7 @@
   <polygon points="150,80 162,86 150,92" fill="#1f4e9c" stroke="none"/>
   <g font-size="11" fill="#1f2937" stroke="none">
     <text x="30" y="40">يَدٌ تَدْفَعُ الْكُرَةَ</text>
-    <text x="124" y="74">دَفْعٌ ←</text>
+    <text x="124" y="74">دَفْعٌ</text>
   </g>
 </svg>
 

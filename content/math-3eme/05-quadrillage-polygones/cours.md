@@ -64,7 +64,7 @@
   <text x="90" y="18" fill="#1f2937" font-size="8" text-anchor="middle">4</text>
   <text x="110" y="18" fill="#1f2937" font-size="8" text-anchor="middle">5</text>
   <circle cx="70" cy="55" r="4" fill="#1f2937"/>
-  <text x="78" y="52" fill="#1f2937" font-size="9">(2 ; 3)</text>
+  <text x="78" y="52" fill="#1f2937" font-size="9" paint-order="stroke" stroke="#ffffff" stroke-width="3">(2 ; 3)</text>
 </svg>
 
 > ⚠️ الْفَخُّ: لَا تَعْكِسِ التَّرْتِيبَ! نَقْرَأُ **السَّطْرَ أَوَّلًا ثُمَّ الْعَمُودَ**. الْعُقْدَةُ (2 ; 3) غَيْرُ الْعُقْدَةِ (3 ; 2).

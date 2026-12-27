@@ -14,7 +14,7 @@
 :::
 
 ::: figure الجهاز التّنفّسي عند الإنسان كما نراه من الأمام: الرّئة اليمنى تظهر على يسار الصّورة
-<svg viewBox="0 0 340 290">
+<svg direction="rtl" viewBox="0 0 340 290">
 <rect x="140" y="18" width="60" height="26" rx="10" fill="#fde68a" stroke="#0f172a" stroke-width="2"/>
 <rect x="162" y="44" width="16" height="22" fill="#fed7aa" stroke="#0f172a" stroke-width="2"/>
 <rect x="160" y="66" width="20" height="14" rx="3" fill="#c7d2fe" stroke="#0f172a" stroke-width="2"/>
@@ -314,7 +314,7 @@
 :::
 
 ::: figure في الحويصلة الرّئويّة: الأكسجين يمرّ من الهواء إلى الدّم، وثاني أكسيد الكربون يمرّ من الدّم إلى الهواء
-<svg viewBox="0 0 380 220">
+<svg direction="rtl" viewBox="0 0 380 220">
 <circle cx="100" cy="110" r="55" fill="#e0f2fe" stroke="#2563eb" stroke-width="2.5"/>
 <rect x="250" y="20" width="24" height="90" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
 <rect x="250" y="110" width="24" height="90" fill="#7f1d1d" stroke="#0f172a" stroke-width="2"/>
