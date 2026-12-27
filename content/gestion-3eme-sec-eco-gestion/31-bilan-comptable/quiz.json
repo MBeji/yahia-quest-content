@@ -34,29 +34,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "La savonnerie Mousse-d'Olive doit 8 000 D à ses fournisseurs au bilan du 31/12/N-1, et 8 000 D au bilan du 31/12/N. Que peut-on affirmer ?",
+      "prompt": "La savonnerie Mousse-d'Olive doit 8 000 D à ses fournisseurs au bilan du 31/12/N-1, et 8 000 D au bilan du 31/12/N. Le gérant conclut : « Nous n'avons payé aucun fournisseur en N. » Que vaut sa conclusion ?",
       "options": [
         {
           "id": "a",
-          "text": "Aucun achat à crédit n'a été fait pendant l'année N",
+          "text": "Elle est juste : un paiement aurait fait baisser le montant de N",
           "misconceptionTag": "gestion.bilan.date-periode-confondues"
         },
         {
           "id": "b",
-          "text": "La dette de la fin N-1 n'a pas été payée pendant N"
+          "text": "Elle est juste : tous les achats de N restent encore à payer",
+          "misconceptionTag": "gestion.bilan.date-periode-confondues"
         },
         {
           "id": "c",
-          "text": "La somme due est la même à ces deux dates seulement"
+          "text": "Elle n'est pas prouvée : des achats ont pu remplacer les dettes payées"
         },
         {
           "id": "d",
-          "text": "Les achats à crédit de l'année N valent 8 000 D",
-          "misconceptionTag": "gestion.bilan.date-periode-confondues"
+          "text": "Elle n'est pas prouvée : la dette a pu être payée sans nouvel achat à crédit"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le bilan donne la situation à une date. Entre les deux dates, la savonnerie a pu payer l'ancienne dette et en contracter d'autres : le bilan ne le dit pas.",
+      "explanation": "Le bilan donne la dette à deux dates, pas les paiements entre elles. La savonnerie a pu payer 8 000 D, puis acheter de nouveau à crédit pour 8 000 D. Sans nouvel achat à crédit, un paiement aurait fait baisser le montant de N.",
       "difficulty": 2
     },
     {
@@ -95,38 +95,63 @@
       "difficulty": 2
     },
     {
-      "type": "multi",
-      "prompt": "La maroquinerie Cuir-Safran prépare son bilan. Coche les situations qui conduisent à constater une provision.",
+      "type": "matching",
+      "prompt": "La maroquinerie Cuir-Safran prépare son bilan. Associe chaque situation à son traitement.",
       "options": [
         {
-          "id": "a",
-          "text": "Sa machine à coudre s'use un peu plus à chaque sac"
+          "id": "l1",
+          "text": "Des ceintures démodées se vendront sans doute moins cher que leur coût"
         },
         {
-          "id": "b",
-          "text": "Un client en difficulté risque de ne payer qu'une partie de sa facture"
+          "id": "l2",
+          "text": "Elle devra sans doute réparer gratuitement des sacs déjà vendus"
         },
         {
-          "id": "c",
-          "text": "Le terrain de l'atelier a pris de la valeur"
+          "id": "l3",
+          "text": "Son logiciel de caisse perd chaque année de la valeur, à mesure que de meilleurs logiciels le dépassent"
         },
         {
-          "id": "d",
-          "text": "Ses actions d'une tannerie ont baissé, mais peuvent remonter"
+          "id": "l4",
+          "text": "Le terrain de l'atelier vaut plus cher qu'à son achat"
         },
         {
-          "id": "e",
-          "text": "Elle a promis de réparer gratuitement ses sacs pendant un an et prévoit des retours"
+          "id": "r1",
+          "text": "Un amortissement, en moins de l'actif"
+        },
+        {
+          "id": "r2",
+          "text": "Aucune correction"
+        },
+        {
+          "id": "r3",
+          "text": "Une provision, en moins de l'actif"
+        },
+        {
+          "id": "r4",
+          "text": "Une provision, au passif"
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "d",
-          "e"
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
         ]
       },
-      "explanation": "La provision couvre une perte ou une charge probable : le client douteux, les actions en baisse et les réparations promises. L'usure de la machine est définitive : c'est un amortissement. Une hausse de valeur n'est pas une perte.",
+      "explanation": "Les ceintures risquent une perte probable : une provision réduit le stock. Les réparations sont une charge probable : la provision se place au passif. Le logiciel perd sa valeur avec le progrès technique, sans retour : amortissement. Le terrain n'a perdu aucune valeur : rien à retirer.",
       "difficulty": 2
     },
     {
@@ -154,29 +179,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les associés de la menuiserie Cèdre-Safrané ont apporté 50 000 D à la création, sans rien ajouter ni retirer depuis. Au 31/12/N, les réserves sont de 4 000 D et l'année N se termine par une perte de 6 500 D. Que lit-on à la ligne Capital social ?",
+      "prompt": "Au bilan de la menuiserie Cèdre-Safrané au 31/12/N, on lit deux totaux :\n• capitaux propres avant résultat de l'exercice : 54 000 D ;\n• capitaux propres avant affectation : 47 500 D.\nQue montre l'écart entre ces deux totaux ?",
       "options": [
         {
           "id": "a",
-          "text": "43 500 D",
+          "text": "L'année N a donné un bénéfice de 6 500 D",
           "misconceptionTag": "gestion.bilan.resultat-mal-integre"
         },
         {
           "id": "b",
-          "text": "50 000 D"
+          "text": "L'année N a donné une perte de 6 500 D"
         },
         {
           "id": "c",
-          "text": "47 500 D",
-          "misconceptionTag": "gestion.bilan.resultat-mal-integre"
+          "text": "Les associés ont repris 6 500 D de capital"
         },
         {
           "id": "d",
-          "text": "54 000 D"
+          "text": "L'entreprise a utilisé 6 500 D de réserves"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le capital social reste égal aux apports : 50 000 D. Les réserves et la perte ont leurs propres lignes. 47 500 D est le total des capitaux propres avant affectation.",
+      "explanation": "Entre ces deux totaux, une seule ligne : le résultat de l'exercice. 47 500 − 54 000 = −6 500 D : c'est une perte, qui se retire. Le capital et les réserves sont déjà comptés dans le premier total.",
       "difficulty": 2
     }
   ]

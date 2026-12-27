@@ -38,37 +38,36 @@
     },
     {
       "type": "multi",
-      "prompt": "Un apprenti comptable présente le bilan d'une fromagerie. Coche les choix qui sont des erreurs.",
+      "prompt": "Le bilan d'une fromagerie est juste. Un apprenti le recopie avec une erreur. Chaque erreur est prise seule. Coche celles qui laissent les deux totaux égaux entre eux.",
       "options": [
         {
           "id": "a",
-          "text": "Le découvert est rangé avec les concours bancaires"
+          "text": "Les amortissements des cuves, 5 000 D, sont ajoutés à la valeur brute"
         },
         {
           "id": "b",
-          "text": "Les résultats reportés sont rangés dans les passifs non courants"
+          "text": "Un achat de lait à crédit, encore en stock, n'est inscrit nulle part"
         },
         {
           "id": "c",
-          "text": "Les ramettes de papier du bureau sont rangées dans les immobilisations"
+          "text": "Un emprunt de 9 000 D est inscrit à gauche, avec les créances"
         },
         {
           "id": "d",
-          "text": "Les amortissements des cuves sont ajoutés à leur valeur brute"
+          "text": "Le découvert, 1 000 D, est retiré de la caisse et effacé à droite"
         },
         {
           "id": "e",
-          "text": "La somme due à la CNSS est rangée dans les autres passifs courants"
+          "text": "La provision sur les clients, 800 D, n'est pas retirée"
         }
       ],
       "answerKey": {
         "correct": [
           "b",
-          "c",
           "d"
         ]
       },
-      "explanation": "Les résultats reportés sont des capitaux propres. Le papier est consommé : ce n'est pas une immobilisation. Les amortissements se retirent. Le découvert et la dette CNSS sont bien rangés.",
+      "explanation": "Sans l'achat de lait, le stock et la dette manquent : chaque côté baisse du même montant. Le découvert déplacé baisse aussi chaque côté de 1 000 D. Les autres erreurs rompent l'égalité : les cuves ajoutent 10 000 D à gauche seulement, les clients 800 D à gauche seulement, et l'emprunt passe d'un côté à l'autre. Deux totaux égaux ne prouvent donc pas que le bilan est juste.",
       "difficulty": 3
     },
     {

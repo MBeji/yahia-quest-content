@@ -156,7 +156,9 @@ Doit-elle la même chose à chacun ?
 La partie droite du bilan contient :
 
 - les **capitaux propres** : ce qui revient aux propriétaires ;
-- les **passifs** : les **dettes** de l'entreprise, **non courantes** (à plus d'un an) ou **courantes** (à court terme).
+- les **passifs** : les **dettes** de l'entreprise, **non courantes** (à plus d'un an) ou **courantes** (à un an au plus) ; ce seuil est usuel.
+
+Le bilan comptable se lit par grandes **masses**, des blocs de postes : actifs non courants, actifs courants, capitaux propres, passifs non courants et passifs courants.
 :::
 
 | Rubrique                                            | Groupe              | Ce qu'elle contient                                                  |
@@ -165,17 +167,19 @@ La partie droite du bilan contient :
 | Réserves                                            | capitaux propres    | des bénéfices passés gardés dans l'entreprise                        |
 | Autres capitaux propres                             | capitaux propres    | les autres éléments propres                                          |
 | Résultats reportés                                  | capitaux propres    | des résultats passés en attente d'une décision                       |
-| Résultat de l'exercice                              | capitaux propres    | bénéfice (ajouté) ou perte (retirée) de l'année                      |
+| Résultat de l'exercice                              | capitaux propres    | bénéfice (ajouté) ou perte (retirée) de l'année, ou depuis son début si le bilan est dressé en cours d'année |
 | Emprunts                                            | passif non courant  | prêts reçus à long terme                                             |
 | Autres passifs financiers                           | passif non courant  | autres dettes financières à long terme                               |
-| Provisions                                          | passif non courant  | charges ou risques probables, mis de côté                            |
+| Provisions                                          | passif non courant  | charges ou risques probables, prévus d'avance                            |
 | Fournisseurs et comptes rattachés                   | passif courant      | sommes dues aux fournisseurs                                         |
 | Autres passifs courants                             | passif courant      | sommes dues au personnel, à l'État, à la CNSS                        |
 | Concours bancaires et autres passifs financiers     | passif courant      | découvert bancaire et autres dettes financières à court terme        |
 
+Un emprunt à rembourser dans un an au plus n'est pas à la ligne Emprunts : il figure avec les concours bancaires et autres passifs financiers.
+
 L'**exercice** est l'année comptable. Un **découvert bancaire** est une dette envers la banque, née quand le compte passe sous zéro.
 
-::: figure La forme du bilan : de haut en bas, l'actif devient plus liquide et la droite plus exigible
+::: figure La forme du bilan : de haut en bas, l'actif devient plus liquide et la droite plus exigible (convention en partie abandonnée)
 <svg viewBox="0 0 360 250">
 <g stroke="#0f172a" stroke-width="1.5">
 <rect x="30" y="36" width="140" height="96" fill="#0f6e56" fill-opacity="0.14"/>
@@ -188,7 +192,8 @@ L'**exercice** est l'année comptable. Un **découvert bancaire** est une dette 
 <path d="M17 232 L12 218 L22 218 Z M343 232 L338 218 L348 218 Z" fill="#0f172a"/>
 <g font-size="11" fill="#0f172a" text-anchor="middle">
 <text x="100" y="22" font-weight="700">ACTIFS</text>
-<text x="260" y="22" font-weight="700">CAPITAUX ET PASSIFS</text>
+<text x="260" y="14" font-weight="700">CAPITAUX PROPRES</text>
+<text x="260" y="28" font-weight="700">ET PASSIFS</text>
 <text x="100" y="89">Actifs non courants</text>
 <text x="100" y="184">Actifs courants</text>
 <text x="260" y="72">Capitaux propres</text>
@@ -236,7 +241,8 @@ La **valeur brute** d'un actif est sa valeur d'entrée dans l'entreprise (pour u
 
 L'**amortissement** constate la perte de valeur **irréversible** d'une immobilisation : usure, temps, progrès technique.
 
-La **provision** constate une perte de valeur **probable**, qui peut encore disparaître (stocks, clients, immobilisations financières). Au passif, elle prévoit une charge ou un risque probable, comme un procès (définition usuelle).
+La **provision** (définition usuelle) constate une perte de valeur **probable**, qui peut encore disparaître (stocks, clients, immobilisations financières). Au passif, elle prévoit une charge ou un risque probable, comme un procès.
+Ce n'est pas la provision d'un compte bancaire, qui est l'argent disponible sur ce compte.
 
 **Valeur nette = valeur brute − amortissements ou provisions.** Donc valeur brute = valeur nette + amortissements ou provisions.
 :::

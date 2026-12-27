@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "multi",
-      "prompt": "La pâtisserie Miel-d'Orange fait le point sur sa situation. Coche les ressources.",
+      "prompt": "La pâtisserie Miel-d'Orange fait le point sur sa situation au 31 décembre. Coche les ressources.",
       "options": [
         {
           "id": "a",
-          "text": "Le salaire d'un vendeur, gagné mais pas encore versé"
+          "text": "Le salaire de décembre qu'elle doit encore à un vendeur"
         },
         {
           "id": "b",
@@ -20,11 +20,11 @@
         },
         {
           "id": "c",
-          "text": "Les bénéfices passés qu'elle a gardés"
+          "text": "Les bénéfices des années passées, que les associés lui ont laissés"
         },
         {
           "id": "d",
-          "text": "Le sucre livré, à payer dans un mois"
+          "text": "Le sucre rangé pour les gâteaux de janvier"
         },
         {
           "id": "e",
@@ -34,11 +34,10 @@
       "answerKey": {
         "correct": [
           "a",
-          "c",
-          "d"
+          "c"
         ]
       },
-      "explanation": "Une ressource est une origine de fonds : une somme encore due (salaire, sucre) ou un bénéfice gardé. Le prêt au livreur est une créance et les billets sont de l'argent détenu : ce sont des emplois.",
+      "explanation": "Une ressource est l'origine d'une somme : ici, un salaire encore dû et des bénéfices laissés à l'entreprise. Le prêt au livreur est une créance, le sucre est un bien et les billets sont de l'argent détenu : ce sont des emplois.",
       "difficulty": 1
     },
     {
@@ -64,60 +63,65 @@
         {
           "id": "e",
           "text": "La TVA due à l'État et pas encore versée"
+        },
+        {
+          "id": "f",
+          "text": "L'argent présent dans la caisse ce jour-là"
         }
       ],
       "answerKey": {
         "correct": [
           "b",
           "d",
-          "e"
+          "e",
+          "f"
         ]
       },
-      "explanation": "Le bilan montre la situation au 30 juin : la dette d'emprunt restante, la TVA encore due et, dans les capitaux propres, le résultat de l'exercice à cette date. Les retraits et les salaires versés sont des mouvements d'une période.",
+      "explanation": "Le bilan montre la situation au 30 juin : la dette d'emprunt restante, la TVA encore due, l'argent en caisse et, dans les capitaux propres, le résultat de l'exercice à cette date. Les retraits et les salaires versés sont des mouvements d'une période.",
       "difficulty": 1
     },
     {
       "type": "matching",
-      "prompt": "La blanchisserie Vapeur-Lilas dresse son actif. Associe chaque élément à sa rubrique.",
+      "prompt": "Le magasin d'informatique Clavier-Perle dresse son actif. Associe chaque élément à sa rubrique.",
       "options": [
         {
           "id": "l1",
-          "text": "Le droit d'exploiter un procédé de lavage, acheté pour dix ans"
+          "text": "Les logiciels de jeu exposés en rayon"
         },
         {
           "id": "l2",
-          "text": "Des actions d'un fabricant de lessive, gardées des années pour peser sur ses choix"
+          "text": "Le logiciel qui tient les comptes du magasin"
         },
         {
           "id": "l3",
-          "text": "Des actions achetées pour être revendues dans un mois"
+          "text": "L'ordinateur du bureau de la gérante"
         },
         {
           "id": "l4",
-          "text": "Les factures que des hôtels n'ont pas encore payées"
+          "text": "La somme due par une école pour des ordinateurs livrés"
         },
         {
           "id": "r1",
-          "text": "Placement et autres actifs financiers"
-        },
-        {
-          "id": "r2",
-          "text": "Immobilisations incorporelles"
-        },
-        {
-          "id": "r3",
           "text": "Clients et comptes rattachés"
         },
         {
+          "id": "r2",
+          "text": "Immobilisations corporelles"
+        },
+        {
+          "id": "r3",
+          "text": "Stocks"
+        },
+        {
           "id": "r4",
-          "text": "Immobilisations financières"
+          "text": "Immobilisations incorporelles"
         }
       ],
       "answerKey": {
         "pairs": [
           [
             "l1",
-            "r2"
+            "r3"
           ],
           [
             "l2",
@@ -125,15 +129,15 @@
           ],
           [
             "l3",
-            "r1"
+            "r2"
           ],
           [
             "l4",
-            "r3"
+            "r1"
           ]
         ]
       },
-      "explanation": "Le droit d'exploiter un procédé n'a pas de forme physique : incorporel. Des actions gardées longtemps sont une immobilisation financière ; achetées pour une revente rapide, ce sont des placements. Les factures impayées des hôtels sont des créances sur les clients.",
+      "explanation": "C'est l'usage qui classe. Les logiciels en rayon sont à vendre : stocks. Le logiciel de comptes sert durablement et n'a pas de forme physique : incorporel. L'ordinateur de la gérante est un bien physique gardé : corporel. L'école doit une somme : c'est une créance sur un client.",
       "difficulty": 1
     },
     {
