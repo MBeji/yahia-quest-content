@@ -169,3 +169,14 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 59. (audit 17) Le sujet modèle va jusqu'au développement rédigé (tableau, sous-parties, transitions, conclusion), et un énoncé donne tout fait venu d'une autre leçon.
 60. (audit 18) Une explication qui écarte une option en disant « seul le document 1 le mentionne » se vérifie sur les deux documents à l'image. Une citation dont l'auteur s'est rétracté se donne avec sa rétractation.
 61. (audit 18) Une réponse modèle s'appuie explicitement sur les documents (« الوثيقة 2 تبيّن… ») et finit par une conclusion en texte suivi.
+62. (géographie, audit 19) « الشمال », « الجنوب » et toute limite ou région servant de cadre se définissent dans le cours, avec les pays que la carte du manuel y range. Une région statistique (آسيا والمحيط الهادي) n'est pas un bloc Nord ou Sud : ne jamais additionner des régions pour obtenir « le Sud ».
+63. (géographie, audit 19) Une carte du manuel se lit en entier dans le cours : légende, couleurs, sens et épaisseur des flèches, limites. Ce que la légende n'explique pas est présenté comme une lecture de notre part. Texte et carte en désaccord : dire les deux.
+64. (géographie, audit 19) Avant d'enseigner une part ou un total, refaire la somme et le pourcentage. Si le compte est faux : une phrase à l'élève, avec les deux valeurs et celle que les documents appuient ; jamais de question, ni de `::: retenir`, ni de résumé.
+65. (géographie, audit 19) « Les dix premiers » : dire selon quel critère. Deux classements (nombre, valeur) ne sont pas la même liste.
+66. (géographie, audit 19) Un taux dit s'il est annuel ou total, et sur quelle période. Un chiffre que le manuel ne date pas porte « دون ذكر السنة », dans le cours et dans le résumé.
+67. (géographie, audit 19) Une question ne conclut pas au-delà de la grandeur mesurée (transport aérien ≠ touristes, arrivées ≠ départs, dépense ≠ participation, part ≠ effectif).
+68. (géographie, audit 19) Avant d'écrire une définition « شرح منّا », chercher le terme dans `parts/GL.md` : l'entrée officielle prime. Vérifier aussi que le texte de la leçon n'emploie pas le terme autrement.
+69. (géographie, audit 19) Un lieu cité est situé (pays, mer, façade) sans inventer de rang ni de limite ; une clé ne repose pas sur une localisation que le cours ne donne pas.
+70. (géographie, audit 19) Un même calcul (valeur par tête, part, rang) ne sert qu'une fois par chapitre ; le défi critique une méthode ou une thèse plutôt que de refaire l'opération.
+71. (géographie, audit 19) Figure : flèches principales et secondaires dans la hiérarchie de la légende, flux internes compris ; aucune étiquette de valeur sur un axe ; ce qui n'est pas dessiné est dit dans le titre.
+72. Les images de rendu s'écrivent dans le scratchpad, jamais à la racine du dépôt.
