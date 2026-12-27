@@ -225,3 +225,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 115. (audit 27) Un titre de figure reprend le périmètre du document (biens, services ou « échanges » sans précision) sans rien y ajouter.
 116. (audit 27) Un mot qui met en doute l'intention (« بدعوى », « بحجّة ») est un jugement : seulement dans une citation attribuée.
 117. (audit 27) Une question ne demande pas de « prouver » une thèse politique : elle fait attribuer, comparer ou critiquer des documents.
+118. (audit 28) Une explication qui affirme « le document n'en dit rien » se vérifie sur le document entier, encadré compris.
+119. (audit 28) Un fait de contrainte (esclavage, travail forcé) n'est jamais proposé comme « avantage » ou « contribution », même en distracteur ; l'énoncé nomme la contrainte.
+120. (audit 28) Un rôle attribué à un groupe de population est daté et présenté comme historique ; une origine ne vaut jamais compétence.
+121. (audit 28) Deux pourcentages discordants sur les migrations : vérifier d'abord si l'un porte sur les arrivées et l'autre sur le solde.
+122. (audit 28) Un nombre négatif dans un texte ou une figure en arabe s'écrit en mots (« ناقص 2.7 », « تراجع بـ2.7% ») : le signe s'affiche du mauvais côté.
+123. (audit 28) Une précision ajoutée à une définition du glossaire porte sa propre page, hors de la mention « مصطلحات الكتاب ».
