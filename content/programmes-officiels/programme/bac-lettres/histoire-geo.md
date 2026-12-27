@@ -1780,6 +1780,7 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ ce qui précède. ⛔ Le sort des dirigeants après 1938 (H08), l'analyse littéraire de الشابي ou الحداد, les programmes sociaux français du Front populaire. Aucune mention propre à une section.
 
 **Anomalies**
+- الحزب الجديد : plus de 400 شعبة et 100000 adhérents en 1937 (p. 133) contre 135 et 70000 en mars 1938 (p. 257) : ne pas interroger ni calculer.
 - Dollar dévalué en « 1933 » (p. 128) contre janvier 1934 au chapitre H03 (1933 = fin de la convertibilité en or) : ne pas interroger la date.
 - Lieu de la manifestation du 8 avril 1938 (p. 127) : « السفارة » ou « الإقامة العامة » selon le document : ne pas interroger.
 - Peyrouton : « 1933-1936 » (p. 119), « أوت 1934-مارس 1936 » (p. 131), « 1934-1936 » (p. 131), mais lettre signée du « 24 أفريل 1934 » (p. 123) : le « أوت 1934 » est douteux ; ne pas interroger son arrivée.
@@ -3576,6 +3577,8 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ 1945–20 mars 1956. ⛔ L'État après 1956 (H15, H16), le mouvement national avant 1938 au-delà des rappels, l'auteur de l'assassinat de 1961 (non dit). Rien n'est marqué propre à une section.
 
 **Anomalies**
+- الحزب الجديد : plus de 400 شعبة et 100000 adhérents en 1937 (p. 133) contre 135 et 70000 en mars 1938 (p. 257) : ne pas interroger ni calculer.
+- « الثريا » dite d'après-guerre (p. 256, 265) mais née en décembre 1943 (p. 256). Départ de la Fédération syndicale mondiale non daté (p. 267). Hached et la CGT : congrès de mars 1944 (p. 257), « 1941 » imprimé p. 269.
 - حشاد et la CGT : « حتّى 1941 » (p. 269) / retrait après le congrès de مارس 1944 (p. 257, 265). Ne pas interroger la date du départ ; interroger 20 جانفي 1946.
 - « مذكّرة 15 ديسمبر 1952 » (p. 270) : 1951 partout ailleurs (p. 260, 261, 267, 270).
 - استقلال المغرب : « الإعلان... (نوفمبر 1955) » (p. 268) / 2 مارس 1956 (p. 320), et point 1956 de la frise (p. 253). Ne pas interroger ici.
@@ -3811,6 +3814,7 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ 1956–1964. ⛔ L'évolution du régime et les expériences de développement (H16) ; le bilan chiffré de Bizerte (« مئات الشهداء والجرحى » seulement) ; tout avis religieux sur la polygamie. Rien n'est marqué propre à une section.
 
 **Anomalies**
+- Fête de Bizerte « 15 أكتوبر 1964 » (p. 277) contre décembre 1963 selon la presse tunisienne (recherche de l'auditeur, extraits) : pas de date en question. رمادة « 8 ماي 1958 » (p. 277, 281), commémorée le 25 mai : garder « ماي 1958 ». Union douanière : fin en 1959 (frise p. 273), absente de la p. 281. « 450 ألف » (p. 297) correspond aux 448904 élèves de 1959-1960 (p. 279), pas à 1956.
 - المنجي سليم, présidence de l'Assemblée générale : 20 سبتمبر 1951 (p. 281) / 20 سبتمبر 1961 (p. 275). Garder 1961.
 - 12000 موظف remplacés « بين 1956/1964 » (p. 275) / « بين 1956 و1960 » (p. 280). Ne pas interroger la période.
 - حذف المحاكم الفرنسية : 7 مارس 1957 (p. 275) / 01 جويلية 1957 (p. 278) ; la p. 280 donne la clé (اتّفاقية du 7 mars, application au 1er juillet).
@@ -4217,6 +4221,8 @@ Courbes **estimées** (الأجور وكلفة المعيشة, 100 في 1929 ; %
 **Bornes** : ✅ 1956–1987. ⛔ L'après 7 novembre 1987, le bilan humain de 1978 et de 1984 (non donné), le débat sur la validité du rapport médical, l'identité des signataires. Rien n'est marqué propre à une section.
 
 **Anomalies**
+- Durées des gouvernements (p. 290) : somme 379 mois, soit avril 1956 à novembre 1987 sans trou ; les 114 mois de نويرة vont donc jusqu'au printemps 1980, le texte l'arrête en janvier 1980.
+- Industrie : 40.3 % (investissements inscrits au plan décennal, p. 297) et 28 % (volume des investissements 1962-1972, p. 291) n'ont pas la même base : ne pas comparer.
 - إقرار الحزب الواحد : جانفي 1963 (p. 288) / « بداية من 2 مارس 1963 » (p. 296). Interroger l'année seulement.
 - نسبة التمدرس : « 22 % سنة 1956 » (p. 297) / à l'indépendance pas plus de « 29 % » (p. 283). Ne pas interroger ; 59,7 % en 1966 est sûr (p. 292, 297, 302).
 - نسبة الأمّية 46 % : « 1982 » (p. 300) / 1984 (p. 292). Garder le tableau.
