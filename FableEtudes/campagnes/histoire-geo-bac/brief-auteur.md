@@ -154,3 +154,9 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 47. Un distracteur faux reste lu par l'élève : aucun ne contient une thèse haineuse, négationniste ou infamante, même pour la réfuter.
 48. Un calcul ne mélange pas deux ensembles différents (la surface d'un État et l'effectif d'un peuple) ; un pourcentage imprimé se recalcule sur les effectifs avant d'être repris.
 49. Un même fait ou tournant n'est interrogé que deux fois au plus dans le chapitre.
+
+## Leçons de l'audit du chapitre 14
+
+50. Un différend entre deux acteurs se présente avec les arguments de chacun, à longueur comparable : l'équilibre se mesure, il ne se déclare pas.
+51. Un fait que le manuel ne date pas n'est pas daté dans une question.
+52. Un contenu juridique ou historique que le manuel ne porte pas ne passe pas sous « شرح منّا » : cette mention est réservée au sens courant d'un mot.
