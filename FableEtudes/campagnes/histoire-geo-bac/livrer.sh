@@ -16,6 +16,7 @@ import re, sys
 p = "FableEtudes/PILOTAGE.md"; n = int(sys.argv[1]); s = open(p, encoding="utf-8").read()
 s, k = re.subn(r"(\| histoire-geographie \(`histoire-geo-bac`[^|]*\|[^|]*\| )\d+/44( \|[^|]*\| )écrire les \d+ chapitres restants", rf"\g<1>{n}/44\g<2>écrire les {44-n} chapitres restants", s)
 s = s.replace("🟡 complète (R-7 faite pour l'histoire, en cours pour la géographie)", "✅ validée R-7 (2026-12-26)")
+if n == 44: s = s.replace("écrire les 0 chapitres restants (campagne en cours)", "— (matière complète ; sujets du Bac à fournir pour écrire les missions)")
 assert k == 1, "ligne de pilotage introuvable"; open(p, "w", encoding="utf-8").write(s)
 P
 cd $S/eng; npm run -s programme:index | tail -1; npm run -s content:catalogue | tail -1
