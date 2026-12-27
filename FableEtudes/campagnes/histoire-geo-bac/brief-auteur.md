@@ -231,3 +231,18 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 121. (audit 28) Deux pourcentages discordants sur les migrations : vérifier d'abord si l'un porte sur les arrivées et l'autre sur le solde.
 122. (audit 28) Un nombre négatif dans un texte ou une figure en arabe s'écrit en mots (« ناقص 2.7 », « تراجع بـ2.7% ») : le signe s'affiche du mauvais côté.
 123. (audit 28) Une précision ajoutée à une définition du glossaire porte sa propre page, hors de la mention « مصطلحات الكتاب ».
+124. (audit 29) Une question qui compare deux parties d'un schéma dont le total est contredit se teste dans le cas le plus défavorable : si l'écart peut inverser l'ordre, pas de question.
+125. (audit 29) La part d'un secteur dans le PIB se compare avec toutes les leçons du même pays avant d'écrire un distracteur du type « elle a doublé depuis ».
+126. (audit 29) Une discordance signalée à l'élève ne devient jamais la réponse d'une question, même pour critiquer un élève fictif.
+127. (audit 29) Une part garantie par la loi et une part constatée une année donnée ne se présentent pas comme deux mesures de la même chose.
+128. (audit 29) La phrase de conclusion du cours (« dans la dissertation : A, puis B, puis C ») ne sert pas de clé à une question de plan : changer le sujet.
+129. (audit 29) Une page citée d'une autre leçon se vérifie à l'image : c'est la page du document, non celle du texte ou de la fiche voisine.
+130. (audit 30) Un contour de pays partagé par plusieurs figures se contrôle d'abord, sur trois repères et une ville intérieure : une erreur de côte fait d'une ville intérieure un port sur toutes les cartes.
+131. (audit 30) Une question posée sur une carte se vérifie aussi sur le croquis du cours : il ne doit pas montrer autre chose que la clé.
+132. (audit 30) L'étiquette d'une ville touche son propre symbole ; un symbole voisin sans nom est nommé dans le texte.
+133. (audit 30) L'année d'une source qui cite un discours n'est pas l'année du discours.
+134. (audit 31) Deux fourchettes ne se contredisent que si elles n'ont aucune valeur commune : chercher le recoupement avant d'annoncer une discordance à l'élève.
+135. (audit 31) Quand deux chiffres se contredisent, en chercher un troisième (part, total d'une autre leçon) qui départage, avant de dire lequel écarter.
+136. (audit 31) « دون ذكر السنة » se vérifie sur tous les documents de la leçon : un graphique peut dater le chiffre que le texte laisse sans année.
+137. (audit 31) Une question d'ordre exige des étapes successives dans le manuel ; deux rôles donnés ensemble à un même élément ne sont pas deux étapes.
+138. (audit 31) Croquis tiré d'une carte : calculer l'échelle sur trois points, puis contrôler chaque autre point et chaque extrémité de ligne avec elle.
