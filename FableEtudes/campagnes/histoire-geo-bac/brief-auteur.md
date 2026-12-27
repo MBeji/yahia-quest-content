@@ -280,3 +280,7 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 170. (audit 38) « La croissance ralentit » n'est jamais une phrase à juger sans dire si l'on parle de la hausse en unités ou du taux : les deux peuvent aller en sens contraire.
 171. (audit 38) Corriger une formule du manuel, c'est aussi dire si le résultat imprimé est bon, refaire le calcul entier et montrer comment l'obtenir sur la calculatrice.
 172. (audit 38) Un corrigé de coût financier distingue engagement, dépense et contribution versée, et donne le coût net quand le document permet de le calculer.
+173. (audit 39) Sur une carte refaite, chaque symbole de la légende reste sous l'intertitre du manuel : déplacé pour gagner de la place, il change de catégorie.
+174. (audit 39) Quand deux nombres du manuel se contredisent et que rien ne départage, le cours dit les deux valeurs et ce qui reste vrai dans les deux cas ; il n'en déclare aucun faux.
+175. (audit 39) Un article de presse qui dit qu'un forum « vient de se former » peut dater une réunion et non la fondation : vérifier avant toute question d'ordre.
+176. (audit 39) « La moitié pour trois partenaires » se teste en calculant la part que le partenaire non isolé devrait avoir.
