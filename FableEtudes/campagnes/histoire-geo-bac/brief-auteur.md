@@ -277,3 +277,6 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 167. (audit 36) Compter aussi les classes de la légende du manuel : une classe oubliée peut couper une ligne que le texte décrit comme continue.
 168. (audit 36) Deux catégories dont l'une contient l'autre dans la langue courante (plaine alluviale, plaine sédimentaire) ne s'opposent pas dans une question.
 169. (audit 36) Un SVG de carte s'écrit en coordonnées relatives entières, avec les attributs communs dans un `<g>` : le poids baisse de près de moitié sans changer le dessin.
+170. (audit 38) « La croissance ralentit » n'est jamais une phrase à juger sans dire si l'on parle de la hausse en unités ou du taux : les deux peuvent aller en sens contraire.
+171. (audit 38) Corriger une formule du manuel, c'est aussi dire si le résultat imprimé est bon, refaire le calcul entier et montrer comment l'obtenir sur la calculatrice.
+172. (audit 38) Un corrigé de coût financier distingue engagement, dépense et contribution versée, et donne le coût net quand le document permet de le calculer.
