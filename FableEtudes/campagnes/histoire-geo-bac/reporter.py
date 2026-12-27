@@ -9,7 +9,8 @@ if m:
     open(p, "w", encoding="utf-8").write(s[:k.end()] + n + s[k.end():] if k else s.rstrip("\n") + "\n\n**Anomalies (audit)**\n" + n)
 print("anomalies :", bool(m))
 p = D + "brief-auteur.md"; s = open(p, encoding="utf-8").read().rstrip("\n"); last = max(int(x) for x in re.findall(r"^(\d+)\. ", s, re.M))
-t = re.split(r"^#+ .*[Rr]ègles? nouvelles?.*$", a, flags=re.M)
+t = re.split(r"^#+ .*[Rr]ègles? (?:nouvelles?|proposées?|propres).*$", a, flags=re.M)
 r = re.findall(r"^(?:\d+\.|-) (.*)", t[-1], re.M) if len(t) > 1 else []
-for i, x in enumerate(r, last + 1): s += f"\n{i}. (audit {num}) {x}"; print(i, x[:150])
+for i, x in enumerate(r, last + 1):
+    x = re.sub(r"^\((?:géographie, )?audit \d+\) ", "", x); s += f"\n{i}. (audit {num}) {x}"; print(i, x[:150])
 open(p, "w", encoding="utf-8").write(s + "\n")
