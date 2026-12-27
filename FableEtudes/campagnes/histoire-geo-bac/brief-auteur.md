@@ -290,3 +290,10 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 180. (audit 40) Un texte qui programme ou annonce ne prouve pas un résultat : la clé d'une question ne conclut pas à l'effet, elle peut au contraire demander ce que le texte ne prouve pas.
 181. (audit 40) Deux ratios au même numérateur (service de la dette sur le PIB et sur les exportations) donnent le rapport des dénominateurs : bonne question de défi, à calcul unique.
 182. (audit 40) Avant « شرح منّا », chercher aussi dans les tableaux du tome 1, pas seulement dans ses encadrés de définition.
+183. (audit 41) Une violence rapportée par un document garde sa victime exacte : dirigeants réprimés et paysans assassinés ne se fondent pas en une seule phrase.
+184. (audit 41) Une conséquence sociale (violence, délinquance) s'écrit avec la cause que donne le manuel, jamais comme le simple résultat d'un quartier ou d'un groupe.
+185. (audit 41) Une formule qui nie la présence d'un peuple (« terre sans hommes ») se cite avec son statut et avec le passage du manuel qui la contredit.
+186. (audit 41) Une accusation grave sans date ni source dans le manuel se cite entre guillemets, le dit, et s'accompagne d'une formulation factuelle pour la copie.
+187. (audit 41) Une phrase sur la couleur ou l'origine ne se cite jamais seule : prendre le passage qui porte l'argument de l'auteur.
+188. (audit 41) Un pourcentage calculé dans chaque groupe s'interroge d'abord sur sa base (part du groupe, non part du total), pas par un rapport entre groupes.
+189. (audit 41) Une pente qui change brusquement entre deux colonnes d'un tableau se compare à la phrase du texte sur le même sujet avant d'être enseignée.
