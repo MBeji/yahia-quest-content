@@ -41,10 +41,10 @@ name: Manuel health (liens vers les manuels élèves)
 #
 # `blind: true` = AUCUN code n'a pu être vérifié. Sans ce drapeau, un tel
 # passage se lirait « 0 broken », donc « tout va bien », alors qu'il n'a rien
-# prouvé. Depuis le 2026-12-28 il fait ROUGIR ce run (dernière étape) : la garde
-# des gardes le relève alors avec sa cause, tant qu'un passage n'a pas revu clair.
-# Avant, dix dimanches de suite ont fini tués à 15 minutes sans rien dire à
-# personne ; la sonde s'arrête désormais après cinq silences d'affilée.
+# prouvé. Le run finit alors VERT avec un avertissement (dernière étape) : lancé à la
+# main, « le site ne répond toujours pas » est la réponse attendue, pas une panne à
+# faire relever par la garde des gardes. ⚠️ Remettre un horaire impose de remettre cette
+# étape en rouge (`exit 1`) : dix dimanches de suite ont fini sans rien dire à personne.
 
 on:
   workflow_dispatch:
@@ -178,7 +178,7 @@ jobs:
             --color BFD4F2 \
             --description "Lien vers un manuel élève cassé ou modifié à la source" \
             --force
-          TITLE="Liens manuels cassés ou modifiés — sonde hebdomadaire"
+          TITLE="Liens manuels cassés ou modifiés à la source"
           EXISTING=$(gh issue list --label manuel-health --state open --limit 1 --json number --jq '.[0].number')
           FULL="$BODY
 
@@ -208,12 +208,11 @@ jobs:
             gh issue close "$EXISTING" --comment "Tous les manuels déclarés répondent de nouveau — clôture automatique."
           fi
 
-      # Un passage aveugle ne prouve rien : le dire en rouge, avec la cause, est la seule façon
-      # que quelqu'un l'apprenne. Aucune alerte sur `content/` : ce n'est pas un défaut du corpus.
-      - name: Rouge si la sonde est aveugle
+      # Un passage aveugle ne prouve rien, et le dit avec sa cause. Avertissement et non échec
+      # tant que ce workflow n'a pas d'horaire : voir l'en-tête.
+      - name: Avertir si la sonde est aveugle
         if: steps.report.outputs.blind == '1'
         env:
           CAUSE: ${{ steps.report.outputs.cause }}
         run: |
-          echo "::error title=Sonde aveugle::Le site du CNP n'a répondu à aucune sonde : $CAUSE"
-          exit 1
+          echo "::warning title=Sonde aveugle::Aucun lien vérifié, le site du CNP n'a répondu à aucune sonde : $CAUSE"
