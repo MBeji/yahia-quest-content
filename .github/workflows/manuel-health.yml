@@ -33,7 +33,10 @@ name: Manuel health (liens vers les manuels élèves)
 #
 # `blind: true` = AUCUN code n'a pu être vérifié. Sans ce drapeau, un tel
 # passage se lirait « 0 broken », donc « tout va bien », alors qu'il n'a rien
-# prouvé — il est signalé explicitement.
+# prouvé. Depuis le 2026-12-28 il fait ROUGIR ce run (dernière étape) : la garde
+# des gardes le relève alors avec sa cause, tant qu'un passage n'a pas revu clair.
+# Avant, dix dimanches de suite ont fini tués à 15 minutes sans rien dire à
+# personne ; la sonde s'arrête désormais après cinq silences d'affilée.
 #
 # schedule ne se déclenche que sur la branche par défaut (main).
 
@@ -60,17 +63,17 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Checkout corpus (ce repo)
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: corpus
 
       - name: Checkout moteur (repo public)
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: MBeji/yahia-quest-arena
           path: engine
 
-      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 24
           cache: npm
@@ -155,6 +158,7 @@ jobs:
           appendFileSync(process.env.GITHUB_STEP_SUMMARY, body + "\n");
           appendFileSync(process.env.GITHUB_OUTPUT, `findings=${r.broken.length + r.changed.length}\n`);
           appendFileSync(process.env.GITHUB_OUTPUT, `blind=${r.blind ? 1 : 0}\n`);
+          appendFileSync(process.env.GITHUB_OUTPUT, `cause=${String(r.unknown[0]?.reason ?? "").replace(/\s+/g, " ").slice(0, 200)}\n`);
           appendFileSync(process.env.GITHUB_OUTPUT, "body<<MANUELEOF\n" + body + "\nMANUELEOF\n");
           JS
           node summarize.mjs
@@ -202,3 +206,13 @@ jobs:
           if [ -n "$EXISTING" ]; then
             gh issue close "$EXISTING" --comment "Tous les manuels déclarés répondent de nouveau — clôture automatique."
           fi
+
+      # Un passage aveugle ne prouve rien : le dire en rouge, avec la cause, est la seule façon
+      # que quelqu'un l'apprenne. Aucune alerte sur `content/` : ce n'est pas un défaut du corpus.
+      - name: Rouge si la sonde est aveugle
+        if: steps.report.outputs.blind == '1'
+        env:
+          CAUSE: ${{ steps.report.outputs.cause }}
+        run: |
+          echo "::error title=Sonde aveugle::Le site du CNP n'a répondu à aucune sonde : $CAUSE"
+          exit 1
