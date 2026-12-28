@@ -85,6 +85,11 @@ propriétaire du dossier ; lecture **texte d'abord, vision en dernier** (échell
 lue par la couche texte compte comme lue après un sondage image noté (`campagne` étape 3). Un PDF
 de plus de 10 Mio ne passe pas le connecteur : il se lit par ses morceaux, dossier `manuels-decoupes`.
 
+⚙️ **Réglages de session** : `.claude/settings.json` et `.claude/hooks/` sont **compilés** depuis
+`harness/policy.json` du moteur (`npm run harness:sync -- --corpus <ce dépôt>`) ; les éditer à la
+main fait rougir `content-ci`. Session ouverte sur les deux dépôts : aucun hook ne tourne, amorcer
+une fois par `node .claude/hooks/session-start.mjs` depuis le moteur.
+
 ## Chaîne PR → merge → prod
 
 Chaque workflow porte son historique et ses pièges dans son en-tête — le lire avant d'y toucher.
@@ -101,8 +106,9 @@ Chaque workflow porte son historique et ses pièges dans son en-tête — le lir
 - **Aucun workflow n'écoute `pull_request: opened`** (il ferait naître des runs fantômes à zéro
   job) — `harness:check --corpus` le fait échouer. Un run rouge se juge avec
   `gh run view <id> --json jobs --jq '.jobs | length'` : **0 ⇒ il n'a rien évalué.**
-- **`guard-watch.yml`** tient une issue `garde-rouge` sur les runs rouges des 8 dernières heures
-  (filtre côté serveur, jamais après `--limit`).
+- **`guard-watch.yml`** tient une issue `garde-rouge` tant qu'une garde est **en panne** : la même
+  étape doit avoir réussi depuis. Elle nomme la cause ; le script vit au moteur
+  (`scripts/ci/guard-watch.mjs`).
 - ⭐ **Un lot n'est pas fini au merge, il est fini en production — et la publication est
   automatique** (décision de Mohamed, 2026-12-24). Après chaque merge de contenu,
   `content-drift.yml` compare `content_releases` à `main` et lance `apply-content.yml` sur les
