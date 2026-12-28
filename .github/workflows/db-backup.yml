@@ -88,7 +88,7 @@ jobs:
       # d'une demi-journée sauvegarde — GitHub n'en livre parfois qu'un par jour.
       DUE_HOURS: "12"
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           sparse-checkout: .github/scripts
       - id: d
@@ -246,7 +246,7 @@ jobs:
       MAX_AGE_HOURS: ${{ github.event.inputs.max_age_hours || '26' }}
       LABEL: sauvegarde-perimee
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           sparse-checkout: .github/scripts
       - name: Garde de fraîcheur

@@ -1,7 +1,8 @@
 # Étude 37 — Le harness en boucles : de l'événement qui tire à la boucle qui converge
 
-> **Statut** : **brouillon** — rédigée le 2026-10-11 depuis une session cloud, sur un relevé
-> du jour (§2) ; passe `validée` quand le propriétaire valide le plan (Q-1 à Q-4 portent chacune
+> **Statut** : **brouillon** (L3 livré et L4 aux deux tiers le 2026-12-28, sur commande du propriétaire, § 10 ;
+> L0, L1, L2 et L5 attendent toujours) — rédigée le 2026-10-11 depuis une session cloud, sur un
+> relevé du jour (§2) ; passe `validée` quand le propriétaire valide le plan (Q-1 à Q-4 portent chacune
 > une recommandation). Le jour même, le propriétaire a donné la cause de C-1 — **l'abonnement a
 > été suspendu du 2 au 8 octobre** — ce qui ramène Q-1 à un choix de secours : aucun lot ne
 > l'attend plus.
@@ -542,8 +543,8 @@ Cases à cocher :
 - [ ] L0 — Doctrine et registre
 - [ ] L1 — `/garde-pr`
 - [ ] L2 — Les lots se réconcilient
-- [ ] L3 — La cause dans l'issue
-- [ ] L4 — Le savoir dans le dépôt
+- [x] L3 — La cause dans l'issue (2026-12-28, voir § 10 : juger un état, pas une fenêtre)
+- [ ] L4 — Le savoir dans le dépôt : skill et `passation.md` § 7 faits le 2026-12-28 ; reste la routine, qui garde son ancien prompt et ne peut pas pousser
 - [ ] L5 — Mesure
 
 ## 7. Stratégie de test & mesure
@@ -621,6 +622,7 @@ Cases à cocher :
 | 2026-10-11 | —   | Étude rédigée depuis une session cloud sur le relevé du jour (§2) ; mesures brutes en annexe A. Livrée en brouillon par privé#649 (cette étude, la ligne d'index) et moteur #1164 (`STATUS.md` §4, §6.3, journal) — les deux poussées par la session, PR ouvertes par `auto-pr`, gate `verify` vert au `pre-push` (352 fichiers, 4 682 tests). Test du réveil différé : `send_later` posé à 17:33 UTC pour 17:37 (`trig_018dKSt77Ebjht9b3hpHmvnb`). **Reçu** : tiré à 17:37:21, il a attendu dans la file de notifications de la session pendant tout le tour en cours (23 min) et a été lu à 18:00:46, à la fin du tour, avec les six événements GitHub des PR abonnées. **Le chemin H2 fonctionne** malgré le refus des routines « session neuve » du 2026-10-05 : un réveil dans une session existante n'est pas une routine qui crée une session. Deux leçons pour D-2 et L1 : un réveil ne coupe jamais un tour (il attend la fin du tour, donc une boucle H1 qui ne rend pas la main ne sera jamais réveillée par H2) ; et les événements GitHub arrivent par la même file — la boucle les lit d'un coup au réveil, dans l'ordre. |
 | 2026-10-11 | —   | **Le propriétaire donne la cause de C-1 : l'abonnement Claude a été suspendu du 2 au 8 octobre.** C-1, la frise de §2.2 et Q-1 sont mis à jour ; Q-1 se réduit à « une clé API de secours pendant une suspension ? » (recommandation : attendre en le disant) et ne bloque plus aucun lot. L'en-tête ne cite plus Q-1 comme condition : l'étude passe `validée` sur validation du plan. |
 | 2026-11-03 | — | Relecture avant clôture : plusieurs affirmations corrigées à la source (message d'erreur du premier run, décompte du pré-gate, sens du label `needs-rebase`, origine des sessions, symptôme distingué de la cause, profil de #425). Aucune conclusion ne change. |
+| 2026-12-28 | L3, L4 (sauf la routine) | **Livrés** sur la commande « fais la mise à jour, optimisation et amélioration des harness du projet, les 2 dépos sont concernés ». **L3 va plus loin que prévu** : nommer la cause ne suffisait pas, la fenêtre de huit heures refermait l'issue entre deux rouges. `guard-watch.mjs` juge un état (en panne tant que la même étape n'a pas réussi depuis), voit les délais dépassés (conclus `cancelled` par GitHub : `manuel-health` n'avait jamais été vu) et sert les deux dépôts ; les 110 lignes de YAML propres au privé disparaissent. Premier passage : trois gardes au moteur, une au privé. **L4** : `status-resonde` au moteur, `passation.md` § 7 point 12. Constat qui corrige C-4 : `last_run` de la routine dit `SUCCEEDED` alors que son push est refusé (403, dépôt absent de ses sources) ; le point 12 demande donc de lire la fin de la session, pas le statut. **Reste** : ajouter `MBeji/yahia-quest-arena` aux sources de la routine et réduire son prompt à l'appel du skill. |
 
 ## Annexe A — Relevé brut du 2026-10-11
 
