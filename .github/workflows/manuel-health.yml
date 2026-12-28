@@ -1,11 +1,19 @@
 name: Manuel health (liens vers les manuels élèves)
 
-# Sonde hebdomadaire des liens « Manuel officiel » des pages matière.
+# Sonde des liens « Manuel officiel » des pages matière. À LANCER À LA MAIN.
+#
+# PLUS D'HORAIRE DEPUIS LE 2026-12-28. Le site du CNP ne répond plus à GitHub depuis le
+# 2026-10-25, ni aux sessions cloud, alors que le même PDF s'ouvre depuis la Tunisie (vérifié
+# par le propriétaire le 2026-12-28) ; ni la sonde ni ce fichier n'avaient changé. Le site
+# filtre donc très probablement l'étranger : d'ici, chaque dimanche aurait été rouge sans rien
+# apprendre. Pour savoir s'il s'est rouvert, lancer ce workflow (une minute) ; s'il passe,
+# remettre `schedule: - cron: "30 6 * * 0"`. D'ici là, la sonde utile se joue depuis un poste en
+# Tunisie, dans le moteur : `npm run content:manuel:check`.
 #
 # Ces liens ne pointent RIEN que nous hébergions : ils ouvrent le manuel élève
 # chez son éditeur. Personne ne nous prévient donc si un document est retiré,
 # déplacé ou republié — l'élève tomberait sur un 404 sans que ça se voie. Cette
-# garde l'apprend en ≤ 7 jours.
+# garde l'apprenait en ≤ 7 jours tant qu'elle voyait le site.
 #
 # ⚠️ Elle NE TÉLÉCHARGE AUCUN MANUEL. Un `HEAD` par code DISTINCT (14
 # aujourd'hui) suffit, et il rend deux choses qui, ensemble, valent bien mieux
@@ -37,15 +45,8 @@ name: Manuel health (liens vers les manuels élèves)
 # des gardes le relève alors avec sa cause, tant qu'un passage n'a pas revu clair.
 # Avant, dix dimanches de suite ont fini tués à 15 minutes sans rien dire à
 # personne ; la sonde s'arrête désormais après cinq silences d'affilée.
-#
-# schedule ne se déclenche que sur la branche par défaut (main).
 
 on:
-  schedule:
-    # Dimanche 06:30 UTC — 30 min après video-health, aucun autre garde à cette
-    # heure (regression lun/jeu 23:00, nightly 01:00, upgrade mar/ven,
-    # content-audit mer/sam 22:07, content-drift 06:40).
-    - cron: "30 6 * * 0"
   workflow_dispatch:
 
 permissions:
