@@ -1,13 +1,15 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "$comment": "GENERATED from harness/policy.json (`corpus`) of MBeji/yahia-quest-arena. DO NOT EDIT BY HAND — edit the source there and run `npm run harness:sync -- --corpus <this repo>`.",
   "permissions": {
     "allow": [
       "Bash",
-      "Bash(gh api -X POST repos/MBeji/yahia-quest-content/actions/workflows/apply-content.yml/dispatches:*)",
-      "Bash(gh workflow run apply-content.yml:*)",
       "mcp__github",
+      "mcp__claude-code-remote",
       "mcp__Claude_Code_Remote",
-      "mcp__Google_Drive"
+      "mcp__Google_Drive",
+      "Bash(gh workflow run apply-content.yml:*)",
+      "Bash(gh api -X POST repos/MBeji/yahia-quest-content/actions/workflows/apply-content.yml/dispatches:*)"
     ],
     "deny": [
       "Bash(npx supabase db push:*)",
@@ -16,8 +18,23 @@
       "Bash(supabase db reset:*)",
       "Bash(gh workflow run db-migrate-prod.yml:*)",
       "Bash(gh workflow run release.yml:*)",
+      "Bash(gh api *workflows/db-migrate-prod.yml/dispatches*)",
+      "Bash(gh api *workflows/release.yml/dispatches*)",
       "Bash(node scripts/db/push-prod.mjs:*)",
       "Bash(gh secret delete:*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|mcp__.*[gG]it[hH]ub.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard-prod.mjs\""
+          }
+        ]
+      }
     ]
   }
 }
