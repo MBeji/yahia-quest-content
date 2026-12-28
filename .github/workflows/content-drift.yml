@@ -106,7 +106,7 @@ jobs:
       # (celui de chaque dernière publication). Un clone superficiel ne les a pas
       # et `git rev-list <sha>..HEAD` échouerait sur « unknown revision ».
       - name: Checkout corpus (historique complet)
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
@@ -404,7 +404,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
       RELAY_HOURS: "10"
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           sparse-checkout: .github/scripts
       - run: .github/scripts/backup-relay.sh
