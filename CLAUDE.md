@@ -95,7 +95,8 @@ une fois par `node .claude/hooks/session-start.mjs` depuis le moteur.
 Chaque workflow porte son historique et ses pièges dans son en-tête — le lire avant d'y toucher.
 
 - **`auto-pr.yml`** ouvre la PR de toute branche poussée puis **dispatche ses checks** (une PR
-  ouverte par `GITHUB_TOKEN` ne lance pas les siens). Exige le réglage « Allow GitHub Actions
+  ouverte par `GITHUB_TOKEN` ne lance pas les siens). **Une branche `wip/`, `draft/` ou `rescue/` ne
+  lance rien** (2026-12-29 : ≈ 43 % des minutes GitHub y passaient) — son contrôle est local. Exige le réglage « Allow GitHub Actions
   to create and approve pull requests » ; s'il manque, il ouvre une issue `auto-pr-hs` et sort
   en 0.
 - **`automerge.yml`** merge (squash) toute PR dont **tous** les checks sont verts. Il raisonne

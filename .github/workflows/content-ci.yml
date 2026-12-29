@@ -31,7 +31,8 @@ on:
   # ENREGISTRER un run `pull_request` que la garde anti-boucle refuse aussitôt — il
   # sort `failure` à ZÉRO job, sans rien avoir évalué. 3 par PR ici, 21 % des runs du
   # dépôt sur six jours, et trois incidents nés de sa lecture (#280, #291, #293).
-  # Rien n'est perdu : `auto-pr.yml` ouvre la PR de toute branche poussée PUIS
+  # Rien n'est perdu : `auto-pr.yml` ouvre la PR de toute branche poussée (hors
+  # `wip/`, `draft/`, `rescue/` : aucun contrôle depuis le 2026-12-29) PUIS
   # dispatche les checks qui n'ont pas de run réel sur le SHA — sur CHAQUE
   # poussée.
   # ⚠️ Cette ligne disait « et `synchronize` couvre chaque poussée suivante ».

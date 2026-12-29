@@ -1,6 +1,24 @@
 name: Auto PR (corpus)
 
-# Ouvre une PR pour toute branche poussée, puis lance ses checks.
+# Ouvre une PR pour toute branche poussée, puis lance ses checks — SAUF les branches de
+# sauvegarde `wip/`, `draft/` et `rescue/`, qui ne lancent rien du tout.
+#
+# POURQUOI LES BRANCHES DE SAUVEGARDE SONT DEHORS (décision de Mohamed, 2026-12-29).
+# Ce dépôt est privé : GitHub y facture chaque job à la minute entamée et n'en offre que 2 000
+# par mois. Le 2026-12-29 à 07:44 UTC il a cessé de démarrer les jobs, sauvegarde de la base et
+# publication du contenu comprises — la deuxième fois du mois (2026-12-11). Mesure du 27 au 29
+# décembre, 300 runs : ≈ 477 minutes, dont ≈ 43 % pour des points de sauvegarde — la PR
+# brouillon, `content-ci` et le réveil d'automerge, à chaque poussée d'une branche qui ne se
+# fusionne JAMAIS (la livraison est recomposée sur une branche propre, `PILOTAGE.md` § 1).
+# Le contrôle d'un point de sauvegarde est local : `npm run content:gates -- --tranche`.
+#   - Ce qui ne change pas : la réservation d'un couple se lit sur les BRANCHES, et la branche
+#     de livraison reçoit toujours sa PR et ses checks, sur chaque poussée.
+#   - Ce que ça coûte : une poussée `wip/` ne sert plus de relais de sauvegarde (dernière étape
+#     avant le réveil). `guard-watch`, `content-drift` et les autres poussées le gardent.
+#   - Contrôler quand même une branche de sauvegarde :
+#     `gh workflow run content-ci.yml --ref wip/<couple>`.
+#   - ⚠️ GitHub lit ce fichier DANS LA BRANCHE POUSSÉE : une branche `wip/` née avant ce
+#     changement garde l'ancien comportement jusqu'à ce qu'elle reprenne `main`.
 #
 # POURQUOI CE FICHIER EXISTE — et la version corrigée du constat, parce que la
 # première était fausse et mérite d'être conservée comme leçon.
@@ -102,6 +120,9 @@ on:
   push:
     branches-ignore:
       - main
+      - "wip/**"
+      - "draft/**"
+      - "rescue/**"
 
 # Une exécution par branche ; une seconde poussée rapide remplace la première.
 concurrency:
@@ -152,14 +173,12 @@ jobs:
           subject="$(git log -1 --pretty=%s "$HEAD_SHA")"
 
           # Défaut : PR normale, qu'automerge.yml mergera si les checks passent.
-          # Opt-out en savepoint (draft) par PRÉFIXE DE BRANCHE. Le jeton
+          # Un point de sauvegarde se fait par PRÉFIXE DE BRANCHE, et ces
+          # branches-là n'arrivent plus ici (`branches-ignore`, en haut). Le jeton
           # `[wip]` dans le sujet est accepté pour compatibilité mais NE DOIT
           # PLUS servir : une branche à commit unique squashe sur son sujet,
           # donc le jeton fuit dans `main` (vécu deux fois dans l'arena).
           draft_flag=""
-          case "$BRANCH" in
-            wip/*|draft/*|rescue/*) draft_flag="--draft" ;;
-          esac
           case "$subject" in
             *"[wip]"*|*"[WIP]"*|*"[draft]"*|*"[no-automerge]"*) draft_flag="--draft" ;;
           esac
@@ -366,15 +385,10 @@ jobs:
       # des deux à finir réveille un balayage qui trouve tout conclu. L'étape est la
       # dernière du job, qui se termine aussitôt ; un run d'automerge met plus de
       # temps à obtenir son runner que ce job à se conclure.
-      # Pas de réveil pour une branche de sauvegarde : automerge l'ignore de toute
-      # façon, et chaque run se paie à la minute sur un dépôt privé.
       - name: Réveiller automerge (dernier check de la poussée)
         if: always()
         run: |
           set -uo pipefail
-          case "$BRANCH" in
-            wip/*|draft/*|rescue/*) echo "Branche de sauvegarde : pas de réveil."; exit 0 ;;
-          esac
           if gh workflow run automerge.yml --repo "$REPO" --ref main; then
             echo "automerge.yml réveillé."
           else

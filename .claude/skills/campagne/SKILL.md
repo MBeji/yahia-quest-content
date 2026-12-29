@@ -121,7 +121,8 @@ annexes (musique, dessin, EPS, 3ᵉ langue) se refusent. Un couple imposé direc
 l'anglais de 2ème ») se scanne **aussi** avant la première ligne de travail.
 
 Choix fait ⇒ **branche fraîche** depuis `origin/main`, poussée tout de suite sur `wip/<couple>` : c'est
-la réservation (visible des trois pattes). Le statut `en-cours` du registre ne se pose **que** pour
+la réservation (visible des trois pattes). Une branche `wip/` n'ouvre pas de PR et ne lance aucun
+contrôle GitHub : `content:gates` en local est son seul juge. Le statut `en-cours` du registre ne se pose **que** pour
 une fiche qui n'existe pas encore — sur une fiche exploitée, il coupe la génération pour tout le monde.
 
 ## Étape 3 — Lire les sources, une seule fois (seulement si la fiche manque ou est partielle)
