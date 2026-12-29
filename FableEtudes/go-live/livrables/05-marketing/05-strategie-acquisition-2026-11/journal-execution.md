@@ -39,6 +39,8 @@ Dépôt public : aucun nom de parent, d'élève ou de commentateur, aucun messag
 | 2026-11-15 | Ouverture du soir : Meta Business Suite reste une page blanche (3 chargements : Contenu → Publié, calendrier, accueil). Publications, programmation Meta, commentaires et messages non relevés ; rien republié | Meta Business Suite, Chrome du propriétaire | non relevé |
 | 2026-11-15 | Metricool, 15 → 17 novembre : rien prévu le 15 ; en attente, story FB + IG du 16 à 13:00, story FB + IG du 17 à 13:00, défi du 17 à 19:00 (FB et IG) | Metricool, planificateur (connecteur) | lu, programmé |
 | 2026-11-15 | Quart d'heure « groupes » du 16 novembre préparé (5 situations, liens g01 à g05) | `groupes-quart-heure-2026-11-16.md` | préparé |
+| 2026-12-28 | Constat : rien n'est programmé après le 27 décembre ; 4 comptes créés du 14 au 28 décembre, contre 12 le seul 29 novembre (tournée des groupes) ; publications Facebook du 14 au 27 décembre en simple lien, 0 à 5 personnes touchées chacune | Metricool, Supabase (agrégats) | constaté |
+| 2026-12-28 | Lot de rentrée : 9 publications avec image, du 30 décembre au 12 janvier, et page de réponses pour les groupes utilisable sur téléphone. Le PC n'était pas joignable : aucune réponse postée dans un groupe | `06-lot-rentree-t2.md`, visuels 18 à 26 | validé et programmé (18 envois) |
 
 ## Revues du lundi
 

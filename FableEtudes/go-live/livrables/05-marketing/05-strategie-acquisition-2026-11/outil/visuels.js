@@ -1,5 +1,5 @@
 // Atelier visuels Na9ra Nal3ab : génère les visuels sociaux (PNG) aux polices et couleurs du site.
-// Usage : node visuels.js <dossier public/fonts du dépôt> <dossier de sortie>
+// Usage : node visuels.js <dossier public/fonts du dépôt> <dossier de sortie> [début du nom, ex. 2 ou 18-]
 // Pour un nouveau visuel : ajouter une entrée au tableau `cards` (name, w, h, html).
 const { chromium } = require('playwright');
 const path = require('path');
@@ -75,6 +75,15 @@ const plan = (chip, items, note) => shell2(`${brand}
       <p class="note">${note}</p>
       <div class="grow"></div>
     </div>${footAr}`);
+
+const astres = (titre, corps, phrase) => `<div class="box" style="margin-top:16px;padding:12px 34px 14px;line-height:1.4">
+      <b style="color:#0f6e56;font-size:40px">${titre}</b>
+      <div style="direction:ltr;display:flex;align-items:center;justify-content:space-between;margin:4px 0 2px;position:relative">
+        <span style="position:absolute;left:60px;right:40px;top:52px;border-top:5px dashed #cfe3dc"></span>
+        ${corps.map(([n, c, d]) => `<span style="position:relative;display:flex;flex-direction:column;align-items:center;width:170px;font-size:32px"><span style="height:108px;display:flex;align-items:center"><i style="display:block;width:${d}px;height:${d}px;border-radius:50%;background:${c}"></i></span>${n}</span>`).join('')}
+      </div>
+      <span style="font-size:36px;color:#4b5f59">${phrase}</span>
+    </div>`;
 
 const cards = [
   { name: '01-test-parents-ar', w: 1080, h: 1350, html: shell2(`${brand}
@@ -198,10 +207,84 @@ const cards = [
       <p class="sub ar">اختبار المستوى: 7 دقائق، مادّة بمادّة،<br>والدروس التي تحتاج إلى مراجعة.</p>
       <div class="grow"></div>
     </div>${footAr}`) },
+  { name: '18-eclipses-5e', w: 1080, h: 1350, html: shell2(`${brand}
+    <div class="rtl" style="display:flex;flex-direction:column;flex:1">
+      <span class="chip">الإيقاظ العلمي · السنة الخامسة</span>
+      <h1 class="ar" style="margin-top:20px;font-size:68px">كسوف <em>أم</em> خسوف؟</h1>
+      ${astres('كسوف الشمس · في النهار', [['الشمس', '#f2b134', 106], ['القمر', '#8fa39c', 50], ['الأرض', '#2f7fb5', 80]], 'القمر بين الشمس والأرض')}
+      ${astres('خسوف القمر · في الليل', [['الشمس', '#f2b134', 106], ['الأرض', '#2f7fb5', 80], ['القمر', '#8fa39c', 50]], 'الأرض بين الشمس والقمر')}
+      <p class="note" style="margin-top:14px;font-size:30px">لا تنظر إلى الشمس مباشرة أثناء الكسوف.</p>
+      <div class="grow"></div>
+    </div>${footAr}`) },
+  { name: '19-annee-2027', w: 1080, h: 1350, html: shell2(`${brand}
+    <div class="rtl" style="display:flex;flex-direction:column;flex:1">
+      <span class="chip">سنة سعيدة</span>
+      <p style="direction:ltr;text-align:right;margin-top:40px;font-family:'Orbitron';font-weight:900;font-size:260px;line-height:1.1;color:#0f6e56">2027</p>
+      <h1 class="ar" style="margin-top:20px;font-size:80px">عدد أوّلي</h1>
+      <p class="sub ar">لا يقبل القسمة إلّا على 1 وعلى نفسه.<br>آخر سنة كانت كذلك: 2017.<br>والقادمة: 2029.</p>
+      <div class="grow"></div>
+    </div>${footAr}`) },
+  { name: '20-rentree-t2-parents', w: 1080, h: 1350, html: shell2(`${brand}
+    <div class="rtl" style="display:flex;flex-direction:column;flex:1">
+      <span class="chip">للأولياء · الثلاثي الثاني</span>
+      <h1 class="ar" style="margin-top:44px;font-size:84px">قبل الدروس الجديدة،<br><em>اعرف ما ينقص</em></h1>
+      <ul class="pts">
+        <li><i>1</i><span>10 أسئلة في مادّة واحدة</span></li>
+        <li><i>2</i><span>عدد على 20 في 7 دقائق</span></li>
+        <li><i>3</i><span>قائمة الدروس التي تحتاج إلى مراجعة</span></li>
+      </ul>
+      <div class="grow"></div>
+    </div>${footAr}`) },
+  { name: '21-question-6e-pourcentage', w: 1080, h: 1350, html: shell2(`${brand}
+    <div class="rtl" style="display:flex;flex-direction:column;flex:1">
+      <span class="chip">سؤال الإثنين · السنة السادسة</span>
+      <p class="q">ثمن حذاء 60 دينارًا.<br>عليه تخفيض بنسبة <span class="m">20 %</span><br>كم ندفع؟</p>
+      ${optsAr(['12', '40', '48', '72'])}
+      <p class="note">اكتب جوابك في التعاليق. الحلّ مع الشرح غدًا.</p>
+      <div class="grow"></div>
+    </div>${footAr}`) },
+  { name: '22-solution-6e-pourcentage', w: 1080, h: 1350, html: shell2(`${brand}
+    <div class="rtl" style="display:flex;flex-direction:column;flex:1">
+      <span class="chip">حلّ سؤال الإثنين · السنة السادسة</span>
+      <p class="h2">الجواب: 48 دينارًا</p>
+      <div class="box">قيمة التخفيض:<br><span class="m">60 ÷ 100 × 20 = 12</span><br>الثمن بعد التخفيض:<br><span class="m">60 − 12 = 48</span></div>
+      <div class="warn">الخطأ الشائع: طرح 20 من 60.<br>النسبة <span class="m">20 %</span> ليست 20 دينارًا.</div>
+      <div class="grow"></div>
+    </div>${footAr}`) },
+  { name: '23-circuit-7e', w: 1080, h: 1350, html: shell2(`${brand}
+    <div class="rtl" style="display:flex;flex-direction:column;flex:1">
+      <span class="chip">العلوم الفيزيائية · السنة السابعة</span>
+      <h1 class="ar" style="margin-top:24px;font-size:72px">ناقل <em>أم</em> عازل؟</h1>
+      <div class="box" style="font-size:40px;padding:28px 36px"><b style="color:#0f6e56">ناقل: يمرّ التيّار</b><br>النحاس، الألمنيوم، الحديد، الماء الذي يحوي أملاحًا، جسم الإنسان</div>
+      <div class="box" style="font-size:40px;padding:28px 36px;margin-top:26px"><b style="color:#0f6e56">عازل: لا يمرّ التيّار</b><br>البلاستيك، المطّاط، الخشب الجافّ، الزجاج، الهواء الجافّ</div>
+      <p class="note" style="margin-top:28px">لا تلمس الأسلاك أو المقابس بيدين مبلّلتين.</p>
+      <div class="grow"></div>
+    </div>${footAr}`) },
+  { name: '24-bac-sciences-svt-fr', w: 1080, h: 1350, html: shell2(`${brand}
+      <span class="chip">Bac sciences expérimentales</span>
+      <h1 class="fr" style="margin-top:48px">La SVT<br>est en ligne.<br><em>15 chapitres.</em></h1>
+      <p class="sub">Reproduction, génétique, évolution,<br>neurophysiologie, immunité.<br>Un cours, un résumé et des exercices<br>corrigés par chapitre.</p>
+      <div class="grow"></div>${footFr}`) },
+  { name: '25-question-9e-identites', w: 1080, h: 1350, html: shell2(`${brand}
+    <div class="rtl" style="display:flex;flex-direction:column;flex:1">
+      <span class="chip">سؤال الإثنين · السنة التاسعة</span>
+      <p class="q">إذا كان <span class="m">a − b = 5</span> و <span class="m">ab = 3</span><br>فما قيمة <span class="m">a² + b²</span> ؟</p>
+      ${optsAr(['19','31','25','28'])}
+      <p class="note">اكتب جوابك في التعاليق. الحلّ مع الشرح غدًا.</p>
+      <div class="grow"></div>
+    </div>${footAr}`) },
+  { name: '26-solution-9e-identites', w: 1080, h: 1350, html: shell2(`${brand}
+    <div class="rtl" style="display:flex;flex-direction:column;flex:1">
+      <span class="chip">حلّ سؤال الإثنين · السنة التاسعة</span>
+      <p class="h2">الجواب: 31</p>
+      <div class="box"><span class="m">(a − b)² = a² + b² − 2ab</span><br><span class="m">25 = a² + b² − 6</span><br><span class="m">a² + b² = 25 + 6 = 31</span></div>
+      <div class="warn">الخطأ الشائع: كتابة <span class="m">a² + b² = (a − b)²</span><br>ونسيان <span class="m">2ab</span>، فنجد 25.</div>
+      <div class="grow"></div>
+    </div>${footAr}`) },
 ];
 (async () => {
   const browser = await chromium.launch();
-  for (const c of cards) {
+  for (const c of cards.filter((x) => !process.argv[4] || process.argv[4].split(',').some((n) => x.name.startsWith(n)))) {
     const page = await browser.newPage({ viewport: { width: c.w, height: c.h }, deviceScaleFactor: 1 });
     await page.setContent(c.html, { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);

@@ -24,6 +24,8 @@ Prends les idées dans `na9ra-campagne`, section 9, en partant de ce que les gro
 - Arabe simple ou darija pour les parents du primaire et du collège ; français pour le lycée.
 - Structure : une accroche (la question d'un parent ou une échéance), ce qu'on obtient en chiffres, la gratuité, le lien suivi, la signature.
 - Vérifie chaque fait (niveau, matière, chapitre) sur le site avant de l'écrire.
+- Toujours une image, sur Facebook aussi. Du 14 au 27 déc. 2026, les 14 publications Facebook parties en simple lien ont touché 0 à 5 personnes chacune ; les 14 publications avec image du 1er au 12 décembre, 6 à 74. Les vacances pèsent dans l'écart, mais le 12 décembre, le même jour, le lien a touché 7 personnes et les images 13 et 16. Le 13 décembre, un texte seul, sans lien, en a touché 21 et 33.
+- Une seule publication par sujet : les 11, 12 et 13 décembre, le même texte est parti deux fois sur Facebook.
 
 Exemple qui a servi :
 > الامتحانات تبدأ يوم الإثنين. في 7 دقائق تعرف مستوى ابنك في الرياضيات: 10 أسئلة، عدد على 20، والدروس التي تحتاج إلى مراجعة قبل الامتحان. مجانًا ودون تسجيل.
