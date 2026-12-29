@@ -8,7 +8,8 @@
 # chaque workflow pris seul ; et du 2026-12-02 03:34 au 12-03 05:25, AUCUN cron de ce dépôt n'a
 # été livré. Un seul workflow ne tient donc pas l'engagement de 26 h. Ce relais est appelé par
 # plusieurs déclencheurs indépendants : `guard-watch` et `content-drift` (crons à eux), et
-# `auto-pr` (chaque poussée de branche — hors planificateur, il a couvert le trou du 12-02).
+# `auto-pr` (chaque poussée de branche — hors planificateur, il a couvert le trou du 12-02 ;
+# les branches `wip/`, `draft/` et `rescue/` ne le lancent plus depuis le 2026-12-29).
 # Rejeu sur l'historique réel : `.github/scripts/backup-cadence-replay.py`.
 #
 # Ne fait JAMAIS échouer son appelant pour une raison de relais (sauf RELAY_STRICT=1) : la garde

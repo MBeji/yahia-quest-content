@@ -29,7 +29,8 @@ Règles qui empêchent le double travail :
    branche `wip/<couple>`, poussée dès le premier point de sauvegarde.
 2. **Un chapitre n'a qu'un auteur à la fois** et une étape ne se refait pas : une lecture faite se
    cite (notes versionnées), un audit fait se cite (rapport versionné), un vocabulaire fait se réutilise.
-3. **Savepoints** sur une branche `wip/<couple>` (jamais d'automerge), **livraison** recomposée en
+3. **Savepoints** sur une branche `wip/<couple>` (jamais d'automerge ; aucune PR ni contrôle GitHub
+   depuis le 2026-12-29, le contrôle est `content:gates` en local), **livraison** recomposée en
    quelques commits thématiques sur la branche désignée de la session (le titre du squash = le dernier
    commit) ; une seule PR privée ouverte à la fois par couple.
 4. **≤ 4 agents** en parallèle (quota « five_hour » consommé, pas une durée) ; le modèle de chaque

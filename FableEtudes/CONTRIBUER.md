@@ -23,7 +23,8 @@
 3. **Prends une étude `validée`** (pas un `brouillon` ni une `gelée`), **réserve-la** (§4).
 4. **Un lot = une PR.** Tu pousses une branche → **une PR s'ouvre et se merge toute seule**
    quand les checks sont verts (§5). Surprise à connaître : **pousser une branche déclenche
-   l'auto-merge.** Pour un point de sauvegarde non fini, préfixe ta branche `wip/`.
+   l'auto-merge.** Pour un point de sauvegarde non fini, préfixe ta branche `wip/` : au dépôt
+   privé, elle ne lance ni PR ni contrôle.
 5. **Doute, ambiguïté, l'étude contredit le code → STOP** et remonte à Mohamed. Ne devine jamais
    (§8).
 
@@ -190,7 +191,8 @@ s'auto-supprime).
 
 **Opt-out volontaire** (travail non fini que tu ne veux PAS voir mergé) : mets `[wip]`, `[draft]`
 ou `[no-automerge]` dans le sujet du commit de tête, **ou** préfixe ta branche `wip/`/`draft/`/
-`rescue/` → la PR s'ouvre en **draft**. Tu la promeus plus tard avec `gh pr ready`. Le label
+`rescue/` → la PR s'ouvre en **draft**. Tu la promeus plus tard avec `gh pr ready`. Au dépôt privé,
+une branche ainsi préfixée n'ouvre **aucune** PR et ne lance aucun contrôle (2026-12-29). Le label
 `no-automerge` gèle une PR.
 
 > ⚠️ **Piège du squash, constaté le 2026-07-20 (#540).** Si tu as marqué le **sujet du commit**,

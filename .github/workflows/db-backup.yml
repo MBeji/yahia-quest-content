@@ -33,8 +33,8 @@
 # seuil « due » de 20 h sautait donc le seul créneau d'une journée. Désormais :
 # - un créneau planifié de ce workflow sauvegarde si la dernière a ≥ DUE_HOURS (12 h) ;
 # - `backup-relay.sh` dispatche ce workflow (target=prod) dès que la dernière a ≥ 10 h, depuis
-#   `guard-watch` et `content-drift` (crons à eux) et `auto-pr` (chaque poussée de branche :
-#   hors planificateur, il a couvert le trou du 12-02).
+#   `guard-watch` et `content-drift` (crons à eux) et `auto-pr` (chaque poussée de branche
+#   hors `wip/`, `draft/`, `rescue/` depuis le 2026-12-29 : hors planificateur, il a couvert le trou du 12-02).
 # Rejeu des 30 derniers jours de créneaux livrés : intervalle maximal 21,7 h, ≈ 1,85 dump/jour.
 # Rétention 7 j (au lieu de 14) : même empreinte de stockage qu'à 1 dump/jour sur 14 j.
 name: db-backup

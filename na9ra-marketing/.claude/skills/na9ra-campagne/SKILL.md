@@ -24,7 +24,7 @@ Sans précision, prends **express**. Si la demande peut désigner deux modes tr�
 
 ## 2. Avant de commencer
 
-- Tout passe par le Chrome de Mohamed (outils `mcp__claude-in-chrome__*`, à charger en un seul ToolSearch). Son PC doit être allumé avec Chrome ouvert. Si Chrome ne répond pas, dis-le et fais ce qui reste possible : brouillons, bilan par connecteurs.
+- Tout passe par le Chrome de Mohamed (outils `mcp__claude-in-chrome__*`, à charger en un seul ToolSearch). Son PC doit être allumé avec Chrome ouvert. Si Chrome ne répond pas, dis-le et fais ce qui reste possible : brouillons, bilan par connecteurs, et la page « Réponses aux groupes » (https://claude.ai/artifact/KNPA1YWS7vkp53FNpVhBEy, privée) avec laquelle Mohamed répond lui-même depuis son téléphone : elle écrit la réponse, numérote le lien suivi et compte les plafonds. Reprends la numérotation du jour là où elle s'est arrêtée.
 - Travaille dans tes propres onglets et ferme-les à la fin. Ne touche pas aux onglets déjà ouverts.
 - Sur facebook.com, vérifie que le profil actif est la Page : les zones de saisie disent « Commenter en tant que Na9ra Nal3ab ». Si c'est le profil personnel de Mohamed, bascule sur la Page par le menu profil ; si un mot de passe est demandé, arrête-toi. Instagram : Mohamed s'y connecte lui-même.
 - L'interface Facebook est en français : les scripts s'appuient sur « il y a 3 heures » et « Commenter en tant que ».
@@ -67,21 +67,21 @@ Ces règles protègent Mohamed, la Page et les parents. Elles valent pour les tr
 
 ## 5. Ce que la plateforme couvre
 
-Relevé du 29 nov. 2026 ; à revérifier, le contenu s'étend. Pages : `/programme`, `/niveau/{niveau}`, `/matiere/{slug}`.
+Relevé du 28 déc. 2026 (131 matières de niveau en ligne ; chaque chapitre a un résumé et des exercices) ; à revérifier, le contenu s'étend. Pages : `/programme`, `/niveau/{niveau}`, `/matiere/{slug}`. Sauf mention contraire, le slug est la matière suivie du niveau (`math-3eme-sec-info`).
 
 | Niveau | Page `/niveau/…` | Matières ouvertes (slug) |
 |---|---|---|
 | 1ère, 2ème base | `ecole-1ere-base`, `ecole-2eme-base` | math, arabic, eveil-scientifique, education-islamique (suffixe `-1ere`, `-2eme`) |
 | 3ème à 5ème base | `ecole-3eme-base` … `ecole-5eme-base` | les mêmes + french (suffixe `-3eme`, `-4eme`, `-5eme`) |
-| 6ème (concours) | `concours-6eme` | math-6eme, arabic-6eme, french-6eme, english-6eme, eveil-scientifique-6eme |
+| 6ème (concours) | `concours-6eme` | math, arabic, french, english, eveil-scientifique, education-islamique (suffixe `-6eme`) |
 | 7ème, 8ème | `ecole-7eme-base`, `ecole-8eme-base` | math, french, arabic, english, sciences-physiques, sciences-vie-terre (suffixe `-7eme`, `-8eme`) |
 | 9ème (concours) | `concours-9eme` | sans suffixe : math, french, arabic, english, sciences-vie-terre, et `svt` qui ouvre en réalité la physique |
-| 1ère secondaire | `ecole-1ere-sec` | math, physique, chimie, svt, french, english (suffixe `-1ere-sec`) |
-| 2ème secondaire | `ecole-2eme-sec-sciences`, `-lettres`, `-eco-services`, `-info` | sciences : math, french, english ; lettres : arabic, french, english ; eco-services : french, english ; info : math, french, english (ex. `math-2eme-sec-sciences`) |
-| 3ème secondaire | `ecole-3eme-sec-math`, `-sciences-exp`, `-lettres`, `-eco-gestion`, `-techniques`, `-info` | english partout ; sciences-exp : + svt, physique |
-| Bac | `concours-bac-math`, `-sciences-exp`, `-lettres`, … | math : math, physique, french, english, philosophie ; sciences-exp : les mêmes + chimie ; lettres : english, philosophie ; autres sections : à vérifier |
+| 1ère secondaire | `ecole-1ere-sec` | math, physique, chimie, svt, french, english, et `arabe-1ere-sec` |
+| 2ème secondaire | `ecole-2eme-sec-sciences`, `-lettres`, `-eco-services`, `-info` | sciences : math, physique, chimie, svt, french, english ; lettres : arabic, french, english ; eco-services : french, english ; info : math, chimie, french, english |
+| 3ème secondaire | `ecole-3eme-sec-math`, `-sciences-exp`, `-lettres`, `-eco-gestion`, `-techniques`, `-info` | english partout ; math, sciences-exp, techniques et info : + math, physique, chimie ; sciences-exp : + svt ; eco-gestion : + gestion ; lettres : english seul |
+| Bac | `concours-bac-math`, `-sciences-exp`, `-lettres`, `-eco-gestion`, `-techniques`, `-info` | english et philosophie partout ; hors lettres : + math, french, `arabe-bac-…` ; math, sciences-exp, techniques et info : + physique, chimie ; sciences-exp : + svt ; techniques : + technologie ; info : + informatique ; eco-gestion : + gestion, histoire-geo ; lettres : + `arabic-bac-lettres`, histoire-geo |
 
-Non couvert à cette date, alors que ce sont les demandes les plus fréquentes : histoire-géographie, éducation civique, informatique, technologie, musique, éducation islamique au collège, SVT au Bac, anglais avant la 6ème, production écrite en arabe 5ème et en français.
+Non couvert à cette date, alors que ce sont des demandes fréquentes : histoire-géographie avant le Bac, éducation civique, informatique et technologie au collège, musique, éducation islamique au collège, anglais avant la 6ème, production écrite en arabe 5ème et en français. Ouverts depuis le relevé du 29 nov. : éducation islamique en 6ème, SVT au Bac sciences, physique, chimie et SVT en 2ème sciences, maths en 3ème, technologie, informatique et histoire-géographie au Bac.
 
 Vérifier qu'un chapitre existe, dans un onglet ouvert sur `https://www.na9ranal3ab.tn/programme` :
 
@@ -102,7 +102,7 @@ Par ordre de rendement observé :
 3. **Parents de 7ème.** Très demandeurs, mais souvent sur des matières non couvertes ; répondre quand c'est sciences, maths ou langues.
 4. **Lycéens (2ème et 3ème sciences, Bac).** Ce sont les élèves qui écrivent, souvent en français.
 
-Moments : le soir de 18 h à 21 h, le dimanche soir surtout, et les deux semaines qui précèdent chaque série de devoirs de synthèse. À chaque nouvelle campagne, vérifie le calendrier scolaire officiel de l'année par une recherche web au lieu de supposer les dates.
+Moments : le soir de 18 h à 21 h, le dimanche soir surtout, et les deux semaines qui précèdent chaque série de devoirs de synthèse. En 2026-2027 : devoirs de synthèse du 2ème trimestre du 22 février au 13 mars, vacances du 1er au 7 février et du 15 au 28 mars (examens.tn, relevé le 28 déc. 2026). À chaque nouvelle campagne, vérifie le calendrier scolaire officiel de l'année par une recherche web au lieu de supposer les dates.
 
 ## 7. Liens suivis
 
