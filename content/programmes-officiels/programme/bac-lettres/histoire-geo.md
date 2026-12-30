@@ -83,6 +83,8 @@ est attribuée à son auteur ; aucun jugement ajouté.
 | 43 | G23 | `43-sahil-zuruf-tanmiya` | البلدان الأقل تقدّما بالساحل الإفريقي : ظروف التنمية | `206422P02` · p. 286-303 |
 | 44 | GM3 | `44-manhajiyyat-kharita` | منهجية الخريطة الجغرافية : القراءة والإنجاز | `206422P02` · p. 304-312 |
 
+**Alternance en géographie (Lettres, Économie-gestion).** Les axes « الولايات المتحدة الأمريكية » (ch.26-31) et « الاتحاد الأوروبي » (ch.32-37) s'enseignent en alternance : États-Unis en 2022-2023 et 2023-2024 (<https://orientini.com/AR/Annonces_Orientation_Formation_Emploi/11318/x>), Union européenne en 2024-2025 et 2025-2026 (<https://orientini.com/AR/Annonces_Orientation_Formation_Emploi/14259/x>), circulaires rapportées par orientini, consultées le 2026-12-30. Pour 2026-2027, aucune circulaire trouvée : les États-Unis sont une **déduction** du rythme de deux ans, et l'avis à l'élève (ch.26-37) lui demande de vérifier avec son professeur. À confirmer, puis à revoir à chaque rentrée.
+
 # Leçons
 
 ## H00 — تقديم الكتاب والبرنامج والمحور الأوّل (207422P00, p. 3–5)
