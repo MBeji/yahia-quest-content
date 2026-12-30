@@ -7,7 +7,7 @@
   "displayOrder": 21,
   "questions": [
     {
-      "prompt": "Depart.txt (un entier par ligne) et Amplitude.dat sont sous la racine du disque C. Amplitude.dat, à générer, contient des enregistrements à deux champs : Cycle (les intensités d'un cycle, séparées par « # ») et Periode (le nombre d'impulsions du cycle).\nQuelles instructions ouvrent les deux fichiers, de noms logiques Fd (Depart.txt) et Fa (Amplitude.dat) ?",
+      "prompt": "Depart.txt est un fichier texte déjà rempli (un entier par ligne). Amplitude.dat est un fichier d'enregistrements à générer. Les deux sont sous la racine du disque C. Chaque enregistrement a deux champs : Cycle (les intensités d'un cycle, séparées par « # ») et Periode (le nombre d'impulsions du cycle).\nQuelles instructions ouvrent les deux fichiers, de noms logiques Fd (Depart.txt) et Fa (Amplitude.dat) ?",
       "options": [
         {
           "id": "a",
@@ -51,16 +51,16 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Chaque élément du fichier a une chaîne (Cycle) et un entier (Periode) : on déclare l'enregistrement, puis le fichier de ce type ✓. Un fichier texte ne contient pas d'enregistrements. Un fichier de chaînes perd la période. La dernière échange les types des deux champs.",
+      "explanation": "Chaque élément du fichier a une chaîne (Cycle) et un entier (Periode) : on déclare l'enregistrement, puis le fichier de ce type ✓. Un fichier texte ne contient pas d'enregistrements. Un fichier de chaînes perd la période. Déclarer Cycle en Entier et Periode en Chaine échange les types des deux champs.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "L'intensité d'une impulsion est un entier. Pour obtenir la suivante : 1) on la convertit en binaire ; 2) on inverse l'ordre des bits (miroir) ; 3) on convertit le miroir en base 10, puis on ajoute 2.\nQuelle intensité suit l'intensité 39 ?",
+      "prompt": "L'intensité d'une impulsion est un entier. Pour obtenir la suivante : 1) on la convertit en binaire ; 2) on inverse l'ordre des bits (miroir) ; 3) on convertit le miroir en base 10, puis on ajoute 2.\nQuelle intensité suit l'intensité 35 ?",
       "answerKey": {
-        "value": 59
+        "value": 51
       },
-      "explanation": "39 = 100111. Son miroir est 111001, soit 32 + 16 + 8 + 1 = 57. On ajoute 2 : 59 ✓.",
+      "explanation": "35 = 100011. Son miroir est 110001, soit 32 + 16 + 1 = 49. On ajoute 2 : 51 ✓.",
       "difficulty": 2
     },
     {
@@ -84,7 +84,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le cycle commence par la valeur de départ et s'arrête avant son retour : « 39#59#57#41 », de période 4 ✓. La deuxième répète 39. La troisième oublie de commencer par le départ. La dernière range les valeurs avant l'ajout de 2.",
+      "explanation": "Le cycle commence par la valeur de départ et s'arrête avant son retour : « 39#59#57#41 », de période 4 ✓. « 39#59#57#41#39 » répète 39. « 59#57#41#39 » ne commence pas par le départ. « 39#57#55#39#37 » range les valeurs avant l'ajout de 2.",
       "difficulty": 2
     },
     {

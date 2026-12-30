@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Soit N un entier > 10. b est la somme des facteurs premiers distincts de N. N est un nombre fort si la somme, calculée en base 10, des chiffres de son écriture en base b est égale à b. Au-delà de 9, les chiffres sont A (10) à F (15).\nPour N = 7840, quelle est la valeur de b ?",
+      "prompt": "Soit N un entier > 10. b est la somme des facteurs premiers distincts de N. N est un nombre fort si la somme, calculée en base 10, des chiffres de son écriture en base b est égale à b. Au-delà de 9, les chiffres sont A (10) à F (15).\nPour N = 1350, quelle est la valeur de b ?",
       "answerKey": {
-        "value": 14
+        "value": 10
       },
-      "explanation": "7840 = 2⁵ × 5 × 7². Les facteurs premiers distincts sont 2, 5 et 7 : b = 2 + 5 + 7 = 14 ✓. Les exposants ne comptent pas.",
+      "explanation": "1350 = 2 × 3³ × 5². Les facteurs premiers distincts sont 2, 3 et 5 : b = 2 + 3 + 5 = 10 ✓. Les exposants ne comptent pas.",
       "difficulty": 2
     },
     {
@@ -64,7 +64,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit N un entier > 10. b est la somme des facteurs premiers distincts de N. N est un nombre fort si la somme, calculée en base 10, des chiffres de son écriture en base b est égale à b. Au-delà de 9, les chiffres sont A (10) à F (15).\nNbreFort (N) crée le fichier NF.dat dans le dossier « Travail » du disque D et y range tous les nombres forts de [10..N] dont la somme b des facteurs premiers distincts est ≤ 16 : champs Nbre et Base.\nSommeFacteurs (i) retourne b et Somme (i, b) la somme des chiffres de i en base b. Pour quels i faut-il écrire un enregistrement ?",
+      "prompt": "Soit N un entier > 10. b est la somme des facteurs premiers distincts de N. N est un nombre fort si la somme, calculée en base 10, des chiffres de son écriture en base b est égale à b. Au-delà de 9, les chiffres sont A (10) à F (15).\nNbreFort (N) crée le fichier d'enregistrements NF.dat dans le dossier « Travail » du disque D et y range tous les nombres forts de [10..N] dont la somme b des facteurs premiers distincts est ≤ 16 : champs Nbre et Base.\nSommeFacteurs (i) retourne b et Somme (i, b) la somme des chiffres de i en base b. Pour quels i faut-il écrire un enregistrement ?",
       "options": [
         {
           "id": "a",
@@ -88,7 +88,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "NbreFort (N) crée le fichier NF.dat dans le dossier « Travail » du disque D et y range tous les nombres forts de [10..N] dont la somme b des facteurs premiers distincts est ≤ 16 : champs Nbre et Base.\nF est le nom logique du fichier. Quelle instruction le crée ?",
+      "prompt": "NbreFort (N) crée le fichier d'enregistrements NF.dat dans le dossier « Travail » du disque D et y range tous les nombres forts de [10..N] dont la somme b des facteurs premiers distincts est ≤ 16 : champs Nbre et Base.\nF est le nom logique du fichier. Quelle instruction le crée ?",
       "options": [
         {
           "id": "a",
@@ -108,7 +108,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Un fichier d'enregistrements est un fichier de données : on le crée avec \"wb\", dans le dossier demandé ✓. \"rb\" lit un fichier existant. \"w\" crée un fichier texte. Le dernier chemin oublie le disque D et le dossier « Travail ».",
+      "explanation": "Un fichier d'enregistrements est un fichier de données : on le crée avec \"wb\", dans le dossier demandé ✓. \"rb\" lit un fichier existant. \"w\" crée un fichier texte. Le chemin « NF.dat » seul oublie le disque D et le dossier « Travail ».",
       "difficulty": 2
     },
     {

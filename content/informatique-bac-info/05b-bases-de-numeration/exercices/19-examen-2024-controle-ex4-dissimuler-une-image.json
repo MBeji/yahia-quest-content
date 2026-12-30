@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Il faut d'abord le type Pixel, puis une matrice de pixels de 400 lignes (maximum de L) sur 500 colonnes (maximum de C) ✓. Une matrice d'entiers ne garde qu'une couleur par case. 500 lignes sur 400 colonnes échange les deux bornes. La dernière déclare Pixel sans l'utiliser.",
+      "explanation": "Il faut d'abord le type Pixel, puis une matrice de pixels de 400 lignes (maximum de L) sur 500 colonnes (maximum de C) ✓. Une matrice d'entiers ne garde qu'une couleur par case. 500 lignes sur 400 colonnes échange les deux bornes. « Tableau de 400 * 500 Entier » laisse le type Pixel inutilisé.",
       "difficulty": 2
     },
     {
@@ -56,11 +56,11 @@
         },
         {
           "id": "d",
-          "text": "153 ; 195 ; 181"
+          "text": "155 ; 204 ; 186"
         }
       ],
       "correctOption": "a",
-      "explanation": "R : 1001 1011 et 1001 1011 donnent 1001 1001 = 153. V : 0011 1100 et 1100 1000 donnent 0011 1100 = 60. B : 0101 1010 et 1011 1110 donnent 0101 1011 = 91 ✓. « 155 ; 56 ; 94 » prend les 4 derniers bits de Img2. « 185 ; 204 ; 171 » garde les 4 derniers bits de Img1. « 153 ; 195 ; 181 » place à gauche les bits de Img2.",
+      "explanation": "R : 1001 1011 et 1001 1011 donnent 1001 1001 = 153. V : 0011 1100 et 1100 1000 donnent 0011 1100 = 60. B : 0101 1010 et 1011 1110 donnent 0101 1011 = 91 ✓. « 155 ; 56 ; 94 » prend les 4 derniers bits de Img2. « 185 ; 204 ; 171 » garde les 4 derniers bits de Img1. « 155 ; 204 ; 186 » colle les 4 premiers bits de Img2 devant les 4 derniers bits de Img1.",
       "difficulty": 2
     },
     {
@@ -80,11 +80,11 @@
         },
         {
           "id": "d",
-          "text": "j < C"
+          "text": "j = C - 1"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le « # » se place entre deux pixels : on l'ajoute après chaque pixel sauf le dernier, d'indice C − 1 ✓. Avec j ≤ C − 1 ou j < C, un « # » reste en fin de ligne. Avec j > 0, il manque après le premier pixel et il en reste un en fin de ligne.",
+      "explanation": "Le « # » se place entre deux pixels : on l'ajoute après chaque pixel sauf le dernier, d'indice C − 1 ✓. Avec j ≤ C − 1, un « # » reste en fin de ligne. Avec j = C − 1, le seul « # » est en fin de ligne. Avec j > 0, il manque après le premier pixel et il en reste un en fin de ligne.",
       "difficulty": 2
     },
     {
@@ -132,7 +132,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Sur 8 bits, p Div 16 vaut les 4 bits de gauche et p Mod 16 les 4 bits de droite. On garde les 4 bits de gauche de p1, à leur place (× 16), et on ajoute les 4 bits de gauche de p2 ✓. p1 Mod 16 garde les mauvais bits de p1. p2 Mod 16 prend les mauvais bits de p2. La dernière place p2 à gauche et p1 à droite.",
+      "explanation": "Sur 8 bits, p Div 16 vaut les 4 bits de gauche et p Mod 16 les 4 bits de droite. On garde les 4 bits de gauche de p1, à leur place (× 16), et on ajoute les 4 bits de gauche de p2 ✓. p1 Mod 16 garde les mauvais bits de p1. p2 Mod 16 prend les mauvais bits de p2. (p1 Div 16) + (p2 Div 16) * 16 place p2 à gauche et p1 à droite.",
       "difficulty": 3
     }
   ]

@@ -7,27 +7,27 @@
   "displayOrder": 18,
   "questions": [
     {
-      "prompt": "La fonction Décimal_Binaire (N) retourne une chaîne qui représente l'équivalent binaire de l'entier N ≥ 0.\n```\nFonction Décimal_Binaire (N : Entier)\n                         : Chaine\nDEBUT\n    ch ← \"\"\n    Répéter\n        ………\n        N ← N Div 2\n    Jusqu'à N = 0\n    Retourner ch\nFIN\n```\nQuelle ligne complète la boucle ?",
+      "prompt": "La fonction Décimal_Binaire (N) doit retourner l'écriture binaire de l'entier N ≥ 0. Un élève écrit :\n```\nFonction Décimal_Binaire (N : Entier)\n                         : Chaine\nDEBUT\n    ch ← \"\"\n    Tant que N > 0 Faire\n        ch ← Convch (N Mod 2) + ch\n        N ← N Div 2\n    Fin Tant que\n    Retourner ch\nFIN\n```\nQue retourne-t-elle pour N = 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "ch ← Convch (N Mod 2) + ch"
+          "text": "La chaîne vide"
         },
         {
           "id": "b",
-          "text": "ch ← ch + Convch (N Mod 2)"
+          "text": "La chaîne « 0 »"
         },
         {
           "id": "c",
-          "text": "ch ← Convch (N Div 2) + ch"
+          "text": "La chaîne « 1 »"
         },
         {
           "id": "d",
-          "text": "ch ← Convch (N Mod 2)"
+          "text": "Rien : la boucle ne finit jamais"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le reste N Mod 2 est le bit de droite restant : chaque nouveau bit se place devant les précédents ✓. L'ajouter à droite donne le nombre à l'envers. N Div 2 est le quotient, pas un bit. Sans « + ch », seul le dernier reste est gardé.",
+      "explanation": "Pour N = 0, la condition N > 0 est fausse dès le départ : la boucle ne s'exécute pas et ch reste vide ✓. « 0 » demanderait au moins un tour, comme avec Répéter. « 1 » ne correspond à aucun reste de 0. Une boucle qui ne tourne pas s'arrête forcément.",
       "difficulty": 2
     },
     {
@@ -67,15 +67,15 @@
         },
         {
           "id": "c",
-          "text": "res ← res + T[i]"
+          "text": "res ← T[Valeur (Oct[i])]"
         },
         {
           "id": "d",
-          "text": "res ← res + Décimal_Binaire (Valeur (Oct[i]))"
+          "text": "res ← res + Convch (Valeur (Oct[i]))"
         }
       ],
       "correctOption": "a",
-      "explanation": "Chaque chiffre Oct[i], de gauche à droite, est remplacé par la case dont il donne le numéro, ajoutée à la suite ✓. L'ajouter devant inverse l'ordre des paquets. T[i] utilise la position au lieu du chiffre. Décimal_Binaire seule ne donne pas toujours 3 bits.",
+      "explanation": "Chaque chiffre Oct[i], de gauche à droite, est remplacé par la case dont il donne le numéro, ajoutée à la suite ✓. L'ajouter devant inverse l'ordre des paquets. Sans « res + », seul le dernier paquet reste. Convch (Valeur (Oct[i])) recopie le chiffre octal sans le convertir.",
       "difficulty": 2
     },
     {
