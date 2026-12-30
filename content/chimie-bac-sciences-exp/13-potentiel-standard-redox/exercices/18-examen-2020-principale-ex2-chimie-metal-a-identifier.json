@@ -32,7 +32,7 @@
     },
     {
       "type": "matching",
-      "prompt": "Classement : Pouvoir oxydant décroissant dans l'ordre : Cu²⁺/Cu, H₃O⁺/H₂, Sn²⁺/Sn, Ni²⁺/Ni, Co²⁺/Co, Fe²⁺/Fe.\nOn connaît E°(H₃O⁺/H₂) = 0 V, E°(Ni²⁺/Ni) = −0,26 V et E°(Co²⁺/Co) = −0,28 V. Placer les trois potentiels standards restants.",
+      "prompt": "Couples classés par pouvoir oxydant décroissant : Cu²⁺/Cu, H₃O⁺/H₂, Sn²⁺/Sn, Ni²⁺/Ni, Co²⁺/Co, Fe²⁺/Fe.\nOn connaît E°(H₃O⁺/H₂) = 0 V, E°(Ni²⁺/Ni) = −0,26 V et E°(Co²⁺/Co) = −0,28 V. Placer les trois potentiels standards restants.",
       "options": [
         {
           "id": "l1",
@@ -70,24 +70,24 @@
       "difficulty": 1
     },
     {
-      "prompt": "Pile (P₂), à 25 °C : Co | Co²⁺ (C) || M²⁺ (C) | M, avec E°(Co²⁺/Co) = −0,28 V et M un métal à découvrir. On mesure une f.é.m. initiale E_i₂ > 0, puis on relie les bornes à un circuit extérieur. Quelle réaction se produit spontanément ?",
+      "prompt": "Pile (P₂), à 25 °C : Co | Co²⁺ (C) || M²⁺ (C) | M, avec E°(Co²⁺/Co) = −0,28 V et M un métal à découvrir. On mesure une f.é.m. initiale E_i₂ > 0, puis on relie les bornes à un circuit extérieur. Quelle réaction se produit spontanément, et pourquoi ?",
       "options": [
         {
           "id": "a",
-          "text": "M + Co²⁺ → M²⁺ + Co",
-          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+          "text": "M + Co²⁺ → M²⁺ + Co : E_i₂ > 0 impose la réaction inverse",
+          "misconceptionTag": "phys.pile.signe-de-e-lu-a-l-envers"
         },
         {
           "id": "b",
-          "text": "Co + M²⁺ → Co²⁺ + M"
+          "text": "Co + M²⁺ → Co²⁺ + M : E_i₂ > 0 impose la réaction directe"
         },
         {
           "id": "c",
-          "text": "Co²⁺ + M²⁺ → Co + M"
+          "text": "Co + M²⁺ → Co²⁺ + M : E_i₂ > 0, donc M est la borne négative"
         },
         {
           "id": "d",
-          "text": "Co + M → Co²⁺ + M²⁺"
+          "text": "M + Co²⁺ → M²⁺ + Co : E_i₂ > 0, donc M est la borne négative"
         }
       ],
       "correctOption": "b",
@@ -152,16 +152,16 @@
         },
         {
           "id": "b",
-          "text": "−0,30 V : valeur la plus proche, celle du nickel",
+          "text": "−0,30 V : M est le cobalt",
           "misconceptionTag": "phys.pile.e0-gauche-moins-droite"
         },
         {
           "id": "c",
-          "text": "−0,14 V : M est l'étain"
+          "text": "−0,28 V : M est le cobalt"
         },
         {
           "id": "d",
-          "text": "−0,44 V : M est le fer"
+          "text": "−0,25 V : M est le nickel"
         }
       ],
       "correctOption": "a",
