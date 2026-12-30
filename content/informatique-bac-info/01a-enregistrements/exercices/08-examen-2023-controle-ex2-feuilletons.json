@@ -1,0 +1,89 @@
+{
+  "title": "🏛️ Bac 2023 contrôle · Exercice 2 ⭐⭐ : Les feuilletons et leurs réalisateurs",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Voici les nouveaux types :\n```\nPersonne = Enregistrement\n    Nom, Prenom : Chaîne de caractères\n    Nationnalite : Chaîne de caractères\nFin\nFeuilleton = Enregistrement\n    Titre : Chaîne de caractères\n    Nombre_episodes : Entier\n    Annee_production : Entier\n    Realisateur : Personne\nFin\nTab = Tableau de 50 Feuilleton\n```\nCollection est un tableau de type Tab, déjà rempli par N feuilletons (N ≥ 4). Parmi ces instructions, lesquelles sont valides ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire (Collection[0].Titre)"
+        },
+        {
+          "id": "b",
+          "text": "Ecrire (Collection[2].Realisateur)"
+        },
+        {
+          "id": "c",
+          "text": "Ecrire (Collection[3])"
+        },
+        {
+          "id": "d",
+          "text": "Ecrire (Collection[2].Realisateur.Nom)"
+        },
+        {
+          "id": "e",
+          "text": "Ecrire (Collection[N-1].Annee_production)"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "d", "e"]
+      },
+      "explanation": "On lit ou on écrit un champ de type simple : Titre (chaîne), Realisateur.Nom (chaîne) et Annee_production (entier) sont valides ✓. Realisateur est lui-même un enregistrement et Collection[3] est une fiche entière : on ne les écrit pas en bloc, mais champ par champ. En Python, print affiche le dictionnaire brut, mais l'algorithme n'a pas cette instruction.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici les nouveaux types :\n```\nPersonne = Enregistrement\n    Nom, Prenom : Chaîne de caractères\n    Nationnalite : Chaîne de caractères\nFin\nFeuilleton = Enregistrement\n    Titre : Chaîne de caractères\n    Nombre_episodes : Entier\n    Annee_production : Entier\n    Realisateur : Personne\nFin\nTab = Tableau de 50 Feuilleton\n```\nCollection, de type Tab, contient N feuilletons aux indices 0 à N − 1. En Python, chaque fiche est un dictionnaire dont les clés sont les noms des champs (Nationnalite s'écrit ici comme dans le sujet). Quelle instruction affiche la nationalité du réalisateur du dernier feuilleton ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```python\nprint(Collection[N]\n      ['Realisateur']['Nationnalite'])\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```python\nprint(Collection[N-1]['Nationnalite'])\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```python\nprint(Collection[N-1]\n      ['Realisateur']['Nationnalite'])\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```python\nprint(Collection['Realisateur']\n      [N-1]['Nationnalite'])\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le dernier feuilleton est Collection[N-1]. Son champ Realisateur est une fiche Personne, qui contient Nationnalite : on enchaîne les deux noms ✓. L'indice N est après le dernier. Nationnalite n'est pas un champ direct de Feuilleton. Collection est un tableau : il faut d'abord choisir la case.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici les nouveaux types :\n```\nPersonne = Enregistrement\n    Nom, Prenom : Chaîne de caractères\n    Nationnalite : Chaîne de caractères\nFin\nFeuilleton = Enregistrement\n    Titre : Chaîne de caractères\n    Nombre_episodes : Entier\n    Annee_production : Entier\n    Realisateur : Personne\nFin\nTab = Tableau de 50 Feuilleton\n```\nCollection, de type Tab, contient N feuilletons. La fonction Nb_Feuilletons (Collection : Tab, N : Entier) : Entier calcule le nombre de feuilletons dont l'année de production est inférieure ou égale à 2022. Quel corps convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nnb ← 0\nPour i de 0 à N - 1 Faire\n    a ← Collection[i].Annee_production\n    Si a < 2022 Alors\n        nb ← nb + 1\n    FinSi\nFin Pour\nRetourner nb\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nnb ← 0\nPour i de 0 à N - 1 Faire\n    a ← Collection[i].Annee_production\n    Si a ≤ 2022 Alors\n        nb ← nb + 1\n    FinSi\nFin Pour\nRetourner nb\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nnb ← 0\nPour i de 0 à N - 1 Faire\n    a ← Collection[i].Annee_production\n    Si a ≤ 2022 Alors\n        nb ← nb + i\n    FinSi\nFin Pour\nRetourner nb\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nnb ← 0\nPour i de 0 à N - 1 Faire\n    a ← Collection[i].Annee_production\n    Si a ≤ 2022 Alors\n        nb ← nb + 1\n        Retourner nb\n    FinSi\nFin Pour\nRetourner nb\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le compteur part de 0, avance de 1 pour chaque feuilleton dont l'année est au plus 2022, puis il est retourné après la boucle ✓. Avec <, les feuilletons de 2022 sont oubliés. Ajouter i additionne des indices au lieu de compter. Retourner dans le Si arrête la fonction au premier feuilleton trouvé.",
+      "difficulty": 2
+    }
+  ]
+}

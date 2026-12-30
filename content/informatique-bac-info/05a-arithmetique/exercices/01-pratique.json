@@ -7,147 +7,147 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "On applique la méthode de la différence à (a, b) = (48, 18). Quel couple obtient-on après la deuxième étape ?",
+      "prompt": "Dans la méthode des différences, après une étape, le couple (a, b) vaut (14, 9). Lequel de ces couples peut être celui d'avant l'étape ?",
       "options": [
         {
           "id": "a",
-          "text": "(30, 18)"
+          "text": "(5, 9)"
         },
         {
           "id": "b",
-          "text": "(12, 18)"
+          "text": "(14, 5)"
         },
         {
           "id": "c",
-          "text": "(12, 6)"
+          "text": "(23, 9)"
         },
         {
           "id": "d",
-          "text": "(6, 6)"
+          "text": "(28, 18)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Depuis (23, 9), a est le plus grand : a devient 23 − 9 = 14, couple (14, 9) ✓. Depuis (5, 9), b devient 4 : (5, 4). Depuis (14, 5), a devient 9 : (9, 5). Depuis (28, 18), a devient 10 : (10, 18). Remonter d'une étape, c'est ajouter à l'un des deux nombres la valeur de l'autre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On veut calculer Aₙᵖ avec une boucle qui fait ar = ar * i, en partant de ar = 1. Quelle boucle donne le bon résultat pour tous les p de 1 à n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "for i in range(n - p, n):"
+        },
+        {
+          "id": "b",
+          "text": "for i in range(n - p + 1, n + 1):"
+        },
+        {
+          "id": "c",
+          "text": "for i in range(n - p, n + 1):"
+        },
+        {
+          "id": "d",
+          "text": "for i in range(n - p + 1, n - 1):"
         }
       ],
       "correctOption": "b",
-      "explanation": "Étape 1 : 48 > 18, donc a devient 48 − 18 = 30, couple (30, 18). Étape 2 : 30 > 18, donc a devient 30 − 18 = 12, couple (12, 18) ✓. Le couple (30, 18) est celui de la première étape. Le couple (12, 6) n'arrive qu'à la troisième étape, quand b devient 18 − 12 = 6. Le couple (6, 6) est le dernier : a = b = 6 est le PGCD.",
+      "explanation": "Les p facteurs vont de n − p + 1 à n. L'ordre de la multiplication ne change pas le produit : on peut monter, à condition d'écrire n + 1, car la borne de fin est exclue ✓. range(n − p, n) donne p facteurs décalés de 1. range(n − p, n + 1) en donne un de trop. range(n − p + 1, n − 1) oublie n − 1 et n.",
       "difficulty": 1
     },
     {
-      "prompt": "Que vaut A₅⁴, le nombre d'arrangements de 4 éléments parmi 5 ?",
+      "prompt": "Parmi 7 élèves, on désigne un chef de délégation, puis, parmi les autres, 2 accompagnants qui ont le même rôle. Combien de délégations différentes sont possibles ?",
       "options": [
         {
           "id": "a",
-          "text": "625"
+          "text": "22"
         },
         {
           "id": "b",
-          "text": "24"
+          "text": "35"
         },
         {
           "id": "c",
-          "text": "60"
+          "text": "105"
         },
         {
           "id": "d",
-          "text": "120"
+          "text": "210"
         }
       ],
-      "correctOption": "d",
-      "explanation": "A₅⁴ = 5 × 4 × 3 × 2 = 120 ✓ : quatre facteurs, de 5 jusqu'à n − p + 1 = 2 ; c'est aussi A₅⁵ = 5!, car le facteur 1 manquant ne change pas le produit. Le nombre 24 = 4! confond le nombre d'arrangements avec p!. Le nombre 60 = A₅³ s'arrête un facteur trop tôt. Le nombre 625 = 5⁴ autorise le même élément plusieurs fois, alors qu'un arrangement prend des éléments distincts.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Dans quel cas calcule-t-on une combinaison, et non un arrangement ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Choisir 3 élèves parmi 10 pour former une équipe de volontaires"
-        },
-        {
-          "id": "b",
-          "text": "Classer 3 élèves parmi 10 sur le podium : 1er, 2e et 3e"
-        },
-        {
-          "id": "c",
-          "text": "Choisir parmi 10 élèves un président, un secrétaire et un trésorier"
-        },
-        {
-          "id": "d",
-          "text": "Composer un code de 3 chiffres tous différents, avec les chiffres de 0 à 9"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Une équipe de volontaires n'a ni ordre ni rôles : choisir Aya, Sami et Nour, c'est choisir la même équipe quel que soit l'ordre, donc une combinaison C₁₀³ ✓. Le podium, les trois rôles et le code de 3 chiffres distincts ont chacun un ordre qui compte : échanger deux éléments change le résultat, ce sont des arrangements.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Lequel de ces nombres est divisible par 5 mais pas par 10 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "2 332"
-        },
-        {
-          "id": "b",
-          "text": "3 240"
-        },
-        {
-          "id": "c",
-          "text": "7 050"
-        },
-        {
-          "id": "d",
-          "text": "8 615"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Le nombre 8 615 se termine par 5 : il est divisible par 5, et pas par 10 qui exige un chiffre des unités égal à 0 ✓. Les nombres 3 240 et 7 050 se terminent par 0 : ils sont divisibles par 5 et par 10. Le nombre 2 332 se termine par 2 : il n'est divisible ni par 5 ni par 10.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Dans la boucle de la fonction Pgcd, quelle instruction faut-il à la place des points ?\nTant que a ≠ b Faire Si a > b Alors a ← a - b Sinon … Fin Si Fin Tant que",
-      "options": [
-        {
-          "id": "a",
-          "text": "a ← a - b"
-        },
-        {
-          "id": "b",
-          "text": "b ← b - a"
-        },
-        {
-          "id": "c",
-          "text": "a ← b - a"
-        },
-        {
-          "id": "d",
-          "text": "b ← a - b"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Quand a < b, il faut retrancher a de b : b ← b - a garde un couple d'entiers positifs ✓. Avec a ← a - b, le couple (4, 6) donne a = −2, puis −8 : a s'éloigne de b et la boucle ne s'arrête pas. Avec a ← b - a, (4, 6) donne (2, 6), puis (4, 6) de nouveau : le couple tourne en rond. Avec b ← a - b, b devient négatif (4 − 6 = −2), puis a grandit sans fin.",
+      "correctOption": "c",
+      "explanation": "Le chef se choisit de 7 façons. Les 2 accompagnants, sans ordre, se choisissent parmi 6 : C₆² = 15 façons. On multiplie : 7 × 15 = 105 ✓. Le nombre 210 = 7 × 6 × 5 donne un ordre aux accompagnants. Le nombre 35 = C₇³ oublie que le chef a un rôle à part. Le nombre 22 additionne 7 et 15 au lieu de multiplier.",
       "difficulty": 2
     },
     {
-      "prompt": "Lequel de ces nombres est divisible par 3 mais pas par 9 ?",
+      "prompt": "Un entier n a pour décomposition 2³ × 3 × 7. Lequel de ces nombres divise n ?",
       "options": [
         {
           "id": "a",
-          "text": "1 245"
+          "text": "16"
         },
         {
           "id": "b",
-          "text": "3 173"
+          "text": "18"
         },
         {
           "id": "c",
-          "text": "4 105"
+          "text": "42"
         },
         {
           "id": "d",
-          "text": "5 274"
+          "text": "49"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un diviseur de n n'utilise que les facteurs de n, avec des exposants au plus égaux. 42 = 2 × 3 × 7 convient ✓. 16 = 2⁴ demande quatre facteurs 2, n en a trois. 18 = 2 × 3² demande deux facteurs 3. 49 = 7² demande deux facteurs 7.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On donne a = 2³ × 3 × 5, b = 2 × 3² × 7 et c = 2² × 3 × 5 × 7. Quel est le PGCD de ces trois nombres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "72"
+        },
+        {
+          "id": "d",
+          "text": "2 520"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le PGCD garde les facteurs présents dans les trois nombres, avec le plus petit exposant : 2 et 3, soit 2 × 3 = 6 ✓. 5 et 7 manquent dans l'un des nombres. La réponse 2 oublie le facteur commun 3. La réponse 72 = 2³ × 3² prend les plus grands exposants. La réponse 2 520 est le PPCM : tous les facteurs, avec le plus grand exposant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le nombre de trois chiffres 5u4 (u est son chiffre des dizaines) doit être divisible par 4 et par 9. Que vaut u ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "9"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour 1 245, la somme des chiffres vaut 1 + 2 + 4 + 5 = 12 : divisible par 3 (12 = 3 × 4), pas par 9 (12 = 9 + 3) ✓. Pour 5 274, la somme vaut 18, divisible par 3 et par 9 : ce nombre est donc divisible par 9, ce que la question exclut. Pour 3 173, la somme vaut 14, et pour 4 105 elle vaut 10 : ni 3 ni 9.",
+      "explanation": "Pour 9, la somme 5 + u + 4 = 9 + u doit être un multiple de 9 : u = 0 ou u = 9. Pour 4, on regarde les deux derniers chiffres : 04 convient, 94 non. Donc u = 0 ✓. Avec u = 4 ou u = 8, le nombre est divisible par 4 mais pas par 9. Avec u = 9, il est divisible par 9 mais pas par 4.",
       "difficulty": 2
     }
   ]

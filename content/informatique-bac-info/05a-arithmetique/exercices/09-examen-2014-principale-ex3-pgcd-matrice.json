@@ -74,7 +74,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "On calcule le PGCD de N entiers positifs rangés dans la ligne 1 de la matrice M. Chaque case d'une ligne L ≥ 2 reçoit le PGCD des cases M[L−1, C] et M[L−1, C+1]. La case M[N, 1] contient le résultat.\nUn élève inverse les boucles :\nPour C de 1 à N−1 Faire\n   Pour L de 2 à N−C+1 Faire\n      M[L, C] ← PGCD (M[L−1, C], M[L−1, C+1])\nQuelle est, pour N = 4, la première case calculée à partir d'une case pas encore remplie ?",
+      "prompt": "On calcule le PGCD de N entiers positifs rangés dans la ligne 1 de la matrice M. Chaque case d'une ligne L ≥ 2 reçoit le PGCD des cases M[L−1, C] et M[L−1, C+1]. La case M[N, 1] contient le résultat.\nUn élève inverse les boucles :\n```\nPour C de 1 à N−1 Faire\n   Pour L de 2 à N−C+1 Faire\n      M[L, C] ← PGCD (M[L−1, C], M[L−1, C+1])\n   Fin Pour\nFin Pour\n```\nQuelle est, pour N = 4, la première case calculée à partir d'une case pas encore remplie ?",
       "options": [
         {
           "id": "a",

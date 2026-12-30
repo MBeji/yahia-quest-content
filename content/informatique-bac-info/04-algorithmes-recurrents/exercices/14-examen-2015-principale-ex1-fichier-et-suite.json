@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Le fichier d'entiers F contient, dans cet ordre : 15, 58, 98, 43. Le pointeur est positionné sur le deuxième entier, 58. L'instruction qui suit est valide.\nOn exécute Pointer (F, 3). Sur quel entier le pointeur est-il alors placé ?",
+      "prompt": "Le fichier d'entiers F contient, dans cet ordre : 15, 58, 98, 43. Le pointeur est positionné sur le deuxième entier, 58. L'instruction qui suit est valide.\nOn exécute Pointer (F, 3). Sur quel entier le pointeur est-il alors placé ?\nNotation de l'époque : Pointer (F, i) n'a pas d'équivalent dans la notation actuelle (hors programme actuel).",
       "options": [
         {
           "id": "a",
@@ -116,15 +116,15 @@
       "options": [
         {
           "id": "a",
-          "text": "DEF FN terme (n : entier) : entier\nt[0] ← 1\nPour i de 1 à n Faire\n   t[i] ← 2 * t[i−1] + n\nFin Pour\nterme ← t[n]"
+          "text": "```\nFonction terme (n : Entier) : Entier\nt[0] ← 1\nPour i de 1 à n Faire\n    t[i] ← 2 * t[i−1] + n\nFin Pour\nRetourner t[n]\n```"
         },
         {
           "id": "b",
-          "text": "DEF FN terme (n : entier) : entier\nSi n = 0 Alors terme ← 1\nSinon terme ← 2 * FN terme (n−1) + n\nFin Si"
+          "text": "```\nFonction terme (n : Entier) : Entier\nSi n = 0 Alors\n    Retourner 1\nSinon\n    Retourner 2 * terme(n−1) + n\nFinSi\n```"
         },
         {
           "id": "c",
-          "text": "DEF FN terme (n : entier) : entier\nUp ← 1\nPour i de 2 à n Faire\n   Up ← 2 * Up + i\nFin Pour\nterme ← Up"
+          "text": "```\nFonction terme (n : Entier) : Entier\nUp ← 1\nPour i de 2 à n Faire\n    Up ← 2 * Up + i\nFin Pour\nRetourner Up\n```"
         }
       ],
       "correctOption": "b",

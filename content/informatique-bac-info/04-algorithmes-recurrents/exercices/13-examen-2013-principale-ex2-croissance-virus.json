@@ -41,7 +41,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le nombre total de virus à l'heure h est U(h), avec U(1) = 1, U(2) = 1 et, pour h > 2, U(h) = U(h − 1) + U(h − 2).\nLe module reçoit k (k ≥ 1) et doit retourner la première heure h où le nombre de virus dépasse k.\nu1 ← 1 ; u2 ← 1 ; h ← 2\nRépéter\n   u3 ← u1 + u2 ; u1 ← u2 ; u2 ← u3 ; h ← h + 1\nJusqu'à (condition)\nQuelle condition convient ?",
+      "prompt": "Le nombre total de virus à l'heure h est U(h), avec U(1) = 1, U(2) = 1 et, pour h > 2, U(h) = U(h − 1) + U(h − 2).\nLe module reçoit k (k ≥ 1) et doit retourner la première heure h où le nombre de virus dépasse k.\n```\nu1 ← 1 ; u2 ← 1 ; h ← 2\nRépéter\n   u3 ← u1 + u2\n   u1 ← u2\n   u2 ← u3\n   h ← h + 1\nJusqu'à (condition)\n```\nQuelle condition convient ?",
       "options": [
         {
           "id": "a",
@@ -123,11 +123,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "c",
-          "d"
-        ]
+        "correct": ["b", "c", "d"]
       },
       "explanation": "Le module rend 14 si le total dépasse k à l'heure 14 et pas avant : U(13) ≤ k < U(14). Or U(13) = 233 et U(14) = 377. Les valeurs 233, 300 et 376 conviennent ✓. Avec k = 232, le total dépasse déjà k à l'heure 13. Avec k = 377, le total de l'heure 14 atteint k sans le dépasser.",
       "difficulty": 3
