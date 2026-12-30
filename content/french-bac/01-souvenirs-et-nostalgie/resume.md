@@ -7,7 +7,7 @@
 - **L'interrogation rapportée** perd l'inversion et le point d'interrogation ; la question totale se subordonne par **si** (_« Viendras-tu ? »_ → _il demanda **si** je viendrais_).
 - **Vocabulaire** : un mot **monosémique** n'a qu'un sens, un mot **polysémique** en change selon le **contexte** ; les **synonymes** ont un sens voisin, les **antonymes** un sens opposé.
 - **L'étude de texte** en quatre temps : comprendre l'énoncé de la question · rechercher les éléments de réponse · rédiger · réviser et améliorer la rédaction.
-- **Procédés d'écriture** : comparaison (avec un outil), métaphore (sans outil), personnification, hyperbole, antithèse, énumération, répétition. On **nomme** le procédé, puis on dit **quel effet** il produit.
+- **Procédés d'écriture** : comparaison (avec un outil), métaphore (sans outil), personnification, hyperbole, antithèse, énumération, répétition, question rhétorique. On **cite** le passage, on **nomme** le procédé, puis on dit **quel effet** il produit.
 - **L'essai** : un sujet comporte une **citation** (ou une pensée), une **question** et une **consigne** — les isoler avant d'écrire. L'**introduction** amène le sujet, établit la **problématique** (reformuler la question posée) et annonce le plan.
 - **Lire une image** : contrairement au texte, elle donne toutes ses informations **simultanément**. Axes de lecture : composition, lumière, couleur, formes, point de vue, traitement des thèmes.
 - **Versification** : **alexandrin** = 12 syllabes, **décasyllabe** = 10, **octosyllabe** = 8 ; bien lire un vers, c'est respecter le nombre des syllabes et les liaisons.

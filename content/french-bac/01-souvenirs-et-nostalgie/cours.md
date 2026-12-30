@@ -73,7 +73,7 @@ L'erreur la plus coûteuse est à l'étape 1 : répondre à côté parce qu'on a
 
 ## 🎭 Relever et expliquer un procédé d'écriture
 
-« Relevez et expliquez un procédé d'écriture qui rend compte de ce sentiment. » Cette question revient souvent à l'épreuve. Elle demande deux choses : **nommer** le procédé, puis dire **quel effet** il produit.
+À l'épreuve, une question demande souvent de **relever** un procédé d'écriture, puis de le **nommer** ou de l'**expliquer**. Une réponse complète fait trois choses : elle **cite** le passage, **nomme** le procédé et dit **quel effet** il produit.
 
 | Procédé | Comment le reconnaître | Exemple |
 | --- | --- | --- |
@@ -84,10 +84,11 @@ L'erreur la plus coûteuse est à l'étape 1 : répondre à côté parce qu'on a
 | **antithèse** | deux idées contraires mises face à face | _Il souriait au-dehors et pleurait au-dedans._ |
 | **énumération** | une suite d'éléments de même nature | _Les volets, le puits, le jasmin : tout était là._ |
 | **répétition** | un mot repris exprès | _Rien, il ne restait rien._ |
+| **question rhétorique** | une question qui n'attend pas de réponse | _Qui pourrait oublier ce jardin ?_ |
 
-Exemple de réponse complète : « L'auteur emploie une **métaphore** : il dit que le rire « était une source ». Ce rire paraît ainsi frais et sans fin, ce qui montre l'affection du narrateur. »
+Exemple de réponse complète : « L'auteur emploie une **métaphore** : il dit que le rire “était une source”. Ce rire paraît ainsi frais et sans fin, ce qui montre l'affection du narrateur. »
 
-> ⚠️ **Erreur fréquente** : relever le procédé et s'arrêter là. ✗ « Il y a une comparaison. » On ne répond qu'à la moitié de la question, qui demande aussi de l'**expliquer** : dis ce que l'image fait ressentir.
+> ⚠️ **Erreur fréquente** : nommer le procédé et s'arrêter là. ✗ « Il y a une comparaison. » Il manque le passage cité et, si la question dit « expliquez », l'effet produit : dis ce que l'image fait ressentir.
 
 ## 👑 L'essai — comprendre le sujet, poser la problématique
 

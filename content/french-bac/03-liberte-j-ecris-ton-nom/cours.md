@@ -45,7 +45,7 @@ Deux choses à retenir, et la seconde est celle qu'on oublie. D'abord, l'ironie 
 
 ## 🧭 Quel mode après « espérer que », « souhaiter que », « au cas où » ?
 
-Trois expressions reviennent dans les questions de langue de l'épreuve. Elles parlent toutes d'un fait qui n'est pas encore réalisé, mais elles n'appellent pas le même mode.
+Trois expressions reviennent dans les questions de langue de l'épreuve. Elles parlent le plus souvent d'un fait qui n'est pas encore réalisé, mais elles n'appellent pas le même mode.
 
 | Expression | Mode | Exemple |
 | --- | --- | --- |
