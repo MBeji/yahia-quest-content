@@ -349,7 +349,8 @@ Après « de sorte que » : indicatif = résultat obtenu (conséquence) ; subjon
 
 ## 🔁 Cause ou but : un fait, ou une intention ?
 
-« Pourquoi est-il sorti ? — Parce qu'il pleuvait. » ou « Parce qu'il voulait courir. » Les deux réponses commencent de même. Peut-on écrire « pour » dans les deux cas ?
+« Pourquoi est-il sorti ? — Parce qu'il pleuvait. » ou « Parce qu'il voulait courir. » Les deux réponses commencent de même.
+Peut-on écrire « pour » dans les deux cas ?
 
 ::: propriete
 **Explicitation (manuel, p. 27)** — une subordonnée de cause qui exprime « une intention, un but » peut être transformée en subordonnée de but ; il suffit de remplacer « parce que » par « dans le but de », « en vue de », « afin de », « pour », etc.
@@ -396,7 +397,8 @@ Seule une cause d'intention se transforme en but : « parce qu'il voulait voir �
 
 ## 🧰 Expliquer sans conjonction
 
-La subordonnée conjonctive n'est pas le seul outil. Comment expliquer sans « parce que » ni « si bien que » ?
+La subordonnée conjonctive n'est pas le seul outil.
+Comment expliquer sans « parce que » ni « si bien que » ?
 
 ::: propriete
 La cause, la conséquence et le but se marquent aussi par le **participe présent**, un **groupe prépositionnel**, un **infinitif** ou un **articulateur**.

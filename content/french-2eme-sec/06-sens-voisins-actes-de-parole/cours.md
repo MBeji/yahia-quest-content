@@ -315,8 +315,8 @@ L'intonation fait à l'oral le travail que la forme emphatique fait à l'écrit 
 ::: exemple Mettre en relief dans « _Amira a offert un livre à son oncle._ »
 
 1. Le sujet : _C'est Amira **qui** a offert un livre à son oncle._ ← répond à « qui ? ».
-2. L'objet : _C'est un livre \**qu'\**Amira a offert à son oncle._ ← répond à « quoi ? ».
-3. Le destinataire : _C'est à son oncle \**qu'\**Amira a offert un livre._ ← la préposition _à_ part avec le groupe.
+2. L'objet : _C'est un livre **qu'Amira** a offert à son oncle._ ← répond à « quoi ? ».
+3. Le destinataire : _C'est à son oncle **qu'Amira** a offert un livre._ ← la préposition _à_ part avec le groupe.
 
 :::
 
