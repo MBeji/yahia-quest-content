@@ -105,6 +105,21 @@ centré sur l'étude de texte argumentatif et la langue.
 - Énoncés du professeur sans aucune faute ; distracteurs = analyses ou phrases **construites mais
   fausses sur le point testé** — jamais du charabia.
 
+## Leçons des audits (sujets du Bac 2020-2026)
+
+- **Question de langue** : cite la phrase utile et sa situation, jamais un long extrait sans rapport.
+- **Garde les mots de la consigne officielle** (« par subordination », « au moyen de la nominalisation ») :
+  sans eux, deux réponses deviennent justes.
+- **Le chapeau du sujet n'est pas de l'auteur** : « Le sujet présente l'article ainsi », puis « l'auteur écrit ».
+- **« Quel mot du passage… »** : les quatre options sont dans le passage cité.
+- **Modes** : après « ne pas penser que », le futur et l'indicatif se défendent ; teste le subjonctif avec
+  « douter que », « il faut que », « bien que ».
+- **Essai** : la clé d'une conclusion ou d'une transition n'est pas la seule phrase avec « mais » ; mets un
+  « mais » hors question dans un distracteur. Une faute de langue ou un plan type ne revient pas dans
+  trois missions. L'exemple rédigé ne redonne pas la clé d'une autre question.
+- **Paragraphe à remettre en ordre** : chaque phrase reprend un nom précis de la précédente ; « ainsi » ou
+  « cela » seuls laissent deux ordres possibles.
+
 ## Workflow
 
 1. Confirmer **année/section + chapitre** → **auditer le ladder existant**
