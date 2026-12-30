@@ -1,0 +1,154 @@
+{
+  "title": "⚔️ Boss du chapitre ⭐⭐⭐ : Les boutons piégés",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "La fenêtre est chargée dans fen ; labCode est un Label vide au départ. Les boutons btn1, btn2 et btnDel sont reliés à un, deux et effacer.\n```python\ndef un():\n    ch = fen.labCode.text()\n    fen.labCode.setText(ch + \"1\")\n\ndef deux():\n    ch = fen.labCode.text()\n    fen.labCode.setText(ch + \"2\")\n\ndef effacer():\n    ch = fen.labCode.text()\n    ch = ch[:len(ch) - 1]\n    fen.labCode.setText(ch)\n```\nOn clique sur btn1, btn2, btn1, btn2, btnDel puis btn1. Que montre labCode ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12121"
+        },
+        {
+          "id": "b",
+          "text": "1211"
+        },
+        {
+          "id": "c",
+          "text": "2121"
+        },
+        {
+          "id": "d",
+          "text": "1212"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le Label passe par « 1 », « 12 », « 121 », « 1212 ». btnDel retire le caractère de la fin : « 121 ». Le clic suivant ajoute 1 : « 1211 » ✓. 12121 oublie l'effacement ; 2121 retire le caractère du début ; 1212 oublie le clic qui suit l'effacement.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une inscription demande un mot de passe deux fois (edtM1, edtM2). Il doit avoir 6 caractères au moins, et les deux saisies doivent être identiques.\n```python\nm1 = fen.edtM1.text()\nm2 = fen.edtM2.text()\n```\nQuelle condition doit déclencher le message d'erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "len(m1) < 6 or m1 != m2"
+        },
+        {
+          "id": "b",
+          "text": "len(m1) < 6 and m1 != m2"
+        },
+        {
+          "id": "c",
+          "text": "len(m1) <= 6 or m1 != m2"
+        },
+        {
+          "id": "d",
+          "text": "len(m1) < 6 or m1 == m2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On refuse dès qu'une des deux règles est violée : or ✓. Avec and, un mot de 3 lettres saisi deux fois passerait. Avec <= 6, un mot de 6 caractères serait refusé à tort. Avec ==, deux saisies identiques seraient refusées.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le fichier eleves.dat contient, dans l'ordre, les fiches (nom, pts) : (Amel, 12), (Bilel, 7), (Chaima, 15), (Dali, 9), (Emna, 18). La fenêtre est chargée dans fen ; tab a 1 colonne.\n```python\ndef remplir():\n    fen.tab.setRowCount(0)\n    F = open(\"eleves.dat\", \"rb\")\n    fin = False\n    i = 0\n    while not fin:\n        try:\n            e = load(F)\n            if e[\"pts\"] >= 10:\n                fen.tab.insertRow(i)\n                c = QTableWidgetItem(\n                    e[\"nom\"])\n                fen.tab.setItem(i, 0, c)\n            i = i + 1\n        except:\n            fin = True\n    F.close()\n```\ninsertRow est sans effet si le numéro dépasse le nombre de lignes. Que montre le tableau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amel, Chaima et Emna, sur 3 lignes"
+        },
+        {
+          "id": "b",
+          "text": "Amel, puis une ligne vide, puis Chaima"
+        },
+        {
+          "id": "c",
+          "text": "Amel seulement, sur 1 ligne"
+        },
+        {
+          "id": "d",
+          "text": "Amel, Bilel et Chaima, sur 3 lignes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "i compte toutes les fiches lues, pas les lignes du tableau. Amel : insertRow(0) réussit. Chaima : insertRow(2) alors qu'il n'y a qu'une ligne, sans effet ; Emna de même. Il reste Amel ✓. Il faut un compteur augmenté dans le if.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La fenêtre est chargée dans fen ; lstCmd est un List Widget et labA un Label.\n```python\ndef annoncer():\n    t = fen.lstCmd.currentItem().text()\n    fen.labA.setText(t)\n```\nOn clique sur le bouton relié à annoncer sans avoir choisi de ligne dans la liste. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "labA affiche la première ligne de la liste"
+        },
+        {
+          "id": "b",
+          "text": "Une erreur : aucun élément n'est courant"
+        },
+        {
+          "id": "c",
+          "text": "labA affiche une chaîne vide, sans erreur"
+        },
+        {
+          "id": "d",
+          "text": "labA affiche la dernière ligne de la liste"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sans choix, currentItem() vaut None, et None n'a pas de méthode text : une erreur se produit ✓. Aucune ligne n'est prise par défaut. Il faut d'abord tester si currentItem() vaut None et afficher un message.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un module d'inscription a le code suivant. La fenêtre est chargée dans fen ; les inscrits sont gardés dans club.txt.\n```python\ndef inscrire():\n    nom = fen.edtNom.text()\n    F = open(\"club.txt\", \"a\")\n    F.write(nom + \"\\n\")\n    F.close()\n    if nom == \"\":\n        QMessageBox.critical(fen, \"Erreur\",\n                             \"Nom vide\")\n```\nOn clique avec edtNom vide. Quel est le résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le message s'affiche, et le fichier reste inchangé"
+        },
+        {
+          "id": "b",
+          "text": "Le message s'affiche, et une ligne vide est écrite"
+        },
+        {
+          "id": "c",
+          "text": "Aucun message ne sort, et une ligne vide est écrite"
+        },
+        {
+          "id": "d",
+          "text": "Une erreur arrête le programme avant le message"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le module écrit avant de contrôler : la ligne vide est déjà dans le fichier quand le message apparaît ✓. Écrire une chaîne vide ne provoque aucune erreur. Il faut tester le nom d'abord et n'écrire que dans le else.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La fenêtre est chargée dans fen ; txtJ est un Text Edit. Le fichier texte journal.txt contient trois lignes : lundi, mardi, jeudi (chacune finit par un retour à la ligne).\n```python\ndef voir():\n    F = open(\"journal.txt\", \"r\")\n    ch = F.readline()\n    while ch != \"\":\n        fen.txtJ.setPlainText(ch)\n        ch = F.readline()\n    F.close()\n```\nAprès ce module, que contient txtJ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les trois lignes, dans l'ordre"
+        },
+        {
+          "id": "b",
+          "text": "Seulement la ligne « jeudi »"
+        },
+        {
+          "id": "c",
+          "text": "Seulement la ligne « lundi »"
+        },
+        {
+          "id": "d",
+          "text": "Rien : la zone reste vide"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "setPlainText remplace tout le contenu à chaque tour. La ligne lue juste avant la chaîne vide est « jeudi » ✓. Il faudrait accumuler les lignes dans une chaîne, puis l'afficher une fois.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "title": "Test de compréhension ⭐ : L'interface graphique",
+  "questions": [
+    {
+      "prompt": "Dans Qt Designer, un Label affiche le texte « Total » et son nom d'objet est labSomme. La fenêtre est chargée dans fen. Quelle instruction fait afficher 45 dans ce Label ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "fen.labSomme.setText(\"45\")"
+        },
+        {
+          "id": "b",
+          "text": "fen.Total.setText(\"45\")"
+        },
+        {
+          "id": "c",
+          "text": "labSomme.setText(\"45\")"
+        },
+        {
+          "id": "d",
+          "text": "fen.labSomme.toPlainText(\"45\")"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit la fenêtre, puis le nom d'objet, puis la méthode : fen.labSomme.setText(\"45\") ✓. « Total » est le texte affiché, pas un nom d'objet. labSomme sans fen. n'existe pas dans le programme. toPlainText sert à lire un Text Edit : un Label n'a pas cette méthode.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un programme doit ouvrir une fenêtre et lancer le module valider au clic sur btnOk. Le module est déjà défini et les import sont faits. Range les instructions.",
+      "options": [
+        {
+          "id": "a",
+          "text": "fen = loadUi(\"Saisie.ui\")"
+        },
+        {
+          "id": "b",
+          "text": "app.exec_()"
+        },
+        {
+          "id": "c",
+          "text": "app = QApplication([])"
+        },
+        {
+          "id": "d",
+          "text": "fen.btnOk.clicked.connect(valider)"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "L'application doit exister avant la fenêtre. La fenêtre doit exister avant de relier son bouton. exec_ vient à la fin : il attend les clics jusqu'à la fermeture ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La fenêtre est chargée dans fen. Le module saluer (sans paramètre, sans return) écrit dans un Label. Le programme contient la ligne suivante, placée avant show :\n```python\nfen.btnOk.clicked.connect(saluer())\n```\nQue se passe-t-il au lancement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "saluer s'exécute aussitôt, puis une erreur arrête tout"
+        },
+        {
+          "id": "b",
+          "text": "saluer s'exécute à chaque clic sur le bouton btnOk"
+        },
+        {
+          "id": "c",
+          "text": "La fenêtre s'ouvre, mais le clic ne lance jamais saluer"
+        },
+        {
+          "id": "d",
+          "text": "La fenêtre s'ouvre, et l'erreur arrive au premier clic"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec les parenthèses, saluer est appelé tout de suite. Il retourne None, que connect refuse : TypeError ✓. La fenêtre ne s'ouvre donc jamais. Il faut écrire connect(saluer).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fenêtre de club propose Chorale, Théâtre et Échecs. Un élève peut s'inscrire à une, deux ou trois activités, ou à aucune. Quels objets faut-il placer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trois Radio Button"
+        },
+        {
+          "id": "b",
+          "text": "Trois Check Box"
+        },
+        {
+          "id": "c",
+          "text": "Un seul Combo Box"
+        },
+        {
+          "id": "d",
+          "text": "Trois Push Button"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque activité se coche ou non, indépendamment des autres : trois Check Box ✓. Des Radio Button de la même fenêtre s'excluent : une seule activité resterait choisie. Un Combo Box ne donne qu'un choix. Un Push Button lance une action, il ne garde pas un choix.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La fenêtre est chargée dans fen. Le module vérifie un nom et un âge tapés dans edtNom et edtAge.\n```python\ndef verifier():\n    nom = fen.edtNom.text()\n    age = fen.edtAge.text()\n    if nom == \"\":\n        m = \"Nom ?\"\n    elif not age.isdecimal():\n        m = \"Âge ?\"\n    elif int(age) < 6:\n        m = \"Trop jeune\"\n    else:\n        m = \"OK\"\n    fen.labMsg.setText(m)\n```\nPour quelle saisie le Label affiche-t-il OK ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nom Ali, âge -7"
+        },
+        {
+          "id": "b",
+          "text": "Nom vide, âge 12"
+        },
+        {
+          "id": "c",
+          "text": "Nom Ali, âge 5"
+        },
+        {
+          "id": "d",
+          "text": "Nom Ali, âge 06"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "\"06\" est fait de chiffres et int(\"06\") vaut 6, qui n'est pas inférieur à 6 : OK ✓. \"-7\" contient un signe : message « Âge ? ». Un nom vide donne « Nom ? ». L'âge 5 donne « Trop jeune ».",
+      "difficulty": 2
+    }
+  ]
+}

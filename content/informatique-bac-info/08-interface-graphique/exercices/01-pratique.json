@@ -1,0 +1,171 @@
+{
+  "title": "⭐ Exercice : Lire, choisir et afficher",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "La fenêtre est chargée dans fen. edtA et edtB sont deux Line Edit ; labS est un Label.\n```python\ndef ajouter():\n    a = fen.edtA.text()\n    b = fen.edtB.text()\n    fen.labS.setText(a + b)\n```\nL'élève tape 7 dans edtA et 5 dans edtB, puis lance le module. Que montre labS ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "75"
+        },
+        {
+          "id": "c",
+          "text": "7+5"
+        },
+        {
+          "id": "d",
+          "text": "57"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "text() donne des chaînes : \"7\" + \"5\" colle les deux textes et donne « 75 » ✓. Pour obtenir 12, il faudrait int(a) + int(b), puis str pour l'affichage. Le signe + n'est pas affiché, et l'ordre a puis b place 7 avant 5.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fenêtre d'une cantine est chargée dans fen. cbxPlat propose Pizza et Salade ; chkBoisson et chkDessert sont des Check Box.\n```python\ndef total():\n    if fen.cbxPlat.currentText() == \"Pizza\":\n        p = 8\n    else:\n        p = 5\n    if fen.chkBoisson.isChecked():\n        p = p + 2\n    if fen.chkDessert.isChecked():\n        p = p + 3\n    fen.labPrix.setText(str(p))\n```\nPizza est choisie, seule la case chkDessert est cochée. Quel nombre affiche labPrix ?",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "Pizza donne 8. La case chkBoisson est décochée : rien. La case chkDessert ajoute 3 : 8 + 3 = 11 ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "La fenêtre est chargée dans fen. Relie chaque besoin à l'instruction qui le réalise.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Récupérer l'avis de plusieurs lignes tapé dans txtAvis"
+        },
+        {
+          "id": "l2",
+          "text": "Savoir si la case chkPaye est cochée"
+        },
+        {
+          "id": "l3",
+          "text": "Effacer le code tapé dans edtCode"
+        },
+        {
+          "id": "l4",
+          "text": "Connaître le mois choisi dans cbxMois"
+        },
+        {
+          "id": "r1",
+          "text": "fen.chkPaye.isChecked()"
+        },
+        {
+          "id": "r2",
+          "text": "fen.cbxMois.currentText()"
+        },
+        {
+          "id": "r3",
+          "text": "fen.txtAvis.toPlainText()"
+        },
+        {
+          "id": "r4",
+          "text": "fen.edtCode.clear()"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Un Text Edit se lit avec toPlainText. Une Check Box répond avec isChecked. clear vide un Line Edit. currentText donne le texte choisi dans un Combo Box ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le fichier texte equipe.txt contient 4 lignes, un nom par ligne. La fenêtre est chargée dans fen ; lstEq est un List Widget vide au départ.\n```python\ndef charger():\n    F = open(\"equipe.txt\", \"r\")\n    ch = F.readline()\n    while ch != \"\":\n        fen.lstEq.addItem(ch)\n        ch = F.readline()\n    F.close()\n```\nLe module est lancé par un bouton. On clique deux fois. Combien d'éléments contient lstEq ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "Chaque clic ajoute les 4 noms. Le module n'appelle jamais clear : les noms du premier clic restent, soit 4 + 4 = 8 ✓. Il faudrait fen.lstEq.clear() avant la boucle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un programme fait, dans l'ordre : création de l'application, chargement de la fenêtre dans fen, liaison du bouton, fen.show(). Il se termine là, sans autre instruction. Que voit l'utilisateur en lançant ce programme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fenêtre reste ouverte et attend ses clics"
+        },
+        {
+          "id": "b",
+          "text": "La fenêtre apparaît puis disparaît aussitôt"
+        },
+        {
+          "id": "c",
+          "text": "Une erreur signale que le bouton est mal relié"
+        },
+        {
+          "id": "d",
+          "text": "La fenêtre s'ouvre mais reste entièrement vide"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sans app.exec_(), rien n'attend les actions : le programme se termine et la fenêtre se ferme avec lui ✓. La liaison est correcte, donc aucune erreur ne vient d'elle, et le dessin vient bien du fichier .ui.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La fenêtre est chargée dans fen ; edtQte est un Line Edit.\n```python\nq = fen.edtQte.text()\nif not q.isdecimal() or int(q) == 0:\n    QMessageBox.critical(fen, \"Erreur\",\n                         \"Quantité ?\")\n```\nPour quelles saisies le message s'affiche-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rien (zone vide)"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2.5"
+        },
+        {
+          "id": "e",
+          "text": "12"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "La zone vide et \"2.5\" ne sont pas faites que de chiffres : isdecimal répond False. \"0\" passe ce premier test, mais int(\"0\") == 0 ✓. \"3\" et \"12\" sont des chiffres de valeur non nulle : pas de message.",
+      "difficulty": 2
+    }
+  ]
+}
