@@ -357,17 +357,14 @@ Sur une chaîne, on réduit le problème avec `Sous_chaine` (en Python `ch[d:f]`
 
 ## 📊 Trier un tableau par récursivité
 
-Pour trier cinq notes par ordre décroissant, on place la plus grande en tête ; il reste alors à trier quatre notes : le même problème, plus petit. Comment un sous-programme travaille-t-il sur une partie d'un tableau ?
+Pour trier cinq notes par ordre décroissant, on place la plus grande en tête ; il reste alors à trier quatre notes : le même problème, plus petit.
+Comment un sous-programme travaille-t-il sur une partie d'un tableau ?
 
 ::: definition
 Le problème réduit est un **sous-tableau** T[deb..fin], de plus en plus petit. Les indices partent de 0. **Tri par sélection récursif** : on place le maximum de T[deb..fin] à l'indice deb, puis on trie T[deb + 1..fin].
 :::
 
-`Pos_Max (T, deb, fin)` retourne l'indice du maximum de T[deb..fin], trouvé par une boucle. Tableaux de déclaration (nouveau type, puis objets locaux) :
-
-| Nouveau type                |
-| --------------------------- |
-| Tab = Tableau de 100 Entier |
+`Pos_Max (T, deb, fin)` retourne l'indice du maximum de T[deb..fin], trouvé par une boucle. Nouveau type : Tab = Tableau de 100 Entier. Objets locaux :
 
 | Objet   | Type/Nature |
 | ------- | ----------- |
