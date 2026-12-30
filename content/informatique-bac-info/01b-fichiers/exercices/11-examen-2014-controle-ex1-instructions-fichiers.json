@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Un fichier texte accepte un entier : il est écrit sous forme de chiffres. Chaque Ecrire_nl ajoute ensuite une fin de ligne, et le pointeur avance. On obtient 45 sur la première ligne et 7 sur la seconde ✓. La seconde écriture n'efface pas la première. Aujourd'hui, on convertit d'abord : Ecrire_nl (F2, Convch (x)).",
+      "explanation": "Un fichier texte acceptait alors un entier : il est écrit sous forme de chiffres. Chaque Ecrire_nl ajoute ensuite une fin de ligne, et le pointeur avance. On obtient 45 sur la première ligne et 7 sur la seconde ✓. La seconde écriture n'efface pas la première. Aujourd'hui, on convertit d'abord : Ecrire_nl (F2, Convch (x)).",
       "difficulty": 2
     },
     {
@@ -115,7 +115,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "F2 est un fichier texte, peut-être vide. x est un entier, ch une chaîne et c un caractère. Quelle suite, après son ouverture en mode \"r\", range toujours dans x le nombre de lignes de F2 ?",
+      "prompt": "F2 est un fichier texte, peut-être vide. x est un entier et ch une chaîne. Quelle suite, après son ouverture en mode \"r\", range toujours dans x le nombre de lignes de F2 ?",
       "options": [
         {
           "id": "a",
@@ -131,11 +131,11 @@
         },
         {
           "id": "d",
-          "text": "x ← 0\nTant que Non Fin_fichier (F2) Faire\n  Lire (F2, c) ; x ← x + 1\nFin Tant que"
+          "text": "x ← 0\nTant que Non Fin_fichier (F2) Faire\n  Lire (F2, ch) ; x ← x + 1\nFin Tant que"
         }
       ],
       "correctOption": "a",
-      "explanation": "On part de 0, on teste la fin avant chaque lecture, et chaque Lire_ligne consomme une ligne ✓. La boucle Répéter compte 1 pour un fichier vide. Partir de 1 donne une ligne de trop. Lire un caractère à la fois compte des caractères, pas des lignes.",
+      "explanation": "On part de 0, on teste la fin avant chaque lecture, et chaque Lire_ligne consomme une ligne ✓. La boucle Répéter compte 1 pour un fichier vide. Partir de 1 donne une ligne de trop. Lire (F2, ch) prend tout le fichier d'un coup : x vaut 1 dès que le fichier n'est pas vide.",
       "difficulty": 3
     }
   ]

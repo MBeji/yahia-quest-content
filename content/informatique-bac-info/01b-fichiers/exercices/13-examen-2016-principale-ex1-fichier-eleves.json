@@ -94,7 +94,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nF_El est ouvert et son pointeur est sur le premier enregistrement. E contient déjà l'élève \"Tounsi\". Quelle suite l'ajoute à la fin, en gardant tous les élèves ?\nNotation de l'époque : Recréer (F_El) s'écrit aujourd'hui Ouvrir (nom, F_El, \"wb\") ; Ouvrir (F_El) s'écrit aujourd'hui Ouvrir (nom, F_El, \"rb\") ; Pointer (F_El, n) : aller à l'élément n° n (hors programme actuel) ; Taille_fichier (F_El) : nombre d'éléments (hors programme actuel) ; jour : 1..31 est un type intervalle (hors programme actuel).",
+      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nF_El est ouvert et son pointeur est sur le premier enregistrement. E contient déjà l'élève \"Tounsi\". Quelle suite l'ajoute à la fin, en gardant tous les élèves ?\nNotation de l'époque : Recréer (F_El) s'écrit aujourd'hui Ouvrir (nom, F_El, \"wb\") ; Ouvrir (F_El) permettait alors de lire et d'écrire (aucun mode du cours ne fait les deux) ; Pointer (F_El, n) : aller à l'élément n° n (hors programme actuel) ; Taille_fichier (F_El) : nombre d'éléments (hors programme actuel) ; jour : 1..31 est un type intervalle (hors programme actuel).",
       "options": [
         {
           "id": "a",
@@ -118,7 +118,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nF_El est ouvert et contient cinq élèves. Pour ajouter un point à la moyenne du deuxième, on écrit :\nPointer (F_El, 1) ; Lire (F_El, E)\nE.moyenne ← E.moyenne + 1\n…\nEcrire (F_El, E)\nQuelle instruction remplace les points ?\nNotation de l'époque : Pointer (F_El, n) : aller à l'élément n° n (hors programme actuel) ; Position_fichier (F_El) : numéro pointé (hors programme actuel) ; Taille_fichier (F_El) : nombre d'éléments (hors programme actuel) ; jour : 1..31 est un type intervalle (hors programme actuel).",
+      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nF_El est ouvert et contient cinq élèves. Pour ajouter un point à la moyenne du deuxième, on écrit :\nPointer (F_El, 1) ; Lire (F_El, E)\nE.moyenne ← E.moyenne + 1\n…\nEcrire (F_El, E)\nQuelle instruction remplace les points ?\nNotation de l'époque : F_El est ouvert en lecture et en écriture, comme le permettait l'ancien Ouvrir ; Pointer (F_El, n) : aller à l'élément n° n (hors programme actuel) ; Position_fichier (F_El) : numéro pointé (hors programme actuel) ; Taille_fichier (F_El) : nombre d'éléments (hors programme actuel) ; jour : 1..31 est un type intervalle (hors programme actuel).",
       "options": [
         {
           "id": "a",
