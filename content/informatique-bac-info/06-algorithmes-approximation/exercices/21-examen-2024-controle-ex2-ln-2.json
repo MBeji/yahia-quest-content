@@ -1,0 +1,89 @@
+{
+  "title": "🏛️ Bac 2024 contrôle · Exercice 2 ⭐⭐⭐ : Approcher ln 2",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "On approche ln(2) par la somme ln(2) = 1 − 1/2 + 1/3 − … + (−1)ⁿ⁻¹/n. La fonction CalculLn2(epsilon) s'arrête lorsque la valeur absolue du dernier terme ajouté est inférieure ou égale à epsilon.\nQuel corps de fonction convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nS ← 0 ; n ← 0 ; Signe ← 1\nRépéter\n    n ← n + 1\n    S ← S + Signe / n\n    Signe ← -Signe\nJusqu'à 1 / n > epsilon\nRetourner S\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nS ← 0 ; n ← 0 ; Signe ← 1\nRépéter\n    n ← n + 1\n    S ← S + Signe / n\nJusqu'à 1 / n ≤ epsilon\nRetourner S\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nS ← 0 ; n ← 0 ; Signe ← 1\nRépéter\n    n ← n + 1\n    S ← S + Signe / n\n    Signe ← -Signe\nJusqu'à 1 / n ≤ epsilon\nRetourner S\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nS ← 0 ; n ← 0 ; Signe ← 1\nRépéter\n    n ← n + 1\n    S ← S + Signe / n\n    Signe ← -Signe\nJusqu'à S ≤ epsilon\nRetourner S\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le terme de rang n vaut Signe / n, le signe s'inverse à chaque passe, et l'on s'arrête quand 1/n ≤ epsilon ✓. Avec >, la boucle s'arrête dès la première passe. Sans inverser Signe, on additionne 1 + 1/2 + 1/3 + …, qui grandit sans limite. La somme S tend vers ln 2 ≈ 0,69 : elle ne devient pas petite.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On approche ln(2) par la somme ln(2) = 1 − 1/2 + 1/3 − … + (−1)ⁿ⁻¹/n. La fonction CalculLn2(epsilon) s'arrête lorsque la valeur absolue du dernier terme ajouté est inférieure ou égale à epsilon.\nAvec epsilon = 0,125, combien de termes la fonction additionne-t-elle ?",
+      "answerKey": {
+        "value": 8,
+        "unit": "termes"
+      },
+      "explanation": "Les termes ont pour valeur absolue 1/n. 1/7 ≈ 0,143 dépasse 0,125 ; 1/8 = 0,125 est inférieur ou égal à 0,125 : elle s'arrête après avoir ajouté 8 termes ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On approche ln(2) par la somme ln(2) = 1 − 1/2 + 1/3 − … + (−1)ⁿ⁻¹/n. La fonction CalculLn2(epsilon) s'arrête lorsque la valeur absolue du dernier terme ajouté est inférieure ou égale à epsilon.\nQuelle valeur retourne CalculLn2(0.25) ? Arrondir au millième.",
+      "answerKey": {
+        "value": 0.583,
+        "tolerance": 0.001
+      },
+      "explanation": "On s'arrête au 4ᵉ terme, car 1/4 = 0,25 ≤ 0,25. La somme vaut 1 − 0,5 + 0,3333 − 0,25 ≈ 0,583 ✓. S'arrêter au 3ᵉ terme donne 0,833.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On approche ln(2) par la somme ln(2) = 1 − 1/2 + 1/3 − … + (−1)ⁿ⁻¹/n. La fonction CalculLn2(epsilon) s'arrête lorsque la valeur absolue du dernier terme ajouté est inférieure ou égale à epsilon.\nQuelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un terme de rang pair est négatif"
+        },
+        {
+          "id": "b",
+          "text": "Deux sommes consécutives encadrent ln(2)"
+        },
+        {
+          "id": "c",
+          "text": "Sans les signes alternés, on obtient aussi ln(2)"
+        },
+        {
+          "id": "d",
+          "text": "Avec epsilon = 0,1, on additionne 100 termes"
+        },
+        {
+          "id": "e",
+          "text": "Avec epsilon = 0,01, on additionne 100 termes"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
+      },
+      "explanation": "Au rang pair, (−1)ⁿ⁻¹ vaut −1. Les sommes dépassent ln(2) puis repassent dessous, à tour de rôle. Sans alternance, 1 + 1/2 + 1/3 + … grandit sans limite. Pour 0,01, il faut 1/n ≤ 0,01, donc 100 termes ; pour 0,1, 10 termes suffisent.",
+      "difficulty": 3
+    }
+  ]
+}

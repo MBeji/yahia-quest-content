@@ -7,7 +7,7 @@
   "displayOrder": 13,
   "questions": [
     {
-      "prompt": "0) DEF FN Rectangle (a, b : Réel ; n : Entier) : Réel\n1) h ← (b − a) / n\nS ← 0\nx ← a\nPour i de 1 à n Faire\n  S ← S + 6/(1+x)\n  x ← x + h\nFin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n\nCette fonction approche l'aire sous la courbe de f(x) = 6/(1+x). Quelle méthode applique-t-elle ?",
+      "prompt": "\n```\n0) DEF FN Rectangle (a, b : Réel ;\n        n : Entier) : Réel\n1) h ← (b − a) / n\n   S ← 0\n   x ← a\n   Pour i de 1 à n Faire\n       S ← S + 6/(1+x)\n       x ← x + h\n   Fin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n```\nNotation de l'époque : DEF FN s'écrit aujourd'hui Fonction ; Rectangle ← S × h s'écrit Retourner S × h ; Fin Rectangle s'écrit FIN.\n\nCette fonction approche l'aire sous la courbe de f(x) = 6/(1+x). Quelle méthode applique-t-elle ?",
       "options": [
         {
           "id": "a",
@@ -32,7 +32,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "0) DEF FN Rectangle (a, b : Réel ; n : Entier) : Réel\n1) h ← (b − a) / n\nS ← 0\nx ← a\nPour i de 1 à n Faire\n  S ← S + 6/(1+x)\n  x ← x + h\nFin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n\nQuelle valeur retourne l'appel Rectangle(1, 5, 4) ?",
+      "prompt": "\n```\n0) DEF FN Rectangle (a, b : Réel ;\n        n : Entier) : Réel\n1) h ← (b − a) / n\n   S ← 0\n   x ← a\n   Pour i de 1 à n Faire\n       S ← S + 6/(1+x)\n       x ← x + h\n   Fin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n```\nNotation de l'époque : DEF FN s'écrit aujourd'hui Fonction ; Rectangle ← S × h s'écrit Retourner S × h ; Fin Rectangle s'écrit FIN.\n\nQuelle valeur retourne l'appel Rectangle(1, 5, 4) ?",
       "answerKey": {
         "value": 7.7,
         "tolerance": 0.001
@@ -41,7 +41,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "0) DEF FN Rectangle (a, b : Réel ; n : Entier) : Réel\n1) h ← (b − a) / n\nS ← 0\nx ← a\nPour i de 1 à n Faire\n  S ← S + 6/(1+x)\n  x ← x + h\nFin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n\nOn veut appliquer la méthode des trapèzes. Seule l'instruction de calcul de S change.\n\nLaquelle faut-il écrire ?",
+      "prompt": "\n```\n0) DEF FN Rectangle (a, b : Réel ;\n        n : Entier) : Réel\n1) h ← (b − a) / n\n   S ← 0\n   x ← a\n   Pour i de 1 à n Faire\n       S ← S + 6/(1+x)\n       x ← x + h\n   Fin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n```\nNotation de l'époque : DEF FN s'écrit aujourd'hui Fonction ; Rectangle ← S × h s'écrit Retourner S × h ; Fin Rectangle s'écrit FIN.\n\nOn veut appliquer la méthode des trapèzes. Seule l'instruction de calcul de S change.\n\nLaquelle faut-il écrire ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "0) DEF FN Rectangle (a, b : Réel ; n : Entier) : Réel\n1) h ← (b − a) / n\nS ← 0\nx ← a\nPour i de 1 à n Faire\n  S ← S + 6/(1+x)\n  x ← x + h\nFin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n\nOn veut supprimer la variable x et calculer l'abscisse à partir de i. La boucle devient :\nPour i de 1 à n Faire S ← S + 6/(1 + …) Fin Pour\n\nQuelle expression remplace les points pour garder le même résultat ?",
+      "prompt": "\n```\n0) DEF FN Rectangle (a, b : Réel ;\n        n : Entier) : Réel\n1) h ← (b − a) / n\n   S ← 0\n   x ← a\n   Pour i de 1 à n Faire\n       S ← S + 6/(1+x)\n       x ← x + h\n   Fin Pour\n2) Rectangle ← S × h\n3) Fin Rectangle\n```\nNotation de l'époque : DEF FN s'écrit aujourd'hui Fonction ; Rectangle ← S × h s'écrit Retourner S × h ; Fin Rectangle s'écrit FIN.\n\nOn veut supprimer la variable x et calculer l'abscisse à partir de i. La boucle devient :\n```\nPour i de 1 à n Faire\n    S ← S + 6/(1 + …)\nFin Pour\n```\n\nQuelle expression remplace les points pour garder le même résultat ?",
       "options": [
         {
           "id": "a",

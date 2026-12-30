@@ -59,23 +59,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Jusqu'à (T − Tprec) ≤ 1E-4"
+          "text": "Jusqu'à (T − Tprec) ≤ 1e-4"
         },
         {
           "id": "b",
-          "text": "Jusqu'à (Tprec − T) ≤ 10E-4"
+          "text": "Jusqu'à (Tprec − T) ≤ 10e-4"
         },
         {
           "id": "c",
-          "text": "Jusqu'à (Tprec − T) ≤ 1E-4"
+          "text": "Jusqu'à (Tprec − T) ≤ 1e-4"
         },
         {
           "id": "d",
-          "text": "Jusqu'à S ≤ 1E-4"
+          "text": "Jusqu'à S ≤ 1e-4"
         }
       ],
       "correctOption": "c",
-      "explanation": "Les termes décroissent : la différence positive est Tprec − T, et le seuil 10⁻⁴ s'écrit 1E-4 ✓. T − Tprec est négatif, donc la boucle s'arrête dès la première passe. 10E-4 vaut 10⁻³ : l'arrêt vient trop tôt. S ne fait que grandir à partir de 2 : la dernière boucle ne s'arrête jamais. L'erreur typique est d'inverser la soustraction sans valeur absolue.",
+      "explanation": "Les termes décroissent : la différence positive est Tprec − T, et le seuil 10⁻⁴ s'écrit 1e-4 ✓. T − Tprec est négatif, donc la boucle s'arrête dès la première passe. 10e-4 vaut 10⁻³ : l'arrêt vient trop tôt. S ne fait que grandir à partir de 2 : avec S ≤ 1e-4, la boucle ne s'arrête jamais. L'erreur typique est d'inverser la soustraction sans valeur absolue.",
       "difficulty": 2
     },
     {
@@ -113,7 +113,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un élève calcule directement (2n+1)! dans un entier de type LongInt, limité à 2 147 483 647. On donne 11! = 39 916 800, 12! = 479 001 600 et 13! = 6 227 020 800.\n\nQuel est le plus grand n pour lequel (2n+1)! tient dans ce type ?",
+      "prompt": "Un élève calcule directement (2n+1)! et le range dans une case d'entiers qui ne dépasse pas 2 147 483 647. On donne 11! = 39 916 800, 12! = 479 001 600 et 13! = 6 227 020 800.\n\nQuel est le plus grand n pour lequel (2n+1)! tient dans cette case ?",
       "answerKey": {
         "value": 5
       },
