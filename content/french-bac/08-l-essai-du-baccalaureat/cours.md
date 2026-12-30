@@ -161,7 +161,7 @@ Le plan est prêt. Que lit le correcteur en premier ? L'introduction. Elle tient
 :::
 
 ::: piege « Depuis la nuit des temps… »
-Cette ouverture rassure parce qu'elle convient à tous les sujets. C'est son défaut : elle n'amène aucun sujet en particulier. Préfère un fait qui ne pourrait ouvrir **que** ta copie. Évite aussi de donner ta réponse dès l'introduction : le lecteur n'aurait plus rien à découvrir.
+Cette ouverture rassure parce qu'elle convient à tous les sujets. C'est son défaut : elle n'amène aucun sujet en particulier. Préfère un fait qui ne pourrait ouvrir **que** ta copie. Évite aussi d'y développer ta réponse : le plan montre le chemin, la conclusion donnera la réponse complète.
 :::
 
 ::: methode La grille du manuel pour l'introduction
@@ -256,7 +256,7 @@ C'est la faire entrer dans ta phrase : on **nomme** l'auteur, on **recopie** ses
 :::
 
 ::: methode Avant de citer
-Une citation par partie au plus. **Cas limite** : tu n'es pas sûr des mots exacts. Enlève les guillemets et rapporte l'idée : « Camus voyait dans la paix le seul combat utile ».
+Une citation par partie au plus. **Cas limite** : tu n'es pas sûr des mots exacts. Enlève les guillemets et rapporte l'idée : « Camus voyait dans la paix le seul combat digne d'être mené ».
 :::
 
 ::: verifie
@@ -338,6 +338,16 @@ Pertinence de la problématique · Choix des arguments et des exemples · Insert
 > La guerre ne détruit donc pas uniquement des biens : elle atteint aussi, et plus longtemps, ceux qui lui survivent. Voilà pourquoi il faut d'abord l'empêcher. Il suffit de citer à ce propos Camus, qui dit : « La paix est le seul combat qui vaille d'être mené ». Il emploie le mot combat pour la paix, comme si elle demandait autant de courage que la guerre.
 
 :::
+
+Cinq vérifications rapides rattrapent la plupart des fautes :
+
+| À vérifier | Le test | Exemple |
+| --- | --- | --- |
+| _a, sont, m'a_ | je peux dire _avait, étaient, m'avait_ | Ma sœur **m'a** écrit. |
+| _leur / leurs_ devant un nom | le nom est-il au pluriel ? | **leurs** maisons |
+| participe avec _être_ | quel est le sujet ? | Les routes sont **coupées**. |
+| _si_ + imparfait | la suite est au conditionnel | S'il pleuvait, on **resterait**. |
+| registre | le dirais-je à un inconnu ? | _cela_, non _ça_ |
 
 ::: piege Ne relire que l'orthographe
 Les fautes se voient, donc on ne cherche qu'elles. Or quatre critères sur cinq portent sur le raisonnement. Relis une première fois avec la **question du sujet** sous les yeux, une seconde fois pour la langue.

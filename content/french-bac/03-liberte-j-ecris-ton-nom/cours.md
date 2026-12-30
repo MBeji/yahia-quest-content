@@ -43,6 +43,18 @@ Deux choses à retenir, et la seconde est celle qu'on oublie. D'abord, l'ironie 
 
 > 🗡️ L'adjectif donne un nom de qualité (_libre_ → la liberté, _bête_ → la bêtise) ; le verbe donne un nom d'action (_porter_ → le port, _interdire_ → l'interdiction). Repère d'abord le mot porteur de sens, ensuite seulement cherche sa forme nominale.
 
+## 🧭 Quel mode après « espérer que », « souhaiter que », « au cas où » ?
+
+Trois expressions reviennent dans les questions de langue de l'épreuve. Elles parlent toutes d'un fait qui n'est pas encore réalisé, mais elles n'appellent pas le même mode.
+
+| Expression | Mode | Exemple |
+| --- | --- | --- |
+| **espérer que** (forme affirmative) | **indicatif**, souvent le futur | _J'espère qu'il **viendra**._ |
+| **souhaiter que**, **vouloir que** | **subjonctif** | _Je souhaite qu'il **vienne**._ |
+| **au cas où** | **conditionnel** | _Prends un parapluie au cas où il **pleuvrait**._ |
+
+> ⚠️ **Erreur fréquente** : ✗ _J'espère qu'il vienne._ On confond « espérer » et « souhaiter », qui ont un sens proche. Celui qui espère croit la chose probable : il emploie l'indicatif.
+
 ## 🛡️ L'écrit : insérer une citation
 
 L'essai de ce module travaille l'usage des **citations**. Une citation ne se dépose pas dans un devoir : elle s'**amène**, s'**insère** dans la phrase et se **commente**. Non citée, une idée reste une opinion ; citée sans commentaire, elle reste un ornement.
