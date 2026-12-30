@@ -7,31 +7,103 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Quelle phrase décrit correctement un fichier ?",
+      "prompt": "Un fichier de données contient 20, 35, 10, 45, 30. On l'ouvre en lecture. Après plusieurs lectures, le pointeur vaut 4. Quelle valeur vient d'être lue ?",
       "options": [
         {
           "id": "a",
-          "text": "Un groupe de champs de types différents, rangés en mémoire sous un seul nom"
+          "text": "10"
         },
         {
           "id": "b",
-          "text": "Un tableau dont la taille est fixée avant l'exécution du programme"
+          "text": "30"
         },
         {
           "id": "c",
-          "text": "Un ensemble de données de même type, nommé et enregistré sur un support"
+          "text": "35"
         },
         {
           "id": "d",
-          "text": "Une zone de mémoire qui se vide à la fin du programme"
+          "text": "45"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Un fichier est un ensemble structuré de données de même type, nommé et enregistré sur un support comme un disque dur ou une clé USB ✓. Le groupe de champs de types différents décrit un enregistrement. Un tableau et une zone de mémoire vivent dans la mémoire et disparaissent avec le programme, alors qu'un fichier lui survit.",
+      "correctOption": "d",
+      "explanation": "Le pointeur indique la prochaine lecture : l'élément n° 4. La dernière valeur lue est donc le n° 3. En comptant à partir de 0, c'est 45 ✓. La réponse 30 prend l'élément pointé, pas encore lu. La réponse 10 recule d'un cran de trop. La réponse 35 est le n° 1, lu bien avant.",
       "difficulty": 1
     },
     {
-      "prompt": "Un fichier contient 20, 30, 40, 50. On l'ouvre avec Reset, puis on exécute deux Read. Que vaut alors le pointeur ?",
+      "prompt": "F contient trois entiers dont la somme est 20, et il est ouvert en \"rb\". On exécute :\n```python\nfrom pickle import load\ns = 0\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        x = load(F)\n    except:\n        Fin_fichier = True\n    s = s + x\nprint(s)\n```\nCe code affiche 30. Quel est le dernier entier de F ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'addition est hors du try : après le load raté, elle ajoute encore l'ancien x, le dernier entier. 30 − 20 = 10 ✓. Avec 5, le code afficherait 25. Il faut placer l'addition dans le try, après load.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quelle instruction Python traduit Ouvrir (\"stock.dat\", F, \"wb\") ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F = open(\"stock.dat\", \"wb\")"
+        },
+        {
+          "id": "b",
+          "text": "open(\"stock.dat\", F, \"wb\")"
+        },
+        {
+          "id": "c",
+          "text": "F = open(\"wb\", \"stock.dat\")"
+        },
+        {
+          "id": "d",
+          "text": "\"stock.dat\" = open(F, \"wb\")"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "open reçoit le chemin puis le mode, et son résultat est rangé dans le nom logique F ✓. F ne se place pas entre les parenthèses. Le mode ne vient pas avant le chemin. Une chaîne constante ne peut pas recevoir une valeur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le fichier Absent.txt n'existe pas. Avec quel mode son ouverture provoque-t-elle une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"w\""
+        },
+        {
+          "id": "b",
+          "text": "\"a\""
+        },
+        {
+          "id": "c",
+          "text": "\"r\""
+        },
+        {
+          "id": "d",
+          "text": "\"wb\""
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Lire exige un fichier qui existe : \"r\" provoque une erreur ✓. Les modes \"w\", \"a\" et \"wb\" créent le fichier quand il est absent.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "F est un fichier texte neuf. On exécute :\n```\nEcrire (F, \"ab\")\nEcrire (F, \"cd\")\nEcrire_nl (F, \"ef\")\nEcrire (F, \"g\")\n```\nCombien de lignes le fichier contient-il ?",
       "options": [
         {
           "id": "a",
@@ -51,103 +123,31 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Après Reset, le pointeur vaut 0. Chaque Read avance le pointeur d'une position : après deux lectures il vaut 2 ✓ et désigne l'élément 40. La valeur 1 correspond à une seule lecture. La valeur 3 vient d'un comptage à partir de 1. La valeur 4 est la taille du fichier.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quelle instruction Pascal correspond à Fermer (scores) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Reset (scores)"
-        },
-        {
-          "id": "b",
-          "text": "Rewrite (scores)"
-        },
-        {
-          "id": "c",
-          "text": "Erase (scores)"
-        },
-        {
-          "id": "d",
-          "text": "Close (scores)"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Fermer se traduit par Close en Pascal ✓. Reset traduit Ouvrir, Rewrite traduit Recréer et Erase traduit Effacer : ces trois instructions ouvrent ou détruisent le fichier au lieu de le fermer.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quelle déclaration définit un type fichier dont les composants sont des réels ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "F_Reel = File Of Real;"
-        },
-        {
-          "id": "b",
-          "text": "F_Reel = Array[1..100] Of Real;"
-        },
-        {
-          "id": "c",
-          "text": "F_Reel = Record x : Real End;"
-        },
-        {
-          "id": "d",
-          "text": "F_Reel = Text;"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Un type fichier se déclare par File Of suivi du type des composants : File Of Real pour des réels ✓. Un tableau de 100 réels reste en mémoire. Un enregistrement groupe des champs mais ne constitue pas un fichier. Le type Text déclare un fichier de caractères organisé en lignes, pas de réels.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Le fichier f contient 7 éléments et son pointeur vaut 7. Que renvoie Eof (f) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Faux, car il reste encore un élément à lire"
-        },
-        {
-          "id": "b",
-          "text": "Faux, car le fichier n'est pas fermé avant"
-        },
-        {
-          "id": "c",
-          "text": "Vrai, car le dernier élément a le numéro 6"
-        },
-        {
-          "id": "d",
-          "text": "Vrai, car le fichier ne contient aucun élément"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Les éléments portent les numéros 0 à 6 : un pointeur à 7 est placé après le dernier élément, donc Eof (f) est vrai ✓. Il ne reste aucun élément à lire. L'état ouvert ou fermé ne change pas ce test. Le fichier n'est pas vide, il contient 7 éléments.",
+      "explanation": "Ecrire ne passe pas à la ligne : \"ab\", \"cd\" et \"ef\" se suivent sur la première ligne. Seul Ecrire_nl la termine, puis \"g\" forme une autre ligne : 2 lignes en tout ✓. La valeur 4 compte une ligne par instruction.",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle instruction ajoute une ligne à la fin d'un fichier texte, sans effacer les lignes existantes ?",
+      "prompt": "F est un fichier texte ouvert en \"w\". On a défini :\n```python\nn = 17\nfin = \"\\n\"\n```\nLa variable fin contient la marque de fin de ligne. Quelle instruction écrit 17 sur une ligne ?",
       "options": [
         {
           "id": "a",
-          "text": "Rewrite (f) puis WriteLn (f, ligne)"
+          "text": "F.write(n + fin)"
         },
         {
           "id": "b",
-          "text": "Reset (f) puis WriteLn (f, ligne)"
+          "text": "F.write(str(n) + fin)"
         },
         {
           "id": "c",
-          "text": "Erase (f) puis WriteLn (f, ligne)"
+          "text": "F.write(\"str(n)\" + fin)"
         },
         {
           "id": "d",
-          "text": "Append (f) puis WriteLn (f, ligne)"
+          "text": "F.write(str(\"n\") + fin)"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Append ouvre le fichier texte, place le pointeur à la fin et ne permet que l'ajout : les anciennes lignes restent, puis WriteLn écrit la nouvelle ✓. Rewrite ouvre en effaçant tout le contenu. Reset ouvre un fichier texte en lecture, donc l'écriture y est impossible. Erase supprime le fichier lui-même.",
+      "correctOption": "b",
+      "explanation": "Un fichier texte ne reçoit que des chaînes : str(n) donne \"17\", et fin termine la ligne ✓. Additionner un entier et une chaîne provoque une erreur. Entre guillemets, str(n) est écrit tel quel. str(\"n\") écrit la lettre n.",
       "difficulty": 2
     }
   ]
