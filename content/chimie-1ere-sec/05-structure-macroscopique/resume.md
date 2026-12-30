@@ -1,6 +1,6 @@
 # 📜 Résumé : Structure de la matière à l'échelle macroscopique
 
-- **La masse ne compte pas les particules.** 1 g de fer contient 1,08 × 10²² atomes, 1 g de soufre 1,69 × 10²² : même masse, nombres différents. Il faut donc une autre grandeur, la **quantité de matière** — un ensemble de particules identiques.
+- **La masse ne compte pas les particules.** 1 g de fer contient 1,08 × 10²² atomes, 1 g de soufre 1,89 × 10²² : même masse, nombres différents. Il faut donc une autre grandeur, la **quantité de matière** — un ensemble de particules identiques.
 - **L'atome ne peut pas servir d'unité** : sa masse est trop faible pour être pesée, donc aucune expérience quantitative n'est possible à son échelle. On compte par paquets.
 - **Nombre d'Avogadro et mole.** **N est le nombre d'atomes contenus dans 0,012 kg de carbone**, soit **N = 6,02 × 10²³** (calcul : 0,012 ÷ 19,93 × 10⁻²⁷). L'unité de quantité de matière est la **mole** : la quantité de matière d'un ensemble contenant N particules identiques. Une mole de soufre pèse 32 g, une mole d'eau 18 g — des masses pesables.
 - **Masse molaire.** **Atomique** : masse d'une mole d'atomes, en **g·mol⁻¹** (H : 1 ; C : 12 ; O : 16). **Moléculaire** : masse d'une mole de molécules, égale à la **somme des masses molaires atomiques** — M(O₂) = 2 × 16 = 32 g·mol⁻¹ ; M(H₂O) = 2 × 1 + 16 = 18 g·mol⁻¹.

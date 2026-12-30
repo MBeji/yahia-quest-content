@@ -276,13 +276,16 @@ fiche). Le contenu existe : seul le lien `sujets` de la fiche manque.
 
 **E. Défauts connus à corriger**
 
-- **Réponse devinable à la longueur** (mesure du 2026-12-30 sur 58 490 questions : la clé est la plus
-  longue des options dans 6,2 % des cas, mais dans plus de 35 % des questions de 63 chapitres sur
-  1 603). Matières les plus touchées : `francais-c2` (52 %), `culture-generale-economie-ar` (52 %),
-  `anglais-c2` et `francais-c1` (41 %). À l'école : `french-8eme` ch.07 et `math-8eme` ch.10 (68 %),
-  `eveil-scientifique-1ere` ch.02 (57 %) et 09 (46 %), `math-4eme` ch.18 (54 %), `arabic-3eme` ch.01
-  (46 %), `svt-1ere-sec` ch.05, 06 et 08, `chimie-1ere-sec` ch.05 à 07, `physique-1ere-sec` ch.06, 07,
-  15 et 17. Remesurer avant de corriger : `npm run content:tranche -- --subject <matière>`.
+- **Réponse devinable à la longueur** : **soldé pour les 13 niveaux scolaires** le 2026-12-30
+  (31 chapitres repris, 388 clés qui étaient strictement l'option la plus longue, audit indépendant,
+  41 énoncés réécrits au passage). Mesure après reprise, sur 58 500 questions : 5,5 % au lieu de
+  6,2 %. Restent 31 chapitres au-dessus de 35 %, **tous en parcours libre** (620 questions) :
+  `francais-c1` et `francais-c2` (5 chapitres chacun), `anglais-b2`, `anglais-c2` et `fr-mastery` (3),
+  `anglais-c1` et `francais-b1` (2), puis un chapitre dans `anglais-a2`, `anglais-b1`, `francais-a2`,
+  `francais-b2`, `francais-donjon` et les trois `culture-generale-economie-*`. Remesurer avant de
+  corriger : `npm run content:tranche -- --subject <matière>`.
+- `arabic-3eme` ch.01 : beaucoup de questions disent « فِي النَّصِّ نَفْسِهِ » sans redonner le texte ;
+  lues hors de leur série, elles n'ont pas de réponse. À rendre autonomes.
 - `arabic-1ere` ch.04 : questions bâties sur le même modèle (formes des lettres), à varier.
 - Étiquettes d'erreur à créer : `french-2eme-sec` (ch.08, 09, 14, 17),
   `chimie-bac-info` (électrochimie, alcools).

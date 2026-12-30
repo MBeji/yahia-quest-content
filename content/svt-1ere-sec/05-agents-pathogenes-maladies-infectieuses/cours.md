@@ -133,7 +133,7 @@ Le **Bilan** l'énonce ainsi : les maladies infectieuses sont causées essentiel
 - **Les bactéries pathogènes** agissent sur l'organisme **soit par leur présence**, comme le **bacille de Koch**, **soit par les toxines qu'elles sécrètent**, comme le **bacille tétanique** et le **bacille diphtérique**.
 - **Les virus** parasitent les cellules vivantes en **utilisant leur matériel pour se multiplier**. Ils finissent généralement par **les détruire**.
 
-> 🗡️ C'est aussi ce qui explique que le tétanos ne soit **pas contagieux** : le bacille ne quitte jamais la plaie, il n'y a donc rien à transmettre d'un malade à un autre. On l'attrape de la **terre**, pas d'un tuberculeux. La plupart des maladies infectieuses sont contagieuses — le tétanos est l'exception qui te fait comprendre la règle.
+> 🗡️ C'est aussi ce qui explique que le tétanos ne soit **pas contagieux** : le bacille ne quitte jamais la plaie, il n'y a donc rien à transmettre d'un malade à un autre. On l'attrape de la **terre**, pas d'un malade. La plupart des maladies infectieuses sont contagieuses — le tétanos est l'exception qui te fait comprendre la règle.
 
 ## 🚪 Les quatre voies de contamination
 

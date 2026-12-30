@@ -9,7 +9,7 @@ Prends 1 g de fer et 1 g de soufre. Même masse. Contiennent-ils le même nombre
 Le calcul tranche, avec les masses d'un atome connues du chapitre précédent — m_Fe = 9,3 × 10⁻²³ g et m_S = 5,3 × 10⁻²³ g :
 
 n_Fe = 1 ÷ (9,3 × 10⁻²³) = 1,08 × 10²² atomes.
-n_S = 1 ÷ (5,3 × 10⁻²³) = 1,69 × 10²² atomes.
+n_S = 1 ÷ (5,3 × 10⁻²³) = 1,89 × 10²² atomes.
 
 Deux masses égales, deux nombres d'atomes très différents.
 

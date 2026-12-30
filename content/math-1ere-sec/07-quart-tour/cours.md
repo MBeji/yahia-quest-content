@@ -94,8 +94,8 @@ Voici la propriété qui distingue le quart de tour de la translation :
 
 Grâce à ses conservations, le quart de tour **prouve** des égalités de longueurs et des perpendicularités d'un seul coup.
 
-_Exemple détaillé_ : soient deux carrés ABCD et AEFG partageant le sommet A. Un quart de tour de centre A qui envoie B sur D envoie aussi E sur G ; il transforme donc le segment [BE] en [DG]. On en déduit d'un seul argument que **BE = DG** (conservation des longueurs) **et que (BE) ⊥ (DG)** (image d'une droite = perpendiculaire).
+_Exemple détaillé_ : soient deux carrés ABCD et AEFG de même sens, partageant le sommet A. Un quart de tour de centre A qui envoie B sur D envoie aussi E sur G ; il transforme donc le segment [BE] en [DG]. On en déduit d'un seul argument que **BE = DG** (conservation des longueurs) **et que (BE) ⊥ (DG)** (image d'une droite = perpendiculaire).
 
-Il sert aussi à **construire** des figures régulières (par exemple un octogone régulier, par quarts de tour successifs autour du centre) et des triangles rectangles isocèles.
+Il sert aussi à **construire** des figures régulières (par exemple un carré à partir d'un seul sommet, ou un octogone régulier à partir de deux sommets voisins, par quarts de tour successifs autour du centre) et des triangles rectangles isocèles.
 
 > 🏆 Septième quête franchie, héros : tu maîtrises une transformation qui conserve tout sauf la direction des droites, qu'elle rend perpendiculaires. Au dernier chapitre de géométrie, tu quittes le plan pour l'espace et les sections planes des solides.
