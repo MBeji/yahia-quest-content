@@ -1,0 +1,124 @@
+{
+  "title": "🏛️ Bac 2025 contrôle · Exercice 2 ⭐⭐ : Les nombres de Keith",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 25,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "K est un entier de d chiffres (d ≥ 2). La suite U commence par les d chiffres de K (U1 à U(d)) ; ensuite chaque terme est la somme des d termes précédents. K est un nombre de Keith si un terme de U est égal à K.\nPour K = 197, calculer U6.",
+      "answerKey": {
+        "value": 57
+      },
+      "explanation": "Les premiers termes sont 1, 9 et 7. U4 = 1 + 9 + 7 = 17, U5 = 9 + 7 + 17 = 33 et U6 = 7 + 17 + 33 = 57 ✓. Avec d = 3, on additionne toujours les trois derniers termes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "K est un entier de d chiffres (d ≥ 2). La suite U commence par les d chiffres de K (U1 à U(d)) ; ensuite chaque terme est la somme des d termes précédents. K est un nombre de Keith si un terme de U est égal à K. Verif(K) rend le rang n tel que U(n) = K si K est un nombre de Keith, et -1 sinon. Les d chiffres doivent être rangés dans le tableau T d'entiers, T[0] recevant le chiffre de gauche. ch ← Convch(K) et d ← Long(ch).\nQuel traitement remplit T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nPour i de 0 à d - 1 Faire\n    T[i] ← ch[i]\nFin Pour\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nPour i de 0 à d - 1 Faire\n    T[i] ← K Mod 10\n    K ← K Div 10\nFin Pour\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nPour i de 1 à d - 1 Faire\n    T[i] ← Valeur(ch[i])\nFin Pour\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nPour i de 0 à d - 1 Faire\n    T[i] ← Valeur(ch[i])\nFin Pour\n```"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "ch[i] est un caractère : Valeur le transforme en entier, et les indices 0 à d - 1 gardent l'ordre des chiffres ✓. K Mod 10 lit les chiffres de droite à gauche et détruit K. Commencer à 1 oublie le premier chiffre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "K est un entier de d chiffres (d ≥ 2). La suite U commence par les d chiffres de K (U1 à U(d)) ; ensuite chaque terme est la somme des d termes précédents. K est un nombre de Keith si un terme de U est égal à K. Verif(K) rend le rang n tel que U(n) = K si K est un nombre de Keith, et -1 sinon.\nLes d derniers termes sont dans T[0..d-1], du plus ancien au plus récent, et s est leur somme (le terme suivant). Quel traitement met T à jour ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nPour i de 0 à d - 2 Faire\n    T[i] ← T[i+1]\nFin Pour\nT[d-1] ← s\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nPour i de 1 à d - 1 Faire\n    T[i] ← T[i-1]\nFin Pour\nT[0] ← s\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nPour i de 0 à d - 1 Faire\n    T[i] ← s\nFin Pour\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nT[d-1] ← s\nPour i de 0 à d - 2 Faire\n    T[i] ← T[i+1]\nFin Pour\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On décale les termes d'un rang vers la gauche, en oubliant le plus ancien, puis on range s à la fin ✓. Décaler vers la droite en montant recopie T[0] partout. Remplir tout le tableau avec s perd la suite. Ranger s d'abord écrase un terme encore utile.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "K est un entier de d chiffres (d ≥ 2). La suite U commence par les d chiffres de K (U1 à U(d)) ; ensuite chaque terme est la somme des d termes précédents. K est un nombre de Keith si un terme de U est égal à K. Verif(K) rend le rang n tel que U(n) = K si K est un nombre de Keith, et -1 sinon.\ns contient le dernier terme calculé et n son rang ; on calcule des termes tant que la condition C est vraie, puis on teste s = K. Quelle condition C convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "s ≠ K"
+        },
+        {
+          "id": "b",
+          "text": "s ≤ K"
+        },
+        {
+          "id": "c",
+          "text": "s < K"
+        },
+        {
+          "id": "d",
+          "text": "s > K"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Tant que s est plus petit que K, on avance ; les termes grandissent, donc dès que s ≥ K on peut conclure : s = K donne le rang n, sinon -1 ✓. Avec s ≠ K, la boucle ne finit jamais si K est dépassé. Avec s ≤ K, on dépasse K même quand il a été atteint.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "K est un entier de d chiffres (d ≥ 2). La suite U commence par les d chiffres de K (U1 à U(d)) ; ensuite chaque terme est la somme des d termes précédents. K est un nombre de Keith si un terme de U est égal à K. Verif(K) rend le rang n tel que U(n) = K si K est un nombre de Keith, et -1 sinon.\nQue rend Verif(14) ?",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "Les chiffres donnent U1 = 1 et U2 = 4, avec d = 2. U3 = 5, U4 = 9 et U5 = 14 = K : la fonction rend le rang 5 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "K est un entier de d chiffres (d ≥ 2). La suite U commence par les d chiffres de K (U1 à U(d)) ; ensuite chaque terme est la somme des d termes précédents. K est un nombre de Keith si un terme de U est égal à K. Verif(K) rend le rang n tel que U(n) = K si K est un nombre de Keith, et -1 sinon. On remplit un tableau NK d'enregistrements (champs Nbre : le nombre, Num : le rang rendu par Verif) par les nombres de Keith inférieurs à 100000. nk compte les cases déjà remplies.\nQuel traitement de la boucle sur K est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nn ← Verif(K)\nSi n ≠ -1 Alors\n    NK[K].Nbre ← K\n    NK[K].Num ← n\nFinSi\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nn ← Verif(K)\nSi n ≠ -1 Alors\n    NK[nk].Nbre ← K\n    NK[nk].Num ← n\n    nk ← nk + 1\nFinSi\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nn ← Verif(K)\nNK[nk].Nbre ← K\nNK[nk].Num ← n\nSi n ≠ -1 Alors\n    nk ← nk + 1\nSinon\n    nk ← 0\nFinSi\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nn ← Verif(K)\nSi n ≠ -1 Alors\n    NK[nk].Nbre ← n\n    NK[nk].Num ← K\n    nk ← nk + 1\nFinSi\n```"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On ne range que les nombres de Keith, à la suite, et le compteur avance après chaque rangement ✓. NK[K] utilise le nombre comme indice : le tableau serait troué et trop petit. Remettre nk à 0 écrase les cases remplies. Ranger n dans Nbre et K dans Num échange les deux champs.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "title": "🏛️ Bac 2026 principale · Exercice 4 ⭐⭐⭐ : Les diagonales de Pascal",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 26,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Triangle de Pascal, 9 premières lignes :\n```\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n1 7 21 35 35 21 7 1\n1 8 28 56 70 56 28 8 1\n```\nUne diagonale ascendante part d'une case du bord gauche et monte vers la droite (une ligne plus haut, une colonne plus loin). La diagonale partant de la ligne numéro i donne le terme de rang i : sa somme est le terme de Fibonacci, son nombre de valeurs impaires est le terme de Stern.\nQuel est le terme de Fibonacci de rang 10 ?",
+      "answerKey": {
+        "value": 55
+      },
+      "explanation": "La ligne 10 commence la diagonale 1, 8, 21, 20, 5. Leur somme est 55 ✓. On retrouve 34 + 21, les rangs 9 et 8.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La procédure TrianglePascal (M, N) remplit la matrice M avec les N premières lignes du triangle de Pascal ; les lignes sont remplies jusqu'à la diagonale principale.\nPour N = 100, combien de cases de M sont remplies ?",
+      "answerKey": {
+        "value": 5050,
+        "unit": "cases"
+      },
+      "explanation": "La ligne numéro k a k valeurs. Au total : 1 + 2 + … + 100 = 100 × 101 / 2 = 5050 ✓. La réponse 10000 compte toute la matrice, y compris les cases au-dessus de la diagonale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La matrice M contient les N premières lignes du triangle de Pascal (indices à partir de 0). La diagonale ascendante de rang i (i de 1 à N) part de M[i-1, 0] et monte d'une ligne en avançant d'une colonne.\nUne boucle sur j parcourt les cases de cette diagonale ; x reçoit à chaque tour la case courante, et s vaut 0 au départ. Quel traitement, dans la boucle, calcule le terme de Stern de rang i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nSi x Mod 2 = 1 Alors\n    s ← s + x\nFinSi\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nSi x Mod 2 = 1 Alors\n    s ← s + 1\nFinSi\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nSi j Mod 2 = 1 Alors\n    s ← s + 1\nFinSi\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nSi x Mod 2 = 0 Alors\n    s ← s + 1\nFinSi\n```"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une case impaire a un reste 1 dans la division par 2 : on ajoute alors 1 au compteur ✓. Ajouter la valeur donne la somme des cases impaires. Tester j regarde le numéro de colonne et non la case. Un reste égal à 0 compte les cases paires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Fidele.txt, sur le disque D, contient un matricule de 4 chiffres par ligne ; il est ouvert en lecture sous le nom F. Quel traitement lit tous les matricules et calcule pour chacun la somme s de ses chiffres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nTant que Non Fin_fichier(F) Faire\n    Lire_ligne(F, mat)\n    s ← 0\n    Pour j de 0 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Tant que\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\ns ← 0\nTant que Non Fin_fichier(F) Faire\n    Lire_ligne(F, mat)\n    Pour j de 0 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Tant que\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nTant que Non Fin_fichier(F) Faire\n    Lire(F, mat)\n    s ← 0\n    Pour j de 0 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Tant que\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nTant que Non Fin_fichier(F) Faire\n    Lire_ligne(F, mat)\n    s ← 0\n    Pour j de 1 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Tant que\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque tour lit une ligne, remet s à 0, puis additionne les quatre chiffres d'indices 0 à 3 ✓. Remettre s à 0 avant la boucle cumule tous les abonnés. Lire prend tout le fichier d'un coup. Commencer à 1 oublie le premier chiffre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "TFS contient N = 5 enregistrements :\n```\nFib : 1 1 2 3 5\nSte : 1 1 2 1 3\n```\nUn abonné est « Gagnant » si la somme des chiffres de son matricule figure dans Fib ou dans Ste, et « Super gagnant » si elle figure dans les deux (pas forcément dans la même case).\nLe fichier Fidele.txt contient 4231, 2001, 1090, 0123, 0130, 7789, 9106, 3274 et 3110. Que contient Gagnants.txt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\n2001 Super gagnant\n0130 Gagnant\n3110 Gagnant\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\n2001 Super gagnant\n3110 Super gagnant\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\n2001 Gagnant\n3110 Gagnant\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\n2001 Super gagnant\n3110 Gagnant\n```"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seules trois sommes sont petites : 3 (2001), 4 (0130) et 5 (3110). 3 est dans Fib et dans Ste : Super gagnant. 5 n'est que dans Fib : Gagnant. 4 n'est dans aucun des deux champs pour N = 5 ✓. Les autres sommes dépassent 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La matrice M contient les N premières lignes du triangle de Pascal (indices à partir de 0). La diagonale ascendante de rang i (i de 1 à N) part de M[i-1, 0] et monte d'une ligne en avançant d'une colonne.\ns vaut 0. Quel traitement calcule dans s le terme de Fibonacci de rang i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nPour j de 0 à i - 1 Faire\n    s ← s + M[i-1, j]\nFin Pour\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nPour j de 1 à (i-1) Div 2 Faire\n    s ← s + M[i-1-j, j]\nFin Pour\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nPour j de 0 à (i-1) Div 2 Faire\n    s ← s + M[i-1-j, j]\nFin Pour\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nPour j de 0 à (i-1) Div 2 Faire\n    s ← s + M[i-1, j]\nFin Pour\n```"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La case numéro j de la diagonale est M[i-1-j, j]. Elle existe tant que la colonne j ne dépasse pas la ligne i-1-j, soit j ≤ (i-1) Div 2 ✓. M[i-1, j] parcourt une ligne et non une diagonale. Partir de j = 1 oublie la case du bord.",
+      "difficulty": 3
+    }
+  ]
+}

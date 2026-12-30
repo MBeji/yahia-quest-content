@@ -1,0 +1,139 @@
+{
+  "title": "🏛️ Bac 2025 principale · Exercice 2 ⭐⭐⭐ : Padovan et un rapport limite",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Suite de Padovan : U0 = 1, U1 = 1, U2 = 1 et, pour n ≥ 3, U(n) = U(n-2) + U(n-3).\nCalculer U6.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "U3 = U1 + U0 = 2, U4 = U2 + U1 = 2, U5 = U3 + U2 = 3 et U6 = U4 + U3 = 4 ✓. Additionner les deux termes juste avant donnerait une autre suite.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Suite de Padovan : U0 = 1, U1 = 1, U2 = 1 et, pour n ≥ 3, U(n) = U(n-2) + U(n-3).\nQuel est l'ordre de récurrence de cette suite, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordre 2 : chaque terme est la somme de deux termes"
+        },
+        {
+          "id": "b",
+          "text": "Ordre 3 : il faut remonter jusqu'au terme U(n-3)"
+        },
+        {
+          "id": "c",
+          "text": "Ordre 1 : un seul nouveau terme est calculé par tour"
+        },
+        {
+          "id": "d",
+          "text": "Ordre n : tous les termes précédents sont recalculés"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le plus ancien terme utilisé est U(n-3) : il faut garder trois termes précédents, d'où l'ordre 3 ✓, ce que confirment les trois valeurs initiales. Le nombre de termes additionnés (deux) ne donne pas l'ordre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Suite de Padovan : U0 = 1, U1 = 1, U2 = 1 et, pour n ≥ 3, U(n) = U(n-2) + U(n-3).\nQuelle fonction récursive Suite(n) calcule U(n) pour tout n ≥ 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nSi n ≤ 2 Alors\n    Retourner 1\nSinon\n    Retourner Suite(n-1) + Suite(n-2)\nFinSi\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nSi n ≤ 1 Alors\n    Retourner 1\nSinon\n    Retourner Suite(n-2) + Suite(n-3)\nFinSi\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nSi n = 0 Alors\n    Retourner 1\nSinon\n    Retourner Suite(n-2) + Suite(n-3)\nFinSi\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nSi n ≤ 2 Alors\n    Retourner 1\nSinon\n    Retourner Suite(n-2) + Suite(n-3)\nFinSi\n```"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Trois cas d'arrêt, n = 0, 1 et 2, puis la relation de la suite ✓. Avec n ≤ 1, Suite(2) additionne Suite(0) et Suite(-1) et rend 2 au lieu de 1. Avec n = 0 seul, les rangs négatifs ne rencontrent jamais l'arrêt. Suite(n-1) + Suite(n-2) calcule une autre suite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Suite de Padovan : U0 = 1, U1 = 1, U2 = 1 et, pour n ≥ 3, U(n) = U(n-2) + U(n-3). Le rapport U(n+1) / U(n) converge vers le nombre plastique ρ, solution réelle de x³ = x + 1 (ρ ≈ 1,3247). Le module Plastique(epsilon) s'arrête quand la différence, en valeur absolue, entre deux valeurs successives de ρ devient inférieure ou égale à epsilon.\nDans la boucle Répéter, v est la nouvelle valeur du rapport et ancien la précédente. Quelle condition d'arrêt traduit la règle du sujet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nJusqu'à Abs(v - ancien) < epsilon\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nJusqu'à v - ancien ≤ epsilon\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nJusqu'à Abs(v - ancien) ≤ epsilon\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nJusqu'à Abs(v - ancien) > epsilon\n```"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Inférieure ou égale à epsilon » s'écrit ≤, appliqué à la valeur absolue ✓. Avec <, l'égalité ne ferait pas arrêter. Sans valeur absolue, une différence négative arrête toujours. Avec >, on s'arrête quand les valeurs sont encore éloignées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Suite de Padovan : U0 = 1, U1 = 1, U2 = 1 et, pour n ≥ 3, U(n) = U(n-2) + U(n-3). Le rapport U(n+1) / U(n) converge vers le nombre plastique ρ, solution réelle de x³ = x + 1 (ρ ≈ 1,3247). Le module Plastique(epsilon) s'arrête quand la différence, en valeur absolue, entre deux valeurs successives de ρ devient inférieure ou égale à epsilon.\nUn élève compare d'abord ancien = Suite(1) / Suite(0) et v = Suite(2) / Suite(1), puis applique la règle avec epsilon = 0,01. Quelle valeur obtient-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,5"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1,3247"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Suite(0), Suite(1) et Suite(2) valent 1 : les deux premiers rapports valent 1, leur différence est 0 ≤ 0,01 et le calcul s'arrête sur 1 ✓, loin de ρ. Les premiers rapports de cette suite ne conviennent pas à cette règle d'arrêt.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Suite de Padovan : U0 = 1, U1 = 1, U2 = 1 et, pour n ≥ 3, U(n) = U(n-2) + U(n-3). Le rapport U(n+1) / U(n) converge vers le nombre plastique ρ, solution réelle de x³ = x + 1 (ρ ≈ 1,3247). Le module Plastique(epsilon) s'arrête quand la différence, en valeur absolue, entre deux valeurs successives de ρ devient inférieure ou égale à epsilon.\nLes termes d'indices 9, 10 et 11 sont 9, 12 et 16. Que fait la règle d'arrêt, avec epsilon = 0,001, sur les rapports 12 / 9 puis 16 / 12 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle continue : 12 / 9 et 16 / 12 diffèrent de plus de 0,001"
+        },
+        {
+          "id": "b",
+          "text": "Elle s'arrête, avec une valeur à moins de 0,001 de ρ"
+        },
+        {
+          "id": "c",
+          "text": "Elle continue : la valeur est encore loin de ρ"
+        },
+        {
+          "id": "d",
+          "text": "Elle s'arrête, alors que la valeur est à plus de 0,001 de ρ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "12 / 9 et 16 / 12 valent tous deux 4 / 3 : la différence est nulle, donc la règle arrête le calcul. Or 4 / 3 ≈ 1,3333 est à environ 0,009 de ρ ✓. Deux valeurs successives proches ne garantissent pas que la limite soit proche. La règle ne compare jamais à ρ.",
+      "difficulty": 3
+    }
+  ]
+}
