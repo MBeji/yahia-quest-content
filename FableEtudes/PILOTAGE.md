@@ -215,7 +215,7 @@ Lecture des colonnes :
 | mathematiques (`math-bac-eco-gestion`) | ✅ validée R-7 | 10/10 | ✅ 31 sujets 2009-2024 transcrits · 124 missions sur 124 | — (session de contrôle 2024 absente à la source) |
 | mathematiques (`math-bac-info`) | ✅ validée R-7 | 13/13 | ✅ 30 sujets 2009-2023 transcrits · 121 missions | — ; ch.04, 07 et 11 portent 11 à 14 notions (question ouverte) |
 | mathematiques (`math-bac-math`) | ✅ validée R-7 | 19/19 | ✅ 31 sujets 2009-2024 transcrits · 131 missions (77 sur 2015-2024, 54 sur 2009-2014) ; + 69 missions de devoirs (salle blanche : vague 1, 35, PR privé#1089 ; vague 2, 34, PR privé#1142) | séries thématiques de la collection, sur demande (session de contrôle 2024 absente à la source) |
-| mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 17/17 | ✅ 17 sujets 2015-2023 · 68 missions | session principale 2015 illisible à la source |
+| mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 18/18 | ✅ 23 sujets 2015-2026 · 92 missions · 23 examens blancs | session principale 2015 illisible à la source |
 | chimie (`chimie-bac-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 10/10 (publiés le 2026-12-23) | ✅ 22 sujets 2009-2019 (partie chimie) · 43 missions sur 43 | — (réponses imprimées fausses listées au §6 de la fiche) |
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
 | philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ✅ 18 sujets 2009-2019 · 54 missions | — (contrôles 2011, 2017, 2018, 2019 et sessions 2020 et suivantes absents à la source ; corrigés non lus, origine à établir) |
@@ -351,6 +351,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 3ᵉ secondaire Sciences de l'informatique : maths (consignes, relectures R-7, audits) | `campagnes/maths-3eme-sec-info/` |
 | Bac : anglais, missions d'examen 2009-2019 (restes et anomalies des sources) | `campagnes/anglais-bac/` |
 | Bac Sciences expérimentales : SVT (briefs, notes de lecture, relecture R-7, lignes d'examen) | `campagnes/svt-bac-sciences-exp/` |
+| Bac Sciences expérimentales : sujets 2020-2026, examens blancs, « rédiger sa copie » (consignes, affectations, audits) | `campagnes/bac-sciences-exp-2020-2026/` |
 | 2ᵉ secondaire Sciences : physique (consignes, notes de lecture, relectures R-7, audits) | `campagnes/physique-2eme-sec-sciences/` |
 | 2ᵉ secondaire Sciences : SVT (consignes, notes de lecture, relectures R-7) | `campagnes/svt-2eme-sec-sciences/` |
 | Bac Lettres : arabe (décodeur, consignes, journal R-7, routage des sujets) | `campagnes/arabe-bac-lettres/` |
