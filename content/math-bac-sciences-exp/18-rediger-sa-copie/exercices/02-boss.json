@@ -32,11 +32,11 @@
     },
     {
       "type": "multi",
-      "prompt": "Une copie sur A(1, 0, 0), B(0, 2, 0), C(0, 0, 3) : « AB ∧ AC = (6, 3, 2). Donc l'équation du plan (ABC) est 6x + 3y + 2z − 6 = 0. » Quels éléments manquent à cette copie ?",
+      "prompt": "Une copie sur A(1, 0, 0), B(0, 2, 0), C(0, 0, 3) : « AB⃗ ∧ AC⃗ = (6, 3, 2). Donc l'équation du plan (ABC) est 6x + 3y + 2z − 6 = 0. » Quels éléments manquent à cette copie ?",
       "options": [
         {
           "id": "a",
-          "text": "Dire que AB ∧ AC ≠ 0, donc que A, B, C définissent un plan"
+          "text": "Dire que AB⃗ ∧ AC⃗ ≠ 0⃗, donc que A, B, C définissent un plan"
         },
         {
           "id": "b",
@@ -44,7 +44,7 @@
         },
         {
           "id": "c",
-          "text": "Calculer la norme du vecteur AB ∧ AC"
+          "text": "Calculer la norme du vecteur AB⃗ ∧ AC⃗"
         },
         {
           "id": "d",
@@ -91,7 +91,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On a ψ(x) = (x − 2)eˣ sur [0 ; 2] et une copie a trouvé que l'intégrale de ψ de 0 à 2 vaut 3 − e². L'unité du repère orthonormé est 2 cm. Quelle conclusion complète donne l'aire entre la courbe et l'axe des abscisses ?",
+      "prompt": "On a ψ(x) = (x − 2)eˣ sur [0 ; 2] et une copie a trouvé que ∫₀² ψ(x) dx = 3 − e². L'unité du repère orthonormé est 2 cm. Quelle conclusion complète donne l'aire entre la courbe et l'axe des abscisses ?",
       "options": [
         {
           "id": "a",
@@ -116,15 +116,15 @@
     },
     {
       "type": "ordering",
-      "prompt": "Remets dans l'ordre la rédaction du calcul, par parties, de l'intégrale de 1 à e de x² ln x.",
+      "prompt": "Remets dans l'ordre la rédaction du calcul, par parties, de ∫₁ᵉ x² ln x dx.",
       "options": [
         {
           "id": "a",
-          "text": "On intègre : [(x³/3) ln x] entre 1 et e, moins [x³/9] entre 1 et e."
+          "text": "On intègre : [(x³/3) ln x]₁ᵉ − [x³/9]₁ᵉ."
         },
         {
           "id": "b",
-          "text": "La formule donne [(x³/3) ln x] entre 1 et e, moins l'intégrale de x²/3."
+          "text": "La formule donne [(x³/3) ln x]₁ᵉ − ∫₁ᵉ (x²/3) dx."
         },
         {
           "id": "c",
@@ -136,7 +136,7 @@
         },
         {
           "id": "e",
-          "text": "Donc l'intégrale vaut (2e³ + 1)/9."
+          "text": "Donc ∫₁ᵉ x² ln x dx = (2e³ + 1)/9."
         }
       ],
       "answerKey": {

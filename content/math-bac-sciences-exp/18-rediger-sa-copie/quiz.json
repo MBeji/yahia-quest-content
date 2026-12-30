@@ -31,7 +31,7 @@
         },
         {
           "id": "r3",
-          "text": "Remplacer par la valeur donnée et constater l'égalité"
+          "text": "Remplacer ou calculer, puis constater le résultat donné"
         },
         {
           "id": "r4",
@@ -46,7 +46,7 @@
           ["l4", "r2"]
         ]
       },
-      "explanation": "« Vérifier » : on substitue et on constate. « En déduire » : on cite le résultat utilisé. « Résoudre » : on donne toutes les solutions. « Interpréter graphiquement » : on écrit une phrase sur une droite ou une direction.",
+      "explanation": "« Vérifier » : on remplace ou on calcule, puis on constate le résultat donné. « En déduire » : on cite le résultat utilisé. « Résoudre » : on donne toutes les solutions. « Interpréter graphiquement » : on écrit une phrase sur une droite ou une direction.",
       "difficulty": 1
     },
     {
@@ -100,30 +100,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une copie a établi : f(x) tend vers +∞ et f(x)/x tend vers 0 quand x tend vers +∞. Quelle phrase d'interprétation est juste ?",
+      "prompt": "La question est : « Montrer que pour tout réel x, x² + 4 ≥ 4x. » Une copie écrit : « x² + 4 ≥ 4x, donc x² − 4x + 4 ≥ 0, donc (x − 2)² ≥ 0, ce qui est vrai. » Que faut-il lui reprocher ?",
       "options": [
         {
           "id": "a",
-          "text": "La courbe a une branche parabolique de direction (O, i) en +∞"
+          "text": "Elle part du résultat à montrer au lieu d'arriver à lui"
         },
         {
           "id": "b",
-          "text": "La courbe a une branche parabolique de direction (O, j) en +∞",
-          "misconceptionTag": "math.ana.branche-parabolique-direction-inversee"
+          "text": "Elle développe (x − 2)² avec une erreur dans le terme en x"
         },
         {
           "id": "c",
-          "text": "La droite d'équation y = 0 est asymptote à la courbe en +∞",
-          "misconceptionTag": "math.ana.asymptotes-confondues"
+          "text": "Elle oublie de traiter à part le cas x = 2, où le carré est nul"
         },
         {
           "id": "d",
-          "text": "La droite d'équation x = 0 est asymptote à la courbe en +∞",
-          "misconceptionTag": "math.ana.asymptotes-confondues"
+          "text": "Elle dit un carré positif sans étudier le signe de x − 2"
         }
       ],
       "correctOption": "a",
-      "explanation": "Quand f(x) tend vers l'infini et f(x)/x vers 0, la direction de la branche parabolique est celle de l'axe des abscisses. Aucune droite n'est asymptote.",
+      "explanation": "La copie suppose l'inégalité et en tire une chose vraie, ce qui ne la prouve pas. Il faut partir de (x − 2)² ≥ 0, développer, puis arriver à x² + 4 ≥ 4x.",
       "difficulty": 1
     },
     {
