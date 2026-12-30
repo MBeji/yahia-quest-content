@@ -80,10 +80,10 @@ Le document 1 représente une coupe schématique réalisée au niveau d'un testi
 - 1 : paroi qui limite un tube ;
 - 2 : une des cellules de l'amas situé entre les tubes ;
 - 3 : grande cellule claire à noyau clair, allongée depuis la paroi vers l'intérieur du tube ;
-- 4 : cellule arrondie à noyau dense, dans un tube ;
+- 4 : petite cellule arrondie à noyau dense, contre la paroi du tube ;
 - « cellule a » : cellule en division, deux lots de chromosomes épais qui s'écartent ;
-- 5 : grosse cellule à noyau dense, près de la paroi ;
-- 6 : petite cellule à noyau dense, à la périphérie ;
+- 5 : grosse cellule à noyau dense, juste au-delà de la première rangée ;
+- 6 : cellule plus petite à noyau dense, plus loin de la paroi que 5, vers la lumière ;
 - « cellule b » : cellule en division, deux lots de chromosomes fins qui s'écartent ;
 - 7 : cellule arrondie à noyau dense, plus loin de la paroi ;
 - 8 : cellules allongées à flagelle, têtes enfoncées dans la grande cellule claire, du côté de la lumière.]
