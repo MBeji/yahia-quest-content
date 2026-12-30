@@ -1,0 +1,138 @@
+{
+  "title": "🏛️ Bac 2023 principale · Physique, exercice 3 ⭐⭐⭐ : document « De la chimie au nucléaire, le bond de l'énergie »",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Document « De la chimie au nucléaire, le bond de l'énergie » : « Le seul noyau fissile existant dans la nature est l'uranium 235 […]. Certains autres noyaux lourds ne sont pas fissiles mais, après absorption d'un neutron, ils se désintègrent par radioactivité bêta et leurs « petits-fils » qui en résultent sont fissiles. »\nQuelle est la différence entre un noyau fissile et un noyau fertile ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le fissile existe dans la nature ; le fertile est fabriqué en réacteur"
+        },
+        {
+          "id": "b",
+          "text": "Le fissile se désintègre par radioactivité bêta ; le fertile se coupe en deux"
+        },
+        {
+          "id": "c",
+          "text": "Le fissile se coupe sous l'effet d'un neutron ; le fertile conduit à un fissile"
+        },
+        {
+          "id": "d",
+          "text": "Le fissile est radioactif ; le fertile est un noyau stable qui ne se désintègre pas"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un noyau fissile se coupe en deux fragments après absorption d'un neutron. Un noyau fertile ne fissionne pas : après absorption d'un neutron puis désintégrations β, il donne un noyau fissile (thorium 232 → uranium 233).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Document « De la chimie au nucléaire, le bond de l'énergie » : « Après une fission, si les nouveaux neutrons rencontrent d'autres noyaux fissiles, ceux-ci peuvent à leur tour se fissionner, donnant ainsi naissance à une réaction en chaîne. Si cette chaîne se développe exponentiellement, elle dégage très vite une énergie énorme : c'est le principe des bombes atomiques. Si le nombre de neutrons est maintenu constant, la réaction en chaîne est maîtrisée et l'énergie dégagée est stable : c'est ce que l'on réalise au sein du réacteur d'une centrale nucléaire. »\nComment maîtrise-t-on la fission au sein du réacteur d'une centrale nucléaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En laissant le nombre de neutrons croître sans limite"
+        },
+        {
+          "id": "b",
+          "text": "En maintenant constant le nombre de neutrons"
+        },
+        {
+          "id": "c",
+          "text": "En absorbant tous les neutrons émis par les fissions"
+        },
+        {
+          "id": "d",
+          "text": "En remplaçant l'uranium 235 par un noyau fertile"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Si le nombre de neutrons est maintenu constant, la réaction en chaîne est maîtrisée et l'énergie dégagée est stable. Absorber tous les neutrons arrêterait la chaîne.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Document « De la chimie au nucléaire, le bond de l'énergie » : « Bien que radioactifs, le thorium 232, de demi-vie 1,4.10¹⁰ ans, et l'uranium 238, de demi-vie 4,5.10⁹ ans, existant sur Terre depuis sa formation il y a 4,5 milliards d'années, sont toujours présents aujourd'hui. »\nComment l'expliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leur demi-vie est très courte devant l'âge de la Terre"
+        },
+        {
+          "id": "b",
+          "text": "Ils cessent de se désintégrer une fois la moitié des noyaux disparue"
+        },
+        {
+          "id": "c",
+          "text": "Leur radioactivité ne commence qu'après absorption d'un neutron"
+        },
+        {
+          "id": "d",
+          "text": "Leur demi-vie est au moins aussi grande que l'âge de la Terre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Au bout d'une demi-vie il reste la moitié des noyaux. L'âge de la Terre (4,5·10⁹ ans) vaut une demi-vie de l'uranium 238 et moins d'une demi-vie du thorium 232 : il en reste encore beaucoup.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le noyau ²³⁵U, après absorption d'un neutron, subit la fission qui donne ⁹⁴Sr et ¹⁴⁰Xe, avec émission de neutrons.\nDéterminer le nombre de neutrons émis lors de cette fission.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "Conservation du nombre de masse : 235 + 1 = 94 + 140 + k, soit 236 = 234 + k, donc k = 2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le noyau ²³⁵U, après absorption d'un neutron, subit la fission qui donne ⁹⁴Sr et ¹⁴⁰Xe, avec émission de neutrons.\nm(²³⁵U) = 234,99332 u ; m(⁹⁴Sr) = 93,89446 u ; m(¹⁴⁰Xe) = 139,88909 u ; m(n) = 1,00866 u ; 1 u = 1,66055·10⁻²⁷ kg ; c = 3·10⁸ m·s⁻¹.\nCalculer, en 10⁻¹¹ J, l'énergie libérée par la fission d'un noyau d'uranium 235, à 0,02 près.",
+      "answerKey": {
+        "value": 3.01,
+        "tolerance": 0.02,
+        "unit": "10⁻¹¹ J"
+      },
+      "explanation": "Δm = (234,99332 + 1,00866) − (93,89446 + 139,88909 + 2 × 1,00866) = 0,20111 u.\nW = Δm·c² = 0,20111 × 1,66055·10⁻²⁷ × (3·10⁸)² ≈ 3,01·10⁻¹¹ J.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère 1 g d'uranium 235 ; m(²³⁵U) = 234,99332 u et 1 u = 1,66055·10⁻²⁷ kg. Quel calcul donne le nombre N de noyaux contenus dans cette masse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N = 10⁻³ / (234,99332 × 1,66055·10⁻²⁷)"
+        },
+        {
+          "id": "b",
+          "text": "N = 1 / (234,99332 × 1,66055·10⁻²⁷)",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "c",
+          "text": "N = (234,99332 × 1,66055·10⁻²⁷) / 10⁻³"
+        },
+        {
+          "id": "d",
+          "text": "N = 10⁻³ × 234,99332 × 1,66055·10⁻²⁷"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "N = masse de l'échantillon / masse d'un noyau, les deux en kg : 1 g = 10⁻³ kg.\nN = 10⁻³ / (3,902·10⁻²⁵) ≈ 2,56·10²¹ noyaux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le noyau ²³⁵U, après absorption d'un neutron, subit la fission qui donne ⁹⁴Sr et ¹⁴⁰Xe, avec émission de neutrons. Chacune des autres fissions du réacteur libère la même énergie.\nm(²³⁵U) = 234,99332 u ; m(⁹⁴Sr) = 93,89446 u ; m(¹⁴⁰Xe) = 139,88909 u ; m(n) = 1,00866 u ; 1 u = 1,66055·10⁻²⁷ kg ; c = 3·10⁸ m·s⁻¹.\nLa combustion d'une tonne de pétrole libère 42·10⁹ J. Pour vérifier que 1 g d'uranium 235 produit davantage, calculer l'énergie libérée par sa fission complète, en 10¹⁰ J, à 0,05 près.",
+      "answerKey": {
+        "value": 7.7,
+        "tolerance": 0.05,
+        "unit": "10¹⁰ J"
+      },
+      "explanation": "N = 10⁻³ / (234,99332 × 1,66055·10⁻²⁷) ≈ 2,56·10²¹ noyaux.\nE = N × 3,01·10⁻¹¹ ≈ 7,70·10¹⁰ J.\nE > 42·10⁹ J = 4,2·10¹⁰ J : un gramme d'uranium 235 produit plus d'énergie qu'une tonne de pétrole.",
+      "difficulty": 3
+    }
+  ]
+}

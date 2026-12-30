@@ -1,0 +1,127 @@
+{
+  "title": "🏛️ Bac 2025 contrôle · Physique, exercice 2 ⭐⭐⭐ : niveaux d'énergie de l'atome de lithium",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "h = 6,62·10⁻³⁴ J·s ; c = 3·10⁸ m·s⁻¹ ; 1 eV = 1,6·10⁻¹⁹ J.\nUn photon de longueur d'onde λ est émis lors d'une transition de Eₚ vers Eₙ : W = Eₚ − Eₙ. Quelle écriture donne W en eV quand λ est exprimée en nm ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "W = h·c × 1,6·10⁻¹⁹ / (λ × 10⁻⁹)"
+        },
+        {
+          "id": "b",
+          "text": "W = h·c / (1,6·10⁻¹⁹ × λ)",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "c",
+          "text": "W = h·c / (1,6·10⁻¹⁹ × λ × 10⁻⁹)"
+        },
+        {
+          "id": "d",
+          "text": "W = h·λ × 10⁻⁹ / (1,6·10⁻¹⁹ × c)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "W = h·c/λ en joules avec λ en mètres (λ(nm) × 10⁻⁹), puis on divise par 1,6·10⁻¹⁹ pour passer en eV.\nh·c/(1,6·10⁻¹⁹ × 10⁻⁹) = 1241,25, d'où W = 1241,25/λ ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Diagramme simplifié de l'atome de lithium (E₂ = −3,54 eV). Par absorption d'un photon d'énergie W₃ = 3,38 eV, l'atome passe de E₁ à E₃.\nL'énergie W (en eV) d'un photon de longueur d'onde λ (en nm) vérifie W = 1241,25/λ.\nCalculer la longueur d'onde λ₃ du photon absorbé, en nm, à 1 près.",
+      "answerKey": {
+        "value": 367,
+        "tolerance": 1,
+        "unit": "nm"
+      },
+      "explanation": "λ₃ = 1241,25 / W₃ = 1241,25 / 3,38 ≈ 367 nm.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Diagramme simplifié de l'atome de lithium (E₂ = −3,54 eV). Par absorption d'un photon d'énergie W₃ = 3,38 eV, l'atome passe de E₁ à E₃. Les transitions E₂ → E₁ et E₃ → E₂ émettent les photons de longueurs d'onde λ₁ et λ₂. Exprimer la longueur d'onde λ₃ du photon absorbé en fonction de λ₁ et λ₂.\n<svg viewBox=\"0 0 330 200\"><title>Niveaux E1, E2, E3 et état ionisé du lithium, non à l'échelle ; une transition de E2 vers E1 notée λ1 et une transition de E3 vers E2 notée λ2</title><line x1=\"62\" y1=\"190\" x2=\"62\" y2=\"14\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"62,8 58,17 66,17\" fill=\"#0f172a\"/><text x=\"70\" y=\"16\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">E (eV)</text><line x1=\"62\" y1=\"34\" x2=\"240\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"7 4\"/><text x=\"248\" y=\"38\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">état ionisé</text><text x=\"52\" y=\"38\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">0</text><line x1=\"62\" y1=\"70\" x2=\"240\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"7 4\"/><text x=\"248\" y=\"74\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">E₃</text><line x1=\"62\" y1=\"112\" x2=\"240\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"7 4\"/><text x=\"248\" y=\"116\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">E₂</text><line x1=\"62\" y1=\"178\" x2=\"240\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"7 4\"/><text x=\"248\" y=\"182\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">E₁</text><line x1=\"120\" y1=\"112\" x2=\"120\" y2=\"171\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><polygon points=\"120,178 116,170 124,170\" fill=\"#1d4ed8\"/><text x=\"128\" y=\"149.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">λ₁</text><line x1=\"185\" y1=\"70\" x2=\"185\" y2=\"105\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><polygon points=\"185,112 181,104 189,104\" fill=\"#1d4ed8\"/><text x=\"193\" y=\"95.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">λ₂</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "λ₃ = λ₁ + λ₂"
+        },
+        {
+          "id": "b",
+          "text": "λ₃ = λ₁·λ₂ / (λ₁ + λ₂)"
+        },
+        {
+          "id": "c",
+          "text": "λ₃ = (λ₁ + λ₂) / (λ₁·λ₂)"
+        },
+        {
+          "id": "d",
+          "text": "λ₃ = λ₁·λ₂ / (λ₂ − λ₁)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E₃ − E₁ = (E₃ − E₂) + (E₂ − E₁), soit h·c/λ₃ = h·c/λ₂ + h·c/λ₁.\nDonc 1/λ₃ = 1/λ₁ + 1/λ₂ et λ₃ = λ₁·λ₂/(λ₁ + λ₂). Les longueurs d'onde ne s'ajoutent pas.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Diagramme simplifié de l'atome de lithium (E₂ = −3,54 eV). Par absorption d'un photon d'énergie W₃ = 3,38 eV, l'atome passe de E₁ à E₃. La transition E₃ → E₂ émet un photon de longueur d'onde λ₂ = 812 nm, et la transition E₂ → E₁ un photon de longueur d'onde λ₁.\nL'énergie W (en eV) d'un photon de longueur d'onde λ (en nm) vérifie W = 1241,25/λ.\nDéterminer λ₁, en nm, à 2 nm près.\n<svg viewBox=\"0 0 330 200\"><title>Niveaux E1, E2, E3 et état ionisé du lithium, non à l'échelle ; une transition de E2 vers E1 notée λ1 et une transition de E3 vers E2 notée λ2</title><line x1=\"62\" y1=\"190\" x2=\"62\" y2=\"14\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"62,8 58,17 66,17\" fill=\"#0f172a\"/><text x=\"70\" y=\"16\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">E (eV)</text><line x1=\"62\" y1=\"34\" x2=\"240\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"7 4\"/><text x=\"248\" y=\"38\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">état ionisé</text><text x=\"52\" y=\"38\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">0</text><line x1=\"62\" y1=\"70\" x2=\"240\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"7 4\"/><text x=\"248\" y=\"74\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">E₃</text><line x1=\"62\" y1=\"112\" x2=\"240\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"7 4\"/><text x=\"248\" y=\"116\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">E₂</text><line x1=\"62\" y1=\"178\" x2=\"240\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-dasharray=\"7 4\"/><text x=\"248\" y=\"182\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">E₁</text><line x1=\"120\" y1=\"112\" x2=\"120\" y2=\"171\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><polygon points=\"120,178 116,170 124,170\" fill=\"#1d4ed8\"/><text x=\"128\" y=\"149.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">λ₁</text><line x1=\"185\" y1=\"70\" x2=\"185\" y2=\"105\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><polygon points=\"185,112 181,104 189,104\" fill=\"#1d4ed8\"/><text x=\"193\" y=\"95.0\" font-size=\"12\" font-weight=\"700\" fill=\"#1d4ed8\">λ₂</text></svg>",
+      "answerKey": {
+        "value": 670,
+        "tolerance": 2,
+        "unit": "nm"
+      },
+      "explanation": "W₁ = E₂ − E₁ = W₃ − (E₃ − E₂) = 3,38 − 1241,25/812 = 3,38 − 1,53 = 1,85 eV.\nλ₁ = 1241,25 / W₁ ≈ 670 nm.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Diagramme simplifié de l'atome de lithium (E₂ = −3,54 eV). Par absorption d'un photon d'énergie W₃ = 3,38 eV, l'atome passe de E₁ à E₃. La transition E₃ → E₂ émet un photon de longueur d'onde λ₂ = 812 nm, et la transition E₂ → E₁ un photon de longueur d'onde λ₁.\nL'énergie W (en eV) d'un photon de longueur d'onde λ (en nm) vérifie W = 1241,25/λ.\nLe visible va de 400 nm à 750 nm, l'ultraviolet est en dessous, l'infrarouge au-delà. Dans quels domaines sont les radiations de longueurs d'onde λ₁ et λ₃ (photon absorbé) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "λ₁ : visible ; λ₃ : visible"
+        },
+        {
+          "id": "b",
+          "text": "λ₁ : ultraviolet ; λ₃ : ultraviolet"
+        },
+        {
+          "id": "c",
+          "text": "λ₁ : ultraviolet ; λ₃ : visible"
+        },
+        {
+          "id": "d",
+          "text": "λ₁ : visible ; λ₃ : ultraviolet"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "λ₁ ≈ 670 nm est comprise entre 400 et 750 nm : radiation visible.\nλ₃ ≈ 367 nm est inférieure à 400 nm : radiation ultraviolette.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Diagramme simplifié de l'atome de lithium (E₂ = −3,54 eV). Par absorption d'un photon d'énergie W₃ = 3,38 eV, l'atome passe de E₁ à E₃. La transition E₃ → E₂ émet un photon de longueur d'onde λ₂ = 812 nm.\nL'énergie W (en eV) d'un photon de longueur d'onde λ (en nm) vérifie W = 1241,25/λ.\nDéterminer l'énergie E₃, en eV, à 0,01 près.",
+      "answerKey": {
+        "value": -2.01,
+        "tolerance": 0.01,
+        "unit": "eV"
+      },
+      "explanation": "E₃ − E₂ = 1241,25/812 = 1,53 eV.\nE₃ = E₂ + 1,53 = −3,54 + 1,53 = −2,01 eV.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Diagramme simplifié de l'atome de lithium (E₂ = −3,54 eV). Par absorption d'un photon d'énergie W₃ = 3,38 eV, l'atome passe de E₁ à E₃. La transition E₃ → E₂ émet un photon de longueur d'onde λ₂ = 812 nm.\nL'énergie W (en eV) d'un photon de longueur d'onde λ (en nm) vérifie W = 1241,25/λ.\nDéterminer l'énergie E₁ du niveau fondamental, en eV, à 0,01 près.",
+      "answerKey": {
+        "value": -5.39,
+        "tolerance": 0.01,
+        "unit": "eV"
+      },
+      "explanation": "E₃ = E₂ + 1241,25/812 = −3,54 + 1,529 = −2,011 eV.\nPuis E₁ = E₃ − W₃ = −2,011 − 3,38 = −5,39 eV.",
+      "difficulty": 3
+    }
+  ]
+}
