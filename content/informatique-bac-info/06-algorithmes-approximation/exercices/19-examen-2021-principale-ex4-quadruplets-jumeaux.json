@@ -1,0 +1,150 @@
+{
+  "title": "🏛️ Bac 2021 principale · Exercice 4 ⭐⭐⭐ : Quadruplets de premiers et constante B",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Un quadruplet de nombres premiers jumeaux est formé de quatre nombres premiers de la forme (p ; p+2 ; p+6 ; p+8).\nLesquels de ces quadruplets en sont ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(191 ; 193 ; 197 ; 199)"
+        },
+        {
+          "id": "b",
+          "text": "(41 ; 43 ; 47 ; 49)"
+        },
+        {
+          "id": "c",
+          "text": "(821 ; 823 ; 827 ; 829)"
+        },
+        {
+          "id": "d",
+          "text": "(71 ; 73 ; 77 ; 79)"
+        },
+        {
+          "id": "e",
+          "text": "(31 ; 33 ; 37 ; 39)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "191, 193, 197 et 199 sont premiers, comme 821, 823, 827 et 829. Dans les autres, un nombre se décompose : 49 = 7 × 7, 77 = 7 × 11, 33 = 3 × 11 et 39 = 3 × 13. Il faut vérifier les quatre nombres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un quadruplet de nombres premiers jumeaux est formé de quatre nombres premiers de la forme (p ; p+2 ; p+6 ; p+8). La fonction Premier(n) dit si n est premier. Quelle condition indique que p commence un tel quadruplet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Premier(p) Ou Premier(p+2) Ou Premier(p+6) Ou Premier(p+8)"
+        },
+        {
+          "id": "b",
+          "text": "Premier(p) Et Premier(p+2) Et Premier(p+4) Et Premier(p+6)"
+        },
+        {
+          "id": "c",
+          "text": "Premier(p) Et Premier(p+8)"
+        },
+        {
+          "id": "d",
+          "text": "Premier(p) Et Premier(p+2) Et Premier(p+6) Et Premier(p+8)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les quatre nombres p, p+2, p+6 et p+8 doivent tous être premiers : on les relie par Et ✓. Avec Ou, un seul premier suffirait. p, p+2, p+4, p+6 n'est pas la forme demandée. Tester seulement les extrémités oublie les deux nombres du milieu.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un quadruplet de nombres premiers jumeaux est formé de quatre nombres premiers de la forme (p ; p+2 ; p+6 ; p+8).\nOn veut remplir un tableau T par les 200 premiers quadruplets. Chaque élément a quatre champs : a, b, c et d, pour les quatre nombres. Quelle déclaration des nouveaux types convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nQ = Enregistrement\n    a, b, c, d : Entier\nFin\nTab = Tableau de 4 Q\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nQ = Enregistrement\n    a, b, c, d : Booléen\nFin\nTab = Tableau de 200 Q\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nQ = Enregistrement\n    a, b, c, d : Entier\nFin\nTab = Tableau de 200 Q\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nQ = Enregistrement\n    a : Entier\nFin\nTab = Tableau de 200 Entier\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un quadruplet regroupe quatre entiers : un enregistrement à quatre champs. Il en faut 200 dans le tableau ✓. Un tableau de 4 cases ne garde que quatre quadruplets. Des champs booléens ne peuvent pas contenir les nombres. Un tableau d'entiers ne contient pas d'enregistrements.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un quadruplet de nombres premiers jumeaux est formé de quatre nombres premiers de la forme (p ; p+2 ; p+6 ; p+8). Quad(p) dit si p, p+2, p+6 et p+8 sont tous premiers. Les champs de T[i] sont a, b, c et d. La procédure remplit les 200 cases de T. Quel corps est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\ni ← 0 ; p ← 5\nTant que i < 200 Faire\n    Si Quad(p) Alors\n        T[i].a ← p ; T[i].b ← p + 2\n        T[i].c ← p + 6 ; T[i].d ← p + 8\n    FinSi\n    i ← i + 1\n    p ← p + 2\nFin Tant que\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\ni ← 0 ; p ← 5\nTant que i < 200 Faire\n    Si Quad(p) Alors\n        T[i].a ← p ; T[i].b ← p + 2\n        T[i].c ← p + 6 ; T[i].d ← p + 8\n        i ← i + 1\n        p ← p + 2\n    FinSi\nFin Tant que\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\ni ← 0 ; p ← 5\nTant que i < 200 Faire\n    Si Quad(p) Alors\n        T[i].a ← p ; T[i].b ← p + 2\n        T[i].c ← p + 6 ; T[i].d ← p + 8\n        i ← i + 1\n    FinSi\n    p ← p + 2\nFin Tant que\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\ni ← 0 ; p ← 5\nTant que i < 200 Faire\n    Si Quad(p) Alors\n        T[i].a ← p ; T[i].b ← p + 2\n        T[i].c ← p + 6 ; T[i].d ← p + 8\n    FinSi\n    i ← i + 1 ; p ← p + i\nFin Tant que\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'indice i avance seulement quand un quadruplet est rangé, et p avance à chaque passe ✓. Avec i ← i + 1 hors du Si, on compte les essais et des cases restent vides. Avec p ← p + 2 dans le Si, p reste bloqué sur le premier nombre qui échoue. p ← p + i saute des valeurs de p.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La constante B est la somme des inverses des nombres de ces quadruplets : B = (1/5 + 1/7 + 1/11 + 1/13) + (1/11 + 1/13 + 1/17 + 1/19) + (1/101 + 1/103 + 1/107 + 1/109) + …\nLe tableau T contient les 200 premiers quadruplets, avec les champs a, b, c, d. Quelle boucle calcule B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nB ← 0\nPour i de 0 à 199 Faire\n    B ← B + 1/(T[i].a + T[i].b\n          + T[i].c + T[i].d)\nFin Pour\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nB ← 0\nPour i de 0 à 199 Faire\n    B ← B + 1/T[i].a\nFin Pour\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nB ← 0\nPour i de 1 à 200 Faire\n    B ← B + 1/T[i].a + 1/T[i].b\n          + 1/T[i].c + 1/T[i].d\nFin Pour\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nB ← 0\nPour i de 0 à 199 Faire\n    B ← B + 1/T[i].a + 1/T[i].b\n          + 1/T[i].c + 1/T[i].d\nFin Pour\n```\n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque quadruplet apporte les quatre inverses, et les 200 cases sont numérotées de 0 à 199 ✓. L'inverse d'une somme n'est pas la somme des inverses. Ne garder que 1/a oublie trois termes. De 1 à 200, on saute la case 0 et l'on sort du tableau.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La constante B est la somme des inverses des nombres de ces quadruplets : B = (1/5 + 1/7 + 1/11 + 1/13) + (1/11 + 1/13 + 1/17 + 1/19) + (1/101 + 1/103 + 1/107 + 1/109) + …\nQuelle valeur de B obtient-on avec les deux premiers quadruplets seulement ? Arrondir au millième.",
+      "answerKey": {
+        "value": 0.79,
+        "tolerance": 0.001
+      },
+      "explanation": "(1/5 + 1/7 + 1/11 + 1/13) ≈ 0,5107 et (1/11 + 1/13 + 1/17 + 1/19) ≈ 0,2793. La somme vaut ≈ 0,790 ✓. Les inverses 1/11 et 1/13 comptent deux fois, car ils sont dans les deux quadruplets.",
+      "difficulty": 2
+    }
+  ]
+}

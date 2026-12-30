@@ -1,0 +1,92 @@
+{
+  "title": "🏛️ Bac 2023 principale · Exercice 3 ⭐⭐⭐ : Deux boîtes de même volume",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Une société compare deux boîtes. Le volume de la boîte A est (40 − 2x) × x × x et celui de la boîte B est (2x + 1) × (7 + x) × 3. On cherche x tel que les deux volumes soient égaux à epsilon près, en faisant varier x à partir de 0 avec un pas.\nDe quelle fonction cherche-t-on un zéro ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) = (40 − 2x) × x × x + 3 × (2x + 1) × (7 + x)"
+        },
+        {
+          "id": "b",
+          "text": "g(x) = (40 − 2x) × x × x − 3 × (2x + 1) × (7 + x)"
+        },
+        {
+          "id": "c",
+          "text": "g(x) = (40 − 2x) × x − 3 × (2x + 1) × (7 + x)"
+        },
+        {
+          "id": "d",
+          "text": "g(x) = (40 − 2x) × x × x − (2x + 1) × (7 + x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Volumes égaux signifie VA − VB = 0 ✓. La somme des volumes ne s'annule pas pour x compris entre 0 et 20. Avec un seul facteur x, le volume A est faux. Sans le facteur 3, le volume B est divisé par trois.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une société compare deux boîtes. Le volume de la boîte A est (40 − 2x) × x × x et celui de la boîte B est (2x + 1) × (7 + x) × 3. On cherche x tel que les deux volumes soient égaux à epsilon près, en faisant varier x à partir de 0 avec un pas.\nVA(x) et VB(x) rendent les deux volumes.\nQuelle fonction Annuler(epsilon, pas) convient ? Voici les corps proposés.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nx ← 0\nTant que VA(x) − VB(x) > epsilon Faire\n    x ← x + pas\nFin Tant que\nRetourner x\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nx ← 0\nTant que Abs(VA(x) − VB(x)) < epsilon Faire\n    x ← x + pas\nFin Tant que\nRetourner x\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nx ← 0\nTant que VA(x) ≠ VB(x) Faire\n    x ← x + pas\nFin Tant que\nRetourner x\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nx ← 0\nTant que Abs(VA(x) − VB(x)) > epsilon Faire\n    x ← x + pas\nFin Tant que\nRetourner x\n```\n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On avance tant que l'écart entre les volumes, en valeur absolue, dépasse epsilon ✓. Sans Abs, l'écart en 0 vaut −21 : la condition est fausse et la fonction retourne 0. Avec <, la boucle ne démarre pas. Exiger VA(x) = VB(x) exactement, avec des réels, risque de ne jamais s'arrêter.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une société compare deux boîtes. Le volume de la boîte A est (40 − 2x) × x × x et celui de la boîte B est (2x + 1) × (7 + x) × 3. On cherche x tel que les deux volumes soient égaux à epsilon près, en faisant varier x à partir de 0 avec un pas.\nPour un essai à la main, on prend pas = 0,5 et epsilon = 10. La recherche retourne la première abscisse essayée où les deux volumes sont égaux à epsilon près. Les valeurs de VA(x) − VB(x) sont : −21 en 0 ; −35,25 en 0,5 ; −34 en 1 ; −18,75 en 1,5 ; 9 en 2.\nQuelle valeur de x est retournée ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0.001
+      },
+      "explanation": "Les écarts en valeur absolue valent 21 ; 35,25 ; 34 ; 18,75, tous supérieurs à 10 : on avance. En 2, l'écart vaut 9 ≤ 10 : on retourne 2 ✓. Répondre 1,5 s'arrête alors que 18,75 dépasse encore 10.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une société compare deux boîtes. Le volume de la boîte A est (40 − 2x) × x × x et celui de la boîte B est (2x + 1) × (7 + x) × 3. On cherche x tel que les deux volumes soient égaux à epsilon près, en faisant varier x à partir de 0 avec un pas.\nLe sujet impose pas ≤ epsilon/100. Quel risque court-on avec un pas beaucoup plus grand ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sauter par-dessus la zone où l'écart est inférieur à epsilon"
+        },
+        {
+          "id": "b",
+          "text": "Obtenir pour la boîte A un volume négatif dès le premier pas"
+        },
+        {
+          "id": "c",
+          "text": "Faire beaucoup plus de passes avant de trouver la solution"
+        },
+        {
+          "id": "d",
+          "text": "Ne plus pouvoir ranger la valeur de x dans un réel"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La zone acceptable est étroite autour de la solution. Un grand pas peut passer d'un écart négatif trop grand à un écart positif trop grand : la boucle la dépasse et continue ✓. Un grand pas fait au contraire moins de passes. Le volume A reste positif tant que x < 20, et x reste un réel.",
+      "difficulty": 3
+    }
+  ]
+}

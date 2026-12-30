@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Les dimensions sont des réels, N compte des subdivisions : c'est un entier. Le module produit un seul réel : une fonction de type Réel convient ✓. Le type Entier ne peut pas rendre un volume à virgule. Dans la procédure, V passé par valeur est perdu au retour. La dernière forme inverse les types. L'erreur typique est d'oublier Var sur le résultat d'une procédure.",
+      "explanation": "Les dimensions sont des réels, N compte des subdivisions : c'est un entier. Le module produit un seul réel : une fonction de type Réel convient ✓. Le type Entier ne peut pas rendre un volume à virgule. Dans la procédure, V passé par valeur est perdu au retour. Des dimensions entières avec N réel inversent les types. L'erreur typique est d'oublier @ devant le résultat d'une procédure.",
       "difficulty": 1
     },
     {
@@ -70,19 +70,19 @@
       "options": [
         {
           "id": "a",
-          "text": "S ← 0\nPour i de 1 à N Faire S ← S + Abs(f(h/2 + i×h)) Fin Pour\nVolume ← S × h × Long"
+          "text": "\n```\nS ← 0\nPour i de 1 à N Faire\n    S ← S + Abs(f(h/2 + i×h))\nFin Pour\nVolume ← S × h × Long\n```\n"
         },
         {
           "id": "b",
-          "text": "S ← 0\nPour i de 0 à N−1 Faire S ← S + Abs(f(h/2 + i×h)) Fin Pour\nVolume ← S × h × Long"
+          "text": "\n```\nS ← 0\nPour i de 0 à N−1 Faire\n    S ← S + Abs(f(h/2 + i×h))\nFin Pour\nVolume ← S × h × Long\n```\n"
         },
         {
           "id": "c",
-          "text": "S ← 0\nPour i de 0 à N−1 Faire S ← S + Abs(f(h/2 + i×h)) × Long Fin Pour\nVolume ← S × Long"
+          "text": "\n```\nS ← 0\nPour i de 0 à N−1 Faire\n    S ← S + Abs(f(h/2 + i×h)) × Long\nFin Pour\nVolume ← S × Long\n```\n"
         },
         {
           "id": "d",
-          "text": "S ← 0\nPour i de 0 à N−1 Faire S ← Abs(f(h/2 + i×h)) Fin Pour\nVolume ← S × h × Long"
+          "text": "\n```\nS ← 0\nPour i de 0 à N−1 Faire\n    S ← Abs(f(h/2 + i×h))\nFin Pour\nVolume ← S × h × Long\n```\n"
         }
       ],
       "correctOption": "b",
