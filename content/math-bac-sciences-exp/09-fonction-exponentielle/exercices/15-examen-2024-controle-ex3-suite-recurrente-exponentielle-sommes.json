@@ -7,26 +7,26 @@
   "displayOrder": 15,
   "questions": [
     {
-      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1 et, pour tout n ∈ ℕ,\nuₙ₊₁ = (2 − uₙ) e^(−uₙ) + uₙ\nQuelle égalité est vraie pour tout n ∈ ℕ ?",
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1 et, pour tout n ∈ ℕ,\nuₙ₊₁ = (2 − uₙ) e^(−uₙ) + uₙ\nOn part de uₙ₊₁ − 2 = (2 − uₙ) e^(−uₙ) + uₙ − 2. Quelle écriture du second membre permet d’obtenir uₙ₊₁ − 2 = (1 − e^(−uₙ))(uₙ − 2) ?",
       "options": [
         {
           "id": "a",
-          "text": "uₙ₊₁ − 2 = (1 − e^(−uₙ))(uₙ − 2)"
+          "text": "(uₙ − 2) e^(−uₙ) + (uₙ − 2)"
         },
         {
           "id": "b",
-          "text": "uₙ₊₁ − 2 = (1 + e^(−uₙ))(uₙ − 2)"
+          "text": "(uₙ − 2) e^(−uₙ) − (uₙ − 2)"
         },
         {
           "id": "c",
-          "text": "uₙ₊₁ − 2 = (1 − e^(−uₙ))(2 − uₙ)"
+          "text": "−(uₙ − 2) e^(−uₙ) − (uₙ − 2)"
         },
         {
           "id": "d",
-          "text": "uₙ₊₁ − 2 = e^(−uₙ)(uₙ − 2)"
+          "text": "−(uₙ − 2) e^(−uₙ) + (uₙ − 2)"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "explanation": "uₙ₊₁ − 2 = (2 − uₙ) e^(−uₙ) + uₙ − 2 = −(uₙ − 2) e^(−uₙ) + (uₙ − 2). En factorisant uₙ − 2 : uₙ₊₁ − 2 = (1 − e^(−uₙ))(uₙ − 2).",
       "difficulty": 1
     },
@@ -168,26 +168,26 @@
       "difficulty": 2
     },
     {
-      "prompt": "On pose Sₙ = u₀ + u₁ + … + uₙ, où |uₖ − 2| ≤ αᵏ pour tout k et 0 < α < 1. Quel encadrement de Sₙ en découle, à partir de 2 − αᵏ ≤ uₖ ≤ 2 + αᵏ ?",
+      "prompt": "On pose Sₙ = u₀ + u₁ + … + uₙ, où 2 − αᵏ ≤ uₖ ≤ 2 + αᵏ pour tout k et 0 < α < 1. Quel argument établit que |Sₙ − 2(n + 1)| ≤ (1 − αⁿ⁺¹)/(1 − α) ?",
       "options": [
         {
           "id": "a",
-          "text": "2(n + 1) ∓ (n + 1)(1 − α)/(1 − αⁿ⁺¹) encadrent Sₙ"
+          "text": "on ajoute n + 1 encadrements, et 1 + α + … + αⁿ = (1 − αⁿ⁺¹)/(1 − α)"
         },
         {
           "id": "b",
-          "text": "2n ∓ (1 − αⁿ)/(1 − α) encadrent Sₙ"
+          "text": "on ajoute n + 1 encadrements, et chaque αᵏ est égal à (1 − αⁿ⁺¹)/(1 − α)"
         },
         {
           "id": "c",
-          "text": "2(n + 1) ∓ (1 − αⁿ⁺¹)/(1 − α) encadrent Sₙ"
+          "text": "on multiplie par n + 1 celui de uₙ, et (n + 1)αⁿ = (1 − αⁿ⁺¹)/(1 − α)"
         },
         {
           "id": "d",
-          "text": "2 ∓ (1 − αⁿ⁺¹)/(1 − α) encadrent Sₙ"
+          "text": "on ajoute n encadrements, et α + α² + … + αⁿ = (1 − αⁿ⁺¹)/(1 − α)"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "explanation": "|uₖ − 2| ≤ αᵏ signifie 2 − αᵏ ≤ uₖ ≤ 2 + αᵏ. On somme de k = 0 à n, soit n + 1 termes : 2(n + 1) − Σαᵏ ≤ Sₙ ≤ 2(n + 1) + Σαᵏ, avec Σαᵏ = (1 − αⁿ⁺¹)/(1 − α).",
       "difficulty": 3
     },

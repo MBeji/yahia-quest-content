@@ -55,35 +55,50 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nQue valent les limites de f en 0⁺ et en +∞, et qu’en déduit-on pour (ζ) près de 0 ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nOn montre que f(x) → −∞ en 0⁺ et f(x) → +∞ en +∞. Quel raisonnement justifie la limite en 0⁺ et l’interprète pour (ζ) ?",
       "options": [
         {
           "id": "a",
-          "text": "−∞ en 0⁺ et +∞ en +∞ : la droite x = 0 est asymptote"
+          "text": "ln x → −∞ et (ln x)/x → 0 : la droite x = 0 est asymptote à (ζ)"
         },
         {
           "id": "b",
-          "text": "0 en 0⁺ et +∞ en +∞ : la courbe (ζ) part de l’origine"
+          "text": "ln x → −∞ et (ln x)/x → 0 : la droite y = 0 est asymptote à (ζ)"
         },
         {
           "id": "c",
-          "text": "−∞ en 0⁺ et +∞ en +∞ : la droite y = 0 est asymptote"
+          "text": "ln x → −∞ et (ln x)/x → −∞ : la droite x = 0 est asymptote"
         },
         {
           "id": "d",
-          "text": "+∞ en 0⁺ et +∞ en +∞ : la droite x = 0 est asymptote"
+          "text": "ln x → −∞ et (ln x)/x → −∞ : la droite y = 0 est asymptote"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "c",
       "explanation": "En 0⁺, x → 0, ln x → −∞ et (ln x)/x → −∞ : f(x) → −∞, donc la droite d’équation x = 0 est asymptote verticale. En +∞, x et ln x tendent vers +∞ et (ln x)/x → 0 : f(x) → +∞.",
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nQue vaut la limite de f(x)/x quand x → +∞ ?",
-      "answerKey": {
-        "value": 1
-      },
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nQuelle écriture de f(x)/x prouve que f(x)/x → 1 quand x → +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 + ln x + (ln x)/x, où les deux derniers termes tendent vers 0"
+        },
+        {
+          "id": "b",
+          "text": "1 + (ln x)/x + (ln x)/x², où les deux derniers termes tendent vers 0"
+        },
+        {
+          "id": "c",
+          "text": "1 + (ln x)/x² + (ln x)/x³, où les deux derniers termes tendent vers 0"
+        },
+        {
+          "id": "d",
+          "text": "1 + 1/x + 1/x², où les deux derniers termes tendent vers 0"
+        }
+      ],
+      "correctOption": "b",
       "explanation": "f(x)/x = 1 + (ln x)/x + (ln x)/x². Les deux derniers quotients tendent vers 0 en +∞ (croissances comparées), donc f(x)/x → 1.",
       "difficulty": 1
     },
@@ -137,26 +152,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nQuelle est l’expression de f′(x) pour tout x > 0 ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nQuelle expression de f′(x), avant réduction au même dénominateur, conduit à ((x − ln x) + x² + 1)/x² ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = ((x − ln x) + x² − 1)/x²"
+          "text": "1 + 1/x + (1 − ln x)/x²"
         },
         {
           "id": "b",
-          "text": "f′(x) = ((x + ln x) + x² − 1)/x²"
+          "text": "1 + 1/x + 1/x",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
         },
         {
           "id": "c",
-          "text": "f′(x) = ((x − ln x) + x² + 1)/x²"
+          "text": "1 + 1/x + (ln x − 1)/x²"
         },
         {
           "id": "d",
-          "text": "f′(x) = ((x + ln x) + x² + 1)/x²"
+          "text": "1 + 1/x + (1 + ln x)/x²"
         }
       ],
-      "correctOption": "c",
+      "correctOption": "a",
       "explanation": "((ln x)/x)′ = (1 − ln x)/x². Donc f′(x) = 1 + 1/x + (1 − ln x)/x² = (x² + x + 1 − ln x)/x² = ((x − ln x) + x² + 1)/x².",
       "difficulty": 2
     },
@@ -218,7 +234,7 @@
     },
     {
       "type": "multi",
-      "prompt": "La fonction f(x) = x + ln x + (ln x)/x croît strictement de −∞ à +∞ sur ]0 ; +∞[ et s’annule en α (0,7 < α < 0,8). Sa courbe (ζ) est sous la droite Δ : y = x avant 1, au-dessus après, et admet en +∞ une branche parabolique de direction Δ. Quelles propriétés le tracé doit-il respecter ?",
+      "prompt": "La fonction f(x) = x + ln x + (ln x)/x croît strictement de −∞ à +∞ sur ]0 ; +∞[ et s’annule en α (0,7 < α < 0,8). Sa courbe (ζ) admet en +∞ une branche parabolique de direction la droite Δ : y = x. Quelles propriétés le tracé doit-il respecter ?",
       "options": [
         {
           "id": "a",
