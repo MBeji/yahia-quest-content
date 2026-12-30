@@ -1,0 +1,372 @@
+{
+  "title": "🏛️ Bac 2026 · session principale · Exercice 4 ⭐⭐⭐⭐ : étude de x ↦ x − 1/x + eˣ⁻¹, réciproque, aire et suite récurrente",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x − 1/x + e^(x−1)\nde courbe (ζ) dans un repère orthonormé.\nQue vaut la limite de f en 0 à droite, et comment s’interprète-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) → −∞ : la droite y = 0 est asymptote à (ζ)"
+        },
+        {
+          "id": "b",
+          "text": "f(x) → 1/e : (ζ) arrive au point de coordonnées (0 ; 1/e)"
+        },
+        {
+          "id": "c",
+          "text": "f(x) → +∞ : la droite x = 0 est asymptote à (ζ)"
+        },
+        {
+          "id": "d",
+          "text": "f(x) → −∞ : la droite x = 0 est asymptote à (ζ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand x → 0⁺, −1/x → −∞ tandis que x → 0 et e^(x−1) → 1/e : f(x) → −∞. La droite x = 0 est asymptote verticale à (ζ).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x − 1/x + e^(x−1)\nde courbe (ζ) dans un repère orthonormé.\nPour étudier la branche infinie de (ζ) en +∞, on calcule f(x)/x. Quelle suite de calculs est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) → +∞, et f(x)/x = 1 − 1/x + e^(x−1)/x → 1 : droite y = x"
+        },
+        {
+          "id": "b",
+          "text": "f(x) → +∞, et f(x)/x = 1 − 1/x² + e^(x−1)/x → +∞ : direction (O, j)"
+        },
+        {
+          "id": "c",
+          "text": "f(x) → +∞, et f(x)/x = 1 − 1/x² + e^(x−1)/x → +∞ : direction (O, i)",
+          "misconceptionTag": "math.ana.branche-parabolique-direction-inversee"
+        },
+        {
+          "id": "d",
+          "text": "f(x) → +∞, et f(x)/x = 1 − 1/x² + e^(x−1)/x → 1 : droite y = x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x − 1/x + e^(x−1) → +∞. En divisant par x : 1 − 1/x² + e^(x−1)/x, et l’exponentielle l’emporte sur x, donc f(x)/x → +∞. (ζ) admet une branche parabolique de direction (O, j).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x − 1/x + e^(x−1)\nde courbe (ζ) dans un repère orthonormé.\nQuel argument établit que f est strictement croissante sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(1) = 1 est positif, donc la fonction f ne peut que croître"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 1 + 1/x² + (x − 1)e^(x−2), positive pour tout x > 0"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = 1 − 1/x² + e^(x−1), positive car e^(x−1) l’emporte"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 1 + 1/x² + e^(x−1), somme de termes positifs"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(x)′ = 1, (−1/x)′ = 1/x² et (e^(x−1))′ = e^(x−1). Donc f′(x) = 1 + 1/x² + e^(x−1) > 0 : f croît strictement, de −∞ à +∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x − 1/x + e^(x−1)\nde courbe (ζ) dans un repère orthonormé.\nOn sait que f′ > 0, et que f tend vers −∞ en 0⁺ et vers +∞ en +∞. Pourquoi f admet-elle une réciproque définie sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = 0 a une solution, ce qui suffit à inverser la fonction"
+        },
+        {
+          "id": "b",
+          "text": "f est continue, strictement croissante, et f(]0 ; +∞[) = ℝ"
+        },
+        {
+          "id": "c",
+          "text": "f est définie sur ]0 ; +∞[, donc sa réciproque est sur ℝ"
+        },
+        {
+          "id": "d",
+          "text": "f est dérivable sur ]0 ; +∞[ et toute fonction dérivable l’est"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f est continue et strictement croissante sur ]0 ; +∞[ : elle réalise une bijection de cet intervalle sur son image, qui est ℝ d’après les limites. D’où f⁻¹ définie sur ℝ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On considère f(x) = x − 1/x + e^(x−1), strictement croissante de ]0 ; +∞[ sur ℝ. Quelle rédaction montre que f(x) = 0 a une unique solution α, avec 0,6 < α < 0,7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(1) = 1 > 0, donc la seule solution est avant 1, entre 0,6 et 0,7"
+        },
+        {
+          "id": "b",
+          "text": "bijection sur ℝ, puis f(0,6) ≈ 0,40 > 0 et f(0,7) ≈ 0,012 > 0"
+        },
+        {
+          "id": "c",
+          "text": "f(0,6) ≈ −0,40 < 0, ce qui prouve que α dépasse 0,6 sans autre calcul"
+        },
+        {
+          "id": "d",
+          "text": "bijection sur ℝ, puis f(0,6) ≈ −0,40 < 0 < f(0,7) ≈ 0,012"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "0 ∈ ℝ a un unique antécédent α par la bijection f. Comme f(0,6) ≈ −0,40 et f(0,7) ≈ 0,012 sont de signes contraires, 0,6 < α < 0,7.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici le signe de f(x) − x pour une fonction f définie sur ]0 ; +∞[.\n\n| x | ]0 ; 1[ | 1 | ]1 ; +∞[ |\n|---|---|---|---|\n| f(x) − x | − | 0 | + |\n\nQuelle est la position de sa courbe (ζ) par rapport à la droite Δ : y = x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "au-dessus sur ]0 ; +∞[, en la touchant en 1"
+        },
+        {
+          "id": "b",
+          "text": "au-dessous sur ]0 ; +∞[, en la touchant en 1"
+        },
+        {
+          "id": "c",
+          "text": "au-dessus sur ]0 ; 1[, au-dessous sur ]1 ; +∞[",
+          "misconceptionTag": "math.ana.position-asymptote-inversee"
+        },
+        {
+          "id": "d",
+          "text": "au-dessous sur ]0 ; 1[, au-dessus sur ]1 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) − x < 0 signifie que (ζ) est sous Δ (sur ]0 ; 1[), et f(x) − x > 0 qu’elle est au-dessus (sur ]1 ; +∞[). Les deux se coupent au point (1 ; 1).",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "f est une bijection croissante de ]0 ; +∞[ sur ℝ, avec f(α) = 0 (0,6 < α < 0,7), f(1) = 1 et x = 0 pour asymptote. On note (Γ) la courbe de f⁻¹ dans le même repère. Quelles propriétés le tracé de (Γ) doit-il respecter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(Γ) passe par le point de coordonnées (1 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "(Γ) admet l’axe des abscisses pour asymptote vers la gauche"
+        },
+        {
+          "id": "c",
+          "text": "(Γ) est symétrique de la courbe de f par rapport à y = x"
+        },
+        {
+          "id": "d",
+          "text": "(Γ) passe par le point de coordonnées (α ; 0)"
+        },
+        {
+          "id": "e",
+          "text": "(Γ) admet l’axe des ordonnées pour asymptote vers le bas"
+        },
+        {
+          "id": "f",
+          "text": "(Γ) passe par le point de coordonnées (0 ; α)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c",
+          "f"
+        ]
+      },
+      "explanation": "(Γ) est l’image de la courbe de f par la symétrie d’axe y = x : (α ; 0) devient (0 ; α), (1 ; 1) reste fixe, et l’asymptote x = 0 devient y = 0. Le point (α ; 0) appartient à la courbe de f, pas à (Γ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = x − 1/x + e^(x−1), et α son unique zéro (0,6 < α < 0,7). Quelle est l’expression de l’aire 𝒜, en unités d’aire, limitée par la courbe de f, l’axe des abscisses et les droites x = α et x = 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "𝒜 = 3/2 − α²/2 − ln α − e^(α−1)"
+        },
+        {
+          "id": "b",
+          "text": "𝒜 = 3/2 − α²/2 + ln α − e^(α−1)"
+        },
+        {
+          "id": "c",
+          "text": "𝒜 = α²/2 − ln α + e^(α−1) − 3/2"
+        },
+        {
+          "id": "d",
+          "text": "𝒜 = 1/2 − α²/2 + ln α − e^(α−1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f ≥ 0 sur [α ; 1], donc 𝒜 = [x²/2 − ln x + e^(x−1)] de α à 1 = (1/2 + 1) − (α²/2 − ln α + e^(α−1)) = 3/2 − α²/2 + ln α − e^(α−1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est croissante sur ]0 ; +∞[, avec f(α) = 0 et f(1) = 1 ; 𝒜 désigne l’aire sous sa courbe entre x = α et x = 1. Comment s’exprime ∫ de 0 à 1 de f⁻¹(x) dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "α − 𝒜, en retranchant l’aire du rectangle de largeur α"
+        },
+        {
+          "id": "b",
+          "text": "𝒜, car la symétrie d’axe y = x conserve toutes les aires"
+        },
+        {
+          "id": "c",
+          "text": "1 − 𝒜, par symétrie des deux courbes dans le carré unité"
+        },
+        {
+          "id": "d",
+          "text": "1 + 𝒜, en ajoutant le carré unité à l’aire sous la courbe"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f⁻¹(0) = α et f⁻¹(1) = 1. Par symétrie d’axe y = x, l’aire sous (Γ) entre 0 et 1 est celle comprise entre (O, j), la courbe de f et la droite y = 1. Elle complète 𝒜 dans le carré [0 ; 1]² : l’intégrale vaut 1 − 𝒜.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour x ∈ [1/2 ; 1], on veut majorer\n1/x² + e^(x−1)\nQuel raisonnement montre que cette somme ne dépasse pas 5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/x² ≤ 4 car x ≥ 1/2, et e^(x−1) ≤ 1 car x ≤ 1"
+        },
+        {
+          "id": "b",
+          "text": "1/x² ≤ 1 car x ≤ 1, et e^(x−1) ≤ 4 car x ≥ 1/2"
+        },
+        {
+          "id": "c",
+          "text": "1/x² ≤ 2 car x ≥ 1/2, et e^(x−1) ≤ 3 car e ≤ 3"
+        },
+        {
+          "id": "d",
+          "text": "en x = 1 la somme vaut 2, et elle croît avec x vers 5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur [1/2 ; 1] : x² ≥ 1/4, donc 1/x² ≤ 4 ; et x − 1 ≤ 0, donc e^(x−1) ≤ 1. La somme est au plus 4 + 1 = 5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g(x) = x − f(x)/6 sur [1/2 ; 1], où f(x) = x − 1/x + e^(x−1) et 1/x² + e^(x−1) ≤ 5 sur cet intervalle. Pourquoi g est-elle croissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g′(x) = (5 − 1/x² − e^(x−1))/6, qui est positive ou nulle"
+        },
+        {
+          "id": "b",
+          "text": "g est la différence de deux fonctions croissantes : elle croît"
+        },
+        {
+          "id": "c",
+          "text": "g′(x) = (5 + 1/x² + e^(x−1))/6, qui est positive ou nulle"
+        },
+        {
+          "id": "d",
+          "text": "g′(x) = 1 − (1 + 1/x² + e^(x−1)), qui est positive ou nulle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g′(x) = 1 − f′(x)/6 = 1 − (1 + 1/x² + e^(x−1))/6 = (5 − 1/x² − e^(x−1))/6 ≥ 0. Une différence de deux fonctions croissantes n’a pas de sens de variation imposé.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "La suite u est définie par u₀ = 1 et uₙ₊₁ = g(uₙ), où g est croissante sur [1/2 ; 1], g(α) = α et g(1) = 5/6, avec 0,6 < α < 0,7. Ordonnez la récurrence qui prouve α ≤ uₙ ≤ 1.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pour n = 0 : u₀ = 1 vérifie α ≤ u₀ ≤ 1"
+        },
+        {
+          "id": "b",
+          "text": "g étant croissante, on a g(α) ≤ g(uₙ) ≤ g(1)"
+        },
+        {
+          "id": "c",
+          "text": "on suppose α ≤ uₙ ≤ 1 pour un certain entier n"
+        },
+        {
+          "id": "d",
+          "text": "donc α ≤ uₙ₊₁ ≤ 5/6 ≤ 1, d’où l’hérédité"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "c",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Initialisation, hypothèse de récurrence, application de g croissante (tout reste dans [1/2 ; 1]), puis g(α) = α et g(1) = 5/6 ≤ 1 donnent l’encadrement au rang n + 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite u vérifie u₀ = 1, uₙ₊₁ = uₙ − f(uₙ)/6 et α ≤ uₙ ≤ 1, où f est croissante et f(α) = 0. Quel argument montre que u est décroissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u₁ = 5/6 < u₀ = 1 suffit à conclure pour tous les rangs"
+        },
+        {
+          "id": "b",
+          "text": "uₙ ≤ 1 donne f(uₙ) ≤ 0, donc uₙ₊₁ − uₙ ≤ 0"
+        },
+        {
+          "id": "c",
+          "text": "uₙ ≥ α > 0 donne uₙ₊₁/uₙ ≥ 1, donc u décroît"
+        },
+        {
+          "id": "d",
+          "text": "uₙ ≥ α donne f(uₙ) ≥ 0, donc uₙ₊₁ − uₙ ≤ 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ₊₁ − uₙ = −f(uₙ)/6. Comme f est croissante et uₙ ≥ α, f(uₙ) ≥ f(α) = 0, donc uₙ₊₁ − uₙ ≤ 0 : la suite est décroissante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La suite u est décroissante, vérifie α ≤ uₙ ≤ 1 et uₙ₊₁ = uₙ − f(uₙ)/6, où f est continue et α est son unique zéro. Que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u converge vers ℓ tel que f(ℓ) = 6, donc vers 1"
+        },
+        {
+          "id": "b",
+          "text": "u converge vers ℓ = 1, puisque u₀ = 1 majore la suite"
+        },
+        {
+          "id": "c",
+          "text": "u converge vers ℓ tel que f(ℓ) = 0, donc vers α"
+        },
+        {
+          "id": "d",
+          "text": "u converge vers 0, car elle est décroissante et minorée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Décroissante et minorée par α, u converge vers ℓ ∈ [α ; 1]. Par continuité, ℓ = ℓ − f(ℓ)/6, donc f(ℓ) = 0 : ℓ = α.",
+      "difficulty": 3
+    }
+  ]
+}

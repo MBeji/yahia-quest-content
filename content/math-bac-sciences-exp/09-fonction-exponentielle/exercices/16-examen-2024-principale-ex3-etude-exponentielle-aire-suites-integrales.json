@@ -1,0 +1,329 @@
+{
+  "title": "🏛️ Bac 2024 · session principale · Exercice 3 ⭐⭐⭐⭐ : étude de x ↦ −e²ˣ/2 + eˣ + 2x, aire et suites d’intégrales",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = −(1/2)e^(2x) + e^x + 2x\nde courbe (ζ) dans un repère orthonormé.\nQue valent les limites de f(x) et de f(x)/x quand x → +∞, et la branche de (ζ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) → −∞ et f(x)/x → −1/2 : branche de direction la droite y = −x/2"
+        },
+        {
+          "id": "b",
+          "text": "f(x) → −∞ et f(x)/x → −∞ : branche parabolique de direction (O, i)",
+          "misconceptionTag": "math.ana.branche-parabolique-direction-inversee"
+        },
+        {
+          "id": "c",
+          "text": "f(x) → +∞ et f(x)/x → +∞ : branche parabolique de direction (O, j)"
+        },
+        {
+          "id": "d",
+          "text": "f(x) → −∞ et f(x)/x → −∞ : branche parabolique de direction (O, j)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) = e^(2x)(−1/2 + e^(−x) + 2x e^(−2x)) → −∞. De même f(x)/x → −∞ car e^(2x)/x → +∞. (ζ) admet une branche parabolique de direction (O, j) au voisinage de +∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = −(1/2)e^(2x) + e^x + 2x\nde courbe (ζ) dans un repère orthonormé.\nQue se passe-t-il au voisinage de −∞ ? (Δ est la droite d’équation y = 2x)",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) → −∞ et Δ est une asymptote, car f(x)/x → 2"
+        },
+        {
+          "id": "b",
+          "text": "f(x) → −∞ et (ζ) s’écarte de Δ, car f(x) − 2x → +∞"
+        },
+        {
+          "id": "c",
+          "text": "f(x) → −∞ et Δ est une asymptote, car f(x) − 2x → 0"
+        },
+        {
+          "id": "d",
+          "text": "f(x) → 0 et l’axe des abscisses est une asymptote à (ζ)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En −∞, e^x et e^(2x) tendent vers 0 : f(x) → −∞, et f(x) − 2x = e^x − e^(2x)/2 → 0. La droite Δ : y = 2x est donc asymptote à (ζ) au voisinage de −∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = −(1/2)e^(2x) + e^x + 2x\nde courbe (ζ) dans un repère orthonormé.\nQuelle est la position de (ζ) par rapport à la droite Δ : y = 2x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "au-dessus de Δ sur ]−∞ ; 0[, au-dessous ensuite"
+        },
+        {
+          "id": "b",
+          "text": "au-dessous de Δ sur ]−∞ ; ln 2[, au-dessus ensuite",
+          "misconceptionTag": "math.ana.position-asymptote-inversee"
+        },
+        {
+          "id": "c",
+          "text": "au-dessus de Δ sur ]−∞ ; ln 2[, au-dessous ensuite"
+        },
+        {
+          "id": "d",
+          "text": "au-dessus de la droite Δ sur ℝ tout entier"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f(x) − 2x = e^x(1 − e^x/2) = e^x(2 − e^x)/2, du signe de 2 − e^x. Positif si x < ln 2, négatif si x > ln 2 ; (ζ) coupe Δ au point d’abscisse ln 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = −(1/2)e^(2x) + e^x + 2x\nde courbe (ζ) dans un repère orthonormé.\nQuelle est la forme factorisée de f′(x) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (e^x + 2)(1 − e^x/2)"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = (e^x + 1)(e^x − 2)"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (e^x − 1)(e^x + 2)"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = (e^x + 1)(2 − e^x)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(e^(2x))′ = 2e^(2x), donc f′(x) = −e^(2x) + e^x + 2. Avec X = e^x : −X² + X + 2 = (X + 1)(2 − X), d’où f′(x) = (e^x + 1)(2 − e^x).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = −(1/2)e^(2x) + e^x + 2x\nde courbe (ζ) dans un repère orthonormé.\nOn admet que f′(x) = (e^x + 1)(2 − e^x). Quel est le maximum de f sur ℝ (arrondi au centième) ?",
+      "answerKey": {
+        "value": 1.39,
+        "tolerance": 0.006
+      },
+      "explanation": "f′ a le signe de 2 − e^x : f croît sur ]−∞ ; ln 2] puis décroît. Le maximum est f(ln 2) = −4/2 + 2 + 2 ln 2 = 2 ln 2 ≈ 1,39.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est croissante sur ]−∞ ; ln 2], décroissante sur [ln 2 ; +∞[, f(ln 2) = 2 ln 2 et f tend vers −∞ aux deux bouts. On donne f(−0,3) ≈ −0,13, f(−0,2) ≈ 0,08, f(1,2) ≈ 0,21 et f(1,3) ≈ −0,46. Quelle conclusion sur f(x) = 0 est justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "quatre solutions : deux dans chacun des intervalles donnés"
+        },
+        {
+          "id": "b",
+          "text": "deux solutions : une dans ]−0,2 ; 1,2[, une au-delà de 1,3"
+        },
+        {
+          "id": "c",
+          "text": "une seule solution, située dans ]−0,3 ; −0,2[, car f(ln 2) > 0"
+        },
+        {
+          "id": "d",
+          "text": "deux solutions : une dans ]−0,3 ; −0,2[, une dans ]1,2 ; 1,3["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur chacun des deux intervalles de monotonie, f est continue, prend des valeurs négatives puis passe par 2 ln 2 > 0 : une solution exactement. Les changements de signe les placent dans ]−0,3 ; −0,2[ (notée α) et ]1,2 ; 1,3[ (notée β).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur [α ; 0], f est croissante, avec f(α) = 0 et f(0) = 1/2. Quelle déduction encadre f(x) et le quotient f(x)/(1 − f(x)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 ≤ f(x) ≤ 1/2, donc 1 − f(x) ≤ 0 et le quotient est dans [−1 ; 0]"
+        },
+        {
+          "id": "b",
+          "text": "0 ≤ f(x) ≤ 1/2, donc 1 − f(x) ≤ f(x) et le quotient est supérieur à 1"
+        },
+        {
+          "id": "c",
+          "text": "−1/2 ≤ f(x) ≤ 0, donc 1 − f(x) ≥ 1 et le quotient est dans [−1 ; 0]"
+        },
+        {
+          "id": "d",
+          "text": "0 ≤ f(x) ≤ 1/2, donc f(x) ≤ 1 − f(x) et le quotient est dans [0 ; 1]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f croissante sur [α ; 0] : f(α) ≤ f(x) ≤ f(0), soit 0 ≤ f(x) ≤ 1/2. Alors 1 − f(x) ≥ 1/2 > 0 et f(x) ≤ 1 − f(x), d’où 0 ≤ f(x)/(1 − f(x)) ≤ 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La fonction f(x) = −(1/2)e^(2x) + e^x + 2x a pour maximum 2 ln 2, atteint en ln 2, et s’annule en α (proche de −0,2) et en β (proche de 1,2). La droite y = 2x est asymptote en −∞. Quelles propriétés le tracé de (ζ) doit-il respecter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ζ) coupe l’axe des abscisses en α et en β"
+        },
+        {
+          "id": "b",
+          "text": "(ζ) passe par le point de coordonnées (0 ; 1/2)"
+        },
+        {
+          "id": "c",
+          "text": "(ζ) longe la droite y = 2x vers la droite"
+        },
+        {
+          "id": "d",
+          "text": "(ζ) a une tangente horizontale en x = ln 2"
+        },
+        {
+          "id": "e",
+          "text": "(ζ) longe la droite y = 2x vers la gauche"
+        },
+        {
+          "id": "f",
+          "text": "(ζ) admet une asymptote horizontale en +∞"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "f(0) = −1/2 + 1 = 1/2 ; au maximum la tangente est horizontale ; (ζ) coupe (O, i) en α et β. L’asymptote y = 2x ne vaut qu’en −∞ : en +∞, f(x) → −∞ avec une branche parabolique de direction (O, j).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = −(1/2)e^(2x) + e^x + 2x, positive sur [0 ; ln 2]. Quelle est l’aire, en unités d’aire et arrondie au centième, de la partie limitée par sa courbe, l’axe des abscisses et les droites x = 0 et x = ln 2 ?",
+      "answerKey": {
+        "value": 0.73,
+        "tolerance": 0.006
+      },
+      "explanation": "𝒜 = [−e^(2x)/4 + e^x + x²] de 0 à ln 2 = (−1 + 2 + (ln 2)²) − (−1/4 + 1) = 1/4 + (ln 2)² ≈ 0,73 u.a.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur [α ; 0] (avec α < 0), 0 ≤ f(x) ≤ 1/2. Pour n ≥ 1 on pose\nuₙ = ∫ de α à 0 de (f(t))ⁿ dt\nQuel encadrement en découle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 ≤ uₙ ≤ −α (1/2)ⁿ"
+        },
+        {
+          "id": "b",
+          "text": "0 ≤ uₙ ≤ α (1/2)ⁿ"
+        },
+        {
+          "id": "c",
+          "text": "0 ≤ uₙ ≤ −α n/2"
+        },
+        {
+          "id": "d",
+          "text": "0 ≤ uₙ ≤ (1/2)ⁿ⁺¹/(n + 1)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur [α ; 0], 0 ≤ (f(t))ⁿ ≤ (1/2)ⁿ. L’intervalle a pour longueur 0 − α = −α > 0, donc 0 ≤ uₙ ≤ −α (1/2)ⁿ. Le majorant tend vers 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour n ≥ 1, une suite (uₙ) vérifie, avec α un réel négatif fixé,\n0 ≤ uₙ ≤ −α (1/2)ⁿ\nQue vaut la limite de uₙ ?",
+      "answerKey": {
+        "value": 0
+      },
+      "explanation": "(1/2)ⁿ → 0 car −1 < 1/2 < 1, donc −α (1/2)ⁿ → 0. Par le théorème des gendarmes, uₙ → 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "On pose Sₙ = u₁ + … + uₙ, avec uₖ = ∫ de α à 0 de (f(t))ᵏ dt et 0 ≤ f ≤ 1/2 sur [α ; 0]. Ordonnez la démonstration qui exprime Sₙ par une seule intégrale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "donc Sₙ est l’intégrale de ce quotient de α à 0"
+        },
+        {
+          "id": "b",
+          "text": "cette somme est géométrique, de raison f(t), différente de 1"
+        },
+        {
+          "id": "c",
+          "text": "par linéarité, Sₙ est l’intégrale de f + f² + … + fⁿ"
+        },
+        {
+          "id": "d",
+          "text": "elle vaut f(t)(1 − (f(t))ⁿ)/(1 − f(t))"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "b",
+          "d",
+          "a"
+        ]
+      },
+      "explanation": "La linéarité réunit les n intégrales ; la somme f + … + fⁿ est géométrique de premier terme f et de raison f ≠ 1 (car f ≤ 1/2), ce qui donne f(1 − fⁿ)/(1 − f), à intégrer de α à 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sₙ = u₁ + … + uₙ est l’intégrale de α à 0 de (f/(1 − f))(1 − fⁿ), avec uₖ ≥ 0, 0 ≤ f ≤ 1/2 et 0 ≤ f/(1 − f) ≤ 1 sur [α ; 0]. Que peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sₙ₊₁ − Sₙ = uₙ − uₙ₊₁ ≥ 0 et Sₙ ≤ 1 : croissante et majorée"
+        },
+        {
+          "id": "b",
+          "text": "Sₙ₊₁ − Sₙ = uₙ₊₁ ≥ 0 et Sₙ ≤ −α : croissante et majorée"
+        },
+        {
+          "id": "c",
+          "text": "uₙ tend vers 0, donc la somme Sₙ tend nécessairement vers 0"
+        },
+        {
+          "id": "d",
+          "text": "Sₙ₊₁ − Sₙ = uₙ₊₁ ≥ 0 et Sₙ ≤ α : croissante et majorée"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sₙ₊₁ − Sₙ = uₙ₊₁ ≥ 0 : la suite est croissante. L’intégrande est au plus 1 (quotient ≤ 1 et 1 − fⁿ ≤ 1), donc Sₙ ≤ 0 − α = −α : la suite est majorée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une suite (Sₙ) est croissante, avec 0 ≤ Sₙ ≤ −α pour tout n, où −0,3 < α < −0,2. Quelle conclusion est justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "elle converge vers −α, donc vers un réel entre 0,2 et 0,3"
+        },
+        {
+          "id": "b",
+          "text": "elle converge vers 0, car elle est positive et bornée"
+        },
+        {
+          "id": "c",
+          "text": "elle converge vers un réel ℓ tel que 0,2 < ℓ < 0,3"
+        },
+        {
+          "id": "d",
+          "text": "elle converge vers un réel ℓ tel que 0 ≤ ℓ < 0,3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Croissante et majorée, (Sₙ) converge vers ℓ. En passant à la limite dans 0 ≤ Sₙ ≤ −α : 0 ≤ ℓ ≤ −α < 0,3. Un majorant n’est pas forcément la limite.",
+      "difficulty": 3
+    }
+  ]
+}

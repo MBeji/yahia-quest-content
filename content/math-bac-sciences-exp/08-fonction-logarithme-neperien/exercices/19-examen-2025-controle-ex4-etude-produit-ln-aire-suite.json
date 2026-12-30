@@ -1,0 +1,334 @@
+{
+  "title": "🏛️ Bac 2025 · session de contrôle · Exercice 4 ⭐⭐⭐⭐ : étude de x ↦ (1 − 1/x) ln x, aire entre deux courbes et suite définie par une réciproque",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (1 − 1/x) ln x\nde courbe (C) dans un repère orthonormé.\nQue vaut la limite de f en 0 à droite, et comment s’interprète-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) → 0 : la courbe (C) arrive à l’origine du repère"
+        },
+        {
+          "id": "b",
+          "text": "f(x) → +∞ : la droite x = 0 est asymptote à (C)"
+        },
+        {
+          "id": "c",
+          "text": "f(x) → +∞ : la droite y = 0 est asymptote à (C)"
+        },
+        {
+          "id": "d",
+          "text": "f(x) → −∞ : la droite x = 0 est asymptote à (C)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Quand x → 0⁺, 1 − 1/x → −∞ et ln x → −∞ : le produit de deux quantités négatives tend vers +∞. La droite d’équation x = 0 est donc asymptote verticale à (C).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (1 − 1/x) ln x\nde courbe (C) dans un repère orthonormé.\nOn veut étudier la branche infinie de (C) en +∞. Quelle suite de calculs est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) → 1 × (+∞), puis f(x)/x = (1 − 1/x)(ln x)/x → 1 × 0 : direction (O, i)"
+        },
+        {
+          "id": "b",
+          "text": "f(x) → 1 × (+∞), puis f(x)/x = (1 − 1/x)(ln x)/x → 1 × 0 : direction (O, j)",
+          "misconceptionTag": "math.ana.branche-parabolique-direction-inversee"
+        },
+        {
+          "id": "c",
+          "text": "f(x) → 1 × (+∞), puis f(x)/x = (1 − 1/x)(ln x)/x → 1 × 1 : droite y = x"
+        },
+        {
+          "id": "d",
+          "text": "f(x) → 0 × (+∞), puis f(x)/x = (1 − 1/x)(ln x)/x → 0 × 0 : droite y = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1 − 1/x → 1 et ln x → +∞, donc f(x) → +∞. De plus (ln x)/x → 0, donc f(x)/x → 1 × 0 = 0 : (C) admet une branche parabolique de direction (O, i) au voisinage de +∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (1 − 1/x) ln x\nde courbe (C) dans un repère orthonormé.\nQuelle est l’expression de f′(x) pour tout x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (x − 1 − ln x)/x²"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 1/x³",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (1 − x + ln x)/x²"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = (x − 1 + ln x)/x²"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Produit : (1 − 1/x)′ = 1/x², donc f′(x) = (ln x)/x² + (1 − 1/x) × 1/x = (ln x)/x² + (x − 1)/x² = (x − 1 + ln x)/x².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour x > 0, on a f′(x) = (x − 1 + ln x)/x². Quelle rédaction donne f′(1) et établit que f′(x) > 0 si et seulement si x > 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(1) = 0, et ln x est négligeable : f′(x) a partout le signe de x − 1 seul"
+        },
+        {
+          "id": "b",
+          "text": "f′(1) = 0, et x − 1 + ln x croît strictement : il change de signe en 1 seul"
+        },
+        {
+          "id": "c",
+          "text": "f′(1) = 1, et ln x est négligeable : f′(x) a partout le signe de x − 1 seul"
+        },
+        {
+          "id": "d",
+          "text": "f′(1) = 1, et x − 1 + ln x croît strictement : il change de signe en 1 seul"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(1) = (1 − 1 + 0)/1 = 0. Le signe de f′(x) est celui de k(x) = x − 1 + ln x ; k′(x) = 1 + 1/x > 0 et k(1) = 0, donc k < 0 sur ]0 ; 1[ et k > 0 sur ]1 ; +∞[. Négliger un terme ne démontre rien.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La fonction f(x) = (1 − 1/x) ln x, définie sur ]0 ; +∞[, a pour limite +∞ en 0⁺ et en +∞. Sa dérivée est négative sur ]0 ; 1[, nulle en 1 et positive sur ]1 ; +∞[. Quelles affirmations le tableau de variation et le tracé de sa courbe doivent-ils respecter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f croît sur ]0 ; +∞[ tout entier, de 0 à +∞"
+        },
+        {
+          "id": "b",
+          "text": "la courbe coupe l’axe des ordonnées en un point"
+        },
+        {
+          "id": "c",
+          "text": "le minimum de f vaut 0 et il est atteint en 1"
+        },
+        {
+          "id": "d",
+          "text": "la courbe admet une asymptote horizontale en +∞"
+        },
+        {
+          "id": "e",
+          "text": "la courbe touche l’axe des abscisses sans le traverser"
+        },
+        {
+          "id": "f",
+          "text": "f décroît sur ]0 ; 1] puis croît sur [1 ; +∞["
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "c",
+          "e",
+          "f"
+        ]
+      },
+      "explanation": "f décroît puis croît, avec un minimum f(1) = 0 à tangente horizontale : la courbe reste au-dessus de (O, i) et le touche en (1 ; 0). La droite x = 0 est asymptote, donc pas de point sur (O, j) ; f → +∞ exclut une asymptote horizontale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (1 − 1/x) ln x\nde courbe (C) dans un repère orthonormé.\n(Γ) est la courbe de ln. Quelle est la position de (C) par rapport à (Γ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(C) au-dessus sur ]0 ; 1[ puis au-dessous sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "(C) au-dessous sur ]0 ; 1[ puis au-dessus sur ]1 ; +∞[",
+          "misconceptionTag": "math.ana.position-asymptote-inversee"
+        },
+        {
+          "id": "c",
+          "text": "(C) au-dessous de (Γ) sur tout l’intervalle ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "(C) au-dessus de (Γ) sur tout l’intervalle ]0 ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(x) − ln x = −(ln x)/x. Sur ]0 ; 1[, ln x < 0 donc la différence est positive : (C) est au-dessus. Sur ]1 ; +∞[ elle est négative : (C) est au-dessous. Les deux courbes se coupent au point (1 ; 0).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour λ > 1, on considère l’intégrale\nJ(λ) = ∫ de 1 à λ de (ln x)/x dx\nQue vaut J(λ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ln λ)²/2"
+        },
+        {
+          "id": "b",
+          "text": "ln(ln λ)"
+        },
+        {
+          "id": "c",
+          "text": "(ln λ)²"
+        },
+        {
+          "id": "d",
+          "text": "(ln λ − 1)/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(ln x)/x est de la forme u′ × u avec u = ln x : une primitive est (ln x)²/2. Donc J(λ) = (ln λ)²/2 − (ln 1)²/2 = (ln λ)²/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour λ > 1, 𝒜(λ) est l’aire entre la courbe de f(x) = (1 − 1/x) ln x et celle de ln, de x = 1/λ à x = λ. On a f(x) − ln x = −(ln x)/x. Quel calcul donne 𝒜(λ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "on sépare en x = 1, où le signe change : (ln λ)²/2 + (ln λ)²/2 = (ln λ)²"
+        },
+        {
+          "id": "b",
+          "text": "on garde la partie où (C) est au-dessus, de 1/λ à 1 : (ln λ)²/2"
+        },
+        {
+          "id": "c",
+          "text": "on évalue l’écart (ln x)/x aux deux bornes et on ajoute : (λ + 1/λ) ln λ"
+        },
+        {
+          "id": "d",
+          "text": "on intègre −(ln x)/x d’un bout à l’autre : (ln λ)²/2 − (ln λ)²/2 = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La différence est positive sur [1/λ ; 1] et négative sur [1 ; λ]. L’aire est l’intégrale de la valeur absolue : ∫ de 1/λ à 1 de −(ln x)/x dx = (ln λ)²/2, puis ∫ de 1 à λ de (ln x)/x dx = (ln λ)²/2. Total : (ln λ)².",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur la figure, OABC est un carré de côté a (avec a > 1) et (Γ) est la courbe de ln. On cherche λ > 1 tel que l’aire 𝒜(λ) = (ln λ)² soit égale à l’aire du carré. Quelle est cette valeur de λ ?\n<svg viewBox=\"0 0 274 230\"><title>Courbe de ln et carré OABC</title><path d=\"M72 115.2 H23.4 V66.6 H72 Z\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><path d=\"M0 115.2 H274 M72 230 V0\" stroke=\"#0f172a\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M267 111.2 L274 115.2 L267 119.2 Z M68 7 L72 0 L76 7 Z\" fill=\"#0f172a\"/><path d=\"M108 112.2 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"108\" y=\"129.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><path d=\"M144 112.2 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"144\" y=\"129.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><path d=\"M180 112.2 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"180\" y=\"129.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><path d=\"M216 112.2 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"216\" y=\"129.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><path d=\"M252 112.2 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"252\" y=\"129.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><path d=\"M69 223.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"227.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">−3</text><path d=\"M69 187.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"191.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">−2</text><path d=\"M69 151.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"155.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">−1</text><path d=\"M69 79.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"83.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1</text><path d=\"M69 43.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"47.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">2</text><path d=\"M69 7.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"11.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">3</text><text x=\"66\" y=\"129.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">O</text><polyline points=\"73.5,230.3 73.5,229.4 73.6,228.1 73.6,226.5 73.7,224.7 73.8,222.6 73.9,220.3 74.1,218.0 74.2,215.5 74.4,212.9 74.6,210.3 74.8,207.6 75.0,205.0 75.2,202.3 75.4,199.7 75.7,197.1 76.0,194.5 76.3,192.0 76.6,189.5 76.9,187.1 77.2,184.7 77.6,182.3 77.9,180.0 78.3,177.8 78.7,175.6 79.1,173.4 79.6,171.3 80.0,169.3 80.5,167.3 81.0,165.3 81.4,163.4 82.0,161.5 82.5,159.6 83.0,157.8 83.6,156.1 84.1,154.3 84.7,152.6 85.3,151.0 86.0,149.3 86.6,147.7 87.2,146.2 87.9,144.6 88.6,143.1 89.3,141.6 90.0,140.2 90.7,138.8 91.5,137.4 92.2,136.0 93.0,134.6 93.8,133.3 94.6,132.0 95.4,130.7 96.2,129.4 97.1,128.2 98.0,127.0 98.8,125.8 99.7,124.6 100.7,123.4 101.6,122.3 102.5,121.1 103.5,120.0 104.5,118.9 105.5,117.8 106.5,116.8 107.5,115.7 108.5,114.7 109.6,113.6 110.7,112.6 111.8,111.6 112.9,110.6 114.0,109.7 115.1,108.7 116.3,107.8 117.4,106.8 118.6,105.9 119.8,105.0 121.0,104.1 122.2,103.2 123.5,102.3 124.7,101.5 126.0,100.6 127.3,99.7 128.6,98.9 129.9,98.1 131.3,97.3 132.6,96.4 134.0,95.6 135.4,94.8 136.8,94.1 138.2,93.3 139.6,92.5 141.1,91.7 142.5,91.0 144.0,90.2 145.5,89.5 147.0,88.8 148.5,88.0 150.1,87.3 151.6,86.6 153.2,85.9 154.8,85.2 156.4,84.5 158.0,83.8 159.6,83.2 161.3,82.5 163.0,81.8 164.6,81.2 166.3,80.5 168.0,79.9 169.8,79.2 171.5,78.6 173.3,78.0 175.1,77.3 176.8,76.7 178.6,76.1 180.5,75.5 182.3,74.9 184.2,74.3 186.0,73.7 187.9,73.1 189.8,72.5 191.7,71.9 193.7,71.4 195.6,70.8 197.6,70.2 199.5,69.7 201.5,69.1 203.6,68.5 205.6,68.0 207.6,67.5 209.7,66.9 211.7,66.4 213.8,65.8 215.9,65.3 218.1,64.8 220.2,64.3 222.3,63.7 224.5,63.2 226.7,62.7 228.9,62.2 231.1,61.7 233.3,61.2 235.6,60.7 237.8,60.2 240.1,59.7 242.4,59.2 244.7,58.8 247.0,58.3 249.4,57.8 251.7,57.3 254.1,56.8 256.5,56.4 258.9,55.9 261.3,55.4 263.7,55.0 266.2,54.5 268.6,54.1 271.1,53.6 273.6,53.2\" stroke=\"#0f6e56\" stroke-width=\"2\" fill=\"none\"/><text x=\"259.2\" y=\"43.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">Γ</text><text x=\"81.0\" y=\"64.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"16.2\" y=\"63.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">B</text><text x=\"18.0\" y=\"128.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "λ = e^(a²)"
+        },
+        {
+          "id": "b",
+          "text": "λ = e^a"
+        },
+        {
+          "id": "c",
+          "text": "λ = e^(√a)"
+        },
+        {
+          "id": "d",
+          "text": "λ = a²"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L’aire du carré est a². L’équation (ln λ)² = a² avec λ > 1 (donc ln λ > 0) donne ln λ = a, soit λ = e^a.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur la figure, OABC est un carré de côté a et (Γ) la courbe de ln ; le réel λ > 1 vérifie (ln λ)² = a². Comment placer λ et 1/λ sur l’axe des abscisses à partir de (Γ) ?\n<svg viewBox=\"0 0 274 230\"><title>Courbe de ln et carré OABC</title><path d=\"M72 115.2 H23.4 V66.6 H72 Z\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><path d=\"M0 115.2 H274 M72 230 V0\" stroke=\"#0f172a\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M267 111.2 L274 115.2 L267 119.2 Z M68 7 L72 0 L76 7 Z\" fill=\"#0f172a\"/><path d=\"M108 112.2 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"108\" y=\"129.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><path d=\"M144 112.2 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"144\" y=\"129.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><path d=\"M180 112.2 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"180\" y=\"129.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><path d=\"M216 112.2 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"216\" y=\"129.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><path d=\"M252 112.2 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"252\" y=\"129.2\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><path d=\"M69 223.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"227.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">−3</text><path d=\"M69 187.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"191.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">−2</text><path d=\"M69 151.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"155.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">−1</text><path d=\"M69 79.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"83.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1</text><path d=\"M69 43.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"47.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">2</text><path d=\"M69 7.2 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"66\" y=\"11.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">3</text><text x=\"66\" y=\"129.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">O</text><polyline points=\"73.5,230.3 73.5,229.4 73.6,228.1 73.6,226.5 73.7,224.7 73.8,222.6 73.9,220.3 74.1,218.0 74.2,215.5 74.4,212.9 74.6,210.3 74.8,207.6 75.0,205.0 75.2,202.3 75.4,199.7 75.7,197.1 76.0,194.5 76.3,192.0 76.6,189.5 76.9,187.1 77.2,184.7 77.6,182.3 77.9,180.0 78.3,177.8 78.7,175.6 79.1,173.4 79.6,171.3 80.0,169.3 80.5,167.3 81.0,165.3 81.4,163.4 82.0,161.5 82.5,159.6 83.0,157.8 83.6,156.1 84.1,154.3 84.7,152.6 85.3,151.0 86.0,149.3 86.6,147.7 87.2,146.2 87.9,144.6 88.6,143.1 89.3,141.6 90.0,140.2 90.7,138.8 91.5,137.4 92.2,136.0 93.0,134.6 93.8,133.3 94.6,132.0 95.4,130.7 96.2,129.4 97.1,128.2 98.0,127.0 98.8,125.8 99.7,124.6 100.7,123.4 101.6,122.3 102.5,121.1 103.5,120.0 104.5,118.9 105.5,117.8 106.5,116.8 107.5,115.7 108.5,114.7 109.6,113.6 110.7,112.6 111.8,111.6 112.9,110.6 114.0,109.7 115.1,108.7 116.3,107.8 117.4,106.8 118.6,105.9 119.8,105.0 121.0,104.1 122.2,103.2 123.5,102.3 124.7,101.5 126.0,100.6 127.3,99.7 128.6,98.9 129.9,98.1 131.3,97.3 132.6,96.4 134.0,95.6 135.4,94.8 136.8,94.1 138.2,93.3 139.6,92.5 141.1,91.7 142.5,91.0 144.0,90.2 145.5,89.5 147.0,88.8 148.5,88.0 150.1,87.3 151.6,86.6 153.2,85.9 154.8,85.2 156.4,84.5 158.0,83.8 159.6,83.2 161.3,82.5 163.0,81.8 164.6,81.2 166.3,80.5 168.0,79.9 169.8,79.2 171.5,78.6 173.3,78.0 175.1,77.3 176.8,76.7 178.6,76.1 180.5,75.5 182.3,74.9 184.2,74.3 186.0,73.7 187.9,73.1 189.8,72.5 191.7,71.9 193.7,71.4 195.6,70.8 197.6,70.2 199.5,69.7 201.5,69.1 203.6,68.5 205.6,68.0 207.6,67.5 209.7,66.9 211.7,66.4 213.8,65.8 215.9,65.3 218.1,64.8 220.2,64.3 222.3,63.7 224.5,63.2 226.7,62.7 228.9,62.2 231.1,61.7 233.3,61.2 235.6,60.7 237.8,60.2 240.1,59.7 242.4,59.2 244.7,58.8 247.0,58.3 249.4,57.8 251.7,57.3 254.1,56.8 256.5,56.4 258.9,55.9 261.3,55.4 263.7,55.0 266.2,54.5 268.6,54.1 271.1,53.6 273.6,53.2\" stroke=\"#0f6e56\" stroke-width=\"2\" fill=\"none\"/><text x=\"259.2\" y=\"43.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">Γ</text><text x=\"81.0\" y=\"64.8\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">A</text><text x=\"16.2\" y=\"63.0\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">B</text><text x=\"18.0\" y=\"128.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">C</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "abscisses des points de (Γ) d’ordonnées a² et 1/a²"
+        },
+        {
+          "id": "b",
+          "text": "abscisses des points de (Γ) d’ordonnées a et 1/a"
+        },
+        {
+          "id": "c",
+          "text": "abscisses des points de (Γ) d’ordonnées a et −a"
+        },
+        {
+          "id": "d",
+          "text": "ordonnées des points de (Γ) d’abscisses a et −a"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "ln λ = a et ln(1/λ) = −a : λ est l’abscisse du point de (Γ) d’ordonnée a (on reporte la hauteur du point A), et 1/λ celle du point d’ordonnée −a.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (1 − 1/x) ln x\nde courbe (C) dans un repère orthonormé.\nSoit g la restriction de f à ]0 ; 1]. Sur quel intervalle g réalise-t-elle une bijection ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; 1]"
+        },
+        {
+          "id": "b",
+          "text": "]−∞ ; 0]"
+        },
+        {
+          "id": "c",
+          "text": "]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "[0 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur ]0 ; 1], g est continue et strictement décroissante, avec g(x) → +∞ en 0⁺ et g(1) = 0 (atteint). Elle réalise donc une bijection de ]0 ; 1] sur [0 ; +∞[.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit g la restriction à ]0 ; 1] de x ↦ (1 − 1/x) ln x ; g est une bijection décroissante sur [0 ; +∞[, de réciproque g⁻¹. Pour n ≥ 1 on pose uₙ = g⁻¹(n ln n). Que vaut la limite de uₙ ?",
+      "answerKey": {
+        "value": 0
+      },
+      "explanation": "n ln n → +∞. Comme g(x) → +∞ quand x → 0⁺, la réciproque vérifie g⁻¹(y) → 0 quand y → +∞. Par composition, uₙ → 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit g la restriction à ]0 ; 1] de x ↦ (1 − 1/x) ln x, strictement décroissante, et n ≥ 1. Quel calcul établit g(1/n) ≤ n ln n ≤ g(1/(n + 1)) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(1/n) = n ln n − 1 et g(1/(n + 1)) = n ln n + 1"
+        },
+        {
+          "id": "b",
+          "text": "g(1/n) = (1 − n) ln n et g(1/(n + 1)) = −n ln(n + 1)"
+        },
+        {
+          "id": "c",
+          "text": "g(1/n) = (n − 1) ln n et g(1/(n + 1)) = n ln(n + 1)"
+        },
+        {
+          "id": "d",
+          "text": "g(1/n) = (n − 1) ln n et g(1/(n + 1)) = (n + 1) ln n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g(1/n) = (1 − n) × ln(1/n) = (n − 1) ln n, et g(1/(n + 1)) = −n × (−ln(n + 1)) = n ln(n + 1). Comme (n − 1) ln n ≤ n ln n ≤ n ln(n + 1), on a l’encadrement.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit g la restriction à ]0 ; 1] de x ↦ (1 − 1/x) ln x, bijection décroissante de réciproque g⁻¹. La suite uₙ = g⁻¹(n ln n) vérifie, pour n ≥ 1, g(1/n) ≤ g(uₙ) ≤ g(1/(n + 1)). Que vaut la limite de n × uₙ ?",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "g est décroissante, donc l’ordre se renverse : 1/(n + 1) ≤ uₙ ≤ 1/n. En multipliant par n : n/(n + 1) ≤ n uₙ ≤ 1. Par le théorème des gendarmes, n uₙ → 1.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "title": "🏛️ Bac 2024 · session de contrôle · Exercice 4 ⭐⭐⭐⭐ : étude de x ↦ (2x − 1)/x² + ln x, position de deux courbes et aire par parties",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (2x − 1)/x² + ln x\nde courbe (ζ) dans un repère orthonormé (O, i, j).\nQue vaut la limite de f en 0 à droite, et comment s’interprète-t-elle graphiquement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) tend vers −∞ : la droite y = 0 est asymptote à (ζ)"
+        },
+        {
+          "id": "b",
+          "text": "f(x) tend vers +∞ : la droite y = 0 est asymptote à (ζ)"
+        },
+        {
+          "id": "c",
+          "text": "f(x) tend vers +∞ : la droite x = 0 est asymptote à (ζ)"
+        },
+        {
+          "id": "d",
+          "text": "f(x) tend vers −∞ : la droite x = 0 est asymptote à (ζ)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand x → 0⁺, 2x − 1 → −1 et x² → 0⁺, donc (2x − 1)/x² → −∞ ; de plus ln x → −∞. La somme tend vers −∞. Une limite infinie en 0 donne une asymptote verticale : la droite d’équation x = 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (2x − 1)/x² + ln x\nde courbe (ζ) dans un repère orthonormé (O, i, j).\nQuelle conclusion décrit les limites de f(x) et de f(x)/x quand x → +∞, et la branche de (ζ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) → 0 et f(x)/x → 0 : la droite y = 0 est asymptote à (ζ)"
+        },
+        {
+          "id": "b",
+          "text": "f(x) → +∞ et f(x)/x → 1 : branche de direction la droite y = x"
+        },
+        {
+          "id": "c",
+          "text": "f(x) → +∞ et f(x)/x → 0 : branche parabolique de direction (O, i)"
+        },
+        {
+          "id": "d",
+          "text": "f(x) → +∞ et f(x)/x → 0 : branche parabolique de direction (O, j)",
+          "misconceptionTag": "math.ana.branche-parabolique-direction-inversee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(2x − 1)/x² → 0 et ln x → +∞, donc f(x) → +∞. Puis f(x)/x = (2x − 1)/x³ + (ln x)/x → 0 + 0 = 0. La courbe (ζ) admet une branche parabolique de direction (O, i) au voisinage de +∞.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (2x − 1)/x² + ln x\nde courbe (ζ) dans un repère orthonormé (O, i, j).\nQuelle est l’expression de f′(x) pour tout x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = (x² + 2x − 2)/x³"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = (x² − 2x − 2)/x³"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = (x² − 2x + 2)/x³"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = (x² + 2x + 2)/x³"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On écrit (2x − 1)/x² = 2/x − 1/x², de dérivée −2/x² + 2/x³. En ajoutant (ln x)′ = 1/x et en réduisant au même dénominateur : f′(x) = (x² − 2x + 2)/x³.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (2x − 1)/x² + ln x\nde courbe (ζ) dans un repère orthonormé (O, i, j).\nOn admet que f′(x) = (x² − 2x + 2)/x³. Quel tableau de variation convient sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f croît de −∞ à 1 puis décroît, car f′(1) = 1 est maximal"
+        },
+        {
+          "id": "b",
+          "text": "f décroît de +∞ à −∞, car x² − 2x + 2 = (x − 1)² − 1 < 0"
+        },
+        {
+          "id": "c",
+          "text": "f décroît puis croît, car x² − 2x + 2 s’annule en x = 1"
+        },
+        {
+          "id": "d",
+          "text": "f croît de −∞ à +∞, car x² − 2x + 2 = (x − 1)² + 1 > 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x² − 2x + 2 = (x − 1)² + 1 > 0 et x³ > 0 sur ]0 ; +∞[, donc f′(x) > 0. Le tableau porte une seule flèche montante, de −∞ (en 0⁺) à +∞.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (2x − 1)/x² + ln x\nde courbe (ζ) dans un repère orthonormé (O, i, j).\nOn sait que f est continue et strictement croissante sur ]0 ; +∞[, de limites −∞ en 0⁺ et +∞ en +∞. Ordonnez la démonstration : f(x) = 0 admet une unique solution α, et 0,5 < α < 0,6.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 appartient à ℝ : il a un unique antécédent, noté α"
+        },
+        {
+          "id": "b",
+          "text": "f réalise donc une bijection de ]0 ; +∞[ sur ℝ"
+        },
+        {
+          "id": "c",
+          "text": "f(0,5) < 0 < f(0,6) : cet antécédent α est entre 0,5 et 0,6"
+        },
+        {
+          "id": "d",
+          "text": "f est continue et strictement croissante sur ]0 ; +∞["
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "La continuité et la stricte monotonie donnent la bijection de ]0 ; +∞[ sur ℝ, donc un unique α tel que f(α) = 0. Comme f(0,5) ≈ −0,69 et f(0,6) ≈ 0,04 sont de signes contraires, 0,5 < α < 0,6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (2x − 1)/x² + ln x\nde courbe (ζ) dans un repère orthonormé (O, i, j).\nLa tangente Δ à (ζ) au point A d’abscisse 1 a une équation de la forme y = x + p. Quelle est la valeur de p ?",
+      "answerKey": {
+        "value": 0
+      },
+      "explanation": "f(1) = (2 − 1)/1 + ln 1 = 1 et f′(1) = (1 − 2 + 2)/1 = 1. La tangente s’écrit y = f′(1)(x − 1) + f(1) = (x − 1) + 1 = x : donc p = 0 et Δ a pour équation y = x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soient, sur les intervalles indiqués, les fonctions\nf(x) = (2x − 1)/x² + ln x sur ]0 ; +∞[\nh(x) = ln(x − 1) sur ]1 ; +∞[\nQuel argument établit que f(x) > h(x) pour tout x > 1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) − h(x) = (2x − 1)/x² + ln x/ln(x − 1), somme de deux termes positifs"
+        },
+        {
+          "id": "b",
+          "text": "f et h sont croissantes sur ]1 ; +∞[ et f(2) > h(2), donc f reste au-dessus de h"
+        },
+        {
+          "id": "c",
+          "text": "les limites de f et de h valent +∞ en +∞, donc l’écart garde un signe positif"
+        },
+        {
+          "id": "d",
+          "text": "f(x) − h(x) = (2x − 1)/x² + ln(x/(x − 1)), somme de deux termes positifs"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) − h(x) = (2x − 1)/x² + ln x − ln(x − 1) = (2x − 1)/x² + ln(x/(x − 1)). Pour x > 1 : 2x − 1 > 0 et x/(x − 1) > 1, donc les deux termes sont strictement positifs : f(x) > h(x).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soient, sur les intervalles indiqués, les fonctions\nf(x) = (2x − 1)/x² + ln x sur ]0 ; +∞[\nh(x) = ln(x − 1) sur ]1 ; +∞[\nQue vaut la limite de f(x) − h(x) quand x → +∞ ?",
+      "answerKey": {
+        "value": 0
+      },
+      "explanation": "f(x) − h(x) = (2x − 1)/x² + ln(x/(x − 1)). Or (2x − 1)/x² → 0 et x/(x − 1) → 1, donc ln(x/(x − 1)) → ln 1 = 0. La limite vaut 0.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = (2x − 1)/x² + ln x\nde courbe (ζ) dans un repère orthonormé (O, i, j).\nLa figure montre la courbe de h : x ↦ ln(x − 1), la tangente Δ : y = x à (ζ) au point A(1 ; 1) et le réel α, unique zéro de f. La fonction f est strictement croissante et f(x) > ln(x − 1) pour x > 1. Quelles propriétés le tracé de (ζ) doit-il respecter ?\n<svg viewBox=\"0 0 259 238\"><title>Courbe de h et droite Δ</title><path d=\"M57.6 0 V237.6\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-dasharray=\"5 4\" fill=\"none\"/><path d=\"M0 122.4 H259 M21.6 238 V0\" stroke=\"#0f172a\" stroke-width=\"1.4\" fill=\"none\"/><path d=\"M252 118.4 L259 122.4 L252 126.4 Z M17.6 7 L21.6 0 L25.6 7 Z\" fill=\"#0f172a\"/><path d=\"M57.6 119.4 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"57.6\" y=\"136.4\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><path d=\"M93.6 119.4 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"93.6\" y=\"136.4\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><path d=\"M129.6 119.4 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"129.6\" y=\"136.4\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><path d=\"M165.6 119.4 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"165.6\" y=\"136.4\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><path d=\"M201.6 119.4 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"201.6\" y=\"136.4\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><path d=\"M237.6 119.4 v6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"237.6\" y=\"136.4\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><path d=\"M18.6 230.4 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"15.600000000000001\" y=\"234.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">−3</text><path d=\"M18.6 194.4 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"15.600000000000001\" y=\"198.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">−2</text><path d=\"M18.6 158.4 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"15.600000000000001\" y=\"162.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">−1</text><path d=\"M18.6 86.4 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"15.600000000000001\" y=\"90.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1</text><path d=\"M18.6 50.4 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"15.600000000000001\" y=\"54.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">2</text><path d=\"M18.6 14.4 h6\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"15.600000000000001\" y=\"18.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">3</text><text x=\"31.6\" y=\"136.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">O</text><path d=\"M0.0 144.0 L140.4 3.6\" stroke=\"#b45309\" stroke-width=\"1.6\" fill=\"none\"/><polyline points=\"59.1,237.5 59.1,236.6 59.2,235.3 59.2,233.7 59.3,231.9 59.4,229.8 59.5,227.5 59.7,225.2 59.8,222.7 60.0,220.1 60.2,217.5 60.4,214.8 60.6,212.2 60.8,209.5 61.0,206.9 61.3,204.3 61.6,201.7 61.9,199.2 62.2,196.7 62.5,194.3 62.8,191.9 63.2,189.5 63.5,187.2 63.9,185.0 64.3,182.8 64.7,180.6 65.2,178.5 65.6,176.5 66.1,174.5 66.6,172.5 67.0,170.6 67.6,168.7 68.1,166.8 68.6,165.0 69.2,163.3 69.7,161.5 70.3,159.8 70.9,158.2 71.5,156.5 72.2,154.9 72.8,153.4 73.5,151.8 74.2,150.3 74.9,148.8 75.6,147.4 76.3,146.0 77.1,144.6 77.8,143.2 78.6,141.8 79.4,140.5 80.2,139.2 81.0,137.9 81.8,136.6 82.7,135.4 83.6,134.2 84.4,133.0 85.3,131.8 86.3,130.6 87.2,129.5 88.1,128.3 89.1,127.2 90.1,126.1 91.1,125.0 92.1,124.0 93.1,122.9 94.1,121.9 95.2,120.8 96.3,119.8 97.4,118.8 98.5,117.8 99.6,116.9 100.7,115.9 101.9,115.0 103.0,114.0 104.2,113.1 105.4,112.2 106.6,111.3 107.8,110.4 109.1,109.5 110.3,108.7 111.6,107.8 112.9,106.9 114.2,106.1 115.5,105.3 116.9,104.5 118.2,103.6 119.6,102.8 121.0,102.0 122.4,101.3 123.8,100.5 125.2,99.7 126.7,98.9 128.1,98.2 129.6,97.4 131.1,96.7 132.6,96.0 134.1,95.2 135.7,94.5 137.2,93.8 138.8,93.1 140.4,92.4 142.0,91.7 143.6,91.0 145.2,90.4 146.9,89.7 148.6,89.0 150.2,88.4 151.9,87.7 153.6,87.1 155.4,86.4 157.1,85.8 158.9,85.2 160.7,84.5 162.4,83.9 164.2,83.3 166.1,82.7 167.9,82.1 169.8,81.5 171.6,80.9 173.5,80.3 175.4,79.7 177.3,79.1 179.3,78.6 181.2,78.0 183.2,77.4 185.1,76.9 187.1,76.3 189.2,75.7 191.2,75.2 193.2,74.7 195.3,74.1 197.3,73.6 199.4,73.0 201.5,72.5 203.7,72.0 205.8,71.5 207.9,70.9 210.1,70.4 212.3,69.9 214.5,69.4 216.7,68.9 218.9,68.4 221.2,67.9 223.4,67.4 225.7,66.9 228.0,66.4 230.3,66.0 232.6,65.5 235.0,65.0 237.3,64.5 239.7,64.0 242.1,63.6 244.5,63.1 246.9,62.6 249.3,62.2 251.8,61.7 254.2,61.3 256.7,60.8 259.2,60.4\" stroke=\"#0f6e56\" stroke-width=\"2\" fill=\"none\"/><text x=\"149.4\" y=\"12.6\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\">Δ</text><text x=\"230.4\" y=\"52.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\">h</text><text x=\"42.1\" y=\"116.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\">α</text><circle cx=\"42.1\" cy=\"122.4\" r=\"2.6\" fill=\"#0f172a\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ζ) reste au-dessus de la courbe de h sur ]1 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "(ζ) passe par le point A(1 ; 1) et y est tangente à Δ"
+        },
+        {
+          "id": "c",
+          "text": "(ζ) admet une asymptote horizontale au voisinage de +∞"
+        },
+        {
+          "id": "d",
+          "text": "(ζ) coupe la courbe de h en un point d’abscisse voisine de 2"
+        },
+        {
+          "id": "e",
+          "text": "(ζ) descend le long de l’axe des ordonnées près de 0"
+        },
+        {
+          "id": "f",
+          "text": "(ζ) coupe l’axe des abscisses au point d’abscisse α"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "e",
+          "f"
+        ]
+      },
+      "explanation": "Le tracé passe par A en y touchant Δ, coupe (O, i) en α, plonge vers −∞ le long de x = 0 et reste au-dessus de la courbe de h. En +∞, f(x) → +∞ : pas d’asymptote horizontale ; et f(x) > h(x) interdit tout point commun.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour λ > 2, on calcule par parties l’intégrale\nI(λ) = ∫ de 2 à λ de ln(x/(x − 1)) dx\nQuel calcul est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(λ) = [x ln(x/(x − 1))] de 2 à λ + ∫ de 2 à λ de x dx/(x − 1)"
+        },
+        {
+          "id": "b",
+          "text": "I(λ) = [x ln(x/(x − 1))] de 2 à λ − ∫ de 2 à λ de dx/(x − 1)"
+        },
+        {
+          "id": "c",
+          "text": "I(λ) = [x ln(x/(x − 1))] de 2 à λ + ∫ de 2 à λ de dx/(x − 1)"
+        },
+        {
+          "id": "d",
+          "text": "I(λ) = [x ln(x/(x − 1))] de 2 à λ − ∫ de 2 à λ de (x − 1) dx"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u = ln(x/(x − 1)) = ln x − ln(x − 1), u′ = 1/x − 1/(x − 1) = −1/(x(x − 1)) ; v′ = 1, v = x. Donc I(λ) = [x u] − ∫ x u′ dx = [x u] + ∫ dx/(x − 1) = λ ln(λ/(λ − 1)) + ln(λ − 1) − 2 ln 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soient, sur les intervalles indiqués, les fonctions\nf(x) = (2x − 1)/x² + ln x sur ]0 ; +∞[\nh(x) = ln(x − 1) sur ]1 ; +∞[\nPour λ > 2, 𝒜(λ) est l’aire entre les deux courbes, de x = 2 à x = λ ; elle vaut l’intégrale de 2/x − 1/x² plus celle de ln(x/(x − 1)). Que vaut la première de ces deux intégrales ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ln λ − 2/λ³ − 2 ln 2 + 1/4"
+        },
+        {
+          "id": "b",
+          "text": "2 ln λ + 1/λ − 2 ln 2 − 1/2"
+        },
+        {
+          "id": "c",
+          "text": "2 ln λ − 1/λ − 2 ln 2 + 1/2"
+        },
+        {
+          "id": "d",
+          "text": "2 ln λ + 1/λ − ln 2 − 1/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une primitive de 2/x − 1/x² sur ]0 ; +∞[ est 2 ln x + 1/x. Entre 2 et λ : (2 ln λ + 1/λ) − (2 ln 2 + 1/2) = 2 ln λ + 1/λ − 2 ln 2 − 1/2. En ajoutant l’intégrale du logarithme, on obtient 𝒜(λ).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour λ > 2, on étudie l’expression\nλ ln((λ − 1)/λ)\nQue vaut sa limite quand λ → +∞ ?",
+      "answerKey": {
+        "value": -1
+      },
+      "explanation": "On pose t = 1/λ → 0⁺ : λ ln((λ − 1)/λ) = ln(1 − t)/t. Or ln(1 − t)/t → −1 (nombre dérivé de t ↦ ln(1 − t) en 0). La limite vaut donc −1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour λ > 2, l’aire entre les courbes de f et de h, de x = 2 à x = λ, est\n𝒜(λ) = 1/λ + 2 ln λ + ln(λ − 1)\n − λ ln((λ − 1)/λ) − 4 ln 2 − 1/2\nQue vaut la limite de 𝒜(λ) quand λ → +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4 ln 2 − 1/2"
+        },
+        {
+          "id": "b",
+          "text": "+∞"
+        },
+        {
+          "id": "c",
+          "text": "−∞"
+        },
+        {
+          "id": "d",
+          "text": "1/2 − 4 ln 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1/λ → 0 et λ ln((λ − 1)/λ) → −1, donc −λ ln((λ − 1)/λ) → 1 : cette partie reste bornée. En revanche 2 ln λ + ln(λ − 1) → +∞. Donc 𝒜(λ) → +∞.",
+      "difficulty": 3
+    }
+  ]
+}

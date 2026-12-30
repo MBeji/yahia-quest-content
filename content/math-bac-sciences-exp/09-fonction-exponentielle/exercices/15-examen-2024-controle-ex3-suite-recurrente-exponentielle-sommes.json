@@ -1,0 +1,204 @@
+{
+  "title": "🏛️ Bac 2024 · session de contrôle · Exercice 3 ⭐⭐⭐ : suite récurrente avec exponentielle, majoration géométrique et somme des termes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 1 et, pour tout n ∈ ℕ,\nuₙ₊₁ = (2 − uₙ) e^(−uₙ) + uₙ\nQuelle égalité est vraie pour tout n ∈ ℕ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − 2 = (1 − e^(−uₙ))(uₙ − 2)"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − 2 = (1 + e^(−uₙ))(uₙ − 2)"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − 2 = (1 − e^(−uₙ))(2 − uₙ)"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − 2 = e^(−uₙ)(uₙ − 2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "uₙ₊₁ − 2 = (2 − uₙ) e^(−uₙ) + uₙ − 2 = −(uₙ − 2) e^(−uₙ) + (uₙ − 2). En factorisant uₙ − 2 : uₙ₊₁ − 2 = (1 − e^(−uₙ))(uₙ − 2).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une suite vérifie u₀ = 1 et, pour tout n ∈ ℕ,\nuₙ₊₁ − 2 = (1 − e^(−uₙ))(uₙ − 2)\nOn suppose 0 < uₙ < 2. Quel argument achève la récurrence qui prouve 0 < uₙ < 2 pour tout n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 − e^(−uₙ) < 0 et uₙ − 2 < 0, donc uₙ₊₁ − 2 est entre −2 et 0"
+        },
+        {
+          "id": "b",
+          "text": "0 < 1 − e^(−uₙ) < 1 et uₙ − 2 < 0, donc uₙ − 2 < uₙ₊₁ − 2 < 0"
+        },
+        {
+          "id": "c",
+          "text": "u₀ = 1 et u₁ sont entre 0 et 2, donc tous les termes suivants aussi"
+        },
+        {
+          "id": "d",
+          "text": "0 < 1 − e^(−uₙ) < 1 et uₙ − 2 < 0, donc 0 < uₙ₊₁ − 2 < 2 − uₙ"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Initialisation : 0 < u₀ = 1 < 2. Hérédité : uₙ > 0 donne 0 < 1 − e^(−uₙ) < 1. En multipliant par uₙ − 2 < 0 : uₙ − 2 < uₙ₊₁ − 2 < 0, d’où uₙ < uₙ₊₁ < 2, donc 0 < uₙ₊₁ < 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une suite vérifie, pour tout n ∈ ℕ, 0 < uₙ < 2 et\nuₙ₊₁ = (2 − uₙ) e^(−uₙ) + uₙ\nQue peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ est bornée par 0 et 2 : toute suite bornée est convergente"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ − uₙ < 0 : décroissante et minorée par 0, la suite converge"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ − uₙ > 0 : une suite croissante tend forcément vers +∞"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ − uₙ > 0 : croissante et majorée par 2, la suite converge"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "uₙ₊₁ − uₙ = (2 − uₙ) e^(−uₙ). Comme uₙ < 2 et e^(−uₙ) > 0, cette différence est positive : la suite est croissante. Croissante et majorée par 2, elle converge.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "On sait que 0 < uₙ < 2 pour tout n, et on pose α = 1 − e^(−2). Ordonnez la démonstration de 0 < 1 − e^(−uₙ) < α.",
+      "options": [
+        {
+          "id": "a",
+          "text": "on part de l’encadrement 0 < uₙ < 2"
+        },
+        {
+          "id": "b",
+          "text": "on applique exp, croissante : e^(−2) < e^(−uₙ) < 1"
+        },
+        {
+          "id": "c",
+          "text": "on retranche de 1 : 0 < 1 − e^(−uₙ) < 1 − e^(−2)"
+        },
+        {
+          "id": "d",
+          "text": "on change de signe : −2 < −uₙ < 0"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "d",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "De 0 < uₙ < 2 on tire −2 < −uₙ < 0 ; la fonction exp est strictement croissante, donc e^(−2) < e^(−uₙ) < 1 ; en prenant 1 moins chaque membre, l’ordre se renverse et 0 < 1 − e^(−uₙ) < α.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout n, on a uₙ₊₁ − 2 = (1 − e^(−uₙ))(uₙ − 2) et 0 < 1 − e^(−uₙ) < α, avec uₙ ≠ 2. Quelle rédaction établit |uₙ₊₁ − 2| < α |uₙ − 2| ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ − 2 = (1 − e^(−uₙ))(uₙ − 2) < α (uₙ − 2), sans valeur absolue"
+        },
+        {
+          "id": "b",
+          "text": "|uₙ₊₁ − 2| = (1 − e^(−uₙ)) |uₙ − 2|, et le facteur est supérieur à α"
+        },
+        {
+          "id": "c",
+          "text": "|uₙ₊₁ − 2| = |uₙ − 2| − e^(−uₙ), et ce terme retranché est inférieur à α"
+        },
+        {
+          "id": "d",
+          "text": "|uₙ₊₁ − 2| = (1 − e^(−uₙ)) |uₙ − 2|, et le facteur est inférieur à α"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On prend les valeurs absolues : le facteur 1 − e^(−uₙ) est positif, donc |uₙ₊₁ − 2| = (1 − e^(−uₙ)) |uₙ − 2|. Comme ce facteur est strictement inférieur à α et |uₙ − 2| > 0, on a |uₙ₊₁ − 2| < α |uₙ − 2|.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On a u₀ = 1, |uₙ₊₁ − 2| < α |uₙ − 2| pour tout n, et α = 1 − e^(−2). Quelle récurrence établit |uₙ − 2| ≤ αⁿ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|u₀ − 2| = 1 = α⁰, puis |uₙ₊₁ − 2| ≤ α × αⁿ = αⁿ⁺¹"
+        },
+        {
+          "id": "b",
+          "text": "|u₀ − 2| = 0 ≤ α⁰, puis |uₙ₊₁ − 2| ≤ α × αⁿ = αⁿ⁺¹"
+        },
+        {
+          "id": "c",
+          "text": "|u₁ − 2| ≤ α, puis |uₙ₊₁ − 2| ≤ α × |u₁ − 2| = αⁿ⁺¹"
+        },
+        {
+          "id": "d",
+          "text": "|u₀ − 2| = 1 = α⁰, puis |uₙ₊₁ − 2| ≤ α + αⁿ = αⁿ⁺¹"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Initialisation : |u₀ − 2| = |1 − 2| = 1 = α⁰. Hérédité : si |uₙ − 2| ≤ αⁿ, alors |uₙ₊₁ − 2| < α |uₙ − 2| ≤ α × αⁿ = αⁿ⁺¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une suite (uₙ) vérifie, pour tout n ∈ ℕ,\n|uₙ − 2| ≤ (1 − e^(−2))ⁿ\nQue vaut la limite de uₙ ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "0 < 1 − e^(−2) < 1, donc (1 − e^(−2))ⁿ → 0. Par comparaison, |uₙ − 2| → 0 : la suite (uₙ) converge vers 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose Sₙ = u₀ + u₁ + … + uₙ, où |uₖ − 2| ≤ αᵏ pour tout k et 0 < α < 1. Quel encadrement de Sₙ en découle, à partir de 2 − αᵏ ≤ uₖ ≤ 2 + αᵏ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2(n + 1) ∓ (n + 1)(1 − α)/(1 − αⁿ⁺¹) encadrent Sₙ"
+        },
+        {
+          "id": "b",
+          "text": "2n ∓ (1 − αⁿ)/(1 − α) encadrent Sₙ"
+        },
+        {
+          "id": "c",
+          "text": "2(n + 1) ∓ (1 − αⁿ⁺¹)/(1 − α) encadrent Sₙ"
+        },
+        {
+          "id": "d",
+          "text": "2 ∓ (1 − αⁿ⁺¹)/(1 − α) encadrent Sₙ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "|uₖ − 2| ≤ αᵏ signifie 2 − αᵏ ≤ uₖ ≤ 2 + αᵏ. On somme de k = 0 à n, soit n + 1 termes : 2(n + 1) − Σαᵏ ≤ Sₙ ≤ 2(n + 1) + Σαᵏ, avec Σαᵏ = (1 − αⁿ⁺¹)/(1 − α).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour 0 < α < 1, une suite (Sₙ) vérifie pour tout n\n|Sₙ − 2(n + 1)| ≤ (1 − αⁿ⁺¹)/(1 − α)\nQue vaut la limite de Sₙ/n ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "En divisant par n ≥ 1 : |Sₙ/n − 2(n + 1)/n| ≤ (1 − αⁿ⁺¹)/(n(1 − α)). Le majorant tend vers 0 (numérateur borné) et 2(n + 1)/n → 2, donc Sₙ/n → 2.",
+      "difficulty": 3
+    }
+  ]
+}

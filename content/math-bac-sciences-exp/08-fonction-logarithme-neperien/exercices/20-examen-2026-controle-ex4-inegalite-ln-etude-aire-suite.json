@@ -1,0 +1,316 @@
+{
+  "title": "🏛️ Bac 2026 · session de contrôle · Exercice 4 ⭐⭐⭐⭐ : une inégalité sur ln, étude de x ↦ x + ln x + (ln x)/x, aire et suite d’intégrales",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par\ng(x) = ln x − x/e\nQuel est le sens de variation de g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g croît sur tout l’intervalle ]0 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "g décroît sur ]0 ; e] puis croît sur [e ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "g croît sur ]0 ; e] puis décroît sur [e ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "g croît sur ]0 ; 1/e] puis décroît sur [1/e ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g′(x) = 1/x − 1/e = (e − x)/(e x). Comme e x > 0, g′ a le signe de e − x : positif avant e, négatif après. g croît sur ]0 ; e] et décroît sur [e ; +∞[.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par\ng(x) = ln x − x/e\nQuelle rédaction donne g(e) et en déduit que ln x ≤ x/e pour tout x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(e) = 0 est le maximum de g, donc g(x) ≤ 0 pour tout x > 0"
+        },
+        {
+          "id": "b",
+          "text": "g(e) = 0 et g est croissante, donc g(x) ≤ 0 pour tout x > 0"
+        },
+        {
+          "id": "c",
+          "text": "g(e) = 1 est le maximum de g, donc g(x) ≤ 1 pour tout x > 0"
+        },
+        {
+          "id": "d",
+          "text": "g(e) = 0 est le minimum de g, donc g(x) ≥ 0 pour tout x > 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "g(e) = ln e − e/e = 1 − 1 = 0. g croît puis décroît : g(e) est son maximum. Donc pour tout x > 0, g(x) ≤ 0, c’est-à-dire ln x ≤ x/e.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nQue valent les limites de f en 0⁺ et en +∞, et qu’en déduit-on pour (ζ) près de 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−∞ en 0⁺ et +∞ en +∞ : la droite x = 0 est asymptote"
+        },
+        {
+          "id": "b",
+          "text": "0 en 0⁺ et +∞ en +∞ : la courbe (ζ) part de l’origine"
+        },
+        {
+          "id": "c",
+          "text": "−∞ en 0⁺ et +∞ en +∞ : la droite y = 0 est asymptote"
+        },
+        {
+          "id": "d",
+          "text": "+∞ en 0⁺ et +∞ en +∞ : la droite x = 0 est asymptote"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "En 0⁺, x → 0, ln x → −∞ et (ln x)/x → −∞ : f(x) → −∞, donc la droite d’équation x = 0 est asymptote verticale. En +∞, x et ln x tendent vers +∞ et (ln x)/x → 0 : f(x) → +∞.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nQue vaut la limite de f(x)/x quand x → +∞ ?",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "f(x)/x = 1 + (ln x)/x + (ln x)/x². Les deux derniers quotients tendent vers 0 en +∞ (croissances comparées), donc f(x)/x → 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nOn sait que f(x)/x → 1 en +∞. Quel complément prouve que Δ est une direction asymptotique de (ζ), sans être une asymptote ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) − x = ln x + (ln x)/x tend vers 0"
+        },
+        {
+          "id": "b",
+          "text": "f(x) − x = ln x + (ln x)/x tend vers +∞"
+        },
+        {
+          "id": "c",
+          "text": "f(x) − x = ln x + (ln x)/x tend vers 1"
+        },
+        {
+          "id": "d",
+          "text": "f(x) + x = 2x + ln x + (ln x)/x tend vers +∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x)/x → 1 donne la direction de la droite y = x. Comme f(x) − x = ln x + (ln x)/x → +∞, la courbe s’écarte indéfiniment de Δ : branche parabolique de direction Δ, et non asymptote.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nQuelle est la position de (ζ) par rapport à Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "au-dessus sur ]0 ; 1[, au-dessous sur ]1 ; +∞[",
+          "misconceptionTag": "math.ana.position-asymptote-inversee"
+        },
+        {
+          "id": "b",
+          "text": "au-dessous sur ]0 ; e[, au-dessus sur ]e ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "au-dessus de Δ sur tout l’intervalle ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "au-dessous sur ]0 ; 1[, au-dessus sur ]1 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) − x = (ln x)(1 + 1/x). Comme 1 + 1/x > 0, le signe est celui de ln x : négatif sur ]0 ; 1[, positif sur ]1 ; +∞[. (ζ) coupe Δ au point (1 ; 1).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nQuelle est l’expression de f′(x) pour tout x > 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = ((x − ln x) + x² − 1)/x²"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = ((x + ln x) + x² − 1)/x²"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = ((x − ln x) + x² + 1)/x²"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = ((x + ln x) + x² + 1)/x²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "((ln x)/x)′ = (1 − ln x)/x². Donc f′(x) = 1 + 1/x + (1 − ln x)/x² = (x² + x + 1 − ln x)/x² = ((x − ln x) + x² + 1)/x².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout x > 0, on a ln x ≤ x/e et\nf′(x) = ((x − ln x) + x² + 1)/x²\nQuel argument prouve que f est strictement croissante sur ]0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) tend de −∞ à +∞, donc f ne peut qu’être croissante entre les deux"
+        },
+        {
+          "id": "b",
+          "text": "ln x ≤ x/e < x, donc x − ln x > 0 et le numérateur est positif"
+        },
+        {
+          "id": "c",
+          "text": "x² + 1 > 0 et x² > 0, donc le terme x − ln x ne change pas le signe"
+        },
+        {
+          "id": "d",
+          "text": "ln x ≤ x/e < x, donc x − ln x < 0 mais x² + 1 reste le plus grand"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "De ln x ≤ x/e et x/e < x on tire ln x < x, soit x − ln x > 0. Le numérateur est alors une somme de termes positifs et x² > 0 : f′(x) > 0 sur ]0 ; +∞[.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "f(x) = x + ln x + (ln x)/x définit une fonction strictement croissante sur ]0 ; +∞[, de limites −∞ en 0⁺ et +∞ en +∞. Ordonnez la démonstration : f(x) = 0 a une unique solution α, avec 0,7 < α < 0,8.",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(0,7) < 0 < f(0,8) : cet antécédent α est entre 0,7 et 0,8"
+        },
+        {
+          "id": "b",
+          "text": "0 appartient à ℝ : il a un unique antécédent, noté α"
+        },
+        {
+          "id": "c",
+          "text": "f est continue et strictement croissante sur ]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "f réalise donc une bijection de ]0 ; +∞[ sur ℝ"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "d",
+          "b",
+          "a"
+        ]
+      },
+      "explanation": "Continuité et stricte monotonie donnent la bijection sur ℝ, donc un unique α avec f(α) = 0. f(0,7) ≈ −0,17 et f(0,8) ≈ 0,30 sont de signes contraires : 0,7 < α < 0,8.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La fonction f(x) = x + ln x + (ln x)/x croît strictement de −∞ à +∞ sur ]0 ; +∞[ et s’annule en α (0,7 < α < 0,8). Sa courbe (ζ) est sous la droite Δ : y = x avant 1, au-dessus après, et admet en +∞ une branche parabolique de direction Δ. Quelles propriétés le tracé doit-il respecter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ζ) se rapproche indéfiniment de Δ au voisinage de +∞"
+        },
+        {
+          "id": "b",
+          "text": "(ζ) traverse la droite Δ au point de coordonnées (1 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "(ζ) descend le long de l’axe des ordonnées près de 0"
+        },
+        {
+          "id": "d",
+          "text": "(ζ) admet une tangente horizontale au point d’abscisse α"
+        },
+        {
+          "id": "e",
+          "text": "(ζ) coupe l’axe des ordonnées en un point d’ordonnée négative"
+        },
+        {
+          "id": "f",
+          "text": "(ζ) coupe l’axe des abscisses au point d’abscisse α"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c",
+          "f"
+        ]
+      },
+      "explanation": "La courbe monte depuis −∞ le long de x = 0, coupe (O, i) en α, traverse Δ en (1 ; 1) puis s’écarte au-dessus de Δ. f′ > 0 exclut une tangente horizontale, et x = 0 n’est pas dans le domaine.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par\nf(x) = x + ln x + (ln x)/x\nde courbe (ζ) dans un repère orthonormé ; Δ désigne la droite d’équation y = x.\nQuelle est l’aire, en unités d’aire, de la partie limitée par (ζ), Δ et les droites x = 1 et x = e ?",
+      "answerKey": {
+        "value": 1.5
+      },
+      "explanation": "Sur [1 ; e], f(x) − x = ln x + (ln x)/x ≥ 0. Aire = [x ln x − x] de 1 à e + [(ln x)²/2] de 1 à e = 1 + 1/2 = 3/2 = 1,5 u.a.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ≥ 1, on pose\nuₙ = ∫ de 1 à e de (1 + 1/x)(ln x)ⁿ dx\nOn a ln x ≤ x/e pour x > 0. Quel raisonnement établit que 0 ≤ uₙ ≤ (2/eⁿ) ∫ de 1 à e de xⁿ dx ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sur [1 ; e] : on dérive (ln x)ⁿ ≤ xⁿ/eⁿ et 1 + 1/x ≤ 2 sur l’intervalle"
+        },
+        {
+          "id": "b",
+          "text": "sur [1 ; e] : 0 ≤ (ln x)ⁿ ≤ xⁿ/e et 1 + 1/x ≤ 2, puis on intègre"
+        },
+        {
+          "id": "c",
+          "text": "en x = e : (ln x)ⁿ = xⁿ/eⁿ et 1 + 1/x ≤ 2, ce qui suffit à conclure"
+        },
+        {
+          "id": "d",
+          "text": "sur [1 ; e] : 0 ≤ (ln x)ⁿ ≤ xⁿ/eⁿ et 1 + 1/x ≤ 2, puis on intègre"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [1 ; e], 0 ≤ ln x ≤ x/e, donc 0 ≤ (ln x)ⁿ ≤ (x/e)ⁿ ; et 0 < 1 + 1/x ≤ 2. Le produit vérifie 0 ≤ (1 + 1/x)(ln x)ⁿ ≤ 2xⁿ/eⁿ ; l’intégration sur [1 ; e] conserve l’ordre.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ≥ 1, la suite (uₙ) vérifie\n0 ≤ uₙ ≤ (2/eⁿ) ∫ de 1 à e de xⁿ dx\nQuelle conclusion est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ ≥ 0 et 1/eⁿ → 0, donc uₙ → 0 sans calculer l’intégrale"
+        },
+        {
+          "id": "b",
+          "text": "uₙ ≤ 2/eⁿ, qui tend vers 0 : donc uₙ → 0"
+        },
+        {
+          "id": "c",
+          "text": "uₙ ≤ 2(e − e⁻ⁿ)/(n + 1), qui tend vers 0 : donc uₙ → 0"
+        },
+        {
+          "id": "d",
+          "text": "uₙ ≤ 2(e − e⁻ⁿ), qui tend vers 2e : donc uₙ → 2e"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "∫ de 1 à e de xⁿ dx = (eⁿ⁺¹ − 1)/(n + 1), donc 0 ≤ uₙ ≤ 2(e − e⁻ⁿ)/(n + 1). Le majorant tend vers 0 : par le théorème des gendarmes, uₙ → 0.",
+      "difficulty": 3
+    }
+  ]
+}
