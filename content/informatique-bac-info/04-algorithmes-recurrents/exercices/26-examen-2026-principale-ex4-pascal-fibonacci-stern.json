@@ -50,27 +50,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Fidele.txt, sur le disque D, contient un matricule de 4 chiffres par ligne ; il est ouvert en lecture sous le nom F. Quel traitement lit tous les matricules et calcule pour chacun la somme s de ses chiffres ?",
+      "prompt": "Les nb matricules de Fidele.txt, des chaînes de 4 chiffres, sont rangés dans le tableau TM, aux indices 0 à nb - 1. Quel traitement calcule, pour chaque matricule, la somme s de ses chiffres ?",
       "options": [
         {
           "id": "a",
-          "text": "```\nTant que Non Fin_fichier(F) Faire\n    Lire_ligne(F, mat)\n    s ← 0\n    Pour j de 0 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Tant que\n```"
+          "text": "```\nPour i de 0 à nb - 1 Faire\n    mat ← TM[i]\n    s ← 0\n    Pour j de 0 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Pour\n```"
         },
         {
           "id": "b",
-          "text": "```\ns ← 0\nTant que Non Fin_fichier(F) Faire\n    Lire_ligne(F, mat)\n    Pour j de 0 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Tant que\n```"
+          "text": "```\ns ← 0\nPour i de 0 à nb - 1 Faire\n    mat ← TM[i]\n    Pour j de 0 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Pour\n```"
         },
         {
           "id": "c",
-          "text": "```\nTant que Non Fin_fichier(F) Faire\n    Lire(F, mat)\n    s ← 0\n    Pour j de 0 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Tant que\n```"
+          "text": "```\nPour i de 0 à nb - 1 Faire\n    mat ← TM[i]\n    s ← 0\n    Pour j de 0 à 3 Faire\n        s ← s + Valeur(mat)\n    Fin Pour\nFin Pour\n```"
         },
         {
           "id": "d",
-          "text": "```\nTant que Non Fin_fichier(F) Faire\n    Lire_ligne(F, mat)\n    s ← 0\n    Pour j de 1 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Tant que\n```"
+          "text": "```\nPour i de 0 à nb - 1 Faire\n    mat ← TM[i]\n    s ← 0\n    Pour j de 1 à 3 Faire\n        s ← s + Valeur(mat[j])\n    Fin Pour\nFin Pour\n```"
         }
       ],
       "correctOption": "a",
-      "explanation": "Chaque tour lit une ligne, remet s à 0, puis additionne les quatre chiffres d'indices 0 à 3 ✓. Remettre s à 0 avant la boucle cumule tous les abonnés. Lire prend tout le fichier d'un coup. Commencer à 1 oublie le premier chiffre.",
+      "explanation": "Chaque tour prend un matricule, remet s à 0, puis additionne les quatre chiffres d'indices 0 à 3 ✓. Mettre s à 0 une seule fois, avant la boucle, cumule tous les abonnés. Valeur(mat) donne le nombre entier, ajouté quatre fois. Commencer à 1 oublie le premier chiffre.",
       "difficulty": 2
     },
     {
