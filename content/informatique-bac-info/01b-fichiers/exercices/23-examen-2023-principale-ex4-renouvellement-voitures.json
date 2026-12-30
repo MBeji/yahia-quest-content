@@ -1,0 +1,115 @@
+{
+  "title": "🏛️ Bac 2023 principale · Exercice 4 ⭐⭐⭐ : Renouveler les voitures d'une agence",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une agence note pour chaque voiture : d (kilométrage initial), r (kilomètres par an) et m (kilométrage maximal prévu, m > d). Le kilométrage forme la suite U₁ = d, Uₙ = Uₙ₋₁ + r pour n ≥ 2.\nOn prend d = 10000, r = 40000 et m = 400000. Quel est le plus petit rang n tel que Uₙ ≥ m ?",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "Uₙ = 10000 + (n − 1) × 40000. U₁₀ = 370000 est encore inférieur à m, et U₁₁ = 410000 le dépasse : n = 11. Attention : U₁ est la valeur de départ, donc 10 années se sont écoulées au rang 11. C'est le « 10 ans » de l'exemple du sujet ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier d'enregistrements Depart.dat (champs immat, d, r, m) est déjà rempli ; on crée le fichier texte Resultat.txt, les deux à la racine du disque D, avec une ligne par voiture : immat, un espace, puis le nombre d'années.\nQuelles instructions ouvrent les deux fichiers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nOuvrir (\"D:\\Depart.dat\", Fd, \"r\")\nOuvrir (\"D:\\Resultat.txt\", Fr, \"w\")\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nOuvrir (\"D:\\Depart.dat\", Fd, \"rb\")\nOuvrir (\"D:\\Resultat.txt\", Fr, \"wb\")\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nOuvrir (\"D:\\Depart.dat\", Fd, \"rb\")\nOuvrir (\"D:\\Resultat.txt\", Fr, \"w\")\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nOuvrir (\"D:\\Depart.dat\", Fd, \"wb\")\nOuvrir (\"D:\\Resultat.txt\", Fr, \"w\")\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Depart.dat est un fichier de données, lu en \"rb\" ; Resultat.txt est un fichier texte, créé en \"w\" ✓. \"r\" est le mode d'un texte. \"wb\" est réservé aux données. Ouvrir Depart.dat en \"wb\" effacerait les voitures.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier d'enregistrements Depart.dat (champs immat, d, r, m) est déjà rempli ; on crée le fichier texte Resultat.txt, les deux à la racine du disque D, avec une ligne par voiture : immat, un espace, puis le nombre d'années.\nQuelle déclaration des nouveaux types permet de lire Depart.dat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nVoiture = Enregistrement\n  immat : Entier\n  d, r, m : Entier\nFin\nFdep = Fichier de Voiture\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nVoiture = Enregistrement\n  immat : Chaîne\n  d, r, m : Entier\nFin\nFdep = Fichier de Voiture\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nVoiture = Enregistrement\n  immat : Chaîne\n  d, r, m : Entier\nFin\nFdep = Fichier Texte\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nVoiture = Enregistrement\n  immat : Chaîne\n  d, r, m : Entier\nFin\nFdep = Tableau de 100 Voiture\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque enregistrement a une immatriculation (une chaîne) et trois entiers ; le fichier est un fichier de Voiture ✓. L'immatriculation est une chaîne de caractères, pas un entier. Un fichier texte ne contient pas de fiches, et un tableau n'est pas un fichier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une agence note pour chaque voiture : d (kilométrage initial), r (kilomètres par an) et m (kilométrage maximal prévu, m > d). Le kilométrage forme la suite U₁ = d, Uₙ = Uₙ₋₁ + r pour n ≥ 2.\nExemple du sujet : d = 10000, r = 40000, m = 400000 ; la voiture est à renouveler au bout de 10 ans.\nQuelle fonction retourne le nombre d'années comme dans cet exemple ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```python\ndef Annee(d, r, m):\n    n = 0\n    u = d\n    while u < m:\n        u = u + r\n        n = n + 1\n    return n\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```python\ndef Annee(d, r, m):\n    n = 1\n    u = d\n    while u < m:\n        u = u + r\n        n = n + 1\n    return n\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```python\ndef Annee(d, r, m):\n    n = 0\n    u = d\n    while u + r < m:\n        u = u + r\n        n = n + 1\n    return n\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```python\ndef Annee(d, r, m):\n    n = 0\n    u = d\n    while u < m:\n        u = u + r\n        n = n + 1\n    return u\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On compte une année à chaque fois qu'on ajoute r, tant que le maximum n'est pas atteint : 10 pour l'exemple ✓. Partir de n = 1 donne le rang du terme, 11. Arrêter avant d'ajouter la dernière année donne 9. Retourner u donne un kilométrage.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le fichier d'enregistrements Depart.dat (champs immat, d, r, m) est déjà rempli ; on crée le fichier texte Resultat.txt, les deux à la racine du disque D, avec une ligne par voiture : immat, un espace, puis le nombre d'années.\nLa fonction Annee (d, r, m) donne le nombre d'années. Fd et Fr sont ouverts, et e est une fiche. Quel corps de boucle produit le fichier demandé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nLire (Fd, e)\nn ← Annee (e.d, e.r, e.m)\nEcrire (Fr, e.immat + \" \" + Convch (n))\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nLire (Fd, e)\nn ← Annee (e.d, e.r, e.m)\nEcrire_nl (Fr, e.immat + Convch (n) + \" \")\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nLire (Fd, e)\nn ← Annee (e.d, e.r, e.m)\nEcrire (Fr, e.immat + \" \" + Convch (e.m))\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nLire (Fd, e)\nn ← Annee (e.d, e.r, e.m)\nEcrire_nl (Fr, e.immat + \" \" + Convch (n))\n```\n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une ligne par voiture : immatriculation, espace, nombre d'années converti en chaîne, puis retour à la ligne ✓. Avec Ecrire, les voitures se collent. L'espace doit séparer les deux informations. e.m est le kilométrage maximal, pas le nombre d'années.",
+      "difficulty": 3
+    }
+  ]
+}

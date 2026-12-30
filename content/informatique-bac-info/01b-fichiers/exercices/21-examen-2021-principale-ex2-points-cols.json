@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2021 principale · Exercice 2 ⭐⭐⭐ : Les points cols d'une matrice",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Un point col d'une matrice M est un élément minimum sur sa ligne et maximum sur sa colonne. M_min marque par 1 les minimums des lignes de M, M_max marque par 1 les maximums des colonnes, et le fichier texte F_col reçoit les points cols.\nM, ligne par ligne : (9, 5, 7, 5) ; (4, 2, 2, 3) ; (4, 3, 3, 2) ; (8, 5, 6, 5) ; (7, 4, 10, 4).\nQuelle est la 2ᵉ ligne de M_min ?\nNotation de l'époque : le sujet numérote les lignes et les colonnes à partir de 1 (aujourd'hui : à partir de 0).",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, 1, 0, 0"
+        },
+        {
+          "id": "b",
+          "text": "1, 0, 0, 0"
+        },
+        {
+          "id": "c",
+          "text": "0, 1, 1, 0"
+        },
+        {
+          "id": "d",
+          "text": "0, 2, 2, 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La 2ᵉ ligne de M est 4, 2, 2, 3 : son minimum, 2, apparaît deux fois, et les deux cases reçoivent 1 ✓. Marquer la première seule en oublie une. 1, 0, 0, 0 marque le maximum. M_min ne contient que des 0 et des 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un point col d'une matrice M est un élément minimum sur sa ligne et maximum sur sa colonne. M_min marque par 1 les minimums des lignes de M, M_max marque par 1 les maximums des colonnes, et le fichier texte F_col reçoit les points cols.\nM, ligne par ligne : (9, 5, 7, 5) ; (4, 2, 2, 3) ; (4, 3, 3, 2) ; (8, 5, 6, 5) ; (7, 4, 10, 4).\nQuelle est la 4ᵉ colonne de M_max, de haut en bas ?\nNotation de l'époque : le sujet numérote les lignes et les colonnes à partir de 1 (aujourd'hui : à partir de 0).",
+      "options": [
+        {
+          "id": "a",
+          "text": "1, 0, 0, 1, 0"
+        },
+        {
+          "id": "b",
+          "text": "1, 0, 0, 0, 0"
+        },
+        {
+          "id": "c",
+          "text": "0, 0, 1, 0, 0"
+        },
+        {
+          "id": "d",
+          "text": "1, 1, 0, 1, 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La 4ᵉ colonne est 5, 3, 2, 5, 4 : son maximum, 5, est aux lignes 1 et 4 ✓. Marquer une seule case oublie l'égalité. 0, 0, 1, 0, 0 marque le minimum. La valeur 3 n'est pas un maximum.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un point col d'une matrice M est un élément minimum sur sa ligne et maximum sur sa colonne. M_min marque par 1 les minimums des lignes de M, M_max marque par 1 les maximums des colonnes, et le fichier texte F_col reçoit les points cols.\nAvec M_min et M_max remplies, quelle condition fait écrire M[i, j] dans F_col ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M_min[i, j] = 1 Ou M_max[i, j] = 1"
+        },
+        {
+          "id": "b",
+          "text": "M_min[i, j] = 1 Et M_max[i, j] = 1"
+        },
+        {
+          "id": "c",
+          "text": "M_min[i, j] + M_max[i, j] ≥ 1"
+        },
+        {
+          "id": "d",
+          "text": "M_min[i, j] = M_max[i, j]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un point col doit être les deux à la fois : les deux cases valent 1 ✓. Avec Ou, ou avec une somme au moins égale à 1, un seul des deux suffit. L'égalité est aussi vraie quand les deux cases valent 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un point col d'une matrice M est un élément minimum sur sa ligne et maximum sur sa colonne. M_min marque par 1 les minimums des lignes de M, M_max marque par 1 les maximums des colonnes, et le fichier texte F_col reçoit les points cols.\nSi la matrice M vaut (1, 2) ; (2, 1) et que la procédure ouvre F_col en mode \"w\" avant de parcourir M, que contient F_col à la fin ?\nNotation de l'époque : le sujet numérote les lignes et les colonnes à partir de 1 (aujourd'hui : à partir de 0).",
+      "options": [
+        {
+          "id": "a",
+          "text": "La seule ligne 1 (1,1)"
+        },
+        {
+          "id": "b",
+          "text": "Les deux lignes 2 (1,2) et 2 (2,1)"
+        },
+        {
+          "id": "c",
+          "text": "Les deux lignes 1 (1,1) et 1 (2,2), soit les minimums"
+        },
+        {
+          "id": "d",
+          "text": "Rien : le fichier existe et reste vide"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les minimums des lignes sont en (1,1) et (2,2). Les maximums des colonnes sont en (2,1) et (1,2). Aucune case n'est les deux : on n'écrit rien, mais le fichier a été créé ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un point col d'une matrice M est un élément minimum sur sa ligne et maximum sur sa colonne. M_min marque par 1 les minimums des lignes de M, M_max marque par 1 les maximums des colonnes, et le fichier texte F_col reçoit les points cols.\nLes indices i et j du programme commencent à 0, et le fichier doit ressembler à celui du sujet, par exemple « 5 (1,2) ». Quelle instruction écrit une ligne pour M[i, j] ?\nNotation de l'époque : le sujet numérote les lignes et les colonnes à partir de 1 (aujourd'hui : à partir de 0).",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nEcrire_nl (F_col, Convch (M[i,j]) + \" (\"\n + Convch (i+1) + \",\" + Convch (j+1) + \")\")\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nEcrire_nl (F_col, Convch (M[i,j]) + \" (\"\n + Convch (i) + \",\" + Convch (j) + \")\")\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nEcrire_nl (F_col, Convch (M[i,j]) + \" (\"\n + Convch (j+1) + \",\" + Convch (i+1) + \")\")\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nEcrire (F_col, Convch (M[i,j]) + \" (\"\n + Convch (i+1) + \",\" + Convch (j+1) + \")\")\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le sujet compte à partir de 1 : on écrit i + 1 puis j + 1, ligne avant colonne, et on passe à la ligne après chaque point col ✓. Sans + 1, on lirait (0,1). Échanger i et j donne les coordonnées à l'envers. Ecrire colle tous les points sur une seule ligne.",
+      "difficulty": 3
+    }
+  ]
+}
