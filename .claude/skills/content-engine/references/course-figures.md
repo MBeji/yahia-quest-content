@@ -19,7 +19,7 @@
 > only**, leaving the pupil to build the figure in their head while discovering the theorem.
 >
 > This file closes that hole. It is the normative reference for **axis 5 — Illustration** of
-> `course-quality.md`. Étude: `FableEtudes/18-cours-vivants/ETUDE.md`.
+> `course-quality.md`. Étude: `FableEtudes/EtudeRealisé/18-cours-vivants/ETUDE.md`.
 
 The **SVG contract itself** (allowed primitives, forbidden elements, the white "paper" surface,
 `viewBox`-driven sizing) is specified once, in `content-schema.md` § « Figures (inline SVG) ». Read

@@ -61,7 +61,7 @@ d'écriture (`content-ecole-tn`, `content-cours`, `content-interactif`, `prof-*`
   (`programme:index`), ⛔ jamais éditée à la main. Une entrée `complete`/`validee-r7`/`promue` = **déjà
   fait** ; `partielle` = **compléter** (les plages manquantes sont listées), jamais refaire. Vérifie aussi
   qu'aucune autre session ne tient déjà le couple — par le **scan à trois pattes** du skill `campagne`
-  (§ 1 bis : worktrees, branches non mergées, PR ouvertes, en grepant le nom FR **et** le préfixe de
+  (étape 2 : worktrees, branches non mergées, PR ouvertes, en grepant le nom FR **et** le préfixe de
   sujet) ; un grep sur un préfixe de branche comme `feat/transcription-*` rend vide à tort. Le check CI
   rejette un même PDF revendiqué par deux fiches — les incidents de doublons (2026-07-12 collège,
   2026-07-17 vague-A) ne peuvent plus passer. En cas de doublon hérité : comparer, garder la meilleure

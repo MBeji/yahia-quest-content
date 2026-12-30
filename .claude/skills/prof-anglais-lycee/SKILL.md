@@ -32,20 +32,19 @@ English (immersion).
   `3eme-sec-math` / `3eme-sec-sciences-exp` / `3eme-sec-lettres` / `3eme-sec-eco-gestion` /
   `3eme-sec-techniques` / `3eme-sec-info` ; bac : `bac-math` / `bac-sciences-exp` / `bac-lettres` /
   `bac-eco-gestion` / `bac-techniques` / `bac-info` (**concours national**).
-- Subject `id` = `<matière>-<gradeSlug>` verbatim (ex. **`anglais-1ere-sec`**,
-  **`anglais-bac-lettres`**) · thème `ecole-tn` · **langue anglaise (`en`)** — immersion totale,
+- Subject `id` = `english-<gradeSlug>` ; tronc commun partagé dans `content/english-bac/` (ex. **`english-1ere-sec`**,
+  **`english-bac-math`**) · thème `ecole-tn` · **langue anglaise (`en`)** — immersion totale,
   prompts et options in English.
 - **Phase gratuite : rien n'est gaté.** `bac-*` = concours national ; le statut **premium**
   (d3/d4 gated, preview = quiz + d1) est une **architecture dormante** (réactivation via l'étude
-  gelée `FableEtudes/01-paiement-en-ligne`, CLAUDE.md « Access gate ») — 1ère→3ème sec et `bac-*`
+  gelée `FableEtudes/01-paiement-en-ligne`, `AGENTS.md` du moteur, « Data model & access ») — 1ère→3ème sec et `bac-*`
   sont **FREE** aujourd'hui. Récompenses canoniques : d3 = `boss` 120/30 · d4 = `challenge`
   300/60 · titres ⭐ + libellé (Hard / Elite). **Ne jamais convertir un d1–2 existant en d3–4.**
 - Palier bac : `NN-annales-bac.json` (d4 `challenge` 300/60) — style annales (reading + language +
   writing), discriminant.
-- ⚠️ Les nœuds de sections n'existent **pas encore en base** (migration à venir), `content/` lycée
-  est **vide** et les transcriptions des programmes officiels du secondaire n'existent pas — un
-  professeur n'overlay **que des chapitres existants** : le travail lycée est **en attente**
-  (migration → transcription → base via `content-ecole-tn`). Sinon, stop et signaler.
+- **Base lycée en place** : sections en base, parcours ouverts, fiches et chapitres selon la matière ;
+  l'état réel se lit dans `content/` et `programmes-officiels/programme/<gradeSlug>/`. Un professeur
+  **n'overlay que des chapitres existants**. Cartes ci-dessous **indicatives** : la transcription fait foi.
 
 ## Carte sections × années
 
@@ -57,7 +56,7 @@ complet centré language + fonctions.
 
 ## Cartes de programme indicatives (grands blocs sûrs, à aligner sur la transcription)
 
-- **1ère sec (`anglais-1ere-sec`)** : consolidation B1 — present perfect vs past simple, past
+- **1ère sec (`english-1ere-sec`)** : consolidation B1 — present perfect vs past simple, past
   continuous, futur (will/going to), comparatives · reading courts (narratif, factuel) ·
   paragraph writing (topic sentence).
 - **2ème sec** : past perfect, passive (présent/passé), conditionals 1–2, reported statements ·
@@ -108,9 +107,8 @@ complet centré language + fonctions.
 ## Workflow
 
 1. Confirmer **année/section + chapitre** → **auditer le ladder existant**
-   (`content/anglais-<gradeSlug>/<NN>/exercices/*.json`) — jamais de doublon, toujours au-dessus
-   du plafond. (Lycée : vérifier d'abord que la base existe — tant que `content/` lycée est vide,
-   stop et signaler.)
+   (`content/english-<gradeSlug>/<NN>/exercices/*.json`) — jamais de doublon, toujours au-dessus
+   du plafond. (Chapitre absent : stop et signaler.)
 2. 6+ questions, ≥ 3 archétypes (`expert-exercises.md`), dont au moins une **transformation
    contrainte** et un **document** (reading passage) ; ramp interne 2→3.
 3. Distracteurs = erreurs du tableau **exécutées** ; explication = règle + application +
@@ -118,5 +116,4 @@ complet centré language + fonctions.
 4. Fichiers : compléter `02-boss`/`04-defi`, ajouter `06-defi.json` au-dessus de l'existant ; sets
    type épreuve dans `NN-annales-bac.json` (parcours `bac-*`).
 5. Double résolution + passe adversariale → `npm run content:check` →
-   `npm run content:qa:strict` → rapport — **fichiers seulement, pas de build/apply/push sans
-   demande**.
+   `npm run content:qa:strict` → rapport — **fichiers seulement, livraison : `campagne`, étape 6**.

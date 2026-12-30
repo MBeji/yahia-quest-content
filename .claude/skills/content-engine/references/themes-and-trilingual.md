@@ -11,14 +11,15 @@ theme/grade-agnostic.
 
 ## Seeded themes (use these `themeId`s — they already exist)
 
-| themeId            | name                        | has grades? | typical contentLanguage |
-| ------------------ | --------------------------- | ----------- | ----------------------- |
-| `ecole-tn`         | Programme scolaire tunisien | **yes**     | per subject (ar/fr/en)  |
-| `culture-generale` | Culture générale            | no          | trilingual → 3 subjects |
-| `muscle-cerveau`   | Muscler ton cerveau         | no          | trilingual → 3 subjects |
-| `anglais`          | Améliore ton anglais        | no          | `en`                    |
-| `francais`         | Améliore ton français       | no          | `fr`                    |
-| `arabe`            | Améliore ton arabe          | no          | `ar`                    |
+| themeId               | name                        | has grades? | typical contentLanguage |
+| --------------------- | --------------------------- | ----------- | ----------------------- |
+| `ecole-tn`            | Programme scolaire tunisien | **yes**     | per subject (ar/fr/en)  |
+| `culture-generale`    | Culture générale            | no          | trilingual → 3 subjects |
+| `muscle-cerveau`      | Muscler ton cerveau         | no          | trilingual → 3 subjects |
+| `anglais`             | Améliore ton anglais        | no          | `en`                    |
+| `francais`            | Améliore ton français       | no          | `fr`                    |
+| `arabe`               | Améliore ton arabe          | no          | `ar`                    |
+| `education-islamique` | Éducation islamique         | no          | `ar`                    |
 
 Don't invent theme ids. If a genuinely new theme is needed, that's a `themes` seed migration — flag
 it to the human rather than referencing a non-existent `themeId` (the FK won't resolve).
@@ -26,10 +27,11 @@ it to the human rather than referencing a non-existent `themeId` (the FK won't r
 ## School grades (`ecole-tn` only)
 
 The Tunisian ladder, `gradeSlug` values: `1ere-base`, `2eme-base`, `3eme-base`, `4eme-base`,
-`5eme-base`, `6eme-base`, `7eme-base`, `8eme-base`, `9eme-base`, `1ere-sec`, `2eme-sec`, `3eme-sec`,
-`bac`. The national-exam years are `6eme-base`, `9eme-base`, `bac`. `9eme-base` is currently the most
+`5eme-base`, `6eme-base`, `7eme-base`, `8eme-base`, `9eme-base`, `1ere-sec`, then one node per section
+(`2eme-sec-sciences`, `bac-math`… — `KNOWN_GRADE_SLUGS`, engine `src/shared/content/schema.ts`); the flat
+`2eme-sec`, `3eme-sec` and `bac` are not selectable. The national-exam years are `6eme-base`, `9eme-base`, `bac-*`. `9eme-base` is currently the most
 populated — but it is just one grade; author for whatever grade is requested. `gradeSlug` is resolved
-to a `grades` UUID at compile time, so the `grades` row must exist (all 13 are seeded).
+to a `grades` UUID at compile time, so the `grades` row must exist (all are seeded).
 
 ## subject.json by program type
 
@@ -54,15 +56,15 @@ program in FR + EN + AR, author **three sibling subject directories**, one per l
 at the same theme:
 
 ```
-content/culture-generale-fr/subject.json   → { contentLanguage: "fr", themeId: "culture-generale", gradeSlug: null }
-content/culture-generale-en/subject.json   → { contentLanguage: "en", themeId: "culture-generale", gradeSlug: null }
-content/culture-generale-ar/subject.json   → { contentLanguage: "ar", themeId: "culture-generale", gradeSlug: null }
+content/culture-generale-histoire-fr/subject.json   → { contentLanguage: "fr", themeId: "culture-generale", gradeSlug: null }
+content/culture-generale-histoire-en/subject.json   → { contentLanguage: "en", themeId: "culture-generale", gradeSlug: null }
+content/culture-generale-histoire-ar/subject.json   → { contentLanguage: "ar", themeId: "culture-generale", gradeSlug: null }
 ```
 
 Rules:
 
 - Subject `id` must be unique + kebab-case, so **suffix the language** (`-fr`/`-en`/`-ar`). They
-  cannot all be `culture-generale`.
+  cannot all be `culture-generale-histoire`.
 - Each subject's chapters/quiz/exercises are authored entirely in that subject's language,
   **generated natively in that language — not translated** (more fluid, culturally idiomatic). The
   three siblings cover the **same topic, scope, and difficulty ladder**, but each is authored fresh in
@@ -70,8 +72,8 @@ Rules:
 - Schema precedent vs. exact precedent: production already has multiple language-specific subjects
   under one theme (`french` / `arabic` / `english` under `ecole-tn`), which proves the
   many-subjects-one-theme + per-subject `contentLanguage` shape is supported. But those are _distinct
-  syllabi_, not parallel translations of one program. The sibling-_translation_ pattern here has no
-  production example yet — it is the prescribed pattern for trilingual standalone themes.
+  syllabi_, not parallel translations of one program. The sibling pattern itself is in production:
+  `culture-generale-histoire-{fr,en,ar}`, `iq-training-{fr,en,ar}`.
 - `nameFr` is the only display-name field, but you write it in the subject's **own language**: the
   `-ar` sibling gets an Arabic name, the `-en` sibling an English name, the `-fr` sibling a French one
   (the field name is legacy — the value is native, not French). Do **not** add a `(FR)`/`(EN)`/`(AR)`

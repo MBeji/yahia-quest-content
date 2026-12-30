@@ -62,8 +62,8 @@ produit une **worklist périmée**. Lancer ce runbook seulement quand la génér
 4. **Persister** : `programmes-officiels/audit/<AAAA-MM-JJ>-<scope>.md`, **en-tête tamponné** de l'empreinte
    (« valide au commit `<SHA>` — ré-auditer si le contenu a bougé »). C'est la worklist remise à la session de correction.
 5. **Boucle de correction** (autre session) : appliquer les fix → re-`content:audit` + `content:qa:strict` +
-   `content:tranche` → PR (fichiers `content/` seuls, jamais `content:build`) → merge → publier
-   (`apply-content.yml`, méthode § B3) → **sceller** le niveau (`sealed:true`) une fois conforme + complet.
+   `content:tranche` → PR (fichiers `content/` seuls, jamais `content:build`) → merge → publication
+   automatique, à vérifier (`campagne`, étape 6) → **sceller** le niveau (`sealed:true`) une fois conforme + complet.
 
 Exemple : `programmes-officiels/audit/2026-06-21-primaire-math.md`.
 
@@ -145,7 +145,7 @@ Work file by file. For every question:
    `content/programmes-officiels/programme/<gradeSlug>/<matière>.md` (consume it; it
    **combines the teacher guide — scope — AND the manuel élève — content/examples/exercises**; the
    `cnp-officiel/` scans are the ultimate authority but reading them is the persistence session's job —
-   `CATALOGUE.md` maps grade×subject → both files for traceability). Every notion must be in the official CNP
+   `programmes-officiels/suivi/corpus-cnp.json` maps grade×subject → both files for traceability). Every notion must be in the official CNP
    scope for that grade — off-program or wrong-grade notions = **[MAJOR]**. Conversely, content noticeably
    **thinner than what the manuel élève teaches** for a chapter (missing official examples/depth) = **[MINOR]**
    — the manuel élève is an indispensable complement, not optional. The Taybah school file
@@ -340,5 +340,5 @@ A severity-ranked report, per subject/chapter:
   Fixing text/options/keys/explanations in place is safe.
 - Don't just flip a wrong key — make the explanation, distractors, and key coherent as a set.
 - After fixes: re-run the audit pass on the touched files, then `npm run content:check` +
-  `npm run content:qa:strict` (0 errors), then **stop and report** (build/apply/PR steps are the
-  human's, per content-engine).
+  `npm run content:qa:strict` (0 errors), then **report**; delivery follows
+  `campagne`, step 6.
