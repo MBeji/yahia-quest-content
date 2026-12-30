@@ -84,7 +84,7 @@ Comment enfermer la solution dans un intervalle de plus en plus petit ?
 
 ::: definition
 Si f est **continue** sur [a ; b] et si f(a) et f(b) sont de **signes contraires**, alors f a au moins un zéro dans [a ; b] (résultat admis).
-La **dichotomie** coupe l'intervalle au milieu m et garde la moitié où f change de signe : [a ; m] si f(a) × f(m) ≤ 0, sinon [m ; b].
+La **dichotomie** coupe l'intervalle au milieu m et garde la moitié où f change de signe : [a ; m] si f(a) × f(m) ≤ 0, sinon [m ; b]. Si f(m) = 0, le produit vaut 0 : on garde [a ; m] et le zéro est la borne m.
 On s'arrête quand la largeur b − a est inférieure ou égale à eps.
 :::
 
@@ -206,7 +206,7 @@ def Meilleur(a, b, n):
 :::
 
 ::: piege
-**Erreur : garder la meilleure valeur en partant de 0.** Pour un minimum de grandeurs positives, `vmin ← 0` n'est jamais dépassé. On part de la valeur en a, une valeur réellement atteinte.
+**Erreur : garder la meilleure valeur en partant de 0.** Pour un minimum de grandeurs positives, aucune valeur n'est plus petite que `vmin ← 0` : il ne change jamais. On part de la valeur en a, une valeur réellement atteinte.
 :::
 
 ::: propriete
@@ -283,8 +283,7 @@ def Val_e(eps):
 
 ::: exemple Quelques passes à la main
 
-1. Euler : S2 = 1,25 puis ≈ 1,3611, soit π ≈ √(6 × 1,3611) ≈ 2,858. Avec eps = 1e-4, 97 passes donnent 3,131883.
-2. e : le terme T = 1/i! se tire du précédent (T / i). S vaut 2 ; 2,5 ; ≈ 2,6667. Avec 1e-4, 8 passes donnent 2,718279 (e ≈ 2,718282).
+Euler : S2 = 1,25 puis ≈ 1,3611, soit π ≈ √(6 × 1,3611) ≈ 2,858. Avec eps = 1e-4, 97 passes donnent 3,131883. Pour e, le terme T = 1/i! se tire du précédent (T / i). S vaut 2 ; 2,5 ; ≈ 2,6667. Avec 1e-4, 8 passes donnent 2,718279 (e ≈ 2,718282).
 
 :::
 
@@ -516,8 +515,7 @@ Un rectangle ignore la pente de la courbe. En joignant les deux extrémités de 
 Comment additionner ces trapèzes ?
 
 ::: definition
-Sur [aᵢ ; aᵢ + h], le trapèze a pour bases f(aᵢ) et f(aᵢ + h) : son aire vaut h × (f(aᵢ) + f(aᵢ + h)) / 2.
-On additionne les n trapèzes, avec aᵢ = a + i × h et h = (b − a) / n.
+Sur [aᵢ ; aᵢ + h], le trapèze a pour bases f(aᵢ) et f(aᵢ + h) : son aire vaut h × (f(aᵢ) + f(aᵢ + h)) / 2. On additionne les n trapèzes, avec aᵢ = a + i × h et h = (b − a) / n.
 :::
 
 ::: figure Deux trapèzes sous la courbe de f(x) = 1/(1 + x²) : sommets (1 ; 0,5), (3 ; 0,1) et (5 ; 0,0385), chaque arc remplacé par un segment
@@ -529,8 +527,8 @@ Fonction Trapezes (a, b : Réel ; n : Entier) : Réel
 DEBUT
     h ← (b - a) / n ; S ← 0
     Pour k de 0 à n - 1 Faire
-        g ← a + k * h
-        S ← S + (f (g) + f (g + h)) / 2
+        x ← a + k * h
+        S ← S + (f (x) + f (x + h)) / 2
     Fin Pour
     Retourner S * h
 FIN
@@ -538,7 +536,7 @@ FIN
 
 | Objet   | Type/Nature |
 | ------- | ----------- |
-| h, g, S | Réel        |
+| h, x, S | Réel        |
 | k       | Entier      |
 | f       | Fonction    |
 
@@ -547,8 +545,8 @@ def Trapezes(a, b, n):
     h = (b - a) / n
     S = 0
     for k in range(n):
-        g = a + k * h
-        S = S + (f(g) + f(g + h)) / 2
+        x = a + k * h
+        S = S + (f(x) + f(x + h)) / 2
     return S * h
 ```
 

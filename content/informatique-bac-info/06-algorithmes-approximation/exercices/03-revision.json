@@ -27,31 +27,31 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Un while continue tant que la condition est vraie : c'est le contraire de la condition d'arrêt, donc abs(xact - xpre) >= eps ✓. La ligne avec <= eps recopie la condition d'arrêt : la boucle tournerait seulement si les termes étaient déjà proches. Sans abs, un écart négatif comme 0,1585 − 1 arrête la boucle à tort.",
+      "explanation": "Un while continue tant que la condition est vraie : c'est le contraire de la condition d'arrêt, donc abs(xact - xpre) >= eps ✓. La ligne avec <= eps recopie la condition d'arrêt : la boucle tournerait seulement si les termes étaient déjà proches. Sans abs, un écart négatif comme 0,1585 − 1 arrête la boucle à tort. Sans abs et avec <, on garde en plus la condition d'arrêt au lieu de son contraire.",
       "difficulty": 2
     },
     {
-      "prompt": "En Python, pour une série alternée, quelle instruction fait passer signe de 1 à −1, puis de −1 à 1 ?",
+      "prompt": "On veut la série 1 − 1/3 + 1/5 − …, mais un élève écrit :\n\n```python\nS = 0\nsigne = 1\nfor n in range(100):\n    S = S + signe / (2 * n + 1)\n    signe = 1 - signe\n```\nQuelle somme calcule-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "signe = -signe"
+          "text": "1 + 1/5 + 1/9 + 1/13 + …"
         },
         {
           "id": "b",
-          "text": "signe = 1 - signe"
+          "text": "1 − 1/3 + 1/5 − 1/7 + …"
         },
         {
           "id": "c",
-          "text": "signe = 1"
+          "text": "1 + 1/3 + 1/5 + 1/7 + …"
         },
         {
           "id": "d",
-          "text": "signe = signe * signe"
+          "text": "−1/3 − 1/7 − 1/11 − 1/15 − …"
         }
       ],
       "correctOption": "a",
-      "explanation": "signe = -signe change 1 en −1, puis −1 en 1 ✓. signe = 1 - signe donne 0 puis 1 : il annule un terme sur deux. signe = 1 remet toujours 1. signe = signe * signe vaut toujours 1, car le carré de −1 est 1.",
+      "explanation": "signe vaut 1, puis 0, puis 1, puis 0 : un terme sur deux est annulé et les autres sont positifs ✓. Pour alterner 1 et −1, il faut signe = -signe. Tous les termes seraient ajoutés si signe restait à 1. Les termes 1/3, 1/7, 1/11 sont justement ceux que le 0 supprime.",
       "difficulty": 2
     },
     {
@@ -119,11 +119,11 @@
         },
         {
           "id": "d",
-          "text": "f(x) - 10 < f(xm) - 10"
+          "text": "abs(f(x)) < abs(f(xm))"
         }
       ],
       "correctOption": "b",
-      "explanation": "La distance à 10 est abs(f(x) - 10) : on garde x quand cette distance est plus petite que celle de xm ✓. f(x) < f(xm) cherche le minimum de f. Le signe > garde la valeur la plus éloignée de 10. Sans abs, f(x) - 10 < f(xm) - 10 revient à f(x) < f(xm).",
+      "explanation": "La distance à 10 est abs(f(x) - 10) : on garde x quand cette distance est plus petite que celle de xm ✓. f(x) < f(xm) cherche le minimum de f. Le signe > garde la valeur la plus éloignée de 10. Comparer abs(f(x)) et abs(f(xm)) cherche la valeur la plus proche de 0, pas de 10.",
       "difficulty": 2
     },
     {

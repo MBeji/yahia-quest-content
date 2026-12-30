@@ -89,7 +89,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un quadruplet de nombres premiers jumeaux est formé de quatre nombres premiers de la forme (p ; p+2 ; p+6 ; p+8). Quad(p) dit si p, p+2, p+6 et p+8 sont tous premiers. Les champs de T[i] sont a, b, c et d. La procédure remplit les 200 cases de T. Quel corps est correct ?",
+      "prompt": "Un quadruplet de nombres premiers jumeaux est formé de quatre nombres premiers de la forme (p ; p+2 ; p+6 ; p+8). La fonction Quad(p) dit si p commence un tel quadruplet. Les champs de T[i] sont a, b, c et d. La procédure remplit les 200 cases de T. Quel corps est correct ?",
       "options": [
         {
           "id": "a",
@@ -113,7 +113,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La constante B est la somme des inverses des nombres de ces quadruplets : B = (1/5 + 1/7 + 1/11 + 1/13) + (1/11 + 1/13 + 1/17 + 1/19) + (1/101 + 1/103 + 1/107 + 1/109) + …\nLe tableau T contient les 200 premiers quadruplets, avec les champs a, b, c, d. Quelle boucle calcule B ?",
+      "prompt": "La constante B est la somme des inverses des nombres de ces quadruplets : B = (1/5 + 1/7 + 1/11 + 1/13) + (1/11 + 1/13 + 1/17 + 1/19) + (1/101 + 1/103 + 1/107 + 1/109) + …\nLe tableau T contient les 200 premiers quadruplets (cases numérotées de 0 à 199), avec les champs a, b, c, d. Quelle boucle calcule B ?",
       "options": [
         {
           "id": "a",
@@ -125,7 +125,7 @@
         },
         {
           "id": "c",
-          "text": "\n```\nB ← 0\nPour i de 1 à 200 Faire\n    B ← B + 1/T[i].a + 1/T[i].b\n          + 1/T[i].c + 1/T[i].d\nFin Pour\n```\n"
+          "text": "\n```\nB ← 1\nPour i de 0 à 199 Faire\n    B ← B + 1/T[i].a + 1/T[i].b\n          + 1/T[i].c + 1/T[i].d\nFin Pour\n```\n"
         },
         {
           "id": "d",
@@ -133,7 +133,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Chaque quadruplet apporte les quatre inverses, et les 200 cases sont numérotées de 0 à 199 ✓. L'inverse d'une somme n'est pas la somme des inverses. Ne garder que 1/a oublie trois termes. De 1 à 200, on saute la case 0 et l'on sort du tableau.",
+      "explanation": "Chaque quadruplet apporte les quatre inverses, et les 200 cases sont numérotées de 0 à 199 ✓. L'inverse d'une somme n'est pas la somme des inverses. Ne garder que 1/a oublie trois termes. Partir de B ← 1 ajoute 1 au résultat.",
       "difficulty": 2
     },
     {

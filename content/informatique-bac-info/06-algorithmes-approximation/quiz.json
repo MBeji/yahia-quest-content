@@ -50,27 +50,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans Pi_Euler, après les passes i = 2 à 6, la somme vaut S2 = 1 + 1/4 + 1/9 + 1/16 + 1/25 + 1/36 ≈ 1,4914. Quelle estimation de π le programme calcule-t-il à cet instant, au millième ?",
+      "prompt": "Un programme approche π avec la formule d'Euler π²/6 = 1 + 1/2² + 1/3² + … Il garde la somme dans S2 et affiche son estimation de π : 3,0 (arrondie au dixième). Combien vaut S2, au dixième ?",
       "options": [
         {
           "id": "a",
-          "text": "1,491"
+          "text": "9,0"
         },
         {
           "id": "b",
-          "text": "3,653"
+          "text": "0,5"
         },
         {
           "id": "c",
-          "text": "8,948"
+          "text": "1,7"
         },
         {
           "id": "d",
-          "text": "2,991"
+          "text": "1,5"
         }
       ],
       "correctOption": "d",
-      "explanation": "On a 6 × S2 ≈ 8,9483, puis π ≈ √8,9483 ≈ 2,991 ✓. La valeur 1,491 est S2 lui-même, qui tend vers π²/6 et non vers π. La valeur 8,948 s'arrête à 6 × S2, sans la racine carrée. La valeur 3,653 est √6 × S2 ≈ 2,449 × 1,4914 : la racine ne porte que sur 6 au lieu du produit entier.",
+      "explanation": "L'estimation est √(6 × S2) : 6 × S2 ≈ 3² = 9, donc S2 ≈ 1,5 ✓. 9,0 oublie de diviser par 6. 0,5 divise 3 par 6 sans le carré. 1,7 est √3 : on a pris la racine au lieu du carré.",
       "difficulty": 2
     },
     {
@@ -98,27 +98,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Avec f(x) = x², la méthode des trapèzes sur [0 ; 4] avec n = 2 donne quelle aire ?",
+      "prompt": "On approche une aire sur [0 ; 4] par un seul trapèze (n = 1). On obtient 20. On sait que f(0) = 2. Que vaut f(4) ?",
       "options": [
         {
           "id": "a",
-          "text": "12"
+          "text": "3"
         },
         {
           "id": "b",
-          "text": "20"
+          "text": "5"
         },
         {
           "id": "c",
-          "text": "24"
+          "text": "8"
         },
         {
           "id": "d",
-          "text": "48"
+          "text": "10"
         }
       ],
       "correctOption": "c",
-      "explanation": "On a h = (4 − 0)/2 = 2, avec f(0) = 0, f(2) = 4 et f(4) = 16. Les trapèzes valent (0 + 4)/2 = 2 et (4 + 16)/2 = 10, et l'aire est 2 × (2 + 10) = 24 ✓. La valeur 12 est la somme des deux trapèzes, sans multiplier par h. La valeur 20 est celle du point milieu (x = 1 et 3 : 2 × (1 + 9)), une autre méthode. La valeur 48 oublie de diviser par 2 : 2 × (4 + 20).",
+      "explanation": "h = 4 et 4 × (2 + f(4)) / 2 = 20, donc 2 + f(4) = 10 et f(4) = 8 ✓. 10 est la somme des deux bases. 5 est leur demi-somme, 20/4. 3 retire 2 à cette demi-somme.",
       "difficulty": 2
     }
   ]

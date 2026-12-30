@@ -7,7 +7,7 @@
   "displayOrder": 22,
   "questions": [
     {
-      "prompt": "Soit f(x) = Ln(1/(x+1)) + 1, sur ]−1 ; +∞[. On note a le point fixe de f (f(a) = a) et b le zéro de f dans [1 ; 2] (f(b) = 0).\nLe programme saisit un réel epsilon positif et inférieur ou égal à 10⁻⁴. Quelle saisie contrôlée convient ?",
+      "prompt": "Un programme saisit un réel epsilon positif et inférieur ou égal à 10⁻⁴. Quelle saisie contrôlée convient ?",
       "options": [
         {
           "id": "a",
@@ -89,7 +89,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = Ln(1/(x+1)) + 1, sur ]−1 ; +∞[. On note a le point fixe de f (f(a) = a) et b le zéro de f dans [1 ; 2] (f(b) = 0). On approche l'aire A = intégrale de a à b de f(x) dx. Quel module calcule l'aire par les rectangles à DROITE avec n subdivisions ?",
+      "prompt": "Soit f(x) = Ln(1/(x+1)) + 1, sur ]−1 ; +∞[. On note a le point fixe de f (f(a) = a) et b le zéro de f dans [1 ; 2] (f(b) = 0). On approche l'aire A = intégrale de a à b de f(x) dx. Quel module calcule l'aire par les rectangles à DROITE avec n subdivisions ? a et b sont des réels, n un entier, h = (b − a)/n.",
       "options": [
         {
           "id": "a",
@@ -113,7 +113,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = Ln(1/(x+1)) + 1, sur ]−1 ; +∞[. On note a le point fixe de f (f(a) = a) et b le zéro de f dans [1 ; 2] (f(b) = 0). On approche l'aire A = intégrale de a à b de f(x) dx. Les fonctions Droite, Gauche et Milieu donnent les trois aires ; F est le fichier Calcul.dat ouvert en \"wb\", e un enregistrement (n, rd, rg, rm).\nOn part de n = 1 et l'on s'arrête quand |(rd+rg)/2 − rm| < eps. Quel traitement convient ?",
+      "prompt": "Soit f(x) = Ln(1/(x+1)) + 1, sur ]−1 ; +∞[. On note a le point fixe de f (f(a) = a) et b le zéro de f dans [1 ; 2] (f(b) = 0). On approche l'aire A = intégrale de a à b de f(x) dx. Les fonctions Droite, Gauche et Milieu donnent les trois aires ; F est le fichier Calcul.dat ouvert en \"wb\", e un enregistrement (n : Entier ; rd, rg, rm : Réel). Le fichier doit contenir un enregistrement par valeur de n.\nOn part de n = 1 et l'on s'arrête quand |(rd+rg)/2 − rm| < eps. Quel traitement convient ?",
       "options": [
         {
           "id": "a",
@@ -125,7 +125,7 @@
         },
         {
           "id": "c",
-          "text": "\n```\nn ← 0\nRépéter\n    n ← n + 1\n    e.n ← n\n    e.rd ← Droite(a, b, n)\n    e.rg ← Gauche(a, b, n)\n    e.rm ← Milieu(a, b, n)\n    Ecrire(F, e)\nJusqu'à Abs(e.rd - e.rg) / 2 < eps\n```\n"
+          "text": "\n```\nn ← 0\nRépéter\n    n ← n + 1\n    e.n ← n\n    e.rd ← Droite(a, b, n)\n    e.rg ← Gauche(a, b, n)\n    e.rm ← Milieu(a, b, n)\nJusqu'à Abs((e.rd+e.rg)/2 - e.rm) < eps\nEcrire(F, e)\n```\n"
         },
         {
           "id": "d",
@@ -133,7 +133,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "n vaut 1 à la première passe, chaque enregistrement est écrit, et l'on teste l'écart entre la moyenne et le point milieu ✓. Le signe > sans Abs inverse le test. rd − rg compare les deux bords sans le point milieu. Partir de n ← 1 puis augmenter avant de calculer oublie la subdivision n = 1.",
+      "explanation": "n vaut 1 à la première passe, chaque enregistrement est écrit, et l'on teste l'écart entre la moyenne et le point milieu ✓. Le signe > sans Abs inverse le test. Écrire après la boucle ne garde que le dernier enregistrement. Partir de n ← 1 puis augmenter avant de calculer oublie la subdivision n = 1.",
       "difficulty": 3
     }
   ]
