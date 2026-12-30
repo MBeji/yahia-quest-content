@@ -63,27 +63,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un tri à bulles fait, pour chaque passage k (k de 1 à n − 1), la boucle for j in range(0, …): qui compare T[j] et T[j + 1]. T a exactement n cases. Quelle borne évite de comparer les valeurs déjà fixées en fin de tableau ?",
+      "prompt": "Dans le tri à bulles, le passage numéro k (k de 1 à n − 1) s'écrit :\n```\nPour j de 0 à … Faire\n    Si T[j] > T[j + 1] Alors\n        Permuter (T, j, j + 1)\n    FinSi\nFin Pour\n```\nT a exactement n cases. Quelle borne évite de comparer les valeurs déjà fixées en fin de tableau ?",
       "options": [
         {
           "id": "a",
-          "text": "k"
+          "text": "n - k - 1"
         },
         {
           "id": "b",
-          "text": "n"
-        },
-        {
-          "id": "c",
           "text": "n - k"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "n - k + 1"
+        },
+        {
+          "id": "d",
+          "text": "k - 1"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Au passage k, les k − 1 plus grandes valeurs sont déjà en fin ; il reste n − k + 1 cases, donc n − k couples de voisins : j va de 0 à n − k − 1, soit range(0, n - k) ✓. Avec n, j atteint n − 1 et T[n] n'existe pas. Avec n - k + 1, le passage 1 déborde de la même façon. Avec k, le passage 1 ne compare qu'un seul couple.",
+      "correctOption": "a",
+      "explanation": "Au passage k, les k − 1 plus grandes valeurs sont déjà en fin : il reste n − k + 1 cases, soit n − k couples de voisins. j va donc de 0 à n − k − 1 ✓ (range(0, n - k) en Python). Avec n − k, au passage 1, j atteint n − 1 et T[n] n'existe pas. Avec n − k + 1, le débordement est encore plus grand. Avec k − 1, le passage 1 ne compare qu'un couple : le tableau n'est pas trié.",
       "difficulty": 2
     },
     {
@@ -111,31 +111,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Des clients sont triés par ville de A à Z, puis, dans une même ville, du plus âgé au plus jeune. Mal_Places(a, b) rend True si la fiche a, placée devant b, doit passer derrière. Quelle expression convient ?",
+      "prompt": "Des clients (champs ville et age) sont triés par ville de A à Z puis, dans une même ville, du plus âgé au plus jeune. Mal_Places(a, b) rend True si la fiche a, placée devant b, doit passer derrière. On pose :\n```python\nva = a['ville']\nvb = b['ville']\nga = a['age']\ngb = b['age']\n```\nQuelle expression doit rendre Mal_Places ?",
       "options": [
         {
           "id": "a",
-          "text": "a['ville'] > b['ville'] or a['age'] < b['age']"
+          "text": "va > vb or ga < gb"
         },
         {
           "id": "b",
-          "text": "a['ville'] > b['ville'] or (a['ville'] == b['ville'] and a['age'] < b['age'])"
+          "text": "va > vb or (va == vb and ga < gb)"
         },
         {
           "id": "c",
-          "text": "a['ville'] < b['ville'] or (a['ville'] == b['ville'] and a['age'] > b['age'])"
+          "text": "va < vb or (va == vb and ga > gb)"
         },
         {
           "id": "d",
-          "text": "a['ville'] > b['ville'] and a['age'] < b['age']"
+          "text": "va > vb and ga < gb"
         }
       ],
       "correctOption": "b",
-      "explanation": "La ville, clé principale croissante, est mal rangée quand a['ville'] > b['ville'] ; l'âge, clé secondaire décroissante, ne départage que les villes égales, avec a['age'] < b['age'] ✓. Sans l'égalité des villes, un âge plus petit suffit à permuter, même entre villes différentes. Les signes inversés trient les villes de Z à A et les âges en ordre croissant. Avec and, les fiches de même ville ne sont jamais permutées.",
+      "explanation": "La ville, clé principale croissante, est mal rangée quand va > vb ; l'âge, clé secondaire décroissante, ne départage que les villes égales, avec ga < gb ✓. Sans l'égalité des villes, un âge plus petit suffit à permuter, même entre villes différentes. Les signes inversés trient les villes de Z à A et les âges en ordre croissant. Avec and, les fiches de même ville ne sont jamais permutées.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans le tri par création, un élève oublie l'instruction qui marque l'élément recopié comme pris :\n```python\nfor k in range(0, n):\n    m = -1\n    for i in range(0, n):\n        if not Pris[i] and (m == -1 or T[i] < T[m]):\n            m = i\n    R[k] = T[m]\n```\nAu départ, toutes les cases de Pris valent False et n = 3. Que contient R pour T = [8, 3, 5] ?",
+      "prompt": "Tri par création : R[k] reçoit le plus petit élément pas encore recopié ; Pris[i] vaut True quand T[i] est déjà pris. m = -1 signifie « aucun candidat ». Un élève oublie de marquer l'élément recopié :\n```python\nfor k in range(0, n):\n    m = -1\n    for i in range(0, n):\n        libre = not Pris[i]\n        if libre and (m < 0 or T[i] < T[m]):\n            m = i\n    R[k] = T[m]\n```\nAu départ, R est rempli de 0, Pris de False, et n = 3. Que contient R pour T = [8, 3, 5] ?",
       "options": [
         {
           "id": "a",

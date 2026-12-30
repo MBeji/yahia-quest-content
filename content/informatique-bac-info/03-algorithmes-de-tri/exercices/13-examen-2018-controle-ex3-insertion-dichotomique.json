@@ -11,19 +11,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Tab = Tableau de 20 réels"
+          "text": "Tab = Tableau de 20 Réel"
         },
         {
           "id": "b",
-          "text": "Tab = Tableau de 5 entiers"
+          "text": "Tab = Tableau de 5 Entier"
         },
         {
           "id": "c",
-          "text": "Tab = Tableau de 20 entiers"
+          "text": "Tab = Tableau de 20 Entier"
         },
         {
           "id": "d",
-          "text": "Tab = Tableau de n+1 entiers"
+          "text": "Tab = Tableau de n+1 Entier"
         }
       ],
       "correctOption": "c",
@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Def FN Dichotomie (T : Tab ; g, d, k : Octet) : Octet\nSon corps calcule mil ← (g+d) DIV 2, puis compare T[mil] à k.\nQuelles sont les variables locales de la fonction ?",
+      "prompt": "Notation de l'époque : Def FN s'écrit aujourd'hui Fonction, Octet s'écrit Entier et DIV s'écrit Div.\nDef FN Dichotomie (T : Tab ; g, d, k : Octet) : Octet\nSon corps calcule mil ← (g+d) DIV 2, puis compare T[mil] à k.\nQuelles sont les variables locales de la fonction ?",
       "options": [
         {
           "id": "a",
@@ -51,11 +51,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "T, g, d et k figurent dans l'en-tête : ce sont des paramètres, pas des variables locales. Seule mil est déclarée dans la fonction, pour garder l'indice du milieu ✓. Même si g et d changent d'un appel à l'autre, ils restent des paramètres. Notation de l'époque : Def FN annonce une fonction, et « Dichotomie ← x » rend le résultat (aujourd'hui : Retourner x).",
+      "explanation": "T, g, d et k figurent dans l'en-tête : ce sont des paramètres, pas des variables locales. Seule mil est déclarée dans la fonction, pour garder l'indice du milieu ✓. Même si g et d changent d'un appel à l'autre, ils restent des paramètres.",
       "difficulty": 1
     },
     {
-      "prompt": "Dichotomie (T, g, d, k) rend la position où insérer k dans la portion croissante T[g..d].\nmil ← (g+d) DIV 2\nSi g > d Alors Dichotomie ← g\nSinon Si T[mil] = k Alors Dichotomie ← mil\nSinon Si T[mil] > k Alors Dichotomie ← Dichotomie (T, …)\nSinon Dichotomie ← Dichotomie (T, …)\nQuels arguments remplacent les deux « … », dans l'ordre ?",
+      "prompt": "Notation de l'époque : « Dichotomie ← x » s'écrit aujourd'hui « Retourner x » et DIV s'écrit Div.\nDichotomie (T, g, d, k) rend la position où insérer k dans la portion croissante T[g..d].\nmil ← (g+d) DIV 2\nSi g > d Alors Dichotomie ← g\nSinon Si T[mil] = k Alors Dichotomie ← mil\nSinon Si T[mil] > k Alors Dichotomie ← Dichotomie (T, …)\nSinon Dichotomie ← Dichotomie (T, …)\nQuels arguments remplacent les deux « … », dans l'ordre ?",
       "options": [
         {
           "id": "a",
@@ -80,7 +80,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Dichotomie (T, g, d, k) rend la position où insérer k dans la portion croissante T[g..d]. Elle calcule mil ← (g+d) DIV 2 et rend mil si T[mil] = k. Sinon, elle recommence dans la moitié où k peut se trouver, mil exclu. Si g > d, elle rend g.\nPour T = [4 ; 9 ; 13 ; 20 ; 27 ; 35 ; 41], que rend Dichotomie (T, 1, 7, 22) ?",
+      "prompt": "Notation de l'époque : DIV s'écrit aujourd'hui Div ; les cases sont numérotées à partir de 1.\nDichotomie (T, g, d, k) rend la position où insérer k dans la portion croissante T[g..d]. Elle calcule mil ← (g+d) DIV 2 et rend mil si T[mil] = k. Sinon, elle recommence dans la moitié où k peut se trouver, mil exclu. Si g > d, elle rend g.\nPour T = [4 ; 9 ; 13 ; 20 ; 27 ; 35 ; 41], que rend Dichotomie (T, 1, 7, 22) ?",
       "answerKey": {
         "value": 5
       },
@@ -123,23 +123,23 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dichotomie (T, g, d, k) rend la position p où insérer k dans la portion croissante T[g..d]. Pour i de 2 à n, on veut insérer T[i] dans T[1..i−1]. Quel traitement du tour i convient ?",
+      "prompt": "Notation de l'époque : les cases sont numérotées à partir de 1.\nDichotomie (T, g, d, k) rend la position p où insérer k dans la portion croissante T[g..d]. Pour i de 2 à n, on veut insérer T[i] dans T[1..i−1]. Quel traitement du tour i convient ?",
       "options": [
         {
           "id": "a",
-          "text": "k ← T[i] ; p ← Dichotomie (T, 1, i−1, k)\nPour j de p+1 à i : T[j] ← T[j−1]\nT[p] ← k"
+          "text": "\n```\nk ← T[i]\np ← Dichotomie (T, 1, i−1, k)\nPour j de p+1 à i Faire\n    T[j] ← T[j−1]\nFin Pour\nT[p] ← k\n```\n"
         },
         {
           "id": "b",
-          "text": "k ← T[i] ; p ← Dichotomie (T, 1, i−1, k)\nPour j de i à p+2 (pas −1) : T[j] ← T[j−1]\nT[p+1] ← k"
+          "text": "\n```\nk ← T[i]\np ← Dichotomie (T, 1, i−1, k)\nPour j de i à p+2 Pas = −1 Faire\n    T[j] ← T[j−1]\nFin Pour\nT[p+1] ← k\n```\n"
         },
         {
           "id": "c",
-          "text": "k ← T[i] ; p ← Dichotomie (T, 1, i−1, k)\nPour j de i à p+1 (pas −1) : T[j] ← T[j−1]\nT[p] ← k"
+          "text": "\n```\nk ← T[i]\np ← Dichotomie (T, 1, i−1, k)\nPour j de i à p+1 Pas = −1 Faire\n    T[j] ← T[j−1]\nFin Pour\nT[p] ← k\n```\n"
         },
         {
           "id": "d",
-          "text": "k ← T[i] ; p ← Dichotomie (T, 1, n, k)\nPour j de i à p+1 (pas −1) : T[j] ← T[j−1]\nT[p] ← k"
+          "text": "\n```\nk ← T[i]\np ← Dichotomie (T, 1, n, k)\nPour j de i à p+1 Pas = −1 Faire\n    T[j] ← T[j−1]\nFin Pour\nT[p] ← k\n```\n"
         }
       ],
       "correctOption": "c",

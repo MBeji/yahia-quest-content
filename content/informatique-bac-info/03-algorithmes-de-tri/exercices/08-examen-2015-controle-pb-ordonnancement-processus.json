@@ -7,51 +7,51 @@
   "displayOrder": 8,
   "questions": [
     {
-      "prompt": "Le i-ème processus saisi reçoit le code « P » suivi du nombre i : P1, P2, …, PN.\nConvch (x, ch) range dans la chaîne ch l'écriture du nombre x.\nQuelles instructions, placées dans « Pour i de 1 à N », forment ce code ?",
+      "prompt": "Le i-ème processus saisi reçoit le code « P » suivi du nombre i : P1, P2, …, PN.\nConvch (x) rend la chaîne qui écrit le nombre x.\nQuelle instruction, placée dans « Pour i de 1 à N », forme ce code ?",
       "options": [
         {
           "id": "a",
-          "text": "Convch (i, ch) ; code ← \"P\" + ch"
+          "text": "code ← \"P\" + Convch (i)"
         },
         {
           "id": "b",
-          "text": "Convch (i−1, ch) ; code ← \"P\" + ch"
+          "text": "code ← \"P\" + Convch (i − 1)"
         },
         {
           "id": "c",
-          "text": "Convch (i, ch) ; code ← ch + \"P\""
+          "text": "code ← Convch (i) + \"P\""
         },
         {
           "id": "d",
-          "text": "Convch (N, ch) ; code ← \"P\" + ch"
+          "text": "code ← \"P\" + Convch (N)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Convch transforme le compteur i en chaîne, puis on la place après la lettre : « P » + ch ✓. Dans l'autre sens, on obtient 1P, 2P. Convertir N donne le même code à tous les processus. Convertir i − 1 commence à P0 et finit à P(N−1). Notation de l'époque : Convch (x, ch) range le résultat dans ch ; aujourd'hui, ch ← Convch (x).",
+      "explanation": "Convch transforme le compteur i en chaîne, puis on la place après la lettre : « P » + Convch (i) ✓. Dans l'autre sens, on obtient 1P, 2P. Convertir N donne le même code à tous les processus. Convertir i − 1 commence à P0 et finit à P(N−1).",
       "difficulty": 2
     },
     {
-      "prompt": "Un système classe N processus (code, durée en ms). Processus.dat les donne dans l'ordre d'arrivée (FIFO). Ord_SJF.dat les donne par durée croissante, et à durée égale dans l'ordre d'arrivée.\nUn premier parcours lit les deux fichiers de processus jusqu'au bout. Un second parcours doit les relire depuis le début. Les deux fichiers sont ouverts, de noms logiques F1 et F2. Que faut-il exécuter entre les deux ?",
+      "prompt": "Un système classe N processus (code, durée en ms). Processus.dat les donne dans l'ordre d'arrivée (FIFO). Ord_SJF.dat les donne par durée croissante, et à durée égale dans l'ordre d'arrivée.\nUn premier parcours lit les deux fichiers de processus jusqu'au bout. Un second parcours doit les relire depuis le début. Les deux fichiers sont ouverts, de noms logiques F1 et F2. Que faire de F1 (et de même pour F2) entre les deux parcours ?",
       "options": [
         {
           "id": "a",
-          "text": "Pointer (F1, 1) ; Pointer (F2, 1)"
+          "text": "Fermer F1, puis le rouvrir en mode \"wb\""
         },
         {
           "id": "b",
-          "text": "Recréer (F1) ; Recréer (F2)"
+          "text": "Fermer F1, sans le rouvrir"
         },
         {
           "id": "c",
-          "text": "Pointer (F1, 0) ; Pointer (F2, 0)"
+          "text": "Fermer F1, puis le rouvrir en mode \"rb\""
         },
         {
           "id": "d",
-          "text": "Fermer (F1) ; Fermer (F2)"
+          "text": "Rien : la lecture repart seule du début"
         }
       ],
       "correctOption": "c",
-      "explanation": "Après le premier parcours, les pointeurs sont à la fin. Pointer (F, 0) les ramène au premier enregistrement, qui porte le numéro 0 ✓. Recréer efface le contenu des fichiers. Fermer sans rouvrir interdit toute lecture. La position 1 désigne le deuxième enregistrement : le premier processus serait sauté.",
+      "explanation": "Après le premier parcours, la position de lecture est à la fin. On ferme F1 puis on l'ouvre de nouveau en lecture (\"rb\") : la lecture reprend au premier enregistrement ✓. Le mode \"wb\" effacerait le contenu. Sans réouverture, aucune lecture n'est possible. Sans rien faire, la lecture reste à la fin du fichier.",
       "difficulty": 2
     },
     {
@@ -96,11 +96,11 @@
         },
         {
           "id": "b",
-          "text": "Comptage : case 1 + nombre de durées strictement inférieures"
+          "text": "Comptage : indice = nombre de durées strictement inférieures"
         },
         {
           "id": "c",
-          "text": "Sélection : échanger V[i] avec la première durée minimale de V[i..n]"
+          "text": "Sélection : échanger V[i] avec la première durée minimale de V[i..n − 1]"
         },
         {
           "id": "d",
@@ -116,19 +116,19 @@
       "options": [
         {
           "id": "a",
-          "text": "1er parcours : si R.code = S.code, écrire R.code\n2e parcours : écrire S.code à chaque rang"
+          "text": "\n```\n1er parcours :\n  si R.code = S.code,\n    écrire R.code\n2e parcours :\n  écrire S.code à chaque rang\n```\n"
         },
         {
           "id": "b",
-          "text": "1er parcours : si R.code = S.code, écrire R.code\n2e parcours : si R.code ≠ S.code, écrire R.code"
+          "text": "\n```\n1er parcours :\n  si R.code = S.code,\n    écrire R.code\n2e parcours :\n  si R.code ≠ S.code,\n    écrire R.code\n```\n"
         },
         {
           "id": "c",
-          "text": "1er parcours : si R.code = S.code, écrire R.code\n2e parcours : si R.code ≠ S.code, écrire S.code"
+          "text": "\n```\n1er parcours :\n  si R.code = S.code,\n    écrire R.code\n2e parcours :\n  si R.code ≠ S.code,\n    écrire S.code\n```\n"
         },
         {
           "id": "d",
-          "text": "Un seul parcours : si R.code = S.code, écrire R.code\nsinon écrire S.code"
+          "text": "\n```\nUn seul parcours :\n  si R.code = S.code,\n  écrire R.code\nsinon écrire S.code\n```\n"
         }
       ],
       "correctOption": "c",

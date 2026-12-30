@@ -63,47 +63,47 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans M2 (7 lignes, 6 colonnes), msgi s'écrit caractère par caractère, ligne par ligne, à partir de la première case de la ligne 2. Quelles formules donnent la ligne L et la colonne C du caractère de rang k ?",
+      "prompt": "Notation de l'époque : les lignes et les colonnes sont numérotées à partir de 1.\nDans M2 (7 lignes, 6 colonnes), msgi s'écrit caractère par caractère, ligne par ligne, à partir de la première case de la ligne 2. Quelles formules donnent la ligne L et la colonne C du caractère de rang k ?",
       "options": [
         {
           "id": "a",
-          "text": "L ← (k−1) MOD 6 + 2 ; C ← (k−1) DIV 6 + 1"
+          "text": "\n```\nL ← (k−1) Mod 6 + 2\nC ← (k−1) Div 6 + 1\n```\n"
         },
         {
           "id": "b",
-          "text": "L ← k DIV 6 + 2 ; C ← k MOD 6"
+          "text": "\n```\nL ← k Div 6 + 2\nC ← k Mod 6\n```\n"
         },
         {
           "id": "c",
-          "text": "L ← (k−1) DIV 6 + 1 ; C ← (k−1) MOD 6 + 1"
+          "text": "\n```\nL ← (k−1) Div 6 + 1\nC ← (k−1) Mod 6 + 1\n```\n"
         },
         {
           "id": "d",
-          "text": "L ← (k−1) DIV 6 + 2 ; C ← (k−1) MOD 6 + 1"
+          "text": "\n```\nL ← (k−1) Div 6 + 2\nC ← (k−1) Mod 6 + 1\n```\n"
         }
       ],
       "correctOption": "d",
-      "explanation": "Les rangs 1 à 6 vont en ligne 2, les rangs 7 à 12 en ligne 3 : L = (k−1) DIV 6 + 2, et C = (k−1) MOD 6 + 1 ✓. Sans le « − 1 », le rang 6 donne la colonne 0. Avec « + 1 » pour L, on écrase le mot-clé. Échanger DIV et MOD remplit colonne par colonne. Notation de l'époque : cases numérotées à partir de 1 ; avec des indices partant de 0 et k partant de 0, on aurait L = k Div 6 + 1 et C = k Mod 6.",
+      "explanation": "Les rangs 1 à 6 vont en ligne 2, les rangs 7 à 12 en ligne 3 : L = (k−1) Div 6 + 2, et C = (k−1) Mod 6 + 1 ✓. Sans le « − 1 », le rang 6 donne la colonne 0. Avec « + 1 » pour L, on écrase le mot-clé. Échanger Div et Mod remplit colonne par colonne.",
       "difficulty": 2
     },
     {
-      "prompt": "La 1re ligne de M2 (7 lignes, 6 colonnes) contient le mot-clé. On trie par sélection les colonnes d'après cette ligne : pour chaque i, pm est la colonne de la plus petite lettre de M2[1, i..6]. Quelle boucle échange ensuite correctement les colonnes i et pm ?",
+      "prompt": "Notation de l'époque : les lignes et les colonnes sont numérotées à partir de 1.\nLa 1re ligne de M2 (7 lignes, 6 colonnes) contient le mot-clé. On trie par sélection les colonnes d'après cette ligne : pour chaque i, pm est la colonne de la plus petite lettre de M2[1, i..6]. Quelle boucle échange ensuite correctement les colonnes i et pm ?",
       "options": [
         {
           "id": "a",
-          "text": "Pour L de 1 à 6 : échanger M2[i, L] et M2[pm, L]"
+          "text": "\n```\nPour L de 1 à 6 :\n    échanger M2[i, L] et M2[pm, L]\n```\n"
         },
         {
           "id": "b",
-          "text": "Pour L de 2 à 7 : échanger M2[L, i] et M2[L, pm]"
+          "text": "\n```\nPour L de 2 à 7 :\n    échanger M2[L, i] et M2[L, pm]\n```\n"
         },
         {
           "id": "c",
-          "text": "Pour L de 1 à 7 : échanger M2[L, i] et M2[L, pm]"
+          "text": "\n```\nPour L de 1 à 7 :\n    échanger M2[L, i] et M2[L, pm]\n```\n"
         },
         {
           "id": "d",
-          "text": "Pour L de 1 à 6 : échanger M2[L, i] et M2[L, pm]"
+          "text": "\n```\nPour L de 1 à 6 :\n    échanger M2[L, i] et M2[L, pm]\n```\n"
         }
       ],
       "correctOption": "c",

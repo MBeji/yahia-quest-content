@@ -31,11 +31,11 @@
       "difficulty": 1
     },
     {
-      "prompt": "T = [15, 40, 9, 22, 31]. Que contient T après le premier tour (i = 0) du tri par sélection (ordre croissant) ?",
+      "prompt": "Un élève écrit Pos_Min avec > au lieu de < :\n```python\ndef Pos_Min(T, p, n):\n    m = p\n    for i in range(p + 1, n):\n        if T[i] > T[m]:\n            m = i\n    return m\n```\nLe tri par sélection utilise cette fonction. Que contient T = [15, 40, 9, 22, 31] après le premier tour (i = 0) ?",
       "options": [
         {
           "id": "a",
-          "text": "[9, 15, 40, 22, 31]"
+          "text": "[40, 15, 9, 22, 31]"
         },
         {
           "id": "b",
@@ -43,15 +43,15 @@
         },
         {
           "id": "c",
-          "text": "[15, 9, 40, 22, 31]"
+          "text": "[40, 31, 22, 15, 9]"
         },
         {
           "id": "d",
-          "text": "[15, 40, 22, 31, 9]"
+          "text": "[15, 9, 22, 31, 40]"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Le plus petit élément est 9, à l'indice 2 ; on l'échange avec T[0], ce qui donne [9, 40, 15, 22, 31] ✓. Dans [9, 15, 40, 22, 31], on a décalé 15 et 40 vers la droite : c'est le geste du tri par insertion, pas un échange. Dans [15, 9, 40, 22, 31], on a seulement permuté les voisins 40 et 9, comme le ferait le tri à bulles : le minimum 9 n'a pas atteint la case 0. Dans [15, 40, 22, 31, 9], le minimum est parti en fin de tableau, alors que la sélection croissante le met en tête.",
+      "correctOption": "a",
+      "explanation": "Avec >, la fonction rend l'indice du plus grand élément : 40, à l'indice 1. Le tour 0 l'échange avec T[0] : [40, 15, 9, 22, 31] ✓. [9, 40, 15, 22, 31] est le résultat de la fonction correcte, qui cherche le minimum. [40, 31, 22, 15, 9] est le tableau après tous les tours, et non après un seul. [15, 9, 22, 31, 40] est un passage du tri à bulles.",
       "difficulty": 1
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Pour trier un tableau de n = 38 éléments avec le tri Shell, quel est le premier pas utilisé ?",
+      "prompt": "Un élève écrit la montée du tri Shell avec <= :\n```python\np = 0\nwhile p <= n:\n    p = 3 * p + 1\nwhile p > 1:\n    p = p // 3\n    print(p)\n```\nPour n = 40, quel est le premier pas affiché ?",
       "options": [
         {
           "id": "a",
@@ -111,43 +111,43 @@
         },
         {
           "id": "b",
-          "text": "12"
-        },
-        {
-          "id": "c",
           "text": "13"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "40"
+        },
+        {
+          "id": "d",
+          "text": "121"
         }
       ],
       "correctOption": "c",
-      "explanation": "La montée donne p = 0, 1, 4, 13, 40 : la boucle continue tant que p < 38 et s'arrête sur 40. Le premier pas est 40 Div 3 = 13 ✓, soit 40 // 3 en Python. Le pas 12 vient de n Div 3, alors que la division par 3 s'applique à p, jamais à n. Le pas 4 arrêterait la montée trop tôt, car 13 < 38. Le nombre 40 est la valeur d'arrêt de la montée : elle n'est jamais utilisée comme pas.",
+      "explanation": "La montée donne p = 0, 1, 4, 13, 40. Comme 40 <= 40 est vrai, p devient 121 ; la descente commence par 121 // 3 = 40, et le programme affiche 40 ✓. Avec p < n, la montée s'arrêterait à 40 et le premier pas serait 13. La valeur 4 est le pas suivant de la bonne suite. La valeur 121 est celle qui arrête la montée : elle n'est jamais affichée.",
       "difficulty": 2
     },
     {
-      "prompt": "E contient trois fiches : E[0] = (\"Mariem\", 12), E[1] = (\"Rami\", 15), E[2] = (\"Sofia\", 9), chaque fiche étant (nom, note). On trie E par notes croissantes, en déplaçant les fiches entières. Quel est le nom de E[0] après le tri ?",
+      "prompt": "E contient trois fiches de champs nom et note : E[0] = (\"Mariem\", 12), E[1] = (\"Rami\", 15), E[2] = (\"Sofia\", 9). On trie E par notes croissantes, en déplaçant les fiches entières. Que contient E[0] après le tri ?",
       "options": [
         {
           "id": "a",
-          "text": "Mariem"
+          "text": "(\"Mariem\", 9)"
         },
         {
           "id": "b",
-          "text": "Sofia"
+          "text": "(\"Sofia\", 9)"
         },
         {
           "id": "c",
-          "text": "Rami"
+          "text": "(\"Rami\", 15)"
         },
         {
           "id": "d",
-          "text": "9"
+          "text": "(\"Mariem\", 12)"
         }
       ],
       "correctOption": "b",
-      "explanation": "La clé du tri est la note ; on la compare, mais on déplace la fiche entière. La plus petite note est 9, celle de Sofia : sa fiche arrive en E[0] ✓, avec son nom. Garder Mariem en tête, c'est n'avoir déplacé que les notes. Rami a la plus grande note : il serait premier en ordre décroissant. La valeur 9 est la note de E[0], pas son nom.",
+      "explanation": "La clé est la note, mais c'est la fiche entière qui se déplace : la plus petite note, 9, est celle de Sofia, et E[0] reçoit (\"Sofia\", 9) ✓. (\"Mariem\", 9) n'existait pas au départ : on n'a déplacé que les notes. (\"Rami\", 15) serait la première en ordre décroissant. (\"Mariem\", 12) suppose que rien n'a bougé.",
       "difficulty": 2
     }
   ]

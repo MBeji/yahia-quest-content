@@ -7,7 +7,7 @@
   "displayOrder": 5,
   "questions": [
     {
-      "prompt": "La procédure TRI range en ordre croissant un tableau T de n réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nComment s'appelle cette méthode de tri ?",
+      "prompt": "Notation de l'époque : les cases du tableau sont numérotées à partir de 1.\nLa procédure TRI range en ordre croissant un tableau T de n réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nComment s'appelle cette méthode de tri ?",
       "options": [
         {
           "id": "a",
@@ -27,11 +27,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "À chaque tour, l'élément mal placé est sauvegardé, les éléments plus grands qui le précèdent avancent d'une case, puis il est rangé à sa place dans le début déjà trié : c'est le tri par insertion ✓. La sélection cherche un minimum et fait un échange. Les bulles permutent des voisins. Le tri Shell compare des éléments distants d'un pas. Notation de l'époque : le tableau est numéroté à partir de 1 ; aujourd'hui les indices partent de 0, et un paramètre modifié se marque par @ au lieu de Var.",
+      "explanation": "À chaque tour, l'élément mal placé est sauvegardé, les éléments plus grands qui le précèdent avancent d'une case, puis il est rangé à sa place dans le début déjà trié : c'est le tri par insertion ✓. La sélection cherche un minimum et fait un échange. Les bulles permutent des voisins. Le tri Shell compare des éléments distants d'un pas.",
       "difficulty": 1
     },
     {
-      "prompt": "La procédure TRI range un tableau T de réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nOn part de T = [7,5 ; 4 ; 9 ; 2,5 ; 6]. Que contient T à la fin du tour i = 4 ?",
+      "prompt": "Notation de l'époque : les cases du tableau sont numérotées à partir de 1.\nLa procédure TRI range un tableau T de réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nOn part de T = [7,5 ; 4 ; 9 ; 2,5 ; 6]. Que contient T à la fin du tour i = 4 ?",
       "options": [
         {
           "id": "a",
@@ -56,7 +56,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "La procédure TRI range un tableau T de réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nPour T = [6 ; 2 ; 5 ; 9 ; 4 ; 8], combien de fois DECALER est-elle appelée pendant toute l'exécution ?",
+      "prompt": "Notation de l'époque : les cases du tableau sont numérotées à partir de 1.\nLa procédure TRI range un tableau T de réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nPour T = [6 ; 2 ; 5 ; 9 ; 4 ; 8], combien de fois DECALER est-elle appelée pendant toute l'exécution ?",
       "answerKey": {
         "value": 4
       },
@@ -68,43 +68,43 @@
       "options": [
         {
           "id": "a",
-          "text": "DECALER (Var i : entier ; Var j : entier ; T : W)"
+          "text": "DECALER (@i : Entier, @j : Entier, T : W)"
         },
         {
           "id": "b",
-          "text": "DECALER (i : entier ; Var j : entier ; Var T : W)"
+          "text": "DECALER (i : Entier, @j : Entier, @T : W)"
         },
         {
           "id": "c",
-          "text": "DECALER (i : entier ; j : entier ; Var T : W)"
+          "text": "DECALER (i : Entier, j : Entier, @T : W)"
         },
         {
           "id": "d",
-          "text": "DECALER (Var i : entier ; j : entier ; Var T : W)"
+          "text": "DECALER (@i : Entier, j : Entier, @T : W)"
         }
       ],
       "correctOption": "b",
-      "explanation": "i est une donnée : DECALER la lit sans la renvoyer, elle passe par valeur. j est un résultat attendu par TRI : passage par variable. T est modifié et les décalages doivent rester : passage par variable ✓. Sans Var devant j, TRI garde une valeur de j sans rapport. Sans Var devant T, les décalages se font sur une copie et sont perdus.",
+      "explanation": "i est une donnée : DECALER la lit sans la renvoyer, sans @. j est un résultat attendu par TRI : @j. T est modifié et les décalages doivent rester : @T ✓. Sans @ devant j, TRI garde une valeur de j sans rapport. Sans @ devant T, les décalages se font sur une copie et sont perdus.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans un tri, on exécute : aux ← T[i] ; DECALER (i, j, T) ; T[j] ← aux, seulement quand T[i−1] > T[i].\nDECALER ne reçoit pas aux. Elle doit avancer d'une case les éléments plus grands que l'ancien T[i] et rendre dans j la case où le ranger.\nLe ET n'évalue son second terme que si le premier est vrai.\nQuel corps de DECALER convient ?",
+      "prompt": "Notation de l'époque : les cases du tableau sont numérotées à partir de 1.\nDans un tri, on exécute : aux ← T[i] ; DECALER (i, j, T) ; T[j] ← aux, seulement quand T[i−1] > T[i].\nDECALER ne reçoit pas aux. Elle doit avancer d'une case les éléments plus grands que l'ancien T[i] et rendre dans j la case où le ranger.\nL'opérateur Et n'évalue son second terme que si le premier est vrai.\nQuel corps de DECALER convient ?",
       "options": [
         {
           "id": "a",
-          "text": "v ← T[i] ; j ← i − 1\nTant que (j ≥ 1) ET (T[j] > v) Faire\n  T[j+1] ← T[j] ; j ← j − 1\nFinTantQue"
+          "text": "\n```\nv ← T[i]\nj ← i − 1\nTant que (j ≥ 1) Et (T[j] > v) Faire\n    T[j+1] ← T[j]\n    j ← j − 1\nFin Tant que\n```\n"
         },
         {
           "id": "b",
-          "text": "v ← T[i] ; j ← i\nTant que (j > 1) ET (T[j−1] > v) Faire\n  T[j−1] ← T[j] ; j ← j − 1\nFinTantQue"
+          "text": "\n```\nv ← T[i]\nj ← i\nTant que (j > 1) Et (T[j−1] > v) Faire\n    T[j−1] ← T[j]\n    j ← j − 1\nFin Tant que\n```\n"
         },
         {
           "id": "c",
-          "text": "j ← i\nTant que (j > 1) ET (T[j−1] > T[i]) Faire\n  T[j] ← T[j−1] ; j ← j − 1\nFinTantQue"
+          "text": "\n```\nj ← i\nTant que (j > 1) Et (T[j−1] > T[i]) Faire\n    T[j] ← T[j−1]\n    j ← j − 1\nFin Tant que\n```\n"
         },
         {
           "id": "d",
-          "text": "v ← T[i] ; j ← i\nTant que (j > 1) ET (T[j−1] > v) Faire\n  T[j] ← T[j−1] ; j ← j − 1\nFinTantQue"
+          "text": "\n```\nv ← T[i]\nj ← i\nTant que (j > 1) Et (T[j−1] > v) Faire\n    T[j] ← T[j−1]\n    j ← j − 1\nFin Tant que\n```\n"
         }
       ],
       "correctOption": "d",
@@ -113,7 +113,7 @@
     },
     {
       "type": "multi",
-      "prompt": "La procédure TRI range un tableau T de n réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nQuelles affirmations sont vraies ?",
+      "prompt": "Notation de l'époque : les cases du tableau sont numérotées à partir de 1.\nLa procédure TRI range un tableau T de n réels :\nPour i de 2 à n Faire\n  Si T[i−1] > T[i] Alors\n    aux ← T[i]\n    DECALER (i, j, T)\n    T[j] ← aux\n  FinSi\nFinPour\nDECALER décale d'une case vers la droite les éléments qui précèdent T[i], à partir de l'indice i − 1, jusqu'à trouver la position j où replacer l'ancienne valeur de T[i].\nQuelles affirmations sont vraies ?",
       "options": [
         {
           "id": "a",

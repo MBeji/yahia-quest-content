@@ -2,27 +2,27 @@
   "title": "Test de compréhension ⭐ : Les algorithmes de tri",
   "questions": [
     {
-      "prompt": "Un programme trie en mémoire centrale les 60 relevés de température rangés dans un tableau. De quelle famille de tris relève-t-il ?",
+      "prompt": "Un programme charge un fichier de 300 notes dans un tableau, trie le tableau, puis réécrit le fichier. Quelle famille de tri ?",
       "options": [
         {
           "id": "a",
-          "text": "Un tri externe, car la mémoire centrale est trop petite"
+          "text": "Externe : les notes viennent d'un fichier"
         },
         {
           "id": "b",
-          "text": "Un tri interne, car toutes les valeurs sont des nombres entiers"
+          "text": "Externe : le résultat est réécrit dans un fichier"
         },
         {
           "id": "c",
-          "text": "Un tri interne, car les données sont en mémoire centrale"
+          "text": "Interne : le tableau trié est en mémoire centrale"
         },
         {
           "id": "d",
-          "text": "Un tri externe, car les données sont rangées dans un tableau"
+          "text": "Interne : il y a moins de 1 000 valeurs à trier"
         }
       ],
       "correctOption": "c",
-      "explanation": "Un tri interne traite une masse de données limitée, stockée en mémoire centrale, par exemple dans un tableau ✓. Rien n'indique que la mémoire soit trop petite : 60 valeurs y tiennent largement, et c'est justement le cas du tri interne. Le type des valeurs (entiers) ne décide pas de la famille. Le tableau est la structure du tri interne ; celle du tri externe est le fichier.",
+      "explanation": "C'est l'endroit où sont les données pendant le tri qui décide : le tableau est en mémoire centrale, donc le tri est interne ✓. Que les notes viennent d'un fichier, ou qu'on les y réécrive, ne change pas le lieu du tri. Aucun seuil comme 1 000 valeurs ne définit les familles.",
       "difficulty": 1
     },
     {
@@ -50,27 +50,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "On applique un premier passage complet du tri à bulles (ordre croissant) à T = [7, 2, 9, 4]. Que contient T ensuite ?",
+      "prompt": "Quel tableau peut-on obtenir après un seul passage complet du tri à bulles en ordre croissant ?",
       "options": [
         {
           "id": "a",
-          "text": "[2, 7, 4, 9]"
+          "text": "[2, 9, 4, 7]"
         },
         {
           "id": "b",
-          "text": "[2, 4, 7, 9]"
+          "text": "[4, 2, 7, 9]"
         },
         {
           "id": "c",
-          "text": "[2, 7, 9, 4]"
+          "text": "[9, 7, 4, 2]"
         },
         {
           "id": "d",
-          "text": "[7, 9, 4, 2]"
+          "text": "[2, 4, 9, 7]"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Passage 1 : 7 > 2 permute, 7 < 9 non, 9 > 4 permute, d'où T = [2, 7, 4, 9] ✓ et le 9 est à sa place. Un seul passage ne trie pas tout : dans [2, 4, 7, 9], le 4 aurait déjà avancé de deux cases. Le tableau [2, 7, 9, 4] est ce qu'on obtient après la première permutation seule. Le tableau [7, 9, 4, 2] est le résultat d'un passage où l'on permute quand le premier est plus petit : un tri décroissant.",
+      "correctOption": "b",
+      "explanation": "Après un passage croissant, la plus grande valeur est à la dernière case : seul un tableau qui finit par 9 convient. [4, 2, 7, 9] est bien obtenu à partir de [7, 4, 2, 9] ✓ : 7 > 4 et 7 > 2 permutent, 7 < 9 non, et le tableau n'est pas encore trié. [2, 9, 4, 7] et [2, 4, 9, 7] supposent que la plus petite valeur arrive en tête, mais n'ont pas le maximum en fin. [9, 7, 4, 2] est trié en ordre décroissant.",
       "difficulty": 1
     },
     {
@@ -94,7 +94,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Avec j > 0, la case 0 n'est jamais comparée. i = 1 : j = 0, la boucle ne démarre pas, T reste [8, 5, 2, 9]. i = 2 : 5 > 2 est décalé, puis j = 0 arrête la boucle : [8, 2, 5, 9]. i = 3 : 5 < 9, rien. Le résultat est [8, 2, 5, 9] ✓ : le 8 n'a jamais bougé. La liste [2, 5, 8, 9] est celle du programme correct. Dans [5, 8, 2, 9], seul le 5 a été inséré avant le 8, ce que la condition j > 0 interdit justement.",
+      "explanation": "Avec j > 0, la case 0 n'est jamais comparée. i = 1 : j = 0, la boucle ne démarre pas, T reste [8, 5, 2, 9]. i = 2 : 5 > 2 est décalé, puis j = 0 arrête la boucle : [8, 2, 5, 9]. i = 3 : 5 < 9, rien. Le résultat est [8, 2, 5, 9] ✓ : le 8 n'a jamais bougé. La liste [2, 5, 8, 9] est celle du programme correct. Dans [5, 8, 2, 9], seul le 5 a été inséré avant le 8, ce que la condition j > 0 interdit justement. Dans [2, 8, 5, 9], le 2 aurait atteint la case 0, que la boucle ne permet jamais de libérer.",
       "difficulty": 2
     },
     {
@@ -114,11 +114,11 @@
         },
         {
           "id": "d",
-          "text": "T[0] ≤ T[1] ≤ T[2] ≤ T[3]"
+          "text": "T[0] ≤ T[2] et T[2] ≤ T[4]"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le passage de pas 4 trie chaque sous-vecteur d'indices distants de 4, dont {0, 4, 8} : donc T[0] ≤ T[4] ≤ T[8] ✓. Il ne compare jamais deux cases voisines, donc T[0], T[1] et T[2] peuvent être dans n'importe quel ordre, de même que les cases 0 à 3. La plus petite valeur peut se trouver en case 1, 2 ou 3, en tête d'un autre sous-vecteur.",
+      "explanation": "Le passage de pas 4 trie chaque sous-vecteur d'indices distants de 4, dont {0, 4, 8} : donc T[0] ≤ T[4] ≤ T[8] ✓. Il ne compare jamais des cases distantes de 1 ou de 2 : T[0], T[1] et T[2] peuvent être dans n'importe quel ordre, et de même T[0] et T[2], qui sont dans des sous-vecteurs différents. La plus petite valeur peut se trouver en case 1, 2 ou 3, en tête d'un autre sous-vecteur.",
       "difficulty": 2
     }
   ]

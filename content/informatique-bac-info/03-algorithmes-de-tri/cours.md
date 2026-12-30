@@ -15,12 +15,35 @@ Mais un tableau de 40 moyennes en mémoire et un fichier de 10 millions de ligne
 **Tri externe** : méthode pour de grandes masses de données, stockées dans des fichiers.
 :::
 
-| Famille | Où sont les données ? | Structure | Exemple                               |
-| ------- | --------------------- | --------- | ------------------------------------- |
-| Interne | mémoire centrale      | tableau   | 40 moyennes dans un tableau T         |
-| Externe | support de stockage   | fichier   | 10 millions de lignes dans un fichier |
+Le tableau trié contient les mêmes valeurs que le tableau de départ. Les tris de ce chapitre ont en commun le type Tab, la procédure Permuter, qui échange les cases i et j, et un import.
 
-Le tableau trié contient exactement les mêmes valeurs que le tableau de départ, rangées autrement. La famille se lit dans la colonne « Structure ».
+| Nouveau type                |
+| --------------------------- |
+| Tab = Tableau de 100 Entier |
+
+```
+Procédure Permuter (@T : Tab, i, j : Entier)
+DEBUT
+    aux ← T[i]
+    T[i] ← T[j]
+    T[j] ← aux
+FIN
+```
+
+| Objet local | Type/Nature |
+| ----------- | ----------- |
+| aux         | Entier      |
+
+```python
+from numpy import array
+
+def Permuter(T, i, j):
+    aux = T[i]
+    T[i] = T[j]
+    T[j] = aux
+```
+
+En Python, un tableau passé à une procédure est modifié directement : pas besoin de le rendre.
 
 ::: exemple Classer trois situations
 
@@ -45,7 +68,7 @@ Un programme trie les 25 prénoms d'une classe lus dans un tableau, un autre tri
 
 ---
 
-Les 25 prénoms sont en mémoire centrale, dans un tableau : tri interne. Les 8 millions d'enregistrements sont une grande masse stockée dans un fichier : tri externe. La structure qui porte les données, tableau ou fichier, décide de la famille.
+Les 25 prénoms sont triés dans un tableau, en mémoire centrale : tri interne. Les 8 millions d'enregistrements restent dans un fichier pendant le tri : tri externe. L'endroit où sont les données **pendant le tri** décide de la famille.
 :::
 
 ::: retenir
@@ -58,8 +81,7 @@ Pour ranger six élèves par taille, on cherche le plus petit, on le place en t�
 Sur un tableau, où l'on ne sait qu'échanger deux cases, comment faire ?
 
 ::: definition
-Le **tri par sélection** : au tour i, on cherche la position du plus petit élément de T[i..n − 1] et on l'échange avec T[i]. Après n − 1 tours (i de 0 à n − 2), le tableau est trié, car le dernier élément est alors forcément le plus grand.
-La fonction Pos_Min (T, p, n) rend l'**indice** du plus petit élément de T[p..n − 1]. La procédure Permuter (T, i, j) échange les cases i et j.
+Le **tri par sélection** : au tour i, on cherche la position du plus petit élément de T[i..n − 1] et on l'échange avec T[i]. Après n − 1 tours (i de 0 à n − 2), le tableau est trié, car le dernier élément est alors forcément le plus grand. La fonction Pos_Min (T, p, n) rend l'**indice** du plus petit élément de T[p..n − 1].
 :::
 
 ```
@@ -74,13 +96,6 @@ DEBUT
     Retourner m
 FIN
 
-Procédure Permuter (@T : Tab, i, j : Entier)
-DEBUT
-    aux ← T[i]
-    T[i] ← T[j]
-    T[j] ← aux
-FIN
-
 Procédure Tri_Selection (@T : Tab, n : Entier)
 DEBUT
     Pour i de 0 à n - 2 Faire
@@ -92,21 +107,14 @@ DEBUT
 FIN
 ```
 
-Au bac, chaque algorithme est accompagné de ses tableaux de déclaration. Pour Tri_Selection :
+Au bac, chaque module est accompagné du tableau de ses objets locaux :
 
-| Nouveau type               |
-| -------------------------- |
-| Tab = Tableau de 100 Entier |
-
-| Objet    | Type/Nature |
-| -------- | ----------- |
-| i, m     | Entier      |
-| Pos_Min  | Fonction    |
-| Permuter | Procédure   |
+| Module        | Objets locaux | Type/Nature |
+| ------------- | ------------- | ----------- |
+| Pos_Min       | m, i          | Entier      |
+| Tri_Selection | i, m          | Entier      |
 
 ```python
-from numpy import array
-
 def Pos_Min(T, p, n):
     m = p
     for i in range(p + 1, n):
@@ -114,49 +122,23 @@ def Pos_Min(T, p, n):
             m = i
     return m
 
-def Permuter(T, i, j):
-    aux = T[i]
-    T[i] = T[j]
-    T[j] = aux
-
 def Tri_Selection(T, n):
     for i in range(0, n - 1):
         m = Pos_Min(T, i, n)
         if m != i:
             Permuter(T, i, m)
-
-T = array([27, 9, 34, 5, 18, 12])
-Tri_Selection(T, 6)
-print(T)
 ```
-
-En Python, un tableau passé à une procédure est modifié directement : pas besoin de le rendre. La fin d'un `range` est exclue : `range(0, n - 1)` s'arrête à n − 2.
-
-| Tour i | Pos_Min (T, i, 6) | Tableau après le tour  |
-| ------ | ----------------- | ---------------------- |
-| départ |                   | [27, 9, 34, 5, 18, 12] |
-| 0      | 3 (valeur 5)      | [5, 9, 34, 27, 18, 12] |
-| 1      | 1 (valeur 9)      | [5, 9, 34, 27, 18, 12] |
-| 2      | 5 (valeur 12)     | [5, 9, 12, 27, 18, 34] |
-| 3      | 4 (valeur 18)     | [5, 9, 12, 18, 27, 34] |
-| 4      | 4 (valeur 27)     | [5, 9, 12, 18, 27, 34] |
 
 ::: exemple Suivre le tri de [27, 9, 34, 5, 18, 12]
 
-1. Tour 0 : le plus petit de T[0..5] est 5, à l'indice 3 ; on l'échange avec T[0], et 27 part à l'indice 3.
-2. Tour 1 : le plus petit de T[1..5] est 9, déjà à l'indice 1 ; m = i, aucun échange.
-3. Tours 2 et 3 : 12 (indice 5) puis 18 (indice 4) viennent prendre les indices 2 et 3.
-4. Tour 4 : 27 est déjà à l'indice 4, et 34 reste à l'indice 5 : le tableau est trié après n − 1 = 5 tours ✓.
+1. Tour 0 (`range(0, n - 1)` va de 0 à n − 2) : le plus petit de T[0..5] est 5, à l'indice 3 ; on l'échange avec T[0] : [5, 9, 34, 27, 18, 12].
+2. Tour 1 : le plus petit de T[1..5] est 9, déjà à l'indice 1 ; m = i, aucun échange. Tour 2 : 12 (indice 5) prend l'indice 2 : [5, 9, 12, 27, 18, 34]. Tour 3 : 18 (indice 4) prend l'indice 3 : [5, 9, 12, 18, 27, 34].
+3. Tour 4 : 27 est déjà à l'indice 4 : le tableau est trié après n − 1 = 5 tours ✓.
 
-:::
-
-::: piege
-**Erreur : chercher le minimum dans tout le tableau à chaque tour.** On écrit Pos_Min (T, 0, n) dans la boucle. L'erreur tente parce que « le plus petit » semble se dire sans borne. Mais les cases 0 à i − 1 contiennent déjà les plus petits : au tour 1, Pos_Min (T, 0, n) rend 0 (le 5 est le minimum global) et le programme échange T[1] avec T[0] : le 5 quitte sa place. La recherche porte sur T[i..n − 1], jamais plus loin en arrière.
 :::
 
 ::: propriete
-Il y a n − 1 tours et au plus un échange par tour. Après le tour i, les i + 1 plus petits éléments sont à leur place définitive.
-Cas limite : si le minimum est déjà à l'indice i, on n'échange rien (tours 1 et 4 ci-dessus) ; un tableau déjà trié fait quand même les n − 1 recherches.
+Il y a n − 1 tours et au plus un échange par tour ; après le tour i, les i + 1 plus petits éléments sont à leur place définitive. Cas limite : un tableau déjà trié fait quand même les n − 1 recherches.
 :::
 
 ::: verifie À toi : deux tours de sélection
@@ -178,10 +160,8 @@ En parcourant la file plusieurs fois de cette façon, que garantit un parcours, 
 
 ::: definition
 Le **tri à bulles** compare les valeurs **voisines** T[j] et T[j + 1] et les **permute** si elles ne sont pas dans le bon ordre. Après un passage, la plus grande valeur est dans la dernière case examinée : le passage suivant porte sur les cases restantes. L'algorithme s'arrête quand un passage ne fait aucune permutation.
-Au pire des cas, il faut n passages : n − 1 qui permutent, puis un n-ième passage vide qui constate qu'il n'y a plus de permutation.
+Au pire des cas, il faut n passages : n − 1 qui permutent, puis un n-ième passage vide qui constate qu'il n'y a plus de permutation. La variable fin est l'indice de la dernière case examinée par le passage.
 :::
-
-La variable fin est l'indice de la dernière case examinée par le passage. Permuter est la procédure de la section précédente.
 
 ```
 Procédure Tri_Bulles (@T : Tab, n : Entier)
@@ -196,7 +176,7 @@ DEBUT
             FinSi
         Fin Pour
         fin ← fin - 1
-    Jusqu'à NON echange
+    Jusqu'à Non echange
 FIN
 ```
 
@@ -213,7 +193,12 @@ def Tri_Bulles(T, n):
         fin = fin - 1
 ```
 
-Python n'a pas de boucle Répéter. La condition du `while` est une condition de **continuation** : « Jusqu'à NON echange » devient `while echange`, et l'on met echange à True avant la boucle pour y entrer.
+| Objets locaux | Type/Nature |
+| ------------- | ----------- |
+| fin, j        | Entier      |
+| echange       | Booléen     |
+
+Python n'a pas de boucle Répéter. La condition du `while` est une condition de **continuation** : « Jusqu'à Non echange » devient `while echange`, et l'on met echange à True avant la boucle pour y entrer.
 
 ::: exemple Suivre le tri de [6, 4, 9, 2, 7]
 
@@ -225,7 +210,7 @@ Python n'a pas de boucle Répéter. La condition du `while` est une condition de
 :::
 
 ::: piege
-**Erreur : croire que la plus petite valeur remonte aussi vite que la plus grande.** On pense qu'après un passage, la plus petite valeur est en tête. L'erreur tente par symétrie avec la plus grande. Mais les comparaisons avancent dans un seul sens : la plus grande voyage jusqu'au bout en un passage, la plus petite recule d'une seule case par passage. Pour [2, 3, 4, 5, 1], un passage donne [2, 3, 4, 1, 5] : le 1 n'a avancé que d'une case, et il faut 5 passages au total.
+**Erreur : croire que la plus petite valeur remonte aussi vite que la plus grande.** On pense qu'après un passage, la plus petite valeur est en tête. L'erreur tente par symétrie avec la plus grande. Mais les comparaisons avancent dans un seul sens : la plus grande voyage jusqu'au bout en un passage, la plus petite n'avance que d'une case vers le début par passage. Pour [2, 3, 4, 5, 1], un passage donne [2, 3, 4, 1, 5] : le 1 n'a avancé que d'une case, et il faut 5 passages au total.
 :::
 
 ::: propriete
@@ -260,7 +245,7 @@ DEBUT
     Pour i de 1 à n - 1 Faire
         Tmp ← T[i]
         j ← i - 1
-        Tant que (j ≥ 0) ET (T[j] > Tmp) Faire
+        Tant que (j ≥ 0) Et (T[j] > Tmp) Faire
             T[j + 1] ← T[j]
             j ← j - 1
         Fin Tant que
@@ -280,6 +265,10 @@ def Tri_Insertion(T, n):
         T[j + 1] = Tmp
 ```
 
+| Objets locaux | Type/Nature |
+| ------------- | ----------- |
+| i, j, Tmp     | Entier      |
+
 | i      | Tmp | Éléments décalés | Tableau après le tour |
 | ------ | --- | ---------------- | --------------------- |
 | départ |     |                  | [14, 6, 21, 3, 9]     |
@@ -291,7 +280,7 @@ def Tri_Insertion(T, n):
 ::: exemple Suivre le tour i = 3
 
 1. Au début, T[0..2] = [6, 14, 21] est trié. On sauvegarde Tmp ← T[3], donc Tmp = 3, car la case 3 va être recouverte.
-2. j part de 2 : 21 > 3, on le copie en case 3 ; 14 > 3, on le copie en case 2 ; 6 > 3, on le copie en case 1. Alors j vaut −1 : j ≥ 0 est faux et la boucle s'arrête. Python s'arrête à la première condition fausse d'un `and` : il faut donc écrire `j >= 0` en premier. Sinon il lirait T[−1], qui est la **dernière** case, sans signaler d'erreur.
+2. j part de 2 : 21 > 3, on le copie en case 3 ; 14 > 3, on le copie en case 2 ; 6 > 3, on le copie en case 1. Alors j vaut −1 : j ≥ 0 est faux et la boucle s'arrête. Sans ce test `j >= 0`, Python lirait T[−1], la **dernière** case, sans signaler d'erreur. Règle sûre : l'écrire en premier, car en algorithmique T[−1] n'existe pas.
 3. On range T[j + 1] ← Tmp, soit T[0] ← 3 : T = [3, 6, 14, 21, 9] ✓.
 
 :::
@@ -323,8 +312,7 @@ Avec l'insertion, une petite valeur située au bout d'un tableau de 1 000 cases 
 Peut-on la faire sauter plus loin d'un coup ?
 
 ::: definition
-Le **tri Shell** (Donald Shell, 1959) est une variante du tri par insertion : on trie séparément, par insertion, les **sous-vecteurs** formés des éléments distants de p cases, où p est le **pas**, puis on diminue p jusqu'à 1. Le dernier passage (p = 1) est l'insertion simple, sur un tableau déjà dégrossi.
-**Suite des pas** : p ← 3p + 1 donne 1, 4, 13, 40, 121, … On monte tant que p < n, puis on redescend par p ← p Div 3.
+Le **tri Shell** (Donald Shell, 1959) est une variante du tri par insertion : on trie séparément, par insertion, les **sous-vecteurs** formés des éléments distants de p cases, où p est le **pas**, puis on diminue p jusqu'à 1. Le dernier passage (p = 1) est l'insertion simple, sur un tableau déjà dégrossi. **Suite des pas** : p ← 3p + 1 donne 1, 4, 13, 40, 121, … On monte tant que p < n, puis on redescend par p ← p Div 3.
 :::
 
 ```
@@ -339,7 +327,7 @@ DEBUT
         Pour i de p à n - 1 Faire
             valeur ← T[i]
             j ← i
-            Tant que (j ≥ p) ET (T[j - p] > valeur) Faire
+            Tant que (j ≥ p) Et (T[j - p] > valeur) Faire
                 T[j] ← T[j - p]
                 j ← j - p
             Fin Tant que
@@ -365,14 +353,15 @@ def Tri_Shell(T, n):
             T[j] = valeur
 ```
 
-Div s'écrit `//`. Avec `/`, p deviendrait un réel et `range(p, n)` provoquerait une erreur.
+| Objets locaux   | Type/Nature |
+| --------------- | ----------- |
+| p, i, j, valeur | Entier      |
 
 ::: exemple Un passage de pas 4 sur 10 éléments
 
-1. Les pas : p vaut 0, 1, 4, 13 ; 13 n'est pas inférieur à n = 10, la montée s'arrête. La descente donne 13 Div 3 = 4, puis 4 Div 3 = 1 : on utilise les pas 4 puis 1.
-2. T = [23, 8, 41, 15, 4, 30, 12, 27, 6, 19]. Pas 4, sous-vecteurs : indices {0, 4, 8} = (23, 4, 6), {1, 5, 9} = (8, 30, 19), {2, 6} = (41, 12), {3, 7} = (15, 27).
-3. Chacun est trié par insertion : (4, 6, 23), (8, 19, 30), (12, 41), et (15, 27) ne change pas. T = [4, 8, 12, 15, 6, 19, 41, 27, 23, 30].
-4. Pas 1 : insertion simple, 7 décalages seulement ; T = [4, 6, 8, 12, 15, 19, 23, 27, 30, 41] ✓. Avec 4 décalages au pas 4, le total est 11, contre 25 pour l'insertion seule.
+1. Les pas (Div s'écrit `//` ; avec `/`, p serait un réel et `range(p, n)` une erreur) : p vaut 0, 1, 4, 13 ; 13 n'est pas inférieur à n = 10, la montée s'arrête. La descente donne 13 Div 3 = 4, puis 4 Div 3 = 1 : on utilise les pas 4 puis 1.
+2. T = [23, 8, 41, 15, 4, 30, 12, 27, 6, 19]. Pas 4, sous-vecteurs : indices {0, 4, 8} = (23, 4, 6), {1, 5, 9} = (8, 30, 19), {2, 6} = (41, 12), {3, 7} = (15, 27). Chacun est trié par insertion : (4, 6, 23), (8, 19, 30), (12, 41), et (15, 27) ne change pas. T = [4, 8, 12, 15, 6, 19, 41, 27, 23, 30].
+3. Pas 1 : insertion simple, 7 décalages seulement ; T = [4, 6, 8, 12, 15, 19, 23, 27, 30, 41] ✓. Avec 4 décalages au pas 4, le total est 11, contre 25 pour l'insertion seule.
 
 :::
 
@@ -380,17 +369,12 @@ Div s'écrit `//`. Avec `/`, p deviendrait un réel et `range(p, n)` provoquerai
 **Erreur : s'arrêter après le pas 4.** On voit que les plus grandes valeurs sont allées vers la fin et l'on juge le tableau trié. L'erreur tente parce que le désordre a beaucoup diminué. Mais le pas 4 ne compare que des cases distantes de 4 : dans [4, 8, 12, 15, 6, 19, …], le 6 est derrière 15, 12 et 8 sans jamais avoir été comparé à eux. Seul le pas 1, qui compare les voisins, garantit un tableau trié.
 :::
 
-::: propriete
-Le premier pas utilisé est le plus grand terme de la suite strictement inférieur à n : 13 pour n = 14 ou 15 ; pour n = 13, c'est 4, car 13 n'est pas inférieur à 13.
-Cas limite : pour 2 ≤ n ≤ 4, le premier pas est déjà 1 et le tri Shell est l'insertion simple.
-:::
-
 ::: verifie À toi : la suite des pas
-Quels pas le tri Shell utilise-t-il, dans l'ordre, pour n = 45 ?
+Quels pas le tri Shell utilise-t-il, dans l'ordre, pour n = 13 ? Et pour n = 14 ?
 
 ---
 
-La montée donne p = 0, 1, 4, 13, 40 (40 < 45), puis 121 : on s'arrête sur 121, qui n'est pas inférieur à 45. La descente donne 121 Div 3 = 40, 40 Div 3 = 13, 13 Div 3 = 4, 4 Div 3 = 1. Les pas sont donc 40, 13, 4, 1.
+Pour n = 13, la montée s'arrête sur 13, qui n'est pas inférieur à 13 : les pas sont 4, 1. Pour n = 14, la montée continue jusqu'à 40 : les pas sont 13, 4, 1. Le premier pas est le plus grand terme de la suite **strictement** inférieur à n.
 :::
 
 ::: retenir
@@ -403,6 +387,7 @@ Un professeur veut le classement de sa classe sans toucher à la liste d'origine
 Peut-on construire un second tableau, trié, à côté du premier ?
 
 ::: definition
+Le **tri par comptage** décrit ici est différent du tri comptage du chapitre facultatif.
 Le **rang** d'une valeur, dans un classement du plus grand au plus petit, vaut 1 plus le nombre de valeurs **strictement supérieures**. Deux valeurs égales ont le même rang (ex æquo).
 Le **tri par comptage** range chaque élément de T, dans un tableau résultat R, à l'indice égal au nombre d'éléments **strictement inférieurs** (valeurs distinctes).
 Le **tri par création** remplit R case après case : à chaque fois, il cherche le plus petit élément de T pas encore pris, le recopie, puis le marque comme pris.
@@ -421,26 +406,11 @@ DEBUT
         R[nb] ← T[i]
     Fin Pour
 FIN
-
-Procédure Tri_Creation (T : Tab, @R : Tab, n : Entier)
-DEBUT
-    Pour i de 0 à n - 1 Faire
-        Pris[i] ← Faux
-    Fin Pour
-    Pour k de 0 à n - 1 Faire
-        m ← -1
-        Pour i de 0 à n - 1 Faire
-            Si NON Pris[i] ET ((m = -1) OU (T[i] < T[m])) Alors
-                m ← i
-            FinSi
-        Fin Pour
-        R[k] ← T[m]
-        Pris[m] ← Vrai
-    Fin Pour
-FIN
 ```
 
-Pris est un tableau de booléens, local à Tri_Creation. La valeur m = −1 signifie « aucun candidat pour l'instant ».
+| Module       | Objets locaux | Type/Nature |
+| ------------ | ------------- | ----------- |
+| Tri_Comptage | i, j, nb      | Entier      |
 
 ```python
 def Tri_Comptage(T, R, n):
@@ -450,23 +420,6 @@ def Tri_Comptage(T, R, n):
             if T[j] < T[i]:
                 nb = nb + 1
         R[nb] = T[i]
-
-def Tri_Creation(T, R, n):
-    Pris = array([False] * n)
-    for k in range(0, n):
-        m = -1
-        for i in range(0, n):
-            if not Pris[i] and (m == -1 or T[i] < T[m]):
-                m = i
-        R[k] = T[m]
-        Pris[m] = True
-
-T = array([17, 4, 12, 9, 25, 1])
-R = array([0] * 6)
-Tri_Comptage(T, R, 6)
-print(R)
-Tri_Creation(T, R, 6)
-print(R)
 ```
 
 ::: exemple Calculer des rangs, puis trier sans déplacer
@@ -521,26 +474,14 @@ Pour trier un tableau d'enregistrements selon un champ, appelé **clé** du tri,
 | i, j     | Entier      |
 | Tmp      | Eleve       |
 
-Voici le tri par insertion, par moyennes **décroissantes** : on décale les fiches dont la moyenne est plus petite que celle de Tmp.
+Voici le tri par insertion, par moyennes **décroissantes**. Tri_Moyenne reprend Tri_Insertion ; seuls changent l'en-tête et le test :
 
 ```
 Procédure Tri_Moyenne (@T : Tab_El, n : Entier)
-DEBUT
-    Pour i de 1 à n - 1 Faire
-        Tmp ← T[i]
-        j ← i - 1
-        Tant que (j ≥ 0) ET (T[j].moy < Tmp.moy) Faire
-            T[j + 1] ← T[j]
-            j ← j - 1
-        Fin Tant que
-        T[j + 1] ← Tmp
-    Fin Pour
-FIN
+Tant que (j ≥ 0) Et (T[j].moy < Tmp.moy) Faire
 ```
 
 ```python
-from numpy import array
-
 def Tri_Moyenne(T, n):
     for i in range(1, n):
         Tmp = T[i]
@@ -561,26 +502,22 @@ for i in range(0, 5):
     print(E[i]['nom'], E[i]['moy'])
 ```
 
-Ici, `array([dict()] * 5)` prépare cinq cases, puis chaque case reçoit sa propre fiche.
-
 ::: exemple Suivre le tri des cinq fiches
 
 1. Au départ : Rim 11,5 ; Sami 16 ; Nour 9 ; Walid 16 ; Ines 13. Tour 1 : Rim a une moyenne plus petite que Sami, on la décale : Sami, Rim.
-2. Tour 2 : Nour reste à sa place, car 11,5 n'est pas inférieur à 9.
-3. Tour 3 : Walid (16) fait décaler Nour et Rim, puis s'arrête derrière Sami, car 16 n'est pas inférieur à 16.
-4. Tour 4 : Ines (13) fait décaler Nour et Rim. Résultat : Sami, Walid, Ines, Rim, Nour ✓. À égalité, Sami reste devant Walid, comme au départ.
+2. Tour 2 : Nour reste à sa place, car 11,5 n'est pas inférieur à 9. Tour 3 : Walid (16) fait décaler Nour et Rim, puis s'arrête derrière Sami, car 16 n'est pas inférieur à 16.
+3. Tour 4 : Ines (13) fait décaler Nour et Rim. Résultat : Sami, Walid, Ines, Rim, Nour ✓. À égalité, Sami reste devant Walid, comme au départ.
 
 :::
 
-Pour permuter deux fiches, la procédure Permuter (T, i, j) convient telle quelle. En Python, `aux = T[i]` ne fabrique pas une copie de la fiche : c'est un second nom de la même fiche. Cela ne gêne pas ici : `T[i] = T[j]` puis `T[j] = aux` changent seulement la fiche que désigne chaque case, sans modifier aucune fiche. Pour les mêmes raisons, `Tmp = T[i]` et `T[j + 1] = T[j]` sont sans danger. En algorithmique, chaque ← recopie tous les champs.
+Pour permuter deux fiches, la procédure Permuter (T, i, j) convient telle quelle. En Python, `aux = T[i]` ne fabrique pas une copie de la fiche : c'est un second nom de la même fiche. Cela ne gêne pas ici : `T[i] = T[j]` puis `T[j] = aux` changent seulement la fiche que désigne chaque case, sans modifier aucune fiche. Pour les mêmes raisons, `Tmp = T[i]` et `T[j + 1] = T[j]` sont sans danger ; en algorithmique, chaque ← recopie tous les champs.
 
 ::: piege
 **Erreur : permuter seulement le champ qui sert à comparer.** On échange T[i].moy et T[j].moy, puisque c'est la moyenne qu'on trie. L'erreur tente parce que le test ne lit que ce champ. Mais les noms restent en place : Rim recevrait la moyenne de Sami. Une fiche se déplace en entier. De même, on ne compare pas deux fiches entières : `T[i] < T[j]` n'a pas de sens et Python le refuse.
 :::
 
 ::: propriete
-L'insertion et les bulles, avec un test strict, laissent deux fiches de même clé dans leur ordre de départ. La sélection, qui échange des cases éloignées, peut changer cet ordre.
-Cas limite : si l'énoncé fournit Permuter (V1, V2) sur deux fiches, on l'appelle en algorithmique avec Permuter (T[i], T[j]). En Python, on passe le tableau et les deux indices : une procédure qui échange seulement ses paramètres V1 et V2 ne change rien dans le tableau.
+L'insertion et les bulles, avec un test strict, laissent deux fiches de même clé dans leur ordre de départ. Cas limite : la sélection, qui échange des cases éloignées, peut changer cet ordre.
 :::
 
 ::: verifie À toi : changer de clé
@@ -597,34 +534,29 @@ Trier des fiches : on compare la clé, on déplace la fiche entière.
 
 ## 🥇 Trier selon deux champs
 
-Au tournoi de handball, les équipes sont classées par points. À égalité de points, c'est la différence de buts qui départage.
+Au tournoi de handball, les équipes sont classées par points ; à égalité de points, c'est la différence de buts qui départage.
 Comment faire tenir cette règle dans un seul tri ?
 
 ::: definition
-Un tri à **deux clés** compare d'abord la **clé principale** ; la **clé secondaire** ne sert que si les deux clés principales sont égales. Deux voisins a puis b sont mal rangés si a est battu sur la clé principale, **ou** si les clés principales sont égales **et** a est battu sur la clé secondaire.
+Un tri à **deux clés** compare d'abord la **clé principale** ; la **clé secondaire** ne sert que si les deux clés principales sont égales. Deux voisins a puis b sont mal rangés si a est mal rangé sur la clé principale, **ou** si les clés principales sont égales **et** a est mal rangé sur la clé secondaire. En ordre décroissant, mal rangé veut dire a < b ; en ordre croissant, a > b. On peut aussi trier d'abord selon la clé secondaire, puis selon la clé principale avec un tri qui garde l'ordre des égaux.
 :::
+
+| Nouveaux types                 |
+| ------------------------------ |
+| Equipe = Enregistrement        |
+| nom : Chaîne de caractères     |
+| pts, dif : Entier              |
+| Fin                            |
+| Tab_Eq = Tableau de 16 Equipe  |
 
 ```
 Fonction Mal_Places (a, b : Equipe) : Booléen
 DEBUT
-    Retourner (a.pts < b.pts) OU ((a.pts = b.pts) ET (a.dif < b.dif))
-FIN
-
-Procédure Classer (@T : Tab_Eq, n : Entier)
-DEBUT
-    fin ← n - 1
-    Répéter
-        echange ← Faux
-        Pour j de 0 à fin - 1 Faire
-            Si Mal_Places (T[j], T[j + 1]) Alors
-                Permuter (T, j, j + 1)
-                echange ← Vrai
-            FinSi
-        Fin Pour
-        fin ← fin - 1
-    Jusqu'à NON echange
+    Retourner (a.pts < b.pts) Ou ((a.pts = b.pts) Et (a.dif < b.dif))
 FIN
 ```
+
+Classer est Tri_Bulles, où le test devient Mal_Places (T[j], T[j + 1]) ; mêmes objets locaux.
 
 ```python
 def Mal_Places(a, b):
@@ -651,13 +583,6 @@ for i in range(0, 4):
     print(Q[i]['nom'], Q[i]['pts'], Q[i]['dif'])
 ```
 
-| Équipe au départ | Points | Différence |
-| ---------------- | ------ | ---------- |
-| Aigles           | 7      | 2          |
-| Lynx             | 9      | −1         |
-| Cerfs            | 7      | 5          |
-| Ours             | 9      | 4          |
-
 ::: exemple Classer les quatre équipes
 
 1. Passage 1 : Aigles a moins de points que Lynx, on permute. Aigles et Cerfs ont 7 points et 2 < 5, on permute. Aigles a moins de points que Ours, on permute. Ordre : Lynx, Cerfs, Ours, Aigles.
@@ -668,21 +593,11 @@ for i in range(0, 4):
 :::
 
 ::: piege
-**Erreur : relier les deux clés par un seul OU.** On écrit (a.pts < b.pts) OU (a.dif < b.dif). L'erreur tente parce que la règle parle des points « ou » de la différence. Mais pour Lynx (9 ; −1) suivi de Cerfs (7 ; 5), la différence fait permuter ; puis les points font permuter en sens inverse, et ainsi sans fin : la boucle ne s'arrête jamais. La clé secondaire ne doit être lue que si les points sont égaux.
-:::
-
-::: methode
-**Écrire le test à deux clés.**
-
-1. Nommer la clé principale et son sens, puis la clé secondaire et son sens.
-2. Écrire « mal rangés sur la principale » OU (« principales égales » ET « mal rangés sur la secondaire »).
-3. Choisir le signe de chaque clé : en ordre décroissant, mal rangé veut dire a < b ; en ordre croissant, a > b.
-
-Autre voie : trier d'abord selon la clé secondaire, puis selon la clé principale avec un tri qui garde l'ordre des égaux.
+**Erreur : relier les deux clés par un seul Ou.** On écrit (a.pts < b.pts) Ou (a.dif < b.dif). L'erreur tente parce que la règle parle des points « ou » de la différence. Mais pour Lynx (9 ; −1) suivi de Cerfs (7 ; 5), la différence fait permuter : les quatre équipes finissent dans l'ordre Ours, Cerfs, Lynx, Aigles, et Cerfs (7 points) passe devant Lynx (9 points). La clé secondaire ne doit être lue que si les points sont égaux.
 :::
 
 ::: verifie À toi : appliquer le test
-Avec les équipes du tableau, que rend Mal_Places (a, b) pour a = Lynx et b = Ours ? Et pour a = Ours et b = Cerfs ?
+Avec les équipes de l'exemple, que rend Mal_Places (a, b) pour a = Lynx et b = Ours ? Et pour a = Ours et b = Cerfs ?
 
 ---
 
@@ -692,6 +607,10 @@ Lynx et Ours ont 9 points chacun : la différence départage, et −1 < 4, donc 
 ::: retenir
 À deux clés : la clé secondaire ne départage que les fiches de même clé principale ; chaque clé a son propre sens.
 :::
+
+> 🗡️ Pour reconnaître un tri sur une trace, regarde l'état intermédiaire : minimum placé en tête (sélection), plus grande valeur en fin (bulles), début trié mais incomplet (insertion), éléments éloignés comparés (Shell), second tableau rempli sans toucher au premier (comptage ou création).
+
+> 🏆 Porte franchie ! Tu sais ranger des nombres et des fiches, avec une ou deux clés. Prochaine arène : les algorithmes récurrents.
 
 ## 🧭 Pour aller plus loin — la fusion et le tri par fusion
 
@@ -706,7 +625,7 @@ DEBUT
     c1 ← 0
     c2 ← 0
     Pour c de 0 à n1 + n2 - 1 Faire
-        Si (c2 = n2) OU ((c1 < n1) ET (T1[c1] < T2[c2])) Alors
+        Si (c2 = n2) Ou ((c1 < n1) Et (T1[c1] < T2[c2])) Alors
             T[c] ← T1[c1]
             c1 ← c1 + 1
         Sinon
@@ -737,7 +656,3 @@ print(T)
 ```
 
 Avec ces tableaux, T reçoit 4, 6, 7, 9, 15, 18, puis T2 est épuisé et 22 est recopié sans comparaison. Le **tri par fusion** coupe un tableau en deux, trie chaque moitié de la même façon (récursivement), puis fusionne. Il demande un tableau intermédiaire aussi grand que le tableau à trier.
-
-> 🗡️ Pour reconnaître un tri sur une trace, regarde l'état intermédiaire : minimum placé en tête (sélection), plus grande valeur en fin (bulles), début trié mais incomplet (insertion), éléments éloignés comparés (Shell), second tableau rempli sans toucher au premier (comptage ou création).
-
-> 🏆 Porte franchie ! Tu sais ranger des nombres et des fiches, avec une ou deux clés. Prochaine arène : les algorithmes récurrents.

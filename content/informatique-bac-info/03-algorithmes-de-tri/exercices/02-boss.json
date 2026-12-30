@@ -8,37 +8,41 @@
   "questions": [
     {
       "type": "multi",
-      "prompt": "Parmi ces affirmations sur les algorithmes de tri, lesquelles sont vraies ?",
+      "prompt": "Parmi ces affirmations sur les tris, lesquelles sont vraies ?",
       "options": [
         {
           "id": "a",
-          "text": "Si le tri à bulles s'arrête après un seul passage, le tableau reçu était déjà trié"
+          "text": "Sur [20, 30, 40, 10], l'insertion fait 3 décalages et les bulles 3 permutations"
         },
         {
           "id": "b",
-          "text": "Le tri par sélection fait autant de comparaisons T[i] < T[m] sur un tableau trié que sur un tableau mélangé"
+          "text": "Sur [5, 1, 2, 3, 4], les bulles s'arrêtent après 2 passages"
         },
         {
           "id": "c",
-          "text": "Chaque tour du tri par insertion décale au plus un élément"
+          "text": "Sur 10 valeurs déjà triées, la sélection fait 45 comparaisons"
         },
         {
           "id": "d",
-          "text": "Le tri Shell peut s'arrêter après le passage de pas 4, car le tableau est alors trié"
+          "text": "Sur [5, 1, 2, 3, 4], la sélection ne fait qu'un échange"
         },
         {
           "id": "e",
-          "text": "À notes égales, un tri par insertion qui teste > sur la note garde les deux fiches dans leur ordre de départ"
+          "text": "En Python, après aux = T[i] sur une fiche, aux en est une copie indépendante"
+        },
+        {
+          "id": "f",
+          "text": "« Jusqu'à Non echange » s'écrit en Python while not echange"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
           "b",
-          "e"
+          "c"
         ]
       },
-      "explanation": "Un passage sans aucune permutation prouve que chaque paire de voisins était bien rangée : le tableau était trié ✓. La sélection parcourt toujours toute la partie non triée, quelles que soient les valeurs : le nombre de comparaisons ne change pas ✓. Une fiche de même note n'est jamais décalée par le test strict >, donc l'ordre de départ est gardé ✓. L'insertion peut décaler plusieurs éléments : pour [3, 4, 5, 2], le dernier tour décale 5, 4 et 3. Un passage de pas 4 ne compare que des cases distantes de 4 : pour [5, 9, 1, 4, 7, 3], il donne [5, 3, 1, 4, 7, 9], qui n'est pas trié.",
+      "explanation": "Sur [20, 30, 40, 10], seule la valeur 10 est mal placée : elle fait reculer 40, 30 et 20 (3 décalages), et les bulles la font avancer par 3 permutations ✓. Sur [5, 1, 2, 3, 4], le premier passage des bulles amène 5 en fin, le second ne permute rien : 2 passages ✓. La sélection compare 9 + 8 + … + 1 = 45 fois, même sur un tableau trié ✓. Sur [5, 1, 2, 3, 4], la sélection fait 4 échanges : à chaque tour, le 5 est repoussé d'une case. En Python, aux = T[i] ne copie pas une fiche : c'est un second nom de la même fiche. « Jusqu'à » donne la condition d'arrêt : en Python, on écrit la condition de continuation, while echange.",
       "difficulty": 2
     },
     {
@@ -62,27 +66,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "On applique le tri Shell à T = [34, 7, 21, 12, 29, 3, 18, 9] (n = 8). Que contient T juste après le passage de pas 4 ?",
+      "prompt": "T contient 8 valeurs et vient de subir le passage de pas 4 du tri Shell. Lequel de ces tableaux peut être T ?",
       "options": [
         {
           "id": "a",
-          "text": "[29, 7, 21, 12, 34, 3, 18, 9]"
+          "text": "[5, 31, 12, 20, 8, 9, 10, 30]"
         },
         {
           "id": "b",
-          "text": "[29, 3, 18, 9, 34, 7, 21, 12]"
+          "text": "[5, 12, 20, 31, 8, 9, 10, 30]"
         },
         {
           "id": "c",
-          "text": "[7, 12, 21, 34, 3, 9, 18, 29]"
+          "text": "[5, 12, 8, 20, 9, 10, 30, 31]"
         },
         {
           "id": "d",
-          "text": "[3, 7, 9, 12, 18, 21, 29, 34]"
+          "text": "[12, 5, 30, 8, 20, 9, 31, 10]"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Les sous-vecteurs de pas 4 sont les indices {0, 4} = (34, 29), {1, 5} = (7, 3), {2, 6} = (21, 18) et {3, 7} = (12, 9) ; chacun est trié : (29, 34), (3, 7), (18, 21), (9, 12), d'où [29, 3, 18, 9, 34, 7, 21, 12] ✓. Le tableau [29, 7, 21, 12, 34, 3, 18, 9] ne traite que le premier sous-vecteur. Le tableau [7, 12, 21, 34, 3, 9, 18, 29] trie deux blocs de quatre cases consécutives, ce qui confond le pas avec une découpe en blocs. Le tableau trié [3, 7, 9, 12, 18, 21, 29, 34] est le résultat final, obtenu seulement après le passage de pas 1.",
+      "correctOption": "d",
+      "explanation": "Après le pas 4, chaque sous-vecteur {0, 4}, {1, 5}, {2, 6}, {3, 7} est trié : T[i] ≤ T[i + 4] pour i de 0 à 3. [12, 5, 30, 8, 20, 9, 31, 10] vérifie 12 ≤ 20, 5 ≤ 9, 30 ≤ 31 et 8 ≤ 10 ✓, même s'il est loin d'être trié. [5, 12, 20, 31, 8, 9, 10, 30] a 12 devant 9 à quatre cases d'écart. [5, 12, 8, 20, 9, 10, 30, 31] a 12 devant 10, bien qu'il paraisse presque trié. [5, 31, 12, 20, 8, 9, 10, 30] a 31 devant 9.",
       "difficulty": 3
     },
     {
@@ -118,11 +122,11 @@
         },
         {
           "id": "b",
-          "text": "7 et 6"
+          "text": "5 et 2"
         },
         {
           "id": "c",
-          "text": "4 et 1"
+          "text": "1 et 2"
         },
         {
           "id": "d",
@@ -130,7 +134,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour 11, les cinq autres moyennes sont strictement supérieures : rang 1 + 5 = 6. Pour 14, seules les deux moyennes 17 sont strictement supérieures : rang 1 + 2 = 3 ✓. Les rangs 7 et 6 comptent chaque élève lui-même avec ≥. Les rangs 4 et 1 sont les numéros d'ordre de saisie (la moyenne 11 est saisie en quatrième, la première 14 en premier) et non des rangs. Les rangs 3 et 2 numérotent les valeurs distinctes 17, 14, 11 sans tenir compte des ex æquo, qui font sauter des rangs.",
+      "explanation": "Pour 11, les cinq autres moyennes sont strictement supérieures : rang 1 + 5 = 6. Pour 14, seules les deux moyennes 17 sont strictement supérieures : rang 1 + 2 = 3 ✓. Les rangs 5 et 2 oublient d'ajouter 1. Les rangs 1 et 2 comptent les valeurs strictement inférieures, donc classent du plus faible au plus fort. Les rangs 3 et 2 numérotent les valeurs distinctes 17, 14, 11 sans tenir compte des ex æquo, qui font sauter des rangs.",
       "difficulty": 3
     }
   ]

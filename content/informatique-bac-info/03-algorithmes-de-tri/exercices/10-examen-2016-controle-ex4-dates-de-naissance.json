@@ -37,27 +37,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "On trie un tableau T_DN de dates. Chaque date est un enregistrement : jour, mois, annee (entiers).\nLa fonction Apres (a, b) doit rendre vrai exactement quand la date a est postérieure à la date b. Dans une expression sans parenthèses, ET est évalué avant OU. Quelle expression convient ?",
+      "prompt": "On trie un tableau T_DN de dates. Chaque date est un enregistrement : jour, mois, annee (entiers).\nLa fonction Apres (a, b) doit rendre vrai exactement quand la date a est postérieure à la date b. Dans une expression sans parenthèses, Et est évalué avant Ou. Quelle expression convient ?",
       "options": [
         {
           "id": "a",
-          "text": "(a.annee > b.annee) OU (a.mois > b.mois) OU (a.jour > b.jour)"
+          "text": "\n```\n(a.annee > b.annee)\n  Ou (a.mois > b.mois)\n  Ou (a.jour > b.jour)\n```\n"
         },
         {
           "id": "b",
-          "text": "(a.annee > b.annee) OU (a.annee = b.annee) ET ((a.mois > b.mois) OU (a.mois = b.mois) ET (a.jour > b.jour))"
+          "text": "\n```\n(a.annee > b.annee) Ou\n(a.annee = b.annee) Et\n  ((a.mois > b.mois) Ou\n   (a.mois = b.mois) Et\n   (a.jour > b.jour))\n```\n"
         },
         {
           "id": "c",
-          "text": "(a.annee > b.annee) OU ((a.annee = b.annee) ET (a.mois > b.mois)) OU ((a.mois = b.mois) ET (a.jour > b.jour))"
+          "text": "\n```\n(a.annee > b.annee)\n  Ou ((a.annee = b.annee)\n      Et (a.mois > b.mois))\n  Ou ((a.mois = b.mois)\n      Et (a.jour > b.jour))\n```\n"
         },
         {
           "id": "d",
-          "text": "(a.annee > b.annee) ET (a.mois > b.mois) ET (a.jour > b.jour)"
+          "text": "\n```\n(a.annee > b.annee)\n  Et (a.mois > b.mois)\n  Et (a.jour > b.jour)\n```\n"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'année décide ; à année égale le mois décide ; à année et mois égaux le jour décide ✓. Avec trois ET, 10/11/2002 n'est pas reconnu postérieur à 20/07/2002. Avec trois OU, 14/04/1998 passe pour postérieur à 26/03/2001. Si le test du jour n'exige pas aussi des années égales, 21/07/1999 passe pour postérieur à 16/07/2001. Le ET est prioritaire sur le OU. Notation de l'époque : les enregistrements se lisent comme aujourd'hui (a.annee) ; en Python, a['annee'].",
+      "explanation": "L'année décide ; à année égale le mois décide ; à année et mois égaux le jour décide ✓. Avec trois Et, 10/11/2002 n'est pas reconnu postérieur à 20/07/2002. Avec trois Ou, 14/04/1998 passe pour postérieur à 26/03/2001. Si le test du jour n'exige pas aussi des années égales, 21/07/1999 passe pour postérieur à 16/07/2001. Le Et est prioritaire sur le Ou.",
       "difficulty": 2
     },
     {
@@ -94,7 +94,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un élève trie des dates par sélection, mais il cherche le minimum sur le champ annee et écrit :\naux ← T[i].annee ; T[i].annee ← T[m].annee ; T[m].annee ← aux\nQue devient [14/03/2001 ; 02/11/1999 ; 25/01/1998] ?",
+      "prompt": "Un élève trie des dates par sélection, mais il cherche le minimum sur le champ annee et écrit :\n```\naux ← T[i].annee\nT[i].annee ← T[m].annee\nT[m].annee ← aux\n```\nQue devient [14/03/2001 ; 02/11/1999 ; 25/01/1998] ?",
       "options": [
         {
           "id": "a",

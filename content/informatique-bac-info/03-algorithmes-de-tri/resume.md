@@ -1,6 +1,6 @@
 # 📜 Résumé : Les algorithmes de tri
 
-- **Trier** : ranger les mêmes valeurs dans un ordre donné ; tri interne sur un tableau en mémoire centrale, tri externe sur de grands fichiers ; au bac, un fichier se trie en passant par un tableau
+- **Trier** : ranger les mêmes valeurs dans un ordre donné ; la famille dépend de l'endroit où sont les données pendant le tri (mémoire centrale : interne ; fichiers : externe) ; au bac, un fichier se trie en passant par un tableau
 - **Sélection** : au tour i (0 à n − 2), échanger T[i] avec le minimum de T[i..n − 1] (Pos_Min rend un indice) ; au plus un échange par tour
 - **Bulles** : permuter les voisins mal rangés, la plus grande valeur restante est fixée à chaque passage ; arrêt au premier passage sans permutation (`while echange`)
 - **Insertion** : sauvegarder T[i] dans Tmp, décaler tant que `j >= 0` et T[j] > Tmp, ranger Tmp en T[j + 1] ; efficace sur un tableau presque trié, d'ordre n² en moyenne
