@@ -7,11 +7,11 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Il y a n = 6 villes et le départ est la ville 4. Juste avant le premier appel de Ville_proche_non_visit, quelles cases de Visite valent Vrai ?",
+      "prompt": "Il y a n = 6 villes, numérotées de 0 à 5, et le départ est la ville 4. Juste avant le premier appel de Ville_proche_non_visit, quelles cases de Visite valent Vrai ?",
       "options": [
         {
           "id": "a",
-          "text": "Les cases 1 à 4"
+          "text": "Les cases 0 à 3"
         },
         {
           "id": "b",
@@ -27,113 +27,113 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Former_Trajet met toutes les cases à Faux, puis Visite[depart] à Vrai : seule la case 4 vaut Vrai avant le premier choix ✓. Si aucune case ne valait Vrai, le départ pourrait être choisi comme ville la plus proche de lui-même (distance 0). Les cases 1 à 4 confondent le numéro du départ avec un nombre de villes visitées. Avec les six cases à Vrai, il ne resterait aucune ville à choisir.",
+      "explanation": "Former_Trajet met toutes les cases à Faux, puis Visite[depart] à Vrai : seule la case 4 vaut Vrai avant le premier choix ✓. Si aucune case ne valait Vrai, le départ pourrait être choisi comme ville la plus proche de lui-même (distance 0). Les cases 0 à 3 confondent le numéro du départ avec un nombre de villes visitées. Avec les six cases à Vrai, il ne resterait aucune ville à choisir.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Quatre villes, distances en km : d(1, 2) = 14, d(1, 3) = 9, d(1, 4) = 21, d(2, 3) = 12, d(2, 4) = 7, d(3, 4) = 16. Combien de kilomètres parcourt-on sur le circuit 1, 2, 4, 3, puis retour en 1 ? Répondre par un nombre de km.",
+      "prompt": "Quatre villes, distances en km : d(0, 1) = 14, d(0, 2) = 9, d(0, 3) = 21, d(1, 2) = 12, d(1, 3) = 7, d(2, 3) = 16. Combien de kilomètres parcourt-on sur le circuit 0, 1, 3, 2, puis retour en 0 ? Répondre par un nombre de km.",
       "answerKey": {
         "value": 46,
         "unit": "km"
       },
-      "explanation": "On additionne d(1, 2) = 14, d(2, 4) = 7, d(4, 3) = 16, puis le retour d(3, 1) = 9 : 14 + 7 + 16 + 9 = 46 ✓. Oublier le retour au départ donne 37.",
+      "explanation": "On additionne d(0, 1) = 14, d(1, 3) = 7, d(3, 2) = 16, puis le retour d(2, 0) = 9 : 14 + 7 + 16 + 9 = 46 ✓. Oublier le retour au départ donne 37.",
       "difficulty": 1
     },
     {
-      "prompt": "Quatre villes : d(3, 1) = 9, d(3, 2) = 12 et d(3, 4) = 16. Les villes 1 et 3 sont déjà visitées et la ville en cours est la 3. Quelle ville rend Ville_proche_non_visit ?",
+      "prompt": "Quatre villes : d(2, 0) = 9, d(2, 1) = 12 et d(2, 3) = 16. Les villes 0 et 2 sont déjà visitées et la ville en cours est la 2. Quelle ville rend Ville_proche_non_visit ?",
       "options": [
         {
           "id": "a",
+          "text": "La ville 0"
+        },
+        {
+          "id": "b",
           "text": "La ville 1"
         },
         {
-          "id": "b",
+          "id": "c",
           "text": "La ville 2"
         },
         {
-          "id": "c",
-          "text": "La ville 3"
-        },
-        {
           "id": "d",
-          "text": "La ville 4"
+          "text": "La ville 3"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les villes non visitées sont 2 et 4, à 12 et 16 de la ville 3 : la fonction rend la ville 2 ✓. La ville 1 est la plus proche (9), mais elle est déjà visitée. La ville 3 est la ville en cours, à distance 0, et déjà visitée. La ville 4 est plus loin que la ville 2.",
+      "explanation": "Les villes non visitées sont 1 et 3, à 12 et 16 de la ville 2 : la fonction rend la ville 1 ✓. La ville 0 est la plus proche (9), mais elle est déjà visitée. La ville 2 est la ville en cours, à distance 0, et déjà visitée. La ville 3 est plus loin que la ville 1.",
       "difficulty": 1
     },
     {
-      "prompt": "Quatre villes : d(2, 1) = 14, d(2, 3) = 12, d(2, 4) = 7, d(4, 1) = 21, d(4, 3) = 16, d(3, 1) = 9. Quel trajet la stratégie de la ville la plus proche donne-t-elle depuis la ville 2 ?",
+      "prompt": "On forme un trajet en ajoutant à chaque rang la ville non visitée la plus proche de la ville précédente. Par erreur, le programme mesure toujours les distances depuis la ville de départ. Quatre villes : d(1, 0) = 9, d(1, 2) = 12, d(1, 3) = 7, d(3, 0) = 21, d(3, 2) = 16, d(2, 0) = 14. Quel trajet obtient-on depuis la ville 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "2, 1, 3, 4"
+          "text": "1, 0, 2, 3"
         },
         {
           "id": "b",
-          "text": "2, 3, 1, 4"
+          "text": "1, 3, 2, 0"
         },
         {
           "id": "c",
-          "text": "2, 4, 3, 1"
+          "text": "1, 3, 0, 2"
         },
         {
           "id": "d",
-          "text": "2, 4, 1, 3"
+          "text": "1, 2, 0, 3"
         }
       ],
       "correctOption": "c",
-      "explanation": "Depuis 2, les villes 1, 3 et 4 sont à 14, 12 et 7 : on va en 4. Depuis 4, les villes 1 et 3 sont à 21 et 16 : on va en 3. Il reste la ville 1 ✓. Le trajet 2, 1, 3, 4 suit l'ordre des numéros sans comparer les distances. Le trajet 2, 3, 1, 4 s'arrête à 12 sans voir que 7 est plus petit. Le trajet 2, 4, 1, 3 choisit la ville 1, à 21 de la ville 4, alors que la ville 3 est à 16.",
+      "explanation": "Toutes les distances sont alors mesurées depuis la ville 1 : les villes sont prises de la plus proche à la plus éloignée de 1, soit 3 (7), 0 (9), puis 2 (12) ✓. Le trajet 1, 3, 2, 0 est celui du programme correct, qui mesure depuis la ville en cours. Le trajet 1, 0, 2, 3 suit l'ordre des numéros. Le trajet 1, 2, 0, 3 ne classe pas les distances de la plus petite à la plus grande.",
       "difficulty": 2
     },
     {
-      "prompt": "Sur un échiquier 5 × 5, deux dames occupent la case (ligne 1, colonne 1) et la case (ligne 2, colonne 3). Quelle colonne reste libre pour la dame de la ligne 3 ?",
+      "prompt": "Sur un échiquier 5 × 5 (lignes et colonnes numérotées à partir de 0), on pose une seule dame, en ligne 0. Dans quelle colonne la poser pour laisser le plus de cases libres à la ligne 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "Colonne 5"
+          "text": "Colonne 0"
         },
         {
           "id": "b",
-          "text": "Colonne 4"
+          "text": "Colonne 1"
         },
         {
           "id": "c",
-          "text": "Colonne 3"
+          "text": "Colonne 2"
         },
         {
           "id": "d",
-          "text": "Colonne 2"
+          "text": "Colonne 3"
         }
       ],
       "correctOption": "a",
-      "explanation": "Colonne 5 : Abs (1 − 5) = 4 est différent de 3 − 1 = 2, et Abs (3 − 5) = 2 est différent de 1 : la case est libre ✓. Colonne 4 : Abs (3 − 4) = 1 = 3 − 2, même diagonale que la dame de la ligne 2. Colonne 3 : même colonne que la dame de la ligne 2. Colonne 2 : Abs (3 − 2) = 1 = 3 − 2, même diagonale que la dame de la ligne 2.",
+      "explanation": "En colonne 0, la dame menace à la ligne 1 la colonne 0 et une seule diagonale, la colonne 1 : il reste 3 cases libres ✓. En colonne 1, 2 ou 3, elle menace sa colonne et deux diagonales : il ne reste que 2 cases.",
       "difficulty": 2
     },
     {
-      "prompt": "Quel est le successeur de (1, 2, 4, 3) dans l'ordre lexicographique ?",
+      "prompt": "Dans l'ordre lexicographique, quelle permutation de (1, 2, 3, 4) a pour successeur (1, 3, 2, 4) ?",
       "options": [
         {
           "id": "a",
-          "text": "(1, 3, 2, 4)"
+          "text": "(1, 2, 4, 3)"
         },
         {
           "id": "b",
+          "text": "(1, 2, 3, 4)"
+        },
+        {
+          "id": "c",
           "text": "(1, 3, 4, 2)"
         },
         {
-          "id": "c",
-          "text": "(1, 4, 2, 3)"
-        },
-        {
           "id": "d",
-          "text": "(1, 4, 3, 2)"
+          "text": "(1, 4, 2, 3)"
         }
       ],
       "correctOption": "a",
-      "explanation": "On trouve i = 3 (T[2] = 2 < T[3] = 4) puis j = 4 (T[2] = 2 < T[4] = 3). On permute T[2] et T[4] : (1, 3, 4, 2), puis on renverse T[3], T[4] : (1, 3, 2, 4) ✓. Le résultat (1, 3, 4, 2) oublie le renversement. Les résultats (1, 4, 2, 3) et (1, 4, 3, 2) permutent T[2] avec T[3] au lieu de T[4], sans puis avec renversement.",
+      "explanation": "Pour (1, 2, 4, 3), on trouve i = 2, puis j = 3 ; on permute T[1] et T[3] : (1, 3, 4, 2), puis on renverse la fin : (1, 3, 2, 4) ✓. La permutation (1, 2, 3, 4) a pour successeur (1, 2, 4, 3). La permutation (1, 3, 4, 2) vient après (1, 3, 2, 4) : son successeur est (1, 4, 2, 3). La permutation (1, 4, 2, 3) a pour successeur (1, 4, 3, 2).",
       "difficulty": 2
     }
   ]

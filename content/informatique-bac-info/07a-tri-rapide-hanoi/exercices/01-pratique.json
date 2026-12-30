@@ -7,41 +7,41 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Dans Tri_Rapide (T, g, d), dans quel cas la procédure ne fait-elle rien ?",
+      "prompt": "Pendant un tri rapide, lequel de ces appels de Tri_Rapide (T, g, d) lance une partition ?",
       "options": [
         {
           "id": "a",
-          "text": "Quand g < d : le sous-tableau a au moins deux éléments"
+          "text": "Tri_Rapide (T, 3, 3)"
         },
         {
           "id": "b",
-          "text": "Quand T[g] = T[d] : premier et dernier éléments égaux"
+          "text": "Tri_Rapide (T, 5, 4)"
         },
         {
           "id": "c",
-          "text": "Quand le pivot est déjà à sa place définitive"
+          "text": "Tri_Rapide (T, 2, 3)"
         },
         {
           "id": "d",
-          "text": "Quand g ≥ d : le sous-tableau a zéro ou un élément"
+          "text": "Tri_Rapide (T, 0, 0)"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Le test If g < d protège le corps de la procédure : un sous-tableau de zéro ou un élément (g ≥ d) est déjà trié, et l'appel s'arrête ✓. Avec au moins deux éléments (g < d), la procédure partitionne puis s'appelle. Que le premier et le dernier éléments soient égaux ne dit rien sur la taille : [4, 9, 4] est partitionné. Un pivot déjà bien placé, comme 1 dans [1, 5, 3], n'évite pas les appels sur les côtés, car [5, 3] reste à trier.",
+      "correctOption": "c",
+      "explanation": "La procédure n'agit que si g < d. Pour (2, 3), il y a deux éléments : elle partitionne ✓. Les appels (3, 3) et (0, 0) portent sur un seul élément, déjà trié. L'appel (5, 4) porte sur un sous-tableau vide.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Combien de déplacements au minimum faut-il pour résoudre les tours de Hanoï avec 12 disques ?",
+      "prompt": "Une tour de Hanoï à 6 disques vient d'être résolue avec le minimum de déplacements. On recommence avec 9 disques. Combien de déplacements de plus faut-il ?",
       "answerKey": {
-        "value": 4095,
+        "value": 448,
         "unit": "déplacements"
       },
-      "explanation": "Le minimum est 2ⁿ − 1 : pour n = 12, 2¹² − 1 = 4096 − 1 = 4095 ✓. Chaque disque de plus double le travail précédent et ajoute un déplacement : le résultat est donc bien plus grand que 12 ou 24.",
+      "explanation": "Il faut 2⁶ − 1 = 63 déplacements pour 6 disques et 2⁹ − 1 = 511 pour 9 disques : 511 − 63 = 448 ✓. L'erreur typique est de calculer 2³ − 1 = 7, comme si les 3 disques en plus formaient une tour à part.",
       "difficulty": 1
     },
     {
-      "prompt": "Trois disques de diamètres 1 < 2 < 3 sont chacun seul sur un piquet : le disque 3 sur A, le disque 2 sur B et le disque 1 sur C. Quel déplacement respecte les règles ?",
+      "prompt": "Trois disques de diamètres 1 < 2 < 3 sont chacun seul sur un piquet : le disque 3 sur A, le disque 2 sur B et le disque 1 sur C. Quel déplacement respecte les règles des tours de Hanoï ?",
       "options": [
         {
           "id": "a",
@@ -65,7 +65,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Le sous-tableau T[1..8] a pour pivot T[1] = 12. Parmi les 7 autres valeurs, 3 sont inférieures ou égales à 12. Dans quelle case la partition place-t-elle le pivot ?",
+      "prompt": "La partition de T[5..12] vient de se terminer et le pivot est en case 8. Parmi les autres valeurs de ce sous-tableau, combien sont supérieures au pivot ?",
       "options": [
         {
           "id": "a",
@@ -77,7 +77,7 @@
         },
         {
           "id": "c",
-          "text": "5"
+          "text": "7"
         },
         {
           "id": "d",
@@ -85,55 +85,55 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Les 3 valeurs inférieures ou égales à 12 occupent les cases 1 à 3 après la partition, et le pivot se place juste après, en case 1 + 3 = 4 ✓. La case 3 ne laisserait que 2 cases à gauche pour 3 valeurs. La case 5 supposerait 4 valeurs inférieures ou égales, alors que 4 est le nombre de valeurs supérieures. La case 8 ne convient que si les 7 autres valeurs sont toutes inférieures ou égales au pivot.",
+      "explanation": "Les cases 5 à 7 reçoivent les valeurs inférieures ou égales au pivot (3 valeurs) et les cases 9 à 12 les valeurs supérieures (4 valeurs) ✓. La valeur 3 compte le côté gauche. La valeur 7 compte toutes les valeurs autres que le pivot. La valeur 8 est le numéro de la case du pivot.",
       "difficulty": 1
     },
     {
-      "prompt": "On partitionne T = [8, 3, 12, 5, 9, 2] avec le pivot T[1] = 8. Quelles deux valeurs sont échangées en premier ?",
+      "prompt": "Partition de T[g..d] : le pivot est T[g], i part de g + 1 et j de d. Tant que i ≤ j : si T[i] ≤ pivot, i avance ; sinon, si T[j] > pivot, j recule ; sinon on échange T[i] et T[j], puis i avance et j recule. À la fin, on échange T[g] et T[j]. Ici g = 0 et le pivot vaut 5. Pour quel tableau seul l'échange final du pivot a-t-il lieu ?",
       "options": [
         {
           "id": "a",
-          "text": "12 et 2"
+          "text": "[5, 2, 4, 8, 9]"
         },
         {
           "id": "b",
-          "text": "12 et 9"
+          "text": "[5, 8, 2, 9, 1]"
         },
         {
           "id": "c",
-          "text": "8 et 2"
+          "text": "[5, 9, 3, 7, 8]"
         },
         {
           "id": "d",
-          "text": "3 et 2"
+          "text": "[5, 6, 7, 8, 1]"
         }
       ],
       "correctOption": "a",
-      "explanation": "i avance sur 3 (inférieur à 8) et s'arrête sur 12, la première valeur supérieure à 8 ; j est déjà sur 2 en case 6, inférieur à 8 : on échange 12 et 2 ✓. Les valeurs 12 et 9 sont toutes deux supérieures à 8 : j ne s'arrête que sur une valeur inférieure ou égale au pivot, donc il ne s'arrête pas sur 9. Le pivot 8 ne bouge qu'à la fin de la partition. La valeur 3 est inférieure à 8 : elle est bien placée à gauche, et i ne s'arrête pas dessus.",
+      "explanation": "Dans [5, 2, 4, 8, 9], les valeurs ≤ 5 sont déjà toutes avant les valeurs > 5 : i et j se croisent sans rien échanger ✓. Dans les autres tableaux, une valeur > 5 précède une valeur ≤ 5 : 8 et 1, puis 9 et 3, puis 6 et 1 sont échangés.",
       "difficulty": 2
     },
     {
-      "prompt": "Après le décompte d'un tri comptage, occ[0..4] = [0, 3, 1, 0, 2]. Quel tableau la reconstruction écrit-elle ?",
+      "prompt": "Avant la reconstruction d'un tri comptage, on a occ = [0, 3, 1, 0, 2] pour les valeurs 0 à 4. Que sait-on du tableau T à trier ?",
       "options": [
         {
           "id": "a",
-          "text": "[0, 3, 1, 0, 2]"
+          "text": "Il a 5 valeurs, la plus grande est 4"
         },
         {
           "id": "b",
-          "text": "[1, 2, 4]"
+          "text": "Il a 6 valeurs, la plus grande est 4"
         },
         {
           "id": "c",
-          "text": "[1, 1, 1, 2, 4, 4]"
+          "text": "Il a 6 valeurs, la plus grande est 3"
         },
         {
           "id": "d",
-          "text": "[2, 2, 2, 3, 5, 5]"
+          "text": "Il a 5 valeurs, la plus grande est 3"
         }
       ],
-      "correctOption": "c",
-      "explanation": "occ[1] = 3, occ[2] = 1 et occ[4] = 2 : la valeur 1 est écrite trois fois, la valeur 2 une fois et la valeur 4 deux fois, soit [1, 1, 1, 2, 4, 4] ✓. Recopier occ donnerait [0, 3, 1, 0, 2] : ce sont les décomptes qui seraient écrits au lieu des valeurs. Le tableau [1, 2, 4] écrit chaque valeur une seule fois et perd les doublons. Le tableau [2, 2, 2, 3, 5, 5] décale tous les indices d'un cran, comme si la case 0 représentait la valeur 1.",
+      "correctOption": "b",
+      "explanation": "Le nombre de valeurs de T est la somme des cases de occ : 0 + 3 + 1 + 0 + 2 = 6. La plus grande valeur présente est le dernier indice dont la case est non nulle, soit 4 ✓. Le nombre 5 est la taille de occ, pas celle de T. Le nombre 3 est le plus grand nombre d'occurrences, pas une valeur de T.",
       "difficulty": 2
     }
   ]

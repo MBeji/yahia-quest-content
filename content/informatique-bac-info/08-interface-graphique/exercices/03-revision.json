@@ -1,0 +1,139 @@
+{
+  "title": "⭐⭐ Révision (type examen) : Repérer les erreurs d'une interface",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "La fenêtre est chargée dans fen ; edtQ est un Line Edit. La quantité doit aller de 1 à 20.\n```python\nq = fen.edtQ.text()\nif not q.isdecimal():\n    m = \"Chiffres ?\"\nelif int(q) > 0:\n    m = \"Accepté\"\nelif int(q) > 20:\n    m = \"Trop\"\nelse:\n    m = \"Zéro ?\"\nfen.labM.setText(m)\n```\nL'utilisateur tape 50. Que montre labM ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chiffres ?"
+        },
+        {
+          "id": "b",
+          "text": "Accepté"
+        },
+        {
+          "id": "c",
+          "text": "Trop"
+        },
+        {
+          "id": "d",
+          "text": "Zéro ?"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "50 est fait de chiffres et dépasse 0 : la condition int(q) > 0 est vraie, et les conditions qui suivent ne sont pas lues. labM montre Accepté ✓. Le test int(q) > 20 ne sert à rien à cette place : il faut l'écrire avant int(q) > 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier classes.dat contient, dans l'ordre, les fiches (nom, cl) : (Lina, 4SI1), (Omar, 4SI2), (Hela, 4SI1), (Rami, 4SI1). La fenêtre est chargée dans fen ; cbxCl montre 4SI1 ; tab a 1 colonne. Les import sont faits.\n```python\ndef remplir():\n    fen.tab.setRowCount(0)\n    F = open(\"classes.dat\", \"rb\")\n    fin = False\n    n = 0\n    cl = fen.cbxCl.currentText()\n    while not fin:\n        try:\n            e = load(F)\n            if e[\"cl\"] == cl:\n                fen.tab.insertRow(n)\n                c = QTableWidgetItem(\n                    e[\"nom\"])\n                fen.tab.setItem(n, 0, c)\n                n = n + 1\n        except:\n            fin = True\n    F.close()\n```\nAprès ce module, quel nom est dans la case (ligne 1, colonne 0) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lina"
+        },
+        {
+          "id": "b",
+          "text": "Omar"
+        },
+        {
+          "id": "c",
+          "text": "Hela"
+        },
+        {
+          "id": "d",
+          "text": "Rami"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Seules les fiches de 4SI1 sont ajoutées : Lina en ligne 0, Hela en ligne 1, Rami en ligne 2. Omar est écarté. La ligne 1 contient Hela ✓. Répondre Lina compte à partir de 1 ; répondre Omar oublie le filtre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fenêtre est chargée dans fen, les import sont faits. Le tableau tab a trois colonnes et une seule ligne, vide. La fiche e vaut dict(nom=\"Sana\", cl=\"4SI1\", note=15).\n```python\nc = QTableWidgetItem(e[\"note\"])\nfen.tab.setItem(0, 2, c)\nc = QTableWidgetItem(e[\"cl\"])\nfen.tab.setItem(0, 1, c)\nc = QTableWidgetItem(e[\"nom\"])\nfen.tab.setItem(0, 1, c)\n```\nQue montrent les colonnes 0, 1 et 2, dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vide, Sana, vide"
+        },
+        {
+          "id": "b",
+          "text": "Vide, Sana, 15"
+        },
+        {
+          "id": "c",
+          "text": "Vide, 4SI1, vide"
+        },
+        {
+          "id": "d",
+          "text": "Vide, 4SI1, 15"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "note est un entier : sans str, la case de la colonne 2 reste vide, sans erreur. La classe puis le nom vont dans la même case (0, 1) : le nom remplace la classe. La colonne 0 n'est jamais remplie ✓. Il faut str(e[\"note\"]) et setItem(0, 0, c) pour le nom.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le programme s'arrête sur cette erreur au premier clic : AttributeError, l'objet fenêtre n'a pas d'attribut edtNom. La ligne en cause est :\n```python\nnom = fen.edtNom.text()\n```\nDans Qt Designer, la zone de saisie du nom porte encore le nom d'objet lineEdit. Le programme doit rester tel quel. Quelle correction faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saisir edtNom dans objectName de la zone"
+        },
+        {
+          "id": "b",
+          "text": "Saisir edtNom dans la propriété text de la zone"
+        },
+        {
+          "id": "c",
+          "text": "Écrire edtNom = \"\" au début du programme"
+        },
+        {
+          "id": "d",
+          "text": "Renommer le fichier .ui en edtNom.ui"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le programme désigne les objets par leur objectName : il faut le changer en edtNom ✓. text est le contenu affiché. Une variable edtNom ne crée pas d'attribut dans la fenêtre. Le nom du fichier ne change pas les noms d'objets.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fenêtre chargée dans fen a deux Radio Button rbMatin et rbSoir, et une Check Box chkBus, tous décochés au départ. L'utilisateur clique sur rbMatin, puis sur chkBus, puis sur rbSoir, puis encore sur chkBus.\n```python\na = fen.rbMatin.isChecked()\nb = fen.rbSoir.isChecked()\nc = fen.chkBus.isChecked()\n```\nQue valent a, b et c ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "a True, b True, c False"
+        },
+        {
+          "id": "b",
+          "text": "a False, b True, c False"
+        },
+        {
+          "id": "c",
+          "text": "a False, b True, c True"
+        },
+        {
+          "id": "d",
+          "text": "a False, b False, c False"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux Radio Button s'excluent : activer rbSoir désactive rbMatin. La case chkBus, cliquée deux fois, est cochée puis décochée ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fenêtre est chargée dans fen. txtAvis est un Text Edit. L'utilisateur y tape Bon, appuie sur Entrée, puis tape Oui.\n```python\nn = len(fen.txtAvis.toPlainText())\n```\nQue vaut n ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Le contenu est « Bon », un retour à la ligne (compté pour un seul caractère), puis « Oui » : 3 + 1 + 3 = 7 ✓.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "👑 Défi élite ⭐⭐⭐⭐ : Suivre une interface jusqu'au bout",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La fenêtre est chargée dans fen. labS est un Label qui affiche 100. Le bouton btnR est relié à retirer.\n```python\ndef retirer():\n    m = fen.edtM.text()\n    s = int(fen.labS.text())\n    if not m.isdecimal():\n        fen.labE.setText(\"Chiffres !\")\n    elif int(m) > s:\n        fen.labE.setText(\"Trop\")\n    else:\n        fen.labS.setText(str(s - int(m)))\n```\nOn tape successivement 30, x, 90, puis 50 dans edtM, en cliquant sur btnR après chaque saisie. Que montre labS à la fin ?",
+      "answerKey": {
+        "value": 20
+      },
+      "explanation": "30 est accepté : 100 − 30 = 70. x n'est pas un nombre : labS ne change pas. 90 dépasse 70 : refusé. 50 est accepté : 70 − 50 = 20 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le fichier tel.dat contient des fiches (nom, num), num étant une chaîne. La fenêtre est chargée dans fen, les import sont faits. Le module doit afficher dans labR le numéro du nom tapé dans edtNom, ou Absent. Il commence ainsi :\n```python\nnom = fen.edtNom.text()\nF = open(\"tel.dat\", \"rb\")\nfin = False\n```\nQuelle suite est correcte, quel que soit le rang de la fiche cherchée, même si le fichier est vide ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```python\nres = \"Absent\"\nwhile not fin:\n    try:\n        e = load(F)\n        if e[\"nom\"] == nom:\n            res = e[\"num\"]\n    except:\n        fin = True\nfen.labR.setText(res)\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```python\nres = \"Absent\"\nwhile not fin:\n    try:\n        e = load(F)\n        if e[\"nom\"] == nom:\n            res = e[\"num\"]\n        else:\n            res = \"Absent\"\n    except:\n        fin = True\nfen.labR.setText(res)\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```python\nwhile not fin:\n    res = \"Absent\"\n    try:\n        e = load(F)\n        if e[\"nom\"] == nom:\n            res = e[\"num\"]\n    except:\n        fin = True\nfen.labR.setText(res)\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```python\nres = \"Absent\"\nwhile not fin:\n    try:\n        e = load(F)\n        fen.labR.setText(res)\n        if e[\"nom\"] == nom:\n            res = e[\"num\"]\n    except:\n        fin = True\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "res vaut Absent avant la boucle et ne change que si le nom est trouvé ✓. Avec un else, chaque fiche suivante remet Absent. Avec l'initialisation dans la boucle, le tour qui détecte la fin efface le résultat. Afficher avant le test, dans la boucle, montre la valeur d'avant.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "La fenêtre est chargée dans fen ; edtN est un Line Edit.\n```python\nn = fen.edtN.text()\nif n == \"\":\n    fen.labM.setText(\"Vide\")\nelif int(n) > 20:\n    fen.labM.setText(\"Trop\")\nelse:\n    fen.labM.setText(\"OK\")\n```\nQuelles saisies provoquent une erreur à l'exécution ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "abc"
+        },
+        {
+          "id": "b",
+          "text": "Rien (zone vide)"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        },
+        {
+          "id": "e",
+          "text": "1.5"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "e"
+        ]
+      },
+      "explanation": "La zone vide est traitée avant int. abc et 1.5 ne sont pas des entiers : int lève ValueError ✓. 25 donne « Trop ». -3 est un entier valide pour int : il donne « OK » sans erreur ; seul un test isdecimal l'aurait refusé.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fenêtre d'un cinéma est chargée dans fen. rbAdulte et rbEnfant sont deux Radio Button, cbxSalle propose 2D et 3D, chkCarte est une Check Box, edtQ un Line Edit.\n```python\ndef payer():\n    if fen.rbAdulte.isChecked():\n        pu = 8\n    else:\n        pu = 5\n    if fen.cbxSalle.currentText() == \"3D\":\n        pu = pu + 2\n    t = pu * int(fen.edtQ.text())\n    if fen.chkCarte.isChecked():\n        t = t - t // 10\n    fen.labT.setText(str(t))\n```\nrbEnfant est activé, 3D choisi, chkCarte cochée, et edtQ contient 3. Que montre labT ?",
+      "answerKey": {
+        "value": 19
+      },
+      "explanation": "Enfant : 5, plus 2 pour la 3D, soit 7. Trois places : 21. La carte retire 21 // 10 = 2 : 19 ✓. La remise porte sur le total, pas sur le prix d'une place.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un bouton Supprimer doit retirer le nom choisi dans lstN, à la fois de la liste affichée et du fichier texte noms.txt (un nom par ligne). Range les étapes du module.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vérifier qu'un élément est choisi dans lstN, sinon afficher un message"
+        },
+        {
+          "id": "b",
+          "text": "Lire le texte de cet élément choisi"
+        },
+        {
+          "id": "c",
+          "text": "Copier dans un tableau les noms du fichier différents de ce texte"
+        },
+        {
+          "id": "d",
+          "text": "Réécrire le fichier en mode \"w\" à partir du tableau"
+        },
+        {
+          "id": "e",
+          "text": "Vider lstN et la remplir avec le fichier réécrit"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Sans élément choisi, il n'y a pas de texte à lire. Ce texte sert à filtrer la copie. Le fichier se réécrit à partir de cette copie, et la liste se recharge à partir du fichier réécrit ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La fenêtre est chargée dans fen ; lstN montre les noms du fichier texte noms.txt, un par ligne, et le module afficher() vide la liste puis relit ce fichier.\n```python\ndef ajouter():\n    F = open(\"noms.txt\", \"a\")\n    F.write(fen.edtNom.text() + \"\\n\")\n    afficher()\n    F.close()\n```\nLe fichier contient deux noms. On ajoute Nour. Que montre la liste juste après le clic ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les deux anciens noms seulement"
+        },
+        {
+          "id": "b",
+          "text": "Les deux anciens noms puis Nour"
+        },
+        {
+          "id": "c",
+          "text": "Seulement le nom Nour"
+        },
+        {
+          "id": "d",
+          "text": "Nour, puis les deux anciens noms"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le texte écrit reste en attente jusqu'à F.close(). Au moment où afficher relit le fichier, Nour n'y est pas encore ✓. Il faut fermer le fichier avant d'appeler afficher.",
+      "difficulty": 3
+    }
+  ]
+}
