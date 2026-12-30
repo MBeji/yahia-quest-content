@@ -8,7 +8,9 @@ L'épreuve de français dure deux heures et compte deux parties de même poids :
 
 ## 🔎 Lire le sujet : trois morceaux et un mot qui commande
 
-Anis lit ce sujet et note au brouillon : « La guerre est horrible. » Il écrit vingt lignes sur l'horreur de la guerre. Son texte est correct, pourtant il perd beaucoup de points. Qu'a-t-il oublié de lire ?
+Anis lit ce sujet et note au brouillon : « La guerre est horrible. » Il écrit vingt lignes sur l'horreur de la guerre. Son texte est correct, pourtant il perd beaucoup de points.
+
+Qu'a-t-il oublié de lire ?
 
 ::: definition Les trois éléments d'un sujet
 Un sujet comporte en général une **citation** ou une **pensée**, une **question** et une **consigne**. La pensée donne le thème, la question dit sur quoi réfléchir, la consigne dit quoi produire.
@@ -55,7 +57,9 @@ Je réponds à la question posée, pas au thème.
 
 ## 🎯 Poser la problématique
 
-Tu as trouvé le mot qui commande. Il faut maintenant le dire au lecteur, en une phrase à toi. Comment reformuler sans recopier ni changer le sujet ?
+Tu as trouvé le mot qui commande. Il faut maintenant le dire au lecteur, en une phrase à toi.
+
+Comment reformuler sans recopier ni changer le sujet ?
 
 ::: definition La problématique
 « La problématique est un problème précis posé dans un contexte général. » Elle s'écrit le plus souvent sous la forme d'une question, et elle dit exactement sur quoi porte la réflexion.
@@ -98,7 +102,9 @@ La problématique redit la question du sujet, avec mes mots et sans la changer.
 
 ## 🗺️ Bâtir le plan avant d'écrire
 
-Tu as des idées en vrac : des ponts détruits, un frère mort, des cauchemars, une usine fermée. Dans quel ordre les dire pour que le lecteur suive ?
+Tu as des idées en vrac : des ponts détruits, un frère mort, des cauchemars, une usine fermée.
+
+Dans quel ordre les dire pour que le lecteur suive ?
 
 ::: definition Le schéma de l'essai
 **Introduction** : phrase générale, problématique, annonce du plan. **Développement** : deux ou trois parties, chacune avec son idée, son argument, son exemple et une conclusion partielle. **Conclusion** : la réponse.
@@ -146,7 +152,9 @@ Une partie, une idée ; et l'ensemble mène à ma réponse.
 
 ## 🚪 Écrire l'introduction
 
-Le plan est prêt. Que lit le correcteur en premier ? L'introduction. Elle tient en quatre ou cinq lignes. Que faut-il y mettre, et rien de plus ?
+Le plan est prêt. Que lit le correcteur en premier ? L'introduction. Elle tient en quatre ou cinq lignes.
+
+Que faut-il y mettre, et rien de plus ?
 
 ::: definition Réussir une introduction
 **Amener le sujet** : présenter un fait général lié à la réflexion. **Établir la problématique** : reformuler la question posée. **Annoncer le plan**.
@@ -182,7 +190,9 @@ Un fait, une question, un plan : l'introduction est finie.
 
 ## 🧱 Construire un paragraphe : idée, argument, exemple
 
-Un élève écrit : « La guerre fait souffrir. Elle fait très mal. C'est vraiment terrible. » Trois phrases, une seule idée. Comment avancer ?
+Un élève écrit : « La guerre fait souffrir. Elle fait très mal. C'est vraiment terrible. » Trois phrases, une seule idée.
+
+Comment avancer ?
 
 ::: definition Les trois étages d'un paragraphe
 L'**idée** est ce que j'affirme. L'**argument** dit pourquoi c'est vrai. L'**exemple** le montre par un cas précis. Une phrase de **conclusion partielle** ramène à la question.
@@ -231,7 +241,9 @@ J'affirme, j'explique pourquoi, je montre, je reviens à la question.
 
 ## 💬 Insérer une citation
 
-Tu connais une belle phrase de Camus sur la paix. Où la mettre, et comment, pour qu'elle serve à quelque chose ?
+Tu connais une belle phrase de Camus sur la paix.
+
+Où la mettre, et comment, pour qu'elle serve à quelque chose ?
 
 ::: definition Insérer une citation
 C'est la faire entrer dans ta phrase : on **nomme** l'auteur, on **recopie** ses mots entre guillemets, puis on **explique** en quoi ils aident à répondre.
@@ -273,7 +285,9 @@ Je nomme, je cite, j'explique.
 
 ## 🔗 Relier les parties et conclure
 
-Ta première partie parle des villes détruites, la seconde des familles. Entre les deux, le lecteur tombe dans un trou. Comment le faire passer d'un bord à l'autre ?
+Ta première partie parle des villes détruites, la seconde des familles. Entre les deux, le lecteur tombe dans un trou.
+
+Comment le faire passer d'un bord à l'autre ?
 
 ::: definition Transition et conclusion
 La **transition** est une phrase qui ferme une partie et ouvre la suivante. La **conclusion** répond à la problématique, à partir de ce qui a été montré.
@@ -313,7 +327,9 @@ La transition regarde des deux côtés ; la conclusion répond.
 
 ## ✅ Se relire comme le correcteur
 
-Il reste dix minutes. Que relire en premier : les accords, ou les idées ? Le manuel donne une grille d'auto-évaluation de l'essai. C'est le meilleur repère pour savoir ce qu'on attend de toi.
+Il reste dix minutes. Que relire en premier : les accords, ou les idées ?
+
+Le manuel donne une grille d'auto-évaluation de l'essai. C'est le meilleur repère pour savoir ce qu'on attend de toi.
 
 ::: definition Les cinq critères de la grille
 Pertinence de la problématique · Choix des arguments et des exemples · Insertion des citations · Transitions · Correction linguistique.
