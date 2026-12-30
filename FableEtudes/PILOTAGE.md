@@ -276,6 +276,11 @@ fiche). Le contenu existe : seul le lien `sujets` de la fiche manque.
 
 **E. Défauts connus à corriger**
 
+- **Vague de corrections lancée le 2026-12-30** (six sessions en parallèle, une seule tient ce fichier) :
+  `francais-c1/c2` ; `anglais-*` ; `fr-mastery`, `francais-a2/b1/b2/donjon` et
+  `culture-generale-economie-*` ; langue du primaire 1re-4e (issue 979) ; textes absents
+  d'`english-1ere-sec`, `english-bac` et `histoire-geo-bac` ; `french-2eme-sec` et `chimie-bac-info`.
+  Ne pas reprendre ces matières tant que la ligne est là.
 - **Réponse devinable à la longueur** : **soldé pour les 13 niveaux scolaires** le 2026-12-30
   (31 chapitres repris, 388 clés qui étaient strictement l'option la plus longue, audit indépendant,
   41 énoncés réécrits au passage). Mesure après reprise, sur 58 500 questions : 5,5 % au lieu de
@@ -284,9 +289,11 @@ fiche). Le contenu existe : seul le lien `sujets` de la fiche manque.
   `anglais-c1` et `francais-b1` (2), puis un chapitre dans `anglais-a2`, `anglais-b1`, `francais-a2`,
   `francais-b2`, `francais-donjon` et les trois `culture-generale-economie-*`. Remesurer avant de
   corriger : `npm run content:tranche -- --subject <matière>`.
-- `arabic-3eme` ch.01 : **soldé** le 2026-12-30. 18 questions renvoyaient à un texte absent
-  (« فِي النَّصِّ نَفْسِهِ ») ; chacune redonne maintenant son texte. Les 7 autres chapitres sont sains.
-  Même défaut, non traité : `arabic-5eme` ch.01 (8 questions) et `arabic-2eme` ch.05 (5 questions).
+- **Questions sans leur texte en arabe du primaire** (« فِي النَّصِّ نَفْسِهِ ») : **soldé** le 2026-12-30.
+  Chaque question redonne son texte : `arabic-3eme` ch.01 (18 questions), `arabic-2eme` ch.05 (27),
+  `arabic-5eme` ch.01 (10). Les questions d'une même série partagent donc leur texte : `content:tranche`
+  y voit des paires proches, c'est voulu. À examiner : `philosophie-bac-lettres` cite les documents
+  du manuel par leur numéro (« في السند 4 »), environ 160 questions.
 - `arabic-1ere` : **soldé** le 2026-12-30. 82 questions réécrites sur les 8 chapitres (14 fois « où se
   trouve la lettre ? » au ch.04, 11 fois « combien de syllabes ? » au ch.03, 10 fois « combien de
   mots ? » au ch.08, modèles communs aux ch.01 et 02). Paires proches : 42 au lieu de 244 ; cadres
