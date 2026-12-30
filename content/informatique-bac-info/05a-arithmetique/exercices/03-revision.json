@@ -1,5 +1,5 @@
 {
-  "title": "⭐⭐ Révision (type examen) : Lire et corriger du Pascal",
+  "title": "⭐⭐ Révision (type examen) : Lire et corriger un algorithme",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -7,99 +7,99 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "On adapte Div_4 pour tester si un entier m est divisible par 25. Quelle condition faut-il écrire ?",
+      "prompt": "Un élève écrit l'algorithme d'Euclide dans le mauvais ordre :\n```python\ndef f(a, b):\n    while b != 0:\n        a = b\n        b = a % b\n    return a\n```\nQue retourne f (42, 12) ?",
       "options": [
         {
           "id": "a",
-          "text": "(m Mod 10) Mod 25 = 0"
+          "text": "0"
         },
         {
           "id": "b",
-          "text": "(m Div 100) Mod 25 = 0"
+          "text": "6"
         },
         {
           "id": "c",
-          "text": "(m Mod 100) Mod 25 = 0"
+          "text": "12"
         },
         {
           "id": "d",
-          "text": "(m Mod 100) Div 25 = 0"
+          "text": "42"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour m = 6 275, m Mod 100 = 75 et 75 Mod 25 = 0 : la condition reconnaît bien un multiple de 25 ✓ (6 275 = 25 × 251). La condition (m Mod 10) Mod 25 = 0 ne regarde que le chiffre des unités : elle donne 5 pour 6 275, qu'elle refuse à tort, et elle accepte 130 (0), qui n'est pas un multiple de 25. La condition (m Div 100) Mod 25 teste le début du nombre, 62, au lieu des deux derniers chiffres. La condition (m Mod 100) Div 25 prend le quotient au lieu du reste : 75 Div 25 = 3, donc elle refuse 6 275 à tort.",
+      "explanation": "Au premier tour, a = 12 puis b = 12 % 12 = 0 : la boucle s'arrête et la fonction retourne 12 ✓, alors que le PGCD vaut 6. Il faut calculer le reste avant de changer a, avec une variable r. La réponse 6 est le bon PGCD, que ce code ne calcule pas. La réponse 0 est la valeur de b, et 42 la valeur de départ de a.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans Div_3, quelle instruction remplace les points ?\nFor i := 1 To Length (ch) Do Begin Val (ch[i], nb, e); … End",
+      "prompt": "Cette fonction doit dire si un entier n ≥ 2 est premier :\n```python\ndef f(n):\n    d = 2\n    while d * d <= n and n % d != 0:\n        d = d + 1\n    return n % d != 0\n```\nPour laquelle de ces valeurs de n donne-t-elle une réponse fausse ?",
       "options": [
         {
           "id": "a",
-          "text": "somme := nb"
+          "text": "2"
         },
         {
           "id": "b",
-          "text": "somme := somme * nb"
+          "text": "9"
         },
         {
           "id": "c",
-          "text": "somme := somme + i"
+          "text": "15"
         },
         {
           "id": "d",
-          "text": "somme := somme + nb"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Chaque tour doit cumuler le chiffre converti : somme := somme + nb ✓ (pour '531', 5 + 3 + 1 = 9, divisible par 3). Avec somme := nb, la somme ne garde que le dernier chiffre : '531' donne 1 et conclut à tort que 531 n'est pas divisible par 3. Avec somme := somme + i, on additionne les positions 1 + 2 + 3 = 6, quel que soit le nombre : '542', non divisible par 3, est déclaré divisible. Avec somme := somme * nb, somme part de 0 et y reste : tout nombre est déclaré divisible par 3.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "On supprime le test p = n de Comb : il reste Si p = 0 Alors Comb ← 1 Sinon Comb ← Comb (n - 1, p) + Comb (n - 1, p - 1). Pour quels appels Comb (n, p), avec 0 ≤ p ≤ n, l'exécution s'arrête-t-elle encore ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Pour tout p strictement inférieur à n"
-        },
-        {
-          "id": "b",
-          "text": "Quand p vaut 0 ou quand p est égal à n"
-        },
-        {
-          "id": "c",
-          "text": "Seulement quand p vaut 0 dès l'appel"
-        },
-        {
-          "id": "d",
-          "text": "Pour tous les couples (n, p) du domaine"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Si p = 0, le cas particulier répond 1 tout de suite. Si p ≥ 1, l'appel Comb (n - 1, p) fait baisser n sans changer p jusqu'à n = p, où plus aucun test n'arrête les appels : ils continuent avec n négatif, sans fin ✓. Un p strictement inférieur à n ne protège pas : Comb (4, 2) atteint Comb (2, 2) et ne s'arrête pas. Le cas p = n est justement celui qui ne s'arrête plus. Et tous les couples ne s'arrêtent pas, puisque seul p = 0 est traité.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Quelle version de la fonction Pgcd (x, y) est correcte ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "If x > y Then Pgcd := Pgcd (x - y, y) Else If x < y Then Pgcd := Pgcd (x, y - x) Else Pgcd := x"
-        },
-        {
-          "id": "b",
-          "text": "If x > y Then Pgcd := Pgcd (x - y, y) Else If x < y Then Pgcd := Pgcd (x, y - x) Else Pgcd := 1"
-        },
-        {
-          "id": "c",
-          "text": "If x > y Then Pgcd := Pgcd (x, y - x) Else If x < y Then Pgcd := Pgcd (x - y, y) Else Pgcd := x"
-        },
-        {
-          "id": "d",
-          "text": "If x > y Then Pgcd := Pgcd (x - y, y) Else Pgcd := Pgcd (x, y - x)"
+          "text": "29"
         }
       ],
       "correctOption": "a",
-      "explanation": "La version qui rend x quand x = y traite chaque cas : x > y retranche y de x, x < y retranche x de y, et x = y rend x ✓. Celle qui rend 1 quand x = y se trompe : Pgcd (14, 21) arrive à (7, 7) et rend 1 au lieu de 7. Celle qui échange les branches ne s'arrête pas : pour (14, 21), x < y appelle Pgcd (−7, 21), puis Pgcd (−28, 21), et ainsi de suite sans fin. Celle qui n'a pas de cas x = y ne s'arrête pas non plus : (7, 7) appelle Pgcd (7, 0), qui se rappelle lui-même sans fin.",
+      "explanation": "Pour n = 2, la boucle ne tourne pas (4 > 2), d vaut 2 et 2 % 2 = 0 : la fonction répond False, à tort ✓. Pour 9 et 15, la boucle s'arrête sur le diviseur 3 et répond False, ce qui est juste. Pour 29, elle s'arrête à d = 6, qui ne divise pas 29 : True, juste. Il faut retourner d * d > n.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que retourne Comb (5, 2) si la fonction Comb contient la ligne suivante, où Fact (k) retourne k! ?\n```python\nreturn Fact(n) // Fact(p) * Fact(n - p)\n```\n",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "60"
+        },
+        {
+          "id": "c",
+          "text": "360"
+        },
+        {
+          "id": "d",
+          "text": "720"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "// et * ont la même priorité : on calcule de gauche à droite. 120 // 2 = 60, puis 60 × 6 = 360 ✓. La bonne valeur, 10, demande des parenthèses : Fact(n) // (Fact(p) * Fact(n - p)). La réponse 60 oublie le dernier facteur, et 720 oublie la division par Fact(p).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On écrit cette fonction récursive :\n```python\ndef F(a, b):\n    if b == 0:\n        return a\n    elif a >= b:\n        return F(a - b, b)\n    else:\n        return F(b, a)\n```\nQue se passe-t-il à l'appel F (10, 4) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle retourne 0"
+        },
+        {
+          "id": "b",
+          "text": "Elle retourne 2"
+        },
+        {
+          "id": "c",
+          "text": "Elle retourne 4"
+        },
+        {
+          "id": "d",
+          "text": "Elle s'appelle sans fin"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les appels sont (10, 4), (6, 4), (2, 4), (4, 2), (2, 2), (0, 2), (2, 0) : b = 0, la fonction retourne 2 ✓. Elle soustrait, puis échange quand a < b : elle calcule le PGCD. La réponse 0 s'arrête au couple (0, 2), qui n'a pas b = 0 et échange encore.",
       "difficulty": 2
     },
     {
