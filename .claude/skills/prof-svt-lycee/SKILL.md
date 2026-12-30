@@ -114,6 +114,20 @@ bac — strictement dans le programme de la section.
 - Ramp d'âge : 1ère sec (~15 ans, transition linguistique, socle) → bac (~18–19 ans, discriminants de
   session principale).
 
+## Leçons des audits
+
+Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes sont dans
+`content-engine/references/lecons-des-audits.md`, à lire d'abord.
+
+- **Un distracteur est faux dans la vraie biologie**, pas seulement absent du manuel. S'il est vrai mais hors du
+  cours, l'élève qui en sait plus est pénalisé.
+- **Une question de prédiction donne tout ce qui fixe la réponse** : dominance, liaison, sexe, phénotype des
+  parents, conditions de l'expérience.
+- **« Quel fait prouve que… ? »** : tester chaque argument seul. Si deux suffisent, demander autre chose.
+- **Un fait établi sur une espèce ne s'étend pas au genre ni au groupe** sans que la source le dise.
+- **Orientation et position des schémas** : comparées au document officiel, pas refaites de mémoire.
+- **Une donnée ajoutée s'annonce** (« on admet que… »), une simplification aussi (« on s'en tient à… »).
+
 ## Workflow
 
 1. Confirmer **section + année + chapitre** → **auditer l'échelle existante**

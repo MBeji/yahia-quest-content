@@ -105,6 +105,19 @@ complet centré النصوص + اللغة.
 - Énoncés du professeur sans le moindre لحن ; distracteurs = analyses **bien formées mais fausses
   sur le point testé** — jamais du charabia.
 
+## Leçons des audits
+
+Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes sont dans
+`content-engine/references/lecons-des-audits.md`, à lire d'abord.
+
+- **Le vers ou la phrase citée suffit à prouver la clé** ; sinon l'énoncé donne la situation.
+- **Nommer celui qui parle** : l'auteur, le narrateur ou le personnage. Jamais « الكاتب » pour un personnage.
+- **Chaque vers se vérifie à sa page**, mot à mot ; وزن et تقطيع se contrôlent lettre par lettre.
+- **Le jugement d'un critique garde ses réserves** : le raccourcir le rend faux.
+- **Une question de difficulté 3 porte sur un passage que le cours ne commente pas.**
+- **Un texte dont parle la question est dans la question**, en entier : « في النصّ » sans texte laisse l'élève
+  sans rien quand elle sort seule en duel ou au donjon.
+
 ## Workflow
 
 1. Confirmer **année/section + chapitre** → **auditer le ladder existant**

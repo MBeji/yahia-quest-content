@@ -92,6 +92,24 @@ et **vrai/faux motivé**) et `content-ecole-tn/SKILL.md` (fidélité au programm
   requise. Données chiffrées cohérentes ; dates/statistiques en chiffres occidentaux.
 - Neutralité de traitement des sujets sensibles ; contextes ancrés Tunisie / Maghreb / monde arabe.
 
+## Leçons des audits
+
+Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes sont dans
+`content-engine/references/lecons-des-audits.md`, à lire d'abord.
+
+- **Une cause précède son effet**, au mois près, et vient de la source ; « principale » seulement si la source
+  hiérarchise.
+- **Un chiffre garde son périmètre, son année et son unité.** Recalculer totaux et pourcentages ; chercher le même
+  chiffre dans les autres leçons ; dire si un taux est annuel ou total, si « premier » vaut pour un pays ou un
+  groupe.
+- **Un document inventé ne se présente jamais comme « وثيقة »** : l'annoncer comme texte d'illustration.
+- **Listes et programmes politiques** : point par point, dans l'ordre du manuel, avec les termes de son lexique.
+- **Une accusation s'attribue à son auteur** ; un sujet disputé présente les positions. Aucune thèse haineuse ou
+  négationniste, même en distracteur ; une contrainte (esclavage, travail forcé) n'est jamais un « avantage ».
+- **Une carte se lit en entier** : légende, projection, classes de flèches.
+- **Chapitre de méthode** : chaque mauvaise option a un défaut qu'on sait nommer. Un quart de questions de calcul
+  au plus.
+
 ## Workflow
 
 1. Confirmer **section + année + chapitre** → **vérifier que le chapitre existe**

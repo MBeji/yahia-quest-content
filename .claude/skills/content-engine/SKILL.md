@@ -204,6 +204,9 @@ Whatever the slice, the same gates apply: quality bar → self-verification → 
   `multi` all shipped and are authorable** (shapes in `references/content-schema.md`).
 - `references/quality-bar.md` — the QA gates (Zod hard-fails + `content:qa` heuristics), the
   pedagogical bar, question craft, and the self-verification protocol. Read before writing questions.
+- `references/lecons-des-audits.md` — **what the auditors keep finding**, merged from every campaign:
+  replaying the course, duplicates across grades, second defensible answers, untaught terms, what the
+  renderer really does today. Read before writing, replay before handing over.
 - `references/math-and-notation.md` — **hard rule**: Western digits + standard LTR equations/units
   in all languages, including Arabic. Read before writing any math/science or number-bearing content.
 - `references/course-quality.md` — the lesson-text bar (clarté, compréhension, exhaustivité,
