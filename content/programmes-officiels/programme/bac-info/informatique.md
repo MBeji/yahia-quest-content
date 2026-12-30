@@ -14,10 +14,90 @@
 > **Source** : manuel élève « Algorithmique et programmation », 4ème année secondaire, section
 > Sciences de l'informatique — `4sci_AP.pdf`, 248 p. (p.1 titre, p.2-6 préface/légende/sommaire,
 > p.7-245 les 7 chapitres, p.246-247 bibliographie/webographie). **Langue** : fr.
-> **subject id** : `informatique-bac-info` · **gradeSlug** : `bac-info`. **Langage de programmation** : Pascal
-> (Turbo Pascal) ; pseudo-langage algorithmique du programme tunisien (TDO/TDNT, Début/Fin, Tant que…).
+> **subject id** : `informatique-bac-info` · **gradeSlug** : `bac-info`. **Langage de programmation** : **Python**
+> depuis le programme actuel (§ 0, qui prime) ; le manuel ci-dessous, plus ancien, est écrit en Pascal (Turbo Pascal) et
+> dans l'ancienne notation algorithmique : ses notions servent, **ni son code ni sa notation ne s'enseignent plus**.
 > **Notation** : chiffres occidentaux ; la couche texte aplatit exposants, indices, ≤/≥, π et fractions :
 > ces éléments viennent de l'image de la page.
+
+## 0. Programme actuel : langage, notation et bornes (ajouté le 2026-12-30, prime sur tout le reste)
+
+> **Pourquoi cette section** : le manuel transcrit plus bas (§ 1 à 6) enseigne Pascal. Le Ministère a changé le langage
+> et la notation ; les sujets du bac suivent la nouvelle notation depuis 2023. En cas d'écart, le § 0 gagne.
+
+### 0.1 Sources (documents du Ministère, lus en entier)
+
+| Réf. | Document | Lu le | Où |
+| --- | --- | --- | --- |
+| **AP** | Aides pédagogiques d'informatique, section Sciences de l'informatique, septembre 2022 (13 p. ; 4ᵉ année : p. 10-13) | 2026-12-30 | <https://9raya.tn/wp-content/uploads/2022/10/Aides-pedagogiques-2_-3_-4eme-SI-ALGO-2022-2023-Version-Finale.pdf> |
+| **CV** | « Implémentation en Python des conventions algorithmiques », Direction générale des programmes et de la formation continue, année 2024/2025 (12 p.) | 2026-12-30 | Origine : <http://www.edunet.tn/ressources/pedagogie/programmes/2024_2025/Impl%C3%A9mention_AS2024-2025.pdf> (503 ce jour-là) ; copie lue : <https://najahdaoues.alwaysdata.net/documents.php?nomfichier=324-> |
+| **EX** | Sujets officiels du bac, algorithmique et programmation, 2020-2026 | 2026-12-30 | `examens-nationaux/bac-info/informatique/20*-algorithmique.md` |
+| **PR** | Bac 2024, épreuve **pratique** d'algorithmique et programmation, section Sciences de l'informatique (25 mai 2024, 8h30, 4 p., coefficient 1, 1 h 30) | 2026-12-30 (p. 1-3) | <https://s4045e736993bf623.jimcontent.com/download/version/1732617675/module/12493144260/name/bac-pratique-25052024-algo-8h30.pdf> |
+
+### 0.2 Langage
+
+- AP p. 12 et 13 : « Le langage adopté est Python. » CV p. 2 : « Le langage de programmation choisi pour implémenter les
+  solutions algorithmiques est le langage de programmation Python. »
+- L'épreuve écrite demande des **algorithmes** (EX 2023-2026) ; l'épreuve pratique demande du **Python** et une interface
+  Qt (PR). Le cours donne donc toujours l'algorithme, puis le Python.
+- CV p. 12 : il est « fortement interdit d'utiliser autres fonctions ne figurant pas dans la liste » du document, sauf
+  fonction décrite par l'énoncé. ⛔ `append`, `sort`, `sorted`, `sum`, `max`, `min`, `split`, `replace`, f-chaînes, `with open`,
+  `enumerate`. CV p. 7 : ne jamais utiliser `break`.
+
+### 0.3 Notation algorithmique et traduction (CV, confirmée par EX 2023-2026)
+
+| Sujet | Algorithme | Python |
+| --- | --- | --- |
+| Entrée | `Lire (Objet)` | `Objet = input('message')` (chaîne : `int(…)`, `float(…)`) |
+| Sortie | `Ecrire ("Message", Objet)` · `Ecrire_nl (…)` | `print("Message", Objet)` · `print(…, "\n")` |
+| Affectation | `Objet ← Expression` (CV : objet de type simple) | `Objet = Expression` |
+| Types simples | Entier, Réel, Booléen, Caractère, Chaîne de caractères | `int`, `float`, `bool`, `str`, `str` |
+| Tableau | `Tableau de N Type` · `Tableau de N lignes * M colonnes Type` | `from numpy import array` ; `T = array([Type] * N)` ou `array([valeur] * N)` ; `M = array([[Type] * Colonnes] * Lignes)` ; `dtype='U20'` pour des chaînes de 20 caractères au plus |
+| Enregistrement | `Nom = Enregistrement` / `champ : type` / … / `Fin` ; accès `v.champ` | `v = dict(champ = type, …)` ; accès `v['champ']` |
+| Fichiers | `Fichier Texte` · `Fichier de Type_élément` | l'objet naît avec `open()` |
+| Conditionnelle | `Si … Alors … Sinon Si … Alors … Sinon … FinSi` | `if` / `elif` / `else` |
+| Choix | `Selon <Sélecteur>` / `Valeur1, Valeur2 : Traitement` / `V1 .. V2 : …` / `Sinon …` / `Fin Selon` | `match` / `case` (Python 3.10 et plus) |
+| Boucle comptée | `Pour i de Début à Fin [Pas = p] Faire … Fin Pour` | `for i in range(Début, Fin + 1, p):` |
+| Boucles à condition | `Tant que … Faire … Fin Tant que` · `Répéter … Jusqu'à condition d'arrêt` | `while condition:` dans les deux cas |
+| Fonction | `Fonction Nom (p1 : type1, p2 : type2) : Type_résultat` / `DEBUT` / … / `Retourner résultat` / `FIN` | `def Nom(p1, p2):` … `return résultat` (**un seul** résultat, de type **simple**) |
+| Procédure | `Procédure Nom (p1 : type1, @p2 : type2)` / `DEBUT` / … / `FIN` | `def Nom(p1, p2):` |
+| Paramètre modifié | `@` devant le nom (passage par référence) | dictionnaire, tableau et fichier : par référence d'office ; type simple : `return` ou `global` |
+| Opérateurs | `Div`, `Mod`, `≠`, `≥`, `≤`, `=`, `∈`, `Non`, `Et`, `Ou` | `//`, `%`, `!=`, `>=`, `<=`, `==`, `in`, `not`, `and`, `or` |
+| Numérique | `Arrondi`, `RacineCarré`, `Aléa (vi, vf)`, `Ent`, `Abs` | `round`, `sqrt` (math), `randint` (random), `int`, `abs` |
+| Caractère | `Ord (c)`, `Chr (d)` | `ord`, `chr` |
+| Chaîne (indices à partir de 0) | `Long (ch)`, `Pos (ch1, ch2)` (−1 si absent), `Convch (x)`, `Estnum (ch)`, `Valeur (ch)`, `Sous_chaine (ch, d, f)` (f exclu), `Effacer (ch, d, f)` (f exclu), `Majus (ch)`, `+` | `len`, `ch2.find(ch1)`, `str`, `ch.isdecimal()`, `int`/`float`, `ch[d:f]`, `ch[:d] + ch[f:]`, `ch.upper()`, `+` |
+| Fichier de données | `Ouvrir ("Chemin\Nom_physique", Nom_logique, "Mode")`, modes `"rb"`, `"wb"`, `"ab"` ; `Lire (F, Objet)` ; `Ecrire (F, Objet)` ; `Fin_fichier (F)` ; `Fermer (F)` | `F = open('…', 'rb')` ; `from pickle import load, dump` ; `Objet = load(F)` ; `dump(Objet, F)` ; `try: … except: Fin_fichier = True` ; `F.close()` |
+| Fichier texte | modes `"r"`, `"w"`, `"a"` ; `Lire (F, ch)` (tout) ; `Lire_ligne (F, ch)` ; `Ecrire (F, ch)` ; `Ecrire_nl (F, ch)` ; `Fin_fichier (F)` ; `Fermer (F)` | `F.read()` ; `F.readline()` ; `F.write(ch)` ; `F.write(ch + "\n")` ; chaîne vide = fin ; `F.close()` |
+
+- **Indices des tableaux** : à partir de **0** dans les sujets 2023, 2024 et 2025 (figures, `Img2[0,0]`, `Collection[N-1]`)
+  et dans l'exemple Python officiel (CV p. 9). Le sujet 2026 principal numérote un tableau de 1 à N dans un exemple : l'énoncé
+  du jour fait foi. Le cours retient 0.
+- **Pièges vérifiés par exécution le 2026-12-30** : `k = j` entre deux dictionnaires ne copie rien (deux noms, une fiche), alors
+  que `k ← j` recopie tous les champs en algorithmique (EX 2021 principale) ; `array([dict()] * N)` répète **la même** fiche N fois ;
+  `array([''] * N)` sans `dtype` coupe chaque chaîne à 1 caractère ; un entier rangé dans un tableau numpy déborde (21 ! devient négatif).
+
+### 0.4 Bornes du programme de 4ᵉ année (AP p. 10-12)
+
+| Au programme | Précision officielle |
+| --- | --- |
+| Structures de données | « tableau à deux dimensions, enregistrement, fichier texte et fichier typé » ; tri, insertion, suppression, décalage dans un fichier : « utiliser la mémoire centrale » (fichier → tableau → fichier) |
+| Tris | rappel : sélection, bulles ; à traiter : insertion, Shell ; possibles : création, comptage |
+| Récursivité | « Ne traiter que le cas de récursivité simple (ni croisée, ni indirecte) » (factorielle, palindrome, PGCD…) |
+| Récurrence et arithmétique | ordre un et plus (suites, triangle de Pascal, nombre d'or), Fibonacci, factorielle, PGCD, PPCM, nombre premier, facteurs premiers, conversions entre bases, C(n,p), A(n,p) |
+| Optimisation et approximation | problèmes d'optimisation ; zéro d'une fonction f(x) = 0 ; point fixe f(x) = x ; valeurs approchées de π, e… ; aires (rectangles, trapèzes) |
+| Interface graphique | Qt Designer : fenêtre, Label, Line Edit, Text Edit, Push Button, Radio Button, Check Box, Combo Box, List Widget, Table Widget ; contrôle de saisie avec message d'erreur ; données prises dans des fichiers. « L'apprentissage est axé principalement sur la pratique » |
+
+**Absents du programme actuel** (AP ne les cite pas ; CV n'a aucune fonction pour les écrire) — présentés à l'élève comme
+approfondissement, jamais comme exigible :
+
+- accès direct aux fichiers (`Pointer`, `Taille_fichier`, `Position_fichier`, `Tronquer`), `Effacer` et `Renommer` un fichier ;
+- structure `Avec … Faire`, types intervalle et énuméré, déclaration `Type` façon Pascal, débordement des types entiers de Pascal ;
+- récursivité indirecte ou croisée ; tri par fusion (la fusion de deux tableaux triés reste un exercice utile) ;
+- chapitre `07a` (tri rapide, Hanoï — le tri comptage qui s'y trouve reste possible) et chapitre `07b` (voyageur de commerce,
+  huit dames, retour sur trace, permutations) : `optional: true` au manifeste.
+
+Les sujets 2009-2021 emploient l'ancienne notation (`DEF FN`, `Var`, `Associer`, `Recréer`, `Pointer`) : leur énoncé reste tel
+quel, une ligne l'explique. Le tri rapide est cité dans un sujet de 2025 (principale, ex. 1), mais comme mauvaise réponse d'un QCM.
 
 ## 1. Cadre & compétences
 
@@ -59,7 +139,7 @@ difficulté de ces chapitres sur les silhouettes.
   écrite avec des « + », série du sinus de l'exercice Bac 2001 sans signes alternés ; ch.7 **l'algorithme du
   tri rapide p.220 est faux** (tester le principe et la première partition p.215-216, jamais ce code ni la suite de la trace p.217) et le voyageur de
   commerce compare depuis le rang de l'étape au lieu de la ville courante.
-- **Absents du manuel** (⛔ à ne pas introduire) : balayage et méthode de Newton (le ch.6 est le point fixe, π, e,
+- **Absents du manuel** (⛔ sauf ce que le § 0.4 met au programme : f(x) = 0, PPCM, nombres et facteurs premiers) : balayage et méthode de Newton (le ch.6 est le point fixe, π, e,
   aires), crible, PGCD d'Euclide (le PGCD est la seule méthode par différences). **Présents seulement en partie** :
   la dichotomie est une méthode de *recherche* (ch.2 App.4 p.86-88, ch.3 p.98), jamais une méthode d'approximation ;
   le PPCM et la décomposition en facteurs premiers ne sont que des exercices non corrigés (ch.2 Ex.9-10 p.92) ;
