@@ -7,7 +7,7 @@
   "displayOrder": 7,
   "questions": [
     {
-      "prompt": "La ligne 1 d'une matrice M doit recevoir des chiffres tirés au hasard, de 1 à 9. Aléa (k) rend un entier au hasard compris entre 0 et k − 1. Quelle instruction, placée dans la boucle sur c, convient ?",
+      "prompt": "La ligne 1 d'une matrice M doit recevoir des chiffres tirés au hasard, de 1 à 9. Aléa (k) rend un entier au hasard compris entre 0 et k − 1. Quelle instruction, placée dans la boucle sur c, convient ?\nNotation de l'époque : les indices partent de 1 ; Recréer crée un fichier vide (aujourd'hui : mode \"w\").",
       "options": [
         {
           "id": "a",
@@ -56,13 +56,7 @@
         }
       ],
       "answerKey": {
-        "order": [
-          "c",
-          "a",
-          "e",
-          "d",
-          "b"
-        ]
+        "order": ["c", "a", "e", "d", "b"]
       },
       "explanation": "La ligne 1 sert à calculer les autres : elle vient en premier. On écrit ensuite le fichier, qu'on ferme. On le rouvre enfin pour le relire depuis le début ✓. L'erreur typique est de relire sans rouvrir : le pointeur est alors à la fin du fichier.",
       "difficulty": 2

@@ -12,29 +12,33 @@
       "options": [
         {
           "id": "a",
-          "text": "Après un passage du tri à bulles croissant, la plus grande valeur est à sa place définitive"
+          "text": "Si le tri à bulles s'arrête après un seul passage, le tableau reçu était déjà trié"
         },
         {
           "id": "b",
-          "text": "Après l'étape i du tri par sélection, T[1..i] contient les i plus petits éléments, à leur place définitive"
+          "text": "Le tri par sélection fait autant de comparaisons T[i] < T[m] sur un tableau trié que sur un tableau mélangé"
         },
         {
           "id": "c",
-          "text": "À chaque itération du tri par insertion, un seul élément est décalé"
+          "text": "Chaque tour du tri par insertion décale au plus un élément"
         },
         {
           "id": "d",
-          "text": "Le tri Shell peut s'arrêter dès que le pas vaut 4, car le tableau est alors trié"
+          "text": "Le tri Shell peut s'arrêter après le passage de pas 4, car le tableau est alors trié"
         },
         {
           "id": "e",
-          "text": "La fusion de deux tableaux triés de n1 et n2 éléments donne un tableau trié de n1 + n2 éléments"
+          "text": "À notes égales, un tri par insertion qui teste > sur la note garde les deux fiches dans leur ordre de départ"
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "e"]
+        "correct": [
+          "a",
+          "b",
+          "e"
+        ]
       },
-      "explanation": "Le passage du tri à bulles pousse la plus grande valeur jusqu'en dernière case : elle y reste ✓. La sélection place à l'étape i le minimum de T[i..n] en case i, et les cases 1 à i sont donc définitives ✓. La fusion recopie chacun des n1 + n2 éléments dans le tableau résultat, qui est trié ✓. L'insertion peut décaler plusieurs éléments : pour [3, 4, 5, 2], l'itération 4 décale 5, 4 et 3. Un passage de pas 4 ne compare que des cases distantes de 4 : pour [5, 9, 1, 4, 7, 3], il donne [5, 3, 1, 4, 7, 9], qui n'est pas trié ; le pas 1 est indispensable.",
+      "explanation": "Un passage sans aucune permutation prouve que chaque paire de voisins était bien rangée : le tableau était trié ✓. La sélection parcourt toujours toute la partie non triée, quelles que soient les valeurs : le nombre de comparaisons ne change pas ✓. Une fiche de même note n'est jamais décalée par le test strict >, donc l'ordre de départ est gardé ✓. L'insertion peut décaler plusieurs éléments : pour [3, 4, 5, 2], le dernier tour décale 5, 4 et 3. Un passage de pas 4 ne compare que des cases distantes de 4 : pour [5, 9, 1, 4, 7, 3], il donne [5, 3, 1, 4, 7, 9], qui n'est pas trié.",
       "difficulty": 2
     },
     {
@@ -44,7 +48,7 @@
         "value": 3,
         "unit": "échanges"
       },
-      "explanation": "Étape 1 : le minimum 3 est en case 3, échange avec T[1], T = [3, 25, 10, 18, 31, 7, 40]. Étape 2 : le minimum de T[2..7] est 7, en case 6, échange avec T[2], T = [3, 7, 10, 18, 31, 25, 40]. Étapes 3 et 4 : 10 et 18 sont déjà en place, aucun échange. Étape 5 : le minimum de T[5..7] est 25, en case 6, échange avec T[5], T = [3, 7, 10, 18, 25, 31, 40]. Étape 6 : 31 est en place. Au total 3 échanges ✓.",
+      "explanation": "Tour i = 0 : le minimum 3 est à l'indice 2, échange avec T[0], T = [3, 25, 10, 18, 31, 7, 40]. Tour 1 : le minimum de T[1..6] est 7, à l'indice 5, échange avec T[1], T = [3, 7, 10, 18, 31, 25, 40]. Tours 2 et 3 : 10 et 18 sont déjà en place, aucun échange. Tour 4 : le minimum de T[4..6] est 25, à l'indice 5, échange avec T[4], T = [3, 7, 10, 18, 25, 31, 40]. Tour 5 : 31 est en place. Au total 3 échanges ✓.",
       "difficulty": 3
     },
     {
@@ -78,31 +82,31 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Les sous-vecteurs de pas 4 sont les cases {1, 5} = (34, 29), {2, 6} = (7, 3), {3, 7} = (21, 18) et {4, 8} = (12, 9) ; chacun est trié : (29, 34), (3, 7), (18, 21), (9, 12), d'où [29, 3, 18, 9, 34, 7, 21, 12] ✓. Le tableau [29, 7, 21, 12, 34, 3, 18, 9] ne traite que le premier sous-vecteur. Le tableau [7, 12, 21, 34, 3, 9, 18, 29] trie deux blocs de quatre cases consécutives, ce qui confond le pas avec une découpe en blocs. Le tableau trié [3, 7, 9, 12, 18, 21, 29, 34] est le résultat final, obtenu seulement après le passage de pas 1.",
+      "explanation": "Les sous-vecteurs de pas 4 sont les indices {0, 4} = (34, 29), {1, 5} = (7, 3), {2, 6} = (21, 18) et {3, 7} = (12, 9) ; chacun est trié : (29, 34), (3, 7), (18, 21), (9, 12), d'où [29, 3, 18, 9, 34, 7, 21, 12] ✓. Le tableau [29, 7, 21, 12, 34, 3, 18, 9] ne traite que le premier sous-vecteur. Le tableau [7, 12, 21, 34, 3, 9, 18, 29] trie deux blocs de quatre cases consécutives, ce qui confond le pas avec une découpe en blocs. Le tableau trié [3, 7, 9, 12, 18, 21, 29, 34] est le résultat final, obtenu seulement après le passage de pas 1.",
       "difficulty": 3
     },
     {
-      "prompt": "On fusionne T1 = [3, 11, 14, 26] et T2 = [5, 8, 9, 20, 30, 31]. Que vaut T[7], le septième élément du tableau fusionné ?",
+      "prompt": "Cinq fiches (prénom, classe, moyenne) sont saisies dans cet ordre : Aya 2 12 ; Bassem 1 11 ; Cyrine 2 15 ; Dorra 1 14 ; Elyes 2 13. On les trie par classe croissante puis, dans une même classe, par moyenne décroissante. Quel ordre des prénoms obtient-on ?",
       "options": [
         {
           "id": "a",
-          "text": "9"
+          "text": "Cyrine, Dorra, Elyes, Aya, Bassem"
         },
         {
           "id": "b",
-          "text": "14"
+          "text": "Bassem, Dorra, Aya, Elyes, Cyrine"
         },
         {
           "id": "c",
-          "text": "20"
+          "text": "Bassem, Dorra, Aya, Cyrine, Elyes"
         },
         {
           "id": "d",
-          "text": "26"
+          "text": "Dorra, Bassem, Cyrine, Elyes, Aya"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Le tableau fusionné est [3, 5, 8, 9, 11, 14, 20, 26, 30, 31] : son septième élément est 20 ✓. La valeur 9 est le septième élément de T1 suivi de T2 sans interclassement, [3, 11, 14, 26, 5, 8, 9]. La valeur 14 est le sixième élément du tableau fusionné, un décalage d'une place. La valeur 26 est le septième si l'on prend un élément de chaque tableau tour à tour (3, 5, 11, 8, 14, 9, 26), ce qui ignore la comparaison.",
+      "correctOption": "d",
+      "explanation": "La classe passe d'abord : la classe 1 (Bassem, Dorra) précède la classe 2 (Aya, Cyrine, Elyes). Dans la classe 1, 14 avant 11 : Dorra, Bassem. Dans la classe 2, 15, 13, 12 : Cyrine, Elyes, Aya ✓. Trier d'abord par moyenne ignore la priorité de la classe (Cyrine en tête). Bassem, Dorra, Aya, Elyes, Cyrine range les moyennes en ordre croissant. Bassem, Dorra, Aya, Cyrine, Elyes ne trie que la classe et garde l'ordre de saisie.",
       "difficulty": 3
     },
     {
@@ -126,7 +130,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour 11, les cinq autres moyennes sont strictement supérieures : rang 1 + 5 = 6. Pour 14, seules les deux moyennes 17 sont strictement supérieures : rang 1 + 2 = 3 ✓. Les rangs 7 et 6 comptent chaque élève lui-même avec ≥. Les rangs 4 et 1 sont les positions dans l'ordre de saisie (la moyenne 11 est saisie en quatrième, la première 14 en premier) et non des rangs. Les rangs 3 et 2 numérotent les valeurs distinctes 17, 14, 11 sans tenir compte des ex æquo, qui font sauter des rangs.",
+      "explanation": "Pour 11, les cinq autres moyennes sont strictement supérieures : rang 1 + 5 = 6. Pour 14, seules les deux moyennes 17 sont strictement supérieures : rang 1 + 2 = 3 ✓. Les rangs 7 et 6 comptent chaque élève lui-même avec ≥. Les rangs 4 et 1 sont les numéros d'ordre de saisie (la moyenne 11 est saisie en quatrième, la première 14 en premier) et non des rangs. Les rangs 3 et 2 numérotent les valeurs distinctes 17, 14, 11 sans tenir compte des ex æquo, qui font sauter des rangs.",
       "difficulty": 3
     }
   ]

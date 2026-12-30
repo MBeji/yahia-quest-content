@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "matching",
-      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nOn veut ajouter trois élèves (nom, moyenne, date de naissance jour/mois/année) à F_El. Associer chaque élève au constat qui le concerne.",
+      "prompt": "On déclare : Date = Enregistrement (jour : 1..31 ; mois : 1..12 ; annee : 2003..2010) ; Eleve = Enregistrement (nom : chaîne[15] ; moyenne : réel ; dat_nais : Date) ; Feleve = fichier d'Eleve. F_El est de type Feleve et E de type Eleve.\nOn veut ajouter trois élèves (nom, moyenne, date de naissance jour/mois/année) à F_El. Associer chaque élève au constat qui le concerne.\nNotation de l'époque : jour : 1..31 veut dire un entier de 1 à 31 ; l'accès direct (Pointer, Taille_fichier, Position_fichier) est hors programme.",
       "options": [
         {
           "id": "l1",
@@ -37,18 +37,9 @@
       ],
       "answerKey": {
         "pairs": [
-          [
-            "l1",
-            "r2"
-          ],
-          [
-            "l2",
-            "r3"
-          ],
-          [
-            "l3",
-            "r1"
-          ]
+          ["l1", "r2"],
+          ["l2", "r3"],
+          ["l3", "r1"]
         ]
       },
       "explanation": "Chaque donnée doit respecter le type de son champ. Pour Mohamed, 2000 n'est pas dans 2003..2010. Pour Ali, 13 n'est pas dans 1..12. Pour Kefi, tout convient : 2003 est la borne basse, et elle est permise ✓. Une moyenne entière comme 17 est acceptée dans un champ réel.",

@@ -7,7 +7,7 @@
   "displayOrder": 11,
   "questions": [
     {
-      "prompt": "On déclare : F1 : Fichier d'entiers ; F2 : Texte ; x : Entier.\nF1 est ouvert et son pointeur désigne un élément. L'instruction Lire (F1) est refusée. Quelle écriture lit cet élément dans x ?",
+      "prompt": "On déclare : F1 : Fichier d'entiers ; F2 : Texte ; x : Entier.\nF1 est ouvert et son pointeur désigne un élément. L'instruction Lire (F1) est refusée. Quelle écriture lit cet élément dans x ?\nNotation de l'époque : Lire_nl lit une ligne (aujourd'hui : Lire_ligne) ; Pointer et Taille_fichier relèvent de l'accès direct (hors programme).",
       "options": [
         {
           "id": "a",
@@ -109,10 +109,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "c"
-        ]
+        "correct": ["b", "c"]
       },
       "explanation": "Cinq éléments portent les numéros 0 à 4. La lecture n'est possible que si x ≥ 0 et x < Taille_fichier (F1), donc pour 0 et 4 ✓. Le numéro 5 désigne la fin du fichier : il sert à écrire, pas à lire. Le numéro −1 n'existe pas.",
       "difficulty": 2

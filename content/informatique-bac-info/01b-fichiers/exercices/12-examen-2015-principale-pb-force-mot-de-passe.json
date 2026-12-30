@@ -32,7 +32,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nLe fichier texte Motspass.txt (nom logique T) contient un mot de passe par ligne. Le fichier ForceMDP.dat (nom logique FD) reçoit des enregistrements e formés des champs mot, score et force. Les fonctions Score (mot) et Force (score) sont écrites. Remettre dans l'ordre le corps de la boucle « Tant que Non Fin_fichier (T) ».",
+      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nLe fichier texte Motspass.txt (nom logique T) contient un mot de passe par ligne. Le fichier ForceMDP.dat (nom logique FD) reçoit des enregistrements e formés des champs mot, score et force. Les fonctions Score (mot) et Force (score) sont écrites. Remettre dans l'ordre le corps de la boucle « Tant que Non Fin_fichier (T) ».\nNotation de l'époque : FN devant un nom appelle une fonction (aujourd'hui : son nom seul) ; Lire_nl lit une ligne (aujourd'hui : Lire_ligne).",
       "options": [
         {
           "id": "a",
@@ -52,12 +52,7 @@
         }
       ],
       "answerKey": {
-        "order": [
-          "b",
-          "d",
-          "a",
-          "c"
-        ]
+        "order": ["b", "d", "a", "c"]
       },
       "explanation": "On lit d'abord la ligne dans le champ mot. Le score se calcule à partir du mot, puis la force à partir du score. L'enregistrement n'est écrit que lorsque ses trois champs sont remplis ✓. L'erreur typique est d'écrire e avant d'avoir calculé ses champs.",
       "difficulty": 2

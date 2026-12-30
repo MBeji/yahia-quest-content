@@ -7,147 +7,147 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Dans une fonction F, on lit l'instruction F ← n * F (n - 1). Quel nom donne-t-on à cette récursivité ?",
+      "prompt": "Quel est le rôle de la fonction Inconnue, pour un entier n ≥ 0 ?\n```\nFonction Inconnue (n : Entier) : Entier\nDEBUT\n    Si n < 10 Alors\n        Retourner 1\n    Sinon\n        Retourner 1 + Inconnue (n Div 10)\n    FinSi\nFIN\n```\n",
       "options": [
         {
           "id": "a",
-          "text": "Récursivité directe : F s'appelle elle-même"
+          "text": "Compter les chiffres de n"
         },
         {
           "id": "b",
-          "text": "Récursivité indirecte : F passe par une autre fonction"
+          "text": "Additionner les chiffres de n"
         },
         {
           "id": "c",
-          "text": "Récursivité croisée : deux fonctions s'appellent mutuellement"
+          "text": "Retourner le premier chiffre de n"
         },
         {
           "id": "d",
-          "text": "Procédé itératif : F répète une boucle"
+          "text": "Retourner le quotient de n par 10"
         }
       ],
       "correctOption": "a",
-      "explanation": "F figure dans son propre corps, sans intermédiaire : c'est la récursivité directe ✓. La récursivité indirecte ferait passer l'appel par un autre sous-programme qui rappelle F. La récursivité croisée suppose plusieurs sous-programmes qui s'appellent entre eux. Un procédé itératif utilise une boucle, et il n'y en a aucune ici.",
+      "explanation": "Chaque appel ajoute 1 et enlève un chiffre avec n Div 10 ; le cas particulier compte le dernier chiffre restant. Par exemple, pour 507 : 1 + 1 + 1 = 3 ✓. La somme des chiffres ajouterait n Mod 10 et non 1. Le premier chiffre serait retourné par le cas particulier s'il rendait n. Le quotient n Div 10 n'est que l'argument de l'appel suivant.",
       "difficulty": 1
     },
     {
-      "prompt": "Une fonction Produit (m) calcule 1 × 2 × … × m, avec Produit (m) = m * Produit (m - 1) pour m ≥ 1. Quelle valeur le cas particulier m = 0 doit-il rendre ?",
+      "prompt": "Rep(c, n) doit retourner la chaîne formée de n fois le caractère c. Le cas général est :\n```python\nreturn c + Rep(c, n - 1)\n```\nQue doit retourner le cas n == 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "0, car il n'y a plus de facteur à multiplier"
+          "text": "La chaîne vide ''"
         },
         {
           "id": "b",
-          "text": "1, car le produit de zéro facteur vaut toujours 1"
+          "text": "Le seul caractère c"
         },
         {
           "id": "c",
-          "text": "2, car le premier facteur utile du produit est 2"
+          "text": "Le nombre 0"
         },
         {
           "id": "d",
-          "text": "Aucune valeur : un produit n'a pas de cas particulier"
+          "text": "La valeur None"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Le cas particulier donne le résultat correct du plus petit problème : un produit sans facteur vaut 1, et Produit (1) = 1 * Produit (0) = 1 ✓. Avec 0, tous les produits deviendraient nuls. Avec 2, Produit (1) vaudrait 2 au lieu de 1. Sans cas particulier, la suite des appels ne s'arrêterait jamais.",
+      "correctOption": "a",
+      "explanation": "Pour n = 0, la chaîne demandée ne contient aucun caractère : on retourne '' ✓. Avec c, on obtient un caractère de trop. Avec 0 ou None, Python ne peut pas les ajouter à une chaîne et s'arrête sur une erreur.",
       "difficulty": 1
     },
     {
-      "prompt": "Combien d'appels (le premier compris) lance Factorielle (3) ?",
+      "prompt": "Combien d'appels, le premier compris, lance Q(19) ?\n```python\ndef Q(n):\n    if n <= 1:\n        return 0\n    else:\n        return 1 + Q(n - 4)\n```\n",
       "options": [
         {
           "id": "a",
-          "text": "3"
-        },
-        {
-          "id": "b",
           "text": "4"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "5"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "6"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Les paramètres successifs sont 3, 2, 1 et 0 : le cas particulier est lui aussi un appel, donc il y en a 4 ✓. Le nombre 3 oublie l'appel avec m = 0. Le nombre 5 compte un appel de trop. Le nombre 6 est la valeur de 3!, pas le nombre d'appels. Pour n quelconque, Factorielle (n) lance n + 1 appels.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quelle est la traduction Pascal de Factorielle ← n * Factorielle (n - 1) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Factorielle = n * Factorielle (n - 1)"
-        },
-        {
-          "id": "b",
-          "text": "Factorielle := n * (Factorielle (n) - 1)"
-        },
-        {
-          "id": "c",
-          "text": "Factorielle := n * Factorielle (n - 1)"
         },
         {
           "id": "d",
-          "text": "Return n * Factorielle (n - 1)"
+          "text": "20"
         }
       ],
       "correctOption": "c",
-      "explanation": "En Pascal, la valeur d'une fonction s'affecte avec := au nom de la fonction : Factorielle := n * Factorielle (n - 1) ✓. Le signe = compare au lieu d'affecter. Écrire Factorielle (n) - 1 déplace la parenthèse et change l'argument de l'appel. Return n'existe pas en Pascal.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Que renvoie Copy ('radar', 2, 3) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "'rada'"
-        },
-        {
-          "id": "b",
-          "text": "'adar'"
-        },
-        {
-          "id": "c",
-          "text": "'ada'"
-        },
-        {
-          "id": "d",
-          "text": "'ad'"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Copy (ch, p, k) extrait k caractères à partir de la position p : à partir de la position 2 de 'radar', trois caractères donnent 'ada' ✓. Avec 'adar', on a pris 4 caractères, jusqu'à la fin. Avec 'rada', on a commencé à la position 1. Avec 'ad', on a pris 2 caractères.",
+      "explanation": "Les arguments sont 19, 15, 11, 7, 3 puis −1 : le cas n ≤ 1 n'est atteint qu'à −1, soit 6 appels ✓. La valeur 5 est le résultat de Q(19), qui oublie de compter le dernier appel. La valeur 4 s'arrête à 7. La valeur 20 suppose que n diminue de 1.",
       "difficulty": 2
     },
     {
-      "prompt": "Pour chercher dans le tableau trié T[1..8], le premier appel est Dichotomique (1, 8, m, T). Quelle valeur prend milieu = (deb + fin) Div 2 ?",
+      "prompt": "Que vaut r après ce programme ?\n```python\ndef Reste(n, d):\n    if n < d:\n        return n\n    else:\n        Reste(n - d, d)\n\nr = Reste(17, 5)\n```\n",
       "options": [
         {
           "id": "a",
-          "text": "3"
+          "text": "2"
         },
         {
           "id": "b",
-          "text": "4"
+          "text": "12"
         },
         {
           "id": "c",
-          "text": "5"
+          "text": "None"
         },
         {
           "id": "d",
-          "text": "9"
+          "text": "Une erreur RecursionError"
         }
       ],
-      "correctOption": "b",
-      "explanation": "(1 + 8) Div 2 = 9 Div 2 = 4 ✓, car Div donne le quotient entier de la division. Le nombre 5 arrondit 4,5 vers le haut. Le nombre 3 vient de (8 − 1) Div 2. Le nombre 9 est la somme deb + fin, avant la division par 2.",
+      "correctOption": "c",
+      "explanation": "Les appels descendent bien jusqu'à Reste(2, 5), qui retourne 2. Mais dans le else, le mot return manque : la valeur reçue est perdue, et le premier appel retourne None ✓. Avec return devant l'appel, r vaudrait 2. La valeur 12 suppose qu'on s'arrête au premier appel. Les arguments diminuent vers l'arrêt, donc il n'y a pas de RecursionError.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "ch contient 'tunis'. Que vaut Sous_chaine (ch, 1, 4) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "'uni'"
+        },
+        {
+          "id": "b",
+          "text": "'tun'"
+        },
+        {
+          "id": "c",
+          "text": "'unis'"
+        },
+        {
+          "id": "d",
+          "text": "'tuni'"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les indices partent de 0 et la borne de fin est exclue : on prend les indices 1, 2 et 3, soit 'uni' (en Python ch[1:4]) ✓. 'tun' compte à partir de l'indice 0 comme si c'était 1. 'unis' inclut l'indice 4. 'tuni' prend les 4 premiers caractères.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "T = [1, 4, 6, 9, 13, 18, 22, 27, 30, 35]. On appelle Dichotomique (T, 0, 9, 27), avec milieu = (deb + fin) Div 2. Quelle valeur prend milieu au deuxième appel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Premier appel : milieu = 9 Div 2 = 4 et T[4] = 13. Comme 27 > 13, on rappelle sur (5, 9) : milieu = 14 Div 2 = 7 ✓. La valeur 6 garde l'indice 4 dans le sous-tableau : (4 + 9) Div 2. La valeur 2 part du côté gauche et arrondit vers le haut. La valeur 8 arrondit les deux divisions vers le haut.",
       "difficulty": 2
     }
   ]

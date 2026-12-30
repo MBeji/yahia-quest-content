@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "ordering",
-      "prompt": "On déclare : TEmploye = Enregistrement (Mat : Chaîne[30] ; Age : Octet ; Genre : Caractère) ; FEmp = Fichier de TEmploye ; FEnt = Fichier d'entiers.\nObjets : F : FEnt ; F1 : FEmp ; F2 : Texte ; E : TEmploye ; Ch : Chaîne.\nLe fichier texte « notes.txt » existe déjà sur le disque. On veut lire sa première ligne dans Ch, puis terminer. Remettre les instructions dans l'ordre.",
+      "prompt": "On déclare : TEmploye = Enregistrement (Mat : Chaîne[30] ; Age : Octet ; Genre : Caractère) ; FEmp = Fichier de TEmploye ; FEnt = Fichier d'entiers.\nObjets : F : FEnt ; F1 : FEmp ; F2 : Texte ; E : TEmploye ; Ch : Chaîne.\nLe fichier texte « notes.txt » existe déjà sur le disque. On veut lire sa première ligne dans Ch, puis terminer. Remettre les instructions dans l'ordre.\nNotation de l'époque : Associer relie les deux noms et Lire_nl lit une ligne (aujourd'hui : Ouvrir fait le lien, Lire_ligne lit) ; Pointer (F, n) va à l'élément n° n (hors programme).",
       "options": [
         {
           "id": "a",
@@ -28,12 +28,7 @@
         }
       ],
       "answerKey": {
-        "order": [
-          "c",
-          "a",
-          "d",
-          "b"
-        ]
+        "order": ["c", "a", "d", "b"]
       },
       "explanation": "Associer relie d'abord le nom logique F2 au nom physique. Ouvrir ouvre ensuite le fichier existant et place le pointeur à 0. On lit alors, puis on ferme ✓. L'erreur typique est d'ouvrir un fichier qui n'est pas encore associé.",
       "difficulty": 1
@@ -107,7 +102,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Pointer place le pointeur sur l'élément d'un numéro donné. Les lignes d'un fichier texte ont des longueurs variables : on ne les atteint pas par un numéro, on les lit les unes après les autres ✓. En Pascal, Seek est refusé sur un fichier Text. Un numéro écrit en constante est permis sur un fichier de données.",
+      "explanation": "Pointer place le pointeur sur l'élément d'un numéro donné. Les lignes d'un fichier texte ont des longueurs variables : on ne les atteint pas par un numéro, on les lit les unes après les autres ✓. Aujourd'hui, on lit ces lignes avec Lire_ligne. Un numéro écrit en constante est permis sur un fichier de données.",
       "difficulty": 2
     },
     {

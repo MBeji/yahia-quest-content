@@ -1,5 +1,5 @@
 {
-  "title": "⭐⭐ Révision (type examen) : Lire et compléter du Pascal",
+  "title": "⭐⭐ Révision (type examen) : Lire et compléter un tri en Python",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -8,57 +8,66 @@
   "questions": [
     {
       "type": "ordering",
-      "prompt": "Remets dans l'ordre les trois actions d'une itération i du tri par insertion.",
+      "prompt": "Le tri par insertion traite le tour i = 3 de T = [5, 12, 17, 9] (Tmp = T[3]). Remets dans l'ordre les états successifs du tableau, depuis le début du tour jusqu'à sa fin.",
       "options": [
         {
           "id": "a",
-          "text": "Sauvegarder T[i] dans la variable Tmp"
+          "text": "[5, 12, 17, 9]"
         },
         {
           "id": "b",
-          "text": "Décaler vers la droite les éléments supérieurs à Tmp, en partant de T[i − 1]"
+          "text": "[5, 12, 17, 17]"
         },
         {
           "id": "c",
-          "text": "Écrire Tmp dans la case libérée T[j + 1]"
-        }
-      ],
-      "answerKey": {
-        "order": ["a", "b", "c"]
-      },
-      "explanation": "On sauvegarde d'abord T[i] dans Tmp, car le décalage va recouvrir sa case. On décale ensuite les éléments supérieurs à Tmp, ce qui libère une case. On écrit enfin Tmp dans cette case : écrire Tmp avant le décalage la ferait recouvrir un élément encore utile, et décaler avant la sauvegarde perdrait la valeur à insérer.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Dans Pos_Min (T, p, k), la variable m contient la position du plus petit élément déjà vu, avec m := p avant la boucle For i := p + 1 To k Do. Quelle instruction complète la boucle ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "If T[i] < m Then m := i"
-        },
-        {
-          "id": "b",
-          "text": "If T[i] < T[m] Then m := i"
-        },
-        {
-          "id": "c",
-          "text": "If T[i] < T[m] Then m := T[i]"
+          "text": "[5, 12, 12, 17]"
         },
         {
           "id": "d",
-          "text": "If T[i] > T[m] Then m := i"
+          "text": "[5, 9, 12, 17]"
         }
       ],
-      "correctOption": "b",
-      "explanation": "On compare la valeur T[i] à la valeur du meilleur candidat T[m], et si elle est plus petite on retient la position i ✓. L'instruction T[i] < m compare une valeur à une position, deux grandeurs qui n'ont rien en commun. L'instruction m := T[i] range une valeur dans une variable censée contenir une position. Le test T[i] > T[m] retient la position du plus grand élément, ce qui trierait en ordre décroissant.",
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Tmp garde 9. On recopie d'abord 17 à l'indice 3, ce qui écrase le 9 du tableau : [5, 12, 17, 17]. On recopie ensuite 12 à l'indice 2 : [5, 12, 12, 17]. Comme 5 < 9, la boucle s'arrête et Tmp est écrit à l'indice 1 : [5, 9, 12, 17].",
       "difficulty": 1
     },
     {
-      "prompt": "Dans Tri_Bulles (n, T), le passage numéro i (i de 1 à n − 1) compare des voisins avec For j := 1 To … Do. Quelle borne évite de comparer les valeurs déjà fixées en fin de tableau ?",
+      "prompt": "Pour trier par sélection un tableau T de fiches selon le champ prix (ordre croissant), la fonction Pos_Min cherche l'indice de la fiche la moins chère :\n```python\nm = p\nfor i in range(p + 1, n):\n    if ...:\n        m = i\n```\nQuelle condition remplace les points de suspension ?",
       "options": [
         {
           "id": "a",
-          "text": "i"
+          "text": "T[i]['prix'] < T[m]"
+        },
+        {
+          "id": "b",
+          "text": "T[i] < T[m]"
+        },
+        {
+          "id": "c",
+          "text": "T[i]['prix'] < T[m]['prix']"
+        },
+        {
+          "id": "d",
+          "text": "T[i]['prix'] > T[m]['prix']"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On compare la clé des deux fiches : T[i]['prix'] < T[m]['prix'] ✓, et l'on retient l'indice i. Comparer T[i]['prix'] à T[m] oppose un nombre à une fiche entière. Deux fiches ne se comparent pas avec < : T[i] < T[m] provoque une erreur. Le test > retient la fiche la plus chère.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un tri à bulles fait, pour chaque passage k (k de 1 à n − 1), la boucle for j in range(0, …): qui compare T[j] et T[j + 1]. T a exactement n cases. Quelle borne évite de comparer les valeurs déjà fixées en fin de tableau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k"
         },
         {
           "id": "b",
@@ -66,87 +75,87 @@
         },
         {
           "id": "c",
-          "text": "n - i"
+          "text": "n - k"
         },
         {
           "id": "d",
-          "text": "n - i + 1"
+          "text": "n - k + 1"
         }
       ],
       "correctOption": "c",
-      "explanation": "Au passage i, les i − 1 plus grandes valeurs sont déjà en fin ; il reste n − i + 1 cases, donc n − i couples de voisins : j va de 1 à n - i ✓. Avec n, le passage 1 compare T[n] à T[n + 1], qui n'existe pas. Avec n - i + 1, le passage 1 donne j = n et le même débordement. Avec i, le passage 1 ne compare qu'un seul couple et le tableau n'est pas parcouru.",
+      "explanation": "Au passage k, les k − 1 plus grandes valeurs sont déjà en fin ; il reste n − k + 1 cases, donc n − k couples de voisins : j va de 0 à n − k − 1, soit range(0, n - k) ✓. Avec n, j atteint n − 1 et T[n] n'existe pas. Avec n - k + 1, le passage 1 déborde de la même façon. Avec k, le passage 1 ne compare qu'un seul couple.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans Tri_Insertion, la boucle While (j >= 1) And (T[j] > Tmp) Do décale les éléments vers la droite. Quelle instruction, placée après la boucle, range la valeur sauvegardée ?",
+      "prompt": "On écrit une variante du tri par insertion, qui trie en ordre croissant en partant de la droite. Au tour i, la partie T[i + 1..n − 1] est déjà triée, et l'on y insère T[i] (T a exactement n cases) :\n```python\nfor i in range(n - 2, -1, -1):\n    Tmp = T[i]\n    j = i + 1\n    while ...:\n        T[j - 1] = T[j]\n        j = j + 1\n    T[j - 1] = Tmp\n```\nQuelle condition remplace les points de suspension ?",
       "options": [
         {
           "id": "a",
-          "text": "T[j + 1] := Tmp"
+          "text": "j < n and T[j] < Tmp"
         },
         {
           "id": "b",
-          "text": "T[j] := Tmp"
+          "text": "j < n and T[j] > Tmp"
         },
         {
           "id": "c",
-          "text": "T[j - 1] := Tmp"
+          "text": "j >= 0 and T[j] < Tmp"
         },
         {
           "id": "d",
-          "text": "T[i] := Tmp"
+          "text": "j < n or T[j] < Tmp"
         }
       ],
       "correctOption": "a",
-      "explanation": "À la sortie de la boucle, T[j] est le premier élément qui n'est pas supérieur à Tmp (ou j vaut 0) : la case libre est donc la case j + 1 ✓. Avec T[j], on écrase cet élément, ou la case 0 qui n'existe pas quand j vaut 0. Avec T[j - 1], on se trompe d'une case de plus, et la case peut même être la case − 1. Avec T[i], on remet Tmp dans sa case d'origine : pour [4, 6, 9, 2] à i = 4, les décalages donnent [4, 4, 6, 9], puis T[4] := 2 donne [4, 4, 6, 2], avec un 4 en double.",
+      "explanation": "Les éléments de droite plus petits que Tmp doivent avancer vers la gauche : on continue tant que T[j] < Tmp, sans dépasser la dernière case, donc j < n en premier ✓. Le test > ferait passer les grandes valeurs devant : le tableau ne serait pas croissant. La borne j >= 0 ne protège pas à droite : j atteint n et T[n] n'existe pas. Avec or, la boucle continue dès que j < n, puis lit hors du tableau.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans Fusionner, la première boucle compare T1[c1] et T2[c2]. Quelle condition de While la fait s'arrêter dès qu'un des deux tableaux est épuisé, sans lire hors des données ?",
+      "prompt": "Des clients sont triés par ville de A à Z, puis, dans une même ville, du plus âgé au plus jeune. Mal_Places(a, b) rend True si la fiche a, placée devant b, doit passer derrière. Quelle expression convient ?",
       "options": [
         {
           "id": "a",
-          "text": "(c1 <= n1) And (c2 <= n2 + 1)"
+          "text": "a['ville'] > b['ville'] or a['age'] < b['age']"
         },
         {
           "id": "b",
-          "text": "(c1 < n1) And (c2 < n2)"
+          "text": "a['ville'] > b['ville'] or (a['ville'] == b['ville'] and a['age'] < b['age'])"
         },
         {
           "id": "c",
-          "text": "(c1 <= n1) Or (c2 <= n2)"
+          "text": "a['ville'] < b['ville'] or (a['ville'] == b['ville'] and a['age'] > b['age'])"
         },
         {
           "id": "d",
-          "text": "(c1 <= n1) And (c2 <= n2)"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "La boucle doit continuer tant que T1 et T2 ont encore un élément non lu : (c1 <= n1) And (c2 <= n2) ✓, et les deux boucles suivantes recopient le reste. Avec Or, la boucle continue tant qu'un seul tableau n'est pas épuisé, et elle lit T1[n1 + 1] ou T2[n2 + 1]. Avec c2 <= n2 + 1, elle lit T2[n2 + 1], qui n'existe pas, dès que T2 est épuisé. Avec les inégalités strictes, elle s'arrête un élément trop tôt : pour T1 = [1, 9] et T2 = [2, 3], on obtient [1, 9, 2, 3], qui n'est pas trié.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Dans le tri par comptage, nb contient le nombre de valeurs strictement inférieures à T[i], toutes les valeurs de T étant distinctes. Dans quelle case de R faut-il ranger T[i] ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "R[nb]"
-        },
-        {
-          "id": "b",
-          "text": "R[nb + 1]"
-        },
-        {
-          "id": "c",
-          "text": "R[i]"
-        },
-        {
-          "id": "d",
-          "text": "R[n - nb]"
+          "text": "a['ville'] > b['ville'] and a['age'] < b['age']"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les nb valeurs plus petites occupent les cases 1 à nb de R, donc T[i] va en case nb + 1 ✓. Avec R[nb], le plus petit élément (nb = 0) viserait la case 0, qui n'existe pas, et tous les autres seraient décalés d'une case. Avec R[i], on recopie T sans le trier. Avec R[n - nb], les grandes valeurs vont en tête : ce serait un tri décroissant, et le plus petit élément viserait la case n.",
+      "explanation": "La ville, clé principale croissante, est mal rangée quand a['ville'] > b['ville'] ; l'âge, clé secondaire décroissante, ne départage que les villes égales, avec a['age'] < b['age'] ✓. Sans l'égalité des villes, un âge plus petit suffit à permuter, même entre villes différentes. Les signes inversés trient les villes de Z à A et les âges en ordre croissant. Avec and, les fiches de même ville ne sont jamais permutées.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le tri par création, un élève oublie l'instruction qui marque l'élément recopié comme pris :\n```python\nfor k in range(0, n):\n    m = -1\n    for i in range(0, n):\n        if not Pris[i] and (m == -1 or T[i] < T[m]):\n            m = i\n    R[k] = T[m]\n```\nAu départ, toutes les cases de Pris valent False et n = 3. Que contient R pour T = [8, 3, 5] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[3, 5, 8]"
+        },
+        {
+          "id": "b",
+          "text": "[8, 8, 8]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 0, 0]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 3, 3]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sans marquage, Pris reste entièrement False : chaque tour retrouve le même minimum, 3, et le recopie. R = [3, 3, 3] ✓. La liste [3, 5, 8] est le résultat attendu avec l'instruction Pris[m] = True. La valeur 8 est le maximum, que ce test ne cherche pas. La liste [3, 0, 0] supposerait que les tours suivants n'écrivent rien, alors que R[k] reçoit toujours T[m].",
       "difficulty": 2
     }
   ]

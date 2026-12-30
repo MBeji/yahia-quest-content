@@ -52,10 +52,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "c"
-        ]
+        "correct": ["b", "c"]
       },
       "explanation": "Une chaîne se lit au clavier : Lire (g3.couleur) convient. Le fichier f contient des booléens : Lire (f, g3.balle) range l'élément pointé dans le champ balle ✓. Un booléen ne se lit pas au clavier. Un élément booléen ne peut pas être rangé dans une chaîne.",
       "difficulty": 2
@@ -85,7 +82,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Gobelet = Enregistrement (balle : Booléen ; couleur : Chaîne[10]). Les variables g1, g2 et g3 sont de type Gobelet.\nProgramme Jeux :\ng1.balle ← Vrai ; g2.balle ← Faux ; g3.balle ← Faux\nN ← aléatoire (10) + 1\nPour i de 1 à N Faire\n  jeu1 (g1, g2) ; jeu2 (g2, g3) ; jeu1 (g3, g1)\nFin Pour\nEnfin, on affiche « Balle sous gobelet k », où k est le gobelet dont le champ balle est Vrai.\nDEF PROC jeu1 (Var x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nDEF PROC jeu2 (x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nQuel message est affiché pour N = 1 ?",
+      "prompt": "Gobelet = Enregistrement (balle : Booléen ; couleur : Chaîne[10]). Les variables g1, g2 et g3 sont de type Gobelet.\nProgramme Jeux :\ng1.balle ← Vrai ; g2.balle ← Faux ; g3.balle ← Faux\nN ← aléatoire (10) + 1\nPour i de 1 à N Faire\n  jeu1 (g1, g2) ; jeu2 (g2, g3) ; jeu1 (g3, g1)\nFin Pour\nEnfin, on affiche « Balle sous gobelet k », où k est le gobelet dont le champ balle est Vrai.\nDEF PROC jeu1 (Var x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nDEF PROC jeu2 (x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nQuel message est affiché pour N = 1 ?\nNotation de l'époque : DEF PROC annonce une procédure ; Var devant des paramètres veut dire qu'ils sont modifiés (aujourd'hui : @x, @y).",
       "options": [
         {
           "id": "a",
@@ -126,12 +123,9 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "c"
-        ]
+        "correct": ["b", "c"]
       },
-      "explanation": "jeu2 ne modifie rien, car ses paramètres sont passés par valeur. En suivant les deux appels de jeu1 tour après tour, la balle retrouve sa place de départ, sous g1, au bout de 3 tours, et pas avant. Cela se reproduit pour N = 3 et N = 6 ✓. Pour 2 et 10, qui ne sont pas des multiples de 3, elle est ailleurs.",
+      "explanation": "jeu2 ne modifie rien, car ses paramètres sont passés par valeur. En suivant les deux appels de jeu1 tour après tour, la balle retrouve sa place de départ, sous g1, au bout de 3 tours, et pas avant. Cela se reproduit pour N = 3 et N = 6 ✓. Pour 2 et 10, qui ne sont pas des multiples de 3, elle est ailleurs. Aujourd'hui, Var s'écrit @.",
       "difficulty": 3
     }
   ]

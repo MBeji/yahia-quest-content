@@ -7,79 +7,79 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "TYPE\n  Date = Record jj : Integer; mm : Integer; aa : Integer; End;\n  Inscrit = Record nom : String[10]; naissance : Date; End;\nVAR a, b : Inscrit;\na.naissance.aa := 2008;\nb := a;\nb.naissance.aa := 2007;\nQue valent a.naissance.aa et b.naissance.aa à la fin ?",
+      "prompt": "On exécute ce programme.\n```python\na = dict(nom = 'Ali', naissance = dict(aa = 2008))\nb = dict(nom = a['nom'], naissance = a['naissance'])\nb['naissance']['aa'] = 2007\nb['naissance'] = dict(aa = 2000)\nb['naissance']['aa'] = 2001\nprint(a['naissance']['aa'], b['naissance']['aa'])\n```\nQu'affiche-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "2007 et 2007"
+          "text": "2008 2001"
         },
         {
           "id": "b",
-          "text": "2007 et 2008"
+          "text": "2007 2001"
         },
         {
           "id": "c",
-          "text": "2008 et 2007"
+          "text": "2001 2001"
         },
         {
           "id": "d",
-          "text": "2008 et 2008"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "L'affectation b := a recopie tous les champs de a dans b, y compris le champ naissance avec ses trois champs : b reçoit sa propre date. Modifier ensuite b.naissance.aa ne change que b : a.naissance.aa reste 2008 et b.naissance.aa vaut 2007 ✓. Le couple 2007 et 2007 supposerait que la date est partagée entre a et b. Le couple 2008 et 2008 ignorerait la dernière instruction, et 2007 et 2008 inverse les deux fiches.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "TYPE\n  Date = Record jj : Integer; mm : Integer; aa : Integer; End;\n  Inscrit = Record nom : String[10]; naissance : Date; End;\n  Tab = Array[1..40] Of Inscrit;\nVAR T : Tab;\nQuelle instruction range 2008 dans l'année de naissance de la deuxième fiche de T ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "T[2].aa := 2008;"
-        },
-        {
-          "id": "b",
-          "text": "T[2].naissance.aa := 2008;"
-        },
-        {
-          "id": "c",
-          "text": "T.naissance[2].aa := 2008;"
-        },
-        {
-          "id": "d",
-          "text": "Inscrit.naissance.aa := 2008;"
+          "text": "2007 2000"
         }
       ],
       "correctOption": "b",
-      "explanation": "T[2] est la deuxième fiche, son champ naissance est une Date, et le dernier point mène au champ aa de cette date : T[2].naissance.aa := 2008; ✓. L'écriture T[2].aa saute le niveau naissance, car aa n'est pas un champ direct de Inscrit. T.naissance[2].aa traite T comme une fiche, alors que T est un tableau de fiches, et Inscrit.naissance.aa emploie le nom du type au lieu d'une variable.",
+      "explanation": "b reçoit la fiche date de a, sans copie : écrire 2007 la modifie aussi pour a. Ensuite b['naissance'] = dict(…) donne à b une nouvelle date : les écritures suivantes ne touchent plus celle de a. L'écran affiche 2007 2001 ✓. 2008 suppose une copie dès le départ, et 2001 pour a suppose que la date reste partagée jusqu'au bout.",
       "difficulty": 3
     },
     {
-      "prompt": "T[1], T[2] et T[3] contiennent (annee, points) : (3, 12), (2, 9), (3, 14), et N = 3.\nFOR i := 1 TO N DO\n  WITH T[i] DO\n    IF annee = 3 THEN points := points + 2;\nQuelle est la somme des champs points des trois fiches après la boucle ?",
+      "prompt": "T est un vecteur de fiches Inscrit (nom, naissance), où naissance a les champs jj, mm, aa. Les indices partent de 0. Quelle instruction range 2008 dans l'année de naissance du deuxième inscrit ?",
       "options": [
         {
           "id": "a",
-          "text": "35"
+          "text": "T[1]['aa'] = 2008"
         },
         {
           "id": "b",
-          "text": "37"
+          "text": "T[1]['naissance']['aa'] = 2008"
         },
         {
           "id": "c",
-          "text": "39"
+          "text": "T['naissance'][1]['aa'] = 2008"
         },
         {
           "id": "d",
-          "text": "41"
+          "text": "T[2]['naissance']['aa'] = 2008"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Seules les fiches dont annee vaut 3 sont modifiées : T[1] passe de 12 à 14 et T[3] de 14 à 16, tandis que T[2] reste à 9. La somme vaut 14 + 9 + 16 = 39 ✓. La valeur 35 est la somme avant la boucle. La valeur 37 ne compte qu'une seule fiche modifiée, et la valeur 41 ajoute 2 aux trois fiches.",
+      "correctOption": "b",
+      "explanation": "Le deuxième inscrit est T[1]. Son champ naissance est une fiche, et aa est un champ de cette fiche : T[1]['naissance']['aa'] = 2008 ✓. T[1]['aa'] saute le niveau naissance. T['naissance'] traite le tableau comme une fiche. T[2] est le troisième inscrit.",
       "difficulty": 3
     },
     {
-      "prompt": "N = 4 et T contient (annee, points) : (3, 12.5), (2, 9), (3, 14), (4, 11.5). Moyenne est une fonction de type Real qui rend la moyenne des points des joueurs de l'année a.\ns := 0; nb := 0;\nFOR i := 1 TO N DO\n  IF T[i].annee = a THEN\n  BEGIN\n    s := s + T[i].points;\n    nb := nb + 1;\n  END;\nMoyenne := s / nb;\nPour laquelle de ces valeurs de a le programme s'arrête-t-il sur une erreur d'exécution ?",
+      "prompt": "N = 4 et les champs points de T[0] à T[3] valent 12, 9, 10 et 14.\n```python\nfor i in range(1, N):\n    if T[i]['points'] < T[i - 1]['points']:\n        T[i]['points'] = T[i - 1]['points']\n```\nQuelle est la somme des champs points après la boucle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "45"
+        },
+        {
+          "id": "b",
+          "text": "48"
+        },
+        {
+          "id": "c",
+          "text": "50"
+        },
+        {
+          "id": "d",
+          "text": "56"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour i = 1, 9 < 12 : T[1] passe à 12. Pour i = 2, on compare à la nouvelle valeur de T[1] : 10 < 12, T[2] passe à 12. Pour i = 3, 14 n'est pas plus petit que 12. La somme est 12 + 12 + 12 + 14 = 50 ✓. La valeur 48 compare avec les anciennes valeurs, 45 est la somme de départ, et 56 donne 14 à toutes les fiches.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "N = 4 et T contient (annee, points) : (3, 12.5), (2, 9), (3, 14), (4, 11.5).\n```python\ndef Moyenne(T, N, a):\n    s = 0\n    nb = 0\n    for i in range(N):\n        if T[i]['annee'] == a:\n            s = s + T[i]['points']\n            nb = nb + 1\n    return s / nb\n```\nPour laquelle de ces valeurs de a l'appel provoque-t-il une erreur d'exécution ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour a = 1, aucune des quatre fiches ne vérifie T[i].annee = 1 : nb reste à 0 et s / nb divise par zéro, ce qui arrête le programme ✓. Pour a = 2 et a = 4, une seule fiche convient : nb vaut 1 et la moyenne est 9 ou 11.5. Pour a = 3, deux fiches conviennent : nb vaut 2 et la moyenne est 13.25.",
+      "explanation": "Pour a = 1, aucune fiche ne convient : nb reste à 0 et s / nb divise par zéro ✓. Pour a = 2 et a = 4, une seule fiche convient : la moyenne vaut 9 ou 11.5. Pour a = 3, deux fiches conviennent : la moyenne vaut 13.25.",
       "difficulty": 3
     },
     {
@@ -123,31 +123,31 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Il y a quatre joueurs de 3ème année (Sana, Lina, Amel et Hedi), dont trois ont au moins 10 points (12.5 ; 14 ; 10) : 3 × 100 / 4 = 75 ✓. La valeur 50 divise par les six joueurs au lieu des quatre de 3ème année. La valeur 66.67 divise le nombre de joueurs de 3ème année par six, sans tenir compte des points. La valeur 25 est la part de ceux qui n'atteignent pas 10 points.",
+      "explanation": "Il y a quatre joueurs de 3ème année (Sana, Lina, Amel et Hedi), dont trois ont au moins 10 points : 3 × 100 / 4 = 75 ✓. La valeur 50 divise par les six joueurs au lieu des quatre de 3ème année. La valeur 66.67 est la part des joueurs de 3ème année parmi les six. La valeur 25 est la part de ceux qui n'atteignent pas 10 points.",
       "difficulty": 3
     },
     {
-      "prompt": "TYPE Joueur = Record nom : String[10]; points : Integer; End;\nT est un vecteur de Joueur et aux une variable de type Joueur. Quelle suite d'instructions échange complètement les fiches T[i] et T[j] ?",
+      "prompt": "T est un vecteur de fiches (nom, points), et i et j sont deux indices différents. Quel code Python échange complètement les fiches rangées en T[i] et T[j] ?",
       "options": [
         {
           "id": "a",
-          "text": "aux := T[i]; T[i] := T[j]; T[j] := aux;"
+          "text": "\n```python\naux = T[i]\nT[i] = T[j]\nT[j] = aux\n```\n"
         },
         {
           "id": "b",
-          "text": "T[i] := T[j]; T[j] := T[i];"
+          "text": "\n```python\nT[i] = T[j]\nT[j] = T[i]\n```\n"
         },
         {
           "id": "c",
-          "text": "aux.points := T[i].points; T[i].points := T[j].points; T[j].points := aux.points;"
+          "text": "\n```python\naux = T[i]\nT[i]['nom'] = T[j]['nom']\nT[i]['points'] = T[j]['points']\nT[j] = aux\n```\n"
         },
         {
           "id": "d",
-          "text": "T[i].nom := T[j].nom; T[j].nom := T[i].nom;"
+          "text": "\n```python\naux = T[i]['points']\nT[i]['points'] = T[j]['points']\nT[j]['points'] = aux\n```\n"
         }
       ],
       "correctOption": "a",
-      "explanation": "La variable aux sert de case intermédiaire : aux := T[i] garde la fiche de rang i, T[i] := T[j] la remplace, puis T[j] := aux la remet à l'autre place ; les affectations globales déplacent tous les champs d'un coup ✓. Sans variable intermédiaire, la seconde ligne recopierait une fiche déjà écrasée : les deux cases contiendraient la même fiche. Échanger seulement les points ou seulement les noms laisserait l'autre champ à sa place, donc les fiches ne seraient pas échangées en entier.",
+      "explanation": "aux garde la fiche de T[i], qui est ensuite remplacée dans la case i, puis rangée dans la case j ✓. Sans aux, la seconde ligne recopie une fiche déjà remplacée. Dans le troisième code, aux = T[i] ne fait pas de copie : écrire dans T[i] modifie aussi aux, et les valeurs de départ sont perdues. Le dernier code n'échange que les points.",
       "difficulty": 3
     }
   ]

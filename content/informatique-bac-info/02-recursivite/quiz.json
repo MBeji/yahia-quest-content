@@ -6,27 +6,27 @@
       "options": [
         {
           "id": "a",
-          "text": "Perimetre (r) : Perimetre ← 2 * Pi * r"
+          "text": "Perimetre (r), qui retourne 2 * Pi * r"
         },
         {
           "id": "b",
-          "text": "Aire (r) : Aire ← Pi * Carre (r), où Carre (x) rend x * x"
+          "text": "Aire (r), qui retourne Pi * Carre (r), où Carre (x) retourne x * x"
         },
         {
           "id": "c",
-          "text": "Total (m) : Si m = 0 Alors Total ← 0 Sinon Total ← m + Total (m - 1)"
+          "text": "Total (m), qui retourne 0 si m = 0, et m + Total (m - 1) sinon"
         },
         {
           "id": "d",
-          "text": "Moyenne (T, n) : une boucle Pour additionne les éléments de T puis divise par n"
+          "text": "Moyenne (T, n), qui additionne les n notes de T par une boucle Pour puis divise par n"
         }
       ],
       "correctOption": "c",
-      "explanation": "Total contient l'appel Total (m - 1) dans son propre corps : c'est la définition d'un sous-programme récursif ✓. Le sous-programme qui appelle Carre ne l'est pas, car Carre n'appelle ni lui ni son appelant. Celui qui calcule 2 × π × r ne contient aucun appel. La boucle Pour est un procédé itératif, pas une récursivité.",
+      "explanation": "Total contient l'appel Total (m - 1) dans son propre corps : c'est la définition d'un sous-programme récursif ✓. Aire appelle Carre, mais pas elle-même : elle n'est pas récursive. Perimetre ne contient aucun appel. La boucle Pour est un procédé itératif.",
       "difficulty": 1
     },
     {
-      "prompt": "Dans la fonction Factorielle, quel est le rôle de la ligne Si n = 0 Alors Factorielle ← 1 ?",
+      "prompt": "Dans la fonction Factorielle, quel est le rôle de ces deux lignes ?\n```\nSi n = 0 Alors\n    Retourner 1\n```\n",
       "options": [
         {
           "id": "a",
@@ -46,31 +46,31 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Quand n vaut 0, le résultat est connu sans calcul : c'est le cas particulier, résolu directement, et c'est lui qui arrête la suite des appels ✓. L'appel récursif du cas général est la ligne Factorielle ← n * Factorielle (n - 1). C'est cette dernière aussi qui fait baisser le paramètre. Il n'y a aucune boucle dans une version récursive.",
+      "explanation": "Quand n vaut 0, le résultat est connu sans calcul : c'est le cas particulier, résolu directement, et c'est lui qui arrête la suite des appels ✓. L'appel récursif du cas général est la ligne Retourner n * Factorielle (n - 1). C'est cette ligne aussi qui fait baisser le paramètre. Il n'y a aucune boucle dans une version récursive.",
       "difficulty": 1
     },
     {
-      "prompt": "Somme (m) vaut 0 si m = 0, et m + Somme (m - 1) sinon. Que renvoie Somme (3) ?",
+      "prompt": "Que retourne H(4) ?\n```python\ndef H(n):\n    if n == 1:\n        return 1\n    else:\n        return 2 * H(n - 1) + 1\n```\n",
       "options": [
         {
           "id": "a",
-          "text": "3"
+          "text": "7"
         },
         {
           "id": "b",
-          "text": "5"
+          "text": "15"
         },
         {
           "id": "c",
-          "text": "6"
+          "text": "16"
         },
         {
           "id": "d",
-          "text": "7"
+          "text": "31"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Somme (3) = 3 + Somme (2) = 3 + 2 + Somme (1) = 3 + 2 + 1 + Somme (0) = 3 + 2 + 1 + 0 = 6 ✓. Le résultat 3 s'arrête au premier terme. Le résultat 5 oublie le terme 1. Le résultat 7 suppose un cas particulier valant 1 au lieu de 0.",
+      "correctOption": "b",
+      "explanation": "H(1) = 1, puis on remonte : H(2) = 3, H(3) = 7, H(4) = 2 × 7 + 1 = 15 ✓. La valeur 7 est H(3) : un appel manque. La valeur 16 part de H(1) = 2 et double à chaque étage sans ajouter 1. La valeur 31 descend jusqu'à un cas n = 0 qui n'existe pas ici.",
       "difficulty": 1
     },
     {
@@ -94,31 +94,31 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Les arguments de G (8) sont 8, 11, 14, … : ils sautent par-dessus 10 et la condition n = 10 n'est jamais vraie, donc l'appel ne s'arrête pas ✓. Les arguments de G (1) sont 1, 4, 7, 10, ceux de G (4) sont 4, 7, 10 et ceux de G (7) sont 7, 10 : ces trois appels atteignent 10.",
+      "explanation": "Les arguments de G (8) sont 8, 11, 14, … : ils sautent par-dessus 10 et la condition n = 10 n'est jamais vraie ; en Python, on obtient RecursionError ✓. Les arguments de G (1) sont 1, 4, 7, 10, ceux de G (4) sont 4, 7, 10 et ceux de G (7) sont 7, 10 : ces trois appels atteignent 10.",
       "difficulty": 2
     },
     {
-      "prompt": "Pendant l'exécution de Somme (0), appelée par Somme (1), elle-même appelée par Somme (2), que contient la pile ?",
+      "prompt": "Qu'affiche l'appel Montre(3) ? Les valeurs sortent l'une sous l'autre ; on les écrit ici sur une ligne.\n```python\ndef Montre(n):\n    if n > 0:\n        print(n)\n        Montre(n - 1)\n        print(n)\n```\n",
       "options": [
         {
           "id": "a",
-          "text": "Une seule valeur de m, 0, qui a remplacé les valeurs précédentes"
+          "text": "3 2 1"
         },
         {
           "id": "b",
-          "text": "Trois valeurs de m, une par appel en attente ou en cours : 2, 1 et 0"
+          "text": "3 2 1 3 2 1"
         },
         {
           "id": "c",
-          "text": "Deux valeurs de m, 2 et 1, car le cas d'arrêt n'est pas empilé"
+          "text": "3 2 1 1 1 1"
         },
         {
           "id": "d",
-          "text": "Aucune valeur, car la pile reste vide tant qu'aucun résultat n'est calculé"
+          "text": "3 2 1 1 2 3"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Chaque appel empile sa propre valeur du paramètre, et aucun n'est terminé quand Somme (0) s'exécute : la pile contient m = 2, m = 1 et m = 0 ✓. Le nouvel appel n'écrase pas le paramètre de l'appelant. Le cas particulier est lui aussi un appel, donc il est empilé. La pile se remplit dès le premier appel, avant tout résultat.",
+      "correctOption": "d",
+      "explanation": "Le premier print s'exécute à la descente : 3, 2, 1. Montre(0) ne fait rien. Le second print s'exécute à la remontée, et chaque appel retrouve son propre n : 1, puis 2, puis 3 ✓. S'arrêter à 3 2 1 oublie la remontée. 3 2 1 1 1 1 suppose que le dernier n a écrasé les autres. 3 2 1 3 2 1 suppose une remontée dans le même ordre que la descente.",
       "difficulty": 2
     }
   ]

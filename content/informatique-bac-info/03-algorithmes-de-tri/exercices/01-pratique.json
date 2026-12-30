@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "T = [15, 40, 9, 22, 31]. Que contient T après l'étape 1 du tri par sélection (ordre croissant) ?",
+      "prompt": "T = [15, 40, 9, 22, 31]. Que contient T après le premier tour (i = 0) du tri par sélection (ordre croissant) ?",
       "options": [
         {
           "id": "a",
@@ -51,59 +51,59 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le plus petit élément est 9, en case 3 ; on l'échange avec T[1], ce qui donne [9, 40, 15, 22, 31] ✓. Dans [9, 15, 40, 22, 31], on a décalé 15 et 40 vers la droite : c'est le geste du tri par insertion, pas un échange. Dans [15, 9, 40, 22, 31], on a seulement permuté les voisins 40 et 9, comme le ferait le tri à bulles : le minimum 9 n'a pas atteint la case 1. Dans [15, 40, 22, 31, 9], le minimum est parti en fin de tableau, alors que la sélection croissante le met en tête.",
+      "explanation": "Le plus petit élément est 9, à l'indice 2 ; on l'échange avec T[0], ce qui donne [9, 40, 15, 22, 31] ✓. Dans [9, 15, 40, 22, 31], on a décalé 15 et 40 vers la droite : c'est le geste du tri par insertion, pas un échange. Dans [15, 9, 40, 22, 31], on a seulement permuté les voisins 40 et 9, comme le ferait le tri à bulles : le minimum 9 n'a pas atteint la case 0. Dans [15, 40, 22, 31, 9], le minimum est parti en fin de tableau, alors que la sélection croissante le met en tête.",
       "difficulty": 1
     },
     {
-      "prompt": "Dans un tri à bulles, la permutation de T[j] et T[j + 1] est déclenchée par le test T[j] < T[j + 1]. Dans quel ordre le tableau est-il trié ?",
+      "prompt": "Un tri à bulles permute T[j] et T[j + 1] quand T[j] < T[j + 1]. Que contient T = [12, 30, 7, 25] après son premier passage ?",
       "options": [
         {
           "id": "a",
-          "text": "Croissant, car le symbole < désigne l'ordre croissant"
+          "text": "[12, 7, 25, 30]"
         },
         {
           "id": "b",
-          "text": "Croissant, car la plus grande valeur monte en fin de tableau"
+          "text": "[30, 25, 12, 7]"
         },
         {
           "id": "c",
-          "text": "Décroissant, mais seulement si le tableau n'a pas de valeurs égales"
+          "text": "[30, 12, 7, 25]"
         },
         {
           "id": "d",
-          "text": "Décroissant, car on permute si le premier est plus petit"
+          "text": "[30, 12, 25, 7]"
         }
       ],
       "correctOption": "d",
-      "explanation": "On permute quand le premier est plus petit que son voisin : la plus petite valeur est donc poussée vers la fin, et le tableau est trié décroissant ✓. Le symbole < est celui du test de permutation, pas celui de l'ordre obtenu : on permute quand l'ordre voulu n'est pas respecté. Avec ce test, c'est la plus petite valeur qui descend en fin de tableau, pas la plus grande. Les valeurs égales ne sont pas permutées (le test est faux), mais elles se retrouvent voisines : le tableau reste trié décroissant au sens large.",
+      "explanation": "12 < 30 : on permute, [30, 12, 7, 25]. 12 < 7 est faux : rien. 7 < 25 : on permute, [30, 12, 25, 7] ✓ : la plus petite valeur, 7, est arrivée en fin de tableau. La liste [12, 7, 25, 30] vient d'un passage avec le test >. La liste [30, 25, 12, 7] est le tableau entièrement trié, obtenu après plus d'un passage. La liste [30, 12, 7, 25] s'arrête après la première permutation.",
       "difficulty": 1
     },
     {
-      "prompt": "Au début de l'itération i du tri par insertion, que contient T[1..i − 1] ?",
+      "prompt": "Au début du tour i du tri par insertion (i de 1 à n − 1), que contient T[0..i − 1] ?",
       "options": [
         {
           "id": "a",
-          "text": "Les i − 1 premiers éléments d'origine, déjà triés entre eux"
+          "text": "Les i premiers éléments d'origine, déjà triés entre eux"
         },
         {
           "id": "b",
-          "text": "Les i − 1 plus petits éléments, à leur place définitive"
+          "text": "Les i plus petits éléments, à leur place définitive"
         },
         {
           "id": "c",
-          "text": "Les i − 1 premiers éléments, restés dans leur ordre de saisie"
+          "text": "Les i premiers éléments, restés dans leur ordre de saisie"
         },
         {
           "id": "d",
-          "text": "Les i − 1 éléments décalés pendant les itérations précédentes"
+          "text": "Les i éléments décalés pendant les tours précédents"
         }
       ],
       "correctOption": "a",
-      "explanation": "T[1..i − 1] contient les mêmes éléments qu'au départ, simplement triés entre eux ✓. Ce n'est pas un ensemble définitif : pour T = [9, 2, 7, 1], au début de i = 3 on a T[1..2] = [2, 9], alors que le 1, le plus petit, est encore en case 4 ; c'est le tri par sélection qui fixe les plus petits. Les éléments ont été réarrangés par les décalages, donc ils ne sont plus dans l'ordre de saisie. Un élément peut être dans T[1..i − 1] sans avoir jamais été décalé : avec [14, 6, 21, 3, 9], au début de i = 4, T[1..3] = [6, 14, 21] ; le 6 a été rangé depuis Tmp et le 21 n'a jamais bougé.",
+      "explanation": "T[0..i − 1] contient les mêmes éléments qu'au départ, simplement triés entre eux ✓. Ce n'est pas un ensemble définitif : pour T = [9, 2, 7, 1], au début de i = 2 on a T[0..1] = [2, 9], alors que le 1, le plus petit, est encore à l'indice 3 ; c'est le tri par sélection qui fixe les plus petits. Les éléments ont été réarrangés par les décalages, donc ils ne sont plus dans l'ordre de saisie. Un élément peut être dans ce début sans avoir jamais été décalé : un élément déjà plus grand que ses prédécesseurs ne bouge pas.",
       "difficulty": 1
     },
     {
-      "prompt": "Pour trier un tableau de n = 20 éléments avec le tri Shell, quel est le premier pas utilisé ?",
+      "prompt": "Pour trier un tableau de n = 38 éléments avec le tri Shell, quel est le premier pas utilisé ?",
       "options": [
         {
           "id": "a",
@@ -111,7 +111,7 @@
         },
         {
           "id": "b",
-          "text": "6"
+          "text": "12"
         },
         {
           "id": "c",
@@ -123,31 +123,31 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La montée donne p = 0, 1, 4, 13, 40 : la boucle continue tant que p < 20 et s'arrête sur 40. Le premier pas est 40 Div 3 = 13 ✓. Le pas 6 vient de n Div 3, alors que la division par 3 s'applique à p, jamais à n. Le pas 4 arrêterait la montée trop tôt, car 4 < 20. Le nombre 40 est la valeur d'arrêt de la montée : elle n'est jamais utilisée comme pas.",
+      "explanation": "La montée donne p = 0, 1, 4, 13, 40 : la boucle continue tant que p < 38 et s'arrête sur 40. Le premier pas est 40 Div 3 = 13 ✓, soit 40 // 3 en Python. Le pas 12 vient de n Div 3, alors que la division par 3 s'applique à p, jamais à n. Le pas 4 arrêterait la montée trop tôt, car 13 < 38. Le nombre 40 est la valeur d'arrêt de la montée : elle n'est jamais utilisée comme pas.",
       "difficulty": 2
     },
     {
-      "prompt": "Quatre élèves ont pour moyennes 13, 17, 13 et 9. Quel est le rang d'un élève de moyenne 13 ?",
+      "prompt": "E contient trois fiches : E[0] = (\"Mariem\", 12), E[1] = (\"Rami\", 15), E[2] = (\"Sofia\", 9), chaque fiche étant (nom, note). On trie E par notes croissantes, en déplaçant les fiches entières. Quel est le nom de E[0] après le tri ?",
       "options": [
         {
           "id": "a",
-          "text": "1"
+          "text": "Mariem"
         },
         {
           "id": "b",
-          "text": "2"
+          "text": "Sofia"
         },
         {
           "id": "c",
-          "text": "3"
+          "text": "Rami"
         },
         {
           "id": "d",
-          "text": "4"
+          "text": "9"
         }
       ],
       "correctOption": "b",
-      "explanation": "Une seule moyenne est strictement supérieure à 13 (le 17), donc le rang vaut 1 + 1 = 2 ✓, et les deux 13 sont ex æquo. Le rang 1 oublie d'ajouter 1 au nombre d'élèves meilleurs. Le rang 3 compte l'autre 13 comme meilleur, alors qu'il est seulement égal. Le rang 4 compte aussi l'élève lui-même : avec ≥, le nombre d'élèves comptés est 3 (17, 13 et 13), d'où 1 + 3.",
+      "explanation": "La clé du tri est la note ; on la compare, mais on déplace la fiche entière. La plus petite note est 9, celle de Sofia : sa fiche arrive en E[0] ✓, avec son nom. Garder Mariem en tête, c'est n'avoir déplacé que les notes. Rami a la plus grande note : il serait premier en ordre décroissant. La valeur 9 est la note de E[0], pas son nom.",
       "difficulty": 2
     }
   ]

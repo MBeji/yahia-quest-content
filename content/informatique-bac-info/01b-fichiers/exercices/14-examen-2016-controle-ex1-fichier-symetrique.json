@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "multi",
-      "prompt": "Cet algorithme doit vérifier qu'un fichier d'entiers F, déjà rempli, est symétrique :\nRecréer (F) ; S ← Vrai ; t ← Taille_fichier (F)\nPour i de 1 à Fin_fichier (F) div 2 Faire\n  Pointer (F, p) ; Lire_nl (F, M)\n  Pointer (F, q) ; Lire (F, N)\n  S ← S ET (M = N)\nFin Pour\nFermer (F)\np et q sont les deux positions à comparer au tour i ; on les suppose justes.\nIl contient trois erreurs de choix de fonctions ou procédures prédéfinies. Cocher les trois remplacements qui les corrigent.",
+      "prompt": "Cet algorithme doit vérifier qu'un fichier d'entiers F, déjà rempli, est symétrique :\nRecréer (F) ; S ← Vrai ; t ← Taille_fichier (F)\nPour i de 1 à Fin_fichier (F) div 2 Faire\n  Pointer (F, p) ; Lire_nl (F, M)\n  Pointer (F, q) ; Lire (F, N)\n  S ← S ET (M = N)\nFin Pour\nFermer (F)\np et q sont les deux positions à comparer au tour i ; on les suppose justes.\nIl contient trois erreurs de choix de fonctions ou procédures prédéfinies. Cocher les trois remplacements qui les corrigent.\nNotation de l'époque : Pointer (F, p) va à l'élément n° p et Taille_fichier (F) compte les éléments (hors programme actuel).",
       "options": [
         {
           "id": "a",
@@ -36,11 +36,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "c",
-          "e"
-        ]
+        "correct": ["a", "c", "e"]
       },
       "explanation": "Recréer vide le fichier : il faut Ouvrir. Fin_fichier rend un booléen, qu'on ne divise pas : la borne vient de Taille_fichier. Lire_nl est réservé aux fichiers texte : un fichier d'entiers se lit avec Lire ✓. Pointer et Fermer sont bien employés ; Effacer détruirait le fichier.",
       "difficulty": 2

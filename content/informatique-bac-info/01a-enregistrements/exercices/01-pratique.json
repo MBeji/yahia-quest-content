@@ -7,147 +7,147 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Dans la section TYPE, quelle déclaration Pascal définit correctement un type Etudiant ayant un nom (chaîne de 30 caractères au plus) et une moyenne (réel) ?",
+      "prompt": "Un étudiant a un nom (une chaîne) et une moyenne (un réel). Quelle déclaration du nouveau type Etudiant est correcte ?",
       "options": [
         {
           "id": "a",
-          "text": "Etudiant = Record nom : String[30], moy : Real; End;"
+          "text": "\n```\nEtudiant = Enregistrement\n    nom ← Chaîne de caractères\n    moy ← Réel\nFin\n```\n"
         },
         {
           "id": "b",
-          "text": "Etudiant = Record nom : String[30]; moy : Real; End;"
+          "text": "\n```\nEtudiant = Enregistrement\n    nom : Chaîne de caractères\n    moy : Réel\nFin\n```\n"
         },
         {
           "id": "c",
-          "text": "Etudiant = Record (nom : String[30]; moy : Real);"
+          "text": "\n```\nEtudiant = Tableau de 2\n    nom : Chaîne de caractères\n    moy : Réel\nFin\n```\n"
         },
         {
           "id": "d",
-          "text": "Etudiant = Record nom := String[30]; moy := Real; End;"
+          "text": "\n```\nEtudiant = Enregistrement\n    Chaîne de caractères : nom\n    Réel : moy\nFin\n```\n"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les champs sont séparés par des points-virgules, chacun écrit sous la forme nom de champ, deux-points, type, et la structure se termine par End; ✓. Une virgule entre deux champs n'est pas un séparateur de champs. L'écriture avec parenthèses ne ferme pas la structure par End;. Le signe := sert à affecter une valeur, jamais à donner un type à un champ.",
+      "explanation": "Le type est un Enregistrement, et chaque champ s'écrit nom : type, avant Fin ✓. La flèche ← affecte une valeur, elle ne donne pas un type. Un tableau n'a ni noms de champs ni types différents. La dernière écriture inverse le nom et le type.",
       "difficulty": 1
     },
     {
-      "prompt": "Le type Eleve a un champ naissance de type Date, lui-même un enregistrement (jj, mm, aa). Où faut-il déclarer le type Date ?",
+      "prompt": "On a déclaré ces nouveaux types :\n```\nDate = Enregistrement\n    jj : Entier\n    mm : Entier\n    aa : Entier\nFin\nEleve = Enregistrement\n    nom : Chaîne de caractères\n    naissance : Date\n    moy : Réel\nFin\n```\nCombien de valeurs faut-il lire au clavier pour remplir une fiche de type Eleve ?",
       "options": [
         {
           "id": "a",
-          "text": "Dans la section TYPE, avant la déclaration de Eleve"
+          "text": "3"
         },
         {
           "id": "b",
-          "text": "Dans la section TYPE, après la déclaration de Eleve"
+          "text": "4"
         },
         {
           "id": "c",
-          "text": "Dans la section VAR, à côté de la variable de type Eleve"
+          "text": "5"
         },
         {
           "id": "d",
-          "text": "Dans le programme principal, entre Begin et End"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Le compilateur lit de haut en bas : Date doit être déclaré dans la section TYPE avant Eleve, pour être connu quand le champ naissance : Date apparaît ✓. Placé après Eleve, Date serait inconnu à cet endroit. La section VAR ne déclare que des variables, et le programme principal ne contient que des instructions : aucun type ne s'y déclare.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "e1 et e2 sont deux variables de type Etudiant. Quelle instruction recopie toute la fiche e1 dans e2 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "e2.nom := e1.nom;"
-        },
-        {
-          "id": "b",
-          "text": "e2 := e1;"
-        },
-        {
-          "id": "c",
-          "text": "e1 := e2;"
-        },
-        {
-          "id": "d",
-          "text": "e2 = e1;"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "L'affectation globale e2 := e1; recopie tous les champs de e1 dans e2, car les deux variables sont du même type ✓. Écrire e2.nom := e1.nom; ne recopie que le nom, et e1 := e2; recopie dans l'autre sens. Le signe = compare deux valeurs, il n'affecte pas.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "e est de type Etudiant (champs nom et moy).\ne.moy := 12;\ne.moy := e.moy + 1.5;\nQuelle valeur contient e.moy à la fin ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1.5"
-        },
-        {
-          "id": "b",
-          "text": "12"
-        },
-        {
-          "id": "c",
-          "text": "13.5"
-        },
-        {
-          "id": "d",
-          "text": "Erreur de compilation"
+          "text": "6"
         }
       ],
       "correctOption": "c",
-      "explanation": "Un champ se comporte comme une variable : e.moy vaut d'abord 12, puis la seconde affectation lit 12, ajoute 1.5 et range 13.5 dans le même champ ✓. La valeur 1.5 oublie l'ancien contenu, la valeur 12 ignore la seconde affectation. Lire un champ dans l'expression qui l'affecte est permis, comme pour toute variable.",
+      "explanation": "On lit nom et moy, puis les trois champs de naissance : jj, mm, aa. Cela fait 5 valeurs ✓. La réponse 3 compte les champs de Eleve et prend la date pour une seule valeur. La réponse 4 oublie une valeur, et 6 compte en plus naissance elle-même.",
       "difficulty": 1
     },
     {
-      "prompt": "TYPE Tab = Array[1..40] Of Etudiant;\nVAR T : Tab;\nQue représente T[2] ?",
+      "prompt": "La fiche e1 a deux champs, nom et moy. Quel code Python fait de e2 une copie de e1, dans une fiche séparée ?",
       "options": [
         {
           "id": "a",
-          "text": "Une fiche complète, de type Etudiant"
+          "text": "\n```python\ne2 = e1\n```\n"
         },
         {
           "id": "b",
-          "text": "Le nom du deuxième étudiant, de type String[30]"
+          "text": "\n```python\ne2 = dict(nom = str, moy = float)\ne2['nom'] = e1['nom']\ne2['moy'] = e1['moy']\n```\n"
         },
         {
           "id": "c",
-          "text": "La moyenne du deuxième étudiant, de type Real"
+          "text": "\n```python\ne2 = dict(nom = str, moy = float)\ne1['nom'] = e2['nom']\ne1['moy'] = e2['moy']\n```\n"
         },
         {
           "id": "d",
-          "text": "Un tableau de deux champs"
+          "text": "\n```python\ne2 = dict(nom = str, moy = float)\ne2 = e1\n```\n"
         }
       ],
-      "correctOption": "a",
-      "explanation": "T est un tableau dont chaque case est une fiche : T[2] est la fiche complète du deuxième étudiant, de type Etudiant ✓. Pour atteindre son nom ou sa moyenne, il faut ajouter un point et le nom du champ. Une case de T ne contient pas un tableau de champs.",
+      "correctOption": "b",
+      "explanation": "On crée une seconde fiche, puis on recopie chaque champ de e1 vers e2 ✓. e2 = e1 ne copie rien : les deux noms désignent la même fiche, même si une fiche a été créée juste avant. Le code qui écrit dans e1 copie dans le mauvais sens et détruit les valeurs de e1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans ce programme, l'utilisateur tape 12.\n```python\ne = dict(nom = str, moy = float)\ne['moy'] = input('Moyenne : ')\nprint(e['moy'] * 2)\n```\nQu'affiche la dernière ligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "24.0"
+        },
+        {
+          "id": "c",
+          "text": "1212"
+        },
+        {
+          "id": "d",
+          "text": "Une erreur d'exécution"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "input rend la chaîne '12', et une chaîne multipliée par 2 est répétée : l'écran affiche 1212 ✓. La valeur 24 ou 24.0 suppose que le champ contient un nombre : le float écrit dans dict ne convertit rien. Python accepte de multiplier une chaîne par un entier, il n'y a donc pas d'erreur. Il fallait écrire float(input('Moyenne : ')).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "T est un vecteur de deux fiches : T[0]['moy'] vaut 12 et T[1]['moy'] vaut 15. On exécute :\n```python\ndef Raz(f):\n    f['moy'] = 0\n\nRaz(T[1])\nprint(T[0]['moy'], T[1]['moy'])\n```\nQu'affiche ce code ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 15"
+        },
+        {
+          "id": "b",
+          "text": "12 0"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "0 15"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "T[1] est une fiche, donc un dictionnaire : la procédure la reçoit par référence et met son champ moy à 0. T[0] est une autre fiche, qui n'est pas passée en paramètre : l'écran affiche 12 0 ✓. 12 15 suppose que la procédure travaille sur une copie. 0 0 modifie toutes les cases, et 0 15 se trompe de case, car les indices partent de 0.",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle écriture équivaut à ce bloc ?\nWith e Do\nBegin\n  ReadLn(nom);\n  ReadLn(moy);\nEnd;",
+      "prompt": "Le champ e['sexe'] doit valoir 'F' ou 'M'. Une première valeur vient d'être lue. Quelle suite redemande la saisie tant que la valeur est refusée ?",
       "options": [
         {
           "id": "a",
-          "text": "ReadLn(nom); ReadLn(moy);"
+          "text": "\n```python\nwhile e['sexe'] != 'F' or e['sexe'] != 'M':\n    e['sexe'] = input('F/M')\n```\n"
         },
         {
           "id": "b",
-          "text": "ReadLn(Etudiant.nom); ReadLn(Etudiant.moy);"
+          "text": "\n```python\nwhile e['sexe'] == 'F' or e['sexe'] == 'M':\n    e['sexe'] = input()\n```\n"
         },
         {
           "id": "c",
-          "text": "ReadLn(e.nom); ReadLn(moy);"
+          "text": "\n```python\nwhile e['sexe'] != 'F' and e['sexe'] != 'M':\n    e['sexe'] = input()\n```\n"
         },
         {
           "id": "d",
-          "text": "ReadLn(e.nom); ReadLn(e.moy);"
+          "text": "\n```python\nif e['sexe'] != 'F' and e['sexe'] != 'M':\n    e['sexe'] = input()\n```\n"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Sous With e Do, nom et moy sont les champs de e : le bloc lit e.nom puis e.moy ✓. Sans le With, les noms nom et moy seuls ne désigneraient aucun champ de e. Le mélange de e.nom et de moy seul n'a de sens que sous un With. Le nom du type Etudiant ne désigne aucune fiche.",
+      "correctOption": "c",
+      "explanation": "Une valeur est refusée quand elle est différente de F et aussi différente de M ✓. Avec or, la condition est vraie même pour F, qui est bien différent de M : la boucle ne s'arrête jamais. La condition avec == redemande justement les bonnes valeurs. Avec if, on ne redemande qu'une fois.",
       "difficulty": 2
     }
   ]

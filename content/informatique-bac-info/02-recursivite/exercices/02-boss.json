@@ -8,61 +8,65 @@
   "questions": [
     {
       "type": "multi",
-      "prompt": "Parmi ces affirmations sur un sous-programme récursif, lesquelles sont vraies ?",
+      "prompt": "On étudie la fonction F.\n```python\ndef F(n):\n    if n == 0:\n        return 0\n    else:\n        return 2 + F(n - 2)\n```\nQuelles affirmations sont vraies ?",
       "options": [
         {
           "id": "a",
-          "text": "Il contient obligatoirement une conditionnelle qui sépare cas particulier et cas général"
+          "text": "F(6) retourne 6"
         },
         {
           "id": "b",
-          "text": "Chaque appel récursif doit rapprocher ses arguments de la condition d'arrêt"
+          "text": "F(7) provoque l'erreur RecursionError"
         },
         {
           "id": "c",
-          "text": "Chaque appel en attente garde dans la pile sa propre valeur du paramètre"
+          "text": "Pendant F(6), quatre appels sont empilés au plus"
         },
         {
           "id": "d",
-          "text": "Un sous-programme qui en appelle un autre est toujours récursif"
+          "text": "F(-2) retourne -2"
         },
         {
           "id": "e",
-          "text": "Un test réussi sur une seule valeur prouve que l'exécution s'arrête pour toutes les valeurs"
+          "text": "Avec le test n <= 0, F(7) retourne 7"
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "c"]
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
       },
-      "explanation": "Sans conditionnelle, rien n'arrête les appels : elle est obligatoire ✓. La convergence vers l'arrêt est le principe qui évite l'exécution infinie ✓. La pile mémorise une valeur différente du même paramètre à chaque appel ✓. Un sous-programme qui en appelle un autre n'est récursif que si la chaîne d'appels revient à lui : Cube qui appelle Carre ne l'est pas. Quant au test réussi sur une valeur, Prod2 (4) s'arrête alors que Prod2 (5) ne s'arrête pas.",
+      "explanation": "F(6) = 2 + 2 + 2 + F(0) = 6 ✓. Les arguments de F(7) sont 7, 5, 3, 1, −1, … : ils sautent par-dessus 0, d'où RecursionError ✓. Les appels de F(6) reçoivent 6, 4, 2 et 0, tous empilés ensemble ✓. F(−2) part vers −4, −6, … et ne s'arrête pas. Avec n <= 0, F(7) s'arrête à −1 et retourne 2 + 2 + 2 + 2 = 8, pas 7.",
       "difficulty": 2
     },
     {
-      "prompt": "On exécute Factorielle (4). L'appel Factorielle (1) vient de rendre sa valeur et d'être dépilé. Quelles valeurs de m restent dans la pile ?",
+      "prompt": "On exécute P(5824).\n```\nFonction P (n : Entier) : Entier\nDEBUT\n    Si n = 0 Alors\n        Retourner 1\n    Sinon\n        Retourner (n Mod 10) * P (n Div 10)\n    FinSi\nFIN\n```\nL'appel avec n = 58 vient de retourner sa valeur et d'être dépilé. Quelles valeurs de n restent dans la pile ?",
       "options": [
         {
           "id": "a",
-          "text": "m = 4, m = 3 et m = 2, en attente de leur résultat"
+          "text": "5824 et 582"
         },
         {
           "id": "b",
-          "text": "m = 4, m = 3, m = 2 et m = 1, car aucun appel n'est dépilé avant la fin"
+          "text": "5824, 582 et 58"
         },
         {
           "id": "c",
-          "text": "m = 1 seule, la dernière valeur qui a rendu un résultat"
+          "text": "58, 5 et 0"
         },
         {
           "id": "d",
-          "text": "m = 0 et m = 1, les deux derniers appels lancés"
+          "text": "5 et 0"
         }
       ],
       "correctOption": "a",
-      "explanation": "Seuls les appels terminés sont dépilés : Factorielle (0) puis Factorielle (1) ont rendu leur valeur et sont partis, il reste les appels de m = 4, 3 et 2 qui attendent la valeur de leur appelé ✓. Dépiler au fur et à mesure du retour, et non à la fin, est la règle d'une pile. Les valeurs 1 et 0 ont déjà quitté la pile, et la dernière valeur calculée n'écrase rien.",
+      "explanation": "La descente donne n = 5824, 582, 58, 5, puis 0. La remontée dépile d'abord 0, puis 5, puis 58. Il reste les appels de 5824 et 582, qui attendent encore leur produit ✓. Garder 58 oublie qu'il vient d'être dépilé. Les valeurs 5 et 0 sont les premières à partir.",
       "difficulty": 2
     },
     {
-      "prompt": "La fonction F est écrite : Si n = 0 Alors F ← 2 Sinon F ← 3 * F (n - 1) - 1. Quel résultat donne l'appel F (4) ?",
+      "prompt": "Que retourne F (4) ?\n```\nFonction F (n : Entier) : Entier\nDEBUT\n    Si n = 0 Alors\n        Retourner 2\n    Sinon\n        Retourner 3 * F (n - 1) - 1\n    FinSi\nFIN\n```\n",
       "options": [
         {
           "id": "a",
@@ -82,79 +86,79 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On remonte : F (0) = 2, F (1) = 3 × 2 − 1 = 5, F (2) = 3 × 5 − 1 = 14, F (3) = 3 × 14 − 1 = 41, F (4) = 3 × 41 − 1 = 122 ✓. Le piège courant : 41 est F (3), un appel trop tôt, car on compte 4 appels au lieu de 5. Le résultat 42 vient de 3 × (F (n - 1) − 1), une mauvaise lecture de la priorité. Le résultat 161 retire 1 une seule fois à la fin : 3⁴ × 2 − 1.",
+      "explanation": "On remonte : F (0) = 2, F (1) = 3 × 2 − 1 = 5, F (2) = 3 × 5 − 1 = 14, F (3) = 3 × 14 − 1 = 41, F (4) = 3 × 41 − 1 = 122 ✓. Le piège courant : 41 est F (3), un appel trop tôt. Le résultat 42 vient de la mauvaise lecture 3 × (F (n − 1) − 1) à chaque étage, qui donne 3, 6, 15, puis 42. Le résultat 161 retire 1 une seule fois à la fin : 3⁴ × 2 − 1.",
       "difficulty": 3
     },
     {
-      "prompt": "Puiss (a, n) vaut 1 si n = 0, et a * Puiss (a, n - 1) sinon, sans cas particulier pour n < 0. Que se passe-t-il pour Puiss (2, -1) ?",
+      "prompt": "La fonction doit additionner tous les éléments de T à partir de l'indice i.\n```python\ndef Som(T, i):\n    if i == len(T) - 1:\n        return 0\n    else:\n        return T[i] + Som(T, i + 1)\n```\nAvec T = array([4, 7, 2, 9]), que retourne Som(T, 0) ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle rend 0,5, car la fonction applique d'elle-même la règle 2⁻¹ = 1/2"
+          "text": "13"
         },
         {
           "id": "b",
-          "text": "Elle rend 1, car l'exposant est inférieur à 0 et le produit est vide"
+          "text": "18"
         },
         {
           "id": "c",
-          "text": "Elle rend 2, car l'exposant est ramené à 0 après un seul appel"
+          "text": "22"
         },
         {
           "id": "d",
-          "text": "La récursion ne s'arrête pas : n ne vaut jamais 0, la pile déborde"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Les arguments successifs sont −1, −2, −3, … : ils s'éloignent de 0, le cas n = 0 n'arrive jamais, la récursion ne s'arrête pas et la pile déborde ✓. La fonction ne connaît pas la règle des exposants négatifs : sans le cas particulier n < 0, qui ramène à 1 / Puiss (a, -n), elle ne rend ni 0,5, ni 1, ni 2.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Tri_Sel_Rec trie T[deb..fin] par ordre décroissant : il échange T[deb] avec le maximum de T[deb..fin], puis rappelle sur deb + 1. Pour T = [5, 3, 8, 1, 9, 4], quel est T après l'échange de l'appel avec deb = 3 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "[9, 8, 3, 1, 5, 4]"
-        },
-        {
-          "id": "b",
-          "text": "[9, 8, 4, 1, 5, 3]"
-        },
-        {
-          "id": "c",
-          "text": "[9, 8, 5, 1, 3, 4]"
-        },
-        {
-          "id": "d",
-          "text": "[9, 8, 5, 3, 1, 4]"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Appel deb = 1 : le maximum 9 est en position 5, on échange T[1] et T[5] : [9, 3, 8, 1, 5, 4]. Appel deb = 2 : le maximum 8 est en position 3, on échange T[2] et T[3] : [9, 8, 3, 1, 5, 4]. Appel deb = 3 : parmi 3, 1, 5, 4, le maximum 5 est en position 5, on échange T[3] et T[5] : [9, 8, 5, 1, 3, 4] ✓. Décaler 3 et 1 au lieu d'échanger donnerait [9, 8, 5, 3, 1, 4]. Échanger avec le dernier élément donnerait [9, 8, 4, 1, 5, 3].",
-      "difficulty": 3
-    },
-    {
-      "prompt": "Un étudiant arrête la récursion de Tri_Sel_Rec (deb, fin, T) par le test Si deb + 1 <> fin Alors Tri_Sel_Rec (deb + 1, fin, T). Pour quelle taille n du tableau l'appel Tri_Sel_Rec (1, n, T) ne s'arrête-t-il pas ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "n = 1"
-        },
-        {
-          "id": "b",
-          "text": "n = 2"
-        },
-        {
-          "id": "c",
-          "text": "n = 5"
-        },
-        {
-          "id": "d",
-          "text": "Pour aucune taille : le test arrête toujours la récursion"
+          "text": "Une erreur IndexError"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour n = 1, deb + 1 vaut 2 et 2 <> 1 est vrai : l'appel part sur (2, 1), puis (3, 1), (4, 1), … et le test reste vrai à chaque fois, donc la récursion ne s'arrête pas et la pile déborde ✓. Pour n = 2, l'appel (1, 2) donne deb + 1 = 2 = fin et s'arrête aussitôt. Pour n = 5, la suite (1, 5), (2, 5), (3, 5), (4, 5) atteint deb + 1 = fin en (4, 5). La réponse « aucune taille » oublie le tableau d'un seul élément, où deb + 1 dépasse déjà fin.",
+      "explanation": "Le test arrête à i = 3, avant d'ajouter T[3] : on calcule 4 + 7 + 2 = 13 ✓. La valeur 22 serait juste avec le test i == len(T). La valeur 18 oublie le premier élément et garde le dernier. Le test arrête avant de sortir du tableau, donc pas de IndexError.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On lance Trier(T, 6) avec T = [5, 3, 8, 1, 9, 4].\n```python\ndef Trier(T, n):\n    if n > 1:\n        p = 0\n        for i in range(1, n):\n            if T[i] > T[p]:\n                p = i\n        aux = T[n - 1]\n        T[n - 1] = T[p]\n        T[p] = aux\n        Trier(T, n - 1)\n```\nQuel est T juste après l'échange du deuxième appel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[5, 3, 4, 1, 8, 9]"
+        },
+        {
+          "id": "b",
+          "text": "[5, 3, 8, 1, 4, 9]"
+        },
+        {
+          "id": "c",
+          "text": "[5, 3, 1, 4, 8, 9]"
+        },
+        {
+          "id": "d",
+          "text": "[9, 8, 3, 1, 5, 4]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Premier appel (n = 6) : le maximum 9, à l'indice 4, est échangé avec T[5] : [5, 3, 8, 1, 4, 9]. Deuxième appel (n = 5) : le maximum 8, à l'indice 2, est échangé avec T[4] : [5, 3, 4, 1, 8, 9] ✓. La liste [5, 3, 8, 1, 4, 9] est l'état après un seul appel. Décaler au lieu d'échanger donne [5, 3, 1, 4, 8, 9]. [9, 8, 3, 1, 5, 4] place les maximums au début.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Qu'affiche ce programme ?\n```python\nfrom numpy import array\n\ndef Marque(T, i, s):\n    if i < len(T):\n        T[i] = T[i] + s\n        s = s + T[i]\n        Marque(T, i + 1, s)\n\nT = array([1, 2, 3])\ns = 0\nMarque(T, 0, s)\nprint(T, s)\n```\n",
+      "options": [
+        {
+          "id": "a",
+          "text": "[1 3 7] 0"
+        },
+        {
+          "id": "b",
+          "text": "[1 3 7] 11"
+        },
+        {
+          "id": "c",
+          "text": "[1 2 3] 0"
+        },
+        {
+          "id": "d",
+          "text": "[1 2 3] 11"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les appels transmettent s = 0, 1, puis 4 : T devient [1, 3, 7]. Le tableau numpy est modifié chez l'appelant, mais le nombre s du programme principal n'est pas touché : il vaut toujours 0 ✓. La valeur 11 est le s du dernier appel, qui reste local. La liste [1 2 3] suppose que le tableau n'est pas modifié.",
       "difficulty": 3
     }
   ]

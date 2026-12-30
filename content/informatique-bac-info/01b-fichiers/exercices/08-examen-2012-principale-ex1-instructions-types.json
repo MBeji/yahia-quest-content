@@ -7,7 +7,7 @@
   "displayOrder": 8,
   "questions": [
     {
-      "prompt": "On déclare : Jours = (Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche) ; Enreg = Enregistrement (Jrs : Jours ; CodeArt : Chaîne[10] ; QteVendue : Réel) ; Vect = Tableau [Lundi..Dimanche] de Enreg.\nFa est un Fichier de Enreg, ouvert en écriture, et Avend est de type Enreg. L'instruction Ecrire (Fa, Avend.CodeArt) est refusée. Par quoi la remplacer pour enregistrer l'article Avend dans Fa ?",
+      "prompt": "On déclare : Jours = (Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche) ; Enreg = Enregistrement (Jrs : Jours ; CodeArt : Chaîne[10] ; QteVendue : Réel) ; Vect = Tableau [Lundi..Dimanche] de Enreg.\nFa est un Fichier de Enreg, ouvert en écriture, et Avend est de type Enreg. L'instruction Ecrire (Fa, Avend.CodeArt) est refusée. Par quoi la remplacer pour enregistrer l'article Avend dans Fa ?\nNotation de l'époque : Jours = (Lundi, …) est un type énuméré (hors programme) : une liste ordonnée de noms, qui peuvent servir d'indices.",
       "options": [
         {
           "id": "a",
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On déclare : Jours = (Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche) ; Enreg = Enregistrement (Jrs : Jours ; CodeArt : Chaîne[10] ; QteVendue : Réel) ; Vect = Tableau [Lundi..Dimanche] de Enreg.\nAvend est de type Enreg. En algorithmique, comme en Turbo Pascal, Lire n'accepte au clavier que des nombres, des caractères et des chaînes. Que dire de l'instruction Lire (Avend.Jrs), censée saisir un jour au clavier ?",
+      "prompt": "On déclare : Jours = (Lundi, Mardi, Mercredi, Jeudi, Vendredi, Samedi, Dimanche) ; Enreg = Enregistrement (Jrs : Jours ; CodeArt : Chaîne[10] ; QteVendue : Réel) ; Vect = Tableau [Lundi..Dimanche] de Enreg.\nAvend est de type Enreg. En algorithmique, Lire n'accepte au clavier que des nombres, des caractères et des chaînes. Que dire de l'instruction Lire (Avend.Jrs), censée saisir un jour au clavier ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Jrs est de type Jours, un type énuméré. Ses valeurs sont des noms internes au programme : Lire ne sait pas les saisir ✓, et Turbo Pascal refuse ReadLn sur une telle variable (certains compilateurs récents l'acceptent, mais ce n'est pas la règle du programme). Au clavier, on lit au contraire un champ à la fois. Sans nom de fichier, Lire désigne simplement le clavier.",
+      "explanation": "Jrs est de type Jours, un type énuméré. Ses valeurs sont des noms internes au programme : Lire ne sait pas les saisir ✓. Au clavier, on lit au contraire un champ à la fois. Sans nom de fichier, Lire désigne simplement le clavier.",
       "difficulty": 2
     },
     {
@@ -148,10 +148,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "d"
-        ]
+        "correct": ["a", "d"]
       },
       "explanation": "Deux réels se comparent, et deux valeurs d'un type énuméré aussi, car elles sont ordonnées ✓. Deux enregistrements entiers ne se comparent pas avec > ou < : il faut choisir un champ. L'indice se place juste après le nom du vecteur, avant le point : Va[Lundi].QteVendue.",
       "difficulty": 3

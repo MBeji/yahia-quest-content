@@ -1,5 +1,5 @@
 {
-  "title": "⭐⭐ Révision (type examen) : Chaînes, tableaux et traduction Pascal",
+  "title": "⭐⭐ Révision (type examen) : Chaînes, tableaux et traduction Python",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -7,79 +7,79 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Dans Inverse (ch), on veut que Inverse ('abc') rende 'cba'. Quelle ligne complète le cas général Sinon Inverse := … ?",
+      "prompt": "On veut que Double('abc') retourne 'aabbcc'. Quelle expression complète le cas général ?\n```python\ndef Double(ch):\n    if ch == '':\n        return ''\n    else:\n        return ...\n```\n",
       "options": [
         {
           "id": "a",
-          "text": "ch[1] + Inverse (Copy (ch, 2, Length (ch) - 1))"
+          "text": "ch[0] + ch[0] + Double(ch[1:len(ch)])"
         },
         {
           "id": "b",
-          "text": "ch[Length (ch)] + Inverse (Copy (ch, 2, Length (ch) - 1))"
+          "text": "ch[0] + Double(ch[1:len(ch)]) + ch[0]"
         },
         {
           "id": "c",
-          "text": "ch[Length (ch)] + Inverse (Copy (ch, 1, Length (ch) - 1))"
+          "text": "Double(ch[1:len(ch)]) + ch[0] + ch[0]"
         },
         {
           "id": "d",
-          "text": "Inverse (Copy (ch, 1, Length (ch) - 1))"
+          "text": "ch[0] + ch[0] + Double(ch[0:len(ch)])"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit deux fois le premier caractère, puis on traite le reste de la chaîne ✓. Entourer l'appel par ch[0] donne 'abccba'. Placer les caractères après l'appel donne 'ccbbaa'. Avec ch[0:len(ch)], la chaîne ne raccourcit pas : RecursionError.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que retourne F ('ordinateur') ?\n```\nFonction F (ch : Chaîne de caractères) : Chaîne de caractères\nDEBUT\n    Si Long (ch) < 4 Alors\n        Retourner ch\n    Sinon\n        Retourner F (Effacer (ch, 1, 3))\n    FinSi\nFIN\n```\n",
+      "options": [
+        {
+          "id": "a",
+          "text": "'or'"
+        },
+        {
+          "id": "b",
+          "text": "'o'"
+        },
+        {
+          "id": "c",
+          "text": "'r'"
+        },
+        {
+          "id": "d",
+          "text": "'oeur'"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Effacer (ch, 1, 3) supprime les indices 1 et 2 (3 exclu) : 'oinateur', puis 'oateur', puis 'oeur', puis 'or', de longueur 2 : on la retourne ✓. 'o' supprime aussi l'indice 3. 'r' supprime les trois premiers caractères à chaque fois. 'oeur' s'arrête un appel trop tôt.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Saut(n) retourne 1 + Saut(n - 3), sauf dans le cas d'arrêt où il retourne 0. Quelle condition d'arrêt fait terminer les appels pour tout n ≥ 0 et donne Saut(7) = 3 et Saut(9) = 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n == 0"
+        },
+        {
+          "id": "b",
+          "text": "n < 0"
+        },
+        {
+          "id": "c",
+          "text": "n <= 0"
+        },
+        {
+          "id": "d",
+          "text": "n <= 2"
         }
       ],
       "correctOption": "c",
-      "explanation": "On place le dernier caractère en tête, puis on inverse la chaîne privée de ce dernier caractère, soit Copy (ch, 1, Length (ch) - 1) : 'c' + 'ba' = 'cba' ✓. Avec ch[1] et le reste, l'ordre n'est jamais changé et on retrouve 'abc'. Avec le dernier caractère mais le reste pris à partir de la position 2, on obtient 'ccc'. Sans caractère ajouté, la fonction rend toujours la chaîne vide.",
+      "explanation": "Avec n <= 0, les arguments 7, 4, 1, −2 donnent 3, et les arguments 9, 6, 3, 0 donnent 3 ✓. Avec n == 0, les arguments 7, 4, 1, −2 sautent par-dessus 0. Avec n < 0, Saut(9) vaut 4. Avec n <= 2, Saut(7) vaut 2.",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle est la traduction Pascal de Sous_chaîne (ch, 2, Long (ch) - 2) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Copy (ch, 2, Long (ch) - 2)"
-        },
-        {
-          "id": "b",
-          "text": "Copy (ch, Length (ch) - 2, 2)"
-        },
-        {
-          "id": "c",
-          "text": "Sous_chaîne (ch, 2, Length (ch) - 2)"
-        },
-        {
-          "id": "d",
-          "text": "Copy (ch, 2, Length (ch) - 2)"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Sous_chaîne se traduit par Copy et Long par Length, dans le même ordre d'arguments (chaîne, position de départ, nombre de caractères), ce qui donne Copy (ch, 2, Length (ch) - 2) ✓. Garder Long ou Sous_chaîne laisse un nom du pseudo-langage que Pascal ne connaît pas. Inverser les deux derniers arguments change la position de départ et le nombre de caractères copiés.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Prod2 (n) vaut 1 si n = 0, et n * Prod2 (n - 2) sinon. Quelle condition d'arrêt garantit l'arrêt pour tout n ≥ 0 et donne Prod2 (6) = 48 et Prod2 (7) = 105 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Si n = 1 Alors Prod2 ← 1"
-        },
-        {
-          "id": "b",
-          "text": "Si n < 0 Alors Prod2 ← 1"
-        },
-        {
-          "id": "c",
-          "text": "Si n ≤ 1 Alors Prod2 ← 1"
-        },
-        {
-          "id": "d",
-          "text": "Si n = 0 Ou n = 2 Alors Prod2 ← 1"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Avec n ≤ 1, les arguments pairs finissent à 0 et les impairs à 1, tous deux attrapés : Prod2 (6) = 6 × 4 × 2 × 1 = 48 et Prod2 (7) = 7 × 5 × 3 × 1 = 105 ✓. Le test n = 1 laisse boucler les n pairs (6, 4, 2, 0, −2, …). Le test n < 0 arrête les appels, mais Prod2 (0) vaudrait 0 × 1 = 0 et Prod2 (6) serait nul. Le test n = 0 ou n = 2 laisse boucler les n impairs (7, 5, 3, 1, −1, …).",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Cpt (ch) vaut 0 si ch est vide, sinon Cpt (ch) = x + Cpt (Copy (ch, 2, Length (ch) - 1)), avec x = 1 si ch[1] = 'a' et x = 0 sinon. Que renvoie Cpt ('banane') ?",
+      "prompt": "Que retourne Cpt('banane') ?\n```python\ndef Cpt(ch):\n    if ch == '':\n        return 0\n    x = 0\n    if ch[0] == 'a':\n        x = 1\n    return x + Cpt(ch[1:len(ch)])\n```\n",
       "options": [
         {
           "id": "a",
@@ -99,56 +99,56 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La fonction compte les lettres 'a' : dans 'banane', ch[1] = 'b' donne 0, puis 'a' donne 1, 'n' donne 0, 'a' donne 1, 'n' donne 0 et 'e' donne 0, soit 2 ✓. Le résultat 6 est la longueur de la chaîne, obtenue en comptant tous les caractères. Le résultat 3 compte toutes les voyelles (a, a, e). Le résultat 1 s'arrête au premier 'a' au lieu de parcourir toute la chaîne.",
+      "explanation": "La fonction compte les lettres 'a' : dans 'banane', 'b' donne 0, puis 'a' donne 1, 'n' donne 0, 'a' donne 1, 'n' donne 0 et 'e' donne 0, soit 2 ✓. Le résultat 6 compte tous les caractères. Le résultat 3 compte toutes les voyelles (a, a, e). Le résultat 1 s'arrête au premier 'a'.",
       "difficulty": 2
     },
     {
-      "prompt": "T = [3, 6, 9, 12, 15, 18, 21, 24]. On appelle Dichotomique (1, 8, 18, T), avec milieu = (deb + fin) Div 2. Quelles valeurs successives prend milieu ?",
+      "prompt": "T = [40, 33, 27, 21, 15, 9, 4] est trié en ordre décroissant. On veut y chercher m avec la recherche dichotomique récursive écrite pour un tableau croissant. Quelle modification suffit ?",
       "options": [
         {
           "id": "a",
-          "text": "4 puis 5"
+          "text": "Remplacer le test m < T[milieu] par m > T[milieu]"
         },
         {
           "id": "b",
-          "text": "4 puis 6"
+          "text": "Remplacer milieu - 1 par milieu + 1 dans l'appel de gauche"
         },
         {
           "id": "c",
-          "text": "5 puis 6"
+          "text": "Échanger deb et fin dans le premier appel"
         },
         {
           "id": "d",
-          "text": "5 puis 7"
+          "text": "Remplacer le test deb > fin par deb < fin"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Premier appel : (1 + 8) Div 2 = 4 et T[4] = 12 ; comme 18 > 12, on rappelle sur (5, 8). Second appel : (5 + 8) Div 2 = 6 et T[6] = 18 : valeur trouvée, la suite est donc 4 puis 6 ✓. La suite 5 puis 7 arrondit le premier milieu vers le haut (4,5 devient 5, T[5] = 15, puis sous-tableau (6, 8) et milieu 7). La suite 4 puis 5 rappelle bien sur (5, 8) mais prend milieu = deb. La suite 5 puis 6 arrondit le premier milieu vers le haut, garde ce milieu dans le sous-tableau (5, 8), puis calcule (5 + 8) Div 2 = 6.",
+      "correctOption": "a",
+      "explanation": "En ordre décroissant, les valeurs plus grandes que T[milieu] sont à gauche : il faut aller à gauche quand m > T[milieu] ✓. Écrire milieu + 1 à gauche garde le milieu et dépasse, sans corriger le sens. Échanger deb et fin rend le sous-tableau vide dès le premier appel. Avec deb < fin, on retourne Faux dès le premier appel.",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle version itérative est équivalente à Factorielle (n), pour tout n ≥ 0 ?",
+      "prompt": "Quel code itératif donne la même valeur dans res que Rec(n), pour n ≥ 0 ?\n```python\ndef Rec(n):\n    if n == 0:\n        return ''\n    else:\n        return str(n % 10) + Rec(n // 10)\n```\n",
       "options": [
         {
           "id": "a",
-          "text": "F := 0; For i := 1 To n Do F := F * i"
+          "text": "\n```python\nres = ''\nwhile n != 0:\n    res = res + str(n % 10)\n    n = n // 10\n```\n"
         },
         {
           "id": "b",
-          "text": "F := 1; For i := 1 To n Do F := F + i"
+          "text": "\n```python\nres = ''\nwhile n != 0:\n    res = str(n % 10) + res\n    n = n // 10\n```\n"
         },
         {
           "id": "c",
-          "text": "F := 1; For i := 2 To n - 1 Do F := F * i"
+          "text": "\n```python\nres = ''\nwhile n != 0:\n    res = res + str(n % 10)\n    n = n % 10\n```\n"
         },
         {
           "id": "d",
-          "text": "F := 1; For i := 2 To n Do F := F * i"
+          "text": "\n```python\nres = ''\nif n != 0:\n    res = res + str(n % 10)\n    n = n // 10\n```\n"
         }
       ],
-      "correctOption": "d",
-      "explanation": "L'initialisation F := 1 correspond au cas particulier (0! = 1), et le corps F := F * i au cas général, pour i de 2 à n ✓. Pour n = 0 ou n = 1, la boucle ne s'exécute pas et F reste 1. Avec F := 0, tous les produits sont nuls. Avec F + i, on calcule une somme. Avec n - 1 comme borne, le facteur n manque.",
-      "difficulty": 2
+      "correctOption": "a",
+      "explanation": "res part de '' (cas particulier) ; à chaque tour on ajoute à droite le dernier chiffre, comme dans str(n % 10) + Rec(n // 10) ✓. Ajouter à gauche remet les chiffres dans l'ordre de n. Avec n = n % 10, la boucle ne finit pas quand le dernier chiffre est non nul. Avec if à la place de while, on ne prend qu'un seul chiffre.",
+      "difficulty": 3
     }
   ]
 }

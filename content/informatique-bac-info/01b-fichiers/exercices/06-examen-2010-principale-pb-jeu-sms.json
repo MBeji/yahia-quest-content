@@ -7,7 +7,7 @@
   "displayOrder": 6,
   "questions": [
     {
-      "prompt": "Jeu télévisé : par SMS, chacun propose le classement des demi-finalistes avec les lettres A, I, P et F, en majuscules ou en minuscules. Un SMS est valide s'il est formé exactement de ces quatre lettres, chacune une seule fois.\nMajusc (ch) rend ch écrite en majuscules. long (ch) rend sa longueur. Pos (c, ch) rend la position de c dans ch, ou 0 si c est absent. Quelle suite d'instructions calcule correctement le booléen valide ?",
+      "prompt": "Jeu télévisé : par SMS, chacun propose le classement des demi-finalistes avec les lettres A, I, P et F, en majuscules ou en minuscules. Un SMS est valide s'il est formé exactement de ces quatre lettres, chacune une seule fois.\nMajusc (ch) rend ch écrite en majuscules. long (ch) rend sa longueur. Pos (c, ch) rend la position de c dans ch, ou 0 si c est absent. Quelle suite d'instructions calcule correctement le booléen valide ?\nNotation de l'époque : les caractères sont numérotés à partir de 1 et Pos rend 0 si rien n'est trouvé (aujourd'hui : à partir de 0, et −1) ; Recréer = mode \"wb\".",
       "options": [
         {
           "id": "a",
@@ -56,13 +56,7 @@
         }
       ],
       "answerKey": {
-        "order": [
-          "c",
-          "e",
-          "a",
-          "d",
-          "b"
-        ]
+        "order": ["c", "e", "a", "d", "b"]
       },
       "explanation": "On associe le nom logique au fichier, puis on le recrée une seule fois, avant la boucle. Dans la boucle, on saisit puis on écrit l'enregistrement e seulement si le SMS est valide. On ferme à la fin ✓. L'erreur typique est de placer Recréer dans la boucle : chaque tour efface alors les SMS déjà enregistrés.",
       "difficulty": 2
@@ -89,10 +83,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "d"
-        ]
+        "correct": ["b", "d"]
       },
       "explanation": "IFPA : I et F sont à leur place, soit 50 points. pfai, mis en majuscules, donne PFAI : F et A sont à leur place, soit 50 points ✓. IPFA ne place bien que le I, et AFPI que le F : 25 points chacun. L'erreur typique est de compter les lettres présentes, au lieu des lettres bien placées.",
       "difficulty": 2
