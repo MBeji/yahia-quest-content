@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\nDans la fonction PGCD (N1, N2, N3), pourquoi suffit-il de parcourir les facteurs de N1, en les cherchant dans les deux autres tableaux ?",
+      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\nLa procédure K_facteurs (N, T, K) range dans T les K facteurs premiers de N, avec leurs exposants. La fonction PGCD (N1, N2, N3) l'appelle pour chaque nombre et obtient trois tableaux T1, T2 et T3. Pourquoi suffit-il de parcourir les facteurs de N1, en les cherchant dans T2 et T3 ?",
       "options": [
         {
           "id": "a",
@@ -104,12 +104,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\n560 = 2⁴ × 5 × 7\n1400 = 2³ × 5² × 7\nQuel est le PGCD de 560 et 1400 ?",
+      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\n```\n924 = 2² × 3 × 7 × 11\n560 = 2⁴ × 5 × 7\n1400 = 2³ × 5² × 7\n```\nQuel est le plus petit entier m ≥ 1 tel que le PGCD de 924 × m, 560 et 1400 soit égal à 280 ?",
       "answerKey": {
-        "value": 280
+        "value": 10
       },
-      "explanation": "Les facteurs communs sont 2, 5 et 7, avec les plus petits exposants 3, 1 et 1 : 2³ × 5 × 7 = 280 ✓.",
-      "difficulty": 2
+      "explanation": "280 = 2³ × 5 × 7. Dans 924 = 2² × 3 × 7 × 11, il manque un facteur 2 et le facteur 5 : m = 2 × 5 = 10 ✓. Le PGCD garde alors 2³, 5 et 7. Avec m = 5, l'exposant de 2 reste à 2 et le PGCD vaut 140.",
+      "difficulty": 3
     },
     {
       "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\nPour N1 = 924, N2 = 560 et N3 = 1400 :\n924 = 2² × 3 × 7 × 11\n560 = 2⁴ × 5 × 7\n1400 = 2³ × 5² × 7\nUn élève parcourt les facteurs de N1. Il baisse l'exposant si le facteur est aussi dans N2 ou N3, mais oublie d'écarter un facteur absent. Quel résultat obtient-il ?",
@@ -137,7 +137,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\nLa procédure K_facteurs (N, T, K) range dans T les K facteurs premiers de N. Chaque case a deux champs : Fact (le facteur) et Expo (son exposant). Les indices commencent à 0.\nRemettre dans l'ordre les étapes de la fonction PGCD (N1, N2, N3).",
+      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\nLa procédure K_facteurs (N, T, K) range dans T les K facteurs premiers de N. Chaque case a deux champs : Fact (le facteur) et Expo (son exposant). Les indices commencent à 0.\nPour N1, N2 et N3, on note les tableaux T1, T2, T3 et leurs nombres de facteurs K1, K2, K3.\nRemettre dans l'ordre les étapes de la fonction PGCD (N1, N2, N3).",
       "options": [
         {
           "id": "a",

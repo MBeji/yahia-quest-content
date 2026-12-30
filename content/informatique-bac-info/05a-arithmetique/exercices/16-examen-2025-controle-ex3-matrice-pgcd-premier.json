@@ -39,7 +39,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Une matrice carrée M1 de taille d × d est multiple d'un premier si le PGCD de ses éléments est un nombre premier.\nPour le calculer, on range les éléments de M1 dans la ligne 0 d'une matrice M2 de taille d² × d², puis :\nM2[L, C] = PGCD (M2[L−1, C], M2[L−1, C+1])\nLe PGCD cherché est M2[d² − 1, 0].\nParmi ces fonctions, lesquelles retournent le PGCD de deux entiers a et b strictement positifs, quels qu'ils soient ?",
+      "prompt": "Parmi ces fonctions, lesquelles retournent le PGCD de deux entiers a et b strictement positifs, quels qu'ils soient ?",
       "options": [
         {
           "id": "a",
@@ -124,27 +124,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une matrice carrée M1 de taille d × d est multiple d'un premier si le PGCD de ses éléments est un nombre premier.\nPour le calculer, on range les éléments de M1 dans la ligne 0 d'une matrice M2 de taille d² × d², puis :\nM2[L, C] = PGCD (M2[L−1, C], M2[L−1, C+1])\nLe PGCD cherché est M2[d² − 1, 0].\nDans Verif, un élève teste si le PGCD g, avec g ≥ 1, est premier. Il exécute ce code, puis retourne d * d > g :\n```\nd ← 2\nTant que (d * d ≤ g) Et (g Mod d ≠ 0) Faire\n    d ← d + 1\nFin Tant que\n```\nPour quelle matrice M1 sa réponse est-elle fausse ?",
+      "prompt": "Une matrice carrée M1 de taille d × d est multiple d'un premier si le PGCD de ses éléments est un nombre premier.\nPour le calculer, on range les éléments de M1 dans la ligne 0 d'une matrice M2 de taille d² × d², puis :\nM2[L, C] = PGCD (M2[L−1, C], M2[L−1, C+1])\nLe PGCD cherché est M2[d² − 1, 0].\nDans Verif, un élève teste si le PGCD g, avec g ≥ 1, est premier. Il exécute ce code, puis retourne i * i > g :\n```\ni ← 2\nTant que (i * i ≤ g) Et (g Mod i ≠ 0) Faire\n    i ← i + 1\nFin Tant que\n```\nPour quelle matrice M1 sa réponse est-elle fausse ?",
       "options": [
         {
           "id": "a",
-          "text": "[[20, 10], [4, 8]]"
+          "text": "[[6, 14], [8, 10]]"
         },
         {
           "id": "b",
-          "text": "[[9, 27], [6, 15]]"
+          "text": "[[21, 9], [12, 15]]"
         },
         {
           "id": "c",
-          "text": "[[12, 24], [36, 60]]"
+          "text": "[[18, 36], [54, 90]]"
         },
         {
           "id": "d",
-          "text": "[[7, 5], [3, 2]]"
+          "text": "[[8, 9], [4, 6]]"
         }
       ],
       "correctOption": "d",
-      "explanation": "Pour [[7, 5], [3, 2]], le PGCD vaut 1. La boucle ne tourne pas, et 4 > 1 : le code répond Vrai, alors que 1 n'est pas premier ✓. Les PGCD des autres matrices valent 2, 3 et 12 : le code répond juste. Il manque la condition g ≥ 2.",
+      "explanation": "Pour [[8, 9], [4, 6]], le PGCD vaut 1. La boucle ne tourne pas, et 4 > 1 : le code répond Vrai, alors que 1 n'est pas premier ✓. Les PGCD des autres matrices valent 2, 3 et 18 : le code répond juste. Il manque la condition g ≥ 2.",
       "difficulty": 3
     }
   ]
