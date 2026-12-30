@@ -23,7 +23,7 @@ Le manuel fait porter l'analyse sur deux points. Le **rythme**, c'est-à-dire le
 
 ### Trois poèmes pour un même vers
 
-La rubrique **Rapprochement** met « Il pleut » en regard de deux textes. L'« **Ariette III** » de **Verlaine** (_Romances sans paroles_, 1874) bâtit sur le parallèle entre la pluie sur la ville et les larmes dans le cœur une plainte sans cause : nulle trahison, et pourtant un deuil. En face, **Apollinaire** (1880-1918) écrit une « **Réclame pour la maison Walk over** », publicité en vers calquée mot pour mot sur l'Ariette, où le chagrin est remplacé par des chaussures qui prennent l'eau : le cœur devient des bottes, et la « peine » rime avec l'« empeigne », la partie supérieure de la chaussure.
+La rubrique **Rapprochement** met « Il pleut » en regard de deux textes. L'« **Ariette III** » de **Verlaine** (_Romances sans paroles_, 1874) bâtit sur le parallèle entre la pluie sur la ville et les larmes dans le cœur une plainte sans cause : nulle trahison, et pourtant un deuil. En face, **Apollinaire** (1880-1918) écrit une « **Réclame pour la maison Walk over** », publicité en vers calquée vers pour vers sur l'Ariette, où le chagrin est remplacé par des chaussures qui prennent l'eau : le cœur devient des bottes, et la « peine » rime avec l'« empeigne », la partie supérieure de la chaussure.
 
 C'est une **parodie** : le même moule, les mêmes rimes, un contenu dérisoire. Le comique naît de ce décalage — et il enseigne une règle : **l'effet produit par un texte tient à l'intention de son auteur**. Trois poètes, un même point de départ, trois effets : l'attendrissement, la mélancolie, le rire.
 
@@ -166,8 +166,8 @@ La seconde ligne garde le mot de départ (ou sa racine) sous les yeux ; la premi
 
 :::
 
-::: piege Erreur fréquente : prendre « sous-estimer » pour le contraire d'« estimer »
-« _Estimer / sous-estimer : voilà deux antonymes_ » ✗. Le piège tente parce qu'un préfixe a été ajouté. Mais sous-estimer, c'est encore estimer, et trop bas. ✓ Le contraire de _sous-estimer_ est _surestimer_.
+::: piege Erreur fréquente : croire que tout préfixe donne un contraire
+« _Refaire est le contraire de faire_ » ✗. Le piège tente parce qu'un préfixe a été ajouté. Mais _re-_ dit la répétition : refaire, c'est faire encore. ✓ Le contraire de _faire_ est _**dé**faire_, car _dé-_ renverse l'action.
 :::
 
 ::: propriete
@@ -198,7 +198,7 @@ Comment comprendre un mot qui n'existait pas avant le texte ?
 Un **néologisme** est un mot créé.
 :::
 
-Toute la chanson prolifère de mots en **contre-** — contretemps, contre-jour, contre-courant, contrecœur, contrefaçon, contrepoint, contresens… —, et leur **accumulation** donne l'impression que tout, dans ce couple, fonctionne à l'envers.
+Toute la chanson fourmille de mots en **contre-** — contretemps, contre-jour, contre-courant, contrecœur, contrefaçon, contrepoint, contresens… —, et leur **accumulation** donne l'impression que tout, dans ce couple, fonctionne à l'envers.
 
 | Mot              | Ce que « contre » y dit                                                          |
 | ---------------- | -------------------------------------------------------------------------------- |
@@ -230,11 +230,11 @@ Ce préfixe ne dit donc pas seulement « en face de » : le contexte fait choisi
 :::
 
 ::: verifie
-Toute la chanson accumule des mots en « contre- ». Quel champ d'impression dessinent-ils ensemble ?
+Toute la chanson accumule des mots en « contre- ». Quelle impression donnent-ils ensemble ?
 
 ---
 
-Celui d'un **renversement** : décalage, envers, imitation. Pris en série, ces mots disent que le couple fait tout à l'envers ou en apparence seulement, ce que confirme le mot créé « contre-amour ».
+Celle d'un **renversement** : décalage, envers, imitation. Pris en série, ces mots disent que le couple fait tout à l'envers ou en apparence seulement, ce que confirme le mot créé « contre-amour ».
 :::
 
 ::: retenir
@@ -250,10 +250,10 @@ Comment une phrase fait-elle sentir un tel écart ?
 **Explicitation (manuel, p. 53-54)** — Dans les deux phrases « Quand Odile est présente, il s'éloigne d'elle » **(A)** et « Quand elle est absente, il s'attache à elle » **(B)**, les faits A et B sont **mis en parallèle** pour faire ressortir la contradiction, l'**opposition** qu'il y a entre eux.
 :::
 
-| Moyen                 | Ce qui la porte                                                        | Exemple                                                                                                   |
-| --------------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| la **juxtaposition**  | aucun articulateur : la seule présence de **termes contraires** suffit | _Odile **présente**, il **s'éloigne** d'elle ; Odile **absente**, il **s'attache** à elle._               |
-| les **articulateurs** | _alors que_, _tandis que_, _pendant que_, _et_, _si_                   | _Il s'éloigne d'elle quand elle est présente, \**alors qu'\**il s'attache à elle quand elle est absente._ |
+| Moyen                 | Ce qui la porte                                                        | Exemple                                                                                                 |
+| --------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| la **juxtaposition**  | aucun articulateur : la seule présence de **termes contraires** suffit | _Odile **présente**, il **s'éloigne** d'elle ; Odile **absente**, il **s'attache** à elle._             |
+| les **articulateurs** | _alors que_, _tandis que_, _pendant que_, _et_, _si_                   | _Il s'éloigne d'elle quand elle est présente, **alors qu'il** s'attache à elle quand elle est absente._ |
 
 Dans les deux lignes, les faits sont les mêmes : l'articulateur rend l'opposition visible, il ne la crée pas à lui seul.
 
@@ -382,11 +382,11 @@ Des trois lignes, deux seulement s'écrivent ; celle du milieu, le lecteur la fo
 :::
 
 ::: verifie
-« _Sarra avait oublié son parapluie ; cependant elle est rentrée sèche._ » Donne A3.
+« _Il pleuvait et Sarra avait oublié son parapluie ; cependant elle est rentrée sèche._ » Donne A3.
 
 ---
 
-A3 : « elle devrait rentrer mouillée ». A2, _elle est rentrée sèche_, nie cette conséquence ; l'oubli du parapluie, lui, reste vrai.
+A3 : « elle devrait rentrer mouillée ». A2, _elle est rentrée sèche_, nie cette conséquence ; la pluie et l'oubli, eux, restent vrais.
 :::
 
 ::: retenir
@@ -405,7 +405,7 @@ Que change la place de l'articulateur, et qu'écrit-on après lui ?
 | Position      | Articulateurs                              | Ce qui suit                                                       | Exemple                                                         |
 | ------------- | ------------------------------------------ | ----------------------------------------------------------------- | --------------------------------------------------------------- |
 | **devant A2** | mais, cependant, pourtant, malheureusement | une proposition indépendante                                      | _Elle est présente ; il s'éloigne **pourtant** d'elle._         |
-| **devant A1** | bien que                                   | une proposition au **subjonctif**                                 | _\**Bien qu'\**elle soit présente, il s'éloigne d'elle._        |
+| **devant A1** | bien que                                   | une proposition au **subjonctif**                                 | _**Bien qu'elle** soit présente, il s'éloigne d'elle._          |
 | **devant A1** | malgré, en dépit de                        | un **groupe nominal**                                             | _**Malgré** sa présence, il s'éloigne d'elle._                  |
 | **devant A1** | certes                                     | une proposition indépendante : l'aveu fait d'abord à l'adversaire | _**Certes**, elle est présente ; il s'éloigne pourtant d'elle._ |
 
@@ -426,7 +426,7 @@ Les faits ne bougent pas d'une ligne à l'autre : seuls changent la place de l'a
 
 ::: propriete
 
-- _**Avoir beau**_ + infinitif, que le manuel relève chez **Molière** (« J'ai beau être engagé… ») : un effort a bien été accompli et n'a **pas** produit l'effet attendu.
+- _**Avoir beau**_ + infinitif, que le manuel relève chez **Molière** (« J'ai beau être engagé… ») : un fait est bien réel (souvent un effort accompli), mais il n'a **pas** l'effet attendu.
 - Cas-limite : _certes_ ne fait qu'accorder un point ; il appelle ensuite _mais_ ou _pourtant_ pour maintenir sa position.
 
 :::
@@ -452,10 +452,10 @@ Le fait ainsi introduit serait-il incertain ?
 **Bien que** demande le **subjonctif** ; **alors que**, **tandis que** et **pendant que** demandent l'**indicatif**. Après « bien que », le subjonctif ne met pas le fait en doute : le fait est **concédé**, c'est-à-dire admis.
 :::
 
-| Phrase                                                       | Ce que devient le fait introduit                                                                                 |
-| ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| _Elle est présente \**alors qu'\**il **est** absent._        | les deux faits sont posés **sur le même plan**, chacun pour lui-même : le lecteur constate un contraste          |
-| _\**Bien qu'\**elle **soit** présente, il s'éloigne d'elle._ | le fait n'est plus posé pour lui-même : il est donné comme ce qui aurait normalement dû produire l'effet inverse |
+| Phrase                                                     | Ce que devient le fait introduit                                                                                 |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| _Elle est présente **alors qu'il** **est** absent._        | les deux faits sont posés **sur le même plan**, chacun pour lui-même : le lecteur constate un contraste          |
+| _**Bien qu'elle** **soit** présente, il s'éloigne d'elle._ | le fait n'est plus posé pour lui-même : il est donné comme ce qui aurait normalement dû produire l'effet inverse |
 
 L'important n'est pas l'étiquette du mode, mais ce qu'il révèle du **rôle** de la subordonnée : ici, l'éloignement devient une conséquence **inattendue**.
 
@@ -497,7 +497,7 @@ Deux phrases peuvent employer le même « mais » et ne pas dire la même chose.
 À quoi les distinguer ?
 
 ::: definition
-**Explicitation (manuel, p. 55)** — Dans la **concession**, A2 s'oppose à une **conséquence logique** de A1. Dans l'**opposition**, A2 s'oppose à l'**assertion A1 elle-même**. Exemple de concession : _Il l'aime **mais** il ne cherche pas à la voir._ Exemple d'opposition : _Elle est présente \**alors qu'\**il est absent._ Pour transformer l'opposition en concession, il suffirait de remplacer « alors que » par « mais » dans la dernière phrase.
+**Explicitation (manuel, p. 55)** — Dans la **concession**, A2 s'oppose à une **conséquence logique** de A1. Dans l'**opposition**, A2 s'oppose à l'**assertion A1 elle-même**. Exemple de concession : _Il l'aime **mais** il ne cherche pas à la voir._ Exemple d'opposition : _Elle est présente **alors qu'il** est absent._ Pour transformer l'opposition en concession, il suffirait de remplacer « alors que » par « mais » dans la dernière phrase.
 :::
 
 |                          | **Opposition**                             | **Concession**                                         |

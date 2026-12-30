@@ -23,14 +23,14 @@ Qu'est-ce qui sépare les deux phrases ?
 
 Cette séquence n'en travaille qu'une catégorie : le **verbe**. Un verbe ne nomme pas seulement une action ; il indique **à quel titre** le locuteur donne le fait qu'il rapporte.
 
-| Le locuteur…           | Verbes                                          | Ce que la phrase engage                                   |
-| ---------------------- | ----------------------------------------------- | --------------------------------------------------------- |
-| **constate**           | _constater_, _observer_, _établir_              | le fait est vérifié, le locuteur s'efface                 |
-| **est certain**        | _savoir_, _être sûr_, _affirmer_                | le fait est tenu pour acquis                              |
-| **croit**              | _croire_, _penser_, _estimer_, _juger_          | le fait est une opinion, assumée comme telle              |
-| **doute**              | _soupçonner_, _se douter_, _avoir l'impression_ | le fait n'est encore qu'une supposition                   |
-| **se trompe lui-même** | _s'imaginer_                                    | le fait n'existe que dans l'esprit de celui dont on parle |
-| **avance sans preuve** | _prétendre_                                     | celui qu'on cite affirme ; qui le rapporte s'en écarte    |
+| Celui qui parle ou pense… | Verbes                                          | Ce que la phrase engage                                   |
+| ------------------------- | ----------------------------------------------- | --------------------------------------------------------- |
+| **constate**              | _constater_, _observer_, _établir_              | le fait est vérifié, le locuteur s'efface                 |
+| **est certain**           | _savoir_, _être sûr_, _affirmer_                | le fait est tenu pour acquis                              |
+| **croit**                 | _croire_, _penser_, _estimer_, _juger_          | le fait est une opinion, assumée comme telle              |
+| **doute**                 | _soupçonner_, _se douter_, _avoir l'impression_ | le fait n'est encore qu'une supposition                   |
+| **se trompe lui-même**    | _s'imaginer_                                    | le fait n'existe que dans l'esprit de celui dont on parle |
+| **avance sans preuve**    | _prétendre_                                     | celui qu'on cite affirme ; qui le rapporte s'en écarte    |
 
 Changer de ligne, c'est changer de position devant le même fait.
 
@@ -117,7 +117,7 @@ Adorer : culte ; admirer : extase ; apprécier, estimer : jugement ; charmer : m
 
 ## 📚 Les séries de synonymes, du plus fort au plus faible
 
-Apprendre un résultat, et l'on peut être étonné, ébahi ou émerveillé.
+Quand on apprend un résultat, on peut être étonné, ébahi ou émerveillé.
 Comment ranger des verbes si proches, et lequel choisir quand on ne veut rien ajouter ?
 
 ::: definition
@@ -150,7 +150,7 @@ Ces verbes se construisent de trois façons : **verbe + nom** (_elle se réjouit
 :::
 
 ::: propriete
-Verbe de **sentiment** + « que » → **subjonctif** ; verbe de **constat** + « que » → **indicatif**. Cas-limite : la note du manuel admet aussi l'**indicatif** « selon le contexte », notamment après « de ce que » : _il se plaint de ce qu'on l'**oublie**_.
+Verbe de **sentiment** + « que » → **subjonctif** ; verbe de **constat** + « que » → **indicatif**. Cas-limite : la note du manuel admet aussi l'**indicatif** « selon le contexte », notamment après « de ce que » : _il se plaint de ce qu'on ne lui **répond** pas_ (au subjonctif : _réponde_).
 :::
 
 ::: verifie
@@ -275,7 +275,7 @@ Le tableau se lit d'une seule question : qu'est-ce que mon interlocuteur sait d�
 
 1. L'ami voit le terrain fermé et demande pourquoi ← il connaît la conséquence, non la cause : _Il est fermé **parce qu'on** refait la pelouse._
 2. L'autre sait qu'on refait la pelouse ← la cause est acquise : _**Puisqu'on** refait la pelouse, nous jouerons au stade._
-3. « Puisque » signifie « **c'est évidemment parce que** » : la cause va de soi. On peut lui substituer **comme**, **du moment que**, ou le **participe présent** du verbe de la subordonnée : _La pelouse **étant** refaite, nous jouerons au stade._
+3. « Puisque » signifie « **c'est évidemment parce que** » : la cause va de soi. On peut lui substituer **comme**, **du moment que**, ou le **participe présent** du verbe de la subordonnée : _puisque le terrain **est** en travaux_ → _Le terrain **étant** en travaux, nous jouerons au stade._
 
 :::
 
@@ -336,11 +336,11 @@ Indicatif → conséquence ; subjonctif → but. Cas-limite : avec certains verb
 :::
 
 ::: verifie
-« _Le maire a planté des arbres de manière que la place ___ de l'ombre._ » Complète avec _avoir_ et nomme le rapport.
+« _Le maire a planté des arbres de manière que la place ___ de l'ombre._ » Complète avec _avoir_ pour dire le résultat que le maire **recherchait**, et nomme le rapport.
 
 ---
 
-_Ait_, au **subjonctif** : l'ombre est le résultat visé en plantant, donc un **but** (_afin que la place ait de l'ombre_).
+_Ait_, au **subjonctif** : l'ombre est le résultat visé en plantant, donc un **but** (_afin que la place ait de l'ombre_). Avec _a_, à l'indicatif, l'ombre serait déjà obtenue : ce serait une conséquence.
 :::
 
 ::: retenir
@@ -349,8 +349,7 @@ Après « de sorte que » : indicatif = résultat obtenu (conséquence) ; subjon
 
 ## 🔁 Cause ou but : un fait, ou une intention ?
 
-« Pourquoi est-il sorti ? — Parce qu'il pleuvait. » ou « Parce qu'il voulait courir. » Les deux réponses commencent de même. Peut-on écrire « pour »
-dans les deux cas ?
+« Pourquoi est-il sorti ? — Parce qu'il pleuvait. » ou « Parce qu'il voulait courir. » Les deux réponses commencent de même. Peut-on écrire « pour » dans les deux cas ?
 
 ::: propriete
 **Explicitation (manuel, p. 27)** — une subordonnée de cause qui exprime « une intention, un but » peut être transformée en subordonnée de but ; il suffit de remplacer « parce que » par « dans le but de », « en vue de », « afin de », « pour », etc.
@@ -397,8 +396,7 @@ Seule une cause d'intention se transforme en but : « parce qu'il voulait voir �
 
 ## 🧰 Expliquer sans conjonction
 
-La subordonnée conjonctive n'est pas le seul outil. Comment expliquer sans « parce que » ni « si bien que »
-?
+La subordonnée conjonctive n'est pas le seul outil. Comment expliquer sans « parce que » ni « si bien que » ?
 
 ::: propriete
 La cause, la conséquence et le but se marquent aussi par le **participe présent**, un **groupe prépositionnel**, un **infinitif** ou un **articulateur**.
@@ -418,8 +416,11 @@ La colonne « Rapport » montre qu'un même mot, « pour », change de valeur av
 
 1. Articulateur : _Elle a oublié le levain ; **de ce fait**, le pain n'a pas levé._ ← la conséquence suit.
 2. « Aussi » en tête : _Elle a oublié le levain ; **aussi** le pain n'a-t-il pas levé._ ← l'inversion du sujet (_n'a-t-il_) donne à « aussi » le sens de « c'est pourquoi », non d'« également ».
-3. Temps du verbe, autre cas : _**Comme** personne n'échappe à son destin, Narcisse **tomba** amoureux de sa propre image._ ← le **présent de vérité générale** présente le geste de Narcisse comme le cas particulier d'une loi valable pour tous.
 
+:::
+
+::: propriete
+Le temps du verbe explique aussi. _**Comme** personne n'**échappe** à son destin, Narcisse tomba amoureux de sa propre image_ : le **présent de vérité générale** présente le geste de Narcisse comme le cas particulier d'une loi valable pour tous.
 :::
 
 ::: piege Erreur fréquente : voir un but dès qu'on lit « pour »
@@ -427,7 +428,7 @@ La colonne « Rapport » montre qu'un même mot, « pour », change de valeur av
 :::
 
 ::: propriete
-Infinitif présent après « pour » : but ; infinitif passé : cause. Cas-limite : « aussi » placé **après le verbe**, sans inversion (_le pain aussi manque_, _il est venu aussi_), signifie bien « également ».
+Infinitif présent après « pour » : but ; infinitif passé : cause. Cas-limite : « aussi » placé **ailleurs qu'en tête**, sans inversion (_le pain aussi manque_, _il est venu aussi_), signifie bien « également ».
 :::
 
 ::: verifie
@@ -453,7 +454,7 @@ L'objectif d'écriture oppose deux façons de parler d'un même sujet.
 | Lexique      | affectif, concret, souvent imagé        | abstrait, notionnel              |
 | Type d'écrit | récit, discours direct, confidence      | explication, argumentation       |
 
-Les extraits du manuel illustrent les deux versants : l'Indiana de **George Sand** et le quatrain de **Verlaine** _attendent_ l'amour et en parlent à la première personne ; **Géraldy**, **Sartre**, **Platon** (« On aime les qualités qui nous manquent. ») et **Pascal** (« On n'aime jamais personne, mais seulement des qualités. ») _expliquent_ le besoin d'amour, et emploient tous « on ». La production demandée — une dizaine de phrases — te fait montrer que l'amour s'explique aussi bien par le **besoin d'aimer** que par le **besoin d'être aimé** : autrement dit, construire une explication avec les outils de la rubrique de grammaire.
+Les extraits du manuel illustrent les deux versants : l'Indiana de **George Sand** et le quatrain de **Verlaine** _attendent_ l'amour et en parlent à la première personne ; **Géraldy**, **Sartre**, **Platon** (« On aime les qualités qui nous manquent. ») et **Pascal** (« On n'aime jamais personne, mais seulement des qualités. ») _expliquent_ le besoin d'amour, avec un sujet général : « on » ou, chez Sartre, « chacun ». La production demandée — une dizaine de phrases — te fait montrer que l'amour s'explique aussi bien par le **besoin d'aimer** que par le **besoin d'être aimé** : autrement dit, construire une explication avec les outils de la rubrique de grammaire.
 
 La séquence comporte enfin une rubrique d'**expression orale** : à partir de « Vendre des mots d'amour », d'**Erik Orsenna**, tu présentes en cinq minutes des mots inventés — mots composés, **mots-valises** formés de syllabes de mots différents sur le modèle de _motel_ (de _motor_ et de _hôtel_) —, tu les définis et tu dis dans quelle situation chacun serait efficace. Cela s'exerce devant la classe : aucun exercice écrit n'en tient lieu.
 

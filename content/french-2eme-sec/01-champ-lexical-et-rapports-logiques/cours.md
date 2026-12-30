@@ -50,7 +50,7 @@ Ces quatre lignes sont les quatre portes d'entrée de la définition : un mot pe
 ::: propriete
 
 - Le champ lexical se juge sur le **sens** dans le texte, pas sur la seule forme.
-- Cas-limite : un même mot peut entrer dans des champs différents selon le texte (_la voile_ dans la navigation, _la voile_ du mariage).
+- Cas-limite : un même mot peut entrer dans des champs différents selon le texte (_la racine_ d'une plante, _la racine_ carrée en mathématiques).
 
 :::
 
@@ -173,13 +173,13 @@ Comment nommer chaque lien ?
 Dans un texte, les idées sont reliées entre elles par des rapports de sens appelés **RAPPORTS LOGIQUES** : rapports de **cause**, de **conséquence**, de **but**, d'**opposition**, de **condition**, etc.
 :::
 
-| Rapport            | La question qu'il résout          | Exemple                                                     |
-| ------------------ | --------------------------------- | ----------------------------------------------------------- |
-| la **cause**       | qu'est-ce qui a produit ce fait ? | _Il s'est tu \**parce qu'\**il craignait de la blesser._    |
-| la **conséquence** | quel résultat ce fait a-t-il eu ? | _Il craignait de la blesser, \**si bien qu'\**il s'est tu._ |
-| le **but**         | quelle intention vise-t-il ?      | _Il s'est tu **pour** ne pas la blesser._                   |
-| l'**opposition**   | qu'est-ce qui contrarie ce fait ? | _**Malgré** son émotion, il n'a rien dit._                  |
-| la **condition**   | de quoi ce fait dépend-il ?       | _**S'il** avait parlé, il l'aurait blessée._                |
+| Rapport            | La question qu'il résout          | Exemple                                                   |
+| ------------------ | --------------------------------- | --------------------------------------------------------- |
+| la **cause**       | qu'est-ce qui a produit ce fait ? | _Il s'est tu **parce qu'il** craignait de la blesser._    |
+| la **conséquence** | quel résultat ce fait a-t-il eu ? | _Il craignait de la blesser, **si bien qu'il** s'est tu._ |
+| le **but**         | quelle intention vise-t-il ?      | _Il s'est tu **pour** ne pas la blesser._                 |
+| l'**opposition**   | qu'est-ce qui contrarie ce fait ? | _**Malgré** son émotion, il n'a rien dit._                |
+| la **condition**   | de quoi ce fait dépend-il ?       | _**S'il** avait parlé, il l'aurait blessée._              |
 
 Chaque ligne répond à une question différente : pose la question avant de nommer le rapport.
 
@@ -231,7 +231,7 @@ Que se passe-t-il si l'on change seulement leur lien ?
 | Rapport voulu      | La phrase obtenue                                              | Ce que la phrase affirme alors                                     |
 | ------------------ | -------------------------------------------------------------- | ------------------------------------------------------------------ |
 | la **cause**       | _Il a recopié la lettre **parce que** l'encre avait pâli._     | les deux faits sont réels ; le second explique le premier          |
-| la **conséquence** | _L'encre avait pâli, \**si bien qu'\**il a recopié la lettre._ | les mêmes deux faits, lus dans l'autre sens                        |
+| la **conséquence** | _L'encre avait pâli, **si bien qu'il** a recopié la lettre._   | les mêmes deux faits, lus dans l'autre sens                        |
 | le **but**         | _Il a recopié la lettre **pour** qu'on puisse encore la lire._ | un fait nouveau, la lecture, est une intention, non un fait acquis |
 | la **condition**   | _**Si** l'encre avait pâli, il aurait recopié la lettre._      | l'encre n'est plus donnée pour ayant pâli                          |
 
@@ -262,7 +262,7 @@ Réécris « _Elle a appris la nouvelle, si bien qu'elle est venue._ » en marqu
 
 ---
 
-_Elle est venue \**parce qu'\**elle a appris la nouvelle._ La nouvelle reste l'origine et la venue le résultat : les faits ne changent pas, seule leur présentation se retourne.
+_Elle est venue **parce qu'elle** a appris la nouvelle._ La nouvelle reste l'origine et la venue le résultat : les faits ne changent pas, seule leur présentation se retourne.
 :::
 
 ::: retenir
@@ -278,7 +278,7 @@ Comment reconnaître la **famille** du moyen employé ?
 Ces rapports peuvent être marqués par divers moyens : **des constructions particulières de la phrase** ; **des articulateurs logiques** distribués en **mots grammaticaux** et en **mots lexicaux**.
 :::
 
-| Famille de moyens                                  | Ce que c'est                                                                                 | Exemples officiels                                                                                 |
+| Famille de moyens                                  | Ce que c'est                                                                                 | Exemples                                                                                           |
 | -------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
 | **Constructions particulières de la phrase**       | le **gérondif** (_en_ + participe présent), le **participe présent**, le **participe passé** | _**En apercevant** sa lettre…_ · _**Ressentant** une forte émotion…_ · _**Ébloui** par Christine…_ |
 | **Articulateurs grammaticaux** (mots grammaticaux) | conjonctions, adverbes, **locutions prépositives**                                           | _car, parce que, d'abord, ensuite, de manière à, d'une part, d'autre part, malgré…_                |
@@ -310,7 +310,7 @@ Quelle famille pour _donc_, pour _s'expliquer par_, pour _en hésitant_ ?
 
 ---
 
-_Donc_ est un adverbe : **mot grammatical**. _S'expliquer par_ est une expression à valeur logique : **mot lexical**. _En hésitant_ est _en_ + participe présent : un **gérondif**, donc une construction.
+_Donc_ est une conjonction (certaines grammaires disent : un adverbe) : **mot grammatical**. _S'expliquer par_ est une expression à valeur logique : **mot lexical**. _En hésitant_ est _en_ + participe présent : un **gérondif**, donc une construction.
 :::
 
 ::: retenir
@@ -377,17 +377,17 @@ est-ce vraiment sûr ?
 **Un même moyen peut introduire des rapports logiques différents** (ex : _si_), et **un même rapport logique peut être introduit par des moyens différents** (ex : la cause).
 :::
 
-| Avec _si_                                                             | Rapport marqué     |
-| --------------------------------------------------------------------- | ------------------ |
-| _\**Si troublé qu'\**il soit, il arrive à se maîtriser._              | l'**opposition**   |
-| _Il est **si** troublé \**qu'\**il a peur de crier d'admiration._     | la **conséquence** |
-| _\**S'\**il ne se retenait pas, Jean pousserait un cri d'admiration._ | la **condition**   |
+| Avec _si_                                                           | Rapport marqué     |
+| ------------------------------------------------------------------- | ------------------ |
+| _**Si troublé qu'il** soit, il arrive à se maîtriser._              | l'**opposition**   |
+| _Il est **si** troublé **qu'il** a peur de crier d'admiration._     | la **conséquence** |
+| _**S'il** ne se retenait pas, Jean pousserait un cri d'admiration._ | la **condition**   |
 
 | La cause, dite quatre fois                                              | Moyen employé         |
 | ----------------------------------------------------------------------- | --------------------- |
 | _**Ébloui par Christine**, Jean ressent une forte émotion._             | **participe passé**   |
 | _Son émotion **est provoquée par** l'apparition de Christine._          | **mot lexical**       |
-| _Jean ressent une forte émotion \**parce qu'\**il est ébloui par elle._ | **mot grammatical**   |
+| _Jean ressent une forte émotion **parce qu'il** est ébloui par elle._   | **mot grammatical**   |
 | _**Ressentant** une forte émotion, Jean a envie de crier d'admiration._ | **participe présent** |
 
 Le premier tableau change le rapport sans changer le mot ; le second change le mot sans changer le rapport.
@@ -412,11 +412,11 @@ Dans _« Maîtrise ton émotion et tu apprécieras mieux la beauté »_, répond
 :::
 
 ::: verifie
-Quel rapport marque _si_ dans « _Si rapide qu'il coure, il manque le train_ » et dans « _Il court si vite qu'il rattrape le train_ » ?
+Quel rapport marque _si_ dans « _Si vite qu'il coure, il manque le train_ » et dans « _Il court si vite qu'il rattrape le train_ » ?
 
 ---
 
-Dans la première, _si rapide qu'il coure_ (subjonctif) : **opposition**. Dans la seconde, _si vite qu'il rattrape_ (indicatif) : **conséquence**.
+Dans la première, _si vite qu'il coure_ (subjonctif) : **opposition**. Dans la seconde, _si vite qu'il rattrape_ (indicatif) : **conséquence**.
 :::
 
 ::: retenir

@@ -305,7 +305,7 @@ Le conditionnel reste possible **ailleurs** dans la phrase. Cas-limite : _Si tu 
 :::
 
 ::: verifie
-Complète : « _En supposant que tu ___ (être) libre, nous irions au musée._ »
+Complète : « En supposant que tu … (être) libre, nous irions au musée. »
 
 ---
 
@@ -327,6 +327,7 @@ Avec « si », le temps de la subordonnée donne la valeur :
 - **irréel du présent** : si + **imparfait** → **conditionnel présent** ;
 - **irréel du passé** : si + **plus-que-parfait** → **conditionnel passé**.
 
+Cas-limite : si la conséquence dure encore aujourd'hui, la principale se met au conditionnel **présent** : _Si tu **avais dormi**, tu **serais** en forme._
 :::
 
 | Valeur            | Subordonnée                             | Principale                         |
