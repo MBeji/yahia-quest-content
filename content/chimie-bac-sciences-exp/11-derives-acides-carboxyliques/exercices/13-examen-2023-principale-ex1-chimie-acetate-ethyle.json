@@ -4,14 +4,14 @@
   "mode": "boss",
   "xpReward": 120,
   "rewardCoins": 30,
-  "displayOrder": 10,
+  "displayOrder": 13,
   "questions": [
     {
       "prompt": "L'acétate d'éthyle CH₃–COO–CH₂–CH₃ est préparé à partir d'un acide carboxylique (A) et d'un alcool (B), choisis parmi HCO₂H, CH₃–CO₂H, CH₃–OH et CH₃–CH₂–OH. Quel est le nom de la réaction, et quels sont (A) et (B) ?",
       "options": [
         {
           "id": "a",
-          "text": "Une estérification ; A = HCO₂H et B = CH₃–CH₂–OH"
+          "text": "Une estérification ; A = HCO₂H et B = CH₃–OH"
         },
         {
           "id": "b",
@@ -23,7 +23,7 @@
         },
         {
           "id": "d",
-          "text": "Une hydrolyse ; A = HCO₂H et B = CH₃–CH₂–OH"
+          "text": "Une estérification ; A = CH₃–CO₂H et B = CH₃–OH"
         }
       ],
       "correctOption": "c",
@@ -52,16 +52,13 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "c",
-          "d"
-        ]
+        "correct": ["c", "d"]
       },
-      "explanation": "Le froid, facteur cinétique, évite que la réaction avance pendant la préparation. L'acide sulfurique accélère la réaction sans modifier la composition à l'équilibre : c'est un catalyseur.",
+      "explanation": "Le froid ralentit beaucoup la réaction : elle n'avance presque pas pendant la préparation. L'acide sulfurique accélère la réaction sans modifier la composition à l'équilibre : c'est un catalyseur.",
       "difficulty": 1
     },
     {
-      "prompt": "Pour préparer l'acétate d'éthyle CH₃–COO–CH₂–CH₃, on verse dans un erlenmeyer placé dans l'eau glacée V_A = 10,3 mL d'un acide carboxylique (A), V_B = 10,5 mL d'un alcool (B) et quelques gouttes d'acide sulfurique concentré ; le volume du mélange est V_A + V_B. On prélève V₀ = 2 mL de ce mélange par tube (cinq tubes). Masses molaires : M_A = 60 g·mol⁻¹, M_B = 46 g·mol⁻¹ ; masses volumiques : ρ_A = 1,05 g·mL⁻¹, ρ_B = 0,79 g·mL⁻¹.\nQuel calcul vérifie que le mélange est équimolaire et que chaque tube renferme n₀ = 17,3·10⁻³ mol de chaque réactif ?",
+      "prompt": "Pour préparer l'acétate d'éthyle CH₃–COO–CH₂–CH₃, on verse dans un erlenmeyer placé dans l'eau glacée V_A = 10,3 mL d'un acide carboxylique (A), V_B = 10,5 mL d'un alcool (B) et quelques gouttes d'acide sulfurique concentré ; le volume du mélange est V_A + V_B. On prélève V₀ = 2 mL de ce mélange par tube (cinq tubes). Masses molaires atomiques, en g·mol⁻¹ : C = 12 ; O = 16 ; H = 1. Masses volumiques : ρ_A = 1,05 g·mL⁻¹, ρ_B = 0,79 g·mL⁻¹.\nQuel calcul vérifie que le mélange est équimolaire et que chaque tube renferme n₀ = 17,3·10⁻³ mol de chaque réactif ?",
       "options": [
         {
           "id": "a",
@@ -81,7 +78,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "n_A = 1,05 × 10,3/60 ≈ 0,180 mol et n_B = 0,79 × 10,5/46 ≈ 0,180 mol : équimolaire. Un tube reçoit la fraction V₀/(V_A + V_B) = 2/20,8 du mélange : n₀ ≈ 17,3·10⁻³ mol.",
+      "explanation": "M_A = 60 g·mol⁻¹ (acide éthanoïque) et M_B = 46 g·mol⁻¹ (éthanol). n_A = 1,05 × 10,3/60 ≈ 0,180 mol et n_B = 0,79 × 10,5/46 ≈ 0,180 mol : équimolaire. Un tube reçoit la fraction V₀/(V_A + V_B) = 2/20,8 du mélange : n₀ ≈ 17,3·10⁻³ mol.",
       "difficulty": 2
     },
     {
@@ -141,7 +138,8 @@
         },
         {
           "id": "b",
-          "text": "À t, la soude dose l'ester formé, donc C·V_E est égal à x"
+          "text": "À t, la soude dose l'ester formé, donc C·V_E est égal à x",
+          "misconceptionTag": "phys.acar.dosage-acide-restant-pris-pour-ester"
         },
         {
           "id": "c",
@@ -163,7 +161,7 @@
         "value": 0.66,
         "tolerance": 0.01
       },
-      "explanation": "V_E se stabilise à 6,0 mL : x_f = 1 × (17,5 − 6,0)·10⁻³ = 11,5·10⁻³ mol. x_max = n₀ = 17,3·10⁻³ mol. τ_f = 11,5/17,3 ≈ 0,66 < 1.",
+      "explanation": "V_E se stabilise à 6,0 mL : x_f = 1 × (17,5 − 6,0)·10⁻³ = 11,5·10⁻³ mol. x_max = n₀ = 17,3·10⁻³ mol. τ_f = 11,5/17,3 ≈ 0,66.",
       "difficulty": 2
     },
     {
@@ -192,36 +190,34 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "c"
-        ]
+        "correct": ["b", "c"]
       },
       "explanation": "V_E ne change plus à partir de 60 min alors qu'il reste de l'acide (V_E = 6,0 mL, plus que la part du catalyseur) : la réaction est limitée (τ_f < 1). Il lui faut près d'une heure : elle est lente.",
       "difficulty": 3
     },
     {
-      "prompt": "On peut préparer l'acétate d'éthyle CH₃–COO–CH₂–CH₃ en remplaçant l'acide carboxylique par un de ses dérivés. Quelle équation convient, avec deux propriétés exactes de cette transformation ?",
+      "prompt": "On peut préparer l'acétate d'éthyle CH₃–COO–CH₂–CH₃ en remplaçant l'acide carboxylique (A), noté R–COOH, par son chlorure d'acyle ; l'alcool (B) est noté R′–OH. Quelle équation convient, avec deux propriétés exactes de cette transformation ?",
       "options": [
         {
           "id": "a",
-          "text": "CH₃–CO–Cl + C₂H₅–OH → CH₃–COO–C₂H₅ + HCl ; lente et limitée"
+          "text": "R–CO–Cl + R′–OH → R–COO–R′ + HCl ; lente et limitée"
         },
         {
           "id": "b",
-          "text": "CH₃–CO–Cl + C₂H₅–OH → CH₃–COO–C₂H₅ + H₂O ; rapide et totale"
+          "text": "R–CO–Cl + R′–OH → R–COO–R′ + H₂O ; rapide et totale",
+          "misconceptionTag": "phys.acar.sous-produit-confondu"
         },
         {
           "id": "c",
-          "text": "CH₃–CO–Cl + C₂H₅–OH → CH₃–COO–C₂H₅ + HCl ; rapide et totale"
+          "text": "R–CO–Cl + R′–OH → R–COO–R′ + HCl ; rapide et totale"
         },
         {
           "id": "d",
-          "text": "CH₃–CO–Cl + C₂H₅–OH → CH₃–COO–C₂H₅ + H₂O ; lente et limitée"
+          "text": "R–CO–Cl + R′–OH → R–COO–R′ + H₂O ; lente et limitée"
         }
       ],
       "correctOption": "c",
-      "explanation": "Avec le chlorure d'éthanoyle : CH₃–CO–Cl + C₂H₅–OH → CH₃–COO–C₂H₅ + HCl, rapide, totale et exothermique. L'anhydride éthanoïque conviendrait aussi : il donne l'ester et de l'acide éthanoïque.",
+      "explanation": "Sur la copie, avec R = CH₃ et R′ = C₂H₅ : CH₃–CO–Cl + CH₃–CH₂–OH → CH₃–COO–CH₂–CH₃ + HCl, réaction rapide, totale et exothermique. L'anhydride éthanoïque conviendrait aussi : il donne l'ester et de l'acide éthanoïque.",
       "difficulty": 3
     }
   ]
