@@ -1,0 +1,151 @@
+{
+  "title": "🏛️ Bac 2025 contrôle · Exercice 3 ⭐⭐⭐ : La matrice multiple d'un premier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Une matrice carrée M1 de taille d × d est multiple d'un premier si le PGCD de ses éléments est un nombre premier.\nPour le calculer, on range les éléments de M1 dans la ligne 0 d'une matrice M2 de taille d² × d², puis :\nM2[L, C] = PGCD (M2[L−1, C], M2[L−1, C+1])\nLe PGCD cherché est M2[d² − 1, 0].\nParmi ces matrices M1, écrites ligne par ligne, lesquelles sont multiples d'un premier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[[20, 10], [4, 8]]"
+        },
+        {
+          "id": "b",
+          "text": "[[9, 27], [6, 15]]"
+        },
+        {
+          "id": "c",
+          "text": "[[12, 24], [36, 60]]"
+        },
+        {
+          "id": "d",
+          "text": "[[7, 5], [3, 2]]"
+        },
+        {
+          "id": "e",
+          "text": "[[25, 50], [75, 100]]"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Les PGCD des cinq matrices sont 2, 3, 12, 1 et 25. Seuls 2 et 3 sont premiers ✓. 12 et 25 sont composés, et 1 n'est pas premier.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une matrice carrée M1 de taille d × d est multiple d'un premier si le PGCD de ses éléments est un nombre premier.\nPour le calculer, on range les éléments de M1 dans la ligne 0 d'une matrice M2 de taille d² × d², puis :\nM2[L, C] = PGCD (M2[L−1, C], M2[L−1, C+1])\nLe PGCD cherché est M2[d² − 1, 0].\nParmi ces fonctions, lesquelles retournent le PGCD de deux entiers a et b strictement positifs, quels qu'ils soient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nFonction PGCD (a, b : Entier) : Entier\nDEBUT\n    p ← 1\n    Pour d de 2 à a Faire\n        Si (a Mod d = 0) Et\n           (b Mod d = 0) Alors\n            p ← d\n        FinSi\n    Fin Pour\n    Retourner p\nFIN\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nFonction PGCD (a, b : Entier) : Entier\nDEBUT\n    d ← a\n    Tant que (a Mod d ≠ 0)\n          Ou (b Mod d ≠ 0) Faire\n        d ← d - 1\n    Fin Tant que\n    Retourner d\nFIN\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nFonction PGCD (a, b : Entier) : Entier\nDEBUT\n    d ← a\n    Tant que (a Mod d ≠ 0)\n          Et (b Mod d ≠ 0) Faire\n        d ← d - 1\n    Fin Tant que\n    Retourner d\nFIN\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nFonction PGCD (a, b : Entier) : Entier\nDEBUT\n    Si a Mod b = 0 Alors\n        Retourner b\n    Sinon\n        Retourner a Mod b\n    FinSi\nFIN\n```\n"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "La première garde dans p le dernier diviseur commun trouvé, donc le plus grand. La deuxième descend depuis a tant que d ne divise pas l'un des deux : elle s'arrête sur le plus grand diviseur commun ✓. Avec Et, elle s'arrête dès que d divise un seul nombre : pour (12, 8), elle retourne 12. La dernière ne fait qu'une division : pour (22, 6), elle retourne 4 au lieu de 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une matrice carrée M1 de taille d × d est multiple d'un premier si le PGCD de ses éléments est un nombre premier.\nPour le calculer, on range les éléments de M1 dans la ligne 0 d'une matrice M2 de taille d² × d², puis :\nM2[L, C] = PGCD (M2[L−1, C], M2[L−1, C+1])\nLe PGCD cherché est M2[d² − 1, 0].\nLes indices commencent à 0. M1 est lue ligne par ligne, comme pour [[20, 10], [4, 8]] qui donne 20, 10, 4, 8. Dans quelle case de M2 range-t-on M1[i, j] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M2[0, i + j]"
+        },
+        {
+          "id": "b",
+          "text": "M2[0, i * d + j]"
+        },
+        {
+          "id": "c",
+          "text": "M2[0, j * d + i]"
+        },
+        {
+          "id": "d",
+          "text": "M2[0, i * j]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avant la ligne i, il y a i lignes de d éléments, donc i × d éléments ; puis j éléments dans la ligne : l'indice est i × d + j ✓. Avec M2[0, i + j] ou M2[0, i * j], deux éléments tombent dans la même case. Avec M2[0, j * d + i], on lit colonne par colonne : 20, 4, 10, 8. La ligne 0 reçoit les éléments à partir de la colonne 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une matrice carrée M1 de taille d × d est multiple d'un premier si le PGCD de ses éléments est un nombre premier.\nPour le calculer, on range les éléments de M1 dans la ligne 0 d'une matrice M2 de taille d² × d², puis :\nM2[L, C] = PGCD (M2[L−1, C], M2[L−1, C+1])\nLe PGCD cherché est M2[d² − 1, 0].\nPremier (x) dit si x est premier. Les indices commencent à 0.\nRemettre dans l'ordre les étapes de la fonction Verif (M1, d).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Copier chaque M1[i, j] dans M2[0, i * d + j]"
+        },
+        {
+          "id": "b",
+          "text": "Pour L de 1 à d * d − 1 Faire"
+        },
+        {
+          "id": "c",
+          "text": "Pour C de 0 à d * d − 1 − L Faire"
+        },
+        {
+          "id": "d",
+          "text": "M2[L, C] ← PGCD (M2[L−1, C], M2[L−1, C+1])"
+        },
+        {
+          "id": "e",
+          "text": "Fin Pour ; Fin Pour"
+        },
+        {
+          "id": "f",
+          "text": "Retourner Premier (M2[d * d − 1, 0])"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e", "f"]
+      },
+      "explanation": "On remplit d'abord la ligne 0. La boucle sur les lignes est à l'extérieur, car chaque ligne utilise la précédente. La ligne L a une case de moins que la ligne L − 1. À la fin, on teste la seule case de la dernière ligne ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une matrice carrée M1 de taille d × d est multiple d'un premier si le PGCD de ses éléments est un nombre premier.\nPour le calculer, on range les éléments de M1 dans la ligne 0 d'une matrice M2 de taille d² × d², puis :\nM2[L, C] = PGCD (M2[L−1, C], M2[L−1, C+1])\nLe PGCD cherché est M2[d² − 1, 0].\nDans Verif, un élève teste si le PGCD g, avec g ≥ 1, est premier. Il exécute ce code, puis retourne d * d > g :\n```\nd ← 2\nTant que (d * d ≤ g) Et (g Mod d ≠ 0) Faire\n    d ← d + 1\nFin Tant que\n```\nPour quelle matrice M1 sa réponse est-elle fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[[20, 10], [4, 8]]"
+        },
+        {
+          "id": "b",
+          "text": "[[9, 27], [6, 15]]"
+        },
+        {
+          "id": "c",
+          "text": "[[12, 24], [36, 60]]"
+        },
+        {
+          "id": "d",
+          "text": "[[7, 5], [3, 2]]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour [[7, 5], [3, 2]], le PGCD vaut 1. La boucle ne tourne pas, et 4 > 1 : le code répond Vrai, alors que 1 n'est pas premier ✓. Les PGCD des autres matrices valent 2, 3 et 12 : le code répond juste. Il manque la condition g ≥ 2.",
+      "difficulty": 3
+    }
+  ]
+}

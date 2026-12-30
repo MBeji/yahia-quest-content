@@ -1,0 +1,157 @@
+{
+  "title": "🏛️ Bac 2024 contrôle · Exercice 3 ⭐⭐⭐ : Les coefficients binomiaux",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Le coefficient binomial Cb (n, k), avec n et k entiers naturels, vérifie :\nCas 1 : Cb (n, k) = 0 si n < k\nCas 2 : Cb (n, k) = 1 si k = 0 ou k = n\nCas 3 : sinon, si 1 ≤ k ≤ n − 1,\nCb (n, k) = Cb (n−1, k−1) + Cb (n−1, k)\nPour quels couples (n, k) la valeur vient-elle du cas 2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(12, 315)"
+        },
+        {
+          "id": "b",
+          "text": "(3, 2)"
+        },
+        {
+          "id": "c",
+          "text": "(2, 2)"
+        },
+        {
+          "id": "d",
+          "text": "(25, 0)"
+        },
+        {
+          "id": "e",
+          "text": "(4, 3)"
+        }
+      ],
+      "answerKey": {
+        "correct": ["c", "d"]
+      },
+      "explanation": "Le cas 2 demande k = 0 ou k = n : (2, 2) avec k = n, et (25, 0) avec k = 0 ✓. (12, 315) relève du cas 1, car 12 < 315. (3, 2) et (4, 3) relèvent du cas 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier texte Coeff.txt contient au maximum 50 lignes. Chaque ligne est un couple au format (n,k), par exemple (12,315). Le tableau T reçoit pour chaque ligne les champs entiers n, k et r, où r est le coefficient binomial.\nQuelle déclaration des types convient pour T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nBinome = Enregistrement\n    n, k, r : Entier\nFin\nTab = Tableau de 50 Binome\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nBinome = Enregistrement\n    n, k : Entier\nFin\nTab = Tableau de 50 Binome\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nBinome = Enregistrement\n    n, k, r : Entier\nFin\nTab = Fichier de Binome\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nBinome = Enregistrement\n    n, k : Entier\n    r : Chaîne de caractères\nFin\nTab = Tableau de 50 Binome\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque case de T est une fiche à trois champs entiers n, k et r, et il y a au plus 50 lignes ✓. Sans r, le résultat n'a pas de place. T est un tableau, pas un fichier. Le résultat r est un entier, pas une chaîne.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le coefficient binomial Cb (n, k), avec n et k entiers naturels, vérifie :\nCas 1 : Cb (n, k) = 0 si n < k\nCas 2 : Cb (n, k) = 1 si k = 0 ou k = n\nCas 3 : sinon, si 1 ≤ k ≤ n − 1,\nCb (n, k) = Cb (n−1, k−1) + Cb (n−1, k)\nUne fonction récursive applique ces trois cas. Combien d'appels, le premier compris, faut-il pour calculer Cb (4, 3) ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "Cb (4, 3) appelle Cb (3, 2) et Cb (3, 3). Cb (3, 2) appelle Cb (2, 1) et Cb (2, 2). Cb (2, 1) appelle Cb (1, 0) et Cb (1, 1). On compte 7 appels ✓. Le résultat est 4, le nombre de cas 2 atteints.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le coefficient binomial Cb (n, k), avec n et k entiers naturels, vérifie :\nCas 1 : Cb (n, k) = 0 si n < k\nCas 2 : Cb (n, k) = 1 si k = 0 ou k = n\nCas 3 : sinon, si 1 ≤ k ≤ n − 1,\nCb (n, k) = Cb (n−1, k−1) + Cb (n−1, k)\nQuel algorithme calcule correctement Cb (n, k) pour tous les entiers naturels n et k ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nFonction Cb (n, k : Entier) : Entier\nDEBUT\n    Si n ≤ k Alors\n        Retourner 0\n    Sinon Si (k = 0) Ou (k = n) Alors\n        Retourner 1\n    Sinon\n        u ← Cb (n - 1, k - 1)\n        v ← Cb (n - 1, k)\n        Retourner u + v\n    FinSi\nFIN\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nFonction Cb (n, k : Entier) : Entier\nDEBUT\n    Si n < k Alors\n        Retourner 0\n    Sinon Si (k = 0) Ou (k = n) Alors\n        Retourner 1\n    Sinon\n        u ← Cb (n - 1, k - 1)\n        v ← Cb (n, k - 1)\n        Retourner u + v\n    FinSi\nFIN\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nFonction Cb (n, k : Entier) : Entier\nDEBUT\n    Si n < k Alors\n        Retourner 1\n    Sinon Si (k = 0) Ou (k = n) Alors\n        Retourner 1\n    Sinon\n        u ← Cb (n - 1, k - 1)\n        v ← Cb (n - 1, k)\n        Retourner u + v\n    FinSi\nFIN\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nFonction Cb (n, k : Entier) : Entier\nDEBUT\n    Si n < k Alors\n        Retourner 0\n    Sinon Si (k = 0) Ou (k = n) Alors\n        Retourner 1\n    Sinon\n        u ← Cb (n - 1, k - 1)\n        v ← Cb (n - 1, k)\n        Retourner u + v\n    FinSi\nFIN\n```\n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les trois cas sont repris dans l'ordre : 0 si n < k, 1 si k = 0 ou k = n, sinon la somme ✓. Avec n ≤ k, le cas k = n retourne 0. La somme avec Cb (n, k − 1) n'est pas celle du sujet : elle donne 4 pour Cb (3, 2). Retourner 1 quand n < k contredit le cas 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le fichier texte Coeff.txt contient au maximum 50 lignes. Chaque ligne est un couple au format (n,k), par exemple (12,315). Le tableau T reçoit pour chaque ligne les champs entiers n, k et r, où r est le coefficient binomial.\nL contient une ligne lue, sans retour à la ligne. Pos (\",\", L) donne l'indice de la virgule. Sous_chaine (L, d, f) prend les indices de d à f exclu, à partir de 0. Quel traitement extrait n et k ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\np ← Pos (\",\", L)\nn ← Valeur (Sous_chaine (L, 0, p))\nk ← Valeur (Sous_chaine (L,\n    p + 1, Long (L)))\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\np ← Pos (\",\", L)\nn ← Valeur (Sous_chaine (L, 1, p))\nk ← Valeur (Sous_chaine (L,\n    p + 1, Long (L) - 1))\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\np ← Pos (\",\", L)\nn ← Valeur (Sous_chaine (L, 1, p - 1))\nk ← Valeur (Sous_chaine (L,\n    p + 1, Long (L) - 1))\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\np ← Pos (\",\", L)\nn ← Valeur (Sous_chaine (L, 1, p))\nk ← Valeur (Sous_chaine (L,\n    p, Long (L) - 1))\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La parenthèse ouvrante est à l'indice 0 : n va de 1 à p exclu. k commence juste après la virgule, à p + 1, et s'arrête avant la parenthèse fermante, à Long (L) − 1 ✓. Commencer à 0 garde la parenthèse. Finir à p − 1 perd le dernier chiffre de n. Commencer k à p garde la virgule.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Le fichier texte Coeff.txt contient au maximum 50 lignes. Chaque ligne est un couple au format (n,k), par exemple (12,315). Le tableau T reçoit pour chaque ligne les champs entiers n, k et r, où r est le coefficient binomial.\nCh contient l'emplacement et le nom du fichier, que la procédure Remplir (Ch, T) ouvre et ferme. Les indices de T commencent à 0.\nRemettre ses étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ouvrir (Ch, F, \"r\") ; i ← 0"
+        },
+        {
+          "id": "b",
+          "text": "Tant que Non Fin_fichier (F) Faire"
+        },
+        {
+          "id": "c",
+          "text": "Lire_ligne (F, L)"
+        },
+        {
+          "id": "d",
+          "text": "Extraire de L les champs T[i].n et T[i].k"
+        },
+        {
+          "id": "e",
+          "text": "T[i].r ← Cb (T[i].n, T[i].k) ; i ← i + 1"
+        },
+        {
+          "id": "f",
+          "text": "Fin Tant que ; Fermer (F)"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e", "f"]
+      },
+      "explanation": "On ouvre le fichier en lecture. Tant qu'il reste une ligne, on la lit, on en extrait n et k, on calcule r, puis on passe à la case suivante ✓. Le fichier se ferme après la boucle.",
+      "difficulty": 3
+    }
+  ]
+}
