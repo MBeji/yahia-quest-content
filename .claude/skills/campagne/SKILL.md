@@ -251,17 +251,15 @@ parallèle (≤ 4 sous-agents). Chaque auteur produit, pour son chapitre et lui 
 
 Le brief de chaque auteur contient : la section de la fiche de son chapitre, les fichiers exacts qu'il
 écrit, le chemin des **chapitres déjà publiés** de la matière (à lire avant d'écrire, pour changer la
-**tâche** et pas seulement le décor), les sessions d'examen à reprendre, et la liste des défauts
-récurrents ci-dessous. Il valide seul son chapitre (`content:check`, `content:qa:strict`,
+**tâche** et pas seulement le décor), les sessions d'examen à reprendre, et le renvoi aux leçons des
+audits ci-dessous. Il valide seul son chapitre (`content:check`, `content:qa:strict`,
 `content:figures:check`, `content:tranche -- --changed --fresh --strict-lessons`) avant de rendre.
 
-**Défauts récurrents à éviter dès l'écriture** (mesurés par les audits de 2026) : cours qui se
-contredit (tableau, exemple, piège, résumé) ; règle énoncée en absolu ; distracteur absurde, contredit
-par l'énoncé ou synonyme d'un autre ; clé la plus longue, la plus courte, ou seule à porter une marque ;
-option « consensus » ; explication qui cite une option par son rang ; question qui en révèle une autre
-ou qui rejoue le `::: verifie` ; difficulté 3 sur du rappel ; notion testée non enseignée ; plus de 8
-notions par chapitre ; légende qui cite un repère absent du dessin ; valeur d'illustration non annoncée
-comme telle.
+**Leçons des audits : une seule liste**, `content-engine/references/lecons-des-audits.md`, plus la section
+du même nom du skill `prof-<matière>-lycee`. L'auteur les lit avant d'écrire et rend, avec son chapitre, le
+**tableau-plan** du § 1 : le défaut le plus fréquent est la question qui rejoue le cours ; ce tableau, puis la
+relecture cours ouvert, l'évitent. **Le brief y renvoie et ne les recopie pas** ; il n'ajoute que ce qui est
+propre au couple. Restent vrais ici : 8 notions au plus par chapitre, aucune option « consensus » que les autres recoupent.
 
 **Devoirs d'établissement en ligne** (sites d'enseignants) : **seulement si l'humain le demande**. Ils
 sont une source web — rien n'en est repris : un lecteur rend une ligne anonyme par exercice, un auteur
@@ -282,12 +280,17 @@ cd ../engine && npm run content:gates -- --tranche     # 7 étages + mesures de 
 Puis **un auditeur opus par chapitre**, en contexte vierge (`content-audit` ; pour les missions,
 `gisement-auditeur.md`) : il re-résout chaque question à l'aveugle (calculs refaits), cherche les
 indices de forme, les doublons avec les chapitres publiés et frères, les contradictions du cours, la
-vérité des figures, la fidélité à la fiche. Il rend BLOCKER / MAJOR / MINOR avec la correction précise.
+vérité des figures, la fidélité à la fiche. Il part des leçons des audits (étape 4). Il rend BLOCKER /
+MAJOR / MINOR avec la correction précise.
 
 Les corrections reviennent à **l'auteur du chapitre** (par `SendMessage` : il a gardé son contexte, ça
 coûte une fraction d'une réécriture). Puis le **même auditeur** revérifie **seulement les points
 corrigés** et les questions réécrites — pas de second audit complet. Une clé fausse ou un BLOCKER
 restant ⇒ la tranche ne part pas.
+
+**Faire remonter la leçon, dans la même PR** : un défaut nouveau qui vaut au-delà du couple s'écrit dans
+`lecons-des-audits.md` (toute matière) ou dans le skill de la matière, jamais seulement dans le brief, que la
+campagne suivante ne lira pas. Tri et règle de taille : § 13 de cette page.
 
 ## Étape 6 — Livrer et publier
 

@@ -356,7 +356,7 @@ La réponse, qui REDIT le raisonnement : l'étape et son pourquoi.
 
 ## 4. What the gate enforces, and what it cannot
 
-`content:qa` carries **six structural checks**. They count blocks and lines; they never sniff prose
+`content:qa` carries **seven structural checks** (C-7, the language one, is in R-14). They count blocks and lines; they never sniff prose
 (a « concrete » opening cannot be detected by regex in three languages, and a wrong guess is worse
 than none). Two regimes: `warn` until the subject declares `coursePattern: "notion"` in its
 `subject.json` — that is its backlog — then `error` — that is its gate.

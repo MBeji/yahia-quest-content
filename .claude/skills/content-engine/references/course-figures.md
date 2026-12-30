@@ -19,7 +19,7 @@
 > only**, leaving the pupil to build the figure in their head while discovering the theorem.
 >
 > This file closes that hole. It is the normative reference for **axis 5 — Illustration** of
-> `course-quality.md`. Étude: `FableEtudes/18-cours-vivants/ETUDE.md`.
+> `course-quality.md`. Étude: `FableEtudes/EtudeRealisé/18-cours-vivants/ETUDE.md`.
 
 The **SVG contract itself** (allowed primitives, forbidden elements, the white "paper" surface,
 `viewBox`-driven sizing) is specified once, in `content-schema.md` § « Figures (inline SVG) ». Read
@@ -131,7 +131,8 @@ Everything in `content-schema.md` § Figures applies. On top of it:
      LTR nodes. None of this is caught by any gate: **render the figure in a `dir="ltr"` container
      with `svg text { unicode-bidi: plaintext }` and look at it before shipping.**
 - **Label legibility over strokes**: give `<text>` a halo —
-  `paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"`.
+  `paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"`. The halo also erases
+  any curve it touches: keep labels clear of strokes, points and tick marks.
 - **THE FIGURE MUST BE TRUE.** A figure that contradicts its own statement is worse than no figure.
   Before shipping, re-derive the coordinates: points announced _on_ a segment are actually on it,
   lines announced parallel actually are, a right angle is actually 90°. A wrong figure teaches a
@@ -316,3 +317,7 @@ backlog: it currently names 28 chapters, geometry first.
 4. `viewBox` present; no `width`/`height`; no `<image>`, `<use>`, `href`, `<script>`, `<style>`.
 5. Labels are Latin/Western-digit, short, and haloed; Arabic lives in the caption, not in the drawing.
 6. One figure, one idea.
+7. Rendered and **looked at** (`npm run content:figures:preview`), then `npm run content:overflow:check` for
+   clipped text. A figure copied from a sibling chapter copies its errors: re-derive it too.
+8. No combining arrow (U+20D7) in a `<text>`: draw the vector's arrow as a path. `<title>` shows on hover, so it
+   never gives the answer.

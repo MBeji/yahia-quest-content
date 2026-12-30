@@ -45,7 +45,7 @@ Content generation is **a planning layer + two authoring layers**, not competing
      histoire-problème, vrai/faux motivé, sprint chrono), encoded in the current QCM engine —
      format catalogue: `references/interactive-formats.md` (Tier A). Native input types are
      **Tier B** (`docs/interactive-question-types.md`), **all shipped**: `numeric`,
-     drag-&-drop `ordering`/`matching`, and `multi` (multi-select) are all authorable
+     drag-&-drop `ordering`/`matching`, `multi` (multi-select) and `short_answer` are all authorable
      (shapes: `references/content-schema.md`).
    - `content-audit` — reviews **existing** content (re-solves, grades); fixes only on request.
 
@@ -68,11 +68,9 @@ Content generation is **a planning layer + two authoring layers**, not competing
      `docs/lycee-architecture.md`): `prof-math-lycee`, `prof-physique-lycee`, `prof-svt-lycee`,
      `prof-francais-lycee`, `prof-anglais-lycee`, `prof-arabe-lycee`, `prof-philo-lycee`,
      `prof-histoire-geo-lycee`, `prof-eco-gestion-lycee`, `prof-info-lycee`. They also own the
-     `NN-annales-bac` d4 tier on `bac-*` grades. ⚠ The lycée base is a pilot: the section seed is
-     merged (PR #285) and `content/math-bac-math/01-continuite-limites` is the only complete
-     chapter (PR #288/#291, incl. its annales-bac tier); everywhere else the remaining stations
-     (secondary-programme transcriptions → base) come first — a professor only overlays
-     **existing** chapters, so broader lycée professor work is queued behind them.
+     `NN-annales-bac` d4 tier on `bac-*` grades. The lycée base is
+     in place and its parcours are open (recompute with `ls content/`); a professor only overlays
+     **existing** chapters, so a missing chapter goes to the base layer first.
 
 The overlay **never** replaces the base: professors only **add** top-tier files to a chapter that
 already exists; they never rewrite the course/quiz or convert a free d1–2 mission to the d3–4
@@ -164,13 +162,14 @@ the corpus linked (method, Phase 0.1):
      chapter/exercise `gradeSlugs`). Fork into a dedicated dir ONLY on structural programme
      divergence, keeping the compiled id + slugs — UUIDs derive from the compiled identity, so a
      fork loses no student progress.
-4. **Stop and report** (files, counts, gate summary, tranche measures). Push/PR only when asked.
+4. **Report** (files, counts, gate summary, tranche measures), then push and open the PR without
+   asking (`campagne`, « Autonomie »); a sub-agent stops at the report.
    **Campaign / multi-chapter work**: deliver in slices of **≤4 complete chapters** — local commit per
    chapter, one PR per slice, never a whole subject held unpushed (a cut session loses everything) —
    per the méthode (`FableEtudes/METHODE-GENERATION-CONTENU.md`, rule T-10).
-5. **Publish after the merge — a merge applies nothing.** `apply-content.yml` is `workflow_dispatch`
-   only: `gh workflow run apply-content.yml -f subjects="<id>" -f dry_run=true`, then
-   `dry_run=false`; check the run and its `content_releases` row (method § B3).
+5. **Publication is automatic after the merge** (since 2026-12-24): `content-drift.yml` runs
+   `apply-content.yml` on the subjects that are behind. Check the run and its `content_releases`
+   row; dispatch by hand only after a failed run (`campagne`, step 6).
 
 ## End-to-end checklist (copy this)
 
@@ -190,5 +189,5 @@ the corpus linked (method, Phase 0.1):
       only the key carries, no distractor contradicted by the visible case or the stem, no notion
       not yet taught, no option named by its letter in an explanation, no mirror question).
 - [ ] Only `content/` files staged (+ `CATALOGUE.md` if a chapter/subject is new) — **no SQL, no
-      migration, never `content:build`**; report written; push/PR only if asked.
-- [ ] After merge: `apply-content.yml` dispatched, run green, `content_releases` row present.
+      migration, never `content:build`**; report written; PR open.
+- [ ] After merge: automatic `apply-content.yml` run green, `content_releases` row present.

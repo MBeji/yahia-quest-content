@@ -47,4 +47,4 @@ references, cite in `chapter.json` `sources[]`.
 ## Then validate and stop
 
 `npm run content:check` → `npm run content:qa:strict` → report (subject(s)/chapter(s), level, counts,
-QA results, build/apply/PR steps). Don't build/apply or push unless asked.
+QA results). Delivery and publication follow `campagne`, step 6.

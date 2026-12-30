@@ -59,5 +59,5 @@ content — every correction is a mini-lesson".
 ## Then validate and stop
 
 `npm run content:check` → `npm run content:qa:strict` → report (the three subjects/chapters created,
-topic(s), question counts per language, QA results, and the build/apply/PR steps). Don't build/apply
-or push unless asked.
+topic(s), question counts per language, and QA results).
+Delivery and publication follow `campagne`, step 6.

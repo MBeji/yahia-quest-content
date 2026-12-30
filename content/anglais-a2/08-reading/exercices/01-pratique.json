@@ -12,22 +12,22 @@
         { "id": "a", "text": "Wednesday 11th." },
         { "id": "b", "text": "Tuesday 10th." },
         { "id": "c", "text": "Thursday 12th." },
-        { "id": "d", "text": "Monday 9th." }
+        { "id": "d", "text": "Wednesday 18th." }
       ],
       "correctOption": "a",
-      "explanation": "Scan for reopen or reopen date: \"reopen on Wednesday 11th at 7 am\". Tuesday 10th is the day it is closed, not the reopening. Thursday 12th and Monday 9th are not mentioned in the notice.",
+      "explanation": "Scan for reopen or reopen date: \"reopen on Wednesday 11th at 7 am\". Tuesday 10th is the day it is closed, not the reopening. Thursday 12th and Wednesday 18th are not mentioned in the notice.",
       "difficulty": 1
     },
     {
       "prompt": "Read the message:\n\"Hi Leila,\nCan you bring the blue folder to the meeting tomorrow?\nI left it on your desk this morning.\nThanks, Sara\"\n\nWhat does Sara want Leila to do?",
       "options": [
-        { "id": "a", "text": "Find a blue folder." },
-        { "id": "b", "text": "Come to Sara's office." },
+        { "id": "a", "text": "Leave a blue folder on Sara's desk." },
+        { "id": "b", "text": "Come to Sara's office this morning." },
         { "id": "c", "text": "Bring a blue folder to the meeting." },
-        { "id": "d", "text": "Buy a new folder." }
+        { "id": "d", "text": "Buy a new folder for the meeting." }
       ],
       "correctOption": "c",
-      "explanation": "The direct request is: \"Can you bring the blue folder to the meeting?\" Sara already left it on Leila's desk, so Leila doesn't need to find it. There is no mention of going to Sara's office or buying anything.",
+      "explanation": "The direct request is: \"Can you bring the blue folder to the meeting?\" It was Sara who left the folder on Leila's desk; she does not ask Leila to leave it on hers. There is no mention of going to Sara's office or buying anything.",
       "difficulty": 1
     },
     {
@@ -58,21 +58,21 @@
       "prompt": "Read the notice:\n\"LIBRARY RULES\n- No food or drinks inside.\n- Books must be returned within 3 weeks.\n- Please speak quietly.\"\n\nA student brings a bottle of water to the library. According to the notice, this is:",
       "options": [
         { "id": "a", "text": "Allowed, because water is not food." },
-        { "id": "b", "text": "Not mentioned in the notice." },
+        { "id": "b", "text": "Not mentioned, because water is not on the list." },
         { "id": "c", "text": "Not allowed, because drinks are prohibited." },
         { "id": "d", "text": "Allowed, if you speak quietly." }
       ],
       "correctOption": "c",
-      "explanation": "The rule says \"No food or drinks inside.\" A bottle of water is a drink, so it is not allowed. The rule covers both food and drinks — water is a drink. Speaking quietly is a separate rule and does not change the food/drink policy.",
+      "explanation": "The rule says \"No food or drinks inside.\" A bottle of water is a drink, so it is not allowed. The word \"water\" is not on the list, but water is a drink, so the rule covers this case. Speaking quietly is a separate rule and does not change the food/drink policy.",
       "difficulty": 2
     },
     {
       "prompt": "Read the text message:\n\"Hey! I'm running late. Start without me — I'll be there in 20 minutes. Order me a coffee please! — Karim\"\n\nWhat does Karim ask his friend to do?",
       "options": [
-        { "id": "a", "text": "Wait for him outside." },
+        { "id": "a", "text": "Wait outside until he comes." },
         { "id": "b", "text": "Order a coffee for him." },
-        { "id": "c", "text": "Cancel the meeting." },
-        { "id": "d", "text": "Call him back." }
+        { "id": "c", "text": "Cancel the meeting today." },
+        { "id": "d", "text": "Call him back in 20 minutes." }
       ],
       "correctOption": "b",
       "explanation": "Karim's request is: \"Order me a coffee please!\" He also says to start without him (not to wait). He doesn't ask anyone to cancel or to call. Scan for the imperative verb (order, start) to find the requests.",
