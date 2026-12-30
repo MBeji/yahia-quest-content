@@ -251,16 +251,16 @@ def Prod2(n):
 
 ::: propriete
 Pour prouver la terminaison, on montre que l'argument se rapproche de la condition d'arrêt **et** que cette condition attrape tous les arguments possibles. Une inégalité est souvent plus sûre qu'une égalité : avec `Si n ≤ 1`, les appels `Prod2 (4)` et `Prod2 (5)` s'arrêtent (8 et 15).
-Cas limite : un argument peut d'abord changer de signe. `Puissance (a, -3)` appelle `Puissance (a, 3)`, dont l'exposant décroît ensuite vers 0.
+Cas limite : un argument peut d'abord changer de signe. Avec le cas n < 0 ajouté à `Puissance`, l'appel `Puissance (a, -3)` lance `Puissance (a, 3)`, dont l'exposant décroît ensuite vers 0. Sans ce cas, l'exposant s'éloigne de 0.
 :::
 
 **La pile.** Chaque appel en attente possède son propre paramètre. La **pile** est la zone mémoire où chaque appel dépose ses données : elles sont **empilées** à l'appel, puis **dépilées** quand il se termine. Python refuse environ 1 000 appels en attente et signale `RecursionError`, même pour une fonction juste comme `Somme (5000)`.
 
-| Pile pendant Somme (2)  | Événement                          |
-| ----------------------- | ---------------------------------- |
-| m = 2, m = 1, m = 0     | Somme (0) retourne 0, puis part    |
-| m = 2, m = 1            | Somme (1) retrouve m = 1           |
-| m = 2                   | Somme (2) retrouve m = 2           |
+| Pile pendant Somme (2) | Événement                       |
+| ---------------------- | ------------------------------- |
+| m = 2, m = 1, m = 0    | Somme (0) retourne 0, puis part |
+| m = 2, m = 1           | Somme (1) retrouve m = 1        |
+| m = 2                  | Somme (2) retrouve m = 2        |
 
 ::: piege
 **Erreur : croire que le nouvel appel écrase le paramètre de l'appelant.** Il n'y a qu'un nom, m, dans le code, mais chaque appel a son propre m dans la pile.
@@ -336,7 +336,7 @@ Cas limite : le test est `Long (ch) < 2` et non `= 1`. Avec `= 1`, `Palindrome (
 On met le dernier caractère en tête, puis on inverse le reste.
 
 ```
-Fonction Inverse (ch : Chaîne) : Chaîne
+Fonction Inverse (ch : Chaîne de caractères) : Chaîne de caractères
 DEBUT
     Si ch = "" Alors
         Retourner ""
@@ -348,7 +348,7 @@ DEBUT
 FIN
 ```
 
-En Python, `Sous_chaine (ch, 0, d)` s'écrit `ch[0:d]`.
+Objets locaux : d est un entier, r une chaîne de caractères. En Python, `Sous_chaine (ch, 0, d)` s'écrit `ch[0:d]`.
 :::
 
 ::: retenir
@@ -357,17 +357,13 @@ Sur une chaîne, on réduit le problème avec `Sous_chaine` (en Python `ch[d:f]`
 
 ## 📊 Trier un tableau par récursivité
 
-Pour trier cinq notes par ordre décroissant, on place la plus grande en tête ; il reste alors à trier quatre notes : le même problème, plus petit.
-Comment un sous-programme travaille-t-il sur une partie d'un tableau ?
+Pour trier cinq notes par ordre décroissant, on place la plus grande en tête ; il reste alors à trier quatre notes : le même problème, plus petit. Comment un sous-programme travaille-t-il sur une partie d'un tableau ?
 
 ::: definition
-Le problème réduit est un **sous-tableau** T[deb..fin], de plus en plus petit. Les indices partent de 0.
-**Tri par sélection récursif** : on place le maximum de T[deb..fin] à l'indice deb, puis on trie T[deb + 1..fin].
+Le problème réduit est un **sous-tableau** T[deb..fin], de plus en plus petit. Les indices partent de 0. **Tri par sélection récursif** : on place le maximum de T[deb..fin] à l'indice deb, puis on trie T[deb + 1..fin].
 :::
 
-`Pos_Max (T, deb, fin)` retourne l'indice du maximum de T[deb..fin] : c'est une boucle, comme au chapitre sur les tris.
-
-Tableaux de déclaration (nouveau type, puis objets locaux) :
+`Pos_Max (T, deb, fin)` retourne l'indice du maximum de T[deb..fin], trouvé par une boucle. Tableaux de déclaration (nouveau type, puis objets locaux) :
 
 | Nouveau type                |
 | --------------------------- |
@@ -405,6 +401,14 @@ Le signe `@` dit que la procédure modifie le tableau de l'appelant. En Python, 
 
 ```python
 from numpy import array
+
+def Pos_Max(T, deb, fin):
+    M = deb
+    for i in range(deb + 1, fin + 1):
+        if T[i] > T[M]:
+            M = i
+    return M
+
 T = array([3, 8, 1, 9, 5])
 Tri_Sel_Rec(T, 0, 4)
 ```
@@ -533,11 +537,11 @@ def Somme_It(m):
     return S
 ```
 
-| Récursif (Somme)                | Itératif (Somme_It)           |
-| ------------------------------- | ----------------------------- |
-| cas particulier : m = 0 rend 0  | initialisation : S ← 0        |
-| cas général : m + Somme (m − 1) | corps de boucle : S ← S + i   |
-| le paramètre m décroît vers 0   | le compteur i monte de 1 à m  |
+| Récursif (Somme)                | Itératif (Somme_It)          |
+| ------------------------------- | ---------------------------- |
+| cas particulier : m = 0 rend 0  | initialisation : S ← 0       |
+| cas général : m + Somme (m − 1) | corps de boucle : S ← S + i  |
+| le paramètre m décroît vers 0   | le compteur i monte de 1 à m |
 
 Le même passage vaut pour `Factorielle` : F ← 1 reprend le cas particulier, et la boucle de 2 à n avec F ← F * i reprend le cas général. Le PGCD a aussi sa version récursive, par exemple PGCD (a, b) = PGCD (a − b, b) si a > b : voir le chapitre d'arithmétique.
 

@@ -7,11 +7,11 @@
   "displayOrder": 10,
   "questions": [
     {
-      "prompt": "Notation de l'époque : DEF FN s'écrit aujourd'hui Fonction, FN Quoi (b, a) s'écrit Quoi (b, a), Quoi ← x s'écrit Retourner x.\nDEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuel peut être le type du résultat de Quoi ?",
+      "prompt": "Notation de l'époque : DEF FN s'écrit aujourd'hui Fonction, FN Quoi (b, a) s'écrit Quoi (b, a), Quoi ← x s'écrit Retourner x ; Octet et Entier long s'écrivent Entier.\nDEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuel peut être le type du résultat de Quoi ?",
       "options": [
         {
           "id": "a",
-          "text": "Caractère"
+          "text": "Octet"
         },
         {
           "id": "b",
@@ -23,11 +23,11 @@
         },
         {
           "id": "d",
-          "text": "Entier"
+          "text": "Entier long"
         }
       ],
       "correctOption": "c",
-      "explanation": "La fonction rend a ou le résultat d'un autre appel, et les paramètres sont réels : le résultat est réel ✓. Le type Entier ne peut pas recevoir une valeur réelle. Booléen ne convient pas : la fonction rend un des deux nombres.",
+      "explanation": "La fonction rend a ou le résultat d'un autre appel, et les paramètres sont réels : le résultat est réel ✓. Un type entier (Octet, Entier long) ne peut pas recevoir une valeur réelle. Booléen ne convient pas : la fonction rend un des deux nombres.",
       "difficulty": 1
     },
     {
@@ -43,15 +43,15 @@
         },
         {
           "id": "c",
-          "text": "Retourner a"
+          "text": "Quoi ← a"
         },
         {
           "id": "d",
-          "text": "Retourner Quoi (b, a)"
+          "text": "Quoi ← FN Quoi(b, a)"
         }
       ],
       "correctOption": "a",
-      "explanation": "La condition d'arrêt est le test qui choisit le cas sans appel récursif : (a − b) ≥ 0 ✓. Retourner a est le traitement de ce cas, pas la condition. Retourner Quoi (b, a) est l'appel récursif. (a − b) < 0 est le cas qui continue.",
+      "explanation": "La condition d'arrêt est le test qui choisit le cas sans appel récursif : (a − b) ≥ 0 ✓. Quoi ← a est le traitement de ce cas, pas la condition. Quoi ← FN Quoi(b, a) est l'appel récursif. (a − b) < 0 est le cas qui continue.",
       "difficulty": 1
     },
     {
