@@ -1,0 +1,115 @@
+{
+  "title": "🏛️ Bac 2023 contrôle · Exercice 4 ⭐⭐⭐ : Enregistrer une image agrandie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "prompt": "Une image est une matrice M1 de L1 lignes et C1 colonnes (codes de 2 caractères). Zoomée K fois, elle donne M2, où chaque pixel est recopié K fois en ligne et en colonne. Le fichier texte F reçoit L1, puis C1, puis K (un par ligne), puis chaque ligne de M2, ses valeurs séparées par « | ».\nF est stocké à la racine du disque D sous le nom Image.txt. Quelle instruction l'ouvre pour le remplir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nOuvrir (\"D:\\Image.txt\", F, \"wb\")\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nOuvrir (\"D:\\Image.txt\", F, \"w\")\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nOuvrir (\"D:\\Image.txt\", F, \"r\")\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nOuvrir (F, \"D:\\Image.txt\", \"w\")\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C'est un fichier texte à créer : mode \"w\", avec le chemin d'abord, puis le nom logique ✓. \"wb\" est le mode d'un fichier de données. \"r\" ne permet pas d'écrire. Écrire F avant le chemin inverse les deux premiers paramètres.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une image est une matrice M1 de L1 lignes et C1 colonnes (codes de 2 caractères). Zoomée K fois, elle donne M2, où chaque pixel est recopié K fois en ligne et en colonne. Le fichier texte F reçoit L1, puis C1, puis K (un par ligne), puis chaque ligne de M2, ses valeurs séparées par « | ».\nExemple : K = 2 et M1, ligne par ligne : (BD, 72, BB, E5) ; (DD, 9F, E9, 20) ; (86, 4C, 38, B6).\nCombien de lignes le fichier F contient-il pour cet exemple ?",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "Trois lignes pour L1, C1 et K, puis une ligne par ligne de M2, soit L1 × K = 6 : 9 lignes ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une image est une matrice M1 de L1 lignes et C1 colonnes (codes de 2 caractères). Zoomée K fois, elle donne M2, où chaque pixel est recopié K fois en ligne et en colonne. Le fichier texte F reçoit L1, puis C1, puis K (un par ligne), puis chaque ligne de M2, ses valeurs séparées par « | ».\nExemple : K = 2 et M1, ligne par ligne : (BD, 72, BB, E5) ; (DD, 9F, E9, 20) ; (86, 4C, 38, B6).\nQuelle est la 4ᵉ ligne du fichier F ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "BD|72|BB|E5"
+        },
+        {
+          "id": "b",
+          "text": "BD|BD|72|72|BB|BB|E5|E5|"
+        },
+        {
+          "id": "c",
+          "text": "BD|BD|72|72|BB|BB|E5|E5"
+        },
+        {
+          "id": "d",
+          "text": "BD|BD|BD|BD|72|72|72|72"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La 4ᵉ ligne est la 1ʳᵉ ligne de M2 : chaque code de la 1ʳᵉ ligne de M1 est répété 2 fois ✓. BD|72|BB|E5 est la ligne de M1, sans zoom. La barre sépare les valeurs : il n'y en a pas après la dernière. BD|BD|BD|BD répète chaque code 4 fois au lieu de 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une image est une matrice M1 de L1 lignes et C1 colonnes (codes de 2 caractères). Zoomée K fois, elle donne M2, où chaque pixel est recopié K fois en ligne et en colonne. Le fichier texte F reçoit L1, puis C1, puis K (un par ligne), puis chaque ligne de M2, ses valeurs séparées par « | ».\nExemple : K = 2 et M1, ligne par ligne : (BD, 72, BB, E5) ; (DD, 9F, E9, 20) ; (86, 4C, 38, B6).\nQuelles sont, dans l'ordre, les trois premières lignes de F ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3, puis 4, puis 2"
+        },
+        {
+          "id": "b",
+          "text": "6, puis 8, puis 2"
+        },
+        {
+          "id": "c",
+          "text": "4, puis 3, puis 2"
+        },
+        {
+          "id": "d",
+          "text": "2, puis 3, puis 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "F reçoit L1, C1, K : les dimensions de M1 (3 lignes, 4 colonnes), puis le zoom 2 ✓. 6 et 8 sont les dimensions de M2. 4 puis 3 échange lignes et colonnes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une image est une matrice M1 de L1 lignes et C1 colonnes (codes de 2 caractères). Zoomée K fois, elle donne M2, où chaque pixel est recopié K fois en ligne et en colonne. Le fichier texte F reçoit L1, puis C1, puis K (un par ligne), puis chaque ligne de M2, ses valeurs séparées par « | ».\nM2 est remplie, ses indices commencent à 0. Quelle suite écrit dans F la ligne n° i de M2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nch ← \"\"\nPour j de 0 à C1 * K − 1 Faire\n  ch ← ch + \"|\" + M2[i, j]\nFin Pour\nEcrire_nl (F, ch)\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nch ← M2[i, 0]\nPour j de 1 à C1 − 1 Faire\n  ch ← ch + \"|\" + M2[i, j]\nFin Pour\nEcrire_nl (F, ch)\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nch ← M2[0, i]\nPour j de 1 à C1 * K − 1 Faire\n  ch ← ch + \"|\" + M2[j, i]\nFin Pour\nEcrire_nl (F, ch)\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nch ← M2[i, 0]\nPour j de 1 à C1 * K − 1 Faire\n  ch ← ch + \"|\" + M2[i, j]\nFin Pour\nEcrire_nl (F, ch)\n```\n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On part de la première valeur, puis on ajoute « | » et la valeur suivante sur les C1 × K colonnes de M2 ✓. Partir d'une chaîne vide met une barre au début. C1 colonnes ne couvrent que M1. Échanger les indices écrit une colonne.",
+      "difficulty": 3
+    }
+  ]
+}

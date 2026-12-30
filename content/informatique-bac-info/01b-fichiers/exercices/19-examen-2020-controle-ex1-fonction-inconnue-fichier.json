@@ -1,0 +1,139 @@
+{
+  "title": "🏛️ Bac 2020 contrôle · Exercice 1 ⭐⭐⭐ : Une fonction inconnue sur un fichier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Voici la fonction d'un sujet de bac :\n```\n0) Def Fn Inconnue (Var F : Fiche) : Entier\n1) Ouvrir (F)\n   i ← 0\n   j ← Taille_fichier (F) – 1\n   Lire (F, e1)\n   Pointer (F, j)\n   Lire (F, e2)\n   Tant que (i < j) faire\n      Si e1 > e2 Alors\n         j ← j – 1\n         Pointer (F, j)\n         Lire (F, e2)\n      Sinon\n         i ← i+1\n         Pointer (F, i)\n         Lire (F, e1)\n      FinSi\n   Fin Tant que\n2) Pointer (F, i)\n   Lire (F, e1)\n3) Inconnue ← e1\n4) Fin Inconnue\n```\nLa fonction reçoit un fichier d'entiers F. Quel est le tableau de déclaration de ses objets locaux ?\nNotation de l'époque : Def Fn … (Var F : Fiche) s'écrit Fonction … (@F : Fiche) ; Inconnue ← e1 s'écrit Retourner e1 ; Ouvrir (F) s'écrit Ouvrir (nom, F, \"rb\") ; Taille_fichier (F) : nombre d'éléments ; Pointer (F, n) : aller à l'élément n° n, compté à partir de 0 (accès direct, hors programme actuel).",
+      "options": [
+        {
+          "id": "a",
+          "text": "i, j : Entier ; e1, e2 : Fiche"
+        },
+        {
+          "id": "b",
+          "text": "i, j, e1, e2 : Entier"
+        },
+        {
+          "id": "c",
+          "text": "i, j, e1, e2 : Entier ; F : Fiche"
+        },
+        {
+          "id": "d",
+          "text": "i, j : Entier ; e1, e2 : Réel"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "i et j sont des positions, e1 et e2 des éléments lus dans un fichier d'entiers : quatre entiers ✓. F est un paramètre, pas un objet local. e1 n'est pas un fichier : c'est un élément. La fonction rend e1 et son résultat est de type Entier.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici la fonction d'un sujet de bac :\n```\n0) Def Fn Inconnue (Var F : Fiche) : Entier\n1) Ouvrir (F)\n   i ← 0\n   j ← Taille_fichier (F) – 1\n   Lire (F, e1)\n   Pointer (F, j)\n   Lire (F, e2)\n   Tant que (i < j) faire\n      Si e1 > e2 Alors\n         j ← j – 1\n         Pointer (F, j)\n         Lire (F, e2)\n      Sinon\n         i ← i+1\n         Pointer (F, i)\n         Lire (F, e1)\n      FinSi\n   Fin Tant que\n2) Pointer (F, i)\n   Lire (F, e1)\n3) Inconnue ← e1\n4) Fin Inconnue\n```\nLe fichier F contient les valeurs 5, 11, 3, 7, 18, 13, 8. Quelle déclaration du type Fiche convient ?\nNotation de l'époque : Def Fn … (Var F : Fiche) s'écrit Fonction … (@F : Fiche) ; Inconnue ← e1 s'écrit Retourner e1 ; Ouvrir (F) s'écrit Ouvrir (nom, F, \"rb\") ; Taille_fichier (F) : nombre d'éléments ; Pointer (F, n) : aller à l'élément n° n, compté à partir de 0 (accès direct, hors programme actuel).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fiche = Fichier Texte"
+        },
+        {
+          "id": "b",
+          "text": "Fiche = Tableau de 7 Entier"
+        },
+        {
+          "id": "c",
+          "text": "Fiche = Fichier de Entier"
+        },
+        {
+          "id": "d",
+          "text": "Fiche = Enregistrement\n e1, e2 : Entier\nFin"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "F est parcouru avec Lire (F, e1) et il contient des entiers : c'est un fichier d'entiers ✓. Un fichier texte contient des caractères. Un tableau n'a ni pointeur ni Ouvrir. e1 et e2 sont des variables locales, pas des champs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Voici la fonction d'un sujet de bac :\n```\n0) Def Fn Inconnue (Var F : Fiche) : Entier\n1) Ouvrir (F)\n   i ← 0\n   j ← Taille_fichier (F) – 1\n   Lire (F, e1)\n   Pointer (F, j)\n   Lire (F, e2)\n   Tant que (i < j) faire\n      Si e1 > e2 Alors\n         j ← j – 1\n         Pointer (F, j)\n         Lire (F, e2)\n      Sinon\n         i ← i+1\n         Pointer (F, i)\n         Lire (F, e1)\n      FinSi\n   Fin Tant que\n2) Pointer (F, i)\n   Lire (F, e1)\n3) Inconnue ← e1\n4) Fin Inconnue\n```\nLe fichier F contient les valeurs 5, 11, 3, 7, 18, 13, 8. Quelle valeur la fonction retourne-t-elle ?\nNotation de l'époque : Def Fn … (Var F : Fiche) s'écrit Fonction … (@F : Fiche) ; Inconnue ← e1 s'écrit Retourner e1 ; Ouvrir (F) s'écrit Ouvrir (nom, F, \"rb\") ; Taille_fichier (F) : nombre d'éléments ; Pointer (F, n) : aller à l'élément n° n, compté à partir de 0 (accès direct, hors programme actuel).",
+      "answerKey": {
+        "value": 18
+      },
+      "explanation": "On compare 5 et 8 : i avance (11). 11 > 8 : j recule (13). 11, 3 et 7 sont plus petits que 13 : i avance jusqu'à 18. 18 > 13 : j recule et rejoint i, au n° 4. La valeur n° 4 est 18 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Voici la fonction d'un sujet de bac :\n```\n0) Def Fn Inconnue (Var F : Fiche) : Entier\n1) Ouvrir (F)\n   i ← 0\n   j ← Taille_fichier (F) – 1\n   Lire (F, e1)\n   Pointer (F, j)\n   Lire (F, e2)\n   Tant que (i < j) faire\n      Si e1 > e2 Alors\n         j ← j – 1\n         Pointer (F, j)\n         Lire (F, e2)\n      Sinon\n         i ← i+1\n         Pointer (F, i)\n         Lire (F, e1)\n      FinSi\n   Fin Tant que\n2) Pointer (F, i)\n   Lire (F, e1)\n3) Inconnue ← e1\n4) Fin Inconnue\n```\nPour un fichier F d'entiers non vide, quel est le rôle de la fonction ?\nNotation de l'époque : Def Fn … (Var F : Fiche) s'écrit Fonction … (@F : Fiche) ; Inconnue ← e1 s'écrit Retourner e1 ; Ouvrir (F) s'écrit Ouvrir (nom, F, \"rb\") ; Taille_fichier (F) : nombre d'éléments ; Pointer (F, n) : aller à l'élément n° n, compté à partir de 0 (accès direct, hors programme actuel).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Déterminer le maximum parmi les éléments d'un tableau"
+        },
+        {
+          "id": "b",
+          "text": "Déterminer le minimum parmi les éléments d'un tableau"
+        },
+        {
+          "id": "c",
+          "text": "Déterminer le minimum parmi les éléments d'un fichier"
+        },
+        {
+          "id": "d",
+          "text": "Déterminer le maximum parmi les éléments d'un fichier"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Si e1 > e2, on remplace e2 ; sinon on remplace e1. On abandonne donc toujours le plus petit : le résultat est le maximum ✓. Les données sont lues dans F, qui est un fichier et non un tableau.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Voici la fonction d'un sujet de bac :\n```\n0) Def Fn Inconnue (Var F : Fiche) : Entier\n1) Ouvrir (F)\n   i ← 0\n   j ← Taille_fichier (F) – 1\n   Lire (F, e1)\n   Pointer (F, j)\n   Lire (F, e2)\n   Tant que (i < j) faire\n      Si e1 > e2 Alors\n         j ← j – 1\n         Pointer (F, j)\n         Lire (F, e2)\n      Sinon\n         i ← i+1\n         Pointer (F, i)\n         Lire (F, e1)\n      FinSi\n   Fin Tant que\n2) Pointer (F, i)\n   Lire (F, e1)\n3) Inconnue ← e1\n4) Fin Inconnue\n```\nOn veut que la fonction retourne la position de e1 dans F, comptée à partir de 0. La séquence 3 ne change pas. Par quoi remplacer la séquence 2 ?\nNotation de l'époque : Def Fn … (Var F : Fiche) s'écrit Fonction … (@F : Fiche) ; Inconnue ← e1 s'écrit Retourner e1 ; Ouvrir (F) s'écrit Ouvrir (nom, F, \"rb\") ; Taille_fichier (F) : nombre d'éléments ; Pointer (F, n) : aller à l'élément n° n, compté à partir de 0 (accès direct, hors programme actuel).",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\ne1 ← i\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\ne1 ← i + 1\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nPointer (F, e1)\nLire (F, i)\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\ne1 ← Taille_fichier (F)\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À la sortie de la boucle, i est la position de la valeur retenue. La séquence 3 retourne e1 : il faut donc ranger i dans e1 ✓. i + 1 donne le rang compté à partir de 1. Taille_fichier donne le nombre d'éléments. Lire (F, i) lirait une valeur du fichier, pas une position.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Voici la fonction d'un sujet de bac :\n```\n0) Def Fn Inconnue (Var F : Fiche) : Entier\n1) Ouvrir (F)\n   i ← 0\n   j ← Taille_fichier (F) – 1\n   Lire (F, e1)\n   Pointer (F, j)\n   Lire (F, e2)\n   Tant que (i < j) faire\n      Si e1 > e2 Alors\n         j ← j – 1\n         Pointer (F, j)\n         Lire (F, e2)\n      Sinon\n         i ← i+1\n         Pointer (F, i)\n         Lire (F, e1)\n      FinSi\n   Fin Tant que\n2) Pointer (F, i)\n   Lire (F, e1)\n3) Inconnue ← e1\n4) Fin Inconnue\n```\nAujourd'hui, on charge les N éléments de F (N ≥ 1) dans un tableau T. Quelle suite range dans r la valeur retournée par la fonction, pour tout fichier d'entiers ?\nNotation de l'époque : Def Fn … (Var F : Fiche) s'écrit Fonction … (@F : Fiche) ; Inconnue ← e1 s'écrit Retourner e1 ; Ouvrir (F) s'écrit Ouvrir (nom, F, \"rb\") ; Taille_fichier (F) : nombre d'éléments ; Pointer (F, n) : aller à l'élément n° n, compté à partir de 0 (accès direct, hors programme actuel).",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```python\nr = 0\nfor i in range(1, N):\n    if T[i] > r:\n        r = T[i]\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```python\nr = T[0]\nfor i in range(1, N - 1):\n    if T[i] > r:\n        r = T[i]\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```python\nr = T[0]\nfor i in range(1, N):\n    if T[i] > r:\n        r = T[i]\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```python\nr = T[0]\nfor i in range(1, N):\n    if T[i] < r:\n        r = T[i]\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On part du premier élément, puis on compare tous les autres ✓. Partir de 0 échoue si toutes les valeurs sont négatives. S'arrêter à N − 2 oublie le dernier élément. Avec <, on obtient le minimum.",
+      "difficulty": 3
+    }
+  ]
+}

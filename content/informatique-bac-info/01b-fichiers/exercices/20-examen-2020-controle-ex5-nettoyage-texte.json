@@ -1,0 +1,154 @@
+{
+  "title": "🏛️ Bac 2020 contrôle · Exercice 5 ⭐⭐⭐ : Nettoyer un fichier texte",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "On nettoie le fichier texte Source.txt pour créer Resultat.txt. Les deux fichiers sont sur la racine du disque D. Quelles instructions associent les fichiers aux variables S et R et les ouvrent ?\nNotation de l'époque : l'instruction d'association se fait aujourd'hui dans Ouvrir (nom, F, mode).",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nOuvrir (\"D:\\Source.txt\", S, \"w\")\nOuvrir (\"D:\\Resultat.txt\", R, \"r\")\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nOuvrir (\"D:\\Source.txt\", S, \"r\")\nOuvrir (\"D:\\Resultat.txt\", R, \"w\")\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nOuvrir (S, \"D:\\Source.txt\", \"r\")\nOuvrir (R, \"D:\\Resultat.txt\", \"w\")\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nOuvrir (\"Source.txt\", S, \"r\")\nOuvrir (\"Resultat.txt\", R, \"w\")\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Source.txt est lu (mode \"r\") et Resultat.txt est créé (mode \"w\"), avec leur chemin sur la racine de D ; le chemin vient avant le nom logique ✓. Le mode \"w\" sur Source.txt effacerait le texte. Sans le disque D dans le chemin, les fichiers sont cherchés ailleurs que sur la racine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On nettoie le fichier texte Source.txt pour créer Resultat.txt. Après un point d'indice i, les règles imposent un espace puis, si une lettre suit, une majuscule ; la ligne commence aussi par une majuscule. La ligne ch est déjà sans espaces en trop et bien ponctuée. Quelles lettres faut-il mettre en majuscule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Celle d'indice 0 et celle d'indice i + 2"
+        },
+        {
+          "id": "b",
+          "text": "Celle d'indice 0 et celle d'indice i + 1"
+        },
+        {
+          "id": "c",
+          "text": "Celle d'indice i + 2 après chaque point, sans l'indice 0"
+        },
+        {
+          "id": "d",
+          "text": "Celle d'indice 0 et l'indice i + 2 après un point ou une virgule"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La première lettre est à l'indice 0. Après le point (indice i) vient l'espace (i + 1), puis la lettre (i + 2) ✓. L'indice i + 1 désigne l'espace. La règle de la majuscule ne concerne pas la virgule, et le début de ligne compte aussi.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On nettoie le fichier texte Source.txt pour créer Resultat.txt. Règle : le texte ne doit pas comporter d'espaces successifs. ch est une ligne du fichier. Quelle suite applique cette règle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```python\np = ch.find(\"  \")\nif p != -1:\n    ch = ch[:p] + ch[p+1:]\n    p = ch.find(\"  \")\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```python\np = ch.find(\"  \")\nwhile p != -1:\n    ch = ch[:p] + ch[p+2:]\n    p = ch.find(\"  \")\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```python\np = ch.find(\"  \")\nwhile p != -1:\n    ch = ch[:p] + ch[p+1:]\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```python\np = ch.find(\"  \")\nwhile p != -1:\n    ch = ch[:p] + ch[p+1:]\n    p = ch.find(\"  \")\n```\n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Tant qu'il reste deux espaces de suite, on en retire un seul, puis on cherche à nouveau ✓. Avec if, on ne traite qu'une fois. Retirer les deux espaces colle les mots. Sans nouvelle recherche, p ne change plus et la boucle ne s'arrête pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On nettoie le fichier texte Source.txt pour créer Resultat.txt. Règle : pas d'espace avant un point ou une virgule. La ligne ch n'a plus d'espaces successifs. Quelle suite applique la règle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nPour i de Long (ch) − 1 à 1 Pas = -1 Faire\n  Si ch[i] ∈ [\".\", \",\"]\n    Et ch[i−1] = \" \" Alors\n    ch ← Effacer (ch, i, i + 1)\n  FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nPour i de Long (ch) − 1 à 1 Pas = -1 Faire\n  Si ch[i] ∈ [\".\", \",\"]\n    Et ch[i−1] = \" \" Alors\n    ch ← Effacer (ch, i − 1, i + 1)\n  FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nPour i de Long (ch) − 1 à 1 Pas = -1 Faire\n  Si ch[i] ∈ [\".\", \",\"]\n    Et ch[i−1] = \" \" Alors\n    ch ← Effacer (ch, i − 1, i)\n  FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nPour i de Long (ch) − 1 à 1 Pas = -1 Faire\n  Si ch[i] = \" \"\n    Et ch[i−1] ∈ [\".\", \",\"] Alors\n    ch ← Effacer (ch, i, i + 1)\n  FinSi\nFin Pour\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Effacer (ch, i − 1, i) retire le seul caractère d'indice i − 1, l'espace ✓. Effacer (ch, i, i + 1) retire la ponctuation. De i − 1 à i + 1, on retire les deux. Tester l'espace en ch[i] retire l'espace placé après la ponctuation. Parcourir de droite à gauche évite de sortir de la chaîne.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On nettoie le fichier texte Source.txt pour créer Resultat.txt. Règle : après une virgule ou un point, il doit y avoir un espace, sauf pour un point en fin de ligne. La ligne ch est sans marque de fin et ne se termine pas par une virgule. Pour quelle condition faut-il insérer un espace après ch[i] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nch[i] ∈ [\".\", \",\"] Et i < Long (ch) − 1\nEt ch[i+1] ≠ \" \"\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nch[i] = \",\" Et i < Long (ch) − 1\nEt ch[i+1] ≠ \" \"\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nch[i] ∈ [\".\", \",\"] Et i > 0\nEt ch[i−1] ≠ \" \"\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\n(ch[i] ∈ [\".\", \",\"] Et i < Long (ch) − 1)\nOu ch[i+1] ≠ \" \"\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut une ponctuation, un caractère après elle, et que ce caractère ne soit pas déjà un espace ✓. Tester la virgule seule oublie le point. Regarder ch[i−1] regarde avant la ponctuation. Avec Ou, on insère des espaces presque partout.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On nettoie le fichier texte Source.txt pour créer Resultat.txt. Nettoyer (ch) applique les règles à une ligne sans marque de fin. La dernière ligne de Source.txt n'a pas de marque de fin. Dans la boucle jusqu'à Fin_fichier (S), quel corps convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nLire_ligne (S, ch)\nch ← Effacer (ch, Long (ch)−1, Long (ch))\nEcrire_nl (R, Nettoyer (ch))\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nLire (S, ch)\nSi ch[Long (ch) − 1] = \"\\n\" Alors\n  ch ← Effacer (ch, Long (ch)−1, Long (ch))\nFinSi\nEcrire_nl (R, Nettoyer (ch))\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nLire_ligne (S, ch)\nSi ch[Long (ch) − 1] = \"\\n\" Alors\n  ch ← Effacer (ch, Long (ch)−2, Long (ch))\nFinSi\nEcrire_nl (R, Nettoyer (ch))\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nLire_ligne (S, ch)\nSi ch[Long (ch) − 1] = \"\\n\" Alors\n  ch ← Effacer (ch, Long (ch)−1, Long (ch))\nFinSi\nEcrire_nl (R, Nettoyer (ch))\n```\n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On lit une ligne, on retire la marque de fin seulement si elle existe, on nettoie, puis on écrit avec un retour à la ligne ✓. Retirer sans tester fait perdre la dernière lettre de la dernière ligne. Lire prend tout le fichier d'un coup. Retirer deux caractères fait perdre une lettre ou un point.",
+      "difficulty": 3
+    }
+  ]
+}

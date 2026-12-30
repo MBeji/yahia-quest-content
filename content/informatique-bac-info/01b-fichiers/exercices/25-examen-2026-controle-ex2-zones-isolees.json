@@ -1,0 +1,118 @@
+{
+  "title": "🏛️ Bac 2026 contrôle · Exercice 2 ⭐⭐⭐ : Les zones isolées d'un réseau",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 25,
+  "questions": [
+    {
+      "prompt": "Une région est une matrice M de L lignes et C colonnes (2 ≤ L ≤ 100 et 2 ≤ C ≤ 100) de 0 et de 1. Une case 1 est une zone isolée si ses voisines haut, bas, gauche et droite valent 0 (un côté qui n'existe pas compte pour 0 ; les diagonales ne comptent pas).\nQuelle déclaration du type Mat convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nMat = Tableau de L lignes * C colonnes\n      Entier\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nMat = Tableau de 100 lignes * 100 colonnes\n      Entier\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nMat = Tableau de 100 lignes * 100 colonnes\n      Booléen\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nMat = Tableau de 100 Entier\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La taille d'un type se fixe avec les valeurs maximales, 100 et 100, et les cases contiennent les entiers 0 ou 1 ✓. L et C ne sont connus qu'à l'exécution. Un booléen ne contient pas 0 ou 1 comme entiers. 100 cases seules ne forment pas une matrice.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une région est une matrice M de L lignes et C colonnes (2 ≤ L ≤ 100 et 2 ≤ C ≤ 100) de 0 et de 1. Une case 1 est une zone isolée si ses voisines haut, bas, gauche et droite valent 0 (un côté qui n'existe pas compte pour 0 ; les diagonales ne comptent pas).\nM, lignes 0 à 5 : (1,0,0,0,1) ; (0,1,1,0,0) ; (1,0,0,1,0) ; (0,0,0,0,1) ; (0,1,0,1,0) ; (1,0,0,1,0).\nParmi ces cases (ligne, colonne), lesquelles sont des zones isolées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2, 3)"
+        },
+        {
+          "id": "b",
+          "text": "(4, 3)"
+        },
+        {
+          "id": "c",
+          "text": "(3, 4)"
+        },
+        {
+          "id": "d",
+          "text": "(1, 2)"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "(2, 3) et (3, 4) se touchent seulement par un coin : les diagonales ne comptent pas, elles sont isolées ✓. (4, 3) a un voisin 1 en dessous, en (5, 3). (1, 2) a un voisin 1 à gauche, en (1, 1).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une région est une matrice M de L lignes et C colonnes (2 ≤ L ≤ 100 et 2 ≤ C ≤ 100) de 0 et de 1. Une case 1 est une zone isolée si ses voisines haut, bas, gauche et droite valent 0 (un côté qui n'existe pas compte pour 0 ; les diagonales ne comptent pas).\nM, lignes 0 à 5 : (1,0,0,0,1) ; (0,1,1,0,0) ; (1,0,0,1,0) ; (0,0,0,0,1) ; (0,1,0,1,0) ; (1,0,0,1,0).\nDans le fichier, chaque valeur de la ligne est suivie d'un espace, et une zone isolée est écrite X. Quelle est la longueur de la ligne n° 2 de ce fichier, sans la marque de fin ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "La ligne 2 s'écrit « X 0 0 X 0 » avec un espace après chacune des 5 valeurs, la dernière comprise : 5 × 2 = 10 caractères ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une région est une matrice M de L lignes et C colonnes (2 ≤ L ≤ 100 et 2 ≤ C ≤ 100) de 0 et de 1. Une case 1 est une zone isolée si ses voisines haut, bas, gauche et droite valent 0 (un côté qui n'existe pas compte pour 0 ; les diagonales ne comptent pas).\nM, lignes 0 à 5 : (1,0,0,0,1) ; (0,1,1,0,0) ; (1,0,0,1,0) ; (0,0,0,0,1) ; (0,1,0,1,0) ; (1,0,0,1,0).\nEn Python, M est un tableau numpy : l'indice de ligne −1 y désigne la dernière ligne, sans erreur. Un élève teste le voisin du haut par M[i-1, j] sans vérifier que i > 0 ; les trois autres tests sont justes. Quelle zone isolée est alors oubliée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0, 4)"
+        },
+        {
+          "id": "b",
+          "text": "(2, 0)"
+        },
+        {
+          "id": "c",
+          "text": "(5, 0)"
+        },
+        {
+          "id": "d",
+          "text": "(0, 0)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour i = 0, l'indice i − 1 vaut −1 : Python prend la dernière ligne sans erreur. M[5, 0] vaut 1, donc (0, 0) semble avoir un voisin ✓. M[5, 4] vaut 0 : (0, 4) reste isolée. Les autres cases ne sont pas sur la première ligne.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une région est une matrice M de L lignes et C colonnes (2 ≤ L ≤ 100 et 2 ≤ C ≤ 100) de 0 et de 1. Une case 1 est une zone isolée si ses voisines haut, bas, gauche et droite valent 0 (un côté qui n'existe pas compte pour 0 ; les diagonales ne comptent pas).\nIsolee (M, i, j, L, C) rend Vrai si la case est une zone isolée. F est ouvert. Dans le fichier, chaque valeur est suivie d'un espace, et une zone isolée est écrite X. Quelle suite écrit la ligne n° i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nch ← \"\"\nPour j de 0 à C − 1 Faire\n  Si Isolee (M, i, j, L, C) Alors\n    ch ← ch + \"X \"\n  Sinon\n    ch ← ch + Convch (M[i, j]) + \" \"\n  FinSi\nFin Pour\nEcrire_nl (F, ch)\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nch ← \"\"\nPour j de 0 à C − 1 Faire\n  Si M[i, j] = 1 Alors\n    ch ← ch + \"X \"\n  Sinon\n    ch ← ch + Convch (M[i, j]) + \" \"\n  FinSi\nFin Pour\nEcrire_nl (F, ch)\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nch ← \"\"\nPour j de 0 à C − 1 Faire\n  Si Isolee (M, i, j, L, C) Alors\n    ch ← \"X \"\n  Sinon\n    ch ← ch + Convch (M[i, j]) + \" \"\n  FinSi\nFin Pour\nEcrire_nl (F, ch)\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nch ← \"\"\nPour j de 0 à C − 1 Faire\n  Si Isolee (M, i, j, L, C) Alors\n    ch ← ch + \"X \"\n  Sinon\n    ch ← ch + Convch (M[i, j]) + \" \"\n  FinSi\n  Ecrire_nl (F, ch)\nFin Pour\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On construit la chaîne de toute la ligne, avec X pour les zones isolées, puis on l'écrit une fois ✓. Tester M[i, j] = 1 marque aussi les zones reliées. ch ← \"X \" perd ce qui précède. Écrire dans la boucle répète la ligne à chaque colonne.",
+      "difficulty": 3
+    }
+  ]
+}
