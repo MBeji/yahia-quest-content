@@ -11,19 +11,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Si p = 0 Alors Combinaison ← 1\nSinon Combinaison ← Combinaison(n−1, p) + Combinaison(n−1, p−1)"
+          "text": "\n```\nSi p = 0 Alors\n    Retourner 1\nSinon\n    Retourner\n        Combinaison(n−1, p)\n        + Combinaison(n−1, p−1)\nFinSi\n```\n"
         },
         {
           "id": "b",
-          "text": "Si (p = 0) OU (p = n) Alors Combinaison ← 1\nSinon Combinaison ← Combinaison(n−1, p) + Combinaison(n−1, p−1)"
+          "text": "\n```\nSi (p = 0) Ou (p = n) Alors\n    Retourner 1\nSinon\n    Retourner\n        Combinaison(n−1, p)\n        + Combinaison(n−1, p−1)\nFinSi\n```\n"
         },
         {
           "id": "c",
-          "text": "Si (p = 0) OU (p = n) Alors Combinaison ← 1\nSinon Combinaison ← Combinaison(n−1, p) × Combinaison(n−1, p−1)"
+          "text": "\n```\nSi (p = 0) Ou (p = n) Alors\n    Retourner 1\nSinon\n    Retourner\n        Combinaison(n−1, p)\n        × Combinaison(n−1, p−1)\nFinSi\n```\n"
         },
         {
           "id": "d",
-          "text": "Si (p = 0) OU (p = n) Alors Combinaison ← 1\nSinon Combinaison ← Combinaison(n−1, p) + Combinaison(n, p−1)"
+          "text": "\n```\nSi (p = 0) Ou (p = n) Alors\n    Retourner 1\nSinon\n    Retourner\n        Combinaison(n−1, p)\n        + Combinaison(n, p−1)\nFinSi\n```\n"
         }
       ],
       "correctOption": "b",
@@ -103,19 +103,19 @@
       "options": [
         {
           "id": "a",
-          "text": "S ← 1 ; n ← 0\nRépéter\n  T ← terme de rang n ; S ← S + T ; n ← n + 1\nJusqu'à T < epsilon"
+          "text": "\n```\nS ← 1 ; n ← 0\nRépéter\n    T ← terme de rang n\n    S ← S + T\n    n ← n + 1\nJusqu'à T < epsilon\n```\n"
         },
         {
           "id": "b",
-          "text": "S ← 1 ; n ← 0\nRépéter\n  n ← n + 1 ; T ← terme de rang n ; S ← S + T\nJusqu'à S < epsilon"
+          "text": "\n```\nS ← 1 ; n ← 0\nRépéter\n    n ← n + 1\n    T ← terme de rang n\n    S ← S + T\nJusqu'à S < epsilon\n```\n"
         },
         {
           "id": "c",
-          "text": "S ← 1 ; n ← 0\nRépéter\n  n ← n + 1 ; T ← terme de rang n ; S ← S + T\nJusqu'à T < epsilon"
+          "text": "\n```\nS ← 1 ; n ← 0\nRépéter\n    n ← n + 1\n    T ← terme de rang n\n    S ← S + T\nJusqu'à T < epsilon\n```\n"
         },
         {
           "id": "d",
-          "text": "S ← 0 ; n ← 0\nRépéter\n  n ← n + 1 ; T ← terme de rang n ; S ← S + T\nJusqu'à T < epsilon"
+          "text": "\n```\nS ← 0 ; n ← 0\nRépéter\n    n ← n + 1\n    T ← terme de rang n\n    S ← S + T\nJusqu'à T < epsilon\n```\n"
         }
       ],
       "correctOption": "c",

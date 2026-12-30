@@ -43,7 +43,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Pour approcher p tel que cos(p) = p, un élève écrit, avec epsilon = 0,01 et les angles en radians :\nx ← 1\nRépéter\n  xpre ← x\n  x ← cos(x)\nJusqu'à (x − xpre) < epsilon\n\nQuelle valeur de x obtient-il ? Arrondir au millième.",
+      "prompt": "Pour approcher p tel que cos(p) = p, un élève écrit, avec epsilon = 0,01 et les angles en radians :\n```\nx ← 1\nRépéter\n    xpre ← x\n    x ← cos(x)\nJusqu'à (x − xpre) < epsilon\n```\nQuelle valeur de x obtient-il ? Arrondir au millième.",
       "answerKey": {
         "value": 0.54,
         "tolerance": 0.001
@@ -75,19 +75,19 @@
       "options": [
         {
           "id": "a",
-          "text": "n ← 1 ; S ← Trap(n)\nRépéter\n  Sprec ← S ; n ← 2 × n ; S ← Trap(n)\nJusqu'à Abs(S − Sprec) < epsilon"
+          "text": "\n```\nn ← 1\nS ← Trap(n)\nRépéter\n    Sprec ← S\n    n ← 2 × n\n    S ← Trap(n)\nJusqu'à Abs(S − Sprec) < epsilon\n```\n"
         },
         {
           "id": "b",
-          "text": "n ← 1 ; S ← Trap(n)\nRépéter\n  n ← 2 × n ; S ← Trap(n) ; Sprec ← S\nJusqu'à Abs(S − Sprec) < epsilon"
+          "text": "\n```\nn ← 1\nS ← Trap(n)\nRépéter\n    n ← 2 × n\n    S ← Trap(n)\n    Sprec ← S\nJusqu'à Abs(S − Sprec) < epsilon\n```\n"
         },
         {
           "id": "c",
-          "text": "n ← 1 ; S ← Trap(n)\nRépéter\n  Sprec ← S ; S ← Trap(n)\nJusqu'à Abs(S − Sprec) < epsilon"
+          "text": "\n```\nn ← 1\nS ← Trap(n)\nRépéter\n    Sprec ← S\n    S ← Trap(n)\nJusqu'à Abs(S − Sprec) < epsilon\n```\n"
         },
         {
           "id": "d",
-          "text": "n ← 1 ; S ← Trap(n)\nRépéter\n  Sprec ← S ; n ← 2 × n ; S ← Trap(n)\nJusqu'à Abs(S) < epsilon"
+          "text": "\n```\nn ← 1\nS ← Trap(n)\nRépéter\n    Sprec ← S\n    n ← 2 × n\n    S ← Trap(n)\nJusqu'à Abs(S) < epsilon\n```\n"
         }
       ],
       "correctOption": "a",

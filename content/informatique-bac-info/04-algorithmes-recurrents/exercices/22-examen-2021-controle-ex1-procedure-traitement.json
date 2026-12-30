@@ -1,0 +1,118 @@
+{
+  "title": "🏛️ Bac 2021 contrôle · Exercice 1 ⭐⭐ : Lire la procédure Traitement",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Soit la procédure :\n```\n0) DEF PROC Traitement (Struct1 : X ;\n   n, m : Entier ; Var Struct2 : X)\n1) Pour i de 1 à n Faire\n     Pour j de 1 à m Faire\n       Struct2[j,i] ← Struct1[i,j]\n     Fin Pour\n   Fin Pour\n2) Fin Traitement\n```\nn et m sont deux entiers de [1, 10].\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; Var devant un paramètre s'écrit aujourd'hui @.\nOn appelle la procédure avec n = 3 et m = 2. Quelle case reçoit la dernière affectation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Struct2[3,2]"
+        },
+        {
+          "id": "b",
+          "text": "Struct2[2,3]"
+        },
+        {
+          "id": "c",
+          "text": "Struct2[2,2]"
+        },
+        {
+          "id": "d",
+          "text": "Struct2[3,3]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au dernier tour, i = 3 et j = 2. L'affectation écrit dans Struct2[j,i], donc dans Struct2[2,3] ✓. La case Struct1[3,2] est celle qu'on lit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit la procédure :\n```\n0) DEF PROC Traitement (Struct1 : X ;\n   n, m : Entier ; Var Struct2 : X)\n1) Pour i de 1 à n Faire\n     Pour j de 1 à m Faire\n       Struct2[j,i] ← Struct1[i,j]\n     Fin Pour\n   Fin Pour\n2) Fin Traitement\n```\nn et m sont deux entiers de [1, 10].\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; Var devant un paramètre s'écrit aujourd'hui @.\nLes réponses reprennent l'écriture du sujet. Tableau [1..10] d'entiers s'écrit aujourd'hui Tableau de 10 Entier ; Tableau [1..10, 1..10] d'entiers s'écrit Tableau de 10 lignes * 10 colonnes Entier.\nQuelle est la déclaration valide de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tableau [1..10] d'entiers"
+        },
+        {
+          "id": "b",
+          "text": "Tableau [1..10, 1..10] d'entiers"
+        },
+        {
+          "id": "c",
+          "text": "Entier"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les paramètres de type X s'emploient avec deux indices, et n et m valent au plus 10 : il faut un tableau à deux dimensions de 10 sur 10 ✓. Un tableau de 10 entiers n'a qu'un indice et un entier n'en a aucun.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit la procédure :\n```\n0) DEF PROC Traitement (Struct1 : X ;\n   n, m : Entier ; Var Struct2 : X)\n1) Pour i de 1 à n Faire\n     Pour j de 1 à m Faire\n       Struct2[j,i] ← Struct1[i,j]\n     Fin Pour\n   Fin Pour\n2) Fin Traitement\n```\nn et m sont deux entiers de [1, 10].\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; Var devant un paramètre s'écrit aujourd'hui @.\nUn programme appelle le module par Traitement (S1, p, q, S2). Comment appelle-t-on l'objet p ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Paramètre formel"
+        },
+        {
+          "id": "b",
+          "text": "Variable locale du module Traitement"
+        },
+        {
+          "id": "c",
+          "text": "Paramètre effectif"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les paramètres effectifs sont ceux écrits dans l'appel : p transmet sa valeur à n ✓. Les paramètres formels sont ceux de l'en-tête (ici n). Une variable locale est déclarée dans le module lui-même.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la procédure :\n```\n0) DEF PROC Traitement (Struct1 : X ;\n   n, m : Entier ; Var Struct2 : X)\n1) Pour i de 1 à n Faire\n     Pour j de 1 à m Faire\n       Struct2[j,i] ← Struct1[i,j]\n     Fin Pour\n   Fin Pour\n2) Fin Traitement\n```\nn et m sont deux entiers de [1, 10].\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; Var devant un paramètre s'écrit aujourd'hui @.\nOn fait l'appel Traitement (S2, p, q, S1). Quel objet contient le résultat obtenu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S1"
+        },
+        {
+          "id": "b",
+          "text": "S2"
+        },
+        {
+          "id": "c",
+          "text": "p"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les paramètres se correspondent par leur position : S2 remplace Struct1, qui est lu, et S1 remplace Struct2, qui reçoit les valeurs. Le résultat est donc dans S1 ✓. Le nom S2 ne compte pas : seule la position dans l'appel compte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la procédure :\n```\n0) DEF PROC Traitement (Struct1 : X ;\n   n, m : Entier ; Var Struct2 : X)\n1) Pour i de 1 à n Faire\n     Pour j de 1 à m Faire\n       Struct2[j,i] ← Struct1[i,j]\n     Fin Pour\n   Fin Pour\n2) Fin Traitement\n```\nn et m sont deux entiers de [1, 10].\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; Var devant un paramètre s'écrit aujourd'hui @.\nQuel est le rôle de la procédure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Recopier Struct1 dans Struct2, case (i,j) en case (i,j)"
+        },
+        {
+          "id": "b",
+          "text": "Placer dans Struct2 les lignes de Struct1 en colonnes"
+        },
+        {
+          "id": "c",
+          "text": "Placer dans Struct2 les lignes de Struct1 en ordre inverse"
+        },
+        {
+          "id": "d",
+          "text": "Permuter les cases (i,j) et (j,i) à l'intérieur de Struct1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La case de ligne i et de colonne j va en ligne j et colonne i : chaque ligne de Struct1 devient une colonne de Struct2 (transposée) ✓. Une simple copie garderait les mêmes indices. Struct1 n'est jamais modifiée.",
+      "difficulty": 2
+    }
+  ]
+}
