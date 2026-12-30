@@ -7,7 +7,7 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Dans Ville_proche_non_visit, la ville en cours est c = 1 et Visite = (Vrai, Vrai, Faux, Faux, Faux). On a d(1, 2) = 8, d(1, 3) = 15 et d(1, 4) = 8. Les villes sont examinées par numéro croissant ; une ville remplace la candidate si sa distance est strictement plus petite. Quelle ville la fonction rend-elle, avec le test strict < ?",
+      "prompt": "Dans Ville_proche_non_visit, la ville en cours est c = 1 et Visite = (Vrai, Vrai, Faux, Faux, Faux). On a d(1, 2) = 8, d(1, 3) = 15 et d(1, 4) = 8. Les villes sont examinées par numéro croissant ; une ville remplace la candidate si sa distance est strictement plus petite. Quelle ville la fonction rend-elle ?",
       "options": [
         {
           "id": "a",
@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "```\nTrajet[0] ← depart\nVisite[depart] ← Vrai\nPour i de 1 à n - 1 Faire\n    Trajet[i] ← Ville_proche_non_visit (\n            Trajet[i - 1], n, D, Visite)\n    Visite[Trajet[i]] ← Vrai\nFin Pour\n```\n\nVisite ne contient que Faux au départ. Ville_proche_non_visit (c, n, D, Visite) rend la ville non visitée la plus proche de la ville c.\n\nCinq villes : d(0, 1) = 36, d(0, 2) = 8, d(0, 3) = 27, d(0, 4) = 17, d(1, 2) = 40, d(1, 3) = 29, d(1, 4) = 21, d(2, 3) = 25, d(2, 4) = 20, d(3, 4) = 15. Dans Former_Trajet, une erreur écrit Visite[i] ← Vrai au lieu de Visite[Trajet[i]] ← Vrai. Quel trajet obtient-on depuis la ville 0 ?",
+      "prompt": "```\nTrajet[0] ← depart\nVisite[depart] ← Vrai\nPour i de 1 à n - 1 Faire\n    Trajet[i] ← Ville_proche_non_visit (\n            Trajet[i - 1], n, D, Visite)\n    Visite[Trajet[i]] ← Vrai\nFin Pour\n```\n\nVisite ne contient que Faux au départ. Ville_proche_non_visit (c, n, D, Visite) rend la ville non visitée la plus proche de la ville c.\n\nCinq villes : d(0, 1) = 36, d(0, 2) = 8, d(0, 3) = 27, d(0, 4) = 17, d(1, 2) = 40, d(1, 3) = 29, d(1, 4) = 21, d(2, 3) = 25, d(2, 4) = 20, d(3, 4) = 15. La distance d'une ville à elle-même est 0. Dans Former_Trajet, une erreur écrit Visite[i] ← Vrai au lieu de Visite[Trajet[i]] ← Vrai. Quel trajet obtient-on depuis la ville 0 ?",
       "options": [
         {
           "id": "a",
