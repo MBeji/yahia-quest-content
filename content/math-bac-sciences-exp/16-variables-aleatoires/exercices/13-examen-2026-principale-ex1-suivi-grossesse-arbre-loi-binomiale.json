@@ -1,0 +1,122 @@
+{
+  "title": "🏛️ Bac 2026 · session principale · Exercice 1 ⭐⭐⭐ : probabilités totales, probabilité inverse et loi binomiale",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Dans une région, 80 % des femmes enceintes font un suivi médical. L'accouchement se déroule sans complication pour 95 % des femmes suivies et 70 % des femmes non suivies. On choisit au hasard une femme qui vient d'accoucher : M « elle a été suivie », A « accouchement sans complication ». Associer chaque probabilité à sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "p(M)"
+        },
+        {
+          "id": "l2",
+          "text": "p(A/M)"
+        },
+        {
+          "id": "l3",
+          "text": "p(A/M̄)"
+        },
+        {
+          "id": "r1",
+          "text": "0,8"
+        },
+        {
+          "id": "r2",
+          "text": "0,95"
+        },
+        {
+          "id": "r3",
+          "text": "0,7"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "p(M) = 0,8 ; p(A/M) = 0,95 (femmes suivies) ; p(A/M̄) = 0,7 (femmes non suivies).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une région, 80 % des femmes enceintes font un suivi médical. L'accouchement se déroule sans complication pour 95 % des femmes suivies et 70 % des femmes non suivies. On choisit au hasard une femme qui vient d'accoucher : M « elle a été suivie », A « accouchement sans complication ». Calculer p(A).",
+      "answerKey": {
+        "value": 0.9,
+        "tolerance": 0.001
+      },
+      "explanation": "p(A) = p(M)·p(A/M) + p(M̄)·p(A/M̄) = 0,8 × 0,95 + 0,2 × 0,7 = 0,76 + 0,14 = 0,9.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une région, 80 % des femmes enceintes font un suivi médical. L'accouchement se déroule sans complication pour 95 % des femmes suivies et 70 % des femmes non suivies. On choisit au hasard une femme qui vient d'accoucher : M « elle a été suivie », A « accouchement sans complication ». Sachant que l'accouchement se déroule avec au moins une complication, quelle est la probabilité que la femme n'ait pas été suivie ?",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.001
+      },
+      "explanation": "p(M̄/Ā) = p(M̄ ∩ Ā)/p(Ā) = (0,2 × 0,3)/(1 − 0,9) = 0,06/0,1 = 0,6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On interroge indépendamment 10 femmes ayant accouché ; chacune a un accouchement sans complication avec la probabilité 0,9. X est le nombre de femmes sans complication. Calculer l'espérance E(X).",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "X suit la loi binomiale ℬ(10 ; 0,9) : 10 épreuves indépendantes de même probabilité 0,9. E(X) = np = 10 × 0,9 = 9.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On interroge indépendamment 10 femmes ayant accouché ; chacune a un accouchement sans complication avec la probabilité 0,9. X est le nombre de femmes sans complication. Quel calcul justifie que p(X = 9) = (0,9)⁹ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(X = 9) = (0,9)⁹ × (0,1) : neuf succès puis un échec",
+          "misconceptionTag": "math.prob.un-seul-ordre-compte"
+        },
+        {
+          "id": "b",
+          "text": "p(X = 9) = C(10 ; 9) × (0,9)⁹ × 0,9 et C(10 ; 9) = 1"
+        },
+        {
+          "id": "c",
+          "text": "p(X = 9) = C(10 ; 9) × (0,9)⁹ × 0,1 et 10 × 0,1 = 1"
+        },
+        {
+          "id": "d",
+          "text": "p(X = 9) = (0,9)⁹ : on néglige la 10e femme"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "X suit ℬ(10 ; 0,9) : p(X = 9) = C(10 ; 9) × (0,9)⁹ × (0,1)¹. Comme C(10 ; 9) = 10 et 10 × 0,1 = 1, on obtient p(X = 9) = (0,9)⁹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On interroge indépendamment 10 femmes ayant accouché ; chacune a un accouchement sans complication avec la probabilité 0,9. X est le nombre de femmes sans complication. Calculer la probabilité qu'au plus un accouchement se déroule avec au moins une complication, arrondie au centième.",
+      "answerKey": {
+        "value": 0.74,
+        "tolerance": 0.005
+      },
+      "explanation": "Au plus une complication signifie X ≥ 9 : p(X = 9) + p(X = 10) = (0,9)⁹ + (0,9)¹⁰ ≈ 0,3874 + 0,3487 = 0,7361 ≈ 0,74.",
+      "difficulty": 3
+    }
+  ]
+}

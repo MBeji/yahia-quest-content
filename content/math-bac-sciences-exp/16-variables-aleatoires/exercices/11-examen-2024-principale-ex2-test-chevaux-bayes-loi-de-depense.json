@@ -1,0 +1,207 @@
+{
+  "title": "🏛️ Bac 2024 · session principale · Exercice 2 ⭐⭐⭐ : dépistage, probabilités totales et loi d'une dépense",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Dans une région, 25 % des chevaux sont touchés par une maladie contagieuse. Le test est positif dans 96 % des cas si le cheval est malade et négatif dans 92 % des cas s'il n'est pas malade. M : « le cheval est malade », T : « le test est positif ». Associer chaque probabilité à sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "p(M)"
+        },
+        {
+          "id": "l2",
+          "text": "p(T/M)"
+        },
+        {
+          "id": "l3",
+          "text": "p(T̄/M̄)"
+        },
+        {
+          "id": "r1",
+          "text": "0,25"
+        },
+        {
+          "id": "r2",
+          "text": "0,96"
+        },
+        {
+          "id": "r3",
+          "text": "0,92"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "La prévalence donne p(M) = 0,25. La sensibilité donne p(T/M) = 0,96 et le test négatif chez un cheval sain donne p(T̄/M̄) = 0,92.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une région, 25 % des chevaux sont touchés par une maladie contagieuse. Le test est positif dans 96 % des cas si le cheval est malade et négatif dans 92 % des cas s'il n'est pas malade. On choisit un cheval au hasard. Calculer p(T).",
+      "answerKey": {
+        "value": 0.3,
+        "tolerance": 0.001
+      },
+      "explanation": "p(T) = p(M)·p(T/M) + p(M̄)·p(T/M̄) = 0,25 × 0,96 + 0,75 × (1 − 0,92) = 0,24 + 0,06 = 0,3.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une région, 25 % des chevaux sont touchés par une maladie contagieuse. Le test est positif dans 96 % des cas si le cheval est malade et négatif dans 92 % des cas s'il n'est pas malade. Sachant que le test d'un cheval choisi au hasard est positif, quelle est la probabilité qu'il soit malade ?",
+      "answerKey": {
+        "value": 0.8,
+        "tolerance": 0.001
+      },
+      "explanation": "p(M/T) = p(M ∩ T)/p(T) = (0,25 × 0,96)/0,3 = 0,24/0,3 = 0,8.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (résultats indépendants, chaque test positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Calculer p(X = 50), arrondie au millième.",
+      "answerKey": {
+        "value": 0.168,
+        "tolerance": 0.001
+      },
+      "explanation": "X = 50 : les 5 tests sont négatifs (5 × 10 = 50 dinars, sans vaccin). p(X = 50) = 0,7⁵ = 0,16807 ≈ 0,168.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (résultats indépendants, chaque test positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Quel calcul justifie p(X = 220) = 0,21 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(X = 220) = 0,7 × 0,3 : 1er négatif, 2e positif"
+        },
+        {
+          "id": "b",
+          "text": "p(X = 220) = 0,3 × 0,3 : 1er et 2e tests positifs"
+        },
+        {
+          "id": "c",
+          "text": "p(X = 220) = 2 × 0,7 × 0,3 : un positif sur 2 tests"
+        },
+        {
+          "id": "d",
+          "text": "p(X = 220) = 0,7 − 0,3² : 2 tests sans 2 positifs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "220 = 2 × 10 + 5 × 40 : le fermier a fait 2 tests. Le premier est négatif et le deuxième positif : p(X = 220) = 0,7 × 0,3 = 0,21. L'ordre est imposé, on ne multiplie pas par 2.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (résultats indépendants, chaque test positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Parmi ces montants (en dinars), lesquels sont des valeurs possibles de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50"
+        },
+        {
+          "id": "b",
+          "text": "200"
+        },
+        {
+          "id": "c",
+          "text": "210"
+        },
+        {
+          "id": "d",
+          "text": "250"
+        },
+        {
+          "id": "e",
+          "text": "300"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "Si le positif arrive au test k (k de 1 à 5), X = 10k + 5 × 40 = 210, 220, 230, 240 ou 250. Sans positif, X = 5 × 10 = 50. Donc 200 et 300 sont impossibles.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (résultats indépendants, chaque test positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Associer chaque valeur à sa probabilité pour compléter la loi de X.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "p(X = 210)"
+        },
+        {
+          "id": "l2",
+          "text": "p(X = 230)"
+        },
+        {
+          "id": "l3",
+          "text": "p(X = 240)"
+        },
+        {
+          "id": "l4",
+          "text": "p(X = 250)"
+        },
+        {
+          "id": "r1",
+          "text": "0,3"
+        },
+        {
+          "id": "r2",
+          "text": "0,147"
+        },
+        {
+          "id": "r3",
+          "text": "0,1029"
+        },
+        {
+          "id": "r4",
+          "text": "0,07203"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "p(X = 210) = 0,3 ; p(X = 230) = 0,7² × 0,3 = 0,147 ; p(X = 240) = 0,7³ × 0,3 = 0,1029 ; p(X = 250) = 0,7⁴ × 0,3 = 0,07203. Avec p(X = 50) = 0,16807 et p(X = 220) = 0,21, la somme vaut 1.",
+      "difficulty": 3
+    }
+  ]
+}

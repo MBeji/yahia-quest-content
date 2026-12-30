@@ -1,0 +1,179 @@
+{
+  "title": "🏛️ Bac 2025 · session de contrôle · Exercice 3 ⭐⭐⭐ : plan, cercle de section et famille de sphères",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 2 ; √2), B(1 ; 3 ; 0) et C(3 ; 1 ; 0). Quelles sont les composantes du vecteur AB⃗ ∧ AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−2√2 ; 2√2 ; 0)",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "b",
+          "text": "(2√2 ; 2√2 ; 0)",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "c",
+          "text": "(−2√2 ; −2√2 ; 0)"
+        },
+        {
+          "id": "d",
+          "text": "(−2√2 ; −2√2 ; −2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗(−1 ; 1 ; −√2) et AC⃗(1 ; −1 ; −√2) donnent AB⃗ ∧ AC⃗ = (−√2 − √2 ; −√2 − √2 ; 1 − 1) = (−2√2 ; −2√2 ; 0).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 2 ; √2), B(1 ; 3 ; 0) et C(3 ; 1 ; 0). Le vecteur AB⃗ ∧ AC⃗ vaut (−2√2 ; −2√2 ; 0). Quelle conclusion permet d'obtenir le plan P = (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce vecteur n'est pas nul et (1 ; 1 ; 0) est normal à P, donc P : x + y − 4 = 0"
+        },
+        {
+          "id": "b",
+          "text": "Ce vecteur n'est pas nul et (1 ; 1 ; 0) dirige le plan P, donc P : x + y − 4 = 0",
+          "misconceptionTag": "math.esp.normal-et-directeur-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Sa cote est nulle, donc P est le plan d'équation z = 0"
+        },
+        {
+          "id": "d",
+          "text": "Ce vecteur est non nul, donc A, B et C sont alignés sur une droite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗ ∧ AC⃗ = −2√2 × (1 ; 1 ; 0) ≠ 0⃗ : A, B, C ne sont pas alignés et (1 ; 1 ; 0) est normal au plan. P : x + y + d = 0 ; A donne 4 + d = 0, donc P : x + y − 4 = 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit P le plan d'équation x + y − 4 = 0. Soit I(3 ; 3 ; 0) et (S) la sphère de centre I et de rayon 2. P coupe (S) suivant un cercle (ζ). Quels sont le centre H et le rayon r de ce cercle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H(1 ; 1 ; 0) et r = √2"
+        },
+        {
+          "id": "b",
+          "text": "H(2 ; 2 ; 0) et r = √2"
+        },
+        {
+          "id": "c",
+          "text": "H(2 ; 2 ; 0) et r = 2 − √2",
+          "misconceptionTag": "math.esp.rayon-de-section-sans-pythagore"
+        },
+        {
+          "id": "d",
+          "text": "H(1 ; 1 ; 0) et r = 2 − √2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "d(I, P) = |3 + 3 − 4|/√2 = √2 < 2. Le centre est le projeté de I sur P : I + t(1 ; 1 ; 0) avec 6 + 2t = 4, t = −1, d'où H(2 ; 2 ; 0). Le rayon est r = √(4 − 2) = √2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Pour un réel α, (Sα) est la sphère d'équation x² + y² + z² − 2x cos α + 2y cos α − 2√2 z sin α − 6 = 0. Quels sont le centre J et le rayon de (Sα) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J(cos α ; −cos α ; √2 sin α), rayon 8"
+        },
+        {
+          "id": "b",
+          "text": "J(−cos α ; cos α ; −√2 sin α), rayon 2√2",
+          "misconceptionTag": "math.esp.centre-de-sphere-signe"
+        },
+        {
+          "id": "c",
+          "text": "J(−cos α ; cos α ; −√2 sin α), rayon 8"
+        },
+        {
+          "id": "d",
+          "text": "J(cos α ; −cos α ; √2 sin α), rayon 2√2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'équation s'écrit (x − cos α)² + (y + cos α)² + (z − √2 sin α)² = 6 + 2cos² α + 2sin² α = 8. Donc J(cos α ; −cos α ; √2 sin α) et le rayon vaut √8 = 2√2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit P le plan d'équation x + y − 4 = 0. Pour un réel α, (Sα) est la sphère de centre J(cos α ; −cos α ; √2 sin α) et de rayon 2√2. Calculer la distance d(J, P), arrondie au centième.",
+      "answerKey": {
+        "value": 2.83,
+        "tolerance": 0.01
+      },
+      "explanation": "d(J, P) = |cos α − cos α − 4|/√(1² + 1²) = 4/√2 = 2√2 ≈ 2,83. Cette distance est égale au rayon de (Sα) pour tout réel α : la sphère est tangente à P.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit P le plan d'équation x + y − 4 = 0. Pour un réel α, (Sα) est la sphère de centre J(cos α ; −cos α ; √2 sin α) et de rayon 2√2. On sait que d(J, P) = 2√2. Quel argument prouve que le point de contact est K(2 + cos α ; 2 − cos α ; √2 sin α) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K appartient à P et JK⃗ = (2 ; 2 ; 0) est normal à P"
+        },
+        {
+          "id": "b",
+          "text": "K appartient à P et la cote de K est égale à celle de J"
+        },
+        {
+          "id": "c",
+          "text": "JK⃗ = (2 ; 2 ; 0) est un vecteur normal au plan P"
+        },
+        {
+          "id": "d",
+          "text": "K appartient à P et JK⃗ = (2 ; 2 ; 0) dirige P",
+          "misconceptionTag": "math.esp.normal-et-directeur-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "xK + yK − 4 = 4 − 4 = 0 : K ∈ P. JK⃗(2 ; 2 ; 0) est colinéaire à la normale (1 ; 1 ; 0) : K est le projeté de J sur P, donc le point de contact de (Sα) et P (JK = 2√2).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit I(3 ; 3 ; 0) et K(2 + cos α ; 2 − cos α ; √2 sin α), où α est un réel. Calculer la distance IK.",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "IK⃗(cos α − 1 ; −cos α − 1 ; √2 sin α), donc IK² = (cos α − 1)² + (cos α + 1)² + 2sin² α = 2cos² α + 2 + 2sin² α = 4. D'où IK = 2, quel que soit α.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit P le plan d'équation x + y − 4 = 0. Soit (S) la sphère de centre I(3 ; 3 ; 0) et de rayon 2, et K(2 + cos α ; 2 − cos α ; √2 sin α) le point de contact de (Sα) avec P. À quel cercle fixe K appartient-il, quel que soit α ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le cercle de P de centre H(2 ; 2 ; 0) et de rayon 2"
+        },
+        {
+          "id": "b",
+          "text": "Le cercle de P de centre H(2 ; 2 ; 0) et de rayon √2"
+        },
+        {
+          "id": "c",
+          "text": "Le cercle de P de centre I(3 ; 3 ; 0) et de rayon 2"
+        },
+        {
+          "id": "d",
+          "text": "Le cercle de P de centre H(2 ; 2 ; 0) et de rayon 2√2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "K vérifie x + y = 4, donc K ∈ P, et IK² = 4, donc K ∈ (S). K appartient à P ∩ (S), le cercle de centre H(2 ; 2 ; 0) et de rayon √(4 − 2) = √2 (contrôle : HK² = 2cos² α + 2sin² α = 2).",
+      "difficulty": 3
+    }
+  ]
+}

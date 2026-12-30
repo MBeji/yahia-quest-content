@@ -22,6 +22,12 @@ Le moteur est dans `/home/user/engine` (son `content/` est un lien vers ce dép�
 - Vérifie **chaque** calcul par script (Python), et la fausseté de chaque distracteur.
 - `chapter.json` : garde la ligne « Sujets officiels de l'examen national … » de `sources[]` ; ajoute-la si elle manque (copie celle d'un chapitre voisin).
 
+- **Pas de fuite dans la mission** : en examen blanc, l'élève voit toutes les questions. Un « montrer que … » imprimé peut servir de donnée à la question suivante,
+  mais alors la question d'avant ne demande pas ce résultat : elle fait **justifier** (étapes à ordonner, argument, condition).
+- **Ton dossier de brouillon à toi** : `/tmp/claude-0/s/838869618967/scratchpad/auteur-<sujet>-<chapitres>/`. Le scratchpad est partagé : deux `gen.py`
+  s'y sont déjà écrasés.
+- Playwright : `executablePath: '/opt/pw-browsers/chromium'` si la version épinglée manque.
+
 ## Valider, depuis /home/user/engine
 `npm run -s content:check` · `npm run -s content:qa:strict` · `npm run -s content:figures:check` · `npm run -s content:tranche -- --changed --fresh` ;
 puis `node FableEtudes/36-gisement-examens-devoirs/outils/lot-lint.mjs <tes fichiers>` depuis ce dépôt. D'autres auteurs écrivent en même temps :
