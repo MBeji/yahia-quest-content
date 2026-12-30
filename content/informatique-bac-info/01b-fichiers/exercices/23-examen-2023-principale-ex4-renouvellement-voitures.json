@@ -8,11 +8,11 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une agence note pour chaque voiture : d (kilométrage initial), r (kilomètres par an) et m (kilométrage maximal prévu, m > d). Le kilométrage forme la suite U₁ = d, Uₙ = Uₙ₋₁ + r pour n ≥ 2.\nOn prend d = 10000, r = 40000 et m = 400000. Quel est le plus petit rang n tel que Uₙ ≥ m ?",
+      "prompt": "Une agence note pour chaque voiture : d (kilométrage initial), r (kilomètres par an) et m (kilométrage maximal prévu, m > d). Le kilométrage forme la suite U₁ = d, Uₙ = Uₙ₋₁ + r pour n ≥ 2.\nOn prend d = 20000, r = 30000 et m = 250000. Quel est le plus petit rang n tel que Uₙ ≥ m ?",
       "answerKey": {
-        "value": 11
+        "value": 9
       },
-      "explanation": "Uₙ = 10000 + (n − 1) × 40000. U₁₀ = 370000 est encore inférieur à m, et U₁₁ = 410000 le dépasse : n = 11. Attention : U₁ est la valeur de départ, donc 10 années se sont écoulées au rang 11. C'est le « 10 ans » de l'exemple du sujet ✓.",
+      "explanation": "Uₙ = 20000 + (n − 1) × 30000. U₈ = 230000 est encore inférieur à m, et U₉ = 260000 le dépasse : n = 9 ✓. Attention : U₁ est la valeur de départ, donc 8 années se sont écoulées au rang 9.",
       "difficulty": 2
     },
     {
