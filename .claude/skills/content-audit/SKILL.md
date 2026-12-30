@@ -109,7 +109,7 @@ Work file by file. For every question:
    a stem genuinely open to two readings = **[BLOCKER]** (overlaps item 4's double-answer rule).
 5. **Notation** — scan for Arabic-Indic digits `[٠-٩]` (must be zero — **[MAJOR]**), hyphen-as-minus
    in formulas, letter `x` as multiplication sign, non-SI units. **LaTeX anywhere = rendered raw**
-   (the app has no math renderer — see `math-and-notation.md`): any `\command` (regex `\\[a-zA-Z]+`)
+   (the app typesets plain text, never LaTeX — see `math-and-notation.md`): any `\command` (regex `\\[a-zA-Z]+`)
    in question strings **or** cours.md/resume.md = **[MAJOR]**; inline `$…$` (dollars display
    literally) = **[MAJOR]**; `$$ … $$` blocks are legal only with plain-Unicode content.
    In `ar` content, a **plain space between digit groups** (`\d \d{3}`
