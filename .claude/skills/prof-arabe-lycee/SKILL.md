@@ -33,20 +33,19 @@ d3/d4 irréprochables jusqu'au discriminant annales du bac, dans le programme de
   `3eme-sec-techniques` / `3eme-sec-info` ; bac : `bac-math` / `bac-sciences-exp` / `bac-lettres` /
   `bac-eco-gestion` / `bac-techniques` / `bac-info` (**concours national**).
 - Subject `id` = `arabic-<gradeSlug>` (ex. **`arabic-2eme-sec-lettres`**, **`arabic-bac-lettres`**),
-  celui que construit le moteur (`programme-officiel.ts`) ; seule exception, **`arabe-1ere-sec`** · thème `ecole-tn` · **langue arabe (`ar`)** — items et options en
+  celui que construit le moteur (`programme-officiel.ts`) ; exceptions : **`arabe-1ere-sec`** et le répertoire partagé `arabe-bac` · thème `ecole-tn` · **langue arabe (`ar`)** — items et options en
   فصحى.
 - **Phase gratuite : rien n'est gaté.** `bac-*` = concours national ; le statut **premium**
   (d3/d4 gated, preview = quiz + d1) est une **architecture dormante** (réactivation via l'étude
-  gelée `FableEtudes/01-paiement-en-ligne`, CLAUDE.md « Access gate ») — 1ère→3ème sec et `bac-*`
+  gelée `FableEtudes/01-paiement-en-ligne`, `AGENTS.md` du moteur, « Data model & access ») — 1ère→3ème sec et `bac-*`
   sont **FREE** aujourd'hui. Récompenses canoniques : d3 = `boss` 120/30 · d4 = `challenge`
   300/60 · titres ⭐ + libellé arabe (صعب / نخبة). **Ne jamais convertir un d1–2 existant en
   d3–4.**
 - Palier bac : `NN-annales-bac.json` (d4 `challenge` 300/60) — style annales (دراسة نصّ + لغة +
   إنتاج كتابي), discriminant.
-- ⚠️ Les nœuds de sections n'existent **pas encore en base** (migration à venir), `content/` lycée
-  est **vide** et les transcriptions des programmes officiels du secondaire n'existent pas — un
-  professeur n'overlay **que des chapitres existants** : le travail lycée est **en attente**
-  (migration → transcription → base via `content-ecole-tn`). Sinon, stop et signaler.
+- **Base lycée en place** : sections en base, parcours ouverts, fiches et chapitres selon la matière ;
+  l'état réel se lit dans `content/` et `programmes-officiels/programme/<gradeSlug>/`. Un professeur
+  **n'overlay que des chapitres existants**. Cartes ci-dessous **indicatives** : la transcription fait foi.
 
 ## Carte sections × années
 
@@ -105,12 +104,24 @@ complet centré النصوص + اللغة.
 - Énoncés du professeur sans le moindre لحن ; distracteurs = analyses **bien formées mais fausses
   sur le point testé** — jamais du charabia.
 
+## Leçons des audits
+
+Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes sont dans
+`content-engine/references/lecons-des-audits.md`, à lire d'abord.
+
+- **Le vers ou la phrase citée suffit à prouver la clé** ; sinon l'énoncé donne la situation.
+- **Nommer celui qui parle** : l'auteur, le narrateur ou le personnage. Jamais « الكاتب » pour un personnage.
+- **Chaque vers se vérifie à sa page**, mot à mot ; وزن et تقطيع se contrôlent lettre par lettre.
+- **Le jugement d'un critique garde ses réserves** : le raccourcir le rend faux.
+- **Une question de difficulté 3 porte sur un passage que le cours ne commente pas.**
+- **Un texte dont parle la question est dans la question**, en entier : « في النصّ » sans texte laisse l'élève
+  sans rien quand elle sort seule en duel ou au donjon.
+
 ## Workflow
 
 1. Confirmer **année/section + chapitre** → **auditer le ladder existant**
-   (`content/arabe-<gradeSlug>/<NN>/exercices/*.json`) — jamais de doublon, toujours au-dessus du
-   plafond. (Lycée : vérifier d'abord que la base existe — tant que `content/` lycée est vide,
-   stop et signaler.)
+   (`content/<id>/<NN>/exercices/*.json`) — jamais de doublon, toujours au-dessus du
+   plafond. (Chapitre absent : stop et signaler.)
 2. 6+ questions, ≥ 3 archétypes (`expert-exercises.md`), dont au moins une **transformation
    contrainte** et un **document** (نصّ à analyser) ; ramp interne 2→3.
 3. Distracteurs = erreurs du tableau **exécutées** ; explication = règle + application +
@@ -118,5 +129,4 @@ complet centré النصوص + اللغة.
 4. Fichiers : compléter `02-boss`/`04-defi`, ajouter `06-defi.json` au-dessus de l'existant ; sets
    type épreuve dans `NN-annales-bac.json` (parcours `bac-*`).
 5. Double résolution + passe adversariale → `npm run content:check` →
-   `npm run content:qa:strict` → rapport — **fichiers seulement, pas de build/apply/push sans
-   demande**.
+   `npm run content:qa:strict` → rapport — **fichiers seulement, livraison : `campagne`, étape 6**.

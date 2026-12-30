@@ -57,7 +57,7 @@ Non-school themes skip station 1 and follow their wrapper's rules (trilingual si
 
 ## 3. Prioritization rules (defaults — the human arbitrates)
 
-1. **Exam years first** (`6eme-base`, `9eme-base`, `bac`) — they are the paid concours products.
+1. **Exam years first** (`6eme-base`, `9eme-base`, `bac-*`) — they are the paid concours products.
 2. **Opened parcours next**: a grade whose parcours is `available` in prod with 0-chapter subjects
    is a live product hole (e.g. an opened grade with scaffolded-but-empty subjects beats a
    not-yet-opened cycle).
@@ -79,7 +79,7 @@ CNP transcription (school) or the wrapper's level model (CEFR for langues, etc.)
   for `cours.md` (every tested notion taught) and the quiz.
 - **Ladder plan per chapter**: quiz (gate) + `01-pratique` d1 + `03-revision` d2 free core;
   `02-boss` d3 + `04-defi` d4 ceiling (the parcours premium gate — dormant in the current free
-  phase, see CLAUDE.md "Access gate"); which interactive formats fit which chapter
+  phase, see the engine's `AGENTS.md`, "Data model & access"); which interactive formats fit which chapter
   (`interactive-formats.md` catalogue).
 - **Calibration notes**: age/level language bar, number ranges, trap taxonomy pointers (the
   matching prof-\* skill owns the detail).

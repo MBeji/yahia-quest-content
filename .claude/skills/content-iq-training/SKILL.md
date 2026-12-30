@@ -74,7 +74,7 @@ First read the content-engine skill and its references (`.claude/skills/content-
 - **Difficulty ladder + ⭐** as usual: quiz ⭐ (warm-up reasoning, d1–2) · `01-pratique` ⭐ (d1) ·
   `02-defi-logique` ⚔️ ⭐⭐⭐ (boss, d3) · optional `03-...` ⭐⭐ (d2) · `04-elite-qi` 👑 ⭐⭐⭐⭐
   (challenge, d4). Keep free progression at d1–2 (d3–4 are the premium-gate ceiling — dormant in
-  the current free phase, so nothing is actually gated today; see CLAUDE.md "Access gate"). 6 items
+  the current free phase, so nothing is actually gated today; see the engine's `AGENTS.md`, "Data model & access"). 6 items
   per exercise, 4 options.
 
 ## Figures — how to build them
@@ -97,4 +97,4 @@ comparable standalone figures, none marked).
 ## Then validate and stop
 
 `npm run content:check` → `npm run content:qa:strict` → report (theme/subject(s), domains, item counts,
-how many are visual, QA results, the build/apply/PR steps). Files only; don't build/apply or push unless asked.
+how many are visual, QA results). Files only. Delivery and publication follow `campagne`, step 6.

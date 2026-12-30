@@ -61,4 +61,4 @@ classic-riddle answer via web search, and cite sources in `sources[]` when used.
 ## Then validate and stop
 
 `npm run content:check` → `npm run content:qa:strict` → report (three subjects/chapters, skill(s)
-covered, counts per language, QA results, build/apply/PR steps). Don't build/apply or push unless asked.
+covered, counts per language, QA results). Delivery and publication follow `campagne`, step 6.

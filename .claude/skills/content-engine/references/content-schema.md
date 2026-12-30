@@ -51,8 +51,8 @@ anywhere else.
 > by the gate; leave it `false`/omit it. Every parcours is currently `is_premium=false` (2026-06-21
 > pivot + étude 15 Q-2), so **nothing is gated today**. The **free preview** (the chapter
 > comprehension quiz + every difficulty-1 mission) is what would still show on a premium parcours if
-> one is ever reactivated (frozen étude `FableEtudes/01-paiement-en-ligne`). See CLAUDE.md "Access
-> gate".
+> one is ever reactivated (frozen étude `FableEtudes/01-paiement-en-ligne`). See the engine's
+> `AGENTS.md`, "Data model & access".
 
 ## chapter.json
 
@@ -67,9 +67,8 @@ anywhere else.
 > Subject-level sibling: `subject.json` accepts an optional `manuels` array —
 > `[{ "code": "102306" }]`, one entry per PDF volume with an optional `label`
 > (e.g. `"الجزء الأول"`) — compiled into `subjects.manuel_refs` and surfaced as
-> the login-gated « Manuel officiel » card on the subject page. PDFs are
-> uploaded out-of-band (`scripts/manuel/upload-pdf.mjs`, private bucket
-> `manuel-eleve`, path `<code>.pdf`).
+> the « Manuel officiel » card on the subject page, open without login. The card
+> links to the CNP's own PDF; the platform hosts no copy.
 
 `cours.md` and `resume.md` are separate files, not fields.
 
@@ -234,10 +233,12 @@ après normalisation (casse, espaces, accents, tashkeel, hamza, chiffres arabo-i
 | `prompt`                           | string   | yes      | non-empty et **auto-suffisant** — aucune allusion à des propositions qui n'existent pas                        |
 | `answerKey.text`                   | string   | yes      | la réponse canonique — 1–60 caractères, **≤ 6 mots**, une seule ligne, toujours acceptée sans être répétée     |
 | `acceptedAnswers`                  | string[] | no       | les AUTRES formulations justes (voir ci-dessous) — ≤ 24 entrées                                                |
-| `expectedMistakes[].text`          | string   | no       | une erreur qu'on SAIT fréquente, en toutes lettres — ≤ 6 entrées ; le pendant du distracteur tagué             |
-| `expectedMistakes[].misconceptionTag` | string | no      | id du registre `content/misconceptions.json` (même vocabulaire fermé que les distracteurs `mcq`)              |
+| `expectedMistakes[].text`          | string   | yes¹     | une erreur qu'on SAIT fréquente, en toutes lettres — ≤ 6 entrées ; le pendant du distracteur tagué             |
+| `expectedMistakes[].misconceptionTag` | string | yes¹    | id du registre `content/misconceptions.json` (même vocabulaire fermé que les distracteurs `mcq`)              |
 | `explanation`                      | string   | yes      | même barre que `mcq`, **mais elle ne doit pas contenir la réponse littérale** (l'indice la révélerait)         |
 | `difficulty`                       | number   | no       | même sémantique que `mcq`                                                                                     |
+
+¹ Requis dans chaque entrée ; le tableau `expectedMistakes` lui-même est facultatif.
 
 **Les contraintes d'autorat sont BLOQUANTES** (`content:qa`, étude 20 R-12) — une `short_answer`
 hors clous n'est pas « imparfaite », elle est **injouable** : l'élève ne peut pas taper la réponse.

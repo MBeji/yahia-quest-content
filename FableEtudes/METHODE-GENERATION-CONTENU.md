@@ -38,7 +38,7 @@
 > ⚠️ **Deux dépôts depuis l'étude 24 (2026-07-20)** — à intégrer avant la première commande :
 >
 > - **`yahia-quest-content` (privé) = le corpus.** Tout ce que cette méthode écrit vit ici :
->   fiches `programmes-officiels/`, registre `suivi/`, `content/`, les 41 skills pédagogiques,
+>   fiches `programmes-officiels/`, registre `suivi/`, `content/`, les 43 skills,
 >   cette méthode. **Toutes les branches et toutes les PR de la campagne sont ici.**
 > - **`yahia-quest-arena` (public) = le moteur.** Aucun corpus dedans : les scripts
 >   (`npm run content:*`, `programme:*`), le schéma Zod, le compilateur SQL, `docs/`, AGENTS.md.
@@ -92,7 +92,7 @@ pour chaque UNITÉ de la file (couple niveau × matière, ou document libre) :
   si GENERATION = oui :
   LOT B — LE CONTENU : B1 brief + skills → puis PAR TRANCHE de ≤4 chapitres complets :
                        B2 génération (commit local par chapitre) → B3 gates + push
-                       → 1 PR → merge → apply-content dispatché + prod vérifiée
+                       → 1 PR → merge → publication automatique + prod vérifiée
                        → issue `content-drift` close (sinon la prod est en retard)
                        → tranche suivante, jusqu'à la matière complète
   contexte frais → on re-présente l'état et on DEMANDE l'unité suivante (§ Phase 0.4)
@@ -279,11 +279,11 @@ Notes par profil :
   base, `1` manuel base, `2` secondaire) · chiffres 2-3 = matière · chiffre 4 = classe (guide
   `502304` ↔ manuel `102304`). Téléchargement :
   `https://www.cnp.com.tn/arabic/PDF/<code>P00.pdf` (parfois `P01`/`P02`, multi-tomes) ; corpus
-  local déjà téléchargé : `cnp-officiel/CATALOGUE.md`. ⚠️ Le site CNP bloque parfois les
+  déjà téléchargé : dossier Drive `cnp-officiel`, inventaire `index.csv`. ⚠️ Le site CNP bloque parfois les
   requêtes automatisées (403/WAF) : demander les PDF au contributeur (champ `FICHIERS`) et
   **continuer la campagne** avec les couples suivants.
 - **ecole-secondaire.** Le corpus secondaire n'est pas indexé par les codes guides du cycle de
-  base : chercher d'abord `cnp-officiel/CATALOGUE.md`, puis le site CNP, sinon `FICHIERS`.
+  base : chercher d'abord dans le dossier Drive `cnp-officiel`, puis le site CNP, sinon `FICHIERS`.
   Manuel élève seul ⇒ il fait référence — le signaler explicitement dans la fiche. **Aucune
   source officielle trouvable ⇒ STOP** (jamais d'invention). En LOT B, les matières
   scientifiques s'écrivent en **français natif, dans le jargon des manuels officiels — jamais
@@ -874,7 +874,7 @@ Deux parades, l'une en amont, l'autre en aval (§ B3) :
      correction : le correcteur les remplace dans les questions qu'il touche.
   Le mandat complet, à donner tel quel à un correcteur par chapitre :
   `.claude/skills/content-engine/references/correction-cle-longue.md` — puis un auditeur par
-  chapitre en contexte vierge, avec `audit-correction.md` (§ B3), `content:gates -- --tranche`, PR, dispatch.
+  chapitre en contexte vierge, avec `audit-correction.md` (§ B3), `content:gates -- --tranche`, PR.
   ⚠️ La deuxième **ne fuit rien** : toutes les surfaces mélangent les options à l'affichage
   (`shuffleOptions`) — l'outil la rapporte comme **symptôme** d'écriture au gabarit, pas comme
   défaut à « corriger » en déplaçant des clés. La troisième ne remplace **jamais** l'audit
@@ -972,8 +972,8 @@ Le run garde la cible (refus si l'URL n'est pas la prod), prend un `pg_dump` ava
 applique chaque sujet en une transaction (`ON_ERROR_STOP`, idempotent : rejouer est sûr) et
 **journalise** dans `content_releases`. Vérifier le run vert **et** la ligne du journal, puis
 **tranche suivante** (branche fraîche depuis `origin/main` mergé, B2) — et quand la matière est
-finie, **reprendre la boucle** au couple suivant. Un contributeur externe sans droit de
-dispatch s'arrête au merge et le signale : la publication reste au responsable du dépôt.
+finie, **reprendre la boucle** au couple suivant. Un contributeur externe
+s'arrête au merge : la publication est automatique.
 
 ## Retoucher du contenu déjà écrit (ajouter un champ en masse)
 
@@ -1044,7 +1044,7 @@ Quand la file est épuisée (ou à l'arrêt propre), rapporter au contributeur :
 - par couple traité : lien PR LOT A / LOT B, profondeur atteinte, verdict R-7 (taille du
   sondage, corrections), **coût du lot** (T-9 — tokens in/out si exposés, sinon pages lues /
   volume écrit) ;
-- l'état de la **publication** (`apply-content` dispatché, run vert, ligne `content_releases`) et
+- l'état de la **publication** (`apply-content` automatique, run vert, ligne `content_releases`) et
   celui de l'**ouverture** (migration `open_*` du dépôt moteur portée, ou restant à faire — R-8) :
   ce sont les deux gestes qui rendent le travail visible aux élèves. Depuis le 2026-08-03, la
   publication a **une** garde — `content-drift.yml` tient une issue `content-drift` ouverte tant

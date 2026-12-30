@@ -57,7 +57,7 @@ _Les 60 comptes élève créés de mai au 14 novembre 2026, palier par palier (b
 
 ### Ce que le relevé du 14 novembre ajoute
 
-La session locale a lu Google Analytics, Search Console et Meta Business Suite ; son détail est en [annexe D](#m46485ysh2k.34010).
+La session locale a lu Google Analytics, Search Console et Meta Business Suite ; son détail est en [annexe D](#annexe-d--état-des-lieux-session-locale-14-novembre-2026).
 
 | Constat | Chiffre | Ce qu'on en tire |
 | --- | --- | --- |

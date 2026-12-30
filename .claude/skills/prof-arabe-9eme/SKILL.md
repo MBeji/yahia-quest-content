@@ -102,4 +102,4 @@ description: >-
 4. الملفّات: إكمال `02-boss`/`04-defi`، أو `06-defi-concours.json` فوق الموجود؛ نماذج المناظرة في
    `11-annales-subur` (بالتّنسيق مع الدّراسة 36).
 5. حلّ مزدوج + تمريرة تفنيديّة → `npm run content:check` → `npm run content:qa:strict` → تقرير —
-   **ملفّات فقط، دون build/apply/push إلّا بطلب**.
+   **ملفّات فقط، التسليم: `campagne`، المرحلة 6**.

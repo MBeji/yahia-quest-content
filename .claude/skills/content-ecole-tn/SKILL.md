@@ -49,9 +49,9 @@ This skill only adds the school-specific rules.
 The authoritative scope is the **national CNP program**. It is now **transcribed once** into a
 **persistence layer** (`content/programmes-officiels/programme/<gradeSlug>/<matière>.md`) by a
 dedicated session, so generation **consumes that transcription instead of re-reading the scans**.
-Start with the index at [`content/programmes-officiels/`](content/programmes-officiels/) → its
-[`README.md`](content/programmes-officiels/README.md) (precedence policy, CNP-corpus location +
-`CATALOGUE.md`, subject-`id` convention).
+Start with the index at [`content/programmes-officiels/`](../../../content/programmes-officiels/) → its
+[`README.md`](../../../content/programmes-officiels/README.md) (precedence policy, CNP-corpus location,
+subject-`id` convention).
 
 > **⭐ Combined official sources (every grade).** A CNP unit is **not** just the teacher guide: the
 > **manuel élève** (student textbook) is an **indispensable complement** to the teacher guide for fuller,
@@ -69,17 +69,17 @@ Precedence, for any grade+subject:
    structured transcription **combining the teacher guide (scope, محاور, progression, in/out-of-scope
    bornes) AND the manuel élève (lessons, examples, exercises, depth)**. **This is the scope + content
    source for generation.** Spec + work-list:
-   [`programme/README.md`](content/programmes-officiels/programme/README.md) ·
-   [`programme/_INDEX.md`](content/programmes-officiels/programme/_INDEX.md).
+   [`programme/README.md`](../../../content/programmes-officiels/programme/README.md) ·
+   [`programme/_INDEX.md`](../../../content/programmes-officiels/programme/_INDEX.md).
    ⛔ **Do NOT render→vision the CNP scans from the generation track** — scanning is owned by the
    persistence-layer session (it transcribes once; we consume, avoiding duplicate vision work). If the
    transcription for the (grade, subject) is **not yet produced**, the unit is **blocked on the
    persistence layer**: check `programme/_INDEX.md` and request/await its transcription — never scan as a
    workaround.
-2. **CNP corpus scans** (`YahiaAcademy/cnp-officiel/`, sibling of the repo) — the **ultimate authority**
+2. **CNP corpus scans** (Google Drive folder `cnp-officiel`) — the **ultimate authority**
    and the **two sources** the transcription is made from, **combined**: **teacher guide** / الدليل
    المرجعي = program (scope/progression); student **manuel élève** = content/examples/exercises/depth;
-   `CATALOGUE.md` maps grade×subject → both files. Re-verifiable here via the transcription's cited pages
+   `programmes-officiels/suivi/corpus-cnp.json` maps grade×subject → both files. Re-verifiable here via the transcription's cited pages
    (per source). **Reading the scans is the persistence session's job, not generation's.**
 3. **Taybah school files** (`programmes-officiels/taybah/<gradeSlug>.md`) — **verification + detail
    complement** only: the kids' school **trimester sequencing** and a cross-check. **Never** use them to
@@ -90,7 +90,7 @@ Precedence, for any grade+subject:
 - **Grade + subject → scope source (authoritative)** → read
   `programmes-officiels/programme/<gradeSlug>/<matière>.md` (the persistence transcription); this sets the
   authoritative scope. If it doesn't exist yet, the unit is blocked on the persistence layer
-  (`programme/_INDEX.md`) — don't scan the corpus here. (`cnp-officiel/CATALOGUE.md` maps
+  (`programme/_INDEX.md`) — don't scan the corpus here. (`programmes-officiels/suivi/corpus-cnp.json` maps
   grade×subject → the underlying CNP files, for traceability.)
 - **Grade** → the `gradeSlug` (e.g. `1ere-base`, `9eme-base`, `bac`). See `content-engine/references/themes-and-trilingual.md`.
 - **School (verification, optional)** → if the content targets a specific school (e.g. _Taybah Primaire_),
@@ -260,5 +260,4 @@ field: `content-engine/references/manuel-valorisation.md` (étude 21).
 coverage vs the grade manifest under `content/programmes-officiels/manifest/` — flags missing
 subjects/chapters, off-program chapters, and incomplete chapters; codify the chapter list there while
 reading the CNP guide) → report (files created, grade/subject, official-program coverage, anything
-flagged off-program, QA + audit results, and the build/apply/PR steps for the human). Do not build/apply
-or push unless asked.
+flagged off-program, QA + audit results). Delivery and publication follow `campagne`, step 6.

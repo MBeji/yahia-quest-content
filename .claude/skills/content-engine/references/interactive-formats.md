@@ -11,9 +11,9 @@ Two tiers — know which one you are authoring for:
 - **Tier A — QCM-native (author these now).** Formats fully expressible in the current schema
   (`options: [{id,text}]` + `correctOption` + server-side string-equality scoring). Everything in
   this file is Tier A.
-- **Tier B — engine-native types** (numeric input, drag-&-drop ordering/matching, multi-select),
-  specified in `docs/interactive-question-types.md`. **All three phases have shipped:
-  `numeric`, `ordering`, `matching` and `multi` are ALL authorable now** (shapes and
+- **Tier B — engine-native types** (numeric input, drag-&-drop ordering/matching, multi-select, free
+  text), specified in `docs/interactive-question-types.md`. **All have shipped:
+  `numeric`, `ordering`, `matching`, `multi` and `short_answer` are ALL authorable now** (shapes and
   authoring rules in `content-schema.md`). For NEW content, prefer native `ordering`/
   `matching`/`multi` over this file's QCM-encoded permutation/multi-select-as-mcq formats —
   the encoded variants stay valid for existing content. Tier B is fully shipped; there is no
@@ -27,7 +27,7 @@ Source: `src/features/quest/components/exercise-player.tsx`, `src/shared/lib/fig
 | capability             | status    | authoring consequence                                                                                                                                        |
 | ---------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Inline SVG             | ✅        | **one `<svg>` max per field** (prompt, each option `text`, explanation); DOMPurify SVG profile; no `<image>`, no external refs                               |
-| Markdown / rich text   | ❌        | plain text only — structure with line breaks, `•`, `→`, ①②③, never `**bold**`                                                                                |
+| Markdown / rich text   | ❌        | plain text; only a data table (header, separator, rows) is rendered — structure with line breaks, `•`, `→`, ①②③, never `**bold**`                            |
 | Images (`<img>`, URLs) | ❌        | draw it as SVG or describe it in words                                                                                                                       |
 | RTL Arabic + LTR math  | ✅        | bidi-safe: standard digits/equations are auto-isolated (`math-and-notation.md`)                                                                              |
 | Option shuffling       | ✅ always | options are **reshuffled** with display letters A–D; **never** reference "option A" or rely on option order — label things inside the text (①②③, step names) |

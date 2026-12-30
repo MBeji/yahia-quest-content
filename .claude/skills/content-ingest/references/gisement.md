@@ -31,8 +31,7 @@ site qui interdit l'accès automatisé se lit à la main ou pas du tout.
 
 Snapshots hors git (SHA-256 au registre). Sur les fichiers écrits : **zéro plage de ≥ 8 mots** commune
 avec une source ; une question qui partage **≥ 3 nombres non triviaux** avec un même exercice source se
-réécrit, coïncidence ou non (`content:gisement:controle --sources <snapshots> <fichiers>` quand il
-existe, sinon le script de session équivalent). Une ligne de lecteur qui porte un nombre, un contexte ou
+réécrit, coïncidence ou non (`npm run content:gisement:controle -- --sources <snapshots> <fichiers>`). Une ligne de lecteur qui porte un nombre, un contexte ou
 une phrase de la source se réécrit avant d'entrer dans git.
 
 ## Registre du couple

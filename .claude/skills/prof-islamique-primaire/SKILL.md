@@ -83,4 +83,4 @@ description: >-
    ⚠️ راجع كلّ آية حرفًا بحرف على رواية قالون.
 4. الملفّات: إكمال `02-boss`/`04-defi`، أو `06-defi.json` فوق الموجود.
 5. تحقّق مزدوج (شرعيّ + قالون) + تمريرة تفنيديّة → `npm run content:check` →
-   `npm run content:qa:strict` → تقرير — **ملفّات فقط، دون build/apply/push إلّا بطلب**.
+   `npm run content:qa:strict` → تقرير — **ملفّات فقط، التسليم: `campagne`، المرحلة 6**.

@@ -31,7 +31,7 @@ standard (« Calcule le PGCD de 24 et 36 »), une formulation qui n'appartient �
 Trois interdits ne bougent pas, quel que soit le régime (R-11) :
 
 - **jamais de bitmap ni de scan** de manuel dans le contenu versionné — les scans vivent
-  exclusivement dans les buckets privés gated (`manuel-eleve`, `manuel-pages`) ;
+  exclusivement dans le bucket privé gated `manuel-pages` ;
 - **jamais de reprise verbatim d'un extrait littéraire** cité par un manuel de langue : ce sont
   des œuvres d'auteurs sous droits propres. Les questions se réécrivent autour de la notion, ou
   sur des textes originaux maison ;
@@ -129,7 +129,7 @@ C'est la forme de la réponse, pas le thème, qui décide du format. Chaque cibl
   moins une question d1–2 l'interroge.
 - **R-9 — Ancrage chapitre.** Toute matière école dont le manuel figure au corpus déclare
   `chapter.manuel {code, pages}` sur **chacun** de ses chapitres. C'est ce qui alimente la galerie
-  de pages et le rapport de couverture. Les codes viennent du `CATALOGUE.md` du corpus.
+  de pages et le rapport de couverture. Les codes viennent de `programmes-officiels/suivi/corpus-cnp.json`.
 - **R-10 — Langue & notation.** Contenu école monolingue dans la langue officielle d'instruction.
   La reprise **convertit** la typographie vers le standard app : chiffres occidentaux 0–9 même
   quand le manuel imprime ٠١٢٣, équations LTR, unités SI, U+00A0 dans les groupes de chiffres

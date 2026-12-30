@@ -10,8 +10,7 @@ the precedent: Arabic prose around standard math. Never "arabize" the math itsel
 - Always `0 1 2 3 4 5 6 7 8 9`. **Never Arabic-Indic digits** (`٠١٢٣٤٥٦٧٨٩`) — not in prompts,
   options, explanations, titles, cours.md, resume.md, or SVG figures. This applies to Arabic
   content too (math, sciences, but also dates and quantities in arabe/culture-générale).
-- The QA tooling only _folds_ Arabic-Indic digits for comparison; it does not reject them — you
-  enforce this rule at authoring time, and `content-audit` flags violations in existing content.
+- `content:qa` rejects Arabic-Indic digits as an `[error]`.
 
 ## Equations & expressions — standard international notation, LTR
 
@@ -54,7 +53,7 @@ the precedent: Arabic prose around standard math. Never "arabize" the math itsel
   **coupée entre deux lignes** par le navigateur, et comme l'algorithme bidi réordonne chaque
   ligne pour elle-même, l'élève lisait deux moitiés de formule mélangées à l'arabe. Le rendu ne
   coupe plus une formule (arena, `.math-run`) — mais la règle d'écriture reste, pour la
-  lisibilité. `content:qa` la porte (`auditInlineEquation`), en `[warn]` le temps de la campagne.
+  lisibilité. `content:qa` la porte (`auditInlineEquation`), en `[error]`.
 
   **Ce qui n'est PAS visé, et doit rester dans la phrase** : la DONNÉE citée dans le récit d'un
   problème — `صخرة كتلتها m = 1500 g`, `ρ = 0.7 g/cm³`, `M(S) = 32 g/mol`, `BC = 10 cm` — et
@@ -101,7 +100,7 @@ the precedent: Arabic prose around standard math. Never "arabize" the math itsel
   2026-12-26: before, it was drawn `°90` in every Arabic sentence.
 - **An Arabic function name keeps its argument**: `جتا(30°) = √3/2`, `جا²(x) + جتا²(x) = 1`,
   `م.م.ق(8 ; 12) = 4` — name, argument, sign, value, in reading order. The list is closed (جا، جتا، ظا،
-  م.م.ق، م.م.أ): glue the parenthesis to the name, never put a space before it.
+  م.م.ق، م.م.أ، ق.م.أ): glue the parenthesis to the name, never put a space before it.
 
 ## No LaTeX anywhere — the app has no math renderer
 
@@ -192,22 +191,16 @@ number/symbol or the root in words), and for the **Arabic comma `،` (U+060C) in
 group** (a set/interval/tuple separator — must be zero: use `;`), and for a **spaced signed
 number** in `ar` prose (a sign flanked by spaces where a _signed number_ is meant, `= − 5` /
 `إذن − 5`, rather than a subtraction — write it tight `−5`). The `content-audit` skill performs the
-same scans on existing content, and `content:qa` fails strict on the Arabic-radicand, the
+same scans on existing content, and `content:qa` fails strict on Arabic-Indic digits, LaTeX, the Arabic-radicand, the
 Arabic-comma-in-math **and** the **split-number** patterns — the last one added 2026-07-16
 (`auditRtlNotation`), after a `::: figure` caption shipped with a plain space and rendered
 «العدد 758 3». The scan below is no longer the only net under this rule.
 
-**Three recurring U+00A0 traps** (seen authoring multi-digit Arabic content):
+**A recurring U+00A0 trap** (seen authoring multi-digit Arabic content):
 
-1. **The file-write path can silently flatten U+00A0 → a plain space.** So re-run the `\d \d{3}` scan
-   _after_ writing each file and re-inject U+00A0 (e.g. a byte-level rewrite) wherever a plain space
-   reappeared — otherwise the bidi swap ships.
-2. **Group consistently across option, prompt and explanation.** An _option_ left ungrouped (`308000`)
-   while its prompt/explanation is grouped (`308 000`) trips `content:qa`'s «answer value not echoed»
-   warning — that check's number-extractor splits on the U+00A0, so the two forms no longer match.
-   Group (or leave ungrouped) the **same way** everywhere in a question.
-3. **A `numeric` key ≥ 10 000 is always ungrouped** — `answerKey.value` is a JSON number (`55300`),
-   so an explanation that only writes `55 300` (U+00A0) trips the same «not echoed» warning, and
-   the prompt can't be regrouped to match. Keep the grouped form in the reasoning, and end the
-   explanation by restating the value as typed, e.g. «نكتب الجواب في الخانة: 55300.» — seen on
-   the primary-school `حساب ذهني` missions (2026-11, math-4eme…6eme).
+- **The file-write path can silently flatten U+00A0 → a plain space.** So re-run the `\d \d{3}` scan
+  _after_ writing each file and re-inject U+00A0 (e.g. a byte-level rewrite) wherever a plain space
+  reappeared — otherwise the bidi swap ships.
+
+Grouped and ungrouped forms of one number (`308 000` / `308000`, `numeric` key included) count as
+the same value for `content:qa`'s «answer value not echoed» check since 2026-12-30.
