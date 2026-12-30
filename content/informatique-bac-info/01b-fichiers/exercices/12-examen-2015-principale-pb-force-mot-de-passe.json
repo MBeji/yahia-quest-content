@@ -32,15 +32,15 @@
     },
     {
       "type": "ordering",
-      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nLe fichier texte Motspass.txt (nom logique T) contient un mot de passe par ligne. Le fichier ForceMDP.dat (nom logique FD) reçoit des enregistrements e formés des champs mot, score et force. Les fonctions Score (mot) et Force (score) sont écrites. Remettre dans l'ordre le corps de la boucle « Tant que Non Fin_fichier (T) ».\nNotation de l'époque : FN devant un nom appelle une fonction (aujourd'hui : son nom seul) ; Lire_nl lit une ligne (aujourd'hui : Lire_ligne).",
+      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nLe fichier texte Motspass.txt (nom logique T) contient un mot de passe par ligne. Le fichier ForceMDP.dat (nom logique FD) reçoit des enregistrements e formés des champs mot, score et force. Les fonctions Score (mot) et Force (score) sont écrites. Remettre dans l'ordre le corps de la boucle « Tant que Non Fin_fichier (T) ».",
       "options": [
         {
           "id": "a",
-          "text": "e.force ← FN Force (e.score)"
+          "text": "e.force ← Force (e.score)"
         },
         {
           "id": "b",
-          "text": "Lire_nl (T, e.mot)"
+          "text": "Lire_ligne (T, e.mot)"
         },
         {
           "id": "c",
@@ -48,7 +48,7 @@
         },
         {
           "id": "d",
-          "text": "e.score ← FN Score (e.mot)"
+          "text": "e.score ← Score (e.mot)"
         }
       ],
       "answerKey": {
@@ -115,7 +115,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nForceMDP.dat (nom logique FD), ouvert, contient un enregistrement (mot, score, force) par mot de passe. MDPfort.txt (nom logique M) doit recevoir les mots « Très fort », une ligne vide, puis les mots « Fort ».\nUn premier parcours de FD jusqu'à Fin_fichier (FD) écrit les « Très fort », puis on exécute Ecrire_nl (M, \"\"). Quelle instruction placer avant le second parcours de FD ?",
+      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nForceMDP.dat (nom logique FD), ouvert, contient un enregistrement (mot, score, force) par mot de passe. MDPfort.txt (nom logique M) doit recevoir les mots « Très fort », une ligne vide, puis les mots « Fort ».\nUn premier parcours de FD jusqu'à Fin_fichier (FD) écrit les « Très fort », puis on exécute Ecrire_nl (M, \"\"). Quelle instruction placer avant le second parcours de FD ?\nNotation de l'époque : Recréer (FD) s'écrit aujourd'hui Ouvrir (nom, FD, \"wb\") ; Recréer (M) s'écrit Ouvrir (nom, M, \"w\") ; Pointer (FD, n) : aller à l'élément n° n (hors programme actuel) ; Taille_fichier (FD) : nombre d'éléments (hors programme actuel).",
       "options": [
         {
           "id": "a",

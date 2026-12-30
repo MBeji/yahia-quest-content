@@ -82,7 +82,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Gobelet = Enregistrement (balle : Booléen ; couleur : Chaîne[10]). Les variables g1, g2 et g3 sont de type Gobelet.\nProgramme Jeux :\ng1.balle ← Vrai ; g2.balle ← Faux ; g3.balle ← Faux\nN ← aléatoire (10) + 1\nPour i de 1 à N Faire\n  jeu1 (g1, g2) ; jeu2 (g2, g3) ; jeu1 (g3, g1)\nFin Pour\nEnfin, on affiche « Balle sous gobelet k », où k est le gobelet dont le champ balle est Vrai.\nDEF PROC jeu1 (Var x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nDEF PROC jeu2 (x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nQuel message est affiché pour N = 1 ?\nNotation de l'époque : DEF PROC annonce une procédure ; Var devant des paramètres veut dire qu'ils sont modifiés (aujourd'hui : @x, @y).",
+      "prompt": "Gobelet = Enregistrement (balle : Booléen ; couleur : Chaîne[10]). Les variables g1, g2 et g3 sont de type Gobelet.\nProgramme Jeux :\ng1.balle ← Vrai ; g2.balle ← Faux ; g3.balle ← Faux\nN ← aléatoire (10) + 1\nPour i de 1 à N Faire\n  jeu1 (g1, g2) ; jeu2 (g2, g3) ; jeu1 (g3, g1)\nFin Pour\nEnfin, on affiche « Balle sous gobelet k », où k est le gobelet dont le champ balle est Vrai.\nDEF PROC jeu1 (Var x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nDEF PROC jeu2 (x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nQuel message est affiché pour N = 1 ?\nNotation de l'époque : DEF PROC jeu1 (Var x, y : Gobelet) s'écrit aujourd'hui Procédure jeu1 (@x, @y : Gobelet).",
       "options": [
         {
           "id": "a",
@@ -103,7 +103,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Gobelet = Enregistrement (balle : Booléen ; couleur : Chaîne[10]). Les variables g1, g2 et g3 sont de type Gobelet.\nProgramme Jeux :\ng1.balle ← Vrai ; g2.balle ← Faux ; g3.balle ← Faux\nN ← aléatoire (10) + 1\nPour i de 1 à N Faire\n  jeu1 (g1, g2) ; jeu2 (g2, g3) ; jeu1 (g3, g1)\nFin Pour\nEnfin, on affiche « Balle sous gobelet k », où k est le gobelet dont le champ balle est Vrai.\nDEF PROC jeu1 (Var x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nDEF PROC jeu2 (x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nParmi les valeurs de N proposées, lesquelles font afficher « Balle sous gobelet 1 » ? (plusieurs réponses)",
+      "prompt": "Gobelet = Enregistrement (balle : Booléen ; couleur : Chaîne[10]). Les variables g1, g2 et g3 sont de type Gobelet.\nProgramme Jeux :\ng1.balle ← Vrai ; g2.balle ← Faux ; g3.balle ← Faux\nN ← aléatoire (10) + 1\nPour i de 1 à N Faire\n  jeu1 (g1, g2) ; jeu2 (g2, g3) ; jeu1 (g3, g1)\nFin Pour\nEnfin, on affiche « Balle sous gobelet k », où k est le gobelet dont le champ balle est Vrai.\nDEF PROC jeu1 (Var x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nDEF PROC jeu2 (x, y : Gobelet) : b ← x.balle ; x.balle ← y.balle ; y.balle ← b\nParmi les valeurs de N proposées, lesquelles font afficher « Balle sous gobelet 1 » ? (plusieurs réponses)\nNotation de l'époque : DEF PROC jeu1 (Var x, y : Gobelet) s'écrit aujourd'hui Procédure jeu1 (@x, @y : Gobelet).",
       "options": [
         {
           "id": "a",

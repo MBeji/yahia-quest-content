@@ -7,7 +7,7 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Un élève termine son écriture par F.close, sans parenthèses. Quelle instruction Python traduit correctement Fermer (F) ?",
+      "prompt": "Quelle instruction Python traduit Fermer (F) ?",
       "options": [
         {
           "id": "a",
@@ -19,7 +19,7 @@
         },
         {
           "id": "c",
-          "text": "F.closed"
+          "text": "F.close"
         },
         {
           "id": "d",
@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La fermeture est F.close(), avec les parenthèses : sans elles, la fonction n'est pas appelée et le fichier reste ouvert ✓. close(F) n'est pas la forme attendue. F.closed ne ferme rien. Fermer est le mot de l'algorithme, pas de Python.",
+      "explanation": "La fermeture est F.close(), avec les parenthèses ✓. F.close sans parenthèses n'appelle pas la fonction : le fichier reste ouvert. close(F) n'est pas la forme attendue. Fermer est le mot de l'algorithme, pas de Python.",
       "difficulty": 1
     },
     {
@@ -123,11 +123,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Les deux premières lignes perdent leur marque de fin : 8 et 12. La dernière n'en a pas : on lui retire le chiffre 5, il reste 1. La somme vaut 8 + 12 + 1 = 21 ✓. La valeur 35 suppose que le code ne coupe que les marques de fin. La valeur 20 oublie la dernière ligne. Il faut tester le dernier caractère avant de couper.",
+      "explanation": "Les deux premières lignes perdent leur marque de fin : 8 et 12. La dernière n'en a pas : on lui retire le chiffre 5, il reste 1. La somme vaut 8 + 12 + 1 = 21 ✓. La valeur 35 suppose que le code ne coupe que les marques de fin. La valeur 20 oublie la dernière ligne. La valeur 23 oublie le 12. Il faut tester le dernier caractère avant de couper.",
       "difficulty": 2
     },
     {
-      "prompt": "stock.dat contient 30 éléments. On veut les compter, mais le code ouvre en \"wb\" :\n```python\nF = open(\"stock.dat\", \"wb\")\nn = 0\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        x = load(F)\n        n = n + 1\n    except:\n        Fin_fichier = True\nF.close()\nprint(n)\n```\nQue se passe-t-il ?",
+      "prompt": "stock.dat contient 30 éléments. On veut les compter, mais le code ouvre en \"wb\" :\n```python\nfrom pickle import load\nF = open(\"stock.dat\", \"wb\")\nn = 0\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        x = load(F)\n        n = n + 1\n    except:\n        Fin_fichier = True\nF.close()\nprint(n)\n```\nQue se passe-t-il ?",
       "options": [
         {
           "id": "a",

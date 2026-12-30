@@ -7,7 +7,7 @@
   "displayOrder": 7,
   "questions": [
     {
-      "prompt": "La ligne 1 d'une matrice M doit recevoir des chiffres tirés au hasard, de 1 à 9. Aléa (k) rend un entier au hasard compris entre 0 et k − 1. Quelle instruction, placée dans la boucle sur c, convient ?\nNotation de l'époque : les indices partent de 1 ; Recréer crée un fichier vide (aujourd'hui : mode \"w\").",
+      "prompt": "La ligne 1 d'une matrice M doit recevoir des chiffres tirés au hasard, de 1 à 9. Aléa (k) rend un entier au hasard compris entre 0 et k − 1. Quelle instruction, placée dans la boucle sur c, convient ?\nNotation de l'époque : les indices de M partent de 1.",
       "options": [
         {
           "id": "a",
@@ -40,7 +40,7 @@
         },
         {
           "id": "b",
-          "text": "Ouvrir (f), puis lire chaque ligne et afficher celles qui conviennent"
+          "text": "Rouvrir (f) en mode \"r\", puis lire chaque ligne et afficher celles qui conviennent"
         },
         {
           "id": "c",
@@ -52,7 +52,7 @@
         },
         {
           "id": "e",
-          "text": "Recréer (f), puis écrire une ligne par diagonale"
+          "text": "Ouvrir (f) en mode \"w\", puis écrire une ligne par diagonale"
         }
       ],
       "answerKey": {
@@ -63,7 +63,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nAvec n = 6, la ligne 2 contient 20, 18, 13, 12 et 4. Que vaut M[3, 2] ?",
+      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nAvec n = 6, la ligne 2 contient 20, 18, 13, 12 et 4. Que vaut M[3, 2] ?\nNotation de l'époque : les indices de M partent de 1.",
       "answerKey": {
         "value": 47
       },
@@ -71,7 +71,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nPour chaque case M[l, c], on exécute S ← 0, puis une boucle sur k qui ajoute M[l−1, k] à S, puis M[l, c] ← S. Quelles sont les bornes de k ?",
+      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nPour chaque case M[l, c], on exécute S ← 0, puis une boucle sur k qui ajoute M[l−1, k] à S, puis M[l, c] ← S. Quelles sont les bornes de k ?\nNotation de l'époque : les indices de M partent de 1.",
       "options": [
         {
           "id": "a",
@@ -95,7 +95,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nLa ligne k du fichier texte reçoit, de haut en bas, les éléments de la k-ième diagonale : M[1, k], puis M[2, k−1], et ainsi de suite jusqu'à M[k, 1]. Pour i de 1 à k, quel élément faut-il ajouter à la fin de la chaîne ?",
+      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nLa ligne k du fichier texte reçoit, de haut en bas, les éléments de la k-ième diagonale : M[1, k], puis M[2, k−1], et ainsi de suite jusqu'à M[k, 1]. Pour i de 1 à k, quel élément faut-il ajouter à la fin de la chaîne ?\nNotation de l'époque : les indices de M partent de 1.",
       "options": [
         {
           "id": "a",
@@ -120,7 +120,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nUn élève écrit :\nPour l de 2 à n Faire\n  S ← 0\n  Pour c de 1 à n − l + 1 Faire\n    Pour k de c à la dernière case remplie de la ligne l − 1 Faire S ← S + M[l−1, k]\n    M[l, c] ← S\n  Fin Pour\nFin Pour\nAvec n = 6 et la ligne 1 égale à 2, 5, 1, 8, 3, 1, quelle valeur ce programme range-t-il dans M[2, 2] ?",
+      "prompt": "M est une matrice carrée n × n. Sa ligne 1 reçoit des chiffres au hasard. Pour l ≥ 2, la ligne l a n − l + 1 cases, et M[l, c] est la somme des éléments de la ligne l − 1, de la colonne c jusqu'à sa dernière case remplie.\nUn élève écrit :\nPour l de 2 à n Faire\n  S ← 0\n  Pour c de 1 à n − l + 1 Faire\n    Pour k de c à la dernière case remplie de la ligne l − 1 Faire S ← S + M[l−1, k]\n    M[l, c] ← S\n  Fin Pour\nFin Pour\nAvec n = 6 et la ligne 1 égale à 2, 5, 1, 8, 3, 1, quelle valeur ce programme range-t-il dans M[2, 2] ?\nNotation de l'époque : les indices de M partent de 1.",
       "answerKey": {
         "value": 38
       },
@@ -128,7 +128,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Chaque ligne ch d'un fichier texte est formée de chiffres. On doit l'afficher seulement si elle contient au moins quatre chiffres différents. Pos (x, ch) rend la position du caractère x dans ch, ou 0 s'il est absent. Quelle méthode donne toujours la bonne décision ?",
+      "prompt": "Chaque ligne ch d'un fichier texte est formée de chiffres. On doit l'afficher seulement si elle contient au moins quatre chiffres différents. Pos (x, ch) rend la position du caractère x dans ch, ou 0 s'il est absent. Quelle méthode donne toujours la bonne décision ?\nNotation de l'époque : Pos rend 0 si rien n'est trouvé (aujourd'hui : −1).",
       "options": [
         {
           "id": "a",

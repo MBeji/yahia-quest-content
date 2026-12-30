@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le fichier de données Joueurs.dat contient deux fiches : (Sana, 12) puis (Ali, 9). F est ce fichier ouvert en \"rb\". On exécute :\n```python\nFt = open(\"liste.txt\", \"w\")\nfor i in range(2):\n    e = load(F)\n    Ft.write(e[\"nom\"] + \" \" + str(e[\"pts\"]))\nFt.close()\n```\nQue contient liste.txt ?",
+      "prompt": "Le fichier de données Joueurs.dat contient deux fiches de champs nom et pts : (Sana, 12) puis (Ali, 9). F est ce fichier ouvert en \"rb\". On exécute :\n```python\nfrom pickle import load\nFt = open(\"liste.txt\", \"w\")\nfor i in range(2):\n    e = load(F)\n    Ft.write(e[\"nom\"] + \" \" + str(e[\"pts\"]))\nFt.close()\n```\nQue contient liste.txt ?",
       "options": [
         {
           "id": "a",
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le fichier de données F, ouvert en \"rb\", contient 4, 9, 6, 2, 8. On exécute :\n```python\ns = 0\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        x = load(F)\n        s = s + x\n        y = load(F)\n        s = s - y\n    except:\n        Fin_fichier = True\nprint(s)\n```\nQue s'affiche-t-il ?",
+      "prompt": "Le fichier de données F, ouvert en \"rb\", contient 4, 9, 6, 2, 8. On exécute :\n```python\nfrom pickle import load\ns = 0\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        x = load(F)\n        s = s + x\n        y = load(F)\n        s = s - y\n    except:\n        Fin_fichier = True\nprint(s)\n```\nQue s'affiche-t-il ?",
       "options": [
         {
           "id": "a",
@@ -79,7 +79,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Eleves.dat contient des fiches à deux champs, nom et moy. Trois élèves ont au moins 10, mais ce code affiche 0 :\n```python\nF = open(\"Eleves.dat\", \"rb\")\nnb = 0\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        e = load(F)\n        if e[\"moyenne\"] >= 10:\n            nb = nb + 1\n    except:\n        Fin_fichier = True\nF.close()\nprint(nb)\n```\nPourquoi ?",
+      "prompt": "Eleves.dat contient des fiches à deux champs, nom et moy. Trois élèves ont au moins 10, mais ce code affiche 0 :\n```python\nfrom pickle import load\nF = open(\"Eleves.dat\", \"rb\")\nnb = 0\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        e = load(F)\n        if e[\"moyenne\"] >= 10:\n            nb = nb + 1\n    except:\n        Fin_fichier = True\nF.close()\nprint(nb)\n```\nPourquoi ?",
       "options": [
         {
           "id": "a",

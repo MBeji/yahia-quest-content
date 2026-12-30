@@ -7,23 +7,23 @@
   "displayOrder": 17,
   "questions": [
     {
-      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nQuelles déclarations conviennent à TM, à M et à un chemin ch ?\nNotation de l'époque : les indices partent de 1 ; Pos rend 0 si le mot est absent (aujourd'hui −1) ; Lire_nl lit une ligne.",
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nQuelles déclarations conviennent à TM, à M et à un chemin ch ?",
       "options": [
         {
           "id": "a",
-          "text": "TM : tableau [1..10] de chaîne ; M : tableau [1..100, 1..10] d'entiers ; ch : chaîne[80]"
+          "text": "TM : tableau de 10 chaînes ; M : tableau de 100 × 10 entiers ; ch : chaîne[80]"
         },
         {
           "id": "b",
-          "text": "TM : tableau [1..100] de chaîne ; M : tableau [1..10, 1..100] d'entiers ; ch : chaîne[80]"
+          "text": "TM : tableau de 100 chaînes ; M : tableau de 10 × 100 entiers ; ch : chaîne[80]"
         },
         {
           "id": "c",
-          "text": "TM : tableau [1..10] de caractères ; M : tableau [1..100, 1..10] d'entiers ; ch : chaîne[80]"
+          "text": "TM : tableau de 10 caractères ; M : tableau de 100 × 10 entiers ; ch : chaîne[80]"
         },
         {
           "id": "d",
-          "text": "TM : tableau [1..10] de chaîne ; M : tableau [1..100, 1..10] de booléens ; ch : chaîne[80]"
+          "text": "TM : tableau de 10 chaînes ; M : tableau de 100 × 10 booléens ; ch : chaîne[80]"
         }
       ],
       "correctOption": "a",
@@ -40,7 +40,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nPos (mot, ligne) rend la position de mot dans ligne, ou 0 s'il est absent. Pour un fichier G ouvert, un élève écrit :\nTant que Non Fin_fichier (G) Faire\n  Lire_nl (G, ligne)\n  M[i, j] ← 0\n  Si Pos (mot, ligne) ≠ 0 Alors M[i, j] ← M[i, j] + 1 Fin Si\nFin Tant que\nLes lignes de G sont, dans l'ordre : « Php », « Php », « Html », « Php », « Html ». Pour mot = « Php », que vaut M[i, j] à la fin ?",
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nPos (mot, ligne) rend la position de mot dans ligne, ou 0 s'il est absent. Pour un fichier G ouvert, un élève écrit :\nTant que Non Fin_fichier (G) Faire\n  Lire_nl (G, ligne)\n  M[i, j] ← 0\n  Si Pos (mot, ligne) ≠ 0 Alors M[i, j] ← M[i, j] + 1 Fin Si\nFin Tant que\nLes lignes de G sont, dans l'ordre : « Php », « Php », « Html », « Php », « Html ». Pour mot = « Php », que vaut M[i, j] à la fin ?\nNotation de l'époque : les indices de M partent de 1 ; Pos rend 0 si rien n'est trouvé (aujourd'hui : −1) ; Lire_nl s'écrit aujourd'hui Lire_ligne.",
       "options": [
         {
           "id": "a",
@@ -64,7 +64,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nG est associé au fichier du chemin numéro i. Pour remplir la ligne i de M (cases déjà à 0), quelle organisation est correcte ? « Compter » signifie : lire chaque ligne avec Lire_nl et augmenter M[i, j] si elle contient TM[j].",
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nG est associé au fichier du chemin numéro i. Pour remplir la ligne i de M (cases déjà à 0), quelle organisation est correcte ? « Compter » signifie : lire chaque ligne avec Lire_nl et augmenter M[i, j] si elle contient TM[j].\nNotation de l'époque : les indices de M partent de 1 ; Ouvrir (G) s'écrit aujourd'hui Ouvrir (nom, G, \"r\") ; Recréer (G) s'écrit aujourd'hui Ouvrir (nom, G, \"w\") ; Lire_nl s'écrit aujourd'hui Lire_ligne.",
       "options": [
         {
           "id": "a",
@@ -88,7 +88,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nUn mot saisi doit être non vide et formé uniquement de lettres. long (ch) rend la longueur de ch, et lettre (c) vaut Vrai si c est une lettre. On part de k ← 1. Quelle suite calcule toujours correctement ok ?",
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nUn mot saisi doit être non vide et formé uniquement de lettres. long (ch) rend la longueur de ch, et lettre (c) vaut Vrai si c est une lettre. On part de k ← 1. Quelle suite calcule toujours correctement ok ?\nNotation de l'époque : les indices de ch partent de 1.",
       "options": [
         {
           "id": "a",
@@ -112,7 +112,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nChemin.txt contient, dans l'ordre : matieres, programs, web, revision, Exercice (noms abrégés). La colonne du mot « Php » dans M vaut 0, 0, 4, 0, 10. Un élève affiche les fichiers ainsi :\nOuvrir (C)\nPour i de 1 à 5 Faire\n  Si M[i, j] > 0 Alors Lire_nl (C, ch) ; Ecrire (ch) Fin Si\nFin Pour\nQu'affiche ce programme pour « Php » ?",
+      "prompt": "Un moteur de recherche lit Chemin.txt, qui contient un chemin de fichier texte par ligne (80 caractères au plus, 100 fichiers au plus). TM reçoit N mots (0 < N < 11). M[i, j] est le nombre de lignes du fichier numéro i qui contiennent le mot TM[j].\nChemin.txt contient, dans l'ordre : matieres, programs, web, revision, Exercice (noms abrégés). La colonne du mot « Php » dans M vaut 0, 0, 4, 0, 10. Un élève affiche les fichiers ainsi :\nOuvrir (C)\nPour i de 1 à 5 Faire\n  Si M[i, j] > 0 Alors Lire_nl (C, ch) ; Ecrire (ch) Fin Si\nFin Pour\nQu'affiche ce programme pour « Php » ?\nNotation de l'époque : Ouvrir (C) s'écrit aujourd'hui Ouvrir (nom, C, \"r\") ; Lire_nl s'écrit aujourd'hui Lire_ligne ; les indices de M partent de 1.",
       "options": [
         {
           "id": "a",

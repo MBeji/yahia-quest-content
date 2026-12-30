@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "F_dat contient 5, 0, 7, 0, 9. Ces valeurs sont chargées dans T, avec N = 5. On veut retirer les zéros, puis on réécrit :\n```python\nj = 0\nfor i in range(N):\n    if T[i] != 0:\n        T[j] = T[i]\n        j = j + 1\nF = open(\"F.dat\", \"wb\")\nfor i in range(N):\n    dump(T[i], F)\nF.close()\n```\nQue contient le fichier à la fin ?",
+      "prompt": "F.dat contient 5, 0, 7, 0, 9. Ces valeurs sont chargées dans T, avec N = 5. On veut retirer les zéros, puis on réécrit :\n```python\nfrom pickle import dump\nj = 0\nfor i in range(N):\n    if T[i] != 0:\n        T[j] = T[i]\n        j = j + 1\nF = open(\"F.dat\", \"wb\")\nfor i in range(N):\n    dump(T[i], F)\nF.close()\n```\nQue contient le fichier à la fin ?",
       "options": [
         {
           "id": "a",
@@ -79,7 +79,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "F est un fichier d'entiers ouvert en \"rb\". Ce code affiche 7 :\n```python\nnb = 0\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        nb = nb + 1\n        x = load(F)\n    except:\n        Fin_fichier = True\nprint(nb)\n```\nCombien d'entiers F contient-il ?",
+      "prompt": "F est un fichier d'entiers ouvert en \"rb\". Ce code affiche 7 :\n```python\nfrom pickle import load\nnb = 0\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        nb = nb + 1\n        x = load(F)\n    except:\n        Fin_fichier = True\nprint(nb)\n```\nCombien d'entiers F contient-il ?",
       "options": [
         {
           "id": "a",
@@ -103,7 +103,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "F, ouvert en \"r\", contient les lignes Sana 12, Ali 9 et Rim 15. On remplit un tableau de fiches :\n```python\ne = dict(nom = \"\", pts = 0)\nT = array([dict()] * 3)\nN = 0\nch = F.readline()\nwhile ch != \"\":\n    p = ch.find(\" \")\n    e[\"nom\"] = ch[0:p]\n    e[\"pts\"] = int(ch[p + 1:])\n    T[N] = e\n    N = N + 1\n    ch = F.readline()\nprint(T[0][\"nom\"], T[0][\"pts\"])\n```\nQue s'affiche-t-il ?",
+      "prompt": "F, ouvert en \"r\", contient les lignes Sana 12, Ali 9 et Rim 15. On remplit un tableau de fiches :\n```python\nfrom numpy import array\ne = dict(nom = \"\", pts = 0)\nT = array([dict()] * 3)\nN = 0\nch = F.readline()\nwhile ch != \"\":\n    p = ch.find(\" \")\n    e[\"nom\"] = ch[0:p]\n    e[\"pts\"] = int(ch[p + 1:])\n    T[N] = e\n    N = N + 1\n    ch = F.readline()\nprint(T[0][\"nom\"], T[0][\"pts\"])\n```\nQue s'affiche-t-il ?",
       "options": [
         {
           "id": "a",
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Notes.dat contient les fiches (Sana, 12), (Rim, 15), (Omar, 11) et (Ali, 9). F est ce fichier ouvert en \"rb\". On veut lister les admis (moyenne au moins 10) :\n```python\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        e = load(F)\n        if e[\"moy\"] >= 10:\n            Ft = open(\"Admis.txt\", \"w\")\n            Ft.write(e[\"nom\"] + \"\\n\")\n            Ft.close()\n    except:\n        Fin_fichier = True\n```\nQue contient Admis.txt à la fin ?",
+      "prompt": "Notes.dat contient des fiches de champs nom et moy : (Sana, 12), (Rim, 15), (Omar, 11) et (Ali, 9). F est ce fichier ouvert en \"rb\". On veut lister les admis (moyenne au moins 10) :\n```python\nfrom pickle import load\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        e = load(F)\n        if e[\"moy\"] >= 10:\n            Ft = open(\"Admis.txt\", \"w\")\n            Ft.write(e[\"nom\"] + \"\\n\")\n            Ft.close()\n    except:\n        Fin_fichier = True\n```\nQue contient Admis.txt à la fin ?",
       "options": [
         {
           "id": "a",

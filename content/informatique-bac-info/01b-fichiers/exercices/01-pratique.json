@@ -7,52 +7,52 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Un programme doit produire une liste d'élèves que le professeur ouvrira et lira dans un éditeur de texte. Que doit créer le programme ?",
+      "prompt": "Un fichier de données contient 20, 35, 10, 45, 30. On l'ouvre en lecture. Après plusieurs lectures, le pointeur vaut 4. Quelle valeur vient d'être lue ?",
       "options": [
         {
           "id": "a",
-          "text": "Un fichier de données, écrit avec dump"
+          "text": "10"
         },
         {
           "id": "b",
-          "text": "Un fichier texte, écrit ligne par ligne"
+          "text": "30"
         },
         {
           "id": "c",
-          "text": "Un tableau de chaînes gardé en mémoire"
+          "text": "35"
         },
         {
           "id": "d",
-          "text": "Un enregistrement avec un champ par élève"
+          "text": "45"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Un éditeur de texte affiche des caractères rangés en lignes : c'est un fichier texte ✓. Un fichier écrit avec dump est binaire : l'éditeur ne l'affiche pas lisiblement. Un tableau et un enregistrement restent en mémoire et disparaissent avec le programme.",
+      "correctOption": "d",
+      "explanation": "Le pointeur indique la prochaine lecture : l'élément n° 4. La dernière valeur lue est donc le n° 3. En comptant à partir de 0, c'est 45 ✓. La réponse 30 prend l'élément pointé, pas encore lu. La réponse 10 recule d'un cran de trop.",
       "difficulty": 1
     },
     {
-      "prompt": "F est un fichier de données ouvert en lecture. Quel code Python traduit Lire (F, Client) ?",
+      "prompt": "F contient 4, 6, 10 et il est ouvert en \"rb\". On veut la somme. On exécute :\n```python\nfrom pickle import load\ns = 0\nFin_fichier = False\nwhile not Fin_fichier:\n    try:\n        x = load(F)\n    except:\n        Fin_fichier = True\n    s = s + x\nprint(s)\n```\nQue s'affiche-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "load(F, Client)"
+          "text": "10"
         },
         {
           "id": "b",
-          "text": "Client = F.read()"
+          "text": "20"
         },
         {
           "id": "c",
-          "text": "Client = load(F)"
+          "text": "30"
         },
         {
           "id": "d",
-          "text": "dump(F, Client)"
+          "text": "34"
         }
       ],
       "correctOption": "c",
-      "explanation": "load ne reçoit que le fichier et rend l'élément lu : Client = load(F) ✓. load(F, Client) imite l'ordre de l'algorithme, mais load ne remplit pas un paramètre. read sert aux fichiers texte. dump écrit, il ne lit pas.",
-      "difficulty": 1
+      "explanation": "L'addition est hors du try. Après le dernier load raté, elle s'exécute encore avec l'ancien x, 10. s vaut 4 + 6 + 10 + 10 = 30 ✓. La somme juste est 20 : il faut placer l'addition dans le try, après load.",
+      "difficulty": 2
     },
     {
       "prompt": "Quelle instruction Python traduit Ouvrir (\"stock.dat\", F, \"wb\") ?",

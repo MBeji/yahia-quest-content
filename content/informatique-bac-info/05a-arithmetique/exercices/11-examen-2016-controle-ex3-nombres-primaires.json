@@ -63,7 +63,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Pour x ≥ 2, un algorithme cherche le plus petit diviseur d ≥ 2 de x, puis exécute :\nTant que x mod d = 0 Faire x ← x div d\nQuelle valeur a x à la sortie de la boucle quand on part de x = 360 ?",
+      "prompt": "Pour x ≥ 2, un algorithme cherche le plus petit diviseur d ≥ 2 de x, puis exécute :\n```\nTant que x mod d = 0 Faire x ← x div d\n```\nQuelle valeur a x à la sortie de la boucle quand on part de x = 360 ?",
       "answerKey": {
         "value": 45
       },
@@ -123,19 +123,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Pour x de 2 à N Faire\n   Si Primaire (x) Alors Ecrire (x)\nFin Pour"
+          "text": "\n```\nPour x de 2 à N Faire\n   Si Primaire (x) Alors Ecrire (x)\nFin Pour\n```\n"
         },
         {
           "id": "b",
-          "text": "nb ← 0 ; x ← 1\nTant que nb < N Faire\n   x ← x + 1\n   Si Primaire (x) Alors Ecrire (x) ; nb ← nb + 1\n   Fin Si\nFin Tant que"
+          "text": "\n```\nnb ← 0 ; x ← 1\nTant que nb < N Faire\n   x ← x + 1\n   Si Primaire (x) Alors\n      Ecrire (x) ; nb ← nb + 1\n   Fin Si\nFin Tant que\n```\n"
         },
         {
           "id": "c",
-          "text": "nb ← 0 ; x ← 1\nTant que nb < N Faire\n   x ← x + 1\n   Si Primaire (x) Alors Ecrire (x)\n   Fin Si\n   nb ← nb + 1\nFin Tant que"
+          "text": "\n```\nnb ← 0 ; x ← 1\nTant que nb < N Faire\n   x ← x + 1\n   Si Primaire (x) Alors Ecrire (x)\n   Fin Si\n   nb ← nb + 1\nFin Tant que\n```\n"
         },
         {
           "id": "d",
-          "text": "nb ← 0 ; x ← 1\nTant que x < 2 * N Faire\n   x ← x + 1\n   Si Primaire (x) Alors Ecrire (x) ; nb ← nb + 1\n   Fin Si\nFin Tant que"
+          "text": "\n```\nnb ← 0 ; x ← 1\nTant que x < 2 * N Faire\n   x ← x + 1\n   Si Primaire (x) Alors\n      Ecrire (x) ; nb ← nb + 1\n   Fin Si\nFin Tant que\n```\n"
         }
       ],
       "correctOption": "b",

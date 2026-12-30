@@ -117,7 +117,7 @@ Fjoueurs = Fichier de Joueur
 :::
 
 ::: propriete
-Le type des éléments se choisit avant d'écrire : un fichier d'entiers ne reçoit pas une chaîne.
+Le type des éléments se choisit avant d'écrire : un fichier d'entiers ne reçoit pas une chaîne. Python ne le vérifie pas : c'est à toi d'y veiller.
 Extensions habituelles : `.txt` pour un fichier texte, `.dat` pour un fichier de données. L'extension ne fixe pas le type : c'est le programme qui le fixe.
 :::
 
@@ -331,7 +331,7 @@ On initialise `s = 0` avant la boucle. Dans le `try`, après `x = load(F)`, on �
 :::
 
 ::: retenir
-Tant que Non Fin_fichier (F) : en Python, on boucle avec try et except autour de load.
+Tant que Non Fin_fichier (F) : en Python, `while not`, et dans le `try` le load puis le traitement.
 :::
 
 ## 📄 Les fichiers texte
@@ -386,7 +386,7 @@ F.close()
 
 1. `readline` rend `"Sana 12\n"`, soit 8 caractères, car la marque de fin est gardée.
 2. `ch[0:len(ch) - 1]` retire le dernier caractère : il reste `"Sana 12"`.
-3. À la fin de la boucle, on relit une ligne : sans cela, ch ne change plus.
+3. À la fin de la boucle, on lit la ligne suivante : sans cela, la boucle retravaille la même ligne et raccourcit ch d'un caractère à chaque tour.
 
 :::
 
@@ -443,7 +443,7 @@ print(e["nom"], e["points"])
 1. L'espace est à la position 4, car S, a, n, a occupent 0 à 3.
 2. Le nom va de 0 à 3 : on demande la sous-chaîne de 0 à 4, la borne 4 étant exclue.
 3. On efface de 0 à 5 pour retirer le nom **et** l'espace : il reste `"12"`.
-4. Valeur transforme ce reste en entier.
+4. Valeur transforme ce reste en entier. En Python, `int` accepte aussi le `"\n"` final.
 
 :::
 
@@ -529,7 +529,7 @@ F.close()
 :::
 
 ::: methode
-**Supprimer** : décaler vers la gauche, puis N − 1. **Insérer** : décaler vers la droite en partant du **dernier**, placer la valeur, puis N + 1. **Trier** : appliquer un tri à T. T doit avoir assez de cases.
+**Supprimer** : décaler vers la gauche, puis N − 1. **Insérer** x à la case k : `Pour i de N à k + 1 Pas = -1`, faire `T[i] ← T[i - 1]` (en Python `for i in range(N, k, -1)`), puis `T[k] ← x` et N + 1. **Trier** : appliquer un tri à T. T doit avoir assez de cases : sinon `except` arrête le chargement sans message, et la réécriture perd les éléments suivants.
 :::
 
 ::: verifie À toi : corriger un score
@@ -550,17 +550,18 @@ Hors programme actuel : cette partie n'est pas exigible au bac.
 
 Les anciens sujets emploient d'autres mots.
 
-| Mot ancien                  | Sens                                | Aujourd'hui                            |
-| --------------------------- | ----------------------------------- | -------------------------------------- |
-| Associer (F, "nom")         | relie les deux noms                 | Ouvrir le fait                         |
-| Recréer (F)                 | ouvre et vide                       | mode "w" ou "wb"                       |
-| Ouvrir (F)                  | ouvre un fichier existant, au début | mode "r" ou "rb"                       |
-| Lire_nl (F, ch)             | lit une ligne                       | Lire_ligne (F, ch)                     |
-| Pointer (F, n)              | va à l'élément n                    | charger un tableau, prendre T[n]       |
-| Taille_fichier (F)          | nombre d'éléments                   | N, compté au chargement                |
-| Position_fichier (F)        | numéro pointé                       | l'indice de la case                    |
-| Effacer (F), sur un fichier | supprime le fichier                 | pas au programme                       |
-| Renommer, Tronquer          | change le nom ; coupe la fin        | Tronquer : réécrire seulement le début |
+| Mot ancien                  | Sens                                | Aujourd'hui                                                                             |
+| --------------------------- | ----------------------------------- | --------------------------------------------------------------------------------------- |
+| Associer (F, "nom")         | relie les deux noms                 | Ouvrir le fait                                                                          |
+| Ajouter (F)                 | ouvre un fichier texte à la fin     | mode "a"                                                                                |
+| Recréer (F)                 | ouvre et vide                       | mode "w" ou "wb"                                                                        |
+| Ouvrir (F)                  | ouvre un fichier existant, au début | mode "r" ou "rb" ; l'ancien Ouvrir permettait aussi d'écrire dans un fichier de données |
+| Lire_nl (F, ch)             | lit une ligne                       | Lire_ligne (F, ch), puis retirer la marque de fin                                       |
+| Pointer (F, n)              | va à l'élément n                    | charger un tableau, prendre T[n]                                                        |
+| Taille_fichier (F)          | nombre d'éléments                   | N, compté au chargement                                                                 |
+| Position_fichier (F)        | numéro pointé                       | l'indice de la case                                                                     |
+| Effacer (F), sur un fichier | supprime le fichier                 | pas au programme                                                                        |
+| Renommer, Tronquer          | change le nom ; coupe la fin        | Tronquer : réécrire seulement le début                                                  |
 
 ⚠️ Aujourd'hui, **Effacer** désigne la fonction sur les chaînes. Dans un ancien sujet, les positions dans une chaîne partent souvent de 1, et Pos rend 0 si rien n'est trouvé. Lis toujours les définitions de l'énoncé.
 

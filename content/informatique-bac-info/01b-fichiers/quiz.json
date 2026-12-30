@@ -2,31 +2,31 @@
   "title": "Test de compréhension ⭐ : Les fichiers",
   "questions": [
     {
-      "prompt": "Un lycée veut garder, dans un seul fichier de données, le titre et le prix de chaque livre. Quelle déclaration convient ?",
+      "prompt": "Un élève écrit ces déclarations :\n```\nFlivres = Fichier de Livre\nLivre = Enregistrement\n    titre : Chaîne\n    prix : Réel\nFin\n```\nOù est l'erreur ?",
       "options": [
         {
           "id": "a",
-          "text": "Livre = Enregistrement (titre : Chaîne ; prix : Réel), puis Fichier de Livre"
+          "text": "Le type Livre doit être déclaré avant Flivres"
         },
         {
           "id": "b",
-          "text": "Fichier de Chaîne et de Réel, sans déclarer d'enregistrement"
+          "text": "Un fichier ne peut pas contenir des enregistrements"
         },
         {
           "id": "c",
-          "text": "Livre = Enregistrement (titre : Chaîne ; prix : Réel), puis Tableau de 100 Livre"
+          "text": "Les deux champs de Livre doivent avoir le même type"
         },
         {
           "id": "d",
-          "text": "Fichier Texte de Livre, sans déclarer de champs"
+          "text": "Flivres doit être déclaré comme un Fichier Texte"
         }
       ],
       "correctOption": "a",
-      "explanation": "Les éléments d'un fichier de données ont tous le même type. On regroupe le titre et le prix dans un enregistrement, puis on déclare un fichier de cet enregistrement ✓. Un fichier n'a pas deux types d'éléments. Un tableau reste en mémoire. Un fichier texte contient des caractères, pas des fiches.",
+      "explanation": "Flivres utilise Livre : ce type doit donc être déclaré d'abord ✓. Un fichier de données accepte des enregistrements. Les champs d'une fiche peuvent avoir des types différents. Un fichier texte contient des caractères, pas des fiches.",
       "difficulty": 1
     },
     {
-      "prompt": "Un programme nomme son fichier F_notes. Il commence ainsi :\n```\nOuvrir (\"D:\\Travail\\Notes.dat\", F_notes, \"rb\")\n```\nIl fait ensuite plusieurs lectures. On range maintenant le fichier sur le disque E:. Que faut-il changer dans le programme ?",
+      "prompt": "Un programme nomme son fichier F_notes. Il commence ainsi :\n```\nOuvrir (\"D:\\Notes.dat\", F_notes, \"rb\")\n```\nIl fait ensuite plusieurs lectures. On range maintenant le fichier sur le disque E:. Que faut-il changer dans le programme ?",
       "options": [
         {
           "id": "a",
@@ -126,7 +126,7 @@
       "options": [
         {
           "id": "a",
-          "text": "int(ch[p + 0:len(ch)])"
+          "text": "int(ch[p:len(ch)])"
         },
         {
           "id": "b",
@@ -138,11 +138,11 @@
         },
         {
           "id": "d",
-          "text": "int(ch[p + 1:p + 2])"
+          "text": "int(ch[p + 1:len(ch) - 1])"
         }
       ],
       "correctOption": "c",
-      "explanation": "p vaut 5, la position du point-virgule. Le nombre commence juste après, en p + 1, et va jusqu'à la fin ✓. En partant de p, on garde \";\" et la conversion échoue. De 0 à p, on obtient \"Tunis\". De p + 1 à p + 2, on ne garde qu'un chiffre : 2.",
+      "explanation": "p vaut 5, la position du point-virgule. Le nombre commence juste après, en p + 1, et va jusqu'à la fin ✓. En partant de p, on garde \";\" et la conversion échoue. De 0 à p, on obtient \"Tunis\". En s'arrêtant à len(ch) - 1, on perd le dernier chiffre : 24.",
       "difficulty": 2
     },
     {

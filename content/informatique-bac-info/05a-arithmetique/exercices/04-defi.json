@@ -7,27 +7,27 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "La relation récursive du PGCD par la différence est programmée sans optimisation. Combien d'appels (le premier compris) lance Pgcd (100, 1) ?",
+      "prompt": "Pour le couple (100, 1), on compte les appels (le premier compris) de deux fonctions récursives : le PGCD par différences (arrêt quand a = b) et Euclide (arrêt quand b = 0). Combien d'appels de plus la première lance-t-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "1"
+          "text": "2"
         },
         {
           "id": "b",
-          "text": "99"
+          "text": "98"
         },
         {
           "id": "c",
-          "text": "100"
+          "text": "99"
         },
         {
           "id": "d",
-          "text": "101"
+          "text": "100"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Les couples successifs sont (100, 1), (99, 1), (98, 1), …, (1, 1) : a prend toutes les valeurs de 100 à 1, soit 100 appels, le dernier étant le cas particulier ✓. Le nombre 99 est le nombre de soustractions, un de moins que d'appels. Le nombre 101 ajoute un appel pour a = 0, qui n'a jamais lieu. Le nombre 1 suppose que le résultat se devine sans calcul, alors que le programme enchaîne les 100 appels.",
+      "correctOption": "b",
+      "explanation": "Par différences : (100, 1), (99, 1), …, (1, 1), soit 100 appels. Euclide : (100, 1) puis (1, 0), car 100 Mod 1 = 0, soit 2 appels. L'écart est 100 − 2 = 98 ✓. La réponse 100 donne le total de la première, 2 celui de la seconde, et 99 n'enlève qu'un appel.",
       "difficulty": 3
     },
     {
@@ -41,32 +41,32 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pourquoi le test (2 * m) Mod 10 = 0 décide-t-il de la divisibilité de m par 5 ?",
+      "prompt": "Que vaut C₆⁰ − C₆¹ + C₆² − C₆³ + C₆⁴ − C₆⁵ + C₆⁶ ?",
       "options": [
         {
           "id": "a",
-          "text": "2 × m est un multiple de 10 dès que m est un nombre pair"
+          "text": "−10"
         },
         {
           "id": "b",
-          "text": "Mod 10 donne le chiffre des dizaines de 2 × m, et ce chiffre doit être nul"
+          "text": "0"
         },
         {
           "id": "c",
-          "text": "2 × m est un multiple de 10 exactement quand m est lui-même un multiple de 10"
+          "text": "32"
         },
         {
           "id": "d",
-          "text": "Le dernier chiffre de 2 × m vaut 0 exactement quand celui de m vaut 0 ou 5"
+          "text": "64"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Seul le chiffre des unités u de m compte : 2 × u vaut 0, 2, 4, …, 18 pour u de 0 à 9, et seuls 0 et 10 sont des multiples de 10, donc u = 0 ou u = 5 ✓. Il est faux que tout nombre pair convienne : pour m = 2, 2 × m = 4. Mod 10 donne le chiffre des unités, pas des dizaines : 2 × 13 = 26 donne 6. Et m n'a pas besoin d'être un multiple de 10 : m = 5 donne 2 × 5 = 10.",
+      "correctOption": "b",
+      "explanation": "Les valeurs de C₆ᵏ pour k de 0 à 6 sont 1, 6, 15, 20, 15, 6, 1. La somme alternée vaut (1 − 6 + 15) − 20 + (15 − 6 + 1) = 10 − 20 + 10 = 0 ✓. Le nombre −10 s'arrête à C₆³ : 1 − 6 + 15 − 20 = −10. Le nombre 64 additionne tous les termes sans les signes. Le nombre 32 additionne seulement les termes précédés d'un signe + : 1 + 15 + 15 + 1.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "La fonction Div_9 additionne Ord (ch[i]) au lieu de convertir chaque caractère avec Val, puis teste somme Mod 9 = 0 ; on rappelle que Ord ('0') = 48, Ord ('1') = 49, …, Ord ('9') = 57. Pour quelles chaînes ch ce programme donne-t-il un mauvais verdict ?",
+      "prompt": "La fonction Div_9 additionne ord(ch[i]) au lieu de int(ch[i]), puis teste somme % 9 == 0 ; on rappelle que ord('0') = 48, ord('1') = 49, …, ord('9') = 57. Pour quelles chaînes ch ce programme donne-t-il un mauvais verdict ?",
       "options": [
         {
           "id": "a",
@@ -92,7 +92,7 @@
       "answerKey": {
         "correct": ["a", "b"]
       },
-      "explanation": "Ord d'un chiffre vaut 48 plus ce chiffre : pour k chiffres de somme S, le programme calcule 48 × k + S, et 48 ≡ 3 modulo 9. Pour '12' : 49 + 50 = 99, multiple de 9, alors que 12 ne l'est pas ✓. Pour '27' : 50 + 55 = 105 = 11 × 9 + 6, donc le programme dit non, alors que 27 = 3 × 9 ✓. Pour 3 chiffres, 48 × 3 = 144 est un multiple de 9 et le verdict reste exact : '125' (49 + 50 + 53 = 152, reste 8 : non), '405' (52 + 48 + 53 = 153 = 17 × 9 : oui) et '999' (3 × 57 = 171 = 19 × 9 : oui).",
+      "explanation": "ord d'un chiffre vaut 48 plus ce chiffre : pour k chiffres de somme S, le programme calcule 48 × k + S, et 48 ≡ 3 modulo 9. Pour '12' : 49 + 50 = 99, multiple de 9, alors que 12 ne l'est pas ✓. Pour '27' : 50 + 55 = 105 = 11 × 9 + 6, donc le programme dit non, alors que 27 = 3 × 9 ✓. Pour 3 chiffres, 48 × 3 = 144 est un multiple de 9 et le verdict reste exact : '125' (49 + 50 + 53 = 152, reste 8 : non), '405' (52 + 48 + 53 = 153 = 17 × 9 : oui) et '999' (3 × 57 = 171 = 19 × 9 : oui).",
       "difficulty": 3
     },
     {
@@ -106,27 +106,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Que vaut C₆⁰ − C₆¹ + C₆² − C₆³ + C₆⁴ − C₆⁵ + C₆⁶ ?",
+      "prompt": "Quel est le plus petit entier k ≥ 1 tel que 504 × k soit le carré d'un entier ?",
       "options": [
         {
           "id": "a",
-          "text": "−10"
+          "text": "7"
         },
         {
           "id": "b",
-          "text": "0"
+          "text": "14"
         },
         {
           "id": "c",
-          "text": "32"
+          "text": "126"
         },
         {
           "id": "d",
-          "text": "64"
+          "text": "504"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les valeurs de C₆ᵏ pour k de 0 à 6 sont 1, 6, 15, 20, 15, 6, 1. La somme alternée vaut (1 − 6 + 15) − 20 + (15 − 6 + 1) = 10 − 20 + 10 = 0 ✓. Le nombre −10 s'arrête à C₆³ : 1 − 6 + 15 − 20 = −10. Le nombre 64 additionne tous les termes sans les signes. Le nombre 32 additionne seulement les termes précédés d'un signe + : 1 + 15 + 15 + 1.",
+      "explanation": "504 = 2³ × 3² × 7. Dans un carré, tous les exposants sont pairs. Il manque un facteur 2 et un facteur 7 : k = 14 ✓, et 504 × 14 = 7 056 = 84². Avec k = 7, l'exposant de 2 reste impair. Les nombres 126 et 504 peuvent sembler liés à 504, mais 126 ne complète pas les exposants, et 504 convient sans être le plus petit.",
       "difficulty": 3
     }
   ]

@@ -2,7 +2,55 @@
   "title": "Test de compréhension ⭐ : L'arithmétique",
   "questions": [
     {
-      "prompt": "On calcule PGCD (15, 9) par la méthode de la différence. Quelle valeur obtient-on ?",
+      "prompt": "Pour lequel de ces couples l'algorithme d'Euclide fait-il le plus de calculs de reste (Mod) avant d'arriver à b = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(34, 21)"
+        },
+        {
+          "id": "b",
+          "text": "(96, 36)"
+        },
+        {
+          "id": "c",
+          "text": "(100, 25)"
+        },
+        {
+          "id": "d",
+          "text": "(810, 540)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(34, 21) donne (21, 13), (13, 8), (8, 5), (5, 3), (3, 2), (2, 1), (1, 0) : 7 calculs ✓. (96, 36) en demande 3, (810, 540) en demande 2 et (100, 25) un seul. De grands nombres ne demandent pas forcément plus de calculs : c'est quand chaque quotient est petit que la descente est lente.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un tournoi, on désigne un vainqueur puis un deuxième, deux joueurs différents. Il y a 72 podiums de ce type possibles. Combien de joueurs participent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'ordre compte : Aₙ² = n × (n − 1) = 72, et 9 × 8 = 72, donc n = 9 ✓. Avec 8 joueurs, on n'aurait que 8 × 7 = 56 podiums. La réponse 36 divise 72 par 2, comme si l'ordre ne comptait pas. La réponse 12 confond avec un facteur de 72 = 12 × 6, où les deux nombres ne se suivent pas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une lampe clignote toutes les 8 secondes, une autre toutes les 12 secondes. Elles clignotent ensemble à l'instant 0. Combien de fois clignotent-elles de nouveau ensemble, de l'instant 1 à l'instant 120 (compris) ?",
       "options": [
         {
           "id": "a",
@@ -10,91 +58,43 @@
         },
         {
           "id": "b",
-          "text": "3"
+          "text": "4"
         },
         {
           "id": "c",
-          "text": "6"
+          "text": "5"
         },
         {
           "id": "d",
-          "text": "9"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Les couples successifs sont (15, 9), (6, 9), (6, 3), puis (3, 3) : a = b = 3, donc le PGCD vaut 3 ✓. Le résultat 6 est la première différence 15 − 9, prise pour la réponse alors que la boucle continue. Le résultat 9 est la plus petite des deux valeurs de départ. Le résultat 1 est un diviseur commun, mais pas le plus grand, puisque 3 divise 15 et 9.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Un club de 8 élèves désigne un capitaine, puis un vice-capitaine, deux élèves différents. Combien de désignations sont possibles ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "16"
-        },
-        {
-          "id": "b",
-          "text": "28"
-        },
-        {
-          "id": "c",
-          "text": "56"
-        },
-        {
-          "id": "d",
-          "text": "64"
+          "text": "30"
         }
       ],
       "correctOption": "c",
-      "explanation": "L'ordre compte : 8 choix pour le capitaine, puis 7 pour le vice-capitaine, soit A₈² = 8 × 7 = 56 ✓. Le nombre 28 est C₈² : il ignore l'ordre, alors que capitaine et vice-capitaine sont deux rôles différents. Le nombre 64 = 8 × 8 autorise le même élève dans les deux rôles. Le nombre 16 = 8 + 8 additionne au lieu de multiplier.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Que vaut C₇², le nombre de combinaisons de 2 éléments parmi 7, d'après la formule n! / (p! × (n − p)!) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "14"
-        },
-        {
-          "id": "b",
-          "text": "21"
-        },
-        {
-          "id": "c",
-          "text": "42"
-        },
-        {
-          "id": "d",
-          "text": "2 520"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "7! / (2! × 5!) = 5 040 / (2 × 120) = 21 ✓. Le nombre 42 est A₇² = 7 × 6 : il oublie de diviser par p! = 2. Le nombre 2 520 est 5 040 / 2 : il oublie le facteur (n − p)! = 120 au dénominateur. Le nombre 14 est 7 × 2, un produit de n et de p sans rapport avec la formule.",
+      "explanation": "Elles se retrouvent tous les PPCM (8, 12) secondes. PGCD (8, 12) = 4, donc PPCM = 8 × 12 Div 4 = 24. Les instants sont 24, 48, 72, 96 et 120 : 5 fois ✓. La réponse 1 prend 8 × 12 = 96 pour période. La réponse 30 prend le PGCD, 4, pour période. La réponse 4 oublie l'instant 120, qui est compris.",
       "difficulty": 2
     },
     {
-      "prompt": "Lequel de ces nombres est divisible par 3 ?",
+      "prompt": "Lequel de ces nombres est premier ?",
       "options": [
         {
           "id": "a",
-          "text": "1 220"
+          "text": "51"
         },
         {
           "id": "b",
-          "text": "2 134"
+          "text": "57"
         },
         {
           "id": "c",
-          "text": "3 051"
+          "text": "61"
         },
         {
           "id": "d",
-          "text": "4 301"
+          "text": "91"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour 3 051, la somme des chiffres vaut 3 + 0 + 5 + 1 = 9, divisible par 3 ✓ (3 051 = 3 × 1 017). Pour 2 134, la somme vaut 10 ; pour 4 301, elle vaut 8. Le nombre 1 220 a pour somme 5 : il est divisible par 4, 5 et 10, mais ces règles ne disent rien de la divisibilité par 3.",
+      "explanation": "Pour 61, les restes par 2, 3, 4, 5, 6 et 7 ne sont jamais nuls, et 8 × 8 = 64 dépasse 61 : il est premier ✓. 51 = 3 × 17 et 57 = 3 × 19 : la somme des chiffres les trahit. 91 = 7 × 13 : il faut pousser la recherche jusqu'à 7.",
       "difficulty": 1
     },
     {

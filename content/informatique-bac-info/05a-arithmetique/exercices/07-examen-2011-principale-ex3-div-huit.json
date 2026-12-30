@@ -7,7 +7,7 @@
   "displayOrder": 7,
   "questions": [
     {
-      "prompt": "Le module Div_huit reçoit un entier N de 20 à 200 chiffres. Pourquoi représente-t-on N par une chaîne de caractères ?",
+      "prompt": "Le module Div_huit reçoit un entier N de 20 à 200 chiffres. Le sujet date de 2011, où les types entiers avaient une taille fixe. Pourquoi représente-t-on N par une chaîne de caractères ?",
       "options": [
         {
           "id": "a",
@@ -27,15 +27,15 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le plus grand entier long, 2 147 483 647, n'a que 10 chiffres. Un nombre de 20 à 200 chiffres se range donc dans une chaîne, puis on en extrait les chiffres utiles ✓. mod s'applique bien aux entiers et n mod 10 rend leur dernier chiffre : c'est la taille de N qui pose problème.",
+      "explanation": "Le plus grand entier long de l'époque, 2 147 483 647, n'a que 10 chiffres. Un nombre de 20 à 200 chiffres se range donc dans une chaîne, puis on en extrait les chiffres utiles ✓. mod s'applique bien aux entiers et n mod 10 rend leur dernier chiffre : c'est la taille de N qui pose problème. Aujourd'hui, un int de Python n'a pas de limite, mais une chaîne donne directement chaque chiffre.",
       "difficulty": 1
     },
     {
-      "prompt": "N est rangé dans la chaîne ch, et Long (ch) donne sa longueur. Quelle expression désigne le chiffre des centaines de N ?",
+      "prompt": "N est rangé dans la chaîne ch, dont les indices partent de 0, et Long (ch) donne sa longueur. Quelle expression désigne le chiffre des centaines de N ?",
       "options": [
         {
           "id": "a",
-          "text": "ch[Long (ch)]"
+          "text": "ch[Long (ch) − 1]"
         },
         {
           "id": "b",
@@ -47,11 +47,11 @@
         },
         {
           "id": "d",
-          "text": "ch[3]"
+          "text": "ch[2]"
         }
       ],
-      "correctOption": "b",
-      "explanation": "ch[Long (ch)] est le chiffre des unités, ch[Long (ch) − 1] celui des dizaines et ch[Long (ch) − 2] celui des centaines ✓. ch[Long (ch) − 3] est le chiffre des milliers. ch[3] compte depuis la gauche : c'est le troisième chiffre de N.",
+      "correctOption": "c",
+      "explanation": "Le dernier caractère est ch[Long (ch) − 1] : les unités. Puis ch[Long (ch) − 2] donne les dizaines et ch[Long (ch) − 3] les centaines ✓. ch[2] compte depuis la gauche : c'est le troisième chiffre de N.",
       "difficulty": 2
     },
     {

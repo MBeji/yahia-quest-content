@@ -56,7 +56,7 @@
         },
         {
           "id": "c",
-          "text": "Som ← S"
+          "text": "Retourner S"
         },
         {
           "id": "d",
@@ -98,7 +98,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Som (M) rend la somme des chiffres de M, et N > 0.\nM ← 1\nTant que (M < N) et (M + Som (M) ≠ N) Faire\n   M ← M + 1\nFin Tant que\nAuto ← ……\nQuelle condition donne la bonne valeur à Auto ?",
+      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Som (M) rend la somme des chiffres de M, et N > 0.\n```\nM ← 1\nTant que (M < N) et (M + Som (M) ≠ N) Faire\n   M ← M + 1\nFin Tant que\nRetourner ……\n```\nQuelle condition faut-il retourner pour que la réponse soit Vrai quand N est un auto-nombre ?",
       "options": [
         {
           "id": "a",
@@ -118,11 +118,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La boucle s'arrête soit sur un M qui convient, avec M < N, soit quand M atteint N sans rien trouver. N est un auto-nombre dans le second cas : Auto ← (M = N) ✓. M < N dit le contraire. M > N n'est jamais vrai.",
+      "explanation": "La boucle s'arrête soit sur un M qui convient, avec M < N, soit quand M atteint N sans rien trouver. N est un auto-nombre dans le second cas : Retourner (M = N) ✓. M < N dit le contraire. M > N n'est jamais vrai.",
       "difficulty": 3
     },
     {
-      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Un élève écrit :\nPour M de 1 à N − 1 Faire\n   Si M + Som (M) = N Alors Auto ← Faux\n   Sinon Auto ← Vrai\n   Fin Si\nFin Pour\nPour quelle valeur de N cet algorithme se trompe-t-il ?",
+      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Un élève écrit :\n```\nPour M de 1 à N − 1 Faire\n   Si M + Som (M) = N Alors rep ← Faux\n   Sinon rep ← Vrai\n   Fin Si\nFin Pour\n```\nPour quelle valeur de N cet algorithme se trompe-t-il ?",
       "options": [
         {
           "id": "a",
@@ -142,7 +142,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Chaque tour écrase Auto : seul le dernier essai, M = N − 1, compte. Pour N = 21, M = 15 convient, mais M = 20 donne 22 : Auto finit à Vrai, à tort ✓. Pour 2, le dernier essai M = 1 convient : Faux, c'est juste. Pour 9 et 53, aucun M ne convient : Vrai est juste. Il faut initialiser Auto à Vrai et ne jamais l'y remettre dans la boucle.",
+      "explanation": "Chaque tour écrase rep : seul le dernier essai, M = N − 1, compte. Pour N = 21, M = 15 convient, mais M = 20 donne 22 : rep finit à Vrai, à tort ✓. Pour 2, le dernier essai M = 1 convient : Faux, c'est juste. Pour 9 et 53, aucun M ne convient : Vrai est juste. Il faut initialiser rep à Vrai et ne jamais l'y remettre dans la boucle.",
       "difficulty": 3
     },
     {

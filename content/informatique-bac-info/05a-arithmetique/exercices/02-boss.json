@@ -8,57 +8,57 @@
   "questions": [
     {
       "type": "multi",
-      "prompt": "Parmi ces affirmations sur les règles de divisibilité, lesquelles sont vraies ?",
+      "prompt": "Parmi ces affirmations sur des entiers a et b au moins égaux à 2, lesquelles sont vraies ?",
       "options": [
         {
           "id": "a",
-          "text": "Un nombre est divisible par 4 si ses deux derniers chiffres forment un multiple de 4"
+          "text": "Si a et b sont premiers et dépassent 2, a + b n'est pas premier"
         },
         {
           "id": "b",
-          "text": "Un nombre divisible par 9 est toujours divisible par 3"
+          "text": "Si PGCD (a, b) = 1, alors PPCM (a, b) = a × b"
         },
         {
           "id": "c",
-          "text": "Un nombre est divisible par 3 si son chiffre des unités est divisible par 3"
+          "text": "Si PGCD (a, b) = 1, alors a et b sont tous les deux premiers"
         },
         {
           "id": "d",
-          "text": "Un nombre est divisible par 25 s'il se termine par 0 ou par 5"
+          "text": "Tout nombre impair est premier"
         },
         {
           "id": "e",
-          "text": "Un nombre divisible par 2 et par 3 est divisible par 6"
+          "text": "PPCM (a, b) est au moins égal au plus grand de a et b"
         }
       ],
       "answerKey": {
         "correct": ["a", "b", "e"]
       },
-      "explanation": "La règle de 4 porte bien sur les deux derniers chiffres ✓. Comme 9 = 3 × 3, tout multiple de 9 est un multiple de 3 ✓. Un nombre divisible par 2 et par 3 est divisible par 6 ✓. En revanche, la règle de 3 ne regarde pas le dernier chiffre : 21 se termine par 1 et vaut 3 × 7, alors que 13 se termine par 3 et n'est pas divisible par 3. Quant à 25, finir par 0 ou 5 suffit pour 5 seulement : 35 se termine par 5 et n'est pas un multiple de 25, qui exige 00, 25, 50 ou 75.",
+      "explanation": "Deux nombres premiers supérieurs à 2 sont impairs : leur somme est paire et dépasse 2, donc elle n'est pas première ✓. Avec un PGCD égal à 1, la formule donne PPCM = a × b Div 1 ✓. Le PPCM est un multiple de a et de b : il ne peut pas être plus petit qu'eux ✓. Contre-exemple pour la troisième : PGCD (8, 9) = 1, mais ni 8 ni 9 n'est premier. Contre-exemple pour la quatrième : 15 est impair et vaut 3 × 5.",
       "difficulty": 2
     },
     {
-      "prompt": "Combien de soustractions la boucle de la méthode de la différence effectue-t-elle pour PGCD (63, 28) ?",
+      "prompt": "On exécute la boucle d'Euclide avec a = 12 et b = 40. Que vaut le couple (a, b) à la fin du premier tour ?\n```\nTant que b ≠ 0 Faire\n    r ← a Mod b\n    a ← b\n    b ← r\nFin Tant que\n```\n",
       "options": [
         {
           "id": "a",
-          "text": "5"
+          "text": "(12, 4)"
         },
         {
           "id": "b",
-          "text": "6"
+          "text": "(12, 28)"
         },
         {
           "id": "c",
-          "text": "7"
+          "text": "(28, 12)"
         },
         {
           "id": "d",
-          "text": "35"
+          "text": "(40, 12)"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Les couples successifs sont (63, 28), (35, 28), (7, 28), (7, 21), (7, 14), puis (7, 7) : 5 soustractions, et PGCD (63, 28) = 7 ✓. Le nombre 6 compte les six couples écrits, y compris le couple de départ. Le nombre 7 est le PGCD, pas un nombre d'étapes. Le nombre 35 est la première différence 63 − 28.",
+      "correctOption": "d",
+      "explanation": "12 Mod 40 = 12, car 40 ne rentre pas dans 12 : r = 12. Puis a ← 40 et b ← 12 : couple (40, 12) ✓. Quand a < b, le premier tour échange simplement les deux nombres. Les couples avec 28 font une soustraction 40 − 12, comme la méthode des différences. Le couple (12, 4) calcule 40 Mod 12 sans avoir d'abord échangé.",
       "difficulty": 2
     },
     {
@@ -86,75 +86,75 @@
       "difficulty": 3
     },
     {
-      "prompt": "Dans Arrange, on écrit par erreur For i := n Downto n - p Do ar := ar * i. Que renvoie alors Arrange (5, 2) ?",
+      "prompt": "Pour décomposer n en facteurs premiers, un élève écrit if là où il fallait while :\n```python\nd = 2\nwhile n > 1:\n    if n % d == 0:\n        print(d, end=\" \")\n        n = n // d\n    d = d + 1\n```\nQu'observe-t-on pour n = 72 ?",
       "options": [
         {
           "id": "a",
-          "text": "10"
+          "text": "Il affiche 2 2 2 3 3, puis le programme s'arrête"
         },
         {
           "id": "b",
-          "text": "20"
+          "text": "Il affiche 2 3 4 puis s'arrête"
         },
         {
           "id": "c",
-          "text": "60"
+          "text": "Il affiche 2 3 puis s'arrête"
         },
         {
           "id": "d",
-          "text": "120"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "La boucle descend de n = 5 jusqu'à n − p = 3 inclus : trois tours (i = 5, 4, 3) au lieu de deux, soit 5 × 4 × 3 = 60 ✓, un facteur de trop. La valeur correcte A₅² = 20 est celle que l'on obtient si l'on ne voit pas l'erreur. Le nombre 120 = 5! suppose que la boucle va jusqu'à 1. Le nombre 10 = C₅² est une combinaison : Arrange ne divise jamais par p!.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "La fonction Comb (n, p) vaut 1 si p = 0 ou p = n, sinon Comb (n - 1, p) + Comb (n - 1, p - 1). Combien d'appels (le premier compris) lance Comb (6, 2) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "14"
-        },
-        {
-          "id": "b",
-          "text": "15"
-        },
-        {
-          "id": "c",
-          "text": "19"
-        },
-        {
-          "id": "d",
-          "text": "29"
+          "text": "Il affiche 2 3 4 puis boucle sans fin"
         }
       ],
       "correctOption": "d",
-      "explanation": "Comb (6, 2) se ramène à Comb (5, 2) et Comb (5, 1). Comb (5, 2) lance 19 appels et Comb (5, 1) en lance 9, d'où 1 + 19 + 9 = 29 appels ✓. Le nombre 15 est la valeur renvoyée par Comb (6, 2), pas un nombre d'appels. Le nombre 14 ne compte que les appels qui ne sont pas des cas d'arrêt : il y a aussi 15 cas d'arrêt. Le nombre 19 ne compte que les appels de Comb (5, 2), en oubliant la branche Comb (5, 1) et l'appel initial.",
+      "explanation": "d = 2 : affiche 2, n = 36. d = 3 : affiche 3, n = 12. d = 4 : affiche 4, n = 3. Ensuite d dépasse 3 et grandit toujours : aucun d ne divise 3, et n reste supérieur à 1 ✓. L'affichage 2 2 2 3 3 est celui de la version avec while, qui garde d tant qu'il divise n.",
       "difficulty": 3
     },
     {
-      "prompt": "n = 36d5, où d est un chiffre de 0 à 9. Combien de valeurs de d rendent n divisible par 3 ?",
+      "prompt": "On teste si n est premier avec d = 2, puis la boucle suivante. Pour lequel de ces n la ligne d = d + 1 est-elle exécutée le plus de fois ?\n```python\nwhile d * d <= n and n % d != 0:\n    d = d + 1\n```\n",
       "options": [
         {
           "id": "a",
-          "text": "1"
+          "text": "91"
         },
         {
           "id": "b",
-          "text": "2"
+          "text": "97"
         },
         {
           "id": "c",
-          "text": "3"
+          "text": "121"
         },
         {
           "id": "d",
-          "text": "4"
+          "text": "128"
         }
       ],
       "correctOption": "c",
-      "explanation": "La somme des chiffres vaut 3 + 6 + d + 5 = 14 + d, multiple de 3 pour 15, 18 ou 21 : d = 1, 4 ou 7, soit 3 valeurs ✓. Le nombre 4 compte d = 10, qui n'est pas un chiffre (14 + 10 = 24). Le nombre 2 oublie l'une des trois sommes possibles, par exemple 21. Le nombre 1 exige en plus la divisibilité par 9, que seul d = 4 réalise (somme 18).",
+      "explanation": "121 = 11 × 11 : d monte de 2 à 11, soit 9 additions ✓. Pour 97, premier, d va de 2 à 10 : 8 additions, car 10 × 10 dépasse 97. Pour 91 = 7 × 13, la boucle s'arrête à d = 7 : 5 additions. Pour 128, le plus grand des quatre, 2 divise tout de suite : aucune addition.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux entiers strictement positifs ont pour PGCD 6 et pour produit 2 160. Quel est leur PPCM ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "360"
+        },
+        {
+          "id": "b",
+          "text": "2 154"
+        },
+        {
+          "id": "c",
+          "text": "2 160"
+        },
+        {
+          "id": "d",
+          "text": "12 960"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "PPCM = (a × b) Div PGCD = 2 160 Div 6 = 360 ✓. Le nombre 2 160 est le produit : il n'est le PPCM que si le PGCD vaut 1. Le nombre 2 154 soustrait le PGCD au lieu de diviser. Le nombre 12 960 multiplie par le PGCD.",
       "difficulty": 3
     }
   ]
