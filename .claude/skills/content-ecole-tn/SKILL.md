@@ -49,8 +49,8 @@ This skill only adds the school-specific rules.
 The authoritative scope is the **national CNP program**. It is now **transcribed once** into a
 **persistence layer** (`content/programmes-officiels/programme/<gradeSlug>/<matière>.md`) by a
 dedicated session, so generation **consumes that transcription instead of re-reading the scans**.
-Start with the index at [`content/programmes-officiels/`](content/programmes-officiels/) → its
-[`README.md`](content/programmes-officiels/README.md) (precedence policy, CNP-corpus location +
+Start with the index at [`content/programmes-officiels/`](../../../content/programmes-officiels/) → its
+[`README.md`](../../../content/programmes-officiels/README.md) (precedence policy, CNP-corpus location +
 `CATALOGUE.md`, subject-`id` convention).
 
 > **⭐ Combined official sources (every grade).** A CNP unit is **not** just the teacher guide: the
@@ -69,8 +69,8 @@ Precedence, for any grade+subject:
    structured transcription **combining the teacher guide (scope, محاور, progression, in/out-of-scope
    bornes) AND the manuel élève (lessons, examples, exercises, depth)**. **This is the scope + content
    source for generation.** Spec + work-list:
-   [`programme/README.md`](content/programmes-officiels/programme/README.md) ·
-   [`programme/_INDEX.md`](content/programmes-officiels/programme/_INDEX.md).
+   [`programme/README.md`](../../../content/programmes-officiels/programme/README.md) ·
+   [`programme/_INDEX.md`](../../../content/programmes-officiels/programme/_INDEX.md).
    ⛔ **Do NOT render→vision the CNP scans from the generation track** — scanning is owned by the
    persistence-layer session (it transcribes once; we consume, avoiding duplicate vision work). If the
    transcription for the (grade, subject) is **not yet produced**, the unit is **blocked on the

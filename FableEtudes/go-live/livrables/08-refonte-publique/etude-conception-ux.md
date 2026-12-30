@@ -113,7 +113,7 @@ puissance (jeu, mémoire, comparaison).*
 
 ### 4.1 Le changement structurel : un seul verrou à déplacer
 
-Aujourd'hui (cf. [`src/routes/_authenticated.tsx`](../../../yahia-quest-arena/src/routes/_authenticated.tsx)) :
+Aujourd'hui (cf. [`src/routes/_authenticated.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated.tsx)) :
 
 ```
 __root  →  _authenticated (REDIRIGE si non connecté)  →  TOUT (dashboard, contenu, jeu…)
@@ -167,7 +167,7 @@ derrière la garde.
 - **Coquille publique** = en-tête léger (logo, Programme + Extras + recherche, sélecteurs, **1 CTA
   compte**) + **pied de page riche** (sitemap des 3 parcours × niveaux pour le SEO, « 100 % gratuit »,
   mentions légales, contact). **Pas de lien soutien/don.**
-- **Coquille compte** = on conserve le **chrome de jeu actuel** ([`_authenticated.tsx`](../../../yahia-quest-arena/src/routes/_authenticated.tsx)), enrichi des chips héros.
+- **Coquille compte** = on conserve le **chrome de jeu actuel** ([`_authenticated.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated.tsx)), enrichi des chips héros.
 - La **bottom-nav mobile** existe déjà → version publique (Programme, Recherche, Mon compte) pour
   l'anonyme, version jeu pour le connecté.
 
@@ -214,7 +214,7 @@ Légende : **Aujourd'hui** → **Cible** · *Registre*.
 
 ### 5.1 Accueil `/` — *Référence*
 - **Aujourd'hui** : landing marketing RPG (héros 3D, « forge ton héros »). Promesse = jeu/concours.
-  Fichiers : [`src/routes/index.tsx`](../../../yahia-quest-arena/src/routes/index.tsx), [`src/components/landing/`](../../../yahia-quest-arena/src/components/landing/).
+  Fichiers : `src/routes/index.tsx` (aujourd'hui [`_public/index.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_public/index.tsx)), [`src/components/landing/`](https://github.com/MBeji/yahia-quest-arena/tree/main/src/components/landing).
 - **Cible** : **page de référence familiale**. Au-dessus de la ligne de flottaison : promesse claire
   (« Tous les cours de l'école tunisienne, gratuitement — de la 1re année au Bac »), **barre de
   recherche/entrée catalogue**, **3 portes persona** (« élève » / « parent » / « enseignant »), et
@@ -224,7 +224,7 @@ Légende : **Aujourd'hui** → **Cible** · *Registre*.
 
 ### 5.2 Catalogue `/programme` + `/parcours/$cycle` — *Référence*
 - **Aujourd'hui** : `/themes` = hub circulaire de 5 programmes, sert surtout à **changer de
-  parcours** (action liée au compte). Fichier : [`src/features/dashboard/components/program-hub.tsx`](../../../yahia-quest-arena/src/features/dashboard/components/program-hub.tsx).
+  parcours** (action liée au compte). Fichier : `src/features/dashboard/components/program-hub.tsx` (supprimé ; remplacé par `/programme` : [`programme.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_public/programme.tsx)).
 - **Cible** : **explorateur public** structuré en **3 parcours** (Primaire / Collège / Lycée). La
   page parcours montre ses niveaux **dans l'ordre**, se terminant par un **bloc concours** mis en
   avant. Clair, scannable, imprimable, **sans compte ni « parcours actif »**. Les niveaux non
@@ -233,15 +233,15 @@ Légende : **Aujourd'hui** → **Cible** · *Registre*.
   elle ne sert plus qu'au connecté pour personnaliser son dashboard.
 
 ### 5.3 Matière / Chapitres `/matiere/$subjectId` — *Référence (+ jeu si connecté)*
-- **Aujourd'hui** : [`subject.$subjectId.tsx`](../../../yahia-quest-arena/src/routes/_authenticated/subject.$subjectId.tsx) — chapitres, **quiz-gate**, missions, étoiles, **cadenas premium**.
+- **Aujourd'hui** : [`subject.$subjectId.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated/subject.$subjectId.tsx) — chapitres, **quiz-gate**, missions, étoiles, **cadenas premium**.
 - **Cible** : chapitres avec, pour chacun : **Cours · Résumé · Exercices**.
   - **Anonyme** : tout visible/cliquable ; pas d'étoiles ni de cadenas ; le quiz-gate devient une
     **recommandation non bloquante** (« Commence par le quiz de compréhension »).
   - **Connecté** : réapparaissent étoiles, progression, reprise, quiz-gate **actif**.
-  - **Retirer** : tout cadenas/badge `premium` (cf. [`journey-map.tsx`](../../../yahia-quest-arena/src/features/parcours/components/journey-map.tsx), [`subject-path-card.tsx`](../../../yahia-quest-arena/src/features/dashboard/components/subject-path-card.tsx)).
+  - **Retirer** : tout cadenas/badge `premium` (cf. [`journey-map.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/features/parcours/components/journey-map.tsx), [`subject-path-card.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/features/dashboard/components/subject-path-card.tsx)).
 
 ### 5.4 Lecture Cours + Résumé `/chapitre/$chapterId` — *Référence (100 % public)*
-- **Aujourd'hui** : [`lesson.$chapterId.tsx`](../../../yahia-quest-arena/src/routes/_authenticated/lesson.$chapterId.tsx) — markdown (cours `lesson_content` + résumé `summary`), TOC,
+- **Aujourd'hui** : [`lesson.$chapterId.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated/lesson.$chapterId.tsx) — markdown (cours `lesson_content` + résumé `summary`), TOC,
   figures SVG. **Aucune logique de compte** : déjà 100 % contenu pur. Servi par `getChapterLesson`
   (à passer en auth-optionnelle).
 - **Cible** : **l'écran vitrine de la « plateforme de référence »**. Registre Référence :
@@ -250,7 +250,7 @@ Légende : **Aujourd'hui** → **Cible** · *Registre*.
   bas (anonyme) : « Entraîne-toi sur les exercices — crée un compte pour gagner des XP ».
 
 ### 5.5 Exercice / Pratique `/exercice/$exerciseId` — *Mixte*
-- **Aujourd'hui** : [`quest.$exerciseId.tsx`](../../../yahia-quest-arena/src/routes/_authenticated/quest.$exerciseId.tsx) — flux QCM **fortement lié au compte** : session anti-triche
+- **Aujourd'hui** : [`quest.$exerciseId.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated/quest.$exerciseId.tsx) — flux QCM **fortement lié au compte** : session anti-triche
   (`start_exercise_session`), `submitAttempt` (XP/coins/badges/spaced-rep), indices = consommables,
   **paywall premium** si difficulté ≥ 2.
 - **Cible (décision 1 — pratique libre)** : deux modes sur le **même** écran.
@@ -259,17 +259,17 @@ Légende : **Aujourd'hui** → **Cible** · *Registre*.
     gratuite. → **RPC de notation sans état** appelable par `anon` (§10) qui **ne dévoile jamais la
     clé** (préserve GAP-020).
   - **Connecté — « mode jeu »** : flux actuel inchangé (récompenses, consommables, spaced-rep).
-  - **Retirer** l'écran paywall ([`subscription-paywall.tsx`](../../../yahia-quest-arena/src/features/subscription/components/subscription-paywall.tsx)) du flux.
+  - **Retirer** l'écran paywall ([`subscription-paywall.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/features/subscription/components/subscription-paywall.tsx)) du flux.
   - **Écran de fin (anonyme) = moment d'or** : « 8/10 ! 🎉 Crée ton compte gratuit pour transformer
     ça en **+50 XP**, garder ta progression et entrer au classement. » (non bloquant, « Plus tard »).
 
 ### 5.6 Dashboard `/tableau-de-bord` — *Jeu (compte)*
-- **Aujourd'hui** : [`dashboard.tsx`](../../../yahia-quest-arena/src/routes/_authenticated/dashboard.tsx) — entièrement lié au compte. **Reste gardé** (cœur du mode jeu).
+- **Aujourd'hui** : [`dashboard.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated/dashboard.tsx) — entièrement lié au compte. **Reste gardé** (cœur du mode jeu).
 - **Cible** : inchangé sur le fond ; **retirer les cadenas premium** des cartes matières ; le bandeau
   flagship concours passe de « produit » à « repère de fin de parcours ».
 
 ### 5.7 Onboarding `/demarrage` — *Jeu (compte)*
-- **Aujourd'hui** : [`onboarding.tsx`](../../../yahia-quest-arena/src/routes/_authenticated/onboarding.tsx) — étape **« Concours vs Explorer »** puis parcours (badges Premium).
+- **Aujourd'hui** : [`onboarding.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated/onboarding.tsx) — étape **« Concours vs Explorer »** puis parcours (badges Premium).
 - **Cible** : **simplifié**, déclenché **après** création de compte (l'anonyme n'a pas d'onboarding,
   il explore directement). Plus de dichotomie payante. Flux : **« Choisis ton parcours »** (Primaire
   / Collège / Lycée) → **« ta classe »** (niveau) → c'est tout. Le reste du catalogue + les extras
@@ -371,7 +371,7 @@ claire teal.
 | **Extras** | « Pour aller plus loin : langues, culture générale, logique. » | `/extras` |
 | **Concours** | « Prêt pour le Concours 9e ? Entraîne-toi en conditions d'examen. » | fin parcours / donjon |
 
-### 7.3 Plan i18n (fichiers [`src/lib/i18n`](../../../yahia-quest-arena/src/lib/i18n))
+### 7.3 Plan i18n (fichiers [`src/lib/i18n`](https://github.com/MBeji/yahia-quest-arena/tree/main/src/lib/i18n))
 
 Travail systématique sur `fr.ts` / `en.ts` / `ar.ts` (typés contre `types.ts`). Effort **modéré** :
 
@@ -395,7 +395,7 @@ Travail systématique sur `fr.ts` / `en.ts` / `ar.ts` (typés contre `types.ts`)
 ## 8. Le moment d'authentification (« soft auth »)
 
 - **Jamais de redirection** vers le login depuis un écran de contenu (suppression de l'`useEffect`
-  global de [`_authenticated.tsx`](../../../yahia-quest-arena/src/routes/_authenticated.tsx) pour les routes déplacées).
+  global de [`_authenticated.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated.tsx) pour les routes déplacées).
 - **L'auth est contextuelle, motivée par un gain** atteint *là, maintenant* :
   - Fin d'un exercice réussi → « transforme ce score en XP ».
   - Clic sur Classement/Donjon → « rejoins le classement / entraîne-toi pour le concours » (seuls
@@ -420,7 +420,7 @@ Travail systématique sur `fr.ts` / `en.ts` / `ar.ts` (typés contre `types.ts`)
 ## 10. Impacts techniques (cadrage — pas l'implémentation)
 
 1. **Middleware auth-optionnelle.** Créer `optionalSupabaseAuth` à côté de
-   [`requireSupabaseAuth`](../../../yahia-quest-arena/src/shared/integrations/supabase/auth-middleware.ts) : JWT présent → client authentifié ; sinon → **client `anon`**. Les server
+   [`requireSupabaseAuth`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/shared/integrations/supabase/auth-middleware.ts) : JWT présent → client authentifié ; sinon → **client `anon`**. Les server
    fns de **contenu** basculent dessus et adaptent leur retour selon `userId`.
 2. **RLS — rouvrir le contenu à `anon`.** La migration `20260522153000` a restreint `exercises` et
    `questions` à `authenticated`. Ajouter des policies **`anon` SELECT** limitées à `source='admin'`

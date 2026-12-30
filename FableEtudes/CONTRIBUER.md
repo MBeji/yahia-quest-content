@@ -4,7 +4,7 @@
 > `FableEtudes/` et l'implémenter, lot par lot**. Tu joues le rôle **Exécuteur** (voir
 > [`README.md`](./README.md) « Rôles ») : tu livres ce que l'étude spécifie, tu ne re-designes
 > pas. Ce guide te met en route et te donne les règles du dépôt ; il ne remplace pas
-> [`../AGENTS.md`](../AGENTS.md), qui reste **la source canonique** (commandes, conventions,
+> [`../AGENTS.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/AGENTS.md), qui reste **la source canonique** (commandes, conventions,
 > Definition of Done — lu nativement par la plupart des outils IA ; `CLAUDE.md` en est un
 > pointeur pour Claude Code). En cas de désaccord entre ce guide et AGENTS.md, **AGENTS.md
 > gagne**.
@@ -18,7 +18,7 @@
 ## TL;DR (à lire en entier avant de commencer)
 
 1. **Setup** : `npm install` (Node 22), crée ton `.env`, vérifie avec `npm run verify`.
-2. **Lis, dans l'ordre** : [`../AGENTS.md`](../AGENTS.md) entier → [`../STATUS.md`](../STATUS.md) →
+2. **Lis, dans l'ordre** : [`../AGENTS.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/AGENTS.md) entier → [`../STATUS.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/STATUS.md) →
    l'`ETUDE.md` de ton epic entier → la section du lot qu'on te confie.
 3. **Prends une étude `validée`** (pas un `brouillon` ni une `gelée`), **réserve-la** (§4).
 4. **Un lot = une PR.** Tu pousses une branche → **une PR s'ouvre et se merge toute seule**
@@ -57,12 +57,12 @@ cp env.example .env # puis renseigne les valeurs (voir ci-dessous)
 npm run dev         # serveur de dev (SSR) sur http://localhost:...
 ```
 
-**Variables d'environnement** : copie [`../env.example`](../env.example) en `.env` et renseigne
+**Variables d'environnement** : copie [`../env.example`](https://github.com/MBeji/yahia-quest-arena/blob/main/env.example) en `.env` et renseigne
 les **cinq clés Supabase requises** — la paire client `VITE_SUPABASE_URL` /
 `VITE_SUPABASE_PUBLISHABLE_KEY` (inlinée au build), la paire serveur `SUPABASE_URL` /
 `SUPABASE_PUBLISHABLE_KEY` (runtime SSR) et `SUPABASE_SERVICE_ROLE_KEY` (secret, jamais préfixé
 `VITE_`). Sans elles, l'app affiche sa page d'erreur brandée. Le reste (Web Push, GA, Sentry) est
-optionnel. Détail : [`../docs/environment-variables.md`](../docs/environment-variables.md).
+optionnel. Détail : [`../docs/environment-variables.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/environment-variables.md).
 Demande à Mohamed les identifiants d'un projet Supabase de **dev** — **jamais la prod**.
 
 **Les commandes que tu utiliseras tout le temps** (toutes depuis la racine du repo) :
@@ -78,7 +78,7 @@ npm run test:watch # tests en watch pendant que tu codes
 
 `npm run verify` tourne **sans Supabase** (les tests sont mockés) — c'est le minimum avant chaque
 push. La liste complète des commandes (contenu, e2e, migrations) est dans
-[`../AGENTS.md`](../AGENTS.md) « Essential commands ».
+[`../AGENTS.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/AGENTS.md) « Essential commands ».
 
 > **Ne contourne jamais les hooks git** (`--no-verify`) sans raison écrite : le `pre-commit`
 > formate/lint les fichiers stagés, le `pre-push` rejoue `npm run verify`. Ils t'évitent de
@@ -88,15 +88,15 @@ push. La liste complète des commandes (contenu, e2e, migrations) est dans
 
 Avant d'écrire une ligne de code, dans cet ordre :
 
-1. [`../AGENTS.md`](../AGENTS.md) **en entier** — conventions, frontières features/shared,
+1. [`../AGENTS.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/AGENTS.md) **en entier** — conventions, frontières features/shared,
    Definition of Done, pièges connus. Non négociable.
-2. [`../STATUS.md`](../STATUS.md) — l'état réel du projet (phase gratuite, ce qui est live,
+2. [`../STATUS.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/STATUS.md) — l'état réel du projet (phase gratuite, ce qui est live,
    travaux en vol). Ne fais confiance à aucune affirmation « est-ce que X est en prod ? » sans lui.
 3. L'`ETUDE.md` de ton epic **en entier** (pas seulement ton lot) : contexte, règles métier
    (`R-x`), décisions d'architecture (`D-x`), stratégie de test, journal d'exécution.
 4. La **section du lot** qui t'est confiée : périmètre exact, critères d'acceptation, tests
    exigés, et le **stop-point** (ce que tu ne dois PAS commencer).
-5. Au besoin : [`../ARCHITECTURE.md`](../ARCHITECTURE.md) (approfondissement) et les `docs/*.md`
+5. Au besoin : [`../ARCHITECTURE.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/ARCHITECTURE.md) (approfondissement) et les `docs/*.md`
    que l'étude référence (ex. `docs/lycee-architecture.md`, `docs/interactive-question-types.md`).
 
 ## 4. Choisir & réserver une étude (coordination à deux)
@@ -207,12 +207,12 @@ conflit, ta PR est étiquetée `needs-rebase` — rebase-la (`git rebase origin/
 et re-pousse. Avant de finir ta session, balaie `gh pr list` pour rattraper une PR `needs-rebase`
 ou armée-mais-rouge.
 
-Détail complet du dispositif : [`../docs/ci-cd-and-branch-protection.md`](../docs/ci-cd-and-branch-protection.md).
+Détail complet du dispositif : [`../docs/ci-cd-and-branch-protection.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/ci-cd-and-branch-protection.md).
 
 ## 6. Base de données ↔ code (piège classique)
 
 Si ton lot touche la base (nouvelle table, colonne, RPC), respecte l'ordre de
-[`../AGENTS.md`](../AGENTS.md) « Definition of Done » §7 :
+[`../AGENTS.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/AGENTS.md) « Definition of Done » §7 :
 
 - Les migrations vivent dans `supabase/migrations/**` et **s'appliquent en prod au merge** (ne les
   applique **jamais** à la main — pas de SQL editor, pas de `db push` local sur la prod).
@@ -229,7 +229,7 @@ Si ton lot touche la base (nouvelle table, colonne, RPC), respecte l'ordre de
 
 ## 7. Definition of Done (le minimum pour qu'un lot soit « fini »)
 
-Résumé de [`../AGENTS.md`](../AGENTS.md) — lis la version complète, elle fait foi :
+Résumé de [`../AGENTS.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/AGENTS.md) — lis la version complète, elle fait foi :
 
 - ✅ **Gate verte** : `npm run verify` (et `ci:verify` pour un lot release-grade). Jamais « fini »
   sur un gate rouge.
@@ -270,22 +270,22 @@ sécurité est toujours un STOP + escalade.
 
 | tu cherches…                                    | va voir                                                                            |
 | ----------------------------------------------- | ---------------------------------------------------------------------------------- |
-| Conventions, commandes, DoD (**canonique**)     | [`../AGENTS.md`](../AGENTS.md)                                                     |
-| État réel du projet (phase, features, en-cours) | [`../STATUS.md`](../STATUS.md)                                                     |
-| Architecture (stack, flux, modèle de données)   | [`../ARCHITECTURE.md`](../ARCHITECTURE.md)                                         |
+| Conventions, commandes, DoD (**canonique**)     | [`../AGENTS.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/AGENTS.md)                                                     |
+| État réel du projet (phase, features, en-cours) | [`../STATUS.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/STATUS.md)                                                     |
+| Architecture (stack, flux, modèle de données)   | [`../ARCHITECTURE.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/ARCHITECTURE.md)                                         |
 | L'index des études + les rôles                  | [`README.md`](./README.md)                                                         |
 | Le contrat d'exécution de ton epic              | `NN-<slug>/ETUDE.md`                                                               |
 | Le format d'une étude                           | [`_TEMPLATE.md`](./_TEMPLATE.md)                                                   |
-| Le dispositif CI/CD & auto-merge en détail      | [`../docs/ci-cd-and-branch-protection.md`](../docs/ci-cd-and-branch-protection.md) |
-| Les pièges du poste & du travail à plusieurs    | [`../docs/agents/`](../docs/agents/README.md) (playbooks opérationnels)            |
-| Les variables d'environnement                   | [`../docs/environment-variables.md`](../docs/environment-variables.md)             |
-| Les specs normatives par sujet                  | [`../docs/`](../docs)                                                              |
+| Le dispositif CI/CD & auto-merge en détail      | [`../docs/ci-cd-and-branch-protection.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/ci-cd-and-branch-protection.md) |
+| Les pièges du poste & du travail à plusieurs    | [`../docs/agents/`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/agents/README.md) (playbooks opérationnels)            |
+| Les variables d'environnement                   | [`../docs/environment-variables.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/environment-variables.md)             |
+| Les specs normatives par sujet                  | [`../docs/`](https://github.com/MBeji/yahia-quest-arena/tree/main/docs)                                                              |
 
 ## Licence & cession des contributions
 
-Le code du dépôt est sous [PolyForm Noncommercial 1.0.0](../LICENSE.md) ; le contenu
+Le code du dépôt est sous [PolyForm Noncommercial 1.0.0](https://github.com/MBeji/yahia-quest-arena/blob/main/LICENSE.md) ; le contenu
 pédagogique, les skills de génération et les études sont **tous droits réservés**
-([`../LICENSE-CONTENT.md`](../LICENSE-CONTENT.md)). En ouvrant une PR, tu acceptes que ta
+([`../LICENSE-CONTENT.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/LICENSE-CONTENT.md)). En ouvrant une PR, tu acceptes que ta
 contribution (code, contenu, documentation) soit **cédée au projet** (titulaire : Mohamed
 Beji) et intégrée sous ces licences — condition pour que le projet puisse défendre et, le cas
 échéant, re-licencier l'ensemble.
