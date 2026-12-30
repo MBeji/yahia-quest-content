@@ -55,13 +55,38 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "Dans une région, 80 % des femmes enceintes font un suivi médical. L'accouchement se déroule sans complication pour 95 % des femmes suivies et 70 % des femmes non suivies. On choisit au hasard une femme qui vient d'accoucher : M « elle a été suivie », A « accouchement sans complication ». Calculer p(A).",
+      "type": "multi",
+      "prompt": "Dans une région, 80 % des femmes enceintes font un suivi médical. L'accouchement se déroule sans complication pour 95 % des femmes suivies et 70 % des femmes non suivies. On choisit au hasard une femme qui vient d'accoucher : M « elle a été suivie », A « accouchement sans complication ». On veut montrer que p(A) = 0,9. Quels résultats intermédiaires sont exacts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(M ∩ A) = 0,76"
+        },
+        {
+          "id": "b",
+          "text": "p(M ∩ A) = 0,95"
+        },
+        {
+          "id": "c",
+          "text": "p(M̄ ∩ A) = 0,14"
+        },
+        {
+          "id": "d",
+          "text": "p(M̄ ∩ A) = 0,7"
+        },
+        {
+          "id": "e",
+          "text": "p(M̄) = 0,2"
+        }
+      ],
       "answerKey": {
-        "value": 0.9,
-        "tolerance": 0.001
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
       },
-      "explanation": "p(A) = p(M)·p(A/M) + p(M̄)·p(A/M̄) = 0,8 × 0,95 + 0,2 × 0,7 = 0,76 + 0,14 = 0,9.",
+      "explanation": "p(A) = p(M)·p(A/M) + p(M̄)·p(A/M̄) = 0,8 × 0,95 + 0,2 × 0,7 = 0,76 + 0,14 = 0,9. 0,95 et 0,7 sont des probabilités conditionnelles, pas des probabilités d'intersection.",
       "difficulty": 1
     },
     {

@@ -55,13 +55,35 @@
       "difficulty": 1
     },
     {
-      "type": "numeric",
-      "prompt": "Dans une région, 25 % des chevaux sont touchés par une maladie contagieuse. Le test est positif dans 96 % des cas si le cheval est malade et négatif dans 92 % des cas s'il n'est pas malade. On choisit un cheval au hasard. Calculer p(T).",
+      "type": "ordering",
+      "prompt": "Dans une région, 25 % des chevaux sont touchés par une maladie contagieuse. Le test est positif dans 96 % des cas si le cheval est malade et négatif dans 92 % des cas s'il n'est pas malade. On choisit un cheval au hasard. M : « le cheval est malade », T : « le test est positif ». Remettre dans l'ordre les lignes de la copie qui montre que p(T) = 0,3.",
+      "options": [
+        {
+          "id": "a",
+          "text": "= 0,25 × 0,96 + 0,75 × 0,08"
+        },
+        {
+          "id": "b",
+          "text": "p(T) = p(M ∩ T) + p(M̄ ∩ T)"
+        },
+        {
+          "id": "c",
+          "text": "= 0,24 + 0,06 = 0,3"
+        },
+        {
+          "id": "d",
+          "text": "= p(M) × p(T/M) + p(M̄) × p(T/M̄)"
+        }
+      ],
       "answerKey": {
-        "value": 0.3,
-        "tolerance": 0.001
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
       },
-      "explanation": "p(T) = p(M)·p(T/M) + p(M̄)·p(T/M̄) = 0,25 × 0,96 + 0,75 × (1 − 0,92) = 0,24 + 0,06 = 0,3.",
+      "explanation": "M et M̄ forment une partition : on décompose T, puis on remplace chaque intersection par un produit, et on calcule avec p(T/M̄) = 1 − 0,92 = 0,08. p(T) = 0,25 × 0,96 + 0,75 × 0,08 = 0,3.",
       "difficulty": 1
     },
     {
@@ -76,16 +98,16 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (résultats indépendants, chaque test positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Calculer p(X = 50), arrondie au millième.",
+      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (on suppose les résultats indépendants, chacun positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Calculer p(X = 50), arrondie au millième.",
       "answerKey": {
         "value": 0.168,
         "tolerance": 0.001
       },
-      "explanation": "X = 50 : les 5 tests sont négatifs (5 × 10 = 50 dinars, sans vaccin). p(X = 50) = 0,7⁵ = 0,16807 ≈ 0,168.",
+      "explanation": "X = 50 : les 5 tests sont négatifs (5 × 10 = 50 dinars, sans vaccin). p(X = 50) = 0,7⁵ = 0,16807 ≈ 0,168. Le produit 0,7⁵ suppose les 5 résultats indépendants : cette hypothèse, absente du sujet officiel, s'écrit sur la copie.",
       "difficulty": 2
     },
     {
-      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (résultats indépendants, chaque test positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Quel calcul justifie p(X = 220) = 0,21 ?",
+      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (on suppose les résultats indépendants, chacun positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Quel calcul justifie p(X = 220) = 0,21 ?",
       "options": [
         {
           "id": "a",
@@ -101,7 +123,7 @@
         },
         {
           "id": "d",
-          "text": "p(X = 220) = 0,7 − 0,3² : 2 tests sans 2 positifs"
+          "text": "p(X = 220) = 0,3 × 0,7 : 1er positif, 2e négatif"
         }
       ],
       "correctOption": "a",
@@ -110,19 +132,19 @@
     },
     {
       "type": "multi",
-      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (résultats indépendants, chaque test positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Parmi ces montants (en dinars), lesquels sont des valeurs possibles de X ?",
+      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (on suppose les résultats indépendants, chacun positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. X peut valoir 50 ou 220. Parmi ces autres montants (en dinars), lesquels sont des valeurs possibles de X ?",
       "options": [
         {
           "id": "a",
-          "text": "50"
-        },
-        {
-          "id": "b",
           "text": "200"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "210"
+        },
+        {
+          "id": "c",
+          "text": "240"
         },
         {
           "id": "d",
@@ -135,7 +157,7 @@
       ],
       "answerKey": {
         "correct": [
-          "a",
+          "b",
           "c",
           "d"
         ]
@@ -145,23 +167,23 @@
     },
     {
       "type": "matching",
-      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (résultats indépendants, chaque test positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Associer chaque valeur à sa probabilité pour compléter la loi de X.",
+      "prompt": "Un fermier a 5 chevaux. Il les teste un à un (on suppose les résultats indépendants, chacun positif avec la probabilité 0,3) et s'arrête au premier positif : il vaccine alors les 5 chevaux ; si les 5 sont négatifs, il ne vaccine pas. Un test coûte 10 dinars, un vaccin 40 dinars par cheval. X est la dépense en dinars. Pour établir la loi de X, associer chaque déroulement à sa probabilité.",
       "options": [
         {
           "id": "l1",
-          "text": "p(X = 210)"
+          "text": "Premier positif au 1er test"
         },
         {
           "id": "l2",
-          "text": "p(X = 230)"
+          "text": "Premier positif au 3e test"
         },
         {
           "id": "l3",
-          "text": "p(X = 240)"
+          "text": "Premier positif au 4e test"
         },
         {
           "id": "l4",
-          "text": "p(X = 250)"
+          "text": "Premier positif au 5e test"
         },
         {
           "id": "r1",

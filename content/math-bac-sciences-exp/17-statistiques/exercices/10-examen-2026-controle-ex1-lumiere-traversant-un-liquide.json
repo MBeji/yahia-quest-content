@@ -16,7 +16,7 @@
         },
         {
           "id": "b",
-          "text": "P = 5,5X + 16,7"
+          "text": "P = 5,5X + 54,4"
         },
         {
           "id": "c",
@@ -33,7 +33,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "La droite de régression de P en X (X en cm, P en %) est P = −5,5X + 92,2. Estimer P pour une épaisseur de 14 cm, à 0,1 près.",
+      "prompt": "On mesure le pourcentage P de lumière traversant un liquide dans une cuvette d'épaisseur X (cm). Pour X = 1 ; 3 ; 5 ; 7 ; 9 ; 11 ; 12, on a P = 93 ; 74 ; 60 ; 50 ; 41 ; 33 ; 30. Soit Δ la droite de régression de P en X par les moindres carrés, coefficients arrondis au dixième. Selon ce modèle, estimer P (en %) pour une épaisseur de 14 cm, à 0,1 près.",
       "answerKey": {
         "value": 15.2,
         "tolerance": 0.15,
@@ -44,7 +44,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "La droite Δ d'équation P = −5,5X + 92,2 modélise le pourcentage de lumière transmise. Quelle est l'abscisse (en cm, à 0,1 près) de son intersection avec l'axe des abscisses ?",
+      "prompt": "On mesure le pourcentage P de lumière traversant un liquide dans une cuvette d'épaisseur X (cm). Pour X = 1 ; 3 ; 5 ; 7 ; 9 ; 11 ; 12, on a P = 93 ; 74 ; 60 ; 50 ; 41 ; 33 ; 30. Soit Δ la droite de régression de P en X par les moindres carrés, coefficients arrondis au dixième. Quelle est l'abscisse (en cm, à 0,1 près) du point d'intersection de Δ avec l'axe des abscisses ?",
       "answerKey": {
         "value": 16.8,
         "tolerance": 0.15,
@@ -54,27 +54,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "La droite P = −5,5X + 92,2 modélise le pourcentage de lumière transmise ; elle coupe l'axe des abscisses vers X = 16,8. Que peut-on estimer pour une épaisseur supérieure à 17 cm ?",
+      "prompt": "On mesure le pourcentage P de lumière traversant un liquide dans une cuvette d'épaisseur X (cm). Pour X = 1 ; 3 ; 5 ; 7 ; 9 ; 11 ; 12, on a P = 93 ; 74 ; 60 ; 50 ; 41 ; 33 ; 30. Soit Δ la droite de régression de P en X par les moindres carrés, coefficients arrondis au dixième. Selon ce modèle affine, quel pourcentage de lumière estime-t-on pour une épaisseur supérieure à 17 cm ?",
       "options": [
         {
           "id": "a",
-          "text": "Une transmission de 0 % : la droite donne ici des valeurs négatives"
+          "text": "0 % : plus aucune lumière ne traverse le liquide"
         },
         {
           "id": "b",
-          "text": "Une transmission de −1,3 %, valeur lue directement sur la droite tracée Δ"
+          "text": "Un pourcentage négatif, lu directement sur la droite Δ"
         },
         {
           "id": "c",
-          "text": "Une transmission de 30 %, la dernière valeur mesurée"
+          "text": "30 %, comme pour la plus grande épaisseur mesurée"
         },
         {
           "id": "d",
-          "text": "Une transmission de 92,2 %, l'ordonnée à l'origine de Δ"
+          "text": "Un pourcentage positif, qui diminue sans jamais s'annuler"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour X > 16,8, la droite donne P < 0, impossible pour un pourcentage : selon ce modèle, on estime que plus aucune lumière ne traverse (0 %), hors du domaine des mesures.",
+      "explanation": "Au-delà de X ≈ 16,8 cm, la droite donne P < 0, impossible pour un pourcentage : selon ce modèle, plus aucune lumière ne traverse, on estime P = 0 %. C'est la limite du modèle affine : 17 cm est hors des mesures (1 à 12 cm).",
       "difficulty": 2
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "On modélise le pourcentage de lumière transmise par P = 100 e^(−0,1X), X étant l'épaisseur en cm. Estimer P pour X = 20 cm, arrondi à 10⁻¹.",
+      "prompt": "On pose Y = ln P, où P est le pourcentage de lumière transmise et X l'épaisseur en cm. La droite de régression de Y en X est Y = −0,1X + 4,61. On en déduit P = β·e^(−0,1X), avec β arrondi à l'unité. Estimer P (en %) pour X = 20 cm, arrondi à 10⁻¹.",
       "answerKey": {
         "value": 13.5,
         "tolerance": 0.05,

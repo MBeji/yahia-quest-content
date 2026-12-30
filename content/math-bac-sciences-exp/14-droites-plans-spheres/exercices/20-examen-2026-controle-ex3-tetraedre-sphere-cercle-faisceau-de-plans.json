@@ -43,7 +43,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points B(2 ; 2 ; −1), C(−2 ; 0 ; −1) et Ω(1 ; −1 ; −3). Soit P le plan d'équation x − 2y − 2z = 0. On vérifie que Ω n'appartient pas à P. Calculer le volume du tétraèdre OBCΩ (en unités de volume).",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points B(2 ; 2 ; −1), C(−2 ; 0 ; −1) et Ω(1 ; −1 ; −3). On vérifie que Ω n'appartient pas au plan (OBC). Calculer le volume du tétraèdre OBCΩ (en unités de volume).",
       "answerKey": {
         "value": 3
       },
@@ -60,24 +60,24 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit P le plan d'équation x − 2y − 2z = 0. Soit (S) la sphère de centre Ω(1 ; −1 ; −3) et de rayon √14. (S) et P sont sécants suivant un cercle (ζ). Quels sont le centre H et le rayon de (ζ) ?",
+      "prompt": "Soit P le plan passant par O, B(2 ; 2 ; −1) et C(−2 ; 0 ; −1). Soit (S) la sphère d'équation x² + y² + z² − 2x + 2y + 6z − 3 = 0, de centre Ω(1 ; −1 ; −3) et de rayon R. Quel argument prouve que (S) et P sont sécants suivant le cercle de centre H(0 ; 1 ; −1) et de rayon √5 ?",
       "options": [
         {
           "id": "a",
-          "text": "H(0 ; 1 ; −1) et rayon √5"
+          "text": "H ∈ P, ΩH⃗ est normal à P, et R² − ΩH² = 5"
         },
         {
           "id": "b",
-          "text": "H(2 ; −3 ; −5) et rayon √5"
-        },
-        {
-          "id": "c",
-          "text": "H(0 ; 1 ; −1) et rayon √14 − 3",
+          "text": "H ∈ P, ΩH⃗ est normal à P, et R − ΩH est égal à √5",
           "misconceptionTag": "math.esp.rayon-de-section-sans-pythagore"
         },
         {
+          "id": "c",
+          "text": "ΩH⃗ est normal à P et R² − ΩH² = 5, sans autre condition"
+        },
+        {
           "id": "d",
-          "text": "H(2 ; −3 ; −5) et rayon √14 − 3"
+          "text": "H ∈ P et la distance ΩH est inférieure au rayon R"
         }
       ],
       "correctOption": "a",
@@ -85,7 +85,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit P le plan d'équation x − 2y − 2z = 0. Soit (S) la sphère de centre Ω(1 ; −1 ; −3) et de rayon √14. Le cercle (ζ) = (S) ∩ P a pour centre H(0 ; 1 ; −1). Avec B(2 ; 2 ; −1), C(−2 ; 0 ; −1), quel argument prouve que [BC] est un diamètre de (ζ) ?",
+      "prompt": "Soit P le plan passant par O, B(2 ; 2 ; −1) et C(−2 ; 0 ; −1). Soit (S) la sphère d'équation x² + y² + z² − 2x + 2y + 6z − 3 = 0. Le cercle (ζ) = (S) ∩ P a pour centre H(0 ; 1 ; −1). On note Ω le centre de (S). Quel argument prouve que [BC] est un diamètre de (ζ) ?",
       "options": [
         {
           "id": "a",
@@ -134,7 +134,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit (S) la sphère de centre Ω(1 ; −1 ; −3) et de rayon √14. On donne B(2 ; 2 ; −1), C(−2 ; 0 ; −1) et, pour un réel a, le plan Pa : ax − 2ay − 2z + 2(a − 1) = 0. B et C appartiennent à (S) et, pour tout a, à Pa. Pourquoi (S) et Pa sont-ils sécants suivant un cercle ?",
+      "prompt": "Soit (S) la sphère d'équation x² + y² + z² − 2x + 2y + 6z − 3 = 0, de centre Ω. On donne B(2 ; 2 ; −1), C(−2 ; 0 ; −1) et, pour un réel a, le plan Pa : ax − 2ay − 2z + 2(a − 1) = 0. Pourquoi (S) et Pa sont-ils sécants suivant un cercle, pour tout réel a ?",
       "options": [
         {
           "id": "a",
@@ -150,7 +150,7 @@
         },
         {
           "id": "d",
-          "text": "La normale de Pa n'est jamais colinéaire à ΩB⃗"
+          "text": "Le vecteur normal à Pa n'est jamais nul, quel que soit a"
         }
       ],
       "correctOption": "a",
@@ -158,11 +158,11 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit (S) la sphère de centre Ω et de rayon √14, et B(2 ; 2 ; −1), C(−2 ; 0 ; −1) avec BC = 2√5. Le cercle (S) ∩ Pa, de rayon ra, passe par B et C. Sans calculer ra, pourquoi a-t-on ra ≥ √5 ?",
+      "prompt": "Soit (S) la sphère d'équation x² + y² + z² − 2x + 2y + 6z − 3 = 0, B(2 ; 2 ; −1), C(−2 ; 0 ; −1), avec BC = 2√5. Pour un réel a, le plan Pa : ax − 2ay − 2z + 2(a − 1) = 0 coupe (S) suivant un cercle de rayon ra. Sans calculer ra, pourquoi a-t-on ra ≥ √5 ?",
       "options": [
         {
           "id": "a",
-          "text": "Le rayon de la section ne peut pas dépasser √14, donc ra ≥ √5"
+          "text": "Le rayon de la section ne dépasse pas celui de (S), donc ra ≥ √5"
         },
         {
           "id": "b",
@@ -178,7 +178,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "B et C sont sur le cercle d'intersection de (S) et Pa : [BC] en est une corde. Une corde ne dépasse jamais le diamètre : 2√5 ≤ 2ra, donc ra ≥ √5.",
+      "explanation": "B et C sont sur (S) et dans Pa, donc sur le cercle d'intersection : [BC] en est une corde. Une corde ne dépasse jamais le diamètre : 2√5 ≤ 2ra, donc ra ≥ √5.",
       "difficulty": 3
     }
   ]

@@ -33,7 +33,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 2 ; √2), B(1 ; 3 ; 0) et C(3 ; 1 ; 0). Le vecteur AB⃗ ∧ AC⃗ vaut (−2√2 ; −2√2 ; 0). Quelle conclusion permet d'obtenir le plan P = (ABC) ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 2 ; √2), B(1 ; 3 ; 0) et C(3 ; 1 ; 0). On a calculé le vecteur AB⃗ ∧ AC⃗. Quelle conclusion permet d'obtenir le plan P = (ABC) ?",
       "options": [
         {
           "id": "a",
@@ -109,7 +109,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Soit P le plan d'équation x + y − 4 = 0. Pour un réel α, (Sα) est la sphère de centre J(cos α ; −cos α ; √2 sin α) et de rayon 2√2. Calculer la distance d(J, P), arrondie au centième.",
+      "prompt": "Soit P le plan d'équation x + y − 4 = 0. Pour un réel α, (Sα) est la sphère d'équation x² + y² + z² − 2x cos α + 2y cos α − 2√2 z sin α − 6 = 0, de centre J. Calculer la distance d(J, P), arrondie au centième.",
       "answerKey": {
         "value": 2.83,
         "tolerance": 0.01
@@ -118,11 +118,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit P le plan d'équation x + y − 4 = 0. Pour un réel α, (Sα) est la sphère de centre J(cos α ; −cos α ; √2 sin α) et de rayon 2√2. On sait que d(J, P) = 2√2. Quel argument prouve que le point de contact est K(2 + cos α ; 2 − cos α ; √2 sin α) ?",
+      "prompt": "Soit P le plan d'équation x + y − 4 = 0. Pour un réel α, (Sα) est la sphère d'équation x² + y² + z² − 2x cos α + 2y cos α − 2√2 z sin α − 6 = 0, de centre J. On sait que (Sα) est tangente à P. Quel argument prouve que le point de contact est K(2 + cos α ; 2 − cos α ; √2 sin α) ?",
       "options": [
         {
           "id": "a",
-          "text": "K appartient à P et JK⃗ = (2 ; 2 ; 0) est normal à P"
+          "text": "K appartient à P et JK⃗ est un vecteur normal à P"
         },
         {
           "id": "b",
@@ -130,11 +130,11 @@
         },
         {
           "id": "c",
-          "text": "JK⃗ = (2 ; 2 ; 0) est un vecteur normal au plan P"
+          "text": "JK⃗ est un vecteur normal à P, et cela suffit"
         },
         {
           "id": "d",
-          "text": "K appartient à P et JK⃗ = (2 ; 2 ; 0) dirige P",
+          "text": "K appartient à P et JK⃗ est un vecteur directeur de P",
           "misconceptionTag": "math.esp.normal-et-directeur-confondus"
         }
       ],
@@ -152,23 +152,23 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit P le plan d'équation x + y − 4 = 0. Soit (S) la sphère de centre I(3 ; 3 ; 0) et de rayon 2, et K(2 + cos α ; 2 − cos α ; √2 sin α) le point de contact de (Sα) avec P. À quel cercle fixe K appartient-il, quel que soit α ?",
+      "prompt": "Soit P le plan d'équation x + y − 4 = 0. Soit (S) la sphère de centre I(3 ; 3 ; 0) et de rayon 2 ; P coupe (S) suivant un cercle (ζ). Pour un réel α, soit K(2 + cos α ; 2 − cos α ; √2 sin α). À quel cercle fixe K appartient-il, quel que soit α ?",
       "options": [
         {
           "id": "a",
-          "text": "Le cercle de P de centre H(2 ; 2 ; 0) et de rayon 2"
+          "text": "Le cercle de P de même centre que (ζ), de rayon 2"
         },
         {
           "id": "b",
-          "text": "Le cercle de P de centre H(2 ; 2 ; 0) et de rayon √2"
+          "text": "Le cercle (ζ), section de la sphère (S) par le plan P"
         },
         {
           "id": "c",
-          "text": "Le cercle de P de centre I(3 ; 3 ; 0) et de rayon 2"
+          "text": "Le grand cercle de (S) de centre I, parallèle au plan P"
         },
         {
           "id": "d",
-          "text": "Le cercle de P de centre H(2 ; 2 ; 0) et de rayon 2√2"
+          "text": "Le cercle de P de même centre que (ζ), de rayon 2√2"
         }
       ],
       "correctOption": "b",

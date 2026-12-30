@@ -34,7 +34,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(−1 ; 3 ; 2) et C(1 ; 1 ; 2). Le vecteur AB⃗ ∧ AC⃗ vaut (2 ; 2 ; 2). Le plan P a une équation x + y + z + d = 0. Déterminer d.",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(−1 ; 3 ; 2) et C(1 ; 1 ; 2). Le plan P = (ABC) a une équation x + y + z + d = 0. Déterminer d.",
       "answerKey": {
         "value": -4
       },
@@ -43,7 +43,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(−1 ; 3 ; 2) et C(1 ; 1 ; 2). Le vecteur AB⃗ ∧ AC⃗ vaut (2 ; 2 ; 2). Calculer l'aire du triangle ABC, arrondie au centième.",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; 1), B(−1 ; 3 ; 2) et C(1 ; 1 ; 2). Calculer l'aire du triangle ABC, arrondie au centième.",
       "answerKey": {
         "value": 1.73,
         "tolerance": 0.01
@@ -52,7 +52,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit P le plan d'équation x + y + z − 4 = 0. Soit Δ la droite passant par B(−1 ; 3 ; 2) et de vecteur directeur u⃗ = j⃗ − k⃗. Quel argument montre que Δ est incluse dans P ?",
+      "prompt": "Soit P le plan passant par A(1 ; 2 ; 1), B(−1 ; 3 ; 2) et C(1 ; 1 ; 2). Soit Δ la droite passant par B et de vecteur directeur u⃗ = j⃗ − k⃗. Quel argument montre que Δ est incluse dans P ?",
       "options": [
         {
           "id": "a",
@@ -112,28 +112,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit P le plan d'équation x + y + z − 4 = 0. Soit S la sphère de centre I(−1 ; 0 ; −1) et de rayon 3√2. On donne A(1 ; 2 ; 1) et B(−1 ; 3 ; 2). S et P sont sécants suivant un cercle ζ. Quels sont son centre et son rayon ?",
+      "prompt": "Soit P le plan passant par A(1 ; 2 ; 1), B(−1 ; 3 ; 2) et C(1 ; 1 ; 2). Soit S la sphère d'équation x² + y² + z² + 2x + 2z − 16 = 0, de centre I et de rayon R. S et P sont sécants suivant un cercle ζ. Quel argument prouve que ζ a pour centre A et passe par B ?",
       "options": [
         {
           "id": "a",
-          "text": "Centre A et rayon 3√2 − 2√3",
-          "misconceptionTag": "math.esp.rayon-de-section-sans-pythagore"
+          "text": "IA⃗ est normal à P et IB = R"
         },
         {
           "id": "b",
-          "text": "Centre B et rayon √6"
+          "text": "IA⃗ est orthogonal à AB⃗ et IB = R"
         },
         {
           "id": "c",
-          "text": "Centre A et rayon 2√3"
+          "text": "IA⃗ est normal à P et IB > IA"
         },
         {
           "id": "d",
-          "text": "Centre A et rayon √6"
+          "text": "IA < R et IB = R, avec A et B dans P"
         }
       ],
-      "correctOption": "d",
-      "explanation": "d(I, P) = |−1 − 1 − 4|/√3 = 2√3 < 3√2. IA⃗(2 ; 2 ; 2) est normal à P et A ∈ P : A est le centre de ζ. Rayon : √(18 − 12) = √6, égal à AB = √6 : ζ passe par B.",
+      "correctOption": "a",
+      "explanation": "L'équation donne I(−1 ; 0 ; −1) et R² = 18. A ∈ P et IA⃗(2 ; 2 ; 2) est normal à P : A est le projeté de I sur P, donc le centre de ζ. IB⃗(0 ; 3 ; 3) donne IB = √18 = R : B ∈ S, et B ∈ P, donc B ∈ ζ. Contrôle : √(18 − 12) = √6 = AB.",
       "difficulty": 3
     },
     {
