@@ -98,6 +98,9 @@ dans une copie, cas limite nouveau, choix de méthode, deux notions combinées.
   Interdits : « ces femelles », « on suppose au contraire », « même méthode », « le manuel ».
 - Ni l'énoncé, ni l'explication, ni un distracteur ne donne la clé d'une autre question.
 - Chaque lettre d'un énoncé y est définie ; une même lettre ne désigne pas deux objets.
+- **Une mission d'examen sert aussi d'examen blanc, où tout se voit.** Cherche la clé de chaque question
+  dans les autres énoncés **et options**. L'énoncé suivant redonne les données d'origine, pas le
+  résultat ; un « montrer que » imprimé fait justifier (calcul, argument, étapes), jamais trouver.
 
 ## 8. Les formats autres que le QCM
 

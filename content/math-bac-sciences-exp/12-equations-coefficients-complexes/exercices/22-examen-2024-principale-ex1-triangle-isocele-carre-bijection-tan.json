@@ -1,0 +1,249 @@
+{
+  "title": "🏛️ Bac 2024 · session principale · Exercice 1 ⭐⭐⭐ : Triangle, carré et angle défini par sa tangente",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Dans ℂ, on considère l'équation\n(E) : z² − 3(√3 + i)z + 4(1 + i√3) = 0\nQuel argument prouve que ses solutions sont √3 + i et 2√3 + 2i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leur somme vaut −3(√3 + i) et leur produit 4(1 + i√3)"
+        },
+        {
+          "id": "b",
+          "text": "Leur produit vaut 4(1 + i√3), égal à c"
+        },
+        {
+          "id": "c",
+          "text": "Leur somme vaut 3(√3 + i) et leur produit 4(1 + i√3)"
+        },
+        {
+          "id": "d",
+          "text": "Leur somme vaut 3(√3 + i), égale à l'opposé de b"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Deux nombres sont les solutions de z² + bz + c = 0 quand leur somme vaut −b ET leur produit vaut c.\nIci (√3 + i) + 2(√3 + i) = 3(√3 + i) et 2(√3 + i)² = 4 + 4i√3 ✓.\nPar le discriminant : Δ = 2 + 2i√3 = (√3 + i)².",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). On donne z_A = √3 + i, z_B = 2z_A et z_D = (1 + i)z_A. On pose q = (z_D − z_A)/(z_B − z_A). On veut prouver que BAD est rectangle et isocèle en A. Sélectionner toutes les justifications correctes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_D − z_A = i z_A et z_B − z_A = z_A, donc q = i"
+        },
+        {
+          "id": "b",
+          "text": "|q| = 1, donc AD = AB"
+        },
+        {
+          "id": "c",
+          "text": "Un argument de q est π/2, donc (AB⃗, AD⃗) ≡ π/2 [2π]"
+        },
+        {
+          "id": "d",
+          "text": "|q| = 1, donc (AB) ⟂ (AD)"
+        },
+        {
+          "id": "e",
+          "text": "Un argument de q est π/2, donc AD = AB"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "z_D − z_A = i z_A et z_B − z_A = z_A : (z_D − z_A)/(z_B − z_A) = i.\nLe module du quotient est AD/AB, son argument est l'angle (AB⃗, AD⃗) : AD = AB et l'angle en A est droit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). On donne z_A = √3 + i et z_D = (1 + i)z_A. En écrivant d'abord z_A sous forme exponentielle, quelle écriture exponentielle de z_D obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2√2 e^(iπ/24)",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        },
+        {
+          "id": "b",
+          "text": "2√2 e^(i5π/12)"
+        },
+        {
+          "id": "c",
+          "text": "(2 + √2) e^(i5π/12)",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "(2 + √2) e^(iπ/24)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z_A = 2 e^(iπ/6) et 1 + i = √2 e^(iπ/4).\nLes modules se multiplient, les arguments s'ajoutent : z_D = 2√2 e^(i(π/6 + π/4)) = 2√2 e^(i5π/12).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). A a pour affixe z_A = √3 + i et B a pour affixe 2z_A. On veut construire le point D d'affixe z_D = (1 + i)z_A. Sur la figure, lequel des points P, Q, R, S est D ?\n<svg viewBox=\"0 0 280 280\"><title>Points O, A, B et quatre points P, Q, R, S</title><path d=\"M40 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M80 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M120 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M160 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M200 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M240 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 240 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 200 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 160 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 120 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 80 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 40 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 200 H280\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M80 0 V280\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M280 200 l-8 -4 v8 z M80 0 l-4 8 h8 z\" fill=\"#0f172a\"/><path d=\"M80 200 L218.6 120\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"120\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">1</text><text x=\"71\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">1</text><text x=\"70\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">O</text><circle cx=\"149.3\" cy=\"160\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"153.3\" y=\"176\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">A</text><circle cx=\"218.6\" cy=\"120\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"228.6\" y=\"134\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">B</text><circle cx=\"109.3\" cy=\"90.7\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"99.3\" y=\"86.7\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">P</text><circle cx=\"189.3\" cy=\"229.3\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"199.3\" y=\"241.3\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">Q</text><circle cx=\"40\" cy=\"130.7\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"30\" y=\"126.69999999999999\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">R</text><circle cx=\"178.6\" cy=\"50.7\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"188.6\" y=\"46.7\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">S</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point P"
+        },
+        {
+          "id": "b",
+          "text": "Le point Q"
+        },
+        {
+          "id": "c",
+          "text": "Le point R"
+        },
+        {
+          "id": "d",
+          "text": "Le point S"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "z_D = (1 + i)(√3 + i) = (√3 − 1) + i(√3 + 1), soit environ (0,73 ; 2,73) : c'est P.\nÀ la règle et au compas : on porte AD = AB sur la perpendiculaire à (OB) en A, dans le sens direct.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "On veut montrer qu'il existe un unique réel θ de [0 ; π/2[ tel que tan θ = 1/2. Remettre dans l'ordre les étapes de la rédaction.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ tan x est dérivable sur [0 ; π/2[, de dérivée 1 + tan²x, strictement positive"
+        },
+        {
+          "id": "b",
+          "text": "Elle est donc continue et strictement croissante sur [0 ; π/2["
+        },
+        {
+          "id": "c",
+          "text": "Comme tan 0 = 0 et tan x → +∞ quand x → (π/2)⁻, elle est alors une bijection de [0 ; π/2[ sur [0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "Le réel 1/2 étant dans [0 ; +∞[, il a par cette bijection un unique antécédent θ"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "La dérivée donne la monotonie et la continuité ; les valeurs aux bornes donnent alors l'intervalle image [0 ; +∞[.\nEnfin 1/2 appartient à cet intervalle, donc il existe un unique θ de [0 ; π/2[ tel que tan θ = 1/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). E a pour affixe 2 + i et H est son projeté orthogonal sur l'axe (O, u⃗). Quelles mesures permettent de calculer HE/OH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_H = i, donc OH = 1 et HE = 2"
+        },
+        {
+          "id": "b",
+          "text": "z_H = 2, donc OH = 2 et HE = √5"
+        },
+        {
+          "id": "c",
+          "text": "z_H = 2, donc OH = √5 et HE = 1"
+        },
+        {
+          "id": "d",
+          "text": "z_H = 2, donc OH = 2 et HE = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le projeté sur l'axe des abscisses garde la partie réelle : z_H = 2.\nOH = 2 et HE = |z_E − z_H| = |i| = 1, donc HE/OH = 1/2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). E a pour affixe 2 + i, H est son projeté orthogonal sur l'axe (O, u⃗), et θ est l'unique réel de [0 ; π/2[ tel que tan θ = 1/2. Quel raisonnement donne z_E = √5 e^(iθ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "OE = √5 et, dans OEH rectangle en H, HE/OE = 1/2 : l'angle aigu HOE est θ"
+        },
+        {
+          "id": "b",
+          "text": "OE = √5 et, dans OEH rectangle en H, HE/OE = 1/2 : l'angle aigu OEH est θ"
+        },
+        {
+          "id": "c",
+          "text": "OE = √5 et, dans OEH rectangle en H, HE/OH = 1/2 : l'angle aigu HOE est θ"
+        },
+        {
+          "id": "d",
+          "text": "OE = √5 et, dans OEH rectangle en H, HE/OH = 1/2 : l'angle aigu OEH est θ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "|z_E| = √(4 + 1) = √5. Dans OEH rectangle en H, tan(angle HOE) = HE/OH = 1/2 avec un angle aigu : cet angle est θ.\nE étant dans le premier quadrant, z_E = √5 e^(iθ).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). On donne z_A = √3 + i, z_B = 2z_A et z_D = (1 + i)z_A. C est le point tel que ABCD est un carré. Quelle égalité permet de calculer z_C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_C − z_A = z_B − z_D"
+        },
+        {
+          "id": "b",
+          "text": "z_C − z_D = z_B − z_A"
+        },
+        {
+          "id": "c",
+          "text": "z_C − z_D = z_A − z_B"
+        },
+        {
+          "id": "d",
+          "text": "z_C − z_B = z_A − z_D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "ABCD carré (sommets dans cet ordre) : DC⃗ = AB⃗, soit z_C − z_D = z_B − z_A.\nAlors z_C = z_D + z_B − z_A = (1 + i)z_A + z_A = (2 + i)z_A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). On donne z_A = √3 + i, z_C = (2 + i)z_A et 2 + i = √5 e^(iθ), où tan θ = 1/2. Quelle est l'écriture exponentielle de z_C ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2√5 e^(i(θ + π/6))"
+        },
+        {
+          "id": "b",
+          "text": "2√5 e^(i(θπ/6))",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        },
+        {
+          "id": "c",
+          "text": "(2 + √5) e^(i(θ + π/6))",
+          "misconceptionTag": "math.cplx.module-argument-regle-mal-appliquee"
+        },
+        {
+          "id": "d",
+          "text": "(2 + √5) e^(i(θπ/6))"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "z_A = 2 e^(iπ/6), donc z_C = (2 + i)z_A = √5 e^(iθ) × 2 e^(iπ/6) = 2√5 e^(i(θ + π/6)).",
+      "difficulty": 3
+    }
+  ]
+}

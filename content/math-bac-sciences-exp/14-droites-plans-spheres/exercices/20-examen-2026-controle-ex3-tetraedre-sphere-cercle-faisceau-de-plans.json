@@ -1,0 +1,185 @@
+{
+  "title": "🏛️ Bac 2026 · session de contrôle · Exercice 3 ⭐⭐⭐⭐ : tétraèdre, sphère, cercle et famille de plans",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points B(2 ; 2 ; −1), C(−2 ; 0 ; −1) et Ω(1 ; −1 ; −3). Quelles sont les composantes du vecteur OB⃗ ∧ OC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−2 ; −4 ; 4)",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; −4 ; −4)",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "c",
+          "text": "(−2 ; 4 ; 4)"
+        },
+        {
+          "id": "d",
+          "text": "(−2 ; 4 ; −4)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "OB⃗(2 ; 2 ; −1) et OC⃗(−2 ; 0 ; −1) : OB⃗ ∧ OC⃗ = (2 × (−1) − (−1) × 0 ; (−1) × (−2) − 2 × (−1) ; 2 × 0 − 2 × (−2)) = (−2 ; 4 ; 4).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points B(2 ; 2 ; −1), C(−2 ; 0 ; −1) et Ω(1 ; −1 ; −3). Le plan P contenant O, B et C admet une équation x − 2y + cz = 0. Déterminer le coefficient c.",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "OB⃗ ∧ OC⃗ = (−2 ; 4 ; 4) = −2 × (1 ; −2 ; −2) est normal à P, qui passe par O : P : x − 2y − 2z = 0, donc c = −2.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points B(2 ; 2 ; −1), C(−2 ; 0 ; −1) et Ω(1 ; −1 ; −3). On vérifie que Ω n'appartient pas au plan (OBC). Calculer le volume du tétraèdre OBCΩ (en unités de volume).",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "1 − 2 × (−1) − 2 × (−3) = 9 ≠ 0 : Ω ∉ P. V = |(OB⃗ ∧ OC⃗) · OΩ⃗|/6 = |(−2) × 1 + 4 × (−1) + 4 × (−3)|/6 = 18/6 = 3.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit (S) l'ensemble des points M(x ; y ; z) tels que x² + y² + z² − 2x + 2y + 6z − 3 = 0. (S) est une sphère de centre Ω(1 ; −1 ; −3). Calculer le carré R² de son rayon.",
+      "answerKey": {
+        "value": 14
+      },
+      "explanation": "(x − 1)² + (y + 1)² + (z + 3)² = 3 + 1 + 1 + 9 = 14. (S) est la sphère de centre Ω(1 ; −1 ; −3) et de rayon √14, soit R² = 14.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit P le plan passant par O, B(2 ; 2 ; −1) et C(−2 ; 0 ; −1). Soit (S) la sphère d'équation x² + y² + z² − 2x + 2y + 6z − 3 = 0, de centre Ω(1 ; −1 ; −3) et de rayon R. Quel argument prouve que (S) et P sont sécants suivant le cercle de centre H(0 ; 1 ; −1) et de rayon √5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H ∈ P, ΩH⃗ est normal à P, et R² − ΩH² = 5"
+        },
+        {
+          "id": "b",
+          "text": "H ∈ P, ΩH⃗ est normal à P, et R − ΩH est égal à √5",
+          "misconceptionTag": "math.esp.rayon-de-section-sans-pythagore"
+        },
+        {
+          "id": "c",
+          "text": "ΩH⃗ est normal à P et R² − ΩH² = 5, sans autre condition"
+        },
+        {
+          "id": "d",
+          "text": "H ∈ P et la distance ΩH est inférieure au rayon R"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "d(Ω, P) = |1 + 2 + 6|/3 = 3 < √14. H est le projeté de Ω : Ω + t(1 ; −2 ; −2) avec 9 + 9t = 0, t = −1, d'où H(0 ; 1 ; −1). Rayon : √(14 − 9) = √5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit P le plan passant par O, B(2 ; 2 ; −1) et C(−2 ; 0 ; −1). Soit (S) la sphère d'équation x² + y² + z² − 2x + 2y + 6z − 3 = 0. Le cercle (ζ) = (S) ∩ P a pour centre H(0 ; 1 ; −1). On note Ω le centre de (S). Quel argument prouve que [BC] est un diamètre de (ζ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B et C sont sur (ζ), et la droite (BC) est incluse dans P"
+        },
+        {
+          "id": "b",
+          "text": "B et C sont sur (ζ), et H est le milieu de [BC]"
+        },
+        {
+          "id": "c",
+          "text": "H est le milieu de [BC], et BC⃗ · ΩH⃗ = 0"
+        },
+        {
+          "id": "d",
+          "text": "B et C sont sur (ζ), et BC⃗ · ΩH⃗ = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "B et C vérifient x − 2y − 2z = 0 et l'équation de (S) : ils sont sur (ζ). Le milieu de [BC] est (0 ; 1 ; −1) = H. Une corde de (ζ) qui passe par le centre H est un diamètre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne B(2 ; 2 ; −1), C(−2 ; 0 ; −1) et, pour un réel a, le plan Pa : ax − 2ay − 2z + 2(a − 1) = 0. Quel calcul montre que la droite (BC) est contenue dans Pa, pour tout réel a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La normale (a ; −2a ; −2) de Pa est orthogonale à BC⃗",
+          "misconceptionTag": "math.esp.parallele-au-plan-cru-inclus"
+        },
+        {
+          "id": "b",
+          "text": "Les coordonnées de B vérifient l'équation de Pa pour tout a"
+        },
+        {
+          "id": "c",
+          "text": "Les coordonnées du milieu I du segment [BC] vérifient l'équation de Pa"
+        },
+        {
+          "id": "d",
+          "text": "Les coordonnées de B et de C vérifient l'équation de Pa pour tout a"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour B : 2a − 4a + 2 + 2a − 2 = 0. Pour C : −2a − 0 + 2 + 2a − 2 = 0. B et C appartiennent à Pa pour tout a, donc la droite (BC) est contenue dans Pa. La normale orthogonale à BC⃗ ne donne que le parallélisme.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (S) la sphère d'équation x² + y² + z² − 2x + 2y + 6z − 3 = 0, de centre Ω. On donne B(2 ; 2 ; −1), C(−2 ; 0 ; −1) et, pour un réel a, le plan Pa : ax − 2ay − 2z + 2(a − 1) = 0. Pourquoi (S) et Pa sont-ils sécants suivant un cercle, pour tout réel a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(S) et Pa ont en commun deux points distincts, B et C"
+        },
+        {
+          "id": "b",
+          "text": "(S) et Pa ont en commun le point B, et cela suffit"
+        },
+        {
+          "id": "c",
+          "text": "Le centre Ω n'appartient jamais au plan Pa, quel que soit a"
+        },
+        {
+          "id": "d",
+          "text": "Le vecteur normal à Pa n'est jamais nul, quel que soit a"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une sphère et un plan qui se coupent le font en un seul point (tangence) ou suivant un cercle. (S) ∩ Pa contient B et C, distincts : l'intersection n'est pas un point, c'est un cercle. (Ω appartient d'ailleurs à Pa pour a = −4/5.)",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (S) la sphère d'équation x² + y² + z² − 2x + 2y + 6z − 3 = 0, B(2 ; 2 ; −1), C(−2 ; 0 ; −1), avec BC = 2√5. Pour un réel a, le plan Pa : ax − 2ay − 2z + 2(a − 1) = 0 coupe (S) suivant un cercle de rayon ra. Sans calculer ra, pourquoi a-t-on ra ≥ √5 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rayon de la section ne dépasse pas celui de (S), donc ra ≥ √5"
+        },
+        {
+          "id": "b",
+          "text": "[BC] est une corde du cercle : BC ≤ 2ra, donc ra ≥ √5"
+        },
+        {
+          "id": "c",
+          "text": "[BC] est un diamètre de chaque cercle : ra = BC/2"
+        },
+        {
+          "id": "d",
+          "text": "La corde [BC] est plus longue qu'un rayon : BC ≥ ra"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "B et C sont sur (S) et dans Pa, donc sur le cercle d'intersection : [BC] en est une corde. Une corde ne dépasse jamais le diamètre : 2√5 ≤ 2ra, donc ra ≥ √5.",
+      "difficulty": 3
+    }
+  ]
+}

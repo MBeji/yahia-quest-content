@@ -1,0 +1,155 @@
+{
+  "title": "⭐⭐ Révision (type examen) : justifier et conclure",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Une urne A est choisie avec la probabilité 0,6, sinon l'urne B. On gagne avec la probabilité 0,1 dans l'urne A et 0,25 dans l'urne B. On note A « l'urne A est choisie » et G « on gagne ». Une copie écrit seulement : « p(G) = 0,6 × 0,1 + 0,4 × 0,25 = 0,16. » Que faut-il ajouter pour justifier ce calcul ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que {A, Ā} est une partition de l'univers"
+        },
+        {
+          "id": "b",
+          "text": "Que l'on applique la formule des probabilités totales"
+        },
+        {
+          "id": "c",
+          "text": "La valeur de p(A/G) par la formule de Bayes"
+        },
+        {
+          "id": "d",
+          "text": "Un tableau de la loi d'une variable aléatoire"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "La somme des deux produits est la formule des probabilités totales sur la partition {A, Ā} : p(G) = p(A)p(G/A) + p(Ā)p(G/Ā). Bayes et une loi répondent à d'autres questions.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On a p(A) = 0,3, p(F/A) = 0,4 et p(F/Ā) = 0,1. Une copie a trouvé p(A/F) ≈ 0,632, puis écrit : « donc p(A/F̄) = 1 − 0,632 = 0,368. » Quelle est la bonne valeur de p(A/F̄), arrondie au millième ?",
+      "answerKey": {
+        "value": 0.222,
+        "tolerance": 0.0005
+      },
+      "explanation": "On ne complète à 1 qu'en changeant l'événement étudié, pas la condition. p(F̄) = 1 − 0,19 = 0,81 et p(A ∩ F̄) = 0,3 × 0,6 = 0,18, donc p(A/F̄) = 0,18/0,81 ≈ 0,222.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un joueur tire 8 fois de suite une boule avec remise ; à chaque tirage, la boule est rouge avec la probabilité 0,2. X compte les boules rouges. Quelle justification de la loi de X est complète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 épreuves identiques et indépendantes à deux issues : X suit B(8 ; 0,2)"
+        },
+        {
+          "id": "b",
+          "text": "8 épreuves à deux issues et X compte des boules : X suit B(8 ; 0,8)"
+        },
+        {
+          "id": "c",
+          "text": "8 tirages donnent des résultats équiprobables : X suit B(8 ; 0,5)"
+        },
+        {
+          "id": "d",
+          "text": "8 épreuves identiques et indépendantes à deux issues : X suit B(0,2 ; 8)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La remise rend les épreuves identiques et indépendantes, avec deux issues (rouge ou non). Les paramètres sont n = 8 puis p = 0,2, probabilité du succès compté.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie a montré que f(x) − 2x tend vers −1 quand x tend vers +∞. Quelle phrase de conclusion est juste et complète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite y = 2x − 1 est asymptote à la courbe en +∞"
+        },
+        {
+          "id": "b",
+          "text": "La droite y = 2x est asymptote à la courbe en +∞"
+        },
+        {
+          "id": "c",
+          "text": "La droite y = −1 est asymptote à la courbe en +∞",
+          "misconceptionTag": "math.ana.asymptotes-confondues"
+        },
+        {
+          "id": "d",
+          "text": "La droite y = 2x + 1 est asymptote à la courbe en +∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La limite de f(x) − (2x − 1) vaut 0 : la droite asymptote est y = 2x − 1. La droite y = 2x laisse un écart de −1, qui ne tend pas vers 0. Avec y = 2x + 1, l'écart tend vers −2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On a f(x) − x = (x − 1)e^(−x) sur ℝ, et Δ : y = x. Quelle phrase rédige la position relative de la courbe C et de Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C est sous Δ sur ]−∞ ; 1[, au-dessus sur ]1 ; +∞[ ; point commun (1 ; 1)"
+        },
+        {
+          "id": "b",
+          "text": "C est au-dessus de Δ sur ]−∞ ; 1[, sous Δ sur ]1 ; +∞[ ; point commun (1 ; 1)"
+        },
+        {
+          "id": "c",
+          "text": "C est sous Δ sur ]−∞ ; 1[, au-dessus sur ]1 ; +∞[ ; point commun (1 ; 0)"
+        },
+        {
+          "id": "d",
+          "text": "C est au-dessus de Δ sur ℝ car e^(−x) > 0 ; C et Δ n'ont aucun point commun"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Comme e^(−x) > 0, l'écart a le signe de x − 1. Il est nul en x = 1, où f(1) = 1 : le point commun est (1 ; 1).",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "S : (x − 1)² + y² + (z − 2)² = 9 et P : 2x + 2y − z − 9 = 0. Remets dans l'ordre la rédaction qui montre que P est tangent à S et donne le point de contact.",
+      "options": [
+        {
+          "id": "a",
+          "text": "d(Ω, P) = |2 + 0 − 2 − 9|/3 = 3."
+        },
+        {
+          "id": "b",
+          "text": "S est la sphère de centre Ω(1, 0, 2) et de rayon 3."
+        },
+        {
+          "id": "c",
+          "text": "d(Ω, P) est égale au rayon : P est tangent à S."
+        },
+        {
+          "id": "d",
+          "text": "P étant tangent, le contact est sur la normale par Ω : x = 1 + 2t, y = 2t, z = 2 − t."
+        },
+        {
+          "id": "e",
+          "text": "En remplaçant dans l'équation de P, on trouve t = 1."
+        },
+        {
+          "id": "f",
+          "text": "Le point de contact est donc H(3, 2, 1)."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "a", "c", "d", "e", "f"]
+      },
+      "explanation": "Le centre et le rayon sont nécessaires au calcul de la distance ; la tangence étant prouvée, le contact est le projeté de Ω sur P, obtenu avec la normale.",
+      "difficulty": 2
+    }
+  ]
+}

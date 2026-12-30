@@ -1,0 +1,113 @@
+{
+  "title": "🏛️ Bac 2025 · session de contrôle · Exercice 1 ⭐⭐⭐ : densité démographique, deux modèles de régression",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La densité démographique en Tunisie (habitants par km²) est donnée de 2014 (rang R = 1) à 2021 (rang 8) : 67,1 ; 71,4 ; 72,4 ; 73,2 ; 74 ; 74,6 ; 75,1 ; 75,4. Calculer le coefficient de corrélation linéaire entre R et la densité Y, arrondi au dixième.",
+      "answerKey": {
+        "value": 0.9,
+        "tolerance": 0.02
+      },
+      "explanation": "R̄ = 4,5 ; Ȳ = 72,9 ; V(R) = 5,25 ; V(Y) ≈ 6,43 ; cov(R, Y) = 5,25. ρ = cov(R, Y)/(σR σY) = 5,25/√(5,25 × 6,43) ≈ 0,9.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La densité démographique en Tunisie (habitants par km²) est donnée de 2014 (rang R = 1) à 2021 (rang 8) : 67,1 ; 71,4 ; 72,4 ; 73,2 ; 74 ; 74,6 ; 75,1 ; 75,4. Quelle est une équation de la droite de régression de Y en R, coefficients arrondis au dixième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Y = 0,8 R + 69,2"
+        },
+        {
+          "id": "b",
+          "text": "Y = R + 68,4"
+        },
+        {
+          "id": "c",
+          "text": "Y = R + 72,9",
+          "misconceptionTag": "math.stat.point-moyen-pris-pour-ordonnee-a-l-origine"
+        },
+        {
+          "id": "d",
+          "text": "Y = 4,5 R + 52,7"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "a = cov(R, Y)/V(R) = 5,25/5,25 = 1 et b = Ȳ − a R̄ = 72,9 − 4,5 = 68,4 : Y = R + 68,4.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La densité démographique en Tunisie (habitants par km²) est donnée de 2014 (rang R = 1) à 2021 (rang 8) : 67,1 ; 71,4 ; 72,4 ; 73,2 ; 74 ; 74,6 ; 75,1 ; 75,4. À l'aide de la droite de régression de Y en R (coefficients arrondis au dixième), estimer la densité en 2025, en habitants par km².",
+      "answerKey": {
+        "value": 80.4,
+        "tolerance": 0.05
+      },
+      "explanation": "2025 a pour rang R = 12 (2014 a le rang 1). Y = 12 + 68,4 = 80,4 habitants par km².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose X = ln R, où R est le rang de l'année (2014 : R = 1), et Y est la densité démographique. Voici le nuage de points (X ; Y). Pourquoi peut-on procéder à un ajustement affine de (X ; Y) ? <svg viewBox=\"0 0 300 220\"><path d=\"M38 12 L38 192 L290 192\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><path d=\"M38.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"38.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">0</text><path d=\"M143.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"143.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">1</text><path d=\"M248.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"248.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">2</text><path d=\"M38 159.3 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"162.3\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">68</text><path d=\"M38 126.5 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"129.5\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">70</text><path d=\"M38 93.8 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"96.8\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">72</text><path d=\"M38 61.1 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"64.1\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">74</text><path d=\"M38 28.4 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"31.4\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">76</text><circle cx=\"38.0\" cy=\"174.0\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"110.8\" cy=\"103.6\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"153.4\" cy=\"87.3\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"183.6\" cy=\"74.2\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"207.0\" cy=\"61.1\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"226.1\" cy=\"51.3\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"242.3\" cy=\"43.1\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"256.3\" cy=\"38.2\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><text x=\"290\" y=\"217\" font-size=\"11\" text-anchor=\"end\" fill=\"#1f2937\">X = ln R</text><text x=\"43\" y=\"12\" font-size=\"11\" fill=\"#1f2937\">Y</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les points sont à peu près alignés le long d'une droite"
+        },
+        {
+          "id": "b",
+          "text": "Les abscisses des points sont rangées par ordre croissant"
+        },
+        {
+          "id": "c",
+          "text": "Les densités augmentent d'une année à la suivante"
+        },
+        {
+          "id": "d",
+          "text": "La courbe qui joint les points passe par le premier point"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nuage de points (X ; Y) a une forme allongée et proche d'une droite : un ajustement affine est justifié. La seule croissance de Y ne suffit pas : elle existe aussi pour (R ; Y), dont le nuage est courbé.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "X = ln R où R est le rang de l'année (2014 : R = 1). La droite de régression de la densité Y en X a pour équation Y = 3,8X + 67,9. Estimer la densité en 2025, arrondie au dixième (habitants par km²).",
+      "answerKey": {
+        "value": 77.3,
+        "tolerance": 0.05
+      },
+      "explanation": "En 2025, R = 12, donc X = ln 12 ≈ 2,4849. Y = 3,8 × ln 12 + 67,9 ≈ 9,44 + 67,9 ≈ 77,3 habitants par km².",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La densité démographique en Tunisie (habitants par km²) est donnée de 2014 (rang R = 1) à 2021 (rang 8) : 67,1 ; 71,4 ; 72,4 ; 73,2 ; 74 ; 74,6 ; 75,1 ; 75,4. Premier modèle : la droite de régression de Y en R (coefficients arrondis au dixième). Second modèle : Y = 3,8 ln R + 67,9. La superficie est 163 610 km². Avec les densités de 2025 arrondies au dixième, quelles populations estime-t-on, dans cet ordre, en millions d'habitants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Environ 2,0 et 2,1"
+        },
+        {
+          "id": "b",
+          "text": "Environ 13,2 et 13,2"
+        },
+        {
+          "id": "c",
+          "text": "Environ 13,2 et 12,6"
+        },
+        {
+          "id": "d",
+          "text": "Environ 12,6 et 12,1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Population = densité × superficie : 80,4 × 163 610 ≈ 13 154 244, soit environ 13,2 millions, et 77,3 × 163 610 ≈ 12 647 053, soit environ 12,6 millions.",
+      "difficulty": 3
+    }
+  ]
+}

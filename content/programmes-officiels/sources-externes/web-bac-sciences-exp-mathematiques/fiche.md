@@ -39,3 +39,11 @@ celles des auteurs, re-résolues.
 - Paires proches signalées par `content:tranche` entre missions d'examen : même cadre de tâche
   (« soit la fonction définie sur…, limite, tableau de variation, aire ») sur des fonctions et des
   données différentes, propre aux sujets du Bac — gardées comme exercices parallèles voulus.
+
+## Sessions 2024 à 2026 (campagne du 2026-12-30)
+
+Six sujets de plus, principale et contrôle, ré-hébergés par examens.tn (2024, 2025) et orientini.com (2026), en-tête du
+Ministère constaté sur chacun ; adresses et empreintes : `FableEtudes/campagnes/bac-sciences-exp-2020-2026/sources.json`.
+24 missions, une par exercice, au chapitre le plus avancé. Les corrigés de ces sites n'ont pas été ouverts. Les missions
+d'une même session forment un **examen blanc** de 3 h, au barème imprimé (`content/mock-exams.json`, composé par
+`scripts/mock-exams-bac.mjs`) : 23 épreuves, de 2015 contrôle à 2026.

@@ -1,0 +1,204 @@
+{
+  "title": "🏛️ Bac 2024 · session principale · Exercice 4 ⭐⭐⭐ : plan, tétraèdre, sphère tangente et cercle",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−2 ; −1 ; 0), B(1 ; 3 ; 1) et C(0 ; 1 ; 1). Quelles sont les composantes du vecteur AB⃗ ∧ AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; 1 ; −2)",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "b",
+          "text": "(−2 ; 1 ; 2)",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "c",
+          "text": "(2 ; −1 ; −2)"
+        },
+        {
+          "id": "d",
+          "text": "(6 ; −1 ; −2)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗(3 ; 4 ; 1) et AC⃗(2 ; 2 ; 1) donnent AB⃗ ∧ AC⃗ = (4 − 2 ; 2 − 3 ; 6 − 8) = (2 ; −1 ; −2). Ce vecteur n'est pas nul : A, B, C ne sont pas alignés et déterminent un plan P.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−2 ; −1 ; 0), B(1 ; 3 ; 1) et C(0 ; 1 ; 1). Quelle est une équation cartésienne du plan P = (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x − y − 2z − 3 = 0",
+          "misconceptionTag": "math.esp.constante-equation-mal-calculee"
+        },
+        {
+          "id": "b",
+          "text": "2x − y − 2z + 3 = 0"
+        },
+        {
+          "id": "c",
+          "text": "2x − y − 2z + 5 = 0"
+        },
+        {
+          "id": "d",
+          "text": "2x + y − 2z + 5 = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "P a pour vecteur normal (2 ; −1 ; −2) : 2x − y − 2z + d = 0. Le point A donne −4 + 1 + d = 0, soit d = 3. D'où P : 2x − y − 2z + 3 = 0 (B et C la vérifient aussi).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−2 ; −1 ; 0), B(1 ; 3 ; 1) et C(0 ; 1 ; 1). Soit P le plan (ABC) et I(1 ; 0 ; −2). On vérifie que I n'appartient pas à P, puis on calcule le volume V du tétraèdre ABCI. Que vaut V (en unités de volume) ?",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.01
+      },
+      "explanation": "2 × 1 − 0 − 2 × (−2) + 3 = 9 ≠ 0 : I n'est pas dans P. V = |(AB⃗ ∧ AC⃗) · AI⃗|/6 avec AB⃗ ∧ AC⃗ = (2 ; −1 ; −2) et AI⃗(3 ; 1 ; −2) : (AB⃗ ∧ AC⃗) · AI⃗ = 6 − 1 + 4 = 9, donc V = 9/6 = 1,5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit P le plan passant par A(−2 ; −1 ; 0), B(1 ; 3 ; 1) et C(0 ; 1 ; 1). On donne I(1 ; 0 ; −2). Quelle est une équation de la sphère (S) de centre I et tangente à P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x − 1)² + y² + (z + 2)² = 3"
+        },
+        {
+          "id": "b",
+          "text": "(x + 1)² + y² + (z − 2)² = 9",
+          "misconceptionTag": "math.esp.centre-de-sphere-signe"
+        },
+        {
+          "id": "c",
+          "text": "(x − 1)² + y² + (z + 2)² = 81",
+          "misconceptionTag": "math.esp.distance-au-plan-sans-norme"
+        },
+        {
+          "id": "d",
+          "text": "(x − 1)² + y² + (z + 2)² = 9"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le rayon est R = d(I, P) = |2 + 4 + 3|/√(4 + 1 + 4) = 9/3 = 3. Donc (S) : (x − 1)² + y² + (z + 2)² = 9.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit P le plan passant par A(−2 ; −1 ; 0), B(1 ; 3 ; 1) et C(0 ; 1 ; 1). On donne I(1 ; 0 ; −2). Soit (S) la sphère de centre I et tangente à P. Quel ensemble de faits justifie que H(−1 ; 1 ; 0) est le point de contact de (S) et de P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H appartient à P et IH⃗ · AB⃗ = 0, avec A, B dans P"
+        },
+        {
+          "id": "b",
+          "text": "La longueur IH est égale au rayon de la sphère (S)"
+        },
+        {
+          "id": "c",
+          "text": "H appartient à P et IH est égale au rayon de (S)"
+        },
+        {
+          "id": "d",
+          "text": "H appartient à P et H n'est pas confondu avec I"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "H vérifie 2 × (−1) − 1 − 0 + 3 = 0, donc H ∈ P, et IH⃗(−2 ; 1 ; 2) donne IH = 3 = d(I, P) = R. Le seul point de P à la distance d(I, P) de I est le projeté de I : H est le point de contact. IH = R seul place H sur la sphère, pas dans P.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne I(1 ; 0 ; −2) et H(−1 ; 1 ; 0). Quelle est une représentation paramétrique de la droite (IH), où t est un réel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 1 − 2t ; y = t ; z = −2 + 2t"
+        },
+        {
+          "id": "b",
+          "text": "x = −2 + t ; y = 1 ; z = 2 − 2t",
+          "misconceptionTag": "math.esp.point-et-directeur-echanges"
+        },
+        {
+          "id": "c",
+          "text": "x = 1 − t ; y = t ; z = −2"
+        },
+        {
+          "id": "d",
+          "text": "x = 1 + 2t ; y = t ; z = −2 + 2t"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(IH) passe par I(1 ; 0 ; −2) et a pour vecteur directeur IH⃗(−2 ; 1 ; 2) : x = 1 − 2t ; y = t ; z = −2 + 2t, t ∈ ℝ.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(−2 ; −1 ; 0), B(1 ; 3 ; 1) et C(0 ; 1 ; 1). Soit (ζ) le cercle du plan P de centre H(−1 ; 1 ; 0) et tangent à la droite (AC). Calculer son rayon r.",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "Le rayon est r = d(H, (AC)) = ‖AH⃗ ∧ AC⃗‖/‖AC⃗‖. AH⃗(1 ; 2 ; 0) et AC⃗(2 ; 2 ; 1) : AH⃗ ∧ AC⃗ = (2 ; −1 ; −2), de norme 3, et ‖AC⃗‖ = 3. Donc r = 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit P le plan passant par A(−2 ; −1 ; 0), B(1 ; 3 ; 1) et C(0 ; 1 ; 1). On donne I(1 ; 0 ; −2) et H(−1 ; 1 ; 0). Quel point M de la droite (IH), distinct de I, est à la même distance du plan P que le point I ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M(−1 ; 1 ; 0)"
+        },
+        {
+          "id": "b",
+          "text": "M(5 ; −2 ; −6)"
+        },
+        {
+          "id": "c",
+          "text": "M(−5 ; 3 ; 4)"
+        },
+        {
+          "id": "d",
+          "text": "M(−3 ; 2 ; 2)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "d(I, P) = |2 + 4 + 3|/3 = 3. Pour M(1 − 2t ; t ; −2 + 2t), d(M, P) = |9 − 9t|/3 = 3|1 − t|. 3|1 − t| = 3 donne t = 0 (le point I) ou t = 2, d'où M(−3 ; 2 ; 2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit P le plan passant par A(−2 ; −1 ; 0), B(1 ; 3 ; 1) et C(0 ; 1 ; 1). Soit I(1 ; 0 ; −2), H(−1 ; 1 ; 0) son projeté orthogonal sur P, et M le point de (IH), distinct de I, situé à la même distance d de P que I. Soit (ζ) le cercle de P de centre H tangent à (AC), de rayon r. Pourquoi les sphères de centres M et I et de rayon √10 coupent-elles P suivant (ζ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H est le projeté de M et de I sur P, et r = √(10 − d²)"
+        },
+        {
+          "id": "b",
+          "text": "H est le projeté de M et de I sur P, et r = √10 − d",
+          "misconceptionTag": "math.esp.rayon-de-section-sans-pythagore"
+        },
+        {
+          "id": "c",
+          "text": "H est sur la droite (IH), et √10 est supérieur à r"
+        },
+        {
+          "id": "d",
+          "text": "M et I sont tous deux à la distance d de P, et cela suffit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "M et I sont sur la droite (IH) perpendiculaire à P : H est leur projeté orthogonal. d(M, P) = d(I, P) = 3 < √10, donc chaque sphère coupe P suivant le cercle de centre H et de rayon √(10 − 9) = 1, c'est-à-dire (ζ).",
+      "difficulty": 3
+    }
+  ]
+}
