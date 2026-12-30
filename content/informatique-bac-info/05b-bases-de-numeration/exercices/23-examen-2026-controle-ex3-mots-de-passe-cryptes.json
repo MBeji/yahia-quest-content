@@ -1,0 +1,205 @@
+{
+  "title": "🏛️ Bac 2026 contrôle · Exercice 3 ⭐⭐⭐ : Décrypter des mots de passe",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "Pour chaque octet : 1) on le convertit en base 16 (2 chiffres) ; 2) on permute les deux chiffres ; 3) on convertit le résultat en base 10 ; 4) on prend le caractère qui a ce code ASCII.\nLes codes des lettres minuscules se suivent : « a » vaut 97.\nQuel caractère donne l'octet 10110110 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "k"
+        },
+        {
+          "id": "b",
+          "text": "j"
+        },
+        {
+          "id": "c",
+          "text": "¶"
+        },
+        {
+          "id": "d",
+          "text": "l"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "10110110 = (B6)₁₆. Permuté : 6B = 6 × 16 + 11 = 107. « a » vaut 97, donc 107 est « k » ✓. « ¶ » est le code 182 : il manque la permutation. « j » et « l » viennent d'une valeur de B fausse d'une unité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour chaque octet : 1) on le convertit en base 16 (2 chiffres) ; 2) on permute les deux chiffres ; 3) on convertit le résultat en base 10 ; 4) on prend le caractère qui a ce code ASCII.\nh est la chaîne de 2 chiffres obtenue à l'étape 1 (indices 0 et 1). Val (c) retourne la valeur, de 0 à 15, du chiffre hexadécimal c. Quelle expression donne le résultat de l'étape 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Val (h[1]) * 16 + Val (h[0])"
+        },
+        {
+          "id": "b",
+          "text": "Val (h[0]) * 16 + Val (h[1])"
+        },
+        {
+          "id": "c",
+          "text": "Val (h[1]) + Val (h[0]) * 10"
+        },
+        {
+          "id": "d",
+          "text": "Val (h[1]) * 10 + Val (h[0])"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Après permutation, h[1] est à gauche (poids 16) et h[0] à droite (poids 1) ✓. Donner le poids 16 à h[0] oublie la permutation. Multiplier par 10 utilise la base 10 au lieu de 16.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier texte LoginPassword.txt, dans le dossier « Analyse » du disque D, contient par ligne : un login de 8 chiffres, le caractère #, puis un mot de passe crypté en binaire, 8 bits par caractère.\nUne ligne lue est dans ch, sans la marque de fin de ligne. Sous_chaine (ch, d, f) donne les caractères d'indices d à f − 1. Quelles instructions extraient le login lg et le mot de passe crypté mc ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nlg ← Sous_chaine (ch, 0, 8)\nmc ← Sous_chaine (ch, 9, Long (ch))\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nlg ← Sous_chaine (ch, 0, 9)\nmc ← Sous_chaine (ch, 9, Long (ch))\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nlg ← Sous_chaine (ch, 0, 8)\nmc ← Sous_chaine (ch, 8, Long (ch))\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nlg ← Sous_chaine (ch, 0, 7)\nmc ← Sous_chaine (ch, 9, Long (ch))\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le login occupe les indices 0 à 7, le « # » l'indice 8, et le mot de passe commence à l'indice 9 ✓. La borne 9 garde le « # » dans le login. Partir de 8 garde le « # » dans le mot de passe. La borne 7 perd le dernier chiffre du login.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La procédure Remplir saisit le nombre N de participants à une enquête, avec 10 ≤ N ≤ NE. Quelle saisie contrôle N ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Répéter Lire (N) Jusqu'à (N ≥ 10) Et (N ≤ NE)"
+        },
+        {
+          "id": "b",
+          "text": "Répéter Lire (N) Jusqu'à (N ≥ 10) Ou (N ≤ NE)"
+        },
+        {
+          "id": "c",
+          "text": "Répéter Lire (N) Jusqu'à (N > 10) Et (N < NE)"
+        },
+        {
+          "id": "d",
+          "text": "Répéter Lire (N) Jusqu'à (N < 10) Ou (N > NE)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On répète la saisie jusqu'à ce que les deux bornes soient respectées : « Et » ✓. Avec « Ou », une seule borne suffit et 5 est accepté. Les inégalités strictes refusent 10 et NE. (N < 10) Ou (N > NE) s'arrête justement sur une valeur interdite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier Notes.dat, dans le dossier « Analyse » du disque D, est déjà créé. Il contient des enregistrements (Login, Note). Un adhérent n'y est pas encore : on doit ajouter sa note sans perdre les autres. Quelle ouverture convient pour l'ajout ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nOuvrir (\"D:\\Analyse\\Notes.dat\",\n        F, \"ab\")\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nOuvrir (\"D:\\Analyse\\Notes.dat\",\n        F, \"wb\")\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nOuvrir (\"D:\\Analyse\\Notes.dat\",\n        F, \"rb\")\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nOuvrir (\"D:\\Analyse\\Notes.dat\",\n        F, \"a\")\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "\"ab\" ajoute à la fin d'un fichier de données ✓. \"wb\" recrée le fichier : les anciennes notes sont perdues. \"rb\" ne permet que de lire. \"a\" ajoute à un fichier texte.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Statistique (Moy, P) calcule la moyenne des notes de Notes.dat et le pourcentage P des notes ≥ 4. En lisant tout le fichier, on compte n notes, leur somme s, et nb notes ≥ 4. Quelles instructions terminent la procédure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nMoy ← s / n\nP ← nb * 100 / n\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nMoy ← s Div n\nP ← nb * 100 / n\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nMoy ← s / n\nP ← s * 100 / n\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nMoy ← nb / n\nP ← nb * 100 / n\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La moyenne est la somme des notes divisée par leur nombre. P compte les notes ≥ 4 sur les n notes, en pourcentage ✓. Div coupe la partie décimale de la moyenne. s × 100 / n utilise la somme au lieu du compte. nb / n est une proportion, pas la moyenne.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Programme principal : Decryptage (TLP, NE) remplit TLP depuis LoginPassword.txt. Remplir (TLP, NE) authentifie les participants et enregistre leurs notes dans Notes.dat. Statistique (Moy, P) calcule à partir de Notes.dat. Mettre les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Afficher Moy et P"
+        },
+        {
+          "id": "b",
+          "text": "Appeler Remplir (TLP, NE)"
+        },
+        {
+          "id": "c",
+          "text": "Appeler Statistique (Moy, P)"
+        },
+        {
+          "id": "d",
+          "text": "Appeler Decryptage (TLP, NE)"
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "b", "c", "a"]
+      },
+      "explanation": "Remplir a besoin du tableau TLP, rempli par Decryptage. Statistique lit les notes écrites par Remplir. On affiche enfin Moy et P ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "TLP est un tableau de NE enregistrements (champs Login et Pwd), indices 0 à NE − 1. Le participant saisit lg et mp. On cherche le couple (lg, mp) :\n```\ni ← 0\nTant que (i < NE) Et (………) Faire\n    i ← i + 1\nFin Tant que\nadherent ← i < NE\n```\nQuelle condition faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\n(TLP[i].Login ≠ lg) Ou\n(TLP[i].Pwd ≠ mp)\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\n(TLP[i].Login ≠ lg) Et\n(TLP[i].Pwd ≠ mp)\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\n(TLP[i].Login = lg) Ou\n(TLP[i].Pwd = mp)\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nTLP[i].Login ≠ lg\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On avance tant que la case n'est pas le bon couple : le login diffère OU le mot de passe diffère ✓. Avec « Et », on s'arrête dès qu'un seul des deux est égal. Avec « = », on avance sur les bonnes valeurs. Le login seul accepte un faux mot de passe.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2023 principale · Exercice 1 ⭐⭐ : Classer des joueurs selon leur prime",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Structure « Date » : Jour (Entier), Mois (Chaîne de caractères), Annee (Entier).\nStructure « Joueur » : Code (Entier), Nom_prenom (Chaîne de caractères), Date_naissance (Date), Prime (Réel).\nT est un tableau de joueurs. Comment désigne-t-on le mois de naissance du joueur rangé en T[0] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T[0].Mois"
+        },
+        {
+          "id": "b",
+          "text": "T.Date_naissance[0].Mois"
+        },
+        {
+          "id": "c",
+          "text": "Date_naissance.T[0].Mois"
+        },
+        {
+          "id": "d",
+          "text": "T[0].Date_naissance.Mois"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "T[0] est un joueur ; son champ Date_naissance est lui-même un enregistrement de type Date, dont on prend le champ Mois : T[0].Date_naissance.Mois ✓. Mois n'est pas un champ direct de Joueur. L'indice suit le nom du tableau, et les champs se lisent du plus large au plus précis.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Structure « Date » : Jour (Entier), Mois (Chaîne de caractères), Annee (Entier).\nStructure « Joueur » : Code (Entier), Nom_prenom (Chaîne de caractères), Date_naissance (Date), Prime (Réel).\nT est un tableau de 10 éléments de type « Joueur ». Quelle déclaration de type convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tab = Tableau de 10 Réel"
+        },
+        {
+          "id": "b",
+          "text": "Joueur = Tableau de 10 Tab"
+        },
+        {
+          "id": "c",
+          "text": "Tab = Tableau de 10 Date"
+        },
+        {
+          "id": "d",
+          "text": "Tab = Tableau de 10 Joueur"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le type du tableau se nomme Tab et chacune de ses 10 cases contient un Joueur ✓. Un tableau de Date ou de Réel ne garderait qu'une partie de chaque fiche. « Joueur = Tableau de 10 Tab » redéfinit Joueur à l'envers.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Structure « Date » : Jour (Entier), Mois (Chaîne de caractères), Annee (Entier).\nStructure « Joueur » : Code (Entier), Nom_prenom (Chaîne de caractères), Date_naissance (Date), Prime (Réel).\nOn note V (vrai) ou F (faux), dans l'ordre :\n1. Une variable « Joueur » regroupe un nombre infini d'informations.\n2. Définir le type « Joueur » nécessite de définir le type « Date ».\n3. Ecrire(j) affiche le contenu d'une variable j de type « Joueur ».\nQuelle suite est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F ; V ; V"
+        },
+        {
+          "id": "b",
+          "text": "F ; V ; F"
+        },
+        {
+          "id": "c",
+          "text": "V ; F ; F"
+        },
+        {
+          "id": "d",
+          "text": "V ; F ; V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1 est fausse : un Joueur a un nombre fini de champs, quatre. 2 est vraie : le champ Date_naissance est de type Date, qu'il faut donc définir. 3 est fausse : on affiche un enregistrement champ par champ, par exemple Ecrire (j.Code) ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Structure « Date » : Jour (Entier), Mois (Chaîne de caractères), Annee (Entier).\nStructure « Joueur » : Code (Entier), Nom_prenom (Chaîne de caractères), Date_naissance (Date), Prime (Réel).\nQuel tableau de déclaration des nouveaux types convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nDate = Enregistrement\n    Jour : Entier\n    Mois : Chaîne de caractères\n    Annee : Entier\nFin\nJoueur = Enregistrement\n    Code : Entier\n    Nom_prenom : Chaîne de caractères\n    Date_naissance : Date\n    Prime : Réel\nFin\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nDate = Enregistrement\n    Jour : Entier\n    Mois : Chaîne de caractères\n    Annee : Entier\nFin\nJoueur = Enregistrement\n    Code : Entier\n    Nom_prenom : Chaîne de caractères\n    Date_naissance : Chaîne de caractères\n    Prime : Réel\nFin\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nDate = Enregistrement\n    Jour : Entier\n    Mois : Entier\n    Annee : Entier\nFin\nJoueur = Enregistrement\n    Code : Entier\n    Nom_prenom : Chaîne de caractères\n    Date_naissance : Date\n    Prime : Réel\nFin\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nDate = Enregistrement\n    Jour : Entier\n    Mois : Entier\n    Annee : Entier\nFin\nJoueur = Enregistrement\n    Code : Entier\n    Nom_prenom : Chaîne de caractères\n    Date_naissance : Date\n    Prime : Entier\nFin\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Mois est une chaîne, Date_naissance est de type Date, déclaré avant Joueur, et Prime est un réel ✓. Un mois entier contredit la structure donnée. Une date de naissance en chaîne perd ses trois champs. Une prime entière ne peut pas garder de décimales.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Structure « Date » : Jour (Entier), Mois (Chaîne de caractères), Annee (Entier).\nStructure « Joueur » : Code (Entier), Nom_prenom (Chaîne de caractères), Date_naissance (Date), Prime (Réel).\nLa procédure Trier trie les 10 joueurs de T (indices 0 à 9) dans l'ordre décroissant des primes. Elle appelle Permuter (V1, V2), qui permute deux variables de type « Joueur ». Quel corps convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nPour i de 0 à 8 Faire\n    m ← i\n    Pour j de i + 1 à 9 Faire\n        Si T[j].Prime > T[m].Prime Alors\n            m ← j\n        FinSi\n    Fin Pour\n    Permuter (T[i].Prime, T[m].Prime)\nFin Pour\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nPour i de 0 à 8 Faire\n    m ← i\n    Pour j de i + 1 à 9 Faire\n        Si T[j].Prime < T[m].Prime Alors\n            m ← j\n        FinSi\n    Fin Pour\n    Permuter (T[i], T[m])\nFin Pour\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nPour i de 0 à 8 Faire\n    m ← i\n    Pour j de i + 1 à 9 Faire\n        Si T[j].Prime > T[m].Prime Alors\n            m ← j\n        FinSi\n    Fin Pour\n    Permuter (T[i], T[m])\nFin Pour\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nm ← 0\nPour i de 0 à 8 Faire\n    Pour j de i + 1 à 9 Faire\n        Si T[j].Prime > T[m].Prime Alors\n            m ← j\n        FinSi\n    Fin Pour\n    Permuter (T[i], T[m])\nFin Pour\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Au tour i, m part de i, puis suit la plus grande prime de T[i..9] ; on permute les deux joueurs entiers ✓. Avec <, les primes sont croissantes. Permuter reçoit deux variables de type Joueur, pas deux primes. Si m n'est fixé qu'une fois avant la boucle, il peut désigner une case déjà triée et la déplacer.",
+      "difficulty": 3
+    }
+  ]
+}

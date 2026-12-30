@@ -32,11 +32,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "c",
-          "e"
-        ]
+        "correct": ["a", "c", "e"]
       },
       "explanation": "19 = 10011, 36 = 100100 et 67 = 1000011 n'ont que des blocs de 0 de longueur paire (2 ; 2 et 2 ; 4) ✓. 20 = 10100 et 50 = 110010 contiennent un 0 isolé. L'erreur typique est de compter tous les 0 ensemble au lieu de les compter bloc par bloc.",
       "difficulty": 2
@@ -66,7 +62,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "La suite de Baum-Sweet est définie ainsi, pour n ≥ 1 : bₙ = 0 si l'écriture binaire de n contient au moins un bloc formé d'un nombre impair de 0 consécutifs ; sinon bₙ = 1. Un bloc réunit tous les 0 qui se suivent, sans en laisser de côté.\nL'algorithme suivant, pour n ≥ 1, lit les bits de n de droite à gauche. La variable c compte les 0 consécutifs.\ntrouve ← Faux\nc ← 0\nRépéter\n  Si n Mod 2 = 0 Alors c ← c + 1\n  Sinon\n    Si ……… Alors trouve ← Vrai FinSi\n    c ← 0\n  FinSi\n  n ← n Div 2\nJusqu'à n = 0\nÀ la fin, bₙ = 0 si trouve est vrai. Quelle condition faut-il écrire ?",
+      "prompt": "La suite de Baum-Sweet est définie ainsi, pour n ≥ 1 : bₙ = 0 si l'écriture binaire de n contient au moins un bloc formé d'un nombre impair de 0 consécutifs ; sinon bₙ = 1. Un bloc réunit tous les 0 qui se suivent, sans en laisser de côté.\nL'algorithme suivant, pour n ≥ 1, lit les bits de n de droite à gauche. La variable c compte les 0 consécutifs.\n```\ntrouve ← Faux\nc ← 0\nRépéter\n    Si n Mod 2 = 0 Alors\n        c ← c + 1\n    Sinon\n        Si ……… Alors\n            trouve ← Vrai\n        FinSi\n        c ← 0\n    FinSi\n    n ← n Div 2\nJusqu'à n = 0\n```\nÀ la fin, bₙ = 0 si trouve est vrai. Quelle condition faut-il écrire ?",
       "options": [
         {
           "id": "a",
@@ -115,10 +111,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "e"
-        ]
+        "correct": ["b", "e"]
       },
       "explanation": "34 = 100010 a des blocs de 3 et 1 zéros : total 4, pair, il répond 1 alors que b vaut 0. 81 = 1010001 a des blocs de 1 et 3 zéros : même erreur ✓. Pour 18 = 10010 (total 3), 42 = 101010 (total 3) et 68 = 1000100 (total 5), le total est impair et la réponse 0 est juste. L'erreur vient de deux blocs impairs dont la somme est paire.",
       "difficulty": 3

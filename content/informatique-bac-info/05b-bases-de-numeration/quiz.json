@@ -2,75 +2,75 @@
   "title": "Test de compréhension ⭐ : Les bases de numération",
   "questions": [
     {
-      "prompt": "Dans un système de numération de base N, quels sont les chiffres utilisables ?",
+      "prompt": "Un système de numération a pour base 12. Après le chiffre 9, les chiffres sont des lettres, à partir de A. Quel est son plus grand chiffre ?",
       "options": [
         {
           "id": "a",
-          "text": "de 1 à N"
+          "text": "A"
         },
         {
           "id": "b",
-          "text": "de 0 à N"
+          "text": "B"
         },
         {
           "id": "c",
-          "text": "de 1 à N − 1"
+          "text": "C"
         },
         {
           "id": "d",
-          "text": "de 0 à N − 1"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "La base N a exactement N chiffres, de 0 à N − 1 ✓ : en base 10, ce sont les chiffres de 0 à 9. Les chiffres de 1 à N oublient le 0 et incluent N, qui s'écrit 10 dans la base N. Les chiffres de 0 à N feraient N + 1 chiffres, un de trop. Les chiffres de 1 à N − 1 oublient aussi le 0 : il n'y en aurait que N − 1.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quel groupe de 4 bits représente le chiffre hexadécimal F ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "1011"
-        },
-        {
-          "id": "b",
-          "text": "1100"
-        },
-        {
-          "id": "c",
-          "text": "1110"
-        },
-        {
-          "id": "d",
-          "text": "1111"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "F vaut 15, soit 8 + 4 + 2 + 1 : les quatre bits valent 1, donc 1111 ✓. Le groupe 1110 est E (14), le groupe 1100 est C (12) et le groupe 1011 est B (11) : ce sont les chiffres qui précèdent F dans la liste, qu'on prend pour F quand on compte mal la fin des lettres.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quel est l'équivalent octal du nombre binaire 100110 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "64"
-        },
-        {
-          "id": "b",
-          "text": "46"
-        },
-        {
-          "id": "c",
-          "text": "38"
-        },
-        {
-          "id": "d",
-          "text": "26"
+          "text": "12"
         }
       ],
       "correctOption": "b",
-      "explanation": "On découpe depuis la droite : 100 puis 110, soit 4 puis 6 : 46 ✓. Le nombre 64 lit les deux groupes dans l'ordre inverse. Le nombre 38 est la valeur décimale de 100110 (32 + 4 + 2). Le nombre 26 vient d'un découpage par 4 bits (0010 puis 0110) : c'est l'écriture hexadécimale, pas l'octale.",
+      "explanation": "La base 12 a 12 chiffres, de 0 à 11. A vaut 10 et B vaut 11 : le plus grand chiffre est B ✓. A vaut 10, il en reste un après lui. C vaut 12 et n'existe qu'à partir de la base 13. Le nombre 12, égal à la base, s'écrit 10 en base 12 : ce n'est pas un chiffre.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Combien de bits compte l'écriture binaire du nombre hexadécimal 5A, une fois supprimés les zéros du début ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "5 donne 0101 et A (10) donne 1010 : 01011010. Sans le zéro du début, il reste 1011010, soit 7 bits ✓. La réponse 8 garde ce zéro. La réponse 6 compte 3 bits par chiffre, comme pour l'octal. La réponse 2 compte les chiffres hexadécimaux, pas les bits.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un nombre binaire de 19 bits doit être converti en hexadécimal par groupes de bits. Combien de zéros faut-il ajouter à gauche avant de le découper ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'hexadécimal demande des groupes de 4 bits. 19 = 4 × 4 + 3 : il manque 1 bit pour arriver à 20 ✓. La réponse 2 complète à 21, pour des groupes de 3 (octal). La réponse 3 est le reste de 19 par 4, pas ce qui manque. La réponse 0 laisse un groupe de 3 bits.",
       "difficulty": 1
     },
     {

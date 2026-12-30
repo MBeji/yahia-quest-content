@@ -113,23 +113,23 @@
       "difficulty": 3
     },
     {
-      "prompt": "Cryptage d'un mot en majuscules : chaque lettre devient un entier X (A → 0, B → 1, …, Z → 25), puis Y = (22 × X) Mod 26, et Y redevient une lettre par le même tableau.\nChaque ligne lue dans F porte sa marque de fin, sauf peut-être la dernière. F et FC sont ouverts. Quelle suite code correctement n'importe quelle ligne ?",
+      "prompt": "Cryptage d'un mot en majuscules : chaque lettre devient un entier X (A → 0, B → 1, …, Z → 25), puis Y = (22 × X) Mod 26, et Y redevient une lettre par le même tableau.\nChaque ligne lue dans F porte sa marque de fin, sauf peut-être la dernière. F et FC sont ouverts. La fonction code (c) retourne la lettre cryptée du caractère c, sans vérifier que c est une majuscule. Quelle suite code correctement n'importe quelle ligne ?",
       "options": [
         {
           "id": "a",
-          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch)):\n    if ch[i] != \"\\t\":\n        x = ord(ch[i]) - ord(\"A\")\n        res = res + chr((22*x) % 26 + 65)\nFC.write(res + \"\\n\")\n```\n"
+          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch)):\n    if ch[i] != \"\\t\":\n        res = res + code(ch[i])\nFC.write(res + \"\\n\")\n```\n"
         },
         {
           "id": "b",
-          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch) - 1):\n    x = ord(ch[i]) - ord(\"A\")\n    res = res + chr((22*x) % 26 + 65)\nFC.write(res + \"\\n\")\n```\n"
+          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch) - 1):\n    res = res + code(ch[i])\nFC.write(res + \"\\n\")\n```\n"
         },
         {
           "id": "c",
-          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch)):\n    x = ord(ch[i]) - ord(\"A\")\n    res = res + chr((22*x) % 26 + 65)\nFC.write(res + \"\\n\")\n```\n"
+          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch)):\n    res = res + code(ch[i])\nFC.write(res + \"\\n\")\n```\n"
         },
         {
           "id": "d",
-          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch)):\n    if ch[i] != \"\\n\":\n        x = ord(ch[i]) - ord(\"A\")\n        res = res + chr((22*x) % 26 + 65)\nFC.write(res + \"\\n\")\n```\n"
+          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch)):\n    if ch[i] != \"\\n\":\n        res = res + code(ch[i])\nFC.write(res + \"\\n\")\n```\n"
         }
       ],
       "correctOption": "d",

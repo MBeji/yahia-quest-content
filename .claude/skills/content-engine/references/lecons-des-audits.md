@@ -144,15 +144,15 @@ dans une copie, cas limite nouveau, choix de méthode, deux notions combinées.
 
 Des consignes de campagne disent encore le contraire de certaines de ces lignes.
 
-| Sujet                   | Aujourd'hui                                                                                                                                                                                         |
-| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Ordre des options       | **Mélangé pour tous les types**, `multi` compris (`useQuestionMaps`). Aucun rang ni lettre dans un énoncé, un indice ou une explication ; disperser les bonnes réponses d'un `multi` ne sert à rien |
-| Tableau Markdown        | **Rendu** dans l'énoncé et l'explication depuis le 2026-12-27 (en-tête, ligne `\|---\|`, même nombre de cellules). **Pas dans une option**                                                          |
-| Gras, titres Markdown   | **Refusés** dans tout champ de question. Une négation s'y écrit « PAS »                                                                                                                             |
-| Balises HTML, LaTeX     | Affichés tels quels : exposants et indices en Unicode (`math-and-notation.md`)                                                                                                                      |
-| Nombre négatif en arabe | **Bien rendu avec le vrai signe moins** (`−2.7%`, U+2212) ; mal avec le trait d'union                                                                                                               |
-| Milliers                | Espace insécable, « 3 000 ». `content:qa` compare les **valeurs** : ne pas doubler le nombre pour le satisfaire                                                                                     |
-| Ligne de pure notation  | Ne passe pas à la ligne sur téléphone : la couper par `\n`, 32 caractères au plus ; de même pour une ligne de code                                                                                  |
+| Sujet                   | Aujourd'hui                                                                                                                                                                                                                                                          |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Ordre des options       | **Mélangé pour tous les types**, `multi` compris (`useQuestionMaps`). Aucun rang ni lettre dans un énoncé, un indice ou une explication (« la dernière écriture », « les deux autres ») : citer l'erreur ; disperser les bonnes réponses d'un `multi` ne sert à rien |
+| Tableau Markdown        | **Rendu** dans l'énoncé et l'explication depuis le 2026-12-27 (en-tête, ligne `\|---\|`, même nombre de cellules). **Pas dans une option**                                                                                                                           |
+| Gras, titres Markdown   | **Refusés** dans tout champ de question. Une négation s'y écrit « PAS »                                                                                                                                                                                              |
+| Balises HTML, LaTeX     | Affichés tels quels : exposants et indices en Unicode (`math-and-notation.md`)                                                                                                                                                                                       |
+| Nombre négatif en arabe | **Bien rendu avec le vrai signe moins** (`−2.7%`, U+2212) ; mal avec le trait d'union                                                                                                                                                                                |
+| Milliers                | Espace insécable, « 3 000 ». `content:qa` compare les **valeurs** : ne pas doubler le nombre pour le satisfaire                                                                                                                                                      |
+| Ligne de pure notation  | Ne passe pas à la ligne sur téléphone : la couper par `\n`, 32 caractères au plus ; de même pour une ligne de code                                                                                                                                                   |
 
 ## 13. Corriger, puis faire remonter la leçon
 
