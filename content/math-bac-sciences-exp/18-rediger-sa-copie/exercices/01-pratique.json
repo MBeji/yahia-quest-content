@@ -1,0 +1,149 @@
+{
+  "title": "⭐⭐ Suites et équations : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On définit v₀ = 3 et vₙ₊₁ = √(vₙ + 2). Remets dans l'ordre la rédaction de « Montrer par récurrence que vₙ ≥ 2 ».",
+      "options": [
+        {
+          "id": "a",
+          "text": "La racine carrée étant croissante, √(vₙ + 2) ≥ 2, soit vₙ₊₁ ≥ 2."
+        },
+        {
+          "id": "b",
+          "text": "Pour n = 0 : v₀ = 3 et 3 ≥ 2, la propriété est vraie."
+        },
+        {
+          "id": "c",
+          "text": "Donc, par récurrence, vₙ ≥ 2 pour tout entier naturel n."
+        },
+        {
+          "id": "d",
+          "text": "Soit n ∈ ℕ. Supposons que vₙ ≥ 2."
+        },
+        {
+          "id": "e",
+          "text": "On a alors vₙ + 2 ≥ 4."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "e", "a", "c"]
+      },
+      "explanation": "On vérifie le rang 0, on suppose au rang n, on minore vₙ + 2, on applique la racine croissante, puis on conclut pour tout n.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une copie sur g(x) = x³ + x − 3 : « g′(x) = 3x² + 1 > 0, donc g est continue et strictement croissante sur ℝ. g(ℝ) = ℝ, donc g(x) = 0 a une unique solution α. g(1) = −1 et g(2) = 7. Donc α = 1,5. » Quelle affirmation de la copie n'est pas justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g est continue et strictement croissante sur ℝ"
+        },
+        {
+          "id": "b",
+          "text": "g(x) = 0 a une unique solution α"
+        },
+        {
+          "id": "c",
+          "text": "g(1) = −1 et g(2) = 7"
+        },
+        {
+          "id": "d",
+          "text": "α = 1,5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les signes de g(1) et g(2) donnent seulement 1 < α < 2. Le milieu de l'intervalle n'a aucune raison d'être la solution : g(1,5) = 1,875.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une copie écrit : « h(x) = eˣ + x − 2. h(0) = −1 < 0 et h(1) = e − 1 > 0. Donc h(x) = 0 a une unique solution α dans ]0 ; 1[. » Quels éléments manquent pour justifier cette conclusion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La continuité de h sur [0 ; 1]"
+        },
+        {
+          "id": "b",
+          "text": "La stricte monotonie de h sur [0 ; 1]"
+        },
+        {
+          "id": "c",
+          "text": "La limite de h en +∞"
+        },
+        {
+          "id": "d",
+          "text": "Une valeur approchée de α à 10⁻³"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "La continuité donne l'existence, la stricte croissance (h′(x) = eˣ + 1 > 0) donne l'unicité. La limite en +∞ et une valeur plus fine de α ne servent pas sur ]0 ; 1[.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La suite w est définie par w₀ = 1 et wₙ₊₁ = √(3wₙ + 4). La copie a prouvé que wₙ ≥ 0 et que w converge vers ℓ. Elle résout ℓ = √(3ℓ + 4) et doit ne garder qu'une valeur. Quelle limite doit-elle écrire ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "ℓ = √(3ℓ + 4) entraîne ℓ² − 3ℓ − 4 = 0, donc ℓ = 4 ou ℓ = −1. Comme wₙ ≥ 0, on a ℓ ≥ 0 : ℓ = 4, à écrire avec la raison du rejet.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout n, on sait que tₙ₊₁ − tₙ = −(tₙ − 2)². Quelle justification du sens de variation de la suite t est complète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour tout n, tₙ₊₁ − tₙ ≤ 0 car un carré est positif : t est décroissante"
+        },
+        {
+          "id": "b",
+          "text": "On calcule t₁ − t₀ ≤ 0 puis t₂ − t₁ ≤ 0, donc la suite t est décroissante"
+        },
+        {
+          "id": "c",
+          "text": "La suite t a une limite finie, donc forcément t est décroissante"
+        },
+        {
+          "id": "d",
+          "text": "Le carré de tₙ − 2 est positif, donc la suite t est croissante"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le signe doit être établi pour tout n : ici l'opposé d'un carré est négatif ou nul. Deux cas particuliers ne prouvent rien, et une limite ne donne pas un sens de variation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "h est continue et strictement décroissante sur [1 ; 4], avec h(1) = 5 et h(4) = 2. Une copie écrit : « h est continue et strictement monotone, donc h(x) = 0 a une unique solution dans [1 ; 4]. » Quelle correction est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 n'est pas dans l'image [2 ; 5] : il n'y a aucune solution"
+        },
+        {
+          "id": "b",
+          "text": "h est décroissante : il faut étudier h(x) = 0 hors de [2 ; 5]"
+        },
+        {
+          "id": "c",
+          "text": "0 est plus petit que h(4) : la solution unique est à côté de 4"
+        },
+        {
+          "id": "d",
+          "text": "La conclusion est juste, mais il faut encore encadrer la solution"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La continuité et la stricte monotonie ne suffisent pas : le nombre visé doit appartenir à l'intervalle image. Ici h([1 ; 4]) = [2 ; 5] ne contient pas 0.",
+      "difficulty": 2
+    }
+  ]
+}

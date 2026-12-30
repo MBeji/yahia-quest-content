@@ -1,0 +1,149 @@
+{
+  "title": "⭐⭐⭐ Boss : figures, plans, aires",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une copie, sur les points M(1), N(4 + i), P(3 + 4i), Q(3i) : « z_N − z_M = z_P − z_Q et (z_Q − z_M)/(z_N − z_M) = i. » Quelle conclusion, la plus précise, ces deux lignes justifient-elles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "MNPQ est un carré"
+        },
+        {
+          "id": "b",
+          "text": "MNPQ est un losange non carré"
+        },
+        {
+          "id": "c",
+          "text": "MNPQ est un rectangle non carré"
+        },
+        {
+          "id": "d",
+          "text": "MNPQ est un trapèze non rectangle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La première égalité donne un parallélogramme. Le rapport i a pour module 1 (MQ = MN) et pour argument π/2 (angle droit en M) : un parallélogramme avec ces deux propriétés est un carré.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une copie sur A(1, 0, 0), B(0, 2, 0), C(0, 0, 3) : « AB ∧ AC = (6, 3, 2). Donc l'équation du plan (ABC) est 6x + 3y + 2z − 6 = 0. » Quels éléments manquent à cette copie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dire que AB ∧ AC ≠ 0, donc que A, B, C définissent un plan"
+        },
+        {
+          "id": "b",
+          "text": "Montrer comment la constante −6 est obtenue avec un point"
+        },
+        {
+          "id": "c",
+          "text": "Calculer la norme du vecteur AB ∧ AC"
+        },
+        {
+          "id": "d",
+          "text": "Vérifier que le plan passe par l'origine du repère"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Il faut d'abord établir que le plan existe, puis justifier d : avec A, 6 × 1 + d = 0. La norme sert à une aire, et le plan ne passe pas par l'origine.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "S est la sphère de centre Ω(1, 2, 0) et de rayon 10, P le plan 2x − y + 2z − 18 = 0. Une copie trouve d(Ω, P) = 6, puis écrit : « 6 < 10, donc P coupe S suivant un cercle de rayon 10 − 6 = 4. » Après correction, quel est ce rayon ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "La distance est juste : |2 − 2 + 0 − 18|/3 = 6. Le rayon du cercle vient de Pythagore, pas d'une différence : √(100 − 36) = 8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Copie sur φ(x) = x e^(−x) : « (1) φ′(x) = (1 − x)e^(−x). (2) φ′ a le signe de 1 − x. (3) φ croît sur ]−∞ ; 1] et décroît sur [1 ; +∞[. (4) lim φ = 0 en +∞. (5) Donc la droite x = 0 est asymptote en +∞. » Quelle ligne perd des points ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1), sur la dérivée"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2), sur le signe"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3), sur les variations"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (5), sur l'asymptote"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une limite finie 0 en +∞ donne l'asymptote horizontale y = 0, et non x = 0. Les trois premières lignes sont justes, puisque e^(−x) > 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On a ψ(x) = (x − 2)eˣ sur [0 ; 2] et une copie a trouvé que l'intégrale de ψ de 0 à 2 vaut 3 − e². L'unité du repère orthonormé est 2 cm. Quelle conclusion complète donne l'aire entre la courbe et l'axe des abscisses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ψ ≤ 0 sur [0 ; 2], donc 𝒜 = (e² − 3) u.a = 4(e² − 3) cm²"
+        },
+        {
+          "id": "b",
+          "text": "ψ ≤ 0 sur [0 ; 2], donc 𝒜 = (3 − e²) u.a = 4(3 − e²) cm²"
+        },
+        {
+          "id": "c",
+          "text": "ψ ≤ 0 sur [0 ; 2], donc 𝒜 = (e² − 3) u.a = 2(e² − 3) cm²"
+        },
+        {
+          "id": "d",
+          "text": "ψ ≥ 0 sur [0 ; 2], donc 𝒜 = (3 − e²) u.a = 4(3 − e²) cm²"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur [0 ; 2], x − 2 ≤ 0 donc ψ ≤ 0 : l'aire est l'opposé de l'intégrale, e² − 3. Une u.a vaut 2 cm × 2 cm = 4 cm².",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Remets dans l'ordre la rédaction du calcul, par parties, de l'intégrale de 1 à e de x² ln x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On intègre : [(x³/3) ln x] entre 1 et e, moins [x³/9] entre 1 et e."
+        },
+        {
+          "id": "b",
+          "text": "La formule donne [(x³/3) ln x] entre 1 et e, moins l'intégrale de x²/3."
+        },
+        {
+          "id": "c",
+          "text": "On remplace les bornes : e³/3 − (e³/9 − 1/9)."
+        },
+        {
+          "id": "d",
+          "text": "Posons u = ln x et v′ = x² ; u′ = 1/x et v = x³/3, dérivées continues sur [1 ; e]."
+        },
+        {
+          "id": "e",
+          "text": "Donc l'intégrale vaut (2e³ + 1)/9."
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "b", "a", "c", "e"]
+      },
+      "explanation": "On pose les fonctions et les hypothèses, on applique la formule, on intègre le second terme, on remplace les bornes et on simplifie.",
+      "difficulty": 3
+    }
+  ]
+}
