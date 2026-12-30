@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**135 subjects · 1603 chapters · 9498 exercises · 6 themes · 0 stub(s)**
+**135 subjects · 1606 chapters · 9703 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -45,12 +45,12 @@
 | --- | --- | --- | --- | --: | --: | --: |
 | `math-2eme-sec-sciences-info` | Mathématiques | — | fr | 20 | 80 | 20 |
 | `french-2eme-sec` | Français | — | fr | 18 | 72 | 18 |
-| `french-bac` | Français | — | fr | 7 | 62 | 7 |
+| `french-bac` | Français | — | fr | 8 | 122 | 8 |
 | `english-2eme-sec` | English | — | en | 11 | 22 | 11 |
 | `english-3eme-sec` | English | — | en | 9 | 27 | 9 |
-| `english-bac` | English | — | en | 52 | 378 | 52 |
-| `philosophie-bac` | الفلسفة | — | ar | 5 | 59 | 5 |
-| `arabe-bac` | العربيّة | — | ar | 16 | 86 | 16 |
+| `english-bac` | English | — | en | 52 | 455 | 52 |
+| `philosophie-bac` | الفلسفة | — | ar | 6 | 95 | 6 |
+| `arabe-bac` | العربيّة | — | ar | 17 | 118 | 17 |
 | `histoire-geo-bac` | التاريخ والجغرافيا | — | ar | 44 | 176 | 44 |
 | `arabic-1ere` | اللغة العربية | 1ere-base | ar | 8 | 40 | 8 |
 | `math-1ere` | الرياضيات | 1ere-base | ar | 9 | 43 | 9 |
