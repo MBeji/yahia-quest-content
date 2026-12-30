@@ -1,0 +1,144 @@
+{
+  "title": "Test de compréhension ⭐ : rédiger sa copie de physique",
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque consigne d'un sujet de physique à ce que la copie doit faire.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Établir l'expression de…"
+        },
+        {
+          "id": "l2",
+          "text": "Relever du texte…"
+        },
+        {
+          "id": "l3",
+          "text": "Identifier la courbe, en justifiant"
+        },
+        {
+          "id": "l4",
+          "text": "Représenter sur la figure…"
+        },
+        {
+          "id": "r1",
+          "text": "Partir d'une loi et mener le calcul littéral jusqu'à l'expression"
+        },
+        {
+          "id": "r2",
+          "text": "Recopier le passage du document, entre guillemets"
+        },
+        {
+          "id": "r3",
+          "text": "Nommer la courbe et donner la propriété qui la distingue"
+        },
+        {
+          "id": "r4",
+          "text": "Tracer à l'échelle, avec les repères utiles"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Établir : une loi puis un calcul en lettres. Relever : le passage lui-même. Identifier en justifiant : le nom et la raison. Représenter : un tracé à l'échelle.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur une courbe de charge, une copie a lu τ = 2,0 ms ; on a R = 500 Ω. Quelle ligne pour la capacité C est complète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C = τ/R = 2,0·10⁻³/500 = 4,0·10⁻⁶ F, soit 4,0 µF"
+        },
+        {
+          "id": "b",
+          "text": "C = 4,0·10⁻⁶ F, valeur obtenue à partir de τ et de R"
+        },
+        {
+          "id": "c",
+          "text": "C = τ/R = 2,0/500 = 4,0·10⁻³ F, soit 4,0 mF",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "d",
+          "text": "C = τ·R = 2,0·10⁻³ × 500 = 1,0 F, soit 1,0 F"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une ligne complète donne la relation littérale, les valeurs en unités SI et le résultat avec son unité. τ = 2,0 ms = 2,0·10⁻³ s.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "La question est : « Justifier que la courbe 2 représente la tension u_R aux bornes du résistor, à la fermeture du circuit RL série alimenté par un générateur idéal de fem E. » La courbe 1 est constante ; la courbe 2 part de zéro et croît. Quelles phrases justifient ce choix ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La courbe 1 est constante : c'est la tension du générateur, égale à E"
+        },
+        {
+          "id": "b",
+          "text": "u_R = R·i et i est nulle à la fermeture : u_R part de zéro, comme la courbe 2"
+        },
+        {
+          "id": "c",
+          "text": "La courbe 2 est la deuxième courbe donnée sur la figure"
+        },
+        {
+          "id": "d",
+          "text": "La tension d'un résistor est toujours plus petite que sa résistance"
+        },
+        {
+          "id": "e",
+          "text": "La courbe 2 est tracée en dessous de la courbe 1 sur tout l'écran"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "On élimine la courbe 1 (tension constante du générateur) ou on montre que u_R = R·i suit i, nulle à t = 0. Le numéro, le tracé ou la position d'une courbe n'identifient pas une grandeur.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un document dit : « l'onde véhicule une information (ici, le déplacement de la surface), mais pas de matière ». La question est : « Dégager du texte ce qui confirme que la propagation correspond à un transport d'énergie sans transport de matière. » Quelle réponse convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le texte dit que l'onde véhicule une information « mais pas de matière »"
+        },
+        {
+          "id": "b",
+          "text": "Une onde mécanique transporte toujours de l'énergie, comme le dit le cours"
+        },
+        {
+          "id": "c",
+          "text": "Le texte dit que l'onde véhicule de la matière avec une information"
+        },
+        {
+          "id": "d",
+          "text": "La surface de l'eau monte et descend, donc l'eau se déplace au loin"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La consigne demande de dégager du texte : la réponse cite le passage. Une connaissance de cours seule ne répond pas à cette consigne.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie doit écrire la fréquence d'un signal sinusoïdal : sa période couvre 4 divisions, à 0,5 ms par division. Quelle valeur de N, en hertz, doit figurer sur la copie ?",
+      "answerKey": {
+        "value": 500,
+        "tolerance": 1,
+        "unit": "Hz"
+      },
+      "explanation": "T = 4 × 0,5 = 2,0 ms = 2,0·10⁻³ s, donc N = 1/T = 500 Hz. La ligne écrit la relation, la conversion et l'unité.",
+      "difficulty": 1
+    }
+  ]
+}
