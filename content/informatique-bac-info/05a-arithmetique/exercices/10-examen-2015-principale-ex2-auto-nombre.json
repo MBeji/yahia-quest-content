@@ -48,7 +48,7 @@
       "options": [
         {
           "id": "a",
-          "text": "x ← x div 10 ; Fin Tant que"
+          "text": "x ← x Div 10 ; Fin Tant que"
         },
         {
           "id": "b",
@@ -60,7 +60,7 @@
         },
         {
           "id": "d",
-          "text": "S ← S + x mod 10"
+          "text": "S ← S + x Mod 10"
         },
         {
           "id": "e",
@@ -70,7 +70,7 @@
       "answerKey": {
         "order": ["b", "e", "d", "a", "c"]
       },
-      "explanation": "On initialise S, puis on boucle tant qu'il reste des chiffres. On ajoute le chiffre des unités avant de le supprimer par x div 10. Le résultat se rend après la boucle ✓. Diviser avant d'ajouter perd le dernier chiffre.",
+      "explanation": "On initialise S, puis on boucle tant qu'il reste des chiffres. On ajoute le chiffre des unités avant de le supprimer par x Div 10. Le résultat se rend après la boucle ✓. Diviser avant d'ajouter perd le dernier chiffre.",
       "difficulty": 2
     },
     {
@@ -82,7 +82,7 @@
         },
         {
           "id": "b",
-          "text": "M de 1 à N div 2"
+          "text": "M de 1 à N Div 2"
         },
         {
           "id": "c",
@@ -94,11 +94,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La somme des chiffres de M est positive, donc M + somme dépasse M. Il faut M < N, et tout M de 1 à N − 1 peut convenir ✓. Pour N = 45, la valeur M = 36 convient (36 + 3 + 6) : N div 2 la manque. Les valeurs M ≥ N donnent toujours plus que N.",
+      "explanation": "La somme des chiffres de M est positive, donc M + somme dépasse M. Il faut M < N, et tout M de 1 à N − 1 peut convenir ✓. Pour N = 45, la valeur M = 36 convient (36 + 3 + 6) : N Div 2 la manque. Les valeurs M ≥ N donnent toujours plus que N.",
       "difficulty": 2
     },
     {
-      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Som (M) rend la somme des chiffres de M, et N > 0.\n```\nM ← 1\nTant que (M < N) et (M + Som (M) ≠ N) Faire\n   M ← M + 1\nFin Tant que\nRetourner ……\n```\nQuelle condition faut-il retourner pour que la réponse soit Vrai quand N est un auto-nombre ?",
+      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Som (M) rend la somme des chiffres de M, et N > 0.\n```\nM ← 1\nTant que (M < N) Et (M + Som (M) ≠ N) Faire\n   M ← M + 1\nFin Tant que\nRetourner ……\n```\nQuelle condition faut-il retourner pour que la réponse soit Vrai quand N est un auto-nombre ?",
       "options": [
         {
           "id": "a",
@@ -122,7 +122,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Un élève écrit :\n```\nPour M de 1 à N − 1 Faire\n   Si M + Som (M) = N Alors rep ← Faux\n   Sinon rep ← Vrai\n   Fin Si\nFin Pour\n```\nPour quelle valeur de N cet algorithme se trompe-t-il ?",
+      "prompt": "Un auto-nombre est un entier naturel N qui ne peut pas s'écrire M + (somme des chiffres de M). Un élève écrit :\n```\nPour M de 1 à N − 1 Faire\n   Si M + Som (M) = N Alors rep ← Faux\n   Sinon rep ← Vrai\n   FinSi\nFin Pour\n```\nPour quelle valeur de N cet algorithme se trompe-t-il ?",
       "options": [
         {
           "id": "a",

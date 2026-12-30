@@ -46,7 +46,20 @@ def PGCD(a, b):
     return a
 ```
 
-En récursif : si a = b, retourner a ; sinon rappeler la fonction avec (a − b, b) ou (a, b − a).
+En récursif, le cas particulier est a = b :
+
+```
+Fonction PGCD_Rec (a, b : Entier) : Entier
+DEBUT
+    Si a = b Alors
+        Retourner a
+    Sinon Si a > b Alors
+        Retourner PGCD_Rec (a - b, b)
+    Sinon
+        Retourner PGCD_Rec (a, b - a)
+    FinSi
+FIN
+```
 
 ::: piege
 **Erreur : retrancher toujours b de a, sans comparer.** Pour a = 6 et b = 22, a devient −16, puis −38 : la boucle ne s'arrête jamais. On retranche le plus petit du plus grand. La méthode exige aussi a et b non nuls : avec b = 0, a ne change plus.
@@ -107,7 +120,18 @@ def Euclide(a, b):
     return a
 ```
 
-`r` garde le reste avant de changer `a`. En récursif : si b = 0, retourner a ; sinon rappeler la fonction avec (b, a Mod b).
+`r` garde le reste avant de changer `a`. En récursif :
+
+```
+Fonction Euclide_Rec (a, b : Entier) : Entier
+DEBUT
+    Si b = 0 Alors
+        Retourner a
+    Sinon
+        Retourner Euclide_Rec (b, a Mod b)
+    FinSi
+FIN
+```
 
 ::: verifie À toi : Euclide
 Calcule PGCD (45, 12) avec Euclide.
@@ -419,13 +443,11 @@ Comment savoir, sans diviser, si 3 parts égales sont possibles ?
 n est **divisible** par m si n Mod m = 0.
 :::
 
-| diviseur | ce que l'on regarde                           | condition               |
-| -------- | --------------------------------------------- | ----------------------- |
-| 2        | chiffre des unités                            | 0, 2, 4, 6 ou 8         |
-| 5        | chiffre des unités                            | 0 ou 5                  |
-| 10       | chiffre des unités                            | 0                       |
-| 4 et 25  | nombre des deux derniers chiffres (n Mod 100) | multiple de 4, ou de 25 |
-| 3 et 9   | somme de tous les chiffres                    | multiple de 3, ou de 9  |
+| diviseur   | ce que l'on regarde                           | condition                      |
+| ---------- | --------------------------------------------- | ------------------------------ |
+| 2, 5 et 10 | chiffre des unités                            | 2 : pair ; 5 : 0 ou 5 ; 10 : 0 |
+| 4 et 25    | nombre des deux derniers chiffres (n Mod 100) | multiple de 4, ou de 25        |
+| 3 et 9     | somme de tous les chiffres                    | multiple de 3, ou de 9         |
 
 ::: exemple Tester 4 725
 
@@ -433,6 +455,23 @@ n est **divisible** par m si n Mod m = 0.
 2. Les deux derniers chiffres font 25 : divisible par 25, pas par 4.
 
 :::
+
+Le nombre est donné en chaîne `ch` : on additionne ses chiffres.
+
+```
+Fonction Div_3 (ch : Chaîne de caractères) : Booléen
+DEBUT
+    s ← 0
+    Pour i de 0 à Long (ch) - 1 Faire
+        s ← s + Valeur (ch[i])
+    Fin Pour
+    Retourner s Mod 3 = 0
+FIN
+```
+
+| Objet | Type/Nature |
+| ----- | ----------- |
+| i, s  | Entier      |
 
 ```python
 def Div_3(ch):
@@ -450,6 +489,12 @@ Pour u de 0 à 9 Faire
         Ecrire (5710 + u)
     FinSi
 Fin Pour
+```
+
+```python
+for u in range(10):
+    if (5710 + u) % 4 == 0:
+        print(5710 + u)
 ```
 
 ::: piege

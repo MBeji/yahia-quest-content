@@ -72,7 +72,7 @@
         },
         {
           "id": "d",
-          "text": "fr.Num ← fr.Num div p ; fr.Denom ← fr.Denom div p"
+          "text": "fr.Num ← fr.Num Div p ; fr.Denom ← fr.Denom Div p"
         },
         {
           "id": "e",
@@ -114,7 +114,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Un élève écrit, avec une fonction Pgcd correcte dont les paramètres sont passés par valeur :\n```\nfr.Num ← fr.Num div\n   Pgcd (fr.Num, fr.Denom)\nfr.Denom ← fr.Denom div\n   Pgcd (fr.Num, fr.Denom)\n```\nQue devient la fraction 48/180 ?",
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Un élève écrit, avec une fonction Pgcd correcte dont les paramètres sont passés par valeur :\n```\nfr.Num ← fr.Num Div\n   Pgcd (fr.Num, fr.Denom)\nfr.Denom ← fr.Denom Div\n   Pgcd (fr.Num, fr.Denom)\n```\nQue devient la fraction 48/180 ?",
       "options": [
         {
           "id": "a",
@@ -134,7 +134,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La première ligne donne Num = 48 div 12 = 4. La seconde calcule alors PGCD (4, 180) = 4 et non 12 : Denom = 180 div 4 = 45. On obtient 4/45 ✓, qui n'a pas la même valeur que 48/180. Il faut ranger le PGCD dans une variable avant de modifier les champs.",
+      "explanation": "La première ligne donne Num = 48 Div 12 = 4. La seconde calcule alors PGCD (4, 180) = 4 et non 12 : Denom = 180 Div 4 = 45. On obtient 4/45 ✓, qui n'a pas la même valeur que 48/180. Il faut ranger le PGCD dans une variable avant de modifier les champs.",
       "difficulty": 3
     },
     {

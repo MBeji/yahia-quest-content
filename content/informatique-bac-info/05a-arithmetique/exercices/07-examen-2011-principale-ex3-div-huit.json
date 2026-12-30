@@ -7,15 +7,15 @@
   "displayOrder": 7,
   "questions": [
     {
-      "prompt": "Le module Div_huit reçoit un entier N de 20 à 200 chiffres. Le sujet date de 2011, où les types entiers avaient une taille fixe. Pourquoi représente-t-on N par une chaîne de caractères ?",
+      "prompt": "Le module Div_huit reçoit un entier N de 20 à 200 chiffres. Le sujet date de 2011. Pourquoi représentait-on alors N par une chaîne de caractères ?",
       "options": [
         {
           "id": "a",
-          "text": "Parce que les types entiers ne peuvent pas contenir autant de chiffres"
+          "text": "Parce que les types entiers d'alors étaient trop petits pour N"
         },
         {
           "id": "b",
-          "text": "Parce que l'opérateur mod ne s'applique à aucune variable de type entier"
+          "text": "Parce que l'opérateur Mod ne s'applique à aucune variable de type entier"
         },
         {
           "id": "c",
@@ -27,11 +27,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le plus grand entier long de l'époque, 2 147 483 647, n'a que 10 chiffres. Un nombre de 20 à 200 chiffres se range donc dans une chaîne, puis on en extrait les chiffres utiles ✓. mod s'applique bien aux entiers et n mod 10 rend leur dernier chiffre : c'est la taille de N qui pose problème. Aujourd'hui, un int de Python n'a pas de limite, mais une chaîne donne directement chaque chiffre.",
+      "explanation": "Le plus grand entier long de l'époque, 2 147 483 647, n'a que 10 chiffres. Un nombre de 20 à 200 chiffres se range donc dans une chaîne, puis on en extrait les chiffres utiles ✓. Mod s'applique bien aux entiers et n Mod 10 rend leur dernier chiffre : c'est la taille de N qui pose problème. Aujourd'hui, un int de Python n'a pas de limite, mais une chaîne donne directement chaque chiffre.",
       "difficulty": 1
     },
     {
-      "prompt": "N est rangé dans la chaîne ch, dont les indices partent de 0, et Long (ch) donne sa longueur. Quelle expression désigne le chiffre des centaines de N ?",
+      "prompt": "N, un entier de 20 à 200 chiffres, est rangé dans la chaîne ch, dont les indices partent de 0, et Long (ch) donne sa longueur. Quelle expression désigne le chiffre des centaines de N ?",
       "options": [
         {
           "id": "a",
@@ -90,23 +90,23 @@
       "options": [
         {
           "id": "a",
-          "text": "((c mod 2 = 0) et (r mod 8 = 0)) ou ((c mod 2 = 1) et ((r − 4) mod 8 = 0))"
+          "text": "((c Mod 2 = 0) Et (r Mod 8 = 0)) Ou ((c Mod 2 = 1) Et ((r − 4) Mod 8 = 0))"
         },
         {
           "id": "b",
-          "text": "((c mod 2 = 1) et (r mod 8 = 0)) ou ((c mod 2 = 0) et ((r − 4) mod 8 = 0))"
+          "text": "((c Mod 2 = 1) Et (r Mod 8 = 0)) Ou ((c Mod 2 = 0) Et ((r − 4) Mod 8 = 0))"
         },
         {
           "id": "c",
-          "text": "((c mod 2 = 0) et (r mod 8 = 0)) et ((c mod 2 = 1) et ((r − 4) mod 8 = 0))"
+          "text": "((c Mod 2 = 0) Et (r Mod 8 = 0)) Et ((c Mod 2 = 1) Et ((r − 4) Mod 8 = 0))"
         },
         {
           "id": "d",
-          "text": "((c mod 2 = 1) et (r mod 8 = 0)) et ((c mod 2 = 0) et ((r − 4) mod 8 = 0))"
+          "text": "((c Mod 2 = 1) Et (r Mod 8 = 0)) Et ((c Mod 2 = 0) Et ((r − 4) Mod 8 = 0))"
         }
       ],
       "correctOption": "a",
-      "explanation": "Il y a deux cas qui s'excluent : on les relie par « ou ». Le cas pair teste r, le cas impair teste r − 4 ✓. Relier les deux cas par « et » exige que c soit à la fois pair et impair : l'expression est toujours fausse. Échanger les parités inverse les deux cas.",
+      "explanation": "Il y a deux cas qui s'excluent : on les relie par « Ou ». Le cas pair teste r, le cas impair teste r − 4 ✓. Relier les deux cas par « Et » exige que c soit à la fois pair et impair : l'expression est toujours fausse. Échanger les parités inverse les deux cas.",
       "difficulty": 2
     },
     {

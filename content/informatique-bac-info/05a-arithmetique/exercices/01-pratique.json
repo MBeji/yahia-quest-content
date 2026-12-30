@@ -103,27 +103,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Quel est le plus petit entier strictement positif qui est un multiple de 4, de 6 et de 10 à la fois ?",
+      "prompt": "On donne a = 2³ × 3 × 5, b = 2 × 3² × 7 et c = 2² × 3 × 5 × 7. Quel est le PGCD de ces trois nombres ?",
       "options": [
         {
           "id": "a",
-          "text": "20"
+          "text": "2"
         },
         {
           "id": "b",
-          "text": "60"
+          "text": "6"
         },
         {
           "id": "c",
-          "text": "120"
+          "text": "72"
         },
         {
           "id": "d",
-          "text": "240"
+          "text": "2 520"
         }
       ],
       "correctOption": "b",
-      "explanation": "On enchaîne deux PPCM : PPCM (4, 6) = 24 Div 2 = 12, puis PPCM (12, 10) = 120 Div 2 = 60 ✓. 20 est le PPCM de 4 et 10, mais 6 ne le divise pas. 120 est un multiple commun, pas le plus petit. 240 = 4 × 6 × 10 est le simple produit.",
+      "explanation": "Le PGCD garde les facteurs présents dans les trois nombres, avec le plus petit exposant : 2 et 3, soit 2 × 3 = 6 ✓. 5 et 7 manquent dans l'un des nombres. La réponse 2 oublie le facteur commun 3. La réponse 72 = 2³ × 3² prend les plus grands exposants. La réponse 2 520 est le PPCM : tous les facteurs, avec le plus grand exposant.",
       "difficulty": 2
     },
     {

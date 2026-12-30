@@ -16,7 +16,7 @@
         },
         {
           "id": "b",
-          "text": "Si PGCD (a, b) = 1, alors PPCM (a, b) = a × b"
+          "text": "PGCD (a, a + 1) = 1"
         },
         {
           "id": "c",
@@ -24,17 +24,17 @@
         },
         {
           "id": "d",
-          "text": "Tout nombre impair est premier"
+          "text": "Si PPCM (a, b) = a, alors a divise b"
         },
         {
           "id": "e",
-          "text": "PPCM (a, b) est au moins égal au plus grand de a et b"
+          "text": "PPCM (a, b) est un multiple de PGCD (a, b)"
         }
       ],
       "answerKey": {
         "correct": ["a", "b", "e"]
       },
-      "explanation": "Deux nombres premiers supérieurs à 2 sont impairs : leur somme est paire et dépasse 2, donc elle n'est pas première ✓. Avec un PGCD égal à 1, la formule donne PPCM = a × b Div 1 ✓. Le PPCM est un multiple de a et de b : il ne peut pas être plus petit qu'eux ✓. Contre-exemple pour la troisième : PGCD (8, 9) = 1, mais ni 8 ni 9 n'est premier. Contre-exemple pour la quatrième : 15 est impair et vaut 3 × 5.",
+      "explanation": "Deux nombres premiers supérieurs à 2 sont impairs : leur somme est paire et dépasse 2, donc elle n'est pas première ✓. Un diviseur commun de a et de a + 1 divise leur différence, 1 : leur PGCD vaut 1 ✓. Le PGCD divise a, et a divise le PPCM : le PPCM est donc un multiple du PGCD ✓. Contre-exemple pour l'affirmation sur deux nombres de PGCD 1 : PGCD (8, 9) = 1, mais ni 8 ni 9 n'est premier. Contre-exemple pour PPCM (a, b) = a : avec a = 12 et b = 6, le PPCM vaut 12, mais 12 ne divise pas 6. C'est b qui divise a.",
       "difficulty": 2
     },
     {
@@ -82,7 +82,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Il y a 3 choix de voyelle pour la première place, puis les 6 lettres restantes s'ordonnent de 6! = 720 façons : 3 × 720 = 2 160 ✓. Le nombre 720 oublie les 3 choix de la première lettre. Le nombre 5 040 = 7! compte tous les anagrammes, quelle que soit la première lettre. Le nombre 15 120 = 3 × 7! multiplie le nombre de voyelles par le total au lieu de fixer la première lettre.",
+      "explanation": "Il y a 3 choix de voyelle pour la première place, puis les 6 lettres restantes s'ordonnent de 6! = 720 façons : 3 × 720 = 2 160 ✓. Le nombre 720 oublie les 3 choix de la première lettre. Le nombre 5 040 = 7! compte toutes les anagrammes, quelle que soit la première lettre. Le nombre 15 120 = 3 × 7! multiplie le nombre de voyelles par le total au lieu de fixer la première lettre.",
       "difficulty": 3
     },
     {
