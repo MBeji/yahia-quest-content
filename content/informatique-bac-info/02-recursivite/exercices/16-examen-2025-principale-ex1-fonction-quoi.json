@@ -67,27 +67,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit la fonction Quoi, où T est un tableau d'entiers de type Tab :\n```\nFonction Quoi (T : Tab, x, a, b : Entier)\n              : ..........\nDEBUT\n    d ← a\n    f ← b\n    Répéter\n        milieu ← (d+f) Div 2\n        Si (x < T[milieu]) Alors\n            f ← milieu - 1\n        Sinon\n            d ← milieu + 1\n        FinSi\n    Jusqu'à (x = T[milieu]) Ou (d > f)\n    Retourner (x = T[milieu])\nFIN\n```\nContenu de T :\n```\ni    : 0  1 2 3  4  5  6  7  8\nT[i] : 13 5 8 9 11 17 42 19 21\n```\nPour Quoi(T, 19, 4, 8), quelles valeurs successives prend milieu ?",
+      "prompt": "Soit la fonction Quoi, où T est un tableau d'entiers de type Tab :\n```\nFonction Quoi (T : Tab, x, a, b : Entier)\n              : ..........\nDEBUT\n    d ← a\n    f ← b\n    Répéter\n        milieu ← (d+f) Div 2\n        Si (x < T[milieu]) Alors\n            f ← milieu - 1\n        Sinon\n            d ← milieu + 1\n        FinSi\n    Jusqu'à (x = T[milieu]) Ou (d > f)\n    Retourner (x = T[milieu])\nFIN\n```\nContenu de T :\n```\ni    : 0  1 2 3  4  5  6  7  8\nT[i] : 13 5 8 9 11 17 42 19 21\n```\nPour Quoi(T, 6, 1, 5), quelles valeurs successives prend milieu ?",
       "options": [
         {
           "id": "a",
-          "text": "6, 4, 5"
+          "text": "3, 1, 2"
         },
         {
           "id": "b",
-          "text": "6, 7"
+          "text": "3, 1"
         },
         {
           "id": "c",
-          "text": "6, 8, 7"
+          "text": "3, 2, 1"
         },
         {
           "id": "d",
-          "text": "6, 4"
+          "text": "3, 4, 5"
         }
       ],
       "correctOption": "a",
-      "explanation": "d = 4, f = 8 : milieu = 6 et T[6] = 42 ; 19 < 42, donc f = 5. Puis milieu = 4, T[4] = 11, donc d = 5. Puis milieu = 5, T[5] = 17, donc d = 6 > f : la boucle s'arrête. La suite est 6, 4, 5 ✓.",
+      "explanation": "d = 1, f = 5 : milieu = 3 et T[3] = 9 ; 6 < 9, donc f = 2. Puis milieu = 3 Div 2 = 1, T[1] = 5, donc d = 2. Puis milieu = 2, T[2] = 8, donc f = 1 < d : la boucle s'arrête. La suite est 3, 1, 2 ✓. \"3, 1\" s'arrête un tour trop tôt. \"3, 2, 1\" arrondit 3 / 2 vers le haut. \"3, 4, 5\" part du mauvais côté.",
       "difficulty": 2
     },
     {
@@ -95,7 +95,7 @@
       "options": [
         {
           "id": "a",
-          "text": "T[4..8] n'est pas trié : la recherche écarte la partie où se trouve 19"
+          "text": "T[4..8] n'est pas trié : la fonction écarte la partie où se trouve 19"
         },
         {
           "id": "b",
@@ -107,7 +107,7 @@
         },
         {
           "id": "d",
-          "text": "T[4..8] a cinq cases : la recherche exige un nombre pair de cases"
+          "text": "T[4..8] a cinq cases : la fonction exige un nombre pair de cases"
         }
       ],
       "correctOption": "a",

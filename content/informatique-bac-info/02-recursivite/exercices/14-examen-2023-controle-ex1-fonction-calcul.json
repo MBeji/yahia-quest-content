@@ -71,27 +71,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit l'algorithme de la fonction Calcul suivant :\n```\nFonction Calcul (a, b : Entier) : Entier\nDEBUT\n    Si a < b Alors\n        Retourner 0\n    Sinon\n        Retourner 1 + Calcul (a - b, b)\n    FinSi\nFIN\n```\nOn veut la même fonction avec un traitement itératif, en utilisant seulement les opérateurs + et -, avec a ≥ 0 et b > 0. Quel corps convient ?",
+      "prompt": "Soit l'algorithme de la fonction Calcul suivant :\n```\nFonction Calcul (a, b : Entier) : Entier\nDEBUT\n    Si a < b Alors\n        Retourner 0\n    Sinon\n        Retourner 1 + Calcul (a - b, b)\n    FinSi\nFIN\n```\nOn veut la même fonction avec un traitement itératif, en utilisant seulement les opérateurs + et -, avec a ≥ 0 et b > 0. Quel corps convient ? k est un entier.",
       "options": [
         {
           "id": "a",
-          "text": "\n```\nq ← 0\nTant que a ≥ b Faire\n    a ← a - b\n    q ← q + 1\nFin Tant que\nRetourner q\n```\n"
+          "text": "\n```\nk ← 0\nTant que a ≥ b Faire\n    a ← a - b\n    k ← k + 1\nFin Tant que\nRetourner k\n```\n"
         },
         {
           "id": "b",
-          "text": "\n```\nq ← 0\nTant que a > b Faire\n    a ← a - b\n    q ← q + 1\nFin Tant que\nRetourner q\n```\n"
+          "text": "\n```\nk ← 0\nTant que a > b Faire\n    a ← a - b\n    k ← k + 1\nFin Tant que\nRetourner k\n```\n"
         },
         {
           "id": "c",
-          "text": "\n```\nq ← 0\nTant que a ≥ b Faire\n    a ← a - b\n    q ← q + 1\nFin Tant que\nRetourner a\n```\n"
+          "text": "\n```\nk ← 0\nTant que a ≥ b Faire\n    a ← a - b\n    k ← k + 1\nFin Tant que\nRetourner a\n```\n"
         },
         {
           "id": "d",
-          "text": "\n```\nq ← 1\nTant que a ≥ b Faire\n    a ← a - b\n    q ← q + 1\nFin Tant que\nRetourner q\n```\n"
+          "text": "\n```\nk ← 1\nTant que a ≥ b Faire\n    a ← a - b\n    k ← k + 1\nFin Tant que\nRetourner k\n```\n"
         }
       ],
       "correctOption": "a",
-      "explanation": "q compte les soustractions : il part de 0, et la boucle continue tant que a ≥ b, le contraire du cas d'arrêt a < b ✓. Avec a > b, il manque un tour quand a finit égal à b : pour 15 et 3 on obtient 4. Retourner a donne le reste. Partir de q = 1 ajoute 1 de trop.",
+      "explanation": "k compte les soustractions : il part de 0, et la boucle continue tant que a ≥ b, le contraire du cas d'arrêt a < b ✓. Avec a > b, il manque un tour quand a finit égal à b : pour 15 et 3 on obtient 4. Retourner a donne le reste. Partir de k = 1 ajoute 1 de trop.",
       "difficulty": 3
     }
   ]

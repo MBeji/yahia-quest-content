@@ -7,7 +7,7 @@
   "displayOrder": 17,
   "questions": [
     {
-      "prompt": "Soit l'algorithme de la fonction Inconnue1. Majus (x) retourne x en majuscules. Pos (c, ch) retourne la position de la première occurrence de c dans ch, ou -1. Effacer (ch, d, f) retire de ch les caractères d'indices d à f - 1. Les positions partent de 0.\n```\nFonction Inconnue1 (Ch : Chaine de\n        caractères, c : Caractère) : ......\nDEBUT\n    Si (Pos(Majus(c), Majus(Ch)) = -1) Alors\n        Retourner Ch\n    Sinon\n        Ch ← Effacer(Ch,\n              Pos(Majus(c), Majus(Ch)),\n              Pos(Majus(c), Majus(Ch))+1)\n        Retourner Inconnue1(Ch, c)\n    FinSi\nFIN\n```\nQuel est le type du résultat de la fonction Inconnue1 ?",
+      "prompt": "Soit l'algorithme de la fonction Inconnue1. Majus (x) retourne x en majuscules. Pos (c, ch) retourne la position de la première occurrence de c dans ch, ou -1 si c est absent. Effacer (ch, d, f) retire de ch les caractères d'indices d à f - 1. Les positions partent de 0.\n```\nFonction Inconnue1 (Ch : Chaine de\n        caractères, c : Caractère) : ......\nDEBUT\n    Si (Pos(Majus(c), Majus(Ch)) = -1) Alors\n        Retourner Ch\n    Sinon\n        Ch ← Effacer(Ch,\n              Pos(Majus(c), Majus(Ch)),\n              Pos(Majus(c), Majus(Ch))+1)\n        Retourner Inconnue1(Ch, c)\n    FinSi\nFIN\n```\nQuel est le type du résultat de la fonction Inconnue1 ?",
       "options": [
         {
           "id": "a",
@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit l'algorithme de la fonction Inconnue1. Majus (x) retourne x en majuscules. Pos (c, ch) retourne la position de la première occurrence de c dans ch, ou -1. Effacer (ch, d, f) retire de ch les caractères d'indices d à f - 1. Les positions partent de 0.\n```\nFonction Inconnue1 (Ch : Chaine de\n        caractères, c : Caractère) : ......\nDEBUT\n    Si (Pos(Majus(c), Majus(Ch)) = -1) Alors\n        Retourner Ch\n    Sinon\n        Ch ← Effacer(Ch,\n              Pos(Majus(c), Majus(Ch)),\n              Pos(Majus(c), Majus(Ch))+1)\n        Retourner Inconnue1(Ch, c)\n    FinSi\nFIN\n```\nQuelle est la suite des valeurs de Ch pour l'appel Inconnue1(\"Trottoir\", \"T\") ?",
+      "prompt": "Soit l'algorithme de la fonction Inconnue1. Majus (x) retourne x en majuscules. Pos (c, ch) retourne la position de la première occurrence de c dans ch, ou -1 si c est absent. Effacer (ch, d, f) retire de ch les caractères d'indices d à f - 1. Les positions partent de 0.\n```\nFonction Inconnue1 (Ch : Chaine de\n        caractères, c : Caractère) : ......\nDEBUT\n    Si (Pos(Majus(c), Majus(Ch)) = -1) Alors\n        Retourner Ch\n    Sinon\n        Ch ← Effacer(Ch,\n              Pos(Majus(c), Majus(Ch)),\n              Pos(Majus(c), Majus(Ch))+1)\n        Retourner Inconnue1(Ch, c)\n    FinSi\nFIN\n```\nQuelle est la suite des valeurs de Ch pour l'appel Inconnue1(\"Trottoir\", \"T\") ?",
       "options": [
         {
           "id": "a",
@@ -55,31 +55,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit l'algorithme de la fonction Inconnue1. Majus (x) retourne x en majuscules. Pos (c, ch) retourne la position de la première occurrence de c dans ch, ou -1. Effacer (ch, d, f) retire de ch les caractères d'indices d à f - 1. Les positions partent de 0.\n```\nFonction Inconnue1 (Ch : Chaine de\n        caractères, c : Caractère) : ......\nDEBUT\n    Si (Pos(Majus(c), Majus(Ch)) = -1) Alors\n        Retourner Ch\n    Sinon\n        Ch ← Effacer(Ch,\n              Pos(Majus(c), Majus(Ch)),\n              Pos(Majus(c), Majus(Ch))+1)\n        Retourner Inconnue1(Ch, c)\n    FinSi\nFIN\n```\nEn déduire le rôle de la fonction Inconnue1.",
+      "prompt": "Soit l'algorithme de la fonction Inconnue1. Majus (x) retourne x en majuscules. Pos (c, ch) retourne la position de la première occurrence de c dans ch, ou -1 si c est absent. Effacer (ch, d, f) retire de ch les caractères d'indices d à f - 1. Les positions partent de 0.\n```\nFonction Inconnue1 (Ch : Chaine de\n        caractères, c : Caractère) : ......\nDEBUT\n    Si (Pos(Majus(c), Majus(Ch)) = -1) Alors\n        Retourner Ch\n    Sinon\n        Ch ← Effacer(Ch,\n              Pos(Majus(c), Majus(Ch)),\n              Pos(Majus(c), Majus(Ch))+1)\n        Retourner Inconnue1(Ch, c)\n    FinSi\nFIN\n```\nQue retourne l'appel Inconnue1(\"Banane\", \"A\") ?",
       "options": [
         {
           "id": "a",
-          "text": "Supprimer de Ch toutes les occurrences de c, sans tenir compte de la casse"
+          "text": "\"Bnne\""
         },
         {
           "id": "b",
-          "text": "Supprimer de Ch la première occurrence de c, sans tenir compte de la casse"
+          "text": "\"Bnane\""
         },
         {
           "id": "c",
-          "text": "Supprimer de Ch toutes les occurrences de c, en respectant la casse écrite"
+          "text": "\"Banane\""
         },
         {
           "id": "d",
-          "text": "Supprimer de Ch les occurrences de c sauf la première, sans tenir compte de la casse"
+          "text": "\"Banne\""
         }
       ],
       "correctOption": "a",
-      "explanation": "La fonction se rappelle tant que c figure dans Ch, en majuscule ou en minuscule, et efface une occurrence à chaque appel : toutes disparaissent ✓. Elle ne s'arrête pas après la première et ne la conserve pas. Majus, appliquée aux deux chaînes, supprime la distinction de casse.",
+      "explanation": "La fonction efface une occurrence de c à chaque appel, en majuscule ou en minuscule, jusqu'à ce qu'il n'en reste plus : \"Banane\", \"Bnane\", \"Bnne\" ✓. Son rôle est donc de supprimer toutes les occurrences de c, sans tenir compte de la casse. \"Bnane\" s'arrête après le premier effacement. \"Banane\" suppose que \"A\" et \"a\" sont différents. \"Banne\" garde la première occurrence.",
       "difficulty": 2
     },
     {
-      "prompt": "On veut une fonction récursive Inconnue2(Ch, c, p) qui supprime toutes les occurrences d'un caractère c dans la chaîne Ch, à partir de la position p, sans distinction entre majuscules et minuscules. Les positions partent de 0. Majus (x) retourne x en majuscules et Effacer (Ch, d, f) retire les caractères d'indices d à f - 1. Exemple : Inconnue2(\"Trottoir\", \"T\", 3) retourne \"Trooir\". Quel corps d'algorithme convient ?",
+      "prompt": "On veut une fonction récursive Inconnue2(Ch, c, p), où Ch est une chaîne de caractères, c un caractère et p un entier, qui supprime toutes les occurrences d'un caractère c dans la chaîne Ch, à partir de la position p, sans distinction entre majuscules et minuscules. Les positions partent de 0. Majus (x) retourne x en majuscules et Effacer (Ch, d, f) retire les caractères d'indices d à f - 1. Exemple : Inconnue2(\"Trottoir\", \"T\", 3) retourne \"Trooir\". Quel corps d'algorithme convient ?",
       "options": [
         {
           "id": "a",
@@ -103,7 +103,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La fonction Supprime(Ch) supprime, pour chaque caractère de Ch, toutes ses occurrences sauf la première, sans distinction entre majuscules et minuscules. Exemple : pour \"Trottoir\", elle retourne \"Troi\".\nOn dispose de la fonction Inconnue2(Ch, c, p), qui retourne Ch privée de toutes les occurrences de c à partir de la position p (positions à partir de 0), sans distinction de casse. Quel corps de Supprime convient ? i est un entier.",
+      "prompt": "La fonction Supprime(Ch), où Ch est une chaîne de caractères, supprime, pour chaque caractère de Ch, toutes ses occurrences sauf la première, sans distinction entre majuscules et minuscules. Exemple : pour \"Trottoir\", elle retourne \"Troi\".\nOn dispose de la fonction Inconnue2(Ch, c, p), où c est un caractère et p un entier, qui retourne Ch privée de toutes les occurrences de c à partir de la position p (positions à partir de 0), sans distinction de casse. Quel corps de Supprime convient ? i est un entier.",
       "options": [
         {
           "id": "a",
