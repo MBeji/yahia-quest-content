@@ -38,55 +38,55 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quelle est l'écriture octale du nombre binaire 1101101 ?",
+      "prompt": "Lequel de ces nombres a la plus grande valeur ?",
       "options": [
         {
           "id": "a",
-          "text": "109"
+          "text": "(141)₈"
         },
         {
           "id": "b",
-          "text": "155"
+          "text": "(5F)₁₆"
         },
         {
           "id": "c",
-          "text": "661"
+          "text": "(96)₁₀"
         },
         {
           "id": "d",
-          "text": "664"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "On découpe depuis la droite : 101, 101, puis il reste 1, complété en 001 : les chiffres 1, 5, 5 donnent 155 ✓. L'écriture 661 découpe depuis la gauche (110, 110, 1). L'écriture 664 découpe aussi depuis la gauche et complète le dernier groupe à droite (100). Le nombre 109 est la valeur décimale, pas l'écriture octale.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Au début de Conv_Oct, la boucle While Length (bin) Mod 3 <> 0 Do bin := '0' + bin s'exécute avec bin = '10110'. Quelle chaîne bin contient-elle ensuite ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "010110"
-        },
-        {
-          "id": "b",
-          "text": "10110"
-        },
-        {
-          "id": "c",
-          "text": "101100"
-        },
-        {
-          "id": "d",
-          "text": "110110"
+          "text": "(333)₅"
         }
       ],
       "correctOption": "a",
-      "explanation": "La longueur est 5 et 5 Mod 3 = 2 : un zéro est ajouté à gauche, la longueur devient 6 et la boucle s'arrête : 010110 ✓. La chaîne 10110 resterait inchangée, comme si 5 était un multiple de 3. La chaîne 101100 ajoute le zéro à droite, ce qui double la valeur du nombre. La chaîne 110110 complète avec un 1 au lieu d'un 0 : le nombre change.",
+      "explanation": "(141)₈ = 64 + 4 × 8 + 1 = 97 ✓. (5F)₁₆ = 5 × 16 + 15 = 95. (96)₁₀ vaut 96. (333)₅ = 3 × 25 + 3 × 5 + 3 = 93. Comparer les chiffres sans tenir compte de la base fait choisir (333)₅.",
       "difficulty": 2
     },
     {
-      "prompt": "On appelle Ranger (300, 16, restes, r), puis Renverser (restes, r), puis on écrit Convert (restes[i]) pour i de 1 à r. Quelle chaîne obtient-on ?",
+      "prompt": "Une fonction découpe la chaîne binaire b en groupes de 3 bits et donne un chiffre par groupe, de gauche à droite. Avant le découpage, un élève a écrit :\n```python\nwhile len(b) % 3 != 0:\n    b = b + \"0\"\n```\nLe reste de la fonction est juste. Que retourne-t-elle pour b = \"10110\" ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "54"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le zéro est ajouté à droite : b devient 101100. Les groupes 101 et 100 donnent 5 et 4 : « 54 » ✓. Avec le zéro à gauche, 010110 donne « 26 », l'écriture octale correcte. 22 est la valeur décimale de 10110, et 16 son écriture hexadécimale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Convert(v) donne le chiffre de valeur v (A pour 10, B pour 11, etc.). Pour convertir n vers la base b, un élève écrit str à la place de Convert :\n```python\nch = \"\"\nfin = False\nwhile not fin:\n    ch = str(n % b) + ch\n    n = n // b\n    fin = n == 0\n```\nQue contient ch à la fin, pour n = 300 et b = 16 ?",
       "options": [
         {
           "id": "a",
@@ -98,28 +98,28 @@
         },
         {
           "id": "c",
-          "text": "12B"
+          "text": "12C"
         },
         {
           "id": "d",
-          "text": "12C"
+          "text": "1221"
         }
       ],
-      "correctOption": "d",
-      "explanation": "300 = 18 × 16 + 12, reste 12 ; 18 = 1 × 16 + 2, reste 2 ; 1 = 0 × 16 + 1, reste 1. Les restes 12, 2, 1 deviennent 1, 2, 12 après Renverser, et Convert (12) donne C : 12C ✓. La chaîne C21 oublie Renverser. La chaîne 1212 oublie Convert et écrit le reste 12 avec ses deux chiffres décimaux. La chaîne 12B vient d'un Convert décalé d'un cran (Chr (54 + v) donne B pour 12).",
+      "correctOption": "b",
+      "explanation": "300 = 18 × 16 + 12 ; 18 = 1 × 16 + 2 ; 1 = 0 × 16 + 1. Les restes 12, 2, 1 sont ajoutés à gauche avec str : \"12\", puis \"212\", puis \"1212\" ✓. « 12C » est le bon résultat, avec Convert. « 1221 » lit les restes dans l'ordre obtenu. « C21 » utilise Convert et lit aussi à l'envers.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Div_Bin lit deux nombres binaires, 110111 et 1100, les convertit en décimal, puis calcule le reste de la division du premier par le second avec Mod. Quelle valeur ce reste a-t-il, écrite en décimal ?",
+      "prompt": "Un programme lit deux nombres binaires, 110111 et 1100, les convertit en décimal, puis calcule le reste (%) de la division du premier par le second. Quelle valeur ce reste a-t-il, écrite en décimal ?",
       "answerKey": {
         "value": 7
       },
-      "explanation": "(110111)₂ = 32 + 16 + 4 + 2 + 1 = 55 et (1100)₂ = 8 + 4 = 12. Comme 55 = 4 × 12 + 7, le reste vaut 7 ✓ (55 Mod 12 = 7).",
+      "explanation": "(110111)₂ = 32 + 16 + 4 + 2 + 1 = 55 et (1100)₂ = 8 + 4 = 12. Comme 55 = 4 × 12 + 7, le reste vaut 7 ✓ (55 % 12 = 7).",
       "difficulty": 3
     },
     {
-      "prompt": "La fonction Conversion ('4C', 13, 6) convertit 4C de la base 13 vers la base 6. Quel résultat renvoie-t-elle ?",
+      "prompt": "La fonction Conversion(ch, b1, b2) convertit la chaîne ch de la base b1 vers la base b2. Que retourne Conversion(\"4C\", 13, 6) ?",
       "options": [
         {
           "id": "a",

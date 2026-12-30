@@ -73,7 +73,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Cryptage : la matrice MC reçoit les codes ASCII des caractères d'un texte, une ligne du texte par ligne de MC. Les lignes plus courtes que la plus longue sont complétées par le code de l'espace (32). Chaque code est ensuite converti en base 8. Enfin le fichier TxtCryp.txt reçoit les colonnes de MC, de gauche à droite : une colonne par ligne du fichier, les éléments séparés par une espace.\nLa matrice MC est une matrice d'entiers : la valeur en base 8 y est rangée comme un entier. Pour x > 0 :\nr ← 0\np ← 1\nRépéter\n  r ← r + (x Mod 8) * p\n  x ← x Div 8\n  p ← ………\nJusqu'à x = 0\nQue faut-il écrire pour que r soit l'écriture octale de x ?",
+      "prompt": "Cryptage : la matrice MC reçoit les codes ASCII des caractères d'un texte, une ligne du texte par ligne de MC. Les lignes plus courtes que la plus longue sont complétées par le code de l'espace (32). Chaque code est ensuite converti en base 8. Enfin le fichier TxtCryp.txt reçoit les colonnes de MC, de gauche à droite : une colonne par ligne du fichier, les éléments séparés par une espace.\nLa matrice MC est une matrice d'entiers : la valeur en base 8 y est rangée comme un entier. Pour x > 0 :\n```\nr ← 0\np ← 1\nRépéter\n    r ← r + (x Mod 8) * p\n    x ← x Div 8\n    p ← ………\nJusqu'à x = 0\n```\nQue faut-il écrire pour que r soit l'écriture octale de x ?",
       "options": [
         {
           "id": "a",
@@ -97,27 +97,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Cryptage : la matrice MC reçoit les codes ASCII des caractères d'un texte, une ligne du texte par ligne de MC. Les lignes plus courtes que la plus longue sont complétées par le code de l'espace (32). Chaque code est ensuite converti en base 8. Enfin le fichier TxtCryp.txt reçoit les colonnes de MC, de gauche à droite : une colonne par ligne du fichier, les éléments séparés par une espace.\nMC, à n lignes et long_max colonnes, contient déjà les valeurs en base 8. On remplit TxtCryp.txt.\nQuel parcours respecte le principe du cryptage ?",
+      "prompt": "Cryptage : la matrice MC reçoit les codes ASCII des caractères d'un texte, une ligne du texte par ligne de MC. Les lignes plus courtes que la plus longue sont complétées par le code de l'espace (32). Chaque code est ensuite converti en base 8. Enfin le fichier TxtCryp.txt reçoit les colonnes de MC, de gauche à droite : une colonne par ligne du fichier, les éléments séparés par une espace.\nMC, à n lignes et long_max colonnes (indices à partir de 0), contient déjà les valeurs en base 8. On remplit TxtCryp.txt.\nQuel parcours respecte le principe du cryptage ?",
       "options": [
         {
           "id": "a",
-          "text": "Pour j de 1 à long_max : écrire MC[i, j] pour i de 1 à n, puis passer à la ligne"
+          "text": "Pour j de 0 à long_max − 1 : écrire MC[i, j] pour i de 0 à n − 1, puis passer à la ligne"
         },
         {
           "id": "b",
-          "text": "Pour j de 1 à long_max : pour i de 1 à n, écrire MC[i, j] et passer à la ligne"
+          "text": "Pour j de 0 à long_max − 1 : pour i de 0 à n − 1, écrire MC[i, j] et passer à la ligne"
         },
         {
           "id": "c",
-          "text": "Pour i de 1 à n : écrire MC[i, j] pour j de 1 à long_max, puis passer à la ligne"
+          "text": "Pour i de 0 à n − 1 : écrire MC[i, j] pour j de 0 à long_max − 1, puis passer à la ligne"
         },
         {
           "id": "d",
-          "text": "Pour j de long_max à 1 : écrire MC[i, j] pour i de 1 à n, puis passer à la ligne"
+          "text": "Pour j de long_max − 1 à 0 : écrire MC[i, j] pour i de 0 à n − 1, puis passer à la ligne"
         }
       ],
       "correctOption": "a",
-      "explanation": "La boucle extérieure choisit la colonne, de gauche à droite. La boucle intérieure en écrit les n éléments, séparés par une espace, avant le retour à la ligne ✓. Un retour après chaque élément met un seul nombre par ligne. La boucle extérieure sur i recopie les lignes de MC. Le parcours de long_max à 1 range les colonnes de droite à gauche.",
+      "explanation": "La boucle extérieure choisit la colonne, de gauche à droite. La boucle intérieure en écrit les n éléments, séparés par une espace, avant le retour à la ligne ✓. Un retour après chaque élément met un seul nombre par ligne. La boucle extérieure sur i recopie les lignes de MC. Le parcours de long_max − 1 à 0 range les colonnes de droite à gauche.",
       "difficulty": 3
     }
   ]

@@ -49,31 +49,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nPour décrypter la ligne lue, on traite ses caractères un par un, avec i allant de 1 à Long (ligne) Div 8. Sous_chaîne (ligne, d, n) donne n caractères à partir de la position d.\nQuelle instruction extrait les 8 bits du i-ème caractère ?",
+      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nOn traite la chaîne ligne avec i allant de 0 à Long (ligne) Div 8 − 1. Sous_chaine (ligne, d, f) donne les caractères d'indices d à f − 1 (le premier indice est 0).\nQuels indices d et f extraient les 8 bits du caractère numéro i ?",
       "options": [
         {
           "id": "a",
-          "text": "bloc ← Sous_chaîne (ligne, 8 * (i − 1) + i, 8)"
+          "text": "d = 8 * i ; f = 8"
         },
         {
           "id": "b",
-          "text": "bloc ← Sous_chaîne (ligne, 8 * i, 8)"
+          "text": "d = i ; f = i + 8"
         },
         {
           "id": "c",
-          "text": "bloc ← Sous_chaîne (ligne, 8 * (i − 1), 8)"
+          "text": "d = 8 * i ; f = 8 * i + 8"
         },
         {
           "id": "d",
-          "text": "bloc ← Sous_chaîne (ligne, 8 * (i − 1) + 1, 8)"
+          "text": "d = 8 * i ; f = 8 * i + 7"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Les blocs commencent aux positions 1, 9, 17… soit 8 × (i − 1) + 1 ✓. La position 8 × (i − 1) + i se décale d'un bit de plus à chaque tour. La position 8 × i commence au dernier bit du bloc voulu. La position 8 × (i − 1) commence un bit trop tôt.",
+      "correctOption": "c",
+      "explanation": "Les blocs commencent aux indices 0, 8, 16… et la borne f est exclue : d = 8 × i et f = 8 × i + 8 ✓. Avec f = 8, seul le premier bloc est juste. Avec d = i, on avance d'un seul bit à chaque tour. Avec f = 8 × i + 7, il manque le huitième bit.",
       "difficulty": 2
     },
     {
-      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nOn affiche le message décrypté avec :\nmot ← \"\"\nPour chaque ligne du fichier Faire\n  Pour chaque bloc de 8 bits de la ligne Faire\n    mot ← mot + caractère du bloc\n  Fin Pour\n  Écrire (mot, \" \")\nFin Pour\nLe fichier code les deux mots « Bac » et « info ». Qu'affiche ce traitement ?",
+      "prompt": "Principe : un message est crypté mot par mot dans un fichier texte, un mot par ligne. Chaque caractère est remplacé par les 8 bits de son code ASCII, sans séparateur.\nOn affiche le message décrypté avec :\n```\nmot ← \"\"\nPour chaque ligne du fichier Faire\n    Pour chaque bloc de 8 bits Faire\n        mot ← mot + caractère du bloc\n    Fin Pour\n    Ecrire (mot, \" \")\nFin Pour\n```\nLe fichier code les deux mots « Bac » et « info ». Qu'affiche ce traitement ?",
       "options": [
         {
           "id": "a",

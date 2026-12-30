@@ -72,11 +72,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Dans Ranger, le tableau restes a RMAX = 8 cases. Quel est le plus grand nombre N que l'on peut convertir en base 3 sans dépasser le tableau ?",
+      "prompt": "Conv_B2(n, b) retourne la chaîne qui écrit l'entier n en base b. Quel est le plus grand entier n pour lequel Conv_B2(n, 3) a une longueur de 8 caractères ?",
       "answerKey": {
         "value": 6560
       },
-      "explanation": "Le tableau reçoit un reste par chiffre : au plus 8 chiffres en base 3. Le plus grand nombre à 8 chiffres est 22222222, soit 3⁸ − 1 = 6561 − 1 = 6560 ✓. Le nombre 6561 s'écrit 100000000, avec 9 chiffres : il dépasse le tableau.",
+      "explanation": "Le plus grand nombre à 8 chiffres en base 3 est 22222222, soit 3⁸ − 1 = 6561 − 1 = 6560 ✓. Le nombre 6561 s'écrit 100000000, avec 9 chiffres.",
       "difficulty": 3
     },
     {
@@ -90,27 +90,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quelle est l'écriture hexadécimale du nombre octal 1273, obtenue en passant par le binaire ?",
+      "prompt": "On additionne (27)₈ et (1B)₁₆. Quelle est l'écriture binaire de la somme ?",
       "options": [
         {
           "id": "a",
-          "text": "AEC"
+          "text": "110010"
         },
         {
           "id": "b",
-          "text": "699"
+          "text": "110110"
         },
         {
           "id": "c",
-          "text": "2BB"
+          "text": "100011"
         },
         {
           "id": "d",
-          "text": "1273"
+          "text": "110011"
         }
       ],
-      "correctOption": "c",
-      "explanation": "1 donne 001, 2 donne 010, 7 donne 111 et 3 donne 011 : le binaire est 1010111011, sur 10 bits. Depuis la droite : 1011, 1011, puis 10 complété en 0010 : les chiffres 2, B, B donnent 2BB ✓. L'écriture AEC découpe depuis la gauche (1010, 1110, 11 complété à droite en 1100). L'écriture 1273 recopie les chiffres octaux comme s'ils étaient hexadécimaux. Le nombre 699 est la valeur décimale.",
+      "correctOption": "a",
+      "explanation": "(27)₈ = 2 × 8 + 7 = 23 et (1B)₁₆ = 16 + 11 = 27. La somme vaut 50 = 32 + 16 + 2, soit 110010 ✓. 110110 (54) lit 27 comme un décimal. 100011 (35) additionne les chiffres de 1B, 1 + 11. 110011 (51) donne à B la valeur 12.",
       "difficulty": 3
     }
   ]

@@ -7,11 +7,11 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Quelle est la valeur décimale du chiffre hexadécimal E ?",
+      "prompt": "Pour une lettre c, une fonction retourne ord(c.upper()) - 55.\nLe code de « a » est 97 et celui de « A » est 65. Les lettres se suivent dans l'ordre alphabétique.\nQue retourne-t-elle pour c = \"d\" ?",
       "options": [
         {
           "id": "a",
-          "text": "5"
+          "text": "4"
         },
         {
           "id": "b",
@@ -19,15 +19,15 @@
         },
         {
           "id": "c",
-          "text": "14"
+          "text": "45"
         },
         {
           "id": "d",
-          "text": "15"
+          "text": "100"
         }
       ],
-      "correctOption": "c",
-      "explanation": "A vaut 10, B 11, C 12, D 13 et E 14 ✓ : Ord ('E') = 69 et 69 − 55 = 14. La valeur 15 est celle de F, la dernière lettre. La valeur 13 est celle de D. La valeur 5 est le rang de E dans l'alphabet, alors que le comptage des lettres commence à 10.",
+      "correctOption": "b",
+      "explanation": "c.upper() donne « D », de code 68, et 68 − 55 = 13 ✓. La réponse 45 oublie la majuscule : 100 − 55. La réponse 100 est le code de « d ». La réponse 4 est le rang de d dans l'alphabet, alors que les lettres valent à partir de 10.",
       "difficulty": 1
     },
     {
@@ -79,7 +79,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "La conversion de 19 en base 2 utilise une boucle qui divise n par 2 à chaque tour, jusqu'à n = 0. Combien de tours cette boucle fait-elle ?",
+      "prompt": "Un programme exécute ces lignes avec n = 19 et ch vide. Convert(v) donne le chiffre de valeur v.\n```python\nfin = False\nwhile not fin:\n    ch = Convert(n % 2) + ch\n    n = n // 2\n    fin = n == 0\n```\nCombien de tours la boucle fait-elle ?",
       "options": [
         {
           "id": "a",
