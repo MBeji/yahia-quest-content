@@ -10,7 +10,11 @@
       "prompt": "Le manuel range dans un tableau à croix les nuances de sens de cinq adjectifs voisins — indulgent, sympathique, juste, tolérant, clément. Deux d'entre eux y cochent trois cases communes. À quoi ce partage autorise-t-il ?",
       "options": [
         { "id": "a", "text": "à les employer l'un pour l'autre dans les emplois que ces cases recouvrent" },
-        { "id": "b", "text": "à les employer l'un pour l'autre dès qu'un dictionnaire les donne pour synonymes" },
+        {
+          "id": "b",
+          "text": "à les employer l'un pour l'autre dès qu'un dictionnaire les donne pour synonymes",
+          "misconceptionTag": "fr.lexique.voisins-equivalents-partout"
+        },
         { "id": "c", "text": "à les tenir pour deux sens d'un même mot polysémique" },
         { "id": "d", "text": "à les opposer l'un à l'autre dans les emplois où leurs nuances ne se recouvrent plus" }
       ],
@@ -46,9 +50,9 @@
       "prompt": "L'énoncé « Arrêtons ce drame ! » est prononcé une fois par un ministre à la tribune, une fois par un frère qui interrompt une dispute de famille. Qu'est-ce qui change d'un cas à l'autre ?",
       "options": [
         { "id": "a", "text": "l'acte de parole accompli, qui cesse alors d'être une injonction" },
-        { "id": "b", "text": "le type de la phrase, qui n'est plus tout à fait le même dans les deux cas" },
+        { "id": "b", "text": "le type de la phrase, qui n'est plus tout à fait le même dans les deux cas", "misconceptionTag": "fr.enonciation.indice-cherche-dans-les-mots" },
         { "id": "c", "text": "la situation d'énonciation, et avec elle ce que l'énoncé désigne" },
-        { "id": "d", "text": "le sens des mots employés, qui deviennent polysémiques d'un coup" }
+        { "id": "d", "text": "le sens des mots employés, qui deviennent polysémiques d'un coup", "misconceptionTag": "fr.enonciation.indice-cherche-dans-les-mots" }
       ],
       "correctOption": "c",
       "explanation": "Les mots sont rigoureusement les mêmes ; ce sont le locuteur, l'interlocuteur, le moment et le lieu qui diffèrent, et ce changement suffit à faire désigner par « ce drame » tantôt une crise publique, tantôt une querelle domestique. Le type de la phrase et l'acte accompli ne bougent pas — c'est une injonction dans les deux cas —, et un mot n'acquiert pas la polysémie parce qu'on change de situation.",

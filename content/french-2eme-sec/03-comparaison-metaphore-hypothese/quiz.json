@@ -6,7 +6,8 @@
       "options": [
         {
           "id": "a",
-          "text": "d'une métaphore : le comparant est employé seul, sans mot-outil"
+          "text": "d'une métaphore : le comparant est employé seul, sans mot-outil",
+          "misconceptionTag": "fr.figure.outil-non-reconnu"
         },
         {
           "id": "b",
@@ -14,7 +15,8 @@
         },
         {
           "id": "c",
-          "text": "d'une métaphore : le sens est transféré du comparé vers le comparant"
+          "text": "d'une métaphore : le sens est transféré du comparé vers le comparant",
+          "misconceptionTag": "fr.figure.compare-comparant-inverses"
         },
         {
           "id": "d",
@@ -28,7 +30,11 @@
     {
       "prompt": "Dans « La vieille médina de Tunis est un labyrinthe », quel est le comparant ?",
       "options": [
-        { "id": "a", "text": "la vieille médina" },
+        {
+          "id": "a",
+          "text": "la vieille médina",
+          "misconceptionTag": "fr.figure.compare-comparant-inverses"
+        },
         { "id": "b", "text": "la ville de Tunis" },
         { "id": "c", "text": "un labyrinthe" },
         { "id": "d", "text": "le verbe « est »" }
@@ -46,11 +52,13 @@
         },
         {
           "id": "b",
-          "text": "Le frère a raté son train, mais il est arrivé avant la nuit."
+          "text": "Le frère a raté son train, mais il est arrivé avant la nuit.",
+          "misconceptionTag": "fr.si.fait-suppose-pris-pour-reel"
         },
         {
           "id": "c",
-          "text": "Le frère n'a pas raté son train et il est arrivé avant la nuit."
+          "text": "Le frère n'a pas raté son train et il est arrivé avant la nuit.",
+          "misconceptionTag": "fr.si.fait-suppose-pris-pour-reel"
         },
         {
           "id": "d",
@@ -65,9 +73,17 @@
       "prompt": "Quelle forme convient ? « Si l'orchestre ___ (jouer) en plein air, le public viendrait beaucoup plus nombreux. »",
       "options": [
         { "id": "a", "text": "ait joué" },
-        { "id": "b", "text": "joue" },
+        {
+          "id": "b",
+          "text": "joue",
+          "misconceptionTag": "fr.si.systeme-mal-apparie"
+        },
         { "id": "c", "text": "jouait" },
-        { "id": "d", "text": "jouerait" }
+        {
+          "id": "d",
+          "text": "jouerait",
+          "misconceptionTag": "fr.si.conditionnel-apres-si"
+        }
       ],
       "correctOption": "c",
       "explanation": "La principale est au conditionnel présent (« viendrait ») : la subordonnée introduite par « si » se met donc à l'imparfait, « si l'orchestre jouait ». C'est l'irréel du présent — l'orchestre ne joue pas en plein air. Le piège le plus fréquent est de faire écho au conditionnel de la principale : après « si » d'hypothèse, jamais de conditionnel. Le présent « joue » ne convient pas davantage : la principale au conditionnel exige l'imparfait, parce que le fait supposé est le contraire de ce qui est. Le subjonctif, lui, n'est commandé que par « à supposer que », « en supposant que » ou « en admettant que ».",
@@ -103,7 +119,11 @@
           "id": "c",
           "text": "Regretter que le cinéma n'ait pas existé au XVIIIe siècle."
         },
-        { "id": "d", "text": "Rappeler que Marivaux a travaillé pour le cinéma." }
+        {
+          "id": "d",
+          "text": "Rappeler que Marivaux a travaillé pour le cinéma.",
+          "misconceptionTag": "fr.si.fait-suppose-pris-pour-reel"
+        }
       ],
       "correctOption": "a",
       "explanation": "Un raisonnement par hypothèse ne vaut pas pour les conséquences imaginaires qu'il déroule, mais pour l'intention du locuteur, et son point de départ est toujours la réalité effective et un jugement personnel. Ici le critique juge les dialogues excellents, et la supposition sert à faire valoir ce jugement. Elle ne le met pas en doute, et le regret sur le cinéma n'est qu'un moyen, non le but visé.",

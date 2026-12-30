@@ -10,8 +10,16 @@
       "prompt": "Selon le manuel, que sont les arguments d'un texte argumentatif ?",
       "options": [
         { "id": "a", "text": "les raisons pour lesquelles le locuteur pense être dans le vrai" },
-        { "id": "b", "text": "les jugements que le locuteur porte sur le sujet qu'il traite" },
-        { "id": "c", "text": "les exemples que le locuteur choisit pour illustrer son sujet" },
+        {
+          "id": "b",
+          "text": "les jugements que le locuteur porte sur le sujet qu'il traite",
+          "misconceptionTag": "fr.argu.these-argument-exemple-confondus"
+        },
+        {
+          "id": "c",
+          "text": "les exemples que le locuteur choisit pour illustrer son sujet",
+          "misconceptionTag": "fr.argu.these-argument-exemple-confondus"
+        },
         { "id": "d", "text": "les objections que le locuteur prête par avance à ses adversaires" }
       ],
       "correctOption": "a",
@@ -21,10 +29,22 @@
     {
       "prompt": "Un résumé réussi est à la fois…",
       "options": [
-        { "id": "a", "text": "plus court et plus personnel que le texte initial" },
+        {
+          "id": "a",
+          "text": "plus court et plus personnel que le texte initial",
+          "misconceptionTag": "fr.resume.regle-oubliee"
+        },
         { "id": "b", "text": "plus court et de sens équivalent au texte initial" },
-        { "id": "c", "text": "aussi long, mais plus clair que le texte initial" },
-        { "id": "d", "text": "plus court et réduit aux exemples du texte initial" }
+        {
+          "id": "c",
+          "text": "aussi long, mais plus clair que le texte initial",
+          "misconceptionTag": "fr.resume.regle-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "plus court et réduit aux exemples du texte initial",
+          "misconceptionTag": "fr.resume.regle-oubliee"
+        }
       ],
       "correctOption": "b",
       "explanation": "Résumer, dit le manuel, c'est transformer un texte « en un texte plus concis, c'est-à-dire, à la fois : plus court, et de sens équivalent ». Un résumé « personnel » trahirait le texte, un résumé aussi long ne réduirait rien, et les exemples sont justement ce qu'on supprime d'abord.",
@@ -60,10 +80,18 @@
     {
       "prompt": "Une journaliste écrit d'une navigatrice : « Cette petite femme a traversé seule l'océan : une géante des mers. » Quelle lecture est juste ?",
       "options": [
-        { "id": "a", "text": "« petite » est péjoratif : il rabaisse la navigatrice et contredit l'éloge" },
+        {
+          "id": "a",
+          "text": "« petite » est péjoratif : il rabaisse la navigatrice et contredit l'éloge",
+          "misconceptionTag": "fr.lexique.valeur-meliorative-hors-contexte"
+        },
         { "id": "b", "text": "« géante des mers » est une exagération qui tourne la navigatrice en dérision" },
         { "id": "c", "text": "« petite » s'oppose à « géante des mers », et ce contraste grandit l'exploit" },
-        { "id": "d", "text": "« géante des mers » est une comparaison, puisque les deux-points la relient" }
+        {
+          "id": "d",
+          "text": "« géante des mers » est une comparaison, puisque les deux-points la relient",
+          "misconceptionTag": "fr.figure.comparaison-sans-outil"
+        }
       ],
       "correctOption": "c",
       "explanation": "« Géante des mers » est une métaphore valorisante, qui assimile la navigatrice sans mot-outil à ce qui domine l'océan ; « petite » lui fait face, et ce contraste entre la personne et son exploit fait ressortir la grandeur de la traversée ✓ : c'est l'ensemble de la phrase qui fait l'éloge. Le piège courant est de juger « petite » hors contexte, comme un reproche ; et rien, dans une traversée accomplie seule, ne prête à la dérision. Un deux-points n'est pas un mot-outil de comparaison.",
@@ -75,7 +103,11 @@
         { "id": "a", "text": "parce qu'un argument tiré de l'intérêt des destinataires peut les convaincre" },
         { "id": "b", "text": "parce que l'intérêt des hommes est le sujet du texte, non les droits des femmes" },
         { "id": "c", "text": "parce qu'elle reproche aux hommes leur égoïsme, sans espérer les convaincre" },
-        { "id": "d", "text": "parce que l'intérêt des hommes est sa thèse, et les droits des femmes un argument" }
+        {
+          "id": "d",
+          "text": "parce que l'intérêt des hommes est sa thèse, et les droits des femmes un argument",
+          "misconceptionTag": "fr.argu.these-argument-exemple-confondus"
+        }
       ],
       "correctOption": "a",
       "explanation": "Sa thèse est que les hommes doivent s'impliquer dans la lutte pour les droits de la femme ; l'intérêt des hommes en est un argument, posé du point de vue des destinataires : pourquoi devraient-ils agir ainsi ? Parce que leur propre intérêt l'exige ✓. Or un bon argument est « valide », c'est-à-dire « susceptible de convaincre » : parler aux hommes de leur intérêt, c'est choisir la raison qui a le plus de chances de les toucher. Le piège courant est d'intervertir thèse et argument ; quant au reproche d'égoïsme, le texte n'en formule aucun.",
