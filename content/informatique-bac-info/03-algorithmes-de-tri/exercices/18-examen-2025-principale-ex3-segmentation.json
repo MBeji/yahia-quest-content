@@ -7,7 +7,7 @@
   "displayOrder": 18,
   "questions": [
     {
-      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nLa ligne est [12, −3, 5, 42, 13, 4]. Laquelle de ces lignes est une segmentation correcte ?",
+      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les autres éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nLa ligne est [12, −3, 5, 42, 13, 4]. Laquelle de ces lignes est une segmentation correcte ?",
       "options": [
         {
           "id": "a",
@@ -27,12 +27,12 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Ici e = 12. Les éléments inférieurs ou égaux, −3, 5 et 4, sont à gauche de 12, et 42 et 13 à sa droite ✓. Dans [−3, 4, 5, 13, 12, 42], 13 est à gauche de 12. Dans [12, −3, 5, 4, 42, 13], e n'a pas bougé. La dernière ligne place les grands à gauche.",
+      "explanation": "Ici e = 12. Les éléments inférieurs ou égaux, −3, 5 et 4, sont à gauche de 12, et 42 et 13 à sa droite ✓. Dans [−3, 4, 5, 13, 12, 42], 13 est à gauche de 12. Dans [12, −3, 5, 4, 42, 13], e n'a pas bougé. Dans [42, 13, 12, −3, 5, 4], les grands sont à gauche.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nOn segmente la ligne [6, 6, −4, 12, 11, 3]. À quel indice se trouve l'élément e après la segmentation ? (les indices commencent à 0)",
+      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les autres éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nOn segmente la ligne [6, 6, −4, 12, 11, 3]. À quel indice se trouve l'élément e après la segmentation ? (les indices commencent à 0)",
       "answerKey": {
         "value": 3
       },
@@ -40,7 +40,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nSegmenter(@T, nc) segmente un tableau T de nc entiers. Quel corps de Partitionner(@M, nl, nc) segmente toutes les lignes de la matrice M ?",
+      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les autres éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nM est une matrice d'entiers de nl lignes et nc colonnes (indices à partir de 0). Segmenter(T, nc) segmente un tableau T de nc entiers. Quel corps de Partitionner(M, nl, nc) segmente toutes les lignes de la matrice M ?",
       "options": [
         {
           "id": "a",
@@ -64,7 +64,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nSegmenter travaille sur un tableau T de type Tab, Partitionner sur une matrice M de type Mat. Les deux modifient leur structure. Quels en-têtes conviennent ?",
+      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les autres éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nSegmenter travaille sur un tableau T de type Tab, Partitionner sur une matrice M de type Mat. Ce sont deux procédures, et chacune modifie sa structure. Quels en-têtes conviennent ?",
       "options": [
         {
           "id": "a",
@@ -88,7 +88,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nSegmenter(@T, nc) utilise un tableau R. Elle pose e ← T[0], recopie dans R les petits éléments, puis e, puis les grands, et enfin recopie R dans T. Quelle première étape est correcte ?",
+      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les autres éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nSegmenter(T, nc) utilise un tableau R. Elle pose e ← T[0], recopie dans R les petits éléments, puis e, puis les grands, et enfin recopie R dans T. Quelle première étape est correcte ?",
       "options": [
         {
           "id": "a",
@@ -104,11 +104,11 @@
         },
         {
           "id": "d",
-          "text": "\n```\nk ← 0\nPour i de 0 à nc - 1 Faire\n    Si T[i] ≤ e Alors\n        R[k] ← T[i]\n        k ← k + 1\n    FinSi\nFin Pour\n```\n"
+          "text": "\n```\nk ← 0\nPour i de 1 à nc - 1 Faire\n    Si T[i] ≤ e Alors\n        R[i] ← T[i]\n        k ← k + 1\n    FinSi\nFin Pour\n```\n"
         }
       ],
       "correctOption": "b",
-      "explanation": "La boucle commence à 1, car e est placé à part, et garde les valeurs inférieures ou égales à e ✓. En partant de 0, e serait recopié ici puis de nouveau après. Avec <, les valeurs égales à e ne sont recopiées ni ici ni parmi les grands.",
+      "explanation": "La boucle commence à 1, car e est placé à part, et garde les valeurs inférieures ou égales à e ✓. Ranger en R[i] laisse des cases vides entre les petits éléments. En partant de 0, e serait recopié ici puis de nouveau après. Avec <, les valeurs égales à e ne sont recopiées ni ici ni parmi les grands.",
       "difficulty": 3
     }
   ]

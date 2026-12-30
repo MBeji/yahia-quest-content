@@ -7,27 +7,27 @@
   "displayOrder": 16,
   "questions": [
     {
-      "prompt": "Structure « Date » : Jour (Entier), Mois (Chaîne de caractères), Annee (Entier).\nStructure « Joueur » : Code (Entier), Nom_prenom (Chaîne de caractères), Date_naissance (Date), Prime (Réel).\nEn algorithmique, comment appelle-t-on la structure de données « Date » ?",
+      "prompt": "Structure « Date » : Jour (Entier), Mois (Chaîne de caractères), Annee (Entier).\nStructure « Joueur » : Code (Entier), Nom_prenom (Chaîne de caractères), Date_naissance (Date), Prime (Réel).\nT est un tableau de joueurs. Comment désigne-t-on le mois de naissance du joueur rangé en T[0] ?",
       "options": [
         {
           "id": "a",
-          "text": "Une chaîne de caractères"
+          "text": "T[0].Mois"
         },
         {
           "id": "b",
-          "text": "Un fichier"
+          "text": "T.Date_naissance[0].Mois"
         },
         {
           "id": "c",
-          "text": "Un tableau"
+          "text": "Date_naissance.T[0].Mois"
         },
         {
           "id": "d",
-          "text": "Un enregistrement"
+          "text": "T[0].Date_naissance.Mois"
         }
       ],
       "correctOption": "d",
-      "explanation": "« Date » regroupe sous un seul nom des champs de types différents, repérés par leur nom : c'est un enregistrement ✓. Un tableau regroupe des éléments d'un même type, repérés par un indice. Un fichier est rangé sur un support de stockage. Une chaîne est une suite de caractères, sans champs nommés.",
+      "explanation": "T[0] est un joueur ; son champ Date_naissance est lui-même un enregistrement de type Date, dont on prend le champ Mois : T[0].Date_naissance.Mois ✓. Mois n'est pas un champ direct de Joueur. L'indice suit le nom du tableau, et les champs se lisent du plus large au plus précis.",
       "difficulty": 1
     },
     {
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Le type du tableau se nomme Tab et chacune de ses 10 cases contient un Joueur ✓. Un tableau de Date ou de Réel ne garderait qu'une partie de chaque fiche. La dernière ligne redéfinit Joueur à l'envers.",
+      "explanation": "Le type du tableau se nomme Tab et chacune de ses 10 cases contient un Joueur ✓. Un tableau de Date ou de Réel ne garderait qu'une partie de chaque fiche. « Joueur = Tableau de 10 Tab » redéfinit Joueur à l'envers.",
       "difficulty": 1
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Structure « Date » : Jour (Entier), Mois (Chaîne de caractères), Annee (Entier).\nStructure « Joueur » : Code (Entier), Nom_prenom (Chaîne de caractères), Date_naissance (Date), Prime (Réel).\nLa procédure Trier(@T : Tab) trie les 10 joueurs de T dans l'ordre décroissant des primes. Elle appelle Permuter (V1, V2), qui permute deux variables de type « Joueur ». Quel corps convient ?",
+      "prompt": "Structure « Date » : Jour (Entier), Mois (Chaîne de caractères), Annee (Entier).\nStructure « Joueur » : Code (Entier), Nom_prenom (Chaîne de caractères), Date_naissance (Date), Prime (Réel).\nLa procédure Trier trie les 10 joueurs de T (indices 0 à 9) dans l'ordre décroissant des primes. Elle appelle Permuter (V1, V2), qui permute deux variables de type « Joueur ». Quel corps convient ?",
       "options": [
         {
           "id": "a",

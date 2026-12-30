@@ -7,7 +7,7 @@
   "displayOrder": 15,
   "questions": [
     {
-      "prompt": "Un tableau T contient N rendez-vous (2 ≤ N ≤ 50). Chaque rendez-vous est un enregistrement de trois champs : le numéro du jour NJ, le numéro du mois NM et la description Desc.\nQuelle déclaration des nouveaux types convient pour T ?",
+      "prompt": "Un tableau T contient N rendez-vous (2 ≤ N ≤ 50). Chaque rendez-vous est un enregistrement de trois champs : le numéro du jour NJ et le numéro du mois NM, deux entiers qui serviront à trier, et la description Desc.\nQuelle déclaration des nouveaux types convient pour T ?",
       "options": [
         {
           "id": "a",
@@ -35,7 +35,7 @@
       "options": [
         {
           "id": "a",
-          "text": "4/5 ; 12/3 ; 10/5 ; 12/5 ; 25/3"
+          "text": "12/5 ; 4/5 ; 12/3 ; 10/5 ; 25/3"
         },
         {
           "id": "b",
@@ -51,12 +51,12 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On compare les voisins avec la clé NM puis NJ. 12/5 et 25/3 : permutation. 12/5 et 4/5 : même mois, 12 > 4, permutation. 12/5 et 12/3 : permutation. 12/5 et 10/5 : permutation. On obtient 25/3, 4/5, 12/3, 10/5, 12/5 ✓. L'ordre 25/3, 12/3, … demanderait un passage de plus. L'ordre qui finit par 25/3 trie selon le jour d'abord. Le dernier ordre est le tableau de départ.",
+      "explanation": "On compare les voisins avec la clé NM puis NJ. 12/5 et 25/3 : permutation. 12/5 et 4/5 : même mois, 12 > 4, permutation. 12/5 et 12/3 : permutation. 12/5 et 10/5 : permutation. On obtient 25/3, 4/5, 12/3, 10/5, 12/5 ✓. L'ordre 25/3, 12/3, … demanderait un passage de plus. L'ordre qui finit par 25/3 trie selon le jour d'abord. 12/5, 25/3, 4/5, 12/3, 10/5 est le tableau de départ.",
       "difficulty": 2
     },
     {
       "type": "multi",
-      "prompt": "Un tableau T contient N rendez-vous (2 ≤ N ≤ 50). Chaque rendez-vous est un enregistrement de trois champs : le numéro du jour NJ, le numéro du mois NM et la description Desc.\nTri_RDV(T, N) trie les rendez-vous dans l'ordre croissant du mois NM et, en cas d'égalité, dans l'ordre croissant du jour NJ.\nOn écrit la procédure avec une variable aux qui sert à permuter deux rendez-vous. Quelles affirmations sont vraies ?",
+      "prompt": "Un tableau T contient N rendez-vous (2 ≤ N ≤ 50). Chaque rendez-vous est un enregistrement de type RDV, à trois champs : le numéro du jour NJ, le numéro du mois NM et la description Desc.\nTri_RDV(T, N) trie les rendez-vous dans l'ordre croissant du mois NM et, en cas d'égalité, dans l'ordre croissant du jour NJ.\nOn écrit la procédure avec une variable aux qui sert à permuter deux rendez-vous. Quelles affirmations sont vraies ?",
       "options": [
         {
           "id": "a",
@@ -89,7 +89,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Notation de l'époque : les cases 1 à 5 s'écrivent aujourd'hui T[0] à T[4].\nTri_RDV(T, N) trie les rendez-vous dans l'ordre croissant du mois NM et, en cas d'égalité, dans l'ordre croissant du jour NJ.\nExemple du sujet, cases 1 à 5 (NJ/NM, Desc) :\n12/5 Atelier ; 25/3 Réunion ; 4/5 Entretien ; 12/3 Réunion ; 10/5 Atelier.\nQuel procédé donne toujours cet ordre ?",
+      "prompt": "Notation de l'époque : les cases 1 à 5 s'écrivent aujourd'hui T[0] à T[4].\nTri_RDV(T, N) trie les rendez-vous dans l'ordre croissant du mois NM et, en cas d'égalité, dans l'ordre croissant du jour NJ.\nExemple du sujet, cases 1 à 5 (NJ/NM, Desc) :\n12/5 Atelier ; 25/3 Réunion ; 4/5 Entretien ; 12/3 Réunion ; 10/5 Atelier.\nLe tri par insertion ne décale une case que si sa clé est strictement plus grande.\nQuel procédé donne toujours cet ordre ?",
       "options": [
         {
           "id": "a",

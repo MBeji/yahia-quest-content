@@ -63,7 +63,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le fichier d'enregistrements Fa a les champs Comp (nom de la compagnie), NSat (nombre de clients « Satisfait ») et NInsat (nombre de clients « Insatisfait »).\nTri(Ch1, Ch2) crée le fichier texte Fc avec les données de Fa, triées selon l'ordre décroissant de NSat. Ch1 et Ch2 sont les chemins et noms physiques de Fa et de Fc.\nOn charge Fa, puis on écrit Fc. Quelles ouvertures conviennent ?",
+      "prompt": "Le fichier d'enregistrements Fa a les champs Comp (nom de la compagnie), NSat (nombre de clients « Satisfait ») et NInsat (nombre de clients « Insatisfait »).\nTri(Ch1, Ch2) crée le fichier texte Fc avec les données de Fa, triées selon l'ordre décroissant de NSat. Ch1 et Ch2 sont les chemins et noms physiques de Fa et de Fc.\nLe programme doit lire Fa et créer Fc. Quelles ouvertures conviennent ?",
       "options": [
         {
           "id": "a",
@@ -87,7 +87,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le fichier d'enregistrements Fa a les champs Comp (nom de la compagnie), NSat (nombre de clients « Satisfait ») et NInsat (nombre de clients « Insatisfait »).\nChaque ligne de Fc contient le nom, un espace, NSat, un espace, puis NInsat. x est la fiche (un dictionnaire) d'une compagnie et f le fichier texte ouvert en écriture. Quel code écrit sa ligne ?",
+      "prompt": "Le fichier d'enregistrements Fa a les champs Comp (nom de la compagnie), NSat (nombre de clients « Satisfait ») et NInsat (nombre de clients « Insatisfait »). Comp est une chaîne ; NSat et NInsat sont des entiers.\nChaque ligne de Fc contient le nom, un espace, NSat, un espace, puis NInsat. x est la fiche (un dictionnaire) d'une compagnie et f le fichier texte ouvert en écriture. Quel code écrit sa ligne ?",
       "options": [
         {
           "id": "a",
@@ -111,28 +111,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Tri(Ch1, Ch2) crée le fichier texte Fc avec les données de Fa, triées selon l'ordre décroissant de NSat. Ch1 et Ch2 sont les chemins et noms physiques de Fa et de Fc.\nQuel en-tête convient, sachant que la procédure reçoit seulement les deux chemins ?",
+      "prompt": "T contient n fiches de compagnies, aux indices 0 à n − 1. Chaque fiche a les champs Comp (nom, chaîne), NSat et NInsat (nombres de clients satisfaits et insatisfaits, entiers).\nOn trie T par insertion, dans l'ordre décroissant de NSat. Au tour i, x reçoit T[i] et j reçoit i − 1. Tant que la condition est vraie, T[j] est décalé en T[j + 1] et j diminue de 1. Enfin, x est rangé en T[j + 1].\nL'opérateur Et n'évalue son second terme que si le premier est vrai.\nQuelle condition convient ?",
       "options": [
         {
           "id": "a",
-          "text": "Procédure Tri (@Ch1, @Ch2 : Chaîne)"
+          "text": "(j ≥ 0) Et (T[j].NSat > x.NSat)"
         },
         {
           "id": "b",
-          "text": "Procédure Tri (Ch1, Ch2 : Chaîne)"
+          "text": "(j ≥ 0) Et (T[j].NSat < x.NSat)"
         },
         {
           "id": "c",
-          "text": "Procédure Tri (Ch1, Ch2 : Fich)"
+          "text": "(j ≥ 0) Et (T[j] < x)"
         },
         {
           "id": "d",
-          "text": "Fonction Tri (Ch1, Ch2) : Chaîne"
+          "text": "(j > 0) Et (T[j].NSat < x.NSat)"
         }
       ],
       "correctOption": "b",
-      "explanation": "Ch1 et Ch2 sont des chemins, donc des chaînes, que la procédure lit sans les modifier : pas de @ ✓. Le type Fich désigne un fichier logique, pas un chemin. La procédure produit un fichier et ne rend pas de valeur : ce n'est pas une fonction.",
-      "difficulty": 2
+      "explanation": "On décale les fiches dont NSat est strictement plus petit que celui de x, jusqu'à la case 0 comprise ✓. Avec >, l'ordre obtenu est croissant. Avec j > 0, la case 0 n'est jamais comparée : un nouveau maximum reste en case 1. Deux fiches entières ne se comparent pas : on compare un champ.",
+      "difficulty": 3
     }
   ]
 }

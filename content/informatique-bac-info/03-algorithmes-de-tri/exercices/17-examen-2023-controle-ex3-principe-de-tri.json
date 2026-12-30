@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "La procédure Trier(T, N) trie un tableau de N entiers en ordre croissant : elle échange le plus petit élément avec le premier, puis le second plus petit avec le deuxième, et ainsi de suite dans la partie non triée.\nQuel type convient pour le tableau T, sachant que N ≤ 50 ?",
+      "prompt": "La procédure Trier(T, N) trie un tableau de N entiers en ordre croissant : elle échange le plus petit élément avec le premier, puis le second plus petit avec le deuxième, et ainsi de suite dans la partie non triée.\nLa taille d'un type tableau est une constante, fixée avant l'exécution. Quel type convient pour le tableau T, sachant que N ≤ 50 ?",
       "options": [
         {
           "id": "a",
@@ -71,20 +71,20 @@
         },
         {
           "id": "d",
-          "text": "[−5, 2, 3, 4, 15, 10]"
+          "text": "[−5, 2, 3, 4, 10, 15]"
         }
       ],
       "correctOption": "a",
-      "explanation": "Dans la partie T[2..5] = [15, 10, 3, 4], le plus petit est 3, à l'indice 4. On l'échange avec T[2] = 15 : [−5, 2, 3, 10, 15, 4] ✓. [−5, 2, 10, 15, 3, 4] permute deux voisins, comme les bulles. [−5, 2, 3, 15, 10, 4] décale au lieu d'échanger. [−5, 2, 3, 4, 15, 10] a fait un tour de plus.",
+      "explanation": "Dans la partie T[2..5] = [15, 10, 3, 4], le plus petit est 3, à l'indice 4. On l'échange avec T[2] = 15 : [−5, 2, 3, 10, 15, 4] ✓. [−5, 2, 10, 15, 3, 4] permute deux voisins, comme les bulles. [−5, 2, 3, 15, 10, 4] décale au lieu d'échanger. [−5, 2, 3, 4, 10, 15] est l'état final, pas l'état 3.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "On trie [15, 3, −5, 10, 2, 4] (indices 0 à 5) avec la procédure Trier du sujet : à chaque tour, le plus petit des éléments non triés est échangé avec le premier d'entre eux. Après quatre tours, quelle valeur occupe l'indice 4 ?",
+      "prompt": "On trie [15, 3, −5, 10, 2, 4] (indices 0 à 5) avec la procédure Trier du sujet : à chaque tour, le plus petit des éléments non triés est échangé avec le premier d'entre eux. Après quatre tours, quelle valeur occupe l'indice 5 ?",
       "answerKey": {
-        "value": 15
+        "value": 10
       },
-      "explanation": "Les quatre tours placent −5, puis 2, puis 3, puis 4 aux indices 0 à 3. Au quatrième, 4 est échangé avec 10 alors que 15 occupe déjà l'indice 4 : il y reste, et 10 passe à l'indice 5 ✓.",
+      "explanation": "Les quatre tours placent −5, puis 2, puis 3, puis 4 aux indices 0 à 3. Au quatrième, 4, qui était à l'indice 5, est échangé avec 10 : la valeur 10 occupe alors l'indice 5 ✓.",
       "difficulty": 2
     },
     {
