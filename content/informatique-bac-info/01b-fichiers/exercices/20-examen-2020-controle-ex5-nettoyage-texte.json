@@ -99,11 +99,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Effacer (ch, i − 1, i) retire le seul caractère d'indice i − 1, l'espace ✓. Effacer (ch, i, i + 1) retire la ponctuation. De i − 1 à i + 1, on retire les deux. La dernière suite retire l'espace placé après la ponctuation. Parcourir de droite à gauche évite de sortir de la chaîne.",
+      "explanation": "Effacer (ch, i − 1, i) retire le seul caractère d'indice i − 1, l'espace ✓. Effacer (ch, i, i + 1) retire la ponctuation. De i − 1 à i + 1, on retire les deux. Tester l'espace en ch[i] retire l'espace placé après la ponctuation. Parcourir de droite à gauche évite de sortir de la chaîne.",
       "difficulty": 3
     },
     {
-      "prompt": "On nettoie le fichier texte Source.txt pour créer Resultat.txt. Règle : après une virgule ou un point, il doit y avoir un espace, sauf pour un point en fin de ligne. La ligne ch est sans marque de fin. Pour quelle condition faut-il insérer un espace après ch[i] ?",
+      "prompt": "On nettoie le fichier texte Source.txt pour créer Resultat.txt. Règle : après une virgule ou un point, il doit y avoir un espace, sauf pour un point en fin de ligne. La ligne ch est sans marque de fin et ne se termine pas par une virgule. Pour quelle condition faut-il insérer un espace après ch[i] ?",
       "options": [
         {
           "id": "a",

@@ -40,11 +40,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le fichier d'enregistrements Depart.dat (champs immat, d, r, m) est déjà rempli ; on crée le fichier texte Resultat.txt, les deux à la racine du disque D, avec une ligne par voiture : immat, un espace, puis le nombre d'années.\nQuelle déclaration des nouveaux types permet de lire Depart.dat ?",
+      "prompt": "Le fichier d'enregistrements Depart.dat (champs immat, une chaîne de caractères, et d, r, m, trois entiers naturels) est déjà rempli ; on crée le fichier texte Resultat.txt, les deux à la racine du disque D, avec une ligne par voiture : immat, un espace, puis le nombre d'années.\nQuelle déclaration des nouveaux types permet de lire Depart.dat ?",
       "options": [
         {
           "id": "a",
-          "text": "\n```\nVoiture = Enregistrement\n  immat : Entier\n  d, r, m : Entier\nFin\nFdep = Fichier de Voiture\n```\n"
+          "text": "\n```\nVoiture = Tableau de 4 Chaîne\nFdep = Fichier de Voiture\n```\n"
         },
         {
           "id": "b",
@@ -60,7 +60,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Chaque enregistrement a une immatriculation (une chaîne) et trois entiers ; le fichier est un fichier de Voiture ✓. L'immatriculation est une chaîne de caractères, pas un entier. Un fichier texte ne contient pas de fiches, et un tableau n'est pas un fichier.",
+      "explanation": "Chaque enregistrement a une immatriculation (une chaîne) et trois entiers ; le fichier est un fichier de Voiture ✓. Les champs ont des types différents : il faut un enregistrement, pas un tableau de chaînes. Un fichier texte ne contient pas de fiches, et un tableau n'est pas un fichier.",
       "difficulty": 2
     },
     {
