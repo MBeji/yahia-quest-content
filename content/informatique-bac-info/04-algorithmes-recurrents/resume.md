@@ -1,10 +1,10 @@
 # 📜 Résumé : Les algorithmes récurrents
 
-- **Récurrence et ordre** : un traitement récurrent calcule chaque résultat à partir des p résultats précédents (ordre 1, 2, 3, p) ; le cumul avec une variable de cumul est d'ordre 1, et l'ordre ne se lit ni dans le nombre de boucles ni dans les constantes
-- **Thue-Morse** : on remplace chaque `0` par `01` et chaque `1` par `10` (`Insert`, `Length`, pas de 2 pour sauter le caractère inséré) ; récurrence d'ordre 1, longueur 2ⁿ, donc N ≤ 7 dans un `String`
-- **Pascal itératif** : bords à 1, `MAT[ligne, colonne] = MAT[ligne-1, colonne] + MAT[ligne-1, colonne-1]` pour les colonnes 2 à ligne − 1 ; récurrence d'ordre 2, la voisine est celle de gauche
-- **Pascal récursif** : `Val_Triangle (col, lig)` a deux cas particuliers (`col = 1` et `col = lig`) et un cas général à deux appels sur la ligne du dessus ; hors du triangle, il ne s'arrête pas
-- **Fibonacci** : U(n) = U(n−1) + U(n−2), U1 = U2 = 1, ordre 2 ; deux variables, tableau ou récursivité, avec le cas N ≤ 2 rendant 1 ; la boucle de 3 à N fait N − 2 passes
-- **Nombre d'or** : Fib(n+1) / Fib(n) tend vers (1 + √5) / 2 ≈ 1,618, solution positive de x² − x − 1 = 0 ; l'inverse tend vers 0,618 ; on s'arrête quand |V(n) − V(n−1)| < e, après avoir calculé V[2]
-- **Suites convergentes** : on répète tant que |U(n+1) − U(n)| > e, avec la valeur absolue ; Héron et racine de N donnent (U + N / U) / 2, avec N ≥ 1
-- **Débordement** : Byte 0..255, Word 0..65535, Integer −32768..32767, LongInt −2147483648..2147483647 ; un résultat hors intervalle est faux sans alerte, donc on borne le maximum ou on teste `u2 <= Limite - u1` avant d'additionner
+- **Récurrence et ordre** : un traitement d'ordre p calcule chaque résultat à partir des p précédents ; le cumul est d'ordre 1 ; l'ordre ne se lit ni dans le nombre de boucles ni dans les constantes
+- **Thue-Morse** : chaque `0` devient `01` et chaque `1` devient `10` ; on construit une nouvelle chaîne (une chaîne Python ne se modifie pas) ; ordre 1, longueur 2ⁿ
+- **Triangle de Pascal itératif** : indices à partir de 0, bords `M[i, 0]` et `M[i, i]` à 1, `M[i, j] = M[i-1, j] + M[i-1, j-1]` pour j de 1 à i − 1 (`range(1, i)`) ; ordre 2
+- **Triangle de Pascal récursif** : `Val_Triangle (i, j)` a deux cas particuliers (j = 0 et j = i) et un cas général à deux appels sur la ligne du dessus ; hors du triangle, `RecursionError`
+- **Fibonacci** : U(n) = U(n−1) + U(n−2), U1 = U2 = 1, ordre 2 ; deux variables, tableau ou récursivité ; `range(3, n + 1)` fait n − 2 passes
+- **Nombre d'or** : U(n+1) / U(n) tend vers (1 + √5) / 2 ≈ 1,618, solution positive de x² − x − 1 = 0 ; l'inverse tend vers 0,618 ; arrêt quand |V(n) − V(n−1)| < e
+- **Suites convergentes** : on répète tant que l'écart entre deux termes dépasse e, avec `abs` ; Héron donne √N par (U + N / U) / 2, avec N ≥ 1
+- **Débordement** : un entier Python n'a pas de borne ; une case entière numpy tient sur 64 bits (environ ± 9,2 × 10¹⁸) ; un calcul qui dépasse donne un résultat faux avec un simple avertissement

@@ -7,127 +7,127 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Quelle équation a pour solution positive le nombre d'or ?",
+      "prompt": "Le nombre d'or x vérifie x² − x − 1 = 0. Que vaut 1 / x ?",
       "options": [
         {
           "id": "a",
-          "text": "x² − x − 1 = 0"
+          "text": "x − 1"
         },
         {
           "id": "b",
-          "text": "x² + x − 1 = 0"
+          "text": "x + 1"
         },
         {
           "id": "c",
-          "text": "x² − x − 2 = 0"
+          "text": "x − 2"
         },
         {
           "id": "d",
-          "text": "x² − 2x − 1 = 0"
+          "text": "2 − x"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le nombre d'or (1 + √5) / 2 ≈ 1,618 vérifie x² = x + 1 : 1,618² ≈ 2,618 = 1,618 + 1 ✓. L'équation x² + x − 1 = 0 a pour solution positive (√5 − 1) / 2 ≈ 0,618, l'inverse du nombre d'or. L'équation x² − x − 2 = 0 a pour solution positive 2, car 4 − 2 − 2 = 0. L'équation x² − 2x − 1 = 0 a pour solution positive 1 + √2 ≈ 2,414.",
+      "explanation": "L'équation donne x² − x = 1, soit x × (x − 1) = 1 : donc 1 / x = x − 1 ✓, environ 0,618. La valeur x + 1 est x², environ 2,618. La valeur x − 2 est négative. La valeur 2 − x vaut environ 0,382.",
       "difficulty": 1
     },
     {
-      "prompt": "La suite de Thue-Morse part de U0 = '0'. Combien de caractères a le terme U6 ?",
+      "prompt": "La suite de Thue-Morse part de U0 = '0'. Un terme U(n) compte 256 caractères. Que vaut n ?",
       "options": [
         {
           "id": "a",
-          "text": "7"
+          "text": "8"
         },
         {
           "id": "b",
-          "text": "12"
+          "text": "9"
         },
         {
           "id": "c",
-          "text": "36"
+          "text": "16"
         },
         {
           "id": "d",
-          "text": "64"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Chaque caractère est remplacé par deux : la longueur double à chaque terme, donc U6 a 2⁶ = 64 caractères ✓. Le nombre 7 suppose un seul caractère de plus à chaque étape (6 + 1). Le nombre 12 double une seule fois la valeur 6 au lieu de doubler six fois. Le nombre 36 prend 6 × 6.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Dans Remplir_Mat, quelle instruction calcule une case intérieure T[ligne, colonne] du triangle de Pascal ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "T[ligne, colonne] := T[ligne - 1, colonne] + T[ligne - 1, colonne + 1]"
-        },
-        {
-          "id": "b",
-          "text": "T[ligne, colonne] := T[ligne, colonne - 1] + T[ligne - 1, colonne - 1]"
-        },
-        {
-          "id": "c",
-          "text": "T[ligne, colonne] := T[ligne - 1, colonne - 1] + T[ligne - 1, colonne - 2]"
-        },
-        {
-          "id": "d",
-          "text": "T[ligne, colonne] := T[ligne - 1, colonne] + T[ligne - 1, colonne - 1]"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "La formule additionne la case du dessus et sa voisine de gauche : T[ligne - 1, colonne] + T[ligne - 1, colonne - 1] ✓. Avec colonne + 1, on prend la voisine de droite : pour T[5,2], on obtient 3 + 3 = 6 au lieu de 4. Avec T[ligne, colonne - 1], on lit la case de la même ligne : T[5,2] vaudrait 1 + 1 = 2. Avec colonne - 2, on lit une case décalée de deux colonnes, qui n'existe même pas pour T[5,2].",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Pour N = 18 et U0 = N / 2, que vaut U1 = (U0 + N / U0) / 2 ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "5,5"
-        },
-        {
-          "id": "b",
-          "text": "10"
-        },
-        {
-          "id": "c",
-          "text": "11"
-        },
-        {
-          "id": "d",
-          "text": "13,5"
+          "text": "128"
         }
       ],
       "correctOption": "a",
-      "explanation": "U0 = 18 / 2 = 9, puis N / U0 = 18 / 9 = 2 et U1 = (9 + 2) / 2 = 5,5 ✓. Le nombre 10 oublie les parenthèses : 9 + 2 / 2 divise seulement 2 par 2. Le nombre 11 additionne 9 et 2 sans diviser par 2. Le nombre 13,5 additionne N au lieu de N / U0 : (9 + 18) / 2.",
+      "explanation": "Chaque étape double la longueur, à partir de 1 caractère : 2⁸ = 256, donc n = 8 ✓. Le nombre 9 compte aussi U0 comme une étape. Le nombre 16 prend la racine carrée de 256. Le nombre 128 est la longueur du terme précédent.",
       "difficulty": 1
     },
     {
-      "prompt": "Dans Fibo_It1, avec u1 = u2 = 1 au départ, que contiennent u1 et u2 après la dernière passe de la boucle pour N = 8 ?",
+      "prompt": "On remplit une matrice M de 4 lignes et 4 colonnes :\n```python\nfor i in range(4):\n    for j in range(4):\n        if i == 0 or j == 0:\n            M[i, j] = 1\n        else:\n            s = M[i-1, j] + M[i, j-1]\n            M[i, j] = s + M[i-1, j-1]\n```\nQue vaut M[3, 3] ?",
       "options": [
         {
           "id": "a",
-          "text": "u1 = 21 et u2 = 34"
+          "text": "13"
         },
         {
           "id": "b",
-          "text": "u1 = 21 et u2 = 13"
+          "text": "20"
         },
         {
           "id": "c",
-          "text": "u1 = 13 et u2 = 21"
+          "text": "25"
         },
         {
           "id": "d",
-          "text": "u1 = 8 et u2 = 13"
+          "text": "63"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Après la passe i = 7 : u1 = 8 et u2 = 13. À la passe i = 8 : F = 8 + 13 = 21, puis u1 = 13 et u2 = 21 ✓. Le couple (8, 13) est l'état après la passe 7 : la dernière passe est oubliée. Le couple (21, 13) inverse les rôles, alors que u2 est toujours le terme le plus récent. Le couple (21, 34) est l'état après la passe 9 : une passe de trop.",
+      "correctOption": "d",
+      "explanation": "Les bords valent 1. La ligne 1 vaut 1 3 5 7, la ligne 2 vaut 1 5 13 25 et la ligne 3 vaut 1 7 25 63 : M[3, 3] = 63 ✓. Le nombre 13 est M[2, 2]. Le nombre 25 est la case voisine M[3, 2]. Le nombre 20 oublie la case en diagonale.",
       "difficulty": 2
     },
     {
-      "prompt": "Un type entier ne peut ranger que des valeurs inférieures ou égales à 1000. Quel est le plus grand terme de la suite de Fibonacci (U1 = U2 = 1) qu'il peut ranger ?",
+      "prompt": "La suite de Héron part de U0 = N / 2, puis U1 = (U0 + N / U0) / 2. On trouve U1 = 5,5. Que vaut N ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "N / U0 = 2 quel que soit N, donc U1 = (N / 2 + 2) / 2. De U1 = 5,5 on tire N / 2 = 9, soit N = 18 ✓. Le nombre 9 est U0. Le nombre 11 est 2 × U1. Le nombre 22 oublie de retirer le 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction part de u1 = u2 = 1, les termes de Fibonacci de rang 1 et 2. Elle fait une passe par nouveau terme, jusqu'au rang n. À la fin, u1 = 34 et u2 = 55. Que vaut n ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les termes sont 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 : u2 = 55 est le terme de rang 10, donc n = 10 ✓. Le nombre 8 est le nombre de passes (de 3 à 10). Le nombre 9 est le rang de u1. Le nombre 12 ajoute les deux rangs de départ au rang trouvé.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une case ne peut recevoir ici que des entiers inférieurs ou égaux à 1000. Quel est le plus grand terme de la suite de Fibonacci (U1 = U2 = 1) qu'elle peut recevoir ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Les termes suivent 377, 610, 987, 1597 : 987 ≤ 1000 < 1597, donc 987 est le dernier terme qui tient ✓. Le nombre 610 est le terme précédent : on s'arrête un rang trop tôt. Le nombre 1000 n'est pas un terme de la suite. Le nombre 1597 dépasse la limite : il déborde.",
+      "explanation": "Les termes suivent 377, 610, 987, 1597 : 987 ≤ 1000 < 1597, donc 987 est le dernier terme accepté ✓. Le nombre 610 est le terme précédent : on s'arrête un rang trop tôt. Le nombre 1000 n'est pas un terme de la suite. Le nombre 1597 dépasse la limite.",
       "difficulty": 2
     }
   ]

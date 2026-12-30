@@ -20,7 +20,7 @@
         },
         {
           "id": "c",
-          "text": "le calcul d'une case MAT[l, c] du triangle de Pascal"
+          "text": "le calcul d'une case intérieure M[i, j] du triangle de Pascal"
         },
         {
           "id": "d",
@@ -34,17 +34,17 @@
       "answerKey": {
         "correct": ["a", "c"]
       },
-      "explanation": "La relation 2 × W(k−1) − W(k−2) a besoin des deux résultats précédents : ordre 2 ✓. Une case MAT[l, c] du triangle de Pascal dépend de deux cases de la ligne précédente, MAT[l−1, c] et MAT[l−1, c−1] : ordre 2 ✓. La relation W(k−1) − 5 ne dépend que de W(k−1) : ordre 1. Le passage de U(n−1) à U(n) en Thue-Morse ne dépend que du terme précédent : ordre 1. Le cumul S ← S + T[k] ne dépend que de l'ancien S : ordre 1.",
+      "explanation": "La relation 2 × W(k−1) − W(k−2) a besoin des deux résultats précédents : ordre 2 ✓. Une case M[i, j] du triangle de Pascal dépend de deux cases de la ligne précédente, M[i−1, j] et M[i−1, j−1] : ordre 2 ✓. La relation W(k−1) − 5 ne dépend que de W(k−1) : ordre 1. Le passage de U(n−1) à U(n) en Thue-Morse ne dépend que du terme précédent : ordre 1. Le cumul S ← S + T[k] ne dépend que de l'ancien S : ordre 1.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "On pose N = 20, U0 = N / 2 et U(n+1) = (U(n) + N / U(n)) / 2. Calculer U2, arrondi au millième.",
+      "prompt": "On exécute la fonction suivante avec N = 100 :\n```\nU ← N / 2\nV ← (U + N / U) / 2\nTant que Abs(V - U) > 1 Faire\n    U ← V\n    V ← (U + N / U) / 2\nFin Tant que\nRetourner V\n```\nQue retourne-t-elle, arrondi au centième ?",
       "answerKey": {
-        "value": 4.667,
-        "tolerance": 0.001
+        "value": 10.03,
+        "tolerance": 0.01
       },
-      "explanation": "U0 = 20 / 2 = 10, puis U1 = (10 + 20 / 10) / 2 = (10 + 2) / 2 = 6. Ensuite U2 = (6 + 20 / 6) / 2 = (6 + 3,3333) / 2 = 4,6667, soit 4,667 au millième ✓.",
+      "explanation": "U = 50 et V = 26 : écart 24. Puis V = 14,92 (écart 11,08), 10,81 (écart 4,11) et 10,03 (écart 0,78). Cet écart n'est plus supérieur à 1 : la fonction retourne 10,03 ✓.",
       "difficulty": 2
     },
     {
@@ -61,11 +61,11 @@
         },
         {
           "id": "c",
-          "text": "Fibo_Rec contient une boucle Pour qui parcourt les rangs de 3 à N"
+          "text": "Fibo_Rec contient une boucle Pour qui parcourt les rangs de 3 à n"
         },
         {
           "id": "d",
-          "text": "Pour N = 1, les trois versions rendent 1"
+          "text": "Pour n = 1, les trois versions rendent 1"
         },
         {
           "id": "e",
@@ -75,51 +75,51 @@
       "answerKey": {
         "correct": ["a", "b", "d"]
       },
-      "explanation": "Fibo_It2 écrit chaque terme dans T[i] ✓, et Fibo_It1 ne garde que u1 et u2 ✓. Pour N = 1, la boucle de 3 à N est vide dans les versions itératives et le cas N ≤ 2 de Fibo_Rec rend 1 : les trois rendent 1 ✓. Fibo_Rec n'a aucune boucle : elle se rappelle elle-même. Fibonacci est d'ordre 2, le nombre de boucles n'entrant pas dans l'ordre.",
+      "explanation": "Fibo_It2 écrit chaque terme dans une case de T ✓, et Fibo_It1 ne garde que u1 et u2 ✓. Pour n = 1, les boucles des versions itératives sont vides et Fibo_Rec rend 1 par son cas n ≤ 2 : les trois rendent 1 ✓. Fibo_Rec n'a aucune boucle : elle se rappelle elle-même. Fibonacci est d'ordre 2, le nombre de boucles n'entrant pas dans l'ordre.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans Fibo_It1, on remplace l'initialisation par u1 ← 0 et u2 ← 1, le reste étant inchangé (N ≤ 2 donne toujours F ← 1). Que rend Fibo_It1 (8) ?",
+      "prompt": "Voici une fonction :\n```python\ndef G(n):\n    a = 1\n    b = 1\n    c = 1\n    for i in range(4, n + 1):\n        d = c + a\n        a = b\n        b = c\n        c = d\n    return c\n```\nQue rend G(10) ?",
       "options": [
         {
           "id": "a",
-          "text": "8"
-        },
-        {
-          "id": "b",
           "text": "13"
         },
         {
+          "id": "b",
+          "text": "19"
+        },
+        {
           "id": "c",
-          "text": "21"
+          "text": "28"
         },
         {
           "id": "d",
-          "text": "34"
+          "text": "55"
         }
       ],
       "correctOption": "b",
-      "explanation": "Avec u1 = 0 et u2 = 1, les six passes (i = 3 à 8) donnent 1, 2, 3, 5, 8, 13 : la fonction rend 13, soit Fibo (7), car la suite est décalée d'un rang ✓. Le nombre 8 est le résultat de la cinquième passe, la dernière étant oubliée. Le nombre 21 est la bonne valeur de Fibo (8), mais ce départ ne la produit pas. Le nombre 34 est Fibo (9) : il décale la suite dans le mauvais sens, alors que partir de 0 et 1 la retarde d'un rang.",
+      "explanation": "Les termes sont 1, 1, 1, puis chaque nouveau terme ajoute le précédent et celui de trois rangs avant : 2, 3, 4, 6, 9, 13, 19. G(10) = 19 ✓. Le nombre 13 oublie la dernière passe. Le nombre 28 fait une passe de trop. Le nombre 55 applique la règle de Fibonacci.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Val_Triangle (col, lig) rend 1 si col = 1 ou col = lig, sinon Val_Triangle (col, lig − 1) + Val_Triangle (col − 1, lig − 1). Combien d'appels (le premier compris) lance Val_Triangle (4, 6) ? Répondre par un nombre d'appels.",
+      "prompt": "Voici une fonction :\n```python\ndef C(i, j):\n    if i == 0 or j == 0:\n        return 1\n    else:\n        return C(i-1, j) + C(i, j-1)\n```\nCombien d'appels (le premier compris) lance C(3, 2) ? Répondre par un nombre d'appels.",
       "answerKey": {
         "value": 19,
         "unit": "appels"
       },
-      "explanation": "Notons n(c, l) le nombre d'appels : un bord compte 1, sinon 1 + n(c, l−1) + n(c−1, l−1). Alors n(4,4) = 1 et n(3,4) = 1 + n(3,3) + n(2,3) = 1 + 1 + 3 = 5, d'où n(4,5) = 1 + 1 + 5 = 7. De même n(3,5) = 1 + n(3,4) + n(2,4) = 1 + 5 + 5 = 11. Donc n(4,6) = 1 + n(4,5) + n(3,5) = 1 + 7 + 11 = 19 appels ✓.",
+      "explanation": "Notons a(i, j) le nombre d'appels : un bord compte 1, sinon 1 + a(i−1, j) + a(i, j−1). On a a(1, 1) = 3, a(2, 1) = a(1, 2) = 5, a(2, 2) = 11 et a(3, 1) = 7. Donc a(3, 2) = 1 + 11 + 7 = 19 appels ✓.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Une suite vérifie U1 = 1, U2 = 3 et U(i) = U(i−1) + U(i−2), avec V(i) = U(i) / U(i−1). Un programme calcule V(2), puis répète i ← i + 1 et les calculs de U(i) et V(i) jusqu'à |V(i) − V(i−1)| < 0,01. Quel est le rang i d'arrêt ? Répondre par un rang.",
+      "prompt": "Voici un algorithme :\n```\nu1 ← 1\nu2 ← 3\nv ← u2 / u1\ni ← 2\nRépéter\n    w ← u1 + u2\n    u1 ← u2\n    u2 ← w\n    i ← i + 1\n    v ← u2 / u1\nJusqu'à Abs(v*v - v - 1) < 0.01\n```\nQue vaut i à la fin ? Répondre par un rang.",
       "answerKey": {
         "value": 8,
         "unit": "rang"
       },
-      "explanation": "Les termes sont 1, 3, 4, 7, 11, 18, 29, 47. Les quotients valent V3 ≈ 1,3333, V4 = 1,75, V5 ≈ 1,5714, V6 ≈ 1,6364, V7 ≈ 1,6111 et V8 ≈ 1,6207. Les écarts successifs valent 1,6667, 0,4167, 0,1786, 0,0649, 0,0253, puis 0,0096 au rang 8. Le premier écart inférieur à 0,01 apparaît au rang 8 ✓.",
+      "explanation": "Les termes sont 1, 3, 4, 7, 11, 18, 29, 47. Pour i = 3 à 8, v vaut 1,333 ; 1,75 ; 1,571 ; 1,636 ; 1,611 et 1,621. La valeur de v² − v − 1 vaut, sans le signe, 0,556 ; 0,313 ; 0,102 ; 0,041 ; 0,015 puis 0,006. Elle passe sous 0,01 au rang 8 ✓.",
       "difficulty": 3
     }
   ]

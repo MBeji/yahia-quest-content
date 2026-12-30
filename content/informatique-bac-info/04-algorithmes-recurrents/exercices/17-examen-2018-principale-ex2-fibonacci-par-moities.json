@@ -11,19 +11,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Si n = 0 Alors Fibo ← 1"
+          "text": "Si n = 0 Alors Retourner 1"
         },
         {
           "id": "b",
-          "text": "Si n ≤ 1 Alors Fibo ← 1"
+          "text": "Si n ≤ 1 Alors Retourner 1"
         },
         {
           "id": "c",
-          "text": "Si n = 1 Alors Fibo ← 1"
+          "text": "Si n = 1 Alors Retourner 1"
         },
         {
           "id": "d",
-          "text": "Si n ≤ 1 Alors Fibo ← n"
+          "text": "Si n ≤ 1 Alors Retourner n"
         }
       ],
       "correctOption": "b",
@@ -69,22 +69,10 @@
       ],
       "answerKey": {
         "pairs": [
-          [
-            "l1",
-            "r3"
-          ],
-          [
-            "l2",
-            "r4"
-          ],
-          [
-            "l3",
-            "r1"
-          ],
-          [
-            "l4",
-            "r2"
-          ]
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
         ]
       },
       "explanation": "12 = 2 × 6 : p = 6, on calcule F(5)² + F(6)². 13 = 2 × 6 + 1 : p = 6, on calcule (2 × F(7) − F(6)) × F(6). 14 = 2 × 7 : F(6)² + F(7)². 15 = 2 × 7 + 1 : (2 × F(8) − F(7)) × F(7) ✓. L'erreur typique est d'appliquer la formule des rangs pairs à un rang impair : p = n div 2 convient aux deux cas, mais la formule change.",
@@ -110,7 +98,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "On définit la suite de Fibonacci par : F(0) = 1 ; F(1) = 1 ;\nsi n = 2 × p (n pair) : F(n) = F(p−1)² + F(p)² ;\nsi n = 2 × p + 1 (n impair) : F(n) = (2 × F(p+1) − F(p)) × F(p).\nOn programme :\nsi n est pair : a ← Fibo (p−1) ; b ← Fibo (p) ; Fibo ← a*a + b*b\nsi n est impair : a ← Fibo (p+1) ; b ← Fibo (p) ; Fibo ← (2*a − b)*b\nLes rangs 0 et 1 sont rendus sans appel. Combien d'appels, le premier compris, lance Fibo (7) ?",
+      "prompt": "On définit la suite de Fibonacci par : F(0) = 1 ; F(1) = 1 ;\nsi n = 2 × p (n pair) : F(n) = F(p−1)² + F(p)² ;\nsi n = 2 × p + 1 (n impair) : F(n) = (2 × F(p+1) − F(p)) × F(p).\nOn programme :\n```\nSi n Mod 2 = 0 Alors\n    a ← Fibo(p−1)\n    b ← Fibo(p)\n    Retourner a*a + b*b\nSinon\n    a ← Fibo(p+1)\n    b ← Fibo(p)\n    Retourner (2*a − b)*b\nFinSi\n```\nLes rangs 0 et 1 sont rendus sans appel. Combien d'appels, le premier compris, lance Fibo (7) ?",
       "answerKey": {
         "value": 11,
         "unit": "appels"
