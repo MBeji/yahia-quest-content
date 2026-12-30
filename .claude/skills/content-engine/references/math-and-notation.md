@@ -127,8 +127,10 @@ raw markup to the student, and inline `$…$` shows its dollar signs literally. 
 
 ## Decimal separator & locale details
 
-- `fr` and `ar` content: decimal **comma** (`3,5`) — the Tunisian school convention. `en` content:
-  decimal **point** (`3.5`).
+- `fr` and `ar` content: decimal **comma** (`3,5`) — the Tunisian school convention, in every
+  subject and even where the textbook prints a point (owner's decision, 2026-12-30). `en` content:
+  decimal **point** (`3.5`). A list of decimals is separated by `؛` or `;`, never by a Latin comma
+  (`0,5 ؛ 1,5 ؛ 4,5`). A `numeric` `answerKey.value` stays a JSON number, so it keeps its point.
 - **Thousands separator — bidi-critical in Arabic.** In `ar` content, group digits with a
   **NO-BREAK SPACE U+00A0** (`38 461`), **never a plain space**: in RTL text a plain space is
   bidi-neutral, so `38 461` renders as `461 38` (the groups swap) even though the source is

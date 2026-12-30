@@ -21,12 +21,12 @@
 
 | المعهد البرازيلي للإحصاء (2009) | 1990 | 2000 | 2007 |
 | --- | --- | --- | --- |
-| وفيات الرضّع (‰) | 50 | 27.4 | 24.3 |
-| أمل الحياة (سنة) | 66 | 68.7 | 72.7 |
-| الأمّية فوق 15 سنة (%) | 19.4 | 12.8 | 10 |
+| وفيات الرضّع (‰) | 50 | 27,4 | 24,3 |
+| أمل الحياة (سنة) | 66 | 68,7 | 72,7 |
+| الأمّية فوق 15 سنة (%) | 19,4 | 12,8 | 10 |
 | فقر مدقع : دولار واحد/اليوم (%) | 19 | 14 | 8 |
 | مساكن مربوطة بصرف المياه (%) | 52 | 63 | 71 |
-| مؤشّر التنمية البشرية | 0.710 | 0.750 | 0.807 |
+| مؤشّر التنمية البشرية | 0,710 | 0,750 | 0,807 |
 | مرتبته العالمية | 59 | 69 | 70 |
 
 ::: definition
@@ -37,7 +37,7 @@
 
 ::: exemple لماذا تتأخّر المرتبة والقيمة ترتفع ؟
 
-1. القيمة تقارن البرازيل بنفسه : من 0.710 إلى 0.807.
+1. القيمة تقارن البرازيل بنفسه : من 0,710 إلى 0,807.
 2. المرتبة تقارنه بغيره : من 59 إلى 70.
 3. **فالتحسّن حقيقي** (قراءة منّا، فالكتاب لا يعلّق على المرتبة)، لكنّه لم يكف لحفظ موقعه بين البلدان، **لأنّ** المرتبة لا تتعلّق بأدائه وحده.
 
@@ -47,19 +47,19 @@
 
 | الفئة | 1990 | 2001 | 2007 |
 | --- | --- | --- | --- |
-| 1% الأغنى | 30.5% | 13.9% | 12.5% |
-| 50% الأفقر | 11.5% | 13.9% | 14.7% |
+| 1% الأغنى | 30,5% | 13,9% | 12,5% |
+| 50% الأفقر | 11,5% | 13,9% | 14,7% |
 
 ::: figure مؤشّر جيني ببعض الأقطار سنة 2010 (الوثيقة 3، ص 255، برنامج الأمم المتحدة للتنمية)
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مؤشر جيني لسبعة أقطار سنة 2010 مع العتبة 50" viewBox="0 0 340 250"><text direction="rtl" x="336" y="16" text-anchor="start" font-size="12" fill="#0f172a" font-weight="bold">مؤشّر جيني (%) سنة 2010</text><path d="M105 26V232" stroke="#111827" stroke-width="1.4" stroke-dasharray="4 3"/><text direction="rtl" x="336" y="45" text-anchor="start" font-size="11" fill="#0f172a">ناميبيا</text><rect x="39" y="30" width="201" height="19" fill="#64748b"/><text direction="ltr" x="35" y="44" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">74.3</text><text direction="rtl" x="336" y="74" text-anchor="start" font-size="11" fill="#0f172a" font-weight="bold">البرازيل</text><rect x="92" y="59" width="148" height="19" fill="#b91c1c"/><text direction="ltr" x="88" y="73" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">55</text><text direction="rtl" x="336" y="103" text-anchor="start" font-size="11" fill="#0f172a">المكسيك</text><rect x="101" y="88" width="139" height="19" fill="#64748b"/><text direction="ltr" x="97" y="102" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">51.6</text><text direction="rtl" x="336" y="132" text-anchor="start" font-size="11" fill="#0f172a">الولايات المتحدة</text><rect x="130" y="117" width="110" height="19" fill="#64748b"/><text direction="ltr" x="126" y="131" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">40.8</text><text direction="rtl" x="336" y="161" text-anchor="start" font-size="11" fill="#0f172a">تونس</text><rect x="133" y="146" width="107" height="19" fill="#64748b"/><text direction="ltr" x="129" y="160" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">39.8</text><text direction="rtl" x="336" y="190" text-anchor="start" font-size="11" fill="#0f172a">كوريا الجنوبية</text><rect x="155" y="175" width="85" height="19" fill="#64748b"/><text direction="ltr" x="151" y="189" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">31.6</text><text direction="rtl" x="336" y="219" text-anchor="start" font-size="11" fill="#0f172a">الدنمارك</text><rect x="173" y="204" width="67" height="19" fill="#64748b"/><text direction="ltr" x="169" y="218" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">24.7</text><text direction="rtl" x="105" y="245" text-anchor="middle" font-size="10.5" fill="#0f172a">العتبة 50</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مؤشر جيني لسبعة أقطار سنة 2010 مع العتبة 50" viewBox="0 0 340 250"><text direction="rtl" x="336" y="16" text-anchor="start" font-size="12" fill="#0f172a" font-weight="bold">مؤشّر جيني (%) سنة 2010</text><path d="M105 26V232" stroke="#111827" stroke-width="1.4" stroke-dasharray="4 3"/><text direction="rtl" x="336" y="45" text-anchor="start" font-size="11" fill="#0f172a">ناميبيا</text><rect x="39" y="30" width="201" height="19" fill="#64748b"/><text direction="ltr" x="35" y="44" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">74,3</text><text direction="rtl" x="336" y="74" text-anchor="start" font-size="11" fill="#0f172a" font-weight="bold">البرازيل</text><rect x="92" y="59" width="148" height="19" fill="#b91c1c"/><text direction="ltr" x="88" y="73" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">55</text><text direction="rtl" x="336" y="103" text-anchor="start" font-size="11" fill="#0f172a">المكسيك</text><rect x="101" y="88" width="139" height="19" fill="#64748b"/><text direction="ltr" x="97" y="102" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">51,6</text><text direction="rtl" x="336" y="132" text-anchor="start" font-size="11" fill="#0f172a">الولايات المتحدة</text><rect x="130" y="117" width="110" height="19" fill="#64748b"/><text direction="ltr" x="126" y="131" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">40,8</text><text direction="rtl" x="336" y="161" text-anchor="start" font-size="11" fill="#0f172a">تونس</text><rect x="133" y="146" width="107" height="19" fill="#64748b"/><text direction="ltr" x="129" y="160" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">39,8</text><text direction="rtl" x="336" y="190" text-anchor="start" font-size="11" fill="#0f172a">كوريا الجنوبية</text><rect x="155" y="175" width="85" height="19" fill="#64748b"/><text direction="ltr" x="151" y="189" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">31,6</text><text direction="rtl" x="336" y="219" text-anchor="start" font-size="11" fill="#0f172a">الدنمارك</text><rect x="173" y="204" width="67" height="19" fill="#64748b"/><text direction="ltr" x="169" y="218" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">24,7</text><text direction="rtl" x="105" y="245" text-anchor="middle" font-size="10.5" fill="#0f172a">العتبة 50</text></svg>
 :::
 
-في 2010 بلغ جيني البرازيل **55%**، فوق العتبة، ودون ناميبيا (74.3%) وفوق المكسيك (51.6%) والولايات المتحدة (40.8%) وتونس (39.8%) وكوريا الجنوبية (31.6%) والدنمارك (24.7%). ونزلت حصّة 1% الأغنى (الوثيقة 2) كثيرا بين 1990 و2001، ثم ببطء. أمّا النصّ (ص 264) فيقول إنّ التحسّن «لم يخفّف من حدّة تركّز الدخل»، ولا يفسّر الفرق : اذكر الأمرين. والثابت أنّ التركّز بقي شديدا سنة 2007.
+في 2010 بلغ جيني البرازيل **55%**، فوق العتبة، ودون ناميبيا (74,3%) وفوق المكسيك (51,6%) والولايات المتحدة (40,8%) وتونس (39,8%) وكوريا الجنوبية (31,6%) والدنمارك (24,7%). ونزلت حصّة 1% الأغنى (الوثيقة 2) كثيرا بين 1990 و2001، ثم ببطء. أمّا النصّ (ص 264) فيقول إنّ التحسّن «لم يخفّف من حدّة تركّز الدخل»، ولا يفسّر الفرق : اذكر الأمرين. والثابت أنّ التركّز بقي شديدا سنة 2007.
 
 **الأسباب حسب الكتاب** : تضاعف الناتج الداخلي الخام ثلاث مرّات منذ الستّينات دون اقتسام عادل، وهذا الحيف «نتاج» **سياسات التنمية منذ 1964** : امتيازات لرجال الأعمال وكبار مالكي الأرض، وضغط على الأجور لخفض كلفة الإنتاج وجلب المستثمرين، وخفض قيمة العملة، والحدّ من نشاط النقابات.
 
 ::: piege
-يقول نصّ الدرس إنّ 1% يملكون قرابة 13% من **ثروة** البلاد، والوثيقة تقيس **الدخل** الوطني. في المقال اكتب : «12.5% من الدخل الوطني سنة 2007».
+يقول نصّ الدرس إنّ 1% يملكون قرابة 13% من **ثروة** البلاد، والوثيقة تقيس **الدخل** الوطني. في المقال اكتب : «12,5% من الدخل الوطني سنة 2007».
 :::
 
 ::: verifie
@@ -71,7 +71,7 @@
 :::
 
 ::: retenir
-تحسّن اجتماعي ملموس لكنّه غير شامل ؛ جيني 55% سنة 2010 ؛ 50% الأفقر 14.7% من الدخل سنة 2007.
+تحسّن اجتماعي ملموس لكنّه غير شامل ؛ جيني 55% سنة 2010 ؛ 50% الأفقر 14,7% من الدخل سنة 2007.
 :::
 
 ## 🍞 I ـ 1 (ب) : تفشّي الفقر وحدود محاربته
@@ -149,14 +149,14 @@
 - رغم اتّساع التهجين تتنامى فوارق الدخل بين الأعراق، وأصبح الانتماء العرقي عاملا محدّدا للتباينات الاجتماعية.
 - يفسّر الكتاب ذلك بأنّ «فئة مهيمنة من البيض»، أي جزءا منهم لا كلّهم، استغلّت الروابط الموروثة عن عهدي **العبودية والإقطاع** وامتيازات نماذج التنمية منذ 1964، فاستأثرت بالنصيب الأكبر من ثمار القفزة.
 - ظروف العيش لدى البيض عموما أفضل ممّا هي لدى غير البيض ؛ ويمثّل **السود والخلساء** (ذوو الأصول المختلطة، شرح منّا) أكثر من **ثلثي الفقراء** (دون ذكر السنة).
-- **الهنود الأمريكيون**، سكّان البلاد الأصليون (0.2% من البرازيليين) : يتحدّث الكتاب، دون تاريخ ولا مصدر، عن «عمليات إبادة ينظّمها أحيانا بعض الروّاد والمغامرين» داخل **محميّاتهم** بأمازونيا. في إجابتك اكتب : «اعتداءات عنيفة على السكّان الأصليين داخل محميّاتهم»، وانسب لفظ «إبادة» إلى الكتاب.
+- **الهنود الأمريكيون**، سكّان البلاد الأصليون (0,2% من البرازيليين) : يتحدّث الكتاب، دون تاريخ ولا مصدر، عن «عمليات إبادة ينظّمها أحيانا بعض الروّاد والمغامرين» داخل **محميّاتهم** بأمازونيا. في إجابتك اكتب : «اعتداءات عنيفة على السكّان الأصليين داخل محميّاتهم»، وانسب لفظ «إبادة» إلى الكتاب.
 - فأصبحت الفوارق تهدّد **تماسك الأمّة**.
 
 ::: exemple هل وزن السود والخلساء بين الفقراء يوافق وزنهم في السكّان ؟
 
-1. درس الدعائم يعطي للبيض **49.4%** من السكّان سنة 2007 (ص 243)، فغير البيض مجتمعين 50.6%.
+1. درس الدعائم يعطي للبيض **49,4%** من السكّان سنة 2007 (ص 243)، فغير البيض مجتمعين 50,6%.
 2. ودرسنا يقول إنّ السود والخلساء، وهم من غير البيض، **أكثر من ثلثي** الفقراء.
-3. **فوزنهم بين الفقراء أكبر من وزنهم في السكّان**، **لأنّ** ثلثي الفقراء يفوقان 50.6%. وهذا يقيس توزّع الفقر، ولا يعني أنّ كلّ فرد منهم فقير.
+3. **فوزنهم بين الفقراء أكبر من وزنهم في السكّان**، **لأنّ** ثلثي الفقراء يفوقان 50,6%. وهذا يقيس توزّع الفقر، ولا يعني أنّ كلّ فرد منهم فقير.
 
 :::
 
@@ -190,20 +190,20 @@
 :::
 
 ::: figure بنية الهياكل الزراعية سنة 2000 (الوثيقة 7، ص 257) : حصّة كلّ صنف من الأرض ومن العدد
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="حصة كل صنف مساحة من الأرض الزراعية ومن عدد المستغلات" viewBox="0 0 340 262"><rect x="322" y="8" width="12" height="12" fill="#0f766e"/><text direction="rtl" x="316" y="18" text-anchor="start" font-size="11" fill="#0f172a">حصّتها من المساحة الزراعية (%)</text><rect x="322" y="26" width="12" height="12" fill="#d97706"/><text direction="rtl" x="316" y="36" text-anchor="start" font-size="11" fill="#0f172a">حصّتها من عدد المستغلاّت (%)</text><text direction="rtl" x="336" y="71" text-anchor="start" font-size="10.5" fill="#0f172a">أقلّ من 10 هك</text><rect x="218" y="50" width="8" height="15" fill="#0f766e"/><text direction="ltr" x="214" y="62" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">2.2</text><rect x="47" y="67" width="179" height="15" fill="#d97706"/><text direction="ltr" x="43" y="79" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">49.6</text><text direction="rtl" x="336" y="113" text-anchor="start" font-size="10.5" fill="#0f172a">من 10 إلى 100</text><rect x="162" y="92" width="64" height="15" fill="#0f766e"/><text direction="ltr" x="158" y="104" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">17.9</text><rect x="83" y="109" width="143" height="15" fill="#d97706"/><text direction="ltr" x="79" y="121" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">39.7</text><text direction="rtl" x="336" y="155" text-anchor="start" font-size="10.5" fill="#0f172a">من 100 إلى 500</text><rect x="141" y="134" width="85" height="15" fill="#0f766e"/><text direction="ltr" x="137" y="146" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">23.6</text><rect x="195" y="151" width="31" height="15" fill="#d97706"/><text direction="ltr" x="191" y="163" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">8.5</text><text direction="rtl" x="336" y="197" text-anchor="start" font-size="10.5" fill="#0f172a">من 500 إلى 2000</text><rect x="146" y="176" width="80" height="15" fill="#0f766e"/><text direction="ltr" x="142" y="188" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">22.3</text><rect x="220" y="193" width="6" height="15" fill="#d97706"/><text direction="ltr" x="216" y="205" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">1.8</text><text direction="rtl" x="336" y="239" text-anchor="start" font-size="10.5" fill="#0f172a">أكثر من 2000</text><rect x="104" y="218" width="122" height="15" fill="#0f766e"/><text direction="ltr" x="100" y="230" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">34</text><rect x="225" y="235" width="1" height="15" fill="#d97706"/><text direction="ltr" x="221" y="247" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">0.4</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="حصة كل صنف مساحة من الأرض الزراعية ومن عدد المستغلات" viewBox="0 0 340 262"><rect x="322" y="8" width="12" height="12" fill="#0f766e"/><text direction="rtl" x="316" y="18" text-anchor="start" font-size="11" fill="#0f172a">حصّتها من المساحة الزراعية (%)</text><rect x="322" y="26" width="12" height="12" fill="#d97706"/><text direction="rtl" x="316" y="36" text-anchor="start" font-size="11" fill="#0f172a">حصّتها من عدد المستغلاّت (%)</text><text direction="rtl" x="336" y="71" text-anchor="start" font-size="10.5" fill="#0f172a">أقلّ من 10 هك</text><rect x="218" y="50" width="8" height="15" fill="#0f766e"/><text direction="ltr" x="214" y="62" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">2,2</text><rect x="47" y="67" width="179" height="15" fill="#d97706"/><text direction="ltr" x="43" y="79" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">49,6</text><text direction="rtl" x="336" y="113" text-anchor="start" font-size="10.5" fill="#0f172a">من 10 إلى 100</text><rect x="162" y="92" width="64" height="15" fill="#0f766e"/><text direction="ltr" x="158" y="104" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">17,9</text><rect x="83" y="109" width="143" height="15" fill="#d97706"/><text direction="ltr" x="79" y="121" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">39,7</text><text direction="rtl" x="336" y="155" text-anchor="start" font-size="10.5" fill="#0f172a">من 100 إلى 500</text><rect x="141" y="134" width="85" height="15" fill="#0f766e"/><text direction="ltr" x="137" y="146" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">23,6</text><rect x="195" y="151" width="31" height="15" fill="#d97706"/><text direction="ltr" x="191" y="163" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">8,5</text><text direction="rtl" x="336" y="197" text-anchor="start" font-size="10.5" fill="#0f172a">من 500 إلى 2000</text><rect x="146" y="176" width="80" height="15" fill="#0f766e"/><text direction="ltr" x="142" y="188" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">22,3</text><rect x="220" y="193" width="6" height="15" fill="#d97706"/><text direction="ltr" x="216" y="205" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">1,8</text><text direction="rtl" x="336" y="239" text-anchor="start" font-size="10.5" fill="#0f172a">أكثر من 2000</text><rect x="104" y="218" width="122" height="15" fill="#0f766e"/><text direction="ltr" x="100" y="230" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">34</text><rect x="225" y="235" width="1" height="15" fill="#d97706"/><text direction="ltr" x="221" y="247" text-anchor="end" font-size="11" fill="#0f172a" stroke="#ffffff" stroke-width="3" paint-order="stroke">0,4</text></svg>
 :::
 
 **قراءة الوثيقة 7** (المعهد البرازيلي للجغرافيا والإحصاء، 2000 ؛ وحدة الأصناف غير مطبوعة، وهي الهكتار حسب النصّ ص 265) :
 
-- المستغلاّت فوق **100 هك** : 79.9% من الأرض (23.6 + 22.3 + 34) و10.7% من العدد (8.5 + 1.8 + 0.4). ويقرّبها النصّ إلى 80% و11%.
-- المستغلاّت دون **10 هك** : 2.2% من الأرض و49.6% من العدد، وتعاني ضعف الدخل والتهميش.
+- المستغلاّت فوق **100 هك** : 79,9% من الأرض (23,6 + 22,3 + 34) و10,7% من العدد (8,5 + 1,8 + 0,4). ويقرّبها النصّ إلى 80% و11%.
+- المستغلاّت دون **10 هك** : 2,2% من الأرض و49,6% من العدد، وتعاني ضعف الدخل والتهميش.
 
 **من يفلح الأرض ؟** أغلب اللاتيفنديين يعتمدون **فلاحة غير جاهدة** ويهملون أكبر أجزاء ضيعاتهم ؛ وجلّ الفلاحين بلا أرض يضطرّون إلى **تأجير سواعدهم** في ضيعات تنزع نحو **التألية**، أو **ينزحون** إلى المدن. ويتفاقم الاختلال مع توسّع الأراضي في **مناطق الريادة** التي تؤول غالبا إلى شركات كبرى أو لاتيفنديين من الجنوب.
 
 ::: exemple هل يكفي أن نقول «الملكيات الكبرى كثيرة» ؟
 
-1. من حيث **العدد** الكبرى قليلة : 10.7% فقط.
-2. من حيث **المساحة** هي الغالبة : 79.9%.
+1. من حيث **العدد** الكبرى قليلة : 10,7% فقط.
+2. من حيث **المساحة** هي الغالبة : 79,9%.
 3. **فالجواب** لا، **لأنّ** الاختلال يُقاس بالمقارنة بين حصّة الأرض وحصّة العدد، لا بأحدهما.
 
 :::
@@ -221,7 +221,7 @@
 :::
 
 ::: retenir
-مستغلاّت فوق 100 هك : قرابة 80% من الأرض و11% من العدد ؛ دون 10 هك : 2.2% من الأرض ونحو 50% من العدد (2000).
+مستغلاّت فوق 100 هك : قرابة 80% من الأرض و11% من العدد ؛ دون 10 هك : 2,2% من الأرض ونحو 50% من العدد (2000).
 :::
 
 ## ✊ I ـ 2 (ب، ج) : النزاع على الأرض، والإصلاح الغائب
@@ -253,7 +253,7 @@
 
 (تقرير «العالم الديبلوماسي»، أكتوبر 2002، ونصّ الدرس.)
 
-**أرقام التقرير (2002)** : ما فوق 1000 هك لا يزيد على 1% من المستغلاّت ويستحوذ على 45% من الأرض ؛ قرابة **3.5 ملايين** أسرة تنتظر الإصلاح ؛ تقول الحكومة إنّ أكثر من 482000 عائلة حصلت على أرض، وتقلّصها الإحصاءات إلى 234000، استقرّ 60% منها بجبهة الريادة باجتثاث الغابة ؛ ونصّبت الحركة 138000 عائلة، فتعرّض قادتها، حسب الصحيفة، إلى القمع، وتعرّض فلاحون فقراء إلى الطرد والاعتقال والاغتيال. وينتظم فيها، حسب نصّ الدرس، أكثر من **5 ملايين**.
+**أرقام التقرير (2002)** : ما فوق 1000 هك لا يزيد على 1% من المستغلاّت ويستحوذ على 45% من الأرض ؛ قرابة **3,5 ملايين** أسرة تنتظر الإصلاح ؛ تقول الحكومة إنّ أكثر من 482000 عائلة حصلت على أرض، وتقلّصها الإحصاءات إلى 234000، استقرّ 60% منها بجبهة الريادة باجتثاث الغابة ؛ ونصّبت الحركة 138000 عائلة، فتعرّض قادتها، حسب الصحيفة، إلى القمع، وتعرّض فلاحون فقراء إلى الطرد والاعتقال والاغتيال. وينتظم فيها، حسب نصّ الدرس، أكثر من **5 ملايين**.
 
 **في مناطق الريادة** : يحوز كثير من صغار المعمّرين أرضا ثم يطردهم كبار المالكين بالقوّة، فيصيرون **أجراء** في ضيعات جديدة، وقد يفضي التوتّر أحيانا إلى نزاعات دموية.
 
@@ -331,11 +331,11 @@
 
 | إقليم (2006) | المساحة | السكّان | الناتج | الناتج للفرد ($) |
 | --- | --- | --- | --- | --- |
-| الجنوب الشرقي | 10% | 42.6% | 56.8% | 6960 |
-| الجنوب | 6% | 14.6% | 16.3% | 5828 |
-| الوسط الغربي | 21% | 7.1% | 8.7% | 6400 |
-| الشمال | 45% | 8% | 5.1% | 3288 |
-| الشمال الشرقي | 18% | 27.6% | 13.1% | 2481 |
+| الجنوب الشرقي | 10% | 42,6% | 56,8% | 6960 |
+| الجنوب | 6% | 14,6% | 16,3% | 5828 |
+| الوسط الغربي | 21% | 7,1% | 8,7% | 6400 |
+| الشمال | 45% | 8% | 5,1% | 3288 |
+| الشمال الشرقي | 18% | 27,6% | 13,1% | 2481 |
 
 ::: figure التفاوت في التنمية بين الأقاليم (الوثيقة 16، ص 261، دون مصدر ولا سنة)
 <svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة البرازيل: المركز والأطراف والحواضر والهجرة وجبهة الريادة" viewBox="0 0 340 530"><g stroke="#334155" stroke-width="1" fill="#abd037"><path d="M190 8l7 17 4 2 1 5-11 12 0 7 5 5 11 2 8-11 22 5 8 6 1 6 2 1 3-2 12 4 3-2 17 2 18 16 5-2 8 7 5 22-5 10-20 25-2 3-3 1-4 16 2 7-2 10-2 4 2 8-19 24 0 3-8 6-17 1-4 3-6-3-22 14-1 10 2 9-4 7-9 10-12 17-1-1 6-10 0-2-2 1-10 12 2 1-2 6-5 8-4-3 4-11-15-11-6 3-5-8-3 2-4-1 20-18 10-6 0-5 1-2-3-4-5 0-1-3 4-12-8-2-1-8-5-3-10-4-1-8-5-6 1-5 3-4-1-10-3 0 0-9-14-1-3-20-25-10 0 2-6-1-6-6-2-16-9 2-18 10-1-1-10 3-3-12-11 6-2-4-7-3-9-11 3-8 4-1 0-7 8-11 8 0 9-6 4-5-1-13-2-7-3-3-1-5 8-1 1-3-1-2-4-1 1-3 2-2 9 0 4-4 1 9 5 0 2 3 9-1 1-3 5-3 5-1 5-5 1-3-8 1 0-5 2-4-5 0-1-4 4-1 9 2 3-1 11-1 7-3-1-2 6 0 0 3 3 4-3 7 1 7 2 3 6 4 14-6 7 1 5-4 7 0 4 2 4-2 10-1 2-6 8-10z"/><path d="M210 46l-10 1-5 1 0 3 2 4 7 0 5-2z"/></g><path d="M249 185l-10-7-11-12-20-15-1 1-20-3-39 0-28 3-2 3 1-4 3 20 14 1 0 9 3 0 1 10-3 4-1 5 5 6 1 8 10 4 5 3 1 8 8 2-4 12 1 3 5 0 3 4 2-2 4-11 15-16 5-3 13-17 5-2 7-8 9-4 18-2z" fill="#fff89f"/><path d="M279 202l-8-1-7-3-15-13-18 2-9 4-7 8-5 2-13 17-5 3-15 16-3 6-1 5-2 2-1 2 0 5-10 6-20 18 4 1 3-2 5 8 6-3 15 11-4 11 4 3 5-8 2-6-2-1 10-12 2-1 0 2-6 10 1 1 12-17 9-10 4-7-2-9 1-10 22-14 6 3 4-3 17-1 8-6 0-3z" fill="#ec0b8d"/><path d="M190 8l7 17 4 2 1 5-11 12 0 7 5 5 11 2 8-11 22 5 8 6 1 6 2 1 3-2 12 4 3-2 17 2 18 16 5-2 8 7 5 22-5 10-20 25-2 3-3 1-4 16 2 7-2 10-2 4 2 8-19 24 0 3-8 6-17 1-4 3-6-3-22 14-1 10 2 9-4 7-9 10-12 17-1-1 6-10 0-2-2 1-10 12 2 1-2 6-5 8-4-3 4-11-15-11-6 3-5-8-3 2-4-1 20-18 10-6 0-5 1-2-3-4-5 0-1-3 4-12-8-2-1-8-5-3-10-4-1-8-5-6 1-5 3-4-1-10-3 0 0-9-14-1-3-20-25-10 0 2-6-1-6-6-2-16-9 2-18 10-1-1-10 3-3-12-11 6-2-4-7-3-9-11 3-8 4-1 0-7 8-11 8 0 9-6 4-5-1-13-2-7-3-3-1-5 8-1 1-3-1-2-4-1 1-3 2-2 9 0 4-4 1 9 5 0 2 3 9-1 1-3 5-3 5-1 5-5 1-3-8 1 0-5 2-4-5 0-1-4 4-1 9 2 3-1 11-1 7-3-1-2 6 0 0 3 3 4-3 7 1 7 2 3 6 4 14-6 7 1 5-4 7 0 4 2 4-2 10-1 2-6 8-10z" fill="none" stroke="#334155" stroke-width="1"/><path d="M242 76H293M238 88H313M235 101H316M232 113H317M230 125H309M231 138H297M231 151H286M230 163H285M237 175H284M251 187H281M269 200H279" stroke="#808285" stroke-width="2.4" fill="none"/><path d="M202 45L198 49L194 52L187 55L180 56C180 56 177 58 175 58C174 58 166 61 166 61L159 60L152 61L145 65L137 68L129 69L116 72L109 74L102 73L94 74L87 71L81 68L76 67L71 65L66 66L61 69L56 73L51 75C51 75 48 80 46 80C44 80 42 80 42 80L39 80M83 144L84 137L84 126L88 119C88 119 93 115 94 114C96 112 99 108 99 108L103 101L106 95C106 95 110 93 112 91C114 90 119 87 119 87C119 87 121 86 123 84C124 82 126 77 126 77C126 77 128 75 130 74C131 72 134 69 134 69" fill="none" stroke="#0284c7" stroke-width="1"/><g fill="none" stroke="#6b7280" stroke-width="4"><path d="M256 111C230 127 207 133 177 130"/><path d="M256 110C245 135 243 152 250 177"/><path d="M181 268C186 240 182 205 162 183"/></g><g fill="#6b7280"><path d="M171 132C175 134 177 136 181 137L182 124C181 125 176 126 171 127C167 128 162 128 160 129C162 129 166 130 171 132"/><path d="M255 186C255 182 256 179 256 175L244 178C245 179 248 184 250 187C253 192 255 195 256 198C255 195 255 191 255 186"/><path d="M156 181C158 185 159 187 160 191L170 182C169 182 164 179 160 177C156 174 153 172 151 170C152 172 154 176 156 181"/></g><g fill="none" stroke="#111827" stroke-width="1.8"><path d="M182 81C168 109 151 126 120 139M157 115L148 103"/><path d="M132 132L124 121"/><path d="M178 88L167 79"/></g><g fill="#111827"><path d="M144 97C147 99 150 101 153 102L148 103L145 108C145 105 145 100 144 97"/><path d="M120 116C122 118 126 119 129 120L124 122L121 126C121 123 121 119 120 116"/><path d="M162 75C165 76 169 77 172 77L167 79L166 84C165 81 163 77 162 75"/></g><g stroke="#111827" stroke-width="1.6" fill="none"><path d="M212 216L219 225"/><path d="M220 236L212 243"/><path d="M209 217L206 237"/></g><g fill="#111827" stroke="#ffffff" stroke-width="1"><circle cx="124" cy="71" r="2.9"/><circle cx="209" cy="214" r="2.7"/><circle cx="224" cy="229" r="7.8"/><circle cx="191" cy="284" r="3.2"/><circle cx="288" cy="145" r="2.7"/><circle cx="319" cy="113" r="2.9"/></g><rect x="199" y="237" width="14" height="14" fill="#00abeb" stroke="#ffffff"/><rect x="203" y="186" width="10" height="10" fill="#ffffff" stroke="#111827" stroke-width="2"/><text direction="rtl" x="124" y="62" text-anchor="middle" font-size="9.5" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">مناوس</text><text direction="rtl" x="178" y="195" text-anchor="middle" font-size="9.5" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">برازيليا</text><text direction="rtl" x="175" y="218" text-anchor="middle" font-size="9.5" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">بيلو أوريزنتي</text><text direction="rtl" x="262" y="236" text-anchor="middle" font-size="9.5" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">ريو دي جانيرو</text><text direction="rtl" x="236" y="256" text-anchor="middle" font-size="9.5" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">ساو باولو</text><text direction="rtl" x="232" y="290" text-anchor="middle" font-size="9.5" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">بورتو أليغري</text><text direction="rtl" x="283" y="139" text-anchor="middle" font-size="9.5" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">سلفادور</text><text direction="rtl" x="312" y="128" text-anchor="middle" font-size="9.5" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">ريسيف</text><text direction="rtl" x="153" y="45" text-anchor="middle" font-size="9" fill="#0369a1" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">نهر الأمازون</text><text direction="rtl" x="84" y="97" text-anchor="middle" font-size="12" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke" font-weight="bold">أمازونيا</text><text direction="rtl" x="258" y="96" text-anchor="middle" font-size="12" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke" font-weight="bold">الشمال الشرقي</text><text direction="rtl" x="166" y="170" text-anchor="middle" font-size="12" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke" font-weight="bold">الوسط الغربي</text><text direction="rtl" x="255" y="208" text-anchor="middle" font-size="12" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke" font-weight="bold">الجنوب الشرقي</text><text direction="rtl" x="167" y="268" text-anchor="middle" font-size="12" fill="#0f172a" stroke="#ffffff" stroke-width="2.5" paint-order="stroke" font-weight="bold">الجنوب</text><text direction="rtl" x="336" y="316" text-anchor="start" font-size="12" fill="#0f172a" font-weight="bold">التباينات الإقليمية</text><text direction="rtl" x="336" y="332" text-anchor="start" font-size="11.5" fill="#0f172a" font-weight="bold">المركز</text><rect x="316" y="339" width="18" height="10" fill="#ec0b8d" stroke="#334155" stroke-width="0.6"/><text direction="rtl" x="310" y="348" text-anchor="start" font-size="10.5" fill="#0f172a">كثافة سكانية عالية ومساهمة كبيرة في الإنتاج</text><text direction="rtl" x="310" y="361" text-anchor="start" font-size="10.5" fill="#0f172a">الفلاحي والصناعي الوطني</text><text direction="rtl" x="336" y="379" text-anchor="start" font-size="11.5" fill="#0f172a" font-weight="bold">الأطراف</text><rect x="316" y="385" width="18" height="10" fill="#fff89f" stroke="#334155" stroke-width="0.6"/><text direction="rtl" x="310" y="394" text-anchor="start" font-size="10.5" fill="#0f172a">نموّ عمليّات الإعمار وتوسّع الزراعات التجارية</text><rect x="316" y="402" width="18" height="10" fill="#abd037" stroke="#334155" stroke-width="0.6"/><text direction="rtl" x="310" y="411" text-anchor="start" font-size="10.5" fill="#0f172a">أطراف كامنة : استغلال مشتّت للموارد</text><rect x="316" y="419" width="18" height="10" fill="#abd037" stroke="#334155" stroke-width="0.6"/><path d="M316 423H334" stroke="#808285" stroke-width="2.4"/><text direction="rtl" x="310" y="428" text-anchor="start" font-size="10.5" fill="#0f172a">مجال ريفي بالأساس في أزمة</text><text direction="rtl" x="336" y="447" text-anchor="start" font-size="11.5" fill="#0f172a" font-weight="bold">الحواضر</text><rect x="319" y="453" width="12" height="12" fill="#00abeb"/><text direction="rtl" x="310" y="463" text-anchor="start" font-size="10.5" fill="#0f172a">حاضرة كبرى، مركز دفع اقتصادي ومالي</text><rect x="320" y="470" width="10" height="10" fill="#ffffff" stroke="#111827" stroke-width="2"/><text direction="rtl" x="310" y="480" text-anchor="start" font-size="10.5" fill="#0f172a">العاصمة الفيدرالية</text><path d="M322 485l9 5-10 6z" fill="none" stroke="#111827" stroke-width="1.6"/><circle cx="322" cy="485" r="2" fill="#111827"/><circle cx="331" cy="490" r="3.5" fill="#111827"/><rect x="318" y="493" width="6" height="6" fill="#00abeb"/><text direction="rtl" x="310" y="495" text-anchor="start" font-size="10.5" fill="#0f172a">المثلّث الصناعي</text><text direction="rtl" x="336" y="513" text-anchor="start" font-size="11.5" fill="#0f172a" font-weight="bold">الديناميّات</text><path d="M334 522H320" stroke="#6b7280" stroke-width="4"/><path d="M314 522l8-5v10z" fill="#6b7280"/><text direction="rtl" x="310" y="526" text-anchor="start" font-size="10.5" fill="#0f172a">أدفاق الهجرة الداخلية</text><path d="M160 527H144M152 527V520" stroke="#111827" stroke-width="1.8" fill="none"/><path d="M152 515l4 7h-8z" fill="#111827"/><text direction="rtl" x="140" y="526" text-anchor="start" font-size="10.5" fill="#0f172a">جبهة ريادة</text></svg>
@@ -347,7 +347,7 @@
 **مقتصدات الحجم** (مصطلحات الكتاب، ص 316) : ما تجنيه الشركات من خفض كلفة الإنتاج ببلوغها حجما أمثل.
 :::
 
-**البرازيل المركزي :** قلب ديمغرافي واقتصادي : **57%** من السكّان (محسوبة 57.2%) و**ثلاثة أرباع** الناتج (محسوبة 73.1%) و**90%** من قيمة الإنتاج الصناعي (النصّ، ص 266، دون ذكر السنة).
+**البرازيل المركزي :** قلب ديمغرافي واقتصادي : **57%** من السكّان (محسوبة 57,2%) و**ثلاثة أرباع** الناتج (محسوبة 73,1%) و**90%** من قيمة الإنتاج الصناعي (النصّ، ص 266، دون ذكر السنة).
 
 - **ساو باولو** «العاصمة الحقيقية» : 80% من مقرّات المؤسّسات الكبرى، وأكبر بنوك أمريكا اللاتينية وبورصاتها، وأكثر من 20 مليون ساكن (ثالثة مدن العالم حسب الكتاب)، وإشعاعها يصل أمريكا اللاتينية والعالم النامي. وفي 1900 لم تتجاوز 250 ألفا وكانت سادسة مدن أمريكا اللاتينية (الوثيقة 18).
 - يقترب الإقليم من **التشبّع**، فوطّنت رينو وفولكسفاغن أنشطة حول **كوريتيبا** و**بورتو أليغري** بالجنوب.
@@ -355,8 +355,8 @@
 ::: exemple كيف يُحسب وزن البرازيل المركزي من الجدول ؟
 
 1. نضمّ إقليميه : الجنوب الشرقي والجنوب.
-2. السكّان : 42.6 + 14.6 = 57.2%.
-3. الناتج : 56.8 + 16.3 = **73.1%**، وهو ما يقرّبه الكتاب إلى ثلاثة أرباع، **لأنّ** الفارق عن 75% أقلّ من نقطتين.
+2. السكّان : 42,6 + 14,6 = 57,2%.
+3. الناتج : 56,8 + 16,3 = **73,1%**، وهو ما يقرّبه الكتاب إلى ثلاثة أرباع، **لأنّ** الفارق عن 75% أقلّ من نقطتين.
 
 :::
 
@@ -369,11 +369,11 @@
 
 ---
 
-لأنّ الجنوب الشرقي والجنوب 16% من المساحة، ومع ذلك 57.2% من السكّان و73.1% من الناتج (2006).
+لأنّ الجنوب الشرقي والجنوب 16% من المساحة، ومع ذلك 57,2% من السكّان و73,1% من الناتج (2006).
 :::
 
 ::: retenir
-المركز 16% من المساحة و73.1% من الناتج (2006) ؛ ساو باولو 80% من مقرّات المؤسّسات الكبرى.
+المركز 16% من المساحة و73,1% من الناتج (2006) ؛ ساو باولو 80% من مقرّات المؤسّسات الكبرى.
 :::
 
 ## ☕ II ـ 2 : مساران تاريخيان، والشمال الشرقي «الإقليم المشكل»

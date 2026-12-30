@@ -31,7 +31,7 @@
 - **الوزن** : 2% من مساحة البلاد و16% من سكّانها (سنة 2005، وثيقة 3)، أي 50 مليون ساكن حسب النصّ (دون ذكر السنة).
 - **التحضّر** : 90% سنة 2005. ومع بقاء مشاهد ريفية وطبيعية، تتّجه المدن إلى **الالتحام**، ويغلب نمط العيش والاستهلاك الحضريان ؛ ويسمّيها النصّ «نموذج التحضّر الأكثر اكتمالا في البلدان المتقدمة»، و**النموذج المرجع** لظاهرة الحوضرة رغم تشكّل ميغالوبوليس يابانية وأخرى أوروبية.
 
-**المساحة والكثافة :** تطبع ص 143 مساحة 184 ألف كم²، وهي توافق 2% من مساحة البلاد (9.4 ملايين كم²، درس المجال الأمريكي، الجزء الأوّل، ص 140). أمّا طول 750 كم وعرض 100 إلى 200 كم فلا يعطيان سوى 75 ألفا إلى 150 ألف كم² (حسابنا). اكتب 2% أو 184 ألف كم²، ولا تحسب المساحة من الطول والعرض. ويطبع النصّ كثافة معدّلها 2400 ساكن في الكم²، وأكثر من 10000 في بعض المناطق ؛ لكنّ 50 مليونا على 184 ألف كم² تعطي نحو 270 فقط. صف الكثافة بأنّها مرتفعة، دون رقم.
+**المساحة والكثافة :** تطبع ص 143 مساحة 184 ألف كم²، وهي توافق 2% من مساحة البلاد (9,4 ملايين كم²، درس المجال الأمريكي، الجزء الأوّل، ص 140). أمّا طول 750 كم وعرض 100 إلى 200 كم فلا يعطيان سوى 75 ألفا إلى 150 ألف كم² (حسابنا). اكتب 2% أو 184 ألف كم²، ولا تحسب المساحة من الطول والعرض. ويطبع النصّ كثافة معدّلها 2400 ساكن في الكم²، وأكثر من 10000 في بعض المناطق ؛ لكنّ 50 مليونا على 184 ألف كم² تعطي نحو 270 فقط. صف الكثافة بأنّها مرتفعة، دون رقم.
 
 ::: exemple كيف أحدّد موقع الميغالوبوليس في دراسة وثائق ؟
 
@@ -74,7 +74,7 @@
 | المستوى | العدد | السكّان | أمثلة النصّ |
 | --- | --- | --- | --- |
 | 1 | منطقة واحدة | قرابة 19 مليونا (نحو 6% من سكّان البلاد) | نيويورك |
-| 2 | 3 | من 2.5 إلى 5 ملايين | واشنطن، بلتيمور، فيلادلفيا |
+| 2 | 3 | من 2,5 إلى 5 ملايين | واشنطن، بلتيمور، فيلادلفيا |
 | 3 | 5 | من مليون إلى مليونين | بروفيدانس، هارتفورد |
 | 4 | 14 | من 500 ألف إلى مليون | لم تنصهر بعد في الكبرى المجاورة |
 
@@ -84,14 +84,14 @@
 
 يقرأ الرسم (مبسّط من الوثيقة 2) : فئات الحجم 19 مليونا، ومن 4 إلى 6، ومن 1 إلى 3، وأقلّ من مليون (سنة 2005). فنيويورك وحدها 19 مليونا ؛ وبسطن وفيلادلفيا وواشنطن في الفئة الثانية ؛ وبلتيمور وهارتفورد وبروفدانس وريشموند في الثالثة. ومدينتان صغيرتان في أسرع فئة نموّ (50% وأكثر) : أطلانتيك سيتي، وولمنغتون التي تقع دائرتها داخل دائرة فيلادلفيا. ولم نرسم كلّ المدن الصغرى. ويعدّ النصّ منطقة نيويورك «ثاني أكبر مدن العالم» (دون ذكر السنة).
 
-**بسطن غائبة عن مستويات النصّ :** تضعها الخريطة في فئة 4 إلى 6 ملايين، ولا يذكرها النصّ مع واشنطن وبلتيمور وفيلادلفيا. اكتب : «بسطن من كبرى المناطق الحاضرية، من 4 إلى 6 ملايين سنة 2005 (الوثيقة 2)». أمّا بلتيمور فلا تناقض فيها : فئة الخريطة (من 1 إلى 3 ملايين) ومستوى النصّ (من 2.5 إلى 5) يلتقيان بين 2.5 و3 ملايين.
+**بسطن غائبة عن مستويات النصّ :** تضعها الخريطة في فئة 4 إلى 6 ملايين، ولا يذكرها النصّ مع واشنطن وبلتيمور وفيلادلفيا. اكتب : «بسطن من كبرى المناطق الحاضرية، من 4 إلى 6 ملايين سنة 2005 (الوثيقة 2)». أمّا بلتيمور فلا تناقض فيها : فئة الخريطة (من 1 إلى 3 ملايين) ومستوى النصّ (من 2,5 إلى 5) يلتقيان بين 2,5 و3 ملايين.
 
 **النموّ والشغل :** أغلب حواضر المستوى الرابع سريعة النموّ، إمّا لأنّها تستقطب الهجرة الوافدة من الخارج، وإمّا لموقعها على جبهة التحضّر التي ما فتئت تقترب من ريشموند. والقطاع الخدمي يوفّر 83% من الشغل غير الفلاحي (دون ذكر السنة)، خاصّة الخدمات العالية : نموذج لتدرّج البلاد نحو **المجتمع ما بعد صناعي** (مرحلة تتقدّم فيها الخدمات على الفلاحة والصناعة، درس التفاوت في التقدّم، الجزء الأوّل، ص 56). و«الشارع الحضري» يتميّز بدرجتي **ترابط ونفاذية** (سهولة الوصول، شرح منّا) عاليتين تيسّران تحرّك السكّان وتضمنان نجاعة الأنشطة.
 
-::: exemple في أيّ مستوى أضع منطقة حاضرية بها 1.5 مليون ساكن ؟
+::: exemple في أيّ مستوى أضع منطقة حاضرية بها 1,5 مليون ساكن ؟
 
 1. أقارن بحدود المستويات : من مليون إلى مليونين. **لأنّ** التصنيف هنا بعدد السكّان.
-2. **فأضعها** في المستوى الثالث، **لأنّ** 1.5 مليون بين الحدّين.
+2. **فأضعها** في المستوى الثالث، **لأنّ** 1,5 مليون بين الحدّين.
 
 :::
 
@@ -125,10 +125,10 @@
 :::
 
 ::: figure وزنها في التسيير والثروة يفوق وزنها السكّاني، ووزنها الصناعي دونه
-<svg viewBox="0 0 340 280"><text x="170" y="18" text-anchor="middle" font-size="12" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">حصّة الميغالوبوليس من الولايات المتحدة سنة 2005</text><text x="170" y="44" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">مقرّات أكبر 250 شركة</text><rect x="40" y="50" width="252.0" height="12" fill="#0f6e56"/><text x="314.0" y="60" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">30%</text><text x="170" y="78" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">الناتج الداخلي الخام</text><rect x="40" y="84" width="176.4" height="12" fill="#0f6e56"/><text x="238.4" y="94" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">21%</text><text x="170" y="112" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">براءات الاختراع</text><rect x="40" y="118" width="155.4" height="12" fill="#0f6e56"/><text x="217.4" y="128" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">18.5%</text><text x="170" y="146" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">السكّان</text><rect x="40" y="152" width="134.4" height="12" fill="#0f6e56"/><text x="196.4" y="162" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">16%</text><text x="170" y="180" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">القيمة المضافة الصناعية</text><rect x="40" y="186" width="100.8" height="12" fill="#0f6e56"/><text x="162.8" y="196" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">12%</text><text x="170" y="214" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">صادرات المنتجات المعملية</text><rect x="40" y="220" width="100.8" height="12" fill="#0f6e56"/><text x="162.8" y="230" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">12%</text><text x="170" y="248" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">المساحة</text><rect x="40" y="254" width="16.8" height="12" fill="#0f6e56"/><text x="78.8" y="264" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">2%</text></svg>
+<svg viewBox="0 0 340 280"><text x="170" y="18" text-anchor="middle" font-size="12" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">حصّة الميغالوبوليس من الولايات المتحدة سنة 2005</text><text x="170" y="44" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">مقرّات أكبر 250 شركة</text><rect x="40" y="50" width="252.0" height="12" fill="#0f6e56"/><text x="314.0" y="60" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">30%</text><text x="170" y="78" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">الناتج الداخلي الخام</text><rect x="40" y="84" width="176.4" height="12" fill="#0f6e56"/><text x="238.4" y="94" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">21%</text><text x="170" y="112" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">براءات الاختراع</text><rect x="40" y="118" width="155.4" height="12" fill="#0f6e56"/><text x="217.4" y="128" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">18,5%</text><text x="170" y="146" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">السكّان</text><rect x="40" y="152" width="134.4" height="12" fill="#0f6e56"/><text x="196.4" y="162" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">16%</text><text x="170" y="180" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">القيمة المضافة الصناعية</text><rect x="40" y="186" width="100.8" height="12" fill="#0f6e56"/><text x="162.8" y="196" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">12%</text><text x="170" y="214" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">صادرات المنتجات المعملية</text><rect x="40" y="220" width="100.8" height="12" fill="#0f6e56"/><text x="162.8" y="230" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">12%</text><text x="170" y="248" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">المساحة</text><rect x="40" y="254" width="16.8" height="12" fill="#0f6e56"/><text x="78.8" y="264" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">2%</text></svg>
 :::
 
-المصدر : مكتب الإحصاء الأمريكي (2007)، وثيقة 3. **يقرأ الرسم :** 30% من مقرّات أكبر 250 شركة، و21% من الناتج الداخلي الخام (النصّ : «خمس»)، و18.5% من براءات الاختراع، مقابل 16% من السكّان ؛ أمّا القيمة المضافة الصناعية وصادرات المنتجات المعملية فـ12% لكلّ منهما، والمساحة 2%. ويقول النصّ في المقرّات «ثلث» الشركات : اكتب 30% حسب وثيقة 2005.
+المصدر : مكتب الإحصاء الأمريكي (2007)، وثيقة 3. **يقرأ الرسم :** 30% من مقرّات أكبر 250 شركة، و21% من الناتج الداخلي الخام (النصّ : «خمس»)، و18,5% من براءات الاختراع، مقابل 16% من السكّان ؛ أمّا القيمة المضافة الصناعية وصادرات المنتجات المعملية فـ12% لكلّ منهما، والمساحة 2%. ويقول النصّ في المقرّات «ثلث» الشركات : اكتب 30% حسب وثيقة 2005.
 
 **النشاط الأساسي خدمي :** يرى النصّ أنّ «الركيزة الأساسية» للقوّة الإنتاجية هي القطاع الثالث. ووثيقة 4 (2002، نفس المصدر، دون قيم مطبوعة) ترسم حصّة الإقليم من النشيطين غير الفلاحيين بالبلاد حسب النشاط : أعلاها خدمات تسيير المؤسّسات والخدمات المالية والتأمين، ثم الخدمات المهنية والعلمية والتقنية، ثم الإعلام، ثم التجارة والنقل، وأدناها الصناعة. وتتركّز هذه القوّة في المناطق الحاضرية الكبرى ولا سيما نيويورك.
 
@@ -137,7 +137,7 @@
 ::: exemple كيف أحوّل حصّتين إلى حكم ؟
 
 1. أقارن حصّة الناتج (21%) بحصّة السكّان (16%). **لأنّهما** حصّتان من البلاد نفسها لسنة 2005.
-2. أقسم : 21 على 16 نحو 1.3. **لأنّ** النسبة تقيس ثروة الساكن قياسا بمعدّل البلاد.
+2. أقسم : 21 على 16 نحو 1,3. **لأنّ** النسبة تقيس ثروة الساكن قياسا بمعدّل البلاد.
 3. **فأستنتج** أنّ الناتج للساكن هنا أعلى من المعدّل، وهذا ما يسمّيه النصّ قوّة إنتاج وقيمة مضافة عالية.
 
 :::
@@ -159,7 +159,7 @@
 :::
 
 ::: retenir
-2005 : 30% من مقرّات أكبر 250 شركة، 21% من الناتج، 18.5% من البراءات، 16% من السكّان، 12% من الصناعة.
+2005 : 30% من مقرّات أكبر 250 شركة، 21% من الناتج، 18,5% من البراءات، 16% من السكّان، 12% من الصناعة.
 :::
 
 ## 🗽 II ـ 2 : نيويورك، عاصمة اقتصادية ومركز عالمي
@@ -275,7 +275,7 @@
 | بولسبورو | 30 | 51% |
 | بسطن | 26 | 69% |
 
-**المطارات سنة 2004 (مسافرون بالمليون) :** نيويورك 100، واشنطن 16.6، فيلادلفيا 12.5، بسطن 11، بلتيمور 9.7. ويقول النصّ إنّ لنيويورك ثلاثة مطارات، وهي «مطار محوريّ وطنيّ وعالميّ».
+**المطارات سنة 2004 (مسافرون بالمليون) :** نيويورك 100، واشنطن 16,6، فيلادلفيا 12,5، بسطن 11، بلتيمور 9,7. ويقول النصّ إنّ لنيويورك ثلاثة مطارات، وهي «مطار محوريّ وطنيّ وعالميّ».
 
 ::: figure أغلظ خطوط نيويورك نحو لندن ولوس أنجلس
 <svg viewBox="0 0 340 292"><path d="M121 124 L34 196" fill="none" stroke="#0f172a" stroke-width="7"/><path d="M121 124 L207 26" fill="none" stroke="#0f172a" stroke-width="7"/><path d="M121 124 L113 68" fill="none" stroke="#0f172a" stroke-width="4"/><path d="M121 124 L66 86" fill="none" stroke="#0f172a" stroke-width="4"/><path d="M113 68 L207 26" fill="none" stroke="#0f172a" stroke-width="4"/><path d="M34 196 L132 170" fill="none" stroke="#0f172a" stroke-width="4"/><path d="M121 124 L246 40" fill="none" stroke="#0f172a" stroke-width="2.2"/><path d="M121 124 L44 152" fill="none" stroke="#0f172a" stroke-width="2.2"/><path d="M121 124 L78 38" fill="none" stroke="#0f172a" stroke-width="2.2"/><path d="M121 124 L100 216" fill="none" stroke="#0f172a" stroke-width="2.2"/><path d="M121 124 L116 278" fill="none" stroke="#0f172a" stroke-width="2.2"/><path d="M121 124 L132 170" fill="none" stroke="#0f172a" stroke-width="2.2"/><path d="M121 124 L283 56" fill="none" stroke="#0f172a" stroke-width="0.8"/><path d="M121 124 L280 98" fill="none" stroke="#0f172a" stroke-width="0.8"/><path d="M121 124 L316 167" fill="none" stroke="#0f172a" stroke-width="0.8"/><path d="M121 124 L300 240" fill="none" stroke="#0f172a" stroke-width="0.8"/><path d="M121 124 L34 112" fill="none" stroke="#0f172a" stroke-width="0.8"/><path d="M121 124 L72 246" fill="none" stroke="#0f172a" stroke-width="0.8"/><circle cx="207" cy="26" r="6" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/><circle cx="246" cy="40" r="6" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/><circle cx="283" cy="56" r="6" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/><circle cx="280" cy="98" r="6" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/><circle cx="316" cy="167" r="6" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/><circle cx="300" cy="240" r="6" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/><circle cx="121" cy="124" r="11" fill="#facc15" stroke="#0f172a" stroke-width="3"/><circle cx="113" cy="68" r="6" fill="#f9a8d4" stroke="#0f172a" stroke-width="1"/><circle cx="78" cy="38" r="6" fill="#f9a8d4" stroke="#0f172a" stroke-width="1"/><circle cx="66" cy="86" r="6" fill="#f9a8d4" stroke="#0f172a" stroke-width="1"/><circle cx="34" cy="112" r="6" fill="#f9a8d4" stroke="#0f172a" stroke-width="1"/><circle cx="44" cy="152" r="6" fill="#f9a8d4" stroke="#0f172a" stroke-width="1"/><circle cx="34" cy="196" r="6" fill="#f9a8d4" stroke="#0f172a" stroke-width="1"/><circle cx="72" cy="246" r="6" fill="#f9a8d4" stroke="#0f172a" stroke-width="1"/><circle cx="116" cy="278" r="6" fill="#f9a8d4" stroke="#0f172a" stroke-width="1"/><circle cx="100" cy="216" r="6" fill="#f9a8d4" stroke="#0f172a" stroke-width="1"/><circle cx="132" cy="170" r="6" fill="#f9a8d4" stroke="#0f172a" stroke-width="1"/><text x="207" y="14" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">لندن</text><text x="262" y="30" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">باريس</text><text x="300" y="76" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">فرنكفورت</text><text x="304" y="102" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">روما</text><text x="312" y="188" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">طوكيو</text><text x="284" y="262" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">هونغ كونغ</text><text x="158" y="138" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">نيويورك</text><text x="90" y="62" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">بسطن</text><text x="78" y="24" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">طورنتو</text><text x="36" y="78" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">شيكاغو</text><text x="42" y="100" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">سان فرنسيسكو</text><text x="40" y="138" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">لاس فيغاس</text><text x="40" y="216" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">لوس أنجلس</text><text x="42" y="252" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">دلاس</text><text x="146" y="282" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">ميامي</text><text x="134" y="218" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">أطلنطا</text><text x="166" y="178" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">واشنطن</text><circle cx="175" cy="285" r="0" fill="none" stroke="#0f172a" stroke-width="1"/><circle cx="190" cy="212" r="6" fill="#f9a8d4" stroke="#0f172a"/><text x="235" y="216" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">مطار داخلي</text><circle cx="190" cy="232" r="6" fill="#38bdf8" stroke="#0f172a"/><text x="235" y="236" text-anchor="middle" font-size="11" fill="#0f172a" paint-order="stroke" stroke="#ffffff" stroke-width="3" stroke-linejoin="round">مطار خارجي</text></svg>
@@ -285,7 +285,7 @@
 
 **برّا :** شبكة الطرقات والخطوط الحديدية مكّنت الإقليم من الاستفادة من إحياء التراب وإدماج الوسط والغرب، وتربطه بظهيره حتى البحيرات. وله تجهيزات ثقافية وترفيهية تجعله قبلة ملايين السيّاح.
 
-**الاتحاد الأوروبي :** يقول النصّ إنّه «أكبر الأطراف التجارية» للولايات المتحدة. لكنّ جدول 2008 (درس النفوذ العالمي، ص 104) يعطي كندا والمكسيك معا 32% من الصادرات مقابل 21.1% للاتحاد، ويضع نصّ ذلك الدرس (ص 111) الاتحاد في المرتبة الثالثة. اكتب : «من أكبر الشركاء التجاريين».
+**الاتحاد الأوروبي :** يقول النصّ إنّه «أكبر الأطراف التجارية» للولايات المتحدة. لكنّ جدول 2008 (درس النفوذ العالمي، ص 104) يعطي كندا والمكسيك معا 32% من الصادرات مقابل 21,1% للاتحاد، ويضع نصّ ذلك الدرس (ص 111) الاتحاد في المرتبة الثالثة. اكتب : «من أكبر الشركاء التجاريين».
 
 ::: exemple كم يبادل ميناء مع الخارج بالطنّ ؟
 
@@ -334,7 +334,7 @@
 ::: exemple كيف أفسّر زيادة السكّان رغم المغادرة ؟
 
 1. المغادرون إلى أقاليم البلاد الأخرى أكثر من القادمين منها. **لأنّ** الحاصل الداخلي سلبي.
-2. الوافدون من الخارج قرابة 1.5 مليون (2000–2005). **لأنّ** الهجرة الخارجية حافظت على جاذبية الإقليم.
+2. الوافدون من الخارج قرابة 1,5 مليون (2000–2005). **لأنّ** الهجرة الخارجية حافظت على جاذبية الإقليم.
 3. **فالزيادة** فاقت المليون : الوافدون من الخارج غطّوا النقص الداخلي.
 
 :::
@@ -356,7 +356,7 @@
 :::
 
 ::: retenir
-هجرة أوروبية منذ القرن 17 ؛ نحو 1.5 مليون وافد (2000–2005) تعوّض حاصلا داخليا سلبيا ؛ سوق استهلاكية هامّة.
+هجرة أوروبية منذ القرن 17 ؛ نحو 1,5 مليون وافد (2000–2005) تعوّض حاصلا داخليا سلبيا ؛ سوق استهلاكية هامّة.
 :::
 
 ## 🔬 III ـ 3 : قدرة على التحوّل والتجديد
@@ -380,7 +380,7 @@
 
 يقرأ الرسم (مبسّط من الوثيقة 13) : الطريق 128 قوس يحيط ببسطن، ومراكز البحث والصناعات العالية عليه وداخله، وبعضها خارجه على مقربة منه. وتضيف الخريطة مناطق صناعية قرب قلب المدينة وجنوبه ومنتزهات لم نرسمها ؛ وقرب قلب المدينة بكمبريدج جامعتان منهما معهد ماساشوساتس للتكنولوجيا (MIT)، والمطار الدولي لوغان على الساحل. وتكتب الخريطة «هارتفورد» حيث يقصد **هارفارد**.
 
-**الجامعات ومعاهد البحث :** هارفارد (كمبريدج) وكولمبيا (نيويورك) ومعهد ماساشوساتس، ويقول النصّ إنّها تستأثر بقرابة خمس براءات الاختراع الوطنية ويحصل عديد خرّيجيها على جوائز نوبل في العلوم. لكنّ الوثيقة 3 تعطي 18.5% للإقليم كلّه سنة 2005، لا لهذه المؤسّسات وحدها : اكتب «18.5% من البراءات للميغالوبوليس سنة 2005». **انتبه :** يذكر النصّ مع هذه الجامعات ييل وستانفورد «بنيويورك»، وهذا خطأ : ستانفورد بكاليفورنيا وييل ليست بمدينة نيويورك. لا تكتبهما ضمن نيويورك.
+**الجامعات ومعاهد البحث :** هارفارد (كمبريدج) وكولمبيا (نيويورك) ومعهد ماساشوساتس، ويقول النصّ إنّها تستأثر بقرابة خمس براءات الاختراع الوطنية ويحصل عديد خرّيجيها على جوائز نوبل في العلوم. لكنّ الوثيقة 3 تعطي 18,5% للإقليم كلّه سنة 2005، لا لهذه المؤسّسات وحدها : اكتب «18,5% من البراءات للميغالوبوليس سنة 2005». **انتبه :** يذكر النصّ مع هذه الجامعات ييل وستانفورد «بنيويورك»، وهذا خطأ : ستانفورد بكاليفورنيا وييل ليست بمدينة نيويورك. لا تكتبهما ضمن نيويورك.
 
 **الخاتمة (ص 150) :** تظلّ الميغالوبوليس المركز الاقتصادي للبلاد رغم منافسة المجرّات الحضرية الناشئة بالغرب الأمريكي، وتعدّ أبرز مركز محرّك للاقتصاد العالمي رغم تنامي مكانة الميغالوبوليس الأوروبية واليابانية. ويقول درس المجال الأمريكي (الجزء الأوّل، ص 142) إنّ وزن حواضرها الديمغرافي والاقتصادي تقلّص أمام حواضر الجنوب والغرب.
 

@@ -70,7 +70,7 @@ delete+recreate = silent content loss).
 | ------------- | --------- | ---------- | ---------- | ------------------------- |
 | `01-pratique` | practice  | 1          | 50 / 10    | free intro practice       |
 | `02-boss`     | boss      | 3          | 120 / 30   | chapter boss (premium)    |
-| `03-revision` | practice  | 2          | 70 / 15    | optional review           |
+| `03-revision` | practice  | 2          | 75 / 15    | optional review           |
 | `04-defi`     | challenge | 4          | 300 / 60   | élite challenge (premium) |
 | `05-*`        | boss      | 3          | 120 / 30   | optional second boss      |
 
