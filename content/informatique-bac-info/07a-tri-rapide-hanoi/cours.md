@@ -1,6 +1,6 @@
 # ⚔️ Le tri rapide et les tours de Hanoï — diviser pour mieux régner
 
-Ce chapitre est un approfondissement, hors programme du bac actuel, à lire si l'on veut aller plus loin.
+Ce chapitre est un approfondissement : le tri rapide et les tours de Hanoï sont hors programme du bac actuel. Seul le tri comptage, à la fin, reste possible au programme.
 
 > 💡 «Un grand problème se découpe en deux plus petits, et le découpage se résout en s'appelant lui-même.»
 
@@ -15,7 +15,7 @@ Sur un tableau, où l'on ne sait qu'échanger des cases, comment faire ce décou
 Le **tri rapide** (QuickSort, ou tri de Hoare) est un tri **récursif**. On choisit un élément, le **pivot** (ici le premier élément du sous-tableau), et l'on réorganise le sous-tableau par échanges : les valeurs inférieures ou égales au pivot vont à sa gauche, les valeurs supérieures à sa droite. Cette opération est la **partition**. Le pivot est alors à sa **place définitive**, et l'on recommence sur chacun des deux côtés tant qu'il contient au moins deux éléments.
 :::
 
-Le programme actuel ne demande que la récursivité simple (un seul appel à soi-même). Le tri rapide s'appelle **deux fois** : cette double récursivité est de l'approfondissement.
+Le tri rapide s'appelle **deux fois** : les deux appels se font l'un après l'autre, comme dans le chapitre sur la récursivité. C'est le tri rapide qui est hors programme, pas la récursivité. L'idée de la partition peut d'ailleurs tomber : au bac 2025 (session principale, exercice 3), le sujet la définissait sous le nom de « segmentation » et la faisait programmer.
 
 ::: exemple Une partition de [14, 5, 20, 9, 3, 17, 11]
 
@@ -238,7 +238,7 @@ def Tri_Rapide(T, g, d):
 
 1. T = [1, 2, 3, 4, 5, 6, 7] : le pivot 1 est le plus petit, donc il reste en case 0. Il faut partitionner 7, puis 6, 5, 4, 3 et 2 éléments : 6 partitions, le maximum.
 2. T = [4, 1, 3, 2, 6, 5, 7] : le pivot 4 coupe en deux côtés de 3 éléments, T devient [2, 1, 3, 4, 6, 5, 7].
-3. Chaque côté demande ensuite une seule partition : 3 partitions en tout ✓. En général, plus le tableau est en désordre, mieux le premier pivot coupe.
+3. Chaque côté demande ensuite une seule partition : 3 partitions en tout ✓. Un tableau mélangé au hasard est en général bien mieux coupé qu'un tableau déjà rangé, dans un sens ou dans l'autre.
 
 :::
 
@@ -322,7 +322,7 @@ Pour n = 3, la méthode demande de résoudre deux fois le cas n = 2, avec les r�
 Et si une procédure s'appelait elle-même pour les deux sous-problèmes ?
 
 ::: definition
-La procédure `Hanoi (n, depart, cible, inter)` affiche les déplacements qui amènent n disques du piquet `depart` vers le piquet `cible` en s'aidant de `inter`. L'appel `Hanoi (3, 1, 2, 3)` règle le cas de 3 disques du piquet 1 vers le piquet 2. Elle s'appelle deux fois : c'est encore une double récursivité, hors du cadre de la récursivité simple.
+La procédure `Hanoi (n, depart, cible, inter)` affiche les déplacements qui amènent n disques du piquet `depart` vers le piquet `cible` en s'aidant de `inter`. L'appel `Hanoi (3, 1, 2, 3)` règle le cas de 3 disques du piquet 1 vers le piquet 2. Elle s'appelle deux fois : le second appel ne commence que lorsque le premier est entièrement terminé.
 :::
 
 ```

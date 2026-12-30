@@ -1,6 +1,6 @@
 # ⚔️ Le voyageur de commerce, les huit dames et le retour sur trace — optimiser et explorer
 
-Ce chapitre est un approfondissement, hors programme du bac actuel, à lire si l'on veut aller plus loin.
+Ce chapitre est un approfondissement, hors programme du bac actuel, à lire si l'on veut aller plus loin. Les outils qu'il emploie restent au programme : tableau à deux dimensions, recherche d'un minimum, fonctions et procédures, récursivité.
 
 > 💡 «Quand la meilleure route est trop longue à chercher, on suit une règle simple ; quand la règle ne suffit pas, on explore, et on sait revenir en arrière.»
 
@@ -83,6 +83,7 @@ Les villes sont numérotées de 0 à n − 1. **D** est la matrice des distances
 :::
 
 Nouveaux types : Mat = Tableau de 20 lignes * 20 colonnes Entier ; Vis = Tableau de 20 Booléen.
+En Python, `D = array([[int()] * n] * n)` crée la matrice, que deux boucles remplissent ensuite ; `Visite = array([False] * n)` et `Trajet = array([int()] * n)` créent les deux tableaux.
 
 ```
 Fonction Ville_proche_non_visit (c, n : Entier,
@@ -275,7 +276,7 @@ Une permutation des nombres 1 à n est rangée dans T[0..n − 1]. Dans l'**ordr
 
 :::
 
-Nouveau type : Perm = Tableau de 20 Entier. `PGI` cherche i (0 s'il n'y en a pas), `PGJ` cherche j avec r = i.
+Nouveau type : Perm = Tableau de 20 Entier. `PGI` (plus grand i) rend i, ou 0 s'il n'y en a pas ; `PGJ` (plus grand j) rend j, avec r = i. On n'appelle `PGJ` que si r > 0.
 
 ```
 Fonction PGI (T : Perm, n : Entier) : Entier
@@ -482,7 +483,7 @@ Comment compter les solutions ?
 
 ::: definition
 `Place_dame (T, lig, nbd)` retourne le nombre de façons de terminer le placement, les lignes 0 à lig − 1 étant posées.
-**Cas particulier** : lig = nbd, toutes les dames sont posées : 1 solution. **Cas général** : pour chaque colonne libre, on pose la dame et on appelle `Place_dame` sur la ligne suivante. Ces appels multiples dépassent la récursivité simple du programme.
+**Cas particulier** : lig = nbd, toutes les dames sont posées : 1 solution. **Cas général** : pour chaque colonne libre, on pose la dame et on appelle `Place_dame` sur la ligne suivante. `Place_dame` ne s'appelle qu'elle-même, mais dans une boucle : elle peut donc lancer plusieurs appels, l'un après l'autre.
 :::
 
 ```

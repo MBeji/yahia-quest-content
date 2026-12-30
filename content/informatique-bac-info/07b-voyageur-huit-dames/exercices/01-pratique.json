@@ -65,7 +65,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Dans Former_Trajet, une erreur transmet Trajet[0] au lieu de Trajet[i - 1] à Ville_proche_non_visit. Quatre villes : d(1, 0) = 9, d(1, 2) = 12, d(1, 3) = 7, d(3, 0) = 21, d(3, 2) = 16, d(2, 0) = 14. Quel trajet obtient-on depuis la ville 1 ?",
+      "prompt": "On forme un trajet en ajoutant à chaque rang la ville non visitée la plus proche de la ville précédente. Par erreur, le programme mesure toujours les distances depuis la ville de départ. Quatre villes : d(1, 0) = 9, d(1, 2) = 12, d(1, 3) = 7, d(3, 0) = 21, d(3, 2) = 16, d(2, 0) = 14. Quel trajet obtient-on depuis la ville 1 ?",
       "options": [
         {
           "id": "a",
@@ -89,15 +89,15 @@
       "difficulty": 2
     },
     {
-      "prompt": "Sur un échiquier 5 × 5, lignes et colonnes numérotées à partir de 0, deux dames occupent la case (ligne 0, colonne 0) et la case (ligne 1, colonne 2). Quelle colonne reste libre pour la dame de la ligne 2 ?",
+      "prompt": "Sur un échiquier 5 × 5 (lignes et colonnes numérotées à partir de 0), on pose une seule dame, en ligne 0. Dans quelle colonne la poser pour laisser le plus de cases libres à la ligne 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "Colonne 4"
+          "text": "Colonne 0"
         },
         {
           "id": "b",
-          "text": "Colonne 3"
+          "text": "Colonne 1"
         },
         {
           "id": "c",
@@ -105,11 +105,11 @@
         },
         {
           "id": "d",
-          "text": "Colonne 1"
+          "text": "Colonne 3"
         }
       ],
       "correctOption": "a",
-      "explanation": "Colonne 4 : Abs (0 − 4) = 4 est différent de 2, et Abs (2 − 4) = 2 est différent de 1 : la case est libre ✓. Colonne 3 : Abs (2 − 3) = 1 = 2 − 1, même diagonale que la dame de la ligne 1. Colonne 2 : même colonne que la dame de la ligne 1. Colonne 1 : Abs (2 − 1) = 1, même diagonale que la dame de la ligne 1.",
+      "explanation": "En colonne 0, la dame menace à la ligne 1 la colonne 0 et une seule diagonale, la colonne 1 : il reste 3 cases libres ✓. En colonne 1, 2 ou 3, elle menace sa colonne et deux diagonales : il ne reste que 2 cases.",
       "difficulty": 2
     },
     {

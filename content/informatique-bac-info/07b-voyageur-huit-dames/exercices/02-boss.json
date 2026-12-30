@@ -38,7 +38,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans Place_dame, aucune colonne n'est libre à la ligne lig : la boucle se termine sans appel récursif. Qu'est-ce qui reprend la recherche à la ligne précédente ?",
+      "prompt": "Dans la fonction récursive Place_dame, qui place une dame par ligne, aucune colonne n'est libre à la ligne lig : la boucle se termine sans appel récursif. Qu'est-ce qui reprend la recherche à la ligne précédente ?",
       "options": [
         {
           "id": "a",
@@ -72,28 +72,14 @@
       "difficulty": 3
     },
     {
-      "prompt": "Cinq villes, distances en km : d(0, 1) = 19, d(0, 2) = 13, d(0, 3) = 27, d(0, 4) = 6, d(1, 2) = 17, d(1, 3) = 35, d(1, 4) = 14, d(2, 3) = 18, d(2, 4) = 9, d(3, 4) = 26. On applique la méthode d'insertion à partir de l'itinéraire 0, 1, en insérant les villes 2, 3 puis 4. Quel itinéraire obtient-on ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "0, 4, 1, 2, 3"
-        },
-        {
-          "id": "b",
-          "text": "0, 1, 2, 3, 4"
-        },
-        {
-          "id": "c",
-          "text": "0, 4, 1, 3, 2"
-        },
-        {
-          "id": "d",
-          "text": "0, 4, 2, 1, 3"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Ville 2 : les deux places coûtent 13 + 17 − 19 = 11, on garde la dernière : 0, 1, 2. Ville 3 : les trois places coûtent 43, 36 et 32 ; la plus petite est entre 2 et 0 : 0, 1, 2, 3. Ville 4 : les quatre places coûtent 1, 6, 17 et 5 ; la plus petite est entre 0 et 1 : 0, 4, 1, 2, 3 ✓. Le résultat 0, 1, 2, 3, 4 ajoute chaque ville à la fin sans comparer. Le résultat 0, 4, 1, 3, 2 oublie la place entre la dernière ville et la première pour la ville 3 (32). Le résultat 0, 4, 2, 1, 3 est le circuit de la ville la plus proche, une autre méthode.",
-      "difficulty": 3
+      "type": "numeric",
+      "prompt": "Quatre villes, distances en km : d(0, 1) = 36, d(0, 2) = 22, d(1, 2) = 16, d(0, 3) = 21, d(1, 3) = 17, d(2, 3) = 8. On insère la ville 3 dans l'itinéraire 0, 1, 2 (retour en 0 compris), à la place a-b qui allonge le moins : coût d(a, 3) + d(3, b) − d(a, b). Un élève oublie de retrancher d(a, b) et choisit donc une autre place. De combien de km son circuit est-il plus long que le bon ? Répondre par un nombre de km.",
+      "explanation": "Coûts justes : entre 0 et 1, 21 + 17 − 36 = 2 ; entre 1 et 2, 17 + 8 − 16 = 9 ; entre 2 et 0, 8 + 21 − 22 = 7. La bonne place est entre 0 et 1 : circuit 0, 3, 1, 2, soit 76 km. L'élève compare 38, 25 et 29 et choisit la place entre 1 et 2 : circuit 0, 1, 3, 2, soit 83 km. Écart : 83 − 76 = 7 ✓. La réponse 9 est l'allongement de l'élève, pas l'écart entre les deux circuits.",
+      "difficulty": 3,
+      "answerKey": {
+        "value": 7,
+        "unit": "km"
+      }
     },
     {
       "prompt": "Pour cinq dames (lignes et colonnes numérotées à partir de 0), la dame de la ligne 0 est en colonne 2. Combien de solutions du problème commencent par T[0] = 2 ?",
@@ -121,7 +107,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Dans Place_dame, on remplace nb ← nb + Place_dame (T, lig + 1, nbd) par nb ← Place_dame (T, lig + 1, nbd). Que retourne alors l'appel initial pour nbd = 5 ? Répondre par un nombre.",
+      "prompt": "```\nFonction Place_dame (@T : Ech,\n             lig, nbd : Entier) : Entier\nDEBUT\n    Si lig = nbd Alors\n        Retourner 1\n    FinSi\n    nb ← 0\n    Pour col de 0 à nbd - 1 Faire\n        Si Non Menace (T, lig, col) Alors\n            T[lig] ← col\n            nb ← nb + Place_dame (T,\n                          lig + 1, nbd)\n        FinSi\n    Fin Pour\n    Retourner nb\nFIN\n```\n\nT[i] est la colonne de la dame de la ligne i (indices à partir de 0). Menace (T, lig, col) vaut Vrai si une dame des lignes 0 à lig − 1 menace la case (lig, col).\n\nOn remplace nb ← nb + Place_dame (T, lig + 1, nbd) par nb ← Place_dame (T, lig + 1, nbd). L'appel initial est Place_dame (T, 0, 5). Que retourne-t-il alors ? Répondre par un nombre.",
       "answerKey": {
         "value": 1
       },

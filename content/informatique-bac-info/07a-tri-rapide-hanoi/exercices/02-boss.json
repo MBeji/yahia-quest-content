@@ -38,7 +38,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pendant Hanoi (4, 1, 3, 2), le premier appel lancé est Hanoi (3, …). Quel est le second appel récursif que lance ce Hanoi (3, …) ?",
+      "prompt": "```python\ndef Hanoi(n, depart, cible, inter):\n    if n > 0:\n        Hanoi(n - 1, depart, inter, cible)\n        print(\"Disque du piquet\", depart,\n              \"vers le piquet\", cible)\n        Hanoi(n - 1, inter, cible, depart)\n```\n\nPendant Hanoi (4, 1, 3, 2), le premier appel lancé est Hanoi (3, …). Quel est le second appel récursif que lance ce Hanoi (3, …) ?",
       "options": [
         {
           "id": "a",
@@ -83,7 +83,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Combien d'échanges (l'échange final du pivot compris) la partition fait-elle sur T = [20, 31, 4, 25, 8, 27, 2, 16, 7], avec le pivot T[0] = 20 ?",
+      "prompt": "Partition de T[g..d] : le pivot est T[g], i part de g + 1 et j de d. Tant que i ≤ j : si T[i] ≤ pivot, i avance ; sinon, si T[j] > pivot, j recule ; sinon on échange T[i] et T[j], puis i avance et j recule. À la fin, on échange T[g] et T[j]. Combien d'échanges (l'échange final du pivot compris) la partition fait-elle sur T = [20, 31, 4, 25, 8, 27, 2, 16, 7], avec le pivot T[0] = 20 ?",
       "answerKey": {
         "value": 4,
         "unit": "échanges"
@@ -92,7 +92,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La partition du cours range les valeurs égales au pivot à sa gauche. Quel tableau obtient-on pour T = [15, 9, 22, 9, 4, 15, 30, 9] avec le pivot T[0] = 15 ?",
+      "prompt": "Partition de T[g..d] : le pivot est T[g], i part de g + 1 et j de d. Tant que i ≤ j : si T[i] ≤ pivot, i avance ; sinon, si T[j] > pivot, j recule ; sinon on échange T[i] et T[j], puis i avance et j recule. À la fin, on échange T[g] et T[j]. On partitionne T = [15, 9, 22, 9, 4, 15, 30, 9] avec g = 0 et d = 7. Quel tableau obtient-on ?",
       "options": [
         {
           "id": "a",
@@ -112,7 +112,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "i s'arrête sur 22 (case 2) et j sur le dernier 9 (case 7) : on les échange, T = [15, 9, 9, 9, 4, 15, 30, 22]. Puis i passe sur 9, 4 et le second 15, qui est égal au pivot donc reste à gauche, et s'arrête sur 30 (case 6) ; j recule de la case 6 à la case 5 et les indices se croisent. L'échange final du pivot avec T[5], qui vaut aussi 15, ne change rien : [15, 9, 9, 9, 4, 15, 30, 22] ✓, avec le pivot en case 5. Le tableau [4, 9, 9, 9, 15, 15, 30, 22] range les valeurs égales à droite, une autre convention que celle de l'énoncé. Le tableau [30, 9, 9, 9, 4, 15, 15, 22] vient d'un échange du pivot avec T[6], supérieur au pivot. Le tableau trié est le résultat du tri complet, pas d'une partition.",
+      "explanation": "i s'arrête sur 22 (case 2) et j sur le dernier 9 (case 7) : on les échange, T = [15, 9, 9, 9, 4, 15, 30, 22]. Puis i passe sur 9, 4 et le second 15, qui est égal au pivot donc reste à gauche, et s'arrête sur 30 (case 6) ; j recule de la case 6 à la case 5 et les indices se croisent. L'échange final du pivot avec T[5], qui vaut aussi 15, ne change rien : [15, 9, 9, 9, 4, 15, 30, 22] ✓, avec le pivot en case 5. Le tableau [4, 9, 9, 9, 15, 15, 30, 22] a trié le côté gauche, ce que ces échanges ne font pas. Le tableau [30, 9, 9, 9, 4, 15, 15, 22] vient d'un échange du pivot avec T[6], supérieur au pivot. Le tableau trié est le résultat du tri complet, pas d'une partition.",
       "difficulty": 3
     }
   ]

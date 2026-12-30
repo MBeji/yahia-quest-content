@@ -47,51 +47,51 @@
       "difficulty": 1
     },
     {
-      "prompt": "On partitionne le tableau [12, 5, 20, 9, 3, 15] avec le pivot 12, sa première valeur. Lequel de ces tableaux respecte le résultat d'une partition ? (hors programme actuel)",
+      "prompt": "Un tableau d'entiers distincts vient d'être partitionné autour d'un pivot. On obtient [7, 4, 9, 15, 20, 11]. Quelle valeur était le pivot ? (tri rapide : hors programme actuel)",
       "options": [
         {
           "id": "a",
-          "text": "[3, 5, 12, 9, 15, 20]"
+          "text": "7"
         },
         {
           "id": "b",
-          "text": "[9, 5, 3, 12, 20, 15]"
+          "text": "9"
         },
         {
           "id": "c",
-          "text": "[9, 5, 20, 12, 3, 15]"
+          "text": "11"
         },
         {
           "id": "d",
-          "text": "[3, 5, 9, 15, 12, 20]"
+          "text": "15"
         }
       ],
       "correctOption": "b",
-      "explanation": "Dans [9, 5, 3, 12, 20, 15], toutes les valeurs à gauche de 12 lui sont inférieures et toutes celles à droite lui sont supérieures ✓. Les côtés ne sont pas triés, et c'est normal. [3, 5, 12, 9, 15, 20] laisse 9 à droite de 12, [9, 5, 20, 12, 3, 15] laisse 20 à gauche et 3 à droite, et [3, 5, 9, 15, 12, 20] laisse 15 à gauche de 12.",
+      "explanation": "Le pivot n'a que des valeurs plus petites à sa gauche et que des valeurs plus grandes à sa droite. Pour 9 : 7 et 4 à gauche, 15, 20 et 11 à droite ✓. Pour 7, la valeur 4 est à droite. Pour 15, la valeur 11 est à droite. Pour 11, les valeurs 15 et 20 sont à gauche. Le pivot n'est plus dans la première case : la partition l'a déplacé.",
       "difficulty": 2
     },
     {
-      "prompt": "Après la partition d'un tableau T[0..8] dans le tri rapide, le pivot est en case 3. Quelles sont les tailles des deux sous-tableaux qu'il reste à trier ? (hors programme actuel)",
+      "prompt": "Après la partition d'un tableau T[0..10] dans le tri rapide, le pivot est en case 6. Quelles sont les tailles des deux sous-tableaux qu'il reste à trier ? (hors programme actuel)",
       "options": [
         {
           "id": "a",
-          "text": "3 et 5"
+          "text": "6 et 4"
         },
         {
           "id": "b",
-          "text": "3 et 6"
+          "text": "6 et 5"
         },
         {
           "id": "c",
-          "text": "4 et 4"
+          "text": "7 et 4"
         },
         {
           "id": "d",
-          "text": "4 et 5"
+          "text": "5 et 5"
         }
       ],
       "correctOption": "a",
-      "explanation": "Les cases 0 à 2 forment le côté gauche (3 éléments) et les cases 4 à 8 le côté droit (5 éléments). Le pivot, à sa place, n'est plus trié : 3 + 1 + 5 = 9 ✓. L'erreur typique est de garder le pivot dans l'un des côtés.",
+      "explanation": "Les cases 0 à 5 forment le côté gauche (6 éléments) et les cases 7 à 10 le côté droit (4 éléments) : 6 + 1 + 4 = 11 ✓. L'erreur typique est de garder le pivot dans l'un des côtés.",
       "difficulty": 2
     },
     {

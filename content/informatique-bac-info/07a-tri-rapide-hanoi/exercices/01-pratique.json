@@ -32,7 +32,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une tour à 6 disques vient d'être résolue avec le minimum de déplacements. On recommence avec 9 disques. Combien de déplacements de plus faut-il ?",
+      "prompt": "Une tour de Hanoï à 6 disques vient d'être résolue avec le minimum de déplacements. On recommence avec 9 disques. Combien de déplacements de plus faut-il ?",
       "answerKey": {
         "value": 448,
         "unit": "déplacements"
@@ -41,7 +41,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Trois disques de diamètres 1 < 2 < 3 sont chacun seul sur un piquet : le disque 3 sur A, le disque 2 sur B et le disque 1 sur C. Quel déplacement respecte les règles ?",
+      "prompt": "Trois disques de diamètres 1 < 2 < 3 sont chacun seul sur un piquet : le disque 3 sur A, le disque 2 sur B et le disque 1 sur C. Quel déplacement respecte les règles des tours de Hanoï ?",
       "options": [
         {
           "id": "a",
@@ -89,27 +89,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "On partitionne T = [8, 3, 12, 5, 9, 2] avec le pivot T[0] = 8. Quelles deux valeurs sont échangées en premier ?",
+      "prompt": "Partition de T[g..d] : le pivot est T[g], i part de g + 1 et j de d. Tant que i ≤ j : si T[i] ≤ pivot, i avance ; sinon, si T[j] > pivot, j recule ; sinon on échange T[i] et T[j], puis i avance et j recule. À la fin, on échange T[g] et T[j]. Ici g = 0 et le pivot vaut 5. Pour quel tableau seul l'échange final du pivot a-t-il lieu ?",
       "options": [
         {
           "id": "a",
-          "text": "12 et 2"
+          "text": "[5, 2, 4, 8, 9]"
         },
         {
           "id": "b",
-          "text": "12 et 9"
+          "text": "[5, 8, 2, 9, 1]"
         },
         {
           "id": "c",
-          "text": "8 et 2"
+          "text": "[5, 9, 3, 7, 8]"
         },
         {
           "id": "d",
-          "text": "3 et 2"
+          "text": "[5, 6, 7, 8, 1]"
         }
       ],
       "correctOption": "a",
-      "explanation": "i avance sur 3 (inférieur à 8) et s'arrête sur 12, la première valeur supérieure à 8 ; j est déjà sur 2 en case 5, inférieur à 8 : on échange 12 et 2 ✓. Les valeurs 12 et 9 sont toutes deux supérieures à 8 : j ne s'arrête que sur une valeur inférieure ou égale au pivot, donc il ne s'arrête pas sur 9. Le pivot 8 ne bouge qu'à la fin de la partition. La valeur 3 est inférieure à 8 : elle est bien placée à gauche, et i ne s'arrête pas dessus.",
+      "explanation": "Dans [5, 2, 4, 8, 9], les valeurs ≤ 5 sont déjà toutes avant les valeurs > 5 : i et j se croisent sans rien échanger ✓. Dans les autres tableaux, une valeur > 5 précède une valeur ≤ 5 : 8 et 1, puis 9 et 3, puis 6 et 1 sont échangés.",
       "difficulty": 2
     },
     {

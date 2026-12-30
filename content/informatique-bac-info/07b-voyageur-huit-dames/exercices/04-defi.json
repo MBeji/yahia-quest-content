@@ -7,7 +7,7 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "Dans Ville_proche_non_visit, la ville en cours est c = 1 et Visite = (Vrai, Vrai, Faux, Faux, Faux). On a d(1, 2) = 8, d(1, 3) = 15 et d(1, 4) = 8. Quelle ville la fonction rend-elle, avec le test strict < ?",
+      "prompt": "Dans Ville_proche_non_visit, la ville en cours est c = 1 et Visite = (Vrai, Vrai, Faux, Faux, Faux). On a d(1, 2) = 8, d(1, 3) = 15 et d(1, 4) = 8. Les villes sont examinées par numéro croissant ; une ville remplace la candidate si sa distance est strictement plus petite. Quelle ville la fonction rend-elle, avec le test strict < ?",
       "options": [
         {
           "id": "a",
@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Cinq villes : d(0, 1) = 36, d(0, 2) = 8, d(0, 3) = 27, d(0, 4) = 17, d(1, 2) = 40, d(1, 3) = 29, d(1, 4) = 21, d(2, 3) = 25, d(2, 4) = 20, d(3, 4) = 15. Dans Former_Trajet, une erreur écrit Visite[i] ← Vrai au lieu de Visite[Trajet[i]] ← Vrai. Quel trajet obtient-on depuis la ville 0 ?",
+      "prompt": "```\nTrajet[0] ← depart\nVisite[depart] ← Vrai\nPour i de 1 à n - 1 Faire\n    Trajet[i] ← Ville_proche_non_visit (\n            Trajet[i - 1], n, D, Visite)\n    Visite[Trajet[i]] ← Vrai\nFin Pour\n```\n\nVisite ne contient que Faux au départ. Ville_proche_non_visit (c, n, D, Visite) rend la ville non visitée la plus proche de la ville c.\n\nCinq villes : d(0, 1) = 36, d(0, 2) = 8, d(0, 3) = 27, d(0, 4) = 17, d(1, 2) = 40, d(1, 3) = 29, d(1, 4) = 21, d(2, 3) = 25, d(2, 4) = 20, d(3, 4) = 15. Dans Former_Trajet, une erreur écrit Visite[i] ← Vrai au lieu de Visite[Trajet[i]] ← Vrai. Quel trajet obtient-on depuis la ville 0 ?",
       "options": [
         {
           "id": "a",
@@ -125,7 +125,7 @@
       ],
       "correctOption": "b",
       "explanation": "Le départ est fixé : les 5 autres villes se placent dans 5 ! = 120 ordres, c'est-à-dire 120 trajets. Chaque circuit apparaît deux fois, une fois dans chaque sens : 120 ÷ 2 = 60 circuits ✓. Le résultat 120 compte les deux sens, le résultat 720 est 6 !, qui ferait aussi varier le départ, et le résultat 30 divise une seconde fois par 2.",
-      "difficulty": 3
+      "difficulty": 2
     }
   ]
 }

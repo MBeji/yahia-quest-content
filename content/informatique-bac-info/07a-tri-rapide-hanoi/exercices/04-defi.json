@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Le tri comptage range chaque valeur à l'indice égal à cette valeur dans occ[0..20] : il faut des entiers de 0 à 20, ce qu'offrent les âges ✓, même avec des répétitions. Une température de −3 demanderait occ[−3], case qui n'existe pas. Un numéro à six chiffres dépasse 20 de plusieurs milliers : l'indice sortirait du tableau. Une moyenne comme 12,7 n'est pas un entier et ne peut pas servir d'indice.",
+      "explanation": "Le tri comptage range chaque valeur à l'indice égal à cette valeur dans occ[0..20] : il faut des entiers de 0 à 20, ce qu'offrent les âges ✓, même avec des répétitions. Une température de −3 demanderait occ[−3], case qui n'existe pas. Un numéro à six chiffres dépasse largement 20 : l'indice sortirait du tableau. Une moyenne comme 12,7 n'est pas un entier et ne peut pas servir d'indice.",
       "difficulty": 2
     },
     {
@@ -106,7 +106,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Hanoi (4, 1, 2, 3) affiche les déplacements les uns après les autres. Quelle est la 6e ligne affichée ?",
+      "prompt": "```python\ndef Hanoi(n, depart, cible, inter):\n    if n > 0:\n        Hanoi(n - 1, depart, inter, cible)\n        print(\"Disque du piquet\", depart,\n              \"vers le piquet\", cible)\n        Hanoi(n - 1, inter, cible, depart)\n```\n\nHanoi (4, 1, 2, 3) affiche les déplacements les uns après les autres. Quelle est la 6e ligne affichée ?",
       "options": [
         {
           "id": "a",

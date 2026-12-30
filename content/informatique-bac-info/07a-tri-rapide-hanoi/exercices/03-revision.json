@@ -7,7 +7,7 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Dans la partition du cours, un élève écrit la boucle « Tant que i < j » au lieu de « Tant que i ≤ j ». Le reste est inchangé. Pour quel tableau le résultat n'est-il PAS une bonne partition (pivot = T[0]) ?",
+      "prompt": "Partition de T[g..d] : le pivot est T[g], i part de g + 1 et j de d. Tant que i ≤ j : si T[i] ≤ pivot, i avance ; sinon, si T[j] > pivot, j recule ; sinon on échange T[i] et T[j], puis i avance et j recule. À la fin, on échange T[g] et T[j]. Dans la partition du cours, un élève écrit la boucle « Tant que i < j » au lieu de « Tant que i ≤ j ». Le reste est inchangé. Pour quel tableau le résultat n'est-il PAS une bonne partition (pivot = T[0]) ?",
       "options": [
         {
           "id": "a",
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On veut que Partition range les valeurs ≥ pivot à gauche et les valeurs < pivot à droite, pour trier T en ordre décroissant. Quelle modification suffit ?",
+      "prompt": "Partition de T[g..d] : le pivot est T[g], i part de g + 1 et j de d. Tant que i ≤ j : si T[i] ≤ pivot, i avance ; sinon, si T[j] > pivot, j recule ; sinon on échange T[i] et T[j], puis i avance et j recule. À la fin, on échange T[g] et T[j]. On veut que Partition range les valeurs ≥ pivot à gauche et les valeurs < pivot à droite, pour trier T en ordre décroissant. Quelle modification suffit ?",
       "options": [
         {
           "id": "a",
@@ -111,11 +111,11 @@
         },
         {
           "id": "b",
-          "text": "Rendre les deux tests stricts : T[i] < pivot et T[j] ≥ pivot, sans autre changement"
+          "text": "Changer le côté des égaux : T[i] < pivot et T[j] ≥ pivot, sans autre changement"
         },
         {
           "id": "c",
-          "text": "Inverser les deux tests : T[i] ≥ pivot, puis T[j] < pivot"
+          "text": "Inverser les deux tests : T[i] ≥ pivot pour i, puis T[j] < pivot pour j"
         },
         {
           "id": "d",
@@ -123,11 +123,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour un ordre décroissant, i avance tant que T[i] ≥ pivot et j recule tant que T[j] < pivot ✓. Inverser un seul test mélange les deux conventions : sur [6, 4, 1, 6, 2, 4, 6], on obtient [6, 6, 4, 6, 2, 4, 1], qui n'est pas trié. Rendre les tests stricts ne fait que changer le côté des valeurs égales au pivot : le tri reste croissant. Échanger l'ordre des deux appels ne change rien, car les deux côtés sont disjoints : le tableau reste trié en ordre croissant.",
+      "explanation": "Pour un ordre décroissant, i avance tant que T[i] ≥ pivot et j recule tant que T[j] < pivot ✓. Inverser un seul test mélange les deux conventions : sur [6, 4, 1, 6, 2, 4, 6], on obtient [6, 6, 4, 6, 2, 4, 1], qui n'est pas trié. Changer le côté des égaux ne touche que les valeurs égales au pivot : le tri reste croissant. Échanger l'ordre des deux appels ne change rien, car les deux côtés sont disjoints : le tableau reste trié en ordre croissant.",
       "difficulty": 2
     },
     {
-      "prompt": "Un élève a une faute dans un des deux appels de Hanoi. Son appel Hanoi (2, 1, 3, 2) affiche : 1 vers 3, puis 1 vers 3, puis 2 vers 3. Quelle est la faute ? (Le second paramètre est le départ, le troisième la cible.)",
+      "prompt": "Voici la procédure correcte :\n\n```python\ndef Hanoi(n, depart, cible, inter):\n    if n > 0:\n        Hanoi(n - 1, depart, inter, cible)\n        print(\"Disque du piquet\", depart,\n              \"vers le piquet\", cible)\n        Hanoi(n - 1, inter, cible, depart)\n```\n\nUn élève a une faute dans un des deux appels de Hanoi. Son appel Hanoi (2, 1, 3, 2) affiche : 1 vers 3, puis 1 vers 3, puis 2 vers 3. Quelle est la faute ?",
       "options": [
         {
           "id": "a",

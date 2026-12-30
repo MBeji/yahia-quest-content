@@ -41,7 +41,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Les permutations sont rangées dans T[0..3]. Pour laquelle de ces permutations de (1, 2, 3, 4) la fonction PGI rend-elle 0 ?",
+      "prompt": "Les permutations sont rangées dans T[0..3]. PGI (T, n) rend le plus grand indice i tel que T[i − 1] < T[i], et 0 s'il n'y en a pas. Pour laquelle de ces permutations de (1, 2, 3, 4) la fonction PGI rend-elle 0 ?",
       "options": [
         {
           "id": "a",
@@ -65,7 +65,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Les permutations sont rangées dans T[0..5]. Pour T = (3, 6, 5, 4, 2, 1), PGI (T, 6) rend r = 1. Que rend PGJ (T, 6, r) ?",
+      "prompt": "Les permutations sont rangées dans T[0..5]. PGI (T, n) rend le plus grand indice i tel que T[i − 1] < T[i], et 0 s'il n'y en a pas. PGJ (T, n, r) rend le plus grand indice j tel que T[r − 1] < T[j]. Pour T = (3, 6, 5, 4, 2, 1), PGI (T, 6) rend r = 1. Que rend PGJ (T, 6, r) ?",
       "options": [
         {
           "id": "a",
@@ -100,7 +100,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "T est rempli de 0, puis Place_dame (T, 0, 4) est exécutée et retourne 2. Que vaut T[2] à la fin ? Répondre par un nombre.",
+      "prompt": "```\nFonction Place_dame (@T : Ech,\n             lig, nbd : Entier) : Entier\nDEBUT\n    Si lig = nbd Alors\n        Retourner 1\n    FinSi\n    nb ← 0\n    Pour col de 0 à nbd - 1 Faire\n        Si Non Menace (T, lig, col) Alors\n            T[lig] ← col\n            nb ← nb + Place_dame (T,\n                          lig + 1, nbd)\n        FinSi\n    Fin Pour\n    Retourner nb\nFIN\n```\n\nT[i] est la colonne de la dame de la ligne i (indices à partir de 0). Menace (T, lig, col) vaut Vrai si une dame des lignes 0 à lig − 1 menace la case (lig, col).\n\nT est rempli de 0, puis Place_dame (T, 0, 4) est exécutée et retourne 2. Que vaut T[2] à la fin ? Répondre par un nombre.",
       "answerKey": {
         "value": 2
       },
