@@ -97,7 +97,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nLes termes grandissent vite et dépassent vite la limite d'une case entière (64 bits). Pour un N donné, on veut seulement le reste exact de la division du terme d'indice N par N. Dans la boucle, x et y sont les deux termes à additionner pour obtenir le nouveau terme z. Quelle affectation convient ?",
+      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nLes termes sont rangés dans des cases entières de 64 bits, et ils finissent par dépasser leur limite. Pour un N donné (N > 2), le dernier z calculé doit être le reste exact de la division du terme d'indice N par N. Dans la boucle, x et y sont les deux termes à additionner pour obtenir le nouveau terme z. Quelle affectation convient ?",
       "options": [
         {
           "id": "a",
@@ -117,7 +117,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Le reste d'une somme ne dépend que des restes des termes. En gardant à chaque pas (x + y) mod N, les valeurs restent inférieures à N et le dernier reste est exact ✓. Le quotient div N perd le reste. Le produit des restes remplace l'addition par une multiplication. La somme x + y grandit sans cesse et finit par dépasser cette limite.",
+      "explanation": "Le reste d'une somme ne dépend que des restes des termes. En gardant à chaque pas (x + y) mod N, les valeurs restent inférieures à N et le dernier reste est exact ✓. Le quotient div N perd le reste. Le produit des restes remplace l'addition par une multiplication. La somme x + y donne le terme lui-même, pas son reste, et finit par dépasser la limite de la case.",
       "difficulty": 3
     }
   ]

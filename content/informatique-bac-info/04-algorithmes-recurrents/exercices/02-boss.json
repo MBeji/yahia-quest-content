@@ -49,33 +49,33 @@
     },
     {
       "type": "multi",
-      "prompt": "Parmi ces affirmations sur Fibo_It1, Fibo_It2 et Fibo_Rec, lesquelles sont vraies ?",
+      "prompt": "Trois fonctions rendent le terme de rang n de la suite de Fibonacci (U1 = U2 = 1, n ≥ 1). A décale deux variables dans une boucle de 3 à n. B remplit un tableau de n cases, une par terme. C applique la définition par deux appels récursifs. Quelles affirmations sont vraies ?",
       "options": [
         {
           "id": "a",
-          "text": "Fibo_It2 range tous les termes de la suite dans le tableau T"
+          "text": "Pour n = 1, la boucle de A ne fait aucune passe"
         },
         {
           "id": "b",
-          "text": "Fibo_It1 ne conserve que les deux derniers termes, dans u1 et u2"
+          "text": "Après le calcul de U10, le tableau de B contient encore U3"
         },
         {
           "id": "c",
-          "text": "Fibo_Rec contient une boucle Pour qui parcourt les rangs de 3 à n"
+          "text": "Pour n = 10, C lance moins d'appels que A ne fait de passes"
         },
         {
           "id": "d",
-          "text": "Pour n = 1, les trois versions rendent 1"
+          "text": "Après le calcul de U10, les variables de A contiennent encore U3"
         },
         {
           "id": "e",
-          "text": "Fibo_It1 est d'ordre 1, car il n'utilise qu'une seule boucle"
+          "text": "Pour n = 6, C calcule plusieurs fois le terme U3"
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "d"]
+        "correct": ["a", "b", "e"]
       },
-      "explanation": "Fibo_It2 écrit chaque terme dans une case de T ✓, et Fibo_It1 ne garde que u1 et u2 ✓. Pour n = 1, les boucles des versions itératives sont vides et Fibo_Rec rend 1 par son cas n ≤ 2 : les trois rendent 1 ✓. Fibo_Rec n'a aucune boucle : elle se rappelle elle-même. Fibonacci est d'ordre 2, le nombre de boucles n'entrant pas dans l'ordre.",
+      "explanation": "La boucle de 3 à 1 est vide ✓. Le tableau garde tous les termes ✓. Pour n = 6, C calcule U3 trois fois ✓. Pour n = 10, C lance 109 appels, alors que A fait 8 passes. A ne garde que les deux derniers termes, 34 et 55 : U3 est perdu.",
       "difficulty": 2
     },
     {

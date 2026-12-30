@@ -7,4 +7,4 @@
 - **Fibonacci** : U(n) = U(n−1) + U(n−2), U1 = U2 = 1, ordre 2 ; deux variables, tableau ou récursivité ; `range(3, n + 1)` fait n − 2 passes
 - **Nombre d'or** : U(n+1) / U(n) tend vers (1 + √5) / 2 ≈ 1,618, solution positive de x² − x − 1 = 0 ; l'inverse tend vers 0,618 ; arrêt quand |V(n) − V(n−1)| < e
 - **Suites convergentes** : on répète tant que l'écart entre deux termes dépasse e, avec `abs` ; Héron donne √N par (U + N / U) / 2, avec N ≥ 1
-- **Débordement** : un entier Python n'a pas de borne ; une case entière numpy tient sur 64 bits (environ ± 9,2 × 10¹⁸) ; un calcul qui dépasse donne un résultat faux avec un simple avertissement
+- **Débordement** : un entier Python n'a pas de borne ; une case entière numpy, et toute valeur lue dedans, tient sur 64 bits (environ ± 9,2 × 10¹⁸) ; un calcul qui dépasse donne un résultat faux avec un simple avertissement

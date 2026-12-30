@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "```\nDef Proc Inconnue (N : entier ; Var M : Mat)\nPour L de 1 à N Faire\n   Pour C de 1 à L Faire\n      M[L, C] ← 1\n      Pour P de C − 1 à 1 (pas −1) Faire\n         M[L, P] ← M[L, P] + M[L, P − 1]\n      Fin Pour\n   Fin Pour\nFin Pour\nFin Inconnue\n```\nPourquoi le paramètre M est-il précédé de Var ?\nNotation de l'époque : Def Proc s'écrit aujourd'hui Procédure.",
+      "prompt": "```\nDef Proc Inconnue (N : entier ; Var M : Mat)\nPour L de 1 à N Faire\n   Pour C de 1 à L Faire\n      M[L, C] ← 1\n      Pour P de C − 1 à 1 (pas −1) Faire\n         M[L, P] ← M[L, P] + M[L, P − 1]\n      Fin Pour\n   Fin Pour\nFin Pour\nFin Inconnue\n```\nPourquoi le paramètre M est-il précédé de Var ?\nNotation de l'époque : Def Proc s'écrit aujourd'hui Procédure ; Var M s'écrit aujourd'hui @M.",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La procédure remplit M, et le programme appelant doit retrouver ces valeurs : le passage est par variable ✓. Elle lit bien des cases de M. Une matrice reçue en paramètre n'est pas locale. Les compteurs sont L, C et P.",
+      "explanation": "La procédure remplit M, et le programme appelant doit retrouver ces valeurs : le passage est par référence, noté @ aujourd'hui ✓. Elle lit bien des cases de M. Une matrice reçue en paramètre n'est pas locale. Les compteurs sont L, C et P.",
       "difficulty": 2
     },
     {

@@ -27,6 +27,8 @@ DEBUT
 FIN
 ```
 
+Nouveau type : Mat = Tableau de 20 lignes * 20 colonnes Entier.
+
 | Objet | Type/Nature |
 | ----- | ----------- |
 | S     | Entier      |
@@ -148,7 +150,7 @@ DEBUT
 FIN
 ```
 
-Nouveau type : Mat = Tableau de 20 lignes * 20 colonnes Entier. En Python : `M = array([[int()] * 20] * 20)`.
+En Python, la matrice se crée par `M = array([[int()] * 20] * 20)`.
 
 | Objet | Type/Nature |
 | ----- | ----------- |
@@ -255,6 +257,24 @@ Comment calculer le n-ième terme ?
 
 Avec deux variables u1 et u2, les deux derniers termes :
 
+```
+Fonction Fibo_It1 (n : Entier) : Entier
+DEBUT
+    u1 ← 1
+    u2 ← 1
+    Pour i de 3 à n Faire
+        F ← u1 + u2
+        u1 ← u2
+        u2 ← F
+    Fin Pour
+    Retourner u2
+FIN
+```
+
+| Objet        | Type/Nature |
+| ------------ | ----------- |
+| u1, u2, F, i | Entier      |
+
 ```python
 def Fibo_It1(n):
     u1 = 1
@@ -335,7 +355,22 @@ FIN
 | u1, u2, w | Entier      |
 | v, ancien | Réel        |
 
-En Python, `Répéter` s'écrit avec `while` : on initialise `ancien` pour entrer dans la boucle.
+`Répéter … Jusqu'à` s'écrit avec `while` et la condition **contraire** : on continue tant que l'écart est ≥ e. La valeur de départ de `ancien` fait entrer dans la boucle.
+
+```python
+def Nombre_Or(e):
+    u1 = 1
+    u2 = 1
+    v = u2 / u1
+    ancien = v + 2 * e
+    while abs(v - ancien) >= e:
+        w = u1 + u2
+        u1 = u2
+        u2 = w
+        ancien = v
+        v = u2 / u1
+    return v
+```
 
 ::: exemple Suivre la précision e = 0,1
 
@@ -422,11 +457,12 @@ On calcule jusqu'à ce que deux termes diffèrent de moins de e, avec une valeur
 
 ## 💥 Débordement : une case de tableau a une taille
 
+Ce n'est pas une notion à réciter : c'est un piège de Python à connaître pour l'épreuve pratique.
 Un entier Python peut être aussi grand que l'on veut. Une case d'un tableau numpy, non.
 Que se passe-t-il quand une suite grandit trop ?
 
 ::: definition
-Une case entière numpy occupe **64 bits** : au plus 9223372036854775807, soit environ 9,2 × 10¹⁸ (et autant en négatif).
+Une case entière numpy occupe **64 bits** : au plus 9223372036854775807, soit environ 9,2 × 10¹⁸ (et autant en négatif), ou 32 bits avec un ancien numpy sous Windows.
 Un **débordement** a lieu quand un calcul sur des cases dépasse cette limite : le résultat est faux, avec un simple avertissement (`RuntimeWarning`).
 :::
 
@@ -450,20 +486,20 @@ print(T[21])
 :::
 
 ::: piege
-**Erreur : se fier au programme qui ne s'arrête pas.** Il affiche un nombre, donc on le croit juste. Un résultat négatif pour un produit de positifs signale un débordement.
+**Erreur : croire juste un nombre parce qu'il s'affiche.** Un résultat négatif pour un produit de positifs signale un débordement. Mais un résultat positif peut être faux aussi : c'est l'avertissement qu'il faut lire.
 :::
 
 ::: propriete
-Avant de calculer, on peut tester : `T[i - 1] <= Limite // i`.
+Avant de calculer T[i - 1] * i, avec des valeurs positives, on peut tester `T[i - 1] <= Limite // i`, où Limite = 9223372036854775807.
 Ranger directement dans une case un entier trop grand, comme 10 ** 19, arrête le programme avec `OverflowError`.
 :::
 
 ::: verifie À toi : case ou variable ?
-Avec une variable F ordinaire, F = F * i pour i de 1 à 21 donne-t-il un résultat juste ?
+On part de F = 1, une variable ordinaire. F = F * i pour i de 1 à 21 donne-t-il un résultat juste ?
 
 ---
 
-Oui : un entier Python n'a pas de borne. La limite ne concerne que les cases du tableau.
+Oui : F ne contient que des entiers Python, sans borne. Mais une valeur lue dans une case garde la limite de 64 bits : après F = T[20], le calcul F * 21 déborde. On écrit F = int(T[20]).
 :::
 
 ::: retenir

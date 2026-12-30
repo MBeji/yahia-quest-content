@@ -21,11 +21,11 @@
       "options": [
         {
           "id": "a",
-          "text": "```\nTant que Long(CA) < Long(CB) Faire\n    CA ← \"0\" + CA\nTant que Long(CB) < Long(CA) Faire\n    CB ← \"0\" + CB\n```"
+          "text": "```\nTant que Long(CA) < Long(CB) Faire\n    CA ← \"0\" + CA\nFin Tant que\nTant que Long(CB) < Long(CA) Faire\n    CB ← \"0\" + CB\nFin Tant que\n```"
         },
         {
           "id": "b",
-          "text": "```\nTant que Long(CA) < Long(CB) Faire\n    CA ← CA + \"0\"\nTant que Long(CB) < Long(CA) Faire\n    CB ← CB + \"0\"\n```"
+          "text": "```\nTant que Long(CA) < Long(CB) Faire\n    CA ← CA + \"0\"\nFin Tant que\nTant que Long(CB) < Long(CA) Faire\n    CB ← CB + \"0\"\nFin Tant que\n```"
         },
         {
           "id": "c",
@@ -33,7 +33,7 @@
         },
         {
           "id": "d",
-          "text": "Tant que Long(CB) < Long(CA) Faire CB ← \"0\" + CB"
+          "text": "```\nTant que Long(CB) < Long(CA) Faire\n    CB ← \"0\" + CB\nFin Tant que\n```"
         }
       ],
       "correctOption": "a",
