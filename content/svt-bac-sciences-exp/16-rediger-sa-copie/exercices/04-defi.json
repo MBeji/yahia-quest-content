@@ -1,0 +1,150 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un arbre est compatible avec « dominant autosomal » et « dominant sur X » : le père I1 et sa fille II1 sont atteints. Une copie veut trancher. Quel résultat suffit pour prouver que le gène est sur un autosome ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'électrophorèse montre que I1 possède les deux allèles"
+        },
+        {
+          "id": "b",
+          "text": "L'électrophorèse montre que II1 possède les deux allèles",
+          "misconceptionTag": "bio.heredite.hypothese-non-testee"
+        },
+        {
+          "id": "c",
+          "text": "L'électrophorèse montre que I1 n'a que l'allèle muté"
+        },
+        {
+          "id": "d",
+          "text": "L'électrophorèse montre que II1 n'a que l'allèle muté"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un homme qui a les deux allèles a deux exemplaires du gène : il est sur un autosome. Une fille a deux allèles dans les deux cas. L'erreur classique : raisonner sur la fille, compatible avec les deux hypothèses.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Femelle de drosophile A₁b₂//a₂B₁ (A₁ et B₁ dominants) × mâle A₁B₁//a₂b₂ ; distance 24 cM. Une copie prévoit les descendants [a₂b₂] : combien, sur 1000 ?",
+      "answerKey": {
+        "value": 60
+      },
+      "explanation": "Chez la femelle, a₂b₂ est un gamète recombiné : 24/2 = 12 %. Le mâle, sans crossing-over, donne a₂b₂ à 50 %. 0,12 × 0,5 = 6 %, soit 60. L'erreur classique : prendre a₂b₂ pour un gamète parental (38 %) et annoncer 190.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Contre un microbe, le sérum d'une souris immunisée, transféré à une souris neuve, ne protège pas ; ses lymphocytes, eux, protègent. Remets la rédaction dans l'ordre : chaque phrase part de la précédente.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On part d'une souris immunisée dont on prélève séparément le sérum et les lymphocytes."
+        },
+        {
+          "id": "b",
+          "text": "Ce sérum, transféré à une souris neuve, ne la protège pas."
+        },
+        {
+          "id": "c",
+          "text": "Les anticorps qu'il contient ne suffisent donc pas à protéger contre le microbe."
+        },
+        {
+          "id": "d",
+          "text": "À l'inverse de ce sérum sans effet, les lymphocytes transférés protègent la souris neuve."
+        },
+        {
+          "id": "e",
+          "text": "On en déduit une réaction à médiation cellulaire."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Départ, résultat du sérum, interprétation, contraste avec les lymphocytes, conclusion. L'erreur classique : conclure à la médiation cellulaire avant d'avoir comparé les deux transferts.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Des LTc d'une souris infectée par le virus V lysent ses propres cellules infectées par V. Une copie veut prouver la double reconnaissance, du virus et du CMH. Quelles deux cultures ajouter à ce témoin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ses cellules infectées par un autre virus, puis des cellules d'un autre CMH infectées par V"
+        },
+        {
+          "id": "b",
+          "text": "Ses cellules saines, sans aucun virus, puis ses cellules infectées par V sans ions Ca²⁺ ajoutés"
+        },
+        {
+          "id": "c",
+          "text": "Ses cellules infectées par V avec membrane, puis les mêmes cellules sans ions Ca²⁺"
+        },
+        {
+          "id": "d",
+          "text": "Des cellules d'un autre CMH saines, puis des cellules d'un autre CMH sans Ca²⁺"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On change une chose à la fois : le virus (même CMH), puis le CMH (même virus). Les autres paires testent le Ca²⁺ ou le contact, ou changent deux facteurs. L'erreur classique : oublier de faire varier le virus.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Maladie récessive liée à X. Une femme saine a un frère atteint ; ses parents sont sains. Son mari est sain. Elle attend un enfant de sexe inconnu. Quel risque une copie doit-elle annoncer, sous forme décimale ?",
+      "answerKey": {
+        "value": 0.125,
+        "tolerance": 0.0005
+      },
+      "explanation": "La mère de cette femme est Xᴺ//Xᵐ. La femme est porteuse avec la probabilité 1/2. L'enfant atteint est un garçon qui reçoit Xᵐ : 1/2 × 1/4 = 1/8 = 0,125. L'erreur classique : annoncer 1/4 en supposant la femme porteuse.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Sur un neurone M (repos −70 mV, seuil −50 mV) : stimuler N1 donne −58 mV ; N2 donne −76 mV ; N1 et N2 ensemble donnent −64 mV. Une copie conclut. Quelles affirmations ces enregistrements justifient-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La synapse N1-M est excitatrice"
+        },
+        {
+          "id": "b",
+          "text": "La synapse N2-M est inhibitrice"
+        },
+        {
+          "id": "c",
+          "text": "M fait la somme algébrique des deux potentiels"
+        },
+        {
+          "id": "d",
+          "text": "N1 et N2 libèrent le même neurotransmetteur"
+        },
+        {
+          "id": "e",
+          "text": "Deux messages de N1 donneraient forcément un potentiel d'action"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "N1 dépolarise (PPSE), N2 hyperpolarise (PPSI), et +12 mV − 6 mV = +6 mV, soit −64 mV. Des effets opposés ne prouvent pas un même messager, et une sommation temporelle de N1 n'a pas été testée. L'erreur classique : conclure au-delà des essais faits.",
+      "difficulty": 3
+    }
+  ]
+}
