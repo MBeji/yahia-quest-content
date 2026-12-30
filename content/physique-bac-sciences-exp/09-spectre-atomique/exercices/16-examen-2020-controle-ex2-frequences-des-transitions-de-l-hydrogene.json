@@ -104,7 +104,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Pour l'atome d'hydrogène, Eₙ = −E₀/n² avec E₀ = 21,76·10⁻¹⁹ J ; h = 6,62·10⁻³⁴ J·s.\nLa fréquence de la radiation émise entre les niveaux p et n (p > n) vérifie :\nν(p→n) = (E₀/h)·(1/n² − 1/p²)\nOn sait que ν(3→1) = ν(3→2) + ν(2→1). En déduire ν(3→2), en 10¹⁴ Hz, à 0,01 près.",
+      "prompt": "Pour l'atome d'hydrogène, Eₙ = −E₀/n² avec E₀ = 21,76·10⁻¹⁹ J ; h = 6,62·10⁻³⁴ J·s.\nLa fréquence de la radiation émise entre les niveaux p et n (p > n) vérifie :\nν(p→n) = (E₀/h)·(1/n² − 1/p²)\nOn sait que ν(3→1) = ν(3→2) + ν(2→1). En déduire ν(3→2), en 10¹⁴ Hz, à 0,01 près : garder tous les chiffres dans les calculs intermédiaires.",
       "answerKey": {
         "value": 4.57,
         "tolerance": 0.02,
@@ -148,10 +148,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "d"
-        ]
+        "correct": ["b", "d"]
       },
       "explanation": "L'énergie la plus grande donne E₄ − E₁ : les niveaux occupés sont E₂, E₃ et E₄. Les transitions vers E₂ partent donc des niveaux 3 et 4.\nE₅ n'est jamais atteint ; les transitions 2 → 1 et 4 → 3 n'arrivent pas sur E₂.",
       "difficulty": 3
@@ -164,7 +161,31 @@
         "tolerance": 0.02,
         "unit": "10¹⁴ Hz"
       },
-      "explanation": "Le plus grand écart vers E₂ part du niveau le plus haut, n = 4 : ν(4→2) = 3,287·10¹⁵ × (1/4 − 1/16) = 6,16·10¹⁴ Hz.\nL'autre radiation, 3 → 2, vaut 4,57·10¹⁴ Hz. Les deux sont entre 3,75·10¹⁴ Hz et 7,5·10¹⁴ Hz : elles sont visibles.",
+      "explanation": "Le plus grand écart vers E₂ part du niveau le plus haut, n = 4 : ν(4→2) = 3,287·10¹⁵ × (1/4 − 1/16) = 6,16·10¹⁴ Hz.\nL'autre radiation, 3 → 2, vaut 4,57·10¹⁴ Hz : elle est moins énergétique.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On fournit à l'atome d'hydrogène, pris dans son état fondamental, successivement trois photons ; l'énergie de chacun correspond à une transition possible entre le niveau E₁ et un niveau Eₚ. Le plus énergétique des trois a une énergie W = 20,40·10⁻¹⁹ J.\nPour l'atome d'hydrogène, Eₙ = −E₀/n² avec E₀ = 21,76·10⁻¹⁹ J ; h = 6,62·10⁻³⁴ J·s.\nDomaine visible : fréquences de 3,75·10¹⁴ Hz à 7,5·10¹⁴ Hz.\nOn a calculé les fréquences de toutes les radiations émises lors des transitions possibles vers E₂. Quelle comparaison suffit à montrer qu'elles sont toutes dans le domaine visible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La plus petite est sous 7,5·10¹⁴ Hz et la plus grande dépasse 3,75·10¹⁴ Hz"
+        },
+        {
+          "id": "b",
+          "text": "La plus petite dépasse 3,75·10¹⁴ Hz et la plus grande est sous 7,5·10¹⁴ Hz"
+        },
+        {
+          "id": "c",
+          "text": "La somme de ces fréquences est entre 3,75·10¹⁴ Hz et 7,5·10¹⁴ Hz"
+        },
+        {
+          "id": "d",
+          "text": "La moyenne de ces fréquences est entre 3,75·10¹⁴ Hz et 7,5·10¹⁴ Hz"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Encadrer la plus petite et la plus grande suffit : ici 4,57·10¹⁴ Hz (de 3 vers 2) dépasse 3,75·10¹⁴ Hz et 6,16·10¹⁴ Hz (de 4 vers 2) reste sous 7,5·10¹⁴ Hz. Les deux radiations sont visibles.\nUne moyenne ou une somme dans l'intervalle ne dit rien de chaque fréquence.",
       "difficulty": 3
     },
     {

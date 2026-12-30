@@ -8,27 +8,27 @@
   "questions": [
     {
       "type": "ordering",
-      "prompt": "La fusion d'un deutéron ²₁H et d'un triton ³₁H donne un noyau ⁴₂He et une particule. Remets en ordre la copie qui répond à « Écrire l'équation, puis calculer l'énergie libérée W ».",
+      "prompt": "Deux deutérons ²₁H fusionnent et donnent un triton ³₁H et une particule. Remets en ordre la copie qui répond à « Écrire l'équation, puis calculer l'énergie libérée W ».",
       "options": [
         {
           "id": "a",
-          "text": "On pose ²₁H + ³₁H → ⁴₂He + ᴬ_Z X."
+          "text": "On pose ²₁H + ²₁H → ³₁H + ᴬ_Z X."
         },
         {
           "id": "b",
-          "text": "Les conservations de A et de Z donnent A = 1 et Z = 0 : X est un neutron."
+          "text": "Les conservations de A et de Z donnent A = 1 et Z = 1 : X est un proton."
         },
         {
           "id": "c",
-          "text": "Pour cette réaction, Δm = m(²H) + m(³H) − m(⁴He) − m(n)."
+          "text": "Pour cette réaction, Δm = 2 m(²H) − m(³H) − m(p)."
         },
         {
           "id": "d",
-          "text": "Avec les masses données, ce défaut vaut Δm = 0,01889 u."
+          "text": "Avec les masses données, cette perte de masse vaut Δm = 0,00432 u."
         },
         {
           "id": "e",
-          "text": "Donc W = Δm × 931,5 ≈ 17,6 MeV."
+          "text": "Donc W = Δm × 931,5 ≈ 4,02 MeV."
         }
       ],
       "answerKey": {
@@ -38,27 +38,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un document dit : « Il faut bien souligner que c'est bien l'ondulation de la surface que l'on voit se déplacer et non le liquide… Pour s'en convaincre, on pourra observer par exemple le bouchon du pêcheur qui est soumis aux mouvements verticaux de l'eau alors que les rides soulevées par le vent se déplacent par rapport à lui. » La question : « En se référant au texte, justifier que l'onde ne transporte pas de matière. » Quelle réponse convient ?",
+      "prompt": "Document : « On place une source radioactive devant un compteur. Une feuille de papier posée entre les deux ne change pas le comptage. Avec une plaque d'aluminium de quelques millimètres, le comptage tombe presque à zéro. » La question : « En se référant au texte, identifier le rayonnement émis : α, β ou γ. » Quelle réponse convient ?",
       "options": [
         {
           "id": "a",
-          "text": "Le bouchon monte et descend sans suivre les rides : l'eau n'est pas emportée"
+          "text": "β : il traverse le papier, mais la plaque d'aluminium l'arrête presque"
         },
         {
           "id": "b",
-          "text": "Le vent soulève les rides : il pousse donc l'eau et le bouchon avec elles"
+          "text": "α : la plaque d'aluminium l'arrête, et la feuille de papier ne l'arrête pas"
         },
         {
           "id": "c",
-          "text": "Les rides se déplacent par rapport au bouchon : le bouchon est donc fixe au fond"
+          "text": "γ : il traverse la feuille de papier, donc aussi la plaque d'aluminium"
         },
         {
           "id": "d",
-          "text": "L'ondulation se déplace à la surface : le liquide se déplace donc avec elle"
+          "text": "β : c'est un rayonnement formé de particules chargées, plus légères que les α"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le bouchon suit les mouvements verticaux de l'eau alors que les rides avancent : la perturbation se propage, pas le liquide.",
+      "explanation": "La réponse s'appuie sur les deux observations du texte : le papier arrêterait des α, et des γ traverseraient quelques millimètres d'aluminium. Dire seulement ce qu'est un rayonnement β ne se réfère pas au texte.",
       "difficulty": 2
     },
     {
@@ -143,27 +143,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un circuit RLC série (bobine de résistance r non nulle) est alimenté par une tension u(t) ; on visualise u et u_R. La question : « Indiquer l'observation à l'oscilloscope qui montre que le circuit se comporte comme un résistor, et nommer le phénomène. » Quelle réponse est correcte ?",
+      "prompt": "Un condensateur se charge sous E à travers un résistor ; la constante de temps vaut τ = 2,0 ms. On considère la charge complète quand u_C atteint 0,99 E. La question : « La charge est-elle complète à t = 6,0 ms ? Justifier. » Quelle réponse est correcte ?",
       "options": [
         {
           "id": "a",
-          "text": "u et u_R sont en phase, donc i est en phase avec u : résonance d'intensité"
+          "text": "Non : t = 3τ, donc u_C = E(1 − e⁻³) ≈ 0,95 E, moins que 0,99 E"
         },
         {
           "id": "b",
-          "text": "u et u_R ont la même amplitude, donc u_R est égale à u : résonance d'intensité"
+          "text": "Oui : t = 3τ, donc u_C = 3 × 0,63 E ≈ 1,9 E, plus que 0,99 E"
         },
         {
           "id": "c",
-          "text": "u_R est en retard d'un quart de période sur u : résonance d'intensité"
+          "text": "Non : t = 3τ, donc u_C = E·e⁻³ ≈ 0,05 E, moins que 0,99 E"
         },
         {
           "id": "d",
-          "text": "u et u_R sont en phase, donc q est maximale : résonance de charge"
+          "text": "Oui : t > τ, et la charge est complète dès l'instant τ, où u_C = E"
         }
       ],
       "correctOption": "a",
-      "explanation": "u_R = R·i a la phase de i : u et u_R en phase signifient Δφ = 0. Avec r non nulle, l'amplitude de u_R reste plus petite que celle de u.",
+      "explanation": "u_C = E(1 − e^(−t/τ)) avec t/τ = 3 : u_C ≈ 0,95 E. Le seuil 0,99 E n'est pas atteint. À t = τ, u_C ne vaut que 0,63 E, et E·e^(−t/τ) est la loi de la décharge.",
       "difficulty": 2
     }
   ]

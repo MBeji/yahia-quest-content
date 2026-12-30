@@ -49,7 +49,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un vibreur, de fréquence N = 10 Hz, démarre à t = 0 ; la célérité est 20 cm·s⁻¹. Il s'arrête à t₀ puis redémarre Δt plus tard. À l'instant t₂, l'eau vibre de 0 à 2 cm de la source, est au repos de 2 à 5 cm, puis vibre de 5 à 9 cm. Une copie écrit :\nLigne 1 : t₂ = 9/20 = 0,45 s.\nLigne 2 : Δt = 3/20 = 0,15 s.\nLigne 3 : t₀ = 4/20 = 0,20 s.\nLigne 4 : le vibreur a redémarré à l'instant 0,15 s.\nQuelle ligne est fausse ?",
+      "prompt": "Un vibreur, de fréquence N = 10 Hz, démarre à t = 0 à la surface de l'eau ; la célérité est 20 cm·s⁻¹. Il s'arrête à 0,20 s, puis redémarre à 0,35 s. On demande de décrire le mouvement du point M, à 12 cm du vibreur. Une copie écrit :\nLigne 1 : l'onde met θ = 12/20 = 0,60 s pour atteindre M.\nLigne 2 : M vibre de 0,60 s à 0,80 s.\nLigne 3 : M recommence à vibrer à 0,80 + 0,35 = 1,15 s.\nLigne 4 : quand le vibreur redémarre, M n'a pas encore bougé.\nQuelle ligne est fausse ?",
       "options": [
         {
           "id": "a",
@@ -68,74 +68,74 @@
           "text": "La ligne 4"
         }
       ],
-      "correctOption": "d",
-      "explanation": "La ligne 4 est fausse : 0,15 s est la durée de l'arrêt, pas l'instant de reprise. La reprise a lieu à t₀ + Δt = 0,35 s ; contrôle : 20 × (0,45 − 0,35) = 2 cm de zone vibrante près de la source.",
+      "correctOption": "c",
+      "explanation": "La ligne 3 est fausse. M répète le mouvement du vibreur avec le retard θ = 0,60 s : il recommence à vibrer à 0,35 + 0,60 = 0,95 s, et non à 1,15 s.\nLigne 2 : M s'arrête à 0,20 + 0,60 = 0,80 s. Ligne 4 : 0,35 s est plus petit que 0,60 s, l'onde n'a pas encore atteint M.",
       "difficulty": 3
     },
     {
-      "prompt": "Un document dit : le thorium 232, de demi-vie 1,4·10¹⁰ ans, et l'uranium 238, de demi-vie 4,5·10⁹ ans, sont présents sur Terre depuis sa formation il y a 4,5·10⁹ ans. La question : « Expliquer pourquoi, bien que radioactifs, ils sont toujours présents aujourd'hui. » Quelle réponse est complète ?",
+      "prompt": "Le premier niveau de l'atome de sodium est E₁ = −5,14 eV ; ses niveaux suivants sont −3,03 eV, −1,94 eV et −1,51 eV. La question : « Un photon de 2,50 eV peut-il être absorbé par un atome de sodium pris dans son état fondamental ? Justifier. » Quelle réponse est complète ?",
       "options": [
         {
           "id": "a",
-          "text": "Leurs demi-vies égalent ou dépassent l'âge de la Terre : la moitié au moins des noyaux initiaux subsiste"
+          "text": "Non : 2,50 eV n'est égal à aucun écart depuis E₁ et n'atteint pas 5,14 eV"
         },
         {
           "id": "b",
-          "text": "Ils sont fertiles et non fissiles : leurs noyaux ne peuvent donc subir aucune désintégration spontanée"
+          "text": "Oui : 2,50 eV dépasse l'écart 2,11 eV, et l'atome garde le surplus d'énergie"
         },
         {
           "id": "c",
-          "text": "Ils sont fertiles : après absorption d'un neutron, ils se reforment à mesure qu'ils disparaissent"
+          "text": "Non : 2,50 eV est plus petit que 5,14 eV, et seule l'ionisation est possible"
         },
         {
           "id": "d",
-          "text": "Ils existent depuis la formation de la Terre : un élément aussi ancien est forcément encore présent aujourd'hui"
+          "text": "Oui : 2,50 eV est compris entre deux écarts, l'atome s'arrête entre deux niveaux"
         }
       ],
       "correctOption": "a",
-      "explanation": "Une demi-vie est la durée au bout de laquelle la moitié des noyaux reste. Pour l'uranium 238 elle égale l'âge de la Terre, pour le thorium 232 elle le dépasse.",
+      "explanation": "Depuis E₁, les écarts sont 2,11 eV, 3,20 eV et 3,63 eV ; l'ionisation demande au moins 5,14 eV. Un photon est absorbé en entier ou pas du tout : 2,50 eV ne convient à aucun cas. La réponse complète écarte les deux possibilités, excitation et ionisation.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Un circuit RL (E = 10 V, R = 40 Ω) est fermé à t = 0. La tension aux bornes de la bobine part de 10 V et décroît vers 2 V ; sa tangente à l'origine coupe l'asymptote 2 V à 4,0 ms et l'axe des temps à 5,0 ms. Une copie prend τ = 5,0 ms. Quelle valeur de L, en henry, faut-il écrire ?",
+      "prompt": "Un circuit RL (E = 10 V, R = 40 Ω) est fermé à t = 0. La tension aux bornes de la bobine part de 10 V et décroît vers 2 V ; sa tangente à l'origine coupe l'asymptote 2 V à 6,0 ms et l'axe des temps à 7,5 ms. Une copie prend τ = 7,5 ms. Quelle valeur de L, en henry, faut-il écrire ?",
       "answerKey": {
-        "value": 0.2,
-        "tolerance": 0.004,
+        "value": 0.3,
+        "tolerance": 0.006,
         "unit": "H"
       },
-      "explanation": "τ se lit sur l'asymptote : 4,0 ms. En régime permanent, u_B = r·E/(R + r) = 2 V donne r = 10 Ω. L = τ·(R + r) = 4,0·10⁻³ × 50 = 0,20 H.",
+      "explanation": "τ se lit sur l'asymptote : 6,0 ms. En régime permanent, u_B = r·E/(R + r) = 2 V donne r = 10 Ω. L = τ·(R + r) = 6,0·10⁻³ × 50 = 0,30 H.",
       "difficulty": 3
     },
     {
       "type": "ordering",
-      "prompt": "Un circuit (C, bobine (L, r), R) oscille librement ; on note u la tension aux bornes de R. À l'instant t₁, u passe par un extremum. Remets en ordre la rédaction qui montre que l'énergie vaut alors E(t₁) = ½[C(1 + r/R)² + L/R²]·u²(t₁).",
+      "prompt": "Un condensateur C, chargé sous la tension E, est relié à t = 0 à une bobine d'inductance L et de résistance nulle. Remets en ordre la rédaction qui montre que l'amplitude de l'intensité vaut I_m = E·√(C/L).",
       "options": [
         {
           "id": "a",
-          "text": "À t₁, u est extrémale : du/dt = 0."
+          "text": "Le circuit n'a pas de résistance : l'énergie ½C·u_C² + ½L·i² reste constante."
         },
         {
           "id": "b",
-          "text": "Comme i = u/R, on en tire di/dt = 0 à cet instant."
+          "text": "À l'instant initial, u_C = E et i = 0 : cette énergie constante vaut ½C·E²."
         },
         {
           "id": "c",
-          "text": "La loi des mailles, u_C + L di/dt + (R + r)·i = 0, donne alors u_C = −(1 + r/R)·u."
+          "text": "Plus tard, i passe par son maximum I_m : à cet instant, di/dt = 0."
         },
         {
           "id": "d",
-          "text": "Il reste à écrire l'énergie avec ce u_C et i = u/R : E = ½C·u_C² + ½L·i²."
+          "text": "La loi des mailles, u_C + L di/dt = 0, donne alors u_C = 0."
         },
         {
           "id": "e",
-          "text": "Après substitution et mise en facteur : E(t₁) = ½[C(1 + r/R)² + L/R²]·u²(t₁)."
+          "text": "Toute l'énergie est dans la bobine : ½L·I_m² = ½C·E², d'où I_m = E·√(C/L)."
         }
       ],
       "answerKey": {
         "order": ["a", "b", "c", "d", "e"]
       },
-      "explanation": "L'extremum annule du/dt, donc di/dt ; la loi des mailles donne u_C ; l'énergie s'écrit avec u_C et i, puis se factorise par u².",
+      "explanation": "On pose la conservation, on calcule l'énergie à l'instant initial, puis on choisit l'instant où i est maximale : di/dt = 0 y entraîne u_C = 0. L'égalité des deux écritures de l'énergie donne I_m.",
       "difficulty": 3
     }
   ]

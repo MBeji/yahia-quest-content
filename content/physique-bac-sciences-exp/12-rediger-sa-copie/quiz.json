@@ -76,15 +76,15 @@
     },
     {
       "type": "multi",
-      "prompt": "La question est : « Justifier que la courbe 2 représente la tension u_R aux bornes du résistor, à la fermeture du circuit RL série alimenté par un générateur idéal de fem E. » La courbe 1 est constante ; la courbe 2 part de zéro et croît. Quelles phrases justifient ce choix ?",
+      "prompt": "La question est : « Justifier que la courbe 2 représente la tension u_R aux bornes du résistor. » Un générateur idéal de fem E charge, à travers le résistor R, un condensateur initialement déchargé. La courbe 1 part de zéro et monte vers E ; la courbe 2 part de E et décroît vers zéro. Quelles phrases justifient ce choix ?",
       "options": [
         {
           "id": "a",
-          "text": "La courbe 1 est constante : c'est la tension du générateur, égale à E"
+          "text": "À la fermeture, u_C = 0, donc u_R = E : la courbe 2 part de E"
         },
         {
           "id": "b",
-          "text": "u_R = R·i et i est nulle à la fermeture : u_R part de zéro, comme la courbe 2"
+          "text": "En fin de charge, i = 0, donc u_R = R·i s'annule, comme la courbe 2"
         },
         {
           "id": "c",
@@ -96,37 +96,37 @@
         },
         {
           "id": "e",
-          "text": "La courbe 2 est tracée en dessous de la courbe 1 sur tout l'écran"
+          "text": "Les deux courbes se croisent une seule fois sur l'écran"
         }
       ],
       "answerKey": {
         "correct": ["a", "b"]
       },
-      "explanation": "On élimine la courbe 1 (tension constante du générateur) ou on montre que u_R = R·i suit i, nulle à t = 0. Le numéro, le tracé ou la position d'une courbe n'identifient pas une grandeur.",
+      "explanation": "On justifie par une propriété de u_R : sa valeur au début (u_C = 0, donc u_R = E) ou à la fin (i = 0, donc u_R = 0). Le numéro d'une courbe ou un croisement n'identifient pas une grandeur.",
       "difficulty": 1
     },
     {
-      "prompt": "Un document dit : « l'onde véhicule une information (ici, le déplacement de la surface), mais pas de matière ». La question est : « Dégager du texte ce qui confirme que la propagation correspond à un transport d'énergie sans transport de matière. » Quelle réponse convient ?",
+      "prompt": "Document : « Au ralenti, la vitre de l'autobus tremble à peine. À une certaine vitesse du moteur, elle se met à vibrer très fort. Le chauffeur accélère encore : elle se calme. » La question est : « Relever du texte le passage qui montre que l'amplitude passe par un maximum. » Quelle réponse convient ?",
       "options": [
         {
           "id": "a",
-          "text": "Le texte dit que l'onde véhicule une information « mais pas de matière »"
+          "text": "« À une certaine vitesse du moteur, elle se met à vibrer très fort »"
         },
         {
           "id": "b",
-          "text": "Une onde mécanique transporte toujours de l'énergie, comme le dit le cours"
+          "text": "« Au ralenti, la vitre de l'autobus tremble à peine »"
         },
         {
           "id": "c",
-          "text": "Le texte dit que l'onde véhicule de la matière avec une information"
+          "text": "À la résonance, l'amplitude d'un oscillateur est maximale, d'après le cours"
         },
         {
           "id": "d",
-          "text": "La surface de l'eau monte et descend, donc l'eau se déplace au loin"
+          "text": "« Plus le moteur tourne vite, plus la vitre vibre fort »"
         }
       ],
       "correctOption": "a",
-      "explanation": "La consigne demande de dégager du texte : la réponse cite le passage. Une connaissance de cours seule ne répond pas à cette consigne.",
+      "explanation": "« Relever » demande de recopier le passage utile, entre guillemets et sans le déformer. La phrase du cours est vraie mais n'est pas dans le texte, et la dernière citation n'existe pas dans le document.",
       "difficulty": 1
     },
     {
