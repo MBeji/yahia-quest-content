@@ -7,27 +7,27 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "On exécute ce programme.\n```python\nfrom numpy import array\nT = array([dict()] * 3)\nfor i in range(3):\n    T[i] = dict(code = i + 1, total = 0)\nT[1]['total'] = T[0]['code'] + T[2]['code']\nf = T[1]\nf['total'] = f['total'] * 2\nprint(T[1]['total'], T[0]['total'])\n```\nQu'affiche-t-il ?",
+      "prompt": "Rang doit retourner l'indice de la fiche qui porte le nom cherché, ou -1 si ce nom est absent. T contient exactement N fiches.\n```python\ndef Rang(T, N, nom):\n    i = 0\n    while i < N and T[i]['nom'] != nom:\n        i = i + 1\n    # suite à choisir\n```\nQuelle suite convient ?",
       "options": [
         {
           "id": "a",
-          "text": "4 et 0"
+          "text": "\n```python\nif i < N:\n    return i\nelse:\n    return -1\n```\n"
         },
         {
           "id": "b",
-          "text": "8 et 0"
+          "text": "\n```python\nif T[i]['nom'] == nom:\n    return i\nelse:\n    return -1\n```\n"
         },
         {
           "id": "c",
-          "text": "4 et 4"
+          "text": "\n```python\nif i <= N:\n    return i\nelse:\n    return -1\n```\n"
         },
         {
           "id": "d",
-          "text": "8 et 8"
+          "text": "\n```python\nif i > 0:\n    return i\nelse:\n    return -1\n```\n"
         }
       ],
-      "correctOption": "b",
-      "explanation": "La boucle crée trois fiches différentes, de codes 1, 2 et 3. T[1]['total'] reçoit 1 + 3 = 4. f = T[1] ne copie rien : f est un autre nom de la fiche T[1], qui passe à 8. T[0] est une autre fiche, restée à 0 ✓. La valeur 4 suppose que f est une copie. Les réponses 8 et 8 ou 4 et 4 supposent une seule fiche pour toutes les cases.",
+      "correctOption": "a",
+      "explanation": "Après la boucle, i < N signifie trouvé et i = N signifie absent ✓. Tester T[i]['nom'] lit T[N] quand le nom est absent : erreur d'indice. i <= N est vrai aussi quand i vaut N : la fonction retourne N au lieu de -1. i > 0 refuse la première fiche et accepte un nom absent.",
       "difficulty": 2
     },
     {
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On exécute ce programme.\n```python\ndef Modifier(j):\n    j['points'] = j['points'] + 5\n    j = dict(nom = j['nom'], points = 0)\n    j['points'] = j['points'] + 1\n\na = dict(nom = 'Ali', points = 12)\nModifier(a)\nprint(a['points'])\n```\nQu'affiche-t-il ?",
+      "prompt": "Un club ajoute des bonus avant de compter les qualifiés. Les cinq fiches de T ont les champs annee et points, dans l'ordre : (1, 7), (2, 9), (1, 9.5), (3, 8), (4, 12).\n```python\ndef Bonus(f):\n    if f['annee'] == 1:\n        f['points'] = f['points'] + 2\n    elif f['points'] < 10:\n        f['points'] = f['points'] + 1\n\nnb = 0\nfor i in range(5):\n    Bonus(T[i])\n    if T[i]['points'] >= 10:\n        nb = nb + 1\nprint(nb)\n```\nQu'affiche ce programme ?",
       "options": [
         {
           "id": "a",
@@ -63,19 +63,19 @@
         },
         {
           "id": "b",
-          "text": "12"
+          "text": "2"
         },
         {
           "id": "c",
-          "text": "17"
+          "text": "3"
         },
         {
           "id": "d",
-          "text": "18"
+          "text": "4"
         }
       ],
       "correctOption": "c",
-      "explanation": "La procédure reçoit la fiche a elle-même : la première ligne la fait passer à 17. La ligne j = dict(…) fait ensuite désigner à j une autre fiche : l'ajout de 1 ne touche que cette nouvelle fiche. a['points'] vaut 17 ✓. La valeur 1 suppose que a est remplacée par la nouvelle fiche, 12 suppose que la procédure travaille sur une copie, et 18 cumule les deux ajouts sur a.",
+      "explanation": "Bonus reçoit chaque fiche par référence : les points de T deviennent 9, 10, 11.5, 9 et 12. Une fiche de 1ère année reçoit 2 points et ne passe pas par elif. Le if de la boucle est examiné à chaque tour : nb vaut 3, car trois fiches atteignent 10 ✓. La réponse 4 ajoute aussi 1 point à la première fiche, 1 compte avant les bonus, et 2 oublie le point de la deuxième fiche.",
       "difficulty": 3
     },
     {
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "N = 5 et T contient (nom, points), aux indices 0 à 4 : Sana, 12 ; Omar, 14 ; Lina, 9 ; Omar, 7 ; Omar, 8.\n```python\ni = 0\nwhile i < N and (T[i]['nom'] != 'Omar' or T[i]['points'] >= 10):\n    i = i + 1\nprint(i, T[i]['points'])\n```\nQu'affiche ce programme ?",
+      "prompt": "N = 5 et T contient (nom, points), aux indices 0 à 4 : Sana, 12 ; Omar, 14 ; Lina, 9 ; Omar, 7 ; Omar, 8.\n```python\ni = 0\nwhile i < N and (T[i]['nom'] != 'Omar'\n        or T[i]['points'] >= 10):\n    i = i + 1\nif i < N:\n    print(i, T[i]['points'])\n```\nQu'affiche ce programme ?",
       "options": [
         {
           "id": "a",

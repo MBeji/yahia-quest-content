@@ -31,27 +31,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un algorithme contient la ligne : Si (T[i].annee = 3) Et (T[i].points ≥ 10) Alors. Quelle ligne Python la traduit ?",
+      "prompt": "Un algorithme contient cette ligne :\n```\nSi (T[i].an = 3) Et (T[i].pts ≥ 10) Alors\n```\nQuelle ligne Python la traduit ?",
       "options": [
         {
           "id": "a",
-          "text": "if T[i]['annee'] = 3 and T[i]['points'] >= 10:"
+          "text": "if T[i]['an'] = 3 and T[i]['pts'] >= 10:"
         },
         {
           "id": "b",
-          "text": "if T[i]['annee'] == 3 and T[i]['points'] >= 10:"
+          "text": "if T[i]['an'] == 3 and T[i]['pts'] >= 10:"
         },
         {
           "id": "c",
-          "text": "if T['annee'][i] == 3 and T['points'][i] >= 10:"
+          "text": "if T['an'][i] == 3 and T['pts'][i] >= 10:"
         },
         {
           "id": "d",
-          "text": "if T[i]['annee'] == 3 or T[i]['points'] >= 10:"
+          "text": "if T[i]['an'] == 3 or T[i]['pts'] >= 10:"
         }
       ],
       "correctOption": "b",
-      "explanation": "Une comparaison d'égalité s'écrit ==, Et se traduit par and, et on choisit la case avant le champ ✓. Un seul signe = sert à affecter et provoque ici une erreur. T['annee'][i] traite le tableau comme une fiche. Avec or, une seule des deux conditions suffirait.",
+      "explanation": "Une comparaison d'égalité s'écrit ==, Et se traduit par and, et on choisit la case avant le champ ✓. Un seul signe = sert à affecter et provoque ici une erreur. T['an'][i] traite le tableau comme une fiche. Avec or, une seule des deux conditions suffirait.",
       "difficulty": 1
     },
     {
@@ -103,23 +103,23 @@
       "difficulty": 2
     },
     {
-      "prompt": "La procédure Bilan lit les fiches du vecteur T sans les changer, et range dans son paramètre nb le nombre de joueurs qui ont au moins 10 points. N est le nombre de fiches. Quel en-tête algorithmique marque exactement les paramètres modifiés ?",
+      "prompt": "La procédure Bilan lit les fiches du vecteur T sans les changer, et range dans son paramètre nb le nombre de joueurs qui ont au moins 10 points. N est le nombre de fiches. Dans l'en-tête Procédure Bilan (…), quelle liste de paramètres marque exactement ceux qui sont modifiés ?",
       "options": [
         {
           "id": "a",
-          "text": "Procédure Bilan (@T : Tab, N : Entier, nb : Entier)"
+          "text": "(@T : Tab, N : Entier, nb : Entier)"
         },
         {
           "id": "b",
-          "text": "Procédure Bilan (T : Tab, N : Entier, @nb : Entier)"
+          "text": "(T : Tab, N : Entier, @nb : Entier)"
         },
         {
           "id": "c",
-          "text": "Procédure Bilan (T : Tab, @N : Entier, nb : Entier)"
+          "text": "(T : Tab, @N : Entier, nb : Entier)"
         },
         {
           "id": "d",
-          "text": "Procédure Bilan (@T : Tab, N : Entier, @nb : Entier)"
+          "text": "(@T : Tab, N : Entier, @nb : Entier)"
         }
       ],
       "correctOption": "b",

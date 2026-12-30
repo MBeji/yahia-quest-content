@@ -7,7 +7,7 @@
   "displayOrder": 4,
   "questions": [
     {
-      "prompt": "On exécute ce programme.\n```python\na = dict(nom = 'Ali', naissance = dict(aa = 2008))\nb = dict(nom = a['nom'], naissance = a['naissance'])\nb['naissance']['aa'] = 2007\nb['naissance'] = dict(aa = 2000)\nb['naissance']['aa'] = 2001\nprint(a['naissance']['aa'], b['naissance']['aa'])\n```\nQu'affiche-t-il ?",
+      "prompt": "On exécute ce programme.\n```python\na = dict(nom = 'Ali',\n         naissance = dict(aa = 2008))\nb = dict(nom = a['nom'],\n         naissance = a['naissance'])\nb['naissance']['aa'] = 2007\nb['naissance'] = dict(aa = 2000)\nb['naissance']['aa'] = 2001\nprint(a['naissance']['aa'],\n      b['naissance']['aa'])\n```\nQu'affiche-t-il ?",
       "options": [
         {
           "id": "a",
@@ -27,31 +27,31 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "b reçoit la fiche date de a, sans copie : écrire 2007 la modifie aussi pour a. Ensuite b['naissance'] = dict(…) donne à b une nouvelle date : les écritures suivantes ne touchent plus celle de a. L'écran affiche 2007 2001 ✓. 2008 suppose une copie dès le départ, et 2001 pour a suppose que la date reste partagée jusqu'au bout.",
+      "explanation": "b reçoit la fiche date de a, sans copie : écrire 2007 la modifie aussi pour a. Ensuite b['naissance'] = dict(…) donne à b une nouvelle date : les écritures suivantes ne touchent plus celle de a. L'écran affiche 2007 2001 ✓. 2008 suppose une copie dès le départ, et 2001 pour a suppose que la date reste partagée jusqu'au bout. La réponse 2007 2000 oublie la dernière affectation.",
       "difficulty": 3
     },
     {
-      "prompt": "T est un vecteur de fiches Inscrit (nom, naissance), où naissance a les champs jj, mm, aa. Les indices partent de 0. Quelle instruction range 2008 dans l'année de naissance du deuxième inscrit ?",
+      "prompt": "T contient N = 4 fiches Inscrit (nom, naissance) ; naissance a les champs jj, mm, aa. Les années sont 2008, 2007, 2008 et 2006, et les jours et les mois sont tous différents. On veut compter les inscrits nés la même année que T[0], sans compter T[0].\n```python\nnb = 0\nfor i in range(1, N):\n    if ...:\n        nb = nb + 1\n```\nQuelle condition remplace les points de suspension ?",
       "options": [
         {
           "id": "a",
-          "text": "T[1]['aa'] = 2008"
+          "text": "\n```python\n(T[i]['naissance']['aa']\n    == T[0]['naissance']['aa'])\n```\n"
         },
         {
           "id": "b",
-          "text": "T[1]['naissance']['aa'] = 2008"
+          "text": "\n```python\nT[i]['aa'] == T[0]['aa']\n```\n"
         },
         {
           "id": "c",
-          "text": "T['naissance'][1]['aa'] = 2008"
+          "text": "\n```python\nT[i]['naissance'] == T[0]['naissance']\n```\n"
         },
         {
           "id": "d",
-          "text": "T[2]['naissance']['aa'] = 2008"
+          "text": "\n```python\n(T[i]['naissance']['aa']\n    == T[i - 1]['naissance']['aa'])\n```\n"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Le deuxième inscrit est T[1]. Son champ naissance est une fiche, et aa est un champ de cette fiche : T[1]['naissance']['aa'] = 2008 ✓. T[1]['aa'] saute le niveau naissance. T['naissance'] traite le tableau comme une fiche. T[2] est le troisième inscrit.",
+      "correctOption": "a",
+      "explanation": "L'année est le champ aa de la fiche naissance, et chaque inscrit se compare à T[0] : T[2] seul convient, nb vaut 1 ✓. T[i]['aa'] n'existe pas. Comparer les deux fiches naissance compare aussi le jour et le mois : nb reste à 0. Comparer à l'inscrit précédent donne aussi 0 ici.",
       "difficulty": 3
     },
     {

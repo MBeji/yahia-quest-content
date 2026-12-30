@@ -55,31 +55,34 @@
       "difficulty": 1
     },
     {
-      "prompt": "La fiche e1 a deux champs, nom et moy. Quel code Python fait de e2 une copie de e1, dans une fiche séparée ?",
+      "type": "ordering",
+      "prompt": "Le type Classe a un champ delegue de type Eleve. Le type Eleve a un champ naissance de type Date.\nDans quel ordre déclarer ces trois nouveaux types ?",
       "options": [
         {
           "id": "a",
-          "text": "\n```python\ne2 = e1\n```\n"
+          "text": "Le type Eleve"
         },
         {
           "id": "b",
-          "text": "\n```python\ne2 = dict(nom = str, moy = float)\ne2['nom'] = e1['nom']\ne2['moy'] = e1['moy']\n```\n"
+          "text": "Le type Classe"
         },
         {
           "id": "c",
-          "text": "\n```python\ne2 = dict(nom = str, moy = float)\ne1['nom'] = e2['nom']\ne1['moy'] = e2['moy']\n```\n"
-        },
-        {
-          "id": "d",
-          "text": "\n```python\ne2 = dict(nom = str, moy = float)\ne2 = e1\n```\n"
+          "text": "Le type Date"
         }
       ],
-      "correctOption": "b",
-      "explanation": "On crée une seconde fiche, puis on recopie chaque champ de e1 vers e2 ✓. e2 = e1 ne copie rien : les deux noms désignent la même fiche, même si une fiche a été créée juste avant. Le code qui écrit dans e1 copie dans le mauvais sens et détruit les valeurs de e1.",
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Un type utilisé par un champ doit être déjà déclaré. Eleve a besoin de Date, et Classe a besoin d'Eleve : on déclare Date, puis Eleve, puis Classe ✓.",
       "difficulty": 1
     },
     {
-      "prompt": "Dans ce programme, l'utilisateur tape 12.\n```python\ne = dict(nom = str, moy = float)\ne['moy'] = input('Moyenne : ')\nprint(e['moy'] * 2)\n```\nQu'affiche la dernière ligne ?",
+      "prompt": "Dans ce programme, l'utilisateur tape 12.\n```python\ne = dict(nom = str, moy = float)\ne['moy'] = input('Moyenne : ')\nprint(e['moy'] + e['moy'])\n```\nQu'affiche la dernière ligne ?",
       "options": [
         {
           "id": "a",
@@ -99,31 +102,31 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "input rend la chaîne '12', et une chaîne multipliée par 2 est répétée : l'écran affiche 1212 ✓. La valeur 24 ou 24.0 suppose que le champ contient un nombre : le float écrit dans dict ne convertit rien. Python accepte de multiplier une chaîne par un entier, il n'y a donc pas d'erreur. Il fallait écrire float(input('Moyenne : ')).",
+      "explanation": "input rend la chaîne '12', et + entre deux chaînes les met bout à bout : l'écran affiche 1212 ✓. La valeur 24 ou 24.0 suppose que le champ contient un nombre : le float écrit dans dict ne convertit rien. Il n'y a pas d'erreur, car les deux termes sont des chaînes. Il fallait écrire float(input('Moyenne : ')).",
       "difficulty": 1
     },
     {
-      "prompt": "T est un vecteur de deux fiches : T[0]['moy'] vaut 12 et T[1]['moy'] vaut 15. On exécute :\n```python\ndef Raz(f):\n    f['moy'] = 0\n\nRaz(T[1])\nprint(T[0]['moy'], T[1]['moy'])\n```\nQu'affiche ce code ?",
+      "prompt": "T est un vecteur de N fiches d'étudiants (nom, moy). Quel code range dans moy la moyenne des champs moy des N fiches ?",
       "options": [
         {
           "id": "a",
-          "text": "12 15"
+          "text": "\n```python\ns = 0\nfor i in range(N):\n    s = s + T[i]['moy']\nmoy = s / N\n```\n"
         },
         {
           "id": "b",
-          "text": "12 0"
+          "text": "\n```python\nfor i in range(N):\n    s = 0\n    s = s + T[i]['moy']\nmoy = s / N\n```\n"
         },
         {
           "id": "c",
-          "text": "0 0"
+          "text": "\n```python\ns = 0\nfor i in range(N):\n    s = s + T[i]['moy'] / N\nmoy = s / N\n```\n"
         },
         {
           "id": "d",
-          "text": "0 15"
+          "text": "\n```python\ns = 0\nfor i in range(N):\n    s = T[i]['moy']\nmoy = s / N\n```\n"
         }
       ],
-      "correctOption": "b",
-      "explanation": "T[1] est une fiche, donc un dictionnaire : la procédure la reçoit par référence et met son champ moy à 0. T[0] est une autre fiche, qui n'est pas passée en paramètre : l'écran affiche 12 0 ✓. 12 15 suppose que la procédure travaille sur une copie. 0 0 modifie toutes les cases, et 0 15 se trompe de case, car les indices partent de 0.",
+      "correctOption": "a",
+      "explanation": "Le cumul s part de 0 avant la boucle, reçoit la moyenne de chaque fiche, puis on divise une seule fois par N ✓. Remis à 0 à chaque tour, ou remplacé à chaque tour, s ne garde que la dernière fiche. Diviser dans la boucle puis après la boucle divise deux fois par N.",
       "difficulty": 2
     },
     {
@@ -131,11 +134,11 @@
       "options": [
         {
           "id": "a",
-          "text": "\n```python\nwhile e['sexe'] != 'F' or e['sexe'] != 'M':\n    e['sexe'] = input('F/M')\n```\n"
+          "text": "\n```python\nwhile e['sexe'] != 'F' or e['sexe'] != 'M':\n    e['sexe'] = input()\n```\n"
         },
         {
           "id": "b",
-          "text": "\n```python\nwhile e['sexe'] == 'F' or e['sexe'] == 'M':\n    e['sexe'] = input()\n```\n"
+          "text": "\n```python\nwhile e['sexe'] == 'F' and e['sexe'] == 'M':\n    e['sexe'] = input()\n```\n"
         },
         {
           "id": "c",
@@ -147,7 +150,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Une valeur est refusée quand elle est différente de F et aussi différente de M ✓. Avec or, la condition est vraie même pour F, qui est bien différent de M : la boucle ne s'arrête jamais. La condition avec == redemande justement les bonnes valeurs. Avec if, on ne redemande qu'une fois.",
+      "explanation": "Une valeur est refusée quand elle est différente de F et aussi différente de M ✓. Avec or, la condition est vraie même pour F, qui est bien différent de M : la boucle ne s'arrête jamais. Avec == et and, la condition n'est jamais vraie, car le champ ne vaut pas F et M à la fois : rien n'est redemandé. Avec if, on ne redemande qu'une fois.",
       "difficulty": 2
     }
   ]

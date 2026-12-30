@@ -125,6 +125,7 @@ print(j['nom'], j['annee'], j['points'])
 
 ::: propriete
 En Python, le nom du champ s'écrit **entre apostrophes, entre crochets** : `j['points']`. Écrire `j.points` ou `j[points]` provoque une erreur.
+Dans `dict(…)`, au contraire, le nom du champ s'écrit sans apostrophes.
 Cas limite : les bornes 1 et 4 sont comprises, elles sont donc acceptées.
 :::
 
@@ -236,7 +237,7 @@ print(j['points'], k['points'])
 **Erreur : écrire `k = j` pour copier.** L'algorithme dit `k ← j`, et on le traduit mot à mot. Mais en Python, il n'y a alors qu'une seule fiche : après `k['points'] = k['points'] + 2`, `print(j['points'], k['points'])` affiche `14.5 14.5`. La fiche originale est modifiée. Il faut recopier champ par champ.
 :::
 
-Attention à un champ qui est lui-même une fiche : `b['naissance'] = a['naissance']` partage la même date. On recopie aussi jj, mm et aa un par un.
+Si a et b sont deux fiches de type Inscrit, `b['naissance'] = a['naissance']` ne copie pas la date : elles la partagent. On recopie aussi jj, mm et aa un par un.
 
 Une fiche peut aussi être un **paramètre**. La procédure Bonifier ajoute 2 points à la fiche reçue :
 
@@ -337,23 +338,10 @@ for i in range(N):
 Dans un vecteur d'enregistrements, les indices vont de 0 à N − 1, on écrit `T[i]['champ']`, et chaque case reçoit sa propre fiche par `T[i] = dict(…)`.
 :::
 
-## 📊 Traiter tout le tournoi : saisir, compter, pourcentage
+## 📊 Saisir toutes les fiches : une procédure
 
-Le comité veut saisir toutes les fiches, puis connaître la part des joueurs de 3ᵉ année.
-Comment découper ce travail en modules ?
-
-```
-Algorithme Tournoi
-DEBUT
-    Répéter
-        Ecrire ("Nombre de joueurs : ") ; Lire (N)
-    Jusqu'à (N ≥ 2) Et (N ≤ 40)
-    Saisir (T, N)
-    nb ← Compter (T, N, 3)
-    p ← nb * 100 / N
-    Ecrire (nb, " joueur(s) de 3ème année : ", p, " %")
-FIN
-```
+Avant le tournoi, l'arbitre doit taper le nom, l'année et les points de chacun des N joueurs.
+Comment écrire une seule fois la saisie, et garder les fiches après l'appel ?
 
 ```
 Procédure Saisir (@T : Tab, N : Entier)
@@ -368,6 +356,45 @@ DEBUT
 FIN
 ```
 
+| Objet | Type/Nature |
+| ----- | ----------- |
+| i     | Entier      |
+
+```python
+def Saisir(T, N):
+    for i in range(N):
+        T[i] = dict(nom = str, annee = int, points = float)
+        T[i]['nom'] = input('Nom : ')
+        T[i]['annee'] = int(input('Année : '))
+        while T[i]['annee'] < 1 or T[i]['annee'] > 4:
+            T[i]['annee'] = int(input('Année : '))
+        T[i]['points'] = float(input('Points : '))
+```
+
+::: exemple Appeler Saisir(T, 2)
+
+1. Au tour i = 0, la procédure crée la fiche T[0], puis lit ses trois champs.
+2. Au tour i = 1, elle fait de même pour T[1].
+3. À la sortie, le programme principal retrouve les deux fiches dans T : le tableau est passé par référence.
+
+:::
+
+::: verifie À toi : ajouter un contrôle
+Un nom vide doit être refusé. Quelles lignes Python ajouter dans la boucle, après la lecture du nom ?
+
+---
+
+`while T[i]['nom'] == '':` puis, en retrait, `T[i]['nom'] = input('Nom : ')` : on redemande tant que la valeur est refusée, pour la fiche du tour en cours.
+:::
+
+::: retenir
+Saisir crée et remplit les fiches une à une ; le vecteur est modifié, d'où `@` dans l'en-tête algorithmique.
+:::
+
+## 🧮 Compter et donner un pourcentage
+
+Les fiches sont saisies. Le comité veut la part des joueurs de 3ᵉ année. Comment compter les fiches qui vérifient un critère ?
+
 ```
 Fonction Compter (T : Tab, N, a : Entier) : Entier
 DEBUT
@@ -381,17 +408,25 @@ DEBUT
 FIN
 ```
 
+| Objet | Type/Nature |
+| ----- | ----------- |
+| i, nb | Entier      |
+
+L'algorithme principal :
+
+```
+Répéter
+    Ecrire ("Nombre de joueurs : ") ; Lire (N)
+Jusqu'à (N ≥ 2) Et (N ≤ 40)
+Saisir (T, N)
+nb ← Compter (T, N, 3)
+p ← nb * 100 / N
+```
+
+En Python, avec la procédure Saisir de la section précédente :
+
 ```python
 from numpy import array
-
-def Saisir(T, N):
-    for i in range(N):
-        T[i] = dict(nom = str, annee = int, points = float)
-        T[i]['nom'] = input('Nom : ')
-        T[i]['annee'] = int(input('Année : '))
-        while T[i]['annee'] < 1 or T[i]['annee'] > 4:
-            T[i]['annee'] = int(input('Année : '))
-        T[i]['points'] = float(input('Points : '))
 
 def Compter(T, N, a):
     nb = 0
@@ -413,22 +448,13 @@ print(nb, 'joueur(s) de 3ème année :', p, '%')
 ::: exemple Exécuter avec les quatre joueurs du tableau
 
 1. L'utilisateur tape 1, puis 50, puis 4 : 1 et 50 sont refusés, N vaut 4.
-2. `Saisir(T, 4)` crée et remplit T[0] à T[3].
-3. `Compter(T, 4, 3)` part de nb = 0. T[0] et T[2] sont en 3ᵉ année : la fonction retourne 2.
-4. `p = nb * 100 / N` donne 2 × 100 / 4, soit 50.0.
+2. `Saisir(T, 4)` remplit T[0] à T[3].
+3. `Compter(T, 4, 3)` retourne 2 (T[0] et T[2]), et p vaut 2 × 100 / 4, soit 50.0.
 
 :::
 
 ::: methode
-**Traiter un vecteur d'enregistrements.**
-
-1. Contrôler N à la saisie.
-2. Créer le tableau, puis une fiche dans chaque case.
-3. Parcourir les indices de 0 à N − 1 : `for i in range(N)`.
-4. Compter : partir de 0 et ajouter 1 à chaque fiche qui vérifie le critère. Le pourcentage est `nb * 100 / N`.
-5. Déclarer le tableau avec `@` quand la procédure doit le modifier.
-
-Cas limite : un comptage peut valoir 0. Avant de diviser par nb, par exemple pour une moyenne, on teste nb ≠ 0.
+**Compter :** partir de nb = 0, parcourir les indices de 0 à N − 1, ajouter 1 à chaque fiche qui vérifie le critère. Pourcentage : `nb * 100 / N`. Cas limite : un comptage peut valoir 0. Avant de diviser par nb, par exemple pour une moyenne, on teste nb ≠ 0.
 :::
 
 ::: verifie À toi : changer de critère
@@ -440,7 +466,7 @@ On remplace `if T[i]['annee'] == a:` par `if T[i]['points'] >= 10:` : le critèr
 :::
 
 ::: retenir
-Saisir modifie le vecteur (`@`), Compter part de 0 et parcourt les N fiches, et le pourcentage vaut `nb * 100 / N`.
+On compte en partant de 0, fiche par fiche, et le pourcentage vaut `nb * 100 / N`.
 :::
 
 ## 🔎 Chercher dans un vecteur : s'arrêter au bon endroit

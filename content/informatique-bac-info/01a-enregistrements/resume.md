@@ -5,5 +5,6 @@
 - **Enregistrement imbriqué** : un champ peut être un enregistrement, déclaré avant celui qui le contient ; `ins.naissance.aa`, soit `ins['naissance']['aa']`.
 - **Copier et passer en paramètre** : `k ← j` recopie tous les champs, mais en Python `k = j` donne deux noms à la même fiche : on recopie champ par champ (champs imbriqués compris). Une fiche en paramètre est modifiée chez l'appelant en Python ; en algorithmique, on le signale par `@`.
 - **Vecteur d'enregistrements** : `Tableau de 40 Joueur`, indices de 0 à N − 1, champ `T[i]['champ']`. En Python : `T = array([dict()] * N)`, puis `T[i] = dict(…)` dans la boucle, sinon une seule fiche est répétée.
-- **Traiter le vecteur** : une procédure saisit les fiches (`@` sur le vecteur), une fonction compte en partant de 0, et le pourcentage vaut `nb * 100 / N` ; on teste nb ≠ 0 avant de diviser par nb.
+- **Saisir les fiches** : une procédure crée et remplit les fiches une à une ; `@` sur le vecteur dans l'en-tête algorithmique.
+- **Compter** : partir de 0, parcourir les N fiches ; pourcentage `nb * 100 / N` ; on teste nb ≠ 0 avant de diviser par nb.
 - **Recherche dans un vecteur** : `while i < N and T[i]['champ'] != valeur`, avec le test `i < N` en premier. À la sortie, i < N signifie trouvé, i = N signifie absent ; la première fiche rencontrée l'emporte.
