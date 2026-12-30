@@ -27,7 +27,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Que permet le processus de partitionnement dans la méthode du tri rapide ?",
+      "prompt": "Que permet le processus de partitionnement dans la méthode du tri rapide ? (hors programme actuel)",
       "options": [
         {
           "id": "a",
@@ -47,7 +47,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "On partitionne le tableau [12, 5, 20, 9, 3, 15] avec le pivot 12, sa première valeur. Lequel de ces tableaux respecte le résultat d'une partition ?",
+      "prompt": "On partitionne le tableau [12, 5, 20, 9, 3, 15] avec le pivot 12, sa première valeur. Lequel de ces tableaux respecte le résultat d'une partition ? (hors programme actuel)",
       "options": [
         {
           "id": "a",
@@ -67,11 +67,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Dans [9, 5, 3, 12, 20, 15], toutes les valeurs à gauche de 12 lui sont inférieures et toutes celles à droite lui sont supérieures ✓. Les côtés ne sont pas triés, et c'est normal. Dans les autres tableaux, une valeur est du mauvais côté du pivot.",
+      "explanation": "Dans [9, 5, 3, 12, 20, 15], toutes les valeurs à gauche de 12 lui sont inférieures et toutes celles à droite lui sont supérieures ✓. Les côtés ne sont pas triés, et c'est normal. [3, 5, 12, 9, 15, 20] laisse 9 à droite de 12, [9, 5, 20, 12, 3, 15] laisse 20 à gauche et 3 à droite, et [3, 5, 9, 15, 12, 20] laisse 15 à gauche de 12.",
       "difficulty": 2
     },
     {
-      "prompt": "Après la partition d'un tableau de 9 éléments dans le tri rapide, le pivot est en case 4. Quelles sont les tailles des deux sous-tableaux qu'il reste à trier ?",
+      "prompt": "Après la partition d'un tableau T[0..8] dans le tri rapide, le pivot est en case 3. Quelles sont les tailles des deux sous-tableaux qu'il reste à trier ? (hors programme actuel)",
       "options": [
         {
           "id": "a",
@@ -91,23 +91,23 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Les cases 1 à 3 forment le côté gauche (3 éléments) et les cases 5 à 9 le côté droit (5 éléments). Le pivot, à sa place, n'est plus trié : 3 + 1 + 5 = 9 ✓. L'erreur typique est de garder le pivot dans l'un des côtés.",
+      "explanation": "Les cases 0 à 2 forment le côté gauche (3 éléments) et les cases 4 à 8 le côté droit (5 éléments). Le pivot, à sa place, n'est plus trié : 3 + 1 + 5 = 9 ✓. L'erreur typique est de garder le pivot dans l'un des côtés.",
       "difficulty": 2
     },
     {
-      "prompt": "Chaque fonction Fact reçoit n de type octet et doit rendre n!. Quel algorithme calcule la factorielle ?",
+      "prompt": "Chaque fonction Fact reçoit n de type octet et doit rendre n!. Quel algorithme calcule la factorielle ?\n\nNotation de l'époque : octet s'écrit aujourd'hui Entier ; FN Fact (…) s'écrit Fact (…) ; « Fact ← x » s'écrit Retourner x.",
       "options": [
         {
           "id": "a",
-          "text": "Si n = 0 Alors Fact ← n\nSinon Fact ← n * FN Fact (n − 1)\nFin Si"
+          "text": "```\nSi n = 0 Alors Fact ← n\nSinon Fact ← n * FN Fact (n − 1)\nFin Si\n```"
         },
         {
           "id": "b",
-          "text": "Si n > 1 Alors Fact ← n * FN Fact (n − 1)\nFin Si"
+          "text": "```\nSi n > 1 Alors Fact ← n * FN Fact (n − 1)\nFin Si\n```"
         },
         {
           "id": "c",
-          "text": "F ← 1\nPour i de 2 à n Faire F ← F * i\nFin Pour\nFact ← F"
+          "text": "```\nF ← 1\nPour i de 2 à n Faire F ← F * i\nFin Pour\nFact ← F\n```"
         }
       ],
       "correctOption": "c",
@@ -115,7 +115,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans le problème des tours de Hanoï, quel est le nombre minimal de déplacements nécessaire pour amener n disques à l'état final ?",
+      "prompt": "Dans le problème des tours de Hanoï, quel est le nombre minimal de déplacements nécessaire pour amener n disques à l'état final ? (hors programme actuel)",
       "options": [
         {
           "id": "a",

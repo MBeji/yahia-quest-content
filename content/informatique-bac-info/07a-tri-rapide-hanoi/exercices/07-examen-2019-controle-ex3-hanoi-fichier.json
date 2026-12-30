@@ -11,23 +11,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Deplacement = Enregistrement\n   Depart, Arrivee : Caractère\nFin"
+          "text": "```\nDeplacement = Enregistrement\n   Depart, Arrivee : Caractère\nFin\n```"
         },
         {
           "id": "b",
-          "text": "Deplacement = Enregistrement\n   Depart : Caractère\nFin"
+          "text": "```\nDeplacement = Enregistrement\n   Depart, Arrivee : Entier\nFin\n```"
         },
         {
           "id": "c",
-          "text": "Deplacement = Enregistrement\n   Depart, Arrivee : Tableau de Booléen\nFin"
+          "text": "```\nDeplacement = Enregistrement\n   Depart, Arrivee : Tableau de Booléen\nFin\n```"
         },
         {
           "id": "d",
-          "text": "Deplacement = Tableau [1..2] de Fichier de Caractère"
+          "text": "```\nDeplacement = Tableau de 2\nFichier de Caractère\n```"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un déplacement réunit deux informations nommées, de type caractère : un enregistrement à deux champs ✓. Un seul champ perd la tour d'arrivée. Des booléens ne peuvent pas désigner l'une des trois tours. Un tableau de fichiers n'est pas un enregistrement.",
+      "explanation": "Un déplacement réunit deux informations nommées, de type caractère : un enregistrement à deux champs ✓. Des entiers ou des booléens ne peuvent pas contenir le caractère qui désigne une tour. Un tableau de fichiers n'est pas un enregistrement.",
       "difficulty": 1
     },
     {
@@ -55,27 +55,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nPour sauvegarder les déplacements des tours de Hanoï, on utilise le fichier d'enregistrements Deplace.dat, de nom logique F. F est créé et ouvert par le programme appelant, et passé à la procédure par variable. e est un enregistrement aux champs Depart et Arrivee. Quel bloc remplace l'instruction Ecrire à l'écran ?",
+      "prompt": "```\n0) DEF PROC Hanoi (N : entier ;\n      D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \",\n              D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n```\n\nPour sauvegarder les déplacements des tours de Hanoï, on utilise le fichier d'enregistrements Deplace.dat, de nom logique F. F est créé et ouvert par le programme appelant, et passé à la procédure par variable. e est un enregistrement aux champs Depart et Arrivee. Quel bloc remplace l'instruction Ecrire à l'écran ? (hors programme actuel)\n\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; PROC Hanoi (…) s'écrit Hanoi (…) ; « passé par variable » s'écrit « passé par référence (@) ».",
       "options": [
         {
           "id": "a",
-          "text": "e.Depart ← A\ne.Arrivee ← D\nEcrire (F, e)"
+          "text": "```\ne.Depart ← A\ne.Arrivee ← D\nEcrire (F, e)\n```"
         },
         {
           "id": "b",
-          "text": "e.Depart ← D\ne.Arrivee ← A\nEcrire (F, e)"
+          "text": "```\ne.Depart ← D\ne.Arrivee ← A\nEcrire (F, e)\n```"
         },
         {
           "id": "c",
-          "text": "Recréer (F)\ne.Depart ← D ; e.Arrivee ← A\nEcrire (F, e)"
+          "text": "```\nOuvrir (\"Deplace.dat\", F, \"wb\")\ne.Depart ← D ; e.Arrivee ← A\nEcrire (F, e)\n```"
         },
         {
           "id": "d",
-          "text": "e.Depart ← D\ne.Arrivee ← Inter\nEcrire (F, e)"
+          "text": "```\ne.Depart ← D\ne.Arrivee ← Inter\nEcrire (F, e)\n```"
         }
       ],
       "correctOption": "b",
-      "explanation": "On range les tours D et A dans les champs, puis on écrit l'enregistrement à la suite dans F ✓. Recréer à chaque déplacement efface les précédents : un seul resterait. Échanger D et A inverse le sens du déplacement. Inter n'est pas la tour d'arrivée de ce coup.",
+      "explanation": "On range les tours D et A dans les champs, puis on écrit l'enregistrement à la suite dans F ✓. Ouvrir en mode \"wb\" à chaque déplacement efface les précédents : un seul resterait. Échanger D et A inverse le sens du déplacement. Inter n'est pas la tour d'arrivée de ce coup.",
       "difficulty": 2
     },
     {
@@ -83,27 +83,27 @@
       "options": [
         {
           "id": "a",
-          "text": "Recréer (F)\nTant que Non Fin_fichier (F) Faire\n   Lire (F, e) ; Ecrire (e.Depart, e.Arrivee)\nFin Tant que"
+          "text": "```\nOuvrir (\"Deplace.dat\", F, \"wb\")\nTant que Non Fin_fichier (F) Faire\n    Lire (F, e)\n    Ecrire (e.Depart, e.Arrivee)\nFin Tant que\n```"
         },
         {
           "id": "b",
-          "text": "Ouvrir (F)\nTant que Fin_fichier (F) Faire\n   Lire (F, e) ; Ecrire (e.Depart, e.Arrivee)\nFin Tant que"
+          "text": "```\nOuvrir (\"Deplace.dat\", F, \"rb\")\nTant que Fin_fichier (F) Faire\n    Lire (F, e)\n    Ecrire (e.Depart, e.Arrivee)\nFin Tant que\n```"
         },
         {
           "id": "c",
-          "text": "Ouvrir (F)\nTant que Non Fin_fichier (F) Faire\n   Lire (F, e) ; Ecrire (e.Depart, e.Arrivee)\nFin Tant que"
+          "text": "```\nOuvrir (\"Deplace.dat\", F, \"rb\")\nTant que Non Fin_fichier (F) Faire\n    Lire (F, e)\n    Ecrire (e.Depart, e.Arrivee)\nFin Tant que\n```"
         },
         {
           "id": "d",
-          "text": "Ouvrir (F)\nLire (F, e)\nEcrire (e.Depart, e.Arrivee)"
+          "text": "```\nOuvrir (\"Deplace.dat\", F, \"rb\")\nLire (F, e)\nEcrire (e.Depart, e.Arrivee)\n```"
         }
       ],
       "correctOption": "c",
-      "explanation": "Ouvrir replace le pointeur au début sans rien effacer, puis on lit et on affiche tant que la fin n'est pas atteinte ✓. Recréer vide le fichier. La condition sans « Non » est fausse dès le début d'un fichier rempli. Une seule lecture n'affiche que le premier déplacement.",
+      "explanation": "Ouvrir en mode \"rb\" place la lecture au début sans rien effacer, puis on lit et on affiche tant que la fin n'est pas atteinte ✓. Le mode \"wb\" vide le fichier. La condition sans « Non » est fausse dès le début d'un fichier rempli. Une seule lecture n'affiche que le premier déplacement.",
       "difficulty": 2
     },
     {
-      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nChaque déplacement affiché est enregistré dans un fichier, dans le même ordre. Pour l'appel Hanoi (3, 'D', 'A', 'I'), quel est le quatrième enregistrement (départ, arrivée) ?",
+      "prompt": "```\n0) DEF PROC Hanoi (N : entier ;\n      D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \",\n              D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n```\n\nChaque déplacement affiché est enregistré dans un fichier, dans le même ordre. Pour l'appel Hanoi (3, 'D', 'A', 'I'), quel est le quatrième enregistrement (départ, arrivée) ? (hors programme actuel)\n\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; PROC Hanoi (…) s'écrit Hanoi (…).",
       "options": [
         {
           "id": "a",
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nUn élève enregistre les déplacements dans un fichier. Il place par erreur le bloc qui enregistre le déplacement (D, A) après les deux appels récursifs, au lieu d'entre les deux. Pour l'appel Hanoi (2, 'D', 'A', 'I'), quel est le contenu du fichier, du premier au dernier enregistrement ?",
+      "prompt": "```\n0) DEF PROC Hanoi (N : entier ;\n      D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \",\n              D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n```\n\nUn élève enregistre les déplacements dans un fichier. Il place par erreur le bloc qui enregistre le déplacement (D, A) après les deux appels récursifs, au lieu d'entre les deux. Pour l'appel Hanoi (2, 'D', 'A', 'I'), quel est le contenu du fichier, du premier au dernier enregistrement ? (hors programme actuel)\n\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; PROC Hanoi (…) s'écrit Hanoi (…).",
       "options": [
         {
           "id": "a",
@@ -152,7 +152,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nChaque déplacement affiché est enregistré à la suite dans un fichier. Le programme appelant crée ce fichier une seule fois, puis lance Hanoi (4, 'D', 'A', 'I') et ensuite Hanoi (3, 'A', 'D', 'I'). Combien d'enregistrements contient-il à la fin ?",
+      "prompt": "```\n0) DEF PROC Hanoi (N : entier ;\n      D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \",\n              D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n```\n\nChaque déplacement affiché est enregistré à la suite dans un fichier. Le programme appelant crée ce fichier une seule fois, puis lance Hanoi (4, 'D', 'A', 'I') et ensuite Hanoi (3, 'A', 'D', 'I'). Combien d'enregistrements contient-il à la fin ? (hors programme actuel)\n\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; PROC Hanoi (…) s'écrit Hanoi (…).",
       "answerKey": {
         "value": 22,
         "unit": "enregistrements"

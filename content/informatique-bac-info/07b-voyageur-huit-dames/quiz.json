@@ -50,31 +50,31 @@
       "difficulty": 1
     },
     {
-      "prompt": "Cinq dames sont placées selon T = (1, 3, 5, 2, 4), où T[i] est la colonne de la dame de la ligne i. Dans quelle colonne se trouve la dame de la ligne 5 ?",
+      "prompt": "Cinq dames sont placées selon T = (0, 2, 4, 1, 3), où T[i] est la colonne de la dame de la ligne i (indices à partir de 0). Dans quelle colonne se trouve la dame de la ligne 4 ?",
       "options": [
         {
           "id": "a",
-          "text": "1"
+          "text": "0"
         },
         {
           "id": "b",
-          "text": "2"
+          "text": "1"
         },
         {
           "id": "c",
-          "text": "4"
+          "text": "3"
         },
         {
           "id": "d",
-          "text": "5"
+          "text": "4"
         }
       ],
       "correctOption": "c",
-      "explanation": "T[5] = 4 : la dame de la ligne 5 est dans la colonne 4 ✓. La valeur 1 est T[1], la colonne de la ligne 1. La valeur 2 est T[4]. La valeur 5 est T[3], et c'est aussi le numéro de la ligne demandée, d'où la confusion entre ligne et colonne.",
+      "explanation": "T[4] = 3 : la dame de la ligne 4 est dans la colonne 3 ✓. La valeur 0 est T[0], la colonne de la ligne 0. La valeur 1 est T[3]. La valeur 4 est T[2], et c'est aussi le numéro de la ligne demandée, d'où la confusion entre ligne et colonne.",
       "difficulty": 1
     },
     {
-      "prompt": "Pour quatre dames, la ligne 3 n'a aucune case libre. Que fait le retour sur trace ?",
+      "prompt": "Pour quatre dames, la ligne 2 n'a aucune case libre (lignes numérotées à partir de 0). Que fait le retour sur trace ?",
       "options": [
         {
           "id": "a",
@@ -82,19 +82,19 @@
         },
         {
           "id": "b",
-          "text": "Il efface tout le tableau T et recommence à la ligne 1, colonne 1"
+          "text": "Il efface tout le tableau T et recommence à la ligne 0, colonne 0"
         },
         {
           "id": "c",
-          "text": "Il pose quand même une dame sur une case menacée de la ligne 3"
+          "text": "Il pose quand même une dame sur une case menacée de la ligne 2"
         },
         {
           "id": "d",
-          "text": "Il revient à la ligne 2 pour y essayer la colonne libre suivante"
+          "text": "Il revient à la ligne 1 pour y essayer la colonne libre suivante"
         }
       ],
       "correctOption": "d",
-      "explanation": "Une impasse n'abandonne que la dernière décision : on revient à la ligne 2 et on essaie la colonne libre suivante, ou l'on remonte encore s'il n'y en a plus ✓. Conclure à l'absence de solution est faux, car d'autres branches restent à explorer. Recommencer à zéro refait un travail déjà fait. Poser une dame sur une case menacée violerait la contrainte.",
+      "explanation": "Une impasse n'abandonne que la dernière décision : on revient à la ligne 1 et on essaie la colonne libre suivante, ou l'on remonte encore s'il n'y en a plus ✓. Conclure à l'absence de solution est faux, car d'autres branches restent à explorer. Recommencer à zéro refait un travail déjà fait. Poser une dame sur une case menacée violerait la contrainte.",
       "difficulty": 2
     },
     {

@@ -2,79 +2,79 @@
   "title": "Test de compréhension ⭐ : Tri rapide, Hanoï et comptage",
   "questions": [
     {
-      "prompt": "Dans le tri rapide, que fait-on une fois le pivot placé à sa place définitive ?",
+      "prompt": "La partition de T[0..8] vient de se terminer : le pivot est en case 3. Que sait-on à coup sûr ?",
       "options": [
         {
           "id": "a",
-          "text": "On recommence la partition sur le tableau entier, pivot compris"
+          "text": "Les cases 0 à 2 sont déjà triées"
         },
         {
           "id": "b",
-          "text": "On trie de la même façon le côté gauche puis le côté droit"
+          "text": "T[3] est à sa place définitive"
         },
         {
           "id": "c",
-          "text": "On fusionne le côté gauche et le côté droit en un seul tableau"
+          "text": "Les cases 4 à 8 sont déjà triées"
         },
         {
           "id": "d",
-          "text": "On s'arrête : le tableau est alors entièrement trié"
+          "text": "La valeur de T[0] est la plus petite"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le pivot est définitif, et chaque côté est un sous-tableau plus petit qui reçoit le même traitement : c'est la récursivité ✓. Recommencer sur le tableau entier, pivot compris, ne ferait aucun progrès. La fusion appartient à un autre tri, qui coupe le tableau avant de trier. S'arrêter serait faux, car la partition ne trie pas les côtés : elle sépare seulement les valeurs inférieures ou égales au pivot des valeurs supérieures.",
+      "explanation": "Le pivot est à sa place définitive ✓. Les cases 0 à 2 contiennent des valeurs inférieures ou égales au pivot, et les cases 4 à 8 des valeurs supérieures, mais la partition ne les range pas entre elles. La plus petite valeur peut donc être dans n'importe quelle case de gauche.",
       "difficulty": 1
     },
     {
-      "prompt": "Pour amener n disques du piquet de départ vers le piquet cible, quelle est la première étape de la méthode récursive ?",
+      "prompt": "On veut amener 4 disques du piquet A vers le piquet B, avec un minimum de déplacements. Quel est le tout premier déplacement ?",
       "options": [
         {
           "id": "a",
-          "text": "Déplacer directement le plus grand disque vers le piquet cible"
+          "text": "Le disque 1 de A vers B"
         },
         {
           "id": "b",
-          "text": "Déplacer les n − 1 disques du dessus vers la cible"
+          "text": "Le disque 4 de A vers B"
         },
         {
           "id": "c",
-          "text": "Déplacer tous les disques à la fois vers le piquet intermédiaire"
+          "text": "Le disque 1 de A vers C"
         },
         {
           "id": "d",
-          "text": "Déplacer les n − 1 disques du dessus vers l'intermédiaire"
+          "text": "Le disque 2 de A vers C"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Le grand disque est sous les autres : il ne peut bouger qu'après que les n − 1 disques du dessus ont été garés sur l'intermédiaire ✓. Les poser sur la cible occuperait la place où doit aller le grand disque. Déplacer directement le plus grand disque est impossible tant qu'il est recouvert. Déplacer tous les disques à la fois viole la règle d'un seul disque à la fois.",
-      "difficulty": 1
+      "correctOption": "c",
+      "explanation": "Il faut d'abord garer les 3 petits disques sur C : c'est Hanoï à 3 disques vers C. Ce problème gare à son tour 2 disques sur B, et pour cela le disque 1 va d'abord sur C ✓. Poser le disque 1 sur B est la bonne idée pour 3 disques allant vers B, pas pour 4. Les disques 4 et 2 sont recouverts.",
+      "difficulty": 2
     },
     {
-      "prompt": "Une tour de Hanoï exige 255 déplacements au minimum. Combien de disques comporte-t-elle ?",
+      "prompt": "Une tour de Hanoï exige au minimum 8 191 déplacements. Combien de disques comporte-t-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "7"
+          "text": "12"
         },
         {
           "id": "b",
-          "text": "8"
+          "text": "13"
         },
         {
           "id": "c",
-          "text": "9"
+          "text": "14"
         },
         {
           "id": "d",
-          "text": "127"
+          "text": "4 096"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le minimum est 2ⁿ − 1 : 2ⁿ − 1 = 255 donne 2ⁿ = 256 = 2⁸, donc n = 8 ✓. Avec 7 disques, il faudrait 2⁷ − 1 = 127 déplacements, et avec 9 disques 2⁹ − 1 = 511. La valeur 127 est un nombre de déplacements (celui de 7 disques), pas un nombre de disques.",
+      "explanation": "Le minimum est 2ⁿ − 1 : 2ⁿ − 1 = 8 191 donne 2ⁿ = 8 192 = 2¹³, donc n = 13 ✓. Avec 12 disques, il faudrait 4 095 déplacements, et avec 14 disques 16 383. La valeur 4 096 est la moitié de 8 192 : c'est une puissance de 2, pas un nombre de disques.",
       "difficulty": 1
     },
     {
-      "prompt": "On applique la partition du cours à T = [5, 8, 2, 9, 1, 6] avec le pivot T[1] = 5. Quel tableau obtient-on ?",
+      "prompt": "On applique la partition du cours à T = [5, 8, 2, 9, 1, 6], avec le pivot T[0] = 5. Quel tableau obtient-on ?",
       "options": [
         {
           "id": "a",
@@ -94,31 +94,31 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "i s'arrête sur 8 (case 2) et j sur 1 (case 5) : on les échange, T = [5, 1, 2, 9, 8, 6]. Puis i passe sur 2 et s'arrête sur 9 (case 4), tandis que j recule de la case 4 à la case 3 : les indices se croisent et l'on échange le pivot avec T[3], ce qui donne [2, 1, 5, 9, 8, 6] ✓. Le tableau [9, 1, 2, 5, 8, 6] vient d'un échange avec T[4], dont la valeur 9 est supérieure au pivot. Le tableau [5, 1, 2, 9, 8, 6] oublie l'échange final du pivot. Le tableau [1, 2, 5, 6, 8, 9] est le résultat du tri entier, pas d'une seule partition.",
+      "explanation": "i s'arrête sur 8 (case 1) et j sur 1 (case 4) : on les échange, T = [5, 1, 2, 9, 8, 6]. Puis i passe sur 2 et s'arrête sur 9 (case 3), tandis que j recule de la case 3 à la case 2 : les indices se croisent et l'on échange le pivot avec T[2], ce qui donne [2, 1, 5, 9, 8, 6] ✓. Le tableau [9, 1, 2, 5, 8, 6] vient d'un échange avec T[3], dont la valeur 9 est supérieure au pivot. Le tableau [5, 1, 2, 9, 8, 6] oublie l'échange final du pivot. Le tableau [1, 2, 5, 6, 8, 9] est le résultat du tri entier, pas d'une seule partition.",
       "difficulty": 2
     },
     {
-      "prompt": "Un tri comptage trie T = [2, 0, 2, 1, 2, 0], dont les valeurs sont comprises entre 0 et 2. Que contient occ[0..2] après le décompte ?",
+      "prompt": "Un tri comptage a trouvé occ = [0, 2, 0, 3, 1, 0] pour les valeurs 0 à 5. Pendant la reconstruction de T (indices à partir de 0), dans quelle case est écrit le premier 3 ?",
       "options": [
         {
           "id": "a",
-          "text": "[1, 1, 1]"
+          "text": "La case 1"
         },
         {
           "id": "b",
-          "text": "[2, 1, 3]"
+          "text": "La case 2"
         },
         {
           "id": "c",
-          "text": "[2, 3, 6]"
+          "text": "La case 3"
         },
         {
           "id": "d",
-          "text": "[3, 2, 1]"
+          "text": "La case 5"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le 0 apparaît 2 fois, le 1 une fois et le 2 trois fois : occ = [2, 1, 3], de total 6 = n ✓. Le tableau [1, 1, 1] note seulement la présence de chaque valeur. Le tableau [2, 3, 6] donne des effectifs cumulés (2, puis 2 + 1, puis 2 + 1 + 3), pas des occurrences. Le tableau [3, 2, 1] range les décomptes dans l'ordre d'apparition des valeurs (2, puis 0, puis 1) au lieu de les ranger par valeur.",
+      "explanation": "Les valeurs sont écrites dans l'ordre croissant : d'abord les deux 1, dans les cases 0 et 1, puis le premier 3 dans la case 2 ✓. La case 1 est celle du second 1. La case 3 confond la valeur 3 avec sa position. La case 5 est celle qui suit les trois 3 : c'est là qu'ira le 4.",
       "difficulty": 2
     }
   ]
