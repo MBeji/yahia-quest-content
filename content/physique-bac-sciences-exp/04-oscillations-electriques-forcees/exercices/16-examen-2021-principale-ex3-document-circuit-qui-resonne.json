@@ -1,0 +1,140 @@
+{
+  "title": "🏛️ Bac 2021 principale · Physique, exercice 3 ⭐⭐ : étude d'un document, quand un circuit résonne",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Le document « Quand un circuit résonne… » contient les passages suivants. Lequel confirme que la résonance d'intensité se produit à une fréquence égale à la fréquence propre du circuit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "« par une impulsion brève, des courants de fréquence N₀ sont mis en branle dans le circuit oscillant »"
+        },
+        {
+          "id": "b",
+          "text": "« des excitations répétées à cette fréquence N₀, dite fréquence propre ou fréquence de résonance »"
+        },
+        {
+          "id": "c",
+          "text": "« Le second effet se traduit par sa capacité C, et le premier par sa self-inductance L »"
+        },
+        {
+          "id": "d",
+          "text": "« Cela dépend des pertes d'énergie du circuit oscillant du fait de sa structure »"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La phrase qui réunit les deux noms est décisive : N₀ est à la fois la fréquence propre et la fréquence de résonance, et c'est à N₀ que les courants excités croissent. L'impulsion brève ne décrit que des oscillations libres.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Extrait du document « Quand un circuit résonne… » : « …ces courants oscillants vont croître dans le temps sans limite autre que la destruction d'un élément par fusion ou étincelle (claquage). C'est la résonance. » Quel danger menace le circuit oscillant à la résonance d'intensité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'annulation du courant dans toutes les branches"
+        },
+        {
+          "id": "b",
+          "text": "Un changement de la fréquence propre du circuit"
+        },
+        {
+          "id": "c",
+          "text": "La décharge lente et définitive du générateur d'excitation"
+        },
+        {
+          "id": "d",
+          "text": "La destruction d'un élément par fusion ou par claquage"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le texte annonce une croissance des courants limitée seulement par la destruction d'un élément, par fusion (échauffement) ou par étincelle (claquage).",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Un circuit RLC série est à la résonance d'intensité, à la fréquence N₀. On veut éviter de l'endommager tout en le maintenant dans cet état. Quelles actions conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Augmenter la résistance totale du circuit"
+        },
+        {
+          "id": "b",
+          "text": "Diminuer l'amplitude de la tension excitatrice"
+        },
+        {
+          "id": "c",
+          "text": "Diminuer la résistance totale du circuit"
+        },
+        {
+          "id": "d",
+          "text": "Changer la fréquence de l'excitateur"
+        },
+        {
+          "id": "e",
+          "text": "Augmenter l'amplitude de la tension excitatrice"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "À la résonance, I_m = U_m/R : on limite le courant en augmentant R ou en diminuant U_m, sans toucher à la fréquence N₀. Changer N ferait quitter la résonance.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Extrait du document « Quand un circuit résonne… » : « Les oscillations restent alors d'amplitude d'autant plus limitée que la fréquence d'excitation est plus éloignée de la fréquence propre. » Comment ce passage justifie-t-il que choisir N différente de N₀ protège le circuit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Loin de N₀, l'amplitude du courant est limitée : le risque diminue"
+        },
+        {
+          "id": "b",
+          "text": "Loin de N₀, la résistance du circuit s'annule : plus rien ne chauffe"
+        },
+        {
+          "id": "c",
+          "text": "Loin de N₀, la fréquence propre change et suit celle de l'excitateur"
+        },
+        {
+          "id": "d",
+          "text": "Loin de N₀, le circuit ne reçoit plus aucune énergie du générateur"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Selon le texte, plus N s'écarte de N₀, plus l'amplitude des oscillations reste limitée. Un courant plus faible écarte les risques de fusion et de claquage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un circuit RLC série, de résistance totale R₀, est à la résonance d'intensité sous une tension d'amplitude U_m : l'amplitude du courant vaut I₀. On veut retrouver la même amplitude I₀, avec le même U_m, en excitant le circuit à une fréquence N différente de N₀. Que faut-il faire à la résistance totale R ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'augmenter : il faut R = R₀ + |Lω − 1/(Cω)|"
+        },
+        {
+          "id": "b",
+          "text": "L'augmenter : il faut √(R² − (Lω − 1/(Cω))²) = R₀"
+        },
+        {
+          "id": "c",
+          "text": "La diminuer : il faut √(R² + (Lω − 1/(Cω))²) = R₀"
+        },
+        {
+          "id": "d",
+          "text": "La diminuer : il faut R + |Lω − 1/(Cω)| = R₀"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "I₀ = U_m/R₀. Hors résonance, I = U_m/Z avec Z = √(R² + (Lω − 1/(Cω))²). Garder I = I₀ impose Z = R₀, donc R < R₀ : il faut diminuer la résistance.",
+      "difficulty": 3
+    }
+  ]
+}
