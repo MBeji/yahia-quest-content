@@ -276,31 +276,31 @@ fiche). Le contenu existe : seul le lien `sujets` de la fiche manque.
 
 **E. Défauts connus à corriger**
 
-- **Vague de corrections lancée le 2026-12-30** (six sessions en parallèle, une seule tient ce fichier) :
-  `francais-c1/c2` ; `anglais-*` ; `fr-mastery`, `francais-a2/b1/b2/donjon` et
-  `culture-generale-economie-*` ; langue du primaire 1re-4e (issue 979) ; textes absents
-  d'`english-1ere-sec`, `english-bac` et `histoire-geo-bac` ; `french-2eme-sec` et `chimie-bac-info`.
-  Ne pas reprendre ces matières tant que la ligne est là.
-- **Réponse devinable à la longueur** : **soldé pour les 13 niveaux scolaires** le 2026-12-30
-  (31 chapitres repris, 388 clés qui étaient strictement l'option la plus longue, audit indépendant,
-  41 énoncés réécrits au passage). Mesure après reprise, sur 58 500 questions : 5,5 % au lieu de
-  6,2 %. Restent 31 chapitres au-dessus de 35 %, **tous en parcours libre** (620 questions) :
-  `francais-c1` et `francais-c2` (5 chapitres chacun), `anglais-b2`, `anglais-c2` et `fr-mastery` (3),
-  `anglais-c1` et `francais-b1` (2), puis un chapitre dans `anglais-a2`, `anglais-b1`, `francais-a2`,
-  `francais-b2`, `francais-donjon` et les trois `culture-generale-economie-*`. Remesurer avant de
-  corriger : `npm run content:tranche -- --subject <matière>`.
+- **Réponse devinable à la longueur** : **soldé** le 2026-12-30, niveaux scolaires (31 chapitres,
+  388 clés) puis parcours libre (PR 1559, 1560, 1562). Clé strictement la plus longue, avant → après :
+  `francais-c1` 41 → 8 %, `francais-c2` 52 → 3 %, `francais-b2` 38 → 10 %, `francais-b1` 29 → 5 %,
+  `francais-a2` 28 → 16 %, `francais-donjon` 29 → 12 %, `fr-mastery` 41 → 3 %, `anglais-c2` 41 → 9 %,
+  `anglais-c1` 32 → 15 %, `anglais-b2` 33 → 11 %, `anglais-b1` 27 → 13 %, `anglais-a2` 22 → 16 %,
+  `culture-generale-economie-*` 38 à 52 → 0 à 3 %. Mesure :
+  `npm run content:tranche -- --subject <matière>`.
 - **Questions sans leur texte en arabe du primaire** (« فِي النَّصِّ نَفْسِهِ ») : **soldé** le 2026-12-30.
   Chaque question redonne son texte : `arabic-3eme` ch.01 (18 questions), `arabic-2eme` ch.05 (27),
   `arabic-5eme` ch.01 (10). Les questions d'une même série partagent donc leur texte : `content:tranche`
-  y voit des paires proches, c'est voulu. À examiner : `philosophie-bac-lettres` cite les documents
-  du manuel par leur numéro (« في السند 4 »), environ 160 questions.
+  y voit des paires proches, c'est voulu.
+- **Même défaut au lycée** : **soldé** le 2026-12-30 (PR 1565) pour `english-1ere-sec` (162 énoncés),
+  `english-bac` (129) et `histoire-geo-bac` (108). En anglais, l'audit n'a relu que les questions
+  modifiées : un oubli reste possible. À examiner : `philosophie-bac-lettres` cite les documents du
+  manuel par leur numéro (« في السند 4 »), environ 160 questions.
+- **Langue du primaire 1re-4e** (issue 979) : **soldé** le 2026-12-30 (PR 1561, environ 146 passages :
+  accords après un nombre, « أيّ », tanwīn, liaisons), sauf deux arbitrages de Mohamed laissés dans
+  l'issue : voyelles des mots coraniques cités seuls, graphie du nom divin.
 - `arabic-1ere` : **soldé** le 2026-12-30. 82 questions réécrites sur les 8 chapitres (14 fois « où se
   trouve la lettre ? » au ch.04, 11 fois « combien de syllabes ? » au ch.03, 10 fois « combien de
   mots ? » au ch.08, modèles communs aux ch.01 et 02). Paires proches : 42 au lieu de 244 ; cadres
   repris d'un chapitre à l'autre : 0 au lieu de 6. Le reste est parallèle et voulu.
-- Étiquettes d'erreur à créer : `french-2eme-sec` (ch.08, 09, 14, 17),
-  `chimie-bac-info` (électrochimie, alcools).
-- `french-2eme-sec` : défi et blocs `:::` absents des ch.01-07.
+- `french-2eme-sec` : **soldé** le 2026-12-30 (PR 1564). Ch.01-07 : un défi chacun (42 questions
+  neuves) et cours au patron des ch.08-18 ; étiquettes d'erreur ajoutées aux ch.01-09, 11, 14 et 17.
+- `chimie-bac-info`, étiquettes d'erreur (ch.05-09) : **soldé** le 2026-12-30 (PR 1564).
 - Rapports d'audit non versionnés de 17 matières (`stabilisation-2026-12/corpus-justesse.md`, classe C).
 
 **F. Questions ouvertes pour Mohamed** : liste unique dans
