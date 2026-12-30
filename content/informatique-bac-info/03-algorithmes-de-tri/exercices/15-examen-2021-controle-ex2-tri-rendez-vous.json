@@ -1,0 +1,125 @@
+{
+  "title": "🏛️ Bac 2021 contrôle · Exercice 2 ⭐⭐⭐ : Ranger des rendez-vous par mois puis par jour",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "prompt": "Un tableau T contient N rendez-vous (2 ≤ N ≤ 50). Chaque rendez-vous est un enregistrement de trois champs : le numéro du jour NJ, le numéro du mois NM et la description Desc.\nQuelle déclaration des nouveaux types convient pour T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nRDV = Enregistrement\n    NJ, NM : Entier\n    Desc : Chaîne de caractères\nFin\nTab = Tableau de 50 Entier\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nRDV = Enregistrement\n    NJ, NM : Entier\n    Desc : Chaîne de caractères\nFin\nTab = Tableau de 50 RDV\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nRDV = Enregistrement\n    NJ, NM : Entier\n    Desc : Chaîne de caractères\nFin\nTab = Tableau de 2 RDV\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nRDV = Enregistrement\n    NJ, NM : Chaîne de caractères\n    Desc : Chaîne de caractères\nFin\nTab = Tableau de 50 RDV\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque case contient un rendez-vous entier : on déclare d'abord le type RDV, avec deux numéros entiers et une description, puis un tableau de 50 RDV, la plus grande valeur de N ✓. Un tableau d'entiers ne peut pas recevoir une fiche. Des numéros en chaînes se comparent caractère par caractère : « 10 » passerait avant « 4 ». Avec 2 cases, on ne range que le plus petit nombre de rendez-vous permis.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Notation de l'époque : les cases 1 à 5 s'écrivent aujourd'hui T[0] à T[4].\nTri_RDV(T, N) trie les rendez-vous dans l'ordre croissant du mois NM et, en cas d'égalité, dans l'ordre croissant du jour NJ.\nExemple du sujet, cases 1 à 5 (NJ/NM, Desc) :\n12/5 Atelier ; 25/3 Réunion ; 4/5 Entretien ; 12/3 Réunion ; 10/5 Atelier.\nOn utilise le tri à bulles. Dans quel ordre sont les rendez-vous (NJ/NM) après le premier passage complet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/5 ; 12/3 ; 10/5 ; 12/5 ; 25/3"
+        },
+        {
+          "id": "b",
+          "text": "25/3 ; 12/3 ; 4/5 ; 10/5 ; 12/5"
+        },
+        {
+          "id": "c",
+          "text": "25/3 ; 4/5 ; 12/3 ; 10/5 ; 12/5"
+        },
+        {
+          "id": "d",
+          "text": "12/5 ; 25/3 ; 4/5 ; 12/3 ; 10/5"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On compare les voisins avec la clé NM puis NJ. 12/5 et 25/3 : permutation. 12/5 et 4/5 : même mois, 12 > 4, permutation. 12/5 et 12/3 : permutation. 12/5 et 10/5 : permutation. On obtient 25/3, 4/5, 12/3, 10/5, 12/5 ✓. L'ordre 25/3, 12/3, … demanderait un passage de plus. L'ordre qui finit par 25/3 trie selon le jour d'abord. Le dernier ordre est le tableau de départ.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un tableau T contient N rendez-vous (2 ≤ N ≤ 50). Chaque rendez-vous est un enregistrement de trois champs : le numéro du jour NJ, le numéro du mois NM et la description Desc.\nTri_RDV(T, N) trie les rendez-vous dans l'ordre croissant du mois NM et, en cas d'égalité, dans l'ordre croissant du jour NJ.\nOn écrit la procédure avec une variable aux qui sert à permuter deux rendez-vous. Quelles affirmations sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "aux doit être déclarée de type Entier"
+        },
+        {
+          "id": "b",
+          "text": "aux doit être déclarée de type RDV"
+        },
+        {
+          "id": "c",
+          "text": "N doit être passé par référence : @N"
+        },
+        {
+          "id": "d",
+          "text": "T doit être passé par référence : @T"
+        },
+        {
+          "id": "e",
+          "text": "Permuter les seuls champs NM suffit"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le tri modifie T et l'appelant doit voir le résultat : @T ✓. N est seulement lu. aux reçoit un rendez-vous entier : son type est RDV ✓, et un entier ne peut pas le contenir. Permuter les seuls mois attacherait un mois au jour et à la description d'un autre rendez-vous.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Notation de l'époque : les cases 1 à 5 s'écrivent aujourd'hui T[0] à T[4].\nTri_RDV(T, N) trie les rendez-vous dans l'ordre croissant du mois NM et, en cas d'égalité, dans l'ordre croissant du jour NJ.\nExemple du sujet, cases 1 à 5 (NJ/NM, Desc) :\n12/5 Atelier ; 25/3 Réunion ; 4/5 Entretien ; 12/3 Réunion ; 10/5 Atelier.\nQuel procédé donne toujours cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trier par NJ, puis par insertion sur NM"
+        },
+        {
+          "id": "b",
+          "text": "Trier par NJ, puis par sélection sur NM"
+        },
+        {
+          "id": "c",
+          "text": "Trier par NM, puis par insertion sur NJ"
+        },
+        {
+          "id": "d",
+          "text": "Trier par insertion sur NM seulement"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On trie d'abord selon la clé secondaire NJ, puis selon la clé principale NM avec un tri qui garde l'ordre des égaux, l'insertion avec un test strict : dans un même mois, les jours restent croissants ✓. Dans l'autre ordre, le dernier tri classe par jour et mélange les mois. La sélection échange des cases éloignées : sur l'exemple, elle place 12/5 avant 10/5. Trier sur NM seul laisse 25/3 devant 12/3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Notation de l'époque : les cases 1 à 5 s'écrivent aujourd'hui T[0] à T[4].\nTri_RDV(T, N) trie les rendez-vous dans l'ordre croissant du mois NM et, en cas d'égalité, dans l'ordre croissant du jour NJ.\nExemple du sujet, cases 1 à 5 (NJ/NM, Desc) :\n12/5 Atelier ; 25/3 Réunion ; 4/5 Entretien ; 12/3 Réunion ; 10/5 Atelier.\nOn trie par bulles et l'on ne permute que deux voisins mal placés. Combien de permutations sont faites en tout ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "Il y a une permutation par couple mal ordonné au départ. 12/5 est mal placé avec 25/3, 4/5, 12/3 et 10/5 : 4 couples. 4/5 est mal placé avec 12/3 : 1 couple. 25/3 est mal placé avec 12/3 : 1 couple. Total : 6 permutations ✓.",
+      "difficulty": 3
+    }
+  ]
+}

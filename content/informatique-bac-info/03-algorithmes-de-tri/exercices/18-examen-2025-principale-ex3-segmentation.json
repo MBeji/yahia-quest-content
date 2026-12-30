@@ -1,0 +1,115 @@
+{
+  "title": "🏛️ Bac 2025 principale · Exercice 3 ⭐⭐⭐ : Segmenter les lignes d'une matrice",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nLa ligne est [12, −3, 5, 42, 13, 4]. Laquelle de ces lignes est une segmentation correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−3, 4, 5, 13, 12, 42]"
+        },
+        {
+          "id": "b",
+          "text": "[12, −3, 5, 4, 42, 13]"
+        },
+        {
+          "id": "c",
+          "text": "[42, 13, 12, −3, 5, 4]"
+        },
+        {
+          "id": "d",
+          "text": "[−3, 5, 4, 12, 42, 13]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Ici e = 12. Les éléments inférieurs ou égaux, −3, 5 et 4, sont à gauche de 12, et 42 et 13 à sa droite ✓. Dans [−3, 4, 5, 13, 12, 42], 13 est à gauche de 12. Dans [12, −3, 5, 4, 42, 13], e n'a pas bougé. La dernière ligne place les grands à gauche.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nOn segmente la ligne [6, 6, −4, 12, 11, 3]. À quel indice se trouve l'élément e après la segmentation ? (les indices commencent à 0)",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "e = 6 est le premier élément. Les autres éléments inférieurs ou égaux à 6 sont le second 6, −4 et 3 : trois valeurs à gauche de e. Il se trouve donc à l'indice 3 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nSegmenter(@T, nc) segmente un tableau T de nc entiers. Quel corps de Partitionner(@M, nl, nc) segmente toutes les lignes de la matrice M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nPour j de 0 à nc - 1 Faire\n    T[j] ← M[0, j]\nFin Pour\nPour i de 0 à nl - 1 Faire\n    Segmenter (T, nc)\n    Pour j de 0 à nc - 1 Faire\n        M[i, j] ← T[j]\n    Fin Pour\nFin Pour\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nPour i de 0 à nc - 1 Faire\n    Pour j de 0 à nl - 1 Faire\n        T[j] ← M[i, j]\n    Fin Pour\n    Segmenter (T, nl)\n    Pour j de 0 à nl - 1 Faire\n        M[i, j] ← T[j]\n    Fin Pour\nFin Pour\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nPour i de 0 à nl - 1 Faire\n    Pour j de 0 à nc - 1 Faire\n        T[j] ← M[i, j]\n    Fin Pour\n    Segmenter (T, nc)\nFin Pour\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nPour i de 0 à nl - 1 Faire\n    Pour j de 0 à nc - 1 Faire\n        T[j] ← M[i, j]\n    Fin Pour\n    Segmenter (T, nc)\n    Pour j de 0 à nc - 1 Faire\n        M[i, j] ← T[j]\n    Fin Pour\nFin Pour\n```\n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour chaque ligne i, on copie la ligne dans T, on segmente T, puis on recopie T dans la ligne i ✓. Sans la recopie, M ne change pas. Avec nl et nc échangés, on ne parcourt pas les bonnes cases. Copier seulement la ligne 0 recopie son contenu dans toutes les lignes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nSegmenter travaille sur un tableau T de type Tab, Partitionner sur une matrice M de type Mat. Les deux modifient leur structure. Quels en-têtes conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nProcédure Segmenter (@T : Tab, nc : Entier)\nProcédure Partitionner (M : Mat,\n    nl, nc : Entier)\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nProcédure Segmenter (@T : Tab, nc : Entier)\nFonction Partitionner (M : Mat,\n    nl, nc : Entier) : Mat\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nProcédure Segmenter (@T : Tab, nc : Entier)\nProcédure Partitionner (@M : Mat,\n    nl, nc : Entier)\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nProcédure Segmenter (T : Tab, nc : Entier)\nProcédure Partitionner (@M : Mat,\n    nl, nc : Entier)\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux procédures doivent rendre leur structure modifiée : @T et @M ✓. Sans @ devant T, Partitionner ne reçoit jamais la ligne segmentée. Sans @ devant M, le programme appelant garde l'ancienne matrice. Une fonction qui rend la matrice n'est pas la procédure demandée. nl et nc sont seulement lus.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Segmenter une ligne par rapport à son premier élément e : placer à gauche de e tous les éléments inférieurs ou égaux à e, et à sa droite tous les éléments strictement supérieurs.\nSegmenter(@T, nc) utilise un tableau R. Elle pose e ← T[0], recopie dans R les petits éléments, puis e, puis les grands, et enfin recopie R dans T. Quelle première étape est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nk ← 0\nPour i de 0 à nc - 1 Faire\n    Si T[i] < e Alors\n        R[k] ← T[i]\n        k ← k + 1\n    FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nk ← 0\nPour i de 1 à nc - 1 Faire\n    Si T[i] ≤ e Alors\n        R[k] ← T[i]\n        k ← k + 1\n    FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nk ← 0\nPour i de 1 à nc - 1 Faire\n    Si T[i] < e Alors\n        R[k] ← T[i]\n        k ← k + 1\n    FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nk ← 0\nPour i de 0 à nc - 1 Faire\n    Si T[i] ≤ e Alors\n        R[k] ← T[i]\n        k ← k + 1\n    FinSi\nFin Pour\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La boucle commence à 1, car e est placé à part, et garde les valeurs inférieures ou égales à e ✓. En partant de 0, e serait recopié ici puis de nouveau après. Avec <, les valeurs égales à e ne sont recopiées ni ici ni parmi les grands.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "title": "🏛️ Bac 2023 contrôle · Exercice 3 ⭐⭐ : Suivre et écrire un tri",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "La procédure Trier(T, N) trie un tableau de N entiers en ordre croissant : elle échange le plus petit élément avec le premier, puis le second plus petit avec le deuxième, et ainsi de suite dans la partie non triée.\nQuelle méthode décrit ce principe, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Insertion : on insère le suivant parmi les triés"
+        },
+        {
+          "id": "b",
+          "text": "Sélection : on cherche le plus petit des restants"
+        },
+        {
+          "id": "c",
+          "text": "Sélection : on insère le suivant parmi les triés"
+        },
+        {
+          "id": "d",
+          "text": "Insertion : on cherche le plus petit des restants"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chercher le plus petit élément de la partie non triée, puis l'échanger avec la première case de cette partie, c'est le tri par sélection ✓. L'insertion prend au contraire l'élément suivant, quel qu'il soit, et le range à sa place dans le début déjà trié.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La procédure Trier(T, N) trie un tableau de N entiers en ordre croissant : elle échange le plus petit élément avec le premier, puis le second plus petit avec le deuxième, et ainsi de suite dans la partie non triée.\nQuel type convient pour le tableau T, sachant que N ≤ 50 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tab = Tableau de 50 Réel"
+        },
+        {
+          "id": "b",
+          "text": "Tab = Tableau de 50 Caractère"
+        },
+        {
+          "id": "c",
+          "text": "Tab = Tableau de 50 Entier"
+        },
+        {
+          "id": "d",
+          "text": "Tab = Tableau de N Entier"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La taille d'un type tableau est une constante : on prend la plus grande valeur de N, 50, et des cases entières ✓. N n'est pas connu au moment de la déclaration. Réel et Caractère ne correspondent pas aux éléments à trier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La procédure Trier(T, N) trie un tableau de N entiers en ordre croissant : elle échange le plus petit élément avec le premier, puis le second plus petit avec le deuxième, et ainsi de suite dans la partie non triée.\nN = 6, T = [15, 3, −5, 10, 2, 4] (indices 0 à 5).\nÉtat 1 : [−5, 3, 15, 10, 2, 4]\nÉtat 2 : [−5, 2, 15, 10, 3, 4]\nQuel est l'état 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[−5, 2, 3, 10, 15, 4]"
+        },
+        {
+          "id": "b",
+          "text": "[−5, 2, 10, 15, 3, 4]"
+        },
+        {
+          "id": "c",
+          "text": "[−5, 2, 3, 15, 10, 4]"
+        },
+        {
+          "id": "d",
+          "text": "[−5, 2, 3, 4, 15, 10]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans la partie T[2..5] = [15, 10, 3, 4], le plus petit est 3, à l'indice 4. On l'échange avec T[2] = 15 : [−5, 2, 3, 10, 15, 4] ✓. [−5, 2, 10, 15, 3, 4] permute deux voisins, comme les bulles. [−5, 2, 3, 15, 10, 4] décale au lieu d'échanger. [−5, 2, 3, 4, 15, 10] a fait un tour de plus.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On trie [15, 3, −5, 10, 2, 4] (indices 0 à 5) avec la procédure Trier du sujet : à chaque tour, le plus petit des éléments non triés est échangé avec le premier d'entre eux. Après quatre tours, quelle valeur occupe l'indice 4 ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "Les quatre tours placent −5, puis 2, puis 3, puis 4 aux indices 0 à 3. Au quatrième, 4 est échangé avec 10 alors que 15 occupe déjà l'indice 4 : il y reste, et 10 passe à l'indice 5 ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "La procédure Trier(T, N) trie un tableau de N entiers en ordre croissant : elle échange le plus petit élément avec le premier, puis le second plus petit avec le deuxième, et ainsi de suite dans la partie non triée.\nRemettez dans l'ordre les actions de l'algorithme de Trier(@T, N).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Échanger T[i] et T[m] à l'aide de aux"
+        },
+        {
+          "id": "b",
+          "text": "Poser m ← i"
+        },
+        {
+          "id": "c",
+          "text": "Pour i de 0 à N − 2, répéter les actions suivantes"
+        },
+        {
+          "id": "d",
+          "text": "Pour j de i + 1 à N − 1 : si T[j] < T[m], poser m ← j"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "b",
+          "d",
+          "a"
+        ]
+      },
+      "explanation": "La boucle sur i fixe la case à remplir. À chaque tour, on suppose que le minimum est en i, on parcourt le reste pour mettre m à jour, puis on échange T[i] et T[m] ✓. L'échange ne peut se faire qu'une fois la recherche finie, et m doit être posé avant elle.",
+      "difficulty": 2
+    }
+  ]
+}
