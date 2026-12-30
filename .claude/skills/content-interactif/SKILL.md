@@ -84,8 +84,8 @@ An interactive skin never loosens the content rules of the subject's track:
 5. **Validate and stop:** `npm run content:check` → `npm run content:qa:strict` (0 errors) →
    `npm run content:tranche -- --changed` (a new format must not become the next template: its
    frame is compared with the subject's published chapters) → report (chapter, files, formats used
-   per question, QA + tranche output). Files only — never `content:build`; push **only when asked**,
-   publish after the merge (`apply-content.yml`, method § B3).
+   per question, QA + tranche output). Files only — never `content:build`; delivery and
+   publication follow `campagne`, step 6.
 
 ## Placement & rewards (canonical)
 

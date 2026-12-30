@@ -33,20 +33,17 @@ paliers élites (⭐⭐⭐/⭐⭐⭐⭐) + des annales bac — strictement dans 
   `3eme-sec-eco-gestion` / `3eme-sec-techniques` / `3eme-sec-info` ; bac : `bac-math` /
   `bac-sciences-exp` / `bac-lettres` / `bac-eco-gestion` / `bac-techniques` / `bac-info`
   (**concours national**).
-- Subject `id` = `sciences-physiques-<gradeSlug>` verbatim (ex. `sciences-physiques-1ere-sec`,
-  `sciences-physiques-2eme-sec-sciences`, `sciences-physiques-bac-sciences-exp`). Thème `ecole-tn` ·
+- Deux sujets par section : `physique-<gradeSlug>` et `chimie-<gradeSlug>` (ex. `physique-1ere-sec`,
+  `chimie-2eme-sec-sciences`, `physique-bac-sciences-exp`). Thème `ecole-tn` ·
   **langue française (`fr`)**, notation 100 % standard (chiffres 0–9, formules LTR — U = R·I, unités SI :
   V, A, Ω, F, H, mol, s — `math-and-notation.md`, règle dure).
-- ⚠️ **Ces nœuds de sections n'existent pas encore en base** (migration de seed à venir), le
-  répertoire `content/` lycée est **vide**, et les transcriptions des programmes officiels du
-  secondaire **n'existent pas encore**. Un professeur **n'overlay que des chapitres existants** : tout
-  travail lycée est **en attente** des stations amont (migration sections → transcription des
-  programmes → mise en base via `content-ecole-tn`). Les cartes ci-dessous sont **indicatives** (grands
-  blocs sûrs) et devront être alignées sur la transcription officielle.
+- **Base lycée en place** : sections en base, parcours ouverts, fiches et chapitres selon la matière ;
+  l'état réel se lit dans `content/` et `programmes-officiels/programme/<gradeSlug>/`. Un professeur
+  **n'overlay que des chapitres existants**. Cartes ci-dessous **indicatives** : la transcription fait foi.
 - **Phase gratuite : rien n'est gaté.** Les parcours `bac-*` sont **concours national** ; leur
   statut « premium » (d3/d4 gated, preview = quiz + d1) est une **architecture dormante**
-  (réactivation via l'étude gelée `FableEtudes/01-paiement-en-ligne`, voir CLAUDE.md « Access
-  gate ») — 1ère→3ème sec comme `bac-*` sont FREE aujourd'hui. Récompenses canoniques inchangées :
+  (réactivation via l'étude gelée `FableEtudes/01-paiement-en-ligne`, voir `AGENTS.md` du moteur, « Data model &
+  access ») — 1ère→3ème sec comme `bac-*` sont FREE aujourd'hui. Récompenses canoniques inchangées :
   d3 boss 120/30, d4 challenge 300/60 ; étoiles + libellés FR (Difficile / Élite). Ne jamais
   convertir un d1–2 existant en d3–4.
 - **Palier bac dédié** : fichier `NN-annales-bac.json` (d4, challenge, 300/60) — items style annales
@@ -110,12 +107,27 @@ paliers élites (⭐⭐⭐/⭐⭐⭐⭐) + des annales bac — strictement dans 
 - Ramp d'âge : 1ère sec (~15 ans, transition linguistique, socle) → bac (~18–19 ans). Faits non
   triviaux : vérifier au besoin par recherche web et citer dans `chapter.json` `sources[]`.
 
+## Leçons des audits
+
+Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes sont dans
+`content-engine/references/lecons-des-audits.md`, à lire d'abord.
+
+- **Une valeur calculée ne se présente pas comme une mesure** ; une règle pratique (« en général ») n'est pas
+  une loi.
+- **Ordres de grandeur** : chaque donnée se compare au réel (une lampe sous 4 400 V a passé l'écriture).
+- **Oscilloscope** : la voie affiche la tension réelle entre ses bornes, masse commune comprise ; le signe suit
+  (u = −R₀·i quand la voie est branchée à l'envers).
+- **Les unités ne livrent pas la clé** : si une seule option a la bonne unité, la question ne teste plus rien,
+  sauf quand elle porte sur l'homogénéité.
+- **Étiquettes et calculs restent au programme de l'année** : ni F = m·a, ni ½mv² avant leur chapitre ; aucune
+  grandeur marquée ⛔ dans la fiche, même en donnée.
+- **Chapitre qualitatif** : partir d'une expérience décrite ou d'un relevé, jamais d'une phrase du cours.
+
 ## Workflow
 
 1. Confirmer **section + année + chapitre** → **auditer l'échelle existante**
-   (`content/sciences-physiques-<gradeSlug>/<NN>/exercices/*.json`) — jamais de doublon, strictement
-   au-dessus du plafond. Si le chapitre n'existe pas (base lycée vide), **signaler que le travail est en
-   attente des stations amont et s'arrêter**.
+   (`content/{physique,chimie}-<gradeSlug>/<NN>/exercices/*.json`) — jamais de doublon, strictement
+   au-dessus du plafond. Si le chapitre n'existe pas, **le signaler et s'arrêter**.
 2. 6+ questions, ≥ 3 archétypes (`expert-exercises.md`), au moins un item « interprétation
    d'expérience/courbe » et un « sens inverse » par exercice d4 ; ramp interne 2→3 ; énoncés calibrés à
    l'âge de la section.
@@ -124,5 +136,4 @@ paliers élites (⭐⭐⭐/⭐⭐⭐⭐) + des annales bac — strictement dans 
 4. Fichiers : compléter `02-boss`/`04-defi`, ou `06-defi.json` au-dessus de l'existant ; annales bac
    dans `NN-annales-bac.json` (d4, challenge, 300/60).
 5. Double résolution + passe adversariale → `npm run content:check` → `npm run content:qa:strict` →
-   rapport (fichiers, section, chapitre, pièges couverts) — **fichiers seulement, jamais de
-   build/apply/push sans demande**.
+   rapport (fichiers, section, chapitre, pièges couverts) — **fichiers seulement, livraison : `campagne`, étape 6**.

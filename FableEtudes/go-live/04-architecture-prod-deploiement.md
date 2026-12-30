@@ -81,7 +81,7 @@
   `logger.error`, les erreurs prod s'évaporent en ~1 h aujourd'hui), PostHog **Cloud EU** (clé →
   je câble events produit sans PII + funnel preview→premium). **Code après réception des 2 clés**
   (lot DoD dédié). + Vercel Analytics à activer (1 clic).
-- [x] 2c. **Backup/DR (GAP-004)** : workflow [`db-backup.yml`](../yahia-quest-arena/.github/workflows/db-backup.yml)
+- [x] 2c. **Backup/DR (GAP-004)** : workflow [`db-backup.yml`](../../.github/workflows/db-backup.yml)
   **mergé sur `main`** (merge `e619e97`) — dump nocturne prod (`public`+`auth`, -Fc, artefact 14 j)
   + mode **drill** (restauration dans un Postgres 17 jetable du runner + invariants) + gardes
   anti-croisement test/prod. Runbook complet : `docs/backup-restore-runbook.md` (repo). **1er run

@@ -92,4 +92,4 @@ programme** (aucune sur-simplification fausse, aucune notion de collège).
    « الخطأ الشائع… » (obligatoire en d4).
 4. Fichiers : compléter `02-boss`/`04-defi`, ou `06-defi.json` au-dessus de l'existant.
 5. Double vérification + passe adversariale → `npm run content:check` →
-   `npm run content:qa:strict` → rapport — **fichiers seulement, pas de build/apply/push sans demande**.
+   `npm run content:qa:strict` → rapport — **fichiers seulement, livraison : `campagne`, étape 6**.

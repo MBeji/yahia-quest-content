@@ -3,7 +3,7 @@
 > **Statut** : en exécution (validée le 2026-07-11, arbitrages Q-1…Q-5 ; lots 0–3 livrés — PRs #367/#369/#371/#375 ; campagne §4bis en cours — **vague A : `math-1ere-sec` livrée 16/16 (2026-07-13, PRs #397/#398/#402/#404), `ecole-1ere-sec` ouverte au seuil R-8** ; reste : 4 autres matières de la vague A)
 > **Priorité** : 16 · **Valeur** : 🎓 ouverture du second cycle complet — 17 classes sélectionnables, ~15-19 ans, l'audience la plus motivée (bac) · **Complexité** : haute (surface large, mais découpée en lots courts + vagues de contenu)
 > **Architecte** : Fable / 2026-07-11 · **Exécuteur cible** : Sonnet (lots 1-3) + skills contenu (vagues, pilotées par `curriculum-architect`)
-> **Dépend de** : [`docs/lycee-architecture.md`](../../docs/lycee-architecture.md) (normatif — amendé par la PR de cette étude), étude 15 (lots 3/8/10 : coordination écrans, voir RISK-2), corpus L1 secondaire (transcriptions officielles)
+> **Dépend de** : [`docs/lycee-architecture.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/lycee-architecture.md) (normatif — amendé par la PR de cette étude), étude 15 (lots 3/8/10 : coordination écrans, voir RISK-2), corpus L1 secondaire (transcriptions officielles)
 > **Bloque** : la campagne de génération lycée (stations L2–L5), étude 02 (examen blanc — a besoin des `NN-annales-bac`)
 > **Docs normatifs liés** : CLAUDE.md, ARCHITECTURE.md, docs/lycee-architecture.md, `content-engine/references/generation-pipeline.md`, `curriculum-architect/references/programme-map.md`
 

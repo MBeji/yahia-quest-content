@@ -30,9 +30,9 @@ Ordre de merge **strict** (chaque étape additive et sûre seule).
 - **Quoi** : créer `optionalSupabaseAuth` à côté de `requireSupabaseAuth` — si JWT présent →
   client authentifié (comportement actuel) ; sinon → **client `anon`** (clé publishable, sans
   header `Authorization`), `context.userId = null`.
-- **Fichiers** : [`src/shared/integrations/supabase/auth-middleware.ts`](../../../yahia-quest-arena/src/shared/integrations/supabase/auth-middleware.ts) (ajout, ne pas casser
+- **Fichiers** : [`src/shared/integrations/supabase/auth-middleware.ts`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/shared/integrations/supabase/auth-middleware.ts) (ajout, ne pas casser
   l'existant — fichier marqué « generated », éditer avec soin) ; helper client anon dans
-  [`src/shared/integrations/supabase/client.ts`](../../../yahia-quest-arena/src/shared/integrations/supabase/client.ts).
+  [`src/shared/integrations/supabase/client.ts`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/shared/integrations/supabase/client.ts).
 - **Migration** : aucune. **Tests** : middleware avec/sans JWT (contexte injecté correct).
 - **Dépend de** : —. **Visible UI** : non.
 
@@ -62,7 +62,7 @@ Ordre de merge **strict** (chaque étape additive et sûre seule).
 - **Quoi** : basculer les server fns **de lecture de contenu** de `requireSupabaseAuth` →
   `optionalSupabaseAuth`, et adapter le retour selon `userId` (anon = pas d'étoiles/scores/locks ;
   connecté = comportement actuel). Concerne notamment `getSubject`, `getChapterLesson`,
-  `getExercise` ([`src/features/quest/quest.server.ts`](../../../yahia-quest-arena/src/features/quest/quest.server.ts)) et un **module catalogue public** (thèmes/
+  `getExercise` ([`src/features/quest/quest.server.ts`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/features/quest/quest.server.ts)) et un **module catalogue public** (thèmes/
   grades/matières par niveau — nouvelles server fns publiques ou adaptation de l'existant). **Ne PAS
   toucher** aux fns gameplay (`startExerciseSession`, `submitAttempt`, `revealHint`, dashboard,
   leaderboard) qui restent `requireSupabaseAuth`.
@@ -75,7 +75,7 @@ Ordre de merge **strict** (chaque étape additive et sûre seule).
 ### PR L0.5 — Restructuration & renommage des routes (2 coquilles)
 - **Quoi** : créer la **coquille publique** (sans garde) et y **déplacer + renommer** les routes de
   contenu ; conserver la coquille gardée (renommée `_compte`) pour les surfaces compte ; **retirer
-  la redirection globale** `useEffect` de [`_authenticated.tsx`](../../../yahia-quest-arena/src/routes/_authenticated.tsx) pour les routes déplacées.
+  la redirection globale** `useEffect` de [`_authenticated.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated.tsx) pour les routes déplacées.
   Ajouter **redirections 301** des anciens chemins.
   - Public : `/` · `/programme` · `/parcours/$cycle` · `/niveau/$grade` · `/matiere/$subjectId`
     (ex `subject.$subjectId`) · `/chapitre/$chapterId` (ex `lesson.$chapterId`) ·
@@ -91,9 +91,9 @@ Ordre de merge **strict** (chaque étape additive et sûre seule).
 
 ### PR L0.6 — Débranchement du premium
 - **Quoi** : neutraliser le gate (`resolve_exercise_access` → toujours « autorisé », ou bypass
-  côté code) ; **retirer** l'écran paywall ([`subscription-paywall.tsx`](../../../yahia-quest-arena/src/features/subscription/components/subscription-paywall.tsx)) et les cadenas
-  premium ([`journey-map.tsx`](../../../yahia-quest-arena/src/features/parcours/components/journey-map.tsx), [`subject-path-card.tsx`](../../../yahia-quest-arena/src/features/dashboard/components/subject-path-card.tsx)) ; **donjon : seuil de niveau** au
-  lieu du gate entitlement ([`dungeon.tsx`](../../../yahia-quest-arena/src/routes/_authenticated/dungeon.tsx)). Tables `parcours_entitlements` **laissées dormantes**.
+  côté code) ; **retirer** l'écran paywall ([`subscription-paywall.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/features/subscription/components/subscription-paywall.tsx)) et les cadenas
+  premium ([`journey-map.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/features/parcours/components/journey-map.tsx), [`subject-path-card.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/features/dashboard/components/subject-path-card.tsx)) ; **donjon : seuil de niveau** au
+  lieu du gate entitlement ([`dungeon.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated/dungeon.tsx)). Tables `parcours_entitlements` **laissées dormantes**.
 - **Fichiers** : `src/features/subscription/**` (retrait des usages, garder l'admin si utile),
   `dungeon.tsx`, composants à cadenas ; migration **additive** si on remplace la fonction SQL
   (`<ts>_open_access.sql`). **Aucune** brique paiement/soutien.
@@ -118,7 +118,7 @@ S'appuie sur L0. Chaque écran suit la **direction visuelle validée** (étude �
 - Hero référence (promesse + recherche + preuve gratuité) · `PersonaDoors` (élève/parent/enseignant)
   · aperçu 3 parcours · **un** bloc doré « apprends en jouant » (passerelle Jeu). Réécriture
   `landing`.
-- **Fichiers** : [`src/routes/index.tsx`](../../../yahia-quest-arena/src/routes/index.tsx), [`src/components/landing/**`](../../../yahia-quest-arena/src/components/landing/), i18n `landing`.
+- **Fichiers** : `src/routes/index.tsx` (aujourd'hui [`_public/index.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_public/index.tsx)), [`src/components/landing/**`](https://github.com/MBeji/yahia-quest-arena/tree/main/src/components/landing), i18n `landing`.
 
 ### PR L1.3 — Catalogue `/programme` + `/parcours/$cycle` + `/extras`
 - `CycleCatalog` (3 parcours → bloc concours doré), `ParcoursOverview` (niveaux ordonnés, états

@@ -30,7 +30,7 @@ distracteurs exécutés, protocole de double résolution) et les règles de fid�
   équations LTR, unités SI (`math-and-notation.md`, règle dure). Jamais de chiffres arabo-indiens.
 - Échelle : d3 = `boss` 120 XP/30 coins · d4 = `challenge` 300/60 · titres avec ⭐ et libellé
   arabe (صعب / نخبة). d3–4 sont le palier premium (architecture **dormante** en phase gratuite —
-  rien n'est gaté aujourd'hui, voir CLAUDE.md « Access gate ») ; ne touche pas aux d1–2 gratuits
+  rien n'est gaté aujourd'hui, voir `AGENTS.md` du moteur, « Data model & access ») ; ne touche pas aux d1–2 gratuits
   existants.
 
 ## La carte du programme (chapitres réels de `content/math/`)
@@ -140,4 +140,4 @@ par substitution inverse (✓ dans l'explication).
    challenge) au-dessus du `04-defi` existant ; sets type concours dans `14-annales-sujets-types`.
 5. Double résolution + passe adversariale → `npm run content:check` →
    `npm run content:qa:strict` → rapport (fichiers, chapitre, couverture, pièges couverts) —
-   **fichiers seulement, jamais de build/apply/push sans demande**.
+   **fichiers seulement, livraison : `campagne`, étape 6**.
