@@ -1,5 +1,5 @@
 {
-  "title": "⭐⭐ Révision (type examen) : Lire et corriger du Pascal",
+  "title": "⭐⭐ Révision (type examen) : Lire et corriger du Python",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -7,7 +7,7 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "Un élève écrit l'exposant i au lieu de Length (ch) - i : total := total + Valeur_Chiffre (ch[i]) * Puiss (b, i), dans la boucle For i := Length (ch) Downto 1. Que renvoie Conv_10 ('12', 3) avec ce code ?",
+      "prompt": "Valeur_Chiffre(c) donne la valeur du chiffre c. Un élève écrit :\n```python\ndef F(ch, b):\n    total = 0\n    p = 1\n    for i in range(len(ch) - 1, -1, -1):\n        p = p * b\n        v = Valeur_Chiffre(ch[i])\n        total = total + v * p\n    return total\n```\nQue retourne F(\"12\", 3) ?",
       "options": [
         {
           "id": "a",
@@ -23,39 +23,39 @@
         },
         {
           "id": "d",
-          "text": "21"
+          "text": "15"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le chiffre 2 (i = 2) est multiplié par 3² et le chiffre 1 (i = 1) par 3¹ : 2 × 9 + 1 × 3 = 21 ✓. La valeur 5 est le bon résultat (1 × 3 + 2), que ce code n'obtient pas. La valeur 7 numérote les rangs depuis la gauche (1 × 1 + 2 × 3). La valeur 12 lit le texte comme un nombre décimal.",
+      "explanation": "p est multiplié avant l'addition : le chiffre 2 pèse 3 et le chiffre 1 pèse 9, soit 6 + 9 = 15 ✓. La bonne valeur, 5, demande de multiplier p après l'addition. La réponse 7 compte les rangs depuis la gauche. La réponse 12 lit la chaîne comme un nombre décimal.",
       "difficulty": 2
     },
     {
-      "prompt": "Cette boucle de Conv_B2 renvoie 1101 pour n = 11 et b = 2, au lieu de 1011. Elle contient ch := ch + Convert (n Mod b). Par quelle ligne faut-il la remplacer ?",
+      "prompt": "Convert(v) donne le chiffre de valeur v. Un élève écrit :\n```python\ndef F(n, b):\n    ch = \"\"\n    fin = False\n    while not fin:\n        ch = ch + Convert(n % b)\n        n = n // b\n        fin = n == 0\n    return ch\n```\nQue retourne F(38, 5) ?",
       "options": [
         {
           "id": "a",
-          "text": "ch := Convert (n Div b) + ch"
+          "text": "123"
         },
         {
           "id": "b",
-          "text": "ch := Convert (n Mod b) + ch"
+          "text": "321"
         },
         {
           "id": "c",
-          "text": "ch := ch + Convert (n Div b)"
+          "text": "710"
         },
         {
           "id": "d",
-          "text": "ch := Convert (n Mod b)"
+          "text": "38"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le premier reste est le chiffre de droite : il faut l'écrire à gauche de ch, puis chaque reste suivant devant les précédents ✓. La ligne avec Convert (n Div b) utilise le quotient au lieu du reste : pour n = 11, elle écrirait 5, puis 2. La ligne ch := ch + Convert (n Div b) cumule les deux défauts, quotient et ajout à droite. La ligne ch := Convert (n Mod b) écrase ch à chaque tour : il ne reste que le dernier reste, 1.",
+      "explanation": "38 = 7 × 5 + 3 ; 7 = 1 × 5 + 2 ; 1 = 0 × 5 + 1. Chaque reste est ajouté à droite : « 321 » ✓. La bonne écriture, « 123 », demande ch = Convert(n % b) + ch. « 710 » assemble les quotients au lieu des restes. « 38 » est le nombre de départ, non converti.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans Conv_Oct, un élève écrit v := v + Valeur_Chiffre (g[j]) au lieu de v := v * 2 + Valeur_Chiffre (g[j]). Que renvoie Conv_Oct ('111010') ?",
+      "prompt": "Une fonction découpe la chaîne binaire b en groupes de 3 bits, de gauche à droite (la longueur est un multiple de 3). Pour chaque groupe qui commence à l'indice i, un élève écrit :\n```python\nv = 0\nfor j in range(i, i + 3):\n    v = v + int(b[j])\n```\nLa fonction ajoute ensuite le chiffre v à la fin du résultat. Que retourne-t-elle pour b = \"111010\" ?",
       "options": [
         {
           "id": "a",
@@ -75,42 +75,42 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le code additionne les bits du groupe au lieu de les pondérer : 010 donne 0 + 1 + 0 = 1 et 111 donne 3, d'où 31 ✓. Le résultat 72 est le bon (010 vaut 2 et 111 vaut 7), que ce code ne produit pas. Le nombre 58 est la valeur décimale de 111010. L'écriture 3A est son écriture hexadécimale, obtenue avec des groupes de 4 bits.",
+      "explanation": "Le code additionne les bits au lieu de les pondérer : 111 donne 3 et 010 donne 1, d'où « 31 » ✓. Il fallait donner aux bits les poids 4, 2 et 1, par exemple avec v = 2 * v + int(b[j]) : 111 donne 7 et 010 donne 2, d'où « 72 ». 58 est la valeur décimale de 111010 et « 3A » son écriture hexadécimale.",
       "difficulty": 2
     },
     {
       "type": "multi",
-      "prompt": "On transforme Conv_Oct (groupes de 3 bits) en Conv_Hex (groupes de 4 bits). Quelles modifications faut-il apporter ?",
+      "prompt": "Pour convertir de l'hexadécimal vers le binaire, un élève écrit chaque chiffre en binaire SANS le compléter à 4 bits, puis colle les morceaux.\nPour quels nombres hexadécimaux obtient-il quand même le bon résultat ?",
       "options": [
         {
           "id": "a",
-          "text": "Length (bin) Mod 3 devient Length (bin) Mod 4"
+          "text": "3A"
         },
         {
           "id": "b",
-          "text": "Copy (bin, l - 2, 3) devient Copy (bin, l - 3, 4)"
+          "text": "A3"
         },
         {
           "id": "c",
-          "text": "v * 2 devient v * 4, car chaque groupe a 4 bits"
+          "text": "5F9"
         },
         {
           "id": "d",
-          "text": "Convert (v) devient Chr (48 + v), car v reste un chiffre"
+          "text": "C07"
         },
         {
           "id": "e",
-          "text": "l := l - 3 devient l := l - 4"
+          "text": "1B"
         }
       ],
       "answerKey": {
-        "correct": ["a", "b", "e"]
+        "correct": ["a", "c", "e"]
       },
-      "explanation": "Les groupes ont 4 bits : la longueur doit être un multiple de 4 ✓, Copy doit prendre 4 caractères à partir de l − 3 ✓ et l doit reculer de 4 à chaque tour ✓. En revanche, v * 2 reste juste : la base du binaire est 2, quel que soit le nombre de bits du groupe. Il faut aussi remplacer Length (bin) Div 3 par Length (bin) Div 4 dans la boucle Pour, pour compter les groupes de 4 bits. Et Chr (48 + v) ne convient pas : pour v ≥ 10 il donne les signes : ; <, et non les lettres A à F, d'où l'usage de Convert.",
+      "explanation": "Seuls les zéros du début du résultat peuvent manquer. Il faut donc que tous les chiffres après le premier aient déjà 4 bits, c'est-à-dire valent au moins 8. C'est le cas de 3A, 5F9 et 1B ✓. Dans A3, le 3 s'écrit 11 au lieu de 0011. Dans C07, le 0 et le 7 perdent leurs zéros.",
       "difficulty": 2
     },
     {
-      "prompt": "Un élève écrit Valeur_Chiffre := Ord (UpCase (c)) - 55 pour tous les caractères, chiffres compris. Que renvoie Valeur_Chiffre ('7') ?",
+      "prompt": "Pour tous les caractères, chiffres compris, un élève écrit :\n```python\ndef F(c):\n    return ord(c.upper()) - 55\n```\nLe code de « 0 » est 48 et les chiffres se suivent. Que retourne F(\"7\") ?",
       "options": [
         {
           "id": "a",
@@ -130,31 +130,31 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Ord ('7') vaut 55, le code ASCII du caractère 7, et 55 − 55 = 0 ✓ : cette formule ne convient qu'aux lettres. La valeur 7 est celle que renvoie la fonction correcte, qui soustrait 48 pour un chiffre. La valeur 55 est le code ASCII sans soustraction. La valeur −48 soustrait 55 de 7 au lieu de le soustraire du code ASCII.",
+      "explanation": "ord(\"7\") vaut 55, le code ASCII du caractère 7, et 55 − 55 = 0 ✓ : cette formule ne convient qu'aux lettres. La valeur 7 est celle que renvoie une fonction correcte, qui traite à part les chiffres. La valeur 55 est le code ASCII sans soustraction. La valeur −48 soustrait 55 de 7 au lieu de le soustraire du code ASCII.",
       "difficulty": 2
     },
     {
-      "prompt": "Un élève écrit la boucle For i := 1 To r au lieu de For i := 1 To r Div 2 dans Renverser. Avec restes = (3, 1, 4, 2) et r = 4, que contient restes après l'appel ?",
+      "prompt": "Convert(v) donne le chiffre de valeur v. Un élève écrit :\n```python\ndef F(n, b):\n    ch = \"\"\n    fin = False\n    while not fin:\n        ch = Convert(n % b) + ch\n        n = n // b\n        fin = n < b\n    return ch\n```\nQue retourne F(100, 3) ?",
       "options": [
         {
           "id": "a",
-          "text": "3, 1, 4, 2"
+          "text": "10201"
         },
         {
           "id": "b",
-          "text": "2, 4, 1, 3"
+          "text": "0201"
         },
         {
           "id": "c",
-          "text": "2, 1, 4, 3"
+          "text": "201"
         },
         {
           "id": "d",
-          "text": "3, 4, 1, 2"
+          "text": "1020"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Chaque paire est échangée deux fois : les cases 1 et 4 avec i = 1 puis avec i = 4, les cases 2 et 3 avec i = 2 puis avec i = 3. Le tableau revient donc à 3, 1, 4, 2 ✓. Le tableau 2, 4, 1, 3 est le renversement attendu, obtenu seulement avec Div 2. Le tableau 2, 1, 4, 3 est l'état après le premier échange seulement. Le tableau 3, 4, 1, 2 n'échange que les deux cases du milieu.",
+      "correctOption": "b",
+      "explanation": "Les restes 1, 0, 2 puis 0 donnent « 0201 » : après le quatrième tour, n = 1 < 3 et la boucle s'arrête ✓. Le dernier chiffre, 1, n'est jamais écrit. « 10201 » est le bon résultat, obtenu avec fin = n == 0. « 201 » s'arrête un tour trop tôt et « 1020 » lit les restes dans l'ordre obtenu.",
       "difficulty": 3
     }
   ]

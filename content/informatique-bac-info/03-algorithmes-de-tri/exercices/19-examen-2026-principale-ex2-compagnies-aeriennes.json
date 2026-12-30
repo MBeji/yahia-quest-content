@@ -1,0 +1,138 @@
+{
+  "title": "🏛️ Bac 2026 principale · Exercice 2 ⭐⭐⭐ : Classer des compagnies aériennes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Le fichier d'enregistrements Fa a les champs Comp (nom de la compagnie), NSat (nombre de clients « Satisfait ») et NInsat (nombre de clients « Insatisfait »).\nTri(Ch1, Ch2) crée le fichier texte Fc avec les données de Fa, triées selon l'ordre décroissant de NSat. Ch1 et Ch2 sont les chemins et noms physiques de Fa et de Fc.\nRemettez dans l'ordre les étapes du traitement.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire dans Fc une ligne par fiche de T"
+        },
+        {
+          "id": "b",
+          "text": "Charger les fiches de Fa dans un tableau T"
+        },
+        {
+          "id": "c",
+          "text": "Fermer le fichier Fc"
+        },
+        {
+          "id": "d",
+          "text": "Trier T selon NSat, en ordre décroissant"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On charge d'abord les fiches en mémoire centrale, on trie le tableau, on écrit les lignes dans l'ordre obtenu, puis on ferme Fc ✓. Écrire avant de trier garderait l'ordre de Fa, et l'on ne peut plus écrire dans un fichier fermé.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le fichier d'enregistrements Fa a les champs Comp (nom de la compagnie), NSat (nombre de clients « Satisfait ») et NInsat (nombre de clients « Insatisfait »).\nQuelle déclaration des nouveaux types convient pour Fa ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nCompagnie = Enregistrement\n    Comp : Chaîne de caractères\n    NSat, NInsat : Entier\nFin\nFich = Fichier de Compagnie\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nCompagnie = Enregistrement\n    Comp : Chaîne de caractères\n    NSat, NInsat : Entier\nFin\nFich = Fichier de Fa\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nCompagnie = Enregistrement\n    Comp : Chaîne de caractères\n    NSat, NInsat : Entier\nFin\nFich = Tableau de 100 Compagnie\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nCompagnie = Enregistrement\n    Comp : Chaîne de caractères\n    NSat, NInsat : Entier\nFin\nFich = Fichier Texte\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Fa est un fichier d'enregistrements : on déclare le type Compagnie, puis un fichier de Compagnie ✓. Un fichier texte contient des lignes de caractères : c'est Fc, pas Fa. Un tableau vit en mémoire centrale : il ne décrit pas le fichier Fa. Fa est une variable, pas un type : on ne peut pas déclarer un fichier de Fa.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier d'enregistrements Fa a les champs Comp (nom de la compagnie), NSat (nombre de clients « Satisfait ») et NInsat (nombre de clients « Insatisfait »).\nTri(Ch1, Ch2) crée le fichier texte Fc avec les données de Fa, triées selon l'ordre décroissant de NSat. Ch1 et Ch2 sont les chemins et noms physiques de Fa et de Fc.\nLe programme doit lire Fa et créer Fc. Quelles ouvertures conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nOuvrir (Ch1, Fa, \"wb\")\nOuvrir (Ch2, Fc, \"w\")\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nOuvrir (Ch1, Fa, \"r\")\nOuvrir (Ch2, Fc, \"w\")\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nOuvrir (Ch1, Fa, \"rb\")\nOuvrir (Ch2, Fc, \"wb\")\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nOuvrir (Ch1, Fa, \"rb\")\nOuvrir (Ch2, Fc, \"w\")\n```\n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Fa est un fichier de données que l'on lit : mode \"rb\". Fc est un fichier texte que l'on crée : mode \"w\" ✓. Le mode \"wb\" sur Fa effacerait les données. \"wb\" convient à un fichier de données, pas à un texte. \"r\" lit un fichier texte, pas un fichier d'enregistrements.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier d'enregistrements Fa a les champs Comp (nom de la compagnie), NSat (nombre de clients « Satisfait ») et NInsat (nombre de clients « Insatisfait »). Comp est une chaîne ; NSat et NInsat sont des entiers.\nChaque ligne de Fc contient le nom, un espace, NSat, un espace, puis NInsat. x est la fiche (un dictionnaire) d'une compagnie et f le fichier texte ouvert en écriture. Quel code écrit sa ligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```python\nligne = x['Comp']\nligne = ligne + str(x['NSat'])\nligne = ligne + str(x['NInsat'])\nf.write(ligne + \"\\n\")\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```python\nligne = x['Comp'] + \" \"\nligne = ligne + str(x['NInsat']) + \" \"\nligne = ligne + str(x['NSat'])\nf.write(ligne + \"\\n\")\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```python\nligne = x['Comp'] + \" \"\nligne = ligne + str(x['NSat']) + \" \"\nligne = ligne + str(x['NInsat'])\nf.write(ligne + \"\\n\")\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```python\nligne = x['Comp'] + \" \"\nligne = ligne + x['NSat'] + \" \"\nligne = ligne + x['NInsat']\nf.write(ligne + \"\\n\")\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les trois valeurs sont séparées par un espace, les nombres sont convertis avec str et la ligne se termine par un retour à la ligne ✓. Sans les espaces, le nom et les nombres se collent. L'ordre NInsat puis NSat inverse les deux nombres demandés. Sans str, Python refuse d'ajouter un entier à une chaîne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "T contient n fiches de compagnies, aux indices 0 à n − 1. Chaque fiche a les champs Comp (nom, chaîne), NSat et NInsat (nombres de clients satisfaits et insatisfaits, entiers).\nOn trie T par insertion, dans l'ordre décroissant de NSat. Au tour i, x reçoit T[i] et j reçoit i − 1. Tant que la condition est vraie, T[j] est décalé en T[j + 1] et j diminue de 1. Enfin, x est rangé en T[j + 1].\nL'opérateur Et n'évalue son second terme que si le premier est vrai.\nQuelle condition convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(j ≥ 0) Et (T[j].NSat > x.NSat)"
+        },
+        {
+          "id": "b",
+          "text": "(j ≥ 0) Et (T[j].NSat < x.NSat)"
+        },
+        {
+          "id": "c",
+          "text": "(j ≥ 0) Et (T[j] < x)"
+        },
+        {
+          "id": "d",
+          "text": "(j > 0) Et (T[j].NSat < x.NSat)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On décale les fiches dont NSat est strictement plus petit que celui de x, jusqu'à la case 0 comprise ✓. Avec >, l'ordre obtenu est croissant. Avec j > 0, la case 0 n'est jamais comparée : un nouveau maximum reste en case 1. Deux fiches entières ne se comparent pas : on compare un champ.",
+      "difficulty": 3
+    }
+  ]
+}

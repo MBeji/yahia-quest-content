@@ -35,19 +35,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Fraction = Enregistrement\n   Num, Denom : Entier\nFin\nFich = Fichier de Fraction"
+          "text": "\n```\nFraction = Enregistrement\n   Num, Denom : Entier\nFin\nFich = Fichier de Fraction\n```\n"
         },
         {
           "id": "b",
-          "text": "Fraction = Enregistrement\n   Num, Denom : Entier\nFin\nFich = Fichier de Entier"
+          "text": "\n```\nFraction = Enregistrement\n   Num, Denom : Entier\nFin\nFich = Fichier de Entier\n```\n"
         },
         {
           "id": "c",
-          "text": "Fraction = Enregistrement\n   Num, Denom : Entier\nFin\nFich = Tableau de Fraction"
+          "text": "\n```\nFraction = Enregistrement\n   Num, Denom : Entier\nFin\nFich = Tableau de Fraction\n```\n"
         },
         {
           "id": "d",
-          "text": "Fraction = Enregistrement\n   Num : Entier\nFin\nFich = Fichier de Fraction"
+          "text": "\n```\nFraction = Enregistrement\n   Num : Entier\nFin\nFich = Fichier de Fraction\n```\n"
         }
       ],
       "correctOption": "a",
@@ -56,7 +56,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Les noms logiques FF et FI sont déjà associés. La boucle Tant que Non Fin_fichier (FF) englobe le traitement d'une fraction fr. Remettre les étapes dans l'ordre.",
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. FF désigne Fraction.dat et FI désigne Irreduct.dat. La boucle Tant que Non Fin_fichier (FF) englobe le traitement d'une fraction fr. Remettre les étapes dans l'ordre.",
       "options": [
         {
           "id": "a",
@@ -72,11 +72,11 @@
         },
         {
           "id": "d",
-          "text": "fr.Num ← fr.Num div p ; fr.Denom ← fr.Denom div p"
+          "text": "fr.Num ← fr.Num Div p ; fr.Denom ← fr.Denom Div p"
         },
         {
           "id": "e",
-          "text": "Ouvrir (FF) ; Recréer (FI), avant la boucle"
+          "text": "Ouvrir (\"Fraction.dat\", FF, \"rb\") ; Ouvrir (\"Irreduct.dat\", FI, \"wb\"), avant la boucle"
         },
         {
           "id": "f",
@@ -86,35 +86,35 @@
       "answerKey": {
         "order": ["e", "c", "f", "d", "a", "b"]
       },
-      "explanation": "On ouvre le fichier source et on recrée le fichier résultat. Dans la boucle, on lit fr, on calcule p une seule fois, on divise les deux champs, puis on écrit fr. On ferme à la fin ✓.",
+      "explanation": "On ouvre le fichier source et on crée le fichier résultat en mode \"wb\". Dans la boucle, on lit fr, on calcule p une seule fois, on divise les deux champs, puis on écrit fr. On ferme à la fin ✓.",
       "difficulty": 2
     },
     {
-      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Le fichier FI vient d'être rempli : son pointeur est à la fin. Comment commencer l'affichage de tout son contenu ?",
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Le fichier FI vient d'être rempli, ouvert en mode \"wb\". Comment afficher ensuite tout son contenu ?",
       "options": [
         {
           "id": "a",
-          "text": "Recréer (FI), puis lire jusqu'à la fin du fichier"
+          "text": "Lire (FI, fr) aussitôt, sans fermer le fichier"
         },
         {
           "id": "b",
-          "text": "Lire (FI, fr) aussitôt, à partir de la position courante"
+          "text": "Fermer (FI), le rouvrir en mode \"rb\", puis lire"
         },
         {
           "id": "c",
-          "text": "Pointer (FI, 0), puis lire jusqu'à la fin du fichier"
+          "text": "Fermer (FI), le rouvrir en mode \"wb\", puis lire"
         },
         {
           "id": "d",
-          "text": "Pointer (FI, Taille_fichier (FI)), puis lire"
+          "text": "Fermer (FI), le rouvrir en mode \"ab\", puis lire"
         }
       ],
-      "correctOption": "c",
-      "explanation": "La lecture doit repartir du premier élément : Pointer (FI, 0), ou Fermer puis Ouvrir, remet le pointeur à 0 ✓. Recréer efface le contenu. Lire à la fin du fichier, ou pointer sur Taille_fichier (FI), ne trouve aucun élément.",
+      "correctOption": "b",
+      "explanation": "Un fichier ouvert en écriture ne se relit pas. On le ferme, puis on l'ouvre en mode \"rb\" : la lecture repart du premier élément, jusqu'à la fin du fichier ✓. Le mode \"wb\" efface le contenu. Le mode \"ab\" sert à ajouter à la fin, pas à lire.",
       "difficulty": 2
     },
     {
-      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Un élève écrit, avec une fonction Pgcd correcte dont les paramètres sont passés par valeur :\nfr.Num ← fr.Num div Pgcd (fr.Num, fr.Denom)\nfr.Denom ← fr.Denom div Pgcd (fr.Num, fr.Denom)\nQue devient la fraction 48/180 ?",
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. Un élève écrit, avec une fonction Pgcd correcte dont les paramètres sont passés par valeur :\n```\nfr.Num ← fr.Num Div\n   Pgcd (fr.Num, fr.Denom)\nfr.Denom ← fr.Denom Div\n   Pgcd (fr.Num, fr.Denom)\n```\nQue devient la fraction 48/180 ?",
       "options": [
         {
           "id": "a",
@@ -134,11 +134,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La première ligne donne Num = 48 div 12 = 4. La seconde calcule alors PGCD (4, 180) = 4 et non 12 : Denom = 180 div 4 = 45. On obtient 4/45 ✓, qui n'a pas la même valeur que 48/180. Il faut ranger le PGCD dans une variable avant de modifier les champs.",
+      "explanation": "La première ligne donne Num = 48 Div 12 = 4. La seconde calcule alors PGCD (4, 180) = 4 et non 12 : Denom = 180 Div 4 = 45. On obtient 4/45 ✓, qui n'a pas la même valeur que 48/180. Il faut ranger le PGCD dans une variable avant de modifier les champs.",
       "difficulty": 3
     },
     {
-      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. La fonction Pgcd (a, b) suit la méthode de la différence : tant que a ≠ b, elle retranche le plus petit du plus grand. Par erreur, a et b sont passés par variable. On exécute p ← Pgcd (fr.Num, fr.Denom), puis on divise les deux champs par p. Que devient 48/180 ?",
+      "prompt": "Fraction.dat contient des enregistrements à deux champs, Num et Denom, des entiers qu'on suppose strictement positifs. Irreduct.dat reçoit les fractions rendues irréductibles. La fonction Pgcd (a, b) suit la méthode de la différence : tant que a ≠ b, elle retranche le plus petit du plus grand. Par erreur, l'entête est Fonction Pgcd (@a, @b : Entier) : Entier. On exécute p ← Pgcd (fr.Num, fr.Denom), puis on divise les deux champs par p. Que devient 48/180 ?",
       "options": [
         {
           "id": "a",
@@ -158,7 +158,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La méthode modifie a et b jusqu'à a = b = 12. Passés par variable, les champs fr.Num et fr.Denom valent donc 12 après l'appel. La division par p = 12 donne 1/1 ✓. Ici les paramètres doivent être passés par valeur, pour garder la fraction lue.",
+      "explanation": "La méthode modifie a et b jusqu'à a = b = 12. Passés par référence (@), les champs fr.Num et fr.Denom valent donc 12 après l'appel. La division par p = 12 donne 1/1 ✓. Ici les paramètres doivent être passés par valeur, pour garder la fraction lue.",
       "difficulty": 3
     }
   ]

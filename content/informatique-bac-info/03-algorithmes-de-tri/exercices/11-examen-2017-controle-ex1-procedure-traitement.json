@@ -7,7 +7,7 @@
   "displayOrder": 11,
   "questions": [
     {
-      "prompt": "H (n1 enregistrements) et F (n2 enregistrements) sont triés par id croissant. La procédure Traitement remplit P :\nk ← 0 ; i ← 0 ; j ← 0\nRépéter\n  k ← k+1 ; i ← i+1 ; P[k] ← H[i]\n  k ← k+1 ; j ← j+1 ; P[k] ← F[j]\nJusqu'à (i = n1) ou (j = n2)\nSi i = n1 Alors\n  Pour c de j+1 à n2 : k ← k+1 ; P[k] ← F[c]\nSinon\n  Pour c de i+1 à n1 : k ← k+1 ; P[k] ← H[c]\nFinSi\nOn exécute avec n1 = 4, n2 = 6 :\nid de H : 123, 125, 363, 430\nid de F : 113, 115, 263, 380, 455, 663\nQuels sont les id de P, dans l'ordre ?",
+      "prompt": "Notation de l'époque : les cases sont numérotées à partir de 1.\nH (n1 enregistrements) et F (n2 enregistrements) sont triés par id croissant. La procédure Traitement remplit P :\nk ← 0 ; i ← 0 ; j ← 0\nRépéter\n  k ← k+1 ; i ← i+1 ; P[k] ← H[i]\n  k ← k+1 ; j ← j+1 ; P[k] ← F[j]\nJusqu'à (i = n1) ou (j = n2)\nSi i = n1 Alors\n  Pour c de j+1 à n2 : k ← k+1 ; P[k] ← F[c]\nSinon\n  Pour c de i+1 à n1 : k ← k+1 ; P[k] ← H[c]\nFinSi\nOn exécute avec n1 = 4, n2 = 6 :\nid de H : 123, 125, 363, 430\nid de F : 113, 115, 263, 380, 455, 663\nQuels sont les id de P, dans l'ordre ?",
       "options": [
         {
           "id": "a",
@@ -32,7 +32,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "H (n1 enregistrements) et F (n2 enregistrements) sont triés par id croissant. La procédure Traitement remplit P :\nk ← 0 ; i ← 0 ; j ← 0\nRépéter\n  k ← k+1 ; i ← i+1 ; P[k] ← H[i]\n  k ← k+1 ; j ← j+1 ; P[k] ← F[j]\nJusqu'à (i = n1) ou (j = n2)\nSi i = n1 Alors\n  Pour c de j+1 à n2 : k ← k+1 ; P[k] ← F[c]\nSinon\n  Pour c de i+1 à n1 : k ← k+1 ; P[k] ← H[c]\nFinSi\nOn exécute avec n1 = 5 et n2 = 2 : les id de H sont 10, 20, 30, 40, 50 et ceux de F sont 15, 25. Quel est l'id rangé dans P[6] ?",
+      "prompt": "Notation de l'époque : les cases sont numérotées à partir de 1.\nH (n1 enregistrements) et F (n2 enregistrements) sont triés par id croissant. La procédure Traitement remplit P :\nk ← 0 ; i ← 0 ; j ← 0\nRépéter\n  k ← k+1 ; i ← i+1 ; P[k] ← H[i]\n  k ← k+1 ; j ← j+1 ; P[k] ← F[j]\nJusqu'à (i = n1) ou (j = n2)\nSi i = n1 Alors\n  Pour c de j+1 à n2 : k ← k+1 ; P[k] ← F[c]\nSinon\n  Pour c de i+1 à n1 : k ← k+1 ; P[k] ← H[c]\nFinSi\nOn exécute avec n1 = 5 et n2 = 2 : les id de H sont 10, 20, 30, 40, 50 et ceux de F sont 15, 25. Quel est l'id rangé dans P[6] ?",
       "answerKey": {
         "value": 40
       },
@@ -41,7 +41,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "On veut réunir en un seul tableau trié, par la fusion de deux tableaux triés vue en cours, les id :\nid de H : 123, 125, 363, 430\nid de F : 113, 115, 263, 380, 455, 663\nCombien de comparaisons entre un id de H et un id de F sont faites ?",
+      "prompt": "On veut réunir en un seul tableau trié, par fusion (hors programme actuel), les id de H et de F : on compare les deux premiers id restants et on recopie le plus petit.\nid de H : 123, 125, 363, 430\nid de F : 113, 115, 263, 380, 455, 663\nCombien de comparaisons entre un id de H et un id de F sont faites ?",
       "answerKey": {
         "value": 8
       },
@@ -49,7 +49,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "H (n1 enregistrements) et F (n2 enregistrements) sont triés par id croissant. La procédure Traitement remplit P :\nk ← 0 ; i ← 0 ; j ← 0\nRépéter\n  k ← k+1 ; i ← i+1 ; P[k] ← H[i]\n  k ← k+1 ; j ← j+1 ; P[k] ← F[j]\nJusqu'à (i = n1) ou (j = n2)\nSi i = n1 Alors\n  Pour c de j+1 à n2 : k ← k+1 ; P[k] ← F[c]\nSinon\n  Pour c de i+1 à n1 : k ← k+1 ; P[k] ← H[c]\nFinSi\nPour quels id de départ le tableau P obtenu est-il malgré tout trié ?",
+      "prompt": "Notation de l'époque : les cases sont numérotées à partir de 1.\nH (n1 enregistrements) et F (n2 enregistrements) sont triés par id croissant. La procédure Traitement remplit P :\nk ← 0 ; i ← 0 ; j ← 0\nRépéter\n  k ← k+1 ; i ← i+1 ; P[k] ← H[i]\n  k ← k+1 ; j ← j+1 ; P[k] ← F[j]\nJusqu'à (i = n1) ou (j = n2)\nSi i = n1 Alors\n  Pour c de j+1 à n2 : k ← k+1 ; P[k] ← F[c]\nSinon\n  Pour c de i+1 à n1 : k ← k+1 ; P[k] ← H[c]\nFinSi\nPour quels id de départ le tableau P obtenu est-il malgré tout trié ?",
       "options": [
         {
           "id": "a",
@@ -73,23 +73,23 @@
       "difficulty": 3
     },
     {
-      "prompt": "H (n1 enregistrements) et F (n2 enregistrements) sont triés par id croissant. La procédure Traitement remplit P :\nk ← 0 ; i ← 0 ; j ← 0\nRépéter\n  k ← k+1 ; i ← i+1 ; P[k] ← H[i]\n  k ← k+1 ; j ← j+1 ; P[k] ← F[j]\nJusqu'à (i = n1) ou (j = n2)\nSi i = n1 Alors\n  Pour c de j+1 à n2 : k ← k+1 ; P[k] ← F[c]\nSinon\n  Pour c de i+1 à n1 : k ← k+1 ; P[k] ← H[c]\nFinSi\nOn modifie seulement le corps de Répéter pour que P soit trié par id. La condition d'arrêt et la suite ne changent pas. Quel corps convient ?",
+      "prompt": "Notation de l'époque : les cases sont numérotées à partir de 1.\nH (n1 enregistrements) et F (n2 enregistrements) sont triés par id croissant. La procédure Traitement remplit P :\nk ← 0 ; i ← 0 ; j ← 0\nRépéter\n  k ← k+1 ; i ← i+1 ; P[k] ← H[i]\n  k ← k+1 ; j ← j+1 ; P[k] ← F[j]\nJusqu'à (i = n1) ou (j = n2)\nSi i = n1 Alors\n  Pour c de j+1 à n2 : k ← k+1 ; P[k] ← F[c]\nSinon\n  Pour c de i+1 à n1 : k ← k+1 ; P[k] ← H[c]\nFinSi\nOn modifie seulement le corps de Répéter pour que P soit trié par id. La condition d'arrêt et la suite ne changent pas. Quel corps convient ?",
       "options": [
         {
           "id": "a",
-          "text": "k ← k+1\nSi H[i+1].id < F[j+1].id\nAlors i ← i+1 ; P[k] ← H[i]\nSinon j ← j+1 ; P[k] ← F[j]"
+          "text": "\n```\nk ← k+1\nSi H[i+1].id < F[j+1].id Alors\n    i ← i+1\n    P[k] ← H[i]\nSinon\n    j ← j+1\n    P[k] ← F[j]\nFinSi\n```\n"
         },
         {
           "id": "b",
-          "text": "i ← i+1 ; j ← j+1\nSi H[i].id < F[j].id\nAlors k ← k+1 ; P[k] ← H[i] ; k ← k+1 ; P[k] ← F[j]\nSinon k ← k+1 ; P[k] ← F[j] ; k ← k+1 ; P[k] ← H[i]"
+          "text": "\n```\ni ← i+1\nj ← j+1\nSi H[i].id < F[j].id Alors\n    k ← k+1\n    P[k] ← H[i]\n    k ← k+1\n    P[k] ← F[j]\nSinon\n    k ← k+1\n    P[k] ← F[j]\n    k ← k+1\n    P[k] ← H[i]\nFinSi\n```\n"
         },
         {
           "id": "c",
-          "text": "k ← k+1\nSi H[i+1].id > F[j+1].id\nAlors i ← i+1 ; P[k] ← H[i]\nSinon j ← j+1 ; P[k] ← F[j]"
+          "text": "\n```\nk ← k+1\nSi H[i+1].id > F[j+1].id Alors\n    i ← i+1\n    P[k] ← H[i]\nSinon\n    j ← j+1\n    P[k] ← F[j]\nFinSi\n```\n"
         },
         {
           "id": "d",
-          "text": "Si H[i+1].id < F[j+1].id\nAlors k ← k+1 ; i ← i+1 ; P[k] ← H[i]\nFinSi\nk ← k+1 ; j ← j+1 ; P[k] ← F[j]"
+          "text": "\n```\nSi H[i+1].id < F[j+1].id Alors\n    k ← k+1\n    i ← i+1\n    P[k] ← H[i]\nFinSi\nk ← k+1\nj ← j+1\nP[k] ← F[j]\n```\n"
         }
       ],
       "correctOption": "a",

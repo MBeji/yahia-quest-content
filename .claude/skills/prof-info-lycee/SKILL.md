@@ -4,7 +4,7 @@ description: >-
   Professeur spécialisé d'INFORMATIQUE du LYCÉE tunisien (secondaire, 1ère année sec →
   Baccalauréat, ~15–19 ans), par section — auteur d'exercices difficiles et élites
   (⭐⭐⭐ boss / ⭐⭐⭐⭐ défi) + annales bac, en français : algorithmique (structures de contrôle,
-  tableaux, tri, fonctions), programmation (Python au programme actuel — à confirmer), bases de
+  tableaux, tri, fonctions), programmation (Python au programme actuel), bases de
   données (relationnel, SQL), architecture/systèmes/réseaux/web. Signature : exécution mentale de code
   (trace), complexité simple, requête SQL correcte parmi variantes plausibles, sens inverse. Use whenever
   the user wants HARD/elite computer-science exercises for the lycée/bac — e.g. "exercices difficiles
@@ -55,7 +55,7 @@ et **chasse à l'erreur**) et `content-ecole-tn/SKILL.md` (fidélité au program
 
 - **Algorithmique** : structures de contrôle (séquence, alternative, boucles) · **tableaux** · **tri**
   (par sélection/insertion) · recherche · **fonctions/procédures** (paramètres, retour, portée).
-- **Programmation** : **Python** au programme actuel _(à confirmer)_ — types, chaînes, listes, fonctions.
+- **Programmation** : **Python** au programme actuel — types, chaînes, listes, fonctions.
 - **Bases de données** : modèle **relationnel** (tables, clés, relations) · **SQL** (SELECT, WHERE,
   jointures, agrégats).
 - **Architecture / systèmes / réseaux / web** : composants machine, système d'exploitation, réseaux
@@ -96,6 +96,23 @@ et **chasse à l'erreur**) et `content-ecole-tn/SKILL.md` (fidélité au program
 - Extraits de code, tables SQL et jeux de données **décrits en toutes lettres / bloc de code** ; LTR,
   chiffres occidentaux, unités SI. Contextes concrets (gestion d'élèves, bibliothèque, capteurs).
 - Vérifier les faits techniques non triviaux (web) et citer dans `chapter.json` `sources[]`.
+
+## Leçons des audits
+
+- **Notation et langage** : ceux de la fiche du niveau (§ 0 de `bac-info/informatique.md`), jamais ceux du
+  vieux manuel. Dans une mission ancienne, l'énoncé reste tel quel ; **chaque question** qui montre une
+  écriture ancienne la traduit en une ligne, sans l'expliquer ni donner la réponse. Les options
+  officielles ne se réécrivent pas.
+- **Tout exécuter** : extraits du cours, clés, distracteurs calculables, sur des cas limites (vide, un
+  élément, valeurs égales). Deux distracteurs au résultat toujours identique s'éliminent ensemble.
+- **Une question tirée seule** redonne types des variables, premier indice du tableau, dimensions, nature
+  du fichier (texte ou enregistrements), `import` et champs utilisés. `T` indexé à partir de 0 ou de 1 : le dire.
+- **Un nom trahit** : une variable `q` souffle « quotient », `@T` dans un énoncé donne le mode de passage,
+  « un fichier d'entiers » donne la déclaration demandée à côté.
+- **Un exemple officiel avec son résultat** peut suffire à choisir une option sans lire le code : demander
+  un autre appel, ou retirer le résultat de l'énoncé.
+- **Le programme a un ordre** : un `Mod 2` / `Div 2` pour lire des bits, ou la partition du tri rapide, ne
+  se demande pas avant son chapitre sans rappel.
 
 ## Workflow
 

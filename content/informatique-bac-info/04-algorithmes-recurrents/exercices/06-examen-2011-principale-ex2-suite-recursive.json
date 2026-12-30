@@ -11,19 +11,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Seulement : si n = 0, Terme ← 0"
+          "text": "Seulement : si n = 0, retourner 0"
         },
         {
           "id": "b",
-          "text": "Seulement : si n = 1, Terme ← −9"
+          "text": "Seulement : si n = 1, retourner −9"
         },
         {
           "id": "c",
-          "text": "Si n = 0, Terme ← 0 ; si n = 1, Terme ← −9"
+          "text": "Si n = 0, retourner 0 ; si n = 1, retourner −9"
         },
         {
           "id": "d",
-          "text": "Si n = 0, Terme ← −9 ; si n = 1, Terme ← 0"
+          "text": "Si n = 0, retourner −9 ; si n = 1, retourner 0"
         }
       ],
       "correctOption": "c",
@@ -35,19 +35,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Terme ← 6 × Terme (n − 2) − 9 × Terme (n − 1)"
+          "text": "Retourner 6 × Terme (n − 2) − 9 × Terme (n − 1)"
         },
         {
           "id": "b",
-          "text": "Terme ← 6 × Terme (n − 1) − 9 × Terme (n − 2)"
+          "text": "Retourner 6 × Terme (n − 1) − 9 × Terme (n − 2)"
         },
         {
           "id": "c",
-          "text": "Terme ← 6 × Terme (n − 1) − 9 × Terme (n − 1)"
+          "text": "Retourner 6 × Terme (n − 1) − 9 × Terme (n − 1)"
         },
         {
           "id": "d",
-          "text": "Terme ← 6 × (n − 1) − 9 × (n − 2)"
+          "text": "Retourner 6 × (n − 1) − 9 × (n − 2)"
         }
       ],
       "correctOption": "b",
@@ -89,11 +89,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "c",
-          "e"
-        ]
+        "correct": ["a", "c", "e"]
       },
       "explanation": "Le résultat pour n dépend des résultats pour n − 1 et pour n − 2 : l'ordre est 2 ✓. Le cas général demande ces deux résultats par deux appels ✓. Les termes passent par les retours des appels : aucun tableau n'est nécessaire ✓. L'ordre compte les résultats précédents nécessaires, ni les noms de fonctions ni la profondeur des appels.",
       "difficulty": 2
@@ -109,11 +105,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "La suite U est définie par : U₀ = 0, U₁ = −9 et, pour n ≥ 2, Uₙ = 6 × Uₙ₋₁ − 9 × Uₙ₋₂.\nLes termes sont négatifs à partir de U₁ et grandissent vite en valeur absolue. Un Integer va de −32768 à 32767. Quel est le plus grand rang n pour lequel Uₙ tient dans un Integer ?",
+      "prompt": "La suite U est définie par : U₀ = 0, U₁ = −9 et, pour n ≥ 2, Uₙ = 6 × Uₙ₋₁ − 9 × Uₙ₋₂.\nOn exécute :\n```python\nu0 = 0\nu1 = -9\nn = 1\nwhile abs(u1) <= 30000:\n    u2 = 6 * u1 - 9 * u0\n    u0 = u1\n    u1 = u2\n    n = n + 1\nprint(n)\n```\nQu'affiche ce programme ?",
       "answerKey": {
-        "value": 6
+        "value": 7
       },
-      "explanation": "Les termes sont 0, −9, −54, −243, −972, −3645, −13122, puis U₇ = −45927. Comme −45927 < −32768, le dernier rang possible est 6 ✓. L'erreur typique est de ne regarder que la borne positive.",
+      "explanation": "Les valeurs de u1 sont −9, −54, −243, −972, −3645, −13122 pour n = 1 à 6. Comme 13122 ≤ 30000, la boucle fait encore un tour : u1 = −45927 et n = 7. Le test devient faux et le programme affiche 7 ✓. L'erreur typique est de répondre 6, le dernier rang qui respecte la limite.",
       "difficulty": 3
     }
   ]

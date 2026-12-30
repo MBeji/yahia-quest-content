@@ -1,10 +1,11 @@
 # 📜 Résumé : L'arithmétique
 
-- **PGCD par la différence** : tant que a ≠ b, on retranche le plus petit du plus grand ; la valeur finale commune est le PGCD ; il faut a et b au moins égaux à 1, sinon la boucle ne s'arrête pas
-- **PGCD récursif** : cas particulier a = b (résultat a), sinon appel sur (a − b, b) ou (a, b − a) ; sans le test a = b, l'appel ne s'arrête jamais
-- **Arrangements Aₙᵖ** : p-uplets d'éléments distincts, l'ordre compte ; Aₙᵖ = n × (n − 1) × … × (n − p + 1) = n! / (n − p)! ; boucle décroissante de n à n − p + 1, en Réel ; Aₙⁿ = n!
-- **Combinaisons Cₙᵖ** : parties de p éléments, sans ordre ; Cₙᵖ = Aₙᵖ / p! = n! / (p! × (n − p)!) ; sans la division par p!, on a un arrangement
-- **Combinaisons récursives** : Cₙᵖ = 1 si p = 0 ou p = n, sinon Cₙ₋₁ᵖ + Cₙ₋₁ᵖ⁻¹ ; les deux cas d'arrêt sont nécessaires
-- **Divisibilité par 3 et par 9** : la somme des chiffres doit l'être ; le nombre est lu comme une chaîne, `Val` convertit chaque caractère ; un multiple de 9 est un multiple de 3, jamais l'inverse
-- **Divisibilité par 2, 4, 5, 10 et 25** : unités pour 2, 5 et 10 ; deux derniers chiffres pour 4 et 25 (`m Mod 100`) ; divisible par 6 si divisible par 2 et par 3
-- **Chiffre inconnu** : écrire le nombre en fonction de u, traduire la règle en condition, essayer les valeurs de 0 à 9 avec une boucle ; avec deux inconnues, deux boucles imbriquées
+- **PGCD par différences** : tant que a ≠ b, le plus grand perd le plus petit ; en récursif, cas particulier a = b ; il faut a et b au moins égaux à 1
+- **Euclide** : tant que b ≠ 0, (a, b) devient (b, a Mod b) ; le résultat est a ; en Python `a % b`, avec une variable `r`
+- **PPCM** : (a × b) Div PGCD (a, b), en Python `a * b // Euclide(a, b)` ; premiers entre eux si le PGCD vaut 1
+- **Nombre premier** : exactement deux diviseurs (1 n'est pas premier) ; chercher d à partir de 2 tant que d × d ≤ n
+- **Facteurs premiers** : diviser par d tant que possible, puis d + 1, jusqu'à n = 1 ; PGCD : facteurs communs, plus petit exposant ; PPCM : tous, plus grand exposant
+- **Arrangements Aₙᵖ** : ordre important ; n × (n − 1) × … × (n − p + 1), soit `range(n, n - p, -1)` ; Aₙⁿ = n!
+- **Combinaisons Cₙᵖ** : sans ordre ; Aₙᵖ / p! ; en récursif 1 si p = 0 ou p = n, sinon Cₙ₋₁ᵖ + Cₙ₋₁ᵖ⁻¹
+- **Divisibilité** : unités pour 2, 5 et 10 ; deux derniers chiffres (n Mod 100) pour 4 et 25 ; somme des chiffres pour 3 et 9
+- **Chiffre inconnu** : essayer les valeurs de 0 à 9 avec une boucle Pour

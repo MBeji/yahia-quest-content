@@ -36,11 +36,11 @@
       "options": [
         {
           "id": "a",
-          "text": "e.force ← FN Force (e.score)"
+          "text": "e.force ← Force (e.score)"
         },
         {
           "id": "b",
-          "text": "Lire_nl (T, e.mot)"
+          "text": "Lire_ligne (T, e.mot), puis retirer la marque de fin"
         },
         {
           "id": "c",
@@ -48,16 +48,11 @@
         },
         {
           "id": "d",
-          "text": "e.score ← FN Score (e.mot)"
+          "text": "e.score ← Score (e.mot)"
         }
       ],
       "answerKey": {
-        "order": [
-          "b",
-          "d",
-          "a",
-          "c"
-        ]
+        "order": ["b", "d", "a", "c"]
       },
       "explanation": "On lit d'abord la ligne dans le champ mot. Le score se calcule à partir du mot, puis la force à partir du score. L'enregistrement n'est écrit que lorsque ses trois champs sont remplis ✓. L'erreur typique est d'écrire e avant d'avoir calculé ses champs.",
       "difficulty": 2
@@ -120,7 +115,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nForceMDP.dat (nom logique FD), ouvert, contient un enregistrement (mot, score, force) par mot de passe. MDPfort.txt (nom logique M) doit recevoir les mots « Très fort », une ligne vide, puis les mots « Fort ».\nUn premier parcours de FD jusqu'à Fin_fichier (FD) écrit les « Très fort », puis on exécute Ecrire_nl (M, \"\"). Quelle instruction placer avant le second parcours de FD ?",
+      "prompt": "Un site évalue la force d'un mot de passe, chaîne sans espace ni lettre accentuée, par un score calculé.\nForceMDP.dat (nom logique FD), ouvert, contient un enregistrement (mot, score, force) par mot de passe. MDPfort.txt (nom logique M) doit recevoir les mots « Très fort », une ligne vide, puis les mots « Fort ».\nUn premier parcours de FD jusqu'à Fin_fichier (FD) écrit les « Très fort », puis on exécute Ecrire_nl (M, \"\"). Quelle instruction placer avant le second parcours de FD ?\nNotation de l'époque : Recréer (FD) s'écrit aujourd'hui Ouvrir (nom, FD, \"wb\") ; Recréer (M) s'écrit Ouvrir (nom, M, \"w\") ; Pointer (FD, n) : aller à l'élément n° n (hors programme actuel) ; Taille_fichier (FD) : nombre d'éléments (hors programme actuel).",
       "options": [
         {
           "id": "a",

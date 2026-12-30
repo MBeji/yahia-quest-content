@@ -11,23 +11,23 @@
       "options": [
         {
           "id": "a",
-          "text": "n div 100"
+          "text": "n Div 100"
         },
         {
           "id": "b",
-          "text": "n mod 100"
+          "text": "n Mod 100"
         },
         {
           "id": "c",
-          "text": "n mod 10"
+          "text": "n Mod 10"
         },
         {
           "id": "d",
-          "text": "n div 10"
+          "text": "n Div 10"
         }
       ],
       "correctOption": "b",
-      "explanation": "n mod 100 est le reste de la division par 100 : ce sont les deux derniers chiffres. Pour 679775, on obtient 75 ✓. n div 100 rend 6797, la partie de gauche. n mod 10 ne rend que 5. n div 10 rend 67977.",
+      "explanation": "n Mod 100 est le reste de la division par 100 : ce sont les deux derniers chiffres. Pour 679775, on obtient 75 ✓. n Div 100 rend 6797, la partie de gauche. n Mod 10 ne rend que 5. n Div 10 rend 67977.",
       "difficulty": 1
     },
     {
@@ -62,27 +62,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un entier n ≥ 10 est divisible par 25 si le nombre formé par ses deux chiffres les plus à droite est 00, 25, 50 ou 75.\nOn convertit n en chaîne par Convch (n, ch). La fonction Sous_chaîne (ch, p, k) rend k caractères à partir de la position p, et Long (ch) la longueur. Quel appel rend les deux derniers caractères de ch ?",
+      "prompt": "Un entier n ≥ 10 est divisible par 25 si le nombre formé par ses deux chiffres les plus à droite est 00, 25, 50 ou 75.\nOn convertit n en chaîne : ch ← Convch (n). Sous_chaine (ch, d, f) rend les caractères de l'indice d à l'indice f exclu, les indices partant de 0, et Long (ch) donne la longueur. Quel appel rend les deux derniers caractères de ch ?",
       "options": [
         {
           "id": "a",
-          "text": "Sous_chaîne (ch, Long (ch) − 2, 2)"
+          "text": "Sous_chaine (ch, Long (ch) − 1, Long (ch))"
         },
         {
           "id": "b",
-          "text": "Sous_chaîne (ch, Long (ch) − 1, 2)"
+          "text": "Sous_chaine (ch, Long (ch) − 2, Long (ch))"
         },
         {
           "id": "c",
-          "text": "Sous_chaîne (ch, 1, 2)"
+          "text": "Sous_chaine (ch, 0, 2)"
         },
         {
           "id": "d",
-          "text": "Sous_chaîne (ch, 2, Long (ch) − 1)"
+          "text": "Sous_chaine (ch, Long (ch) − 2, Long (ch) − 1)"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le dernier caractère est à la position Long (ch), l'avant-dernier à la position Long (ch) − 1. On part donc de Long (ch) − 1 et l'on prend 2 caractères ✓. Partir de Long (ch) − 2 rend 77 pour 679775 et manque le dernier chiffre. Partir de 1 rend les deux premiers chiffres.",
+      "explanation": "Les indices vont de 0 à Long (ch) − 1. On part de Long (ch) − 2 et on s'arrête à Long (ch), exclu : on obtient 75 pour 679775 ✓. Partir de Long (ch) − 1 ne donne qu'un caractère, 5. S'arrêter à Long (ch) − 1 donne seulement 7. Partir de 0 donne les deux premiers chiffres, 67. En Python : ch[len(ch) - 2 : len(ch)].",
       "difficulty": 2
     },
     {
@@ -95,25 +95,25 @@
         },
         {
           "id": "b",
-          "text": "r mod 5 = 0"
+          "text": "r Mod 5 = 0"
         },
         {
           "id": "c",
-          "text": "r mod 25 = 0"
+          "text": "r Mod 25 = 0"
         },
         {
           "id": "d",
-          "text": "(r = 25) ou (r = 50) ou (r = 75)"
+          "text": "(r = 25) Ou (r = 50) Ou (r = 75)"
         },
         {
           "id": "e",
-          "text": "r div 25 = 0"
+          "text": "r Div 25 = 0"
         }
       ],
       "answerKey": {
         "correct": ["a", "c"]
       },
-      "explanation": "r va de 0 à 99. Ses multiples de 25 sont 0, 25, 50 et 75 : la liste et le test r mod 25 = 0 disent la même chose ✓. r mod 5 = 0 accepte 10. Le test avec trois égalités oublie 00. r div 25 = 0 est vrai pour tout r inférieur à 25.",
+      "explanation": "r va de 0 à 99. Ses multiples de 25 sont 0, 25, 50 et 75 : la liste et le test r Mod 25 = 0 disent la même chose ✓. r Mod 5 = 0 accepte 10. Le test avec trois égalités oublie 00. r Div 25 = 0 est vrai pour tout r inférieur à 25.",
       "difficulty": 2
     },
     {
@@ -142,7 +142,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Un élève écrit la fonction suivante pour un entier n ≥ 10 :\nr ← n mod 10\nVerif ← r ∈ [0, 25, 50, 75]\nPour quelles valeurs de n la fonction se trompe-t-elle ?",
+      "prompt": "Un élève écrit la fonction suivante pour un entier n ≥ 10 :\n```\nr ← n Mod 10\nRetourner r ∈ [0, 25, 50, 75]\n```\nPour quelles valeurs de n la fonction se trompe-t-elle ?",
       "options": [
         {
           "id": "a",

@@ -20,11 +20,11 @@
         },
         {
           "id": "c",
-          "text": "T2.Heures ← T1.Heures ; T2.Minutes ← T1.Minutes ; T2.Secondes ← T1.Secondes"
+          "text": "\n```\nT2.Heures ← T1.Heures\nT2.Minutes ← T1.Minutes\nT2.Secondes ← T1.Secondes\n```\n"
         },
         {
           "id": "d",
-          "text": "T2.Heures ← T1.Minutes ; T2.Minutes ← T1.Heures ; T2.Secondes ← T1.Secondes"
+          "text": "\n```\nT2.Heures ← T1.Minutes\nT2.Minutes ← T1.Heures\nT2.Secondes ← T1.Secondes\n```\n"
         }
       ],
       "answerKey": {
@@ -33,31 +33,31 @@
           "c"
         ]
       },
-      "explanation": "T2 ← T1 recopie les trois champs en une fois ; les affecter un par un donne le même résultat ✓. T1 ← T2 fait la copie dans le mauvais sens. La dernière écriture échange les heures et les minutes.",
+      "explanation": "T2 ← T1 recopie les trois champs en une fois ; les affecter un par un donne le même résultat ✓. T1 ← T2 fait la copie dans le mauvais sens. Écrire T2.Heures ← T1.Minutes échange les heures et les minutes. En Python, T2 = T1 ne copie pas : on recopie champ par champ.",
       "difficulty": 1
     },
     {
-      "prompt": "Temps est un type enregistrement à trois champs : Heures (de 0 à 23), Minutes (de 0 à 59) et Secondes (de 0 à 59).\nOn déclare chaque champ par un type intervalle. Quelle déclaration respecte les bornes ?",
+      "prompt": "Temps est un type enregistrement à trois champs : Heures (de 0 à 23), Minutes (de 0 à 59) et Secondes (de 0 à 59).\nOn déclare chaque champ par un type intervalle. Quelle déclaration respecte les bornes ?\nNotation de l'époque : 5..9 désigne les entiers de 5 à 9, bornes comprises.",
       "options": [
         {
           "id": "a",
-          "text": "Heures : 0..23 ; Minutes : 0..59 ; Secondes : 0..59"
+          "text": "\n```\nHeures : 0..23\nMinutes : 0..59\nSecondes : 0..59\n```\n"
         },
         {
           "id": "b",
-          "text": "Heures : 0..24 ; Minutes : 0..60 ; Secondes : 0..60"
+          "text": "\n```\nHeures : 0..24\nMinutes : 0..60\nSecondes : 0..60\n```\n"
         },
         {
           "id": "c",
-          "text": "Heures : 1..23 ; Minutes : 1..59 ; Secondes : 1..59"
+          "text": "\n```\nHeures : 1..23\nMinutes : 1..59\nSecondes : 1..59\n```\n"
         },
         {
           "id": "d",
-          "text": "Heures : 0..59 ; Minutes : 0..23 ; Secondes : 0..59"
+          "text": "\n```\nHeures : 0..59\nMinutes : 0..23\nSecondes : 0..59\n```\n"
         }
       ],
       "correctOption": "a",
-      "explanation": "Les bornes sont incluses : Heures : 0..23, Minutes : 0..59, Secondes : 0..59 ✓. Aller jusqu'à 24 ou 60 ajoute une valeur interdite. Commencer à 1 supprime la valeur 0, qui est permise. La dernière erreur classique est d'échanger les bornes des heures et des minutes.",
+      "explanation": "Les bornes sont incluses : 0 à 23 pour les heures, 0 à 59 pour les minutes et les secondes ✓. Aller jusqu'à 24 ou 60 ajoute une valeur interdite. Commencer à 1 supprime la valeur 0, qui est permise. La dernière erreur classique est d'échanger les bornes des heures et des minutes. 0..23 est un type intervalle ; aujourd'hui, on déclare un champ Entier et on contrôle ses bornes à la saisie.",
       "difficulty": 1
     },
     {
@@ -65,19 +65,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Répéter Lire(T1.Heures) Jusqu'à (T1.Heures < 0) Ou (T1.Heures > 23)"
+          "text": "\n```\nRépéter\n    Lire(T1.Heures)\nJusqu'à (T1.Heures < 0) Ou (T1.Heures > 23)\n```\n"
         },
         {
           "id": "b",
-          "text": "Répéter Lire(T1.Heures) Jusqu'à (T1.Heures ≥ 0) Ou (T1.Heures ≤ 23)"
+          "text": "\n```\nRépéter\n    Lire(T1.Heures)\nJusqu'à (T1.Heures ≥ 0) Ou (T1.Heures ≤ 23)\n```\n"
         },
         {
           "id": "c",
-          "text": "Répéter Lire(T1.Heures) Jusqu'à (T1.Heures > 0) Et (T1.Heures < 23)"
+          "text": "\n```\nRépéter\n    Lire(T1.Heures)\nJusqu'à (T1.Heures > 0) Et (T1.Heures < 23)\n```\n"
         },
         {
           "id": "d",
-          "text": "Répéter Lire(T1.Heures) Jusqu'à (T1.Heures ≥ 0) Et (T1.Heures ≤ 23)"
+          "text": "\n```\nRépéter\n    Lire(T1.Heures)\nJusqu'à (T1.Heures ≥ 0) Et (T1.Heures ≤ 23)\n```\n"
         }
       ],
       "correctOption": "d",
@@ -86,7 +86,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "On saisit le champ T1.Minutes : Répéter Lire(T1.Minutes) Jusqu'à (T1.Minutes dans [0..59]).\nL'utilisateur tape, dans l'ordre : 75, 60, −3, 59, 0. Combien de valeurs sont lues avant la sortie de la boucle ?",
+      "prompt": "On saisit le champ T1.Minutes :\n```\nRépéter\n    Lire(T1.Minutes)\nJusqu'à (T1.Minutes dans [0..59])\n```\nNotation de l'époque : x dans [5..9] signifie que x est un entier de 5 à 9, bornes comprises.\nL'utilisateur tape, dans l'ordre : 75, 60, −3, 59, 0. Combien de valeurs sont lues avant la sortie de la boucle ?",
       "answerKey": {
         "value": 4
       },
@@ -99,15 +99,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ecrire(T2.Heures, ':', T2.Minutes, ':', T2.Secondes)"
+          "text": "\n```\nEcrire(T2.Heures, ':',\n    T2.Minutes, ':',\n    T2.Secondes)\n```\n"
         },
         {
           "id": "b",
-          "text": "Ecrire(Temps.Heures, ':', Temps.Minutes, ':', Temps.Secondes)"
+          "text": "\n```\nEcrire(Temps.Heures, ':',\n    Temps.Minutes, ':',\n    Temps.Secondes)\n```\n"
         },
         {
           "id": "c",
-          "text": "Avec T2 Faire Ecrire(Heures, ':', Minutes, ':', Secondes) Fin Avec"
+          "text": "\n```\nEcrire(T2.Heures)\nEcrire(':')\nEcrire(T2.Minutes)\nEcrire(':')\nEcrire(T2.Secondes)\n```\n"
         },
         {
           "id": "d",
@@ -115,7 +115,7 @@
         },
         {
           "id": "e",
-          "text": "Ecrire(Heures, ':', Minutes, ':', Secondes)"
+          "text": "\n```\nEcrire(Heures, ':',\n    Minutes, ':',\n    Secondes)\n```\n"
         }
       ],
       "answerKey": {
@@ -124,7 +124,7 @@
           "c"
         ]
       },
-      "explanation": "Un champ s'écrit par variable.champ, ou par son nom seul à l'intérieur de Avec T2 Faire ✓. Temps est le nom du type, pas d'une variable. Une fiche ne s'affiche pas en bloc : on affiche champ par champ. Sans Avec, le nom Heures seul ne désigne aucune variable.",
+      "explanation": "Un champ s'écrit variable.champ, ici T2.Heures, en un ou en plusieurs Ecrire ✓. Temps est le nom du type, pas d'une variable. Une fiche ne s'affiche pas en bloc : on affiche champ par champ. Le nom Heures seul ne désigne aucune variable.",
       "difficulty": 2
     }
   ]

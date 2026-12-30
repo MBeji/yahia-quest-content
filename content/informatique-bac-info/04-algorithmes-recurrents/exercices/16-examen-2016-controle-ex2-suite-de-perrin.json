@@ -16,23 +16,23 @@
       "difficulty": 1
     },
     {
-      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nOn admet ceci : pour 2 < N < 1000, N est premier si et seulement si N divise le terme d'indice N.\nLe module Verif_pr a calculé u, le terme d'indice N. Quelle affectation donne le bon verdict ?",
+      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nOn admet ceci : pour 2 < N < 1000, N est premier si et seulement si N divise le terme d'indice N.\nLe module Verif_pr a calculé u, le terme d'indice N. Quelle instruction rend le bon verdict ?",
       "options": [
         {
           "id": "a",
-          "text": "Verif_pr ← (N mod u = 0)"
+          "text": "Retourner (N mod u = 0)"
         },
         {
           "id": "b",
-          "text": "Verif_pr ← (u div N = 0)"
+          "text": "Retourner (u div N = 0)"
         },
         {
           "id": "c",
-          "text": "Verif_pr ← (u mod N = 0)"
+          "text": "Retourner (u mod N = 0)"
         },
         {
           "id": "d",
-          "text": "Verif_pr ← (u mod N ≠ 0)"
+          "text": "Retourner (u mod N ≠ 0)"
         }
       ],
       "correctOption": "c",
@@ -73,7 +73,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nLa fonction récursive Verif_geo (a, b, q) doit contrôler l'égalité U(n+1) = q × U(n) pour chaque n de [a, b], et pour aucun autre n.\nSi (condition) Alors Verif_geo ← Vrai\nSinon Si U(a+1) ≠ q * U(a) Alors Verif_geo ← Faux\nSinon Verif_geo ← FN Verif_geo (a+1, b, q)\nQuelle condition d'arrêt convient ?",
+      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nLa fonction récursive Verif_geo (a, b, q) doit contrôler l'égalité U(n+1) = q × U(n) pour chaque n de [a, b], et pour aucun autre n.\n```\nSi (condition) Alors\n    Retourner Vrai\nSinon Si U(a+1) ≠ q * U(a) Alors\n    Retourner Faux\nSinon\n    Retourner Verif_geo(a+1, b, q)\nFinSi\n```\nQuelle condition d'arrêt convient ?",
       "options": [
         {
           "id": "a",
@@ -97,7 +97,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nLes termes grandissent vite et dépassent la capacité d'un LongInt. Pour un N donné, on veut seulement le reste exact de la division du terme d'indice N par N. Dans la boucle, x et y sont les deux termes à additionner pour obtenir le nouveau terme z. Quelle affectation convient ?",
+      "prompt": "La suite de Perrin est définie par : U₀ = 3, U₁ = 0, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₂ + Uₙ₋₃.\nLes termes sont rangés dans des cases entières de 64 bits, et ils finissent par dépasser leur limite. Pour un N donné (N > 2), le dernier z calculé doit être le reste exact de la division du terme d'indice N par N. Dans la boucle, x et y sont les deux termes à additionner pour obtenir le nouveau terme z. Quelle affectation convient ?",
       "options": [
         {
           "id": "a",
@@ -117,7 +117,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Le reste d'une somme ne dépend que des restes des termes. En gardant à chaque pas (x + y) mod N, les valeurs restent inférieures à N et le dernier reste est exact ✓. Le quotient div N perd le reste. Le produit des restes remplace l'addition par une multiplication. La somme x + y finit par déborder, sans message avec les réglages par défaut.",
+      "explanation": "Le reste d'une somme ne dépend que des restes des termes. En gardant à chaque pas (x + y) mod N, les valeurs restent inférieures à N et le dernier reste est exact ✓. Le quotient div N perd le reste. Le produit des restes remplace l'addition par une multiplication. La somme x + y donne le terme lui-même, pas son reste, et finit par dépasser la limite de la case.",
       "difficulty": 3
     }
   ]

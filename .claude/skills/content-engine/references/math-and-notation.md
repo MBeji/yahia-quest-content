@@ -102,10 +102,25 @@ the precedent: Arabic prose around standard math. Never "arabize" the math itsel
   `م.م.ق(8 ; 12) = 4` — name, argument, sign, value, in reading order. The list is closed (جا، جتا، ظا،
   م.م.ق، م.م.أ، ق.م.أ): glue the parenthesis to the name, never put a space before it.
 
-## No LaTeX anywhere — the app has no math renderer
+## No LaTeX anywhere — the app typesets plain text
 
-The markdown renderer (`src/shared/lib/markdown.ts`) is a plain-text pipeline: it does **not**
-render LaTeX. Any `\sqrt{…}`, `\frac{…}{…}`, `\overrightarrow{…}`, `\begin{pmatrix}`… displays as
+Since 2026-12-30 the app draws fractions, subscripts, exponents, radicals and vectors **from the
+plain text you already write**, in lessons, summaries and questions, in French, English and Arabic.
+The full table (what is typeset, what stays on one line on purpose) is the engine's
+[`docs/notation-mathematique.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/notation-mathematique.md).
+What an author must remember:
+
+- **Parentheses around every numerator, denominator or exponent made of several terms**:
+  `(x + 1)/2`, `1/(2x)`, `(ln x)/x`, `e^(−t/τ)`. An ambiguous form (`1/2x`, `ln x/x`, `e^2x`, `√x²`)
+  is left on one line: the app never guesses.
+- **`u_C`, `x_max`, `u_(n+1)`, `C_n^p`, `lim_{x→0}`** are drawn as subscripts and superscripts. Unicode
+  signs (`x²`, `uₙ`) stay the first choice when they exist.
+- **A vector carries its arrow**: the letter(s), then U+20D7 (`AB⃗`, `u⃗`). Bare `AB` reads as a length.
+  Not inside an SVG `<text>`: there the arrow is a path (`course-figures.md`).
+- Units (`m/s`), conditional probabilities (`p(A/B)`) and acid–base pairs (`NH₄⁺/NH₃`) stay on one line.
+- Published content needs no rewriting for this: its text is typeset as it stands.
+
+LaTeX itself is still **not** rendered. Any `\sqrt{…}`, `\frac{…}{…}`, `\overrightarrow{…}`, `\begin{pmatrix}`… displays as
 raw markup to the student, and inline `$…$` shows its dollar signs literally. Therefore:
 
 - **Everything is plain Unicode math** — cours.md, resume.md, question strings, SVG labels alike.
@@ -119,8 +134,8 @@ raw markup to the student, and inline `$…$` shows its dollar signs literally. 
 - **Plain-Unicode equivalents** (match the production question conventions):
   `\sqrt{50}` → `√50`; `\sqrt{25 × 2}` → `√(25 × 2)` (parenthesize multi-term radicands);
   `\frac{a}{b}` → `a/b` with parentheses as needed (`(xA + xB)/2`); subscripts as plain letters
-  (`xA`, `yB`); `\overrightarrow{AB}` → bare `AB` with the word for "vector" in prose
-  (e.g. `الشعاع AB`); `\begin{pmatrix} x \\ y \end{pmatrix}` → `(x ; y)`; `\boxed{X}` → `**X**`;
+  (`xA`, `yB`) or with `_` (`x_A`), one form per chapter; `\overrightarrow{AB}` → `AB⃗`
+  (e.g. `الشعاع AB⃗`); `\begin{pmatrix} x \\ y \end{pmatrix}` → `(x ; y)`; `\boxed{X}` → `**X**`;
   `\times` → `×`; `\le`/`\ge` → `≤`/`≥`; `\parallel` → `∥`; `\implies` → `⟹`; `\iff` → `⟺`;
   `\sin`/`\cos`/`\tan` → `sin`/`cos`/`tan`; `x^2` → `x²`.
 - **SVG figures**: numbers and labels inside `<text>` use Western digits and standard symbols.

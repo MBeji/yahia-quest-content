@@ -41,16 +41,13 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "d"
-        ]
+        "correct": ["b", "d"]
       },
       "explanation": "12 = 1100 et 6 = 0110 : un 1 commun à la 3ᵉ position depuis la droite ✓. 13 = 1101 et 3 = 0011 : un 1 commun à la 1ʳᵉ position ✓. 10 = 1010 et 5 = 0101 : aucun 1 commun. 7 = 0111 et 8 = 1000 : aucun. 17 = 10001 et 14 = 01110 : aucun. L'erreur typique est d'aligner les écritures à gauche : 1010 et 101 semblent alors avoir un 1 commun.",
       "difficulty": 2
     },
     {
-      "prompt": "La cellule M[i, j] d'une matrice vaut 1 si les écritures binaires de i et de j ont le chiffre 1 à une même position, les positions étant comptées à partir de la droite. Sinon elle vaut 0.\nOn complète la fonction suivante, avec a ≥ 1 et b ≥ 1.\ntrouve ← Faux\nRépéter\n  Si ……… Alors trouve ← Vrai FinSi\n  a ← a Div 2\n  b ← b Div 2\nJusqu'à (trouve) ou (a = 0) ou (b = 0)\nQuelle condition faut-il écrire pour que trouve donne la valeur de M[a, b] ?",
+      "prompt": "La cellule M[i, j] d'une matrice vaut 1 si les écritures binaires de i et de j ont le chiffre 1 à une même position, les positions étant comptées à partir de la droite. Sinon elle vaut 0.\nOn complète la fonction suivante, avec a ≥ 1 et b ≥ 1.\n```\ntrouve ← Faux\nRépéter\n    Si ……… Alors trouve ← Vrai FinSi\n    a ← a Div 2\n    b ← b Div 2\nJusqu'à (trouve) ou (a = 0) ou (b = 0)\n```\nQuelle condition faut-il écrire pour que trouve donne la valeur de M[a, b] ?",
       "options": [
         {
           "id": "a",
@@ -99,17 +96,13 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "d",
-          "e"
-        ]
+        "correct": ["b", "d", "e"]
       },
       "explanation": "On lit chaque colonne de la ligne 1 à la ligne 8. j = 10 est refusée : les lignes 4 et 5 valent 0. j = 12 est refusée : les lignes 1 et 2 valent 0. Les colonnes j = 11, j = 13 et j = 14 n'ont jamais deux 0 voisins ✓. L'erreur typique est d'écarter une colonne dès qu'elle contient un 0, même isolé.",
       "difficulty": 3
     },
     {
-      "prompt": "Un chemin rectiligne est une colonne j de M qui ne comporte pas deux cellules consécutives contenant 0 (lignes 1 à p).\nLa matrice M ne contient que des 0 et des 1, et p ≥ 5. On teste la colonne j :\nchemin ← Vrai\nPour i de 1 à p − 1 Faire\n  Si ……… Alors chemin ← Faux FinSi\nFin Pour\nQuelle condition faut-il écrire ?",
+      "prompt": "Un chemin rectiligne est une colonne j de M qui ne comporte pas deux cellules consécutives contenant 0 (lignes 1 à p).\nLa matrice M ne contient que des 0 et des 1, et p ≥ 5. On teste la colonne j :\n```\nchemin ← Vrai\nPour i de 1 à p − 1 Faire\n    Si ……… Alors chemin ← Faux FinSi\nFin Pour\n```\nQuelle condition faut-il écrire ?",
       "options": [
         {
           "id": "a",
@@ -133,7 +126,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La cellule M[i, j] d'une matrice vaut 1 si les écritures binaires de i et de j ont le chiffre 1 à une même position, les positions étant comptées à partir de la droite. Sinon elle vaut 0.\nUn chemin rectiligne est une colonne j de M qui ne comporte pas deux cellules consécutives contenant 0 (lignes 1 à p).\nLe fichier chemins.txt contient : une première ligne « p q », puis le numéro de chaque chemin trouvé (un par ligne), puis le nombre de chemins trouvés.\nPour p = 5 et q = 6, quelles sont ses lignes, dans l'ordre ?",
+      "prompt": "La cellule M[i, j] d'une matrice vaut 1 si les écritures binaires de i et de j ont le chiffre 1 à une même position, les positions étant comptées à partir de la droite. Sinon elle vaut 0.\nUn chemin rectiligne est une colonne j de M qui ne comporte pas deux cellules consécutives contenant 0 (lignes 1 à p).\nNotation de l'époque : les lignes de M sont numérotées de 1 à p et les colonnes de 1 à q.\nLe fichier chemins.txt contient : une première ligne « p q », puis le numéro de chaque chemin trouvé (un par ligne), puis le nombre de chemins trouvés.\nPour p = 5 et q = 6, quelles sont ses lignes, dans l'ordre ?",
       "options": [
         {
           "id": "a",

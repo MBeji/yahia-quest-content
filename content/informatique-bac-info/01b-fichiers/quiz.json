@@ -2,171 +2,171 @@
   "title": "Test de compréhension ⭐ : Les fichiers",
   "questions": [
     {
-      "prompt": "Un fichier contient 6 éléments. Quel numéro porte le premier élément ?",
+      "prompt": "Un élève écrit ces déclarations :\n```\nFlivres = Fichier de Livre\nLivre = Enregistrement\n    titre : Chaîne\n    prix : Réel\nFin\n```\nOù est l'erreur ?",
       "options": [
         {
           "id": "a",
-          "text": "0"
+          "text": "Le type Livre doit être déclaré avant Flivres"
         },
         {
           "id": "b",
+          "text": "Un fichier ne peut pas contenir des enregistrements"
+        },
+        {
+          "id": "c",
+          "text": "Les deux champs de Livre doivent avoir le même type"
+        },
+        {
+          "id": "d",
+          "text": "Flivres doit être déclaré comme un Fichier Texte"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Flivres utilise Livre : ce type doit donc être déclaré d'abord ✓. Un fichier de données accepte des enregistrements. Les champs d'une fiche peuvent avoir des types différents. Un fichier texte contient des caractères, pas des fiches.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un programme nomme son fichier F_notes. Il commence ainsi :\n```\nOuvrir (\"D:\\Notes.dat\", F_notes, \"rb\")\n```\nIl fait ensuite plusieurs lectures. On range maintenant le fichier sur le disque E:. Que faut-il changer dans le programme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seulement le chemin écrit dans l'instruction Ouvrir"
+        },
+        {
+          "id": "b",
+          "text": "Le nom F_notes, dans toutes les instructions du programme"
+        },
+        {
+          "id": "c",
+          "text": "Le mode \"rb\", qui doit devenir \"wb\""
+        },
+        {
+          "id": "d",
+          "text": "Chaque instruction Lire du programme"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le chemin est le nom physique : il n'apparaît qu'à l'ouverture. F_notes est le nom logique, et toutes les lectures l'utilisent sans changement ✓. Le mode dépend de ce que l'on fait, pas de l'endroit : \"wb\" effacerait même le fichier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un programme a ouvert Mesures.dat en \"ab\" et vient d'ajouter une mesure. Il doit maintenant afficher toutes les mesures. Que doit-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire tout de suite, juste après l'écriture"
+        },
+        {
+          "id": "b",
+          "text": "Fermer, puis rouvrir en \"rb\""
+        },
+        {
+          "id": "c",
+          "text": "Fermer, puis rouvrir en \"wb\""
+        },
+        {
+          "id": "d",
+          "text": "Fermer, puis rouvrir en \"r\""
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le mode \"ab\" sert à ajouter, pas à lire. On ferme, puis on rouvre en \"rb\" : la lecture repart du premier élément ✓. Juste après l'écriture, le pointeur est à la fin et le mode interdit la lecture. \"wb\" effacerait les mesures. \"r\" est le mode des fichiers texte.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Ce code provoque une erreur à l'appel de dump :\n```python\nfrom pickle import dump\nF = open(\"n.dat\", \"w\")\ndump(12, F)\n```\nQuelle correction convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remplacer \"w\" par \"r\" dans open"
+        },
+        {
+          "id": "b",
+          "text": "Écrire dump(F, 12) à la dernière ligne"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer \"w\" par \"wb\" dans open"
+        },
+        {
+          "id": "d",
+          "text": "Écrire dump(\"12\", F) à la dernière ligne"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "dump écrit dans un fichier de données : il faut un mode binaire, \"wb\" ✓. Le mode \"r\" interdit d'écrire. dump(F, 12) inverse l'ordre des paramètres. Écrire la chaîne \"12\" ne change pas le mode, donc l'erreur reste.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Que s'affiche-t-il ?\n```python\nF = open(\"t.txt\", \"w\")\nF.write(\"A\\n\")\nF.write(\"\\n\")\nF.write(\"B\\n\")\nF.close()\nF = open(\"t.txt\", \"r\")\nn = 0\nch = F.readline()\nwhile ch != \"\":\n    n = n + 1\n    ch = F.readline()\nF.close()\nprint(n)\n```\n",
+      "options": [
+        {
+          "id": "a",
           "text": "1"
         },
         {
-          "id": "c",
-          "text": "5"
-        },
-        {
-          "id": "d",
-          "text": "6"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Les éléments d'un fichier sont numérotés à partir de 0 : le premier porte le numéro 0 et le dernier le numéro 5 ✓. La réponse « 1 » compte à partir de 1, comme dans la vie courante. La réponse « 5 » est le numéro du dernier élément, et « 6 » est la taille du fichier.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Un programme doit lire l'élément de numéro 99 d'un fichier, en accès séquentiel. Que doit-il faire ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Préciser le numéro 99 et lire cet élément seul"
-        },
-        {
           "id": "b",
-          "text": "Recréer le fichier, puis relire la valeur 99 ensuite"
+          "text": "2"
         },
         {
           "id": "c",
-          "text": "Lire les 99 éléments qui précèdent, puis celui-ci"
+          "text": "3"
         },
         {
           "id": "d",
-          "text": "Lire les 98 éléments qui précèdent, puis celui-ci"
+          "text": "4"
         }
       ],
       "correctOption": "c",
-      "explanation": "En accès séquentiel, pour lire une information particulière il faut lire toutes celles situées avant elle : ici les 99 éléments de numéros 0 à 98, puis l'élément 99 ✓. Préciser directement le numéro décrit l'accès direct. Recréer le fichier en efface le contenu. Lire seulement 98 éléments s'arrêterait un cran trop tôt : l'élément 99 est précédé des numéros 0 à 98, soit 99 éléments.",
-      "difficulty": 1
+      "explanation": "La deuxième ligne est vide : readline rend la marque de fin de ligne, qui est différente de la chaîne vide. La boucle continue et compte les trois lignes, donc n vaut 3 ✓. La valeur 1 suppose que la ligne vide arrête la boucle. La valeur 2 oublie de compter la ligne vide. La valeur 4 compte aussi la chaîne vide de la fin.",
+      "difficulty": 2
     },
     {
-      "prompt": "Dans l'instruction Assign (scores, 'C:/Club/scores.dat'), quel est le nom logique du fichier ?",
+      "prompt": "On a :\n```python\nch = \"Tunis;245\"\np = ch.find(\";\")\n```\nQuelle expression donne l'entier 245 ?",
       "options": [
         {
           "id": "a",
-          "text": "C:/Club/scores.dat"
+          "text": "int(ch[p:len(ch)])"
         },
         {
           "id": "b",
-          "text": "Assign"
+          "text": "int(ch[0:p])"
         },
         {
           "id": "c",
-          "text": "dat"
+          "text": "int(ch[p + 1:len(ch)])"
         },
         {
           "id": "d",
-          "text": "scores"
+          "text": "int(ch[p + 1:len(ch) - 1])"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p vaut 5, la position du point-virgule. Le nombre commence juste après, en p + 1, et va jusqu'à la fin ✓. En partant de p, on garde \";\" et la conversion échoue. De 0 à p, on obtient \"Tunis\". En s'arrêtant à len(ch) - 1, on perd le dernier chiffre : 24.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le fichier de données Notes.dat contient 10 notes. Un programme les charge dans un tableau et supprime une note du tableau. Puis il rouvre Notes.dat en \"ab\" au lieu de \"wb\" et écrit les 9 notes. Combien d'éléments contient alors le fichier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "19"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le nom logique est l'identificateur du fichier dans le programme : ici scores, que toutes les instructions suivantes utilisent ✓. Le chemin C:/Club/scores.dat est le nom physique, celui du disque. Assign est l'instruction qui relie les deux noms, et dat est l'extension du nom physique.",
-      "difficulty": 1
-    },
-    {
-      "prompt": "Quelle instruction ouvre un fichier existant, sans effacer son contenu, et remet son pointeur à zéro ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Rewrite (Recréer)"
-        },
-        {
-          "id": "b",
-          "text": "Reset (Ouvrir)"
-        },
-        {
-          "id": "c",
-          "text": "Assign (Associer)"
-        },
-        {
-          "id": "d",
-          "text": "Append (Ajouter)"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Reset, ou Ouvrir en algorithmique, ouvre un fichier qui existe et remet le pointeur à 0 sans toucher aux données ✓. Rewrite, ou Recréer, ouvre en effaçant le contenu. Assign relie seulement le nom logique au nom physique, sans rien ouvrir. Append ouvre sans effacer, mais place le pointeur à la fin et ne vaut que pour un fichier texte.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Un fichier d'entiers peut être vide. Quelle boucle le parcourt sans erreur ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Tant que Non Fin_fichier (f) : lire v, puis traiter v"
-        },
-        {
-          "id": "b",
-          "text": "Répéter lire v, puis traiter v, jusqu'à Fin_fichier (f)"
-        },
-        {
-          "id": "c",
-          "text": "Tant que Fin_fichier (f) : lire v, puis traiter v"
-        },
-        {
-          "id": "d",
-          "text": "Pour i de 1 à 100 : lire v, puis traiter v"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Le test Non Fin_fichier passe avant chaque lecture : sur un fichier vide la boucle ne s'exécute pas, et sur un autre elle s'arrête après le dernier élément ✓. La boucle Répéter lit d'abord, donc elle lit un élément inexistant dans un fichier vide. Tant que Fin_fichier n'entre jamais dans la boucle d'un fichier non vide. Une boucle de 100 tours dépasse la fin dès que le fichier a moins de 100 éléments.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Un fichier f contient 10 éléments. Quelle instruction place le pointeur sur le quatrième élément ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Pointer (f, 0)"
-        },
-        {
-          "id": "b",
-          "text": "Pointer (f, 3)"
-        },
-        {
-          "id": "c",
-          "text": "Pointer (f, 4)"
-        },
-        {
-          "id": "d",
-          "text": "Pointer (f, 10)"
-        }
-      ],
-      "correctOption": "b",
-      "explanation": "Les numéros partent de 0 : le quatrième élément porte le numéro 3, donc Pointer (f, 3) ✓. Pointer (f, 4) désigne le cinquième élément, par un comptage à partir de 1. Pointer (f, 0) désigne le premier. Pointer (f, 10) désigne la fin du fichier, qui compte 10 éléments de numéros 0 à 9.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Quel type Pascal déclare un fichier fait de lignes de caractères, lisible dans un éditeur de texte ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "File Of Integer"
-        },
-        {
-          "id": "b",
-          "text": "File Of Joueur"
-        },
-        {
-          "id": "c",
-          "text": "Text"
-        },
-        {
-          "id": "d",
-          "text": "Array Of Char"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "Le mot réservé Text déclare un fichier texte, suite de caractères organisée en lignes ✓. File Of Integer est un fichier de données dont les composants sont des entiers. File Of Joueur est un fichier d'enregistrements. Un tableau de caractères reste en mémoire et disparaît avec le programme.",
+      "explanation": "Le mode \"ab\" garde les 10 anciennes notes et écrit à la suite. Le fichier contient 10 + 9 = 19 éléments ✓. On obtiendrait 9 avec \"wb\", qui efface l'ancien contenu avant d'écrire. Le 10 suppose que rien n'est écrit, et le 11 qu'un seul élément est ajouté.",
       "difficulty": 2
     }
   ]

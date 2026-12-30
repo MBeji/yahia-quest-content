@@ -44,19 +44,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Sym ← Vrai\nPour c de 1 à N Faire\n  Si Mat[l,c] ≠ Mat[l,N−c+1] Alors Sym ← Faux\nFin Pour\nSi Sym Alors Nb ← Nb + 1"
+          "text": "```\nSym ← Vrai\nPour c de 1 à N Faire\n  Si Mat[l,c] ≠ Mat[l,N−c+1] Alors Sym ← Faux\nFin Pour\nSi Sym Alors Nb ← Nb + 1\n```"
         },
         {
           "id": "b",
-          "text": "Sym ← Vrai\nPour c de 1 à N Faire\n  Sym ← (Mat[l,c] = Mat[l,N−c+1])\nFin Pour\nSi Sym Alors Nb ← Nb + 1"
+          "text": "```\nSym ← Vrai\nPour c de 1 à N Faire\n  Sym ← (Mat[l,c] = Mat[l,N−c+1])\nFin Pour\nSi Sym Alors Nb ← Nb + 1\n```"
         },
         {
           "id": "c",
-          "text": "Sym ← Faux\nPour c de 1 à N Faire\n  Si Mat[l,c] = Mat[l,N−c+1] Alors Sym ← Vrai\nFin Pour\nSi Sym Alors Nb ← Nb + 1"
+          "text": "```\nSym ← Faux\nPour c de 1 à N Faire\n  Si Mat[l,c] = Mat[l,N−c+1] Alors Sym ← Vrai\nFin Pour\nSi Sym Alors Nb ← Nb + 1\n```"
         },
         {
           "id": "d",
-          "text": "Sym ← Vrai\nPour c de 1 à N Faire\n  Si Mat[l,c] ≠ Mat[l,N−c+1] Alors Sym ← Faux\n  Si Sym Alors Nb ← Nb + 1\nFin Pour"
+          "text": "```\nSym ← Vrai\nPour c de 1 à N Faire\n  Si Mat[l,c] ≠ Mat[l,N−c+1] Alors Sym ← Faux\n  Si Sym Alors Nb ← Nb + 1\nFin Pour\n```"
         }
       ],
       "correctOption": "a",
@@ -65,7 +65,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Mat est une matrice d'entiers de M lignes et N colonnes. La ligne l est symétrique si Mat[l, c] = Mat[l, N − c + 1] pour toute colonne c.\nLe module Nb_Lig_Sym retourne le nombre de lignes symétriques.\nUn élève écrit, pour chaque ligne l :\nSym ← Vrai\nPour c de 1 à N Faire Sym ← (Mat[l, c] = Mat[l, N − c + 1])\nSi Sym Alors Nb ← Nb + 1\nQue vaut Nb, parti de 0, pour cette matrice ?\nligne 1 : 5 2 8 2 5\nligne 2 : 1 4 6 4 9\nligne 3 : 7 3 0 8 7\nligne 4 : 6 6 1 6 6\n",
+      "prompt": "Mat est une matrice d'entiers de M lignes et N colonnes. La ligne l est symétrique si Mat[l, c] = Mat[l, N − c + 1] pour toute colonne c.\nLe module Nb_Lig_Sym retourne le nombre de lignes symétriques.\nUn élève écrit, pour chaque ligne l :\n```\nSym ← Vrai\nPour c de 1 à N Faire\n    Sym ← (Mat[l, c] = Mat[l, N − c + 1])\nFin Pour\nSi Sym Alors Nb ← Nb + 1\n```\nQue vaut Nb, parti de 0, pour cette matrice ?\nligne 1 : 5 2 8 2 5\nligne 2 : 1 4 6 4 9\nligne 3 : 7 3 0 8 7\nligne 4 : 6 6 1 6 6\n",
       "answerKey": {
         "value": 3
       },

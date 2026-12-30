@@ -71,6 +71,25 @@ Premier des deux exercices de l'épreuve. Le manuel en donne la démarche en qua
 
 L'erreur la plus coûteuse est à l'étape 1 : répondre à côté parce qu'on a lu la question trop vite. Une réponse juste sur une question mal comprise ne vaut rien.
 
+## 🎭 Relever et expliquer un procédé d'écriture
+
+À l'épreuve, une question demande souvent de **relever** un procédé d'écriture, puis de le **nommer** ou de l'**expliquer**. Une réponse complète fait trois choses : elle **cite** le passage, **nomme** le procédé et dit **quel effet** il produit.
+
+| Procédé | Comment le reconnaître | Exemple |
+| --- | --- | --- |
+| **comparaison** | deux éléments rapprochés par un outil : _comme, tel, pareil à_ | _Son rire était comme une source._ |
+| **métaphore** | le même rapprochement, sans outil | _Son rire était une source._ |
+| **personnification** | une chose agit comme un être humain | _La maison nous attendait._ |
+| **hyperbole** | une exagération voulue | _J'ai relu sa lettre mille fois._ |
+| **antithèse** | deux idées contraires mises face à face | _Il souriait au-dehors et pleurait au-dedans._ |
+| **énumération** | une suite d'éléments de même nature | _Les volets, le puits, le jasmin : tout était là._ |
+| **répétition** | un mot repris exprès | _Rien, il ne restait rien._ |
+| **question rhétorique** | une question qui n'attend pas de réponse | _Qui pourrait oublier ce jardin ?_ |
+
+Exemple de réponse complète : « L'auteur emploie une **métaphore** : il dit que le rire “était une source”. Ce rire paraît ainsi frais et sans fin, ce qui montre l'affection du narrateur. »
+
+> ⚠️ **Erreur fréquente** : nommer le procédé et s'arrêter là. ✗ « Il y a une comparaison. » Il manque le passage cité et, si la question dit « expliquez », l'effet produit : dis ce que l'image fait ressentir.
+
 ## 👑 L'essai — comprendre le sujet, poser la problématique
 
 Second exercice de l'épreuve, et il commence bien avant la rédaction.

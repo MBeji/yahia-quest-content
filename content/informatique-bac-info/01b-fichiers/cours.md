@@ -2,20 +2,20 @@
 
 > 💡 «Une variable meurt avec le programme ; un fichier lui survit.»
 
-Un tableau ou un enregistrement vit dans la mémoire : quand le programme s'arrête, tout disparaît. Un fichier range les données sur un support et les garde d'une exécution à l'autre. Huit notions, avec un fil rouge : les scores 12, 7, 15, 9, 11 des matchs d'un club de robotique, stockés dans un fichier d'entiers nommé `scores`. On suppose acquis les enregistrements (chapitre précédent : un fichier est typé par un enregistrement), les tableaux et les structures Pour, Tant que et Répéter.
+Un tableau vit en mémoire : quand le programme s'arrête, il disparaît. Un fichier garde les données sur le disque. Huit notions, avec un fil rouge : le club de robotique du lycée, ses scores et ses joueurs. Tu connais déjà les enregistrements, les tableaux, les chaînes et les boucles. Chaque traitement est donné en algorithme, puis en Python.
 
-## 🗄️ Qu'est-ce qu'un fichier ?
+## 🗄️ Qu'est-ce qu'un fichier, et pourquoi ?
 
-Le club note ses scores dans un tableau : 12, 7, 15, 9, 11. À la fermeture du programme, le tableau disparaît avec la mémoire, et la séance suivante repart de zéro.
-Où écrire ces scores pour les retrouver demain, et comment le programme désigne-t-il chacun d'eux ?
+Le club range ses scores dans un tableau : 12, 7, 15, 9, 11. On ferme le programme. Le lendemain, le tableau est vide.
+Où ranger ces scores pour les retrouver ?
 
 ::: definition
-Un **fichier** est un ensemble structuré de données de même type, nommé et enregistré sur un support lisible par l'ordinateur (disque dur, clé USB, CD…). Il contient des valeurs (fichier de données), des caractères (fichier texte) ou des programmes.
-Ses éléments se suivent et sont **numérotés à partir de 0**.
-Le **pointeur de fichier** est un entier : le numéro de la position où se fera la prochaine lecture ou écriture. Dans un fichier vide, il vaut 0 et désigne déjà la fin.
+Un **fichier** est un ensemble de données, nommé et enregistré sur un support (disque dur, clé USB). Il reste après la fin du programme.
+Ses éléments se suivent, **numérotés à partir de 0**.
+Le **pointeur** du fichier indique la position de la prochaine lecture ou écriture.
 :::
 
-::: figure Le fichier des scores : cinq éléments numérotés de 0 à 4, le pointeur désigne l'élément de numéro 2 (valeur 15) et la case « fin » suit le dernier élément
+::: figure Le fichier des scores : cinq éléments numérotés de 0 à 4. Le pointeur est sur l'élément 2 (valeur 15) et la fin suit le dernier élément
 <svg viewBox="0 0 400 104">
 <title>Fichier de cinq scores 12, 7, 15, 9, 11 numérotés de 0 à 4, pointeur sur le numéro 2, case fin après le dernier élément</title>
 <text x="168" y="14" font-size="12" text-anchor="middle" fill="#0f172a">pointeur = 2</text>
@@ -40,715 +40,529 @@ Le **pointeur de fichier** est un entier : le numéro de la position où se fera
 </svg>
 :::
 
-Dans la figure, le pointeur vaut 2 : la prochaine lecture rendra 15, le troisième score, car le premier porte le numéro 0.
+Dans la figure, le pointeur vaut 2 : la prochaine lecture donne 15, puis le pointeur passe à 3.
 
-::: exemple Où est le pointeur après deux lectures ?
+::: exemple Lire le troisième score
 
-1. À l'ouverture, le pointeur vaut 0 : il désigne le premier élément, de numéro 0.
-2. Une première lecture rend 12, puis avance le pointeur à 1, car chaque lecture avance d'une position.
-3. Une seconde lecture rend 7, et le pointeur vaut 2.
-4. La lecture suivante rendra 15, l'élément de numéro 2 : le troisième du fichier, pas le deuxième.
-
-:::
-
-::: piege
-**Erreur : compter les éléments à partir de 1.** On lit « le pointeur vaut 2 » et l'on en conclut que l'élément pointé est le deuxième, donc 7. L'erreur tente parce que l'on compte « un, deux, trois » dans la vie courante. Mais le premier élément porte le numéro 0 : le numéro 2 est le troisième élément, 15. Un fichier de 5 éléments a les numéros 0 à 4 ; aucun élément n'a le numéro 5.
-:::
-
-::: propriete
-Un fichier peut être organisé de deux façons.
-**Organisation séquentielle** : on ne rejoint un enregistrement qu'en parcourant ceux qui le précèdent, les uns à la suite des autres.
-**Organisation relative** (dite aussi directe) : les enregistrements sont contigus et identifiés chacun par un numéro d'ordre.
-:::
-
-::: verifie À toi : lire un numéro
-Un fichier contient 4, 8, 15, 16, 23 et son pointeur vaut 3. Quelle valeur rend la prochaine lecture, et que vaut ensuite le pointeur ?
-
----
-
-Les numéros vont de 0 à 4 : 4 porte le numéro 0, 8 le numéro 1, 15 le numéro 2 et 16 le numéro 3. La lecture rend donc 16, puis avance le pointeur à 4, qui désigne l'élément 23.
-:::
-
-::: retenir
-Un fichier est un ensemble de données de même type sur un support ; ses éléments sont numérotés à partir de 0 et le pointeur est le numéro du prochain élément lu ou écrit.
-:::
-
-## ⚖️ Accès séquentiel ou accès direct ?
-
-Pour écouter la quatrième chanson d'une cassette, il faut faire défiler les trois premières. Sur un CD, on tape 4 et le lecteur y saute.
-Un fichier se comporte-t-il comme une cassette ou comme un CD ?
-
-::: definition
-**Accès séquentiel** : pour lire une information particulière, il faut lire toutes celles qui se trouvent avant elle.
-**Accès direct** (dit aussi accès aléatoire) : on atteint l'information voulue en précisant son numéro d'emplacement, son numéro d'ordre.
-:::
-
-|                                         | Cassette                                 | CD audio             |
-| --------------------------------------- | ---------------------------------------- | -------------------- |
-| Type d'accès                            | séquentiel                               | direct               |
-| Pour la 4ᵉ chanson                      | passer les 3 premières                   | demander la piste 4  |
-| Pour l'élément de numéro i d'un fichier | lire les i éléments précédents, puis lui | préciser le numéro i |
-
-La quatrième chanson est l'élément de numéro 3 : la cassette oblige à franchir les numéros 0, 1 et 2, le CD permet de demander directement le numéro 3.
-
-::: exemple Atteindre la mesure de numéro 599
-
-1. Un fichier contient 1000 mesures, numérotées de 0 à 999. La mesure de numéro 599 est précédée de 599 éléments (numéros 0 à 598).
-2. En accès séquentiel, on lit ces 599 éléments, puis le suivant : 600 lectures.
-3. En accès direct, on précise le numéro 599, puis on lit : une seule lecture.
-4. Pour afficher les 1000 mesures, au contraire, les deux accès passent par chaque élément : le séquentiel suffit.
+1. À l'ouverture en lecture, le pointeur vaut 0, car on part du début.
+2. Une lecture donne 12, puis le pointeur passe à 1, car chaque lecture avance d'une position.
+3. Une deuxième lecture donne 7 : le pointeur vaut 2.
+4. La troisième lecture donne enfin 15.
 
 :::
 
 ::: piege
-**Erreur : croire que le type d'accès est inscrit dans le fichier.** On dit « ce fichier est séquentiel, on ne pourra jamais lire son élément 599 sans lire les précédents ». L'erreur tente parce que le mot ressemble à une propriété du fichier. Mais l'accès est un choix du programme : selon les instructions qu'il emploie, le même fichier est parcouru depuis le début ou atteint directement par son numéro.
+**Erreur : croire que les éléments commencent au numéro 1.** « Le pointeur vaut 2, donc la prochaine lecture donne 7. » L'erreur tente, car on compte « un, deux » dans la vie courante. Mais 12 porte le numéro 0 et 7 le numéro 1. Le numéro 2 est celui de 15.
 :::
 
 ::: propriete
-Le programme choisit son accès selon le traitement.
-**Séquentiel** : traiter tous les éléments dans l'ordre (afficher, compter, additionner).
-**Direct** : atteindre ou modifier un élément dont on connaît le numéro.
-Cas limite : pour traiter tous les éléments, l'accès direct n'apporte aucun gain, puisqu'il faut de toute façon passer par chacun.
+On lit un fichier **dans l'ordre** : pour atteindre un élément, on lit d'abord tous ceux qui le précèdent. C'est l'**accès séquentiel**.
+Cas limite : un fichier vide existe, mais il n'a aucun élément.
 :::
 
 ::: verifie À toi : compter les lectures
-Un fichier contient 50 mesures. Combien de lectures faut-il, au minimum, pour obtenir la mesure de numéro 9 en accès séquentiel, puis en accès direct ?
+Un fichier contient 4, 8, 15, 16, 23. Combien de lectures faut-il pour obtenir 16 ?
 
 ---
 
-La mesure de numéro 9 est précédée de 9 éléments (numéros 0 à 8). En accès séquentiel, il faut les lire tous, puis lire celle-ci : 10 lectures. En accès direct, on précise le numéro 9 et on lit : une seule lecture.
+16 porte le numéro 3. Il faut lire d'abord les numéros 0, 1 et 2, puis lui : quatre lectures.
 :::
 
 ::: retenir
-En accès séquentiel on lit tout ce qui précède l'élément voulu ; en accès direct on donne son numéro d'ordre ; c'est le programme, et non le fichier, qui choisit.
+Un fichier garde les données après la fin du programme ; ses éléments sont numérotés à partir de 0 et se lisent dans l'ordre.
 :::
 
-## 🏷️ Déclarer un fichier et l'associer à son nom
+## 🏷️ Fichier texte ou fichier de données
 
-Le programme parle du fichier des scores sous le nom `scores`, mais le disque le connaît sous le nom `C:/Club/scores.dat`.
-Comment le programme sait-il que `scores` est ce fichier, et quel type de données y met-on ?
+Le club veut deux fichiers : une liste que l'entraîneur ouvre dans un éditeur de texte, et les scores que seul le programme relit.
+Faut-il les créer de la même façon ?
 
 ::: definition
-Un fichier a deux noms. Le **nom logique** (ou nom interne) est l'identificateur du fichier dans le programme. Le **nom physique** (ou nom externe) est son nom sur le support, avec son chemin et son extension (`.dat` pour un fichier de données).
-**Associer** (Pascal : `Assign`) relie le nom logique au nom physique ; on trouve aussi **Assigner**.
-Un type fichier se déclare par `Fichier de type_composants` (Pascal : `File Of`) : tous les composants ont le même type.
+Un **fichier texte** contient des caractères, rangés en lignes.
+Un **fichier de données** (ou fichier typé) contient des éléments **d'un même type** : entiers, réels, chaînes ou enregistrements.
+Un fichier a deux noms. Le **nom logique** est celui de la variable dans le programme. Le **nom physique** est son nom sur le disque, avec le chemin et l'extension.
 :::
 
-En algorithmique, on déclare le type puis l'objet :
+En algorithme, on déclare d'abord les nouveaux types, puis les objets.
 
-```
-Type
-    F_Entier = Fichier de Entier
-```
+| Nouveau type                |
+| --------------------------- |
+| Fscores = Fichier de Entier |
 
-| Objet  | Type / Nature | Rôle                       |
-| ------ | ------------- | -------------------------- |
-| scores | F_Entier      | Fichier des scores du club |
+| Objet | Type / Nature | Rôle                 |
+| ----- | ------------- | -------------------- |
+| F     | Fscores       | Les scores du club   |
+| Ft    | Fichier Texte | La liste des joueurs |
 
-En Pascal :
-
-```pascal
-Type
-  F_Entier = File Of Integer;
-Var
-  scores : F_Entier;
-```
-
-L'association s'écrit une seule fois :
-
-```
-Associer (scores, "C:/Club/scores.dat")
-```
-
-```pascal
-Assign(scores, 'C:/Club/scores.dat');
-```
-
-|                | Nom logique                                 | Nom physique                  |
-| -------------- | ------------------------------------------- | ----------------------------- |
-| Dans l'exemple | scores                                      | C:/Club/scores.dat            |
-| Où il vit      | dans le programme                           | sur le disque                 |
-| Où on l'écrit  | dans toutes les instructions sur le fichier | une seule fois, dans Associer |
-
-Après l'association, toutes les instructions utilisent `scores` ; le chemin n'apparaît plus. Le manuel sépare les dossiers du chemin par une barre oblique inverse ; Pascal sous Windows accepte aussi la barre oblique simple, que ce cours emploie pour des raisons de notation.
+En Python, on ne déclare rien : l'objet fichier naît avec `open()` (section suivante).
 
 ::: exemple Un fichier de joueurs
 
-1. Le club veut garder pour chaque joueur son nom et ses points, deux types différents. Les composants d'un fichier ont tous le même type : on les regroupe dans un enregistrement `Joueur`.
-2. Le type fichier a pour composants des `Joueur` : `F_Joueur = File Of Joueur`.
-3. On déclare l'objet `joueurs` de type `F_Joueur`, puis on l'associe à `C:/Club/joueurs.dat`.
+1. Pour chaque joueur, on garde un nom (chaîne) et des points (entier) : deux types différents.
+2. Or tous les éléments d'un fichier de données ont le même type. On regroupe donc les deux dans un enregistrement.
+3. On déclare le type de l'enregistrement avant le type du fichier, car le second utilise le premier.
 
 :::
 
-```pascal
-Program Declaration_Joueurs;
-Type
-  Joueur = Record
-    nom : String[20];
-    points : Integer;
-  End;
-  F_Joueur = File Of Joueur;
-Var
-  joueurs : F_Joueur;
-Begin
-  Assign(joueurs, 'C:/Club/joueurs.dat');
-End.
+```
+Joueur = Enregistrement
+    nom : Chaîne de caractères
+    points : Entier
+Fin
+Fjoueurs = Fichier de Joueur
 ```
 
 ::: piege
-**Erreur : croire que Associer crée ou ouvre le fichier.** On écrit `Assign(joueurs, ...)` puis directement `Write(joueurs, j)`. L'erreur tente parce que le nom du fichier vient d'être donné. Mais Associer relie seulement deux noms : rien n'est créé sur le disque, rien n'est ouvert. L'écriture échoue avec une erreur d'exécution tant que le programme n'a pas appelé Recréer ou Ouvrir (section suivante).
+**Erreur : confondre les deux noms.** Dans le programme, on écrit le chemin du disque à la place de la variable. L'erreur tente, car les deux désignent le même fichier. Mais le chemin sert une seule fois, à l'ouverture. Ensuite, on écrit seulement le nom logique.
 :::
 
-::: methode
-Pour préparer un fichier :
-
-1. déclarer le type fichier (`File Of` + le type des composants) ;
-2. déclarer l'objet de ce type, c'est son nom logique ;
-3. l'associer à son nom physique, avant toute ouverture.
-
-Cas limite : si un dossier du chemin n'existe pas, l'ouverture provoque une erreur d'exécution (Runtime error).
+::: propriete
+Le type des éléments se choisit avant d'écrire : un fichier d'entiers ne reçoit pas une chaîne. Python ne le vérifie pas : c'est à toi d'y veiller.
+Extensions habituelles : `.txt` pour un fichier texte, `.dat` pour un fichier de données. L'extension ne fixe pas le type : c'est le programme qui le fixe.
 :::
 
-::: verifie À toi : un fichier de réels
-Déclarer en Pascal un fichier de réels de nom logique `temp`, puis l'associer à `C:/Meteo/temp.dat`.
+::: verifie À toi : choisir
+On garde les températures (réels) de chaque jour, relues seulement par le programme. Quel genre de fichier, et quelle déclaration ?
 
 ---
 
-Les composants sont des réels : `Type F_Reel = File Of Real;`. On déclare l'objet `Var temp : F_Reel;`, c'est le nom logique. Puis `Assign(temp, 'C:/Meteo/temp.dat');` relie ce nom logique au nom physique, une seule fois, avant d'ouvrir le fichier.
+Un fichier de données, car tous les éléments sont des réels et personne ne les lit dans un éditeur : Ftemp = Fichier de Réel, puis l'objet F de type Ftemp.
 :::
 
 ::: retenir
-Un type fichier se déclare par `File Of` suivi du type des composants ; Associer relie le nom logique du programme au nom physique du disque, sans rien ouvrir.
+Fichier texte : des lignes de caractères. Fichier de données : des éléments d'un même type. Nom logique dans le programme, nom physique sur le disque.
 :::
 
-## ✍️ Ouvrir, écrire, lire, fermer
+## 🔑 Ouvrir avec un mode, puis fermer
 
-Le club veut enregistrer 12, 7, 15 ce soir et les relire demain.
-Entre l'association et la fin du programme, quelles instructions faut-il, et dans quel ordre ?
+Avant de lire ou d'écrire, le programme doit ouvrir le fichier. Le club veut ajouter un score sans perdre les anciens.
+Comment dire ce que l'on va faire ?
 
 ::: definition
-**Recréer** (Pascal : `Rewrite`) ouvre un fichier en effaçant son contenu ; s'il n'existe pas, il est créé.
-**Ouvrir** (Pascal : `Reset`) ouvre un fichier existant et remet son pointeur à zéro.
-**Ecrire** (`Write`) et **Lire** (`Read`) agissent sur l'élément désigné par le pointeur, puis avancent le pointeur d'une position.
-**Fermer** (`Close`) ferme le fichier.
+**Ouvrir** relie le nom logique au nom physique et fixe le **mode** d'accès. **Fermer** termine le travail et enregistre ce qui a été écrit.
 :::
 
-| Algorithmique | Pascal        |
-| ------------- | ------------- |
-| Recréer (f)   | Rewrite (f);  |
-| Ouvrir (f)    | Reset (f);    |
-| Ecrire (f, v) | Write (f, v); |
-| Lire (f, v)   | Read (f, v);  |
-| Fermer (f)    | Close (f);    |
+| Fichier texte | Fichier de données | Si le fichier existe          | S'il n'existe pas | Usage   |
+| ------------- | ------------------ | ----------------------------- | ----------------- | ------- |
+| "r"           | "rb"               | lecture depuis le début       | erreur            | lire    |
+| "w"           | "wb"               | **ancien contenu effacé**     | il est créé       | écrire  |
+| "a"           | "ab"               | contenu gardé, ajout à la fin | il est créé       | ajouter |
 
-Voici le traitement en algorithmique, puis en Pascal.
+La lettre b veut dire binaire : c'est le mode des fichiers de données.
 
 ```
-Associer (scores, "C:/Club/scores.dat")
-Recréer (scores)
-v ← 12
-Ecrire (scores, v)
-v ← 7
-Ecrire (scores, v)
-v ← 15
-Ecrire (scores, v)
-Fermer (scores)
-Ouvrir (scores)
-Pour i de 1 à 3 Faire
-    Lire (scores, v)
-    Ecrire (v)
-Fin Pour
-Fermer (scores)
+Ouvrir ("D:\Travail\Scores.dat", F, "rb")
+Fermer (F)
 ```
 
-```pascal
-Program Scores_Club;
-Type
-  F_Entier = File Of Integer;
-Var
-  scores : F_Entier;
-  v, i : Integer;
-Begin
-  Assign(scores, 'C:/Club/scores.dat');
-  Rewrite(scores);
-  v := 12;
-  Write(scores, v);
-  v := 7;
-  Write(scores, v);
-  v := 15;
-  Write(scores, v);
-  Close(scores);
-  Reset(scores);
-  For i := 1 To 3 Do
-  Begin
-    Read(scores, v);
-    WriteLn(v);
-  End;
-  Close(scores);
-End.
+En Python, chaque antislash du chemin se double : `\\`. Sinon, `\n` dans un chemin serait lu comme un retour à la ligne. Sans chemin, comme `"scores.dat"`, le fichier est dans le dossier du programme.
+
+```python
+F = open("D:\\Travail\\Scores.dat", "rb")
+F.close()
 ```
 
-| Après l'instruction | Pointeur | Contenu du fichier |
-| ------------------- | -------- | ------------------ |
-| Rewrite             | 0        | vide               |
-| Write de 12         | 1        | 12                 |
-| Write de 7          | 2        | 12, 7              |
-| Write de 15         | 3        | 12, 7, 15          |
-| Close puis Reset    | 0        | 12, 7, 15          |
-| Read (v vaut 12)    | 1        | 12, 7, 15          |
+::: exemple Choisir le mode
 
-La colonne Pointeur compte les positions déjà franchies : après trois écritures elle vaut 3, et elle revient à 0 à la réouverture.
-
-::: exemple Écrire puis relire les trois scores
-
-1. `Rewrite` crée le fichier, qui n'existait pas : il est vide et le pointeur vaut 0.
-2. Chaque `Write` place la valeur à la position du pointeur, puis l'avance : après trois écritures, le fichier contient 12, 7, 15 et le pointeur vaut 3.
-3. `Close` ferme le fichier ; `Reset` le rouvre et remet le pointeur à 0, ce qui permet de lire depuis le premier élément.
-4. Les trois `Read` rendent 12, 7, 15, dans l'ordre où ils ont été écrits, et le programme affiche ces trois lignes.
+1. Créer le fichier des scores de la saison : "wb", car il doit partir de zéro.
+2. Ajouter le score de ce soir : "ab", car les anciens doivent rester.
+3. Afficher les scores : "rb", car on ne fait que lire.
 
 :::
 
 ::: piege
-**Erreur : relire sans rouvrir.** Après les trois `Write`, on écrit `Read(scores, v)` pour récupérer 12. L'erreur tente parce que 12 vient d'être écrit et semble « sous la main ». Mais le pointeur vaut 3 : il est à la fin, et la lecture demande un élément qui n'existe pas (erreur d'exécution). Il faut fermer, puis ouvrir avec `Reset`, qui remet le pointeur à 0.
+**Erreur : ouvrir en "wb" un fichier que l'on veut compléter.** L'erreur tente, car on pense « w, pour écrire ». Mais "w" et "wb" vident le fichier dès l'ouverture, avant la première écriture. Pour ajouter, le mode est "a" ou "ab".
 :::
 
 ::: methode
-Un traitement sur fichier suit quatre étapes, dans cet ordre : **Associer**, **Ouvrir** ou **Recréer**, **Lire** ou **Ecrire**, **Fermer**.
-Recréer sert à écrire un fichier neuf ; Ouvrir sert à lire ou à modifier un fichier qui existe.
-Cas limite : Recréer sur un fichier qui existe déjà détruit son contenu ; on ne l'emploie donc pas pour poursuivre un fichier déjà rempli.
+Un traitement sur fichier suit trois étapes : **Ouvrir** avec le bon mode, **lire ou écrire**, **Fermer**.
+Cas limite : ouvrir en "w" puis fermer aussitôt laisse un fichier vide.
 :::
 
-::: verifie À toi : effet d'un Recréer
-Le fichier `scores` contient 12, 7, 15. On exécute `Reset(scores)`, deux `Read`, `Close(scores)`, puis `Rewrite(scores)` et `Close(scores)`. Que contient le fichier à la fin ?
+::: verifie À toi : trouver le mode
+Un fichier texte contient le journal des matchs. Quel mode pour écrire une ligne de plus ? Et pour recommencer un journal vide ?
 
 ---
 
-`Reset` et les deux `Read` ne modifient rien : ce sont des lectures. Mais `Rewrite` ouvre le fichier en effaçant son contenu : après lui, le fichier est vide, et `Close` l'enregistre vide. Les trois scores sont perdus.
+Une ligne de plus : "a", qui garde le contenu et écrit à la fin. Un journal neuf : "w", qui efface l'ancien contenu.
 :::
 
 ::: retenir
-On associe, on ouvre (Recréer efface, Ouvrir remet le pointeur à 0), on lit ou on écrit en avançant le pointeur, puis on ferme.
+"r" lit, "w" efface puis écrit, "a" ajoute à la fin ; on ajoute b pour un fichier de données ; on ferme toujours.
 :::
 
-## 🔁 Parcourir un fichier de taille inconnue
+## ✍️ Écrire et lire un fichier de données
 
-Combien de scores atteignent au moins 10 dans `scores` ? Le club ne sait pas combien de matchs sont enregistrés, et le fichier peut même être vide.
-Comment une boucle sait-elle qu'elle est arrivée au bout ?
+Le club enregistre ses scores ce soir et les relit demain.
+Quelles instructions écrivent un élément, puis le reprennent ?
 
 ::: definition
-**Fin_fichier** (Pascal : `Eof`, pour end of file) est une fonction booléenne : elle retourne VRAI si la fin du fichier est atteinte, c'est-à-dire si le pointeur est placé après le dernier élément.
+**Ecrire (F, e)** écrit la valeur de e dans le fichier F. **Lire (F, e)** range dans e l'élément désigné par le pointeur. Les deux avancent d'un élément.
+En Python, on importe `load` et `dump` du module `pickle` : `dump(e, F)` écrit et `e = load(F)` lit.
 :::
 
-| Pointeur | Fin_fichier (scores) | Action              |
-| -------- | -------------------- | ------------------- |
-| 0        | Faux                 | lire 12             |
-| 1        | Faux                 | lire 7              |
-| 2        | Faux                 | lire 15             |
-| 3        | Vrai                 | sortir de la boucle |
+::: exemple Écrire cinq scores et additionner les deux premiers
 
-Le fichier a trois éléments : Fin_fichier devient vrai quand le pointeur atteint 3, c'est-à-dire juste après la dernière lecture.
+1. On ouvre en "wb", car le fichier est neuf.
+2. Cinq écritures rangent cinq éléments, dans l'ordre.
+3. On ferme, puis on rouvre en "rb" : le pointeur revient à 0.
+4. Deux lectures donnent 12 puis 7 : la somme vaut 19.
+
+:::
 
 ```
-Associer (scores, "C:/Club/scores.dat")
-Ouvrir (scores)
+Ouvrir ("scores.dat", F, "wb")
+Ecrire (F, 12)
+Ecrire (F, 7)
+Ecrire (F, 15)
+Ecrire (F, 9)
+Ecrire (F, 11)
+Fermer (F)
+Ouvrir ("scores.dat", F, "rb")
+Lire (F, x)
+Lire (F, y)
+Fermer (F)
+Ecrire (x + y)
+```
+
+```python
+from pickle import load, dump
+
+F = open("scores.dat", "wb")
+dump(12, F)
+dump(7, F)
+dump(15, F)
+dump(9, F)
+dump(11, F)
+F.close()
+F = open("scores.dat", "rb")
+x = load(F)
+y = load(F)
+F.close()
+print(x + y)
+```
+
+::: piege
+**Erreur : garder en Python l'ordre de l'algorithme.** On écrit `dump(F, e)` comme `Ecrire (F, e)`. L'erreur tente, car les deux se ressemblent. Mais l'ordre est inversé : l'algorithme nomme le fichier d'abord, `dump` nomme la valeur d'abord. Et `load` ne reçoit que le fichier : la valeur lue est **rendue**, on l'affecte.
+:::
+
+::: propriete
+Un appel de `dump` écrit un élément entier : un nombre, une chaîne ou un enregistrement complet. Un appel de `load` le relit en entier.
+Cas limite : lire après le dernier élément provoque une erreur.
+:::
+
+::: verifie À toi : écrire une fiche
+Le dictionnaire e contient un joueur. Le fichier F est ouvert en "ab". Écris l'instruction Python qui ajoute ce joueur, puis l'instruction de l'algorithme.
+
+---
+
+`dump(e, F)` : la valeur d'abord, puis le fichier. En algorithme : Ecrire (F, e), le fichier d'abord. La fiche entière est écrite en une seule fois.
+:::
+
+::: retenir
+Ecrire (F, e) s'écrit `dump(e, F)` ; Lire (F, e) s'écrit `e = load(F)`.
+:::
+
+## 🔁 Parcourir un fichier jusqu'à la fin
+
+Combien de scores atteignent au moins 10 ? Le programme ne sait pas combien le fichier en contient.
+Comment sait-il qu'il est arrivé au bout ?
+
+::: definition
+**Fin_fichier (F)** vaut Vrai quand la fin du fichier est atteinte, Faux sinon.
+En Python, `load` provoque une erreur quand il n'y a plus rien à lire. On la capte avec `try` et `except` : `try` essaie les instructions, `except` s'exécute si une erreur arrive.
+:::
+
+```
+Ouvrir ("scores.dat", F, "rb")
 nb ← 0
-Tant que Non Fin_fichier (scores) Faire
-    Lire (scores, v)
-    Si v ≥ 10 Alors
+Tant que Non Fin_fichier (F) Faire
+    Lire (F, x)
+    Si x ≥ 10 Alors
         nb ← nb + 1
-    Fin Si
+    FinSi
 Fin Tant que
-Fermer (scores)
+Fermer (F)
 Ecrire (nb)
 ```
 
-```pascal
-Program Compter_Bons_Scores;
-Type
-  F_Entier = File Of Integer;
-Var
-  scores : F_Entier;
-  v, nb : Integer;
-Begin
-  Assign(scores, 'C:/Club/scores.dat');
-  Reset(scores);
-  nb := 0;
-  While Not Eof(scores) Do
-  Begin
-    Read(scores, v);
-    If v >= 10 Then
-      nb := nb + 1;
-  End;
-  Close(scores);
-  WriteLn(nb);
-End.
+```python
+from pickle import load
+
+F = open("scores.dat", "rb")
+nb = 0
+Fin_fichier = False
+while not Fin_fichier:
+    try:
+        x = load(F)
+        if x >= 10:
+            nb = nb + 1
+    except:
+        Fin_fichier = True
+F.close()
+print(nb)
 ```
 
-::: exemple Compter les scores d'au moins 10
+::: exemple Compter sur les cinq scores
 
-1. `nb` vaut 0 avant la boucle : c'est le compteur, qui part de zéro.
-2. Le test de fin vient avant la première lecture : si le fichier est vide, la boucle ne s'exécute pas et `nb` reste 0.
-3. Chaque tour lit un élément et avance le pointeur : la condition finit donc par devenir fausse.
-4. Pour 12, 7, 15 : 12 ≥ 10 donne nb = 1, 7 ne compte pas, 15 ≥ 10 donne nb = 2 ; le pointeur vaut 3, la boucle s'arrête et le programme affiche 2.
+1. `nb` part de 0, car rien n'est encore compté.
+2. 12 compte (nb = 1), 7 non, 15 compte (nb = 2), 9 non, 11 compte (nb = 3).
+3. Le `load` suivant échoue : `except` met Fin_fichier à Vrai et la boucle s'arrête.
+4. Le programme affiche 3.
 
 :::
 
 ::: piege
-**Erreur : lire avant de tester la fin.** On écrit `Répéter Lire (scores, v) … Jusqu'à Fin_fichier (scores)`. L'erreur tente parce que la boucle Répéter est la plus naturelle pour « lire jusqu'au bout ». Mais sur un fichier vide le premier `Lire` demande un élément inexistant : erreur d'exécution. Avec `Tant que Non Fin_fichier`, le test passe avant toute lecture.
+**Erreur : sortir le traitement du `try`.** On écrit seulement `x = load(F)` dans le `try`, et le test après `except`. L'erreur tente, car le `try` semble réservé à la lecture. Mais après le dernier `load` raté, le test s'exécute encore avec l'ancien x : 11 est compté deux fois et on obtient 4 au lieu de 3.
 :::
 
-Reste le cas d'un fichier qui n'existe pas encore : `Reset` sur un fichier absent provoque une erreur d'exécution, car par défaut la directive `{$I+}` fait surveiller les entrées-sorties par Pascal.
-
-::: methode Ouvrir un fichier qui existe peut-être
-
-1. `{$I-}` : le programme gère lui-même l'erreur d'entrée-sortie, au lieu de s'arrêter.
-2. `Reset` essaie d'ouvrir le fichier.
-3. `IOResult` (Input Output Result) vaut 0 si la dernière opération a réussi, une autre valeur sinon.
-4. Si `IOResult <> 0`, le fichier est absent : `Rewrite` le crée vide.
-5. `{$I+}` rétablit la surveillance par défaut.
-
+::: methode
+Forme à retenir : booléen à False, `while not`, `try` avec le `load` puis le traitement, `except` qui met le booléen à True.
+Cas limite : fichier vide, le premier `load` échoue et `nb` reste 0.
+Attention : `except` capte **toute** erreur du `try`. Une faute dans le traitement arrête la boucle sans aucun message.
 :::
 
-```pascal
-Assign(scores, 'C:/Club/scores.dat');
-{$I-}
-Reset(scores);
-If IOResult <> 0 Then
-  Rewrite(scores);
-{$I+}
-```
-
-Cas limite : un fichier créé ainsi est vide, donc `Fin_fichier` est vrai dès l'ouverture.
-
-::: verifie À toi : additionner les éléments
-Écrire la boucle qui calcule la somme des éléments du fichier d'entiers `scores`, qui peut être vide. Que vaut la somme dans ce cas ?
+::: verifie À toi : faire une somme
+Que faut-il changer pour calculer la somme de tous les scores ?
 
 ---
 
-On initialise `somme ← 0`, puis `Tant que Non Fin_fichier (scores) Faire`, on lit `v` et on ajoute `somme ← somme + v`. Le test passe avant chaque lecture, donc sur un fichier vide la boucle ne s'exécute pas et la somme reste 0.
+On initialise `s = 0` avant la boucle. Dans le `try`, après `x = load(F)`, on écrit `s = s + x`, sans condition. Le reste ne change pas : sur les cinq scores, s vaut 54.
 :::
 
 ::: retenir
-On parcourt un fichier de taille inconnue par `Tant que Non Fin_fichier (f)` : le test précède la lecture, ce qui couvre aussi le fichier vide.
-:::
-
-## 📍 Accès direct : Pointer, Taille_fichier, Position_fichier
-
-Le juge corrige le quatrième score : 9 devient 14. Relire les trois premiers scores serait inutile.
-Comment aller droit à un élément dont on connaît le numéro, et comment éviter de dépasser la fin ?
-
-::: definition
-**Pointer** (Pascal : `Seek`) place le pointeur sur l'élément de numéro donné : `Pointer (f, n)`. Pour accéder au n-ième élément, on pointe l'élément n − 1.
-**Taille_fichier** (Pascal : `FileSize`) donne le nombre d'éléments du fichier.
-**Position_fichier** (Pascal : `FilePos`) donne le numéro de l'élément sur lequel se trouve le pointeur.
-:::
-
-::: figure Pointer (scores, 3) place le pointeur sur l'élément de numéro 3, valeur 9 ; la taille du fichier est 5, donc les numéros valides vont de 0 à 4
-<svg viewBox="0 0 400 150">
-<title>Pointer (scores, 3) place le pointeur sur l'élément de numéro 3, valeur 9 ; Taille_fichier vaut 5 et les numéros valides vont de 0 à 4</title>
-<text x="228" y="14" font-size="12" text-anchor="middle" fill="#0f172a">Pointer (scores, 3)</text>
-<polygon points="228,36 220,22 236,22" fill="#dc2626" stroke="#0f172a" stroke-width="1.2"/>
-<rect x="20" y="40" width="56" height="36" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.6"/>
-<text x="48" y="63" font-size="15" font-weight="bold" text-anchor="middle" fill="#0f172a">12</text>
-<text x="48" y="92" font-size="11" text-anchor="middle" fill="#0f172a">n° 0</text>
-<rect x="80" y="40" width="56" height="36" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.6"/>
-<text x="108" y="63" font-size="15" font-weight="bold" text-anchor="middle" fill="#0f172a">7</text>
-<text x="108" y="92" font-size="11" text-anchor="middle" fill="#0f172a">n° 1</text>
-<rect x="140" y="40" width="56" height="36" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.6"/>
-<text x="168" y="63" font-size="15" font-weight="bold" text-anchor="middle" fill="#0f172a">15</text>
-<text x="168" y="92" font-size="11" text-anchor="middle" fill="#0f172a">n° 2</text>
-<rect x="200" y="40" width="56" height="36" fill="#fde68a" stroke="#0f172a" stroke-width="1.6"/>
-<text x="228" y="63" font-size="15" font-weight="bold" text-anchor="middle" fill="#0f172a">9</text>
-<text x="228" y="92" font-size="11" text-anchor="middle" fill="#0f172a">n° 3</text>
-<rect x="260" y="40" width="56" height="36" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.6"/>
-<text x="288" y="63" font-size="15" font-weight="bold" text-anchor="middle" fill="#0f172a">11</text>
-<text x="288" y="92" font-size="11" text-anchor="middle" fill="#0f172a">n° 4</text>
-<rect x="320" y="40" width="56" height="36" fill="#ffffff" stroke="#0f172a" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="348" y="63" font-size="12" text-anchor="middle" fill="#0f172a">fin</text>
-<line x1="20" y1="106" x2="316" y2="106" stroke="#0f172a" stroke-width="1.4"/>
-<line x1="20" y1="100" x2="20" y2="112" stroke="#0f172a" stroke-width="1.4"/>
-<line x1="316" y1="100" x2="316" y2="112" stroke="#0f172a" stroke-width="1.4"/>
-<text x="168" y="127" font-size="12" text-anchor="middle" fill="#0f172a">Taille_fichier (scores) = 5</text>
-<text x="168" y="144" font-size="12" text-anchor="middle" fill="#0f172a">numéros valides : 0 à 4</text>
-</svg>
-:::
-
-Dans la figure, le quatrième score est l'élément de numéro 3, et la taille 5 est le nombre de cases, pas le dernier numéro.
-
-```
-Associer (scores, "C:/Club/scores.dat")
-Ouvrir (scores)
-Pointer (scores, 3)
-v ← 14
-Ecrire (scores, v)
-Fermer (scores)
-```
-
-```pascal
-Program Corriger_Score;
-Type
-  F_Entier = File Of Integer;
-Var
-  scores : F_Entier;
-  v : Integer;
-Begin
-  Assign(scores, 'C:/Club/scores.dat');
-  Reset(scores);
-  Seek(scores, 3);
-  v := 14;
-  Write(scores, v);
-  Close(scores);
-End.
-```
-
-::: exemple Corriger le quatrième score
-
-1. `Reset` ouvre le fichier : le pointeur vaut 0.
-2. Le quatrième score a le numéro 3 : `Seek(scores, 3)` place le pointeur sur 9.
-3. `Write` remplace l'élément pointé, il n'insère rien ; puis le pointeur avance : `FilePos(scores)` vaut 4.
-4. Le fichier contient 12, 7, 15, 14, 11 ; sa taille vaut toujours 5.
-
-:::
-
-Pour ajouter un score à la fin, on se place juste après le dernier élément.
-
-```
-Associer (scores, "C:/Club/scores.dat")
-Ouvrir (scores)
-Pointer (scores, Taille_fichier (scores))
-v ← 17
-Ecrire (scores, v)
-Fermer (scores)
-```
-
-```pascal
-Program Ajouter_Score;
-Type
-  F_Entier = File Of Integer;
-Var
-  scores : F_Entier;
-  v : Integer;
-Begin
-  Assign(scores, 'C:/Club/scores.dat');
-  Reset(scores);
-  Seek(scores, FileSize(scores));
-  v := 17;
-  Write(scores, v);
-  Close(scores);
-End.
-```
-
-::: exemple Ajouter un score à la fin
-
-1. `FileSize(scores)` vaut 5 : les éléments occupent les numéros 0 à 4.
-2. `Seek(scores, 5)` place le pointeur juste après le dernier élément, sur la fin du fichier.
-3. `Write` crée alors l'élément de numéro 5 : le fichier contient 12, 7, 15, 9, 11, 17 et sa taille vaut 6.
-
-:::
-
-::: piege
-**Erreur : valider un numéro avec OU.** Pour contrôler un numéro `num` saisi, on écrit `Jusqu'à (num ≥ 0) OU (num < Taille_fichier (scores))`. L'erreur tente parce que « plus grand que 0 ou plus petit que la taille » ressemble à la phrase que l'on dit. Mais avec OU, `num = 7` est accepté (7 ≥ 0) et `num = −3` aussi (−3 < 5) : la condition est toujours vraie. Il faut les deux exigences à la fois, donc ET.
-:::
-
-::: propriete
-Un numéro `num` désigne un élément existant si et seulement si `(num ≥ 0) ET (num < Taille_fichier (f))`. Le programmeur doit faire ce contrôle : le fichier ne l'impose pas.
-Pour ajouter à la fin, on pointe `Taille_fichier (f)`.
-Cas limite : sur un fichier vide, la taille vaut 0, donc aucun numéro n'est valide pour lire ; le numéro 0, égal à la taille, sert à écrire le premier élément.
-:::
-
-::: verifie À toi : suivre le pointeur
-Le fichier `scores` contient 12, 7, 15, 9, 11. On exécute `Reset(scores)`, `Seek(scores, 2)`, `Read(scores, v)`. Que valent `v` et `FilePos(scores)` ?
-
----
-
-Le numéro 2 désigne le troisième élément : 15, donc `v` vaut 15. `Read` avance ensuite le pointeur d'une position : `FilePos(scores)` vaut 3.
-:::
-
-::: retenir
-Pointer place le pointeur sur un numéro d'ordre, Taille_fichier compte les éléments ; un numéro est valide s'il est supérieur ou égal à 0 ET strictement inférieur à la taille.
-:::
-
-## 🧹 Effacer, renommer, tronquer
-
-En fin de saison, le club archive `scores.dat` sous le nom `saison1.dat`, en ne gardant que les trois premiers matchs.
-Quelles instructions agissent sur le fichier lui-même plutôt que sur ses éléments ?
-
-::: definition
-**Effacer** (Pascal : `Erase`) supprime le fichier du support.
-**Renommer** (Pascal : `Rename`) change le nom physique du fichier ; le fichier doit être fermé avant.
-**Tronquer** (Pascal : `Truncate`) coupe le fichier à la position courante du pointeur : seuls restent les éléments situés avant le pointeur. Si le pointeur vaut p, il reste p éléments, de numéros 0 à p − 1.
-:::
-
-| Numéro                                               | 0     | 1     | 2     | 3     | 4     |
-| ---------------------------------------------------- | ----- | ----- | ----- | ----- | ----- |
-| Valeur                                               | 12    | 7     | 15    | 9     | 11    |
-| Après `Pointer (scores, 3)` puis `Tronquer (scores)` | gardé | gardé | gardé | perdu | perdu |
-
-Le pointeur vaut 3 : les trois éléments des numéros 0, 1 et 2 sont gardés, et ceux des numéros 3 et 4 disparaissent.
-
-```
-Associer (scores, "C:/Club/scores.dat")
-Ouvrir (scores)
-Pointer (scores, 3)
-Tronquer (scores)
-Fermer (scores)
-Renommer (scores, "C:/Club/saison1.dat")
-```
-
-```pascal
-Program Archiver_Saison;
-Type
-  F_Entier = File Of Integer;
-Var
-  scores : F_Entier;
-Begin
-  Assign(scores, 'C:/Club/scores.dat');
-  Reset(scores);
-  Seek(scores, 3);
-  Truncate(scores);
-  Close(scores);
-  Rename(scores, 'C:/Club/saison1.dat');
-End.
-```
-
-::: exemple Archiver les trois premiers matchs
-
-1. `Reset` ouvre le fichier des cinq scores.
-2. `Seek(scores, 3)` place le pointeur sur le numéro 3 : tout ce qui est avant est à garder.
-3. `Truncate` coupe à cet endroit : il reste 12, 7, 15 et la taille passe de 5 à 3.
-4. `Close` précède `Rename`, car on ne renomme qu'un fichier fermé ; ensuite `saison1.dat` contient 12, 7, 15.
-
-:::
-
-::: piege
-**Erreur : croire que Tronquer ne retire que l'élément pointé.** On pense que `Pointer (scores, 3)` puis `Tronquer` supprime le 9 seul et qu'il reste 12, 7, 15, 11. L'erreur tente parce que l'on vient de désigner un seul élément. Mais Tronquer coupe à partir de l'élément pointé, inclus : le 9 et le 11 disparaissent, il reste 12, 7, 15.
-:::
-
-::: propriete
-Effacer supprime le fichier du support et ne se rattrape pas.
-Renommer exige un fichier fermé.
-Tronquer garde exactement les p premiers éléments, p étant la position du pointeur. Le manuel dit : tout ce qui est au-delà du pointeur est perdu ; le pointeur se trouvant devant l'élément de numéro p, cet élément est perdu lui aussi.
-Ces instructions valent aussi bien en accès séquentiel qu'en accès direct.
-Cas limites : `Pointer (f, 0)` puis Tronquer vide le fichier ; `Pointer (f, Taille_fichier (f))` puis Tronquer n'enlève rien.
-:::
-
-::: verifie À toi : tronquer à une position
-Un fichier de 10 éléments (numéros 0 à 9) est ouvert par `Reset`. On exécute `Seek(f, 6)` puis `Truncate(f)`. Quels éléments restent, et que vaut `FileSize(f)` ?
-
----
-
-Le pointeur vaut 6 : Truncate garde les éléments situés avant lui, donc les numéros 0 à 5, soit 6 éléments. Les éléments des numéros 6 à 9 sont perdus et `FileSize(f)` vaut 6.
-:::
-
-::: retenir
-Effacer supprime le fichier, Renommer change son nom physique (fichier fermé), Tronquer ne garde que les éléments situés avant le pointeur.
+Tant que Non Fin_fichier (F) : en Python, `while not`, et dans le `try` le load puis le traitement.
 :::
 
 ## 📄 Les fichiers texte
 
-Le robot du club tient un journal de bord : une ligne par match, lisible dans un éditeur de texte. Ce ne sont plus des entiers, mais des lignes de caractères.
-Comment écrire et relire un fichier fait de lignes ?
+Le club veut une liste lisible : un joueur par ligne, avec son nom et ses points.
+Comment écrire et relire des lignes ?
 
 ::: definition
-Un **fichier texte** ne contient qu'une suite de caractères ; l'espace et le retour à la ligne sont des caractères comme les autres. Chaque ligne se termine par le caractère retour chariot (CR) et le texte par la marque de fin de texte (CTRL-Z).
-Il se déclare par le mot réservé `Text` (en algorithmique, la nature `Texte`). On l'ouvre en lecture par Ouvrir (`Reset`) et en écriture par Recréer (`Rewrite`).
+
+| Algorithme         | Python               | Effet                                |
+| ------------------ | -------------------- | ------------------------------------ |
+| Ecrire (F, ch)     | `F.write(ch)`        | écrit ch, sans passer à la ligne     |
+| Ecrire_nl (F, ch)  | `F.write(ch + "\n")` | écrit ch, puis termine la ligne      |
+| Lire_ligne (F, ch) | `ch = F.readline()`  | lit une ligne, avec sa marque de fin |
+| Lire (F, ch)       | `ch = F.read()`      | lit tout le reste du fichier         |
+
 :::
 
-| Algorithmique        | Pascal              | Rôle                                                                   |
-| -------------------- | ------------------- | ---------------------------------------------------------------------- |
-| Fin_ligne (f)        | EoLn (f);           | VRAI si l'on est sur la fin de la ligne courante                       |
-| Ajouter (f)          | Append (f);         | ouvre le fichier et place le pointeur à la fin : on ne peut qu'ajouter |
-| Lire_nl (f, ligne)   | ReadLn (f, ligne);  | lit une ligne, puis pointe la ligne suivante                           |
-| Ecrire_nl (f, ligne) | WriteLn (f, ligne); | écrit la ligne, puis la marque de fin de ligne                         |
+La marque de fin de ligne est `"\n"` : un seul caractère. La fin du fichier donne la **chaîne vide** `""`. Une ligne vide, elle, vaut `"\n"`.
 
 ```
-Associer (f, "C:/Club/journal.txt")
-Recréer (f)
-ligne ← "Match 1 : victoire"
-Ecrire_nl (f, ligne)
-ligne ← "Match 2 : nul"
-Ecrire_nl (f, ligne)
-Fermer (f)
-Ouvrir (f)
-Tant que Non Fin_fichier (f) Faire
-    Lire_nl (f, ligne)
-    Ecrire (ligne)
+Ouvrir ("joueurs.txt", F, "w")
+Ecrire_nl (F, "Sana 12")
+Ecrire_nl (F, "Ali 9")
+Ecrire_nl (F, "Rim 15")
+Fermer (F)
+Ouvrir ("joueurs.txt", F, "r")
+Tant que Non Fin_fichier (F) Faire
+    Lire_ligne (F, ch)
+    ch ← Effacer (ch, Long (ch) - 1, Long (ch))
+    Ecrire_nl (ch)
 Fin Tant que
-Fermer (f)
+Fermer (F)
 ```
 
-```pascal
-Program Journal;
-Var
-  f : Text;
-  ligne : String;
-Begin
-  Assign(f, 'C:/Club/journal.txt');
-  Rewrite(f);
-  ligne := 'Match 1 : victoire';
-  WriteLn(f, ligne);
-  ligne := 'Match 2 : nul';
-  WriteLn(f, ligne);
-  Close(f);
-  Reset(f);
-  While Not Eof(f) Do
-  Begin
-    ReadLn(f, ligne);
-    WriteLn(ligne);
-  End;
-  Close(f);
-End.
+```python
+F = open("joueurs.txt", "w")
+F.write("Sana 12\n")
+F.write("Ali 9\n")
+F.write("Rim 15\n")
+F.close()
+F = open("joueurs.txt", "r")
+ch = F.readline()
+while ch != "":
+    ch = ch[0:len(ch) - 1]
+    print(ch)
+    ch = F.readline()
+F.close()
 ```
 
-::: exemple Écrire puis relire le journal
+::: exemple Relire la première ligne
 
-1. `Rewrite` crée le fichier vide ; chaque `WriteLn` écrit une ligne puis la marque de fin de ligne : deux appels, deux lignes.
-2. `Close` puis `Reset` rouvrent le fichier en lecture, pointeur au début de la première ligne.
-3. Tant que `Eof` est faux, `ReadLn` lit une ligne entière dans `ligne` et pointe le début de la suivante.
-4. L'écran affiche `Match 1 : victoire` puis `Match 2 : nul` ; `Eof` devient vrai après la dernière ligne.
+1. `readline` rend `"Sana 12\n"`, soit 8 caractères, car la marque de fin est gardée.
+2. `ch[0:len(ch) - 1]` retire le dernier caractère : il reste `"Sana 12"`.
+3. À la fin de la boucle, on lit la ligne suivante : sans cela, la boucle retravaille la même ligne et raccourcit ch d'un caractère à chaque tour.
 
 :::
-
-::: exemple Ajouter un match au journal
-
-1. `Append(f)` ouvre le fichier existant et place le pointeur à sa fin : les deux lignes sont conservées.
-2. `WriteLn(f, 'Match 3 : victoire')` écrit une troisième ligne après elles.
-3. `Close(f)` termine : le journal contient trois lignes. Avec `Rewrite` à la place d'`Append`, les deux premières auraient été effacées.
-
-:::
-
-```pascal
-Program Ajouter_Match;
-Var
-  f : Text;
-Begin
-  Assign(f, 'C:/Club/journal.txt');
-  Append(f);
-  WriteLn(f, 'Match 3 : victoire');
-  Close(f);
-End.
-```
 
 ::: piege
-**Erreur : prendre Fin_ligne pour Fin_fichier.** Pour lire tout le journal caractère par caractère, on écrit `Tant que Non Fin_ligne (f) Faire Lire (f, c)`. L'erreur tente parce que les deux fonctions parlent de « fin ». Mais Fin_ligne ne teste que la ligne courante : la boucle s'arrête à la fin de la première ligne. Pour parcourir tout le fichier, le test reste `Non Fin_fichier (f)`.
+**Erreur : écrire un nombre tel quel.** `F.write(12)` provoque une erreur. L'erreur tente, car `print(12)` marche. Mais un fichier texte ne reçoit que des chaînes : on convertit avec `str(12)`, en algorithme Convch.
 :::
 
 ::: propriete
-On traite un fichier texte ligne par ligne avec Lire_nl et Ecrire_nl.
-Ouvrir donne un fichier en lecture, Recréer un fichier en écriture ; Ajouter n'autorise que l'ajout en fin.
-Cas limite : Position_fichier (`FilePos`) ne s'applique pas à un fichier texte.
+Retirer le dernier caractère n'est juste que si c'est `"\n"`. La dernière ligne d'un fichier tapé à la main peut ne pas en avoir : on teste alors `ch[len(ch) - 1] == "\n"` avant de couper.
 :::
 
-::: verifie À toi : ajouter sans effacer
-Le journal contient deux lignes. On exécute `Append(f)`, `WriteLn(f, 'Match 3 : nul')`, `Close(f)`. Que contient-il ? Et si l'on avait écrit `Rewrite(f)` à la place d'`Append(f)` ?
+::: verifie À toi : fin ou ligne vide ?
+`readline` rend `"\n"`. Est-ce la fin du fichier ?
 
 ---
 
-`Append` place le pointeur à la fin sans rien effacer : le journal contient les deux lignes d'origine, puis `Match 3 : nul`, soit trois lignes. Avec `Rewrite`, le fichier est effacé à l'ouverture : il ne resterait que `Match 3 : nul`.
+Non. C'est une ligne vide : elle contient la marque de fin de ligne. La fin du fichier donne `""`, une chaîne de longueur 0.
 :::
 
 ::: retenir
-Un fichier texte est une suite de lignes lues par Lire_nl et écrites par Ecrire_nl ; Ajouter écrit à la suite sans rien effacer, et Fin_ligne ne dit rien de la fin du fichier.
+La ligne lue garde son `"\n"` ; la fin du fichier donne la chaîne vide ; on n'écrit que des chaînes.
 :::
 
-> 🏆 Tu sais maintenant faire vivre des données au-delà du programme : déclarer, ouvrir, lire, écrire, atteindre un élément et gérer le fichier lui-même. Prochaine étape : appeler ces fichiers depuis des algorithmes de plus en plus ambitieux.
+## ✂️ Découper une ligne
+
+La ligne lue est `"Sana 12"`. Le programme veut le nom d'un côté, et les points comme un entier.
+Comment séparer les deux ?
+
+::: definition
+**Pos (" ", ch)** donne la position du premier espace, ou −1 s'il n'y en a pas.
+**Sous_chaine (ch, d, f)** donne les caractères de d à f − 1.
+**Effacer (ch, d, f)** donne ch sans les caractères de d à f − 1.
+**Valeur (ch)** change `"12"` en 12.
+:::
+
+```
+p ← Pos (" ", ch)
+e.nom ← Sous_chaine (ch, 0, p)
+ch ← Effacer (ch, 0, p + 1)
+e.points ← Valeur (ch)
+```
+
+```python
+ch = "Sana 12"
+p = ch.find(" ")
+e = dict(nom = ch[0:p])
+ch = ch[p + 1:]
+e["points"] = int(ch)
+print(e["nom"], e["points"])
+```
+
+::: exemple Découper "Sana 12"
+
+1. L'espace est à la position 4, car S, a, n, a occupent 0 à 3.
+2. Le nom va de 0 à 3 : on demande la sous-chaîne de 0 à 4, la borne 4 étant exclue.
+3. On efface de 0 à 5 pour retirer le nom **et** l'espace : il reste `"12"`.
+4. Valeur transforme ce reste en entier. En Python, `int` accepte aussi le `"\n"` final.
+
+:::
+
+::: piege
+**Erreur : effacer de 0 à p.** La borne de droite est exclue : l'espace reste, et ch vaut `" 12"`. L'erreur tente, car p est « la position de l'espace ». Pour l'enlever aussi, on efface de 0 à p + 1.
+:::
+
+::: methode
+Pour plusieurs champs : chercher le séparateur, prendre ce qui est avant, effacer jusqu'à lui inclus, recommencer. Le dernier champ est ce qui reste.
+Cas limite : sans séparateur, Pos donne −1. On ne découpe pas.
+En Python, pour ranger des fiches dans un tableau, on crée un **nouveau** dictionnaire à chaque tour : `T[N] = e` ne copie pas la fiche.
+:::
+
+::: verifie À toi : un autre séparateur
+ch vaut `"45;8"`. Que donnent Pos (";", ch), Sous_chaine (ch, 0, p) et Effacer (ch, 0, p + 1) ?
+
+---
+
+Le point-virgule est à la position 2, donc p vaut 2. La sous-chaîne de 0 à 2 (exclu) est `"45"`. On efface de 0 à 3 (exclu) : il reste `"8"`. Ce sont encore des chaînes : Valeur les change en nombres.
+:::
+
+::: retenir
+Pos trouve le séparateur, Sous_chaine prend ce qui est avant, Effacer l'enlève avec p + 1, Valeur convertit.
+:::
+
+## 🔄 Modifier un fichier : passer par un tableau
+
+Le score 7 a été saisi par erreur. Il faut le retirer du fichier, qui contient 12, 7, 15, 9, 11. On ne l'enlève pas dans le fichier. Comment faire ? En **mémoire centrale** : fichier → tableau → fichier.
+
+```
+Ouvrir ("scores.dat", F, "rb")
+N ← 0
+Tant que Non Fin_fichier (F) Faire
+    Lire (F, T[N])
+    N ← N + 1
+Fin Tant que
+Fermer (F)
+Pour i de 1 à N - 2 Faire
+    T[i] ← T[i + 1]
+Fin Pour
+N ← N - 1
+Ouvrir ("scores.dat", F, "wb")
+Pour i de 0 à N - 1 Faire
+    Ecrire (F, T[i])
+Fin Pour
+Fermer (F)
+```
+
+```python
+from numpy import array
+from pickle import load, dump
+
+T = array([0] * 100)
+F = open("scores.dat", "rb")
+N = 0
+Fin_fichier = False
+while not Fin_fichier:
+    try:
+        T[N] = load(F)
+        N = N + 1
+    except:
+        Fin_fichier = True
+F.close()
+for i in range(1, N - 1):
+    T[i] = T[i + 1]
+N = N - 1
+F = open("scores.dat", "wb")
+for i in range(N):
+    dump(T[i], F)
+F.close()
+```
+
+::: exemple Retirer le score 7
+
+1. On charge les 5 scores, car le travail se fait en mémoire : le 7 est à la case 1.
+2. Les cases suivantes reculent d'un cran, puis N passe à 4 : 12, 15, 9, 11.
+3. On réécrit ces 4 cases en "wb", car l'ancien contenu doit disparaître.
+
+:::
+
+::: piege
+**Erreur : changer le tableau et s'arrêter là.** L'erreur tente, car le tableau vient du fichier. Mais c'est une copie : le disque garde le 7 tant qu'on ne réécrit pas.
+:::
+
+::: methode
+**Supprimer** : décaler vers la gauche, puis N − 1. **Insérer** x à la case k : `Pour i de N à k + 1 Pas = -1`, faire `T[i] ← T[i - 1]` (en Python `for i in range(N, k, -1)`), puis `T[k] ← x` et N + 1. **Trier** : appliquer un tri à T. T doit avoir assez de cases : sinon `except` arrête le chargement sans message, et la réécriture perd les éléments suivants.
+:::
+
+::: verifie À toi : corriger un score
+On veut remplacer 9 par 14 dans le fichier 12, 15, 9, 11. Décris les trois temps.
+
+---
+
+On charge les 4 scores dans T (N = 4). La case 2 vaut 9 : on y met 14. On rouvre en "wb" et on écrit les 4 cases : 12, 15, 14, 11.
+:::
+
+::: retenir
+Pour trier, insérer ou supprimer : charger le fichier dans un tableau, traiter, puis tout réécrire en "wb".
+:::
+
+## 🧭 Pour aller plus loin — lire les anciens sujets
+
+Hors programme actuel : cette partie n'est pas exigible au bac.
+
+Les anciens sujets emploient d'autres mots.
+
+| Mot ancien                  | Sens                                | Aujourd'hui                                                                             |
+| --------------------------- | ----------------------------------- | --------------------------------------------------------------------------------------- |
+| Associer (F, "nom")         | relie les deux noms                 | Ouvrir le fait                                                                          |
+| Ajouter (F)                 | ouvre un fichier texte à la fin     | mode "a"                                                                                |
+| Recréer (F)                 | ouvre et vide                       | mode "w" ou "wb"                                                                        |
+| Ouvrir (F)                  | ouvre un fichier existant, au début | mode "r" ou "rb" ; l'ancien Ouvrir permettait aussi d'écrire dans un fichier de données |
+| Lire_nl (F, ch)             | lit une ligne                       | Lire_ligne (F, ch), puis retirer la marque de fin                                       |
+| Pointer (F, n)              | va à l'élément n                    | charger un tableau, prendre T[n]                                                        |
+| Taille_fichier (F)          | nombre d'éléments                   | N, compté au chargement                                                                 |
+| Position_fichier (F)        | numéro pointé                       | l'indice de la case                                                                     |
+| Effacer (F), sur un fichier | supprime le fichier                 | pas au programme                                                                        |
+| Renommer, Tronquer          | change le nom ; coupe la fin        | Tronquer : réécrire seulement le début                                                  |
+
+⚠️ Aujourd'hui, **Effacer** désigne la fonction sur les chaînes. Dans un ancien sujet, les positions dans une chaîne partent souvent de 1, et Pos rend 0 si rien n'est trouvé. Lis toujours les définitions de l'énoncé.
+
+> 🏆 Tes données survivent maintenant au programme. Tu sais les écrire, les relire, les découper et les modifier.

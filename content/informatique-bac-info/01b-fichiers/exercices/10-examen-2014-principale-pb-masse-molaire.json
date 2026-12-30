@@ -65,24 +65,17 @@
         },
         {
           "id": "f",
-          "text": "Ouvrir Atomes.dat et Molecules.txt, et recréer Resultats.dat"
+          "text": "Ouvrir Atomes.dat et Molecules.txt en lecture, et Resultats.dat en écriture"
         }
       ],
       "answerKey": {
-        "order": [
-          "c",
-          "f",
-          "b",
-          "e",
-          "a",
-          "d"
-        ]
+        "order": ["c", "f", "b", "e", "a", "d"]
       },
-      "explanation": "Atomes.dat est rempli en premier, car les calculs le consultent. On prépare ensuite les fichiers, une seule fois. Pour chaque ligne : lire, séparer, calculer, écrire ✓. L'erreur typique est de recréer Resultats.dat dans la boucle, ce qui efface les résultats précédents.",
+      "explanation": "Atomes.dat est rempli en premier, car les calculs le consultent. On prépare ensuite les fichiers, une seule fois. Pour chaque ligne : lire, séparer, calculer, écrire ✓. L'erreur typique est de rouvrir Resultats.dat en écriture dans la boucle, ce qui efface les résultats précédents.",
       "difficulty": 2
     },
     {
-      "prompt": "Le fichier texte « Molecules.txt » contient une molécule par ligne : son nom, le caractère *, puis sa formule. Pos (\"*\", ligne) rend la position du caractère * ; Sous_chaîne (ch, p, k) rend k caractères de ch à partir de la position p ; long (ch) rend sa longueur. Avec p ← Pos (\"*\", ligne), quelles instructions extraient le nom et la formule ?",
+      "prompt": "Le fichier texte « Molecules.txt » contient une molécule par ligne : son nom, le caractère *, puis sa formule. Pos (\"*\", ligne) rend la position du caractère * ; Sous_chaîne (ch, p, k) rend k caractères de ch à partir de la position p ; long (ch) rend sa longueur. Avec p ← Pos (\"*\", ligne), quelles instructions extraient le nom et la formule ?\nNotation de l'époque : les positions partent de 1 ; Sous_chaîne (ch, p, k) s'écrit aujourd'hui Sous_chaine (ch, d, f), avec f exclu.",
       "options": [
         {
           "id": "a",
@@ -154,7 +147,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Atomes.dat (nom logique FA) contient des enregistrements (symbole, masse), dans l'ordre de saisie. Il est ouvert au début du programme. Pour chaque symbole s d'une formule, présent dans le fichier, on veut obtenir son enregistrement a. Quelle suite convient à chaque recherche ?",
+      "prompt": "Atomes.dat (nom logique FA) contient des enregistrements (symbole, masse), dans l'ordre de saisie. Il est ouvert au début du programme. Pour chaque symbole s d'une formule, présent dans le fichier, on veut obtenir son enregistrement a. Quelle suite convient à chaque recherche ?\nNotation de l'époque : Pointer (FA, n) : aller à l'élément n° n (hors programme actuel).",
       "options": [
         {
           "id": "a",

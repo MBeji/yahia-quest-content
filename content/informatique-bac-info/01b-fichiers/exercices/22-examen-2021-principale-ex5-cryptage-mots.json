@@ -1,0 +1,140 @@
+{
+  "title": "🏛️ Bac 2021 principale · Exercice 5 ⭐⭐⭐ : Crypter un fichier de mots",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Cryptage d'un mot en majuscules : chaque lettre devient un entier X (A → 0, B → 1, …, Z → 25), puis Y = (22 × X) Mod 26, et Y redevient une lettre par le même tableau.\nc est une lettre majuscule du mot. Quelle expression donne X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ord (c)"
+        },
+        {
+          "id": "b",
+          "text": "Ord (c) − Ord (\"A\")"
+        },
+        {
+          "id": "c",
+          "text": "Ord (c) − 64"
+        },
+        {
+          "id": "d",
+          "text": "Ord (c) − Ord (\"a\")"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les codes des majuscules se suivent : en retirant le code de A, A donne 0 et Z donne 25 ✓. Ord (c) seul donne 65 pour A. Retirer 64 donne 1 pour A. Le code de la minuscule a est 97 : le résultat serait négatif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Cryptage d'un mot en majuscules : chaque lettre devient un entier X (A → 0, B → 1, …, Z → 25), puis Y = (22 × X) Mod 26, et Y redevient une lettre par le même tableau.\nQuel mot obtient-on en cryptant « MER » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AGG"
+        },
+        {
+          "id": "b",
+          "text": "KDO"
+        },
+        {
+          "id": "c",
+          "text": "EKK"
+        },
+        {
+          "id": "d",
+          "text": "KKE"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M = 12 : 264 Mod 26 = 4, soit E. E = 4 : 88 Mod 26 = 10, soit K. R = 17 : 374 Mod 26 = 10, soit K ✓. Numéroter à partir de A = 1 donne AGG. Prendre le quotient au lieu du reste donne KDO. KKE renverse le mot.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "F contient un mot par ligne et FC reçoit les mots cryptés, à raison d'un mot par ligne. Remettre les étapes de la procédure Codage dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire le mot crypté dans FC, puis passer à la ligne (fin de boucle)"
+        },
+        {
+          "id": "b",
+          "text": "Ouvrir F en lecture et FC en écriture"
+        },
+        {
+          "id": "c",
+          "text": "Crypter les lettres de la ligne lue"
+        },
+        {
+          "id": "d",
+          "text": "Fermer F et FC, après la boucle"
+        },
+        {
+          "id": "e",
+          "text": "Lire une ligne de F (début de boucle, tant que F n'est pas fini)"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "e", "c", "a", "d"]
+      },
+      "explanation": "On ouvre les deux fichiers une seule fois. Ensuite, pour chaque ligne : lire, crypter, écrire. On ferme à la fin ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Cryptage d'un mot en majuscules : chaque lettre devient un entier X (A → 0, B → 1, …, Z → 25), puis Y = (22 × X) Mod 26, et Y redevient une lettre par le même tableau.\nParmi ces mots, lesquels donnent le même mot crypté que « AB » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "NB"
+        },
+        {
+          "id": "b",
+          "text": "AO"
+        },
+        {
+          "id": "c",
+          "text": "BA"
+        },
+        {
+          "id": "d",
+          "text": "NN"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "AB donne AW. N = 13 : 22 × 13 = 286 Mod 26 = 0, soit A, comme pour A : NB donne AW. O = 14 : 308 Mod 26 = 22, soit W : AO donne AW ✓. BA donne WA et NN donne AA. Deux mots différents peuvent donc avoir le même cryptage : on ne peut pas toujours décrypter.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Cryptage d'un mot en majuscules : chaque lettre devient un entier X (A → 0, B → 1, …, Z → 25), puis Y = (22 × X) Mod 26, et Y redevient une lettre par le même tableau.\nChaque ligne lue dans F porte sa marque de fin, sauf peut-être la dernière. F et FC sont ouverts. La fonction code (c) retourne la lettre cryptée du caractère c, sans vérifier que c est une majuscule. Quelle suite code correctement n'importe quelle ligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch)):\n    if ch[i] != \"\\t\":\n        res = res + code(ch[i])\nFC.write(res + \"\\n\")\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch) - 1):\n    res = res + code(ch[i])\nFC.write(res + \"\\n\")\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch)):\n    res = res + code(ch[i])\nFC.write(res + \"\\n\")\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```python\nch = F.readline()\nres = \"\"\nfor i in range(len(ch)):\n    if ch[i] != \"\\n\":\n        res = res + code(ch[i])\nFC.write(res + \"\\n\")\n```\n"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On code tous les caractères sauf la marque de fin, puis on passe à la ligne dans FC ✓. Tester la tabulation laisse coder la marque. S'arrêter à len(ch) − 1 fait perdre la dernière lettre d'une ligne sans marque. Sans test, la marque devient une lettre de plus.",
+      "difficulty": 3
+    }
+  ]
+}

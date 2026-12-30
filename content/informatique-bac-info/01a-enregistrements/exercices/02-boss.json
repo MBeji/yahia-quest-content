@@ -7,103 +7,103 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "On saisit N avec :\nREPEAT\n  Write('N : ');\n  ReadLn(N);\nUNTIL (N >= 2) AND (N <= 40);\nL'utilisateur tape successivement 1, 50, 0, 7, puis 12. Quelle est la valeur de N en sortie, et combien de fois le texte N : est-il affiché ?",
+      "prompt": "Rang doit retourner l'indice de la fiche qui porte le nom cherché, ou -1 si ce nom est absent. T contient exactement N fiches.\n```python\ndef Rang(T, N, nom):\n    i = 0\n    while i < N and T[i]['nom'] != nom:\n        i = i + 1\n    # suite à choisir\n```\nQuelle suite convient ?",
       "options": [
         {
           "id": "a",
-          "text": "N = 1, affiché 1 fois"
+          "text": "\n```python\nif i < N:\n    return i\nelse:\n    return -1\n```\n"
         },
         {
           "id": "b",
-          "text": "N = 7, affiché 3 fois"
+          "text": "\n```python\nif T[i]['nom'] == nom:\n    return i\nelse:\n    return -1\n```\n"
         },
         {
           "id": "c",
-          "text": "N = 7, affiché 4 fois"
+          "text": "\n```python\nif i <= N:\n    return i\nelse:\n    return -1\n```\n"
         },
         {
           "id": "d",
-          "text": "N = 12, affiché 5 fois"
+          "text": "\n```python\nif i > 0:\n    return i\nelse:\n    return -1\n```\n"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Les valeurs 1, 50 et 0 rendent la condition d'arrêt fausse (1 < 2, 50 > 40, 0 < 2) : on relit. La valeur 7 est comprise entre 2 et 40 : la boucle s'arrête avec N = 7, après 4 lectures donc 4 affichages ✓. La valeur 12 n'est jamais lue, la boucle étant déjà terminée. La réponse N = 1 oublie que 1 est refusé.",
+      "correctOption": "a",
+      "explanation": "Après la boucle, i < N signifie trouvé et i = N signifie absent ✓. Tester T[i]['nom'] lit T[N] quand le nom est absent : erreur d'indice. i <= N est vrai aussi quand i vaut N : la fonction retourne N au lieu de -1. i > 0 refuse la première fiche et accepte un nom absent.",
       "difficulty": 2
     },
     {
-      "prompt": "T contient 5 fiches (N = 5) :\nSana, annee 3, 12.5 ; Omar, annee 2, 9 ; Lina, annee 3, 14 ; Yassine, annee 4, 11.5 ; Amel, annee 3, 8.\nOn exécute nb := Compter(T, N, 3); p := nb * 100 / N; où Compter rend le nombre de fiches dont annee vaut son troisième paramètre. Quelle valeur contient p ?",
+      "prompt": "T contient 5 fiches (nom, annee), aux indices 0 à 4 : Sana, 3 ; Omar, 2 ; Lina, 3 ; Yassine, 4 ; Amel, 3.\n```python\ndef Compter(T, N, a):\n    nb = 0\n    for i in range(1, N):\n        if T[i]['annee'] == a:\n            nb = nb + 1\n    return nb\n```\nQuelle valeur contient p après p = Compter(T, 5, 3) * 100 / 5 ?",
       "options": [
         {
           "id": "a",
-          "text": "0.6"
+          "text": "2"
         },
         {
           "id": "b",
-          "text": "3"
+          "text": "40"
         },
         {
           "id": "c",
-          "text": "40"
+          "text": "50"
         },
         {
           "id": "d",
           "text": "60"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Trois fiches ont annee = 3 (Sana, Lina et Amel), donc nb = 3 et p = 3 × 100 / 5 = 60 ✓. La valeur 3 est le comptage nb, pas le pourcentage. La valeur 0.6 oublie de multiplier par 100. La valeur 40 est le pourcentage des deux autres joueurs (Omar et Yassine).",
+      "correctOption": "b",
+      "explanation": "range(1, N) commence à l'indice 1 : la fiche T[0] (Sana) n'est pas examinée. Il reste Lina et Amel, donc nb = 2 et p = 2 × 100 / 5 = 40 ✓. La valeur 60 est le résultat d'un parcours correct, avec range(N). La valeur 2 est le comptage et non le pourcentage. La valeur 50 divise par les 4 fiches examinées.",
       "difficulty": 2
     },
     {
-      "prompt": "TYPE Joueur = Record nom : String[10]; points : Integer; End;\nPROCEDURE Augmenter (j : Joueur);\nBEGIN\n  j.points := j.points + 5;\nEND;\nDans le programme principal, a est de type Joueur et a.points vaut 12.\nAugmenter(a);\nWriteLn(a.points);\nQu'affiche ce programme ?",
+      "prompt": "Un club ajoute des bonus avant de compter les qualifiés. Les cinq fiches de T ont les champs annee et points, dans l'ordre : (1, 7), (2, 9), (1, 9.5), (3, 8), (4, 12).\n```python\ndef Bonus(f):\n    if f['annee'] == 1:\n        f['points'] = f['points'] + 2\n    elif f['points'] < 10:\n        f['points'] = f['points'] + 1\n\nnb = 0\nfor i in range(5):\n    Bonus(T[i])\n    if T[i]['points'] >= 10:\n        nb = nb + 1\nprint(nb)\n```\nQu'affiche ce programme ?",
       "options": [
         {
           "id": "a",
-          "text": "5"
+          "text": "1"
         },
         {
           "id": "b",
-          "text": "12"
+          "text": "2"
         },
         {
           "id": "c",
-          "text": "17"
+          "text": "3"
         },
         {
           "id": "d",
-          "text": "Erreur de compilation"
+          "text": "4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Bonus reçoit chaque fiche par référence : les points de T deviennent 9, 10, 11.5, 9 et 12. Une fiche de 1ère année reçoit 2 points et ne passe pas par elif. Le if de la boucle est examiné à chaque tour : nb vaut 3, car trois fiches atteignent 10 ✓. La réponse 4 ajoute aussi 1 point à la première fiche, 1 compte avant les bonus, et 2 oublie le point de la deuxième fiche.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On donne cette procédure, puis les valeurs j.points = 10 et k.points = 3.\n```\nProcédure Verser (@x : Joueur, y : Joueur)\nDEBUT\n    x.points ← x.points + y.points\n    y.points ← 0\nFIN\n```\nOn exécute Verser (j, k). Que valent j.points et k.points après l'appel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13 et 0"
+        },
+        {
+          "id": "b",
+          "text": "13 et 3"
+        },
+        {
+          "id": "c",
+          "text": "10 et 3"
+        },
+        {
+          "id": "d",
+          "text": "10 et 0"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le paramètre j est passé sans Var : la procédure reçoit une copie de la fiche a et ajoute 5 au champ points de la copie. La fiche a n'est pas modifiée, le programme affiche 12 ✓. La valeur 17 supposerait un paramètre Var, qui travaille sur la fiche d'origine. La valeur 5 suppose que points repart de 0. Le programme compile : un enregistrement se passe en paramètre comme n'importe quelle variable.",
+      "explanation": "x est précédé de @ : la modification atteint j, qui vaut 10 + 3 = 13. y n'a pas de @ : la remise à 0 ne sort pas de la procédure, k garde 3 ✓. Le couple 13 et 0 suppose que les deux paramètres sont modifiables. En Python, un dictionnaire serait passé par référence, mais ici on lit un algorithme.",
       "difficulty": 3
     },
     {
-      "prompt": "TYPE Joueur = Record nom : String[10]; points : Integer; End;\nVAR j, k : Joueur;\nj.points := 10;\nk.points := 3;\nWith j Do\nBegin\n  points := points + 1;\n  k.points := k.points + points;\nEnd;\nQue valent j.points et k.points à la fin ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "10 et 13"
-        },
-        {
-          "id": "b",
-          "text": "11 et 3"
-        },
-        {
-          "id": "c",
-          "text": "11 et 13"
-        },
-        {
-          "id": "d",
-          "text": "11 et 14"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "Sous With j Do, points est j.points : il passe de 10 à 11. Ensuite k.points := k.points + points lit k.points (3) et j.points (11), et range 14 dans le champ points de k ✓. La valeur 13 utilise l'ancien contenu 10 de j.points, alors que l'incrémentation est exécutée avant. La valeur 3 suppose que k ne peut pas être modifié dans ce bloc, mais le préfixe k. désigne bien la fiche k. Le couple 10 et 13 ignore la première instruction du bloc.",
-      "difficulty": 3
-    },
-    {
-      "prompt": "N = 4 et T contient (nom, points) : Hedi, 8 ; Mona, 15 ; Ali, 15 ; Rim, 6.\nm := 1;\nFOR i := 2 TO N DO\n  IF T[i].points > T[m].points THEN m := i;\nWriteLn(T[m].nom);\nQuel nom est affiché ?",
+      "prompt": "N = 4 et T contient (nom, points), aux indices 0 à 3 : Hedi, 8 ; Mona, 15 ; Ali, 15 ; Rim, 6.\n```python\nm = 0\nfor i in range(1, N):\n    if T[i]['points'] > T[m]['points']:\n        m = i\nprint(T[m]['nom'])\n```\nQuel nom est affiché ?",
       "options": [
         {
           "id": "a",
@@ -123,31 +123,31 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "m désigne la meilleure fiche rencontrée. Pour i = 2, 15 > 8 donc m = 2. Pour i = 3, 15 n'est pas strictement supérieur à 15 et m reste 2. Pour i = 4, 6 n'est pas supérieur à 15 et m reste 2 : Mona est affichée ✓. Ali serait affiché avec >= à la place de >. Hedi serait le résultat si m n'était jamais mis à jour, et Rim est la joueuse aux points les plus faibles.",
+      "explanation": "m est l'indice de la meilleure fiche rencontrée. Pour i = 1, 15 > 8, donc m = 1. Pour i = 2, 15 n'est pas strictement supérieur à 15 : m reste 1. Pour i = 3, 6 ne l'est pas non plus : Mona est affichée ✓. Ali serait affiché avec >= à la place de >. Hedi serait le résultat si m ne changeait jamais, et Rim a le moins de points.",
       "difficulty": 3
     },
     {
-      "prompt": "N = 5 et T contient (nom, points) : Sana, 12 ; Lina, 9 ; Omar, 14 ; Amel, 11 ; Omar, 7.\ni := 1;\nWHILE (i <= N) AND (T[i].nom <> 'Omar') DO\n  i := i + 1;\nWriteLn(i, ' et ', T[i].points);\nQu'affiche ce programme ?",
+      "prompt": "N = 5 et T contient (nom, points), aux indices 0 à 4 : Sana, 12 ; Omar, 14 ; Lina, 9 ; Omar, 7 ; Omar, 8.\n```python\ni = 0\nwhile i < N and (T[i]['nom'] != 'Omar'\n        or T[i]['points'] >= 10):\n    i = i + 1\nif i < N:\n    print(i, T[i]['points'])\n```\nQu'affiche ce programme ?",
       "options": [
         {
           "id": "a",
-          "text": "2 et 9"
+          "text": "1 14"
         },
         {
           "id": "b",
-          "text": "3 et 14"
+          "text": "2 9"
         },
         {
           "id": "c",
-          "text": "4 et 11"
+          "text": "3 7"
         },
         {
           "id": "d",
-          "text": "5 et 7"
+          "text": "4 8"
         }
       ],
-      "correctOption": "b",
-      "explanation": "La boucle avance tant que la fiche n'est pas celle d'Omar : T[1].nom (Sana) et T[2].nom (Lina) sont différents, i passe à 3, et T[3].nom est Omar : la condition devient fausse et la boucle s'arrête sur la première fiche rencontrée ✓. Le programme affiche donc i = 3 et T[3].points = 14. L'affichage 5 et 7 correspond à la dernière fiche d'Omar, que la boucle n'atteint jamais. L'affichage 2 et 9 s'arrête une fiche trop tôt, et 4 et 11 une fiche trop tard.",
+      "correctOption": "c",
+      "explanation": "La boucle avance si le nom n'est pas Omar, ou si les points atteignent 10. Elle s'arrête donc sur le premier Omar qui a moins de 10 points. Indice 0 : Sana. Indice 1 : Omar, mais 14. Indice 2 : Lina. Indice 3 : Omar avec 7, on sort et on affiche 3 7 ✓. La réponse 1 14 oublie la condition sur les points, 2 9 oublie celle sur le nom, et 4 8 prend la dernière fiche d'Omar.",
       "difficulty": 3
     }
   ]

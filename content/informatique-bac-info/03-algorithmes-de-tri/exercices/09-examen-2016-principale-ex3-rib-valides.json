@@ -16,23 +16,23 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nN est le nombre formé des 18 premiers chiffres. La clé vaut 97 − (reste de N × 100 par 97).\nMod97 (CH) rend le reste par 97 du grand nombre écrit dans la chaîne CH. Sous_chaîne (ch, p, n) rend les n caractères de ch à partir de la position p.\nQuelle chaîne CH faut-il passer à Mod97 pour le RIB contenu dans rib ?",
+      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nN est le nombre formé des 18 premiers chiffres. La clé vaut 97 − (reste de N × 100 par 97).\nMod97 (CH) rend le reste par 97 du grand nombre écrit dans la chaîne CH. Sous_chaine (ch, d, f) rend les caractères de ch des positions d à f − 1 ; les positions commencent à 0.\nQuelle chaîne CH faut-il passer à Mod97 pour le RIB contenu dans rib ?",
       "options": [
         {
           "id": "a",
-          "text": "Sous_chaîne (rib, 1, 18)"
+          "text": "Sous_chaine (rib, 0, 18)"
         },
         {
           "id": "b",
-          "text": "Sous_chaîne (rib, 1, 18) + \"00\""
+          "text": "Sous_chaine (rib, 0, 18) + \"00\""
         },
         {
           "id": "c",
-          "text": "Sous_chaîne (rib, 1, 20)"
+          "text": "Sous_chaine (rib, 0, 20)"
         },
         {
           "id": "d",
-          "text": "Sous_chaîne (rib, 1, 18) + \"100\""
+          "text": "Sous_chaine (rib, 0, 18) + \"100\""
         }
       ],
       "correctOption": "b",
@@ -45,11 +45,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Recréer RIB_valide.txt et y écrire les lignes de T"
+          "text": "Ouvrir RIB_valide.txt en mode \"w\" et y écrire les lignes de T"
         },
         {
           "id": "b",
-          "text": "Ouvrir RIB_valide.txt et charger ses lignes dans T"
+          "text": "Ouvrir RIB_valide.txt en mode \"r\" et charger ses lignes dans T"
         },
         {
           "id": "c",
@@ -68,7 +68,7 @@
           "a"
         ]
       },
-      "explanation": "On remplit d'abord RIB_valide.txt avec les RIB valides. On le rouvre en lecture pour charger ses lignes dans T. On trie T en mémoire. Enfin on recrée le fichier, ce qui le vide, et on y recopie les lignes triées ✓. Recréer avant d'avoir chargé les lignes les ferait perdre.",
+      "explanation": "On remplit d'abord RIB_valide.txt avec les RIB valides. On l'ouvre ensuite en lecture (\"r\") pour charger ses lignes dans T. On trie T en mémoire. Enfin on l'ouvre en mode \"w\", ce qui le vide, et on y écrit les lignes triées ✓. L'ouvrir en mode \"w\" avant d'avoir chargé les lignes les ferait perdre.",
       "difficulty": 2
     },
     {
@@ -96,7 +96,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nOn a calculé r = reste de N × 100 par 97. La chaîne CR contient les 2 derniers caractères. Valeur (ch) rend le nombre écrit dans ch ; Convch (x, ch) écrit le nombre x dans ch, sans zéro inutile à gauche.\nQuel test reconnaît tous les RIB valides, et eux seuls ?",
+      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nOn a calculé r = reste de N × 100 par 97. La chaîne CR contient les 2 derniers caractères. Valeur (ch) rend le nombre écrit dans ch ; Convch (x) rend la chaîne qui écrit le nombre x, sans zéro inutile à gauche.\nQuel test reconnaît tous les RIB valides, et eux seuls ?",
       "options": [
         {
           "id": "a",
@@ -112,32 +112,32 @@
         },
         {
           "id": "d",
-          "text": "Convch (97 − r, ch), puis ch = CR"
+          "text": "Convch (97 − r) = CR"
         }
       ],
       "correctOption": "c",
-      "explanation": "On compare deux nombres : la clé écrite, Valeur (CR), et la clé calculée, 97 − r ✓. La comparaison de chaînes après Convch échoue quand la clé est inférieure à 10 : Convch donne « 5 » alors que CR contient « 05 ». Comparer à r compare la clé au reste. 100 − r confond le facteur 100 avec le diviseur 97.",
+      "explanation": "On compare deux nombres : la clé écrite, Valeur (CR), et la clé calculée, 97 − r ✓. La comparaison avec la chaîne Convch (97 − r) échoue quand la clé est inférieure à 10 : Convch donne « 5 » alors que CR contient « 05 ». Comparer à r compare la clé au reste. 100 − r confond le facteur 100 avec le diviseur 97.",
       "difficulty": 3
     },
     {
       "type": "multi",
-      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nDans un tri par insertion d'un tableau T de RIB, on décale T[j] tant qu'un test entre T[j] et Tmp est vrai. Sous_chaîne (ch, p, n) rend les n caractères de ch à partir de la position p ; Valeur (ch) rend le nombre écrit dans ch.\nDeux chaînes se comparent caractère par caractère, de gauche à droite : le premier caractère différent décide.\nCocher les tests qui rangent toujours les RIB selon l'ordre croissant du code de la banque.",
+      "prompt": "Un RIB est une chaîne de 20 chiffres : banque (2), agence (3), compte (13), clé (2).\nDans un tri par insertion d'un tableau T de RIB, on décale T[j] tant qu'un test entre T[j] et Tmp est vrai. Sous_chaine (ch, d, f) rend les caractères de ch des positions d à f − 1 ; les positions commencent à 0. Valeur (ch) rend le nombre écrit dans ch.\nDeux chaînes se comparent caractère par caractère, de gauche à droite : le premier caractère différent décide.\nCocher les tests qui rangent toujours les RIB selon l'ordre croissant du code de la banque.",
       "options": [
         {
           "id": "a",
-          "text": "Sous_chaîne (T[j], 1, 2) > Sous_chaîne (Tmp, 1, 2)"
+          "text": "\n```\nSous_chaine (T[j], 0, 2)\n  > Sous_chaine (Tmp, 0, 2)\n```\n"
         },
         {
           "id": "b",
-          "text": "Sous_chaîne (T[j], 3, 3) > Sous_chaîne (Tmp, 3, 3)"
+          "text": "\n```\nSous_chaine (T[j], 2, 5)\n  > Sous_chaine (Tmp, 2, 5)\n```\n"
         },
         {
           "id": "c",
-          "text": "T[j] > Tmp"
+          "text": "\n```\nT[j] > Tmp\n```\n"
         },
         {
           "id": "d",
-          "text": "Valeur (Sous_chaîne (T[j], 19, 2)) > Valeur (Sous_chaîne (Tmp, 19, 2))"
+          "text": "\n```\nValeur (Sous_chaine (T[j], 18, 20))\n  > Valeur (Sous_chaine (Tmp, 18, 20))\n```\n"
         }
       ],
       "answerKey": {
@@ -146,7 +146,7 @@
           "c"
         ]
       },
-      "explanation": "Le code de la banque occupe les positions 1 et 2, et il a toujours 2 chiffres : l'ordre des chaînes est alors celui des nombres ✓. Comparer les lignes entières convient aussi : la banque y est écrite en tête ✓. La position 3 donne le code de l'agence, la position 19 la clé.",
+      "explanation": "Le code de la banque occupe les positions 0 et 1, et il a toujours 2 chiffres : l'ordre des chaînes est alors celui des nombres ✓. Comparer les lignes entières convient aussi : la banque y est écrite en tête ✓. La position 2 commence le code de l'agence, la position 18 la clé.",
       "difficulty": 3
     }
   ]

@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**135 subjects · 1604 chapters · 9526 exercises · 6 themes · 0 stub(s)**
+**135 subjects · 1605 chapters · 9617 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -45,7 +45,7 @@
 | --- | --- | --- | --- | --: | --: | --: |
 | `math-2eme-sec-sciences-info` | Mathématiques | — | fr | 20 | 80 | 20 |
 | `french-2eme-sec` | Français | — | fr | 18 | 72 | 18 |
-| `french-bac` | Français | — | fr | 7 | 62 | 7 |
+| `french-bac` | Français | — | fr | 8 | 122 | 8 |
 | `english-2eme-sec` | English | — | en | 11 | 22 | 11 |
 | `english-3eme-sec` | English | — | en | 9 | 27 | 9 |
 | `english-bac` | English | — | en | 52 | 378 | 52 |
@@ -129,7 +129,7 @@
 | `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
 | `math-bac-info` | Mathématiques | bac-info | fr | 13 | 173 | 13 |
 | `physique-bac-info` | Physique | bac-info | fr | 13 | 118 | 13 |
-| `informatique-bac-info` | Informatique | bac-info | fr | 10 | 124 | 10 |
+| `informatique-bac-info` | Informatique | bac-info | fr | 10 | 155 | 10 |
 | `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |
 | `arabic-bac-lettres` | العربية | bac-lettres | ar | 20 | 146 | 20 |
 | `philosophie-bac-lettres` | الفلسفة | bac-lettres | ar | 8 | 86 | 8 |

@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2023 principale · Exercice 5 ⭐⭐⭐ : MiniMax et tableau de positions",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 7,
+  "questions": [
+    {
+      "prompt": "M est une matrice de NL lignes et NC colonnes d'entiers (3 ≤ NL ≤ 15, 3 ≤ NC ≤ 15) ; les éléments d'une même colonne sont distincts. MiniMax est la plus petite des valeurs maximales des colonnes. Le tableau T contient un enregistrement par colonne : C est le numéro de la colonne, L le numéro de la ligne de son maximum.\nQuels nouveaux types faut-il déclarer pour T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nPosition = Enregistrement\n    C : Entier\n    L : Entier\nFin\nTab = Tableau de 2 Position\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nPosition = Enregistrement\n    C : Entier\n    L : Entier\nFin\nTab = Tableau de 15 Position\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nPosition = Enregistrement\n    C : Entier\n    L : Entier\nFin\nTab = Tableau de 15 * 15 Position\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nPosition = Tableau de 2 Entier\n    C : Entier\n    L : Entier\nFin\nTab = Tableau de 15 Position\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque case de T est une fiche à deux champs entiers, et il y a une fiche par colonne, donc au plus 15 ✓. Le nombre 2 est celui des champs, pas celui des cases. Une matrice de fiches aurait une case par élément de M. Un tableau n'a pas de champs nommés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "M est une matrice de NL lignes et NC colonnes d'entiers (3 ≤ NL ≤ 15, 3 ≤ NC ≤ 15) ; les éléments d'une même colonne sont distincts. M[i, j] est l'élément de la ligne i et de la colonne j, numérotées à partir de 0.\nLa fonction Max_Colonne(NL, j, M) retourne le numéro de la ligne du maximum de la colonne j. Quel corps convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\niMax ← 0\nPour i de 1 à NL - 1 Faire\n    Si M[i, j] > M[iMax, j] Alors\n        iMax ← i\n    FinSi\nFin Pour\nRetourner M[iMax, j]\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\niMax ← 0\nPour i de 1 à NL - 1 Faire\n    Si M[j, i] > M[j, iMax] Alors\n        iMax ← i\n    FinSi\nFin Pour\nRetourner iMax\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\niMax ← 0\nPour i de 1 à NL - 1 Faire\n    Si M[i, j] > M[iMax, j] Alors\n        iMax ← i\n    FinSi\nFin Pour\nRetourner iMax\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\niMax ← 0\nPour i de 1 à NL - 1 Faire\n    Si M[i, j] > iMax Alors\n        iMax ← i\n    FinSi\nFin Pour\nRetourner iMax\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "iMax garde un numéro de ligne : on compare M[i, j] avec M[iMax, j], dans la colonne j, et on retourne iMax ✓. M[iMax, j] est la valeur du maximum, pas son numéro de ligne. M[j, i] parcourt la ligne j. Comparer M[i, j] avec iMax mélange une valeur et un numéro.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "M est une matrice de NL lignes et NC colonnes d'entiers (3 ≤ NL ≤ 15, 3 ≤ NC ≤ 15) ; les éléments d'une même colonne sont distincts. M[i, j] est l'élément de la ligne i et de la colonne j, numérotées à partir de 0. MiniMax est la plus petite des valeurs maximales des colonnes. Le tableau T contient un enregistrement par colonne : C est le numéro de la colonne, L le numéro de la ligne de son maximum.\nMax_Colonne(NL, j, M) retourne le numéro de la ligne du maximum de la colonne j. Dans la boucle sur j, de 0 à NC − 1, quelles instructions remplissent T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nT[j].C ← j\nT[j].L ← Max_Colonne(NL, j, M)\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nT[j].C ← Max_Colonne(NL, j, M)\nT[j].L ← j\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nT[j].C ← j\nT[j].L ← M[Max_Colonne(NL, j, M), j]\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nT.C[j] ← j\nT.L[j] ← Max_Colonne(NL, j, M)\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La fiche T[j] reçoit dans C le numéro de la colonne et dans L le numéro de ligne rendu par la fonction ✓. Inverser C et L échange colonne et ligne. M[Max_Colonne(…), j] range la valeur et non la ligne. T.C[j] traite T comme une fiche alors que c'est un tableau de fiches.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "M est une matrice de NL lignes et NC colonnes d'entiers (3 ≤ NL ≤ 15, 3 ≤ NC ≤ 15) ; les éléments d'une même colonne sont distincts. M[i, j] est l'élément de la ligne i et de la colonne j, numérotées à partir de 0. MiniMax est la plus petite des valeurs maximales des colonnes. Le tableau T contient un enregistrement par colonne : C est le numéro de la colonne, L le numéro de la ligne de son maximum.\nIci NL = 5, NC = 6 et M est la matrice suivante :\n| M | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| 0 | 900 | 481 | 300 | 99 | 210 | 110 |\n| 1 | 300 | 696 | 29 | 133 | −37 | 61 |\n| 2 | −155 | 951 | 153 | 100 | 300 | 49 |\n| 3 | 31 | −11 | 81 | −1 | 54 | 452 |\n| 4 | 13 | 17 | −541 | 300 | 696 | 301 |\nT est rempli. Quel traitement range MiniMax dans mini ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nmini ← M[T[0].L, T[0].C]\nPour k de 1 à NC - 1 Faire\n    Si M[T[k].L, T[k].C] < mini Alors\n        mini ← M[T[k].L, T[k].C]\n    FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nmini ← 0\nPour k de 1 à NC - 1 Faire\n    Si M[T[k].L, T[k].C] < mini Alors\n        mini ← M[T[k].L, T[k].C]\n    FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nmini ← M[T[0].C, T[0].L]\nPour k de 1 à NC - 1 Faire\n    Si M[T[k].C, T[k].L] < mini Alors\n        mini ← M[T[k].C, T[k].L]\n    FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nmini ← T[0].L\nPour k de 1 à NC - 1 Faire\n    Si T[k].L < mini Alors\n        mini ← T[k].L\n    FinSi\nFin Pour\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le maximum de la colonne k se lit à la ligne T[k].L et à la colonne T[k].C. On part de celui de la première colonne et on garde le plus petit ✓. Partir de 0 donne 0, plus petit que tous les maximums. M[C, L] inverse ligne et colonne, et sort de la matrice quand C vaut 5. Comparer T[k].L à mini cherche le plus petit numéro de ligne.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "M est une matrice de NL lignes et NC colonnes d'entiers (3 ≤ NL ≤ 15, 3 ≤ NC ≤ 15) ; les éléments d'une même colonne sont distincts. M[i, j] est l'élément de la ligne i et de la colonne j, numérotées à partir de 0. MiniMax est la plus petite des valeurs maximales des colonnes. Le tableau T contient un enregistrement par colonne : C est le numéro de la colonne, L le numéro de la ligne de son maximum.\nIci NL = 5, NC = 6 et M est la matrice suivante :\n| M | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| 0 | 900 | 481 | 300 | 99 | 210 | 110 |\n| 1 | 300 | 696 | 29 | 133 | −37 | 61 |\n| 2 | −155 | 951 | 153 | 100 | 300 | 49 |\n| 3 | 31 | −11 | 81 | −1 | 54 | 452 |\n| 4 | 13 | 17 | −541 | 300 | 696 | 301 |\nT est rempli et mini contient MiniMax. La procédure doit afficher, sous la forme (colonne,ligne), la position de chaque maximum de colonne égal à MiniMax, et aucune autre. Quel traitement convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nPour k de 0 à NC - 1 Faire\n    Si M[T[k].L, T[k].C] = mini Alors\n        Ecrire(\"(\", T[k].L, \",\", T[k].C, \")\")\n    FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nPour k de 0 à NC - 1 Faire\n    Si M[T[k].L, T[k].C] = mini Alors\n        Ecrire(\"(\", T[k].C, \",\", T[k].L, \")\")\n    FinSi\nFin Pour\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nPour i de 0 à NL - 1 Faire\n    Pour j de 0 à NC - 1 Faire\n        Si M[i, j] = mini Alors\n            Ecrire(\"(\", j, \",\", i, \")\")\n        FinSi\n    Fin Pour\nFin Pour\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nPour k de 0 à NC - 1 Faire\n    Si T[k].L = mini Alors\n        Ecrire(\"(\", T[k].C, \",\", T[k].L, \")\")\n    FinSi\nFin Pour\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On parcourt les fiches de T : quand le maximum d'une colonne vaut mini, on affiche C puis L ✓. Afficher L puis C inverse les coordonnées. Parcourir toute la matrice affiche aussi les valeurs égales à mini qui ne sont pas le maximum de leur colonne. Comparer T[k].L à mini compare un numéro de ligne à une valeur.",
+      "difficulty": 3
+    }
+  ]
+}

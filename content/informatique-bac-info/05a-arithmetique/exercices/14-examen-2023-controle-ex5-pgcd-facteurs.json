@@ -1,0 +1,174 @@
+{
+  "title": "🏛️ Bac 2023 contrôle · Exercice 5 ⭐⭐⭐ : Le PGCD par les facteurs premiers",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\nLa procédure K_facteurs (N, T, K) range dans T les K facteurs premiers de N. Chaque case a deux champs : Fact (le facteur) et Expo (son exposant). Les indices commencent à 0.\nOn sait que K ≤ 50. Quelle déclaration des types convient pour le tableau T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nFacteur = Enregistrement\n    Fact, Expo : Entier\nFin\nTab = Tableau de 50 Facteur\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nFacteur = Enregistrement\n    Fact : Entier\nFin\nTab = Tableau de 50 Facteur\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nFacteur = Enregistrement\n    Fact, Expo : Entier\nFin\nTab = Tableau de 2 Facteur\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nFacteur = Enregistrement\n    Fact : Entier\n    Expo : Chaîne de caractères\nFin\nTab = Tableau de 50 Facteur\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque case de T est un enregistrement à deux champs entiers, et T a au plus 50 cases ✓. Sans le champ Expo, l'exposant est perdu. Un tableau de 2 cases confond le nombre de champs avec le nombre de facteurs. Un exposant est un entier, pas une chaîne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La procédure K_facteurs (N, T, K) range dans T les K facteurs premiers de N. Chaque case a deux champs : Fact (le facteur) et Expo (son exposant). Les indices commencent à 0.\nPour N = 1980 = 2 × 2 × 3 × 3 × 5 × 11, les facteurs sont rangés par ordre croissant. Après K_facteurs (1980, T, K), que valent K et T[2].Fact ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K = 4 et T[2].Fact = 5"
+        },
+        {
+          "id": "b",
+          "text": "K = 6 et T[2].Fact = 3"
+        },
+        {
+          "id": "c",
+          "text": "K = 4 et T[2].Fact = 3"
+        },
+        {
+          "id": "d",
+          "text": "K = 6 et T[2].Fact = 5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1980 = 2² × 3² × 5 × 11 a K = 4 facteurs différents. T[0].Fact = 2, T[1].Fact = 3 et T[2].Fact = 5 ✓. K = 6 compte deux fois le facteur 2 et deux fois le facteur 3. T[2].Fact = 3 range le 2 sur deux cases, ou compte les indices à partir de 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\nDans la fonction PGCD (N1, N2, N3), P contient le produit en cours. On a trouvé un facteur commun f, et son plus petit exposant e ≥ 1. Quel traitement ajoute ce facteur à P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nP ← P * f * e\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nPour q de 1 à e Faire\n    P ← P * f\nFin Pour\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nPour q de 1 à f Faire\n    P ← P * e\nFin Pour\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nPour q de 1 à e Faire\n    P ← P + f\nFin Pour\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il faut multiplier P par fᵉ, c'est-à-dire e fois par f ✓. P × f × e multiplie par l'exposant au lieu d'élever à la puissance. Multiplier f fois par e calcule eᶠ. Ajouter f ne construit pas un produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\nLa procédure K_facteurs (N, T, K) range dans T les K facteurs premiers de N, avec leurs exposants. La fonction PGCD (N1, N2, N3) l'appelle pour chaque nombre et obtient trois tableaux T1, T2 et T3. Pourquoi suffit-il de parcourir les facteurs de N1, en les cherchant dans T2 et T3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un facteur commun aux trois nombres est forcément un facteur de N1"
+        },
+        {
+          "id": "b",
+          "text": "N1 a toujours plus de facteurs premiers différents que N2 et que N3"
+        },
+        {
+          "id": "c",
+          "text": "Les exposants de N1 sont toujours les plus petits des trois nombres"
+        },
+        {
+          "id": "d",
+          "text": "Les trois tableaux rangent le même facteur à la même case"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un facteur commun appartient aux trois décompositions, donc à celle de N1 : aucun ne peut être oublié ✓. N1 peut avoir moins de facteurs que les autres. Son exposant n'est pas toujours le plus petit. Et un même facteur, comme 7, n'est pas à la même case pour 924 et pour 560.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\n```\n924 = 2² × 3 × 7 × 11\n560 = 2⁴ × 5 × 7\n1400 = 2³ × 5² × 7\n```\nQuel est le plus petit entier m ≥ 1 tel que le PGCD de 924 × m, 560 et 1400 soit égal à 280 ?",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "280 = 2³ × 5 × 7. Dans 924 = 2² × 3 × 7 × 11, il manque un facteur 2 et le facteur 5 : m = 2 × 5 = 10 ✓. Le PGCD garde alors 2³, 5 et 7. Avec m = 5, l'exposant de 2 reste à 2 et le PGCD vaut 140.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\nPour N1 = 924, N2 = 560 et N3 = 1400 :\n924 = 2² × 3 × 7 × 11\n560 = 2⁴ × 5 × 7\n1400 = 2³ × 5² × 7\nUn élève parcourt les facteurs de N1. Il baisse l'exposant si le facteur est aussi dans N2 ou N3, mais oublie d'écarter un facteur absent. Quel résultat obtient-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "84"
+        },
+        {
+          "id": "c",
+          "text": "308"
+        },
+        {
+          "id": "d",
+          "text": "924"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour 2, l'exposant baisse à 2 ; pour 7, il reste 1. Les facteurs 3 et 11, absents de N2 et N3, gardent leur exposant au lieu d'être écartés : 2² × 3 × 7 × 11 = 924 ✓. Le bon PGCD est 28. 84 ne garde à tort que le 3, et 308 que le 11.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "On calcule le PGCD de plusieurs nombres avec leurs facteurs premiers : on multiplie les facteurs communs à tous, chacun avec son plus petit exposant.\nLa procédure K_facteurs (N, T, K) range dans T les K facteurs premiers de N. Chaque case a deux champs : Fact (le facteur) et Expo (son exposant). Les indices commencent à 0.\nPour N1, N2 et N3, on note les tableaux T1, T2, T3 et leurs nombres de facteurs K1, K2, K3.\nRemettre dans l'ordre les étapes de la fonction PGCD (N1, N2, N3).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Appeler K_facteurs pour N1, N2 et N3, puis P ← 1"
+        },
+        {
+          "id": "b",
+          "text": "Pour i de 0 à K1 − 1, chercher T1[i].Fact dans T2 et dans T3"
+        },
+        {
+          "id": "c",
+          "text": "S'il est dans les deux, e ← le plus petit des trois exposants"
+        },
+        {
+          "id": "d",
+          "text": "Toujours dans ce cas, compléter le produit P avec T1[i].Fact et l'exposant e"
+        },
+        {
+          "id": "e",
+          "text": "Fin Pour"
+        },
+        {
+          "id": "f",
+          "text": "Retourner P"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e", "f"]
+      },
+      "explanation": "On décompose les trois nombres et on part de P = 1. Pour chaque facteur de N1, on le cherche dans les deux autres tableaux. S'il est commun, on garde son plus petit exposant et on l'ajoute au produit. P est retourné après la boucle ✓.",
+      "difficulty": 3
+    }
+  ]
+}
