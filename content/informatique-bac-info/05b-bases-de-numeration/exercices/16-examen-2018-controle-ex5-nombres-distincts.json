@@ -32,10 +32,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "d"
-        ]
+        "correct": ["a", "d"]
       },
       "explanation": "504 et 1025 n'emploient que des chiffres de 0 à 5, tous différents ✓. 313 répète le 3 et 44 répète le 4. 260 utilise le chiffre 6, qui n'existe pas en base 6. L'erreur typique est de tester la répétition sans vérifier que chaque chiffre appartient à la base.",
       "difficulty": 2
@@ -62,10 +59,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "c"
-        ]
+        "correct": ["a", "c"]
       },
       "explanation": "En base 5 : 13 donne 23, 31 donne 111, 38 donne 123 et 57 donne 212. Seules les chaînes 23 et 123 ont des chiffres tous différents ✓ : elles viennent des valeurs 13 et 38 de K. L'erreur typique est de tester les chiffres de K écrit en base 10, et non ceux de R.",
       "difficulty": 2
@@ -89,27 +83,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Dans une base B, un nombre est dit distinct si tous ses chiffres sont différents. La chaîne R, non vide, contient l'écriture d'un nombre. On veut que Distinct soit vrai exactement quand ses caractères sont tous différents.\nQuel corps convient ?",
+      "prompt": "Dans une base B, un nombre est dit distinct si tous ses chiffres sont différents. La chaîne R, non vide, contient l'écriture d'un nombre. La fonction Distinct (R) doit retourner Vrai exactement quand ses caractères sont tous différents.\nQuel corps convient ?",
       "options": [
         {
           "id": "a",
-          "text": "Distinct ← Vrai\nPour i de 1 à Long(R) − 1 Faire\n  Si R[i] = R[i + 1] Alors Distinct ← Faux FinSi\nFin Pour"
+          "text": "```\nd ← Vrai\nPour i de 0 à Long (R) - 2 Faire\n    Si R[i] = R[i + 1] Alors\n        d ← Faux\n    FinSi\nFin Pour\nRetourner d\n```"
         },
         {
           "id": "b",
-          "text": "Distinct ← Vrai\nPour i de 1 à Long(R) Faire\n  Pour j de 1 à Long(R) Faire\n    Si R[i] = R[j] Alors Distinct ← Faux FinSi\n  Fin Pour\nFin Pour"
+          "text": "```\nd ← Vrai\nPour i de 0 à Long (R) - 1 Faire\n    Pour j de 0 à Long (R) - 1 Faire\n        Si R[i] = R[j] Alors\n            d ← Faux\n        FinSi\n    Fin Pour\nFin Pour\nRetourner d\n```"
         },
         {
           "id": "c",
-          "text": "Distinct ← Vrai\nPour i de 1 à Long(R) − 1 Faire\n  Pour j de i + 1 à Long(R) Faire\n    Si R[i] = R[j] Alors Distinct ← Faux Sinon Distinct ← Vrai FinSi\n  Fin Pour\nFin Pour"
+          "text": "```\nd ← Vrai\nPour i de 0 à Long (R) - 2 Faire\n    Pour j de i + 1 à Long (R) - 1 Faire\n        Si R[i] = R[j] Alors\n            d ← Faux\n        Sinon\n            d ← Vrai\n        FinSi\n    Fin Pour\nFin Pour\nRetourner d\n```"
         },
         {
           "id": "d",
-          "text": "Distinct ← Vrai\nPour i de 1 à Long(R) − 1 Faire\n  Pour j de i + 1 à Long(R) Faire\n    Si R[i] = R[j] Alors Distinct ← Faux FinSi\n  Fin Pour\nFin Pour"
+          "text": "```\nd ← Vrai\nPour i de 0 à Long (R) - 2 Faire\n    Pour j de i + 1 à Long (R) - 1 Faire\n        Si R[i] = R[j] Alors\n            d ← Faux\n        FinSi\n    Fin Pour\nFin Pour\nRetourner d\n```"
         }
       ],
       "correctOption": "d",
-      "explanation": "Chaque paire de positions i < j doit être comparée, et un seul doublon suffit pour rendre Faux définitivement ✓. Comparer seulement les voisins accepte 121. Faire partir j de 1 compare chaque caractère à lui-même : le résultat est toujours Faux. Affecter Distinct à chaque comparaison ne garde que la dernière : 112 est alors accepté.",
+      "explanation": "Chaque paire de positions i < j doit être comparée, et un seul doublon suffit pour rendre Faux définitivement ✓. Comparer seulement les voisins accepte 121. Faire partir j de 0 compare chaque caractère à lui-même : le résultat est toujours Faux. Affecter d à chaque comparaison ne garde que la dernière : 112 est alors accepté.",
       "difficulty": 3
     }
   ]

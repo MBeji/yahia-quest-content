@@ -64,23 +64,23 @@
       "difficulty": 2
     },
     {
-      "prompt": "La longueur de la chaîne binaire ch est déjà un multiple de 4. Sous_chaîne (ch, d, n) donne n caractères à partir de la position d ; Efface (ch, d, n) les supprime ; Valeur convertit un texte en nombre.\nhex ← \"\"\nRépéter\n  bloc ← Sous_chaîne (ch, Long (ch) − 3, 4)\n  Valeur (bloc, v, e)\n  ………\nJusqu'à Long (ch) = 0\nconv_bloc (v) renvoie le chiffre hexadécimal du bloc. Quelles instructions complètent la boucle ?",
+      "prompt": "La longueur de la chaîne binaire ch est déjà un multiple de 4. Sous_chaine (ch, d, f) donne les caractères d'indices d à f − 1 (le premier indice est 0). Effacer (ch, d, f) retourne ch sans ces caractères. Valeur convertit une chaîne en nombre.\n```\nhex ← \"\"\nRépéter\n    d ← Long (ch) - 4\n    f ← Long (ch)\n    v ← Valeur (Sous_chaine (ch, d, f))\n    ………\nJusqu'à Long (ch) = 0\n```\nconv_bloc (v) retourne le chiffre hexadécimal du bloc. Quelles instructions complètent la boucle ?",
       "options": [
         {
           "id": "a",
-          "text": "hex ← FN conv_bloc (v) + hex ; Efface (ch, Long (ch) − 3, 4)"
+          "text": "```\nhex ← conv_bloc (v) + hex\nch ← Effacer (ch, d, f)\n```"
         },
         {
           "id": "b",
-          "text": "hex ← hex + FN conv_bloc (v) ; Efface (ch, Long (ch) − 3, 4)"
+          "text": "```\nhex ← hex + conv_bloc (v)\nch ← Effacer (ch, d, f)\n```"
         },
         {
           "id": "c",
-          "text": "hex ← FN conv_bloc (v) + hex ; Efface (ch, 1, 4)"
+          "text": "```\nhex ← conv_bloc (v) + hex\nch ← Effacer (ch, 0, 4)\n```"
         },
         {
           "id": "d",
-          "text": "hex ← FN conv_bloc (v) ; Efface (ch, Long (ch) − 3, 4)"
+          "text": "```\nhex ← conv_bloc (v)\nch ← Effacer (ch, d, f)\n```"
         }
       ],
       "correctOption": "a",
