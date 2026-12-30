@@ -7,11 +7,11 @@
   "displayOrder": 7,
   "questions": [
     {
-      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nDe quel type est la valeur renvoyée par Inconnue ?",
+      "prompt": "```\nFonction Inconnue (b, n : entier)\n    ch ← \"\"\n    Répéter\n        r ← n Mod b\n        n ← n Div b\n        Selon r Faire\n            0..9 : Convch (r, s)\n            10 : s ← \"A\"\n            11 : s ← \"B\"\n            12 : s ← \"C\"\n            13 : s ← \"D\"\n            14 : s ← \"E\"\n            15 : s ← \"F\"\n        FinSelon\n        ch ← s + ch\n    Jusqu'à (n = 0)\n    Inconnue ← ch\nFin\n```\nNotation de l'époque : « Inconnue ← ch » s'écrit aujourd'hui « Retourner ch » ; « Convch (r, s) » s'écrit « s ← Convch (r) ».\nDe quel type est la valeur renvoyée par Inconnue ?",
       "options": [
         {
           "id": "a",
-          "text": "Entier long (LongInt)"
+          "text": "Nombre entier"
         },
         {
           "id": "b",
@@ -19,7 +19,7 @@
         },
         {
           "id": "c",
-          "text": "Caractère (un seul)"
+          "text": "Caractère (un seul signe)"
         },
         {
           "id": "d",
@@ -27,11 +27,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Inconnue reçoit la valeur de ch, qui commence vide et grandit par concaténation : c'est une chaîne de caractères ✓. Le type entier ne peut pas contenir une lettre. Un caractère ne contient qu'un seul signe.",
+      "explanation": "La fonction rend la valeur de ch, qui commence vide et grandit par concaténation : c'est une chaîne de caractères ✓. Le type entier ne peut pas contenir une lettre. Un caractère ne contient qu'un seul signe.",
       "difficulty": 1
     },
     {
-      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nQue renvoie Inconnue (2, 13) ?",
+      "prompt": "```\nFonction Inconnue (b, n : entier)\n    ch ← \"\"\n    Répéter\n        r ← n Mod b\n        n ← n Div b\n        Selon r Faire\n            0..9 : Convch (r, s)\n            10 : s ← \"A\"\n            11 : s ← \"B\"\n            12 : s ← \"C\"\n            13 : s ← \"D\"\n            14 : s ← \"E\"\n            15 : s ← \"F\"\n        FinSelon\n        ch ← s + ch\n    Jusqu'à (n = 0)\n    Inconnue ← ch\nFin\n```\nNotation de l'époque : « Inconnue ← ch » s'écrit aujourd'hui « Retourner ch » ; « Convch (r, s) » s'écrit « s ← Convch (r) ».\nQue renvoie Inconnue (2, 13) ?",
       "options": [
         {
           "id": "a",
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nQue renvoie Inconnue (16, 163) ?",
+      "prompt": "```\nFonction Inconnue (b, n : entier)\n    ch ← \"\"\n    Répéter\n        r ← n Mod b\n        n ← n Div b\n        Selon r Faire\n            0..9 : Convch (r, s)\n            10 : s ← \"A\"\n            11 : s ← \"B\"\n            12 : s ← \"C\"\n            13 : s ← \"D\"\n            14 : s ← \"E\"\n            15 : s ← \"F\"\n        FinSelon\n        ch ← s + ch\n    Jusqu'à (n = 0)\n    Inconnue ← ch\nFin\n```\nNotation de l'époque : « Inconnue ← ch » s'écrit aujourd'hui « Retourner ch » ; « Convch (r, s) » s'écrit « s ← Convch (r) ».\nQue renvoie Inconnue (16, 163) ?",
       "options": [
         {
           "id": "a",
@@ -80,7 +80,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nQuelles déclarations sont correctes pour les objets locaux de cette fonction ?",
+      "prompt": "```\nFonction Inconnue (b, n : entier)\n    ch ← \"\"\n    Répéter\n        r ← n Mod b\n        n ← n Div b\n        Selon r Faire\n            0..9 : Convch (r, s)\n            10 : s ← \"A\"\n            11 : s ← \"B\"\n            12 : s ← \"C\"\n            13 : s ← \"D\"\n            14 : s ← \"E\"\n            15 : s ← \"F\"\n        FinSelon\n        ch ← s + ch\n    Jusqu'à (n = 0)\n    Inconnue ← ch\nFin\n```\nNotation de l'époque : « Inconnue ← ch » s'écrit aujourd'hui « Retourner ch » ; « Convch (r, s) » s'écrit « s ← Convch (r) ».\nQuelles déclarations sont correctes pour les objets locaux de cette fonction ?",
       "options": [
         {
           "id": "a",
@@ -104,17 +104,13 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "b",
-          "c"
-        ]
+        "correct": ["a", "b", "c"]
       },
       "explanation": "r reçoit n Mod b : c'est un entier ✓. s reçoit \"A\" à \"F\" ou le résultat de Convch : c'est une chaîne ✓. ch est construite par concaténation : c'est une chaîne ✓. Un caractère ne peut pas recevoir le résultat d'un Mod, et un entier ne peut pas recevoir \"A\". b et n sont des paramètres, pas des objets locaux.",
       "difficulty": 2
     },
     {
-      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nPour 2 ≤ b ≤ 16 et n ≥ 0, quel est le rôle de Inconnue (b, n) ?",
+      "prompt": "```\nFonction Inconnue (b, n : entier)\n    ch ← \"\"\n    Répéter\n        r ← n Mod b\n        n ← n Div b\n        Selon r Faire\n            0..9 : Convch (r, s)\n            10 : s ← \"A\"\n            11 : s ← \"B\"\n            12 : s ← \"C\"\n            13 : s ← \"D\"\n            14 : s ← \"E\"\n            15 : s ← \"F\"\n        FinSelon\n        ch ← s + ch\n    Jusqu'à (n = 0)\n    Inconnue ← ch\nFin\n```\nNotation de l'époque : « Inconnue ← ch » s'écrit aujourd'hui « Retourner ch » ; « Convch (r, s) » s'écrit « s ← Convch (r) ».\nPour 2 ≤ b ≤ 16 et n ≥ 0, quel est le rôle de Inconnue (b, n) ?",
       "options": [
         {
           "id": "a",
@@ -139,7 +135,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Fonction Inconnue (b, n : entier)\n  ch ← \"\"\n  Répéter\n    r ← n Mod b\n    n ← n Div b\n    Selon r Faire\n      0..9 : Convch (r, s)\n      10 : s ← \"A\"   11 : s ← \"B\"   12 : s ← \"C\"\n      13 : s ← \"D\"   14 : s ← \"E\"   15 : s ← \"F\"\n    FinSelon\n    ch ← s + ch\n  Jusqu'à (n = 0)\n  Inconnue ← ch\nFin\nConvch convertit son premier paramètre en chaîne et range le résultat dans le second.\nPour quels couples (b, n) le résultat contient-il au moins une lettre ?",
+      "prompt": "```\nFonction Inconnue (b, n : entier)\n    ch ← \"\"\n    Répéter\n        r ← n Mod b\n        n ← n Div b\n        Selon r Faire\n            0..9 : Convch (r, s)\n            10 : s ← \"A\"\n            11 : s ← \"B\"\n            12 : s ← \"C\"\n            13 : s ← \"D\"\n            14 : s ← \"E\"\n            15 : s ← \"F\"\n        FinSelon\n        ch ← s + ch\n    Jusqu'à (n = 0)\n    Inconnue ← ch\nFin\n```\nNotation de l'époque : « Inconnue ← ch » s'écrit aujourd'hui « Retourner ch » ; « Convch (r, s) » s'écrit « s ← Convch (r) ».\nPour quels couples (b, n) le résultat contient-il au moins une lettre ?",
       "options": [
         {
           "id": "a",
@@ -163,11 +159,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "c",
-          "e"
-        ]
+        "correct": ["a", "c", "e"]
       },
       "explanation": "Une lettre apparaît quand un reste atteint 10. (16, 30) donne 1E ✓. (12, 23) donne 1B ✓. (11, 21) donne 1A ✓. (16, 32) donne 20 : les deux restes valent 0 et 2. (8, 15) donne 17 : en base 8, un reste ne dépasse pas 7. L'erreur typique est de juger sur la base seule.",
       "difficulty": 3

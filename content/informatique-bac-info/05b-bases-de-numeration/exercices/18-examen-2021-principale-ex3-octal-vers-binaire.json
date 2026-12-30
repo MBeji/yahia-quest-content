@@ -1,0 +1,106 @@
+{
+  "title": "🏛️ Bac 2021 principale · Exercice 3 ⭐⭐ : De l'octal au binaire avec un tableau",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "La fonction Décimal_Binaire (N) doit retourner l'écriture binaire de l'entier N ≥ 0. Un élève écrit :\n```\nFonction Décimal_Binaire (N : Entier)\n                         : Chaine\nDEBUT\n    ch ← \"\"\n    Tant que N > 0 Faire\n        ch ← Convch (N Mod 2) + ch\n        N ← N Div 2\n    Fin Tant que\n    Retourner ch\nFIN\n```\nQue retourne-t-elle pour N = 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La chaîne vide"
+        },
+        {
+          "id": "b",
+          "text": "La chaîne « 0 »"
+        },
+        {
+          "id": "c",
+          "text": "La chaîne « 1 »"
+        },
+        {
+          "id": "d",
+          "text": "Rien : la boucle ne finit jamais"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour N = 0, la condition N > 0 est fausse dès le départ : la boucle ne s'exécute pas et ch reste vide ✓. « 0 » demanderait au moins un tour, comme avec Répéter. « 1 » ne correspond à aucun reste de 0. Une boucle qui ne tourne pas s'arrête forcément.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour convertir un nombre octal, donné sous forme de chaîne Oct, en binaire : T est un tableau de chaînes de 8 cases numérotées du caractère \"0\" au caractère \"7\". Chaque case contient l'équivalent binaire de son indice, sur 3 chiffres. On remplace chaque chiffre c de Oct par T[c].\nNotation de l'époque : les cases \"0\" à \"7\" de T s'écrivent aujourd'hui T[0] à T[7], et « T[c] » s'écrit « T[Valeur (c)] ».\nDécimal_Binaire (i) retourne l'écriture binaire de i sans zéro au début. On remplit T ainsi :\n```\nPour i de 0 à 7 Faire\n    ch ← Décimal_Binaire (i)\n    ………\n    T[i] ← ch\nFin Pour\n```\nQuelle instruction complète la boucle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tant que Long (ch) < 3 Faire ch ← \"0\" + ch"
+        },
+        {
+          "id": "b",
+          "text": "Si Long (ch) < 3 Alors ch ← \"0\" + ch"
+        },
+        {
+          "id": "c",
+          "text": "Tant que Long (ch) < 3 Faire ch ← ch + \"0\""
+        },
+        {
+          "id": "d",
+          "text": "Tant que Long (ch) ≤ 3 Faire ch ← \"0\" + ch"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque case doit avoir 3 chiffres : on ajoute des 0 à gauche tant qu'il en manque ✓. « Si » n'ajoute qu'un 0 : « 1 » devient « 01 ». Un 0 à droite change la valeur : « 1 » devient « 100 », soit 4. Avec ≤ 3, on obtient 4 chiffres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour convertir un nombre octal, donné sous forme de chaîne Oct, en binaire : T est un tableau de chaînes de 8 cases numérotées du caractère \"0\" au caractère \"7\". Chaque case contient l'équivalent binaire de son indice, sur 3 chiffres. On remplace chaque chiffre c de Oct par T[c].\nNotation de l'époque : les cases \"0\" à \"7\" de T s'écrivent aujourd'hui T[0] à T[7], et « T[c] » s'écrit « T[Valeur (c)] ».\n```\nres ← \"\"\nPour i de 0 à Long (Oct) - 1 Faire\n    ………\nFin Pour\nRetourner res\n```\nQuelle instruction complète la fonction Octal_Binaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "res ← res + T[Valeur (Oct[i])]"
+        },
+        {
+          "id": "b",
+          "text": "res ← T[Valeur (Oct[i])] + res"
+        },
+        {
+          "id": "c",
+          "text": "res ← T[Valeur (Oct[i])]"
+        },
+        {
+          "id": "d",
+          "text": "res ← res + Convch (Valeur (Oct[i]))"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque chiffre Oct[i], de gauche à droite, est remplacé par la case dont il donne le numéro, ajoutée à la suite ✓. L'ajouter devant inverse l'ordre des paquets. Sans « res + », seul le dernier paquet reste. Convch (Valeur (Oct[i])) recopie le chiffre octal sans le convertir.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour convertir un nombre octal, donné sous forme de chaîne Oct, en binaire : T est un tableau de chaînes de 8 cases numérotées du caractère \"0\" au caractère \"7\". Chaque case contient l'équivalent binaire de son indice, sur 3 chiffres. On remplace chaque chiffre c de Oct par T[c].\nNotation de l'époque : les cases \"0\" à \"7\" de T s'écrivent aujourd'hui T[0] à T[7], et « T[c] » s'écrit « T[Valeur (c)] ».\nSi les cases de T contenaient les équivalents binaires SANS les zéros du début, quelle chaîne obtiendrait-on pour Oct = \"524\" ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "101010100"
+        },
+        {
+          "id": "b",
+          "text": "10110100"
+        },
+        {
+          "id": "c",
+          "text": "1011010"
+        },
+        {
+          "id": "d",
+          "text": "100010101"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les cases donnent alors « 101 » pour 5, « 10 » pour 2 et « 100 » pour 4 : 10110100 ✓. 101010100 est le bon résultat, avec « 010 » pour 2. 1011010 retire aussi le zéro final de « 100 ». 100010101 range les paquets dans l'ordre inverse.",
+      "difficulty": 2
+    }
+  ]
+}

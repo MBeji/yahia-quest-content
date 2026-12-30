@@ -31,15 +31,15 @@
       "difficulty": 2
     },
     {
-      "prompt": "La procédure K_facteurs (N, T, K) range dans T les K facteurs premiers de N. Chaque case a deux champs : Fact (le facteur) et Expo (son exposant). Les indices commencent à 0.\nPour N = 924 = 2 × 2 × 3 × 7 × 11, les facteurs sont rangés par ordre croissant. Après K_facteurs (924, T, K), que valent K et T[2].Fact ?",
+      "prompt": "La procédure K_facteurs (N, T, K) range dans T les K facteurs premiers de N. Chaque case a deux champs : Fact (le facteur) et Expo (son exposant). Les indices commencent à 0.\nPour N = 1980 = 2 × 2 × 3 × 3 × 5 × 11, les facteurs sont rangés par ordre croissant. Après K_facteurs (1980, T, K), que valent K et T[2].Fact ?",
       "options": [
         {
           "id": "a",
-          "text": "K = 4 et T[2].Fact = 7"
+          "text": "K = 4 et T[2].Fact = 5"
         },
         {
           "id": "b",
-          "text": "K = 5 et T[2].Fact = 3"
+          "text": "K = 6 et T[2].Fact = 3"
         },
         {
           "id": "c",
@@ -47,11 +47,11 @@
         },
         {
           "id": "d",
-          "text": "K = 5 et T[2].Fact = 7"
+          "text": "K = 6 et T[2].Fact = 5"
         }
       ],
       "correctOption": "a",
-      "explanation": "924 = 2² × 3 × 7 × 11 a K = 4 facteurs différents. T[0].Fact = 2, T[1].Fact = 3 et T[2].Fact = 7 ✓. K = 5 compte deux fois le facteur 2. T[2].Fact = 3 range le 2 sur deux cases, ou compte les indices à partir de 1.",
+      "explanation": "1980 = 2² × 3² × 5 × 11 a K = 4 facteurs différents. T[0].Fact = 2, T[1].Fact = 3 et T[2].Fact = 5 ✓. K = 6 compte deux fois le facteur 2 et deux fois le facteur 3. T[2].Fact = 3 range le 2 sur deux cases, ou compte les indices à partir de 1.",
       "difficulty": 2
     },
     {
@@ -153,7 +153,7 @@
         },
         {
           "id": "d",
-          "text": "Toujours dans ce cas, multiplier P par T1[i].Fact, e fois"
+          "text": "Toujours dans ce cas, compléter le produit P avec T1[i].Fact et l'exposant e"
         },
         {
           "id": "e",

@@ -1,0 +1,139 @@
+{
+  "title": "🏛️ Bac 2025 principale · Exercice 4 ⭐⭐⭐ : Le miroir binaire et les cycles",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "Depart.txt est un fichier texte déjà rempli (un entier par ligne). Amplitude.dat est un fichier d'enregistrements à générer. Les deux sont sous la racine du disque C. Chaque enregistrement a deux champs : Cycle (les intensités d'un cycle, séparées par « # ») et Periode (le nombre d'impulsions du cycle).\nQuelles instructions ouvrent les deux fichiers, de noms logiques Fd (Depart.txt) et Fa (Amplitude.dat) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nOuvrir (\"C:\\Depart.txt\", Fd, \"r\")\nOuvrir (\"C:\\Amplitude.dat\", Fa, \"wb\")\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nOuvrir (\"C:\\Depart.txt\", Fd, \"r\")\nOuvrir (\"C:\\Amplitude.dat\", Fa, \"w\")\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nOuvrir (\"C:\\Depart.txt\", Fd, \"rb\")\nOuvrir (\"C:\\Amplitude.dat\", Fa, \"wb\")\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nOuvrir (\"C:\\Depart.txt\", Fd, \"r\")\nOuvrir (\"C:\\Amplitude.dat\", Fa, \"rb\")\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Depart.txt est un fichier texte qu'on lit : \"r\". Amplitude.dat est un fichier d'enregistrements qu'on crée : \"wb\" ✓. \"w\" crée un fichier texte. \"rb\" lit un fichier de données : pour Depart.txt ce n'est pas un texte, et pour Amplitude.dat on ne pourrait rien écrire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Depart.txt (un entier par ligne) et Amplitude.dat sont sous la racine du disque C. Amplitude.dat, à générer, contient des enregistrements à deux champs : Cycle (les intensités d'un cycle, séparées par « # ») et Periode (le nombre d'impulsions du cycle).\nQuelle déclaration convient pour le type du fichier Fa ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nCyc = Enregistrement\n    Cycle : Chaine\n    Periode : Entier\nFin\nFAmp = Fichier de Cyc\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nCyc = Enregistrement\n    Cycle : Chaine\n    Periode : Entier\nFin\nFAmp = Fichier Texte\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nFAmp = Fichier de Chaine\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nCyc = Enregistrement\n    Cycle : Entier\n    Periode : Chaine\nFin\nFAmp = Fichier de Cyc\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque élément du fichier a une chaîne (Cycle) et un entier (Periode) : on déclare l'enregistrement, puis le fichier de ce type ✓. Un fichier texte ne contient pas d'enregistrements. Un fichier de chaînes perd la période. Déclarer Cycle en Entier et Periode en Chaine échange les types des deux champs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'intensité d'une impulsion est un entier. Pour obtenir la suivante : 1) on la convertit en binaire ; 2) on inverse l'ordre des bits (miroir) ; 3) on convertit le miroir en base 10, puis on ajoute 2.\nQuelle intensité suit l'intensité 35 ?",
+      "answerKey": {
+        "value": 51
+      },
+      "explanation": "35 = 100011. Son miroir est 110001, soit 32 + 16 + 1 = 49. On ajoute 2 : 51 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'intensité d'une impulsion est un entier. Pour obtenir la suivante : 1) on la convertit en binaire ; 2) on inverse l'ordre des bits (miroir) ; 3) on convertit le miroir en base 10, puis on ajoute 2.\nDepart.txt (un entier par ligne) et Amplitude.dat sont sous la racine du disque C. Amplitude.dat, à générer, contient des enregistrements à deux champs : Cycle (les intensités d'un cycle, séparées par « # ») et Periode (le nombre d'impulsions du cycle).\nLes impulsions repartent du départ quand le cycle est complet. Pour le départ 39, les intensités successives sont 39, 59, 57, 41, puis de nouveau 39. Que contient le champ Cycle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"39#59#57#41\""
+        },
+        {
+          "id": "b",
+          "text": "\"39#59#57#41#39\""
+        },
+        {
+          "id": "c",
+          "text": "\"59#57#41#39\""
+        },
+        {
+          "id": "d",
+          "text": "\"39#57#55#39#37\""
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le cycle commence par la valeur de départ et s'arrête avant son retour : « 39#59#57#41 », de période 4 ✓. « 39#59#57#41#39 » répète 39. « 59#57#41#39 » ne commence pas par le départ. « 39#57#55#39#37 » range les valeurs avant l'ajout de 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La fonction Miroir (ch) doit retourner la chaîne ch écrite à l'envers.\n```\nFonction Miroir (ch : Chaine)\n                       : Chaine\nDEBUT\n    m ← \"\"\n    Pour i de 0 à Long (ch) - 1 Faire\n        ………\n    Fin Pour\n    Retourner m\nFIN\n```\nQuelle instruction complète la boucle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m ← ch[i] + m"
+        },
+        {
+          "id": "b",
+          "text": "m ← m + ch[i]"
+        },
+        {
+          "id": "c",
+          "text": "m ← ch[i]"
+        },
+        {
+          "id": "d",
+          "text": "m ← m + ch[Long (ch) - i]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque caractère lu se place devant les précédents : le dernier lu finit en tête ✓. L'ajouter derrière recopie ch. Sans « + m », il ne reste qu'un caractère. ch[Long (ch) − i] sort de la chaîne pour i = 0.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour une valeur de départ d, Suivante (x) retourne l'intensité qui suit x. Après 1024 changements sans retour à d, on arrête la vérification pour d.\n```\nx ← d\nn ← 0\nRépéter\n    x ← Suivante (x)\n    n ← n + 1\nJusqu'à ………\n```\nQuelle condition d'arrêt faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x = d) Ou (n = 1024)"
+        },
+        {
+          "id": "b",
+          "text": "(x = d) Et (n = 1024)"
+        },
+        {
+          "id": "c",
+          "text": "x = d"
+        },
+        {
+          "id": "d",
+          "text": "n = 1024"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On s'arrête dès que l'un des deux arrive : retour au départ, ou 1024 changements ✓. Avec « Et », il faudrait les deux à la fois. « x = d » seule peut boucler sans fin. « n = 1024 » seule fait toujours 1024 tours et perd la période.",
+      "difficulty": 3
+    }
+  ]
+}

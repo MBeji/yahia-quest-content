@@ -2,58 +2,34 @@
 
 > 💡 «Un nombre ne change pas quand on le réécrit dans une autre base : seule son écriture change.»
 
-Un ordinateur compte avec deux chiffres, un humain avec dix, un électronicien avec seize. Ce chapitre apprend à lire un nombre dans n'importe quelle base et à passer d'une base à une autre, en pseudo-langage et en Pascal. Sept notions : le système de numération, les conversions par regroupement de bits (hexadécimal vers binaire, binaire vers octal, puis les deux sens inverses), puis les conversions par puissances et par divisions successives (base B vers décimal, décimal vers base B, base B1 vers base B2). Les chapitres précédents, surtout le calcul de `Mod` et `Div`, sont supposés connus.
+Un ordinateur compte avec deux chiffres, un humain avec dix. Ce chapitre apprend à lire un nombre dans une base et à passer d'une base à une autre, en algorithme puis en Python. Le chemin : les chiffres d'une base, les conversions par puissances et par divisions, puis les raccourcis entre les bases 2, 8 et 16. Le calcul de `Div` (`//` en Python) et de `Mod` (`%`) est supposé connu. En Python, les chaînes se numérotent à partir de 0.
 
 ## 🔢 Les systèmes de numération : base et chiffres
 
-L'écriture 1011 se lit-elle « mille onze » ? En binaire elle désigne le nombre onze, comme la suite du chapitre le montrera. Sans la base, une écriture ne dit pas quel nombre elle représente.
+L'écriture 1011 se lit-elle « mille onze » ? En binaire, elle désigne le nombre onze.
 Quels chiffres a-t-on le droit d'écrire dans une base donnée ?
 
 ::: definition
-Un **système de numération** est une méthode de comptage fondée sur une **base** N, entier supérieur ou égal à 2. Le système a exactement N **chiffres**, de 0 à N − 1. On note la base en indice : (1011)₂.
-Quatre bases servent en informatique : le binaire (base 2), l'octal (base 8), le décimal (base 10) et l'hexadécimal (base 16). En base 16, les lettres A, B, C, D, E, F représentent les valeurs 10, 11, 12, 13, 14, 15.
+Un **système de numération** est une méthode de comptage fondée sur une **base** N, entier au moins égal à 2. Il a exactement N **chiffres**, de 0 à N − 1. On note la base en indice : (1011)₂. Au-delà de 9, les chiffres sont des lettres : A, B, C, D, E, F valent 10, 11, 12, 13, 14, 15.
 :::
 
-| base | nom         | chiffres                    |
-| ---- | ----------- | --------------------------- |
-| 2    | binaire     | 0 et 1                      |
-| 8    | octal       | 0 à 7                       |
-| 10   | décimal     | 0 à 9                       |
-| 16   | hexadécimal | 0 à 9, puis A à F (10 à 15) |
-
-Dans une base plus grande, le même nombre s'écrit avec autant de chiffres ou moins : 255 s'écrit (11111111)₂ avec huit chiffres, (377)₈ avec trois et (FF)₁₆ avec deux.
+| base | nom         | chiffres     |
+| ---- | ----------- | ------------ |
+| 2    | binaire     | 0 et 1       |
+| 8    | octal       | 0 à 7        |
+| 10   | décimal     | 0 à 9        |
+| 16   | hexadécimal | 0 à 9, A à F |
 
 ::: exemple Quelles bases acceptent l'écriture 4075 ?
 
 1. Le plus grand chiffre de 4075 est 7.
-2. Une base N a des chiffres de 0 à N − 1 : il faut N − 1 ≥ 7, donc N ≥ 8.
-3. Les bases 8, 10, 12 et 16 conviennent ; la base 2 ne convient pas.
+2. Il faut N − 1 ≥ 7, donc N ≥ 8.
+3. Les bases 8, 10 et 16 conviennent ; la base 2 non.
 
 :::
-
-Pour manipuler les chiffres en Pascal, deux fonctions suffisent : `Valeur_Chiffre` donne la valeur d'un caractère (le code ASCII de A est 65, d'où 65 − 55 = 10) et `Convert` fait le chemin inverse.
-
-```pascal
-Function Valeur_Chiffre (c : Char) : Integer;
-Begin
-  If c In ['0'..'9'] Then Valeur_Chiffre := Ord (c) - 48
-  Else Valeur_Chiffre := Ord (UpCase (c)) - 55;
-End;
-
-Function Convert (v : Integer) : Char;
-Begin
-  If v < 10 Then Convert := Chr (48 + v)
-  Else Convert := Chr (55 + v);
-End;
-```
 
 ::: piege
-**Erreur : lire 1011 comme « mille onze » dans toutes les bases.** On lit les chiffres comme du décimal, par habitude. L'erreur tente parce que le décimal est la seule base de la vie courante. Mais (1011)₂ vaut onze, pas mille onze : la base fait partie de l'écriture, et une écriture sans base ne désigne aucun nombre précis.
-:::
-
-::: propriete
-Dans la base N, le nombre N s'écrit 10 : (10)₂ = 2, (10)₈ = 8, (10)₁₆ = 16.
-Cas limite : une lettre ne peut apparaître que dans une base supérieure à 10 (la lettre A exige N ≥ 11), et le chiffre N lui-même n'existe jamais dans la base N.
+**Erreur : lire 1011 comme du décimal.** (1011)₂ vaut onze. La base fait partie de l'écriture.
 :::
 
 ::: verifie À toi : la plus petite base
@@ -61,341 +37,174 @@ Quelle est la plus petite base dans laquelle on peut écrire 1C ?
 
 ---
 
-C vaut 12, donc il faut N − 1 ≥ 12, soit N ≥ 13. La plus petite base possible est 13. Parmi les bases courantes 2, 8, 10 et 16, seule la base 16 convient.
+C vaut 12, donc N − 1 ≥ 12 : la plus petite base est 13.
 :::
 
 ::: retenir
-Une base N est un entier au moins égal à 2 ; ses chiffres vont de 0 à N − 1, avec les lettres A à F pour 10 à 15 ; une écriture n'a de sens qu'avec sa base.
+Base N : les chiffres vont de 0 à N − 1 ; A à F valent 10 à 15.
 :::
 
-## 🔡 Hexadécimal vers binaire : 4 bits par chiffre
+## 🔣 Du caractère à la valeur, et retour
 
-La suite de bits 1111000101 est longue et facile à mal recopier. Un chiffre hexadécimal vaut de 0 à 15 : 16 valeurs, et 4 bits en donnent exactement 2⁴ = 16.
-Peut-on remplacer chaque chiffre hexadécimal par 4 bits, sans calcul ?
+Un programme lit « 2AF » : ce sont trois caractères. Pour calculer, il lui faut les nombres 2, 10 et 15.
+Comment passer d'un caractère à sa valeur, puis revenir ?
 
-::: definition
-**Hexadécimal vers binaire** : chaque chiffre hexadécimal se code sur **4 bits**. On convertit les chiffres un à un, de gauche à droite, on les met bout à bout, puis on supprime les **zéros superflus du début**.
-:::
-
-| chiffre | A    | B    | C    | D    | E    | F    |
-| ------- | ---- | ---- | ---- | ---- | ---- | ---- |
-| valeur  | 10   | 11   | 12   | 13   | 14   | 15   |
-| 4 bits  | 1010 | 1011 | 1100 | 1101 | 1110 | 1111 |
-
-Pour les chiffres de 0 à 9, on écrit la valeur sur 4 bits : 5 donne 0101, 9 donne 1001.
-
-::: exemple Convertir (3C5)₁₆ en binaire
-
-1. 3 donne 0011, C vaut 12 donc donne 1100, 5 donne 0101.
-2. Bout à bout : 0011 1100 0101.
-3. On supprime les zéros du début : 1111000101.
-
-:::
-
-```pascal
-Function Bits (v, nb : Integer) : String;
-Var i : Integer; ch : String;
-Begin
-  ch := '';
-  For i := 1 To nb Do
-  Begin
-    ch := Convert (v Mod 2) + ch;
-    v := v Div 2;
-  End;
-  Bits := ch;
-End;
-
-Function Conv_Bin (hex : String) : String;
-Var i : Integer; ch : String;
-Begin
-  ch := '';
-  For i := 1 To Length (hex) Do
-    ch := ch + Bits (Valeur_Chiffre (hex[i]), 4);
-  While (Length (ch) > 1) And (ch[1] = '0') Do Delete (ch, 1, 1);
-  Conv_Bin := ch;
-End;
+```
+Fonction Valeur_Chiffre (c : Caractère) : Entier
+DEBUT
+    Si Estnum (c) Alors
+        Retourner Valeur (c)
+    Sinon
+        Retourner Ord (Majus (c)) - 55
+    FinSi
+FIN
+Fonction Convert (v : Entier) : Chaîne de caractères
+DEBUT
+    Si v < 10 Alors
+        Retourner Convch (v)
+    Sinon
+        Retourner Chr (55 + v)
+    FinSi
+FIN
 ```
 
-`Bits (v, nb)` écrit v sur exactement nb bits, en ajoutant chaque reste à gauche de la chaîne.
+```python
+def Valeur_Chiffre(c):
+    if c.isdecimal():
+        return int(c)
+    else:
+        return ord(c.upper()) - 55
 
-::: piege
-**Erreur : ne pas remplir chaque chiffre sur 4 bits.** Pour B03, on écrit 1011, puis 0, puis 11 : 1011011. L'erreur tente parce que les zéros semblent inutiles. Mais seuls les zéros du **début du résultat** sont superflus ; ceux de l'intérieur occupent leur place. Le bon résultat est 1011 0000 0011, soit 101100000011, sur 12 bits et non 7.
-:::
+def Convert(v):
+    if v < 10:
+        return str(v)
+    else:
+        return chr(55 + v)
+```
 
-::: propriete
-Un nombre de n chiffres hexadécimaux donne au plus 4 × n bits.
-Cas limite : (0)₁₆ donne 0000. La boucle de suppression doit s'arrêter au dernier caractère (`Length (ch) > 1`), sinon la chaîne devient vide.
-:::
+Le code de « A » est 65 : `ord("A") - 55` donne bien 10. La mise en majuscule accepte aussi « a ».
 
-::: verifie À toi : hexadécimal vers binaire
-Convertir (7E)₁₆ en binaire.
+::: verifie À toi : d'une lettre à sa valeur
+Que valent `Valeur_Chiffre("C")` et `Convert(11)` ?
 
 ---
 
-7 donne 0111 et E vaut 14, donc donne 1110. Bout à bout : 0111 1110. On supprime le zéro du début : 1111110.
+67 − 55 = 12, et chr(55 + 11) donne « B ».
 :::
 
 ::: retenir
-Chaque chiffre hexadécimal se convertit en exactement 4 bits (valeurs A à F : 10 à 15) ; on met les groupes bout à bout et on supprime seulement les zéros du début du résultat.
+Chiffre : sa valeur. Lettre : code de la majuscule − 55.
 :::
 
-## 🧩 Binaire vers octal : groupes de 3 bits
+## ⚖️ Base B vers décimal : la somme des puissances
 
-Le nombre binaire 1011011 compte sept bits. Un chiffre octal vaut de 0 à 7 : 8 valeurs, soit 2³, donc 3 bits.
-Comment découper une suite de bits pour lire directement les chiffres octaux ?
+Dans 307, le 3 vaut 3 × 10². Le poids d'un chiffre dépend de sa place.
+En base 8, combien vaut la troisième place ?
 
 ::: definition
-**Binaire vers octal** : on découpe le nombre en groupes de **3 bits, en partant de la droite**. Si le dernier groupe (celui de gauche) est incomplet, on le **complète par des 0 à gauche**. Un groupe abc vaut 4 × a + 2 × b + c : c'est un chiffre octal.
-:::
-
-| groupe        | 000 | 001 | 010 | 011 | 100 | 101 | 110 | 111 |
-| ------------- | --- | --- | --- | --- | --- | --- | --- | --- |
-| chiffre octal | 0   | 1   | 2   | 3   | 4   | 5   | 6   | 7   |
-
-::: exemple Convertir (1011011)₂ en octal
-
-1. En partant de la droite : 011, puis 011, puis il reste 1.
-2. On complète le dernier groupe : 001.
-3. 001 vaut 1, 011 vaut 3, 011 vaut 3 : le résultat est (133)₈.
-
-:::
-
-```pascal
-Function Conv_Oct (bin : String) : String;
-Var i, j, l, v : Integer; oct, g : String;
-Begin
-  While Length (bin) Mod 3 <> 0 Do bin := '0' + bin;
-  oct := '';
-  l := Length (bin);
-  For i := 1 To Length (bin) Div 3 Do
-  Begin
-    g := Copy (bin, l - 2, 3);
-    v := 0;
-    For j := 1 To 3 Do v := v * 2 + Valeur_Chiffre (g[j]);
-    oct := Convert (v) + oct;
-    l := l - 3;
-  End;
-  Conv_Oct := oct;
-End;
-```
-
-La boucle `Tant que` complète la chaîne à gauche jusqu'à une longueur multiple de 3 ; `Copy (bin, l - 2, 3)` prend les 3 derniers bits non traités, et `l` recule de 3 à chaque tour.
-
-::: piege
-**Erreur : découper depuis la gauche.** On coupe 1011011 en 101, 101, 1 et on lit 5, 5, 1 : (551)₈. L'erreur tente parce qu'on lit de gauche à droite. Mais le poids d'un bit se mesure depuis le bit de droite : seul le découpage depuis la droite aligne les groupes sur les puissances de 8. (551)₈ vaut 361, alors que (1011011)₂ et (133)₈ valent 91.
+Le chiffre de **rang** i pèse Bⁱ. Le rang 0 est le chiffre de **droite**. La valeur de (cₖ … c₁ c₀) en base B est cₖ × Bᵏ + … + c₁ × B¹ + c₀ × B⁰.
 :::
 
 ::: propriete
-Un nombre binaire de n bits donne n / 3 chiffres octaux, arrondi à l'entier supérieur.
-Cas limite : si n est déjà un multiple de 3, aucun zéro n'est ajouté (la boucle `Tant que` ne s'exécute pas).
+Avec n chiffres en base B, le plus grand nombre vaut Bⁿ − 1 : (FF)₁₆ = 16² − 1 = 255. Pour n ≥ 2, le plus petit, sans zéro au début, vaut Bⁿ⁻¹ : (10)₁₆ = 16.
 :::
 
-::: verifie À toi : binaire vers octal
-Convertir (110101)₂ en octal.
+::: exemple Convertir (2AF)₁₆
 
----
-
-On a 6 bits, un multiple de 3 : pas de zéro à ajouter. En partant de la droite : 101 vaut 5, puis 110 vaut 6. Le résultat est (65)₈.
-:::
-
-::: retenir
-Pour passer du binaire à l'octal, on groupe les bits par 3 depuis la droite, on complète à gauche par des 0, et chaque groupe devient un chiffre de 0 à 7.
-:::
-
-## 🔄 Octal vers binaire et binaire vers hexadécimal
-
-On sait passer de l'hexadécimal au binaire (4 bits par chiffre) et du binaire à l'octal (groupes de 3). Les deux sens inverses reprennent les mêmes idées.
-Comment passer de l'octal à l'hexadécimal sans effectuer de calcul ?
-
-::: definition
-**Octal vers binaire** : chaque chiffre octal devient un groupe de **3 bits**.
-**Binaire vers hexadécimal** : on découpe en groupes de **4 bits depuis la droite**, on complète le dernier groupe par des 0 à gauche, et chaque groupe donne un chiffre hexadécimal (10 à 15 s'écrivent A à F).
-:::
-
-::: exemple Convertir (751)₈ en hexadécimal par le binaire
-
-1. 7 donne 111, 5 donne 101, 1 donne 001 : le binaire est 111101001, soit 9 bits.
-2. Depuis la droite : 1001, puis 1110, puis il reste 1, complété en 0001.
-3. 0001 vaut 1, 1110 vaut 14 donc E, 1001 vaut 9 : le résultat est (1E9)₁₆.
+1. Rangs : F au rang 0, A au rang 1, 2 au rang 2 ; d'où 2 × 16² + 10 × 16 + 15 = 687.
 
 :::
 
-```pascal
-Function Oct_Bin (oct : String) : String;
-Var i : Integer; ch : String;
-Begin
-  ch := '';
-  For i := 1 To Length (oct) Do
-    ch := ch + Bits (Valeur_Chiffre (oct[i]), 3);
-  While (Length (ch) > 1) And (ch[1] = '0') Do Delete (ch, 1, 1);
-  Oct_Bin := ch;
-End;
-
-Function Conv_Hex (bin : String) : String;
-Var i, j, l, v : Integer; hex, g : String;
-Begin
-  While Length (bin) Mod 4 <> 0 Do bin := '0' + bin;
-  hex := '';
-  l := Length (bin);
-  For i := 1 To Length (bin) Div 4 Do
-  Begin
-    g := Copy (bin, l - 3, 4);
-    v := 0;
-    For j := 1 To 4 Do v := v * 2 + Valeur_Chiffre (g[j]);
-    hex := Convert (v) + hex;
-    l := l - 4;
-  End;
-  Conv_Hex := hex;
-End;
+```
+Fonction Conv_10 (ch : Chaîne de caractères,
+                  b : Entier) : Entier
+DEBUT
+    total ← 0
+    p ← 1
+    Pour i de Long (ch) - 1 à 0 [Pas = -1] Faire
+        total ← total + Valeur_Chiffre (ch[i]) * p
+        p ← p * b
+    Fin Pour
+    Retourner total
+FIN
 ```
 
-`Oct_Bin` reprend `Conv_Bin` avec 3 bits au lieu de 4 ; `Conv_Hex` reprend `Conv_Oct` avec des groupes de 4, et `Convert` fournit les lettres.
+| Objet       | Type/Nature |
+| ----------- | ----------- |
+| i, p, total | Entier      |
 
-::: piege
-**Erreur : passer de l'octal à l'hexadécimal en recopiant les chiffres.** (751)₈ deviendrait « 751 » en hexadécimal. L'erreur tente parce que les chiffres 0 à 7 existent dans les deux bases. Mais (751)₈ vaut 489, alors que (751)₁₆ vaut 1873. Les deux bases ne se lisent pas chiffre à chiffre l'une dans l'autre : on passe par les bits.
-:::
-
-::: propriete
-Un chiffre octal vaut 3 bits, un chiffre hexadécimal 4 bits : la conversion octal vers hexadécimal passe le plus simplement par le binaire.
-Cas limite : l'hexadécimal n'utilise jamais plus de chiffres que l'octal pour un même nombre, mais il peut en utiliser moins : (5)₈ = (5)₁₆ n'a qu'un chiffre dans chaque base, alors que (777)₈ = (1FF)₁₆ garde trois chiffres et (7777)₈ = (FFF)₁₆ passe de quatre chiffres à trois.
-:::
-
-::: verifie À toi : octal vers hexadécimal
-Convertir (35)₈ en hexadécimal, en passant par le binaire.
-
----
-
-3 donne 011 et 5 donne 101 : le binaire est 011101, soit 11101 sans le zéro du début. On le découpe depuis la droite : 1101, puis 01 complété en 0001. 0001 vaut 1 et 1101 vaut 13 donc D : le résultat est (1D)₁₆.
-:::
-
-::: retenir
-Octal vers binaire : 3 bits par chiffre. Binaire vers hexadécimal : groupes de 4 bits depuis la droite, complétés à gauche. Octal et hexadécimal communiquent le plus simplement par le binaire.
-:::
-
-## ⚖️ Base B vers décimal : somme des chiffres par puissances
-
-Dans 307, le 3 vaut trois centaines, soit 3 × 10², le 0 ne compte pour rien et le 7 vaut sept unités. Le poids d'un chiffre dépend de sa place. En base 8, la « centaine » ne vaut plus 100 mais 8² = 64.
-Comment calculer la valeur décimale d'un nombre écrit dans une autre base ?
-
-::: definition
-**Base B vers décimal** : le chiffre de **rang** i pèse Bⁱ, le rang 0 étant le chiffre de **droite**. La valeur de (cₖ … c₁ c₀) en base B est :
-cₖ × Bᵏ + … + c₁ × B¹ + c₀ × B⁰.
-:::
-
-::: exemple Convertir (2AF)₁₆ en décimal
-
-1. F est au rang 0, A au rang 1, 2 au rang 2. Les lettres valent F = 15 et A = 10.
-2. Valeur = 2 × 16² + 10 × 16¹ + 15 × 16⁰.
-3. 512 + 160 + 15 = 687.
-
-:::
-
-```pascal
-Function Puiss (b, k : Integer) : LongInt;
-Var p : LongInt; j : Integer;
-Begin
-  p := 1;
-  For j := 1 To k Do p := p * b;
-  Puiss := p;
-End;
-
-Function Conv_10 (ch : String; b : Integer) : LongInt;
-Var i : Integer; total : LongInt;
-Begin
-  total := 0;
-  For i := Length (ch) Downto 1 Do
-    total := total + Valeur_Chiffre (ch[i]) * Puiss (b, Length (ch) - i);
-  Conv_10 := total;
-End;
+```python
+def Conv_10(ch, b):
+    total = 0
+    p = 1
+    for i in range(len(ch) - 1, -1, -1):
+        total = total + Valeur_Chiffre(ch[i]) * p
+        p = p * b
+    return total
 ```
 
-La boucle part du chiffre de droite : son rang est `Length (ch) - i`, qui vaut 0 pour `i = Length (ch)`. Une fois en décimal, le nombre se manipule comme un entier : pour savoir si un binaire est divisible par un autre, on convertit les deux avec `Conv_10`, puis on teste le reste avec `Mod`.
-
 ::: piege
-**Erreur : numéroter les rangs depuis la gauche.** Pour (14)₈, on calcule 1 × 8⁰ + 4 × 8¹ = 33, en donnant la puissance 0 au premier chiffre lu. L'erreur tente parce qu'on compte en lisant de gauche à droite. Mais le rang 0 est celui du chiffre de **droite** : (14)₈ = 1 × 8¹ + 4 × 8⁰ = 12. C'est le rôle de `Length (ch) - i` dans le code.
-:::
-
-::: propriete
-Un nombre de n chiffres en base B est compris entre Bⁿ⁻¹ (écriture 100…0) et Bⁿ − 1 (tous les chiffres valent B − 1) : (FF)₁₆ = 16² − 1 = 255.
-Cas limite : le résultat doit tenir dans un `LongInt`, au plus 2 147 483 647. Huit chiffres hexadécimaux peuvent le dépasser : (FFFFFFFF)₁₆ vaut 4 294 967 295.
+**Erreur : compter les rangs depuis la gauche.** Pour (14)₈, on trouve alors 1 + 4 × 8 = 33. La bonne valeur est 1 × 8 + 4 = 12.
 :::
 
 ::: verifie À toi : base B vers décimal
-Quelle est la valeur décimale de (305)₇ ?
+Quelle est la valeur de (305)₇ ?
 
 ---
 
-Les rangs : 5 au rang 0, 0 au rang 1, 3 au rang 2. Valeur = 3 × 7² + 0 × 7¹ + 5 × 7⁰ = 147 + 0 + 5 = 152.
+3 × 49 + 0 × 7 + 5 = 152.
 :::
 
 ::: retenir
-(cₖ … c₀) en base B vaut cₖ × Bᵏ + … + c₀ × B⁰ : le rang 0 est le chiffre de droite, et les lettres A à F valent 10 à 15.
+Rang 0 à droite ; on additionne chiffre × B^rang.
 :::
 
-## ➗ Décimal vers base B : divisions successives
+## ➗ Décimal vers base B : les divisions successives
 
-Pour écrire 37 en binaire, on se demande combien de fois 2 entre dans 37 et ce qui reste, puis on recommence avec le quotient, jusqu'à ne plus rien avoir à diviser.
-Dans quel ordre lire les restes ainsi obtenus ?
+Une élève veut écrire 37 en binaire : elle divise par 2, puis recommence.
+Dans quel ordre doit-elle lire les restes ?
 
 ::: definition
-**Décimal vers base B (divisions successives)** : on divise N par B, puis le quotient par B, et ainsi de suite jusqu'à un **quotient nul**. Les **restes**, lus **du dernier au premier**, sont les chiffres du résultat.
+On divise n par B, puis le quotient par B, jusqu'à un **quotient nul**. Les **restes**, lus **du dernier au premier**, sont les chiffres.
 :::
-
-| division | quotient | reste |
-| -------- | -------- | ----- |
-| 37 ÷ 2   | 18       | 1     |
-| 18 ÷ 2   | 9        | 0     |
-| 9 ÷ 2    | 4        | 1     |
-| 4 ÷ 2    | 2        | 0     |
-| 2 ÷ 2    | 1        | 0     |
-| 1 ÷ 2    | 0        | 1     |
-
-Les restes dans l'ordre obtenu sont 1, 0, 1, 0, 0, 1 ; lus à l'envers, ils donnent (100101)₂.
 
 ::: exemple Convertir 750 en hexadécimal
 
-1. 750 = 46 × 16 + 14, reste 14 (E).
-2. 46 = 2 × 16 + 14, reste 14 (E).
-3. 2 = 0 × 16 + 2, reste 2 : le quotient est nul, on s'arrête.
-4. Restes dans l'ordre : E, E, 2 ; lus à l'envers : (2EE)₁₆.
+1. 750 donne le quotient 46 et le reste 14 (E) ; 46 donne 2 et 14 (E).
+2. 2 donne le quotient 0 et le reste 2 : on s'arrête.
+3. Du dernier au premier : (2EE)₁₆.
 
 :::
 
-```pascal
-Const RMAX = 15;
-Type Tab = Array [1..RMAX] Of Integer;
-
-Procedure Ranger (n, b : Integer; Var restes : Tab; Var r : Integer);
-Begin
-  r := 0;
-  Repeat
-    r := r + 1;
-    restes[r] := n Mod b;
-    n := n Div b;
-  Until n = 0;
-End;
-
-Procedure Renverser (Var restes : Tab; r : Integer);
-Var i, t : Integer;
-Begin
-  For i := 1 To r Div 2 Do
-  Begin
-    t := restes[i];
-    restes[i] := restes[r - i + 1];
-    restes[r - i + 1] := t;
-  End;
-End;
+```
+Fonction Conv_B2 (n, b : Entier) : Chaîne de caractères
+DEBUT
+    ch ← ""
+    Répéter
+        ch ← Convert (n Mod b) + ch
+        n ← n Div b
+    Jusqu'à n = 0
+    Retourner ch
+FIN
 ```
 
-`Ranger` range les restes et compte `r` ; `Renverser` échange le 1er avec le r-ième, le 2e avec l'avant-dernier, jusqu'au milieu. Il reste à écrire `Convert (restes[i])` pour i de 1 à r, du premier au dernier : le tableau renversé donne alors le résultat dans le bon ordre.
+| Objet | Type/Nature          |
+| ----- | -------------------- |
+| ch    | Chaîne de caractères |
+
+```python
+def Conv_B2(n, b):
+    ch = ""
+    fin = False
+    while not fin:
+        ch = Convert(n % b) + ch
+        n = n // b
+        fin = n == 0
+    return ch
+```
 
 ::: piege
-**Erreur : lire les restes dans l'ordre où on les obtient.** Pour 37, on lit 1, 0, 1, 0, 0, 1 de haut en bas : 101001. L'erreur tente parce qu'on lit un tableau de haut en bas. Mais le premier reste est le chiffre des unités, le **dernier** est le chiffre de gauche : 101001 vaut 41, alors que 100101 vaut 37.
-:::
-
-::: propriete
-La boucle `Répéter … Jusqu'à n = 0` s'exécute autant de fois que le résultat a de chiffres. Avec RMAX cases, le plus grand nombre rangeable en base B est B puissance RMAX, moins 1 : en base 2 avec RMAX = 15, c'est 2¹⁵ − 1 = 32 767.
-Cas limite : pour N = 0, `Répéter` produit un seul reste, 0 ; un `Tant que n ≠ 0` ne produirait aucun chiffre.
+**Erreur : écrire `n / b` en Python.** `/` donne un réel. Avec n = 5 et b = 2, le premier reste est juste, mais le suivant n'est plus un chiffre entier. Le quotient entier est `//`.
 :::
 
 ::: verifie À toi : décimal vers base B
@@ -403,57 +212,45 @@ Cas limite : pour N = 0, `Répéter` produit un seul reste, 0 ; un `Tant que n �
 
 ---
 
-90 = 22 × 4 + 2, reste 2. 22 = 5 × 4 + 2, reste 2. 5 = 1 × 4 + 1, reste 1. 1 = 0 × 4 + 1, reste 1. Les restes dans l'ordre sont 2, 2, 1, 1 ; lus à l'envers, ils donnent (1122)₄.
+Les restes sont 2, 2, 1, 1. Du dernier au premier : (1122)₄.
 :::
 
 ::: retenir
-On divise par B jusqu'à un quotient nul ; les restes, lus du dernier au premier, forment le résultat ; les restes de 10 à 15 s'écrivent A à F.
+Diviser jusqu'au quotient 0 ; lire les restes du dernier au premier.
 :::
 
-## 🔗 De la base B1 à la base B2 en passant par le décimal
+## 🔗 De la base B1 à la base B2
 
-Comment passer de la base 7 à la base 5 ? Aucune de ces bases n'est une puissance de l'autre : le regroupement de bits ne s'applique pas. Mais on sait déjà aller de n'importe quelle base vers le décimal, et du décimal vers n'importe quelle base.
-Peut-on enchaîner les deux conversions ?
+On veut écrire en base 5 un nombre donné en base 7.
+Peut-on enchaîner les deux méthodes précédentes ?
 
 ::: definition
-**Base B1 vers base B2** (2 ≤ B1 ≤ 16 et 2 ≤ B2 ≤ 16) : on convertit d'abord le nombre de la base B1 vers le **décimal** (chiffre × puissance de B1), puis on convertit ce nombre décimal vers la base B2 (**divisions successives** par B2).
+**B1 vers B2** : on convertit d'abord vers le **décimal** (puissances de B1), puis du décimal vers B2 (**divisions** par B2).
 :::
 
 ::: exemple Convertir (54)₇ en base 5
 
 1. Vers le décimal : 5 × 7 + 4 = 39.
-2. 39 = 7 × 5 + 4, reste 4. 7 = 1 × 5 + 2, reste 2. 1 = 0 × 5 + 1, reste 1.
-3. Restes dans l'ordre : 4, 2, 1 ; lus à l'envers : (124)₅. Contrôle : 1 × 25 + 2 × 5 + 4 = 39 ✓.
+2. Divisions par 5 : restes 4, 2, 1.
+3. Résultat : (124)₅. Contrôle : 25 + 2 × 5 + 4 = 39.
 
 :::
 
-```pascal
-Function Conv_B2 (n : LongInt; b : Integer) : String;
-Var ch : String;
-Begin
-  ch := '';
-  Repeat
-    ch := Convert (n Mod b) + ch;
-    n := n Div b;
-  Until n = 0;
-  Conv_B2 := ch;
-End;
-
-Function Conversion (ch : String; b1, b2 : Integer) : String;
-Begin
-  Conversion := Conv_B2 (Conv_10 (ch, b1), b2);
-End;
+```
+Fonction Conversion (ch : Chaîne de caractères,
+                     b1, b2 : Entier) : Chaîne de caractères
+DEBUT
+    Retourner Conv_B2 (Conv_10 (ch, b1), b2)
+FIN
 ```
 
-Le reste est ajouté à **gauche** de `ch` : la chaîne se construit déjà dans le bon ordre, sans `Renverser`.
+```python
+def Conversion(ch, b1, b2):
+    return Conv_B2(Conv_10(ch, b1), b2)
+```
 
 ::: piege
-**Erreur : lire le nombre de départ comme s'il était décimal.** Pour (54)₇ vers la base 5, on divise 54 par 5 : restes 4, 0, 2, donc 204. L'erreur tente parce que 5 et 4 se lisent « cinquante-quatre ». Mais (54)₇ vaut 39, pas 54 ; (204)₅ vaut 54. Sauter l'étape vers le décimal change le nombre.
-:::
-
-::: propriete
-Si B1 = B2, le résultat est le nombre de départ ; si B1 vaut 10, `Conv_10` renvoie le nombre tel quel.
-Cas limite : `ch` doit commencer **vide**, jamais avec un espace, sinon l'espace resterait collé à la fin du résultat ; et la valeur décimale intermédiaire doit tenir dans un `LongInt`.
+**Erreur : sauter le décimal.** Pour (54)₇, diviser 54 par 5 donne 204. Or (204)₅ vaut 54, pas 39.
 :::
 
 ::: verifie À toi : de B1 à B2
@@ -461,13 +258,178 @@ Convertir (1F)₁₆ en base 8.
 
 ---
 
-Vers le décimal : 1 × 16 + 15 = 31. Puis 31 = 3 × 8 + 7, reste 7 ; 3 = 0 × 8 + 3, reste 3. Les restes dans l'ordre sont 7, 3 ; lus à l'envers : (37)₈.
+1 × 16 + 15 = 31, puis les restes 7 et 3 : (37)₈.
 :::
 
 ::: retenir
-Pour passer de B1 à B2, on convertit d'abord vers le décimal, puis du décimal vers B2 par divisions successives ; sauter la première étape revient à lire le nombre comme du décimal.
+B1 → décimal → B2.
 :::
 
-> 🗡️ Devant une conversion, demande-toi d'abord : « les deux bases sont-elles des puissances de 2 ? » Si oui, regroupe les bits ; sinon, passe par le décimal.
+## 🔡 Vers le binaire : un paquet de bits par chiffre
 
-> 🏆 Porte franchie ! Tu sais lire un nombre dans n'importe quelle base et le convertir, par les bits ou par le décimal. Prochaine arène : les algorithmes d'approximation.
+Comme 16 = 2⁴ et 8 = 2³, un chiffre tient dans 4 ou 3 bits.
+Peut-on convertir chiffre par chiffre ?
+
+::: definition
+Chaque chiffre **hexadécimal** devient **4 bits** ; chaque chiffre **octal** devient **3 bits**. Dans `Vers_Bin`, k vaut 4 ou 3. On met les paquets bout à bout, puis on supprime les zéros **du début**.
+:::
+
+::: exemple Convertir (3C5)₁₆
+
+1. 3 donne 0011, C (12) donne 1100, 5 donne 0101 : on obtient 1111000101.
+
+:::
+
+```
+Fonction Vers_Bin (n : Chaîne, k : Entier) : Chaîne
+DEBUT
+    res ← ""
+    Pour i de 0 à Long (n) - 1 Faire
+        bits ← "000" + Conv_B2 (Valeur_Chiffre (n[i]), 2)
+        res ← res + Sous_chaine (bits, Long (bits) - k, Long (bits))
+    Fin Pour
+    Tant que (Long (res) > 1) Et (res[0] = "0") Faire
+        res ← Sous_chaine (res, 1, Long (res))
+    Fin Tant que
+    Retourner res
+FIN
+```
+
+| Objet     | Type/Nature          |
+| --------- | -------------------- |
+| i         | Entier               |
+| res, bits | Chaîne de caractères |
+
+```python
+def Vers_Bin(n, k):
+    res = ""
+    for i in range(len(n)):
+        bits = "000" + Conv_B2(Valeur_Chiffre(n[i]), 2)
+        res = res + bits[len(bits) - k:len(bits)]
+    while len(res) > 1 and res[0] == "0":
+        res = res[1:len(res)]
+    return res
+```
+
+On ajoute « 000 » devant les bits, puis on garde les k derniers.
+
+::: verifie À toi : vers le binaire
+Convertir (36)₈ en binaire.
+
+---
+
+011 puis 110 ; sans le zéro du début : 11110.
+:::
+
+::: retenir
+4 bits par chiffre hexadécimal, 3 par chiffre octal ; seuls les zéros du début tombent.
+:::
+
+## 🧩 Depuis le binaire : des groupes à partir de la droite
+
+Un capteur envoie la suite de bits 1011011, à écrire en octal.
+Par quel bout faut-il la découper ?
+
+::: definition
+Vers l'**octal** : groupes de **3 bits en partant de la droite**. Vers l'**hexadécimal** : groupes de **4 bits**. On **complète à gauche par des 0** le groupe incomplet. Chaque groupe donne un chiffre.
+:::
+
+::: exemple Convertir (1011011)₂
+
+1. Par 3 : 001, 011, 011, soit (133)₈ ; par 4 : 0101, 1011, soit (5B)₁₆.
+
+:::
+
+```
+Fonction Grouper (b : Chaîne, k : Entier) : Chaîne
+DEBUT
+    Tant que Long (b) Mod k ≠ 0 Faire
+        b ← "0" + b
+    Fin Tant que
+    ch ← ""
+    Pour i de 0 à Long (b) - 1 [Pas = k] Faire
+        ch ← ch + Convert (Conv_10 (Sous_chaine (b, i, i + k), 2))
+    Fin Pour
+    Retourner ch
+FIN
+```
+
+| Objet | Type/Nature          |
+| ----- | -------------------- |
+| i     | Entier               |
+| ch    | Chaîne de caractères |
+
+```python
+def Grouper(b, k):
+    while len(b) % k != 0:
+        b = "0" + b
+    ch = ""
+    for i in range(0, len(b), k):
+        ch = ch + Convert(Conv_10(b[i:i + k], 2))
+    return ch
+```
+
+::: piege
+**Erreur : découper depuis la gauche.** 1011011 coupé en 101, 101, 1 donne (551)₈, soit 361. Or ce nombre vaut 91.
+:::
+
+::: verifie À toi : depuis le binaire
+Convertir (110101)₂ en octal.
+
+---
+
+110 donne 6 et 101 donne 5 : (65)₈.
+:::
+
+::: retenir
+Groupes de 3 ou 4 bits depuis la droite, complétés à gauche.
+:::
+
+## 🔄 Entre octal et hexadécimal : passer par le binaire
+
+8 et 16 sont des puissances de 2, mais 16 n'est pas une puissance de 8.
+Comment aller de l'une à l'autre ?
+
+::: definition
+**Octal ↔ hexadécimal** : on convertit d'abord en binaire, puis on regroupe selon la base d'arrivée.
+:::
+
+::: exemple Convertir (751)₈ en hexadécimal
+
+1. 111, 101, 001 : le binaire est 111101001.
+2. Par 4 depuis la droite : 0001, 1110, 1001, soit (1E9)₁₆.
+
+:::
+
+```
+Fonction Oct_Hex (n : Chaîne de caractères)
+                 : Chaîne de caractères
+DEBUT
+    Retourner Grouper (Vers_Bin (n, 3), 4)
+FIN
+```
+
+```python
+def Oct_Hex(n):
+    return Grouper(Vers_Bin(n, 3), 4)
+```
+
+::: piege
+**Erreur : recopier les chiffres.** (751)₈ vaut 489, mais (751)₁₆ vaut 1873.
+:::
+
+::: verifie À toi : hexadécimal vers octal
+Convertir (2B)₁₆ en octal.
+
+---
+
+0010 1011 donne 101011. Par 3 : 101 et 011, soit (53)₈.
+:::
+
+::: retenir
+Entre octal et hexadécimal, le binaire sert de pont.
+:::
+
+> 🗡️ Devant une conversion, demande-toi : les deux bases sont-elles 2, 8 ou 16 ? Si oui, travaille avec les bits ; sinon, passe par le décimal.
+
+> 🏆 Porte franchie ! Tu sais lire un nombre dans une base et le convertir, par le décimal ou par les bits. Prochaine arène : les algorithmes d'approximation.
