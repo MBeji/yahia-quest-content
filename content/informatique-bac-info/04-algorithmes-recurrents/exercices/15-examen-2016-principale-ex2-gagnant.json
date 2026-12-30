@@ -66,7 +66,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une grille de jeu est une matrice M carrée d'ordre N (4 ≤ N ≤ 10). Une case vaut 0 (non marquée), 1 (premier joueur) ou 2 (deuxième joueur). Un joueur gagne s'il marque 4 cases consécutives horizontalement ou verticalement.\nUn élève parcourt une ligne L de cases avec ce code :\nnb ← 1\nPour c de 2 à 6 Faire\n   Si (L[c] = L[c−1]) ET (L[c] ≠ 0) Alors nb ← nb + 1\n   Fin Si\nFin Pour\nPour L = 1 1 0 1 1 1, quelle valeur a nb à la fin ?",
+      "prompt": "Une grille de jeu est une matrice M carrée d'ordre N (4 ≤ N ≤ 10). Une case vaut 0 (non marquée), 1 (premier joueur) ou 2 (deuxième joueur). Un joueur gagne s'il marque 4 cases consécutives horizontalement ou verticalement.\nUn élève parcourt une ligne L de cases avec ce code :\n```\nnb ← 1\nPour c de 2 à 6 Faire\n   Si (L[c] = L[c−1]) ET (L[c] ≠ 0) Alors\n       nb ← nb + 1\n   Fin Si\nFin Pour\n```\nPour L = 1 1 0 1 1 1, quelle valeur a nb à la fin ?",
       "answerKey": {
         "value": 4
       },
@@ -95,10 +95,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "c"
-        ]
+        "correct": ["a", "c"]
       },
       "explanation": "M[5,4] ← 1 : la colonne 4 vaut 1 aux lignes 3, 4, 5 et 6 : quatre cases ✓. M[6,2] ← 1 : la ligne 6 devient 1 1 1 1 2 0 : quatre cases ✓. M[2,4] ← 1 : la colonne 4 n'a des 1 qu'aux lignes 2, 3 et 4, car M[5,4] vaut 2. M[6,5] ← 1 : la ligne 6 devient 1 2 1 1 1 0, avec trois 1 consécutifs seulement.",
       "difficulty": 3

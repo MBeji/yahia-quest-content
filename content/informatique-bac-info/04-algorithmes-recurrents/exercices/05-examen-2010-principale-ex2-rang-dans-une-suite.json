@@ -64,7 +64,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "La suite U est définie par : U₁ = 1, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₁ + k × Uₙ₋₂, où k est un entier donné (k > 0).\nUne fonction reçoit k et un entier p. Si p est un terme de U, elle retourne son rang r ; sinon elle retourne −1.\nOn suppose p ≥ 10. L'algorithme est :\nu1 ← 1 ; u2 ← 2 ; rang ← 2\nTant que (condition) Faire\n   u3 ← u2 + k × u1 ; u1 ← u2 ; u2 ← u3 ; rang ← rang + 1\nFin Tant que\nSi u2 = p Alors r ← rang Sinon r ← −1\nQuelle condition donne toujours le bon résultat ?",
+      "prompt": "La suite U est définie par : U₁ = 1, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₁ + k × Uₙ₋₂, où k est un entier donné (k > 0).\nUne fonction reçoit k et un entier p. Si p est un terme de U, elle retourne son rang r ; sinon elle retourne −1.\nOn suppose p ≥ 10. L'algorithme est :\n```\nu1 ← 1 ; u2 ← 2 ; rang ← 2\nTant que (condition) Faire\n   u3 ← u2 + k × u1\n   u1 ← u2\n   u2 ← u3\n   rang ← rang + 1\nFin Tant que\nSi u2 = p Alors r ← rang Sinon r ← −1\n```\nQuelle condition donne toujours le bon résultat ?",
       "options": [
         {
           "id": "a",
@@ -89,7 +89,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "La suite U est définie par : U₁ = 1, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₁ + k × Uₙ₋₂, où k est un entier donné (k > 0).\nUn élève programme une passe de la boucle ainsi, sans variable intermédiaire :\nu1 ← u2\nu2 ← u2 + k × u1\nIl part de u1 = 1 et u2 = 2, avec k = 2, et exécute deux passes. Quelle valeur contient alors u2, qu'il prend pour U₄ ?",
+      "prompt": "La suite U est définie par : U₁ = 1, U₂ = 2 et, pour n ≥ 3, Uₙ = Uₙ₋₁ + k × Uₙ₋₂, où k est un entier donné (k > 0).\nUn élève programme une passe de la boucle ainsi, sans variable intermédiaire :\n```\nu1 ← u2\nu2 ← u2 + k × u1\n```\nIl part de u1 = 1 et u2 = 2, avec k = 2, et exécute deux passes. Quelle valeur contient alors u2, qu'il prend pour U₄ ?",
       "answerKey": {
         "value": 18
       },
@@ -122,10 +122,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "d"
-        ]
+        "correct": ["b", "d"]
       },
       "explanation": "Les termes sont 1, 2, 6, 14, 38, 94 : par exemple U₄ = 6 + 4 × 2 = 14 et U₅ = 14 + 4 × 6 = 38. Les valeurs 6, 38 et 94 sont des termes. Les valeurs 22 et 54 n'en sont pas : la fonction retourne −1 ✓. L'erreur typique est d'ajouter k fois un mauvais terme, comme 14 + 4 × 2 = 22 au lieu de 14 + 4 × 6 = 38.",
       "difficulty": 3

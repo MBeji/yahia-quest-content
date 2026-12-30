@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "La procédure TRI trie T par sélection :\nPour i de 1 à N−1 Faire\n  pmin ← i\n  Pour j de i+1 à N Faire\n    Si T[j] < T[pmin] Alors pmin ← j FinSi\n  FinPour\n  échanger T[i] et T[pmin]\nFinPour\nPour N = 12, combien de fois le test T[j] < T[pmin] est-il évalué en tout ?",
+      "prompt": "Notation de l'époque : les cases sont numérotées à partir de 1.\nLa procédure TRI trie T par sélection :\nPour i de 1 à N−1 Faire\n  pmin ← i\n  Pour j de i+1 à N Faire\n    Si T[j] < T[pmin] Alors pmin ← j FinSi\n  FinPour\n  échanger T[i] et T[pmin]\nFinPour\nPour N = 12, combien de fois le test T[j] < T[pmin] est-il évalué en tout ?",
       "answerKey": {
         "value": 66
       },
@@ -40,7 +40,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On veut un tri bidirectionnel : chaque passage i place à la fois le plus petit et le plus grand des éléments non encore placés, aux deux bouts de cette zone.\nChaque placement est un échange de deux cases ; le plus petit est placé en premier.\nOn part de T = [14 ; 27 ; 3 ; 40 ; 8 ; 19 ; 11]. Que contient T après les deux premiers passages ?",
+      "prompt": "Notation de l'époque : les cases sont numérotées à partir de 1.\nOn veut un tri bidirectionnel : chaque passage i place à la fois le plus petit et le plus grand des éléments non encore placés, aux deux bouts de cette zone.\nChaque placement est un échange de deux cases ; le plus petit est placé en premier.\nOn part de T = [14 ; 27 ; 3 ; 40 ; 8 ; 19 ; 11]. Que contient T après les deux premiers passages ?",
       "options": [
         {
           "id": "a",
@@ -64,7 +64,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On veut un tri bidirectionnel : chaque passage i place à la fois le plus petit et le plus grand des éléments non encore placés, aux deux bouts de cette zone.\nAu début du passage i, les i − 1 plus petits et les i − 1 plus grands éléments des N sont déjà à leur place aux deux bouts. pmin et pmax valent i. Quelles valeurs doit prendre j ?",
+      "prompt": "Notation de l'époque : les cases sont numérotées à partir de 1.\nOn veut un tri bidirectionnel : chaque passage i place à la fois le plus petit et le plus grand des éléments non encore placés, aux deux bouts de cette zone.\nAu début du passage i, les i − 1 plus petits et les i − 1 plus grands éléments des N sont déjà à leur place aux deux bouts. pmin et pmax valent i. Quelles valeurs doit prendre j ?",
       "options": [
         {
           "id": "a",
@@ -88,7 +88,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "On veut un tri bidirectionnel : chaque passage i place à la fois le plus petit et le plus grand des éléments non encore placés, aux deux bouts de cette zone.\nQuelle est la plus petite valeur finale de i, dans la boucle externe « Pour i de 1 à … », qui garantit que T est toujours trié ?",
+      "prompt": "Notation de l'époque : les cases sont numérotées à partir de 1.\nOn veut un tri bidirectionnel : chaque passage i place à la fois le plus petit et le plus grand des éléments non encore placés, aux deux bouts de cette zone.\nQuelle est la plus petite valeur finale de i, dans la boucle externe « Pour i de 1 à … », qui garantit que T est toujours trié ?",
       "options": [
         {
           "id": "a",
@@ -100,19 +100,19 @@
         },
         {
           "id": "c",
-          "text": "N div 2"
+          "text": "N Div 2"
         },
         {
           "id": "d",
-          "text": "(N div 2) − 1"
+          "text": "(N Div 2) − 1"
         }
       ],
       "correctOption": "c",
-      "explanation": "Chaque passage place deux éléments : N div 2 passages en placent N si N est pair, et N − 1 si N est impair. Dans ce second cas, l'élément du milieu est déjà à sa place ✓. Avec (N div 2) − 1, deux ou trois éléments ne sont pas placés. Aller jusqu'à N − 1 ou N n'est pas seulement inutile : après le milieu, les échanges redéplacent des éléments déjà placés.",
+      "explanation": "Chaque passage place deux éléments : N Div 2 passages en placent N si N est pair, et N − 1 si N est impair. Dans ce second cas, l'élément du milieu est déjà à sa place ✓. Avec (N Div 2) − 1, deux ou trois éléments ne sont pas placés. Aller jusqu'à N − 1 ou N n'est pas seulement inutile : après le milieu, les échanges redéplacent des éléments déjà placés.",
       "difficulty": 3
     },
     {
-      "prompt": "Un passage i d'un tri bidirectionnel a trouvé pmin (plus petit) et pmax (plus grand) dans la zone non placée. Il exécute ensuite, avec k la dernière case de cette zone :\n  échanger T[i] et T[pmin]\n  (instruction à ajouter)\n  échanger T[k] et T[pmax]\nQuelle instruction faut-il ajouter ?",
+      "prompt": "Notation de l'époque : les cases sont numérotées à partir de 1.\nUn passage i d'un tri bidirectionnel a trouvé pmin (plus petit) et pmax (plus grand) dans la zone non placée. Il exécute ensuite, avec k la dernière case de cette zone :\n  échanger T[i] et T[pmin]\n  (instruction à ajouter)\n  échanger T[k] et T[pmax]\nQuelle instruction faut-il ajouter ?",
       "options": [
         {
           "id": "a",

@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2021 principale · Exercice 1 ⭐⭐ : Le type enregistrement e",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "e est un type enregistrement formé de deux champs : v1 de type caractère et v2 de type réel. Quelle déclaration complète le tableau de déclaration des nouveaux types ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\ne = Enregistrement\n    v1 : Chaîne de caractères\n    v2 : Réel\nFin\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\ne = Enregistrement\n    v1 : Caractère\n    v2 : Réel\nFin\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\ne = Enregistrement\n    v1 : Caractère\n    v2 : Entier\nFin\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\ne = Tableau de 2\n    v1 : Caractère\n    v2 : Réel\nFin\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le type e est un enregistrement : chaque champ garde le type donné par l'énoncé, un caractère pour v1 et un réel pour v2 ✓. Une chaîne n'est pas un caractère, un entier ne garde pas la partie décimale, et un tableau n'a pas de champs nommés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "e est un type enregistrement formé de deux champs : v1 de type caractère et v2 de type réel. T est un tableau qui contient deux enregistrements de type e. Que faut-il écrire dans la colonne Type/Nature, à la ligne de T ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e"
+        },
+        {
+          "id": "b",
+          "text": "Tableau de 2 Réel"
+        },
+        {
+          "id": "c",
+          "text": "Tableau de 2 e"
+        },
+        {
+          "id": "d",
+          "text": "Enregistrement de 2 e"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "T est un tableau de deux cases, et chaque case est un enregistrement de type e : Tableau de 2 e ✓. Le type e seul décrit une seule fiche. Un tableau de réels ne garderait pas le champ v1. Un enregistrement regroupe des champs nommés, pas des cases numérotées.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "e est un type enregistrement formé de deux champs : v1 de type caractère et v2 de type réel. e1 et e2 sont deux enregistrements de type e. Quelle proposition est correcte ? L'instruction e1 ← e2 :",
+      "options": [
+        {
+          "id": "a",
+          "text": "Permet de recopier la valeur de chaque champ de la variable e2 dans le champ correspondant de la variable e1"
+        },
+        {
+          "id": "b",
+          "text": "Permet de recopier uniquement la valeur du 1er champ de la variable e2 dans le 1er champ de la variable e1"
+        },
+        {
+          "id": "c",
+          "text": "Est incorrecte"
+        },
+        {
+          "id": "d",
+          "text": "Permet de recopier la valeur de chaque champ de la variable e1 dans le champ correspondant de la variable e2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'affectation entre deux enregistrements de même type recopie tous les champs, de la droite vers la gauche : de e2 vers e1 ✓. Elle ne se limite pas au premier champ, elle est permise, et elle ne copie pas dans l'autre sens. En Python, e1 = e2 ne copie pas : on recopie champ par champ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "e est un type enregistrement formé de deux champs : v1 de type caractère et v2 de type réel. T contient deux enregistrements de type e. Quelle instruction trie T dans l'ordre croissant selon le champ v1 ?\nNotation de l'époque : T[1] et T[2] désignent les deux cases de T, aujourd'hui numérotées 0 et 1.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nSi T[1] > T[2] Alors\n    x ← T[1]\n    T[1] ← T[2]\n    T[2] ← x\nFinSi\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nSi T[1].v1 > T[2].v1 Alors\n    x ← T[1]\n    T[1] ← T[2]\n    T[2] ← x\nFinSi\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nSi T[1].v1 > T[2].v1 Alors\n    x ← T[1].v1\n    T[1].v1 ← T[2].v1\n    T[2].v1 ← x\nFinSi\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nSi T[1].v1 < T[2].v1 Alors\n    x ← T[1]\n    T[1] ← T[2]\n    T[2] ← x\nFinSi\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On compare les champs v1, puis, s'ils sont mal rangés, on échange les deux fiches entières ✓. Deux enregistrements ne se comparent pas directement avec >. Échanger seulement les champs v1 sépare chaque v1 de son v2. Avec <, on range dans l'ordre décroissant.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "e est un type enregistrement formé de deux champs : v1 de type caractère et v2 de type réel. T contient deux enregistrements de type e. Voici deux échanges qui utilisent l'objet x.\n```\nÉchange A        Échange B\nx ← T[1]         x ← T[1].v1\nT[1] ← T[2]      T[1].v1 ← T[2].v1\nT[2] ← x         T[2].v1 ← x\n```\nNotation de l'époque : T[1] et T[2] désignent les deux cases de T, aujourd'hui numérotées 0 et 1.\nQuel type faut-il donner à x dans chaque échange ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A : e ; B : e"
+        },
+        {
+          "id": "b",
+          "text": "A : e ; B : Caractère"
+        },
+        {
+          "id": "c",
+          "text": "A : Caractère ; B : Caractère"
+        },
+        {
+          "id": "d",
+          "text": "A : Réel ; B : Caractère"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "x reçoit ce qui est à droite de la flèche. Dans A, T[1] est une fiche entière : x est de type e. Dans B, T[1].v1 est le champ v1 : x est de type Caractère ✓. Le type Réel est celui de v2, qui n'apparaît dans aucun des deux échanges.",
+      "difficulty": 2
+    }
+  ]
+}

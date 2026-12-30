@@ -26,7 +26,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Les quotients Fib(n+1) / Fib(n) de la suite de Fibonacci se rapprochent de quel nombre ?",
+      "prompt": "Une suite part de U1 = 2 et U2 = 7, puis U(n) = U(n−1) + U(n−2). De quel nombre se rapprochent les quotients U(n+1) / U(n) ?",
       "options": [
         {
           "id": "a",
@@ -34,7 +34,7 @@
         },
         {
           "id": "b",
-          "text": "1,5"
+          "text": "3,5"
         },
         {
           "id": "c",
@@ -42,43 +42,43 @@
         },
         {
           "id": "d",
-          "text": "2,236"
+          "text": "9"
         }
       ],
       "correctOption": "c",
-      "explanation": "Ces quotients tendent vers le nombre d'or (1 + √5) / 2 ≈ 1,618 ✓. Le nombre 0,618 est la limite du quotient inverse, Fib(n) / Fib(n+1). Le nombre 1,5 est le quotient 3 / 2 (n = 3), et non la limite : 8 / 5 = 1,6 et 13 / 8 = 1,625 le dépassent déjà. Le nombre 2,236 est √5 seul, sans le 1 ajouté ni la division par 2.",
+      "explanation": "Avec la même règle que Fibonacci, les quotients tendent vers le nombre d'or, environ 1,618, même avec un autre départ : 9/7, 16/9, 25/16, 41/25, 66/41 s'en approchent ✓. Le nombre 3,5 est le premier quotient 7 / 2 seulement. Le nombre 0,618 est la limite du quotient inverse. Le nombre 9 est le terme U3.",
       "difficulty": 1
     },
     {
-      "prompt": "En partant du caractère '1', que vaut le terme U3 de la suite de Thue-Morse ?",
+      "prompt": "Dans la suite de Thue-Morse, chaque 0 devient 01 et chaque 1 devient 10. Après une étape, on obtient 10010110. Quel était le terme précédent ?",
       "options": [
         {
           "id": "a",
-          "text": "01101001"
+          "text": "0110"
         },
         {
           "id": "b",
-          "text": "10010110"
+          "text": "1001"
         },
         {
           "id": "c",
-          "text": "10011001"
+          "text": "1010"
         },
         {
           "id": "d",
-          "text": "11000011"
+          "text": "1101"
         }
       ],
       "correctOption": "b",
-      "explanation": "En partant de '1' : U1 = 10, U2 = 1001, puis chaque 1 devient 10 et chaque 0 devient 01, soit 10 01 01 10 = 10010110 ✓. La chaîne 01101001 vient de la règle inversée (1 devient 01, 0 devient 10) : c'est aussi U3 en partant de '0', le caractère de départ étant ignoré. La chaîne 10011001 recopie U2 deux fois au lieu de substituer. La chaîne 11000011 double chaque caractère (1 devient 11, 0 devient 00).",
+      "explanation": "On lit la nouvelle chaîne par paquets de deux : 10, 01, 01, 10. Le paquet 10 vient d'un 1 et le paquet 01 vient d'un 0 : le terme précédent est 1001 ✓. La chaîne 0110 échange les deux règles. La chaîne 1010 garde seulement l'ordre alterné. La chaîne 1101 prend des caractères au hasard des paquets.",
       "difficulty": 2
     },
     {
-      "prompt": "La ligne 7 du triangle de Pascal est 1 6 15 20 15 6 1. Que vaut MAT[8, 3] ?",
+      "prompt": "Dans un triangle de Pascal (indices à partir de 0), M[8, 3] = 56 et M[7, 3] = 35. Que vaut M[7, 2] ?",
       "options": [
         {
           "id": "a",
-          "text": "15"
+          "text": "20"
         },
         {
           "id": "b",
@@ -86,39 +86,39 @@
         },
         {
           "id": "c",
-          "text": "30"
+          "text": "35"
         },
         {
           "id": "d",
-          "text": "35"
+          "text": "91"
         }
       ],
       "correctOption": "b",
-      "explanation": "MAT[8,3] = MAT[7,3] + MAT[7,2] = 15 + 6 = 21 ✓. Le résultat 35 additionne MAT[7,3] et MAT[7,4], c'est-à-dire la case du dessus et sa voisine de droite au lieu de celle de gauche. Le résultat 30 compte la case du dessus deux fois (15 + 15). Le résultat 15 recopie la case du dessus sans rien ajouter.",
+      "explanation": "M[8, 3] = M[7, 3] + M[7, 2], donc M[7, 2] = 56 − 35 = 21 ✓. Le nombre 91 additionne au lieu de soustraire. Le nombre 35 recopie la case connue. Le nombre 20 est la case M[6, 3], une ligne trop haut.",
       "difficulty": 2
     },
     {
-      "prompt": "Quelle ligne forme un cas particulier correct pour une fonction récursive Fibo (N), avec U1 = U2 = 1 ?",
+      "prompt": "Une suite vérifie U1 = U2 = U3 = 1 et, ensuite, U(n) = U(n−1) + U(n−2) + U(n−3). Quelle ligne forme un cas particulier correct pour une fonction récursive Terme (n), avec n ≥ 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "Si N ≤ 2 Alors Fibo ← 1"
+          "text": "Si n ≤ 3 Alors Retourner 1"
         },
         {
           "id": "b",
-          "text": "Si N = 1 Alors Fibo ← 1"
+          "text": "Si n ≤ 2 Alors Retourner 1"
         },
         {
           "id": "c",
-          "text": "Si N ≤ 1 Alors Fibo ← 1"
+          "text": "Si n = 1 Alors Retourner 1"
         },
         {
           "id": "d",
-          "text": "Si N ≤ 2 Alors Fibo ← 2"
+          "text": "Si n ≤ 3 Alors Retourner n"
         }
       ],
       "correctOption": "a",
-      "explanation": "Avec N ≤ 2 et la valeur 1, Fibo (1) = Fibo (2) = 1, puis Fibo (3) = Fibo (2) + Fibo (1) = 2 ✓. Avec le seul test N = 1, Fibo (2) appelle Fibo (1) et Fibo (0), puis Fibo (0) appelle Fibo (−1) : les appels ne s'arrêtent pas. Avec N ≤ 1, Fibo (2) = Fibo (1) + Fibo (0) = 1 + 1 = 2 : tous les termes sont décalés. Avec la valeur 2, Fibo (3) = 2 + 2 = 4 au lieu de 2.",
+      "explanation": "Les trois premiers termes sont donnés : la fonction rend 1 pour n = 1, 2 et 3 sans appel ✓. Avec n ≤ 2, Terme (3) appelle Terme (0), puis des rangs négatifs : les appels ne s'arrêtent pas. Avec le seul test n = 1, Terme (2) appelle déjà Terme (0). En rendant n, on obtient Terme (2) = 2 et Terme (3) = 3 au lieu de 1.",
       "difficulty": 2
     }
   ]
