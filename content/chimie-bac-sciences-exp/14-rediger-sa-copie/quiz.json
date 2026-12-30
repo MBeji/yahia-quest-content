@@ -1,0 +1,124 @@
+{
+  "title": "Test de compréhension ⭐ : rédiger sa copie",
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Quatre copies ont écrit chacune une ligne. Associe chaque consigne à la ligne qui y répond.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Justifier qu'un acide est faible"
+        },
+        {
+          "id": "l2",
+          "text": "Montrer qu'une réaction est totale"
+        },
+        {
+          "id": "l3",
+          "text": "Comparer les forces de deux acides"
+        },
+        {
+          "id": "l4",
+          "text": "Comparer deux pouvoirs réducteurs"
+        },
+        {
+          "id": "r1",
+          "text": "pKₐ₁ = 3,2 < pKₐ₂ = 4,9 : A₁H est le plus fort"
+        },
+        {
+          "id": "r2",
+          "text": "E° = E°(droite) − E°(gauche) > 0 : le réducteur de gauche l'emporte"
+        },
+        {
+          "id": "r3",
+          "text": "pH_E = 8,4 > 7 à 25 °C après ajout de soude"
+        },
+        {
+          "id": "r4",
+          "text": "K = 1,8·10⁹, très supérieure à 10⁴"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "La force d'un acide se justifie ici par pH_E > 7 ; une réaction totale par sa grande constante ; deux acides se comparent par leurs pKₐ ; deux pouvoirs réducteurs par le signe de E°.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Synthèse : N₂ + 3 H₂ ⇄ 2 NH₃, avec 2 mol de N₂ et 6 mol de H₂. Une copie écrit, à l'avancement x :\nN₂ : 2 − x\nH₂ : 6 − x\nNH₃ : 2x\nQuelle correction faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Écrire 6 − 3x pour le dihydrogène"
+        },
+        {
+          "id": "b",
+          "text": "Écrire 2 − 3x pour le diazote"
+        },
+        {
+          "id": "c",
+          "text": "Écrire x pour la quantité d'ammoniac",
+          "misconceptionTag": "phys.av.coefficient-stoechiometrique-ignore"
+        },
+        {
+          "id": "d",
+          "text": "Écrire 6 − 2x pour le dihydrogène"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque quantité varie de coefficient × x : le dihydrogène, de coefficient 3, vaut 6 − 3x. Les lignes de N₂ et de NH₃ sont justes.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie dispose de la tangente, à la date t = 10 min, à la courbe x(t). Elle passe par (0 min ; 1,2·10⁻³ mol) et (30 min ; 4,2·10⁻³ mol). Le volume du mélange est 50 mL. Quelle vitesse volumique doit-elle écrire à 10 min ? Donne la valeur en 10⁻³ mol·L⁻¹·min⁻¹, avec deux chiffres significatifs.",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.05
+      },
+      "explanation": "Pente : (4,2 − 1,2)·10⁻³/30 = 1,0·10⁻⁴ mol·min⁻¹. On divise par V = 0,050 L : 2,0·10⁻³ mol·L⁻¹·min⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Estérification, K = 4. Mélange : 0,1 mol d'acide, 0,4 mol d'alcool, 0,5 mol d'ester, 0,5 mol d'eau. Quelle ligne justifie le sens d'évolution sur la copie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Π = 6,25 > K : le système évolue dans le sens inverse"
+        },
+        {
+          "id": "b",
+          "text": "Π = 6,25 > K : le système évolue dans le sens direct"
+        },
+        {
+          "id": "c",
+          "text": "Il y a plus d'ester que d'acide : le sens est inverse",
+          "misconceptionTag": "phys.eq.sens-par-quantites"
+        },
+        {
+          "id": "d",
+          "text": "Π = 0,16 < K : le système évolue dans le sens direct",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Π = (0,5 × 0,5)/(0,1 × 0,4) = 6,25. Comme Π > K, c'est l'hydrolyse (sens inverse). Comparer des quantités ne justifie rien.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dose 20 mL d'un monoacide faible à 0,15 mol·L⁻¹ par la soude à 0,20 mol·L⁻¹. Pour lire le pKₐ sur la courbe pH = f(V_B), à quel volume V_B la copie doit-elle se placer ? Réponse en mL, avec une décimale.",
+      "answerKey": {
+        "value": 7.5,
+        "tolerance": 0.05
+      },
+      "explanation": "V_BE = C_A·V_A/C_B = 0,15 × 20/0,20 = 15 mL. Le pKₐ se lit à la demi-équivalence : V_B = 7,5 mL.",
+      "difficulty": 2
+    }
+  ]
+}
