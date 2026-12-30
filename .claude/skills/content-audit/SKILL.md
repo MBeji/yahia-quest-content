@@ -22,7 +22,8 @@ The automated gates (`content:check`, `content:qa:strict`) catch **structure**, 
 a question with a wrong answer key, a misleading explanation, or an off-syllabus notion passes them
 all. This skill is the deep net — a human-grade review of content that already exists under
 `content/`, applying the same bar the authoring skills must meet
-(`content-engine/references/quality-bar.md` and `references/math-and-notation.md` — read both first).
+(`content-engine/references/quality-bar.md`, `references/math-and-notation.md` and
+`references/lecons-des-audits.md`, the defects past audits found most — read all three first).
 
 ## Conformité au programme & couverture (`content:audit`) — école-tn
 
@@ -46,7 +47,7 @@ produit une **worklist périmée**. Lancer ce runbook seulement quand la génér
 2. **Couverture** : `npm run content:audit` (matières/chapitres manquants, hors-programme, incomplets vs manifeste).
 3. **Audit pédagogique par item** : fan-out **un sous-agent par matière** (lecture seule, **aucun fix**). Prompt type :
 
-   > Lis `content-audit/SKILL.md` + `content-engine/references/{quality-bar,math-and-notation,course-quality}.md`.
+   > Lis `content-audit/SKILL.md` + `content-engine/references/{quality-bar,math-and-notation,course-quality,lecons-des-audits}.md`.
    > Audite TOUS les chapitres de `<matière>` (chapter.json, cours.md, resume.md, quiz.json, exercices/\*.json).
    > **Re-résous CHAQUE question à l'aveugle** puis compare à `correctOption`. Vérifie notation (chiffres latins,
    > pas de LaTeX, bidi-safe, SVG `viewBox`), **clarté de l'énoncé & charge cognitive**, **conformité à l'âge**

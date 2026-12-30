@@ -113,6 +113,24 @@ plafond — strictement dans le programme de la section et de l'année.
 - Ramp d'âge : 1ère sec (~15 ans, transition linguistique, socle) → bac (~18–19 ans, discriminants de
   session principale). Schémas décrits en toutes lettres ou SVG simple ; unités SI.
 
+## Leçons des audits
+
+Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes sont dans
+`content-engine/references/lecons-des-audits.md`, à lire d'abord.
+
+- **Hypothèses écrites, même quand le manuel les omet** : domaine, repère orthonormé, vecteur non nul, plan
+  orienté, arrondi, ensemble de départ (ℕ ou ℕ*). Une preuve traite le cas 0 ou 1.
+- **Chaque option se teste par script** : égalité modulo kπ ou 2kπ, forme non simplifiée, intervalle qui contient
+  la clé, ensemble écrit autrement. Une identité fausse en général peut être vraie sur les nombres choisis.
+- **Sens de rotation et angles orientés** : recalculés par les coordonnées, `::: verifie` et figures compris.
+- **Probabilités et dénombrement** : l'énoncé dit si les objets sont discernables, si le tirage est simultané,
+  avec ou sans remise. Sans cela, deux réponses se défendent.
+- **Statistiques** : la convention de médiane ou de quartile est celle du manuel de la classe, rappelée si elle
+  change la réponse.
+- **Même fonction, même figure, même suite** : les annales et les chapitres voisins les recyclent. Chercher
+  l'expression dans `content/math*` avant de la reprendre.
+- **Algorithmes et programmes** : exécutés ligne à ligne, entrées et cas limites compris.
+
 ## Workflow
 
 1. Confirmer **section + année + chapitre** → **auditer l'échelle existante**

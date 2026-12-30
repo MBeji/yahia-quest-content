@@ -2,7 +2,8 @@
 
 Two layers gate content. Layer 1 (Zod) is a hard fail — invalid content never compiles. Layer 2
 (`content:qa`) catches answer-key defects. Beyond both, there is a pedagogical bar that no tool can
-enforce but that defines the product's value — hold yourself to it.
+enforce but that defines the product's value — hold yourself to it. What the auditors keep finding on
+content that already cleared this bar is in `lecons-des-audits.md`: read both.
 
 ## Layer 1 — structural (Zod, always hard-fails, run via `content:check`)
 
@@ -112,9 +113,10 @@ Beyond the distractor/explanation rules above, every item must pass these craft 
   Four real, independent candidate answers. (A substantive "nothing / zero / none-of-the-world"
   answer — `لا شيء` meaning _nothing happens_, `0`, `aucun jour` — is a legitimate real answer, not
   a meta-option; the ban is only on options that defer to the answer list itself.)
-- **Negative stems are rare and bolded.** Prefer positive phrasing; if you must ask "which is
-  **not**…", bold/emphasize the negation so it cannot be skimmed past (and remember such prompts
-  exempt the contradiction check — don't overuse them).
+- **Negative stems are rare and visible.** Prefer positive phrasing; if you must ask "which is
+  NOT…", write the negation in capitals (« PAS », "NOT") so it cannot be skimmed past — never with
+  `**…**`: a question field is plain text and `content:qa` rejects the markup (and remember such
+  prompts exempt the contradiction check — don't overuse them).
 - **Homogeneous options.** Same grammatical form, same order of magnitude of length and detail.
   The correct answer must not be recognizable as the longest, most precise, or most hedged option.
 - **Deterministic option order.** Sort numeric options ascending (or descending — consistently);

@@ -110,6 +110,22 @@ paliers élites (⭐⭐⭐/⭐⭐⭐⭐) + des annales bac — strictement dans 
 - Ramp d'âge : 1ère sec (~15 ans, transition linguistique, socle) → bac (~18–19 ans). Faits non
   triviaux : vérifier au besoin par recherche web et citer dans `chapter.json` `sources[]`.
 
+## Leçons des audits
+
+Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes sont dans
+`content-engine/references/lecons-des-audits.md`, à lire d'abord.
+
+- **Une valeur calculée ne se présente pas comme une mesure** ; une règle pratique (« en général ») n'est pas
+  une loi.
+- **Ordres de grandeur** : chaque donnée se compare au réel (une lampe sous 4 400 V a passé l'écriture).
+- **Oscilloscope** : la voie affiche la tension réelle entre ses bornes, masse commune comprise ; le signe suit
+  (u = −R₀·i quand la voie est branchée à l'envers).
+- **Les unités ne livrent pas la clé** : si une seule option a la bonne unité, la question ne teste plus rien,
+  sauf quand elle porte sur l'homogénéité.
+- **Étiquettes et calculs restent au programme de l'année** : ni F = m·a, ni ½mv² avant leur chapitre ; aucune
+  grandeur marquée ⛔ dans la fiche, même en donnée.
+- **Chapitre qualitatif** : partir d'une expérience décrite ou d'un relevé, jamais d'une phrase du cours.
+
 ## Workflow
 
 1. Confirmer **section + année + chapitre** → **auditer l'échelle existante**

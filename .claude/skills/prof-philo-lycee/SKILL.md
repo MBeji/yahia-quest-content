@@ -90,6 +90,17 @@ et **vrai/faux motivé**) et `content-ecole-tn/SKILL.md` (fidélité au programm
   dans `chapter.json` `sources[]`). Pas de caricature d'un auteur.
 - Contextes ancrés (droit tunisien, actualité, exemples culturels du Maghreb/monde arabe) quand pertinent.
 
+## Leçons des audits
+
+Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes sont dans
+`content-engine/references/lecons-des-audits.md`, à lire d'abord.
+
+- **Aucune thèse ni citation absente de la fiche** ; un « قيل » du manuel reste anonyme.
+- **Demander quelle réponse est recevable et pourquoi**, pas quelle opinion est la bonne.
+- **Relire chaque distracteur en avocat** : en philosophie, il se défend souvent. S'il tient, l'énoncé précise
+  l'auteur, le texte ou le sens retenu.
+- **Bons distracteurs** : contresens sur le texte, hors-sujet, généralisation abusive, thèse d'un autre auteur.
+
 ## Workflow
 
 1. Confirmer **section + année + محور** → **vérifier que le chapitre existe** (`content/philosophie-<gradeSlug>/`).

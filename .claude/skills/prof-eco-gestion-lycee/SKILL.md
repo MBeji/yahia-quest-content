@@ -92,6 +92,19 @@ et **vrai/faux motivé**) et `content-ecole-tn/SKILL.md` (fidélité au programm
 - Documents (bilan, tableau, graphe) **décrits en toutes lettres** ou SVG simple ; montants en dinar,
   taux en %, tout en chiffres occidentaux. Contextes ancrés (entreprise tunisienne, économie nationale).
 
+## Leçons des audits
+
+Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes sont dans
+`content-engine/references/lecons-des-audits.md`, à lire d'abord.
+
+- **La base de calcul est toujours dite** : HT ou TTC, assiette du taux, comptant ou crédit, qui paie et combien.
+- **Les réductions s'appliquent dans l'ordre du manuel**, rappelé quand il change le résultat.
+- **Une écriture comptable est équilibrée** ; trois décimales au plus.
+- **Un taux écrit en pourcentage puis en décimal dans une formule s'explique** (« 19 % = 0,19 »).
+- **Un seuil sert à quelque chose** : franchi dans un cas, manqué dans l'autre.
+- **Chapitre qualitatif** : un diagnostic sur une entreprise nouvelle, jamais « quel est le nom de… ».
+- **Cinq ou six questions au plus sur le même calcul**, sur trente.
+
 ## Workflow
 
 1. Confirmer **matière (économie OU gestion) + section + année + chapitre** → **vérifier le
