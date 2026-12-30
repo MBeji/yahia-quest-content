@@ -58,7 +58,7 @@ DEBUT
         Retourner Ord (Majus (c)) - 55
     FinSi
 FIN
-Fonction Convert (v : Entier) : Caractère
+Fonction Convert (v : Entier) : Chaîne de caractères
 DEBUT
     Si v < 10 Alors
         Retourner Convch (v)
@@ -103,6 +103,10 @@ En base 8, combien vaut la troisième place ?
 
 ::: definition
 Le chiffre de **rang** i pèse Bⁱ. Le rang 0 est le chiffre de **droite**. La valeur de (cₖ … c₁ c₀) en base B est cₖ × Bᵏ + … + c₁ × B¹ + c₀ × B⁰.
+:::
+
+::: propriete
+Avec n chiffres en base B, le plus grand nombre vaut Bⁿ − 1 : (FF)₁₆ = 16² − 1 = 255. Pour n ≥ 2, le plus petit, sans zéro au début, vaut Bⁿ⁻¹ : (10)₁₆ = 16.
 :::
 
 ::: exemple Convertir (2AF)₁₆

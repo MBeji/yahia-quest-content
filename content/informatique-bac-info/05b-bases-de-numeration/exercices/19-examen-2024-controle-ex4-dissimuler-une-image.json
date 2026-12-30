@@ -1,0 +1,139 @@
+{
+  "title": "🏛️ Bac 2024 contrôle · Exercice 4 ⭐⭐⭐ : Une image cachée dans une autre",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "On dissimule une image Img2 dans une image Img1, deux matrices de L × C pixels. Un pixel est un enregistrement de trois champs R, V et B : des entiers de 0 à 255.\nOn a 2 ≤ L ≤ 400 et 2 ≤ C ≤ 500. Quelle déclaration de types convient pour Img1 et Img2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nPixel = Enregistrement\n    R, V, B : Entier\nFin\nImage = Tableau de 400 lignes\n        * 500 colonnes Pixel\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nImage = Tableau de 400 lignes\n        * 500 colonnes Entier\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nPixel = Enregistrement\n    R, V, B : Entier\nFin\nImage = Tableau de 500 lignes\n        * 400 colonnes Pixel\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nPixel = Enregistrement\n    R, V, B : Entier\nFin\nImage = Tableau de 400 * 500 Entier\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut d'abord le type Pixel, puis une matrice de pixels de 400 lignes (maximum de L) sur 500 colonnes (maximum de C) ✓. Une matrice d'entiers ne garde qu'une couleur par case. 500 lignes sur 400 colonnes échange les deux bornes. La dernière déclare Pixel sans l'utiliser.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dissimule une image Img2 dans une image Img1, deux matrices de L × C pixels. Un pixel est un enregistrement de trois champs R, V et B : des entiers de 0 à 255.\nPour chaque couleur de deux pixels de même position, on écrit les deux codes sur 8 bits : bin1 (Img1) et bin2 (Img2). On remplace les 4 derniers bits de bin1 (les plus à droite) par les 4 premiers bits de bin2 (les plus à gauche), puis on reconvertit en décimal.\nPour la couleur rouge, Img1 vaut 190 et Img2 vaut 80. Quelle est la nouvelle valeur décimale de la couleur rouge dans Img1 ?",
+      "answerKey": {
+        "value": 181
+      },
+      "explanation": "190 = 1011 1110 et 80 = 0101 0000. On garde 1011 de bin1 et on lui colle 0101, le début de bin2 : 1011 0101 = 128 + 32 + 16 + 4 + 1 = 181 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissimule une image Img2 dans une image Img1, deux matrices de L × C pixels. Un pixel est un enregistrement de trois champs R, V et B : des entiers de 0 à 255.\nPour chaque couleur de deux pixels de même position, on écrit les deux codes sur 8 bits : bin1 (Img1) et bin2 (Img2). On remplace les 4 derniers bits de bin1 (les plus à droite) par les 4 premiers bits de bin2 (les plus à gauche), puis on reconvertit en décimal.\nLe pixel Img1[1, 1] a pour couleurs R = 155, V = 60, B = 90. Le pixel Img2[1, 1] a R = 155, V = 200, B = 190. Quelles sont les nouvelles valeurs R ; V ; B de Img1[1, 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "153 ; 60 ; 91"
+        },
+        {
+          "id": "b",
+          "text": "155 ; 56 ; 94"
+        },
+        {
+          "id": "c",
+          "text": "185 ; 204 ; 171"
+        },
+        {
+          "id": "d",
+          "text": "153 ; 195 ; 181"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "R : 1001 1011 et 1001 1011 donnent 1001 1001 = 153. V : 0011 1100 et 1100 1000 donnent 0011 1100 = 60. B : 0101 1010 et 1011 1110 donnent 0101 1011 = 91 ✓. « 155 ; 56 ; 94 » prend les 4 derniers bits de Img2. « 185 ; 204 ; 171 » garde les 4 derniers bits de Img1. « 153 ; 195 ; 181 » place à gauche les bits de Img2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissimule une image Img2 dans une image Img1, deux matrices de L × C pixels. Un pixel est un enregistrement de trois champs R, V et B : des entiers de 0 à 255.\nOn écrit un fichier texte F : une ligne par ligne de Img1. Les couleurs d'un pixel sont séparées par « - » et les pixels par « # ». Voici le traitement de la ligne i (indices à partir de 0) :\n```\nch ← \"\"\nPour j de 0 à C - 1 Faire\n    p ← Img1[i, j]\n    ch ← ch + Convch (p.R) + \"-\"\n    ch ← ch + Convch (p.V) + \"-\"\n    ch ← ch + Convch (p.B)\n    Si ……… Alors\n        ch ← ch + \"#\"\n    FinSi\nFin Pour\nEcrire_nl (F, ch)\n```\nQuelle condition faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "j < C - 1"
+        },
+        {
+          "id": "b",
+          "text": "j ≤ C - 1"
+        },
+        {
+          "id": "c",
+          "text": "j > 0"
+        },
+        {
+          "id": "d",
+          "text": "j < C"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le « # » se place entre deux pixels : on l'ajoute après chaque pixel sauf le dernier, d'indice C − 1 ✓. Avec j ≤ C − 1 ou j < C, un « # » reste en fin de ligne. Avec j > 0, il manque après le premier pixel et il en reste un en fin de ligne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le module Image (Img1, L, C, Ch) doit créer le fichier texte F, le remplir puis le fermer. Ch contient l'emplacement et le nom physique du fichier. Quelle instruction crée le fichier avant de le remplir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ouvrir (Ch, F, \"w\")"
+        },
+        {
+          "id": "b",
+          "text": "Ouvrir (Ch, F, \"r\")"
+        },
+        {
+          "id": "c",
+          "text": "Ouvrir (Ch, F, \"wb\")"
+        },
+        {
+          "id": "d",
+          "text": "Ouvrir (\"Ch\", F, \"w\")"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "F est un fichier texte que l'on crée : mode \"w\", avec le paramètre Ch qui donne son chemin ✓. \"r\" sert à lire un fichier existant. \"wb\" crée un fichier de données, pas un fichier texte. \"Ch\" entre guillemets est le nom « Ch » lui-même, pas le contenu du paramètre.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dissimule une image Img2 dans une image Img1, deux matrices de L × C pixels. Un pixel est un enregistrement de trois champs R, V et B : des entiers de 0 à 255.\nPour chaque couleur de deux pixels de même position, on écrit les deux codes sur 8 bits : bin1 (Img1) et bin2 (Img2). On remplace les 4 derniers bits de bin1 (les plus à droite) par les 4 premiers bits de bin2 (les plus à gauche), puis on reconvertit en décimal.\np1 est le code d'une couleur dans Img1 et p2 celui de la même couleur dans Img2. Quelle expression donne directement la nouvelle valeur, sans construire de chaîne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(p1 Div 16) * 16 + p2 Div 16"
+        },
+        {
+          "id": "b",
+          "text": "(p1 Mod 16) * 16 + p2 Div 16"
+        },
+        {
+          "id": "c",
+          "text": "(p1 Div 16) * 16 + p2 Mod 16"
+        },
+        {
+          "id": "d",
+          "text": "(p1 Div 16) + (p2 Div 16) * 16"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur 8 bits, p Div 16 vaut les 4 bits de gauche et p Mod 16 les 4 bits de droite. On garde les 4 bits de gauche de p1, à leur place (× 16), et on ajoute les 4 bits de gauche de p2 ✓. p1 Mod 16 garde les mauvais bits de p1. p2 Mod 16 prend les mauvais bits de p2. La dernière place p2 à gauche et p1 à droite.",
+      "difficulty": 3
+    }
+  ]
+}

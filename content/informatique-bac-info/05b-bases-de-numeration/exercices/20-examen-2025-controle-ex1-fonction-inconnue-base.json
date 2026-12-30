@@ -1,0 +1,103 @@
+{
+  "title": "🏛️ Bac 2025 contrôle · Exercice 1 ⭐⭐ : Analyser la fonction Inconnue",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Soit l'algorithme de la fonction Inconnue :\n```\nFonction Inconnue (N, B : Entier)\n              : Chaine de caractères\nDEBUT\n    Si N=0 Alors\n        Retourner \"0\"\n    Sinon\n        CH ← \"\"\n        Répéter\n            K ← N Mod B + 48\n              + ((N Mod B) Div 10) * 7\n            CH ← Chr (K) + CH\n            N ← N Div B\n        Jusqu'à N = 0\n        Retourner CH\n    FinSi\nFIN\n```\nChr(65) retourne « A », Chr(97) retourne « a » et Chr(48) retourne « 0 ».\nQuel est le résultat de l'appel Inconnue(5, 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "100"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "101"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "5 Mod 2 = 1, K = 49 : « 1 » ; N = 2. Puis K = 48 : « 01 » ; N = 1. Puis K = 49 : « 101 » ✓ ; N = 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit l'algorithme de la fonction Inconnue :\n```\nFonction Inconnue (N, B : Entier)\n              : Chaine de caractères\nDEBUT\n    Si N=0 Alors\n        Retourner \"0\"\n    Sinon\n        CH ← \"\"\n        Répéter\n            K ← N Mod B + 48\n              + ((N Mod B) Div 10) * 7\n            CH ← Chr (K) + CH\n            N ← N Div B\n        Jusqu'à N = 0\n        Retourner CH\n    FinSi\nFIN\n```\nChr(65) retourne « A », Chr(97) retourne « a » et Chr(48) retourne « 0 ».\nQuel est le résultat de l'appel Inconnue(31, 16) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1F"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "F1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "31 Mod 16 = 15 : K = 15 + 48 + 7 = 70, soit « F » ; N = 1. Puis K = 49, soit « 1 », placé devant : « 1F » ✓. « F1 » place les caractères à l'envers. « 31 » recopie N.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit l'algorithme de la fonction Inconnue :\n```\nFonction Inconnue (N, B : Entier)\n              : Chaine de caractères\nDEBUT\n    Si N=0 Alors\n        Retourner \"0\"\n    Sinon\n        CH ← \"\"\n        Répéter\n            K ← N Mod B + 48\n              + ((N Mod B) Div 10) * 7\n            CH ← Chr (K) + CH\n            N ← N Div B\n        Jusqu'à N = 0\n        Retourner CH\n    FinSi\nFIN\n```\nChr(65) retourne « A », Chr(97) retourne « a » et Chr(48) retourne « 0 ».\nÀ un tour de la boucle, N Mod B vaut 11. Quelle valeur reçoit K ?",
+      "answerKey": {
+        "value": 66
+      },
+      "explanation": "K = 11 + 48 + (11 Div 10) × 7 = 11 + 48 + 7 = 66 ✓, le code de « B ». Le terme en 7 saute les signes placés entre « 9 » et « A ».",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit l'algorithme de la fonction Inconnue :\n```\nFonction Inconnue (N, B : Entier)\n              : Chaine de caractères\nDEBUT\n    Si N=0 Alors\n        Retourner \"0\"\n    Sinon\n        CH ← \"\"\n        Répéter\n            K ← N Mod B + 48\n              + ((N Mod B) Div 10) * 7\n            CH ← Chr (K) + CH\n            N ← N Div B\n        Jusqu'à N = 0\n        Retourner CH\n    FinSi\nFIN\n```\nChr(65) retourne « A », Chr(97) retourne « a » et Chr(48) retourne « 0 ».\nQue permet de faire la fonction Inconnue ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Convertir un nombre hexadécimal en décimal"
+        },
+        {
+          "id": "b",
+          "text": "Convertir un nombre décimal vers une base donnée"
+        },
+        {
+          "id": "c",
+          "text": "Convertir un nombre d'une base donnée vers la base 10"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "N est un entier décimal. La fonction le divise par B jusqu'à 0 et assemble les restes : elle écrit N dans la base B ✓. Elle ne multiplie aucun chiffre par une puissance de B : elle ne va pas vers la base 10.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit l'algorithme de la fonction Inconnue :\n```\nFonction Inconnue (N, B : Entier)\n              : Chaine de caractères\nDEBUT\n    Si N=0 Alors\n        Retourner \"0\"\n    Sinon\n        CH ← \"\"\n        Répéter\n            K ← N Mod B + 48\n              + ((N Mod B) Div 10) * 7\n            CH ← Chr (K) + CH\n            N ← N Div B\n        Jusqu'à N = 0\n        Retourner CH\n    FinSi\nFIN\n```\nChr(65) retourne « A », Chr(97) retourne « a » et Chr(48) retourne « 0 ».\nOn écrit une version récursive :\n```\nFonction Inconnue (N, B : Entier)\n              : Chaine de caractères\nDEBUT\n    K ← N Mod B + 48\n      + ((N Mod B) Div 10) * 7\n    Si N < B Alors\n        Retourner Chr (K)\n    Sinon\n        Retourner ………\n    FinSi\nFIN\n```\nQuelle expression faut-il écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inconnue (N Div B, B) + Chr (K)"
+        },
+        {
+          "id": "b",
+          "text": "Chr (K) + Inconnue (N Div B, B)"
+        },
+        {
+          "id": "c",
+          "text": "Inconnue (N Mod B, B) + Chr (K)"
+        },
+        {
+          "id": "d",
+          "text": "Inconnue (N Div B, B)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chr (K) est le chiffre de droite. Il se place après l'écriture du quotient N Div B ✓. L'ordre inverse écrit le nombre à l'envers. N Mod B est le reste déjà traité, pas le quotient. La dernière perd le chiffre de droite.",
+      "difficulty": 3
+    }
+  ]
+}

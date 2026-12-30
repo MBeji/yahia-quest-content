@@ -51,11 +51,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "38 = 7 × 5 + 3 ; 7 = 1 × 5 + 2 ; 1 = 0 × 5 + 1. Chaque reste est ajouté à droite : « 321 » ✓. La bonne écriture, « 123 », demande ch = Convert(n % b) + ch. « 710 » assemble les quotients au lieu des restes.",
+      "explanation": "38 = 7 × 5 + 3 ; 7 = 1 × 5 + 2 ; 1 = 0 × 5 + 1. Chaque reste est ajouté à droite : « 321 » ✓. La bonne écriture, « 123 », demande ch = Convert(n % b) + ch. « 710 » assemble les quotients au lieu des restes. « 38 » est le nombre de départ, non converti.",
       "difficulty": 2
     },
     {
-      "prompt": "Une fonction découpe la chaîne binaire b en groupes de 3 bits, de gauche à droite (la longueur est un multiple de 3). Pour chaque groupe qui commence à l'indice i, un élève écrit :\n```python\nv = 0\nfor j in range(i, i + 3):\n    v = v + int(b[j])\n```\nElle écrit ensuite le chiffre v. Que retourne-t-elle pour b = \"111010\" ?",
+      "prompt": "Une fonction découpe la chaîne binaire b en groupes de 3 bits, de gauche à droite (la longueur est un multiple de 3). Pour chaque groupe qui commence à l'indice i, un élève écrit :\n```python\nv = 0\nfor j in range(i, i + 3):\n    v = v + int(b[j])\n```\nLa fonction ajoute ensuite le chiffre v à la fin du résultat. Que retourne-t-elle pour b = \"111010\" ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le code additionne les bits au lieu de les pondérer : 111 donne 3 et 010 donne 1, d'où « 31 » ✓. Il fallait v = 2 * v + int(b[j]), qui donne « 72 ». 58 est la valeur décimale de 111010 et « 3A » son écriture hexadécimale.",
+      "explanation": "Le code additionne les bits au lieu de les pondérer : 111 donne 3 et 010 donne 1, d'où « 31 » ✓. Il fallait donner aux bits les poids 4, 2 et 1, par exemple avec v = 2 * v + int(b[j]) : 111 donne 7 et 010 donne 2, d'où « 72 ». 58 est la valeur décimale de 111010 et « 3A » son écriture hexadécimale.",
       "difficulty": 2
     },
     {

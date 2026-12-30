@@ -46,31 +46,31 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "5 donne 0101 et A (10) donne 1010 : 01011010. Sans le zéro du début, il reste 1011010, soit 7 bits ✓. La réponse 8 garde ce zéro. La réponse 6 retire aussi le zéro placé entre les deux paquets. La réponse 2 compte les chiffres hexadécimaux, pas les bits.",
+      "explanation": "5 donne 0101 et A (10) donne 1010 : 01011010. Sans le zéro du début, il reste 1011010, soit 7 bits ✓. La réponse 8 garde ce zéro. La réponse 6 compte 3 bits par chiffre, comme pour l'octal. La réponse 2 compte les chiffres hexadécimaux, pas les bits.",
       "difficulty": 1
     },
     {
-      "prompt": "Quel est l'équivalent octal du nombre binaire 100110 ?",
+      "prompt": "Un nombre binaire de 19 bits doit être converti en hexadécimal par groupes de bits. Combien de zéros faut-il ajouter à gauche avant de le découper ?",
       "options": [
         {
           "id": "a",
-          "text": "64"
+          "text": "0"
         },
         {
           "id": "b",
-          "text": "46"
+          "text": "1"
         },
         {
           "id": "c",
-          "text": "38"
+          "text": "2"
         },
         {
           "id": "d",
-          "text": "26"
+          "text": "3"
         }
       ],
       "correctOption": "b",
-      "explanation": "On découpe depuis la droite : 100 puis 110, soit 4 puis 6 : 46 ✓. Le nombre 64 lit les deux groupes dans l'ordre inverse. Le nombre 38 est la valeur décimale de 100110 (32 + 4 + 2). Le nombre 26 vient d'un découpage par 4 bits (0010 puis 0110) : c'est l'écriture hexadécimale, pas l'octale.",
+      "explanation": "L'hexadécimal demande des groupes de 4 bits. 19 = 4 × 4 + 3 : il manque 1 bit pour arriver à 20 ✓. La réponse 2 complète à 21, pour des groupes de 3 (octal). La réponse 3 est le reste de 19 par 4, pas ce qui manque. La réponse 0 laisse un groupe de 3 bits.",
       "difficulty": 1
     },
     {

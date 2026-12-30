@@ -16,27 +16,12 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quelle est l'écriture de 1000 en base 8, obtenue par divisions successives ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "3E8"
-        },
-        {
-          "id": "b",
-          "text": "0571"
-        },
-        {
-          "id": "c",
-          "text": "175"
-        },
-        {
-          "id": "d",
-          "text": "1750"
-        }
-      ],
-      "correctOption": "d",
-      "explanation": "1000 = 125 × 8 + 0, reste 0 ; 125 = 15 × 8 + 5, reste 5 ; 15 = 1 × 8 + 7, reste 7 ; 1 = 0 × 8 + 1, reste 1. Les restes 0, 5, 7, 1 lus à l'envers donnent 1750 ✓. L'écriture 175 oublie le premier reste, 0 : elle vaut 125, c'est-à-dire 1000 ÷ 8. L'écriture 0571 lit les restes dans l'ordre obtenu. L'écriture 3E8 est l'écriture hexadécimale de 1000, obtenue en divisant par 16.",
+      "type": "numeric",
+      "prompt": "L'écriture octale d'un nombre est 5x3, où x désigne un chiffre. Le même nombre s'écrit 17B en hexadécimal. Quelle est la valeur de x ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "1, 7 et B donnent 0001, 0111 et 1011 : le binaire est 101111011. Par groupes de 3 depuis la droite : 101, 111, 011, soit (573)₈, donc x = 7 ✓. Contrôle : 5 × 64 + 7 × 8 + 3 = 379 et 256 + 7 × 16 + 11 = 379.",
       "difficulty": 3
     },
     {

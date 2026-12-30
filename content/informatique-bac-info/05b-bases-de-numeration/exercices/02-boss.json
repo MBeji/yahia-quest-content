@@ -62,27 +62,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une fonction découpe la chaîne binaire b en groupes de 3 bits et donne un chiffre par groupe, de gauche à droite. Avant le découpage, un élève a écrit :\n```python\nwhile len(b) % 3 != 0:\n    b = b + \"0\"\n```\nLe reste de la fonction est juste. Que retourne-t-elle pour b = \"10110\" ?",
+      "prompt": "Vers_Bin(n, k) écrit chaque chiffre de n sur k bits, puis supprime les zéros du début. Grouper(b, k) découpe b en groupes de k bits depuis la droite et donne un chiffre par groupe.\nPour passer de l'octal à l'hexadécimal, un élève écrit :\n```python\ndef F(n):\n    return Grouper(Vers_Bin(n, 4), 4)\n```\nQue retourne F(\"52\") ?",
       "options": [
         {
           "id": "a",
-          "text": "26"
+          "text": "2A"
         },
         {
           "id": "b",
-          "text": "54"
+          "text": "52"
         },
         {
           "id": "c",
-          "text": "16"
+          "text": "122"
         },
         {
           "id": "d",
-          "text": "22"
+          "text": "42"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le zéro est ajouté à droite : b devient 101100. Les groupes 101 et 100 donnent 5 et 4 : « 54 » ✓. Avec le zéro à gauche, 010110 donne « 26 », l'écriture octale correcte. 22 est la valeur décimale de 10110, et 16 son écriture hexadécimale.",
+      "explanation": "Chaque chiffre octal est codé sur 4 bits au lieu de 3 : 0101 puis 0010, soit 1010010. Regroupés par 4, ces bits redonnent 5 et 2 : « 52 » ✓, le nombre de départ. Avec Vers_Bin(n, 3), on obtient 101010, puis « 2A », le bon résultat. « 122 » regroupe 1010010 par 3. 42 est la valeur décimale de (52)₈.",
       "difficulty": 2
     },
     {
@@ -119,27 +119,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "La fonction Conversion(ch, b1, b2) convertit la chaîne ch de la base b1 vers la base b2. Que retourne Conversion(\"4C\", 13, 6) ?",
+      "prompt": "La fonction Conversion(ch, b1, b2) convertit la chaîne ch de la base b1 vers la base b2. Conversion(\"34\", b, 3) retourne \"1011\". Quelle est la base b ?",
       "options": [
         {
           "id": "a",
-          "text": "441"
+          "text": "7"
         },
         {
           "id": "b",
-          "text": "204"
+          "text": "9"
         },
         {
           "id": "c",
-          "text": "144"
+          "text": "10"
         },
         {
           "id": "d",
-          "text": "24"
+          "text": "11"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Vers le décimal : C vaut 12, donc 4 × 13 + 12 = 64. Puis 64 = 10 × 6 + 4, reste 4 ; 10 = 1 × 6 + 4, reste 4 ; 1 = 0 × 6 + 1, reste 1 : les restes 4, 4, 1 lus à l'envers donnent 144 ✓. L'écriture 441 lit les restes dans l'ordre obtenu. L'écriture 204 est celle de 76, valeur de 4C lu en base 16. L'écriture 24 est celle de 16, la somme 4 + 12 des chiffres.",
+      "correctOption": "b",
+      "explanation": "(1011)₃ = 27 + 3 + 1 = 31. Il faut 3 × b + 4 = 31, donc b = 9 ✓. La base 7 compte les rangs de 34 depuis la gauche : 3 + 4 × 7 = 31. La base 11 vient de 1011 lu à l'envers : (1101)₃ = 37 = 3 × 11 + 4. La base 10 lit 34 comme un décimal, or 34 s'écrit 1021 en base 3.",
       "difficulty": 3
     }
   ]

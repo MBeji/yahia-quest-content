@@ -1,0 +1,146 @@
+{
+  "title": "🏛️ Bac 2026 principale · Exercice 3 ⭐⭐⭐ : Somme des chiffres en base b",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Soit N un entier > 10. b est la somme des facteurs premiers distincts de N. N est un nombre fort si la somme, calculée en base 10, des chiffres de son écriture en base b est égale à b. Au-delà de 9, les chiffres sont A (10) à F (15).\nPour N = 7840, quelle est la valeur de b ?",
+      "answerKey": {
+        "value": 14
+      },
+      "explanation": "7840 = 2⁵ × 5 × 7². Les facteurs premiers distincts sont 2, 5 et 7 : b = 2 + 5 + 7 = 14 ✓. Les exposants ne comptent pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit N un entier > 10. b est la somme des facteurs premiers distincts de N. N est un nombre fort si la somme, calculée en base 10, des chiffres de son écriture en base b est égale à b. Au-delà de 9, les chiffres sont A (10) à F (15).\nPour 7840, on a b = 14. Comment s'écrit 7840 en base 14 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2C00"
+        },
+        {
+          "id": "b",
+          "text": "00C2"
+        },
+        {
+          "id": "c",
+          "text": "21200"
+        },
+        {
+          "id": "d",
+          "text": "2B00"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "7840 = 560 × 14 + 0 ; 560 = 40 × 14 + 0 ; 40 = 2 × 14 + 12 (C) ; 2 = 0 × 14 + 2. Du dernier reste au premier : 2C00 ✓. « 00C2 » lit les restes dans l'ordre obtenu. « 21200 » écrit 12 avec deux chiffres. « 2B00 » donne à 12 la lettre B.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit N un entier > 10. b est la somme des facteurs premiers distincts de N. N est un nombre fort si la somme, calculée en base 10, des chiffres de son écriture en base b est égale à b. Au-delà de 9, les chiffres sont A (10) à F (15).\nSomme (x, b) doit retourner la somme des chiffres de l'écriture de x en base b :\n```\ns ← 0\nRépéter\n    s ← s + ………\n    x ← x Div b\nJusqu'à x = 0\nRetourner s\n```\nQue faut-il ajouter à s ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x Mod b"
+        },
+        {
+          "id": "b",
+          "text": "x Div b"
+        },
+        {
+          "id": "c",
+          "text": "x Mod 10"
+        },
+        {
+          "id": "d",
+          "text": "x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque chiffre en base b est un reste de la division par b : x Mod b ✓. La valeur ajoutée est un entier, même pour A à F, et la somme se fait en base 10. x Div b est le quotient. x Mod 10 donne un chiffre de l'écriture décimale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit N un entier > 10. b est la somme des facteurs premiers distincts de N. N est un nombre fort si la somme, calculée en base 10, des chiffres de son écriture en base b est égale à b. Au-delà de 9, les chiffres sont A (10) à F (15).\nNbreFort (N) crée le fichier NF.dat dans le dossier « Travail » du disque D et y range tous les nombres forts de [10..N] dont la somme b des facteurs premiers distincts est ≤ 16 : champs Nbre et Base.\nSommeFacteurs (i) retourne b et Somme (i, b) la somme des chiffres de i en base b. Pour quels i faut-il écrire un enregistrement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(b ≤ 16) Et (Somme (i, b) = b)"
+        },
+        {
+          "id": "b",
+          "text": "(b ≤ 16) Ou (Somme (i, b) = b)"
+        },
+        {
+          "id": "c",
+          "text": "Somme (i, b) = b"
+        },
+        {
+          "id": "d",
+          "text": "(b ≤ 16) Et (Somme (i, 10) = b)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux conditions sont exigées à la fois : b ≤ 16 et i nombre fort ✓. « Ou » garde des nombres qui ne sont pas forts. Sans b ≤ 16, on garde des bases de plus de 16. Somme (i, 10) additionne les chiffres décimaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "NbreFort (N) crée le fichier NF.dat dans le dossier « Travail » du disque D et y range tous les nombres forts de [10..N] dont la somme b des facteurs premiers distincts est ≤ 16 : champs Nbre et Base.\nF est le nom logique du fichier. Quelle instruction le crée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nOuvrir (\"D:\\Travail\\NF.dat\", F, \"wb\")\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nOuvrir (\"D:\\Travail\\NF.dat\", F, \"rb\")\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nOuvrir (\"D:\\Travail\\NF.dat\", F, \"w\")\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nOuvrir (\"NF.dat\", F, \"wb\")\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Un fichier d'enregistrements est un fichier de données : on le crée avec \"wb\", dans le dossier demandé ✓. \"rb\" lit un fichier existant. \"w\" crée un fichier texte. Le dernier chemin oublie le disque D et le dossier « Travail ».",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Soit N un entier > 10. b est la somme des facteurs premiers distincts de N. N est un nombre fort si la somme, calculée en base 10, des chiffres de son écriture en base b est égale à b. Au-delà de 9, les chiffres sont A (10) à F (15).\nLesquels de ces nombres sont des nombres forts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "50"
+        },
+        {
+          "id": "d",
+          "text": "225"
+        },
+        {
+          "id": "e",
+          "text": "560"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "d", "e"]
+      },
+      "explanation": "15 : b = 3 + 5 = 8, 15 = (17)₈, somme 8 ✓. 225 : b = 8, (341)₈, somme 8 ✓. 560 : b = 2 + 5 + 7 = 14, (2C0)₁₄, somme 14 ✓. 18 : b = 5, (33)₅, somme 6. 50 : b = 7, (101)₇, somme 2.",
+      "difficulty": 3
+    }
+  ]
+}
