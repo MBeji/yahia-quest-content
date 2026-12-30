@@ -1,0 +1,208 @@
+{
+  "title": "🏛️ Bac 2026 contrôle · Chimie ex. 1 ⭐⭐⭐ : le rapport [AH]/[A⁻] au fil d'un dosage",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), on dose V_A = 12 mL d'une solution (S_A) d'un monoacide AH (C_A) par la soude (C_B). On note r = [AH]/[A⁻].\n\n| V_B (mL) | 0 | 4 | 8 | 12 |\n|---|---|---|---|---|\n| pH | 3,1 | 4,3 | 4,8 | 5,3 |\n| r | 50,1 | 3,16 | 1,00 | 0,316 |\n\nQue montre le tableau sur AH, et quelle équation en découle avec l'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH < 7 à V_B = 0 : AH fort, AH + H₂O → A⁻ + H₃O⁺",
+          "misconceptionTag": "phys.acba.faible-pris-pour-totalement-ionise"
+        },
+        {
+          "id": "b",
+          "text": "r ≠ 0 à V_B = 0 : AH faible, AH + H₂O ⇄ A⁻ + H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "r ≠ 0 à V_B = 0 : AH fort, AH + H₂O → A⁻ + H₃O⁺"
+        },
+        {
+          "id": "d",
+          "text": "r = 1 à V_B = 8 mL : AH faible, AH + OH⁻ ⇄ A⁻ + H₂O"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avant tout ajout, r = 50,1 : la solution contient encore beaucoup de molécules AH.\nSa réaction avec l'eau est limitée : AH + H₂O ⇄ A⁻ + H₃O⁺.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "AH est un monoacide de concentration C_A et de pH_A ; les ions de l'eau sont négligés. Ordonner les étapes qui montrent que C_A = (r + 1)·10^(−pH_A).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Or [A⁻] = [H₃O⁺], donc C_A = (r + 1)·[H₃O⁺]"
+        },
+        {
+          "id": "b",
+          "text": "La conservation donne alors C_A = [AH] + [A⁻] = (r + 1)·[A⁻]"
+        },
+        {
+          "id": "c",
+          "text": "On remplace [H₃O⁺] : C_A = (r + 1)·10^(−pH_A)"
+        },
+        {
+          "id": "d",
+          "text": "Par définition, r = [AH]/[A⁻], donc [AH] = r·[A⁻]"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "[AH] = r·[A⁻], puis C_A = [AH] + [A⁻] = (r + 1)·[A⁻].\nLa solution est électriquement neutre : [A⁻] ≈ [H₃O⁺] = 10^(−pH_A).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), on dose V_A = 12 mL d'une solution (S_A) d'un monoacide AH (C_A) par la soude (C_B). On note r = [AH]/[A⁻].\n\n| V_B (mL) | 0 | 4 | 8 | 12 |\n|---|---|---|---|---|\n| pH | 3,1 | 4,3 | 4,8 | 5,3 |\n| r | 50,1 | 3,16 | 1,00 | 0,316 |\n\nAvec C_A = (r + 1)·10^(−pH_A), calculer C_A, en 10⁻² mol·L⁻¹ (au dixième).",
+      "answerKey": {
+        "value": 4.1,
+        "tolerance": 0.1,
+        "unit": "×10⁻² mol·L⁻¹"
+      },
+      "explanation": "À V_B = 0 : r = 50,1 et pH_A = 3,1.\nC_A = 51,1 × 10^(−3,1) ≈ 4,1·10⁻² mol·L⁻¹",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un couple AH/A⁻ de constante Kₐ, on pose r = [AH]/[A⁻]. Quelle démonstration établit pKₐ = pH + log r ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kₐ = [H₃O⁺]/r, donc −log Kₐ = pH + log r"
+        },
+        {
+          "id": "b",
+          "text": "Kₐ = [H₃O⁺]·r, donc −log Kₐ = pH − log r",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Kₐ = r/[H₃O⁺], donc −log Kₐ = pH + log r"
+        },
+        {
+          "id": "d",
+          "text": "Kₐ = [H₃O⁺] + r, donc −log Kₐ = pH + log r"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Kₐ = [H₃O⁺][A⁻]/[AH] = [H₃O⁺]/r\n−log Kₐ = −log [H₃O⁺] + log r\npKₐ = pH + log r",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), on dose V_A = 12 mL d'une solution (S_A) d'un monoacide AH (C_A) par la soude (C_B). On note r = [AH]/[A⁻].\n\n| V_B (mL) | 0 | 4 | 8 | 12 |\n|---|---|---|---|---|\n| pH | 3,1 | 4,3 | 4,8 | 5,3 |\n| r | 50,1 | 3,16 | 1,00 | 0,316 |\n\nAvec pKₐ = pH + log r, déterminer le pKₐ du couple et le volume V_BE à l'équivalence.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pKₐ = 4,8 et V_BE = 8 mL"
+        },
+        {
+          "id": "b",
+          "text": "pKₐ = 5,3 et V_BE = 12 mL"
+        },
+        {
+          "id": "c",
+          "text": "pKₐ = 4,8 et V_BE = 16 mL"
+        },
+        {
+          "id": "d",
+          "text": "pKₐ = 3,1 et V_BE = 16 mL"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "r = 1 à V_B = 8 mL : pKₐ = pH = 4,8.\n[AH] = [A⁻] : c'est la demi-équivalence, V_BE = 2 × 8 = 16 mL.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), on dose V_A = 12 mL d'une solution (S_A) d'un monoacide AH (C_A) par la soude (C_B). On note r = [AH]/[A⁻].\n\n| V_B (mL) | 0 | 4 | 8 | 12 |\n|---|---|---|---|---|\n| pH | 3,1 | 4,3 | 4,8 | 5,3 |\n| r | 50,1 | 3,16 | 1,00 | 0,316 |\n\nEn déduire la concentration C_B de la soude, en 10⁻² mol·L⁻¹ (au dixième).",
+      "answerKey": {
+        "value": 3.0,
+        "tolerance": 0.1,
+        "unit": "×10⁻² mol·L⁻¹"
+      },
+      "explanation": "C_A = 51,1 × 10^(−3,1) ≈ 4,06·10⁻² mol·L⁻¹\nr = 1 à 8 mL, donc V_BE = 16 mL.\nC_B = C_A·V_A/V_BE ≈ 4,06·10⁻² × 12/16 ≈ 3,0·10⁻² mol·L⁻¹",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un monoacide faible AH (couple AH/A⁻, constante Kₐ) est dosé par la soude à 25 °C, avec pKₐ inférieur à 10. Cocher ce qui figure dans la preuve que la réaction du dosage est totale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'équation du dosage : AH + OH⁻ → A⁻ + H₂O"
+        },
+        {
+          "id": "b",
+          "text": "Sa constante : K = Kₐ/Kₑ = 10^(pKₑ − pKₐ)"
+        },
+        {
+          "id": "c",
+          "text": "Sa constante : K = Kₑ/Kₐ = 10^(pKₐ − pKₑ)"
+        },
+        {
+          "id": "d",
+          "text": "La comparaison : pKₑ − pKₐ > 4, donc K > 10⁴"
+        },
+        {
+          "id": "e",
+          "text": "La comparaison : K < 1, donc tout l'acide réagit"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "AH + OH⁻ → A⁻ + H₂O\nK = [A⁻]/([AH][OH⁻]) = Kₐ/Kₑ = 10^(pKₑ − pKₐ)\nAvec pKₑ = 14 et pKₐ < 10, K > 10⁴ : la réaction est totale.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le dosage d'un acide faible AH par la soude est une réaction totale. D'où vient la très faible quantité de AH présente à l'équivalence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De la réaction limitée de A⁻ avec l'eau : A⁻ + H₂O ⇄ AH + OH⁻"
+        },
+        {
+          "id": "b",
+          "text": "De AH qui n'a pas encore été dosé, car l'équivalence n'est pas atteinte"
+        },
+        {
+          "id": "c",
+          "text": "De l'ionisation propre de l'eau : 2 H₂O ⇄ H₃O⁺ + OH⁻"
+        },
+        {
+          "id": "d",
+          "text": "De la réaction totale de A⁻ avec les ions Na⁺ de la soude"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À l'équivalence, la solution contient A⁻, base faible. Elle réagit un peu avec l'eau et reforme AH :\nA⁻ + H₂O ⇄ AH + OH⁻",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), on dose V_A = 12 mL d'une solution (S_A) d'un monoacide AH (C_A) par la soude (C_B). On note r = [AH]/[A⁻].\n\n| V_B (mL) | 0 | 4 | 8 | 12 |\n|---|---|---|---|---|\n| pH | 3,1 | 4,3 | 4,8 | 5,3 |\n| r | 50,1 | 3,16 | 1,00 | 0,316 |\n\nDéterminer la valeur de r dans la solution obtenue à l'équivalence, en 10⁻⁴ (au dixième).",
+      "answerKey": {
+        "value": 1.9,
+        "tolerance": 0.15,
+        "unit": "×10⁻⁴"
+      },
+      "explanation": "pKₐ = 4,8, V_BE = 16 mL et [A⁻] = C_A × 12/28 ≈ 1,74·10⁻² mol·L⁻¹.\n[AH] = [OH⁻], d'où r² = Kₑ/(Kₐ·[A⁻])\nr ≈ 1,9·10⁻⁴",
+      "difficulty": 3
+    }
+  ]
+}

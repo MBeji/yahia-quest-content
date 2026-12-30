@@ -1,0 +1,247 @@
+{
+  "title": "🏛️ Bac 2022 principale · Chimie ex. 1 ⭐⭐⭐ : deux monoacides comparés par leurs dosages",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "On considère la réaction avec l'eau d'un monoacide faible AH en solution. Cocher toutes les affirmations exactes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est totale : il ne reste aucune molécule AH"
+        },
+        {
+          "id": "b",
+          "text": "Son équation est AH + H₂O ⇄ A⁻ + H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "Elle met en jeu les couples AH/A⁻ et H₃O⁺/H₂O"
+        },
+        {
+          "id": "d",
+          "text": "Son équation est A⁻ + H₂O ⇄ AH + OH⁻"
+        },
+        {
+          "id": "e",
+          "text": "L'eau y joue le rôle d'un acide"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "AH faible cède un proton à l'eau, de façon limitée : AH + H₂O ⇄ A⁻ + H₃O⁺.\nL'eau capte le proton : elle joue le rôle de base, dans le couple H₃O⁺/H₂O.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "AH est un monoacide faible, faiblement ionisé, de concentration C_a et de taux d'avancement final τ_f. Ordonner les étapes qui montrent que pH = log(τ_f/Kₐ).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avec [A⁻] = τ_f·C_a et [AH] ≈ C_a : Kₐ = [H₃O⁺]·τ_f"
+        },
+        {
+          "id": "b",
+          "text": "Par définition, Kₐ = [H₃O⁺][A⁻]/[AH] à l'équilibre"
+        },
+        {
+          "id": "c",
+          "text": "En prenant −log : pH = −log(Kₐ/τ_f) = log(τ_f/Kₐ)"
+        },
+        {
+          "id": "d",
+          "text": "On en tire [H₃O⁺] = Kₐ/τ_f"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "a",
+          "d",
+          "c"
+        ]
+      },
+      "explanation": "Kₐ = [H₃O⁺][A⁻]/[AH] ; AH faiblement ionisé : [AH] ≈ C_a et [A⁻] = τ_f·C_a.\nDonc Kₐ = [H₃O⁺]·τ_f, puis pH = log(τ_f/Kₐ).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on dose séparément V_a = 10 mL de (S₁) (monoacide A₁H, C_a1) et de (S₂) (monoacide A₂H, C_a2) par la même solution de NaOH (C_b) :\n\n| état | V_b (mL) | pH avec (S₁) | pH avec (S₂) |\n|---|---|---|---|\n| initial | 0 | 2,4 | 2,9 |\n| demi-équivalence | 10 | 3,8 | 4,8 |\n| équivalence | 20 | 8,2 | 8,7 |\n\nPourquoi A₁H et A₂H sont-ils tous les deux faibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pH initial est inférieur à 7 dans les deux cas"
+        },
+        {
+          "id": "b",
+          "text": "Le pH à l'équivalence est supérieur à 7 dans les deux dosages"
+        },
+        {
+          "id": "c",
+          "text": "Le volume de soude à l'équivalence est le même dans les deux cas"
+        },
+        {
+          "id": "d",
+          "text": "Le pH augmente quand on verse la soude dans les deux cas"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un acide fort dosé par la soude donne pH_E = 7 à 25 °C.\nIci pH_E = 8,2 et 8,7, supérieurs à 7 : la base conjuguée formée est faible, donc l'acide aussi.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on dose séparément V_a = 10 mL de (S₁) (monoacide A₁H, C_a1) et de (S₂) (monoacide A₂H, C_a2) par la même solution de NaOH (C_b) :\n\n| état | V_b (mL) | pH avec (S₁) | pH avec (S₂) |\n|---|---|---|---|\n| initial | 0 | 2,4 | 2,9 |\n| demi-équivalence | 10 | 3,8 | 4,8 |\n| équivalence | 20 | 8,2 | 8,7 |\n\nPourquoi a-t-on C_a1 = C_a2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mêmes V_a, C_b et V_bE, avec C_a·V_a = C_b·V_bE"
+        },
+        {
+          "id": "b",
+          "text": "Même pH à l'équivalence, avec C_a = 10^(−pH_E)"
+        },
+        {
+          "id": "c",
+          "text": "Mêmes V_a et C_b : le pH initial ne dépend que de C_a",
+          "misconceptionTag": "phys.ab.formule-acide-pour-base"
+        },
+        {
+          "id": "d",
+          "text": "Même volume de demi-équivalence, donc même pKₐ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les deux dosages ont V_bE = 20 mL, avec la même soude et le même V_a.\nC_a1·V_a = C_b·V_bE = C_a2·V_a, donc C_a1 = C_a2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on dose séparément V_a = 10 mL de (S₁) (monoacide A₁H, C_a1) et de (S₂) (monoacide A₂H, C_a2) par la même solution de NaOH (C_b) :\n\n| état | V_b (mL) | pH avec (S₁) | pH avec (S₂) |\n|---|---|---|---|\n| initial | 0 | 2,4 | 2,9 |\n| demi-équivalence | 10 | 3,8 | 4,8 |\n| équivalence | 20 | 8,2 | 8,7 |\n\nQuelles sont les valeurs de pKₐ1 et pKₐ2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8,2 et 8,7, lues à l'équivalence",
+          "misconceptionTag": "phys.ab.pka-lu-equivalence"
+        },
+        {
+          "id": "b",
+          "text": "2,4 et 2,9, lues à l'état initial"
+        },
+        {
+          "id": "c",
+          "text": "3,8 et 4,8, lues à la demi-équivalence"
+        },
+        {
+          "id": "d",
+          "text": "4,8 et 3,8, lues à la demi-équivalence"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À la demi-équivalence, [AH] = [A⁻], donc pH = pKₐ.\npKₐ1 = 3,8 (A₁H) et pKₐ2 = 4,8 (A₂H).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on dose séparément V_a = 10 mL de (S₁) (monoacide A₁H, C_a1) et de (S₂) (monoacide A₂H, C_a2) par la même solution de NaOH (C_b) :\n\n| état | V_b (mL) | pH avec (S₁) | pH avec (S₂) |\n|---|---|---|---|\n| initial | 0 | 2,4 | 2,9 |\n| demi-équivalence | 10 | 3,8 | 4,8 |\n| équivalence | 20 | 8,2 | 8,7 |\n\nComparer les forces des deux acides.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₂H est plus fort : son pKₐ est plus grand",
+          "misconceptionTag": "phys.ab.grand-pka-acide-fort"
+        },
+        {
+          "id": "b",
+          "text": "A₁H est plus fort : son pKₐ est plus petit"
+        },
+        {
+          "id": "c",
+          "text": "A₂H est plus fort : son pH à l'équivalence est plus élevé"
+        },
+        {
+          "id": "d",
+          "text": "Ils sont de même force : leurs concentrations sont égales"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Plus le pKₐ est petit, plus l'acide est fort.\npKₐ1 < pKₐ2 : A₁H est plus fort que A₂H.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, on dose séparément V_a = 10 mL de (S₁) (monoacide A₁H, C_a1) et de (S₂) (monoacide A₂H, C_a2) par la même solution de NaOH (C_b) :\n\n| état | V_b (mL) | pH avec (S₁) | pH avec (S₂) |\n|---|---|---|---|\n| initial | 0 | 2,4 | 2,9 |\n| demi-équivalence | 10 | 3,8 | 4,8 |\n| équivalence | 20 | 8,2 | 8,7 |\n\nLes acides sont faiblement ionisés. Déterminer les taux d'avancement finaux τ_f1 dans (S₁) et τ_f2 dans (S₂).",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f1 ≈ 4,0·10⁻² et τ_f2 ≈ 1,3·10⁻²"
+        },
+        {
+          "id": "b",
+          "text": "τ_f1 ≈ 1,3·10⁻² et τ_f2 ≈ 4,0·10⁻²"
+        },
+        {
+          "id": "c",
+          "text": "τ_f1 ≈ 6,3·10⁻⁷ et τ_f2 ≈ 2,0·10⁻⁸"
+        },
+        {
+          "id": "d",
+          "text": "τ_f1 ≈ 25 et τ_f2 ≈ 79"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "pH = log(τ_f/Kₐ) donne τ_f = 10^(pH − pKₐ).\nτ_f1 = 10^(2,4 − 3,8) ≈ 4,0·10⁻²\nτ_f2 = 10^(2,9 − 4,8) ≈ 1,3·10⁻²",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A₁H et A₂H sont dans des solutions de même concentration, avec les taux d'avancement finaux τ_f1 et τ_f2. Quel résultat confirme que A₁H est le plus fort ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f1 < τ_f2 : à concentration égale, A₁H réagit moins avec l'eau"
+        },
+        {
+          "id": "b",
+          "text": "τ_f1 < 1 : la réaction de A₁H avec l'eau est limitée"
+        },
+        {
+          "id": "c",
+          "text": "τ_f2 ≤ 0,05 : A₂H est faiblement ionisé dans (S₂)"
+        },
+        {
+          "id": "d",
+          "text": "τ_f1 > τ_f2 : à concentration égale, A₁H réagit davantage"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À concentration égale, l'acide le plus fort est celui qui réagit le plus avec l'eau, donc de plus grand τ_f.\nOn trouve τ_f1 > τ_f2 : A₁H est plus fort.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, on dose séparément V_a = 10 mL de (S₁) (monoacide A₁H, C_a1) et de (S₂) (monoacide A₂H, C_a2) par la même solution de NaOH (C_b) :\n\n| état | V_b (mL) | pH avec (S₁) | pH avec (S₂) |\n|---|---|---|---|\n| initial | 0 | 2,4 | 2,9 |\n| demi-équivalence | 10 | 3,8 | 4,8 |\n| équivalence | 20 | 8,2 | 8,7 |\n\nDéterminer C_a1, puis C_b.",
+      "options": [
+        {
+          "id": "a",
+          "text": "C_a1 = 0,10 mol·L⁻¹ et C_b = 0,20 mol·L⁻¹"
+        },
+        {
+          "id": "b",
+          "text": "C_a1 = 0,050 mol·L⁻¹ et C_b = 0,10 mol·L⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "C_a1 = 4,0·10⁻³ mol·L⁻¹ et C_b = 2,0·10⁻³ mol·L⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "C_a1 = 0,10 mol·L⁻¹ et C_b = 0,050 mol·L⁻¹"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "τ_f1 = 10^(2,4 − 3,8) ≈ 0,040\nC_a1 = [H₃O⁺]/τ_f1 = 10^(−2,4)/0,040 ≈ 0,10 mol·L⁻¹\nC_b = C_a1·V_a/V_bE = 0,10 × 10/20 = 0,050 mol·L⁻¹",
+      "difficulty": 3
+    }
+  ]
+}

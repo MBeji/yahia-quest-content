@@ -1,0 +1,133 @@
+{
+  "title": "🏛️ Bac 2020 contrôle · Chimie ex. 2 ⭐⭐⭐ : τ_f, dilution et dosage d'un acide faible",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "À 25 °C, solution (S) d'un monoacide faible AH (concentration C_a), faiblement ionisé, avec pH = ½(pKₐ − log C_a). On note τ_f le taux d'avancement final. Ordonner les étapes qui établissent pH = pKₐ + log τ_f.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On remplace : pH = ½(pKₐ − log [H₃O⁺] + log τ_f)"
+        },
+        {
+          "id": "b",
+          "text": "Comme −log [H₃O⁺] = pH : pH = ½(pKₐ + pH + log τ_f)"
+        },
+        {
+          "id": "c",
+          "text": "On isole : 2 pH − pH = pKₐ + log τ_f"
+        },
+        {
+          "id": "d",
+          "text": "τ_f = [H₃O⁺]/C_a, donc C_a = [H₃O⁺]/τ_f"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "τ_f = [H₃O⁺]/C_a donne log C_a = log [H₃O⁺] − log τ_f.\npH = ½(pKₐ − log C_a) = ½(pKₐ + pH + log τ_f)\nD'où pH = pKₐ + log τ_f.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C, solution (S) d'un monoacide faible AH (concentration C_a), faiblement ionisé, avec pH = ½(pKₐ − log C_a). On prélève V_p = 10 mL de (S) et on ajoute V_e d'eau : on obtient (S′), où AH reste faiblement ionisé. Sachant que pH = pKₐ + log τ_f, quelle démarche établit log(τ′_f/τ_f) = ½ log((V_p + V_e)/V_p) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "log(τ′_f/τ_f) = pH − pH′ = ½ log(C′_a/C_a), avec C′_a = C_a·V_p/(V_p + V_e)"
+        },
+        {
+          "id": "b",
+          "text": "log(τ′_f/τ_f) = pH′ − pH = ½ log(C_a/C′_a), avec C′_a = C_a·V_p/(V_p + V_e)"
+        },
+        {
+          "id": "c",
+          "text": "log(τ′_f/τ_f) = pH′ − pH = ½ log(C_a/C′_a), avec C′_a = C_a·V_p/V_e"
+        },
+        {
+          "id": "d",
+          "text": "log(τ′_f/τ_f) = pH′ − pH = log(C_a/C′_a), avec C′_a = C_a·V_p/(V_p + V_e)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "pH = pKₐ + log τ_f et pH′ = pKₐ + log τ′_f, d'où log(τ′_f/τ_f) = pH′ − pH.\npH′ − pH = ½(log C_a − log C′_a)\nAvec C′_a = C_a·V_p/(V_p + V_e), on obtient la relation demandée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, solution (S) d'un monoacide faible AH (concentration C_a), faiblement ionisé, avec pH = ½(pKₐ − log C_a). On prélève V_p = 10 mL de (S) et on ajoute V_e d'eau : on obtient (S′), où AH reste faiblement ionisé. On trouve (τ′_f/τ_f)² = 10, avec log(τ′_f/τ_f) = ½ log((V_p + V_e)/V_p). Déterminer V_e, en mL.",
+      "answerKey": {
+        "value": 90,
+        "tolerance": 1,
+        "unit": "mL"
+      },
+      "explanation": "La relation donne (τ′_f/τ_f)² = (V_p + V_e)/V_p.\n(10 + V_e)/10 = 10\nV_e = 90 mL",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dosage de 10 mL de (S) par NaOH à 0,1 mol·L⁻¹, à 25 °C (AH faiblement ionisé) :\n\n| état | V_b (mL) | pH |\n|---|---|---|\n| demi-équivalence | 5 | 4,8 |\n| équivalence | 10 | 8,7 |\n\nDéterminer la concentration C_a de (S), en mol·L⁻¹ (au centième).",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.003,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "À l'équivalence : C_a·V₀ = C_b·V_bE\nC_a = 0,1 × 10/10 = 0,10 mol·L⁻¹",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dosage de 10 mL de (S) par NaOH à 0,1 mol·L⁻¹, à 25 °C (AH faiblement ionisé) :\n\n| état | V_b (mL) | pH |\n|---|---|---|\n| demi-équivalence | 5 | 4,8 |\n| équivalence | 10 | 8,7 |\n\nQue vaut le pKₐ du couple AH/A⁻, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8,7 : à l'équivalence, AH est entièrement transformé en A⁻",
+          "misconceptionTag": "phys.ab.pka-lu-equivalence"
+        },
+        {
+          "id": "b",
+          "text": "4,8 : à la demi-équivalence, [AH] = [A⁻]"
+        },
+        {
+          "id": "c",
+          "text": "9,2 : c'est pKₑ − 4,8, car A⁻ est la base conjuguée"
+        },
+        {
+          "id": "d",
+          "text": "7,0 : AH et NaOH se sont neutralisés"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À la demi-équivalence, la moitié de AH est devenue A⁻ : [AH] = [A⁻].\npH = pKₐ + log([A⁻]/[AH]) = pKₐ\nDonc pKₐ = 4,8.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dosage de 10 mL de (S) par NaOH à 0,1 mol·L⁻¹, à 25 °C (AH faiblement ionisé) :\n\n| état | V_b (mL) | pH |\n|---|---|---|\n| demi-équivalence | 5 | 4,8 |\n| équivalence | 10 | 8,7 |\n\nDéduire le pH de la solution (S), au dixième.",
+      "answerKey": {
+        "value": 2.9,
+        "tolerance": 0.05
+      },
+      "explanation": "pKₐ = 4,8 (demi-équivalence) et C_a = 0,1 mol·L⁻¹ (équivalence).\npH = ½(pKₐ − log C_a) = ½(4,8 + 1) = 2,9",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dosage de 10 mL de (S) par NaOH à 0,1 mol·L⁻¹, à 25 °C (AH faiblement ionisé) :\n\n| état | V_b (mL) | pH |\n|---|---|---|\n| demi-équivalence | 5 | 4,8 |\n| équivalence | 10 | 8,7 |\n\nOn dilue un prélèvement de (S) avec de l'eau : on obtient (S′), de taux τ′_f tel que (τ′_f/τ_f)² = 10. Déterminer le pH′ de (S′), au dixième.",
+      "answerKey": {
+        "value": 3.4,
+        "tolerance": 0.05
+      },
+      "explanation": "pH = ½(4,8 − log 0,1) = 2,9\npH′ − pH = log(τ′_f/τ_f) = ½ log 10 = 0,5\npH′ = 3,4 (la solution diluée est dix fois moins concentrée).",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "title": "🏛️ Bac 2023 contrôle · Chimie ex. 2 ⭐⭐⭐ : un même dosage, avec et sans eau ajoutée",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), solution (S_A) d'un monoacide faible AH de concentration C, faiblement ionisé, et soude (S_B) de même concentration C. Expérience 1 : on dose 12 mL de (S_A). Expérience 2 : on ajoute d'abord V_e d'eau à 12 mL de (S_A), puis on dose.\n\n| V_B (mL) | 0 | 6 | 12 | 20 |\n|---|---|---|---|---|\n| expérience 1, pH | 2,90 | 4,80 | 8,75 | 12,40 |\n| expérience 2, pH | 3,25 | 4,80 | 8,51 | 12,00 |\n\nPourquoi l'équivalence est-elle atteinte pour V_BE = 12 mL dans les deux expériences ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'eau ajoutée ne change pas la concentration de AH dans le bécher versé"
+        },
+        {
+          "id": "b",
+          "text": "L'eau ne change pas la quantité de AH et les concentrations sont égales"
+        },
+        {
+          "id": "c",
+          "text": "Le pH à 12 mL est le même dans les deux expériences"
+        },
+        {
+          "id": "d",
+          "text": "Le volume total du mélange est le même dans les deux expériences"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À l'équivalence : n(AH) = C_b·V_BE. Ici n(AH) = C × 12 mL et C_b = C.\nDonc V_BE = 12 mL ; l'eau ajoutée n'apporte ni n'enlève d'acide.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), solution (S_A) d'un monoacide faible AH de concentration C, faiblement ionisé, et soude (S_B) de même concentration C. Expérience 1 : on dose 12 mL de (S_A). Expérience 2 : on ajoute d'abord V_e d'eau à 12 mL de (S_A), puis on dose.\n\n| V_B (mL) | 0 | 6 | 12 | 20 |\n|---|---|---|---|---|\n| expérience 1, pH | 2,90 | 4,80 | 8,75 | 12,40 |\n| expérience 2, pH | 3,25 | 4,80 | 8,51 | 12,00 |\n\nDéterminer le pKₐ du couple AH/A⁻, au dixième.",
+      "answerKey": {
+        "value": 4.8,
+        "tolerance": 0.05
+      },
+      "explanation": "V_B = 6 mL = V_BE/2 : demi-équivalence, [AH] = [A⁻].\npKₐ = pH = 4,8",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), solution (S_A) d'un monoacide faible AH de concentration C, faiblement ionisé, et soude (S_B) de même concentration C. Expérience 1 : on dose 12 mL de (S_A). Expérience 2 : on ajoute d'abord V_e d'eau à 12 mL de (S_A), puis on dose.\n\n| V_B (mL) | 0 | 6 | 12 | 20 |\n|---|---|---|---|---|\n| expérience 1, pH | 2,90 | 4,80 | 8,75 | 12,40 |\n| expérience 2, pH | 3,25 | 4,80 | 8,51 | 12,00 |\n\nDéterminer la concentration C, en mol·L⁻¹ (au centième).",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.005,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "pH(S_A) = ½(pKₐ − log C), avec pKₐ = 4,8 (V_B = 6 mL).\nC = 10^(pKₐ − 2pH) = 10^(4,8 − 5,8) = 0,10 mol·L⁻¹",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un monoacide faible AH (couple AH/A⁻) est dosé par la soude à 25 °C. Quelle est l'équation de dosage et pourquoi la réaction est-elle totale ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AH + OH⁻ → A⁻ + H₂O, car K = 10^(pKₑ − pKₐ) > 10⁴"
+        },
+        {
+          "id": "b",
+          "text": "AH + OH⁻ → A⁻ + H₂O, car K = 10^(−pKₐ) < 1"
+        },
+        {
+          "id": "c",
+          "text": "A⁻ + H₂O → AH + OH⁻, car K = 10^(pKₑ − pKₐ) > 10⁴"
+        },
+        {
+          "id": "d",
+          "text": "AH + H₂O → A⁻ + H₃O⁺, car K = 10^(−pKₐ) < 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AH + OH⁻ → A⁻ + H₂O\nK = [A⁻]/([AH][OH⁻]) = Kₐ/Kₑ = 10^(pKₑ − pKₐ)\nAvec pKₐ = 4,8, K ≈ 1,6·10⁹ > 10⁴ : réaction totale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), solution (S_A) d'un monoacide faible AH de concentration C, faiblement ionisé, et soude (S_B) de même concentration C. Expérience 1 : on dose 12 mL de (S_A). Expérience 2 : on ajoute d'abord V_e d'eau à 12 mL de (S_A), puis on dose.\n\n| V_B (mL) | 0 | 6 | 12 | 20 |\n|---|---|---|---|---|\n| expérience 1, pH | 2,90 | 4,80 | 8,75 | 12,40 |\n| expérience 2, pH | 3,25 | 4,80 | 8,51 | 12,00 |\n\nComment nomme-t-on la solution obtenue dans l'expérience 1 pour V_B = 6 mL ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une solution neutre"
+        },
+        {
+          "id": "b",
+          "text": "Une solution équivalente"
+        },
+        {
+          "id": "c",
+          "text": "Une solution tampon"
+        },
+        {
+          "id": "d",
+          "text": "Une solution saturée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour V_B = 6 mL, la solution contient autant de AH que de A⁻ : c'est une solution tampon.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), solution (S_A) d'un monoacide faible AH de concentration C, faiblement ionisé, et soude (S_B) de même concentration C. Expérience 1 : on dose 12 mL de (S_A). Expérience 2 : on ajoute d'abord V_e d'eau à 12 mL de (S_A), puis on dose.\n\n| V_B (mL) | 0 | 6 | 12 | 20 |\n|---|---|---|---|---|\n| expérience 1, pH | 2,90 | 4,80 | 8,75 | 12,40 |\n| expérience 2, pH | 3,25 | 4,80 | 8,51 | 12,00 |\n\nD'après les deux expériences, quelle propriété de la solution obtenue pour V_B = 6 mL est mise en évidence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son pH reste égal à 7 quelle que soit sa dilution"
+        },
+        {
+          "id": "b",
+          "text": "Elle ne contient aucun ion H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "Son pH ne varie pratiquement pas par dilution"
+        },
+        {
+          "id": "d",
+          "text": "Sa concentration ne varie pas par dilution"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec ou sans eau ajoutée au départ, le pH à V_B = 6 mL vaut 4,80 : le pH d'une solution tampon est peu sensible à la dilution.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), solution (S_A) d'un monoacide faible AH de concentration C, faiblement ionisé, et soude (S_B) de même concentration C. Expérience 1 : on dose 12 mL de (S_A). Expérience 2 : on ajoute d'abord V_e d'eau à 12 mL de (S_A), puis on dose.\n\n| V_B (mL) | 0 | 6 | 12 | 20 |\n|---|---|---|---|---|\n| expérience 1, pH | 2,90 | 4,80 | 8,75 | 12,40 |\n| expérience 2, pH | 3,25 | 4,80 | 8,51 | 12,00 |\n\nPremière méthode : à l'aide des pH relevés pour V_B = 0 (AH reste faiblement ionisé), déterminer V_e, en mL (à l'unité).",
+      "answerKey": {
+        "value": 48,
+        "tolerance": 1.5,
+        "unit": "mL"
+      },
+      "explanation": "C = 10^(4,8 − 5,8) = 0,10 mol·L⁻¹\nC′ = 10^(pKₐ − 2pH′) = 10^(4,8 − 6,5) ≈ 0,020 mol·L⁻¹\nC × 12 = C′ × (12 + V_e), soit V_e ≈ 48 mL",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), solution (S_A) d'un monoacide faible AH de concentration C, faiblement ionisé, et soude (S_B) de même concentration C. Expérience 1 : on dose 12 mL de (S_A). Expérience 2 : on ajoute d'abord V_e d'eau à 12 mL de (S_A), puis on dose.\n\n| V_B (mL) | 0 | 6 | 12 | 20 |\n|---|---|---|---|---|\n| expérience 1, pH | 2,90 | 4,80 | 8,75 | 12,40 |\n| expérience 2, pH | 3,25 | 4,80 | 8,51 | 12,00 |\n\nDeuxième méthode : on exploite le point V_B = 20 mL de l'expérience 2. Quelle relation permet de calculer V_e (volumes en mL) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10⁻² = C × 20/(12 + V_e + 20)"
+        },
+        {
+          "id": "b",
+          "text": "10⁻² = C·(20 − 12)/(12 + V_e)"
+        },
+        {
+          "id": "c",
+          "text": "10⁻¹² = C·(20 − 12)/(12 + V_e + 20)"
+        },
+        {
+          "id": "d",
+          "text": "10⁻² = C·(20 − 12)/(12 + V_e + 20)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Après l'équivalence, la soude en excès fixe le pH : [OH⁻] = 10^(12 − 14) = 10⁻² mol·L⁻¹.\n[OH⁻] = C·(V_B − V_BE)/(V_A + V_e + V_B)\nAvec C = 0,10 : V_e = 48 mL.",
+      "difficulty": 3
+    }
+  ]
+}
