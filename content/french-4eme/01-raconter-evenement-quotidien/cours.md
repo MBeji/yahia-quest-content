@@ -65,8 +65,8 @@ Pour la forme négative, j'encadre le verbe avec **ne … pas** (ou **n'… pas*
 ## 🔤 J'étudie les graphies
 
 - la lettre **z** et la lettre **s** entre deux voyelles font le même son : un **z**èbre, une ro**s**e, la mai**s**on
-- **q**, **k** et **g** peuvent faire le son **k** ou **g** : la **q**ueue, un **k**ilo, une **g**omme, la **g**are
-- les fins de mots : une four**chette**, une pou**belle**, la mai**tresse**, le **verre**
+- **q** et **k** font le son **k** : la **q**ueue, un **k**ilo ; **g** fait le son **g** dans une **g**omme, la **g**are
+- les fins de mots : une four**chette**, une pou**belle**, la maî**tresse**, le **verre**
 - **ien** / **ienne** : un chi**en**, une chi**enne** ; un musici**en**, une musici**enne**
 - **ill** / **eil** : une f**ille**, le sol**eil**, un rév**eil**
 

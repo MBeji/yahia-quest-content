@@ -2,7 +2,7 @@
 
 - **Les sens ne suffisent pas.** Le classement de trois solutions sucrées ne suit ni la masse de soluté ni le volume, et un acide ne se goûte pas : il faut une grandeur mesurable.
 - **Concentration massique : C = m ÷ V** (m en g, V en L, C en **g·L⁻¹**). C'est le rapport de la masse de soluté dissous au volume de solution. Exemple : 7 g d'acide éthanoïque dans 100 cm³ de vinaigre, soit 0,100 L, donnent C = 70 g·L⁻¹.
-- **Concentration molaire : C = n ÷ V** (n en mol, V en L, C en **mol·L⁻¹**). Exemple de la glycémie : 2,79 g/L de glucose, avec M = 180 g·mol⁻¹, donnent n = 2,79 ÷ 180 = 15,48 mmol·L⁻¹. Autre exemple : 1,03 g de saccharose (M = 342) dans 250 mL → n = 3,0 × 10⁻³ mol, puis C = 1,2 × 10⁻² mol·L⁻¹.
+- **Concentration molaire : C = n ÷ V** (n en mol, V en L, C en **mol·L⁻¹**). Exemple de la glycémie : 2,79 g/L de glucose, avec M = 180 g·mol⁻¹, donnent n = 2,79 ÷ 180 = 15,5 mmol·L⁻¹. Autre exemple : 1,03 g de saccharose (M = 342) dans 250 mL → n = 3,0 × 10⁻³ mol, puis C = 1,2 × 10⁻² mol·L⁻¹.
 - **⚠️ Deux unités, une seule solution.** On passe de la concentration massique à la molaire **par la masse molaire**, jamais en changeant de nom. Et le volume se convertit en litres **avant** la division.
 - **Solution saturée.** Une solution dans laquelle le soluté ne se dissout plus est **saturée** ; sa concentration est la **concentration maximale**. Le mélange présente alors deux phases : la solution et le dépôt non dissous.
 - **Solubilité (s)** = la concentration du soluté dans la solution saturée, en g·L⁻¹ ou mol·L⁻¹. Exemple : 36,0 g de chlorure de sodium au maximum dans 100 cm³ d'eau à 20 °C → s = 360 g·L⁻¹, soit 6,15 mol·L⁻¹ avec M = 58,5 g·mol⁻¹.

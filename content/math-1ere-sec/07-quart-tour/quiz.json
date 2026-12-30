@@ -28,25 +28,25 @@
     {
       "prompt": "Quelle est l'image d'une droite par un quart de tour ?",
       "options": [
-        { "id": "a", "text": "une droite perpendiculaire à la droite de départ" },
-        { "id": "b", "text": "une droite parallèle à la droite de départ" },
-        { "id": "c", "text": "toujours la même droite" },
-        { "id": "d", "text": "un segment" }
+        { "id": "a", "text": "une droite qui lui est perpendiculaire" },
+        { "id": "b", "text": "une droite qui lui est parallèle" },
+        { "id": "c", "text": "toujours la droite de départ elle-même" },
+        { "id": "d", "text": "un segment qui lui est perpendiculaire" }
       ],
       "correctOption": "a",
-      "explanation": "L'angle de 90° du quart de tour se retrouve entre une droite et son image : l'image d'une droite est une droite perpendiculaire ✓. La droite parallèle est le résultat d'une translation, pas d'un quart de tour ; l'image d'une droite reste une droite entière.",
+      "explanation": "L'angle de 90° du quart de tour se retrouve entre une droite et son image : l'image d'une droite est une droite perpendiculaire ✓. Elle n'est donc jamais la droite de départ elle-même. La droite parallèle est le résultat d'une translation, pas d'un quart de tour ; et l'image d'une droite reste une droite entière, pas un segment.",
       "difficulty": 2
     },
     {
       "prompt": "Le triangle ABC est rectangle isocèle en A. Que peut-on affirmer sur le point C ?",
       "options": [
         { "id": "a", "text": "C est l'image de B par un quart de tour de centre A" },
-        { "id": "b", "text": "C est l'image de B par une translation" },
+        { "id": "b", "text": "C est l'image de B par une translation de direction (AB)" },
         { "id": "c", "text": "C est le milieu de [AB]" },
         { "id": "d", "text": "C est le symétrique de A par rapport à B" }
       ],
       "correctOption": "a",
-      "explanation": "« Rectangle isocèle en A » signifie AB = AC et angle BAC = 90° : ce sont exactement les conditions du quart de tour de centre A, donc C est l'image de B ✓. Une translation conserverait la direction (pas d'angle droit créé) ; C n'est ni un milieu ni un symétrique de A.",
+      "explanation": "« Rectangle isocèle en A » signifie AB = AC et angle BAC = 90° : ce sont exactement les conditions du quart de tour de centre A, donc C est l'image de B ✓. Une translation de direction (AB) enverrait B sur un point de la droite (AB) ; or C n'est pas sur (AB), puisque l'angle BAC est droit. Pour la même raison, C n'est ni le milieu de [AB] ni le symétrique de A par rapport à B : ces deux points sont sur (AB).",
       "difficulty": 2
     },
     {
@@ -54,7 +54,7 @@
       "options": [
         { "id": "a", "text": "les distances, les angles et les aires" },
         { "id": "b", "text": "les distances, mais pas les angles" },
-        { "id": "c", "text": "la direction des droites" },
+        { "id": "c", "text": "la direction des droites et des segments" },
         { "id": "d", "text": "rien : il déforme les figures" }
       ],
       "correctOption": "a",

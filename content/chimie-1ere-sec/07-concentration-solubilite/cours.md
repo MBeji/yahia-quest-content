@@ -35,7 +35,7 @@ Une fiche d'analyse de sang porte, pour la glycémie, deux nombres. Le premier, 
 
 Du chapitre sur la mole. On convertit la masse en quantité de matière, avec M(glucose) = 180 g·mol⁻¹ :
 
-n = 2,79 ÷ 180 = 15,48 × 10⁻³ mol par litre de sang, soit **15,48 mmol·L⁻¹**.
+n = 2,79 ÷ 180 = 15,5 × 10⁻³ mol par litre de sang, soit **15,5 mmol·L⁻¹**.
 
 Ce nombre de moles par litre est la **concentration molaire**.
 
