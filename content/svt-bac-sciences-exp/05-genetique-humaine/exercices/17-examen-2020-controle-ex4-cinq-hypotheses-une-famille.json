@@ -42,63 +42,43 @@
       "difficulty": 2
     },
     {
-      "type": "matching",
-      "prompt": "Une maladie héréditaire touche certains membres de cette famille.\n<svg viewBox=\"0 0 340 234\"><title>Arbre généalogique de la famille étudiée</title><line x1=\"159\" y1=\"26\" x2=\"221\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"190.0\" y1=\"26\" x2=\"190.0\" y2=\"76\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"76\" x2=\"240\" y2=\"76\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"76\" x2=\"150\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"240\" y1=\"76\" x2=\"240\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"69\" y1=\"100\" x2=\"141\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"105.0\" y1=\"100\" x2=\"105.0\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"152\" x2=\"140\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"152\" x2=\"80\" y2=\"167\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"152\" x2=\"140\" y2=\"166\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"141\" y=\"17\" width=\"18\" height=\"18\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"150\" y=\"48\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">I1</text><circle cx=\"230\" cy=\"26\" r=\"9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"230\" y=\"48\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">I2</text><circle cx=\"60\" cy=\"100\" r=\"9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"60\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">II1</text><rect x=\"141\" y=\"91\" width=\"18\" height=\"18\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"150\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">II2</text><circle cx=\"240\" cy=\"100\" r=\"9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"240\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">II3</text><rect x=\"71\" y=\"167\" width=\"18\" height=\"18\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"80\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">III1</text><path d=\"M140 166 L150 176 L140 186 L130 176 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"140\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">fœtus</text><circle cx=\"20\" cy=\"222\" r=\"9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"35\" y=\"226\" text-anchor=\"start\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\">femme normale</text><rect x=\"181\" y=\"213\" width=\"18\" height=\"18\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"205\" y=\"226\" text-anchor=\"start\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\">homme malade</text></svg>\nSous chacune des hypothèses compatibles avec l'arbre, quel est le génotype de la femme I2 ? (N : allèle normal, m ou M : allèle de la maladie, récessif ou dominant)",
+      "type": "multi",
+      "prompt": "Une maladie héréditaire touche certains membres de cette famille.\n<svg viewBox=\"0 0 340 234\"><title>Arbre généalogique de la famille étudiée</title><line x1=\"159\" y1=\"26\" x2=\"221\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"190.0\" y1=\"26\" x2=\"190.0\" y2=\"76\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"76\" x2=\"240\" y2=\"76\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"76\" x2=\"150\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"240\" y1=\"76\" x2=\"240\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"69\" y1=\"100\" x2=\"141\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"105.0\" y1=\"100\" x2=\"105.0\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"152\" x2=\"140\" y2=\"152\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"152\" x2=\"80\" y2=\"167\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"152\" x2=\"140\" y2=\"166\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><rect x=\"141\" y=\"17\" width=\"18\" height=\"18\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"150\" y=\"48\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">I1</text><circle cx=\"230\" cy=\"26\" r=\"9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"230\" y=\"48\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">I2</text><circle cx=\"60\" cy=\"100\" r=\"9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"60\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">II1</text><rect x=\"141\" y=\"91\" width=\"18\" height=\"18\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"150\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">II2</text><circle cx=\"240\" cy=\"100\" r=\"9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"240\" y=\"122\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">II3</text><rect x=\"71\" y=\"167\" width=\"18\" height=\"18\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"80\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">III1</text><path d=\"M140 166 L150 176 L140 186 L130 176 Z\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"140\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#0f172a\">fœtus</text><circle cx=\"20\" cy=\"222\" r=\"9\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"35\" y=\"226\" text-anchor=\"start\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\">femme normale</text><rect x=\"181\" y=\"213\" width=\"18\" height=\"18\" fill=\"#0f172a\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"205\" y=\"226\" text-anchor=\"start\" font-size=\"10\" font-weight=\"600\" fill=\"#0f172a\">homme malade</text></svg>\nOn discute les hypothèses compatibles avec l'arbre. Allèle récessif : m (maladie) et N (normal) ; allèle dominant : M (maladie) et n (normal). Quelles affirmations sont exactes ?",
       "options": [
         {
-          "id": "l1",
-          "text": "Récessif autosomal"
+          "id": "a",
+          "text": "Récessif autosomal : II1, normale, est N//m"
         },
         {
-          "id": "l2",
-          "text": "Dominant autosomal"
+          "id": "b",
+          "text": "Récessif autosomal : I2, normale, peut être N//N"
         },
         {
-          "id": "l3",
-          "text": "Récessif porté par X"
+          "id": "c",
+          "text": "Dominant autosomal : II2, malade, est M//n"
         },
         {
-          "id": "l4",
-          "text": "Porté par Y"
+          "id": "d",
+          "text": "Récessif porté par X : II3, normale, est XN//XN"
         },
         {
-          "id": "r1",
-          "text": "XN//Xm"
+          "id": "e",
+          "text": "Récessif porté par X : II2 tient son Xm de I2"
         },
         {
-          "id": "r2",
-          "text": "N//m"
-        },
-        {
-          "id": "r3",
-          "text": "XX, sans aucun allèle du gène"
-        },
-        {
-          "id": "r4",
-          "text": "n//n"
+          "id": "f",
+          "text": "Porté par Y : II2 tient l'allèle de I1"
         }
       ],
       "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r2"
-          ],
-          [
-            "l2",
-            "r4"
-          ],
-          [
-            "l3",
-            "r1"
-          ],
-          [
-            "l4",
-            "r3"
-          ]
+        "correct": [
+          "a",
+          "c",
+          "e",
+          "f"
         ]
       },
-      "explanation": "I2 est normale et mère d'un fils malade, II2.\n• Récessif autosomal : elle lui a transmis m, elle est N//m.\n• Dominant autosomal : normale, elle est homozygote récessive n//n (II2 tient M de I1).\n• Récessif sur X : II2 reçoit son X de I2, qui est XN//Xm.\n• Sur Y : une femme n'a pas de Y, elle ne porte pas le gène.",
+      "explanation": "• Récessif autosomal : I2 et II1, normales et mères d'un malade, lui ont donné m : N//m.\n• Dominant autosomal : I2, normale, est n//n ; II2 tient M de I1 : M//n.\n• Récessif sur X : II2 reçoit son seul X de I2, XN//Xm. II3 reçoit le Xm de I1 : elle est XN//Xm.\n• Sur Y : un garçon reçoit le Y de son père, I1 pour II2.",
       "difficulty": 2
     },
     {
@@ -114,7 +94,7 @@
         },
         {
           "id": "c",
-          "text": "II2 est un homme malade, alors qu'un gène autosomal ne touche que les femmes"
+          "text": "II2 et son fils III1 sont malades, alors qu'un gène autosomal ne se transmet pas de père en fils"
         },
         {
           "id": "d",
