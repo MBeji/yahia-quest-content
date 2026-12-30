@@ -289,8 +289,10 @@ fiche). Le contenu existe : seul le lien `sujets` de la fiche manque.
   y voit des paires proches, c'est voulu.
 - **Même défaut au lycée** : **soldé** le 2026-12-30 (PR 1565) pour `english-1ere-sec` (162 énoncés),
   `english-bac` (129) et `histoire-geo-bac` (108). En anglais, l'audit n'a relu que les questions
-  modifiées : un oubli reste possible. À examiner : `philosophie-bac-lettres` cite les documents du
-  manuel par leur numéro (« في السند 4 »), environ 160 questions.
+  modifiées : un oubli reste possible. `philosophie-bac-lettres` : **soldé** le 2026-12-30, 218
+  questions des 8 chapitres ne citent plus les documents du manuel par leur numéro (« في السند 4 ») ni
+  ses rubriques (« نافذة الدعائم ») ; le cours garde ces numéros comme références. Reste
+  `philosophie-bac` : 7 questions citent une rubrique du manuel (ch.01, 03 et 04).
 - **Langue du primaire 1re-4e** (issue 979) : **soldé** le 2026-12-30 (PR 1561, environ 146 passages :
   accords après un nombre, « أيّ », tanwīn, liaisons), sauf deux arbitrages de Mohamed laissés dans
   l'issue : voyelles des mots coraniques cités seuls, graphie du nom divin.
