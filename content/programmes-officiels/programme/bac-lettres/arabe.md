@@ -69,6 +69,7 @@ L'introduction du tome 1 dit du premier قسم : تغنّى فيه الشعرا�
 - **الرواية** : « وقد أردنا لك بدراسة **أحد الأثرين** » (T2 p.3) : un seul des deux romans.
 - **المسرحيّة** : « وقد أردنا لك أن تدرس **أحد الأثريْن** » (T2 p.3) : une seule des deux pièces.
 - **شعر الحماسة** et **رسالة الغفران** : aucune alternance n'est mentionnée ; les trois poètes et la رسالة sont présentés sans choix (T1 p.3-4).
+- **Œuvres fixées pour 2025-2026, 2026-2027 et 2027-2028** (alternance tous les trois ans, circulaire du ministère rapportée par orientini le 12-12-2025, <https://orientini.com/AR/Annonces_Orientation_Formation_Emploi/16621/x>, consultée le 2026-12-30 ; PDF de la circulaire non accessible) : الجاحظ (« الحيوان » et « الرسائل » ; la page écrit « الوسائل » [sic]), « حدّث أبو هريرة قال », « مغامرة رأس المملوك جابر ». Hors programme ces trois années : التوحيدي (ch.08-09), « الشحّاذ » (ch.15-16), « شهرزاد » (ch.17-18, sauf l'introduction au théâtre du ch.17). Un avis le dit à l'élève en tête de cours et dans la description ; **à revoir à la rentrée 2028**.
 - Conséquence pour la génération : un élève n'a étudié qu'un roman et qu'une pièce ; un exercice portant sur l'autre œuvre doit rester dans son propre chapitre, et une question transversale ne doit pas exiger les deux.
 
 ### 1.5 L'appareil pédagogique, tel que décrit
