@@ -11,7 +11,7 @@ Le **registre** (ou niveau de langue) est la variété de français adaptée à 
 | _une bagnole_      | _une voiture_ | _une automobile_              |
 | _bosser_           | _travailler_  | _œuvrer / labourer la tâche_  |
 | _le fric_          | _l'argent_    | _les fonds / les deniers_     |
-| _la flotte_        | _l'eau_       | _l'eau (potable)_             |
+| _la flotte_        | _l'eau_       | _l'onde_ (littéraire)         |
 | _bouffer_          | _manger_      | _se restaurer / se sustenter_ |
 | _un truc_          | _une chose_   | _un objet / un élément_       |
 | _un mec / un type_ | _un homme_    | _un individu / un monsieur_   |
