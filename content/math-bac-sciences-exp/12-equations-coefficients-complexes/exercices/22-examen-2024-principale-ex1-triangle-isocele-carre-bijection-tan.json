@@ -32,27 +32,27 @@
     },
     {
       "type": "multi",
-      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). On donne z_A = √3 + i, z_B = 2z_A et z_D = (1 + i)z_A. On veut prouver que BAD est rectangle et isocèle en A. Sélectionner toutes les justifications correctes.",
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). On donne z_A = √3 + i, z_B = 2z_A et z_D = (1 + i)z_A. On pose q = (z_D − z_A)/(z_B − z_A). On veut prouver que BAD est rectangle et isocèle en A. Sélectionner toutes les justifications correctes.",
       "options": [
         {
           "id": "a",
-          "text": "z_D − z_A = i z_A et z_B − z_A = z_A, donc leur quotient vaut i"
+          "text": "z_D − z_A = i z_A et z_B − z_A = z_A, donc q = i"
         },
         {
           "id": "b",
-          "text": "Le module de ce quotient vaut 1, donc AD = AB"
+          "text": "|q| = 1, donc AD = AB"
         },
         {
           "id": "c",
-          "text": "Un argument de ce quotient est π/2, donc (AB⃗, AD⃗) ≡ π/2 [2π]"
+          "text": "Un argument de q est π/2, donc (AB⃗, AD⃗) ≡ π/2 [2π]"
         },
         {
           "id": "d",
-          "text": "Le module de ce quotient vaut 1, donc (AB) ⟂ (AD)"
+          "text": "|q| = 1, donc (AB) ⟂ (AD)"
         },
         {
           "id": "e",
-          "text": "Un argument de ce quotient est π/2, donc AD = AB"
+          "text": "Un argument de q est π/2, donc AD = AB"
         }
       ],
       "answerKey": {
@@ -92,7 +92,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). A a pour affixe z_A = √3 + i et B = 2z_A. On veut construire le point D d'affixe z_D = (1 + i)z_A. Sur la figure, lequel des points P, Q, R, S est D ?\n<svg viewBox=\"0 0 280 280\"><title>Points O, A, B et quatre points P, Q, R, S</title><path d=\"M40 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M80 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M120 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M160 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M200 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M240 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 240 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 200 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 160 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 120 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 80 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 40 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 200 H280\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M80 0 V280\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M280 200 l-8 -4 v8 z M80 0 l-4 8 h8 z\" fill=\"#0f172a\"/><path d=\"M80 200 L218.6 120\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"120\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">1</text><text x=\"71\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">1</text><text x=\"70\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">O</text><circle cx=\"149.3\" cy=\"160\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"153.3\" y=\"176\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">A</text><circle cx=\"218.6\" cy=\"120\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"228.6\" y=\"134\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">B</text><circle cx=\"109.3\" cy=\"90.7\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"99.3\" y=\"86.7\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">P</text><circle cx=\"189.3\" cy=\"229.3\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"199.3\" y=\"241.3\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">Q</text><circle cx=\"40\" cy=\"130.7\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"30\" y=\"126.69999999999999\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">R</text><circle cx=\"178.6\" cy=\"50.7\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"188.6\" y=\"46.7\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">S</text></svg>",
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). A a pour affixe z_A = √3 + i et B a pour affixe 2z_A. On veut construire le point D d'affixe z_D = (1 + i)z_A. Sur la figure, lequel des points P, Q, R, S est D ?\n<svg viewBox=\"0 0 280 280\"><title>Points O, A, B et quatre points P, Q, R, S</title><path d=\"M40 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M80 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M120 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M160 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M200 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M240 0 V280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 240 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 200 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 160 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 120 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 80 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 40 H280\" stroke=\"#d1d5db\" stroke-width=\"0.8\"/><path d=\"M0 200 H280\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M80 0 V280\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><path d=\"M280 200 l-8 -4 v8 z M80 0 l-4 8 h8 z\" fill=\"#0f172a\"/><path d=\"M80 200 L218.6 120\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><text x=\"120\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">1</text><text x=\"71\" y=\"164\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">1</text><text x=\"70\" y=\"214\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">O</text><circle cx=\"149.3\" cy=\"160\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"153.3\" y=\"176\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">A</text><circle cx=\"218.6\" cy=\"120\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"228.6\" y=\"134\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">B</text><circle cx=\"109.3\" cy=\"90.7\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"99.3\" y=\"86.7\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">P</text><circle cx=\"189.3\" cy=\"229.3\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"199.3\" y=\"241.3\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">Q</text><circle cx=\"40\" cy=\"130.7\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"30\" y=\"126.69999999999999\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">R</text><circle cx=\"178.6\" cy=\"50.7\" r=\"3.5\" fill=\"#b91c1c\"/><text x=\"188.6\" y=\"46.7\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">S</text></svg>",
       "options": [
         {
           "id": "a",
@@ -148,7 +148,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). E a pour affixe 2 + i et H est son projeté orthogonal sur l'axe (O, u⃗). On veut prouver que HE/OH = 1/2. Quelles mesures le justifient ?",
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). E a pour affixe 2 + i et H est son projeté orthogonal sur l'axe (O, u⃗). Quelles mesures permettent de calculer HE/OH ?",
       "options": [
         {
           "id": "a",
@@ -176,19 +176,19 @@
       "options": [
         {
           "id": "a",
-          "text": "|z_E| = 5 et OEH est rectangle en H avec tan(angle HOE) = 1/2 : un argument de z_E est θ"
+          "text": "OE = √5 et, dans OEH rectangle en H, HE/OE = 1/2 : l'angle aigu HOE est θ"
         },
         {
           "id": "b",
-          "text": "|z_E| = 5 et OEH est rectangle en H avec sin(angle HOE) = 1/2 : un argument de z_E est θ"
+          "text": "OE = √5 et, dans OEH rectangle en H, HE/OE = 1/2 : l'angle aigu OEH est θ"
         },
         {
           "id": "c",
-          "text": "|z_E| = √5 et OEH est rectangle en H avec tan(angle HOE) = 1/2 : un argument de z_E est θ"
+          "text": "OE = √5 et, dans OEH rectangle en H, HE/OH = 1/2 : l'angle aigu HOE est θ"
         },
         {
           "id": "d",
-          "text": "|z_E| = √5 et OEH est rectangle en H avec sin(angle HOE) = 1/2 : un argument de z_E est θ"
+          "text": "OE = √5 et, dans OEH rectangle en H, HE/OH = 1/2 : l'angle aigu OEH est θ"
         }
       ],
       "correctOption": "c",

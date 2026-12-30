@@ -40,3 +40,5 @@ un rouge qui ne nomme pas tes fichiers n'est pas le tien. Pas de commit, pas de 
 ## Rapport (court)
 Tableau : mission · chapitre · étage · questions. Puis : questions du sujet non reprises et pourquoi, résultats admis dans un énoncé,
 doute sur une donnée de la transcription (avec l'image à revérifier), étiquettes d'erreur manquantes au registre.
+
+`content:overflow:check` ne se calibre pas dans ce conteneur (police) : rends tes figures et regarde les textes au bord du cadre.
