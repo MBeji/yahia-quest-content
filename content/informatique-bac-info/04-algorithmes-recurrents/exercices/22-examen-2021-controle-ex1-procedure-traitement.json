@@ -7,27 +7,31 @@
   "displayOrder": 22,
   "questions": [
     {
-      "prompt": "Soit la procédure :\n```\n0) DEF PROC Traitement (Struct1 : X ;\n   n, m : Entier ; Var Struct2 : X)\n1) Pour i de 1 à n Faire\n     Pour j de 1 à m Faire\n       Struct2[j,i] ← Struct1[i,j]\n     Fin Pour\n   Fin Pour\n2) Fin Traitement\n```\nn et m sont deux entiers de [1, 10].\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; Var devant un paramètre s'écrit aujourd'hui @.\nQuelle est la nature de X ?",
+      "prompt": "Soit la procédure :\n```\n0) DEF PROC Traitement (Struct1 : X ;\n   n, m : Entier ; Var Struct2 : X)\n1) Pour i de 1 à n Faire\n     Pour j de 1 à m Faire\n       Struct2[j,i] ← Struct1[i,j]\n     Fin Pour\n   Fin Pour\n2) Fin Traitement\n```\nn et m sont deux entiers de [1, 10].\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; Var devant un paramètre s'écrit aujourd'hui @.\nOn appelle la procédure avec n = 3 et m = 2. Quelle case reçoit la dernière affectation ?",
       "options": [
         {
           "id": "a",
-          "text": "Variable"
+          "text": "Struct2[3,2]"
         },
         {
           "id": "b",
-          "text": "Constante"
+          "text": "Struct2[2,3]"
         },
         {
           "id": "c",
-          "text": "Type de données"
+          "text": "Struct2[2,2]"
+        },
+        {
+          "id": "d",
+          "text": "Struct2[3,3]"
         }
       ],
-      "correctOption": "c",
-      "explanation": "X est écrit après les deux-points dans la liste des paramètres, à la place où l'on indique un type : Struct1 et Struct2 sont de type X ✓. Une variable ou une constante ne sert pas à typer un paramètre.",
+      "correctOption": "b",
+      "explanation": "Au dernier tour, i = 3 et j = 2. L'affectation écrit dans Struct2[j,i], donc dans Struct2[2,3] ✓. La case Struct1[3,2] est celle qu'on lit.",
       "difficulty": 1
     },
     {
-      "prompt": "Soit la procédure :\n```\n0) DEF PROC Traitement (Struct1 : X ;\n   n, m : Entier ; Var Struct2 : X)\n1) Pour i de 1 à n Faire\n     Pour j de 1 à m Faire\n       Struct2[j,i] ← Struct1[i,j]\n     Fin Pour\n   Fin Pour\n2) Fin Traitement\n```\nn et m sont deux entiers de [1, 10].\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; Var devant un paramètre s'écrit aujourd'hui @.\nLes réponses reprennent l'écriture du sujet ; Tableau [1..10] d'entiers s'écrit aujourd'hui Tableau de 10 Entier.\nQuelle est la déclaration valide de X ?",
+      "prompt": "Soit la procédure :\n```\n0) DEF PROC Traitement (Struct1 : X ;\n   n, m : Entier ; Var Struct2 : X)\n1) Pour i de 1 à n Faire\n     Pour j de 1 à m Faire\n       Struct2[j,i] ← Struct1[i,j]\n     Fin Pour\n   Fin Pour\n2) Fin Traitement\n```\nn et m sont deux entiers de [1, 10].\nNotation de l'époque : DEF PROC s'écrit aujourd'hui Procédure ; Var devant un paramètre s'écrit aujourd'hui @.\nLes réponses reprennent l'écriture du sujet. Tableau [1..10] d'entiers s'écrit aujourd'hui Tableau de 10 Entier ; Tableau [1..10, 1..10] d'entiers s'écrit Tableau de 10 lignes * 10 colonnes Entier.\nQuelle est la déclaration valide de X ?",
       "options": [
         {
           "id": "a",

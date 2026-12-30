@@ -7,7 +7,7 @@
   "displayOrder": 20,
   "questions": [
     {
-      "prompt": "Soient n un entier naturel et U une suite « arithmétique » (mot du sujet, mais cette définition n'est pas celle d'une suite arithmétique). U est définie par :\n```\nU0 = 1\nU(n+1) = (-2)^(n+1) / (2 * U(n))\n```\nQuel est l'ordre de récurrence de U, et pourquoi ?",
+      "prompt": "Soient n un entier naturel et U la suite définie par :\n```\nU0 = 1\nU(n+1) = (-2)^(n+1) / (2 * U(n))\n```\nQuel est l'ordre de récurrence de U, et pourquoi ?",
       "options": [
         {
           "id": "a",
@@ -64,27 +64,12 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soient n un entier naturel et U la suite définie par :\n```\nU0 = 1\nU(n+1) = (-2)^(n+1) / (2 * U(n))\n```\nOn traduit le module en Python, sans tableau. p contient la puissance de -2. Quelle fonction calcule U(n) ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "```python\ndef Suite(n):\n    U = 1\n    p = 1\n    for i in range(1, n):\n        p = p * (-2)\n        U = p / (2 * U)\n    return U\n```"
-        },
-        {
-          "id": "b",
-          "text": "```python\ndef Suite(n):\n    U = 1\n    p = 1\n    for i in range(1, n + 1):\n        U = p / (2 * U)\n        p = p * (-2)\n    return U\n```"
-        },
-        {
-          "id": "c",
-          "text": "```python\ndef Suite(n):\n    U = 1\n    p = 1\n    for i in range(1, n + 1):\n        p = p * (-2)\n        U = p / (2 * U)\n    return U\n```"
-        },
-        {
-          "id": "d",
-          "text": "```python\ndef Suite(n):\n    U = 1\n    for i in range(1, n + 1):\n        p = -2\n        U = p / (2 * U)\n    return U\n```"
-        }
-      ],
-      "correctOption": "c",
-      "explanation": "range(1, n + 1) donne les n tours voulus, et la puissance est mise à jour avant de servir ✓. range(1, n) oublie le dernier terme. Mettre p à jour après le calcul utilise la puissance du tour précédent. Remettre p à -2 à chaque tour perd la puissance.",
+      "type": "numeric",
+      "prompt": "Soient n un entier naturel et U la suite définie par :\n```\nU0 = 1\nU(n+1) = (-2)^(n+1) / (2 * U(n))\n```\nQue vaut le produit U(6) * U(7) ?",
+      "answerKey": {
+        "value": -64
+      },
+      "explanation": "La définition donne U(n+1) * U(n) = (-2)^(n+1) / 2. Pour n = 6 : (-2)^7 / 2 = -128 / 2 = -64 ✓. Contrôle : U6 = -8 et U7 = 8.",
       "difficulty": 2
     }
   ]

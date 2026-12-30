@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Triangle de Pascal, 9 premières lignes :\n```\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n1 7 21 35 35 21 7 1\n1 8 28 56 70 56 28 8 1\n```\nUne diagonale ascendante part d'une case du bord gauche et monte vers la droite (une ligne plus haut, une colonne plus loin). La diagonale partant de la ligne numéro i donne le terme de rang i : sa somme est le terme de Fibonacci, son nombre de valeurs impaires est le terme de Stern.\nQuel est le terme de Fibonacci de rang 10 ?",
+      "prompt": "Triangle de Pascal, 9 premières lignes :\n```\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n1 7 21 35 35 21 7 1\n1 8 28 56 70 56 28 8 1\n```\nUne diagonale ascendante part d'une case du bord gauche et monte vers la droite (une ligne plus haut, une colonne plus loin). La somme de la diagonale partant de la ligne numéro i est le terme de Fibonacci de rang i.\nQuel est le terme de Fibonacci de rang 10 ?",
       "answerKey": {
         "value": 55
       },
@@ -26,7 +26,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "La matrice M contient les N premières lignes du triangle de Pascal (indices à partir de 0). La diagonale ascendante de rang i (i de 1 à N) part de M[i-1, 0] et monte d'une ligne en avançant d'une colonne.\nUne boucle sur j parcourt les cases de cette diagonale ; x reçoit à chaque tour la case courante, et s vaut 0 au départ. Quel traitement, dans la boucle, calcule le terme de Stern de rang i ?",
+      "prompt": "La matrice M contient les N premières lignes du triangle de Pascal (indices à partir de 0). La diagonale ascendante de rang i (i de 1 à N) part de M[i-1, 0] et monte d'une ligne en avançant d'une colonne. Le terme de Stern de rang i est le nombre de valeurs impaires de cette diagonale.\nUne boucle sur j parcourt les cases de cette diagonale ; x reçoit à chaque tour la case courante, et s vaut 0 au départ. Quel traitement, dans la boucle, calcule le terme de Stern de rang i ?",
       "options": [
         {
           "id": "a",
@@ -94,11 +94,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Seules trois sommes sont petites : 3 (2001), 4 (0130) et 5 (3110). 3 est dans Fib et dans Ste : Super gagnant. 5 n'est que dans Fib : Gagnant. 4 n'est dans aucun des deux champs pour N = 5 ✓. Les autres sommes dépassent 5.",
+      "explanation": "Seules trois sommes sont petites : 3 (2001), 4 (0130) et 5 (3110). 3 est dans Fib et dans Ste : Super gagnant. 5 n'est que dans Fib : Gagnant. 4 n'est dans aucun des deux champs pour N = 5 ✓. Les autres sommes dépassent 5. Avec N = 9, comme dans le sujet, 4 figure dans Ste, et 0130 serait Gagnant.",
       "difficulty": 2
     },
     {
-      "prompt": "La matrice M contient les N premières lignes du triangle de Pascal (indices à partir de 0). La diagonale ascendante de rang i (i de 1 à N) part de M[i-1, 0] et monte d'une ligne en avançant d'une colonne.\ns vaut 0. Quel traitement calcule dans s le terme de Fibonacci de rang i ?",
+      "prompt": "La matrice M contient les N premières lignes du triangle de Pascal (indices à partir de 0). La diagonale ascendante de rang i (i de 1 à N) part de M[i-1, 0] et monte d'une ligne en avançant d'une colonne. Le terme de Fibonacci de rang i est la somme des valeurs de cette diagonale.\ns vaut 0. Quel traitement calcule dans s le terme de Fibonacci de rang i ?",
       "options": [
         {
           "id": "a",
@@ -118,7 +118,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La case numéro j de la diagonale est M[i-1-j, j]. Elle existe tant que la colonne j ne dépasse pas la ligne i-1-j, soit j ≤ (i-1) Div 2 ✓. M[i-1, j] parcourt une ligne et non une diagonale. Partir de j = 1 oublie la case du bord.",
+      "explanation": "La case numéro j de la diagonale est M[i-1-j, j]. Elle existe tant que la colonne j ne dépasse pas la ligne i-1-j, soit j ≤ (i-1) Div 2 ✓. M[i-1, j] parcourt une ligne et non une diagonale. Partir de j = 1 oublie la case du bord. En Python, avec des cases de 64 bits, le résultat est faux à partir du rang 93.",
       "difficulty": 3
     }
   ]

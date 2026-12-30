@@ -7,27 +7,27 @@
   "displayOrder": 23,
   "questions": [
     {
-      "prompt": "Suite de Thue-Morse (U0 = 0). Le terme U(n) a nb = 2ⁿ bits : U(n) = t0 t1 … t(nb-1), avec t0 = 0 et, pour i ≥ 1 :\n```\nt(i) = t(i Div 2)      si i est pair\nt(i) = 1 - t(i Div 2)  si i est impair\n```\nQuel est le terme U4 ?",
+      "prompt": "Suite de Thue-Morse (U0 = 0). Le terme U(n) a nb = 2ⁿ bits : U(n) = t0 t1 … t(nb-1), avec t0 = 0 et, pour i ≥ 1 :\n```\nt(i) = t(i Div 2)      si i est pair\nt(i) = 1 - t(i Div 2)  si i est impair\n```\nQuels sont, dans cet ordre, les bits t20, t21, t22 et t23 ?",
       "options": [
         {
           "id": "a",
-          "text": "0110100101101001"
+          "text": "1001"
         },
         {
           "id": "b",
-          "text": "0110100110011001"
+          "text": "0101"
         },
         {
           "id": "c",
-          "text": "0110100110010110"
+          "text": "0110"
         },
         {
           "id": "d",
-          "text": "0110011001100110"
+          "text": "0111"
         }
       ],
       "correctOption": "c",
-      "explanation": "U4 a 16 bits et vaut 0110100110010110. Les bits d'indices 8 à 15 viennent de t4 à t7, chacun donnant t puis son contraire : la première moitié est U3, la seconde son complément ✓. Recopier U3 deux fois oublie que la seconde moitié est le complément de la première.",
+      "explanation": "t20 = t10 = t5 = 0 et t21 = 1 - t10 = 1. t11 = 1 - t5 = 1, donc t22 = t11 = 1 et t23 = 1 - t11 = 0 : on lit 0110 ✓. La suite 1001 complémente les rangs pairs au lieu des impairs. La suite 0101 ne regarde que la parité de i. La suite 0111 oublie le complément pour t23.",
       "difficulty": 2
     },
     {
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Suite de Thue-Morse (U0 = 0). Le terme U(n) a 2ⁿ bits, d'indices i de 0 à 2ⁿ - 1. Pour le bit d'indice i : on convertit i en binaire, on calcule la somme S des chiffres obtenus, et le bit vaut S Mod 2.\nx reçoit une copie de i, et S vaut 0. Quel traitement calcule la somme S des chiffres binaires de i ?",
+      "prompt": "Suite de Thue-Morse (U0 = 0). Le terme U(n) a 2ⁿ bits, d'indices i de 0 à 2ⁿ - 1. Pour le bit d'indice i : on convertit i en binaire, on calcule la somme S des chiffres obtenus, et le bit vaut S Mod 2.\nRappel : x Mod 2 est le chiffre de droite de l'écriture binaire de x, et x Div 2 retire ce chiffre.\nx reçoit une copie de i, et S vaut 0. Quel traitement calcule la somme S des chiffres binaires de i ?",
       "options": [
         {
           "id": "a",
