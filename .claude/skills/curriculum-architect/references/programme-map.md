@@ -53,7 +53,7 @@ New ids would follow the convention (`histoire-geo-7eme`, …).
 ## Secondaire (1ère sec – Bac) — architecture settled, catalogue still empty
 
 The section modelling is **decided and specified in
-[`docs/lycee-architecture.md`](../../../../docs/lycee-architecture.md)** (read it before planning any
+[`docs/lycee-architecture.md`](https://github.com/MBeji/yahia-quest-arena/blob/main/docs/lycee-architecture.md)** (read it before planning any
 lycée unit): **sections are grade nodes** under `ecole-tn` — `1ere-sec` (tronc commun, existing) ;
 `2eme-sec-{sciences,lettres,eco-services,info}` ; `3eme-sec-{math,sciences-exp,lettres,eco-gestion,
 techniques,info}` ; `bac-{math,sciences-exp,lettres,eco-gestion,techniques,info}` (all `bac-*` are

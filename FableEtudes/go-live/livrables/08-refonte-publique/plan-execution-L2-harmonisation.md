@@ -53,20 +53,20 @@ pertinents (audit reco #2/#3/#4/#6) mais **n'appartiennent pas aux deux axes dem
 | Thème | Mécanisme actuel | Sélectionnable | Appliqué |
 |-------|------------------|----------------|----------|
 | **Sombre — Arène** (néon violet) | `:root` → `<html class="dark">` | ✅ toggle | shell connecté |
-| **Clair — Atome** (lime) | `html.light` ([styles.css:148](../../../yahia-quest-arena/src/styles.css)) | ✅ toggle | shell connecté |
-| **Référence** (teal lecture) | `.register-reference` (**wrapper CSS de contexte**, [`_public.tsx:21`](../../../yahia-quest-arena/src/routes/_public.tsx)) — **ignore le toggle** | ❌ **forcé** | shell public |
+| **Clair — Atome** (lime) | `html.light` ([styles.css:148](https://github.com/MBeji/yahia-quest-arena/blob/main/src/styles.css)) | ✅ toggle | shell connecté |
+| **Référence** (teal lecture) | `.register-reference` (**wrapper CSS de contexte**, [`_public.tsx:21`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_public.tsx)) — **ignore le toggle** | ❌ **forcé** | shell public |
 
 - Modèle : `Theme = "dark" \| "light"` (2 valeurs), `THEMES`, `DEFAULT_THEME="dark"`, `isTheme`,
-  `themeFromCookieHeader` — [`src/lib/theme/context.ts`](../../../yahia-quest-arena/src/lib/theme/context.ts).
+  `themeFromCookieHeader` — [`src/lib/theme/context.ts`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/lib/theme/context.ts).
 - Persistance : `localStorage` + cookie `xp-scholars-theme` + lecture SSR `getShellTheme` →
-  `<html class>` ([`__root.tsx:159`](../../../yahia-quest-arena/src/routes/__root.tsx)) — anti-flash OK.
+  `<html class>` ([`__root.tsx:159`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/__root.tsx)) — anti-flash OK.
 - Sélecteur : **toggle 2 états** (Lune/Soleil), `toggleTheme()`
-  ([`theme-switcher.tsx`](../../../yahia-quest-arena/src/components/ui/theme-switcher.tsx)), **uniquement** dans le header connecté.
+  (`theme-switcher.tsx` (fusionné dans [`settings-controls.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/components/ui/settings-controls.tsx))), **uniquement** dans le header connecté.
 - **Le mélange = mécanique** : un connecté en « Clair » qui ouvre `/chapitre` → `.register-reference`
   **force le teal** par-dessus son choix.
 - Défauts de cohérence relevés par l'audit §3.4 à traiter ici : (a) registre lié au layout,
   (b) **3 vocabulaires dorés** (teal / tokens `--gold` / ambre Tailwind brut dans
-  [`public-landing.tsx`](../../../yahia-quest-arena/src/components/public/public-landing.tsx)),
+  [`public-landing.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/components/public/public-landing.tsx)),
   (c) `theme-color` PWA figé `#0a0a0a`, couleurs de correctness mélangées (`emerald-*` littéral vs `--success`).
 
 ### 2.2 Navigation — la lecture est déjà convergée ; le catalogue ne l'est pas
@@ -79,9 +79,9 @@ pertinents (audit reco #2/#3/#4/#6) mais **n'appartiennent pas aux deux axes dem
 | `/chapitre/$id` (`LessonReader`) | `/lesson/$id` → **301** | ✅ déjà convergé |
 | `/exercice/$id` (practice anon) | `/quest/$id` (scoré, XP) | différents **par design** (gameplay) — **non fusionnés** ; seule la **carte QCM** est ~80 % dupliquée (audit §3.3) |
 
-Menu connecté `primaryNav` ([`_authenticated.tsx:107`](../../../yahia-quest-arena/src/routes/_authenticated.tsx)) :
+Menu connecté `primaryNav` ([`_authenticated.tsx:107`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated.tsx)) :
 `/dashboard` (Hall des Héros) · `/parcours` (Parcours) · **`/themes` (Découvrir)** · `/dungeon` (Donjon) · `/leaderboard` (Classement).
-Menu public ([`public-header.tsx`](../../../yahia-quest-arena/src/components/public/public-header.tsx)) :
+Menu public ([`public-header.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/components/public/public-header.tsx)) :
 **`/programme` (Découvrir le programme)** · `/extras` (Extras).
 
 ---
@@ -99,28 +99,28 @@ Menu public ([`public-header.tsx`](../../../yahia-quest-arena/src/components/pub
 ### 1.1 — Élargir le modèle à 3 thèmes
 - `Theme = "dark" | "light" | "reference"` ; `THEMES = ["dark","light","reference"]` ;
   `DEFAULT_THEME = "reference"` ; `isTheme` + `themeFromCookieHeader` mis à jour.
-- Fichiers : [`context.ts`](../../../yahia-quest-arena/src/lib/theme/context.ts),
-  [`provider.tsx`](../../../yahia-quest-arena/src/lib/theme/provider.tsx) (`applyThemeClass` retire les 3 classes),
-  [`__root.tsx`](../../../yahia-quest-arena/src/routes/__root.tsx) (SSR — marche tel quel une fois l'union élargie, à vérifier).
-- Tests : [`theme.test.tsx`](../../../yahia-quest-arena/src/lib/theme/__tests__/theme.test.tsx) (défaut → reference, parse 3 valeurs, application/retrait des 3 classes).
+- Fichiers : [`context.ts`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/lib/theme/context.ts),
+  [`provider.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/lib/theme/provider.tsx) (`applyThemeClass` retire les 3 classes),
+  [`__root.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/__root.tsx) (SSR — marche tel quel une fois l'union élargie, à vérifier).
+- Tests : [`theme.test.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/lib/theme/__tests__/theme.test.tsx) (défaut → reference, parse 3 valeurs, application/retrait des 3 classes).
 - ⚠️ `toggleTheme()` (binaire) devient inadapté → remplacé par `setTheme` via le sélecteur (1.3) ;
   garder ou retirer `toggleTheme` selon usage résiduel (vérifier les références).
 
 ### 1.2 — Promouvoir « Référence » en vrai thème `<html>`
-- Déplacer le bloc CSS `.register-reference` ([styles.css:530](../../../yahia-quest-arena/src/styles.css)) vers **`html.reference`**
+- Déplacer le bloc CSS `.register-reference` ([styles.css:530](https://github.com/MBeji/yahia-quest-arena/blob/main/src/styles.css)) vers **`html.reference`**
   (conserver les règles `.lesson-content` qui en dépendent ; décider si on garde un alias `.register-reference` transitoire ou si on purge — viser la purge, DoD §3).
-- **Retirer le wrapper forcé** `register-reference` de [`_public.tsx:21`](../../../yahia-quest-arena/src/routes/_public.tsx) → la coquille publique hérite du thème global `<html>`.
+- **Retirer le wrapper forcé** `register-reference` de [`_public.tsx:21`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_public.tsx) → la coquille publique hérite du thème global `<html>`.
 
 ### 1.3 — Sélecteur 3 choix, présent partout
-- Convertir [`theme-switcher.tsx`](../../../yahia-quest-arena/src/components/ui/theme-switcher.tsx) :
+- Convertir `theme-switcher.tsx` (fusionné dans [`settings-controls.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/components/ui/settings-controls.tsx)) :
   toggle → **dropdown 3 options** (reprendre le pattern de
-  [`language-switcher.tsx`](../../../yahia-quest-arena/src/components/ui/language-switcher.tsx) : bouton + menu + click-outside).
+  [`language-switcher.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/components/ui/language-switcher.tsx) : bouton + menu + click-outside).
 - Libellés **i18n fr/en/ar** (namespace existant) — proposition : « Lecture / Référence », « Arène / Sombre », « Atome / Clair ».
-- Monté dans **les deux** en-têtes : [`public-header.tsx`](../../../yahia-quest-arena/src/components/public/public-header.tsx) **et** [`_authenticated.tsx`](../../../yahia-quest-arena/src/routes/_authenticated.tsx).
+- Monté dans **les deux** en-têtes : [`public-header.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/components/public/public-header.tsx) **et** [`_authenticated.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated.tsx).
 
 ### 1.4 — Audit CSS croisé : 3 thèmes × 2 coquilles
 - Chaque thème doit rendre correctement dans **les deux** shells. Réconcilier les overrides scopés
-  `html.light .app-shell { … }` ([styles.css:286](../../../yahia-quest-arena/src/styles.css)) — aujourd'hui dark/light
+  `html.light .app-shell { … }` ([styles.css:286](https://github.com/MBeji/yahia-quest-arena/blob/main/src/styles.css)) — aujourd'hui dark/light
   n'ont été réglés que pour `.app-shell`, et reference que pour le public.
 - Vérifier la **lisibilité des cours** (`.lesson-content`) en Arène et Atome (le teal Référence retinte aujourd'hui neon/gold→teal ; sans lui, vérifier le rendu).
 - Vérifs visuelles : preview MCP sur build prod (cf. [[project_local_preview_screenshot]] : screenshot KO sur dev-server).
@@ -149,7 +149,7 @@ Menu public ([`public-header.tsx`](../../../yahia-quest-arena/src/components/pub
 - Pattern déjà éprouvé : `SubjectHub` reçoit `isAuthenticated` via `useAuth` et route `/quest` vs `/exercice`.
 
 ### 2.2 — Repointer le menu connecté « Découvrir »
-- `primaryNav` ([`_authenticated.tsx:107`](../../../yahia-quest-arena/src/routes/_authenticated.tsx)) : `/themes` → **`/programme`**.
+- `primaryNav` ([`_authenticated.tsx:107`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated.tsx)) : `/themes` → **`/programme`**.
 - Aligner le vocabulaire des menus (audit §3.5 : « Découvrir le programme / niveau / matière »).
 
 ### 2.3 — Supprimer les doublons (DoD §3 : supprimer ce qu'on remplace)
@@ -159,8 +159,8 @@ Menu public ([`public-header.tsx`](../../../yahia-quest-arena/src/components/pub
 
 ### 2.4 — Dédup code QCM (la seule vraie redondance restante)
 - Extraire `<QcmQuestionCard>` partagé (présentation pure, prop `register`) entre
-  [`practice-exercise.tsx`](../../../yahia-quest-arena/src/features/quest/components/practice-exercise.tsx) et le bloc inline de
-  [`quest.$exerciseId.tsx`](../../../yahia-quest-arena/src/routes/_authenticated/quest.$exerciseId.tsx) (audit §3.3 / reco #5). Recoupe GAP-031 (route monolithique).
+  `practice-exercise.tsx` (fichier disparu ; pratique publique : [`_public/exercice.$exerciseId.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_public/exercice.$exerciseId.tsx)) et le bloc inline de
+  [`quest.$exerciseId.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated/quest.$exerciseId.tsx) (audit §3.3 / reco #5). Recoupe GAP-031 (route monolithique).
 
 ### 2.5 — Tests
 - Restaurer les e2e du **gate visuel matière** (**GAP-035**) une fois la couche connectée ré-affichée.

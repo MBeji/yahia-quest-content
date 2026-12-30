@@ -8,7 +8,7 @@
 > du 2026-07-11 : `is_premium = false` sur tous les parcours) rendent **caducs** le pricing,
 > la grille tarifaire, le plan PSP et le business plan ci-dessous. **Aucune action de ce
 > chantier n'est à exécuter.** Si la monétisation revient un jour, le véhicule est l'étude
-> [`FableEtudes/01-paiement-en-ligne`](../yahia-quest-arena/FableEtudes/01-paiement-en-ligne/ETUDE.md)
+> [`FableEtudes/01-paiement-en-ligne`](../01-paiement-en-ligne/ETUDE.md)
 > (**gelée**) — ce dossier servira alors de matière première (TAM, comparatif PSP, grille).
 > État global : `yahia-quest-arena/STATUS.md`.
 

@@ -19,8 +19,8 @@
 Le mental model « deux versions parallèles qui dupliquent tout » est **faux** : le MVP C8 a déjà
 unifié le contenu. **La coexistence n'est pas un problème de contenu dupliqué — c'est un problème de
 *coquille* (shell) dupliquée.** Deux layouts épinglent deux registres visuels opposés
-([`_public.tsx`](../../../yahia-quest-arena/src/routes/_public.tsx) sobre/teal ·
-[`_authenticated.tsx`](../../../yahia-quest-arena/src/routes/_authenticated.tsx) gamifié/or), et **le
+([`_public.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_public.tsx) sobre/teal ·
+[`_authenticated.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated.tsx) gamifié/or), et **le
 même contenu se rend sous la coquille publique, qu'on soit connecté ou non**. Un enfant connecté qui
 lit un cours **perd toute trace visuelle de son compte** (ni XP, ni profil, ni retour) — au pic
 d'engagement.
@@ -32,9 +32,9 @@ d'engagement.
 > construite. **Cet audit opérationnalise L2.**
 
 La seule **vraie redondance de code** résiduelle est unique : le rendu d'un QCM
-([`practice-exercise.tsx`](../../../yahia-quest-arena/src/features/quest/components/practice-exercise.tsx)
+(`practice-exercise.tsx` (fichier disparu ; pratique publique : [`_public/exercice.$exerciseId.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_public/exercice.$exerciseId.tsx))
 public vs le bloc inline de
-[`quest.$exerciseId.tsx`](../../../yahia-quest-arena/src/routes/_authenticated/quest.$exerciseId.tsx)
+[`quest.$exerciseId.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated/quest.$exerciseId.tsx)
 connecté, ~80 % dupliqué). Le reste des divergences est **intentionnel** (double registre, validé
 21/06).
 
@@ -43,8 +43,8 @@ connecté, ~80 % dupliqué). Le reste des divergences est **intentionnel** (doub
 ## 1. Le constat structurant
 
 **Contenu déjà unifié (acquis C8).** Les anciennes routes connectées
-[`_authenticated/subject.$subjectId`](../../../yahia-quest-arena/src/routes/_authenticated/subject.$subjectId.tsx)
-et [`_authenticated/lesson.$chapterId`](../../../yahia-quest-arena/src/routes/_authenticated/lesson.$chapterId.tsx)
+[`_authenticated/subject.$subjectId`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated/subject.$subjectId.tsx)
+et [`_authenticated/lesson.$chapterId`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated/lesson.$chapterId.tsx)
 ne sont plus que des **redirections 301** vers `/matiere` et `/chapitre`. Les composants de contenu
 (`SubjectHub`, `LessonReader`, `PracticeExercise`) sont **partagés**, montés sous la coquille
 publique. La **lecture des données** est unifiée : un seul middleware `optionalSupabaseAuth` sert les
@@ -76,12 +76,12 @@ Schéma avant/après en [§6](#6-schéma-avantaprès).
 
 ### 3.1 Contenu — 🟢 ne rien dédupliquer
 Un écran de matière (`SubjectHub`), un lecteur de cours (`LessonReader`), un pipeline markdown
-unique sanitizé DOMPurify ([`markdown.ts`](../../../yahia-quest-arena/src/shared/lib/markdown.ts)).
+unique sanitizé DOMPurify ([`markdown.ts`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/shared/lib/markdown.ts)).
 **Meilleure option : statu quo.** Seul reliquat = le QCM (§3.3).
 
 ### 3.2 Code commun (données) — 🟢 modèle de référence
 `getSubject` / `getChapterLesson` / `getExercise` sont anon-capables et enrichissent derrière
-`if (userId)` ([`quest.server.ts`](../../../yahia-quest-arena/src/features/quest/quest.server.ts)).
+`if (userId)` ([`quest.server.ts`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/features/quest/quest.server.ts)).
 **Sécurité sans faille identifiée** : `questions.correct_option` / `explanation` sont `REVOKE`d et ne
 sortent que par RPC `SECURITY DEFINER` (`check_answers` anonyme stateless, `get_attempt_review`
 authentifié) ; l'anon ne voit que `source='admin'`. **Meilleure option : garder.** Deux dettes au
@@ -106,7 +106,7 @@ défauts de cohérence d'implémentation :
 1. **Registre lié au layout** → whiplash or/teal/or, et **valeur du compte invisible** sur le contenu.
 2. **Trois vocabulaires « doré »** : teal Référence, tokens `--gold` du registre Jeu, et **ambre
    Tailwind brut** dans le bloc Jeu de la landing
-   ([`public-landing.tsx`](../../../yahia-quest-arena/src/components/public/public-landing.tsx)).
+   ([`public-landing.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/components/public/public-landing.tsx)).
 3. `theme-color` PWA figé `#0a0a0a` quelle que soit la peau ; couleurs de correctness mélangées
    (`emerald-*` littéral vs token `--success`).
 
@@ -121,7 +121,7 @@ progressif) et le cœur des GAP-043 + GAP-036.**
 ### 3.5 Navigation — 🔴 le maillon faible
 - **Transition anonyme→inscription cassée** : aucun `returnTo`. Les CTA signup mènent à `/auth` sans
   URL d'origine ; après succès, navigation **en dur vers `/dashboard`**
-  ([`auth.tsx`](../../../yahia-quest-arena/src/routes/auth.tsx)) + possible détour `/onboarding`.
+  ([`auth.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/auth.tsx)) + possible détour `/onboarding`.
   **L'anon qui s'inscrit en plein chapitre perd tout son contexte.**
 - **Mobile public appauvri** : Programme, Extras et Connexion sont tous en `sm:` → sur smartphone, la
   nav publique = logo + langue + « Créer mon compte ». Pas de catalogue ni de login mobile, **pas de
@@ -137,7 +137,7 @@ mobile publique (menu ou bottom-nav + login mobile), (4) breadcrumbs légers + r
 ### 3.6 Parcours utilisateur — 🔴 refermer la boucle de conversion
 Le parcours anonyme est fluide (accueil → catalogue → matière → cours → entraînement corrigé). La
 rupture est **au passage au compte** : atterrissage forcé loin du point d'engagement + onboarding
-bloquant ([`_authenticated.tsx`](../../../yahia-quest-arena/src/routes/_authenticated.tsx), garde
+bloquant ([`_authenticated.tsx`](https://github.com/MBeji/yahia-quest-arena/blob/main/src/routes/_authenticated.tsx), garde
 `useEffect`). **Meilleure option :** après inscription, **revenir exactement où on était**, avec la
 tentative en cours sauvegardée ; rendre l'onboarding **différable**. (Aligne le backlog C8 « reprise
 des essais anonymes ».)

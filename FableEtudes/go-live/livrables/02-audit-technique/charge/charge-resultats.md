@@ -1,6 +1,6 @@
 # Tests de charge & résilience — résultats (C2/S2)
 
-> Livrable S2 du chantier [02](../../02-audit-technique-architecture.md). **Exécuté contre le projet
+> Livrable S2 du chantier [02](../../../02-audit-technique-architecture.md). **Exécuté contre le projet
 > TEST `pqegdnwdtbjtplcthxyp` uniquement** (jamais la prod). Outil : k6 v2.0.0 (binaire standalone,
 > `./bin/k6.exe`). Scénarios : [`k6-main.js`](./k6-main.js) · données : [`prep.py`](./prep.py)
 > (40 comptes de charge + tokens + 30 exercices culture-générale avec corrigés).
