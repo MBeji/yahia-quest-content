@@ -1,0 +1,111 @@
+{
+  "title": "🏛️ Bac 2026 · session de contrôle · Exercice 1 ⭐⭐⭐ : lumière et épaisseur : modèle affine et modèle exponentiel",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "On mesure le pourcentage P de lumière traversant un liquide dans une cuvette d'épaisseur X (cm). Pour X = 1 ; 3 ; 5 ; 7 ; 9 ; 11 ; 12, on a P = 93 ; 74 ; 60 ; 50 ; 41 ; 33 ; 30. Quelle est la droite Δ de régression de P en X par les moindres carrés (coefficients arrondis au dixième) ? <svg viewBox=\"0 0 300 220\"><path d=\"M38 12 L38 192 L290 192\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.5\"/><path d=\"M38.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"38.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">0</text><path d=\"M66.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"66.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">2</text><path d=\"M94.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"94.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">4</text><path d=\"M122.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"122.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">6</text><path d=\"M150.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"150.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">8</text><path d=\"M178.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"178.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">10</text><path d=\"M206.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"206.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">12</text><path d=\"M234.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"234.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">14</text><path d=\"M262.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"262.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">16</text><path d=\"M290.0 192 l0 4\" stroke=\"#1f2937\"/><text x=\"290.0\" y=\"207\" font-size=\"10\" text-anchor=\"middle\" fill=\"#1f2937\">18</text><path d=\"M38 192.0 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"195.0\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">0</text><path d=\"M38 156.0 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"159.0\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">20</text><path d=\"M38 120.0 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"123.0\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">40</text><path d=\"M38 84.0 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"87.0\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">60</text><path d=\"M38 48.0 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"51.0\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">80</text><path d=\"M38 12.0 l-4 0\" stroke=\"#1f2937\"/><text x=\"31\" y=\"15.0\" font-size=\"10\" text-anchor=\"end\" fill=\"#1f2937\">100</text><circle cx=\"52.0\" cy=\"24.6\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"80.0\" cy=\"58.8\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"108.0\" cy=\"84.0\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"136.0\" cy=\"102.0\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"164.0\" cy=\"118.2\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"192.0\" cy=\"132.6\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><circle cx=\"206.0\" cy=\"138.0\" r=\"3\" fill=\"#2563eb\" stroke=\"#0f172a\"/><text x=\"290\" y=\"217\" font-size=\"11\" text-anchor=\"end\" fill=\"#1f2937\">X (cm)</text><text x=\"43\" y=\"12\" font-size=\"11\" fill=\"#1f2937\">P (%)</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "P = −5,5X + 54,4",
+          "misconceptionTag": "math.stat.point-moyen-pris-pour-ordonnee-a-l-origine"
+        },
+        {
+          "id": "b",
+          "text": "P = 5,5X + 54,4"
+        },
+        {
+          "id": "c",
+          "text": "P = −0,2X + 55,6"
+        },
+        {
+          "id": "d",
+          "text": "P = −5,5X + 92,2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "X̄ ≈ 6,86 ; P̄ ≈ 54,43 ; V(X) ≈ 14,41 ; cov(X, P) ≈ −79,37. a = cov/V(X) ≈ −5,5 et b = P̄ − a X̄ ≈ 92,2 : Δ : P = −5,5X + 92,2.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mesure le pourcentage P de lumière traversant un liquide dans une cuvette d'épaisseur X (cm). Pour X = 1 ; 3 ; 5 ; 7 ; 9 ; 11 ; 12, on a P = 93 ; 74 ; 60 ; 50 ; 41 ; 33 ; 30. Soit Δ la droite de régression de P en X par les moindres carrés, coefficients arrondis au dixième. Selon ce modèle, estimer P (en %) pour une épaisseur de 14 cm, à 0,1 près.",
+      "answerKey": {
+        "value": 15.2,
+        "tolerance": 0.15,
+        "unit": "%"
+      },
+      "explanation": "P = −5,5 × 14 + 92,2 = 15,2. Le modèle affine estime environ 15,2 % de lumière transmise.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mesure le pourcentage P de lumière traversant un liquide dans une cuvette d'épaisseur X (cm). Pour X = 1 ; 3 ; 5 ; 7 ; 9 ; 11 ; 12, on a P = 93 ; 74 ; 60 ; 50 ; 41 ; 33 ; 30. Soit Δ la droite de régression de P en X par les moindres carrés, coefficients arrondis au dixième. Quelle est l'abscisse (en cm, à 0,1 près) du point d'intersection de Δ avec l'axe des abscisses ?",
+      "answerKey": {
+        "value": 16.8,
+        "tolerance": 0.15,
+        "unit": "cm"
+      },
+      "explanation": "Sur l'axe des abscisses P = 0 : −5,5X + 92,2 = 0, donc X = 92,2/5,5 ≈ 16,8. Δ coupe l'axe au point (16,8 ; 0).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On mesure le pourcentage P de lumière traversant un liquide dans une cuvette d'épaisseur X (cm). Pour X = 1 ; 3 ; 5 ; 7 ; 9 ; 11 ; 12, on a P = 93 ; 74 ; 60 ; 50 ; 41 ; 33 ; 30. Soit Δ la droite de régression de P en X par les moindres carrés, coefficients arrondis au dixième. Selon ce modèle affine, quel pourcentage de lumière estime-t-on pour une épaisseur supérieure à 17 cm ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 % : plus aucune lumière ne traverse le liquide"
+        },
+        {
+          "id": "b",
+          "text": "Un pourcentage négatif, lu directement sur la droite Δ"
+        },
+        {
+          "id": "c",
+          "text": "30 %, comme pour la plus grande épaisseur mesurée"
+        },
+        {
+          "id": "d",
+          "text": "Un pourcentage positif, qui diminue sans jamais s'annuler"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Au-delà de X ≈ 16,8 cm, la droite donne P < 0, impossible pour un pourcentage : selon ce modèle, plus aucune lumière ne traverse, on estime P = 0 %. C'est la limite du modèle affine : 17 cm est hors des mesures (1 à 12 cm).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose Y = ln P. Pour X = 1 ; 3 ; 5 ; 7 ; 9 ; 11 ; 12 cm, on a Y = 4,53 ; 4,30 ; 4,09 ; 3,91 ; 3,71 ; 3,50 ; 3,40. Calculer le coefficient de corrélation linéaire de la série (X ; Y), arrondi à 10⁻⁴ près.",
+      "answerKey": {
+        "value": -0.9996,
+        "tolerance": 0.0001
+      },
+      "explanation": "ρ = cov(X, Y)/(σX σY) ≈ −1,46/(3,7958 × 0,3848) ≈ −0,9996. Comme |ρ| > √3/2 ≈ 0,87, un ajustement affine est justifié.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose Y = ln P et la droite de régression de Y en X est Y = −0,1X + 4,61. On en déduit P = β·e^(−0,1X). Déterminer β, arrondi à l'unité.",
+      "answerKey": {
+        "value": 100
+      },
+      "explanation": "ln P = −0,1X + 4,61, donc P = e^(4,61) × e^(−0,1X) avec β = e^(4,61) ≈ 100,48, soit β ≈ 100.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On pose Y = ln P, où P est le pourcentage de lumière transmise et X l'épaisseur en cm. La droite de régression de Y en X est Y = −0,1X + 4,61. On en déduit P = β·e^(−0,1X), avec β arrondi à l'unité. Estimer P (en %) pour X = 20 cm, arrondi à 10⁻¹.",
+      "answerKey": {
+        "value": 13.5,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "P = 100 × e^(−0,1 × 20) = 100 e^(−2) ≈ 13,5. Selon ce modèle, environ 13,5 % de la lumière traverse (le modèle exponentiel reste positif).",
+      "difficulty": 3
+    }
+  ]
+}

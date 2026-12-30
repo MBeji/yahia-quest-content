@@ -1,0 +1,137 @@
+{
+  "title": "🏛️ Bac 2025 · session principale · Exercice 3 ⭐⭐ : probabilités totales, probabilité inverse et loi d'un coût",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Dans une population, 20 % des individus sont diabétiques. Parmi les diabétiques, 30 % souffrent d'insuffisance rénale ; parmi les non diabétiques, 5 %. On choisit une personne au hasard : D « elle est diabétique », R « elle souffre d'insuffisance rénale ». Associer chaque probabilité à sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "p(D)"
+        },
+        {
+          "id": "l2",
+          "text": "p(R/D)"
+        },
+        {
+          "id": "l3",
+          "text": "p(R/D̄)"
+        },
+        {
+          "id": "r1",
+          "text": "0,2"
+        },
+        {
+          "id": "r2",
+          "text": "0,3"
+        },
+        {
+          "id": "r3",
+          "text": "0,05"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "p(D) = 0,2 ; p(R/D) = 0,3 (parmi les diabétiques) ; p(R/D̄) = 0,05 (parmi les non diabétiques).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une population, 20 % des individus sont diabétiques. Parmi les diabétiques, 30 % souffrent d'insuffisance rénale ; parmi les non diabétiques, 5 %. On choisit une personne au hasard : D « elle est diabétique », R « elle souffre d'insuffisance rénale ». Calculer p(R).",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.001
+      },
+      "explanation": "p(R) = p(D)·p(R/D) + p(D̄)·p(R/D̄) = 0,2 × 0,3 + 0,8 × 0,05 = 0,06 + 0,04 = 0,1.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une population, 20 % des individus sont diabétiques. Parmi les diabétiques, 30 % souffrent d'insuffisance rénale ; parmi les non diabétiques, 5 %. On choisit une personne au hasard : D « elle est diabétique », R « elle souffre d'insuffisance rénale ». Sachant que la personne souffre d'insuffisance rénale, quelle est la probabilité qu'elle soit diabétique ?",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.001
+      },
+      "explanation": "p(D/R) = p(D ∩ R)/p(R) = 0,06/0,1 = 0,6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une population, 20 % des individus sont diabétiques. Parmi les diabétiques, 30 % souffrent d'insuffisance rénale ; parmi les non diabétiques, 5 %. On choisit une personne au hasard : D « elle est diabétique », R « elle souffre d'insuffisance rénale ». Coût annuel par personne : 0 dinar sans aucune des deux maladies, 2000 dinars si elle est seulement diabétique, 3000 dinars si elle souffre seulement d'insuffisance rénale, 6000 dinars si les deux. X est ce coût. Quel raisonnement prouve que p(X = 0) = 0,76 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X = 0 est l'événement D̄ ∩ R̄ : 1 − p(D) − p(R)",
+          "misconceptionTag": "math.prob.intersection-non-retranchee"
+        },
+        {
+          "id": "b",
+          "text": "X = 0 est l'événement D̄ ∩ R̄ : p(D̄) × p(R̄/D̄)"
+        },
+        {
+          "id": "c",
+          "text": "X = 0 est l'événement D̄ ∩ R̄ : p(D̄) × p(R̄)"
+        },
+        {
+          "id": "d",
+          "text": "X = 0 est le contraire de l'événement D ∩ R : 1 − p(D ∩ R)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "X = 0 signifie ni diabète ni insuffisance rénale : D̄ ∩ R̄. p(X = 0) = p(D̄) × p(R̄/D̄) = 0,8 × 0,95 = 0,76. (On ne multiplie pas par p(R̄) = 0,9 : D et R ne sont pas indépendants.)",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une population, 20 % des individus sont diabétiques. Parmi les diabétiques, 30 % souffrent d'insuffisance rénale ; parmi les non diabétiques, 5 %. On choisit une personne au hasard : D « elle est diabétique », R « elle souffre d'insuffisance rénale ». Coût annuel par personne : 0 dinar sans aucune des deux maladies, 2000 dinars si elle est seulement diabétique, 3000 dinars si elle souffre seulement d'insuffisance rénale, 6000 dinars si les deux. X est ce coût. Calculer p(X = 2000).",
+      "answerKey": {
+        "value": 0.14,
+        "tolerance": 0.001
+      },
+      "explanation": "Seulement diabétique : D ∩ R̄. p(X = 2000) = 0,2 × (1 − 0,3) = 0,2 × 0,7 = 0,14.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une population, 20 % des individus sont diabétiques. Parmi les diabétiques, 30 % souffrent d'insuffisance rénale ; parmi les non diabétiques, 5 %. On choisit une personne au hasard : D « elle est diabétique », R « elle souffre d'insuffisance rénale ». Coût annuel par personne : 0 dinar sans aucune des deux maladies, 2000 dinars si elle est seulement diabétique, 3000 dinars si elle souffre seulement d'insuffisance rénale, 6000 dinars si les deux. X est ce coût. Sachant que p(X = 0) = 0,76, quelles valeurs complètent la loi de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(X = 3000) = 0,05 et p(X = 6000) = 0,3"
+        },
+        {
+          "id": "b",
+          "text": "p(X = 3000) = 0,04 et p(X = 6000) = 0,3"
+        },
+        {
+          "id": "c",
+          "text": "p(X = 3000) = 0,05 et p(X = 6000) = 0,06"
+        },
+        {
+          "id": "d",
+          "text": "p(X = 3000) = 0,04 et p(X = 6000) = 0,06"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p(X = 3000) = p(D̄ ∩ R) = 0,8 × 0,05 = 0,04 et p(X = 6000) = p(D ∩ R) = 0,2 × 0,3 = 0,06. Loi : 0,76 ; 0,14 ; 0,04 ; 0,06, de somme 1.",
+      "difficulty": 3
+    }
+  ]
+}
