@@ -4,10 +4,22 @@
     {
       "prompt": "Un journaliste rapporte une accusation qu'il juge sans fondement. Quel verbe emploie-t-il ? « Le témoin ___ que l'accusé se trouvait sur les lieux. »",
       "options": [
-        { "id": "a", "text": "constate" },
-        { "id": "b", "text": "établit" },
+        {
+          "id": "a",
+          "text": "constate",
+          "misconceptionTag": "fr.enonciation.verbe-valeur-du-fait-confondue"
+        },
+        {
+          "id": "b",
+          "text": "établit",
+          "misconceptionTag": "fr.enonciation.verbe-valeur-du-fait-confondue"
+        },
         { "id": "c", "text": "prétend" },
-        { "id": "d", "text": "sait" }
+        {
+          "id": "d",
+          "text": "sait",
+          "misconceptionTag": "fr.enonciation.verbe-valeur-du-fait-confondue"
+        }
       ],
       "correctOption": "c",
       "explanation": "« Prétendre » présente l'énoncé comme la seule affirmation de celui dont on parle, sans que le journaliste la prenne à son compte : c'est ainsi qu'il marque sa réserve. « Constater » et « établir » donneraient le fait pour vérifié, « savoir » pour certain — trois verbes qui engageraient au contraire la responsabilité de celui qui rapporte.",
@@ -17,8 +29,8 @@
       "prompt": "Selon le manuel, dans quel cas emploie-t-on « parce que » plutôt que « puisque » ?",
       "options": [
         { "id": "a", "text": "quand le destinataire connaît la conséquence mais ignore la cause" },
-        { "id": "b", "text": "quand le destinataire connaît la cause mais ignore la conséquence" },
-        { "id": "c", "text": "quand la cause est présentée comme évidente et admise de tous" },
+        { "id": "b", "text": "quand le destinataire connaît la cause mais ignore la conséquence", "misconceptionTag": "fr.circ.parce-que-puisque-confondus" },
+        { "id": "c", "text": "quand la cause est présentée comme évidente et admise de tous", "misconceptionTag": "fr.circ.parce-que-puisque-confondus" },
         {
           "id": "d",
           "text": "quand la cause et la conséquence sont toutes deux inconnues du destinataire"
@@ -31,9 +43,9 @@
     {
       "prompt": "Deux phrases ne diffèrent que par le mode : « La cour a été éclairée de sorte que les enfants peuvent y jouer le soir. » et « La cour a été éclairée de sorte que les enfants puissent y jouer le soir. » Qu'est-ce qui change ?",
       "options": [
-        { "id": "a", "text": "la première énonce un résultat visé, la seconde un résultat obtenu" },
-        { "id": "b", "text": "rien : les deux formes sont interchangeables après « de sorte que »" },
-        { "id": "c", "text": "la première exprime une cause, la seconde une conséquence" },
+        { "id": "a", "text": "la première énonce un résultat visé, la seconde un résultat obtenu", "misconceptionTag": "fr.circ.consequence-but-confondus" },
+        { "id": "b", "text": "rien : les deux formes sont interchangeables après « de sorte que »", "misconceptionTag": "fr.circ.consequence-but-confondus" },
+        { "id": "c", "text": "la première exprime une cause, la seconde une conséquence", "misconceptionTag": "fr.logique.rapport-logique-confondu" },
         { "id": "d", "text": "la première énonce un résultat obtenu, la seconde un résultat visé" }
       ],
       "correctOption": "d",
@@ -46,7 +58,7 @@
         { "id": "a", "text": "après avoir aperçu le port" },
         { "id": "b", "text": "pour apercevoir le port" },
         { "id": "c", "text": "parce qu'il a aperçu le port" },
-        { "id": "d", "text": "si bien qu'il a aperçu le port" }
+        { "id": "d", "text": "si bien qu'il a aperçu le port", "misconceptionTag": "fr.logique.rapport-logique-confondu" }
       ],
       "correctOption": "b",
       "explanation": "La cause est ici une intention — « il souhaitait apercevoir » —, et seule une cause d'intention se convertit en but : « pour apercevoir le port », et de même « afin d'apercevoir le port » ou « en vue d'apercevoir le port ». Les trois autres formulations changent le sens : « après avoir aperçu » fait de la vue un fait antérieur à la montée, « parce qu'il a aperçu le port » une cause déjà réalisée, et « si bien qu'il a aperçu le port » une conséquence constatée.",
@@ -56,8 +68,8 @@
       "prompt": "Dans « Le vent se levant sur le chantier, les ouvriers ont bâché les sacs de ciment. », quel rapport le participe présent exprime-t-il, et par quoi pourrait-on le remplacer ?",
       "options": [
         { "id": "a", "text": "la cause — « comme »" },
-        { "id": "b", "text": "la conséquence — « si bien que »" },
-        { "id": "c", "text": "le but — « afin que »" },
+        { "id": "b", "text": "la conséquence — « si bien que »", "misconceptionTag": "fr.lecture.cause-consequence-inversees" },
+        { "id": "c", "text": "le but — « afin que »", "misconceptionTag": "fr.logique.rapport-logique-confondu" },
         { "id": "d", "text": "le temps — « pendant que »" }
       ],
       "correctOption": "a",

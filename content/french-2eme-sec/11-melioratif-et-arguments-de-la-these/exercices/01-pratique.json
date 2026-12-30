@@ -9,9 +9,21 @@
     {
       "prompt": "Dans laquelle de ces phrases l'adjectif relève-t-il du vocabulaire mélioratif ?",
       "options": [
-        { "id": "a", "text": "« Le marchand ambulant s'arrête devant l'école. »" },
-        { "id": "b", "text": "« Le marchand tunisien s'arrête devant l'école. »" },
-        { "id": "c", "text": "« Le marchand voisin s'arrête devant notre école. »" },
+        {
+          "id": "a",
+          "text": "« Le marchand ambulant s'arrête devant l'école. »",
+          "misconceptionTag": "fr.enonciation.mot-descriptif-pris-pour-modalisateur"
+        },
+        {
+          "id": "b",
+          "text": "« Le marchand tunisien s'arrête devant l'école. »",
+          "misconceptionTag": "fr.enonciation.mot-descriptif-pris-pour-modalisateur"
+        },
+        {
+          "id": "c",
+          "text": "« Le marchand voisin s'arrête devant notre école. »",
+          "misconceptionTag": "fr.enonciation.mot-descriptif-pris-pour-modalisateur"
+        },
         { "id": "d", "text": "« Le marchand serviable s'arrête devant l'école. »" }
       ],
       "correctOption": "d",
@@ -52,10 +64,18 @@
     {
       "prompt": "« Têtu comme pas un, il a recommencé cent fois son expérience : c'est cette obstination magnifique qui lui a valu le prix. » Quelle valeur prend ici « têtu » ?",
       "options": [
-        { "id": "a", "text": "une valeur péjorative, celle que le dictionnaire lui donne" },
+        {
+          "id": "a",
+          "text": "une valeur péjorative, celle que le dictionnaire lui donne",
+          "misconceptionTag": "fr.lexique.valeur-meliorative-hors-contexte"
+        },
         { "id": "b", "text": "une valeur méliorative, que lui donne le reste de la phrase" },
         { "id": "c", "text": "aucune valeur, car un adjectif de caractère reste neutre" },
-        { "id": "d", "text": "une valeur péjorative, que renforce l'exagération « cent fois »" }
+        {
+          "id": "d",
+          "text": "une valeur péjorative, que renforce l'exagération « cent fois »",
+          "misconceptionTag": "fr.lexique.valeur-meliorative-hors-contexte"
+        }
       ],
       "correctOption": "b",
       "explanation": "Hors contexte, « têtu » est plutôt un reproche. Mais la phrase fait de cette obstination une qualité — elle la dit « magnifique » et lui attribue le prix — : dans cet entourage, le mot prend une valeur méliorative. C'est le contexte qui fixe la valeur d'un mot, non le seul dictionnaire ; et l'exagération « cent fois » souligne ici la persévérance au lieu de la blâmer.",
@@ -64,10 +84,22 @@
     {
       "prompt": "Soit A : les devoirs à la maison ; B : les progrès en mathématiques. Quelle phrase énonce la thèse « Pas de B sans A » ?",
       "options": [
-        { "id": "a", "text": "« On ne fait pas de devoirs à la maison sans progresser en mathématiques. »" },
-        { "id": "b", "text": "« Les devoirs à la maison empêchent les progrès en mathématiques. »" },
+        {
+          "id": "a",
+          "text": "« On ne fait pas de devoirs à la maison sans progresser en mathématiques. »",
+          "misconceptionTag": "fr.argu.relation-entre-a-et-b-confondue"
+        },
+        {
+          "id": "b",
+          "text": "« Les devoirs à la maison empêchent les progrès en mathématiques. »",
+          "misconceptionTag": "fr.argu.relation-entre-a-et-b-confondue"
+        },
         { "id": "c", "text": "« On ne progresse pas en mathématiques sans faire de devoirs à la maison. »" },
-        { "id": "d", "text": "« Les devoirs à la maison et les progrès en mathématiques. »" }
+        {
+          "id": "d",
+          "text": "« Les devoirs à la maison et les progrès en mathématiques. »",
+          "misconceptionTag": "fr.argu.these-mal-formulee"
+        }
       ],
       "correctOption": "c",
       "explanation": "« Pas de B sans A » se lit : B ne se produit pas si A manque. Avec B = les progrès en mathématiques et A = les devoirs, on obtient « On ne progresse pas en mathématiques sans faire de devoirs à la maison ». La phrase qui commence par les devoirs inverse les deux termes ; celle qui dit que les devoirs empêchent les progrès affirme une autre relation ; et la formule sans verbe ne pose que le sujet, sans aucune thèse.",
@@ -76,10 +108,22 @@
     {
       "prompt": "Thèse : « Il faut planter des arbres dans les cours d'école. » Lequel de ces arguments est pertinent ?",
       "options": [
-        { "id": "a", "text": "« Les plus vieux arbres du pays ont plusieurs siècles. »" },
-        { "id": "b", "text": "« Les arbres des forêts abritent de nombreux oiseaux. »" },
+        {
+          "id": "a",
+          "text": "« Les plus vieux arbres du pays ont plusieurs siècles. »",
+          "misconceptionTag": "fr.production.hors-sujet"
+        },
+        {
+          "id": "b",
+          "text": "« Les arbres des forêts abritent de nombreux oiseaux. »",
+          "misconceptionTag": "fr.production.hors-sujet"
+        },
         { "id": "c", "text": "« Leur ombre protège les élèves de la chaleur en été. »" },
-        { "id": "d", "text": "« Les élèves aiment jouer au ballon pendant la récréation. »" }
+        {
+          "id": "d",
+          "text": "« Les élèves aiment jouer au ballon pendant la récréation. »",
+          "misconceptionTag": "fr.production.hors-sujet"
+        }
       ],
       "correctOption": "c",
       "explanation": "Un argument pertinent est « en relation logique avec la thèse » : on doit pouvoir dire « il faut planter des arbres dans les cours, parce que leur ombre protège les élèves de la chaleur ». L'âge des vieux arbres et le goût des élèves pour le ballon sont peut-être vrais, mais ils ne répondent pas à « pourquoi ? » ; et les oiseaux des forêts parlent des arbres, non des cours d'école : le même thème ne fait pas un argument.",

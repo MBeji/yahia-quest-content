@@ -16,7 +16,11 @@
     {
       "prompt": "Lequel de ces énoncés contient une comparaison valorisante ?",
       "options": [
-        { "id": "a", "text": "« Sur la piste, il est un véritable éclair. »" },
+        {
+          "id": "a",
+          "text": "« Sur la piste, il est un véritable éclair. »",
+          "misconceptionTag": "fr.figure.comparaison-sans-outil"
+        },
         { "id": "b", "text": "« Il court sur la piste comme un canard boiteux. »" },
         { "id": "c", "text": "« Il traverse la piste comme un éclair. »" },
         { "id": "d", "text": "« C'est un coureur remarquable. »" }
@@ -28,8 +32,16 @@
     {
       "prompt": "« Le sport à l'école et la réussite des élèves. » Cette formule est-elle une thèse ?",
       "options": [
-        { "id": "a", "text": "oui, car elle met en présence deux termes, A et B" },
-        { "id": "b", "text": "oui, car elle porte sur un sujet que l'on peut discuter" },
+        {
+          "id": "a",
+          "text": "oui, car elle met en présence deux termes, A et B",
+          "misconceptionTag": "fr.argu.these-mal-formulee"
+        },
+        {
+          "id": "b",
+          "text": "oui, car elle porte sur un sujet que l'on peut discuter",
+          "misconceptionTag": "fr.argu.these-mal-formulee"
+        },
         { "id": "c", "text": "non, car elle ne donne aucun argument pour la soutenir" },
         { "id": "d", "text": "non, car elle n'affirme aucune relation entre A et B" }
       ],
@@ -41,9 +53,17 @@
       "prompt": "Thèse : « Il faut apprendre à nager dès l'enfance. » Lequel de ces énoncés est un argument en faveur de cette thèse ?",
       "options": [
         { "id": "a", "text": "« Savoir nager peut sauver une vie lors d'une baignade. »" },
-        { "id": "b", "text": "« Tout enfant devrait savoir nager le plus tôt possible. »" },
+        {
+          "id": "b",
+          "text": "« Tout enfant devrait savoir nager le plus tôt possible. »",
+          "misconceptionTag": "fr.argu.argument-repete-these"
+        },
         { "id": "c", "text": "« La natation est-elle vraiment utile à tout le monde ? »" },
-        { "id": "d", "text": "« Les piscines couvertes coûtent cher aux communes. »" }
+        {
+          "id": "d",
+          "text": "« Les piscines couvertes coûtent cher aux communes. »",
+          "misconceptionTag": "fr.argu.argument-contraire-a-la-these"
+        }
       ],
       "correctOption": "a",
       "explanation": "Un argument est une raison pour laquelle le locuteur pense être dans le vrai : il répond à « pourquoi ? ». Il faut apprendre à nager tôt parce que savoir nager peut sauver une vie. « Tout enfant devrait savoir nager… » redit la thèse sans la justifier ; la question n'affirme rien ; et le coût des piscines irait plutôt contre la thèse : ce n'est pas une raison de l'admettre.",
@@ -52,10 +72,22 @@
     {
       "prompt": "Pour réduire un texte à résumer, que supprime-t-on ?",
       "options": [
-        { "id": "a", "text": "les articulateurs, qui alourdissent la phrase" },
+        {
+          "id": "a",
+          "text": "les articulateurs, qui alourdissent la phrase",
+          "misconceptionTag": "fr.resume.regle-oubliee"
+        },
         { "id": "b", "text": "les exemples et les idées secondaires" },
-        { "id": "c", "text": "les mots-clés, déjà connus du lecteur" },
-        { "id": "d", "text": "la thèse, que les arguments laissent deviner" }
+        {
+          "id": "c",
+          "text": "les mots-clés, déjà connus du lecteur",
+          "misconceptionTag": "fr.resume.regle-oubliee"
+        },
+        {
+          "id": "d",
+          "text": "la thèse, que les arguments laissent deviner",
+          "misconceptionTag": "fr.resume.regle-oubliee"
+        }
       ],
       "correctOption": "b",
       "explanation": "Le manuel demande de supprimer « les énoncés non indispensables à la compréhension du texte : répétitions, exemples, idées secondaires ». Les articulateurs, eux, servent à dégager le plan, les mots-clés à repérer les idées essentielles : le résumé doit conserver l'un et l'autre, et la thèse est la première des idées essentielles.",
