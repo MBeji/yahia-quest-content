@@ -28,10 +28,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "d"
-        ]
+        "correct": ["b", "d"]
       },
       "explanation": "La comparaison doit porter d'abord sur l'année, puis sur le mois, puis sur le jour. L'entier aaaammjj et la chaîne « aaaa/mm/jj » rangent les champs dans cet ordre ✓. Avec le jour en tête, 01/12/1999 paraît avant 02/11/1998, alors que la première date est la plus récente. Un enregistrement à trois champs peut aussi représenter une date, mais une seule comparaison « < » ne suffit plus.",
       "difficulty": 1
@@ -45,7 +42,7 @@
         },
         {
           "id": "b",
-          "text": "\n```\n(a.annee > b.annee) Ou\n(a.annee = b.annee) Et\n  ((a.mois > b.mois) Ou\n   (a.mois = b.mois) Et\n   (a.jour > b.jour))\n```\n"
+          "text": "\n```\n(a.annee > b.annee)\n  Ou (a.annee = b.annee)\n  Et ((a.mois > b.mois)\n      Ou (a.mois = b.mois)\n      Et (a.jour > b.jour))\n```\n"
         },
         {
           "id": "c",

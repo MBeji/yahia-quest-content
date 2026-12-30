@@ -387,9 +387,8 @@ Un professeur veut le classement de sa classe sans toucher à la liste d'origine
 Peut-on construire un second tableau, trié, à côté du premier ?
 
 ::: definition
-Le **tri par comptage** décrit ici est différent du tri comptage du chapitre facultatif.
 Le **rang** d'une valeur, dans un classement du plus grand au plus petit, vaut 1 plus le nombre de valeurs **strictement supérieures**. Deux valeurs égales ont le même rang (ex æquo).
-Le **tri par comptage** range chaque élément de T, dans un tableau résultat R, à l'indice égal au nombre d'éléments **strictement inférieurs** (valeurs distinctes).
+Le **tri par comptage** range chaque élément de T, dans un tableau résultat R, à l'indice égal au nombre d'éléments **strictement inférieurs** (valeurs distinctes). Il est différent du tri comptage du chapitre facultatif.
 Le **tri par création** remplit R case après case : à chaque fois, il cherche le plus petit élément de T pas encore pris, le recopie, puis le marque comme pris.
 :::
 
@@ -474,7 +473,7 @@ Pour trier un tableau d'enregistrements selon un champ, appelé **clé** du tri,
 | i, j     | Entier      |
 | Tmp      | Eleve       |
 
-Voici le tri par insertion, par moyennes **décroissantes**. Tri_Moyenne reprend Tri_Insertion ; seuls changent l'en-tête et le test :
+Voici le tri par insertion, par moyennes **décroissantes**. Tri_Moyenne reprend Tri_Insertion ; voici les deux seules lignes qui changent, l'en-tête et la condition de la boucle :
 
 ```
 Procédure Tri_Moyenne (@T : Tab_El, n : Entier)
@@ -510,7 +509,7 @@ for i in range(0, 5):
 
 :::
 
-Pour permuter deux fiches, la procédure Permuter (T, i, j) convient telle quelle. En Python, `aux = T[i]` ne fabrique pas une copie de la fiche : c'est un second nom de la même fiche. Cela ne gêne pas ici : `T[i] = T[j]` puis `T[j] = aux` changent seulement la fiche que désigne chaque case, sans modifier aucune fiche. Pour les mêmes raisons, `Tmp = T[i]` et `T[j + 1] = T[j]` sont sans danger ; en algorithmique, chaque ← recopie tous les champs.
+Pour permuter deux fiches, la procédure Permuter (T, i, j) convient telle quelle en Python ; en algorithmique, on change seulement les types : @T : Tab_El et aux : Eleve. En Python, `aux = T[i]` ne fabrique pas une copie de la fiche : c'est un second nom de la même fiche. Cela ne gêne pas ici : `T[i] = T[j]` puis `T[j] = aux` changent seulement la fiche que désigne chaque case, sans modifier aucune fiche. Pour les mêmes raisons, `Tmp = T[i]` et `T[j + 1] = T[j]` sont sans danger ; en algorithmique, chaque ← recopie tous les champs.
 
 ::: piege
 **Erreur : permuter seulement le champ qui sert à comparer.** On échange T[i].moy et T[j].moy, puisque c'est la moyenne qu'on trie. L'erreur tente parce que le test ne lit que ce champ. Mais les noms restent en place : Rim recevrait la moyenne de Sami. Une fiche se déplace en entier. De même, on ne compare pas deux fiches entières : `T[i] < T[j]` n'a pas de sens et Python le refuse.
