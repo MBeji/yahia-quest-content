@@ -143,10 +143,10 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic`) | ⚠️ partielle 12 % | 17/17 | ✅ 38 sujets 2002-2026 · 39 missions · 8 épreuves blanches | compléter la fiche ; 5 pièges sans distracteur faute de question qui teste la notion (01 n°1, 04 n°10, 06 n°4, 15 n°12, 16 n°6 ; `campagnes/9eme-au-patron/arabe-9eme/etiquettes/rapport-fusion.md` § 6) ; relecture native des libellés d'étiquette (38 + 7 neufs du 2026-12-12) ; 2026-12-24 : missions `04`/08 (علامات المنادى) et `19`/07 (مئات, آلاف, معطوف) reprises de la 8ᵉ |
-| anglais (`english`) | ✅ complète | 10/10 | ✅ 41 sujets 2001-2026 · 26 missions · 3 épreuves blanches | noms des chapitres 06 et 07 du manifeste ≠ contenu (`36-…/en-cours/anglais/SUIVIS.md` S1) |
+| arabe (`arabic`) | ⚠️ partielle 12 % | 17/17 | ✅ 38 sujets 2002-2026 · 39 missions · 8 épreuves blanches | compléter la fiche ; 4 pièges sans distracteur faute de question qui teste la notion (04 n°10, 06 n°4, 15 n°12, 16 n°6 ; `campagnes/9eme-au-patron/arabe-9eme/etiquettes/rapport-fusion.md` § 6) ; 2026-12-30 : ch.01 et 06 corrigés et réaudités (39 questions, marques « مقدّرة » retirées car hors programme du collège) ; relecture native des libellés d'étiquette (38 + 7 neufs du 2026-12-12) ; 2026-12-24 : missions `04`/08 (علامات المنادى) et `19`/07 (مئات, آلاف, معطوف) reprises de la 8ᵉ |
+| anglais (`english`) | ✅ complète | 10/10 | ✅ 41 sujets 2001-2026 · 26 missions · 3 épreuves blanches | — (ch.06 et 07 : l'écart entre le nom officiel et le contenu est expliqué dans le manifeste) |
 | francais (`french`) | ✅ validée R-7 | 15/15 | ✅ 41 sujets 2001-2026 · 33 missions · 7 épreuves blanches | épreuve blanche du module 5 possible |
-| maths (`math`) | ✅ complète | 15/15 | ✅ 40 sujets 2001-2026 · 238 missions · 10 épreuves blanches | mission `01/08-devoir` : questions 1, 6 et 7 débordent du chapitre (à reprendre) |
+| maths (`math`) | ✅ complète | 15/15 | ✅ 40 sujets 2001-2026 · 238 missions · 10 épreuves blanches | — |
 | svt (`sciences-vie-terre`) | ✅ complète | 14/14 | ✅ 23 sujets 2001-2026 · 49 missions · 6 épreuves blanches | — |
 | sciences-physiques (`svt`) | ✅ complète | 11/11 | — pas d'épreuve au concours | — |
 
@@ -276,9 +276,14 @@ fiche). Le contenu existe : seul le lien `sujets` de la fiche manque.
 
 **E. Défauts connus à corriger**
 
-- `arabic` (9ᵉ) ch.11 : clé la plus longue dans 27 questions sur 44 ; 12 pièges sans distracteur.
-- `math` (9ᵉ) : mission `01/08-devoir`, trois questions hors chapitre.
-- `english` (9ᵉ) : noms des chapitres 06 et 07 du manifeste.
+- **Réponse devinable à la longueur** (mesure du 2026-12-30 sur 58 490 questions : la clé est la plus
+  longue des options dans 6,2 % des cas, mais dans plus de 35 % des questions de 63 chapitres sur
+  1 603). Matières les plus touchées : `francais-c2` (52 %), `culture-generale-economie-ar` (52 %),
+  `anglais-c2` et `francais-c1` (41 %). À l'école : `french-8eme` ch.07 et `math-8eme` ch.10 (68 %),
+  `eveil-scientifique-1ere` ch.02 (57 %) et 09 (46 %), `math-4eme` ch.18 (54 %), `arabic-3eme` ch.01
+  (46 %), `svt-1ere-sec` ch.05, 06 et 08, `chimie-1ere-sec` ch.05 à 07, `physique-1ere-sec` ch.06, 07,
+  15 et 17. Remesurer avant de corriger : `npm run content:tranche -- --subject <matière>`.
+- `arabic-1ere` ch.04 : questions bâties sur le même modèle (formes des lettres), à varier.
 - Étiquettes d'erreur à créer : `french-2eme-sec` (ch.08, 09, 14, 17),
   `chimie-bac-info` (électrochimie, alcools).
 - `french-2eme-sec` : défi et blocs `:::` absents des ch.01-07.
