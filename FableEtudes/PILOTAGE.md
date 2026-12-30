@@ -286,7 +286,10 @@ fiche). Le contenu existe : seul le lien `sujets` de la fiche manque.
   corriger : `npm run content:tranche -- --subject <matière>`.
 - `arabic-3eme` ch.01 : beaucoup de questions disent « فِي النَّصِّ نَفْسِهِ » sans redonner le texte ;
   lues hors de leur série, elles n'ont pas de réponse. À rendre autonomes.
-- `arabic-1ere` ch.04 : questions bâties sur le même modèle (formes des lettres), à varier.
+- `arabic-1ere` : **soldé** le 2026-12-30. 82 questions réécrites sur les 8 chapitres (14 fois « où se
+  trouve la lettre ? » au ch.04, 11 fois « combien de syllabes ? » au ch.03, 10 fois « combien de
+  mots ? » au ch.08, modèles communs aux ch.01 et 02). Paires proches : 42 au lieu de 244 ; cadres
+  repris d'un chapitre à l'autre : 0 au lieu de 6. Le reste est parallèle et voulu.
 - Étiquettes d'erreur à créer : `french-2eme-sec` (ch.08, 09, 14, 17),
   `chimie-bac-info` (électrochimie, alcools).
 - `french-2eme-sec` : défi et blocs `:::` absents des ch.01-07.
