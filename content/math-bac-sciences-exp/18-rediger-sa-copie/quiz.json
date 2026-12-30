@@ -1,0 +1,161 @@
+{
+  "title": "Test de compréhension ⭐ : rédiger sa copie",
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque consigne de l'énoncé à ce que la copie doit faire.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Vérifier que…"
+        },
+        {
+          "id": "l2",
+          "text": "En déduire que…"
+        },
+        {
+          "id": "l3",
+          "text": "Résoudre l'équation…"
+        },
+        {
+          "id": "l4",
+          "text": "Interpréter graphiquement…"
+        },
+        {
+          "id": "r1",
+          "text": "Trouver toutes les solutions et les énoncer"
+        },
+        {
+          "id": "r2",
+          "text": "Nommer une droite ou une direction de la courbe"
+        },
+        {
+          "id": "r3",
+          "text": "Remplacer ou calculer, puis constater le résultat donné"
+        },
+        {
+          "id": "r4",
+          "text": "Partir d'un résultat précédent et dire lequel"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "« Vérifier » : on remplace ou on calcule, puis on constate le résultat donné. « En déduire » : on cite le résultat utilisé. « Résoudre » : on donne toutes les solutions. « Interpréter graphiquement » : on écrit une phrase sur une droite ou une direction.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit x₀ = 1 et xₙ₊₁ = 2xₙ − 3. Une copie montre seulement ceci : « si xₙ ≥ 3, alors xₙ₊₁ ≥ 2 × 3 − 3 = 3 ». Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La propriété xₙ ≥ 3 n'est pas démontrée : aucun rang n'est vérifié"
+        },
+        {
+          "id": "b",
+          "text": "La propriété xₙ ≥ 3 est vraie pour tout n : l'hérédité est prouvée",
+          "misconceptionTag": "math.suite.recurrence-sans-initialisation"
+        },
+        {
+          "id": "c",
+          "text": "La propriété xₙ ≥ 3 est vraie à partir du rang 1, sans autre calcul"
+        },
+        {
+          "id": "d",
+          "text": "La propriété xₙ ≥ 3 est vraie pour tout n, car la suite est croissante"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'hérédité seule ne démarre rien. Ici x₀ = 1 < 3, puis x₁ = −1 et x₂ = −5 : la propriété est fausse à tous ces rangs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "k est continue sur [0 ; 5], avec k(0) = −2 et k(5) = 3. On ne sait rien sur son sens de variation. Quelle conclusion la copie peut-elle écrire sur l'équation k(x) = 0 dans [0 ; 5] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle admet au moins une solution"
+        },
+        {
+          "id": "b",
+          "text": "Elle admet une solution unique",
+          "misconceptionTag": "math.ana.existence-confondue-avec-unicite"
+        },
+        {
+          "id": "c",
+          "text": "Elle admet exactement deux solutions"
+        },
+        {
+          "id": "d",
+          "text": "Elle n'admet peut-être aucune solution"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La continuité et le changement de signe garantissent l'existence. Sans stricte monotonie, rien ne limite le nombre de solutions.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La question est : « Montrer que pour tout réel x, x² + 4 ≥ 4x. » Une copie écrit : « x² + 4 ≥ 4x, donc x² − 4x + 4 ≥ 0, donc (x − 2)² ≥ 0, ce qui est vrai. » Que faut-il lui reprocher ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle part du résultat à montrer au lieu d'arriver à lui"
+        },
+        {
+          "id": "b",
+          "text": "Elle développe (x − 2)² avec une erreur dans le terme en x"
+        },
+        {
+          "id": "c",
+          "text": "Elle oublie de traiter à part le cas x = 2, où le carré est nul"
+        },
+        {
+          "id": "d",
+          "text": "Elle dit un carré positif sans étudier le signe de x − 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La copie suppose l'inégalité et en tire une chose vraie, ce qui ne la prouve pas. Il faut partir de (x − 2)² ≥ 0, développer, puis arriver à x² + 4 ≥ 4x.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie donne la loi d'une variable X : p(X = 0) = 0,45 ; p(X = 1) = 0,35 ; la troisième valeur, X = 5, a été oubliée. Quelle probabilité doit-elle écrire pour p(X = 5) ?",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.001
+      },
+      "explanation": "La somme des probabilités vaut 1 : p(X = 5) = 1 − 0,45 − 0,35 = 0,2. C'est le contrôle à écrire sous tout tableau de loi.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une copie étudie f(x) = √x + 3 en +∞. Elle a établi que f(x) → +∞ et que f(x)/x = 1/√x + 3/x → 0. Quelle phrase écrire pour interpréter graphiquement ces deux limites ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite y = 0 est une asymptote horizontale à la courbe en +∞."
+        },
+        {
+          "id": "b",
+          "text": "La courbe a une branche parabolique de direction (O, i⃗) en +∞."
+        },
+        {
+          "id": "c",
+          "text": "La courbe a une branche parabolique de direction (O, j⃗) en +∞."
+        },
+        {
+          "id": "d",
+          "text": "La droite y = 3 est une asymptote horizontale à la courbe en +∞."
+        }
+      ],
+      "explanation": "f(x) tend vers +∞, donc il n'y a pas d'asymptote horizontale. Comme f(x)/x tend vers 0, la courbe a une branche parabolique de direction (O, i⃗), l'axe des abscisses. La direction (O, j⃗) correspond au cas où f(x)/x tend vers l'infini.",
+      "difficulty": 2,
+      "correctOption": "b"
+    }
+  ]
+}

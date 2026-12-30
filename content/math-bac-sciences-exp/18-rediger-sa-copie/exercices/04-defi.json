@@ -1,0 +1,146 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "u₀ = 0, uₙ₊₁ = f(uₙ) avec f(x) = (3x + 2)/(x + 2). Remets dans l'ordre la rédaction de « 0 ≤ uₙ ≤ 2 pour tout n ».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soit n ∈ ℕ. Supposons que 0 ≤ uₙ ≤ 2."
+        },
+        {
+          "id": "b",
+          "text": "Étudions d'abord f : f′(x) = 4/(x + 2)² > 0, donc f est croissante sur [0 ; 2]."
+        },
+        {
+          "id": "c",
+          "text": "Or f(0) = 1 et f(2) = 2, donc 0 ≤ 1 ≤ uₙ₊₁ ≤ 2."
+        },
+        {
+          "id": "d",
+          "text": "Vérifions le rang 0 : u₀ = 0 appartient à [0 ; 2]."
+        },
+        {
+          "id": "e",
+          "text": "Comme f est croissante, f(0) ≤ f(uₙ) ≤ f(2)."
+        },
+        {
+          "id": "f",
+          "text": "Par récurrence, 0 ≤ uₙ ≤ 2 pour tout entier naturel n."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "e", "c", "f"]
+      },
+      "explanation": "L'étude de f précède la récurrence qui l'utilise. Puis : rang 0, hypothèse, image de l'encadrement, valeurs de f aux bornes, conclusion.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une copie : « u est croissante et 0 ≤ uₙ ≤ 2, donc u converge vers ℓ. Comme uₙ₊₁ = f(uₙ) avec f(x) = (3x + 2)/(x + 2), ℓ² − ℓ − 2 = 0. Donc ℓ = 2. » Quels arguments manquent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La continuité de f, qui permet d'écrire ℓ = f(ℓ)"
+        },
+        {
+          "id": "b",
+          "text": "Le rejet de la racine −1, car ℓ appartient à [0 ; 2]"
+        },
+        {
+          "id": "c",
+          "text": "Le calcul des cinq premiers termes de la suite"
+        },
+        {
+          "id": "d",
+          "text": "La preuve que la suite u est géométrique"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Sans continuité, on ne passe pas à la limite dans f(uₙ). L'équation a deux racines, 2 et −1, et il faut dire pourquoi −1 est exclue. Les autres calculs n'apportent rien.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "g(x) = x + ln x − 3 est strictement croissante sur ]0 ; +∞[ et s'annule une seule fois, en α. Une copie s'arrête à 2 < α < 3, alors qu'on demande d'encadrer α par deux décimaux consécutifs à un chiffre après la virgule. Quelle est la borne inférieure de cet encadrement ?",
+      "answerKey": {
+        "value": 2.2
+      },
+      "explanation": "g(2,2) = 2,2 + ln 2,2 − 3 ≈ −0,012 < 0 et g(2,3) ≈ 0,133 > 0 : 2,2 < α < 2,3. La borne inférieure est 2,2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie écrit : « l'aire entre la courbe de h(x) = (x − 1)eˣ, l'axe des abscisses, x = 0 et x = 2 est ∫₀² h(x) dx, soit 2 u.a. » Elle oublie le signe de h. Quelle est la bonne valeur de l'aire, arrondie au centième (en u.a) ?",
+      "answerKey": {
+        "value": 3.44,
+        "tolerance": 0.005
+      },
+      "explanation": "Une primitive de h est (x − 2)eˣ, et h change de signe en 1. L'aire vaut (e − 2) sur [0 ; 1] plus e sur [1 ; 2], soit 2e − 2 ≈ 3,44 u.a.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une copie a établi que (z_C − z_A)/(z_B − z_A) = e^(iπ/3), avec A, B, C distincts. Quelles conclusions cette seule égalité justifie-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB = AC"
+        },
+        {
+          "id": "b",
+          "text": "L'angle orienté (AB⃗, AC⃗) mesure π/3 modulo 2π"
+        },
+        {
+          "id": "c",
+          "text": "Le triangle ABC est équilatéral"
+        },
+        {
+          "id": "d",
+          "text": "Le triangle ABC est rectangle en A"
+        },
+        {
+          "id": "e",
+          "text": "Les points A, B et C sont alignés"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "Le module 1 donne AC = AB, l'argument π/3 donne l'angle en A, et un triangle isocèle avec un angle de π/3 est équilatéral. Il n'a donc ni angle droit ni points alignés.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Copie : « (1) S a pour centre Ω(1, −2, 0) et pour rayon 3. (2) P : x + 2y + 2z − 3 = 0 est à la distance 2 de Ω. (3) 2 < 3 : P coupe S suivant un cercle. (4) Son rayon est √5. (5) Son centre est Ω. » Quelle ligne faut-il corriger, et comment ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (5) : le centre est le projeté orthogonal de Ω sur P"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2) : la distance de Ω au plan P vaut 6 et non 2"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3) : la distance inférieure au rayon donne la tangence"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4) : le rayon du cercle vaut 1, différence 3 − 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ω n'est pas sur P (la distance est 2), il ne peut pas être le centre d'un cercle tracé dans P. Le centre est le projeté de Ω, et le rayon √(9 − 4) = √5 est juste.",
+      "difficulty": 3
+    }
+  ]
+}

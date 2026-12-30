@@ -1,0 +1,170 @@
+{
+  "title": "🏛️ Bac 2024 · session de contrôle · Exercice 2 ⭐⭐⭐ : plan, sphère, cercle de section et plan tangent",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 1 ; 1), B(2 ; −3 ; −2) et C(3 ; 3 ; 0). Pour montrer que A, B et C déterminent un plan P, on calcule AB⃗ ∧ AC⃗. Que vaut ce vecteur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(10 ; 5 ; 10)",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "b",
+          "text": "(10 ; −5 ; 10)"
+        },
+        {
+          "id": "c",
+          "text": "(−10 ; 5 ; −10)",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "d",
+          "text": "(−2 ; −5 ; 10)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "AB⃗(1 ; −4 ; −3) et AC⃗(2 ; 2 ; −1), donc AB⃗ ∧ AC⃗ = (10 ; −5 ; 10). Ce vecteur n'est pas nul : AB⃗ et AC⃗ ne sont pas colinéaires, les points A, B, C ne sont pas alignés et déterminent un plan P.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 1 ; 1), B(2 ; −3 ; −2) et C(3 ; 3 ; 0). Quel argument justifie que 2x − y + 2z − 3 = 0 est une équation du plan P = (ABC) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 ; −1 ; 2) est colinéaire à AB⃗ ∧ AC⃗ et A vérifie l'équation"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; −1 ; 2) est colinéaire à AB⃗ ∧ AC⃗, et cela suffit"
+        },
+        {
+          "id": "c",
+          "text": "A vérifie l'équation 2x − y + 2z − 3 = 0, et cela suffit"
+        },
+        {
+          "id": "d",
+          "text": "(2 ; −1 ; 2) est un vecteur directeur de P et A vérifie l'équation",
+          "misconceptionTag": "math.esp.normal-et-directeur-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "AB⃗ ∧ AC⃗ = (10 ; −5 ; 10) = 5 × (2 ; −1 ; 2) : le vecteur n⃗(2 ; −1 ; 2) est normal à P. De plus 2 × 1 − 1 + 2 × 1 − 3 = 0 : A vérifie l'équation. Donc P : 2x − y + 2z − 3 = 0. La normale seule ne fixe que la direction du plan.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit P le plan d'équation 2x − y + 2z − 3 = 0, qui passe par A(1 ; 1 ; 1). On considère le point I(3 ; 0 ; 3). Pour vérifier que I n'appartient pas à P, calculer la valeur de 2x − y + 2z − 3 au point I.",
+      "answerKey": {
+        "value": 9
+      },
+      "explanation": "2 × 3 − 0 + 2 × 3 − 3 = 9. Comme 9 ≠ 0, les coordonnées de I ne vérifient pas l'équation de P : le point I n'appartient pas à P.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit (S) l'ensemble des points M(x ; y ; z) tels que x² + y² + z² − 6x − 6z − 7 = 0. (S) est une sphère de centre I(3 ; 0 ; 3). Calculer son rayon.",
+      "answerKey": {
+        "value": 5
+      },
+      "explanation": "x² + y² + z² − 6x − 6z − 7 = 0 s'écrit (x − 3)² + y² + (z − 3)² = 7 + 9 + 9 = 25. Donc (S) est la sphère de centre I(3 ; 0 ; 3) et de rayon R = √25 = 5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit P le plan d'équation 2x − y + 2z − 3 = 0, qui passe par A(1 ; 1 ; 1). Soit (S) la sphère d'équation x² + y² + z² − 6x − 6z − 7 = 0, de centre I(3 ; 0 ; 3). On sait que P coupe (S) suivant un cercle (ζ). Quel argument prouve que le centre de (ζ) est le point A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A appartient à P et IA⃗ · AB⃗ = 0, avec B(2 ; −3 ; −2) dans P"
+        },
+        {
+          "id": "b",
+          "text": "A appartient à P et IA est inférieur au rayon de la sphère (S)"
+        },
+        {
+          "id": "c",
+          "text": "A appartient à P et IA⃗ est colinéaire à un vecteur normal à P"
+        },
+        {
+          "id": "d",
+          "text": "La distance de I au plan P est inférieure au rayon de (S)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le centre du cercle de section est le projeté orthogonal de I sur P. IA⃗(−2 ; 1 ; −2) = −n⃗ avec n⃗(2 ; −1 ; 2) normal à P, et A ∈ P : A est ce projeté. Une seule orthogonalité IA⃗ · AB⃗ = 0 ne suffit pas, il en faudrait deux avec des vecteurs non colinéaires de P.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit P le plan d'équation 2x − y + 2z − 3 = 0, qui passe par A(1 ; 1 ; 1). Soit (S) la sphère d'équation x² + y² + z² − 6x − 6z − 7 = 0, de centre I(3 ; 0 ; 3). Le plan P coupe (S) suivant un cercle de centre A. Calculer le rayon r de ce cercle.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "d(I, P) = |2 × 3 − 0 + 2 × 3 − 3|/√(4 + 1 + 4) = 9/3 = 3. Comme 3 < 5, P coupe (S) suivant un cercle de rayon r = √(R² − d²) = √(25 − 9) = 4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne A(1 ; 1 ; 1) et I(3 ; 0 ; 3). Soit H le point tel que I soit le milieu de [AH]. Quelles sont les coordonnées de H et la distance IH ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "H(5 ; −1 ; 5) et IH = 9"
+        },
+        {
+          "id": "b",
+          "text": "H(2 ; −1 ; 2) et IH = 3"
+        },
+        {
+          "id": "c",
+          "text": "H(2 ; −1 ; 2) et IH = 9"
+        },
+        {
+          "id": "d",
+          "text": "H(5 ; −1 ; 5) et IH = 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "I milieu de [AH] donne H = (2xI − xA ; 2yI − yA ; 2zI − zA) = (5 ; −1 ; 5). IH⃗(2 ; −1 ; 2) donne IH = √9 = 3 : H appartient à la sphère (S') de centre I et de rayon 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit P le plan d'équation 2x − y + 2z − 3 = 0, qui passe par A(1 ; 1 ; 1). On donne I(3 ; 0 ; 3) et H le point tel que I soit le milieu de [AH]. Soit Q le plan tangent en H à la sphère de centre I qui passe par H. Quelle équation de Q permet de montrer que P et Q sont parallèles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x − y + 2z − 3 = 0"
+        },
+        {
+          "id": "b",
+          "text": "2x − y + 2z − 21 = 0"
+        },
+        {
+          "id": "c",
+          "text": "2x − y + 2z + 21 = 0",
+          "misconceptionTag": "math.esp.constante-equation-mal-calculee"
+        },
+        {
+          "id": "d",
+          "text": "3x + 3z − 30 = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Q est orthogonal à IH⃗(2 ; −1 ; 2) et passe par H : 2x − y + 2z + d = 0 avec 10 + 1 + 10 + d = 0, soit d = −21. P et Q ont le même vecteur normal (2 ; −1 ; 2) et des constantes différentes (−3 et −21) : ils sont parallèles (strictement).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit (S) la sphère d'équation x² + y² + z² − 6x − 6z − 7 = 0, de centre I(3 ; 0 ; 3). On donne A(1 ; 1 ; 1) et H le point tel que I soit le milieu de [AH]. Le plan Q, perpendiculaire en H à la droite (IH), coupe (S) suivant un cercle (ζ'). Calculer le rayon de (ζ').",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "d(I, Q) = |6 − 0 + 6 − 21|/√9 = 9/3 = 3. Comme 3 < 5, Q coupe (S) suivant un cercle de rayon √(25 − 9) = 4.",
+      "difficulty": 3
+    }
+  ]
+}

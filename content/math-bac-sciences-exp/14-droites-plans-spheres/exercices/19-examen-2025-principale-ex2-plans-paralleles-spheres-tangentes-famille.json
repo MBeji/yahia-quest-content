@@ -1,0 +1,201 @@
+{
+  "title": "🏛️ Bac 2025 · session principale · Exercice 2 ⭐⭐⭐ : plans parallèles, sphères tangentes et famille de sphères",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 1 ; 3), B(−3 ; 1 ; 1) et C(3 ; −2 ; 1). Quelles sont les composantes du vecteur AB⃗ ∧ AC⃗ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−6 ; 12 ; 12)",
+          "misconceptionTag": "math.vec.vectoriel-deuxieme-coordonnee-signe"
+        },
+        {
+          "id": "b",
+          "text": "(6 ; 12 ; −12)",
+          "misconceptionTag": "math.vec.vectoriel-commutatif"
+        },
+        {
+          "id": "c",
+          "text": "(−6 ; −12 ; 12)"
+        },
+        {
+          "id": "d",
+          "text": "(−10 ; −12 ; 12)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗(−4 ; 0 ; −2) et AC⃗(2 ; −3 ; −2) donnent AB⃗ ∧ AC⃗ = (−6 ; −12 ; 12). Ce vecteur n'est pas nul : A, B et C ne sont pas alignés et déterminent un plan P.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 1 ; 3), B(−3 ; 1 ; 1) et C(3 ; −2 ; 1). Le plan (ABC) a une équation x + 2y − 2z + d = 0. Déterminer d.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Le point A vérifie l'équation : 1 + 2 − 6 + d = 0, donc d = 3 et P : x + 2y − 2z + 3 = 0 (B et C la vérifient aussi).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit P le plan passant par A(1 ; 1 ; 3), B(−3 ; 1 ; 1) et C(3 ; −2 ; 1). Le point D(3 ; 5 ; −1) n'appartient pas à P. Le plan Q parallèle à P passant par D a une équation x + 2y − 2z + d = 0. Déterminer d.",
+      "answerKey": {
+        "value": -15
+      },
+      "explanation": "En D : 3 + 10 + 2 = 15. On a 15 + 3 = 18 ≠ 0, donc D ∉ P. Q passe par D : 15 + d = 0, d = −15, soit Q : x + 2y − 2z − 15 = 0.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit (S) l'ensemble des points M(x ; y ; z) tels que x² + y² + z² − 4x − 6y − 2z + 5 = 0. Quels sont le centre I et le rayon R de la sphère (S) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(2 ; 3 ; 1) et R = 3"
+        },
+        {
+          "id": "b",
+          "text": "I(2 ; 3 ; 1) et R = 9"
+        },
+        {
+          "id": "c",
+          "text": "I(−2 ; −3 ; −1) et R = 3",
+          "misconceptionTag": "math.esp.centre-de-sphere-signe"
+        },
+        {
+          "id": "d",
+          "text": "I(−2 ; −3 ; −1) et R = 9"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(x − 2)² + (y − 3)² + (z − 1)² = 4 + 9 + 1 − 5 = 9. (S) est la sphère de centre I(2 ; 3 ; 1) et de rayon R = 3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit P le plan passant par A(1 ; 1 ; 3), B(−3 ; 1 ; 1) et C(3 ; −2 ; 1), et Q le plan parallèle à P passant par D(3 ; 5 ; −1). Soit (S) la sphère d'équation x² + y² + z² − 4x − 6y − 2z + 5 = 0, de centre I et de rayon R. Quel argument montre que (S) est tangente à P en A et à Q en D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "IA = ID = R, et cela suffit"
+        },
+        {
+          "id": "b",
+          "text": "IA⃗ et ID⃗ sont normaux aux plans, et IA = ID = R"
+        },
+        {
+          "id": "c",
+          "text": "IA⃗ et ID⃗ sont colinéaires, et IA = ID = R"
+        },
+        {
+          "id": "d",
+          "text": "IA⃗ et ID⃗ dirigent les deux plans, et IA = ID = R",
+          "misconceptionTag": "math.esp.normal-et-directeur-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "IA⃗(−1 ; −2 ; 2) et ID⃗(1 ; 2 ; −2) sont colinéaires à la normale (1 ; 2 ; −2), avec IA = ID = 3. A ∈ P et D ∈ Q sont donc les projetés de I, à la distance R : (S) est tangente à P en A et à Q en D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Pour t > 1, soit J(2 + t ; 3 + 2t ; 1 − 2t). On donne A(1 ; 1 ; 3) et D(3 ; 5 ; −1). Quelle relation vectorielle prouve que A, D et J sont alignés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AJ⃗ = (t + 1) AD⃗"
+        },
+        {
+          "id": "b",
+          "text": "AJ⃗ = (t/2) AD⃗"
+        },
+        {
+          "id": "c",
+          "text": "AJ⃗ = ((t − 1)/2) AD⃗"
+        },
+        {
+          "id": "d",
+          "text": "AJ⃗ = ((t + 1)/2) AD⃗"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "AD⃗(2 ; 4 ; −4) et AJ⃗(1 + t ; 2 + 2t ; −2 − 2t) = (t + 1) × (1 ; 2 ; −2). Donc AJ⃗ = ((t + 1)/2) AD⃗ : les vecteurs sont colinéaires et les points A, D, J alignés.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Soit P le plan passant par A(1 ; 1 ; 3), B(−3 ; 1 ; 1) et C(3 ; −2 ; 1), et Q le plan parallèle à P passant par D(3 ; 5 ; −1). Soit I le centre de la sphère d'équation x² + y² + z² − 4x − 6y − 2z + 5 = 0. Pour t > 1, soit J(2 + t ; 3 + 2t ; 1 − 2t). Associer à chaque distance son expression en fonction de t.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "d(J, P)"
+        },
+        {
+          "id": "l2",
+          "text": "d(J, Q)"
+        },
+        {
+          "id": "l3",
+          "text": "IJ"
+        },
+        {
+          "id": "r1",
+          "text": "3t + 3"
+        },
+        {
+          "id": "r2",
+          "text": "3t − 3"
+        },
+        {
+          "id": "r3",
+          "text": "3t"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "d(J, P) = |2 + t + 6 + 4t − 2 + 4t + 3|/3 = (9t + 9)/3 = 3t + 3. d(J, Q) = |9t − 9|/3 = 3t − 3 car t > 1. IJ⃗(t ; 2t ; −2t), donc IJ = 3t.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit P le plan passant par A(1 ; 1 ; 3), B(−3 ; 1 ; 1) et C(3 ; −2 ; 1), et Q le plan parallèle à P passant par D(3 ; 5 ; −1). Pour t > 1, soit J(2 + t ; 3 + 2t ; 1 − 2t) et (St) la sphère de centre J tangente à P. Le cercle (St) ∩ Q a quel centre et quel rayon ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Centre J et rayon 6√t"
+        },
+        {
+          "id": "b",
+          "text": "Centre D(3 ; 5 ; −1) et rayon égal à 6",
+          "misconceptionTag": "math.esp.rayon-de-section-sans-pythagore"
+        },
+        {
+          "id": "c",
+          "text": "Centre D(3 ; 5 ; −1) et rayon 6√t"
+        },
+        {
+          "id": "d",
+          "text": "Centre J et rayon 6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le rayon de (St) est d(J, P) = 3t + 3. Le centre du cercle est le projeté de J sur Q : c'est D (D ∈ Q et JD⃗ normal à Q). Son rayon : r = √((3t + 3)² − (3t − 3)²) = √(36t) = 6√t.",
+      "difficulty": 3
+    }
+  ]
+}
