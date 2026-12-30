@@ -36,3 +36,14 @@ Ajoute aussi le chapitre à `content/programmes-officiels/manifest/bac-sciences-
 
 Tout calcul et toute démonstration de copie modèle se vérifient deux fois, par script quand c'est possible. Valide comme dans `BRIEF-AUTEUR-MISSIONS.md`,
 plus `npx prettier --check` sur tes fichiers. Pas de commit, pas de sous-agent. Rapport court : questions types choisies, sessions citées, doutes.
+
+## Leçons du premier audit (maths, 2026-12-30) — à appliquer d'emblée
+- **La copie modèle respecte sa propre liste de contrôle** : chaque élément de la `methode` et de la grille « compte tes points » se retrouve écrit, avec ses mots,
+  dans la copie. Relis-les face à face. Aucune valeur, limite ou formule ne tombe sans la ligne qui la justifie ; ce que l'énoncé n'admet pas se prouve.
+- **La copie fautive ne contient que l'erreur annoncée** : tout le reste y est correct et complet.
+- **Ce qu'on demande de dresser se dresse** : un tableau est un tableau, un schéma une figure, pas un récit.
+- **Écris comme sur une copie** : AB⃗, ∫₀¹, unités, symboles du cours de la matière ; pas de paraphrase en toutes lettres.
+- **Guillemets seulement pour du texte imprimé mot à mot.** Texte condensé ⇒ style indirect.
+- Un commentaire « _Le correcteur cherche : …_ » après **chaque** étape. L'introduction dit : une section par séance ; et explique « montrer », « vérifier », « déduire », « justifier », « calculer ».
+- Tableau : trois colonnes au plus à 390 px, sinon en lignes.
+- Dans les exercices, une copie proposée comme bonne doit l'être entièrement, sinon une deuxième réponse devient défendable.
