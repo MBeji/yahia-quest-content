@@ -81,13 +81,13 @@ Comment désigner le champ points de j, et pas un autre champ ?
 Le champ d'une fiche s'écrit **variable.champ** en algorithmique, et **variable['champ']** en Python. Un champ s'utilise comme une variable ordinaire de son type.
 :::
 
-| Opération        | Algorithmique     | Python                                      |
-| ---------------- | ----------------- | ------------------------------------------- |
-| Affecter         | j.points ← 12.5   | j['points'] = 12.5                          |
-| Lire au clavier  | Lire (j.points)   | j['points'] = float(input('Points : '))     |
-| Écrire à l'écran | Ecrire (j.nom)    | print(j['nom'])                             |
+| Opération        | Algorithmique   | Python                                  |
+| ---------------- | --------------- | --------------------------------------- |
+| Affecter         | j.points ← 12.5 | j['points'] = 12.5                      |
+| Lire au clavier  | Lire (j.points) | j['points'] = float(input('Points : ')) |
+| Écrire à l'écran | Ecrire (j.nom)  | print(j['nom'])                         |
 
-Devant le champ, on met la **variable** (j), jamais le type (Joueur).
+Devant le champ, on met la **variable** (j), jamais le type (Joueur). Une fiche entière ne se lit pas, ne s'écrit pas et ne se compare pas en une seule instruction : `Lire (j)`, `Ecrire (j)` et `j > k` (k étant une autre fiche) sont invalides. On travaille champ par champ.
 
 Les bornes d'un champ se contrôlent à la saisie, avec une boucle qui redemande la valeur :
 
