@@ -1,0 +1,157 @@
+{
+  "title": "🏛️ Bac 2021 contrôle · Exercice 3 ⭐⭐⭐ : Les nombres triangulaires carrés",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Un entier naturel non nul Nbre est triangulaire s'il existe un entier n tel que Nbre = 1 + 2 + … + n = n × (n + 1) / 2.\nParmi ces entiers, lesquels sont triangulaires ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "28"
+        },
+        {
+          "id": "e",
+          "text": "34"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "Les sommes 1 + 2 + … + n valent 1, 3, 6, 10, 15, 21, 28, 36. On y trouve 10 (n = 4), 15 (n = 5) et 28 (n = 7) ✓. 20 tombe entre 15 et 21, et 34 entre 28 et 36.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un entier naturel non nul Nbre est triangulaire s'il existe un entier n tel que Nbre = 1 + 2 + … + n = n × (n + 1) / 2.\nIl est triangulaire carré s'il est triangulaire et s'il existe un entier m tel que Nbre = m².\nLa fonction Triangulaire (Nbre) retourne n si Nbre est triangulaire, et 0 sinon. La fonction Triangulaire_carré (Nbre) retourne m si Nbre est triangulaire carré, et 0 sinon.\nQue retourne Triangulaire_carré (1225) ?",
+      "answerKey": {
+        "value": 35
+      },
+      "explanation": "1225 = 49 × 50 / 2 : il est triangulaire, avec n = 49. De plus, 1225 = 35². La fonction retourne donc m = 35 ✓, et non n = 49.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un entier naturel non nul Nbre est triangulaire s'il existe un entier n tel que Nbre = 1 + 2 + … + n = n × (n + 1) / 2.\nIl est triangulaire carré s'il est triangulaire et s'il existe un entier m tel que Nbre = m².\nLa procédure Remplir (T, k) range dans T les k premiers nombres triangulaires carrés, dans l'ordre croissant, à partir de l'indice 0. Chaque case contient Nbre, n et m.\nAprès Remplir (T, 2), que contient T[1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nbre = 36, n = 8 et m = 6"
+        },
+        {
+          "id": "b",
+          "text": "Nbre = 36, n = 6 et m = 8"
+        },
+        {
+          "id": "c",
+          "text": "Nbre = 6, n = 3 et m = 0"
+        },
+        {
+          "id": "d",
+          "text": "Nbre = 1, n = 1 et m = 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le premier nombre triangulaire carré est 1, rangé dans T[0]. Le suivant est 36 = 8 × 9 / 2 = 6² : T[1] reçoit Nbre = 36, n = 8 et m = 6 ✓. 6 est triangulaire mais n'est pas un carré. La case d'indice 1 est la deuxième, pas la première.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un entier naturel non nul Nbre est triangulaire s'il existe un entier n tel que Nbre = 1 + 2 + … + n = n × (n + 1) / 2.\nLa fonction Triangulaire (Nbre) retourne n si Nbre est triangulaire, et 0 sinon.\nQuel algorithme réalise cette fonction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nFonction Triangulaire (Nbre : Entier)\n   : Entier\nDEBUT\n    n ← 1\n    S ← 1\n    Tant que S < Nbre Faire\n        n ← n + 1\n        S ← S + n\n    Fin Tant que\n    Si S = Nbre Alors\n        Retourner n\n    Sinon\n        Retourner 0\n    FinSi\nFIN\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nFonction Triangulaire (Nbre : Entier)\n   : Entier\nDEBUT\n    n ← 1\n    S ← 1\n    Tant que S < Nbre Faire\n        S ← S + n\n        n ← n + 1\n    Fin Tant que\n    Si S = Nbre Alors\n        Retourner n\n    Sinon\n        Retourner 0\n    FinSi\nFIN\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nFonction Triangulaire (Nbre : Entier)\n   : Entier\nDEBUT\n    n ← 1\n    S ← 1\n    Tant que S ≤ Nbre Faire\n        n ← n + 1\n        S ← S + n\n    Fin Tant que\n    Si S = Nbre Alors\n        Retourner n\n    Sinon\n        Retourner 0\n    FinSi\nFIN\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nFonction Triangulaire (Nbre : Entier)\n   : Entier\nDEBUT\n    n ← 1\n    S ← 1\n    Tant que S < Nbre Faire\n        n ← n + 1\n        S ← S + n\n    Fin Tant que\n    Retourner n\nFIN\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On ajoute les entiers un à un tant que la somme S reste inférieure à Nbre. Il faut passer au n suivant, puis l'ajouter. À la sortie, S = Nbre signifie que Nbre est triangulaire ✓. Si l'on ajoute n avant de l'augmenter, on ajoute deux fois 1. Avec S ≤ Nbre, la boucle dépasse même un nombre triangulaire. Sans le test final, la fonction ne retourne jamais 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un entier naturel non nul Nbre est triangulaire s'il existe un entier n tel que Nbre = 1 + 2 + … + n = n × (n + 1) / 2.\nIl est triangulaire carré s'il est triangulaire et s'il existe un entier m tel que Nbre = m².\nLa fonction Triangulaire (Nbre) retourne n si Nbre est triangulaire, et 0 sinon.\nLa fonction Triangulaire_carré (Nbre) retourne m si Nbre est triangulaire carré, et 0 sinon. RacineCarré (x) retourne la racine carrée de x, et Ent (x) sa partie entière. Quel corps convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nt ← Triangulaire (Nbre)\nm ← Ent (RacineCarré (Nbre))\nSi (t ≠ 0) Ou (m * m = Nbre) Alors\n    Retourner m\nSinon\n    Retourner 0\nFinSi\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nt ← Triangulaire (Nbre)\nm ← Ent (RacineCarré (Nbre))\nSi (t ≠ 0) Et (m * m = Nbre) Alors\n    Retourner t\nSinon\n    Retourner 0\nFinSi\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nt ← Triangulaire (Nbre)\nm ← Ent (RacineCarré (Nbre))\nSi (t ≠ 0) Et (m * m = Nbre) Alors\n    Retourner m\nSinon\n    Retourner 0\nFinSi\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nt ← Triangulaire (Nbre)\nm ← Ent (RacineCarré (Nbre))\nSi (t ≠ 0) Et (m * m ≤ Nbre) Alors\n    Retourner m\nSinon\n    Retourner 0\nFinSi\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux conditions sont exigées : Nbre est triangulaire, Et la partie entière de sa racine, mise au carré, redonne Nbre. On retourne alors m ✓. Avec Ou, un simple carré comme 4 serait accepté. t vaut n, pas m. Le test m × m ≤ Nbre est toujours vrai : il n'élimine rien.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un entier naturel non nul Nbre est triangulaire s'il existe un entier n tel que Nbre = 1 + 2 + … + n = n × (n + 1) / 2.\nIl est triangulaire carré s'il est triangulaire et s'il existe un entier m tel que Nbre = m².\nTriangulaire (x) retourne n, et Triangulaire_carré (x) retourne m ; chacune retourne 0 si x ne convient pas. Les indices de T commencent à 0.\nRemettre dans l'ordre les étapes de Remplir (T, k).",
+      "options": [
+        {
+          "id": "a",
+          "text": "nb ← 0 ; x ← 0"
+        },
+        {
+          "id": "b",
+          "text": "Tant que nb < k Faire"
+        },
+        {
+          "id": "c",
+          "text": "x ← x + 1 ; m ← Triangulaire_carré (x)"
+        },
+        {
+          "id": "d",
+          "text": "Si m ≠ 0 Alors ranger x, Triangulaire (x) et m dans T[nb]"
+        },
+        {
+          "id": "e",
+          "text": "nb ← nb + 1"
+        },
+        {
+          "id": "f",
+          "text": "FinSi ; Fin Tant que"
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e", "f"]
+      },
+      "explanation": "On part de nb = 0 case remplie. Tant qu'il en manque, on essaie l'entier suivant x. S'il est triangulaire carré, on le range dans la case nb, puis on augmente nb ✓. La boucle est un Tant que, car on ne sait pas d'avance jusqu'où aller.",
+      "difficulty": 3
+    }
+  ]
+}

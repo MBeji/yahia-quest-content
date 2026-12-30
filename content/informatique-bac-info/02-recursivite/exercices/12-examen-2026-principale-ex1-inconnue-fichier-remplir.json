@@ -1,0 +1,159 @@
+{
+  "title": "🏛️ Bac 2026 principale · Exercice 1 ⭐⭐⭐ : Du fichier texte au fichier d'enregistrements",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Soit la fonction Inconnue (a et b sont des entiers positifs) :\n```\nFonction Inconnue (a , b : Entier) : Entier\nDEBUT\n  Si b = 0 Alors\n    Retourner 0\n  Sinon\n    Si b Mod 2 = 0 Alors\n      Retourner Inconnue (2 * a , b Div 2)\n    Sinon\n      Retourner a + Inconnue (a , b - 1)\n    FinSi\n  FinSi\nFIN\n```\nQue retourne Inconnue (8, 7) ?",
+      "answerKey": {
+        "value": 56
+      },
+      "explanation": "7 est impair : 8 + Inconnue (8, 6). Puis Inconnue (16, 3) = 16 + Inconnue (16, 2), puis Inconnue (32, 1) = 32. Total : 8 + 16 + 32 = 56 ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit la fonction Inconnue (a et b sont des entiers positifs) :\n```\nFonction Inconnue (a , b : Entier) : Entier\nDEBUT\n  Si b = 0 Alors\n    Retourner 0\n  Sinon\n    Si b Mod 2 = 0 Alors\n      Retourner Inconnue (2 * a , b Div 2)\n    Sinon\n      Retourner a + Inconnue (a , b - 1)\n    FinSi\n  FinSi\nFIN\n```\nQue retourne Inconnue (10, 6) ?",
+      "answerKey": {
+        "value": 60
+      },
+      "explanation": "6 est pair : Inconnue (20, 3) = 20 + Inconnue (20, 2) = 20 + Inconnue (40, 1) = 20 + 40 = 60 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la fonction Inconnue (a et b sont des entiers positifs) :\n```\nFonction Inconnue (a , b : Entier) : Entier\nDEBUT\n  Si b = 0 Alors\n    Retourner 0\n  Sinon\n    Si b Mod 2 = 0 Alors\n      Retourner Inconnue (2 * a , b Div 2)\n    Sinon\n      Retourner a + Inconnue (a , b - 1)\n    FinSi\n  FinSi\nFIN\n```\nPour a et b entiers positifs, quel est le rôle de la fonction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer la puissance a à la puissance b"
+        },
+        {
+          "id": "b",
+          "text": "Calculer la somme a + b"
+        },
+        {
+          "id": "c",
+          "text": "Calculer le quotient a Div b"
+        },
+        {
+          "id": "d",
+          "text": "Calculer le produit a × b"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand b est pair, on double a et on divise b par 2 ; quand b est impair, on ajoute a. Le produit a × b est conservé ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Ft est un fichier texte : chaque ligne contient deux entiers A et B séparés par un espace. On crée le fichier d'enregistrements Fb (champs A, B, R), R = Inconnue (A, B). ch1 et ch2 sont les chemins de Ft et de Fb. Cet algorithme contient cinq lignes erronées :\n```\nProcédure Remplir (ch1 , ch2 : Chaine)\nDEBUT\n  Ouvrir (ch1 , Ft , \"r\")\n  Ouvrir (ch2 , Fb ,\"rb\")\n  Tant que Fin_fichier (Ft) Faire\n    Lire (Ft , ch)\n    p← Pos(\" \" , ch)\n    V.A ← Valeur(Sous_chaine (ch , 0 , p))\n    V.B ← Valeur(Effacer (ch , 0 , p+1))\n    V.R ← Inconnue (A , B)\n    Ecrire (V , Fb)\n  Fin Tant que\n  Fermer (Ft)\n  Fermer (Fb)\nFIN\n```\nComment corriger la condition de la boucle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non Fin_fichier (Ft)"
+        },
+        {
+          "id": "b",
+          "text": "Non Fin_fichier (Fb)"
+        },
+        {
+          "id": "c",
+          "text": "Fin_fichier (Ft) = Vrai"
+        },
+        {
+          "id": "d",
+          "text": "Fin_fichier (Fb) = Faux"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On continue tant que la fin du fichier lu, Ft, n'est pas atteinte ✓. Fb est le fichier qu'on écrit. La condition « = Vrai » est celle qui est écrite dans l'algorithme : la boucle ne s'exécute pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Ft est un fichier texte : chaque ligne contient deux entiers A et B séparés par un espace. On crée le fichier d'enregistrements Fb (champs A, B, R), R = Inconnue (A, B). ch1 et ch2 sont les chemins de Ft et de Fb. Cet algorithme contient cinq lignes erronées :\n```\nProcédure Remplir (ch1 , ch2 : Chaine)\nDEBUT\n  Ouvrir (ch1 , Ft , \"r\")\n  Ouvrir (ch2 , Fb ,\"rb\")\n  Tant que Fin_fichier (Ft) Faire\n    Lire (Ft , ch)\n    p← Pos(\" \" , ch)\n    V.A ← Valeur(Sous_chaine (ch , 0 , p))\n    V.B ← Valeur(Effacer (ch , 0 , p+1))\n    V.R ← Inconnue (A , B)\n    Ecrire (V , Fb)\n  Fin Tant que\n  Fermer (Ft)\n  Fermer (Fb)\nFIN\n```\nQuelle ligne corrige l'ouverture du fichier Fb ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nOuvrir (ch2 , Fb , \"w\")\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nOuvrir (Fb , ch2 , \"wb\")\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nOuvrir (ch2 , Fb , \"wb\")\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nOuvrir (ch2 , Fb , \"r\")\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Fb est un fichier de données à créer et à remplir : mode \"wb\" ✓. \"w\" est le mode d'un fichier texte. Le chemin vient avant le nom logique. \"r\" ne permet pas d'écrire.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Ft est un fichier texte : chaque ligne contient deux entiers A et B séparés par un espace. On crée le fichier d'enregistrements Fb (champs A, B, R), R = Inconnue (A, B). ch1 et ch2 sont les chemins de Ft et de Fb. Cet algorithme contient cinq lignes erronées :\n```\nProcédure Remplir (ch1 , ch2 : Chaine)\nDEBUT\n  Ouvrir (ch1 , Ft , \"r\")\n  Ouvrir (ch2 , Fb ,\"rb\")\n  Tant que Fin_fichier (Ft) Faire\n    Lire (Ft , ch)\n    p← Pos(\" \" , ch)\n    V.A ← Valeur(Sous_chaine (ch , 0 , p))\n    V.B ← Valeur(Effacer (ch , 0 , p+1))\n    V.R ← Inconnue (A , B)\n    Ecrire (V , Fb)\n  Fin Tant que\n  Fermer (Ft)\n  Fermer (Fb)\nFIN\n```\nParmi ces lignes de la boucle, lesquelles sont erronées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lire (Ft , ch)"
+        },
+        {
+          "id": "b",
+          "text": "p← Pos(\" \" , ch)"
+        },
+        {
+          "id": "c",
+          "text": "V.A ← Valeur(Sous_chaine (ch , 0 , p))"
+        },
+        {
+          "id": "d",
+          "text": "V.B ← Valeur(Effacer (ch , 0 , p+1))"
+        },
+        {
+          "id": "e",
+          "text": "V.R ← Inconnue (A , B)"
+        },
+        {
+          "id": "f",
+          "text": "Ecrire (V , Fb)"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "e", "f"]
+      },
+      "explanation": "Lire (Ft, ch) lit tout le fichier : il faut Lire_ligne (Ft, ch). A et B n'existent pas seules : Inconnue (V.A, V.B). Le fichier s'écrit en premier : Ecrire (Fb, V) ✓. Effacer (ch, 0, p + 1) retire bien le premier nombre et l'espace, et Sous_chaine (ch, 0, p) garde le premier nombre.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Ft est un fichier texte : chaque ligne contient deux entiers A et B séparés par un espace. On crée le fichier d'enregistrements Fb (champs A, B, R), R = Inconnue (A, B). ch1 et ch2 sont les chemins de Ft et de Fb. Cet algorithme contient cinq lignes erronées :\n```\nProcédure Remplir (ch1 , ch2 : Chaine)\nDEBUT\n  Ouvrir (ch1 , Ft , \"r\")\n  Ouvrir (ch2 , Fb ,\"rb\")\n  Tant que Fin_fichier (Ft) Faire\n    Lire (Ft , ch)\n    p← Pos(\" \" , ch)\n    V.A ← Valeur(Sous_chaine (ch , 0 , p))\n    V.B ← Valeur(Effacer (ch , 0 , p+1))\n    V.R ← Inconnue (A , B)\n    Ecrire (V , Fb)\n  Fin Tant que\n  Fermer (Ft)\n  Fermer (Fb)\nFIN\n```\nAprès correction, quelle déclaration convient pour les nouveaux types et les objets locaux de Remplir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nElement = Enregistrement\n  A, B, R : Entier\nFin\nFdat = Fichier de Element\nch : Chaine ; p : Entier ; V : Element\nFt : Fdat ; Fb : Texte\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nElement = Enregistrement\n  A, B, R : Entier\nFin\nFdat = Fichier de Element\nch : Chaine ; p : Entier ; V : Element\nFt : Texte ; Fb : Fdat\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nElement = Enregistrement\n  A, B, R : Entier\nFin\nFdat = Fichier de Element\nch : Chaine ; p : Entier ; V : Element\nch1, ch2 : Chaine ; Ft : Texte ; Fb : Fdat\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nElement = Enregistrement\n  A, B, R : Entier\nFin\nFdat = Fichier de Element\nch : Chaine ; p : Entier ; V : Fdat\nFt : Texte ; Fb : Element\n```\n"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "V est une fiche Element, Fb un fichier de fiches, Ft un fichier texte, ch une ligne et p une position ✓. ch1 et ch2 sont des paramètres, pas des objets locaux. Ft n'est pas de type Fdat, et V est une fiche, pas un fichier.",
+      "difficulty": 3
+    }
+  ]
+}
