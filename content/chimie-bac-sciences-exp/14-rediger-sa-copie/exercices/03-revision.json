@@ -60,7 +60,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Les concentrations sont égales, π = 1 : donc E = E° = −0,30 V."
+          "text": "Les concentrations sont égales, Π = 1 : donc E = E° = −0,30 V."
         },
         {
           "id": "b",
@@ -87,22 +87,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Pile Co | Co²⁺ || Ni²⁺ | Ni, d'équation associée Co + Ni²⁺ ⇄ Co²⁺ + Ni, K = 4,64 à 25 °C. Elle débite jusqu'à ce que l'ampèremètre indique zéro ; on a alors [Co²⁺] = 0,139 mol·L⁻¹. Quelle concentration [Ni²⁺] la copie doit-elle trouver, en mol·L⁻¹, avec deux chiffres significatifs ?",
-      "answerKey": {
-        "value": 0.03,
-        "tolerance": 0.0005
-      },
-      "explanation": "Courant nul : E = 0 et π = K, soit [Co²⁺]/[Ni²⁺] = 4,64. [Ni²⁺] = 0,139/4,64 ≈ 0,030 mol·L⁻¹.",
-      "difficulty": 2
-    },
-    {
-      "type": "numeric",
-      "prompt": "Pile Fe | Fe²⁺ (0,010 mol·L⁻¹) || Pb²⁺ (0,10 mol·L⁻¹) | Pb, avec E° = 0,31 V à 25 °C. Une copie écrit π = [Pb²⁺]/[Fe²⁺] et trouve E = 0,28 V. Quelle f.é.m. faut-il écrire, en V, à 0,01 près ?",
+      "prompt": "Pile Fe | Fe²⁺ (0,010 mol·L⁻¹) || Pb²⁺ (0,10 mol·L⁻¹) | Pb, avec E° = 0,31 V à 25 °C. Une copie écrit Π = [Pb²⁺]/[Fe²⁺] et trouve E = 0,28 V. Quelle f.é.m. faut-il écrire, en V, à 0,01 près ?",
       "answerKey": {
         "value": 0.34,
         "tolerance": 0.005
       },
-      "explanation": "Fe + Pb²⁺ ⇄ Fe²⁺ + Pb, donc π = [Fe²⁺]/[Pb²⁺] = 0,10. E = 0,31 − 0,03 × log 0,10 = 0,34 V.",
+      "explanation": "Fe + Pb²⁺ ⇄ Fe²⁺ + Pb, donc Π = [Fe²⁺]/[Pb²⁺] = 0,10. E = 0,31 − 0,03 × log 0,10 = 0,34 V.",
       "difficulty": 2
     },
     {
@@ -110,7 +100,7 @@
       "options": [
         {
           "id": "a",
-          "text": "CH₃–CO–Cl + 2 CH₃–NH₂ →\nCH₃–CO–NH–CH₃ + CH₃–NH₃⁺Cl⁻"
+          "text": "CH₃–CO–Cl + 2 CH₃–NH₂ →\nCH₃–CO–NH–CH₃ + CH₃–NH₃⁺ + Cl⁻"
         },
         {
           "id": "b",
@@ -118,7 +108,7 @@
         },
         {
           "id": "c",
-          "text": "CH₃–CO–Cl + 2 CH₃–NH₂ →\nCH₃–CO–NH₂ + (CH₃)₂NH₂⁺ + Cl⁻"
+          "text": "CH₃–CO–Cl + 2 CH₃–NH₂ →\nCH₃–CO–NH₂ + (CH₃)₂–NH₂⁺ + Cl⁻"
         },
         {
           "id": "d",
@@ -152,6 +142,16 @@
       "correctOption": "a",
       "explanation": "La chaîne qui porte C=O a trois carbones : propanamide. L'azote porte un méthyle : N-méthylpropanamide.",
       "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pile Fe | Fe²⁺ (0,10 mol·L⁻¹) || Cd²⁺ (0,35 mol·L⁻¹) | Cd à 25 °C, d'équation associée Fe + Cd²⁺ ⇄ Fe²⁺ + Cd, K = 21,5. Les deux solutions ont le même volume, constant. Une copie écrit : « La pile est usée, donc [Cd²⁺] = 0. » Quelle concentration finale [Cd²⁺] doit-elle trouver, en mol·L⁻¹, avec deux chiffres significatifs ?",
+      "answerKey": {
+        "value": 0.02,
+        "tolerance": 0.0005
+      },
+      "explanation": "Pile usée : E = 0 et Π = K, soit (0,10 + y_f)/(0,35 − y_f) = 21,5. D'où 22,5 y_f = 21,5 × 0,35 − 0,10 = 7,425 et y_f = 0,33 mol·L⁻¹. [Cd²⁺] = 0,35 − 0,33 = 0,020 mol·L⁻¹ : la réaction est limitée, il en reste.",
+      "difficulty": 3
     }
   ]
 }

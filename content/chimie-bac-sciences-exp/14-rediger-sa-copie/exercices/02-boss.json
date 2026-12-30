@@ -39,15 +39,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Juste après l'ajout, π = n(ester)·n(eau)/(n(acide)·n(alcool)) est donc plus grand qu'avant."
+          "text": "Juste après l'ajout, Π = n(ester)·n(eau)/(n(acide)·n(alcool)) est donc plus grand qu'avant."
         },
         {
           "id": "b",
-          "text": "Avant l'ajout, le système est à l'équilibre : π = K."
+          "text": "Avant l'ajout, le système est à l'équilibre : Π = K."
         },
         {
           "id": "c",
-          "text": "Comme π > K, le système évolue dans le sens inverse, celui de l'hydrolyse."
+          "text": "Comme Π > K, le système évolue dans le sens inverse, celui de l'hydrolyse."
         },
         {
           "id": "d",
@@ -55,43 +55,42 @@
         },
         {
           "id": "e",
-          "text": "Cette évolution s'arrête quand π reprend la valeur K."
+          "text": "Cette évolution s'arrête quand Π reprend la valeur K."
         }
       ],
       "answerKey": {
         "order": ["b", "d", "a", "c", "e"]
       },
-      "explanation": "On part de π = K, on dit ce que change l'ajout, on en déduit π, on compare à K, puis on décrit la fin.",
+      "explanation": "On part de Π = K, on dit ce que change l'ajout, on en déduit Π, on compare à K, puis on décrit la fin.",
       "difficulty": 2
     },
     {
-      "prompt": "Une copie a trouvé pKₐ₁ = 10,7 pour B₁H⁺/B₁ et pKₐ₂ = 9,2 pour B₂H⁺/B₂. Quelle phrase de conclusion est juste ?",
+      "prompt": "Deux solutions de même concentration, à 25 °C, contiennent deux monobases faibles : pH = 10,6 pour B₁ et pH = 11,1 pour B₂. Quelle phrase de conclusion est juste ?",
       "options": [
         {
           "id": "a",
-          "text": "B₁H⁺ est l'acide le plus faible, donc B₁ est la base la plus forte"
+          "text": "B₂ est la base la plus forte, donc pKₐ(B₂H⁺/B₂) est le plus grand"
         },
         {
           "id": "b",
-          "text": "B₁H⁺ est l'acide le plus fort, donc B₁ est la base la plus forte",
-          "misconceptionTag": "phys.ab.grand-pka-acide-fort"
-        },
-        {
-          "id": "c",
-          "text": "B₁H⁺ est l'acide le plus faible, donc B₁ est la base la plus faible",
+          "text": "B₂ est la base la plus forte, donc pKₐ(B₂H⁺/B₂) est le plus petit",
           "misconceptionTag": "phys.ab.conjuguee-meme-force"
         },
         {
+          "id": "c",
+          "text": "B₁ est la base la plus forte, donc pKₐ(B₁H⁺/B₁) est le plus grand"
+        },
+        {
           "id": "d",
-          "text": "B₁H⁺ est l'acide le plus fort, donc B₁ est la base la plus faible"
+          "text": "B₁ est la base la plus forte, donc pKₐ(B₁H⁺/B₁) est le plus petit"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le plus grand pKₐ désigne l'acide le plus faible, B₁H⁺ ; sa base conjuguée B₁ est alors la plus forte.",
+      "explanation": "À concentration égale, le plus grand pH signale la base la plus ionisée : B₂ est la plus forte. Son acide conjugué B₂H⁺ est donc le plus faible des deux, et le pKₐ de son couple est le plus grand.",
       "difficulty": 2
     },
     {
-      "prompt": "On dose V_B d'une base faible par un acide fort (C_A), à 25 °C. Copie :\nL1 : E(12 mL ; 5,6).\nL2 : pH_E < 7, la base est faible.\nL3 : à 6 mL, pH = 9,4 = pKₐ (demi-équivalence).\nL4 : C_B = C_A·V_B/V_E.\nQuelle ligne est fausse ?",
+      "prompt": "On dose un volume V_B d'une solution de monobase (C_B) par un monoacide fort (C_A), à 25 °C. Copie :\nL1 : E(12 mL ; 5,6).\nL2 : pH_E < 7, donc la base est faible.\nL3 : à 6 mL, pH = 9,4 = pKₐ (demi-équivalence).\nL4 : C_B = C_A·V_B/V_E.\nQuelle ligne est fausse ?",
       "options": [
         {
           "id": "a",
@@ -117,7 +116,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Estérification, K = 4. Au départ : 0,30 mol d'acide, 0,30 mol d'alcool, 0,10 mol d'ester, 0,10 mol d'eau. La copie a écrit : π = 1/9 < K, le sens est direct. Quelle quantité d'ester doit-elle trouver à l'équilibre, en mol, avec deux chiffres significatifs ?",
+      "prompt": "Estérification, K = 4. Au départ : 0,30 mol d'acide, 0,30 mol d'alcool, 0,10 mol d'ester, 0,10 mol d'eau. La copie a écrit : Π = 1/9 < K, le sens est direct. Quelle quantité d'ester doit-elle trouver à l'équilibre, en mol, avec deux chiffres significatifs ?",
       "answerKey": {
         "value": 0.27,
         "tolerance": 0.005
@@ -127,12 +126,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une solution d'acide faible AH (C = 0,10 mol·L⁻¹) a un pH de 2,9. La copie calcule τ_f = 10^(−2,9)/0,10 ≈ 1,26·10⁻². En utilisant pH = log(τ_f/Kₐ), quel pKₐ doit-elle écrire, avec une décimale ?",
+      "prompt": "Une solution d'acide faible AH, faiblement ionisé, a un pH de 2,7 ; pKₐ(AH/A⁻) = 4,2. Une copie écrit : « C = [H₃O⁺] = 10^(−2,7) = 2,0·10⁻³ mol·L⁻¹. » En utilisant pH = log(τ_f/Kₐ) et τ_f = [H₃O⁺]/C, quelle concentration C doit-elle écrire ? Donne la valeur en 10⁻² mol·L⁻¹, avec deux chiffres significatifs.",
       "answerKey": {
-        "value": 4.8,
-        "tolerance": 0.05
+        "value": 6.3,
+        "tolerance": 0.1
       },
-      "explanation": "pH = log τ_f + pKₐ, donc pKₐ = pH − log τ_f = 2,9 + 1,9 = 4,8.",
+      "explanation": "La copie traite AH comme un acide fort. pH = log τ_f + pKₐ, donc τ_f = 10^(2,7 − 4,2) = 10^(−1,5) ≈ 3,2·10⁻². C = [H₃O⁺]/τ_f = 10^(−2,7)/10^(−1,5) = 10^(−1,2) ≈ 6,3·10⁻² mol·L⁻¹.",
       "difficulty": 3
     }
   ]

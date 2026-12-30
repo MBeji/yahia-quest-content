@@ -86,7 +86,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "La copie cherche v à la date 10 min :\nL1 : v = dx/dt.\nL2 : la tangente à 10 min passe par (0 min ; 1,0·10⁻³ mol) et (20 min ; 4,0·10⁻³ mol).\nL3 : pente = 3,0·10⁻³/20 = 1,5·10⁻⁴.\nL4 : v(10 min) = 1,5·10⁻⁴ mol.\nQuelle ligne perd des points ?",
+      "prompt": "La copie cherche v à la date 10 min :\nL1 : v = dx/dt.\nL2 : la tangente à 10 min passe par (0 min ; 1,0·10⁻³ mol) et (20 min ; 4,0·10⁻³ mol).\nL3 : pente = 3,0·10⁻³/20 = 1,5·10⁻⁴ mol·min⁻¹.\nL4 : v(10 min) = 1,5·10⁻⁴ mol·L⁻¹·min⁻¹.\nQuelle ligne perd des points ?",
       "options": [
         {
           "id": "a",
@@ -106,7 +106,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Une vitesse est une quantité par unité de temps : v(10 min) = 1,5·10⁻⁴ mol·min⁻¹. La ligne L4 oublie « par minute » ; le calcul de la pente est juste.",
+      "explanation": "v = dx/dt est une quantité par unité de temps : v(10 min) = 1,5·10⁻⁴ mol·min⁻¹. L4 écrit l'unité d'une vitesse volumique, qu'on n'obtient qu'après division par le volume du mélange. Les trois premières lignes sont justes.",
       "difficulty": 2
     },
     {
@@ -147,11 +147,11 @@
         },
         {
           "id": "c",
-          "text": "Le volume total du mélange, pour calculer les concentrations"
+          "text": "Le volume du mélange, car τ_f se calcule avec les concentrations"
         },
         {
           "id": "d",
-          "text": "La vitesse de la réaction à la date de l'équilibre"
+          "text": "La vitesse à l'équilibre, car elle fixe la valeur de τ_f"
         }
       ],
       "answerKey": {
@@ -162,12 +162,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "0,30 mol d'acide et 0,45 mol d'alcool donnent x_f = 0,235 mol. Une copie écrit τ_f = 0,235/0,45 = 0,52. Quelle valeur faut-il écrire à la place, avec deux chiffres significatifs ?",
+      "prompt": "Réaction CO + 2 H₂ ⇄ CH₃OH, avec 0,50 mol de CO et 0,80 mol de H₂. À l'équilibre, il s'est formé 0,22 mol de méthanol. Une copie écrit : « CO est en plus petite quantité, donc x_max = 0,50 mol et τ_f = 0,22/0,50 = 0,44. » Quelle valeur de τ_f faut-il écrire à la place, avec deux chiffres significatifs ?",
       "answerKey": {
-        "value": 0.78,
+        "value": 0.55,
         "tolerance": 0.005
       },
-      "explanation": "L'acide est limitant (mole à mole) : x_max = 0,30 mol. τ_f = 0,235/0,30 = 0,78.",
+      "explanation": "On compare les quotients par les coefficients : n(CO)/1 = 0,50 mol et n(H₂)/2 = 0,40 mol. H₂ est limitant : x_max = 0,40 mol. Avec x_f = 0,22 mol, τ_f = 0,22/0,40 = 0,55.",
       "difficulty": 2
     }
   ]
