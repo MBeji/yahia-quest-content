@@ -288,7 +288,7 @@ Un billet glissé sous une porte annonce qu'un délai expire **« dans trois heu
 Un repère **relatif** se compte à partir de la situation d'énonciation (le moment ou le lieu où l'on parle) ; un repère **fixe** se comprend sans elle.
 :::
 
-« Dans trois heures » n'est pas un repère fixe : il se compte **à partir du moment de l'énonciation**, que le destinataire ne connaît pas. Écrit à 10 h, le délai expire à 13 h ; à 11 h, il expire à 14 h, et ainsi de suite. Le lecteur ignore aussi **qui** a écrit : le _je_ et la signature ne disent rien à qui n'est pas le destinataire. Le remède : l'auteur aurait dû ajouter trois heures à l'heure de sa montre et écrire l'heure obtenue.
+« Dans trois heures » n'est pas un repère fixe : il se compte **à partir du moment de l'énonciation**, que le destinataire ne connaît pas. Si le billet est écrit à 10 h, le délai expire à 13 h ; s'il est écrit à 11 h, il expire à 14 h, et ainsi de suite. Le lecteur ignore aussi **qui** a écrit : le _je_ et la signature ne disent rien à qui n'est pas le destinataire. Le remède : l'auteur aurait dû ajouter trois heures à l'heure de sa montre et écrire l'heure obtenue.
 
 Le même partage vaut pour le **lieu** :
 
@@ -537,7 +537,7 @@ Accorder un argument à l'adversaire n'est pas lui donner raison : c'est l'écar
 
 :::
 
-Le manuel fait réécrire un texte qui finit par la concession : il faut continuer à aider ces pays, même si l'Asie montre de grands besoins. On obtient : _Même si l'Asie montre aujourd'hui de grands besoins, il faut continuer à aider les autres pays_. Le sens est le même, mais la thèse défendue passe à la place forte. La thèse soutenue est d'aider les pays oubliés ; la thèse adverse, reporter toute l'aide sur l'Asie ; l'argument concédé, les grands besoins de l'Asie.
+Le manuel fait réécrire un texte qui finit par la concession : il faut continuer à aider les autres pays, même si l'Asie montre aujourd'hui de grands besoins. On obtient : _Même si l'Asie montre aujourd'hui de grands besoins, il faut continuer à aider les autres pays_. Le sens est le même, mais la thèse défendue passe à la place forte. La thèse soutenue est d'aider les pays oubliés ; la thèse adverse, reporter toute l'aide sur l'Asie ; l'argument concédé, les grands besoins de l'Asie.
 
 ::: piege Erreur fréquente : prendre l'opinion combattue pour la thèse de l'auteur
 « Le texte commence par _on dit que les livres sont dépassés_ : c'est donc la thèse » ✗. La première phrase attire l'attention. ✓ L'auteur cite cette opinion pour la combattre ; sa thèse vient après l'opposition (_mais_, _pourtant_).
