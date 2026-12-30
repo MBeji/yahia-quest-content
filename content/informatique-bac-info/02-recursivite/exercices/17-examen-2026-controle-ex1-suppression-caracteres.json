@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2026 contrôle · Exercice 1 ⭐⭐⭐ : Traiter les caractères d'une chaîne",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Soit l'algorithme de la fonction Inconnue1. Majus (x) retourne x en majuscules. Pos (c, ch) retourne la position de la première occurrence de c dans ch, ou -1. Effacer (ch, d, f) retire de ch les caractères d'indices d à f - 1. Les positions partent de 0.\n```\nFonction Inconnue1 (Ch : Chaine de\n        caractères, c : Caractère) : ......\nDEBUT\n    Si (Pos(Majus(c), Majus(Ch)) = -1) Alors\n        Retourner Ch\n    Sinon\n        Ch ← Effacer(Ch,\n              Pos(Majus(c), Majus(Ch)),\n              Pos(Majus(c), Majus(Ch))+1)\n        Retourner Inconnue1(Ch, c)\n    FinSi\nFIN\n```\nQuel est le type du résultat de la fonction Inconnue1 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entier"
+        },
+        {
+          "id": "b",
+          "text": "Caractère"
+        },
+        {
+          "id": "c",
+          "text": "Chaîne de caractères"
+        },
+        {
+          "id": "d",
+          "text": "Tableau de caractères"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La fonction retourne Ch, ou le résultat d'un nouvel appel à Inconnue1 ; Ch est une chaîne de caractères ✓. c est un caractère, mais ce n'est pas lui qui est retourné. Pos retourne un entier, qui ne sert qu'à localiser.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit l'algorithme de la fonction Inconnue1. Majus (x) retourne x en majuscules. Pos (c, ch) retourne la position de la première occurrence de c dans ch, ou -1. Effacer (ch, d, f) retire de ch les caractères d'indices d à f - 1. Les positions partent de 0.\n```\nFonction Inconnue1 (Ch : Chaine de\n        caractères, c : Caractère) : ......\nDEBUT\n    Si (Pos(Majus(c), Majus(Ch)) = -1) Alors\n        Retourner Ch\n    Sinon\n        Ch ← Effacer(Ch,\n              Pos(Majus(c), Majus(Ch)),\n              Pos(Majus(c), Majus(Ch))+1)\n        Retourner Inconnue1(Ch, c)\n    FinSi\nFIN\n```\nQuelle est la suite des valeurs de Ch pour l'appel Inconnue1(\"Trottoir\", \"T\") ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\"Trottoir\", \"rottoir\", \"rotoir\", \"rooir\""
+        },
+        {
+          "id": "b",
+          "text": "\"Trottoir\", \"Trotoir\", \"Trooir\", \"Trooir\""
+        },
+        {
+          "id": "c",
+          "text": "\"Trottoir\", \"rottoir\", \"rooir\", \"rooir\""
+        },
+        {
+          "id": "d",
+          "text": "\"Trottoir\", \"rottoir\", \"rottoir\", \"rottoir\""
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Majus rend la comparaison insensible à la casse : le premier appel efface le T initial (position 0), puis chaque appel efface le premier t restant. On obtient \"rottoir\", \"rotoir\", puis \"rooir\", où Pos retourne −1 ✓. Commencer par les t minuscules oublie que \"T\" est aussi concerné. Effacer les deux t voisins d'un coup saute un appel.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit l'algorithme de la fonction Inconnue1. Majus (x) retourne x en majuscules. Pos (c, ch) retourne la position de la première occurrence de c dans ch, ou -1. Effacer (ch, d, f) retire de ch les caractères d'indices d à f - 1. Les positions partent de 0.\n```\nFonction Inconnue1 (Ch : Chaine de\n        caractères, c : Caractère) : ......\nDEBUT\n    Si (Pos(Majus(c), Majus(Ch)) = -1) Alors\n        Retourner Ch\n    Sinon\n        Ch ← Effacer(Ch,\n              Pos(Majus(c), Majus(Ch)),\n              Pos(Majus(c), Majus(Ch))+1)\n        Retourner Inconnue1(Ch, c)\n    FinSi\nFIN\n```\nEn déduire le rôle de la fonction Inconnue1.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supprimer de Ch toutes les occurrences de c, sans tenir compte de la casse"
+        },
+        {
+          "id": "b",
+          "text": "Supprimer de Ch la première occurrence de c, sans tenir compte de la casse"
+        },
+        {
+          "id": "c",
+          "text": "Supprimer de Ch toutes les occurrences de c, en respectant la casse écrite"
+        },
+        {
+          "id": "d",
+          "text": "Supprimer de Ch les occurrences de c sauf la première, sans tenir compte de la casse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La fonction se rappelle tant que c figure dans Ch, en majuscule ou en minuscule, et efface une occurrence à chaque appel : toutes disparaissent ✓. Elle ne s'arrête pas après la première et ne la conserve pas. Majus, appliquée aux deux chaînes, supprime la distinction de casse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut une fonction récursive Inconnue2(Ch, c, p) qui supprime toutes les occurrences d'un caractère c dans la chaîne Ch, à partir de la position p, sans distinction entre majuscules et minuscules. Les positions partent de 0. Majus (x) retourne x en majuscules et Effacer (Ch, d, f) retire les caractères d'indices d à f - 1. Exemple : Inconnue2(\"Trottoir\", \"T\", 3) retourne \"Trooir\". Quel corps d'algorithme convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nSi p ≥ Long (Ch) Alors\n    Retourner Ch\nSinon Si Majus (Ch[p]) = Majus (c) Alors\n    Ch ← Effacer (Ch, p, p + 1)\n    Retourner Inconnue2 (Ch, c, p)\nSinon\n    Retourner Inconnue2 (Ch, c, p + 1)\nFinSi\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nSi p ≥ Long (Ch) Alors\n    Retourner Ch\nSinon Si Majus (Ch[p]) = Majus (c) Alors\n    Ch ← Effacer (Ch, p, p + 1)\n    Retourner Inconnue2 (Ch, c, p + 1)\nSinon\n    Retourner Inconnue2 (Ch, c, p + 1)\nFinSi\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nSi p ≥ Long (Ch) Alors\n    Retourner Ch\nSinon Si Ch[p] = c Alors\n    Ch ← Effacer (Ch, p, p + 1)\n    Retourner Inconnue2 (Ch, c, p)\nSinon\n    Retourner Inconnue2 (Ch, c, p + 1)\nFinSi\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nSi p ≥ Long (Ch) Alors\n    Retourner Ch\nSinon Si Majus (Ch[p]) = Majus (c) Alors\n    Ch ← Effacer (Ch, p, p + 1)\n    Retourner Ch\nSinon\n    Retourner Inconnue2 (Ch, c, p + 1)\nFinSi\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Après un effacement, le caractère suivant arrive à la position p : on rappelle sur le même p. Sinon on passe à p + 1, jusqu'à la fin de la chaîne ✓. Avancer après un effacement saute un caractère : on obtient \"Trotoir\". Comparer sans Majus ne trouve aucun \"T\" après la position 3. Retourner Ch s'arrête au premier effacement.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La fonction Supprime(Ch) supprime, pour chaque caractère de Ch, toutes ses occurrences sauf la première, sans distinction entre majuscules et minuscules. Exemple : pour \"Trottoir\", elle retourne \"Troi\".\nOn dispose de la fonction Inconnue2(Ch, c, p), qui retourne Ch privée de toutes les occurrences de c à partir de la position p (positions à partir de 0), sans distinction de casse. Quel corps de Supprime convient ? i est un entier.",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\ni ← 0\nTant que i < Long (Ch) Faire\n    Ch ← Inconnue2 (Ch, Ch[i], i + 1)\n    i ← i + 1\nFin Tant que\nRetourner Ch\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\ni ← 0\nTant que i < Long (Ch) Faire\n    Ch ← Inconnue2 (Ch, Ch[i], i)\n    i ← i + 1\nFin Tant que\nRetourner Ch\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\ni ← 0\nTant que i < Long (Ch) Faire\n    Ch ← Inconnue2 (Ch, Ch[0], i + 1)\n    i ← i + 1\nFin Tant que\nRetourner Ch\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\ni ← 1\nTant que i < Long (Ch) Faire\n    Ch ← Inconnue2 (Ch, Ch[i], i + 1)\n    i ← i + 1\nFin Tant que\nRetourner Ch\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour chaque caractère Ch[i] encore présent, on supprime ses copies placées après lui, à partir de i + 1 ; la longueur est relue à chaque tour ✓. À partir de i, le caractère lui-même disparaît. Avec Ch[0], seul le premier caractère est traité. En partant de i = 1, les copies du premier caractère restent.",
+      "difficulty": 3
+    }
+  ]
+}

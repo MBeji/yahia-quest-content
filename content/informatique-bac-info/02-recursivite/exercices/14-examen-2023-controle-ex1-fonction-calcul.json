@@ -1,0 +1,98 @@
+{
+  "title": "🏛️ Bac 2023 contrôle · Exercice 1 ⭐⭐ : Analyser la fonction Calcul",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "Soit l'algorithme de la fonction Calcul suivant :\n```\nFonction Calcul (a, b : Entier) : Entier\nDEBUT\n    Si a < b Alors\n        Retourner 0\n    Sinon\n        Retourner 1 + Calcul (a - b, b)\n    FinSi\nFIN\n```\nPour a = 10 et b = 3, quel est le résultat retourné par la fonction Calcul ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Calcul(10, 3) = 1 + Calcul(7, 3) = 2 + Calcul(4, 3) = 3 + Calcul(1, 3). Comme 1 < 3, le dernier appel retourne 0, et le résultat est 3 ✓. La valeur 1 est le dernier a, et la valeur 0 est le retour du dernier appel seul.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit l'algorithme de la fonction Calcul suivant :\n```\nFonction Calcul (a, b : Entier) : Entier\nDEBUT\n    Si a < b Alors\n        Retourner 0\n    Sinon\n        Retourner 1 + Calcul (a - b, b)\n    FinSi\nFIN\n```\nPour a = 15 et b = 3, quel est le résultat retourné par la fonction Calcul ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les appels reçoivent a = 15, 12, 9, 6, 3, puis 0. Seul a = 0 est inférieur à 3 : il y a 5 ajouts de 1, donc 5 ✓. La valeur 3 est b, et la valeur 1 oublie les appels suivants.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit l'algorithme de la fonction Calcul suivant :\n```\nFonction Calcul (a, b : Entier) : Entier\nDEBUT\n    Si a < b Alors\n        Retourner 0\n    Sinon\n        Retourner 1 + Calcul (a - b, b)\n    FinSi\nFIN\n```\nLes entiers vérifient a ≥ 0 et b > 0. La fonction Calcul permet de :",
+      "options": [
+        {
+          "id": "a",
+          "text": "déterminer le PPCM de deux entiers a et b."
+        },
+        {
+          "id": "b",
+          "text": "déterminer le quotient de la division entière de a par b."
+        },
+        {
+          "id": "c",
+          "text": "déterminer le reste de la division entière de a par b."
+        },
+        {
+          "id": "d",
+          "text": "déterminer le produit des deux entiers a et b par des additions successives."
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque appel retire b de a et compte 1 : on compte combien de fois b tient dans a, c'est le quotient ✓. Le reste serait la dernière valeur de a, que la fonction ne retourne pas. Le PPCM serait un multiple commun de a et b. Un produit ajouterait a ou b à chaque appel, pas 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit l'algorithme de la fonction Calcul suivant :\n```\nFonction Calcul (a, b : Entier) : Entier\nDEBUT\n    Si a < b Alors\n        Retourner 0\n    Sinon\n        Retourner 1 + Calcul (a - b, b)\n    FinSi\nFIN\n```\nOn veut la même fonction avec un traitement itératif, en utilisant seulement les opérateurs + et -, avec a ≥ 0 et b > 0. Quel corps convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nq ← 0\nTant que a ≥ b Faire\n    a ← a - b\n    q ← q + 1\nFin Tant que\nRetourner q\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nq ← 0\nTant que a > b Faire\n    a ← a - b\n    q ← q + 1\nFin Tant que\nRetourner q\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nq ← 0\nTant que a ≥ b Faire\n    a ← a - b\n    q ← q + 1\nFin Tant que\nRetourner a\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nq ← 1\nTant que a ≥ b Faire\n    a ← a - b\n    q ← q + 1\nFin Tant que\nRetourner q\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "q compte les soustractions : il part de 0, et la boucle continue tant que a ≥ b, le contraire du cas d'arrêt a < b ✓. Avec a > b, il manque un tour quand a finit égal à b : pour 15 et 3 on obtient 4. Retourner a donne le reste. Partir de q = 1 ajoute 1 de trop.",
+      "difficulty": 3
+    }
+  ]
+}

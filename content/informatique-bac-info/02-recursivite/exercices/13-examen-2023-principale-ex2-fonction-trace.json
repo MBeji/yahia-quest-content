@@ -1,0 +1,91 @@
+{
+  "title": "🏛️ Bac 2023 principale · Exercice 2 ⭐⭐ : Remonter d'une trace à l'algorithme",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Soit N un entier positif et soit la trace d'exécution manuelle de la fonction Inconnue(N) pour N = 5142 :\n```\nInconnue(5142) = 2 + Inconnue(514)\nInconnue(514)  = 4 + Inconnue(51)\nInconnue(51)   = 1 + Inconnue(5)\nInconnue(5)    = 5\n```\nEn se référant à cette trace, donner le résultat retourné par la fonction Inconnue pour N = 5142.",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "On remonte depuis la dernière ligne : Inconnue(5) = 5, puis Inconnue(51) = 1 + 5 = 6, Inconnue(514) = 4 + 6 = 10, et Inconnue(5142) = 2 + 10 = 12 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit N un entier positif et soit la trace d'exécution manuelle de la fonction Inconnue(N) pour N = 5142 :\n```\nInconnue(5142) = 2 + Inconnue(514)\nInconnue(514)  = 4 + Inconnue(51)\nInconnue(51)   = 1 + Inconnue(5)\nInconnue(5)    = 5\n```\nDéduire le rôle de la fonction Inconnue(N).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Calculer la somme des chiffres de N"
+        },
+        {
+          "id": "b",
+          "text": "Compter combien de chiffres a N"
+        },
+        {
+          "id": "c",
+          "text": "Retourner le chiffre de poids fort de N"
+        },
+        {
+          "id": "d",
+          "text": "Calculer le produit des chiffres de N"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque ligne ajoute le dernier chiffre du nombre courant (2, puis 4, puis 1) et le dernier appel retourne le chiffre restant, 5 : on additionne les chiffres de N ✓. Compter les chiffres ajouterait 1 à chaque ligne. Le chiffre de poids fort est 5, mais les autres chiffres sont ajoutés aussi. Un produit multiplierait au lieu d'additionner.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit N un entier positif et soit la trace d'exécution manuelle de la fonction Inconnue(N) pour N = 5142 :\n```\nInconnue(5142) = 2 + Inconnue(514)\nInconnue(514)  = 4 + Inconnue(51)\nInconnue(51)   = 1 + Inconnue(5)\nInconnue(5)    = 5\n```\nOn écrit un algorithme récursif de Inconnue dont l'exécution suit exactement cette trace. Quel cas particulier convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Si N < 10 Alors Retourner N"
+        },
+        {
+          "id": "b",
+          "text": "Si N < 10 Alors Retourner 1"
+        },
+        {
+          "id": "c",
+          "text": "Si N Div 10 = 0 Alors Retourner 0"
+        },
+        {
+          "id": "d",
+          "text": "Si N < 100 Alors Retourner N Mod 10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La trace s'arrête à Inconnue(5) = 5 : quand N n'a qu'un chiffre (N < 10), on retourne ce chiffre ✓. Retourner 1 ou 0 ne donne pas Inconnue(5) = 5. Avec N < 100, l'arrêt aurait lieu à 51, qui retournerait 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit N un entier positif et soit la trace d'exécution manuelle de la fonction Inconnue(N) pour N = 5142 :\n```\nInconnue(5142) = 2 + Inconnue(514)\nInconnue(514)  = 4 + Inconnue(51)\nInconnue(51)   = 1 + Inconnue(5)\nInconnue(5)    = 5\n```\nOn écrit un algorithme récursif de Inconnue. Quelle instruction traduit le cas général de cette trace ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Retourner N Mod 10 + Inconnue (N Div 10)"
+        },
+        {
+          "id": "b",
+          "text": "Retourner N Div 10 + Inconnue (N Mod 10)"
+        },
+        {
+          "id": "c",
+          "text": "Retourner N Mod 10 + Inconnue (N Mod 10)"
+        },
+        {
+          "id": "d",
+          "text": "Retourner N Mod 10 + Inconnue (N - 10)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour N = 5142, N Mod 10 vaut 2 et N Div 10 vaut 514 : c'est la première ligne de la trace, 2 + Inconnue(514) ✓. Échanger Div et Mod donnerait 514 + Inconnue(2). Avec N Mod 10 dans l'appel, on rappellerait sur 2. Avec N − 10, on rappellerait sur 5132.",
+      "difficulty": 2
+    }
+  ]
+}

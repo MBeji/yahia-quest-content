@@ -1,0 +1,118 @@
+{
+  "title": "🏛️ Bac 2025 principale · Exercice 1 ⭐⭐⭐ : La fonction Quoi et son tableau",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Soit la fonction Quoi, où T est un tableau d'entiers de type Tab :\n```\nFonction Quoi (T : Tab, x, a, b : Entier)\n              : ..........\nDEBUT\n    d ← a\n    f ← b\n    Répéter\n        milieu ← (d+f) Div 2\n        Si (x < T[milieu]) Alors\n            f ← milieu - 1\n        Sinon\n            d ← milieu + 1\n        FinSi\n    Jusqu'à (x = T[milieu]) Ou (d > f)\n    Retourner (x = T[milieu])\nFIN\n```\nQuel est le type de la fonction Quoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entier"
+        },
+        {
+          "id": "b",
+          "text": "Booléen"
+        },
+        {
+          "id": "c",
+          "text": "Chaine de caractères"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La fonction retourne (x = T[milieu]), le résultat d'une comparaison : Vrai ou Faux, donc un booléen ✓. Les paramètres sont entiers, mais pas la valeur retournée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit la fonction Quoi, où T est un tableau d'entiers de type Tab :\n```\nFonction Quoi (T : Tab, x, a, b : Entier)\n              : ..........\nDEBUT\n    d ← a\n    f ← b\n    Répéter\n        milieu ← (d+f) Div 2\n        Si (x < T[milieu]) Alors\n            f ← milieu - 1\n        Sinon\n            d ← milieu + 1\n        FinSi\n    Jusqu'à (x = T[milieu]) Ou (d > f)\n    Retourner (x = T[milieu])\nFIN\n```\nContenu de T :\n```\ni    : 0  1 2 3  4  5  6  7  8\nT[i] : 13 5 8 9 11 17 42 19 21\n```\nPour x = 9, a = 1 et b = 5, quelle est la valeur retournée par la fonction Quoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vrai"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "Faux"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "d = 1 et f = 5 donnent milieu = 3 et T[3] = 9. La boucle s'arrête car x = T[milieu], et la fonction retourne Vrai ✓. La valeur 3 est l'indice, pas le résultat de la comparaison.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la fonction Quoi, où T est un tableau d'entiers de type Tab :\n```\nFonction Quoi (T : Tab, x, a, b : Entier)\n              : ..........\nDEBUT\n    d ← a\n    f ← b\n    Répéter\n        milieu ← (d+f) Div 2\n        Si (x < T[milieu]) Alors\n            f ← milieu - 1\n        Sinon\n            d ← milieu + 1\n        FinSi\n    Jusqu'à (x = T[milieu]) Ou (d > f)\n    Retourner (x = T[milieu])\nFIN\n```\nQuel est le rôle de la fonction Quoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trier le tableau T en utilisant la méthode de tri rapide."
+        },
+        {
+          "id": "b",
+          "text": "Rechercher un entier x dans une partie du tableau T en utilisant la recherche séquentielle."
+        },
+        {
+          "id": "c",
+          "text": "Rechercher un entier x dans une partie du tableau T en utilisant la recherche dichotomique."
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À chaque tour, on compare x à l'élément du milieu et l'on ne garde qu'une moitié de l'intervalle : c'est la recherche dichotomique, ici écrite avec une boucle ✓. Une recherche séquentielle examinerait les cases une par une. La fonction ne modifie pas T.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la fonction Quoi, où T est un tableau d'entiers de type Tab :\n```\nFonction Quoi (T : Tab, x, a, b : Entier)\n              : ..........\nDEBUT\n    d ← a\n    f ← b\n    Répéter\n        milieu ← (d+f) Div 2\n        Si (x < T[milieu]) Alors\n            f ← milieu - 1\n        Sinon\n            d ← milieu + 1\n        FinSi\n    Jusqu'à (x = T[milieu]) Ou (d > f)\n    Retourner (x = T[milieu])\nFIN\n```\nContenu de T :\n```\ni    : 0  1 2 3  4  5  6  7  8\nT[i] : 13 5 8 9 11 17 42 19 21\n```\nPour Quoi(T, 19, 4, 8), quelles valeurs successives prend milieu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6, 4, 5"
+        },
+        {
+          "id": "b",
+          "text": "6, 7"
+        },
+        {
+          "id": "c",
+          "text": "6, 8, 7"
+        },
+        {
+          "id": "d",
+          "text": "6, 4"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "d = 4, f = 8 : milieu = 6 et T[6] = 42 ; 19 < 42, donc f = 5. Puis milieu = 4, T[4] = 11, donc d = 5. Puis milieu = 5, T[5] = 17, donc d = 6 > f : la boucle s'arrête. La suite est 6, 4, 5 ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit la fonction Quoi, où T est un tableau d'entiers de type Tab :\n```\nFonction Quoi (T : Tab, x, a, b : Entier)\n              : ..........\nDEBUT\n    d ← a\n    f ← b\n    Répéter\n        milieu ← (d+f) Div 2\n        Si (x < T[milieu]) Alors\n            f ← milieu - 1\n        Sinon\n            d ← milieu + 1\n        FinSi\n    Jusqu'à (x = T[milieu]) Ou (d > f)\n    Retourner (x = T[milieu])\nFIN\n```\nContenu de T :\n```\ni    : 0  1 2 3  4  5  6  7  8\nT[i] : 13 5 8 9 11 17 42 19 21\n```\nL'appel Quoi(T, 19, 2, 6) retourne un résultat correct, alors que Quoi(T, 19, 4, 8) retourne un résultat incorrect. Pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T[4..8] n'est pas trié : la recherche écarte la partie où se trouve 19"
+        },
+        {
+          "id": "b",
+          "text": "T[4..8] finit au dernier indice : la boucle ne peut pas examiner la case 8"
+        },
+        {
+          "id": "c",
+          "text": "T[4..8] ne contient pas 19 : la fonction ne peut alors rien retourner"
+        },
+        {
+          "id": "d",
+          "text": "T[4..8] a cinq cases : la recherche exige un nombre pair de cases"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La recherche dichotomique exige une partie triée. T[2..6] = 8, 9, 11, 17, 42 est croissante : l'absence de 19 est bien détectée. T[4..8] = 11, 17, 42, 19, 21 ne l'est pas : comme 19 < 42, on abandonne les cases 6 à 8, où se trouve 19, et l'on obtient Faux ✓.",
+      "difficulty": 3
+    }
+  ]
+}
