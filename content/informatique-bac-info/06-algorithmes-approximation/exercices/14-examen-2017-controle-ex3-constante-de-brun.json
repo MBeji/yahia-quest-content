@@ -70,15 +70,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Répéter p ← p + 2 Jusqu'à Premier(p) OU Premier(p+2)"
+          "text": "Répéter p ← p + 2 Jusqu'à Premier(p) Ou Premier(p+2)"
         },
         {
           "id": "b",
-          "text": "Répéter p ← p + 2 Jusqu'à Premier(p) ET Premier(p+2)"
+          "text": "Répéter p ← p + 2 Jusqu'à Premier(p) Et Premier(p+2)"
         },
         {
           "id": "c",
-          "text": "Tant que Premier(p) ET Premier(p+2) Faire p ← p + 2"
+          "text": "Tant que Premier(p) Et Premier(p+2) Faire p ← p + 2"
         },
         {
           "id": "d",
@@ -86,7 +86,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Il faut avancer au moins d'un cran, puis continuer jusqu'à ce que p ET p+2 soient premiers tous les deux. Avec OU ou avec un seul test, p = 7 est accepté alors que 9 n'est pas premier. La boucle Tant que ne démarre pas avec p = 1. L'erreur typique est d'écrire OU à la place de ET.",
+      "explanation": "Il faut avancer au moins d'un cran, puis continuer jusqu'à ce que p et p+2 soient premiers tous les deux. Avec Ou, ou avec un seul test, p = 7 est accepté alors que 9 n'est pas premier. La boucle Tant que ne démarre pas avec p = 1. L'erreur typique est d'écrire Ou à la place de Et.",
       "difficulty": 3
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "La constante de Brun est la somme des inverses des nombres premiers jumeaux, c'est-à-dire des couples de premiers (p ; p+2) :\nB = (1/3 + 1/5) + (1/5 + 1/7) + (1/11 + 1/13) + (1/17 + 1/19) + (1/29 + 1/31) + …\n\nLa fonction Brun ajoute à chaque passe un couple de la série, dans l'ordre, à partir de (3 ; 5) et d'une somme nulle. Elle s'arrête dès que deux sommes consécutives diffèrent de moins de 0,05.\n\nCombien de couples ajoute-t-elle ?",
+      "prompt": "La constante de Brun est la somme des inverses des nombres premiers jumeaux, c'est-à-dire des couples de premiers (p ; p+2) :\nB = (1/3 + 1/5) + (1/5 + 1/7) + (1/11 + 1/13) + (1/17 + 1/19) + (1/29 + 1/31) + …\n\nLa fonction Brun ajoute à chaque passe un couple de la série, dans l'ordre, en commençant par (3 ; 5). Elle s'arrête dès que deux sommes consécutives diffèrent de moins de 0,05.\n\nCombien de couples ajoute-t-elle ?",
       "answerKey": {
         "value": 6
       },
