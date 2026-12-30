@@ -47,3 +47,8 @@ plus `npx prettier --check` sur tes fichiers. Pas de commit, pas de sous-agent. 
 - Un commentaire « _Le correcteur cherche : …_ » après **chaque** étape. L'introduction dit : une section par séance ; et explique « montrer », « vérifier », « déduire », « justifier », « calculer ».
 - Tableau : trois colonnes au plus à 390 px, sinon en lignes.
 - Dans les exercices, une copie proposée comme bonne doit l'être entièrement, sinon une deuxième réponse devient défendable.
+
+## Écriture des formules (moteur du 2026-12-30)
+L'application compose fractions, indices, exposants, radicaux et vecteurs à partir du texte habituel (pas de LaTeX). Parenthèses autour de tout numérateur,
+dénominateur ou exposant composé : (x + 1)/2, 1/(2x), e^(−t/τ), √(x² + 1). u_C et x_max s'affichent en indice. Vecteur : lettre(s) puis U+20D7 (F⃗). Unités,
+probabilités p(A/B) et couples NH₄⁺/NH₃ restent sur une ligne.
