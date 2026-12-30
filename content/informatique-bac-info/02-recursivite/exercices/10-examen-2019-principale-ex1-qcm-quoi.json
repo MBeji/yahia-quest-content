@@ -7,11 +7,11 @@
   "displayOrder": 10,
   "questions": [
     {
-      "prompt": "Notation de l'époque : DEF FN annonce une fonction et Quoi ← x rend le résultat (aujourd'hui : Retourner x) ; Octet et Entier long sont d'anciens types entiers.\nDEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuel peut être le type du résultat de Quoi ?",
+      "prompt": "Notation de l'époque : DEF FN s'écrit aujourd'hui Fonction, FN Quoi (b, a) s'écrit Quoi (b, a), Quoi ← x s'écrit Retourner x.\nDEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuel peut être le type du résultat de Quoi ?",
       "options": [
         {
           "id": "a",
-          "text": "Octet"
+          "text": "Caractère"
         },
         {
           "id": "b",
@@ -23,15 +23,15 @@
         },
         {
           "id": "d",
-          "text": "Entier long"
+          "text": "Entier"
         }
       ],
       "correctOption": "c",
-      "explanation": "La fonction rend a ou le résultat d'un autre appel, et les paramètres sont réels : le résultat est réel ✓. Un type entier ne peut pas recevoir une valeur réelle. Booléen ne convient pas : la fonction rend un des deux nombres.",
+      "explanation": "La fonction rend a ou le résultat d'un autre appel, et les paramètres sont réels : le résultat est réel ✓. Le type Entier ne peut pas recevoir une valeur réelle. Booléen ne convient pas : la fonction rend un des deux nombres.",
       "difficulty": 1
     },
     {
-      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuelle est la condition d'arrêt du traitement récursif ?",
+      "prompt": "Notation de l'époque : DEF FN s'écrit aujourd'hui Fonction, FN Quoi (b, a) s'écrit Quoi (b, a), Quoi ← x s'écrit Retourner x.\nDEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuelle est la condition d'arrêt du traitement récursif ?",
       "options": [
         {
           "id": "a",
@@ -43,20 +43,20 @@
         },
         {
           "id": "c",
-          "text": "Quoi ← a"
+          "text": "Retourner a"
         },
         {
           "id": "d",
-          "text": "Quoi ← FN Quoi(b, a)"
+          "text": "Retourner Quoi (b, a)"
         }
       ],
       "correctOption": "a",
-      "explanation": "La condition d'arrêt est le test qui choisit le cas sans appel récursif : (a − b) ≥ 0 ✓. Quoi ← a est le traitement de ce cas, pas la condition. Quoi ← FN Quoi(b, a) est l'appel récursif. (a − b) < 0 est le cas qui continue.",
+      "explanation": "La condition d'arrêt est le test qui choisit le cas sans appel récursif : (a − b) ≥ 0 ✓. Retourner a est le traitement de ce cas, pas la condition. Retourner Quoi (b, a) est l'appel récursif. (a − b) < 0 est le cas qui continue.",
       "difficulty": 1
     },
     {
       "type": "numeric",
-      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuelle valeur rend l'appel Quoi(9, 12) ?",
+      "prompt": "Notation de l'époque : DEF FN s'écrit aujourd'hui Fonction, FN Quoi (b, a) s'écrit Quoi (b, a), Quoi ← x s'écrit Retourner x.\nDEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuelle valeur rend l'appel Quoi(9, 12) ?",
       "answerKey": {
         "value": 12
       },
@@ -65,7 +65,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nCombien d'appels, le premier compris, lance Quoi(3, 8) ?",
+      "prompt": "Notation de l'époque : DEF FN s'écrit aujourd'hui Fonction, FN Quoi (b, a) s'écrit Quoi (b, a), Quoi ← x s'écrit Retourner x.\nDEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nCombien d'appels, le premier compris, lance Quoi(3, 8) ?",
       "answerKey": {
         "value": 2
       },
@@ -73,7 +73,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuel est le rôle de la fonction Quoi ?",
+      "prompt": "Notation de l'époque : DEF FN s'écrit aujourd'hui Fonction, FN Quoi (b, a) s'écrit Quoi (b, a), Quoi ← x s'écrit Retourner x.\nDEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nQuel est le rôle de la fonction Quoi ?",
       "options": [
         {
           "id": "a",
@@ -97,7 +97,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "DEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nOn remplace ≥ par > dans la condition. Quel appel ne s'arrête alors jamais ?",
+      "prompt": "Notation de l'époque : DEF FN s'écrit aujourd'hui Fonction, FN Quoi (b, a) s'écrit Quoi (b, a), Quoi ← x s'écrit Retourner x.\nDEF FN Quoi(a, b : Réel)\nSi (a − b) ≥ 0 Alors Quoi ← a\nSinon Quoi ← FN Quoi(b, a)\nFin Si\nOn remplace ≥ par > dans la condition. Quel appel ne s'arrête alors jamais ?",
       "options": [
         {
           "id": "a",

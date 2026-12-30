@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Que vaut r après ce programme ?\n```python\ndef Reste(n, d):\n    if n < d:\n        return n\n    else:\n        Reste(n - d, d)\n\nr = Reste(17, 5)\n```\n",
+      "prompt": "La fonction Reste doit retourner le reste de la division de n par d, mais elle contient une erreur.\n```python\ndef Reste(n, d):\n    if n < d:\n        return n\n    else:\n        Reste(n - d, d)\n```\nQuel appel retourne le bon reste malgré l'erreur ?",
       "options": [
         {
           "id": "a",
-          "text": "2"
+          "text": "Reste(3, 5)"
         },
         {
           "id": "b",
-          "text": "12"
+          "text": "Reste(5, 5)"
         },
         {
           "id": "c",
-          "text": "None"
+          "text": "Reste(10, 5)"
         },
         {
           "id": "d",
-          "text": "Une erreur RecursionError"
+          "text": "Reste(17, 5)"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Les appels descendent bien jusqu'à Reste(2, 5), qui retourne 2. Mais dans le else, le mot return manque : la valeur reçue est perdue, et le premier appel retourne None ✓. Avec return devant l'appel, r vaudrait 2. La valeur 12 suppose qu'on s'arrête au premier appel. Les arguments diminuent vers l'arrêt, donc il n'y a pas de RecursionError.",
+      "correctOption": "a",
+      "explanation": "Reste(3, 5) prend tout de suite le cas particulier : 3 < 5, elle retourne 3 avec return ✓. Les trois autres appels passent par le else, où le mot return manque : la valeur calculée plus bas est perdue et ils retournent None.",
       "difficulty": 2
     },
     {
@@ -127,7 +127,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "T = [1, 4, 6, 9, 13, 18, 22, 27, 30, 35]. On appelle Dichotomique (T, 0, 9, 27), avec milieu = (deb + fin) Div 2. Quelle valeur prend milieu au deuxième appel ?",
+      "prompt": "T = [1, 4, 6, 9, 13, 18, 22, 27, 30, 35]. T est trié croissant. On appelle la recherche dichotomique récursive Dichotomique (T, 0, 9, 27), de paramètres (T, deb, fin, m), avec milieu = (deb + fin) Div 2. Quelle valeur prend milieu au deuxième appel ?",
       "options": [
         {
           "id": "a",

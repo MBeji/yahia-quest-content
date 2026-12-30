@@ -64,23 +64,23 @@
       "difficulty": 2
     },
     {
-      "prompt": "Notation de l'époque : f ← x rend le résultat de la fonction (aujourd'hui : Retourner x).\nf est définie sur un vecteur T et un entier m : f(m, n, T) = VRAI si T[n] = m ; sinon f(m, n−1, T) pour n ≠ 0 ; et f(m, 0, T) = FAUX.\nQuel corps d'algorithme récursif traduit cette définition ?",
+      "prompt": "f est définie sur un vecteur T et un entier m : f(m, n, T) = VRAI si T[n] = m ; sinon f(m, n−1, T) pour n ≠ 0 ; et f(m, 0, T) = FAUX.\nQuel corps d'algorithme récursif traduit cette définition ?",
       "options": [
         {
           "id": "a",
-          "text": "Si n = 0 Alors f ← Faux Sinon Si T[n] = m Alors f ← Vrai Sinon f ← f(m, n−1, T)"
+          "text": "Si n = 0 Alors Retourner Faux Sinon Si T[n] = m Alors Retourner Vrai Sinon Retourner f (m, n−1, T)"
         },
         {
           "id": "b",
-          "text": "Si n = 0 Alors f ← Faux Sinon Si T[n] = m Alors f ← Vrai Sinon f ← Faux"
+          "text": "Si n = 0 Alors Retourner Faux Sinon Si T[n] = m Alors Retourner Vrai Sinon Retourner Faux"
         },
         {
           "id": "c",
-          "text": "Si n = 0 Alors f ← Faux Sinon Si T[n] = m Alors f ← Vrai Sinon f ← f(m, n, T)"
+          "text": "Si n = 0 Alors Retourner Faux Sinon Si T[n] = m Alors Retourner Vrai Sinon Retourner f (m, n, T)"
         },
         {
           "id": "d",
-          "text": "Si n = 1 Alors f ← Faux Sinon Si T[n] = m Alors f ← Vrai Sinon f ← f(m, n−1, T)"
+          "text": "Si n = 1 Alors Retourner Faux Sinon Si T[n] = m Alors Retourner Vrai Sinon Retourner f (m, n−1, T)"
         }
       ],
       "correctOption": "a",
@@ -88,23 +88,23 @@
       "difficulty": 2
     },
     {
-      "prompt": "f est définie sur un vecteur T et un entier m : f(m, n, T) = VRAI si T[n] = m ; sinon f(m, n−1, T) pour n ≠ 0 ; et f(m, 0, T) = FAUX.\nOn veut une version itérative f(m, n, T), avec r de type booléen et à la fin f ← r. Quel code est équivalent ?",
+      "prompt": "f est définie sur un vecteur T et un entier m : f(m, n, T) = VRAI si T[n] = m ; sinon f(m, n−1, T) pour n ≠ 0 ; et f(m, 0, T) = FAUX.\nOn veut une version itérative f(m, n, T), avec r de type booléen et à la fin Retourner r. Quel code est équivalent ?",
       "options": [
         {
           "id": "a",
-          "text": "r ← Faux ; Pour i de 1 à n Faire r ← (T[i] = m) FinPour"
+          "text": "r ← Faux ; Pour i de 1 à n Faire r ← (T[i] = m) Fin Pour"
         },
         {
           "id": "b",
-          "text": "r ← Vrai ; Pour i de 1 à n Faire Si T[i] = m Alors r ← Vrai FinSi FinPour"
+          "text": "r ← Vrai ; Pour i de 1 à n Faire Si T[i] = m Alors r ← Vrai FinSi Fin Pour"
         },
         {
           "id": "c",
-          "text": "r ← Faux ; Pour i de 2 à n Faire Si T[i] = m Alors r ← Vrai FinSi FinPour"
+          "text": "r ← Faux ; Pour i de 2 à n Faire Si T[i] = m Alors r ← Vrai FinSi Fin Pour"
         },
         {
           "id": "d",
-          "text": "r ← Faux ; Pour i de 1 à n Faire Si T[i] = m Alors r ← Vrai FinSi FinPour"
+          "text": "r ← Faux ; Pour i de 1 à n Faire Si T[i] = m Alors r ← Vrai FinSi Fin Pour"
         }
       ],
       "correctOption": "d",

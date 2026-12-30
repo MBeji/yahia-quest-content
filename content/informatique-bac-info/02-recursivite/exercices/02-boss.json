@@ -8,15 +8,15 @@
   "questions": [
     {
       "type": "multi",
-      "prompt": "On étudie la fonction F.\n```python\ndef F(n):\n    if n == 0:\n        return 0\n    else:\n        return 2 + F(n - 2)\n```\nQuelles affirmations sont vraies ?",
+      "prompt": "On étudie la fonction F.\n```python\ndef F(n):\n    if n < 2:\n        return n\n    else:\n        return F(n - 2)\n```\nQuelles affirmations sont vraies ?",
       "options": [
         {
           "id": "a",
-          "text": "F(6) retourne 6"
+          "text": "F(6) retourne 0"
         },
         {
           "id": "b",
-          "text": "F(7) provoque l'erreur RecursionError"
+          "text": "F(-2) provoque l'erreur RecursionError"
         },
         {
           "id": "c",
@@ -24,21 +24,21 @@
         },
         {
           "id": "d",
-          "text": "F(-2) retourne -2"
+          "text": "F(6) retourne 3"
         },
         {
           "id": "e",
-          "text": "Avec le test n <= 0, F(7) retourne 7"
+          "text": "F(5000) provoque l'erreur RecursionError"
         }
       ],
       "answerKey": {
         "correct": [
           "a",
-          "b",
-          "c"
+          "c",
+          "e"
         ]
       },
-      "explanation": "F(6) = 2 + 2 + 2 + F(0) = 6 ✓. Les arguments de F(7) sont 7, 5, 3, 1, −1, … : ils sautent par-dessus 0, d'où RecursionError ✓. Les appels de F(6) reçoivent 6, 4, 2 et 0, tous empilés ensemble ✓. F(−2) part vers −4, −6, … et ne s'arrête pas. Avec n <= 0, F(7) s'arrête à −1 et retourne 2 + 2 + 2 + 2 = 8, pas 7.",
+      "explanation": "F(6) appelle F(4), F(2), puis F(0), qui retourne 0 ✓. Ces quatre appels sont empilés ensemble ✓. F(5000) lancerait 2501 appels : Python en refuse bien avant, avec RecursionError ✓. F(−2) vérifie tout de suite n < 2 et retourne −2, sans appel. F(6) ne retourne pas 3 : la fonction ne compte pas les appels.",
       "difficulty": 2
     },
     {
@@ -66,31 +66,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Que retourne F (4) ?\n```\nFonction F (n : Entier) : Entier\nDEBUT\n    Si n = 0 Alors\n        Retourner 2\n    Sinon\n        Retourner 3 * F (n - 1) - 1\n    FinSi\nFIN\n```\n",
+      "prompt": "F (3) doit retourner 68. Quelle valeur le cas n = 0 doit-il retourner à la place des points ?\n```\nFonction F (n : Entier) : Entier\nDEBUT\n    Si n = 0 Alors\n        Retourner ...\n    Sinon\n        Retourner 3 * F (n - 1) - 1\n    FinSi\nFIN\n```\n",
       "options": [
         {
           "id": "a",
-          "text": "41"
+          "text": "2"
         },
         {
           "id": "b",
-          "text": "42"
+          "text": "3"
         },
         {
           "id": "c",
-          "text": "122"
+          "text": "8"
         },
         {
           "id": "d",
-          "text": "161"
+          "text": "23"
         }
       ],
-      "correctOption": "c",
-      "explanation": "On remonte : F (0) = 2, F (1) = 3 × 2 − 1 = 5, F (2) = 3 × 5 − 1 = 14, F (3) = 3 × 14 − 1 = 41, F (4) = 3 × 41 − 1 = 122 ✓. Le piège courant : 41 est F (3), un appel trop tôt. Le résultat 42 vient de la mauvaise lecture 3 × (F (n − 1) − 1) à chaque étage, qui donne 3, 6, 15, puis 42. Le résultat 161 retire 1 une seule fois à la fin : 3⁴ × 2 − 1.",
+      "correctOption": "b",
+      "explanation": "Notons x la valeur de F (0). On obtient F (1) = 3x − 1, F (2) = 9x − 4, puis F (3) = 27x − 13. L'égalité 27x − 13 = 68 donne x = 3 ✓. Avec 2, F (3) vaudrait 41. La valeur 8 est F (1) et la valeur 23 est F (2) : ce ne sont pas des valeurs de F (0).",
       "difficulty": 3
     },
     {
-      "prompt": "La fonction doit additionner tous les éléments de T à partir de l'indice i.\n```python\ndef Som(T, i):\n    if i == len(T) - 1:\n        return 0\n    else:\n        return T[i] + Som(T, i + 1)\n```\nAvec T = array([4, 7, 2, 9]), que retourne Som(T, 0) ?",
+      "prompt": "La fonction doit additionner tous les éléments de T à partir de l'indice i.\n```python\nfrom numpy import array\n\ndef Som(T, i):\n    if i == len(T) - 1:\n        return 0\n    else:\n        return T[i] + Som(T, i + 1)\n\nT = array([4, 7, 2, 9])\nprint(Som(T, 0))\n```\nQu'affiche ce programme ?",
       "options": [
         {
           "id": "a",

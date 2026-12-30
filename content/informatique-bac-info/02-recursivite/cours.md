@@ -32,12 +32,30 @@ def Factorielle(n):
         return 1
     else:
         return n * Factorielle(n - 1)
-
-n = int(input('n = '))
-print('n! =', Factorielle(n))
 ```
 
-L'appel `Factorielle (n - 1)`, écrit dans le corps de `Factorielle`, est ce qui la rend récursive.
+L'appel `Factorielle (n - 1)`, écrit dans le corps de `Factorielle`, est ce qui la rend récursive. Même idée pour la puissance aⁿ d'un réel a, avec n ≥ 0 :
+
+```
+Fonction Puissance (a : Réel, n : Entier) : Réel
+DEBUT
+    Si n = 0 Alors
+        Retourner 1
+    Sinon
+        Retourner a * Puissance (a, n - 1)
+    FinSi
+FIN
+```
+
+```python
+def Puissance(a, n):
+    if n == 0:
+        return 1
+    else:
+        return a * Puissance(a, n - 1)
+```
+
+Pour n < 0 (et a ≠ 0), un autre cas général retourne 1 / Puissance (a, −n).
 
 ::: exemple Reconnaître un sous-programme récursif
 
@@ -70,9 +88,9 @@ Comment écrire S(m) pour tous les m sans jamais réécrire la somme entière ?
 
 ::: definition
 Un module récursif se construit par une **analyse par cas**.
-**Cas particulier** : un cas assez simple pour être résolu directement, sans appel récursif ; c'est la **condition d'arrêt**.
+**Cas particulier** : un cas assez simple pour être résolu directement, sans appel récursif. Le test qui le reconnaît est la **condition d'arrêt**.
 **Cas général** : un cas où le problème se ramène au même problème, en plus petit, par un **appel récursif**.
-La **structure conditionnelle** (Si … Sinon) est donc obligatoire : elle choisit entre les deux.
+Une **structure conditionnelle** est donc obligatoire ; dans une procédure, le cas particulier peut être de ne rien faire.
 :::
 
 ```
@@ -104,7 +122,7 @@ def Somme(m):
 :::
 
 ::: piege
-**Erreur n° 1 : oublier `return` devant l'appel récursif.** En Python, on écrit seulement `m + Somme(m - 1)` dans le `else`. L'erreur tente parce que le calcul est bien écrit. Mais une fonction qui se termine sans `return` retourne `None` : `Somme(1)` vaut `None`, et `Somme(2)` s'arrête sur une erreur, car `None` ne s'additionne pas. Il faut écrire `return` devant l'appel.
+**Erreur : oublier `return` devant l'appel récursif.** En Python, on écrit seulement `m + Somme(m - 1)` dans le `else`. L'erreur tente parce que le calcul est bien écrit. Mais une fonction qui se termine sans `return` retourne `None` : `Somme(1)` vaut `None`, et `Somme(2)` s'arrête sur une erreur, car `None` ne s'additionne pas. Il faut écrire `return` devant l'appel.
 :::
 
 ::: piege
@@ -113,7 +131,7 @@ def Somme(m):
 
 ::: propriete
 Un module récursif contient **au moins un cas particulier** et **au moins un cas général**. Il peut en contenir plusieurs de chaque.
-Cas limite : `Palindrome` (plus bas) a deux cas particuliers, et `Puissance` a deux cas généraux (exposant négatif, exposant positif).
+Cas limite : `Palindrome` (plus bas) a deux cas particuliers, et `Puissance` étendue aux exposants négatifs a deux cas généraux.
 :::
 
 ::: verifie À toi : l'analyse par cas
@@ -125,25 +143,88 @@ Cas particulier : m = 0, la somme est vide et SC(0) = 0. Cas général : pour m 
 :::
 
 ::: retenir
-Un module récursif a un cas particulier (condition d'arrêt) et un cas général (appel récursif plus petit), choisis par un Si … Sinon ; une fonction retourne son résultat dans chaque cas.
+Un module récursif a un cas particulier (sans appel) et un cas général (appel récursif plus petit), choisis par une condition ; une fonction retourne son résultat dans chaque cas.
 :::
 
-## 🎯 La convergence : atteindre l'arrêt
+## 🔍 La trace d'exécution
+
+Que retourne `Factorielle (4)`, et dans quel ordre se font les multiplications ? Le résultat n'est connu qu'à la fin, alors que `Factorielle (4)` est lancé en premier.
+Comment suivre une exécution récursive sans s'y perdre ?
+
+::: definition
+La **trace d'exécution** d'un appel récursif liste les appels dans l'ordre : la **descente** (chaque appel lance le suivant, jusqu'au cas particulier), puis la **remontée** (chaque appel reçoit la valeur de celui qu'il a lancé et retourne la sienne).
+:::
+
+| Appel           | Paramètre n | Calcul en attente       | Valeur retournée |
+| --------------- | ----------- | ----------------------- | ---------------- |
+| Factorielle (4) | 4           | 4 × Factorielle (3)     | 24               |
+| Factorielle (3) | 3           | 3 × Factorielle (2)     | 6                |
+| Factorielle (2) | 2           | 2 × Factorielle (1)     | 2                |
+| Factorielle (1) | 1           | 1 × Factorielle (0)     | 1                |
+| Factorielle (0) | 0           | aucun (cas particulier) | 1                |
+
+La descente se lit de haut en bas (n = 4, 3, 2, 1, 0) ; la remontée de bas en haut (1, 1, 2, 6, 24) : les multiplications se font au retour. `Factorielle (n)` lance ainsi n + 1 appels, le cas particulier compris.
+
+**Avant ou après l'appel ?** Une instruction placée avant l'appel récursif s'exécute pendant la descente. Placée après, elle s'exécute pendant la remontée.
+
+```
+Procédure Apres (n : Entier)
+DEBUT
+    Si n > 0 Alors
+        Apres (n - 1)
+        Ecrire_nl (n)
+    FinSi
+FIN
+```
+
+```python
+def Apres(n):
+    if n > 0:
+        Apres(n - 1)
+        print(n)
+```
+
+`Apres (3)` affiche 1, 2, 3 (une valeur par ligne). Avec l'affichage avant l'appel, on aurait 3, 2, 1.
+
+::: exemple Deux appels, puis le rôle
+
+1. H (n) vaut 1 si n ≤ 1, et H (n − 2) + H (n − 3) sinon.
+2. Pour H (4), on calcule d'abord H (2) jusqu'au bout : H (0) + H (−1) = 1 + 1 = 2.
+3. Puis on calcule H (1) = 1, et enfin H (4) = 2 + 1 = 3, avec 5 appels : H (4), H (2), H (0), H (−1), H (1).
+4. Pour trouver un **rôle**, on trace plusieurs petites valeurs : `Somme` donne 1, 3, 6 pour m = 1, 2, 3, soit la somme 1 + … + m.
+
+:::
+
+::: verifie À toi : tracer, compter, nommer
+P (n) vaut 1 si n = 0, et P (n − 1) + P (n − 1) sinon. Calculer P (2), compter les appels, puis donner le rôle de P.
+
+---
+
+P (1) = P (0) + P (0) = 2, et P (2) = P (1) + P (1) = 4. P (1) est calculé deux fois : 1 + 3 + 3 = 7 appels. P (0), P (1), P (2) valent 1, 2, 4 : P calcule 2ⁿ.
+:::
+
+::: retenir
+Une trace se lit en deux temps : la descente jusqu'au cas particulier, puis la remontée où les calculs en attente se font. Deux appels se calculent l'un après l'autre.
+:::
+
+## 🎯 La convergence et la pile
 
 Quelqu'un tape n = −1 pour `Factorielle`. Les appels reçoivent −1, puis −2, puis −3, … : le paramètre s'éloigne de 0 et la condition n = 0 n'est jamais vraie. Python finit par arrêter le programme avec l'erreur `RecursionError`.
 Qu'est-ce qui garantit que la condition d'arrêt finira par être atteinte ?
 
 ::: definition
-Un appel récursif **converge** quand, d'un appel au suivant, les arguments se rapprochent d'une condition d'arrêt : la taille du problème diminue à chaque appel. Sans convergence, les appels ne se terminent pas d'eux-mêmes.
+Un appel récursif **converge** quand, d'un appel au suivant, les arguments se rapprochent d'une condition d'arrêt : en général, la taille du problème diminue. Sans convergence, les appels ne se terminent pas d'eux-mêmes.
 :::
 
 ::: exemple Suivre les arguments de Somme
 
 1. Pour m = 3, les arguments successifs sont 3, 2, 1, 0 : chaque appel diminue m de 1.
-2. Un entier positif qui diminue de 1 à chaque pas atteint forcément 0 : il ne peut pas sauter par-dessus.
-3. L'appel de `Somme (0)` prend le cas particulier : `Somme` converge pour tout m ≥ 0.
+2. Un entier positif qui diminue de 1 atteint forcément 0 : il ne peut pas sauter par-dessus.
+3. `Somme (0)` prend le cas particulier : `Somme` converge pour tout m ≥ 0.
 
 :::
+
+Voici la fonction `Prod2`, qui contient un défaut :
 
 ```
 Fonction Prod2 (n : Entier) : Entier
@@ -169,158 +250,32 @@ def Prod2(n):
 :::
 
 ::: propriete
-Pour prouver la terminaison, on montre que l'argument décroît vers la condition d'arrêt **et** que cette condition attrape tous les arguments possibles. Une inégalité est souvent plus sûre qu'une égalité : avec `Si n ≤ 1`, les appels `Prod2 (4)` et `Prod2 (5)` s'arrêtent (8 et 15).
+Pour prouver la terminaison, on montre que l'argument se rapproche de la condition d'arrêt **et** que cette condition attrape tous les arguments possibles. Une inégalité est souvent plus sûre qu'une égalité : avec `Si n ≤ 1`, les appels `Prod2 (4)` et `Prod2 (5)` s'arrêtent (8 et 15).
 Cas limite : un argument peut d'abord changer de signe. `Puissance (a, -3)` appelle `Puissance (a, 3)`, dont l'exposant décroît ensuite vers 0.
 :::
 
-::: verifie À toi : la condition est-elle atteinte ?
-F (n) vaut 0 si n = 1, et 1 + F (n Div 2) sinon. Pour quels n ≥ 0 l'appel s'arrête-t-il ?
+**La pile.** Chaque appel en attente possède son propre paramètre. La **pile** est la zone mémoire où chaque appel dépose ses données : elles sont **empilées** à l'appel, puis **dépilées** quand il se termine. Python refuse environ 1 000 appels en attente et signale `RecursionError`, même pour une fonction juste comme `Somme (5000)`.
 
----
-
-Pour n ≥ 1, les arguments n, n Div 2, … diminuent jusqu'à 1 (par exemple 5, 2, 1) : l'arrêt est atteint. Pour n = 0, 0 Div 2 vaut 0 : les arguments restent à 0 et ne valent jamais 1. La correction est `Si n ≤ 1`, qui attrape aussi 0.
-:::
-
-::: retenir
-Chaque appel récursif doit rapprocher les arguments d'une condition d'arrêt qui les attrape tous, sinon Python s'arrête sur `RecursionError`.
-:::
-
-## 🔍 La trace d'exécution
-
-Que retourne `Factorielle (4)`, et dans quel ordre se font les multiplications ? Le résultat n'est connu qu'à la fin, alors que `Factorielle (4)` est lancé en premier.
-Comment suivre une exécution récursive sans s'y perdre ?
-
-::: definition
-La **trace d'exécution** d'un appel récursif liste les appels dans l'ordre : la **descente** (chaque appel lance le suivant, jusqu'au cas particulier), puis la **remontée** (chaque appel reçoit la valeur de celui qu'il a lancé et retourne la sienne).
-:::
-
-| Appel           | Paramètre n | Calcul en attente       | Valeur retournée |
-| --------------- | ----------- | ----------------------- | ---------------- |
-| Factorielle (4) | 4           | 4 × Factorielle (3)     | 24               |
-| Factorielle (3) | 3           | 3 × Factorielle (2)     | 6                |
-| Factorielle (2) | 2           | 2 × Factorielle (1)     | 2                |
-| Factorielle (1) | 1           | 1 × Factorielle (0)     | 1                |
-| Factorielle (0) | 0           | aucun (cas particulier) | 1                |
-
-La descente se lit de haut en bas (n = 4, 3, 2, 1, 0) ; la remontée de bas en haut (1, 1, 2, 6, 24) : les multiplications se font au retour.
-
-Voici un second exemple, `Puissance` : aⁿ pour un réel a et un entier n, négatif ou non (avec a ≠ 0 si n < 0).
-
-```
-Fonction Puissance (a : Réel, n : Entier) : Réel
-DEBUT
-    Si n = 0 Alors
-        Retourner 1
-    Sinon Si n < 0 Alors
-        Retourner 1 / Puissance (a, -n)
-    Sinon
-        Retourner a * Puissance (a, n - 1)
-    FinSi
-FIN
-```
-
-```python
-def Puissance(a, n):
-    if n == 0:
-        return 1
-    elif n < 0:
-        return 1 / Puissance(a, -n)
-    else:
-        return a * Puissance(a, n - 1)
-```
-
-::: exemple Tracer Puissance (2, −3)
-
-1. Le cas n < 0 s'applique : `Puissance (2, -3)` = 1 / `Puissance (2, 3)`, avec l'exposant changé de signe.
-2. Descente : `Puissance (2, 3)` = 2 × `Puissance (2, 2)` = 2 × 2 × `Puissance (2, 1)` = 2 × 2 × 2 × `Puissance (2, 0)`.
-3. Cas particulier : `Puissance (2, 0)` retourne 1, donc `Puissance (2, 3)` = 8.
-4. `Puissance (2, -3)` = 1 / 8 = 0,125 ✓, après 5 appels (exposants −3, 3, 2, 1, 0).
-
-:::
-
-**Avant ou après l'appel ?** Une instruction placée avant l'appel récursif s'exécute pendant la descente ; placée après, elle s'exécute pendant la remontée.
-
-```python
-def Avant(n):
-    if n > 0:
-        print(n)
-        Avant(n - 1)
-
-def Apres(n):
-    if n > 0:
-        Apres(n - 1)
-        print(n)
-```
-
-`Avant(3)` affiche 3, 2, 1. `Apres(3)` affiche 1, 2, 3 (une valeur par ligne).
-
-**Deux appels dans la même ligne.** Avec `F (n - 1) + F (n - 2)`, on calcule d'abord le premier appel jusqu'au bout, puis le second, puis l'addition.
+| Pile pendant Somme (2)  | Événement                          |
+| ----------------------- | ---------------------------------- |
+| m = 2, m = 1, m = 0     | Somme (0) retourne 0, puis part    |
+| m = 2, m = 1            | Somme (1) retrouve m = 1           |
+| m = 2                   | Somme (2) retrouve m = 2           |
 
 ::: piege
-**Erreur : compter n appels pour `Factorielle (n)`.** On écrit « `Factorielle (4)` fait 4 appels ». Mais le cas particulier est lui aussi un appel : n = 4, 3, 2, 1, 0 fait 5 appels. Pour n = 0, il y a un seul appel.
+**Erreur : croire que le nouvel appel écrase le paramètre de l'appelant.** Il n'y a qu'un nom, m, dans le code, mais chaque appel a son propre m dans la pile.
 :::
 
-Pour trouver le **rôle** d'une fonction, on la trace sur un ou deux petits exemples, puis on compare les résultats aux données.
-
-::: verifie À toi : tracer Somme (4)
-Que retourne `Somme (4)`, et combien d'appels sont lancés ?
+::: verifie À toi : arrêt et profondeur
+F (n) vaut 0 si n = 1, et 1 + F (n Div 2) sinon. Pour quels n ≥ 0 l'appel s'arrête-t-il ? Combien d'appels sont empilés au plus pour F (8) ?
 
 ---
 
-Descente : `Somme (4)` appelle (3), puis (2), puis (1), puis (0), soit 5 appels. Cas particulier : `Somme (0)` retourne 0. Remontée : 1 + 0 = 1, 2 + 1 = 3, 3 + 3 = 6, 4 + 6 = 10.
+Pour n ≥ 1, les arguments diminuent jusqu'à 1. Pour n = 0, ils restent à 0 : il faut le test n ≤ 1. F (8) empile les appels 8, 4, 2, 1, soit 4.
 :::
 
 ::: retenir
-Une trace se lit en deux temps : la descente jusqu'au cas particulier, puis la remontée où les calculs en attente se font.
-:::
-
-## 📚 La pile : où attendent les appels
-
-Dans `Factorielle (4)`, le produit 4 × … attend la valeur de `Factorielle (3)`, qui attend celle de `Factorielle (2)`, et ainsi de suite. Chaque appel en attente possède son propre n : 4, 3, 2, 1, puis 0.
-Où l'ordinateur garde-t-il toutes ces valeurs de n en même temps ?
-
-::: definition
-La **pile** est la zone mémoire où chaque appel dépose ses données (paramètres, variables locales). À chaque appel, une valeur différente du même paramètre est **empilée** ; quand l'appel se termine, ses données sont **dépilées**. Si trop d'appels sont en attente, la pile **déborde**.
-:::
-
-| Étape | Pile (du plus ancien au plus récent) | Événement                                |
-| ----- | ------------------------------------ | ---------------------------------------- |
-| 1     | m = 2                                | appel de Somme (2)                       |
-| 2     | m = 2, m = 1                         | appel de Somme (1)                       |
-| 3     | m = 2, m = 1, m = 0                  | appel de Somme (0) : profondeur maximale |
-| 4     | m = 2, m = 1                         | Somme (0) retourne 0 et est dépilé       |
-| 5     | m = 2                                | Somme (1) retourne 1 et est dépilé       |
-| 6     | vide                                 | Somme (2) retourne 3 et est dépilé       |
-
-::: exemple Suivre la pile de Somme (2)
-
-1. Étapes 1 à 3 : chaque appel empile un nouveau m ; la pile atteint 3 appels, c'est la profondeur maximale.
-2. Étape 4 : `Somme (0)` est le cas particulier, il retourne 0, puis son m = 0 est dépilé.
-3. Étape 5 : `Somme (1)` retrouve son propre m = 1 (et non 0), calcule 1 + 0 = 1, puis est dépilé.
-4. Étape 6 : `Somme (2)` retrouve m = 2, calcule 2 + 1 = 3 ; la pile est vide et le résultat est 3 ✓.
-
-:::
-
-::: piege
-**Erreur : croire que le nouvel appel écrase le paramètre de l'appelant.** On pense qu'au retour, le m de l'appelant vaut la dernière valeur vue, 0. L'erreur tente parce qu'il n'y a qu'un nom, m, dans le code. Mais chaque appel a son propre m dans la pile : au retour, `Somme (2)` retrouve 2.
-:::
-
-::: propriete
-**Avantage** : un algorithme récursif est souvent plus simple et plus lisible, car il suit la définition du problème.
-**Limite** : la mémoire de la pile. Python refuse environ 1 000 appels en attente et arrête le programme avec `RecursionError`.
-Cas limite : même une fonction juste échoue si n est trop grand, par exemple `Somme (5000)`.
-:::
-
-::: verifie À toi : la profondeur de la pile
-Combien d'appels de `Factorielle` sont en attente en même temps, au plus, pour `Factorielle (6)` ?
-
----
-
-Les paramètres successifs sont 6, 5, 4, 3, 2, 1, 0. Au cas particulier, aucun appel n'est terminé : les 7 appels sont empilés ensemble, soit n + 1.
-:::
-
-::: retenir
-Chaque appel empile sa propre valeur du paramètre ; la pile limite la profondeur (environ 1 000 appels en Python).
+Les arguments doivent se rapprocher d'un arrêt qui les attrape tous ; la pile limite le nombre d'appels en attente.
 :::
 
 ## 🔤 La récursivité sur les chaînes
@@ -330,9 +285,7 @@ Comment réduire une chaîne à une chaîne plus courte, jusqu'à un cas très s
 
 ::: definition
 Un **palindrome** se lit de la même façon dans les deux sens. Une chaîne de moins de 2 caractères est un palindrome ; sinon elle l'est si ses extrémités sont égales **et** si la chaîne privée de ces deux extrémités l'est aussi.
-Les indices d'une chaîne partent de 0 : le dernier caractère est `ch[Long (ch) - 1]`.
-`Sous_chaine (ch, d, f)` prend les caractères d'indices d à f − 1 (f est exclu) : en Python `ch[d:f]`.
-`Effacer (ch, d, f)` supprime ces mêmes caractères : en Python `ch[:d] + ch[f:]`.
+Les indices partent de 0 (dernier caractère : `ch[Long (ch) - 1]`). `Sous_chaine (ch, d, f)` prend les caractères d'indices d à f − 1 (f est exclu) : en Python `ch[d:f]`. `Effacer (ch, d, f)` supprime ces mêmes caractères : en Python `ch[:d] + ch[f:]`.
 :::
 
 ```
@@ -358,86 +311,74 @@ def Palindrome(ch):
         return False
 ```
 
-Pour inverser une chaîne, on met le dernier caractère en tête, puis on inverse le reste.
-
-```
-Fonction Inverse (ch : Chaîne de caractères) : Chaîne de caractères
-DEBUT
-    Si ch = "" Alors
-        Retourner ""
-    Sinon
-        Retourner ch[Long (ch) - 1] + Inverse (Sous_chaine (ch, 0, Long (ch) - 1))
-    FinSi
-FIN
-```
-
-```python
-def Inverse(ch):
-    if ch == '':
-        return ''
-    else:
-        return ch[len(ch) - 1] + Inverse(ch[0:len(ch) - 1])
-```
-
-::: exemple Palindrome et inversion
+::: exemple Suivre Palindrome
 
 1. `Palindrome ('abba')` : extrémités 'a' et 'a' égales, donc on rappelle sur 'bb'.
 2. `Palindrome ('bb')` : extrémités égales, on rappelle sur '' (chaîne vide).
 3. `Palindrome ('')` : longueur 0, cas particulier : Vrai. Le résultat remonte : 'abba' est un palindrome ✓.
-4. `Inverse ('abc')` = 'c' + `Inverse ('ab')` = 'c' + 'b' + `Inverse ('a')` = 'c' + 'b' + 'a' + '' = 'cba' ✓ : ici on retire un seul caractère à chaque appel.
 
 :::
 
 ::: piege
-**Erreur : retirer un seul caractère dans `Palindrome`.** On écrit `Sous_chaine (ch, 1, Long (ch))`, qui garde tout sauf le premier caractère. L'erreur tente parce que `Inverse` retire bien un seul caractère par appel. Mais pour 'radar' on obtient 'adar', dont les extrémités diffèrent : la réponse est Faux à tort.
+**Erreur : retirer un seul caractère dans `Palindrome`.** On écrit `Sous_chaine (ch, 1, Long (ch))`, qui garde tout sauf le premier caractère. L'erreur tente parce que beaucoup de traitements retirent un seul caractère par appel. Mais pour 'radar' on obtient 'adar', dont les extrémités diffèrent : la réponse est Faux à tort.
 :::
 
 ::: propriete
-Sur une chaîne, le cas particulier est la chaîne vide ou d'un seul caractère ; le cas général retire un ou plusieurs caractères.
+Sur une chaîne, le cas particulier est la chaîne vide ou d'un seul caractère, ou une réponse déjà connue (extrémités différentes) ; le cas général retire un ou plusieurs caractères.
 Cas limite : le test est `Long (ch) < 2` et non `= 1`. Avec `= 1`, `Palindrome ('aa')` rappelle sur la chaîne vide, puis lit `ch[0]` qui n'existe pas : Python signale `IndexError`.
 :::
 
-::: verifie À toi : tracer Palindrome
-Que retourne `Palindrome ('tacot')` ?
+::: verifie À toi : inverser une chaîne
+Écrire l'algorithme récursif de `Inverse (ch)`, qui retourne ch écrite à l'envers.
 
 ---
 
-Les extrémités 't' et 't' sont égales : on rappelle sur 'aco'. Dans 'aco', les extrémités 'a' et 'o' diffèrent : cas particulier Faux. `Palindrome ('tacot')` retourne Faux.
+On met le dernier caractère en tête, puis on inverse le reste.
+
+```
+Fonction Inverse (ch : Chaîne) : Chaîne
+DEBUT
+    Si ch = "" Alors
+        Retourner ""
+    Sinon
+        d ← Long (ch) - 1
+        r ← Sous_chaine (ch, 0, d)
+        Retourner ch[d] + Inverse (r)
+    FinSi
+FIN
+```
+
+En Python, `Sous_chaine (ch, 0, d)` s'écrit `ch[0:d]`.
 :::
 
 ::: retenir
 Sur une chaîne, on réduit le problème avec `Sous_chaine` (en Python `ch[d:f]`, f exclu) ; `Palindrome` a deux cas d'arrêt.
 :::
 
-## 📊 La récursivité sur les tableaux
+## 📊 Trier un tableau par récursivité
 
-Pour trier cinq notes par ordre décroissant, on place la plus grande en tête ; il reste alors à trier quatre notes : le même problème, plus petit. Pour chercher un numéro dans un annuaire trié, on ouvre au milieu et on ne garde que la moitié utile.
+Pour trier cinq notes par ordre décroissant, on place la plus grande en tête ; il reste alors à trier quatre notes : le même problème, plus petit.
 Comment un sous-programme travaille-t-il sur une partie d'un tableau ?
 
 ::: definition
-Sur un tableau T, le problème réduit est un **sous-tableau** T[deb..fin] dont la taille fin − deb + 1 diminue à chaque appel. Les indices partent de 0.
+Le problème réduit est un **sous-tableau** T[deb..fin], de plus en plus petit. Les indices partent de 0.
 **Tri par sélection récursif** : on place le maximum de T[deb..fin] à l'indice deb, puis on trie T[deb + 1..fin].
-**Recherche dichotomique récursive** (tableau trié croissant) : on compare m à T[milieu], avec milieu = (deb + fin) Div 2. Si deb > fin, le sous-tableau est vide : m est absent.
 :::
 
-Tableau de déclaration des nouveaux types :
+`Pos_Max (T, deb, fin)` retourne l'indice du maximum de T[deb..fin] : c'est une boucle, comme au chapitre sur les tris.
+
+Tableaux de déclaration (nouveau type, puis objets locaux) :
 
 | Nouveau type                |
 | --------------------------- |
 | Tab = Tableau de 100 Entier |
 
-```
-Fonction Pos_Max (T : Tab, deb, fin : Entier) : Entier
-DEBUT
-    M ← deb
-    Pour i de deb + 1 à fin Faire
-        Si T[i] > T[M] Alors
-            M ← i
-        FinSi
-    Fin Pour
-    Retourner M
-FIN
+| Objet   | Type/Nature |
+| ------- | ----------- |
+| M, aux  | Entier      |
+| Pos_Max | Fonction    |
 
+```
 Procédure Tri_Sel_Rec (@T : Tab, deb, fin : Entier)
 DEBUT
     Si deb < fin Alors
@@ -451,13 +392,6 @@ FIN
 ```
 
 ```python
-def Pos_Max(T, deb, fin):
-    M = deb
-    for i in range(deb + 1, fin + 1):
-        if T[i] > T[M]:
-            M = i
-    return M
-
 def Tri_Sel_Rec(T, deb, fin):
     if deb < fin:
         M = Pos_Max(T, deb, fin)
@@ -467,13 +401,49 @@ def Tri_Sel_Rec(T, deb, fin):
         Tri_Sel_Rec(T, deb + 1, fin)
 ```
 
-Tableau de déclaration des objets locaux de `Tri_Sel_Rec` :
+Le signe `@` dit que la procédure modifie le tableau de l'appelant. En Python, un tableau numpy est modifié directement. On le crée puis on appelle :
+
+```python
+from numpy import array
+T = array([3, 8, 1, 9, 5])
+Tri_Sel_Rec(T, 0, 4)
+```
+
+::: exemple Trier cinq valeurs
+
+1. Avec T = [3, 8, 1, 9, 5], le maximum 9 est à l'indice 3 : on échange T[0] et T[3], ce qui donne [9, 8, 1, 3, 5].
+2. On trie T[1..4] : 8 est en place, puis 5 passe à l'indice 2. On obtient [9, 8, 5, 3, 1]. À l'appel (4, 4), deb < fin est faux.
+
+:::
+
+::: piege
+**Erreur : attendre qu'un nombre modifié dans un appel change chez l'appelant.** Une procédure reçoit un tableau T et un compteur c, puis fait `c = c + 1`. Le tableau garde ses modifications, mais le nombre reste local : la fonction doit le retourner.
+:::
+
+::: verifie À toi : le premier échange
+Quel est T = [4, 2, 7] après le premier échange de `Tri_Sel_Rec (T, 0, 2)` ?
+
+---
+
+Le maximum 7 est à l'indice 2 : on échange T[0] et T[2], ce qui donne [7, 2, 4].
+:::
+
+::: retenir
+Un appel trie un sous-tableau plus petit ; un tableau est modifié chez l'appelant, pas un nombre.
+:::
+
+## 🔎 La recherche dichotomique récursive
+
+Pour chercher un numéro dans un annuaire trié, on ouvre au milieu et on ne garde que la moitié utile.
+Comment écrire cette idée avec des appels récursifs ?
+
+::: definition
+Dans un tableau **trié croissant**, on compare m à T[milieu], avec milieu = (deb + fin) Div 2, puis on cherche dans une moitié. Si deb > fin, le sous-tableau est vide : m est absent.
+:::
 
 | Objet  | Type/Nature |
 | ------ | ----------- |
-| M, aux | Entier      |
-
-Le signe `@` dit que la procédure modifie le tableau de l'appelant. En Python, un tableau numpy est modifié directement : rien à retourner.
+| milieu | Entier      |
 
 ```
 Fonction Dichotomique (T : Tab, deb, fin, m : Entier) : Booléen
@@ -507,34 +477,28 @@ def Dichotomique(T, deb, fin, m):
             return Dichotomique(T, milieu + 1, fin, m)
 ```
 
-::: exemple Tri et dichotomie sur de petits tableaux
+::: exemple Chercher 23
 
-1. `Tri_Sel_Rec (T, 0, 4)` avec T = [3, 8, 1, 9, 5] : le maximum 9 est à l'indice 3 ; on échange T[0] et T[3] : [9, 8, 1, 3, 5].
-2. On trie ensuite T[1..4] : 8 est déjà en place, puis 5 passe à l'indice 2. On obtient [9, 8, 5, 3, 1]. À l'appel (4, 4), deb < fin est faux : on s'arrête.
-3. `Dichotomique (T, 0, 6, 23)` avec T = [2, 5, 8, 12, 16, 23, 38] : milieu = 3, T[3] = 12 et 23 > 12, donc appel sur (4, 6) ; milieu = 5, T[5] = 23 : Vrai.
-4. Pour m = 7 : milieu = 3, appel sur (0, 2) ; milieu = 1, T[1] = 5, appel sur (2, 2) ; milieu = 2, T[2] = 8, appel sur (2, 1). Là deb > fin : Faux.
+1. T = [2, 5, 8, 12, 16, 23, 38] et on appelle `Dichotomique (T, 0, 6, 23)` : milieu = 3, T[3] = 12 et 23 > 12, donc appel sur (4, 6).
+2. milieu = 5 et T[5] = 23 : Vrai.
 
-:::
-
-::: piege
-**Erreur : attendre qu'un nombre modifié dans un appel change chez l'appelant.** Une procédure reçoit un tableau T et un compteur c, puis fait `c = c + 1`. L'erreur tente parce que le tableau, lui, garde ses modifications. Mais un nombre (type simple) reste local à l'appel : pour récupérer un résultat, la fonction doit le retourner.
 :::
 
 ::: propriete
-La taille du sous-tableau diminue à chaque appel. La recherche dichotomique exige un tableau **trié croissant**.
-Cas limite : quand le sous-tableau n'a qu'un élément (deb = fin), milieu = deb ; si m n'est pas T[deb], l'appel suivant a deb > fin et retourne Faux.
+La taille du sous-tableau diminue à chaque appel.
+Cas limite : quand deb = fin, milieu = deb ; si m n'est pas T[deb], l'appel suivant a deb > fin et retourne Faux.
 :::
 
-::: verifie À toi : une dichotomie
-Avec T = [2, 5, 8, 12, 16, 23, 38], que retourne `Dichotomique (T, 0, 6, 38)` ?
+::: verifie À toi : une valeur absente
+Avec le même tableau, que retourne `Dichotomique (T, 0, 6, 7)` ?
 
 ---
 
-milieu = 3 et T[3] = 12 ; 38 > 12, donc appel sur (4, 6) : milieu = 5, T[5] = 23 ; 38 > 23, donc appel sur (6, 6) : T[6] = 38 = m. Vrai.
+milieu = 3, puis appel sur (0, 2) : milieu = 1, T[1] = 5, appel sur (2, 2) : T[2] = 8, appel sur (2, 1). Là deb > fin : Faux.
 :::
 
 ::: retenir
-Sur un tableau, un appel traite un sous-tableau T[deb..fin] plus petit que le précédent ; un tableau est modifié chez l'appelant, pas un nombre.
+La dichotomie compare au milieu d'un tableau trié croissant et s'arrête si m est trouvé ou si deb > fin.
 :::
 
 ## 🔁 Itératif ou récursif : traduire et corriger
@@ -545,6 +509,10 @@ Comment passer de l'une à l'autre, et comment repérer l'erreur dans un sous-pr
 ::: definition
 Le **procédé itératif** répète une action avec une boucle ; le **procédé récursif** la répète par auto-appel. Le passage du mode récursif au mode itératif s'appelle la **dérécursification**.
 :::
+
+| Objet | Type/Nature |
+| ----- | ----------- |
+| S, i  | Entier      |
 
 ```
 Fonction Somme_It (m : Entier) : Entier
@@ -573,27 +541,13 @@ def Somme_It(m):
 
 Le même passage vaut pour `Factorielle` : F ← 1 reprend le cas particulier, et la boucle de 2 à n avec F ← F * i reprend le cas général. Le PGCD a aussi sa version récursive, par exemple PGCD (a, b) = PGCD (a − b, b) si a > b : voir le chapitre d'arithmétique.
 
-```python
-def Pair(n):
-    if n == 0:
-        return True
-    elif n == 1:
-        return False
-    else:
-        return Pair(n - 1)
-```
-
 ::: exemple Trouver l'erreur dans Pair
 
-1. On teste les cas d'arrêt : `Pair (0)` vaut Vrai et `Pair (1)` vaut Faux, ce qui est juste.
-2. On teste un cas général : `Pair (2)` appelle `Pair (1)` et vaut Faux, alors que 2 est pair. La fonction est fausse.
-3. La cause : `Pair (n - 1)` recopie la réponse du nombre précédent, alors que la parité change à chaque pas.
-4. Correction : un nombre a la même parité que n − 2, donc `return Pair(n - 2)` (pour n ≥ 0). Alors `Pair (2)` vaut Vrai ✓ et `Pair (3)` vaut Faux ✓.
+1. Voici une fonction `Pair` qui contient une erreur : Pair (n) vaut Vrai si n = 0, Faux si n = 1, et Pair (n − 1) sinon.
+2. Les cas d'arrêt sont justes. Mais le cas général donne Pair (2) = Pair (1) = Faux, alors que 2 est pair.
+3. La cause : Pair (n − 1) recopie la réponse du nombre précédent, alors que la parité change à chaque pas.
+4. Correction : un nombre a la même parité que n − 2, donc on rappelle Pair (n − 2), pour n ≥ 0. Alors Pair (2) est Vrai ✓ et Pair (3) est Faux ✓.
 
-:::
-
-::: piege
-**Erreur : juger une fonction récursive sur ses seuls cas d'arrêt.** On voit que `Pair (0)` et `Pair (1)` sont justes et l'on déclare la fonction correcte. Mais le cas général peut être faux alors que les arrêts sont justes. Il faut tester au moins un appel qui passe par le cas général.
 :::
 
 ::: propriete
@@ -619,21 +573,7 @@ Hors programme actuel : cette partie n'est pas exigible au bac.
 
 La récursivité est **indirecte** quand P appelle P1, qui appelle P2, …, qui finit par rappeler P. Elle est **croisée** quand des sous-programmes s'appellent mutuellement.
 
-```python
-def Pair(n):
-    if n == 0:
-        return True
-    else:
-        return Impair(n - 1)
-
-def Impair(n):
-    if n == 0:
-        return False
-    else:
-        return Pair(n - 1)
-```
-
-`Pair (2)` appelle `Impair (1)`, qui appelle `Pair (0)` : Vrai. La grille de correction s'applique à chacune des deux fonctions : chacune a besoin d'un cas d'arrêt que les arguments atteignent.
+Par exemple, pour n ≥ 0 : Pair (n) vaut Vrai si n = 0, et Impair (n − 1) sinon ; Impair (n) vaut Faux si n = 0, et Pair (n − 1) sinon. Pair (2) appelle Impair (1), qui appelle Pair (0) : Vrai. La grille de correction s'applique à chacune des deux fonctions.
 
 > 🗡️ Tout module récursif se relit avec la même question : « quel est mon cas d'arrêt, et mes arguments s'en rapprochent-ils ? »
 

@@ -64,27 +64,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Notation de l'époque : F ← x rend le résultat de la fonction (aujourd'hui : Retourner x).\nF est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nQuel corps d'algorithme récursif est correct ?",
+      "prompt": "F est définie par : F(a, 0) = 1 ; F(a, n) = F(a×a, n div 2) si n est pair ; F(a, n) = a × F(a×a, (n−1) div 2) si n est impair.\nQuel corps d'algorithme récursif est correct ?",
       "options": [
         {
           "id": "a",
-          "text": "Si n = 0 Alors F ← 1 Sinon Si n mod 2 = 0 Alors F ← F(a×a, n div 2) Sinon F ← a × F(a×a, (n−1) div 2)"
+          "text": "Si n = 0 Alors Retourner 1 Sinon Si n Mod 2 = 0 Alors Retourner F(a×a, n Div 2) Sinon Retourner a × F(a×a, (n−1) Div 2)"
         },
         {
           "id": "b",
-          "text": "Si n = 0 Alors F ← 1 Sinon Si n mod 2 = 0 Alors F ← F(a×a, n div 2) Sinon F ← F(a×a, (n−1) div 2)"
+          "text": "Si n = 0 Alors Retourner 1 Sinon Si n Mod 2 = 0 Alors Retourner F(a×a, n Div 2) Sinon Retourner F(a×a, (n−1) Div 2)"
         },
         {
           "id": "c",
-          "text": "Si n = 0 Alors F ← 0 Sinon Si n mod 2 = 0 Alors F ← F(a×a, n div 2) Sinon F ← a × F(a×a, (n−1) div 2)"
+          "text": "Si n = 0 Alors Retourner 0 Sinon Si n Mod 2 = 0 Alors Retourner F(a×a, n Div 2) Sinon Retourner a × F(a×a, (n−1) Div 2)"
         },
         {
           "id": "d",
-          "text": "Si n = 0 Alors F ← 1 Sinon Si n mod 2 = 0 Alors F ← F(a, n div 2) Sinon F ← a × F(a, (n−1) div 2)"
+          "text": "Si n = 0 Alors Retourner 1 Sinon Si n Mod 2 = 0 Alors Retourner F(a, n Div 2) Sinon Retourner a × F(a, (n−1) Div 2)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le cas n = 0 rend 1 ; les deux autres suivent la définition, avec a×a et le facteur a quand n est impair ✓. Sans ce facteur, le résultat reste 1. Avec F ← 0 au départ, tout est nul. Sans le carré, a ne change jamais et les résultats sont faux.",
+      "explanation": "Le cas n = 0 rend 1 ; les deux autres suivent la définition, avec a×a et le facteur a quand n est impair ✓. Sans ce facteur, le résultat reste 1. Avec Retourner 0 au départ, tout est nul. Sans le carré, a ne change jamais et les résultats sont faux.",
       "difficulty": 2
     },
     {

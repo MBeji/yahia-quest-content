@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Que retourne F ('ordinateur') ?\n```\nFonction F (ch : Chaîne de caractères) : Chaîne de caractères\nDEBUT\n    Si Long (ch) < 4 Alors\n        Retourner ch\n    Sinon\n        Retourner F (Effacer (ch, 1, 3))\n    FinSi\nFIN\n```\n",
+      "prompt": "Que retourne F ('ordinateur') ?\n```\nFonction F (ch : Chaîne de caractères)\n                : Chaîne de caractères\nDEBUT\n    Si Long (ch) < 4 Alors\n        Retourner ch\n    Sinon\n        Retourner F (Effacer (ch, 1, 3))\n    FinSi\nFIN\n```\n",
       "options": [
         {
           "id": "a",
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "T = [40, 33, 27, 21, 15, 9, 4] est trié en ordre décroissant. On veut y chercher m avec la recherche dichotomique récursive écrite pour un tableau croissant. Quelle modification suffit ?",
+      "prompt": "T = [40, 33, 27, 21, 15, 9, 4] est trié en ordre décroissant. La fonction D cherche m par dichotomie dans un tableau croissant.\n```python\ndef D(T, deb, fin, m):\n    if deb > fin:\n        return False\n    milieu = (deb + fin) // 2\n    if m == T[milieu]:\n        return True\n    elif m < T[milieu]:\n        return D(T, deb, milieu - 1, m)\n    else:\n        return D(T, milieu + 1, fin, m)\n```\nQuelle modification suffit pour chercher dans T ?",
       "options": [
         {
           "id": "a",

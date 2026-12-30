@@ -94,27 +94,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Notation de l'époque : DEF FN annonce une fonction, Trans ← x rend le résultat (aujourd'hui : Retourner x) et les positions dans une chaîne partent de 1.\nUne chaîne CH, déjà saisie, est formée de lettres majuscules. Elle est « transformable » si l'on peut réordonner ses lettres pour obtenir un palindrome.\nLa fonction suivante reçoit une chaîne transformable :\nDEF FN Trans(ch : Chaîne) : Chaîne\nSi Long(ch) < 2 Alors Trans ← ch\nSinon\n    c ← ch[1] ; Efface(ch, 1, 1) ; p ← Pos(c, ch)\n    Si p ≠ 0 Alors Efface(ch, p, 1) ; Trans ← c + FN Trans(ch) + c\n    Sinon Trans ← …\n    FinSi\nFinSi\nEfface(ch, p, k) supprime k caractères de ch à partir de la position p. Pos(c, ch) rend la position de c dans ch, ou 0 si c n'y est pas.\nDans la branche à compléter, la lettre c n'a pas de paire. Quelle expression complète « Sinon Trans ← … » ?",
+      "prompt": "Une chaîne CH, déjà saisie, est formée de lettres majuscules. Elle est « transformable » si l'on peut réordonner ses lettres pour obtenir un palindrome.\nLa fonction suivante reçoit une chaîne transformable :\n```\nFonction Trans (ch : Chaîne de caractères)\n                : Chaîne de caractères\nDEBUT\n    Si Long (ch) < 2 Alors\n        Retourner ch\n    Sinon\n        c ← ch[0]\n        r ← Effacer (ch, 0, 1)\n        p ← Pos (c, r)\n        Si p ≠ -1 Alors\n            r ← Effacer (r, p, p + 1)\n            Retourner c + Trans (r) + c\n        Sinon\n            Retourner …\n        FinSi\n    FinSi\nFIN\n```\nEffacer (ch, d, f) supprime les caractères d'indices d à f − 1. Pos (c, ch) retourne l'indice de c dans ch, ou −1 si c n'y est pas.\nDans la branche à compléter, la lettre c n'a pas de paire. Quelle expression complète « Retourner … » ?",
       "options": [
         {
           "id": "a",
-          "text": "FN Trans(ch)"
+          "text": "Trans (r)"
         },
         {
           "id": "b",
-          "text": "c + FN Trans(ch)"
+          "text": "c + Trans (r)"
         },
         {
           "id": "c",
-          "text": "c + FN Trans(ch) + c"
+          "text": "c + Trans (r) + c"
         },
         {
           "id": "d",
-          "text": "FN Trans(ch + c)"
+          "text": "Trans (r + c)"
         }
       ],
       "correctOption": "d",
-      "explanation": "On replace c à la fin et l'on continue : les autres lettres forment les paires, et c finit seule au centre, là où Long(ch) < 2 la rend ✓. Sans c, la lettre disparaît. c placée en tête casse la symétrie. Ajouter c des deux côtés la double.",
+      "explanation": "On replace c à la fin et l'on continue : les autres lettres forment les paires, et c finit seule au centre, là où Long (ch) < 2 la retourne ✓. Sans c, la lettre disparaît. c placée en tête casse la symétrie. Ajouter c des deux côtés la double.",
       "difficulty": 3
     }
   ]
