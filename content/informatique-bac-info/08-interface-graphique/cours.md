@@ -76,7 +76,7 @@ Chaque objet a un **nom d'objet** (propriété **objectName**) : c'est le nom qu
 1. Ouvrir Qt Designer. Dans la fenêtre du nouveau formulaire (New Form), choisir **Widget**, puis créer (Create). Les libellés changent selon la langue d'installation.
 2. Glisser un objet depuis la boîte des objets (Widget Box) jusque dans la fenêtre.
 3. Cliquer sur l'objet. Dans l'éditeur de propriétés (Property Editor), écrire son **objectName**, puis son **text** s'il en a un.
-4. Double-cliquer sur un Combo Box pour saisir ses éléments, sur un Table Widget pour créer ses colonnes.
+4. Double-cliquer sur un Combo Box pour saisir ses éléments, sur un Table Widget pour créer ses colonnes (onglet Columns) ; le bouton + en ajoute un.
 5. Enregistrer (Save, Ctrl + S) dans le dossier du programme, sous le nom Buvette.ui.
 :::
 
@@ -220,6 +220,8 @@ def saluer():
 Un Text Edit n'a **pas** de `text()`. Dans son contenu, chaque retour à la ligne compte pour un caractère `\n`.
 :::
 
+Ce module enregistre l'avis tapé dans txtAvis, puis vide la zone.
+
 ```python
 def envoyer():
     ch = fen.txtAvis.toPlainText()
@@ -229,7 +231,8 @@ def envoyer():
         F = open("avis.txt", "a")
         F.write(ch + "\n")
         F.close()
-        fen.txtAvis.setPlainText("Merci")
+        fen.txtAvis.setPlainText("")
+        fen.labMsg.setText("Merci")
 ```
 
 ::: verifie À toi : doubler

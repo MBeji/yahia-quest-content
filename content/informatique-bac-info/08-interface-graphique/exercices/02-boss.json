@@ -79,27 +79,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "La fenêtre est chargée dans fen ; lstCmd est un List Widget et labA un Label.\n```python\ndef annoncer():\n    t = fen.lstCmd.currentItem().text()\n    fen.labA.setText(t)\n```\nLa liste lstCmd est encore vide. On clique sur le bouton relié à annoncer. Que se passe-t-il ?",
+      "prompt": "La fenêtre est chargée dans fen. lstMenu est un List Widget qui contient Jus, Eau et Thé ; lstCmd est un List Widget vide ; labM est un Label.\n```python\ndef prendre():\n    c = fen.lstMenu.currentItem()\n    if c == None:\n        fen.labM.setText(\"Aucun choix\")\n    else:\n        fen.lstCmd.addItem(c.text())\n        fen.labM.setText(\"Pris\")\n        fen.lstMenu.clear()\n```\nL'utilisateur choisit Eau dans lstMenu, puis clique deux fois sur le bouton relié à prendre. Que montrent lstCmd et labM ?",
       "options": [
         {
           "id": "a",
-          "text": "labA affiche le mot None, sans aucune erreur"
+          "text": "lstCmd : Eau, puis Eau ; labM : Pris"
         },
         {
           "id": "b",
-          "text": "Une erreur : None n'a pas de texte à lire"
+          "text": "lstCmd : Eau ; labM : Aucun choix"
         },
         {
           "id": "c",
-          "text": "labA affiche une chaîne vide, sans erreur"
+          "text": "lstCmd : Eau, puis Eau ; labM : Aucun choix"
         },
         {
           "id": "d",
-          "text": "labA garde son ancien texte, sans erreur"
+          "text": "lstCmd : Eau ; labM : Pris"
         }
       ],
       "correctOption": "b",
-      "explanation": "Dans une liste vide, currentItem() vaut None, et None n'a pas de méthode text : AttributeError ✓. L'erreur arrive avant setText, donc rien n'est affiché. Il faut d'abord tester si currentItem() vaut None et afficher un message.",
+      "explanation": "Au premier clic, Eau est ajoutée à lstCmd, labM montre Pris, puis lstMenu est vidée. Au second clic, lstMenu n'a plus d'élément : currentItem() vaut None, et labM montre Aucun choix. lstCmd garde une seule ligne ✓. Croire que Eau est ajoutée deux fois oublie le clear() ; garder Pris oublie que le second clic change aussi labM.",
       "difficulty": 3
     },
     {
