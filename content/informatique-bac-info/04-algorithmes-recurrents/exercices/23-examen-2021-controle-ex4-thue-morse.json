@@ -1,0 +1,140 @@
+{
+  "title": "🏛️ Bac 2021 contrôle · Exercice 4 ⭐⭐ : Deux calculs de Thue-Morse",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "Suite de Thue-Morse (U0 = 0). Le terme U(n) a nb = 2ⁿ bits : U(n) = t0 t1 … t(nb-1), avec t0 = 0 et, pour i ≥ 1 :\n```\nt(i) = t(i Div 2)      si i est pair\nt(i) = 1 - t(i Div 2)  si i est impair\n```\nQuels sont, dans cet ordre, les bits t20, t21, t22 et t23 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1001"
+        },
+        {
+          "id": "b",
+          "text": "0101"
+        },
+        {
+          "id": "c",
+          "text": "0110"
+        },
+        {
+          "id": "d",
+          "text": "0111"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "t20 = t10 = t5 = 0 et t21 = 1 - t10 = 1. t11 = 1 - t5 = 1, donc t22 = t11 = 1 et t23 = 1 - t11 = 0 : on lit 0110 ✓. La suite 1001 complémente les rangs pairs au lieu des impairs. La suite 0101 ne regarde que la parité de i. La suite 0111 oublie le complément pour t23.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Suite de Thue-Morse (U0 = 0). Le terme U(n) a nb = 2ⁿ bits : U(n) = t0 t1 … t(nb-1), avec t0 = 0 et, pour i ≥ 1 :\n```\nt(i) = t(i Div 2)      si i est pair\nt(i) = 1 - t(i Div 2)  si i est impair\n```\nMethode1 construit la chaîne r = U(n) ; nb contient déjà 2ⁿ. Quel corps est correct ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nr ← \"0\"\nPour i de 1 à nb - 1 Faire\n    b ← Valeur(r[i Div 2])\n    Si i Mod 2 = 1 Alors\n        b ← 1 - b\n    FinSi\n    r ← r + Convch(b)\nFin Pour\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nr ← \"0\"\nPour i de 1 à nb - 1 Faire\n    b ← Valeur(r[i Div 2])\n    Si i Mod 2 = 0 Alors\n        b ← 1 - b\n    FinSi\n    r ← r + Convch(b)\nFin Pour\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nr ← \"0\"\nPour i de 1 à nb - 1 Faire\n    b ← Valeur(r[i - 1])\n    Si i Mod 2 = 1 Alors\n        b ← 1 - b\n    FinSi\n    r ← r + Convch(b)\nFin Pour\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nr ← \"0\"\nPour i de 1 à nb Faire\n    b ← Valeur(r[i Div 2])\n    Si i Mod 2 = 1 Alors\n        b ← 1 - b\n    FinSi\n    r ← r + Convch(b)\nFin Pour\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "t0 est posé avant la boucle, qui ajoute les bits 1 à nb - 1. Le bit t(i Div 2) est déjà dans r, et on le complémente quand i est impair ✓. Complémenter les rangs pairs inverse la règle. r[i - 1] lit le bit précédent. Aller jusqu'à nb ajoute un bit de trop.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Suite de Thue-Morse (U0 = 0). Le terme U(n) a 2ⁿ bits, d'indices i de 0 à 2ⁿ - 1. Pour le bit d'indice i : on convertit i en binaire, on calcule la somme S des chiffres obtenus, et le bit vaut S Mod 2.\nRappel : x Mod 2 est le chiffre de droite de l'écriture binaire de x, et x Div 2 retire ce chiffre.\nx reçoit une copie de i, et S vaut 0. Quel traitement calcule la somme S des chiffres binaires de i ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nTant que x ≠ 0 Faire\n    S ← S + x Div 2\n    x ← x Div 2\nFin Tant que\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nTant que x > 1 Faire\n    S ← S + x Mod 2\n    x ← x Div 2\nFin Tant que\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nTant que x ≠ 0 Faire\n    x ← x Div 2\n    S ← S + x Mod 2\nFin Tant que\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nTant que x ≠ 0 Faire\n    S ← S + x Mod 2\n    x ← x Div 2\nFin Tant que\n```"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le chiffre binaire de droite est x Mod 2 ; on l'ajoute, puis on le retire avec x Div 2, jusqu'à x = 0 ✓. Ajouter x Div 2 cumule des quotients. S'arrêter à x = 1 perd le chiffre de gauche. Diviser avant d'ajouter perd le chiffre de droite.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La procédure Remplir écrit dans le fichier texte F_T les k premiers termes de la suite de Thue-Morse, avec 2 ≤ k ≤ 10. Elle saisit k elle-même. Quelle saisie est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nRépéter\n    Lire(k)\nJusqu'à (k ≥ 2) Ou (k ≤ 10)\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nRépéter\n    Lire(k)\nJusqu'à (k ≥ 2) Et (k ≤ 10)\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nRépéter\n    Lire(k)\nJusqu'à (k < 2) Ou (k > 10)\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nLire(k)\nSi (k ≥ 2) Et (k ≤ 10) Alors\n    Ecrire(\"k accepté\")\nFinSi\n```"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On répète la saisie jusqu'à obtenir une valeur qui vérifie les deux bornes à la fois ✓. Avec Ou, tout entier convient. La condition contraire arrête la saisie sur une valeur interdite. Un Si ne redemande pas la valeur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On admet une fonction Methode1 (n) qui rend le terme U(n) sous forme de chaîne (U0 = \"0\", U1 = \"01\"). Le fichier texte F_T est ouvert en écriture. On veut y écrire les k premiers termes, un par ligne (pour k = 4 : 0, 01, 0110, 01101001). Quelle boucle convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nPour i de 1 à k Faire\n    Ecrire_nl(F_T, Methode1(i))\nFin Pour\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nPour i de 0 à k Faire\n    Ecrire_nl(F_T, Methode1(i))\nFin Pour\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nPour i de 0 à k - 1 Faire\n    Ecrire(F_T, Methode1(i) + \" \")\nFin Pour\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nPour i de 0 à k - 1 Faire\n    Ecrire_nl(F_T, Methode1(i))\nFin Pour\n```"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les k premiers termes sont U0 à U(k-1), et chacun occupe une ligne : Ecrire_nl ✓. De 1 à k, U0 manque. De 0 à k, on écrit un terme de trop. Ecrire sans retour à la ligne met tous les termes sur une seule ligne.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le fichier texte F_T contient les k premiers termes de la suite de Thue-Morse, un par ligne, à partir de U0 ; le terme U(n) a 2ⁿ bits. Pour k = 10, combien de bits compte la dernière ligne ?",
+      "answerKey": {
+        "value": 512,
+        "unit": "bits"
+      },
+      "explanation": "Les dix premiers termes sont U0 à U9. La dernière ligne est U9, soit 2⁹ = 512 bits ✓. La réponse 1024 confond le dixième terme avec U10.",
+      "difficulty": 2
+    }
+  ]
+}

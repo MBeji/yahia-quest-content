@@ -1,0 +1,140 @@
+{
+  "title": "🏛️ Bac 2025 contrôle · Exercice 4 ⭐⭐⭐ : Une aire entre un point fixe et un zéro",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Un programme saisit un réel epsilon positif et inférieur ou égal à 10⁻⁴. Quelle saisie contrôlée convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Répéter Lire(eps) Jusqu'à (eps > 0) Ou (eps ≤ 0,0001)"
+        },
+        {
+          "id": "b",
+          "text": "Répéter Lire(eps) Jusqu'à (eps > 0) Et (eps ≤ 0,0001)"
+        },
+        {
+          "id": "c",
+          "text": "Répéter Lire(eps) Jusqu'à (eps ≥ 0) Et (eps < 0,0001)"
+        },
+        {
+          "id": "d",
+          "text": "Répéter Lire(eps) Jusqu'à (eps ≤ 0) Ou (eps > 0,0001)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On sort quand les deux conditions sont vraies : eps > 0 et eps ≤ 10⁻⁴ ✓. Avec (eps > 0) Ou (eps ≤ 0,0001), tout réel est accepté. Avec (eps ≥ 0) Et (eps < 0,0001), 0 passe et 10⁻⁴ est refusé. Sortir sur (eps ≤ 0) Ou (eps > 0,0001) garde les valeurs interdites.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Soit f(x) = Ln(1/(x+1)) + 1, sur ]−1 ; +∞[. On note a le point fixe de f (f(a) = a) et b le zéro de f dans [1 ; 2] (f(b) = 0).\nLa fonction f est écrite. Quel traitement donne une valeur approchée de a à epsilon près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nx ← 1\nRépéter\n    xpre ← x\n    x ← f(xpre)\nJusqu'à Abs(x - xpre) < eps\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nx ← 1\nRépéter\n    xpre ← x\n    x ← f(xpre)\nJusqu'à x - xpre < eps\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nx ← 1\nRépéter\n    xpre ← x\n    x ← f(xpre)\nJusqu'à Abs(f(x)) < eps\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nx ← 1\nRépéter\n    xpre ← x\n    x ← f(xpre) - xpre\nJusqu'à Abs(x - xpre) < eps\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le point fixe s'obtient en répétant x ← f(x), jusqu'à ce que deux termes consécutifs soient proches ✓. Sans Abs, un écart négatif arrête la boucle aussitôt. Abs(f(x)) < eps cherche un zéro de f, pas un point fixe. Répéter f(x) − x n'est pas la suite x, f(x), f(f(x)).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = Ln(1/(x+1)) + 1, sur ]−1 ; +∞[. On note a le point fixe de f (f(a) = a) et b le zéro de f dans [1 ; 2] (f(b) = 0).\nOn cherche b par dichotomie dans [1 ; 2]. On donne f(1) ≈ 0,307 ; f(1,25) ≈ 0,189 ; f(1,5) ≈ 0,084 ; f(1,75) ≈ −0,012 ; f(2) ≈ −0,099.\nQuel intervalle a-t-on après deux découpages ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[1 ; 1,25]"
+        },
+        {
+          "id": "b",
+          "text": "[1,25 ; 1,5]"
+        },
+        {
+          "id": "c",
+          "text": "[1,5 ; 1,75]"
+        },
+        {
+          "id": "d",
+          "text": "[1,75 ; 2]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Au milieu 1,5, f est positive comme en 1 : on garde [1,5 ; 2]. Au milieu 1,75, f est négative, de signe contraire à f(1,5) : on garde [1,5 ; 1,75] ✓. Les intervalles situés avant 1,5 gardent une moitié sans changement de signe.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit f(x) = Ln(1/(x+1)) + 1, sur ]−1 ; +∞[. On note a le point fixe de f (f(a) = a) et b le zéro de f dans [1 ; 2] (f(b) = 0). On approche l'aire A = intégrale de a à b de f(x) dx. On note rd et rg les aires par les rectangles à droite et à gauche.\nPour essayer les modules à la main, on prend les bornes 0,5 et 1,5, avec f(0,5) ≈ 0,5945 et f(1,5) ≈ 0,0837.\nPour n = 1, que vaut (rd + rg)/2 ? Arrondir au millième.",
+      "answerKey": {
+        "value": 0.339,
+        "tolerance": 0.001
+      },
+      "explanation": "Avec n = 1, h = 1,5 − 0,5 = 1. À gauche, la hauteur est f(0,5) ≈ 0,5945 ; à droite, f(1,5) ≈ 0,0837. La demi-somme vaut (0,5945 + 0,0837) / 2 ≈ 0,339 ✓. Un seul côté donne 0,595 ou 0,084.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f(x) = Ln(1/(x+1)) + 1, sur ]−1 ; +∞[. On note a le point fixe de f (f(a) = a) et b le zéro de f dans [1 ; 2] (f(b) = 0). On approche l'aire A = intégrale de a à b de f(x) dx. a et b sont des réels, n un entier. Quel module calcule l'aire par les rectangles à DROITE avec n subdivisions ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nh ← (b - a) / n ; S ← 0\nx ← a\nPour k de 1 à n Faire\n    S ← S + f(x) ; x ← x + h\nFin Pour\nRetourner S * h\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nh ← (b - a) / n ; S ← 0\nx ← a + h / 2\nPour k de 1 à n Faire\n    S ← S + f(x) ; x ← x + h\nFin Pour\nRetourner S * h\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nh ← (b - a) / n ; S ← 0\nx ← a + h\nPour k de 1 à n Faire\n    S ← S + f(x) ; x ← x + h\nFin Pour\nRetourner S * h\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nh ← (b - a) / n ; S ← 0\nx ← b\nPour k de 1 à n Faire\n    S ← S + f(x) ; x ← x + h\nFin Pour\nRetourner S * h\n```\n"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le bord droit du premier intervalle est a + h, puis x avance de h jusqu'à b ✓. Partir de a donne les rectangles à gauche, de a + h/2 le point milieu. Partir de b sort de l'intervalle dès la deuxième passe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = Ln(1/(x+1)) + 1, sur ]−1 ; +∞[. On note a le point fixe de f (f(a) = a) et b le zéro de f dans [1 ; 2] (f(b) = 0). On approche l'aire A = intégrale de a à b de f(x) dx. Les fonctions Droite, Gauche et Milieu donnent les trois aires ; F est le fichier Calcul.dat ouvert en \"wb\", e un enregistrement (n : Entier ; rd, rg, rm : Réel). Le fichier doit contenir un enregistrement par valeur de n.\nOn part de n = 1 et l'on s'arrête quand |(rd+rg)/2 − rm| < eps. Quel traitement convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "\n```\nn ← 0\nRépéter\n    n ← n + 1\n    e.n ← n\n    e.rd ← Droite(a, b, n)\n    e.rg ← Gauche(a, b, n)\n    e.rm ← Milieu(a, b, n)\n    Ecrire(F, e)\nJusqu'à Abs((e.rd+e.rg)/2 - e.rm) < eps\n```\n"
+        },
+        {
+          "id": "b",
+          "text": "\n```\nn ← 0\nRépéter\n    n ← n + 1\n    e.n ← n\n    e.rd ← Droite(a, b, n)\n    e.rg ← Gauche(a, b, n)\n    e.rm ← Milieu(a, b, n)\n    Ecrire(F, e)\nJusqu'à (e.rd+e.rg)/2 - e.rm > eps\n```\n"
+        },
+        {
+          "id": "c",
+          "text": "\n```\nn ← 0\nRépéter\n    n ← n + 1\n    e.n ← n\n    e.rd ← Droite(a, b, n)\n    e.rg ← Gauche(a, b, n)\n    e.rm ← Milieu(a, b, n)\nJusqu'à Abs((e.rd+e.rg)/2 - e.rm) < eps\nEcrire(F, e)\n```\n"
+        },
+        {
+          "id": "d",
+          "text": "\n```\nn ← 1\nRépéter\n    n ← n + 1\n    e.n ← n\n    e.rd ← Droite(a, b, n)\n    e.rg ← Gauche(a, b, n)\n    e.rm ← Milieu(a, b, n)\n    Ecrire(F, e)\nJusqu'à Abs((e.rd+e.rg)/2 - e.rm) < eps\n```\n"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "n vaut 1 à la première passe, chaque enregistrement est écrit, et l'on teste l'écart entre la moyenne et le point milieu ✓. Le signe > sans Abs inverse le test. Écrire après la boucle ne garde que le dernier enregistrement. Partir de n ← 1 puis augmenter avant de calculer oublie la subdivision n = 1.",
+      "difficulty": 3
+    }
+  ]
+}

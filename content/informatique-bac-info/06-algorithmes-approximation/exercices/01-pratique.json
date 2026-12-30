@@ -31,27 +31,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Quelle somme se rapproche du nombre e ?",
+      "prompt": "On cherche le minimum de C(x) = x × x − 8 × x + 20. On essaie les entiers x de 0 à 10 et l'on garde le x de la plus petite valeur.\nQue trouve-t-on ?",
       "options": [
         {
           "id": "a",
-          "text": "1 + 1/1! + 1/2! + 1/3! + …"
+          "text": "x = 0, avec C = 20"
         },
         {
           "id": "b",
-          "text": "1 + 1/2² + 1/3² + 1/4² + …"
+          "text": "x = 10, avec C = 40"
         },
         {
           "id": "c",
-          "text": "1 − 1/3 + 1/5 − 1/7 + …"
+          "text": "x = 8, avec C = 20"
         },
         {
           "id": "d",
-          "text": "1 + 1/1 + 1/2 + 1/3 + …"
+          "text": "x = 4, avec C = 4"
         }
       ],
-      "correctOption": "a",
-      "explanation": "La somme 1 + 1/1! + 1/2! + 1/3! + … tend vers e ≈ 2,718 ✓. La somme 1 + 1/2² + 1/3² + … est celle d'Euler : elle tend vers π²/6 ≈ 1,645. La somme 1 − 1/3 + 1/5 − … est celle de Leibniz : elle tend vers π/4. La somme 1 + 1/1 + 1/2 + 1/3 + … n'a pas de factorielles : elle diverge.",
+      "correctOption": "d",
+      "explanation": "C(x) descend de 20 (x = 0) jusqu'à 4 (x = 4), puis remonte : 5, 8, 13, … jusqu'à 40 ✓. x = 0 garde seulement le premier essai. x = 10 cherche le maximum au lieu du minimum. x = 8 redonne la valeur de départ : la recherche ne s'arrête pas à la première valeur revenue.",
       "difficulty": 1
     },
     {
@@ -103,19 +103,19 @@
       "difficulty": 1
     },
     {
-      "prompt": "Pour f(x) = x/3 + 2, la boucle part de xact = 0 et répète xpre ← xact puis xact ← f (xact). Que vaut xact après deux passes ?",
+      "prompt": "Pt_Fixe part de x0 = 0 avec f(x) = x/3 + 2. Elle répète xpre ← xact puis xact ← f(xpre), jusqu'à Abs(xact − xpre) < 0,5.\nQuelle valeur retourne-t-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "8/3"
+          "text": "26/9"
         },
         {
           "id": "b",
-          "text": "2"
+          "text": "8/3"
         },
         {
           "id": "c",
-          "text": "26/9"
+          "text": "80/27"
         },
         {
           "id": "d",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "On a x1 = 0/3 + 2 = 2, puis x2 = 2/3 + 2 = 8/3 ≈ 2,667 ✓ après deux passes. La valeur 2 est atteinte après une seule passe. La valeur 26/9 ≈ 2,889 est x3, après trois passes. La valeur 3 est le point fixe (3 = 3/3 + 2) : la suite s'en rapproche sans jamais l'atteindre.",
+      "explanation": "Passe 1 : xact = 2, écart 2. Passe 2 : xact = 8/3, écart ≈ 0,667. Passe 3 : xact = 26/9 ≈ 2,889, écart ≈ 0,222 < 0,5 : elle retourne 26/9 ✓. La valeur 8/3 s'arrête une passe trop tôt, 80/27 une passe trop tard. La valeur 3 est le point fixe exact, que la suite n'atteint pas.",
       "difficulty": 2
     },
     {

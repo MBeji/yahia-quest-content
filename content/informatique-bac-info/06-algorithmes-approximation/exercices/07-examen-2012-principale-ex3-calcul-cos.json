@@ -32,7 +32,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un élève programme cos(x) = 1 − x²/2! + x⁴/4! − x⁶/6! + … avec ce code, où Terme(i) rend le terme de rang i sans son signe :\n\nS2 ← 1 ; i ← 0 ; signe ← 1\nRépéter\n  S1 ← S2 ; i ← i + 1 ; signe ← −signe\n  S2 ← S1 + signe × Terme(i)\nJusqu'à (S2 − S1) < 1E-4\nAfficher (S2)\n\nQu'affiche-t-il pour x = 1 ?",
+      "prompt": "Un élève programme cos(x) = 1 − x²/2! + x⁴/4! − x⁶/6! + … avec l'algorithme suivant, où Terme(i) rend le terme de rang i sans son signe :\n\n```\nS2 ← 1\ni ← 0\nsigne ← 1\nRépéter\n    S1 ← S2\n    i ← i + 1\n    signe ← −signe\n    S2 ← S1 + signe × Terme(i)\nJusqu'à (S2 − S1) < 1e-4\nEcrire (S2)\n```\nQu'affiche-t-il pour x = 1 ?",
       "answerKey": {
         "value": 0.5
       },
@@ -84,7 +84,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Terme(i) rend le terme de rang i, sans son signe, de 1, x²/2!, x⁴/4!, … Un élève écrit, avec signe initialisé DANS la boucle :\n\nS2 ← 1 ; i ← 0\nRépéter\n  signe ← 1\n  S1 ← S2 ; i ← i + 1 ; signe ← −signe\n  S2 ← S1 + signe × Terme(i)\nJusqu'à Abs (S2 − S1) < 1E-4\n\nDe quelle somme ce programme calcule-t-il une valeur approchée ?",
+      "prompt": "Terme(i) rend le terme de rang i, sans son signe, de 1, x²/2!, x⁴/4!, … Un élève écrit, avec signe initialisé DANS la boucle :\n\n```\nS2 ← 1\ni ← 0\nRépéter\n    signe ← 1\n    S1 ← S2\n    i ← i + 1\n    signe ← −signe\n    S2 ← S1 + signe × Terme(i)\nJusqu'à Abs(S2 − S1) < 1e-4\n```\nDe quelle somme ce programme calcule-t-il une valeur approchée ?",
       "options": [
         {
           "id": "a",

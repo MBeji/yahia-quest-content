@@ -156,6 +156,8 @@ En Python, la matrice se crée par `M = array([[int()] * 20] * 20)`.
 | ----- | ----------- |
 | i, j  | Entier      |
 
+M et n, écrits dans l'en-tête, sont des **paramètres formels**. Dans l'appel Remplir_Mat (A, 6), A et 6 sont des **paramètres effectifs** : ils correspondent à M et à n par leur position.
+
 ```python
 def Remplir_Mat(M, n):
     for i in range(n):
