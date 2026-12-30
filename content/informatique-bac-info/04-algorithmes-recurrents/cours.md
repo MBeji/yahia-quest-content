@@ -462,7 +462,7 @@ Un entier Python peut être aussi grand que l'on veut. Une case d'un tableau num
 Que se passe-t-il quand une suite grandit trop ?
 
 ::: definition
-Une case entière numpy occupe **64 bits** : au plus 9223372036854775807, soit environ 9,2 × 10¹⁸ (et autant en négatif), ou 32 bits avec un ancien numpy sous Windows.
+Une case entière numpy occupe **64 bits** : au plus 9223372036854775807, soit environ 9,2 × 10¹⁸ (et autant en négatif). Avec un ancien numpy sous Windows, elle n'a que 32 bits : la limite est alors 2147483647.
 Un **débordement** a lieu quand un calcul sur des cases dépasse cette limite : le résultat est faux, avec un simple avertissement (`RuntimeWarning`).
 :::
 
