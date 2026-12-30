@@ -141,7 +141,7 @@ Notions, nombre de questions, taux de clé la plus longue, commandes, nombres ou
 41. Une date universellement établie (sciences, traités) que le manuel imprime autrement se donne juste, avec une phrase qui prévient l'élève ; la date d'un article cité n'est pas celle de l'événement.
 42. Toute notion ou personnalité listée dans les rubriques de fin de leçon du manuel est définie dans le cours.
 
-43. Séparateur décimal : le point (48.3), partout ; jamais la virgule.
+43. Séparateur décimal : la virgule (48,3), partout, même quand le manuel imprime un point (décision de Mohamed du 2026-12-30, qui remplace l'ancienne consigne du point).
 
 ## Leçons de l'audit du chapitre 12
 
