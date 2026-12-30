@@ -11,12 +11,12 @@
       "options": [
         {
           "id": "a",
-          "text": "L'électrophorèse montre que I1 possède les deux allèles"
+          "text": "L'électrophorèse montre que II1 possède les deux allèles",
+          "misconceptionTag": "bio.heredite.hypothese-non-testee"
         },
         {
           "id": "b",
-          "text": "L'électrophorèse montre que II1 possède les deux allèles",
-          "misconceptionTag": "bio.heredite.hypothese-non-testee"
+          "text": "L'électrophorèse montre que II1 n'a que l'allèle muté"
         },
         {
           "id": "c",
@@ -24,81 +24,81 @@
         },
         {
           "id": "d",
-          "text": "L'électrophorèse montre que II1 n'a que l'allèle muté"
+          "text": "L'électrophorèse montre que I1 possède les deux allèles"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "explanation": "Un homme qui a les deux allèles a deux exemplaires du gène : il est sur un autosome. Une fille a deux allèles dans les deux cas. L'erreur classique : raisonner sur la fille, compatible avec les deux hypothèses.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Femelle de drosophile A₁b₂//a₂B₁ (A₁ et B₁ dominants) × mâle A₁B₁//a₂b₂ ; distance 24 cM. Une copie prévoit les descendants [a₂b₂] : combien, sur 1000 ?",
+      "prompt": "Femelle de drosophile Ab//aB (A domine a, B domine b) × mâle AB//ab ; pas de crossing-over chez le mâle ; distance 24 cM. Une copie prévoit les descendants [a b] : combien, sur 1000 ?",
       "answerKey": {
         "value": 60
       },
-      "explanation": "Chez la femelle, a₂b₂ est un gamète recombiné : 24/2 = 12 %. Le mâle, sans crossing-over, donne a₂b₂ à 50 %. 0,12 × 0,5 = 6 %, soit 60. L'erreur classique : prendre a₂b₂ pour un gamète parental (38 %) et annoncer 190.",
+      "explanation": "Chez la femelle, ab est un gamète recombiné : 24/2 = 12 %. Le mâle, sans crossing-over, donne ab à 50 %. 0,12 × 0,5 = 6 %, soit 60. L'erreur classique : prendre ab pour un gamète parental (38 %) et annoncer 190.",
       "difficulty": 3
     },
     {
       "type": "ordering",
-      "prompt": "Contre un microbe, le sérum d'une souris immunisée, transféré à une souris neuve, ne protège pas ; ses lymphocytes, eux, protègent. Remets la rédaction dans l'ordre : chaque phrase part de la précédente.",
+      "prompt": "Une substance S, injectée à un animal, empêche un muscle de répondre à la stimulation de son nerf. Remets dans l'ordre la rédaction qui localise l'action de S : chaque phrase part de la précédente.",
       "options": [
         {
           "id": "a",
-          "text": "On part d'une souris immunisée dont on prélève séparément le sérum et les lymphocytes."
+          "text": "Ce nerf étant hors de cause, on stimule directement le muscle : il se contracte."
         },
         {
           "id": "b",
-          "text": "Ce sérum, transféré à une souris neuve, ne la protège pas."
+          "text": "S agit donc entre les deux : elle bloque la transmission à la plaque motrice."
         },
         {
           "id": "c",
-          "text": "Les anticorps qu'il contient ne suffisent donc pas à protéger contre le microbe."
+          "text": "On stimule le nerf de l'animal traité : le muscle ne se contracte pas."
         },
         {
           "id": "d",
-          "text": "À l'inverse de ce sérum sans effet, les lymphocytes transférés protègent la souris neuve."
+          "text": "Ni le nerf ni le muscle ne sont donc atteints par S."
         },
         {
           "id": "e",
-          "text": "On en déduit une réaction à médiation cellulaire."
+          "text": "Malgré cette absence de contraction, on enregistre des potentiels d'action tout le long du nerf stimulé."
         }
       ],
       "answerKey": {
         "order": [
-          "a",
-          "b",
           "c",
+          "e",
+          "a",
           "d",
-          "e"
+          "b"
         ]
       },
-      "explanation": "Départ, résultat du sérum, interprétation, contraste avec les lymphocytes, conclusion. L'erreur classique : conclure à la médiation cellulaire avant d'avoir comparé les deux transferts.",
+      "explanation": "Constat, nerf mis hors de cause, muscle mis hors de cause, bilan, localisation. L'erreur classique : accuser le muscle dès le premier essai, sans l'avoir stimulé directement.",
       "difficulty": 3
     },
     {
-      "prompt": "Des LTc d'une souris infectée par le virus V lysent ses propres cellules infectées par V. Une copie veut prouver la double reconnaissance, du virus et du CMH. Quelles deux cultures ajouter à ce témoin ?",
+      "prompt": "Injectée à un rat mâle entier, l'inhibine fait baisser la FSH. Une copie veut prouver qu'elle agit directement sur l'hypophyse, sans passer par l'hypothalamus. Quelles deux cultures comparer, en dosant la FSH ?",
       "options": [
         {
           "id": "a",
-          "text": "Ses cellules infectées par un autre virus, puis des cellules d'un autre CMH infectées par V"
+          "text": "Cellules hypophysaires avec GnRH, puis les mêmes avec inhibine sans GnRH"
         },
         {
           "id": "b",
-          "text": "Ses cellules saines, sans aucun virus, puis ses cellules infectées par V sans ions Ca²⁺ ajoutés"
+          "text": "Cellules hypophysaires sans GnRH, puis les mêmes avec GnRH sans inhibine"
         },
         {
           "id": "c",
-          "text": "Ses cellules infectées par V avec membrane, puis les mêmes cellules sans ions Ca²⁺"
+          "text": "Cellules hypophysaires avec GnRH, puis les mêmes avec GnRH et inhibine"
         },
         {
           "id": "d",
-          "text": "Des cellules d'un autre CMH saines, puis des cellules d'un autre CMH sans Ca²⁺"
+          "text": "Cellules hypothalamiques sans inhibine, puis les mêmes avec inhibine"
         }
       ],
-      "correctOption": "a",
-      "explanation": "On change une chose à la fois : le virus (même CMH), puis le CMH (même virus). Les autres paires testent le Ca²⁺ ou le contact, ou changent deux facteurs. L'erreur classique : oublier de faire varier le virus.",
+      "correctOption": "c",
+      "explanation": "Les deux cultures ne contiennent aucune cellule hypothalamique et ne diffèrent que par l'inhibine : si la FSH baisse, l'inhibine agit sur l'hypophyse. Retirer la GnRH en ajoutant l'inhibine change deux facteurs à la fois. L'erreur classique : oublier la GnRH, sans laquelle il y a trop peu de FSH à freiner.",
       "difficulty": 3
     },
     {
@@ -113,15 +113,15 @@
     },
     {
       "type": "multi",
-      "prompt": "Sur un neurone M (repos −70 mV, seuil −50 mV) : stimuler N1 donne −58 mV ; N2 donne −76 mV ; N1 et N2 ensemble donnent −64 mV. Une copie conclut. Quelles affirmations ces enregistrements justifient-ils ?",
+      "prompt": "Sur un neurone M (repos −70 mV, seuil −50 mV) : stimuler N1 donne −58 mV ; N2 donne −76 mV ; N1 et N2 ensemble donnent −64 mV. Une copie conclut. Coche les affirmations que ces enregistrements justifient.",
       "options": [
         {
           "id": "a",
-          "text": "La synapse N1-M est excitatrice"
+          "text": "N1 et N2 libèrent le même neurotransmetteur"
         },
         {
           "id": "b",
-          "text": "La synapse N2-M est inhibitrice"
+          "text": "La synapse N1-M est excitatrice"
         },
         {
           "id": "c",
@@ -129,21 +129,21 @@
         },
         {
           "id": "d",
-          "text": "N1 et N2 libèrent le même neurotransmetteur"
+          "text": "La synapse N2-M est inhibitrice"
         },
         {
           "id": "e",
-          "text": "Deux messages de N1 donneraient forcément un potentiel d'action"
+          "text": "Un seul message de N1 suffit à déclencher un potentiel d'action"
         }
       ],
       "answerKey": {
         "correct": [
-          "a",
           "b",
-          "c"
+          "c",
+          "d"
         ]
       },
-      "explanation": "N1 dépolarise (PPSE), N2 hyperpolarise (PPSI), et +12 mV − 6 mV = +6 mV, soit −64 mV. Des effets opposés ne prouvent pas un même messager, et une sommation temporelle de N1 n'a pas été testée. L'erreur classique : conclure au-delà des essais faits.",
+      "explanation": "N1 dépolarise (PPSE), N2 hyperpolarise (PPSI), et +12 mV − 6 mV = +6 mV, soit −64 mV. Avec N1 seul, −58 mV reste sous le seuil de −50 mV. Des effets opposés n'indiquent pas un même messager. L'erreur classique : croire qu'une synapse excitatrice déclenche toujours un potentiel d'action.",
       "difficulty": 3
     }
   ]

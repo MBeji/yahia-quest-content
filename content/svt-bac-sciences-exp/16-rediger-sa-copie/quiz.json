@@ -6,22 +6,22 @@
       "options": [
         {
           "id": "a",
-          "text": "Aucun point : la lettre c, fausse, annule la note"
+          "text": "Deux tiers de la note : deux lettres sur trois"
         },
         {
           "id": "b",
-          "text": "La note entière, puisque b et d sont toutes deux présentes"
+          "text": "Aucun point : la lettre c, fausse, annule la note"
         },
         {
           "id": "c",
-          "text": "Deux tiers de la note : deux lettres sur trois"
+          "text": "La note entière, puisque b et d sont toutes deux présentes"
         },
         {
           "id": "d",
           "text": "La moitié de la note : une lettre juste est ôtée"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "explanation": "La règle vise l'item entier : une seule lettre fausse annule sa note, même si b et d sont présentes.",
       "difficulty": 1
     },
@@ -30,53 +30,53 @@
       "options": [
         {
           "id": "a",
-          "text": "Le rythme passe de 75 à 130 bat/min : les nerfs X freinent le cœur"
-        },
-        {
-          "id": "b",
           "text": "Le rythme cardiaque change beaucoup : les nerfs X agissent sur le cœur"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Le rythme passe de 75 à 130 bat/min : les nerfs X accélèrent le cœur"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Les nerfs X freinent le cœur, puisque ce sont des nerfs modérateurs"
+        },
+        {
+          "id": "d",
+          "text": "Le rythme passe de 75 à 130 bat/min : les nerfs X freinent le cœur"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "explanation": "Il faut les deux valeurs avec l'unité, puis le rôle : sans les nerfs X le cœur s'accélère, donc ils le freinaient. La dernière phrase récite sans utiliser le résultat.",
       "difficulty": 2
     },
     {
       "type": "multi",
-      "prompt": "Une copie écrit : « On incube des cellules d'un organe avec l'hormone H : elles sécrètent la substance S. Donc H déclenche la sécrétion de S. » Quels éléments manquent pour que cette conclusion soit justifiée ?",
+      "prompt": "Une copie écrit : « On incube des cellules d'un organe avec l'hormone H : elles sécrètent la substance S. Donc H déclenche la sécrétion de S. » Coche les éléments indispensables qui manquent pour justifier cette conclusion.",
       "options": [
         {
           "id": "a",
-          "text": "Le résultat d'une culture témoin sans l'hormone H"
+          "text": "Le rôle de la substance S dans le reste de l'organisme"
         },
         {
           "id": "b",
-          "text": "La comparaison des deux cultures, qui ne diffèrent que par H"
+          "text": "Le résultat d'une culture témoin sans l'hormone H"
         },
         {
           "id": "c",
-          "text": "La formule chimique de l'hormone H et celle de S"
+          "text": "L'effet de l'hormone H sur les cellules d'un autre organe"
         },
         {
           "id": "d",
-          "text": "Le nom du savant qui a découvert l'hormone H"
+          "text": "La comparaison des deux cultures, qui ne diffèrent que par H"
         }
       ],
       "answerKey": {
         "correct": [
-          "a",
-          "b"
+          "b",
+          "d"
         ]
       },
-      "explanation": "Sans témoin, rien ne dit que les cellules ne sécrètent pas S toutes seules. Il faut le témoin, puis la comparaison avec un seul facteur qui change.",
+      "explanation": "Sans témoin, rien ne dit que les cellules ne sécrètent pas S toutes seules. Il faut le témoin, puis la comparaison avec un seul facteur qui change. Le rôle de S et l'effet de H ailleurs ne disent rien sur cette sécrétion.",
       "difficulty": 2
     },
     {
@@ -84,23 +84,23 @@
       "options": [
         {
           "id": "a",
-          "text": "II1 reçoit un X de I2, qui serait Xᵐ//Xᵐ : il serait atteint"
-        },
-        {
-          "id": "b",
           "text": "II1 reçoit un X de I1, qui est sain : il ne peut pas être atteint",
           "misconceptionTag": "bio.heredite.pere-fils-x"
         },
         {
+          "id": "b",
+          "text": "II1 reçoit un X de I2, qui serait Xᵐ//Xᵐ : il serait atteint"
+        },
+        {
           "id": "c",
-          "text": "I2 est atteinte, or une femme ne porte aucun allèle lié à X"
+          "text": "I1 est sain, donc son fils II1 doit forcément être sain aussi"
         },
         {
           "id": "d",
-          "text": "I1 est sain, donc son fils II1 doit forcément être sain aussi"
+          "text": "I2 est atteinte, or une femme ne porte aucun allèle lié à X"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "b",
       "explanation": "Si la maladie était récessive sur X, I2 serait Xᵐ//Xᵐ et donnerait forcément Xᵐ à son fils, qui n'a pas d'autre X : il serait atteint.",
       "difficulty": 2
     },
@@ -118,23 +118,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Aucun nouvel ATP ne se fixe : les têtes ne peuvent pas se détacher"
-        },
-        {
-          "id": "b",
           "text": "Faute d'ATP, le Ca²⁺ ne peut plus démasquer les sites portés par l'actine"
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Les filaments d'actine ont raccourci : ils bloquent les têtes"
         },
         {
-          "id": "d",
+          "id": "c",
           "text": "Le Ca²⁺ fournit l'énergie qui maintient les têtes accrochées",
           "misconceptionTag": "bio.muscle.roles-calcium-atp-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Aucun nouvel ATP ne se fixe : les têtes ne peuvent pas se détacher"
         }
       ],
-      "correctOption": "a",
+      "correctOption": "d",
       "explanation": "La fixation d'un nouvel ATP détache la tête. Sans lui, la tête reste liée, même si le Ca²⁺ est toujours là.",
       "difficulty": 3
     }

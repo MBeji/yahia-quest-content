@@ -24,26 +24,26 @@ Au baccalauréat, tu rédiges. Ce chapitre prend sept questions types tirées de
 
 ## ✅ Le QCM : une ou deux réponses, sans erreur
 
-Les sujets de 2020 à 2026 ouvrent sur huit items. La session principale 2026 imprime : « NB : Toute réponse fausse annule la note attribuée à l'item. » Chaque item a une ou deux réponses correctes. Item 3 : « Dans le cas d'un homme atteint d'une maladie héréditaire et possédant les deux formes alléliques du gène responsable de cette maladie, on déduit que : » a, l'allèle responsable est dominant ; b, le gène est porté par un autosome ; c, il est porté par Y ; d, il est porté par X. Que faut-il écrire ?
+Les sujets de 2020 à 2026 ouvrent sur huit items. La session principale 2026 imprime : « NB : Toute réponse fausse annule la note attribuée à l'item. » Chaque item a une ou deux réponses correctes. Session de contrôle 2017, item 4 : « Les ions calcium interviennent dans la transmission synaptique : » a, neuromusculaire ; b, neuroneuronique ; c, en se fixant sur la membrane postsynaptique ; d, en provoquant l'inactivation du neurotransmetteur. Que faut-il écrire ?
 
 ::: exemple La copie modèle
 
-1. Au brouillon : l'homme a les deux allèles, donc deux exemplaires du gène. Sur X ou sur Y, il n'en aurait qu'un. Le gène est sur un autosome : b vraie, c et d fausses.
+1. Au brouillon : dans le bouton présynaptique, l'entrée de Ca²⁺ déclenche l'exocytose du neurotransmetteur. C'est vrai de la plaque motrice comme d'une synapse entre neurones : a et b vraies.
 
-_Le correcteur cherche : b dans ta réponse, et ni c ni d. Il ne lit pas le brouillon._
+_Le correcteur cherche : a et b dans ta réponse. La deuxième lettre se trouve en jugeant toutes les propositions. Il ne lit pas le brouillon._
 
-2. Au brouillon : il est hétérozygote et atteint, donc l'allèle de la maladie s'exprime : il est dominant. a vraie.
+2. Au brouillon : c'est le neurotransmetteur, et non le Ca²⁺, qui se fixe sur la membrane postsynaptique : c fausse. L'inactivation est due à une enzyme ou à la recapture : d fausse.
 
-_Le correcteur cherche : a aussi. La deuxième lettre se trouve en jugeant toutes les propositions._
+_Le correcteur cherche : ni c ni d dans ta réponse._
 
-3. Sur la copie : **3) a, b**
+3. Sur la copie : **4) a, b**
 
 _Le correcteur cherche : le numéro de l'item et les lettres exactes, sans ajout ni rature ambiguë._
 
 :::
 
 ::: piege
-**Erreur : ajouter une lettre « au cas où ».** Session principale 2024, item 5, sur l'amplification génique : une copie écrit « 5) c, d ». La lettre c (duplication d'un gène) est juste. La lettre d (soustraction de paires de nucléotides) est fausse : elle annule la note de l'item. Il fallait écrire « 5) c ».
+**Erreur : ajouter une lettre « au cas où ».** Session principale 2011, item 3, sur les cellules obtenues à la fin de la phase de maturation de la spermatogenèse : une copie écrit « 3) a, c ». La lettre a (spermatides) est juste. La lettre c (spermatozoïdes) est fausse : ils se forment à la phase suivante, la différenciation. Elle annule la note de l'item. Il fallait écrire « 3) a ».
 :::
 
 ::: methode
@@ -56,21 +56,21 @@ _Le correcteur cherche : le numéro de l'item et les lettres exactes, sans ajout
 :::
 
 ::: verifie Rédige sur ta feuille
-Session principale 2025, deux items. Item 1 : « La destruction sélective des cellules de Sertoli entraîne : » a, la stérilité de l'animal ; b, l'augmentation du taux plasmatique de la LH ; c, l'augmentation du taux plasmatique de la FSH ; d, la diminution de la fréquence des pulses de la GnRH. Item 6, ordre des évènements de la phase effectrice d'une réaction à médiation cellulaire : a, perforines, canaux, reconnaissance, cytolyse ; b, reconnaissance, perforines, canaux, cytolyse ; c, canaux, perforines, reconnaissance, cytolyse ; d, reconnaissance, canaux, perforines, cytolyse.
+Session de contrôle 2009, deux items. Item 4 : « Les marqueurs des hématies sont : » a, les agglutinines ; b, les agglutinogènes ; c, les antigènes HLA ; d, les immunoglobulines de surface. Item 7 : « Le long d'une fibre nerveuse myélinisée, la propagation du potentiel d'action se fait : » a, de proche en proche ; b, de manière saltatoire ; c, à une vitesse constante ; d, à une vitesse d'autant plus petite que le diamètre de la fibre est plus grand.
 
 ---
 
-**1) a, c**
+**4) b**
 
-**6) b**
+**7) b, c**
 
-Au brouillon : sans cellules de Sertoli, pas de spermatogenèse (a) et plus d'inhibine, donc la FSH monte (c). La cellule cible est d'abord reconnue, puis la perforine libérée forme les canaux (b).
+Au brouillon, item 4 : les agglutinines sont dans le plasma ; les hématies, sans noyau, ne sont pas le support des HLA ; les immunoglobulines de surface sont sur les LB. Item 7 : le potentiel d'action saute d'un nœud de Ranvier au suivant (b vraie, a fausse) ; il garde la même vitesse tout le long d'une même fibre (c vraie) ; la vitesse augmente avec le diamètre (d fausse).
 
 **Compte tes points** (3 éléments attendus) :
 
-- item 1 : a ;
-- item 1 : c, sans autre lettre ;
-- item 6 : b seule.
+- item 4 : b seule ;
+- item 7 : b ;
+- item 7 : c, sans autre lettre.
 
 :::
 
@@ -88,23 +88,23 @@ La session principale 2026 demande pour le sarcomère : « Écrivez la réaction
 
 _Le correcteur cherche : les réactifs, les produits et le mot « énergie »._
 
-Au départ, le Ca²⁺ est présent dans le sarcoplasme : les sites de fixation de l'actine sont démasqués.
+Au départ, le Ca²⁺ libéré par le réticulum est présent dans le sarcoplasme : les sites de fixation de l'actine sont démasqués.
 
 _Le correcteur cherche : la condition qui permet la fixation._
 
-1. La tête de myosine hydrolyse l'ATP et se fixe sur un site de l'actine.
+1. La tête de myosine hydrolyse l'ATP qu'elle porte et se fixe sur un site de l'actine.
 
-_Le correcteur cherche : la liaison entre les deux filaments, nommés._
+_Le correcteur cherche : l'hydrolyse, puis la liaison entre les deux filaments, nommés._
 
 2. L'énergie de l'hydrolyse fait pivoter la tête : l'actine glisse vers la ligne M et le sarcomère raccourcit. Les filaments gardent leur longueur.
 
 _Le correcteur cherche : pivotement, glissement, raccourcissement du sarcomère._
 
-3. Un nouvel ATP se fixe sur la tête de myosine : elle se détache de l'actine.
+3. Un nouvel ATP se fixe sur la tête de myosine : elle se détache de l'actine. Le cycle recommence tant que le Ca²⁺ est présent.
 
 _Le correcteur cherche : le rôle de la fixation de l'ATP._
 
-4. Le Ca²⁺ est repompé activement dans le réticulum : les sites sont masqués et le sarcomère revient à l'état de repos.
+4. Quand la stimulation cesse, le Ca²⁺ est repompé activement dans le réticulum : les sites sont masqués, les têtes ne peuvent plus se fixer et le sarcomère reprend sa longueur. Il est revenu à l'état de repos.
 
 _Le correcteur cherche : le retour du Ca²⁺, le masquage, le repos._
 
@@ -128,7 +128,7 @@ Session de contrôle 2026 : « Expliquez comment la prolifération du VIH abouti
 
 ---
 
-1. Le VIH infecte les LT4 et s'y multiplie.
+1. Le VIH infecte les LT4, qui portent le récepteur CD4, et s'y multiplie.
 2. Les LT4 infectés sont détruits : leur nombre chute.
 3. Les LT4 restants sécrètent trop peu d'interleukine 2.
 4. Les LB et les LT8 ne prolifèrent plus et ne se différencient plus assez : peu d'anticorps et peu de LT cytotoxiques.
@@ -150,13 +150,13 @@ Un mécanisme est une chaîne : chaque ligne est la cause de la suivante.
 
 ## 📈 Exploiter un document : décrire, chiffrer, déduire
 
-Session principale 2025 : on étire le muscle M₁ et on suit sa tension et celle de son antagoniste M₂. Valeurs lues sur le graphique, en unités arbitraires (UA) :
+Session principale 2025 : on étire le muscle M₁ et on suit la tension de ce muscle et celle de son antagoniste M₂. Valeurs lues sur le graphique, en unités arbitraires (UA) :
 
 | Temps | M₁ | M₂ |
 | ----- | -- | -- |
 | 0,1 s (étirement) | 10 | 7 |
 | 0,2 s | 30 | ≈ 1,5 |
-| 0,3 s | 10 | 7 |
+| 0,3 s | ≈ 10 | ≈ 7 |
 
 La question : « Analysez les résultats de l'expérience 1 en vue de dégager l'effet de l'étirement du muscle M₁ sur l'activité de chacun des deux motoneurones α₁ et α₂. »
 
@@ -194,18 +194,18 @@ _Le correcteur cherche : une conclusion sur les motoneurones, pas seulement sur 
 :::
 
 ::: verifie Rédige sur ta feuille
-Session de contrôle 2025 : on injecte un microbe M, au jour 0, à une souris S₁ normale et à une souris S₂ atteinte d'un dysfonctionnement immunitaire. Chez S₁, le taux d'anticorps anti-M reste faible jusqu'au jour 4, puis atteint environ 60 UA vers le jour 10,5. Chez S₂, il reste très faible et presque constant jusqu'au jour 11. La question : « Comparez l'évolution des taux plasmatiques d'anticorps anti-M chez les deux souris en vue de dégager la nature de la réaction immunitaire dirigée contre le microbe M. »
+Session de contrôle 2025 : on injecte un microbe M, au jour 0, à une souris S₁ normale et à une souris S₂ atteinte d'un dysfonctionnement immunitaire. Chez S₁, le taux d'anticorps anti-M reste inférieur à 10 UA jusqu'au jour 4, puis atteint environ 60 UA vers le jour 10,5. Chez S₂, il reste presque constant, à moins de 10 UA, jusqu'au jour 11. La question : « Comparez l'évolution des taux plasmatiques d'anticorps anti-M chez les deux souris en vue de dégager la nature de la réaction immunitaire dirigée contre le microbe M. »
 
 ---
 
-On injecte M et on suit le taux d'anticorps anti-M. Il reste faible jusqu'au jour 4 chez S₁, puis monte jusqu'à environ 60 UA vers le jour 10,5. Chez S₂, il reste très faible et presque constant jusqu'au jour 11. La souris normale fabrique donc des anticorps contre M, et S₂ presque pas : la réaction contre M est à médiation humorale.
+On injecte M au jour 0 aux deux souris et on suit le taux plasmatique d'anticorps anti-M. Chez S₁, il reste inférieur à 10 UA jusqu'au jour 4, puis monte jusqu'à environ 60 UA vers le jour 10,5. Chez S₂, pendant la même durée, il reste presque constant, à moins de 10 UA. La souris normale S₁ produit donc des anticorps contre M, et S₂ presque pas. Or les anticorps sont les effecteurs de la réponse humorale : la réaction contre M est à médiation humorale.
 
 **Compte tes points** (4 éléments attendus) :
 
 - évolution chez S₁ avec valeurs et jours ;
-- évolution chez S₂ ;
+- évolution chez S₂, avec sa valeur et la durée ;
 - la comparaison (S₁ produit, S₂ presque pas) ;
-- la nature : médiation humorale.
+- la nature : médiation humorale, à cause des anticorps.
 
 :::
 
@@ -215,7 +215,7 @@ Ce qu'on fait, ce qu'on voit avec des nombres, ce qu'on en déduit : dans cet or
 
 ## 🧪 Des expériences en tableau : un seul facteur à la fois
 
-Session principale 2024 : des lymphocytes d'une souris S₄, infectée 15 jours plus tôt par un microbe X, sont mis en culture avec des cellules infectées par X. S₅ est d'une autre lignée.
+Session principale 2024 : des lymphocytes d'une souris S₄, infectée 15 jours plus tôt par un microbe X, sont mis en culture avec des cellules infectées par X. S₅ est d'une autre lignée. En d, aucune membrane ne sépare les cellules, mais le sujet dessine les lymphocytes à l'écart des cellules infectées.
 
 | Culture | Conditions | Lyse |
 | ------- | ---------- | ---- |
@@ -228,7 +228,7 @@ On demande d'analyser ces résultats pour « dégager trois conditions nécessai
 
 ::: exemple La copie modèle
 
-1. La culture a sert de témoin : avec Ca²⁺, contact et cellules de S₄, les cellules infectées sont lysées.
+1. La culture a sert de témoin : avec Ca²⁺, sans membrane et avec des cellules de S₄, les cellules infectées sont lysées.
 
 _Le correcteur cherche : la culture de référence, nommée._
 
@@ -240,7 +240,7 @@ _Le correcteur cherche : la comparaison, le facteur, la condition._
 
 _Le correcteur cherche : le mot « contact »._
 
-4. a et d diffèrent par la lignée des cellules cibles : celles de S₅ ne sont pas lysées. **Condition 3 : les cellules infectées portent les mêmes molécules du CMH (HLA chez l'Homme) que les lymphocytes.**
+4. a et d diffèrent par la lignée des cellules cibles : celles de S₅ ne sont pas lysées. Rien n'empêche le contact, mais les lymphocytes ne se fixent pas sur elles : ils ne les reconnaissent pas. **Condition 3 : les cellules infectées portent les mêmes molécules du CMH (HLA chez l'Homme) que les lymphocytes.**
 
 _Le correcteur cherche : la reconnaissance du soi, en plus du microbe._
 
@@ -255,7 +255,7 @@ _Le correcteur cherche : reconnaissance, libération, canaux, mort de la cellule
 :::
 
 ::: piege
-**Erreur : conclure sans le témoin.** Une copie écrit : « Dans b, sans Ca²⁺, pas de lyse : le Ca²⁺ est nécessaire. Dans c, avec la membrane, pas de lyse : le contact est nécessaire. Dans d, les cellules de S₅ ne sont pas lysées : il faut le même CMH. » La culture a n'apparaît jamais. Sans elle, rien ne montre que ces lymphocytes peuvent lyser : écris « par comparaison avec a » à chaque fois.
+**Erreur : conclure sans le témoin.** Une copie écrit : « Dans b, sans Ca²⁺, pas de lyse : le Ca²⁺ est nécessaire. Dans c, avec la membrane, pas de lyse : le contact est nécessaire. Dans d, les cellules de S₅ ne sont pas lysées : il faut le même CMH. » Les trois conclusions sont justes, mais la culture a n'apparaît jamais. Sans elle, rien ne montre que ces lymphocytes peuvent lyser : écris « par comparaison avec a » à chaque fois.
 :::
 
 ::: methode
@@ -272,7 +272,7 @@ Session principale 2021 : des souris irradiées et thymectomisées, histocompati
 
 ---
 
-S₃, qui reçoit les deux sortes de cellules, sert de référence : elle produit environ 10 UA d'anticorps : la réponse est à médiation humorale. S₁, sans cellules de moelle, n'en produit pas. S₂, sans cellules du thymus, en produit très peu (environ 1 UA). La production d'anticorps exige donc la coopération de deux populations : les lymphocytes B, mûris dans la moelle osseuse, et les lymphocytes T (LT4), mûris dans le thymus.
+Irradiées et sans thymus, ces souris n'ont plus de lymphocytes à elles : seules agissent les cellules reçues. S₃, qui reçoit les deux sortes de cellules, sert de référence. Elle produit environ 10 UA d'anticorps au jour 14 : la réponse est à médiation humorale. Par comparaison avec S₃, S₁, sans cellules de moelle, n'en produit pas (0 UA). Par comparaison avec S₃, S₂, sans cellules du thymus, en produit très peu (environ 1 UA). Une forte production d'anticorps exige donc la coopération de deux populations : les lymphocytes B, mûris dans la moelle osseuse, et les lymphocytes T (LT4), mûris dans le thymus.
 
 **Compte tes points** (5 éléments attendus) :
 
@@ -317,14 +317,14 @@ _Le correcteur cherche : les gamètes des deux parents et toutes les cases._
 
 _Le correcteur cherche : l'addition des deux classes recombinées et l'unité cM._
 
-5. Sur 1000 : [A₁B₁] 650 ; [A₂B₂] 150 ; [A₁B₂] 100 ; [A₂B₁] 100.
+5. On additionne les cases de même phénotype, puis on multiplie par 1000 : [A₁B₁] 3 × 0,15 + 2 × 0,10 = 0,65, soit 650 ; [A₂B₂] 0,15, soit 150 ; [A₁B₂] 0,10, soit 100 ; [A₂B₁] 0,10, soit 100.
 
-_Le correcteur cherche : quatre effectifs dont la somme fait 1000._
+_Le correcteur cherche : la somme des cases, puis quatre effectifs dont le total fait 1000._
 
 :::
 
 ::: piege
-**Erreur : une seule classe recombinée.** Une copie juste jusqu'au tableau écrit : « distance = f(A₁B₂) = 20 %, soit 20 cM. » Elle oublie A₂B₁, produit par le même crossing-over. La distance additionne les deux classes : 40 cM.
+**Erreur : une seule classe recombinée.** Une copie juste partout ailleurs écrit : « distance = f(A₁B₂) = 20 %, soit 20 cM. » Elle oublie A₂B₁, produit par le même crossing-over. La distance additionne les deux classes : 40 cM.
 :::
 
 ::: methode
@@ -402,19 +402,19 @@ Session de contrôle 2023 : « Discutez chacune des quatre hypothèses suivantes
 
 Notation : M, allèle dominant de la maladie, n normal ; m, allèle récessif de la maladie, N normal.
 
-1. **Dominant autosomal.** Les sains sont n//n. II₂ (saine) reçoit n de ses deux parents, donc I₂ (atteinte) est M//n ; II₁ et II₃ sont M//n ; III₂ reçoit M de II₃ et III₁ reçoit n. Possible : acceptée.
+1. **Dominant autosomal.** Les sains I₁, II₂, II₄ et III₁ sont n//n. II₂ reçoit n de ses deux parents, donc I₂ (atteinte) est M//n. II₁ et II₃ reçoivent n de I₁ et M de I₂ : M//n. III₂ reçoit M de II₃ et n de II₄ : M//n. III₁ reçoit n des deux. Possible : acceptée.
 
 _Le correcteur cherche : des individus cités, avec leurs génotypes._
 
-2. **Dominant sur X.** I₂ est Xᴹ//Xⁿ, II₁ et II₃ sont Xᴹ//Y, III₂ reçoit Xᴹ de son père II₃, III₁ reçoit Xⁿ de sa mère II₄. Possible : acceptée.
+2. **Dominant sur X.** II₂ est Xⁿ//Xⁿ, donc I₂ est Xᴹ//Xⁿ. II₁ et II₃ reçoivent Xᴹ de I₂ : Xᴹ//Y. III₂ reçoit Xᴹ de son père II₃, III₁ reçoit Xⁿ de sa mère II₄. Possible : acceptée.
 
 _Le correcteur cherche : le trajet du chromosome X, père vers fille, mère vers fils._
 
-3. **Récessif autosomal.** Les atteints sont m//m. I₁ et II₄, sains avec un enfant atteint, sont N//m ; III₁ est N//m. Possible : acceptée.
+3. **Récessif autosomal.** Les atteints sont m//m. I₁ et II₄, sains avec un enfant atteint, sont N//m. II₂ et III₁, sains avec un parent m//m, sont N//m. Possible : acceptée.
 
 _Le correcteur cherche : les parents sains porteurs, nommés._
 
-4. **Récessif sur X.** I₂ est Xᵐ//Xᵐ, II₁ et II₃ sont Xᵐ//Y. III₂, atteinte, reçoit Xᵐ de II₃ et de II₄, qui est Xᴺ//Xᵐ. III₁ reçoit Xᴺ de II₄. Possible : acceptée.
+4. **Récessif sur X.** I₂ est Xᵐ//Xᵐ, II₁ et II₃ sont Xᵐ//Y ; II₂, saine, est Xᴺ//Xᵐ. III₂, atteinte, reçoit Xᵐ de II₃ et de II₄, qui est Xᴺ//Xᵐ. III₁ reçoit Xᴺ de II₄. Possible : acceptée.
 
 _Le correcteur cherche : la mère de III₂ porteuse._
 
@@ -493,9 +493,9 @@ Notation : M ou m, allèle de la maladie (dominant ou récessif) ; n ou N, allè
 
 **Récessif autosomal.** I₁ m//m, I₂ N//m. II₃ m//m, II₂ N//m, II₁ m//m, III₁ N//m, III₂ m//m. II₄ m//m, II₅ N//m, III₃ N//m, III₄ m//m. Acceptée.
 
-**Récessif sur X.** II₃ Xᵐ//Xᵐ reçoit un Xᵐ de I₁ (Xᵐ//Y) et un de I₂ (Xᴺ//Xᵐ). II₁ Xᵐ//Xᵐ et II₂ Xᴺ//Y donnent III₁ Xᴺ//Xᵐ et III₂ Xᵐ//Y. II₅ Xᴺ//Xᵐ explique III₄ atteinte et III₃ sain. Acceptée.
+**Récessif sur X.** II₃ Xᵐ//Xᵐ reçoit un Xᵐ de I₁ (Xᵐ//Y) et un de I₂ (Xᴺ//Xᵐ). II₂ Xᴺ//Y et II₄ Xᵐ//Y reçoivent leur X de I₂. II₁ Xᵐ//Xᵐ et II₂ donnent III₁ Xᴺ//Xᵐ et III₂ Xᵐ//Y. II₄ et II₅ Xᴺ//Xᵐ donnent III₃ Xᴺ//Y et III₄ Xᵐ//Xᵐ. Acceptée.
 
-**Dominant autosomal.** Les sains sont n//n. II₁ est M//n, car III₁ est saine. II₄ est M//n, II₅ n//n : III₃ n//n, III₄ M//n. Acceptée.
+**Dominant autosomal.** Les sains I₂, II₂, II₅, III₁ et III₃ sont n//n. I₁ est M//n, car II₂ est sain : il donne M à II₃ et à II₄, qui sont M//n. II₁ est M//n, car III₁ est saine : elle donne M à III₂. II₄ donne M à III₄ et n à III₃. Acceptée.
 
 **Dominant sur X.** II₄, atteint, serait Xᴹ//Y : son Xᴹ viendrait de sa mère I₂. Or I₂ est saine, donc Xⁿ//Xⁿ. Rejetée.
 
@@ -523,11 +523,11 @@ La session de contrôle 2021 demande d'expliquer, « à l'aide d'un schéma fonc
 
 _Le correcteur cherche : un titre qui dit ce que le schéma explique._
 
-2. **Organes et cellules en cadres**, hormones sur les flèches, signe (+) ou (−) : c'est le schéma dessiné sous cette copie.
+2. **Organes et cellules en cadres**, GnRH et LH sur les flèches, testostérone au bout de la flèche « sécrétion », signe (+) ou (−) : c'est le schéma dessiné sous cette copie.
 
 _Le correcteur cherche : la GnRH, la LH, la testostérone, les deux stimulations et les deux freinages._
 
-3. **Une phrase :** la testostérone exerce un rétrocontrôle négatif sur la GnRH et la LH, ce qui maintient son taux à peu près constant.
+3. **Une phrase :** la LH stimule la sécrétion de testostérone, qui exerce un rétrocontrôle négatif sur la GnRH et la LH : son taux reste à peu près constant.
 
 _Le correcteur cherche : le nom du mécanisme._
 
@@ -587,15 +587,17 @@ Session de contrôle 2021 : « Réalisez un schéma légendé de la molécule s�
 <line x1="232" y1="48" x2="252" y2="26" stroke="#0f172a" stroke-width="1.5"/>
 <text x="84" y="18" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">site de fixation</text>
 <text x="256" y="18" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">site de fixation</text>
-<line x1="215" y1="74" x2="262" y2="58" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="236" y1="70" x2="262" y2="60" stroke="#0f172a" stroke-width="1.5"/>
 <text x="264" y="55" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">partie</text>
 <text x="264" y="68" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">variable</text>
-<line x1="176" y1="190" x2="226" y2="190" stroke="#0f172a" stroke-width="1.5"/>
-<text x="230" y="188" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">chaîne lourde</text>
-<text x="230" y="201" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">(constante ici)</text>
+<line x1="184" y1="190" x2="226" y2="190" stroke="#0f172a" stroke-width="1.5"/>
+<text x="230" y="194" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">chaîne lourde</text>
+<line x1="156" y1="200" x2="100" y2="200" stroke="#0f172a" stroke-width="1.5"/>
+<text x="96" y="197" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">partie</text>
+<text x="96" y="210" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">constante</text>
 <line x1="208" y1="114" x2="252" y2="124" stroke="#0f172a" stroke-width="1.5"/>
 <text x="256" y="128" text-anchor="start" font-size="11" font-weight="600" fill="#0f172a">chaîne légère</text>
-<line x1="166" y1="139" x2="70" y2="155" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="164" y1="146" x2="70" y2="155" stroke="#0f172a" stroke-width="1.5"/>
 <text x="66" y="152" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">ponts</text>
 <text x="66" y="165" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">disulfure</text>
 <text x="170" y="240" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">Anticorps (immunoglobuline)</text>
@@ -607,7 +609,7 @@ Session de contrôle 2021 : « Réalisez un schéma légendé de la molécule s�
 - deux chaînes lourdes ;
 - deux chaînes légères ;
 - ponts disulfure ;
-- parties variables (le reste est constant) ;
+- parties variables et partie constante ;
 - deux sites de fixation de l'antigène.
 
 :::
