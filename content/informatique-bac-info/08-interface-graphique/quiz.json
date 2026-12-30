@@ -26,59 +26,36 @@
       "difficulty": 1
     },
     {
-      "type": "ordering",
-      "prompt": "Un programme doit ouvrir une fenêtre et lancer le module valider au clic sur btnOk. Le module est déjà défini et les import sont faits. Range les instructions.",
-      "options": [
-        {
-          "id": "a",
-          "text": "fen = loadUi(\"Saisie.ui\")"
-        },
-        {
-          "id": "b",
-          "text": "app.exec_()"
-        },
-        {
-          "id": "c",
-          "text": "app = QApplication([])"
-        },
-        {
-          "id": "d",
-          "text": "fen.btnOk.clicked.connect(valider)"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "Le module valider est déjà défini et les import sont faits. Le programme se termine ainsi :\n```python\napp = QApplication([])\nfen = loadUi(\"Saisie.ui\")\nfen.show()\napp.exec_()\nfen.btnOk.clicked.connect(valider)\n```\nL'utilisateur clique trois fois sur btnOk, puis ferme la fenêtre. Combien de fois valider s'exécute-t-il ?",
       "answerKey": {
-        "order": [
-          "c",
-          "a",
-          "d",
-          "b"
-        ]
+        "value": 0
       },
-      "explanation": "L'application doit exister avant la fenêtre. La fenêtre doit exister avant de relier son bouton. exec_ vient à la fin : il attend les clics jusqu'à la fermeture ✓.",
-      "difficulty": 1
+      "explanation": "exec_ attend jusqu'à la fermeture de la fenêtre : la ligne connect n'est atteinte qu'après les trois clics. valider ne s'exécute jamais : 0 ✓. Il faut relier le bouton avant exec_.",
+      "difficulty": 2
     },
     {
-      "prompt": "La fenêtre est chargée dans fen. Le module saluer (sans paramètre, sans return) écrit dans un Label. Le programme contient la ligne suivante, placée avant show :\n```python\nfen.btnOk.clicked.connect(saluer())\n```\nQue se passe-t-il au lancement ?",
+      "prompt": "La fenêtre est chargée dans fen. Le Label labN affiche 5.\n```python\ndef plus():\n    n = int(fen.labN.text())\n    fen.labN.setText(str(n + 1))\n\ndef moins():\n    n = int(fen.labN.text())\n    fen.labN.setText(str(n - 1))\n\nfen.btnPlus.clicked.connect(plus)\nfen.btnMoins.clicked.connect(plus)\n```\nOn clique deux fois sur btnPlus, puis une fois sur btnMoins. Que montre labN ?",
       "options": [
         {
           "id": "a",
-          "text": "saluer s'exécute aussitôt, puis une erreur arrête tout"
+          "text": "8"
         },
         {
           "id": "b",
-          "text": "saluer s'exécute à chaque clic sur le bouton btnOk"
+          "text": "7"
         },
         {
           "id": "c",
-          "text": "La fenêtre s'ouvre, mais le clic ne lance jamais saluer"
+          "text": "6"
         },
         {
           "id": "d",
-          "text": "La fenêtre s'ouvre, et l'erreur arrive au premier clic"
+          "text": "9"
         }
       ],
       "correctOption": "a",
-      "explanation": "Avec les parenthèses, saluer est appelé tout de suite. Il retourne None, que connect refuse : TypeError ✓. La fenêtre ne s'ouvre donc jamais. Il faut écrire connect(saluer).",
+      "explanation": "Les deux boutons sont reliés à plus : chaque clic ajoute 1, soit 5 + 3 = 8 ✓. Répondre 6 suppose que btnMoins lance moins ; répondre 7, que btnMoins ne fait rien. C'est la ligne connect qui décide, pas le nom du bouton.",
       "difficulty": 2
     },
     {

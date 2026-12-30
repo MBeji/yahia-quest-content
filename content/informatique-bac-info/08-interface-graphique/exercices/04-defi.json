@@ -16,7 +16,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le fichier tel.dat contient des fiches (nom, num), num étant une chaîne. La fenêtre est chargée dans fen. Le module doit afficher dans labR le numéro du nom tapé dans edtNom, ou Absent. Il commence ainsi :\n```python\nnom = fen.edtNom.text()\nF = open(\"tel.dat\", \"rb\")\nfin = False\n```\nQuelle suite est correcte, quel que soit le rang de la fiche cherchée, même si le fichier est vide ?",
+      "prompt": "Le fichier tel.dat contient des fiches (nom, num), num étant une chaîne. La fenêtre est chargée dans fen, les import sont faits. Le module doit afficher dans labR le numéro du nom tapé dans edtNom, ou Absent. Il commence ainsi :\n```python\nnom = fen.edtNom.text()\nF = open(\"tel.dat\", \"rb\")\nfin = False\n```\nQuelle suite est correcte, quel que soit le rang de la fiche cherchée, même si le fichier est vide ?",
       "options": [
         {
           "id": "a",
@@ -120,7 +120,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La fenêtre est chargée dans fen ; lstN montre les noms du fichier texte noms.txt, un par ligne, et le module afficher() vide la liste puis relit ce fichier.\n```python\ndef ajouter():\n    F = open(\"noms.txt\", \"a\")\n    F.write(fen.edtNom.text() + \"\\n\")\n    afficher()\n    F.close()\n```\nLe fichier contient deux noms. On ajoute Nour (un nom court). Que montre la liste juste après le clic ?",
+      "prompt": "La fenêtre est chargée dans fen ; lstN montre les noms du fichier texte noms.txt, un par ligne, et le module afficher() vide la liste puis relit ce fichier.\n```python\ndef ajouter():\n    F = open(\"noms.txt\", \"a\")\n    F.write(fen.edtNom.text() + \"\\n\")\n    afficher()\n    F.close()\n```\nLe fichier contient deux noms. On ajoute Nour. Que montre la liste juste après le clic ?",
       "options": [
         {
           "id": "a",

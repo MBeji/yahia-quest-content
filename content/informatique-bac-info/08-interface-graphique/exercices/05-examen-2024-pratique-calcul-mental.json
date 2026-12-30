@@ -7,27 +7,27 @@
   "displayOrder": 5,
   "questions": [
     {
-      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nLe sujet demande : « Développer la fonction evaluer (ch) qui permet de retourner le résultat de calcul de l'expression ch. Cette dernière est une chaine de caractères représentant une expression arithmétique bien formatée, comportant uniquement des nombres et un seul type d'opérateur (+, -, *). » Il est interdit d'utiliser eval, exec et toute fonction équivalente.\n\n```python\ndef calcul(a, op, b):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    else:\n        return a * b\n\ndef evaluer(ch):\n    res = 0\n    op = \"+\"\n    nb = \"\"\n    for i in range(len(ch)):\n        if ch[i].isdecimal():\n            nb = nb + ch[i]\n        else:\n            res = calcul(res, op, int(nb))\n            op = ch[i]\n            nb = \"\"\n    ...\n    return res\n```\nPar quoi remplacer les trois points ?",
+      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nLe sujet demande : « Développer la fonction evaluer (ch) qui permet de retourner le résultat de calcul de l'expression ch. Cette dernière est une chaine de caractères représentant une expression arithmétique bien formatée, comportant uniquement des nombres et un seul type d'opérateur (+, -, *). » Il est interdit d'utiliser eval, exec et toute fonction équivalente.\n\n```python\ndef calcul(a, op, b):\n    if op == \"+\":\n        return a + b\n    elif op == \"-\":\n        return a - b\n    else:\n        return a * b\n\ndef evaluer(ch):\n    res = 0\n    op = \"+\"\n    nb = \"\"\n    for i in range(len(ch)):\n        if ch[i].isdecimal():\n            nb = nb + ch[i]\n        else:\n            res = calcul(res, op, int(nb))\n            ...\n            nb = \"\"\n    res = calcul(res, op, int(nb))\n    return res\n```\nPar quoi remplacer les trois points ?",
       "options": [
         {
           "id": "a",
-          "text": "res = calcul(res, op, int(nb))"
+          "text": "op = ch[i]"
         },
         {
           "id": "b",
-          "text": "res = res + int(nb)"
+          "text": "op = ch[i + 1]"
         },
         {
           "id": "c",
-          "text": "res = calcul(res, ch[0], int(nb))"
+          "text": "op = ch[0]"
         },
         {
           "id": "d",
-          "text": "nb = str(res)"
+          "text": "op = nb"
         }
       ],
       "correctOption": "a",
-      "explanation": "La boucle ne calcule qu'en rencontrant un opérateur : le nombre écrit après le dernier opérateur reste dans nb. On lui applique l'opérateur gardé dans op ✓. Additionner est faux pour - et *. ch[0] est un chiffre, pas l'opérateur. Changer nb ne change pas res.",
+      "explanation": "ch[i] n'est pas un chiffre : c'est l'opérateur qu'on vient de rencontrer. On le garde dans op pour l'appliquer au nombre qui le suit ✓. ch[i + 1] est déjà un chiffre du nombre suivant, et ch[0] un chiffre du début. nb contient un nombre, pas un opérateur. Avec un chiffre dans op, calcul fait une multiplication.",
       "difficulty": 3
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nLe sujet précise que l'identifiant est « formé par 8 chiffres ». Le module valide doit afficher un message d'erreur si l'identifiant est invalide. Le nom edtId est choisi ici (le sujet ne le donne pas). Un élève écrit :\n```python\nident = fen.edtId.text()\nif (len(ident) != 8\n        and not ident.isdecimal()):\n    QMessageBox.critical(fen, \"Erreur\",\n                         \"Identifiant ?\")\n```\nQuels identifiants invalides passent sans message ?",
+      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nLe sujet précise que l'identifiant est « formé par 8 chiffres ». Le module valide doit afficher un message d'erreur si l'identifiant est invalide. Le nom edtId est choisi ici (le sujet ne le donne pas). Les import sont faits. Un élève écrit :\n```python\nident = fen.edtId.text()\nif (len(ident) != 8\n        and not ident.isdecimal()):\n    QMessageBox.critical(fen, \"Erreur\",\n                         \"Identifiant ?\")\n```\nQuels identifiants invalides passent sans message ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nLe sujet demande à valide « d'ajouter à la fin du fichier \"Evaluations.dat\" l'enregistrement formé par l'identifiant saisi (id), l'expression affichée (exp), la réponse fournie par l'élève (rep) et sa validité (valid) ». Les variables ident, exp, rep et valid sont déjà prêtes.\nQuelles instructions conviennent ?",
+      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nLe sujet demande à valide « d'ajouter à la fin du fichier \"Evaluations.dat\" l'enregistrement formé par l'identifiant saisi (id), l'expression affichée (exp), la réponse fournie par l'élève (rep) et sa validité (valid) ». Les import sont faits. Les variables ident, exp, rep et valid sont déjà prêtes.\nQuelles instructions conviennent ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nPartie 4a : « Compléter le programme principal (partie exploitation de l'interface graphique) par les noms des objets graphiques et des modules adéquats afin : de charger l'interface graphique depuis le fichier \"Interface_Consultation.ui\" ; d'appeler le module nommé consulter suite au clic sur le bouton intitulé \"Afficher\". » Le nom d'objet btnAff est choisi ici pour ce bouton.\nQuelles instructions conviennent ?",
+      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nPartie 4a : « Compléter le programme principal (partie exploitation de l'interface graphique) par les noms des objets graphiques et des modules adéquats afin : de charger l'interface graphique depuis le fichier \"Interface_Consultation.ui\" ; d'appeler le module nommé consulter suite au clic sur le bouton intitulé \"Afficher\". » Le nom d'objet btnAff est choisi ici pour ce bouton.\nLes import sont faits et l'application est créée. Quelles instructions conviennent ?",
       "options": [
         {
           "id": "a",
@@ -148,15 +148,15 @@
     },
     {
       "type": "numeric",
-      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nPartie 4b : consulter doit « afficher dans le label nommé labNb le nombre de réponses correctes relatives à l'opérateur sélectionné ». Le fichier contient, dans l'ordre (exp, valid) :\n(200*10*3, True), (200*10*3, False), (12*3*2*11, False), (12+2000+100, True), (2*15, True), (200-5, True).\nL'élève met dans op l'opérateur de la liste, puis place ainsi ses compteurs, pour chaque fiche e lue :\n```python\nif op in e[\"exp\"]:\n    n = n + 1\nif e[\"valid\"]:\n    nbc = nbc + 1\n```\nL'opérateur choisi est *, et n, nbc partent de 0. La boucle lit tout le fichier. Quel nombre labNb affiche-t-il s'il montre nbc ?",
+      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nPartie 4b : consulter doit « afficher dans le label nommé labNb le nombre de réponses correctes relatives à l'opérateur sélectionné ». Fiches choisies ici, dans l'ordre (exp, valid) :\n(200*10*3, True), (200*10*3, False), (12*3*2*11, False), (12+2000+100, True), (2*15, True), (200-5, True), (10+4, True).\nL'élève met dans op l'opérateur de la liste, puis place ainsi ses compteurs, pour chaque fiche e lue (find rend −1 si l'opérateur n'est pas dans l'expression) :\n```python\nif e[\"exp\"].find(op) != -1:\n    n = n + 1\nif e[\"valid\"]:\n    nbc = nbc + 1\n```\nL'opérateur choisi est *, et n, nbc partent de 0. La boucle lit tout le fichier. Quel nombre labNb affiche-t-il s'il montre nbc ?",
       "answerKey": {
-        "value": 4
+        "value": 5
       },
-      "explanation": "Le test de validité est hors du test d'opérateur : nbc compte les True de toutes les fiches, soit 4. Seules 2 fiches en * sont correctes : il faut placer le second if à l'intérieur du premier ✓.",
+      "explanation": "Le test de validité est hors du test d'opérateur : nbc compte les True de toutes les fiches, soit 5. Seules 2 fiches en * sont correctes : il faut placer le second if à l'intérieur du premier ✓.",
       "difficulty": 3
     },
     {
-      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nUn élève écrit consulter avec un compteur de lignes n, qui repart de 0 à chaque clic, mais sans vider le tableau tab. Pour chaque fiche retenue :\n```python\ntab.insertRow(n)\nc = QTableWidgetItem(e[\"exp\"])\ntab.setItem(n, 0, c)\nn = n + 1\n```\nOn choisit * (le fichier donne 2*15 puis 3*4) et on clique, puis on choisit + (le fichier donne 1+2) et on clique encore. Que montre la colonne 0, de haut en bas ?",
+      "prompt": "Bac 2024, épreuve pratique. L'interface « Interface_Evaluation » fait calculer une expression à un élève ; chaque réponse est enregistrée dans « Evaluations.dat » (champs id, exp, rep, valid). L'interface « Interface_Consultation » permet à l'enseignant de suivre les réponses.\nUn élève écrit consulter avec un compteur de lignes n, qui repart de 0 à chaque clic, mais sans vider le tableau tab (nom et expressions choisis ici ; la fenêtre est dans fen). Les import sont faits. Pour chaque fiche retenue :\n```python\nfen.tab.insertRow(n)\nc = QTableWidgetItem(e[\"exp\"])\nfen.tab.setItem(n, 0, c)\nn = n + 1\n```\nOn choisit * (le fichier donne 2*15 puis 3*4) et on clique, puis on choisit + (le fichier donne 1+2) et on clique encore. Que montre la colonne 0, de haut en bas ?",
       "options": [
         {
           "id": "a",
@@ -176,7 +176,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "insertRow(0) crée une ligne en tête et pousse les anciennes vers le bas. La ligne 1+2 est donc au-dessus des lignes * restées en place ✓. Il faut tab.setRowCount(0) au début du module.",
+      "explanation": "insertRow(0) crée une ligne en tête et pousse les anciennes vers le bas. La ligne 1+2 est donc au-dessus des lignes * restées en place ✓. Il faut fen.tab.setRowCount(0) au début du module.",
       "difficulty": 3
     }
   ]

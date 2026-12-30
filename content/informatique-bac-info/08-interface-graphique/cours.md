@@ -20,25 +20,26 @@ Chaque objet a un **nom d'objet** (propriété **objectName**) : c'est le nom qu
 | Line Edit            | saisir une ligne           | edtNom        |
 | Text Edit            | saisir plusieurs lignes    | txtAvis       |
 | Push Button          | lancer une action          | btnAjouter    |
-| Radio Button         | choisir un seul parmi      | rbGrand       |
+| Radio Button         | choisir un parmi plusieurs | rbGrand       |
 | Check Box            | cocher oui ou non          | chkSucre      |
 | Combo Box            | choisir dans une liste     | cbxBoisson    |
 | List Widget          | afficher une liste         | lstCmd        |
 | Table Widget         | afficher lignes, colonnes  | tabVentes     |
 
-::: figure La fenêtre de la buvette : à gauche ce que l'élève voit, à droite le nom d'objet de chaque élément
+::: figure La fenêtre de la buvette : à gauche ce que l'élève voit, à droite le nom d'objet de chaque élément (la case chkSucre et le Label labMsg, utilisés plus loin, ne sont pas dessinés)
 <svg viewBox="0 0 360 282">
 <title>Fenêtre avec une zone Nom edtNom, une liste déroulante cbxBoisson, une zone Quantité edtQte, deux boutons radio rbPetit et rbGrand, un bouton btnAjouter et une liste lstCmd</title>
 <rect x="10" y="10" width="240" height="262" rx="6" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.6"/>
 <text x="130" y="30" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Buvette</text>
 <text x="24" y="58" font-size="12" fill="#0f172a">Nom :</text>
-<rect x="80" y="43" width="150" height="22" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
-<rect x="80" y="76" width="150" height="22" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
-<text x="90" y="92" font-size="12" fill="#0f172a">Jus</text>
+<rect x="90" y="43" width="146" height="22" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<rect x="90" y="76" width="146" height="22" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<text x="24" y="91" font-size="12" fill="#0f172a">Boisson :</text>
+<text x="98" y="92" font-size="12" fill="#0f172a">Jus</text>
 <polygon points="210,83 222,83 216,92" fill="#0f172a"/>
 <text x="24" y="124" font-size="12" fill="#0f172a">Quantité :</text>
-<rect x="80" y="109" width="150" height="22" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
-<text x="90" y="124" font-size="12" fill="#0f172a">2</text>
+<rect x="90" y="109" width="146" height="22" fill="#ffffff" stroke="#0f172a" stroke-width="1.2"/>
+<text x="98" y="58" font-size="12" fill="#0f172a">Sana</text>
 <text x="262" y="124" font-size="12" fill="#1d4ed8">edtQte</text>
 <circle cx="90" cy="152" r="7" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
 <circle cx="90" cy="152" r="3" fill="#0f172a"/>
@@ -69,6 +70,14 @@ Chaque objet a un **nom d'objet** (propriété **objectName**) : c'est le nom qu
 
 ::: piege
 **Erreur : confondre le texte affiché et le nom d'objet.** Un bouton affiche « Ajouter », et l'on écrit `Ajouter` dans le programme. La propriété **text** est pour l'utilisateur ; le programme ne connaît que **objectName**.
+:::
+
+::: methode
+1. Ouvrir Qt Designer. Dans la fenêtre du nouveau formulaire (New Form), choisir **Widget**, puis créer (Create). Les libellés changent selon la langue d'installation.
+2. Glisser un objet depuis la boîte des objets (Widget Box) jusque dans la fenêtre.
+3. Cliquer sur l'objet. Dans l'éditeur de propriétés (Property Editor), écrire son **objectName**, puis son **text** s'il en a un.
+4. Double-cliquer sur un Combo Box pour saisir ses éléments, sur un Table Widget pour créer ses colonnes.
+5. Enregistrer (Save, Ctrl + S) dans le dossier du programme, sous le nom Buvette.ui.
 :::
 
 ::: verifie À toi : choisir
@@ -163,7 +172,7 @@ fen.btnSalut.clicked.connect(saluer)
 :::
 
 ::: propriete
-Chaque bouton a son propre module : deux boutons, deux lignes `connect`. Le module est défini **avant** la ligne `connect` qui le cite.
+Chaque bouton a sa ligne `connect` : deux boutons, deux lignes. Le module est défini **avant** la ligne `connect` qui le cite.
 :::
 
 ::: verifie À toi : relier
@@ -210,6 +219,18 @@ def saluer():
 ::: propriete
 Un Text Edit n'a **pas** de `text()`. Dans son contenu, chaque retour à la ligne compte pour un caractère `\n`.
 :::
+
+```python
+def envoyer():
+    ch = fen.txtAvis.toPlainText()
+    if ch == "":
+        fen.labMsg.setText("Avis vide")
+    else:
+        F = open("avis.txt", "a")
+        F.write(ch + "\n")
+        F.close()
+        fen.txtAvis.setPlainText("Merci")
+```
 
 ::: verifie À toi : doubler
 edtN contient un entier. Écris les instructions qui affichent son double dans labD.
@@ -258,6 +279,17 @@ def choisir():
 ::: propriete
 Les Radio Button d'une même fenêtre s'excluent : en activer un désactive les autres. Les Check Box, eux, se cochent et se décochent librement, un à un.
 :::
+
+Dans un List Widget, `currentItem()` donne l'élément courant, et `.text()` son texte. S'il n'y en a pas (liste vide, par exemple), `currentItem()` vaut `None` : on teste avant de lire.
+
+```python
+def lire_choix():
+    c = fen.lstMenu.currentItem()
+    if c == None:
+        fen.labMsg.setText("Aucun choix")
+    else:
+        fen.labMsg.setText(c.text())
+```
 
 ::: verifie À toi : tester
 Comment écrire « si la case chkPaye n'est pas cochée » ?
@@ -402,7 +434,7 @@ def ventes():
 **Erreur : oublier `str` pour un nombre.** `QTableWidgetItem(v["qte"])` ne signale rien, mais la case reste **vide**.
 :::
 
-Il faut importer `load` de `pickle` et `QTableWidgetItem` de `PyQt5.QtWidgets`. Pour lire la ligne choisie dans une liste : `fen.lstMenu.currentItem().text()`. Si aucune ligne n'est choisie, `currentItem()` vaut `None`.
+Il faut importer `load` de `pickle` et `QTableWidgetItem` de `PyQt5.QtWidgets`. Si tu oublies cet import de `QTableWidgetItem`, aucune erreur ne s'affiche : `except` la cache, et le tableau reste sans texte.
 
 ::: verifie À toi : placer une case
 Que fait `setItem(0, 1, QTableWidgetItem("5"))` sur un tableau qui a une ligne ?
@@ -425,7 +457,7 @@ Dans quel ordre le module fait-il son travail ?
 1. **Lire** les objets (textes, choix).
 2. **Contrôler** ; en cas d'erreur, message et rien d'autre.
 3. **Traiter** et **enregistrer** dans le fichier.
-4. **Montrer** le résultat et vider les saisies.
+4. **Montrer** le résultat et vider la zone à ressaisir.
 :::
 
 ```python
@@ -437,7 +469,8 @@ from PyQt5.QtWidgets import QMessageBox
 def ajouter():
     nom = fen.edtNom.text()
     qte = fen.edtQte.text()
-    if nom == "" or not qte.isdecimal():
+    if (nom == "" or not qte.isdecimal()
+            or int(qte) == 0):
         QMessageBox.critical(
             fen, "Erreur", "Saisie invalide")
     else:
@@ -456,6 +489,8 @@ fen.btnAjouter.clicked.connect(ajouter)
 fen.show()
 app.exec_()
 ```
+
+Pour rester court, ce programme n'utilise pas la taille, et le fichier ne garde que le nom et la quantité.
 
 ::: exemple Une commande de Sana
 

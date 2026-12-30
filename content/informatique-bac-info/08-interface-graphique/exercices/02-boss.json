@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le Label passe par « 1 », « 12 », « 121 », « 1212 ». btnDel retire le caractère de la fin : « 121 ». Le clic suivant ajoute 1 : « 1211 » ✓. 12121 oublie l'effacement ; 2121 retire le caractère du début ; 1212 oublie le clic qui suit l'effacement.",
+      "explanation": "Le Label passe par « 1 », « 12 », « 121 », « 1212 ». btnDel retire le caractère de la fin : « 121 ». Le clic suivant ajoute 1 : « 1211 » ✓. 12121 oublie l'effacement ; 2121 retire le caractère du début ; 1212 s'arrête avant le clic sur btnDel.",
       "difficulty": 3
     },
     {
@@ -55,7 +55,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le fichier eleves.dat contient, dans l'ordre, les fiches (nom, pts) : (Amel, 12), (Bilel, 7), (Chaima, 15), (Dali, 9), (Emna, 18). La fenêtre est chargée dans fen ; tab a 1 colonne.\n```python\ndef remplir():\n    fen.tab.setRowCount(0)\n    F = open(\"eleves.dat\", \"rb\")\n    fin = False\n    i = 0\n    while not fin:\n        try:\n            e = load(F)\n            if e[\"pts\"] >= 10:\n                fen.tab.insertRow(i)\n                c = QTableWidgetItem(\n                    e[\"nom\"])\n                fen.tab.setItem(i, 0, c)\n            i = i + 1\n        except:\n            fin = True\n    F.close()\n```\ninsertRow est sans effet si le numéro dépasse le nombre de lignes. Que montre le tableau ?",
+      "prompt": "Le fichier eleves.dat contient, dans l'ordre, les fiches (nom, pts) : (Amel, 12), (Bilel, 7), (Chaima, 15), (Dali, 9), (Emna, 18). La fenêtre est chargée dans fen ; tab a 1 colonne. Les import sont faits.\n```python\ndef remplir():\n    fen.tab.setRowCount(0)\n    F = open(\"eleves.dat\", \"rb\")\n    fin = False\n    i = 0\n    while not fin:\n        try:\n            e = load(F)\n            if e[\"pts\"] >= 10:\n                fen.tab.insertRow(i)\n                c = QTableWidgetItem(\n                    e[\"nom\"])\n                fen.tab.setItem(i, 0, c)\n            i = i + 1\n        except:\n            fin = True\n    F.close()\n```\ninsertRow est sans effet si le numéro dépasse le nombre de lignes. Que montre le tableau ?",
       "options": [
         {
           "id": "a",
@@ -79,15 +79,15 @@
       "difficulty": 3
     },
     {
-      "prompt": "La fenêtre est chargée dans fen ; lstCmd est un List Widget et labA un Label.\n```python\ndef annoncer():\n    t = fen.lstCmd.currentItem().text()\n    fen.labA.setText(t)\n```\nOn clique sur le bouton relié à annoncer sans avoir choisi de ligne dans la liste. Que se passe-t-il ?",
+      "prompt": "La fenêtre est chargée dans fen ; lstCmd est un List Widget et labA un Label.\n```python\ndef annoncer():\n    t = fen.lstCmd.currentItem().text()\n    fen.labA.setText(t)\n```\nLa liste lstCmd est encore vide. On clique sur le bouton relié à annoncer. Que se passe-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "labA affiche la première ligne de la liste"
+          "text": "labA affiche le mot None, sans aucune erreur"
         },
         {
           "id": "b",
-          "text": "Une erreur : aucun élément n'est courant"
+          "text": "Une erreur : None n'a pas de texte à lire"
         },
         {
           "id": "c",
@@ -95,15 +95,15 @@
         },
         {
           "id": "d",
-          "text": "labA affiche la dernière ligne de la liste"
+          "text": "labA garde son ancien texte, sans erreur"
         }
       ],
       "correctOption": "b",
-      "explanation": "Sans choix, currentItem() vaut None, et None n'a pas de méthode text : une erreur se produit ✓. Aucune ligne n'est prise par défaut. Il faut d'abord tester si currentItem() vaut None et afficher un message.",
+      "explanation": "Dans une liste vide, currentItem() vaut None, et None n'a pas de méthode text : AttributeError ✓. L'erreur arrive avant setText, donc rien n'est affiché. Il faut d'abord tester si currentItem() vaut None et afficher un message.",
       "difficulty": 3
     },
     {
-      "prompt": "Un module d'inscription a le code suivant. La fenêtre est chargée dans fen ; les inscrits sont gardés dans club.txt.\n```python\ndef inscrire():\n    nom = fen.edtNom.text()\n    F = open(\"club.txt\", \"a\")\n    F.write(nom + \"\\n\")\n    F.close()\n    if nom == \"\":\n        QMessageBox.critical(fen, \"Erreur\",\n                             \"Nom vide\")\n```\nOn clique avec edtNom vide. Quel est le résultat ?",
+      "prompt": "Un module d'inscription a le code suivant. La fenêtre est chargée dans fen ; les inscrits sont gardés dans club.txt. Les import sont faits.\n```python\ndef inscrire():\n    nom = fen.edtNom.text()\n    F = open(\"club.txt\", \"a\")\n    F.write(nom + \"\\n\")\n    F.close()\n    if nom == \"\":\n        QMessageBox.critical(fen, \"Erreur\",\n                             \"Nom vide\")\n```\nOn clique avec edtNom vide. Quel est le résultat ?",
       "options": [
         {
           "id": "a",

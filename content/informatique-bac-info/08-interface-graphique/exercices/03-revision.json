@@ -7,31 +7,31 @@
   "displayOrder": 3,
   "questions": [
     {
-      "prompt": "La fenêtre est chargée dans fen ; edtAge est un Line Edit.\n```python\nage = fen.edtAge.text()\nif int(age) < 6 or not age.isdecimal():\n    fen.labM.setText(\"Âge refusé\")\nelse:\n    fen.labM.setText(\"Âge accepté\")\n```\nL'utilisateur tape dix. Que se passe-t-il ?",
+      "prompt": "La fenêtre est chargée dans fen ; edtQ est un Line Edit. La quantité doit aller de 1 à 20.\n```python\nq = fen.edtQ.text()\nif not q.isdecimal():\n    m = \"Chiffres ?\"\nelif int(q) > 0:\n    m = \"Accepté\"\nelif int(q) > 20:\n    m = \"Trop\"\nelse:\n    m = \"Zéro ?\"\nfen.labM.setText(m)\n```\nL'utilisateur tape 50. Que montre labM ?",
       "options": [
         {
           "id": "a",
-          "text": "labM affiche le message « Âge refusé »"
+          "text": "Chiffres ?"
         },
         {
           "id": "b",
-          "text": "labM affiche le message « Âge accepté »"
+          "text": "Accepté"
         },
         {
           "id": "c",
-          "text": "Une erreur ValueError arrête le module"
+          "text": "Trop"
         },
         {
           "id": "d",
-          "text": "labM reste vide, et aucune erreur ne sort"
+          "text": "Zéro ?"
         }
       ],
-      "correctOption": "c",
-      "explanation": "Python évalue d'abord int(age) < 6 : int(\"dix\") est impossible, d'où ValueError ✓. Le test isdecimal n'est jamais atteint. Il faut le placer en premier : not age.isdecimal() or int(age) < 6.",
+      "correctOption": "b",
+      "explanation": "50 est fait de chiffres et dépasse 0 : la condition int(q) > 0 est vraie, et les conditions qui suivent ne sont pas lues. labM montre Accepté ✓. Le test int(q) > 20 ne sert à rien à cette place : il faut l'écrire avant int(q) > 0.",
       "difficulty": 2
     },
     {
-      "prompt": "Le fichier classes.dat contient, dans l'ordre, les fiches (nom, cl) : (Lina, 4SI1), (Omar, 4SI2), (Hela, 4SI1), (Rami, 4SI1). La fenêtre est chargée dans fen ; cbxCl montre 4SI1 ; tab a 1 colonne.\n```python\ndef remplir():\n    fen.tab.setRowCount(0)\n    F = open(\"classes.dat\", \"rb\")\n    fin = False\n    n = 0\n    cl = fen.cbxCl.currentText()\n    while not fin:\n        try:\n            e = load(F)\n            if e[\"cl\"] == cl:\n                fen.tab.insertRow(n)\n                c = QTableWidgetItem(\n                    e[\"nom\"])\n                fen.tab.setItem(n, 0, c)\n                n = n + 1\n        except:\n            fin = True\n    F.close()\n```\nAprès ce module, quel nom est dans la case (ligne 1, colonne 0) ?",
+      "prompt": "Le fichier classes.dat contient, dans l'ordre, les fiches (nom, cl) : (Lina, 4SI1), (Omar, 4SI2), (Hela, 4SI1), (Rami, 4SI1). La fenêtre est chargée dans fen ; cbxCl montre 4SI1 ; tab a 1 colonne. Les import sont faits.\n```python\ndef remplir():\n    fen.tab.setRowCount(0)\n    F = open(\"classes.dat\", \"rb\")\n    fin = False\n    n = 0\n    cl = fen.cbxCl.currentText()\n    while not fin:\n        try:\n            e = load(F)\n            if e[\"cl\"] == cl:\n                fen.tab.insertRow(n)\n                c = QTableWidgetItem(\n                    e[\"nom\"])\n                fen.tab.setItem(n, 0, c)\n                n = n + 1\n        except:\n            fin = True\n    F.close()\n```\nAprès ce module, quel nom est dans la case (ligne 1, colonne 0) ?",
       "options": [
         {
           "id": "a",
@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un tableau tabNotes a deux colonnes. La fiche e vaut dict(nom=\"Sana\", note=15). Le module ne signale aucune erreur, mais la colonne des notes reste vide.\n```python\nc = QTableWidgetItem(e[\"nom\"])\nfen.tabNotes.setItem(0, 0, c)\nc = QTableWidgetItem(e[\"note\"])\nfen.tabNotes.setItem(0, 1, c)\n```\nLa ligne 0 existe déjà. Quelle correction faut-il faire ?",
+      "prompt": "La fenêtre est chargée dans fen, les import sont faits. Le tableau tab a trois colonnes et une seule ligne, vide. La fiche e vaut dict(nom=\"Sana\", cl=\"4SI1\", note=15).\n```python\nc = QTableWidgetItem(e[\"note\"])\nfen.tab.setItem(0, 2, c)\nc = QTableWidgetItem(e[\"cl\"])\nfen.tab.setItem(0, 1, c)\nc = QTableWidgetItem(e[\"nom\"])\nfen.tab.setItem(0, 1, c)\n```\nQue montrent les colonnes 0, 1 et 2, dans cet ordre ?",
       "options": [
         {
           "id": "a",
-          "text": "Écrire QTableWidgetItem(str(e[\"note\"]))"
+          "text": "Vide, Sana, vide"
         },
         {
           "id": "b",
-          "text": "Écrire setItem(1, 1, c) pour la note"
+          "text": "Vide, Sana, 15"
         },
         {
           "id": "c",
-          "text": "Écrire QTableWidgetItem(int(e[\"note\"]))"
+          "text": "Vide, 4SI1, vide"
         },
         {
           "id": "d",
-          "text": "Ajouter une ligne avec insertRow(1)"
+          "text": "Vide, 4SI1, 15"
         }
       ],
       "correctOption": "a",
-      "explanation": "Une case de tableau doit recevoir une chaîne : avec un entier, la case reste vide sans erreur ✓. int(15) reste un entier. setItem(1, 1, c) viserait une autre ligne. La ligne 0 existe : insertRow n'est pas en cause.",
+      "explanation": "note est un entier : sans str, la case de la colonne 2 reste vide, sans erreur. La classe puis le nom vont dans la même case (0, 1) : le nom remplace la classe. La colonne 0 n'est jamais remplie ✓. Il faut str(e[\"note\"]) et setItem(0, 0, c) pour le nom.",
       "difficulty": 2
     },
     {
