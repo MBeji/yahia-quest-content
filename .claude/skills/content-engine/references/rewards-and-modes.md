@@ -23,7 +23,7 @@ Source: `src/shared/constants/gamification.ts`, `src/shared/content/schema.ts`,
 - **Premium gate (dormant in the current free phase): difficulty 3–4 are the premium-gate ceiling
   _per parcours_** — a premium parcours would require a live entitlement to unlock them, with the
   chapter comprehension quiz + every difficulty-1 (⭐) mission always open as the free preview.
-  Enforced server-side by `resolve_exercise_access` (see CLAUDE.md "Access gate"), but every
+  Enforced server-side by `resolve_exercise_access` (see the engine's `AGENTS.md`, "Data model & access"), but every
   parcours is currently `is_premium=false` (2026-06-21 pivot + étude 15 Q-2) — **nothing is gated
   today**, all difficulties are open to everyone. Still author as if it mattered: keep **core
   progression at difficulty 1–2**; reserve 3–4 for boss/challenge, so the free-preview shape stays

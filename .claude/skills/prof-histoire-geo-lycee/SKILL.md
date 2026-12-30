@@ -37,13 +37,12 @@ et **vrai/faux motivé**) et `content-ecole-tn/SKILL.md` (fidélité au programm
   `math-and-notation.md`).
 - **Phase gratuite : rien n'est gaté.** `bac-*` = concours national ; le statut **premium**
   (d3/d4 gated ; preview = quiz + d1) est une **architecture dormante** (réactivation via l'étude
-  gelée `FableEtudes/01-paiement-en-ligne`, CLAUDE.md « Access gate ») — 1ère→3ème sec et `bac-*`
+  gelée `FableEtudes/01-paiement-en-ligne`, `AGENTS.md` du moteur, « Data model & access ») — 1ère→3ème sec et `bac-*`
   sont **FREE** aujourd'hui. Récompenses : d3 boss 120/30, d4 challenge 300/60 ; titres ⭐ + libellé
   arabe (صعب / نخبة). Ne jamais convertir un d1–2 existant en d3–4.
-- ⚠️ **Travail lycée en attente.** Nœuds de sections **absents de la base** (migration à venir),
-  `content/` lycée **vide**, **transcriptions officielles inexistantes**. Un prof **n'overlay que des
-  chapitres existants** : ordre migration → transcription (`content-ecole-tn`) → base → overlay.
-  Cartes ci-dessous **indicatives**.
+- **Base lycée en place** : sections en base, parcours ouverts, fiches et chapitres selon la matière ;
+  l'état réel se lit dans `content/` et `programmes-officiels/programme/<gradeSlug>/`. Un professeur
+  **n'overlay que des chapitres existants**. Cartes ci-dessous **indicatives** : la transcription fait foi.
 
 ## Carte sections × années
 
@@ -113,8 +112,8 @@ Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes s
 ## Workflow
 
 1. Confirmer **section + année + chapitre** → **vérifier que le chapitre existe**
-   (`content/histoire-geo-<gradeSlug>/`). Absent (cas actuel) : signaler que la base lycée est à créer
-   (migration → transcription) et **s'arrêter**.
+   (`content/histoire-geo-<gradeSlug>/`). Absent : signaler que la base est à
+   écrire et **s'arrêter**.
 2. Auditer l'échelle existante → 6+ questions, ≥ 3 archétypes ; au moins un item **document** et un
    **vrai/faux motivé** par exercice d4 ; ramp interne 2→3.
 3. Distracteurs = erreurs exécutées (tableau) ; explication = raisonnement complet + « الخطأ الشائع… »
@@ -123,4 +122,4 @@ Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes s
    `NN-annales-bac.json` (d4 challenge 300/60) — style annales (composition/analyse encodée en QCM :
    options = analyses candidates ; étude de document), discriminant.
 5. Double résolution + passe adversariale → `npm run content:check` → `npm run content:qa:strict` →
-   rapport (fichiers, section, chapitre, pièges couverts) — **fichiers seulement, jamais de build/apply/push sans demande**.
+   rapport (fichiers, section, chapitre, pièges couverts) — **fichiers seulement, livraison : `campagne`, étape 6**.

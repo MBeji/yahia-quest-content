@@ -133,7 +133,7 @@ the reference English track was built — one PR per phase):
 
 Each phase ends at the validate-and-stop gate (`content:check` + `content:qa:strict`, 0 errors, then
 `content:tranche` — a language track is where template drift is most frequent) and is its own PR of
-`content/` files only; publishing is the post-merge `apply-content.yml` dispatch, never a migration.
+`content/` files only; publishing is automatic after the merge, never a migration.
 
 ## Hybrid sourcing
 

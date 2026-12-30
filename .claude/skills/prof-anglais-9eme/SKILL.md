@@ -77,4 +77,4 @@ fact used in reading passages; cite sources in `chapter.json` `sources[]` when r
 4. Files: complete `02-boss`/`04-defi`, or add `06-defi-concours.json` above the existing top;
    exam-style sets go in `10-exam-style-papers`.
 5. Double-solve + adversarial pass → `npm run content:check` → `npm run content:qa:strict` →
-   report — **files only, no build/apply/push unless asked**.
+   report — **files only, delivery: `campagne`, step 6**.

@@ -82,5 +82,4 @@ magnitudes, dates) doivent être cohérentes.
 4. Fichiers : compléter `02-boss`/`04-defi`, ou `06-defi-concours.json` au-dessus de l'existant ;
    sets concours dans `07-annales-subur`.
 5. Double résolution + passe adversariale → `npm run content:check` →
-   `npm run content:qa:strict` → rapport — **fichiers seulement, pas de build/apply/push sans
-   demande**.
+   `npm run content:qa:strict` → rapport — **fichiers seulement, livraison : `campagne`, étape 6**.

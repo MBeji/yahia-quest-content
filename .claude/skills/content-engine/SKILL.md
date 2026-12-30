@@ -123,18 +123,17 @@ Run, in order:
    `course-explanation.md`, a retouched one never worse): `npm run content:gates -- --tranche`.
    The ratchets only see length and course form — the other form clues (`quality-bar.md`
    § "No form clue") are caught by your blind re-solve and by the auditor.
-7. **Stop and report** — or, when asked to ship a PR, commit **only the `content/` files** (plus
+7. **Report, then deliver** (`campagne`, step 6; a sub-agent stops at the report): commit **only the `content/` files** (plus
    `content/CATALOGUE.md` when a chapter or subject is new) in the corpus repo and open the PR.
    There is **nothing to compile by hand** (étude 24 D-3): content no longer travels as
    migrations. `apply-content.yml` compiles each subject to `sql/content/<subject>.sql` and applies
-   it — on a **deliberate dispatch after the merge**, never automatically (method § B3).
+   it — **automatically after the merge** (`content-drift.yml`, since 2026-12-24).
 
    ⛔ **Never run `npm run content:build`**, with or without `--subject`: without `--sql-dir` it
    writes timestamped migrations into the **public engine** repo — a dead channel since étude 24
    and a corpus leak that `leak:check` blocks. To eyeball the SQL locally (optional, never
    committed): `node --experimental-strip-types scripts/content/build.ts --subject <id>
-   --sql-dir /tmp/sql-check`. Full procedure: `references/generation-pipeline.md`. Do **not** push
-   unless explicitly asked.
+   --sql-dir /tmp/sql-check`. Full procedure: `references/generation-pipeline.md`.
 
 Never weaken the gate to make content "pass" (no lowering thresholds, no skipping QA).
 
@@ -244,4 +243,4 @@ school work; this is the shared principle every program skill follows when its t
 
 When done, report: the subject(s)/chapter(s)/files created, languages produced, question counts,
 the `content:check` + `content:qa:strict` results (paste the summary line), any QA warnings left and
-why, and the exact build/apply/PR steps the human should run next.
+why, and the state of the PR and of its publication.

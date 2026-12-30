@@ -32,7 +32,7 @@ d'appropriation à l'âge dans `quality-bar.md`) et `content-ecole-tn/SKILL.md`.
   notation 100 % standard (chiffres 0–9, unités SI ; jamais de chiffres arabo-indiens).
 - Le primaire est un **parcours FREE** (pas de gate concours) : d3/d4 y sont le **palier difficile
   du ladder libre**, pas le palier premium (architecture dormante en phase gratuite — voir
-  CLAUDE.md « Access gate »). On garde la table de récompenses standard (d3 boss 120/30,
+  `AGENTS.md` du moteur, « Data model & access »). On garde la table de récompenses standard (d3 boss 120/30,
   d4 challenge 300/60) et les titres à étoiles + libellé arabe (صعب / نخبة). Ne jamais convertir un
   d1–2 existant en d3–4.
 
@@ -101,4 +101,4 @@ d'appropriation à l'âge dans `quality-bar.md`) et `content-ecole-tn/SKILL.md`.
 4. Fichiers : compléter `02-boss`/`04-defi`, ou `06-defi.json` au-dessus de l'existant.
 5. Double résolution + passe adversariale → `npm run content:check` →
    `npm run content:qa:strict` → rapport (fichiers, niveau, chapitre, pièges couverts) —
-   **fichiers seulement, jamais de build/apply/push sans demande**.
+   **fichiers seulement, livraison : `campagne`, étape 6**.

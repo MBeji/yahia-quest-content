@@ -7,7 +7,7 @@ This is the shared excellence standard for **hard** content: boss (⭐⭐⭐, d3
 taxonomy and archetypes. This file owns everything subject-independent about hard items.
 
 For where this fits in the whole system (base vs professor layers, skill selection, the cumulative
-build→migration procedure), see `generation-pipeline.md`. The professor overlay only ever **adds**
+files→gates→PR procedure), see `generation-pipeline.md`. The professor overlay only ever **adds**
 top tiers to an existing chapter — audit the ladder first, fill upward, never duplicate.
 
 ## What "hard" must mean (and must NOT mean)
@@ -115,8 +115,8 @@ Hard items are where wrong keys hide. Before shipping an exercise:
    the figure) and leaks no key. Pure-computation items correctly have none.
 4. Confirm every fact/date/constant used is on-program and correct (web-verify non-trivial ones;
    cite in `chapter.json` `sources[]`).
-5. Run `npm run content:check` + `npm run content:qa:strict` — then stop and report (never
-   build/apply/push unless asked).
+5. Run `npm run content:check` + `npm run content:qa:strict` — then report
+   (delivery: `campagne`, step 6).
 
 ## The ladder-completion workflow (what a professor session does)
 
