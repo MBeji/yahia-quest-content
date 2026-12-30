@@ -22,8 +22,12 @@ Le moteur est dans `/home/user/engine` (son `content/` est un lien vers ce dép�
 - Vérifie **chaque** calcul par script (Python), et la fausseté de chaque distracteur.
 - `chapter.json` : garde la ligne « Sujets officiels de l'examen national … » de `sources[]` ; ajoute-la si elle manque (copie celle d'un chapitre voisin).
 
-- **Pas de fuite dans la mission** : en examen blanc, l'élève voit toutes les questions. Un « montrer que … » imprimé peut servir de donnée à la question suivante,
-  mais alors la question d'avant ne demande pas ce résultat : elle fait **justifier** (étapes à ordonner, argument, condition).
+- **Pas de fuite dans la mission** — le défaut n° 1 des deux premiers audits (une vingtaine de MAJOR à chaque fois). En examen blanc, l'élève voit
+  toutes les questions, énoncés **et options**. Avant de rendre, prends la clé de chaque question et cherche-la dans tout le reste de la mission. Deux remèdes :
+  1. l'énoncé suivant redonne les **données d'origine** (l'équation de départ, les points, le tableau), pas le résultat trouvé plus haut ;
+  2. si le sujet imprime le résultat (« montrer que … »), la question correspondante fait **justifier** : quel calcul, quel argument, quelle étape,
+     étapes à ordonner, avec des distracteurs vraiment faux ou vraiment insuffisants. Le résultat peut alors resservir ensuite.
+  Une option ne livre pas non plus la réponse d'une voisine, et la clé ne se reconnaît pas parce qu'elle seule contient la valeur de l'énoncé.
 - **Ton dossier de brouillon à toi** : `/tmp/claude-0/s/838869618967/scratchpad/auteur-<sujet>-<chapitres>/`. Le scratchpad est partagé : deux `gen.py`
   s'y sont déjà écrasés.
 - Playwright : `executablePath: '/opt/pw-browsers/chromium'` si la version épinglée manque.
