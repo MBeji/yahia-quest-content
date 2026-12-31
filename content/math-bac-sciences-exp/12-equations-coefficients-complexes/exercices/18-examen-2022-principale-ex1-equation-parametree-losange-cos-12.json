@@ -223,27 +223,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quelle est la valeur exacte de cos(π/12) ?",
+      "prompt": "Quel calcul établit que cos(π/12) = (√2 + √6)/4 ?",
       "options": [
         {
           "id": "a",
-          "text": "(√2 − √6)/4"
+          "text": "cos(π/3)cos(π/4) − sin(π/3)sin(π/4)"
         },
         {
           "id": "b",
-          "text": "(√2 + √6)/4"
+          "text": "cos(π/3)cos(π/4) + sin(π/3)sin(π/4)"
         },
         {
           "id": "c",
-          "text": "(√6 − √2)/4"
+          "text": "cos(π/3) − cos(π/4), car π/12 = π/3 − π/4"
         },
         {
           "id": "d",
-          "text": "(1 − √2)/2"
+          "text": "(cos(π/3) + cos(π/4))/2"
         }
       ],
       "correctOption": "b",
-      "explanation": "On écrit π/12 = π/3 − π/4. Alors cos(π/12) = cos(π/3)cos(π/4) + sin(π/3)sin(π/4) = (1/2)(√2/2) + (√3/2)(√2/2) = (√2 + √6)/4 ✓. Contrôle : (√2 + √6)/4 ≈ 0,966 = cos 15°. Le piège courant : le signe de cos(a − b) = cos a cos b + sin a sin b donne le signe plus ; le choisir moins donne (√2 − √6)/4 (négatif) ; (√6 − √2)/4 ≈ 0,259 est sin(π/12) ; cos(π/3) − cos(π/4) confond le cosinus d'une différence avec la différence des cosinus.",
+      "explanation": "On écrit π/12 = π/3 − π/4. Alors cos(π/12) = cos(π/3)cos(π/4) + sin(π/3)sin(π/4) = (1/2)(√2/2) + (√3/2)(√2/2) = (√2 + √6)/4 ✓. Contrôle : (√2 + √6)/4 ≈ 0,966 = cos 15°. Le piège courant : dans cos(a − b) = cos a cos b + sin a sin b, le signe est plus ; avec le signe moins on calcule cos(a + b) = cos(7π/12) = (√2 − √6)/4, qui est négatif. cos(π/3) − cos(π/4) confond le cosinus d'une différence avec la différence des cosinus ; et la demi-somme (1 + √2)/4 ≈ 0,604 n'est le cosinus ni de π/12 ni de la moyenne des deux angles.",
       "difficulty": 3
     },
     {

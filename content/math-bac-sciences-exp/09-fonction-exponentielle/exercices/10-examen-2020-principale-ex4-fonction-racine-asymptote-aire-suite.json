@@ -55,23 +55,23 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit g la fonction définie sur ℝ par g(x) = x² + e^(−x), de dérivée g′ strictement croissante sur ℝ, et f la fonction définie sur ℝ par f(x) = √(g(x)), de courbe C_f dans un repère orthonormé. On note Δ la droite d'équation y = x.\nOn a g′(x) = 2x − e^(−x). Quelles valeurs de g′ établissent que son unique zéro β vérifie 0,3 < β < 0,4 ?",
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = x² + e^(−x), de dérivée g′ strictement croissante sur ℝ, et f la fonction définie sur ℝ par f(x) = √(g(x)), de courbe C_f dans un repère orthonormé. On note Δ la droite d'équation y = x.\nQuel argument, vérifié par le calcul, établit que l'unique zéro β de g′ vérifie 0,3 < β < 0,4 ?",
       "options": [
         {
           "id": "a",
-          "text": "g′(0,3) ≈ −0,14 < 0 et g′(0,4) ≈ 0,13 > 0, avec g′ continue et strictement croissante"
+          "text": "g′(0,3) < 0 et g′(0,4) > 0, avec g′ continue et strictement croissante"
         },
         {
           "id": "b",
-          "text": "g′(0,3) ≈ −0,14 et g′(0,4) ≈ 0,13 : β est le milieu de l'intervalle ]0,3 ; 0,4[, donc β = 0,35"
+          "text": "g′(0,35) ≈ 0, et 0,35 est le milieu de l'intervalle ]0,3 ; 0,4[, donc β = 0,35"
         },
         {
           "id": "c",
-          "text": "g(0,3) et g(0,4) sont de signes opposés, donc β est entre 0,3 et 0,4"
+          "text": "g(0,3) et g(0,4) sont de signes opposés, avec g continue sur [0,3 ; 0,4]"
         },
         {
           "id": "d",
-          "text": "g′(0) = −1 < 0 et g′(1) = 2 − 1/e > 0, donc 0,3 < β < 0,4"
+          "text": "g′(0) < 0 et g′(1) > 0, avec g′ continue et strictement croissante"
         }
       ],
       "correctOption": "a",
@@ -107,19 +107,19 @@
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = (2x − e^(−x))/√(x² + e^(−x))"
+          "text": "f′(x) = g′(x)/√(g(x))"
         },
         {
           "id": "b",
-          "text": "f′(x) = (2x − e^(−x))/(2(x² + e^(−x)))"
+          "text": "f′(x) = g′(x)/(2g(x))"
         },
         {
           "id": "c",
-          "text": "f′(x) = (2x − e^(−x))/(2√(x² + e^(−x)))"
+          "text": "f′(x) = g′(x)/(2√(g(x)))"
         },
         {
           "id": "d",
-          "text": "f′(x) = 2(2x − e^(−x))√(x² + e^(−x))"
+          "text": "f′(x) = 2g′(x) × √(g(x))"
         }
       ],
       "correctOption": "c",
@@ -227,23 +227,23 @@
       "options": [
         {
           "id": "a",
-          "text": "f croît sur ]−∞ ; β] de −∞ à f(β), puis décroît sur [β ; +∞[ de f(β) à −∞"
+          "text": "f croît sur ]−∞ ; β], puis décroît sur [β ; +∞[, de maximum f(β)"
         },
         {
           "id": "b",
-          "text": "f décroît sur ]−∞ ; β] de +∞ à f(β), puis croît sur [β ; +∞[ de f(β) à +∞"
+          "text": "f décroît sur ]−∞ ; β], puis croît sur [β ; +∞[, de minimum f(β)"
         },
         {
           "id": "c",
-          "text": "f décroît sur ]−∞ ; 0] de +∞ à f(0) = 1, puis croît sur [0 ; +∞[ de 1 à +∞"
+          "text": "f décroît sur ]−∞ ; 0], puis croît sur [0 ; +∞[, de minimum f(0) = 1"
         },
         {
           "id": "d",
-          "text": "f est strictement croissante sur ℝ, de +∞ en −∞ à +∞ en +∞"
+          "text": "f est strictement croissante sur ℝ, sans maximum ni minimum"
         }
       ],
       "correctOption": "b",
-      "explanation": "f′ a le signe de g′ : négative sur ]−∞ ; β[, positive sur ]β ; +∞[. Donc f décroît de +∞ (limite en −∞) jusqu'au minimum f(β), puis croît jusqu'à +∞ ✓. Le minimum est atteint en β ≈ 0,35, non en 0 : f′(0) = g′(0)/2 = −1/2 ≠ 0. Un maximum en β lirait le signe de f′ à l'envers, et une fonction qui part de +∞ ne peut pas être croissante sur ℝ entier.",
+      "explanation": "f′ a le signe de g′ : négative sur ]−∞ ; β[, positive sur ]β ; +∞[. Donc f décroît jusqu'au minimum f(β), puis croît ✓. Le minimum est atteint en β ≈ 0,35, non en 0 : f′(0) = g′(0)/2 = −1/2 ≠ 0. Un maximum en β lirait le signe de f′ à l'envers, et une fonction qui part de +∞ ne peut pas être croissante sur ℝ entier.",
       "difficulty": 3
     },
     {
@@ -271,51 +271,51 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit g la fonction définie sur ℝ par g(x) = x² + e^(−x), de dérivée g′ strictement croissante sur ℝ, et f la fonction définie sur ℝ par f(x) = √(g(x)), de courbe C_f dans un repère orthonormé. On note Δ la droite d'équation y = x.\nOn sait que f(x) + x est une fonction croissante sur [1 ; n] (n ≥ 2) et que f(x) − x = e^(−x)/(f(x) + x). Quel encadrement de f(x) − x en résulte sur [1 ; n] ?",
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = x² + e^(−x), de dérivée g′ strictement croissante sur ℝ, et f la fonction définie sur ℝ par f(x) = √(g(x)), de courbe C_f dans un repère orthonormé. On note Δ la droite d'équation y = x.\nOn sait que f(x) + x est une fonction croissante sur [1 ; n] (n ≥ 2) et que f(x) − x = e^(−x)/(f(x) + x). Quel argument établit que e^(−x)/(n + f(n)) ≤ f(x) − x ≤ e^(−x)/(1 + f(1)) sur [1 ; n] ?",
       "options": [
         {
           "id": "a",
-          "text": "e^(−x)/(n + f(n)) ≤ f(x) − x ≤ e^(−x)/(1 + f(1))"
+          "text": "1 + f(1) ≤ f(x) + x ≤ n + f(n), et passer à l'inverse change l'ordre"
         },
         {
           "id": "b",
-          "text": "e^(−x)/(1 + f(1)) ≤ f(x) − x ≤ e^(−x)/(n + f(n))"
+          "text": "1 + f(1) ≤ f(x) + x ≤ n + f(n), et passer à l'inverse garde l'ordre"
         },
         {
           "id": "c",
-          "text": "e^(−x)/(n + f(n)) ≤ f(x) − x ≤ e^(−x)/(f(1) + n)"
+          "text": "n + f(n) ≤ f(x) + x ≤ 1 + f(1), et passer à l'inverse change l'ordre"
         },
         {
           "id": "d",
-          "text": "(n + f(n))e^(−x) ≤ f(x) − x ≤ (1 + f(1))e^(−x)"
+          "text": "n + f(n) ≤ f(x) + x ≤ 1 + f(1), et passer à l'inverse garde l'ordre"
         }
       ],
       "correctOption": "a",
-      "explanation": "Croissance : 1 + f(1) ≤ x + f(x) ≤ n + f(n) pour x ∈ [1 ; n], avec tous ces nombres strictement positifs. En passant à l'inverse (qui renverse l'ordre) : 1/(n + f(n)) ≤ 1/(x + f(x)) ≤ 1/(1 + f(1)). On multiplie par e^(−x) > 0 : e^(−x)/(n + f(n)) ≤ f(x) − x ≤ e^(−x)/(1 + f(1)) ✓. Oublier que l'inverse renverse l'ordre donne e^(−x)/(1 + f(1)) ≤ f(x) − x ≤ e^(−x)/(n + f(n)) ; mélanger les bornes donne une majoration en e^(−x)/(f(1) + n) ; multiplier par n + f(n) et 1 + f(1) au lieu de diviser donne (n + f(n))e^(−x) ≤ f(x) − x ≤ (1 + f(1))e^(−x).",
+      "explanation": "Croissance : 1 + f(1) ≤ x + f(x) ≤ n + f(n) pour x ∈ [1 ; n], avec tous ces nombres strictement positifs. En passant à l'inverse (qui renverse l'ordre) : 1/(n + f(n)) ≤ 1/(x + f(x)) ≤ 1/(1 + f(1)). On multiplie par e^(−x) > 0 : e^(−x)/(n + f(n)) ≤ f(x) − x ≤ e^(−x)/(1 + f(1)) ✓. Garder l'ordre en passant à l'inverse mettrait 1/(1 + f(1)) à gauche, alors que c'est le plus grand des deux ; et écrire n + f(n) ≤ f(x) + x ≤ 1 + f(1) contredit la croissance de x ↦ f(x) + x.",
       "difficulty": 3
     },
     {
-      "prompt": "Quelle est la valeur de l'intégrale ∫ de 1 à n de e^(−x) dx, pour n ≥ 2 ?",
+      "prompt": "Quel calcul établit que ∫ de 1 à n de e^(−x) dx = e^(−1) − e^(−n), pour n ≥ 2 ?",
       "options": [
         {
           "id": "a",
-          "text": "e^(−1) − e^(−n)"
+          "text": "[−e^(−x)] de 1 à n = −e^(−n) − (−e^(−1))"
         },
         {
           "id": "b",
-          "text": "e^(−n) − e^(−1)"
+          "text": "[e^(−x)] de 1 à n = e^(−n) − e^(−1)"
         },
         {
           "id": "c",
-          "text": "e^(−1) + e^(−n)"
+          "text": "[−e^(−x)] de 1 à n = −e^(−1) − (−e^(−n))"
         },
         {
           "id": "d",
-          "text": "eⁿ − e"
+          "text": "[e^(−x)] de 1 à n = e^(−1) − e^(−n)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Une primitive de e^(−x) est −e^(−x) (car (−e^(−x))′ = e^(−x)), donc l'intégrale vaut [−e^(−x)] de 1 à n = −e^(−n) + e^(−1) = e^(−1) − e^(−n) ✓ (positive : e^(−n) < e^(−1)). Permuter les bornes donne le nombre négatif e^(−n) − e^(−1) ; prendre eˣ pour primitive donne eⁿ − e ; une primitive e^(−x) sans signe moins donne e^(−n) − e^(−1) ; et additionner les deux valeurs aux bornes au lieu de les soustraire donne e^(−1) + e^(−n).",
+      "explanation": "Une primitive de e^(−x) est −e^(−x) (car (−e^(−x))′ = e^(−x)), donc l'intégrale vaut [−e^(−x)] de 1 à n = −e^(−n) − (−e^(−1)) = e^(−1) − e^(−n) ✓ (positive : e^(−n) < e^(−1)). La fonction e^(−x) a pour dérivée −e^(−x) : ce n'est pas une primitive ; et un crochet se calcule borne du haut moins borne du bas : commencer par la valeur en 1 change le signe du résultat.",
       "difficulty": 3
     },
     {
@@ -343,15 +343,15 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 2, (aₙ) est croissante et (e^(−1) − e^(−n))/(n + f(n)) ≤ aₙ ≤ (e^(−1) − e^(−n))/(1 + f(1)). On note L sa limite, et on a (e^(−1) − e^(−2))/(2 + f(2)) ≈ 0,0577 et e^(−1)/(1 + f(1)) ≈ 0,1696. Quel raisonnement établit 0,05 < L < 0,17 ?",
+      "prompt": "Pour n ≥ 2, (aₙ) est croissante et (e^(−1) − e^(−n))/(n + f(n)) ≤ aₙ ≤ (e^(−1) − e^(−n))/(1 + f(1)). On note L sa limite, m = (e^(−1) − e^(−2))/(2 + f(2)) et M = e^(−1)/(1 + f(1)), et l'on a vérifié que m > 0,05 et M < 0,17. Quel raisonnement établit 0,05 < L < 0,17 ?",
       "options": [
         {
           "id": "a",
-          "text": "aₙ ≤ 0,1696 pour tout n donc, par passage à la limite, L ≥ 0,1696, d'où 0,05 < L < 0,17"
+          "text": "aₙ ≤ M pour tout n donc, par passage à la limite, L ≥ M, d'où 0,05 < L < 0,17"
         },
         {
           "id": "b",
-          "text": "croissante : L ≥ a₂ ≥ 0,0577 > 0,05 ; majorée par 0,1696 : L ≤ 0,1696 < 0,17"
+          "text": "(aₙ) est croissante : L ≥ a₂ ≥ m > 0,05 ; majorée par M : L ≤ M < 0,17"
         },
         {
           "id": "c",
@@ -359,11 +359,11 @@
         },
         {
           "id": "d",
-          "text": "a₂ ≤ 0,1696 et la suite est croissante, donc L ≤ 0,0577 < 0,17 par passage à la limite"
+          "text": "a₂ ≤ M et la suite est croissante, donc L ≤ m < 0,17 par passage à la limite"
         }
       ],
       "correctOption": "b",
-      "explanation": "(aₙ) étant croissante, L ≥ a₂ ; et a₂ ≥ (e^(−1) − e^(−2))/(2 + f(2)) ≈ 0,0577 > 0,05, donc L > 0,05. Par ailleurs aₙ ≤ (e^(−1) − e^(−n))/(1 + f(1)) < e^(−1)/(1 + f(1)) ≈ 0,1696 pour tout n, donc, par passage à la limite, L ≤ 0,1696 < 0,17 ✓. Un majorant donne une majoration de L, non une minoration ; un minorant qui tend vers 0 ne donne que L ≥ 0 ; et la croissance de (aₙ) donne L ≥ a₂, non L ≤ 0,0577.",
+      "explanation": "(aₙ) étant croissante, L ≥ a₂ ; et a₂ ≥ (e^(−1) − e^(−2))/(2 + f(2)) = m ≈ 0,0577 > 0,05, donc L > 0,05. Par ailleurs aₙ ≤ (e^(−1) − e^(−n))/(1 + f(1)) < e^(−1)/(1 + f(1)) = M ≈ 0,1696 pour tout n, donc, par passage à la limite, L ≤ M < 0,17 ✓. Un majorant donne une majoration de L, non une minoration ; un minorant qui tend vers 0 ne donne que L ≥ 0 ; et la croissance de (aₙ) donne L ≥ a₂, non L ≤ m.",
       "difficulty": 3
     }
   ]

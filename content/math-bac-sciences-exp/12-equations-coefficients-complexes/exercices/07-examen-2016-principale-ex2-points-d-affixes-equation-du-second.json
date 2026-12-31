@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit les points A et B d'affixes a = √3 + i et b = √2 + i√2 dans un repère orthonormé direct. La parallèle à l'axe des ordonnées passant par A et la parallèle à l'axe des abscisses passant par B se coupent en un point C d'affixe c. Que vaut c² ?",
+      "prompt": "Soit les points A et B d'affixes a = 2e^(iπ/6) et b = 2e^(iπ/4) dans un repère orthonormé direct. La parallèle à l'axe des ordonnées passant par A et la parallèle à l'axe des abscisses passant par B se coupent en un point C d'affixe c. Que vaut c² ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Le point C a l'abscisse de A et l'ordonnée de B : c = √3 + i√2. Alors c² = 3 + 2√3 × i√2 + (i√2)² = 3 + 2i√6 − 2 = 1 + 2i√6 ✓. Contrôle : la partie réelle de c² est (√3)² − (√2)² = 1. Le piège courant : écrire (i√2)² = +2 (oublier que i² = −1) donne 5 + 2i√6 ; écrire √3 × √2 = √5 dans le double produit donne 1 + 2i√5 ; garder le produit √3 × i√2 sans le facteur 2 donne 1 + i√6.",
+      "explanation": "On a a = √3 + i et b = √2 + i√2. Le point C a l'abscisse de A et l'ordonnée de B : c = √3 + i√2. Alors c² = 3 + 2√3 × i√2 + (i√2)² = 3 + 2i√6 − 2 = 1 + 2i√6 ✓. Contrôle : la partie réelle de c² est (√3)² − (√2)² = 1. Le piège courant : écrire (i√2)² = +2 (oublier que i² = −1) donne 5 + 2i√6 ; écrire √3 × √2 = √5 dans le double produit donne 1 + 2i√5 ; garder le produit √3 × i√2 sans le facteur 2 donne 1 + i√6.",
       "difficulty": 2
     },
     {
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Dans un repère orthonormé direct, I est le point d'affixe 1 et C celui d'affixe √3 + i√2. Les points M₁ et M₂ ont pour affixes z₁ = (1 + √3)/2 + i√2/2 et z₂ = (1 − √3)/2 − i√2/2. Que dire de M₁ par rapport à I et C ?",
+      "prompt": "Dans un repère orthonormé direct, I est le point d'affixe 1 et C celui d'affixe √3 + i√2. M₁ est le point dont l'affixe z₁ est la solution de l'équation 2z² − 2z − i√6 = 0 de partie réelle positive. Que dire de M₁ par rapport à I et C ?",
       "options": [
         {
           "id": "a",
@@ -171,11 +171,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Les parties réelles et imaginaires donnent z₁ = (1 + √3)/2 + i√2/2 = (z_I + z_C)/2 : c'est la demi-somme des affixes de I et de C, donc M₁ est le milieu de [IC] ✓. Contrôle : (1 + √3)/2 > 0 et √2/2 > 0. Le piège courant : oublier le terme 1 donne z_C/2, milieu de [OC] ; prendre 2z_C − z_I donne le symétrique de I par rapport à C ; z_I + z_C donnerait le quatrième sommet du parallélogramme construit sur OI et OC.",
+      "explanation": "Le discriminant réduit est 1 + 2i√6 = (√3 + i√2)², donc les solutions sont (1 + √3 + i√2)/2 et (1 − √3 − i√2)/2. Celle de partie réelle positive est z₁ = (1 + √3)/2 + i√2/2 = (z_I + z_C)/2 : c'est la demi-somme des affixes de I et de C, donc M₁ est le milieu de [IC] ✓. Le piège courant : oublier le terme 1 donne z_C/2, milieu de [OC] ; prendre 2z_C − z_I donne le symétrique de I par rapport à C ; z_I + z_C donnerait le quatrième sommet du parallélogramme construit sur OI et OC.",
       "difficulty": 3
     },
     {
-      "prompt": "Dans un repère orthonormé direct, les points M₁ et M₂ ont pour affixes z₁ = (1 + √3)/2 + i√2/2 et z₂ = (1 − √3)/2 − i√2/2. Que vaut l'affixe du vecteur M₂M₁⃗, c'est-à-dire z₁ − z₂ ?",
+      "prompt": "Dans un repère orthonormé direct, les points M₁ et M₂ ont pour affixes z₁ et z₂, les solutions de l'équation 2z² − 2z − i√6 = 0, z₁ étant celle de partie réelle positive. Que vaut l'affixe du vecteur M₂M₁⃗, c'est-à-dire z₁ − z₂ ?",
       "options": [
         {
           "id": "a",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "On soustrait partie par partie : z₁ − z₂ = ((1 + √3) − (1 − √3))/2 + i(√2/2 + √2/2) = √3 + i√2 ✓. On retrouve l'affixe de C : M₂M₁⃗ a la même affixe que OC⃗, donc OCM₁M₂ est un parallélogramme. Contrôle : la partie imaginaire vaut √2/2 − (−√2/2) = √2. Le piège courant : calculer z₂ − z₁ donne l'opposé ; la somme z₁ + z₂ = 1 est la somme, non la différence ; diviser par 4 au lieu de 2 la différence (2√3 + 2i√2) des deux racines données par la formule donne la moitié de √3 + i√2.",
+      "explanation": "Le discriminant réduit est 1 + 2i√6 = (√3 + i√2)², d'où z₁ = (1 + √3)/2 + i√2/2 et z₂ = (1 − √3)/2 − i√2/2. On soustrait partie par partie : z₁ − z₂ = ((1 + √3) − (1 − √3))/2 + i(√2/2 + √2/2) = √3 + i√2 ✓. On retrouve l'affixe de C : M₂M₁⃗ a la même affixe que OC⃗, donc OCM₁M₂ est un parallélogramme. Contrôle : la partie imaginaire vaut √2/2 − (−√2/2) = √2. Le piège courant : calculer z₂ − z₁ donne l'opposé ; la somme z₁ + z₂ = 1 est la somme, non la différence ; diviser par 4 au lieu de 2 la différence (2√3 + 2i√2) des deux racines données par la formule donne la moitié de √3 + i√2.",
       "difficulty": 3
     }
   ]

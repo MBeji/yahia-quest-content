@@ -79,7 +79,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "On pose J = ∫₁² (x − 1)²/√(x² − 2x + 2) dx et K = ∫₁² √(x² − 2x + 2) dx. On intègre J par parties avec u(x) = x − 1 et v′(x) = (x − 1)/√(x² − 2x + 2), de primitive v(x) = √(x² − 2x + 2). Que vaut J en fonction de K ?",
+      "prompt": "On pose J = ∫₁² (x − 1)²/√(x² − 2x + 2) dx et K = ∫₁² √(x² − 2x + 2) dx. On intègre J par parties avec u(x) = x − 1 et v(x) = √(x² − 2x + 2). Que vaut J en fonction de K ?",
       "options": [
         {
           "id": "a",
@@ -99,31 +99,31 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "J = [(x − 1)√(x² − 2x + 2)]₁² − ∫₁² 1 × √(x² − 2x + 2) dx. Le crochet vaut 1 × √2 − 0 × 1 = √2, donc J = √2 − K ✓. Permuter les termes donne K − √2 ; évaluer le crochet avec le facteur x au lieu de x − 1 donne 2√2 − 1, d'où J = 2√2 − 1 − K, et avec un signe faux devant l'intégrale J = 2√2 − 1 + K.",
+      "explanation": "v′(x) = (x − 1)/√(x² − 2x + 2), donc J = ∫₁² u(x)v′(x) dx = [(x − 1)√(x² − 2x + 2)]₁² − ∫₁² 1 × √(x² − 2x + 2) dx. Le crochet vaut 1 × √2 − 0 × 1 = √2, donc J = √2 − K ✓. Permuter les termes donne K − √2 ; évaluer le crochet avec le facteur x au lieu de x − 1 donne 2√2 − 1, d'où J = 2√2 − 1 − K, et avec un signe faux devant l'intégrale J = 2√2 − 1 + K.",
       "difficulty": 3
     },
     {
-      "prompt": "On sait que I = ln(1 + √2), que I + J = K et que J = √2 − K. Quelle est la valeur de J ?",
+      "prompt": "On pose I = ∫₁² 1/√(x² − 2x + 2) dx, J = ∫₁² (x − 1)²/√(x² − 2x + 2) dx et K = ∫₁² √(x² − 2x + 2) dx. Que vaut J en fonction de I ?",
       "options": [
         {
           "id": "a",
-          "text": "(√2 + ln(1 + √2))/2"
+          "text": "J = (√2 + I)/2"
         },
         {
           "id": "b",
-          "text": "√2 − ln(1 + √2)"
+          "text": "J = √2 − I"
         },
         {
           "id": "c",
-          "text": "√2 + ln(1 + √2)"
+          "text": "J = √2 + I"
         },
         {
           "id": "d",
-          "text": "(√2 − ln(1 + √2))/2"
+          "text": "J = (√2 − I)/2"
         }
       ],
       "correctOption": "d",
-      "explanation": "De I + J = K on tire K = I + J ; en reportant dans J = √2 − K, on a J = √2 − I − J, donc 2J = √2 − I et J = (√2 − ln(1 + √2))/2 ✓. Contrôle : J est positif, comme son intégrande. Oublier de diviser par 2 donne √2 − ln(1 + √2) ; un signe faux sur I (2J = √2 + I) donne (√2 + ln(1 + √2))/2, qui est la valeur de K, et cumulé avec l'oubli de la division par 2, √2 + ln(1 + √2).",
+      "explanation": "1 + (x − 1)² = x² − 2x + 2, donc I + J = K. Une intégration par parties donne J = √2 − K. En reportant, J = √2 − I − J, donc 2J = √2 − I et J = (√2 − I)/2 ✓, soit (√2 − ln(1 + √2))/2. Contrôle : J est positif, comme son intégrande. Oublier de diviser par 2 donne √2 − I ; un signe faux sur I donne (√2 + I)/2, qui est la valeur de K, et cumulé avec l'oubli de la division par 2, √2 + I.",
       "difficulty": 3
     }
   ]

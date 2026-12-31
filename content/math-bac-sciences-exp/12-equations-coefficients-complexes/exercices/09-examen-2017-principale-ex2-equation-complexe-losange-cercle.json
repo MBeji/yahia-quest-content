@@ -103,7 +103,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Quel est le module du nombre complexe (√5 + 2i)(1 + i√3)/2 ?",
+      "prompt": "Dans ℂ, les deux solutions de l'équation z² − (√5 + 2i)z + 1 + 4i√5 = 0 ont le même module. Lequel ?",
       "options": [
         {
           "id": "a",
@@ -111,7 +111,7 @@
         },
         {
           "id": "b",
-          "text": "3/2"
+          "text": "9"
         },
         {
           "id": "c",
@@ -119,19 +119,19 @@
         },
         {
           "id": "d",
-          "text": "3√3/2"
+          "text": "√21"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le module d'un produit est le produit des modules : |√5 + 2i| = √(5 + 4) = 3, |1 + i√3| = √(1 + 3) = 2, et l'on divise par 2. Donc le module vaut 3 × 2/2 = 3 ✓. Cela place le point d'affixe (√5 + 2i)(1 + i√3)/2 sur le cercle de centre O et de rayon 3. Le piège courant : oublier la division par 2 donne 6 ; prendre |1 + i√3| = 1 donne 3/2 ; ne garder que la partie imaginaire √3 pour ce module donne 3√3/2.",
+      "explanation": "Le produit des deux solutions vaut c/a = 1 + 4i√5, de module √(1 + 80) = √81 = 9. Le module d'un produit est le produit des modules : si r est le module commun, r² = 9, donc r = 3 ✓. Contrôle avec la solution (√5 + 2i)(1 + i√3)/2 : |√5 + 2i| = √(5 + 4) = 3 et |1 + i√3| = 2, d'où 3 × 2/2 = 3. Le piège courant : s'arrêter au module du produit donne 9 ; oublier la division par 2 dans la formule des solutions donne 6 ; oublier le carré de 4 dans (4√5)² = 80 et compter 1 + 20 donne √21.",
       "difficulty": 3
     },
     {
-      "prompt": "Dans un repère orthonormé direct, A et B sont les points d'affixes a = (√5 + 2i)(1 + i√3)/2 et b = (√5 + 2i)(1 − i√3)/2, de module 3, et Q est le point d'affixe √5 + 2i. On a OA⃗ + OB⃗ = OQ⃗. Quelle propriété prouve que OAQB est un losange ?",
+      "prompt": "Dans un repère orthonormé direct d'origine O, A et B sont les points dont les affixes a et b sont les solutions de l'équation z² − (√5 + 2i)z + 1 + 4i√5 = 0, et Q est le point d'affixe √5 + 2i. On admet que A et B sont sur un même cercle de centre O et que OA⃗ + OB⃗ = OQ⃗. Quelle propriété prouve que OAQB est un losange ?",
       "options": [
         {
           "id": "a",
-          "text": "OA⃗ + OB⃗ = OQ⃗ donne un parallélogramme, et OQ = 3 : la diagonale [OQ] a la longueur du rayon."
+          "text": "OA⃗ + OB⃗ = OQ⃗ donne un parallélogramme, et OQ = OA : la diagonale [OQ] a la longueur d'un côté."
         },
         {
           "id": "b",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "La relation OA⃗ + OB⃗ = OQ⃗ montre que OAQB est un parallélogramme (OQ est la diagonale issue de O). Comme OA = OB = 3, deux côtés consécutifs sont égaux : le parallélogramme est un losange ✓. Le piège courant : la longueur OQ = 3 de la diagonale ne renseigne pas sur les côtés ; l'égalité de deux côtés opposés, OB⃗ = AQ⃗, est vraie dans tout parallélogramme et ne le distingue pas d'un parallélogramme quelconque ; le fait que les diagonales aient le même milieu est la définition même du parallélogramme et ne suffit pas non plus pour un losange.",
+      "explanation": "La relation OA⃗ + OB⃗ = OQ⃗ montre que OAQB est un parallélogramme (OQ est la diagonale issue de O). Comme A et B sont sur un même cercle de centre O, OA = OB : deux côtés consécutifs sont égaux : le parallélogramme est un losange ✓. Le piège courant : l'égalité OQ = OA entre la diagonale et un côté ne renseigne pas sur les côtés ; l'égalité de deux côtés opposés, OB⃗ = AQ⃗, est vraie dans tout parallélogramme et ne le distingue pas d'un parallélogramme quelconque ; le fait que les diagonales aient le même milieu est la définition même du parallélogramme et ne suffit pas non plus pour un losange.",
       "difficulty": 3
     }
   ]

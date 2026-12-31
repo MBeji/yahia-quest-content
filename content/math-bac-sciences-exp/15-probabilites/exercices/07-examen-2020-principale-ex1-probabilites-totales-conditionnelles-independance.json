@@ -54,23 +54,23 @@
       "options": [
         {
           "id": "a",
-          "text": "pₙ = 1 − 0,946ⁿ"
+          "text": "pₙ = 1 − (1 − p(D))ⁿ"
         },
         {
           "id": "b",
-          "text": "pₙ = 0,054ⁿ"
+          "text": "pₙ = (p(D))ⁿ"
         },
         {
           "id": "c",
-          "text": "pₙ = 0,946ⁿ"
+          "text": "pₙ = (1 − p(D))ⁿ"
         },
         {
           "id": "d",
-          "text": "pₙ = 1 − 0,054ⁿ"
+          "text": "pₙ = 1 − (p(D))ⁿ"
         }
       ],
       "correctOption": "c",
-      "explanation": "Une personne n'est pas diabétique avec la probabilité 1 − p(D) = 1 − 0,054 = 0,946. Pour n personnes indépendantes, la probabilité qu'aucune ne soit diabétique est le produit : pₙ = 0,946ⁿ ✓. 0,054ⁿ est la probabilité que toutes soient diabétiques ; 1 − 0,946ⁿ est celle qu'au moins une le soit ; 1 − 0,054ⁿ est celle qu'au moins une ne le soit pas.",
+      "explanation": "Une personne n'est pas diabétique avec la probabilité 1 − p(D). Pour n personnes indépendantes, la probabilité qu'aucune ne soit diabétique est le produit : pₙ = (1 − p(D))ⁿ ✓, soit 0,946ⁿ puisque p(D) = 0,054. (p(D))ⁿ est la probabilité que toutes soient diabétiques ; 1 − (1 − p(D))ⁿ est celle qu'au moins une le soit ; 1 − (p(D))ⁿ est celle qu'au moins une ne le soit pas.",
       "difficulty": 3
     },
     {
@@ -78,7 +78,7 @@
       "options": [
         {
           "id": "a",
-          "text": "0,946"
+          "text": "1 − p(D)"
         },
         {
           "id": "b",
@@ -94,7 +94,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On a pₙ = (0,946)ⁿ, suite géométrique de raison 0,946 comprise entre 0 et 1 : elle tend vers 0 ✓. Garder 0,946 prend la raison pour la limite ; la limite 1 conviendrait à une raison égale à 1 ; +∞ à une raison supérieure à 1.",
+      "explanation": "Comme p(D) = 0,054, on a pₙ = (1 − p(D))ⁿ = 0,946ⁿ, suite géométrique de raison 0,946 comprise entre 0 et 1 : elle tend vers 0 ✓. Garder 1 − p(D) = 0,946 prend la raison pour la limite ; la limite 1 conviendrait à une raison égale à 1 ; +∞ à une raison supérieure à 1.",
       "difficulty": 3
     },
     {

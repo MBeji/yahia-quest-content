@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans une ville, 10 % des personnes pubères sont atteintes d'une maladie M. On choisit au hasard un couple marié et on note A l'événement « le mari est atteint par M » et B l'événement « l'épouse est atteinte par M » ; on admet que A et B sont indépendants. On note M₀ « aucun des deux conjoints n'est atteint », M₁ « un seul conjoint est atteint » et M₂ « les deux sont atteints ». Le nouveau-né du couple est atteint de la maladie M (événement E) avec la probabilité 0,02 si aucun parent n'est atteint, 0,1 si un seul parent est atteint et 0,25 si les deux parents sont atteints.\nQuelle est la probabilité p(E) ?",
+      "prompt": "Dans une ville, 10 % des personnes pubères sont atteintes d'une maladie M. On choisit au hasard un couple marié et on note A l'événement « le mari est atteint par M » et B l'événement « l'épouse est atteinte par M » ; on admet que A et B sont indépendants. On note M₀ « aucun des deux conjoints n'est atteint », M₁ « un seul conjoint est atteint » et M₂ « les deux sont atteints ». Le nouveau-né du couple est atteint de la maladie M (événement E) avec la probabilité 0,02 si aucun parent n'est atteint, 0,1 si un seul parent est atteint et 0,25 si les deux parents sont atteints.\nQuelle égalité établit que p(E) = 0,0367 ?",
       "options": [
         {
           "id": "a",
-          "text": "p(E) = 0,37"
+          "text": "p(E) = 0,02 + 0,1 + 0,25"
         },
         {
           "id": "b",
-          "text": "p(E) = 0,1233"
+          "text": "p(E) = (0,02 + 0,1 + 0,25)/3"
         },
         {
           "id": "c",
-          "text": "p(E) = 0,0367"
+          "text": "p(E) = p(M₀) × 0,02 + p(M₁) × 0,1 + p(M₂) × 0,25"
         },
         {
           "id": "d",
-          "text": "p(E) = 0,0162"
+          "text": "p(E) = p(M₀) × 0,25 + p(M₁) × 0,1 + p(M₂) × 0,02"
         }
       ],
       "correctOption": "c",
-      "explanation": "Les événements M₀, M₁, M₂ forment une partition : p(E) = p(E ∩ M₀) + p(E ∩ M₁) + p(E ∩ M₂) = 0,0162 + 0,018 + 0,0025 = 0,0367 ✓. 0,37 additionne les trois probabilités conditionnelles ; 0,1233 en fait la moyenne simple sans pondérer ; et 0,0162 ne garde que le chemin M₀.",
+      "explanation": "Les événements M₀, M₁, M₂ forment une partition : p(E) = p(M₀) × 0,02 + p(M₁) × 0,1 + p(M₂) × 0,25 = 0,0162 + 0,018 + 0,0025 = 0,0367 ✓. Additionner les trois probabilités conditionnelles donne 0,37 ; en faire la moyenne simple, sans pondérer, donne 0,1233 ; et échanger 0,02 et 0,25 affecte aux couples sains la probabilité des couples dont les deux parents sont atteints.",
       "difficulty": 2
     },
     {
@@ -155,47 +155,47 @@
       "options": [
         {
           "id": "a",
-          "text": "p_E(M₀) = p_M₀(E) = 0,02"
+          "text": "p_E(M₀) = 0,02"
         },
         {
           "id": "b",
-          "text": "p_E(M₀) = p(M₀) = 0,81"
+          "text": "p_E(M₀) = 0,81"
         },
         {
           "id": "c",
-          "text": "p_E(M₀) = 0,0162/0,0367 ≈ 0,4414"
+          "text": "p_E(M₀) ≈ 0,4414"
         },
         {
           "id": "d",
-          "text": "p_E(M₀) = p(E ∩ M₀) = 0,0162"
+          "text": "p_E(M₀) = 0,0367"
         }
       ],
       "correctOption": "c",
-      "explanation": "Formule de Bayes : p_E(M₀) = p(E ∩ M₀)/p(E) = 0,0162/0,0367 ≈ 0,4414 ✓. 0,02 est la probabilité inverse p_M₀(E) ; 0,81 est p(M₀), qui ignore l'information « atteint » ; et 0,0162 est p(E ∩ M₀), à diviser par p(E).",
+      "explanation": "Formule de Bayes : p_E(M₀) = p(E ∩ M₀)/p(E) = 0,0162/0,0367 ≈ 0,4414 ✓. 0,02 est la probabilité inverse p_M₀(E) ; 0,81 est p(M₀), qui ignore l'information « atteint » ; et 0,0367 est p(E), le dénominateur de la formule.",
       "difficulty": 3
     },
     {
-      "prompt": "pₙ = 0,9633ⁿ est la probabilité qu'aucun de n nouveau-nés ne soit atteint. Quelle est la plus grande valeur de l'entier n telle que pₙ ≥ 0,75 ?",
+      "prompt": "Chaque nouveau-né est atteint avec la probabilité 0,0367, indépendamment des autres. On note pₙ la probabilité qu'aucun de n nouveau-nés ne soit atteint. Quelle est la plus grande valeur de l'entier n telle que pₙ ≥ 0,75 ?",
       "options": [
         {
           "id": "a",
-          "text": "n = 8, car n ≥ 7,69"
+          "text": "n = 8"
         },
         {
           "id": "b",
-          "text": "n = 7, car n ≤ ln(0,75)/ln(0,9633) ≈ 7,69"
+          "text": "n = 7"
         },
         {
           "id": "c",
-          "text": "n = 9, car 0,9633ⁿ ≥ 0,7 équivaut à n ≤ ln(0,7)/ln(0,9633) ≈ 9,54"
+          "text": "n = 9"
         },
         {
           "id": "d",
-          "text": "n = 6, en remplaçant 0,9633ⁿ par 1 − 0,0367n"
+          "text": "n = 6"
         }
       ],
       "correctOption": "b",
-      "explanation": "0,9633ⁿ ≥ 0,75 ⟺ n ln(0,9633) ≥ ln(0,75) ⟺ n ≤ ln(0,75)/ln(0,9633) ≈ 7,69 (on divise par ln 0,9633 < 0 : le sens de l'inégalité se renverse). La plus grande valeur entière est n = 7 ✓ : 0,9633⁷ ≈ 0,770 ≥ 0,75, alors que 0,9633⁸ ≈ 0,741 < 0,75. Garder le sens donne n ≥ 7,69 (donc 8, à tort) ; un seuil 0,7 au lieu de 0,75 donne n ≤ 9,54, soit n = 9 ; et 1 − 0,0367n linéarise 0,9633ⁿ (il donne 6, valeur trop petite).",
+      "explanation": "Chaque nouveau-né est sain avec la probabilité 0,9633, donc pₙ = 0,9633ⁿ. Or 0,9633ⁿ ≥ 0,75 ⟺ n ln(0,9633) ≥ ln(0,75) ⟺ n ≤ ln(0,75)/ln(0,9633) ≈ 7,69 (on divise par ln 0,9633 < 0 : le sens de l'inégalité se renverse). La plus grande valeur entière est n = 7 ✓ : 0,9633⁷ ≈ 0,770 ≥ 0,75, alors que 0,9633⁸ ≈ 0,741 < 0,75. Garder le sens donne n ≥ 7,69 (donc 8, à tort) ; un seuil 0,7 au lieu de 0,75 donne n ≤ 9,54, soit n = 9 ; et 1 − 0,0367n linéarise 0,9633ⁿ (il donne 6, valeur trop petite).",
       "difficulty": 3
     }
   ]

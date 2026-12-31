@@ -7,27 +7,27 @@
   "displayOrder": 11,
   "questions": [
     {
-      "prompt": "Soit f la fonction définie sur ]−1 ; +∞[ par f(x) = x/(x + 1) + ln(x + 1), de courbe (ζ) dans un repère orthonormé.\nQuelle est la limite de f en −1 par valeurs supérieures, et que signifie-t-elle ?",
+      "prompt": "Soit f la fonction définie sur ]−1 ; +∞[ par f(x) = x/(x + 1) + ln(x + 1), de courbe (ζ) dans un repère orthonormé.\nQuel raisonnement établit que la droite d'équation x = −1 est asymptote verticale à (ζ) ?",
       "options": [
         {
           "id": "a",
-          "text": "+∞ : la droite d'équation x = −1 est asymptote verticale"
+          "text": "quand x → −1⁺, x/(x + 1) → +∞ et ln(x + 1) → +∞"
         },
         {
           "id": "b",
-          "text": "−1 : la droite d'équation y = −1 est asymptote horizontale"
+          "text": "quand x → −1⁺, x/(x + 1) → −1 et ln(x + 1) → 0"
         },
         {
           "id": "c",
-          "text": "−∞ : la droite d'équation x = −1 est asymptote verticale"
+          "text": "quand x → −1⁺, x/(x + 1) → −∞ et ln(x + 1) → −∞"
         },
         {
           "id": "d",
-          "text": "0 : la courbe (ζ) passe par le point de coordonnées (−1 ; 0)"
+          "text": "quand x → −1⁺, x/(x + 1) → −∞ et ln(x + 1) → +∞"
         }
       ],
       "correctOption": "c",
-      "explanation": "Quand x → −1⁺, x → −1 et x + 1 → 0 par valeurs positives, donc x/(x + 1) → −∞ (numérateur proche de −1, dénominateur positif proche de 0) ; de plus ln(x + 1) → −∞. Les deux termes tendent vers −∞ : f(x) → −∞ ✓ et la droite x = −1 est asymptote verticale. Le piège courant est d'oublier le signe négatif du numérateur et de conclure +∞.",
+      "explanation": "Quand x → −1⁺, x + 1 → 0⁺ : le numérateur x tend vers −1, donc x/(x + 1) → −∞, et ln(x + 1) → −∞. La somme tend vers −∞ : la droite x = −1 est asymptote verticale à (ζ) ✓. Oublier que le numérateur est négatif donne +∞ pour le quotient ; le logarithme tend vers −∞ en 0⁺, jamais vers +∞ ni vers 0 ; et −∞ avec +∞ serait une forme indéterminée, qui ne permettrait pas de conclure.",
       "difficulty": 1
     },
     {
@@ -83,11 +83,11 @@
       "options": [
         {
           "id": "a",
-          "text": "strictement décroissante, de +∞ en −1⁺ à −∞ en +∞"
+          "text": "strictement décroissante sur ]−1 ; +∞["
         },
         {
           "id": "b",
-          "text": "strictement croissante, de −∞ en −1⁺ à +∞ en +∞"
+          "text": "strictement croissante sur ]−1 ; +∞["
         },
         {
           "id": "c",
@@ -95,59 +95,59 @@
         },
         {
           "id": "d",
-          "text": "strictement croissante, de −∞ en −1⁺ à 1 en +∞"
+          "text": "strictement décroissante sur ]−1 ; 0], puis croissante sur [0 ; +∞["
         }
       ],
       "correctOption": "b",
-      "explanation": "f′(x) = 1/(x + 1)² + 1/(x + 1) est une somme de deux termes strictement positifs sur ]−1 ; +∞[, donc f′ > 0 et f est strictement croissante ; ses limites sont −∞ en −1⁺ et +∞ en +∞ ✓. L'erreur classique est de ne regarder que x/(x + 1) et de lui attribuer la limite 1 en +∞, en oubliant que ln(x + 1) tend vers +∞.",
+      "explanation": "f′(x) = 1/(x + 1)² + 1/(x + 1) est une somme de deux termes strictement positifs sur ]−1 ; +∞[, donc f′ > 0 et f est strictement croissante ✓. Un changement de sens de variation en 0 demanderait f′(0) = 0, or f′(0) = 1 + 1 = 2. L'erreur classique est de confondre le signe de f, qui change en 0 car f(0) = 0, avec celui de f′.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]−1 ; +∞[ par f(x) = x/(x + 1) + ln(x + 1), de courbe (ζ) dans un repère orthonormé.\nQuelle propriété justifie que f réalise une bijection de ]−1 ; +∞[ sur ℝ ?",
+      "prompt": "Soit f la fonction définie sur ]−1 ; +∞[ par f(x) = x/(x + 1) + ln(x + 1), de courbe (ζ) dans un repère orthonormé.\nQuelles propriétés de f suffisent à prouver qu'elle réalise une bijection de ]−1 ; +∞[ sur ℝ ?",
       "options": [
         {
           "id": "a",
-          "text": "f est continue, de limites −∞ et +∞ aux bornes : toute valeur de ℝ est prise"
+          "text": "la continuité et les limites de f aux deux bornes, sans le sens de variation"
         },
         {
           "id": "b",
-          "text": "f est continue et strictement croissante, de limites −∞ et +∞ aux bornes"
+          "text": "la continuité, la stricte monotonie et les limites de f aux deux bornes"
         },
         {
           "id": "c",
-          "text": "f est strictement croissante et f(0) = 0 : toute valeur de ℝ est prise"
+          "text": "la stricte monotonie de f et la valeur f(0) = 0, sans autre propriété"
         },
         {
           "id": "d",
-          "text": "f est dérivable sur ]−1 ; +∞[ avec f′ > 0, donc f(]−1 ; +∞[) = ]0 ; +∞["
+          "text": "la dérivabilité de f sur ]−1 ; +∞[, sans autre propriété"
         }
       ],
       "correctOption": "b",
-      "explanation": "Une fonction continue et strictement croissante réalise une bijection de l'intervalle sur l'intervalle ouvert limité par ses limites aux bornes, ici ]−∞ ; +∞[ = ℝ ✓. La continuité avec les limites donne seulement que toute valeur est atteinte, pas qu'elle l'est une seule fois ; f(0) = 0 ne suffit pas à décrire l'image ; f′ > 0 ne dit pas que l'image est positive.",
+      "explanation": "Une fonction continue et strictement monotone réalise une bijection de l'intervalle sur l'intervalle ouvert limité par ses limites aux bornes, ici ]−∞ ; +∞[ = ℝ ✓. La continuité avec les limites donne seulement que toute valeur est atteinte, pas qu'elle l'est une seule fois ; la monotonie avec f(0) = 0 ne suffit pas à décrire l'image ; et la dérivabilité donne la continuité, mais ni la monotonie ni l'image.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit g(x) = f(x) − x pour x > −1, avec f(x) = x/(x + 1) + ln(x + 1). La fonction g est strictement croissante sur ]−1 ; m], puis strictement décroissante sur [m ; +∞[, où m = (√5 − 1)/2.\nQue vaut g(0), et que peut-on en déduire pour g(m) ?",
+      "prompt": "Soit g(x) = f(x) − x pour x > −1, avec f(x) = x/(x + 1) + ln(x + 1). La fonction g est strictement croissante sur ]−1 ; m], puis strictement décroissante sur [m ; +∞[, où m = (√5 − 1)/2.\nQuel argument établit que g(m) > 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "g(0) = 0 et g(m) = 0, car 0 est le maximum de g sur ]−1 ; m]"
+          "text": "g(0) = 1, 0 < m et g décroît sur [m ; +∞["
         },
         {
           "id": "b",
-          "text": "g(0) = 1 et g(m) > 1, car 0 < m et g croît sur ]−1 ; m]"
+          "text": "g(0) = 1, 0 < m et g croît sur ]−1 ; m]"
         },
         {
           "id": "c",
-          "text": "g(0) = 0 et g(m) < 0, car g est décroissante après m"
+          "text": "g(0) = 0, 0 < m et g décroît sur [m ; +∞["
         },
         {
           "id": "d",
-          "text": "g(0) = 0 et g(m) > 0, car 0 < m et g croît sur ]−1 ; m]"
+          "text": "g(0) = 0, 0 < m et g croît sur ]−1 ; m]"
         }
       ],
       "correctOption": "d",
-      "explanation": "g(0) = f(0) − 0 = 0/1 + ln 1 = 0. Comme m = (√5 − 1)/2 ≈ 0,618 est strictement positif et que g est strictement croissante sur ]−1 ; m], g(m) > g(0) = 0 ✓. Prendre ln 1 = 1 donnerait g(0) = 1 ; le maximum de g est en m, pas en 0 ; et m est le point où g cesse de croître, non celui où elle devient négative.",
+      "explanation": "g(0) = f(0) − 0 = 0/1 + ln 1 = 0. Comme m = (√5 − 1)/2 ≈ 0,618 est strictement positif et que g est strictement croissante sur ]−1 ; m], g(m) > g(0) = 0 ✓. Prendre ln 1 = 1 donnerait g(0) = 1, ce qui est faux ; et la décroissance de g après m compare g(m) aux valeurs suivantes, non à g(0).",
       "difficulty": 2
     },
     {
@@ -199,27 +199,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit g(x) = f(x) − x pour x > −1, avec f(x) = x/(x + 1) + ln(x + 1). La fonction g est strictement croissante sur ]−1 ; m], puis strictement décroissante sur [m ; +∞[, où m = (√5 − 1)/2.\nCombien de solutions l'équation f(x) = x admet-elle dans ]−1 ; +∞[, et pourquoi ?",
+      "prompt": "Soit g(x) = f(x) − x pour x > −1, avec f(x) = x/(x + 1) + ln(x + 1). La fonction g est strictement croissante sur ]−1 ; m], puis strictement décroissante sur [m ; +∞[, où m = (√5 − 1)/2.\nQuel argument établit que l'équation f(x) = x admet exactement deux solutions dans ]−1 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "Une seule solution : g(0) = 0, et g croît jusqu'en m, donc 0 est le seul zéro de g"
+          "text": "g(0) = 0 et g change une seule fois de sens de variation, en m, donc g s'annule exactement deux fois"
         },
         {
           "id": "b",
-          "text": "Trois solutions : g(0) = 0, avec un zéro de plus avant 0 et un autre après m, car g tend vers −∞ aux deux bornes"
+          "text": "g(m) est le maximum de g sur ]−1 ; +∞[, donc g s'annule une fois avant m et une fois après m"
         },
         {
           "id": "c",
-          "text": "Deux solutions : g(0) = 0, puis g décroît de g(m) > 0 vers −∞ après m, ce qui donne un second zéro α > m"
+          "text": "g croît et s'annule en 0 sur ]−1 ; m], puis décroît de g(m) > 0 vers −∞ sur [m ; +∞["
         },
         {
           "id": "d",
-          "text": "Une seule solution : g change une seule fois de sens de variation, donc elle ne s'annule qu'une fois"
+          "text": "g(0) = 0 et g tend vers −∞ en +∞, donc g s'annule une seconde fois entre 0 et +∞"
         }
       ],
       "correctOption": "c",
-      "explanation": "Sur ]−1 ; m], g est strictement croissante et g(0) = 0 avec 0 < m : 0 est son seul zéro dans cet intervalle, donc il n'y a pas de zéro supplémentaire avant 0. Sur [m ; +∞[, g est strictement décroissante de g(m) > 0 à −∞ : elle s'annule une seule fois, en α > m. Il y a donc exactement deux solutions, 0 et α ✓. Conclure à une seule solution oublie la décroissance après m : changer une fois de sens de variation n'empêche pas de couper l'axe de chaque côté du maximum.",
+      "explanation": "f(x) = x équivaut à g(x) = 0. Sur ]−1 ; m], g est strictement croissante et g(0) = 0 avec 0 < m : 0 est son seul zéro dans cet intervalle. Sur [m ; +∞[, g est continue et strictement décroissante de g(m) > 0 à −∞ : elle s'annule une seule fois, en α > m. Il y a donc exactement deux solutions, 0 et α ✓. Un seul changement de sens de variation permet zéro, une ou deux solutions, selon le signe du maximum et les limites ; un maximum négatif ne donnerait aucune solution ; et g(0) = 0 avec une limite −∞ n'impose pas un second zéro : il faut g(m) > 0.",
       "difficulty": 3
     },
     {
@@ -271,7 +271,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ]−1 ; +∞[ par f(x) = x/(x + 1) + ln(x + 1), de courbe (ζ) dans un repère orthonormé.\nSoit α > 0 tel que f(α) = α. L'aire 𝒜(α) du domaine limité par (ζ), par la courbe de f⁻¹ et par les droites x = 0 et x = α vaut, sachant qu'une primitive de f(x) − x est x ln(x + 1) − x²/2 :",
+      "prompt": "Soit f la fonction définie sur ]−1 ; +∞[ par f(x) = x/(x + 1) + ln(x + 1), de courbe (ζ) dans un repère orthonormé.\nSoit α > 0 tel que f(α) = α. L'aire 𝒜(α) du domaine limité par (ζ), par la courbe de f⁻¹ et par les droites x = 0 et x = α vaut :",
       "options": [
         {
           "id": "a",
@@ -291,7 +291,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Par symétrie par rapport à Δ, 𝒜(α) = 2 ∫₀^α (f(x) − x) dx = 2 [x ln(x + 1) − x²/2]₀^α = 2α ln(α + 1) − α² ✓. Oublier le facteur 2 (un seul des deux morceaux symétriques) donne α ln(α + 1) − α²/2 ; confondre ln(α + 1) avec ln α en oubliant le facteur 2 donne α ln α − α²/2 ; le même oubli avec un signe faux sur α² donne 2α ln α + α².",
+      "explanation": "Une primitive de f(x) − x = x/(x + 1) + ln(x + 1) − x est x ln(x + 1) − x²/2. Par symétrie par rapport à la droite Δ : y = x, 𝒜(α) = 2 ∫₀^α (f(x) − x) dx = 2 [x ln(x + 1) − x²/2]₀^α = 2α ln(α + 1) − α² ✓. Oublier le facteur 2 (un seul des deux morceaux symétriques) donne α ln(α + 1) − α²/2 ; confondre ln(α + 1) avec ln α en oubliant le facteur 2 donne α ln α − α²/2 ; le même oubli avec un signe faux sur α² donne 2α ln α + α².",
       "difficulty": 3
     }
   ]

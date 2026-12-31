@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé direct, K est le point d'affixe −2 ; A et C sont deux points dont les affixes z_A et z_C vérifient z_A + z_C = z_K. Que peut-on conclure pour le quadrilatère OAKC ?",
+      "prompt": "Dans un repère orthonormé direct, K est le point d'affixe −2 ; A et C sont deux points dont les affixes z_A et z_C sont les solutions de l'équation z² + 2z − 2(1 + √3)(1 + i) = 0. Que peut-on conclure pour le quadrilatère OAKC ?",
       "options": [
         {
           "id": "a",
@@ -99,31 +99,31 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "L'égalité des affixes z_A + z_C = z_K signifie OA⃗ + OC⃗ = OK⃗ : K est le quatrième sommet du parallélogramme construit sur OA et OC, de diagonale [OK] ✓. Le piège courant : O serait le milieu de [AC] si z_A + z_C = 0, ce qui n'est pas la relation donnée ; une somme vectorielle ne dit rien sur l'égalité OA = OC ni sur un angle droit (losange et rectangle sont des cas particuliers à justifier à part).",
+      "explanation": "La somme des solutions vaut −b/a = −2 = z_K. L'égalité des affixes z_A + z_C = z_K signifie OA⃗ + OC⃗ = OK⃗ : K est le quatrième sommet du parallélogramme construit sur OA et OC, de diagonale [OK] ✓. Le piège courant : O serait le milieu de [AC] si z_A + z_C = 0, ce qui n'est pas la relation donnée ; une somme vectorielle ne dit rien sur l'égalité OA = OC ni sur un angle droit (losange et rectangle sont des cas particuliers à justifier à part).",
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé direct, I est le point d'affixe ((1 + √3)/2)(1 + i). Pour un complexe z non nul et différent de 2, on note M le point d'affixe z et N le point d'affixe z²/2. Quelle équation en z traduit que I est le milieu de [MN] ?",
+      "prompt": "Dans un repère orthonormé direct, A et B ont pour affixes z_A = √3 + i et z_B = z_A²/2, et I est le milieu de [AB], d'affixe z_I. Pour un complexe z non nul et différent de 2, on note M le point d'affixe z et N le point d'affixe z²/2. Quelle égalité traduit que I est aussi le milieu de [MN] et conduit à z² + 2z − 2(1 + √3)(1 + i) = 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "z² + 2z − (1 + √3)(1 + i) = 0"
+          "text": "z + z²/2 = z_I"
         },
         {
           "id": "b",
-          "text": "z² + 2z − 2(1 + √3)(1 + i) = 0"
+          "text": "z + z²/2 = 2z_I"
         },
         {
           "id": "c",
-          "text": "z² − 2z − 2(1 + √3)(1 + i) = 0"
+          "text": "z²/2 − z = 2z_I"
         },
         {
           "id": "d",
-          "text": "z² + 2z − 4(1 + √3)(1 + i) = 0"
+          "text": "z²/2 − z = z_I"
         }
       ],
       "correctOption": "b",
-      "explanation": "I est le milieu de [MN] si et seulement si z_M + z_N = 2z_I, soit z + z²/2 = (1 + √3)(1 + i). En multipliant par 2 : z² + 2z = 2(1 + √3)(1 + i), c'est-à-dire z² + 2z − 2(1 + √3)(1 + i) = 0 ✓. Le piège courant : oublier le facteur 2 de 2z_I (utiliser z_I au lieu de 2z_I) donne (1 + √3)(1 + i) seul ; changer le signe de z dans la somme donne −2z ; multiplier deux fois par 2 donne le coefficient 4.",
+      "explanation": "I est le milieu de [MN] si et seulement si z_M + z_N = 2z_I, avec 2z_I = z_A + z_B = √3 + i + 1 + i√3 = (1 + √3)(1 + i), soit z + z²/2 = (1 + √3)(1 + i). En multipliant par 2 : z² + 2z = 2(1 + √3)(1 + i), c'est-à-dire z² + 2z − 2(1 + √3)(1 + i) = 0 ✓. Le piège courant : oublier le facteur 2 de 2z_I (utiliser z_I au lieu de 2z_I) donne z² + 2z − (1 + √3)(1 + i) = 0 ; écrire z²/2 − z calcule l'affixe de MN⃗, une différence, et non la somme z_M + z_N.",
       "difficulty": 3
     },
     {

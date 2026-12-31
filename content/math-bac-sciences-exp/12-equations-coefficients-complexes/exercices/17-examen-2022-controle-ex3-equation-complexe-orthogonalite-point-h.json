@@ -7,27 +7,27 @@
   "displayOrder": 17,
   "questions": [
     {
-      "prompt": "Dans ℂ, on considère le polynôme P(z) = z² − 2(1 + i)e^(iπ/6) z + 4i e^(iπ/3). Lequel de ces nombres est solution de l'équation P(z) = 0 ?",
+      "prompt": "Dans ℂ, on considère le polynôme P(z) = z² − 2(1 + i)e^(iπ/6) z + 4i e^(iπ/3). Quel calcul établit que 2e^(iπ/6) est solution de l'équation P(z) = 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "2e^(iπ/3)"
+          "text": "4e^(iπ/3) − 4(1 + i)e^(iπ/6) + 4i e^(iπ/3) = 0"
         },
         {
           "id": "b",
-          "text": "2e^(−iπ/6)"
+          "text": "2e^(iπ/3) − 4(1 + i)e^(iπ/3) + 4i e^(iπ/3) = 0"
         },
         {
           "id": "c",
-          "text": "(1 + i)e^(iπ/6)"
+          "text": "4e^(iπ/3) + 4(1 + i)e^(iπ/3) + 4i e^(iπ/3) = 0"
         },
         {
           "id": "d",
-          "text": "2e^(iπ/6)"
+          "text": "4e^(iπ/3) − 4(1 + i)e^(iπ/3) + 4i e^(iπ/3) = 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "Pour z = 2e^(iπ/6) : z² = 4e^(iπ/3) et 2(1 + i)e^(iπ/6) × 2e^(iπ/6) = 4(1 + i)e^(iπ/3). Donc P(z) = e^(iπ/3)(4 − 4(1 + i) + 4i) = e^(iπ/3)(4 − 4 − 4i + 4i) = 0 ✓. Les trois autres nombres n'annulent pas P (le calcul direct donne une valeur non nulle). Le piège courant : mélanger le module de z (2) avec l'argument de z² (π/3) donne 2e^(iπ/3), qui n'est pas solution ; prendre le conjugué 2e^(−iπ/6), alors que les coefficients de P ne sont pas réels, donne un nombre qui n'est pas solution ; (1 + i)e^(iπ/6) est la moitié de la somme des solutions, non une solution.",
+      "explanation": "On remplace z par 2e^(iπ/6) : z² = 4e^(iπ/3) et 2(1 + i)e^(iπ/6) × 2e^(iπ/6) = 4(1 + i)e^(iπ/3). Donc P(z) = (4 − 4 − 4i + 4i)e^(iπ/3) = 0 ✓. Le piège courant : dans e^(iπ/6) × e^(iπ/6), les arguments s'ajoutent et donnent e^(iπ/3), non e^(iπ/6) ; dans z², le module est élevé au carré (4, non 2) ; et le terme du milieu porte un signe −.",
       "difficulty": 2
     },
     {

@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour tout x > 0, on pose u(x) = x − 1 − 4 ln x. Quelle est l'expression de e^(u(x)) ?",
+      "prompt": "Pour tout x > 0, on pose u(x) = x − 1 − 4 ln x. Quel argument établit que e^(u(x)) = e^(x−1)/x⁴ ?",
       "options": [
         {
           "id": "a",
-          "text": "e^(u(x)) = x⁴e^(x−1)"
+          "text": "e^(−4 ln x) = −x⁴, terme que l'on ajoute à e^(x−1)"
         },
         {
           "id": "b",
-          "text": "e^(u(x)) = e^(x−1) − 4x"
+          "text": "e^(−4 ln x) = −4x, facteur qui multiplie e^(x−1)"
         },
         {
           "id": "c",
-          "text": "e^(u(x)) = e^(x−1)/x⁴"
+          "text": "e^(−4 ln x) = x⁻⁴, facteur qui multiplie e^(x−1)"
         },
         {
           "id": "d",
-          "text": "e^(u(x)) = e^(x−1)/(4x)"
+          "text": "e^(−4 ln x) = x⁻⁴, terme que l'on ajoute à e^(x−1)"
         }
       ],
       "correctOption": "c",
-      "explanation": "e^(u(x)) = e^(x − 1 − 4 ln x) = e^(x−1) × e^(−4 ln x) = e^(x−1) × (e^(ln x))^(−4) = e^(x−1) × x⁻⁴ = e^(x−1)/x⁴ ✓. Ainsi f(x) = e^(x−1)/x⁴ − (x − 1) + 4 ln x = e^(u(x)) − u(x). Le signe de l'exposant −4 ln x donne x⁻⁴, non x⁴ ; e^(a − b) est un quotient, non une différence ; et e^(−4 ln x) = x⁻⁴, non (4x)⁻¹.",
+      "explanation": "e^(u(x)) = e^(x − 1 − 4 ln x) = e^(x−1) × e^(−4 ln x) = e^(x−1) × (e^(ln x))^(−4) = e^(x−1) × x⁻⁴ = e^(x−1)/x⁴ ✓. L'exponentielle d'une somme est un produit, non une somme : e^(−4 ln x) est un facteur. Et e^(−4 ln x) = (e^(ln x))^(−4) = x⁻⁴ : le coefficient −4 devient un exposant, il ne multiplie pas x et ne donne pas −x⁴, une exponentielle étant toujours positive.",
       "difficulty": 2
     },
     {
@@ -207,11 +207,11 @@
         },
         {
           "id": "b",
-          "text": "f décroît sur ]0 ; 1], croît sur [1 ; 4], décroît sur [4 ; α], croît sur [α ; +∞[ ; f(1) = f(α) = 0"
+          "text": "f croît sur ]0 ; 1], décroît sur [1 ; 4], croît sur [4 ; α], décroît sur [α ; +∞[ ; f(1) = f(α) = 0"
         },
         {
           "id": "c",
-          "text": "f décroît sur ]0 ; 1], croît sur [1 ; 4], décroît sur [4 ; α], croît sur [α ; +∞[ ; f(1) = f(α) = e"
+          "text": "f décroît sur ]0 ; 1], croît sur [1 ; 4], décroît sur [4 ; α], croît sur [α ; +∞[ ; f(1) = f(α) = 0"
         },
         {
           "id": "d",
@@ -219,7 +219,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "f′ > 0 exactement sur ]1 ; 4[ ∪ ]α ; +∞[ : f décroît sur ]0 ; 1], croît sur [1 ; 4], décroît sur [4 ; α] puis croît. Comme u(1) = u(α) = 0, f(1) = f(α) = e⁰ − 0 = 1 : ce sont deux minimums locaux, et f(4) = e^(3 − 8 ln 2) + 8 ln 2 − 3 est un maximum local ✓. Un tableau inversé lit le signe de f′ à l'envers ; f(1) = 0 utilise e⁰ = 0, et f(1) = e prend e¹ pour e⁰.",
+      "explanation": "f′ > 0 exactement sur ]1 ; 4[ ∪ ]α ; +∞[ : f décroît sur ]0 ; 1], croît sur [1 ; 4], décroît sur [4 ; α] puis croît. Comme u(1) = u(α) = 0, f(1) = f(α) = e⁰ − 0 = 1 : ce sont deux minimums locaux, et f(4) = e^(3 − 8 ln 2) + 8 ln 2 − 3 est un maximum local ✓. Un tableau inversé lit le signe de f′ à l'envers ; f(1) = 0 utilise e⁰ = 0 au lieu de e⁰ = 1.",
       "difficulty": 3
     },
     {
@@ -295,27 +295,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit u(x) = x − 1 − 4 ln x. Quelle est la valeur de l'aire 𝒜′ = −∫ de 3 à 5 de u(x) dx ?",
+      "prompt": "Soit u(x) = x − 1 − 4 ln x. Quelle primitive G de u sur ]0 ; +∞[ permet d'établir que 𝒜′ = G(3) − G(5) = 20 ln 5 − 12 ln 3 − 14 ?",
       "options": [
         {
           "id": "a",
-          "text": "20 ln 5 − 12 ln 3 − 14"
+          "text": "G(x) = x²/2 + 3x − 4x ln x"
         },
         {
           "id": "b",
-          "text": "14 − 20 ln 5 + 12 ln 3"
+          "text": "G(x) = x²/2 − x − 4x ln x"
         },
         {
           "id": "c",
-          "text": "20 ln 5 − 12 ln 3 − 6"
+          "text": "G(x) = x²/2 − 5x − 4x ln x"
         },
         {
           "id": "d",
-          "text": "20 ln 5 − 12 ln 3 + 2"
+          "text": "G(x) = x²/2 − x − 4/x"
         }
       ],
       "correctOption": "a",
-      "explanation": "Une primitive de u est G(x) = x²/2 − x − 4(x ln x − x) = x²/2 + 3x − 4x ln x (car (x ln x − x)′ = ln x). Alors G(5) = 27,5 − 20 ln 5 et G(3) = 13,5 − 12 ln 3, donc ∫ u = 14 − 20 ln 5 + 12 ln 3 et 𝒜′ = −∫ u = 20 ln 5 − 12 ln 3 − 14 ≈ 5,005 ✓. Oublier le signe moins donne l'intégrale négative 14 − 20 ln 5 + 12 ln 3 ; une primitive de ln x prise égale à x ln x donne … − 6 ; une primitive prise égale à x ln x + x donne … + 2.",
+      "explanation": "Une primitive de ln x est x ln x − x, donc une primitive de u est G(x) = x²/2 − x − 4(x ln x − x) = x²/2 + 3x − 4x ln x. Alors G(3) = 13,5 − 12 ln 3 et G(5) = 27,5 − 20 ln 5, donc 𝒜′ = G(3) − G(5) = 20 ln 5 − 12 ln 3 − 14 ≈ 5,005 ✓. Prendre x ln x pour primitive de ln x donne x²/2 − x − 4x ln x ; prendre x ln x + x donne x²/2 − 5x − 4x ln x ; et 1/x est la dérivée de ln x, non une primitive.",
       "difficulty": 3
     },
     {
@@ -347,7 +347,7 @@
       "options": [
         {
           "id": "a",
-          "text": "f est décroissante sur [4 ; 5], donc f(x) ≤ f(4) sur tout [3 ; 5] ; on intègre sur une longueur 2"
+          "text": "f est croissante sur tout [3 ; 5], donc f(x) ≤ f(4) sur [3 ; 5] ; on intègre sur une longueur 2"
         },
         {
           "id": "b",
@@ -363,7 +363,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Sur [3 ; 5], f croît jusqu'en 4 puis décroît : f(4) est le maximum de f sur cet intervalle, donc 0 < f(x) ≤ f(4). En intégrant sur [3 ; 5], de longueur 2, 𝒜 = ∫ f ≤ 2f(4) ✓. Connaître la monotonie sur [4 ; 5] seulement ne suffit pas pour [3 ; 4] ; un minimum donnerait une minoration, 𝒜 ≥ 2f(4) ; et aucune égalité ne lie f(4) à f(3) + f(5).",
+      "explanation": "Sur [3 ; 5], f croît jusqu'en 4 puis décroît : f(4) est le maximum de f sur cet intervalle, donc 0 < f(x) ≤ f(4). En intégrant sur [3 ; 5], de longueur 2, 𝒜 = ∫ f ≤ 2f(4) ✓. Si f était croissante sur tout [3 ; 5], son maximum serait f(5), non f(4) ; un minimum donnerait une minoration, 𝒜 ≥ 2f(4) ; et aucune égalité ne lie f(4) à f(3) + f(5).",
       "difficulty": 3
     },
     {

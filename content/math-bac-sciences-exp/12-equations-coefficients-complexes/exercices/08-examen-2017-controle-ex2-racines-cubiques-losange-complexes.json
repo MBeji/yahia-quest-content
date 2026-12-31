@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé direct, A, D, B et C ont pour affixes z_A = −i√2, z_D = 2i√2, z_B = √6/2 + i√2/2 et z_C = −√6/2 + i√2/2. Que vaut (z_C − z_B)/(z_D − z_A) ?",
+      "prompt": "Dans un repère orthonormé direct, A, D, B et C ont pour affixes z_A = −i√2, z_D = 2i√2, z_B = √2e^(iπ/6) et z_C = √2e^(i5π/6). Que vaut (z_C − z_B)/(z_D − z_A) ?",
       "options": [
         {
           "id": "a",
@@ -99,11 +99,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On a z_C − z_B = −√6 et z_D − z_A = 3i√2. Le quotient est −√6/(3i√2) = −√3/(3i) = i√3/3 (car 1/i = −i) ✓. Ce quotient est un imaginaire pur, ce qui exprime que les droites (BC) et (AD) sont perpendiculaires. Le piège courant : oublier le i du dénominateur donne le réel √3/3 (qui signifierait colinéaires) ; mal traiter 1/i = −i inverse le signe ; renverser le quotient donne −i√3.",
+      "explanation": "On a z_B = √6/2 + i√2/2 et z_C = −√6/2 + i√2/2. Donc z_C − z_B = −√6 et z_D − z_A = 3i√2. Le quotient est −√6/(3i√2) = −√3/(3i) = i√3/3 (car 1/i = −i) ✓. Ce quotient est un imaginaire pur, ce qui exprime que les droites (BC) et (AD) sont perpendiculaires. Le piège courant : oublier le i du dénominateur donne le réel √3/3 (qui signifierait colinéaires) ; mal traiter 1/i = −i inverse le signe ; renverser le quotient donne −i√3.",
       "difficulty": 3
     },
     {
-      "prompt": "Dans un repère orthonormé direct, les points A, B, D et C ont pour affixes z_A = −i√2, z_B = √6/2 + i√2/2, z_D = 2i√2 et z_C = −√6/2 + i√2/2. Quelle propriété suffit à prouver que le quadrilatère ABDC est un losange ?",
+      "prompt": "Dans un repère orthonormé direct, les points A, B, D et C ont pour affixes z_A = −i√2, z_B = √2e^(iπ/6), z_D = 2i√2 et z_C = √2e^(i5π/6). Quelle propriété suffit à prouver que le quadrilatère ABDC est un losange ?",
       "options": [
         {
           "id": "a",
@@ -175,7 +175,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit α un nombre complexe non nul. Le quadrilatère MNQP est un losange si et seulement si α³ + 2α = 0. Quelles sont les valeurs de α pour lesquelles c'est le cas ?",
+      "prompt": "Soit α un nombre complexe non nul, M, N, P les points d'affixes α, αe^(i2π/3) et αe^(−i2π/3), et Q le point d'affixe α³. Pour quelles valeurs de α le quadrilatère MNQP est-il un losange ?",
       "options": [
         {
           "id": "a",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On factorise : α³ + 2α = α(α² + 2) = 0, et comme α ≠ 0, cela équivaut à α² = −2. Or (i√2)² = −2 et (−i√2)² = −2, donc α = i√2 ou α = −i√2 ✓. Contrôle : (i√2)³ + 2i√2 = −2i√2 + 2i√2 = 0. Le piège courant : oublier le signe et résoudre α² = 2 donne ±√2 ; écrire α² = −8 donne ±i√8 ; diviser mal par α et ne garder que −2 confond α et α².",
+      "explanation": "Le triangle MNP est équilatéral, donc MN = MP et MNQP est un losange si et seulement si c'est un parallélogramme, c'est-à-dire si [MQ] et [NP] ont le même milieu : α + α³ = αe^(i2π/3) + αe^(−i2π/3) = −α, soit α³ + 2α = 0. On factorise : α³ + 2α = α(α² + 2) = 0, et comme α ≠ 0, cela équivaut à α² = −2. Or (i√2)² = −2 et (−i√2)² = −2, donc α = i√2 ou α = −i√2 ✓. Contrôle : (i√2)³ + 2i√2 = −2i√2 + 2i√2 = 0. Le piège courant : oublier le signe et résoudre α² = 2 donne ±√2 ; écrire α² = −8 donne ±i√8 ; diviser mal par α et ne garder que −2 confond α et α².",
       "difficulty": 3
     }
   ]

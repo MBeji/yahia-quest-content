@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "p₃ = 21/500"
+          "text": "p₃ = 63/1000"
         },
         {
           "id": "c",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "A₃ : les deux premiers microscopes sont défectueux, puis le troisième est bon. Les probabilités se multiplient avec des effectifs qui diminuent : p₃ = (3/10) × (2/9) × (7/8) = 42/720 = 7/120 ✓. Des dénominateurs restés à 10 (21/500) ou un dernier facteur 7/10 (7/150) oublient que les microscopes écartés ne reviennent pas ; 1/15 = (3/10)(2/9) oublie le troisième microscope.",
+      "explanation": "A₃ : les deux premiers microscopes sont défectueux, puis le troisième est bon. Les probabilités se multiplient avec des effectifs qui diminuent : p₃ = (3/10) × (2/9) × (7/8) = 42/720 = 7/120 ✓. Des dénominateurs restés à 10 (63/1000) ou un dernier facteur 7/10 (7/150) oublient que les microscopes écartés ne reviennent pas ; 1/15 = (3/10)(2/9) oublie le troisième microscope.",
       "difficulty": 2
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le laboratoire d'un lycée possède 10 microscopes dont 3 sont défectueux. Le laborantin choisit un microscope au hasard et le teste ; s'il est défectueux, il le met à part et en choisit un autre parmi ceux qui restent, jusqu'à obtenir un microscope non défectueux. On note Aₙ l'événement « le premier microscope non défectueux est obtenu au n-ième choix », de probabilité pₙ.\nOn a p(X = 1) = 7/10, p(X = 2) = 7/30, p(X = 3) = 7/120, p(X = 4) = 1/120. Quelle est l'espérance E(X) ?",
+      "prompt": "Le laboratoire d'un lycée possède 10 microscopes dont 3 sont défectueux. Le laborantin choisit un microscope au hasard et le teste ; s'il est défectueux, il le met à part et en choisit un autre parmi ceux qui restent, jusqu'à obtenir un microscope non défectueux. On note Aₙ l'événement « le premier microscope non défectueux est obtenu au n-ième choix », de probabilité pₙ.\nSoit X le rang du premier microscope non défectueux. Quelle est l'espérance E(X) ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "E(X) = Σ k·p(X = k) = 1 × 7/10 + 2 × 7/30 + 3 × 7/120 + 4 × 1/120 = 84/120 + 56/120 + 21/120 + 4/120 = 165/120 = 11/8 ✓. Oublier le facteur k donne la somme des probabilités, 1 ; la moyenne simple des valeurs 1, 2, 3, 4 donne 5/2 ; et 7/10 est la seule probabilité p(X = 1).",
+      "explanation": "La loi de X est p(X = 1) = 7/10, p(X = 2) = 7/30, p(X = 3) = 7/120 et p(X = 4) = 1/120. E(X) = Σ k·p(X = k) = 1 × 7/10 + 2 × 7/30 + 3 × 7/120 + 4 × 1/120 = 84/120 + 56/120 + 21/120 + 4/120 = 165/120 = 11/8 ✓. Oublier le facteur k donne la somme des probabilités, 1 ; la moyenne simple des valeurs 1, 2, 3, 4 donne 5/2 ; et 7/10 est la seule probabilité p(X = 1).",
       "difficulty": 2
     },
     {
@@ -151,23 +151,23 @@
       "difficulty": 2
     },
     {
-      "prompt": "La durée de vie Y d'un microscope suit une loi exponentielle de paramètre λ et p(Y ≥ 5) = 0,7. Quelle est la valeur de λ, à 10⁻³ près ?",
+      "prompt": "La durée de vie Y d'un microscope suit une loi exponentielle de paramètre λ et p(Y ≥ 5) = 0,7. Quel calcul donne λ, dont une valeur approchée à 10⁻³ près est 0,071 ?",
       "options": [
         {
           "id": "a",
-          "text": "λ = ln(0,7)/5 ≈ −0,071"
+          "text": "e^(−5λ) = 0,7, donc λ = ln(0,7)/5"
         },
         {
           "id": "b",
-          "text": "λ = −ln(0,3)/5 ≈ 0,241"
+          "text": "1 − e^(−5λ) = 0,7, donc λ = −ln(0,3)/5"
         },
         {
           "id": "c",
-          "text": "λ = 0,7/5 = 0,14"
+          "text": "5λ = 0,7, donc λ = 0,7/5"
         },
         {
           "id": "d",
-          "text": "λ = −ln(0,7)/5 ≈ 0,071"
+          "text": "e^(−5λ) = 0,7, donc λ = −ln(0,7)/5"
         }
       ],
       "correctOption": "d",

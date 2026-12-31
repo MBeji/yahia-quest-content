@@ -127,51 +127,51 @@
       "difficulty": 3
     },
     {
-      "prompt": "On considère les intégrales A = ∫ de 2 à 3 de t eᵗ dt et B = ∫ de 2 à 3 de eᵗ ln(1 + e²ᵗ) dt.\nOn donne e² ≈ 7,3891, e³ ≈ 20,0855, e⁻² ≈ 0,1353 et e⁻³ ≈ 0,0498, et A = 2e³ − e². Quelles sont les valeurs approchées de 2A et de 2A + e⁻² − e⁻³ ?",
+      "prompt": "On considère les intégrales A = ∫ de 2 à 3 de t eᵗ dt et B = ∫ de 2 à 3 de eᵗ ln(1 + e²ᵗ) dt.\nOn donne e² ≈ 7,3891, e³ ≈ 20,0855, e⁻² ≈ 0,1353 et e⁻³ ≈ 0,0498. Quelles sont les valeurs approchées de A et de e⁻² − e⁻³ ?",
       "options": [
         {
           "id": "a",
-          "text": "2A ≈ 65,564 et 2A + e⁻² − e⁻³ ≈ 65,649"
+          "text": "A ≈ 32,782 et e⁻² − e⁻³ ≈ 0,0855"
         },
         {
           "id": "b",
-          "text": "2A ≈ 32,782 et 2A + e⁻² − e⁻³ ≈ 32,867"
+          "text": "A ≈ 32,782 et e⁻² − e⁻³ ≈ 0,1851"
         },
         {
           "id": "c",
-          "text": "2A ≈ 65,564 et 2A + e⁻² − e⁻³ ≈ 65,478"
+          "text": "A ≈ 12,696 et e⁻² − e⁻³ ≈ 0,0855"
         },
         {
           "id": "d",
-          "text": "2A ≈ 72,953 et 2A + e⁻² − e⁻³ ≈ 73,039"
+          "text": "A ≈ 12,696 et e⁻² − e⁻³ ≈ 0,1851"
         }
       ],
       "correctOption": "a",
-      "explanation": "A = 2e³ − e² ≈ 40,171 − 7,389 = 32,782 et 2A = 4e³ − 2e² ≈ 80,342 − 14,778 = 65,564. De plus e⁻² − e⁻³ ≈ 0,1353 − 0,0498 = 0,0855, donc 2A + e⁻² − e⁻³ ≈ 65,649 ✓. Oublier le facteur 2 donne 32,782 ; soustraire e⁻² − e⁻³ au lieu de l'ajouter donne 65,478 ; et 4e³ − e² (oubli du 2 devant e²) donne 72,953.",
+      "explanation": "Une intégration par parties donne A = 2e³ − e² ≈ 40,171 − 7,389 = 32,782. De plus e⁻² − e⁻³ ≈ 0,1353 − 0,0498 = 0,0855 ✓. Ces deux valeurs donnent ensuite 2A ≈ 65,564 et 2A + e⁻² − e⁻³ ≈ 65,649. Oublier le facteur 2 devant e³ donne e³ − e² ≈ 12,696 ; ajouter e⁻³ au lieu de le retrancher donne 0,1851.",
       "difficulty": 3
     },
     {
-      "prompt": "On considère les intégrales A = ∫ de 2 à 3 de t eᵗ dt et B = ∫ de 2 à 3 de eᵗ ln(1 + e²ᵗ) dt.\nOn a 2A ≤ B ≤ 2A + e⁻² − e⁻³. Quel raisonnement établit que 65,56 < B < 65,65 ?",
+      "prompt": "On considère les intégrales A = ∫ de 2 à 3 de t eᵗ dt et B = ∫ de 2 à 3 de eᵗ ln(1 + e²ᵗ) dt.\nOn pose m = 2A et M = 2A + e⁻² − e⁻³, et l'on a m ≤ B ≤ M. Quel raisonnement établit que 65,56 < B < 65,65 ?",
       "options": [
         {
           "id": "a",
-          "text": "B ≥ 2A ≈ 65,564 et B ≤ 2A + 1 ≈ 66,564, d'où 65,56 < B < 65,65"
+          "text": "B ≥ m > 65,56 d'une part, B ≤ m + 1 < 65,65 d'autre part"
         },
         {
           "id": "b",
-          "text": "2A ≈ 65,56 et 2A + e⁻² − e⁻³ ≈ 65,65 à 10⁻² près, donc B est compris entre ces deux valeurs"
+          "text": "m et M valent 65,56 et 65,65 à 10⁻² près, donc B est entre ces valeurs"
         },
         {
           "id": "c",
-          "text": "B ≥ 2A + e⁻² − e⁻³ ≈ 65,649 > 65,56 d'une part ; B ≤ 2A ≈ 65,564 < 65,65 d'autre part"
+          "text": "B ≥ M > 65,56 d'une part, B ≤ m < 65,65 d'autre part"
         },
         {
           "id": "d",
-          "text": "B ≥ 2A ≈ 65,564 > 65,56 d'une part, B ≤ 2A + e⁻² − e⁻³ ≈ 65,649 < 65,65 d'autre part"
+          "text": "B ≥ m > 65,56 d'une part, B ≤ M < 65,65 d'autre part"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le minorant 2A ≈ 65,564 est supérieur à 65,56, donc B ≥ 2A > 65,56. Le majorant 2A + e⁻² − e⁻³ ≈ 65,649 est inférieur à 65,65, donc B ≤ 65,649 < 65,65. Ainsi 65,56 < B < 65,65 ✓. Majorer B par 2A + 1 ≈ 66,564 ne donne pas B < 65,65 ; des valeurs arrondies à 10⁻² près ne sont pas des inégalités strictes ; et il faut B ≥ 2A et B ≤ 2A + e⁻² − e⁻³, non l'inverse.",
+      "explanation": "Le calcul donne m = 2A ≈ 65,564 et M = 2A + e⁻² − e⁻³ ≈ 65,649. Le minorant m est supérieur à 65,56, donc B ≥ m > 65,56 ; le majorant M est inférieur à 65,65, donc B ≤ M < 65,65. Ainsi 65,56 < B < 65,65 ✓. Majorer B par m + 1 ≈ 66,564 ne donne pas B < 65,65 ; des valeurs arrondies à 10⁻² près ne donnent pas des inégalités strictes ; et l'on a B ≥ m et B ≤ M, non l'inverse.",
       "difficulty": 3
     }
   ]
