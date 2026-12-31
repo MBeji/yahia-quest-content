@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "f(x) = 2x·e^(1−x) a pour dérivée f′(x) = 2(1 − x)e^(1−x).\nPourquoi le point d'abscisse 2 est-il un point d'inflexion de la courbe ?",
+      "prompt": "f(x) = 2x·e^(1−x) est définie sur ℝ.\nPourquoi le point d'abscisse 2 est-il un point d'inflexion de la courbe ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "f″(x) = 2(x − 2)e^(1−x), qui passe de négative à positive en 2 : la concavité change ✓. En 2, f′ atteint un minimum. Le changement de signe de f′, qui donne un extremum, se produit en 1.",
+      "explanation": "f′(x) = 2(1 − x)e^(1−x), puis f″(x) = 2(x − 2)e^(1−x), qui passe de négative à positive en 2 : la concavité change ✓. En 2, f′ atteint un minimum. Le changement de signe de f′, qui donne un extremum, se produit en 1.",
       "difficulty": 2
     },
     {
@@ -79,7 +79,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "f(x) = 2x·e^(1−x) est positive sur [0 ; 1], et ∫₀¹ x·e^(1−x) dx = e − 2.\nQuelle est, en u.a, l'aire du domaine limité par la courbe de f, les deux axes du repère et la droite x = 1 ?",
+      "prompt": "f(x) = 2x·e^(1−x) est positive sur [0 ; 1].\nQuelle est, en u.a, l'aire du domaine limité par la courbe de f, les deux axes du repère et la droite x = 1 ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "f ≥ 0, donc l'aire est ∫₀¹ f = 2∫₀¹ x·e^(1−x) dx = 2(e − 2) = 2e − 4 ✓. La valeur e − 2 oublie le facteur 2 ; 2e − 2 ne garde que 2∫₀¹ e^(1−x) dx sans le crochet.",
+      "explanation": "Par parties, ∫₀¹ x·e^(1−x) dx = [−x·e^(1−x)]₀¹ + ∫₀¹ e^(1−x) dx = −1 + (e − 1) = e − 2. Comme f ≥ 0, l'aire est ∫₀¹ f = 2(e − 2) = 2e − 4 ✓. La valeur e − 2 oublie le facteur 2 ; 2e − 2 ne garde que 2∫₀¹ e^(1−x) dx sans le crochet.",
       "difficulty": 3
     }
   ]

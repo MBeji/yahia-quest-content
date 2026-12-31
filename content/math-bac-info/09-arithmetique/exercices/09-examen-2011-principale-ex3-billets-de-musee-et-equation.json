@@ -7,27 +7,27 @@
   "displayOrder": 9,
   "questions": [
     {
-      "prompt": "Soit (x ; y) un couple d'entiers vérifiant :\n8x + 5y = 100\nLequel de ces entiers peut être la valeur de x ?",
+      "prompt": "Soit (x ; y) un couple d'entiers vérifiant :\n8x + 5y = 100\nQuelle justification donne directement, par le lemme de Gauss, que 5 divise x ?",
       "options": [
         {
           "id": "a",
-          "text": "−15"
+          "text": "5 divise 8x = 5(20 − y), et 5 ∧ 8 = 1"
         },
         {
           "id": "b",
-          "text": "−8"
+          "text": "5 divise 8x = 5(20 − y), et 5 ∧ 20 = 5"
         },
         {
           "id": "c",
-          "text": "6"
+          "text": "8 divise 8x = 5(20 − y), et 8 ∧ 5 = 1"
         },
         {
           "id": "d",
-          "text": "−12"
+          "text": "4 divise 5y = 4(25 − 2x), et 4 ∧ 5 = 1"
         }
       ],
       "correctOption": "a",
-      "explanation": "On isole 8x = 100 − 5y = 5(20 − y) : 5 divise 8x. Comme 5 ∧ 8 = 1, le lemme de Gauss donne 5 | x. Seul −15 est multiple de 5, et il convient : y = 44 et −120 + 220 = 100 ✓.",
+      "explanation": "On isole 8x = 100 − 5y = 5(20 − y) : 5 divise le produit 8x. Comme 5 est premier avec le facteur 8, le lemme de Gauss donne 5 | x ✓. Le PGCD à vérifier est celui de 5 et du facteur que l'on écarte, 8, et non celui de 5 et de 20. Partir de « 8 divise 5(20 − y) » donne 8 | 20 − y, et partir de « 4 divise 5y » donne 4 | y : ces deux conclusions portent sur y.",
       "difficulty": 2
     },
     {

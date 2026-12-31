@@ -1,0 +1,150 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On définit u₀ = 2 et uₙ₊₁ = 4uₙ − 3. Remets dans l'ordre la rédaction qui prouve que uₙ et uₙ₊₁ sont premiers entre eux pour tout n.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour décider entre ces deux valeurs, on calcule modulo 3 : uₙ₊₁ = 4uₙ − 3 ≡ uₙ [3]."
+        },
+        {
+          "id": "b",
+          "text": "Soit d = PGCD(uₙ, uₙ₊₁) : d divise 4uₙ − uₙ₊₁ = 3."
+        },
+        {
+          "id": "c",
+          "text": "Tous les termes ont donc le même reste que u₀ = 2 dans la division par 3."
+        },
+        {
+          "id": "d",
+          "text": "Les diviseurs positifs de 3 donnent d = 1 ou d = 3."
+        },
+        {
+          "id": "e",
+          "text": "Ce reste n'est pas nul : 3 ne divise pas uₙ, donc d = 1."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "On trouve d'abord un nombre fixe que d divise, puis la liste des valeurs possibles. On étudie ensuite les termes modulo 3 : le reste est toujours 2, ce qui écarte d = 3. Contrôle : u₀ = 2, u₁ = 5 et u₂ = 17.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "(uₙ) est une suite à termes strictement positifs et, pour tout n ∈ ℕ, uₙ₊₁ ≤ uₙ/2. On ne sait rien d'autre. Quelles conclusions une copie peut-elle justifier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La suite (uₙ) est décroissante"
+        },
+        {
+          "id": "b",
+          "text": "La suite (uₙ) est géométrique de raison 1/2"
+        },
+        {
+          "id": "c",
+          "text": "Pour tout n, uₙ ≤ u₀/2ⁿ"
+        },
+        {
+          "id": "d",
+          "text": "La limite de (uₙ) est 1/2"
+        },
+        {
+          "id": "e",
+          "text": "La suite (uₙ) converge vers 0"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "uₙ/2 < uₙ car uₙ > 0, donc la suite est décroissante. Une récurrence donne uₙ ≤ u₀/2ⁿ. Alors 0 < uₙ ≤ u₀/2ⁿ, et les deux bornes tendent vers 0 : la limite est 0. La suite uₙ = 1/3ⁿ vérifie l'hypothèse sans être géométrique de raison 1/2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie cherche l'aire entre la courbe de f(x) = x + 1 + 2x/(x² + 1), la droite y = x + 1 et les droites x = −1 et x = 1. Elle écrit : « 𝒜 = ∫₋₁¹ 2x/(x² + 1) dx = [ln(x² + 1)]₋₁¹ = ln 2 − ln 2 = 0 u.a ». Une aire nulle est impossible ici. Quelle est la bonne valeur de 𝒜, en u.a, arrondie au centième ?",
+      "answerKey": {
+        "value": 1.39,
+        "tolerance": 0.005
+      },
+      "explanation": "f(x) − (x + 1) = 2x/(x² + 1) est négatif sur [−1 ; 0] et positif sur [0 ; 1] : il faut couper en 0. Sur [0 ; 1], l'aire est ln 2 − ln 1 = ln 2. Sur [−1 ; 0], elle est l'opposé de l'intégrale : −(ln 1 − ln 2) = ln 2. Donc 𝒜 = 2 ln 2 ≈ 1,39 u.a.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A et B ont pour affixes 1 + 2i et 3 + i ; M a pour affixe un réel x. Une copie écrit : « conj(z_B − z_A) (z_M − z_A) = (2 + i)(x − 1 − 2i) = 2x + i(x − 5). A, B et M sont alignés si ce nombre est imaginaire pur, donc si x = 0. » Le calcul est juste, pas la conclusion. Quelle phrase doit la remplacer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce nombre doit être réel, donc x = 0",
+          "misconceptionTag": "math.cplx.parties-echangees"
+        },
+        {
+          "id": "b",
+          "text": "Ce nombre doit être imaginaire pur, donc x = 5"
+        },
+        {
+          "id": "c",
+          "text": "Ce nombre doit être nul, donc aucun x ne convient"
+        },
+        {
+          "id": "d",
+          "text": "Ce nombre doit être réel, donc x = 5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les vecteurs AB⃗ et AM⃗ sont colinéaires si et seulement si ce produit est réel, c'est-à-dire si sa partie imaginaire x − 5 est nulle : x = 5. La valeur x = 0 donne un nombre imaginaire pur, donc un angle droit en A.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À chaque essai, indépendant des autres, un programme réussit avec la probabilité 0,3. On veut que la probabilité d'au moins une réussite en n essais soit supérieure ou égale à 0,99. Une copie écrit : « 1 − 0,7ⁿ ≥ 0,99, donc 0,7ⁿ ≤ 0,01, donc n ln 0,7 ≤ ln 0,01, donc n ≤ 12,9 ». La dernière inégalité est fausse. Quel est le plus petit entier n qui convient ?",
+      "answerKey": {
+        "value": 13
+      },
+      "explanation": "ln 0,7 est négatif : diviser par ln 0,7 change le sens de l'inégalité, donc n ≥ (ln 0,01)/(ln 0,7) ≈ 12,9. Le plus petit entier est 13. Contrôle : 1 − 0,7¹² ≈ 0,986 et 1 − 0,7¹³ ≈ 0,990.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A a pour affixe 2 + 5i ; M et N ont pour affixes x et iy, avec x et y entiers strictement positifs. Une copie cherche les triangles AMN rectangles en A :\n(1) « La partie réelle de (z_M − z_A) conj(z_N − z_A) est 29 − 2x − 5y. »\n(2) « Ce produit doit être imaginaire pur, donc 2x + 5y = 29. »\n(3) « (2 ; 5) convient et 2 ∧ 5 = 1, donc, d'après Gauss, x = 2 + 5k et y = 5 − 2k, k ∈ ℤ. »\n(4) « x > 0 et y > 0 donnent −0,4 < k < 2,5 : il y a deux triangles, pour k = 1 et k = 2. »\nQuelle correction faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne (4) : k = 0 convient aussi, il y a trois triangles"
+        },
+        {
+          "id": "b",
+          "text": "Ligne (4) : seul k = 1 convient, il y a un seul triangle"
+        },
+        {
+          "id": "c",
+          "text": "Ligne (3) : il faut écrire x = 2 + 5k et y = 5 + 2k, k ∈ ℤ"
+        },
+        {
+          "id": "d",
+          "text": "Ligne (2) : ce produit doit être réel, donc son autre partie est nulle"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les entiers k tels que −0,4 < k < 2,5 sont 0, 1 et 2. On obtient les couples (2 ; 5), (7 ; 3) et (12 ; 1), qui vérifient tous 2x + 5y = 29. Avec y = 5 + 2k, l'égalité tomberait dès k = 1 : 2 × 7 + 5 × 7 = 49.",
+      "difficulty": 3
+    }
+  ]
+}

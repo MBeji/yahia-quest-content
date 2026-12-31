@@ -101,6 +101,30 @@
       "correctOption": "b",
       "explanation": "A(α) = e²/4 + (2α − 3)e^(2α)/4. Comme α·e^(2α) tend vers 0, la seconde partie s'efface : la limite est e²/4 ✓. Une partie illimitée peut avoir une aire finie.",
       "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (x − 1)e^(2x) est définie sur ℝ et a pour dérivée f′(x) = (2x − 1)e^(2x).\nQuel est l'ensemble des valeurs prises par f sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]−∞ ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "[−√e/2 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "[−e/2 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "[−e/2 ; 0["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f décroît sur ]−∞ ; 1/2] puis croît, et f(1/2) = −(1/2)e¹ = −e/2. En −∞, f(x) = x·e^(2x) − e^(2x) → 0 ; en +∞, f(x) → +∞. L'image de ℝ est donc [−e/2 ; +∞[ ✓. Écrire −√e/2 oublie le 2 de l'exposant ; s'arrêter à 0 oublie la partie croissante.",
+      "difficulty": 3
     }
   ]
 }
