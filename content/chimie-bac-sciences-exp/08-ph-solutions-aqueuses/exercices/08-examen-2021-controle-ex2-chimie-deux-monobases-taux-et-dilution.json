@@ -1,0 +1,175 @@
+{
+  "title": "🏛️ Bac 2021 contrôle · Chimie ex. 2 ⭐⭐⭐ : deux monobases faibles, taux d'avancement et limite de dilution",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), ions de l'eau négligés. Une solution (S) contient une monobase faible B à la concentration C. Quelle équation traduit la réaction de B avec l'eau ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B + H₂O → BH⁺ + OH⁻"
+        },
+        {
+          "id": "b",
+          "text": "B + H₂O ⇄ B⁻ + H₃O⁺"
+        },
+        {
+          "id": "c",
+          "text": "B + OH⁻ ⇄ BOH⁻"
+        },
+        {
+          "id": "d",
+          "text": "B + H₂O ⇄ BH⁺ + OH⁻"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "B est une base : elle capte un ion H⁺ de l'eau.\nB + H₂O ⇄ BH⁺ + OH⁻\nLa double flèche s'impose : B est faible, la réaction est limitée.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), ions de l'eau négligés. Une solution (S) d'une monobase faible B, de concentration C, a un pH connu. Exprimer le taux d'avancement final τ_f de la réaction de B avec l'eau en fonction du pH, de C et de pKₑ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ_f = 10^(−pH)/C",
+          "misconceptionTag": "phys.ph.oh-calcule-par-10-moins-ph"
+        },
+        {
+          "id": "b",
+          "text": "τ_f = 10^(pKₑ − pH)/C"
+        },
+        {
+          "id": "c",
+          "text": "τ_f = 10^(pH − pKₑ)/C"
+        },
+        {
+          "id": "d",
+          "text": "τ_f = C·10^(pKₑ − pH)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "τ_f = x_f/x_max = [OH⁻]/C\nLe produit ionique donne [OH⁻] = 10^(pH − pKₑ).\nDonc τ_f = 10^(pH − pKₑ)/C, sans unité.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), ions de l'eau négligés. Pour une monobase faible B faiblement ionisée (couple BH⁺/B), le sujet demande de montrer que τ_f = 10^(pKₐ − pH). Quelle démonstration est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kₐ = [H₃O⁺][BH⁺]/[B], avec [B] ≈ C et [BH⁺] = τ_f·C"
+        },
+        {
+          "id": "b",
+          "text": "Kₐ = [H₃O⁺][B]/[BH⁺], avec [BH⁺] ≈ C et [B] = τ_f·C"
+        },
+        {
+          "id": "c",
+          "text": "Kₐ = [OH⁻][BH⁺]/[B], avec [B] ≈ C et [BH⁺] = τ_f·C"
+        },
+        {
+          "id": "d",
+          "text": "Kₐ = [H₃O⁺][B]/[BH⁺], avec [B] ≈ C et [BH⁺] = τ_f·C"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Kₐ est la constante de l'acide BH⁺ : Kₐ = [H₃O⁺][B]/[BH⁺].\nB faiblement ionisée : [B] ≈ C ; et [BH⁺] = τ_f·C.\nDonc Kₐ = [H₃O⁺]/τ_f, soit τ_f = [H₃O⁺]/Kₐ = 10^(pKₐ − pH).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux monobases faibles B₁ et B₂, faiblement ionisées, à 25 °C (Kₑ = 10⁻¹⁴) :\n\n| solution | pH | τ_f | pKₐ (BH⁺/B) |\n|---|---|---|---|\n| (S₁) avec B₁ | 11,10 | 1,26·10⁻² | à trouver |\n| (S₂) avec B₂ | 11,45 | à trouver | 9,9 |\n\nOn rappelle que τ_f = 10^(pKₐ − pH). Calculer le pKₐ du couple B₁H⁺/B₁, au dixième.",
+      "answerKey": {
+        "value": 9.2,
+        "tolerance": 0.05
+      },
+      "explanation": "τ_f = 10^(pKₐ − pH) donne log τ_f = pKₐ − pH.\npKₐ₁ = pH + log τ_f\npKₐ₁ = 11,10 + log(1,26·10⁻²) = 11,10 − 1,90 = 9,2",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux monobases faibles B₁ et B₂, faiblement ionisées, à 25 °C (Kₑ = 10⁻¹⁴) :\n\n| solution | pH | τ_f | pKₐ (BH⁺/B) |\n|---|---|---|---|\n| (S₁) avec B₁ | 11,10 | 1,26·10⁻² | à trouver |\n| (S₂) avec B₂ | 11,45 | à trouver | 9,9 |\n\nOn rappelle que τ_f = 10^(pKₐ − pH). Calculer τ_f dans (S₂) et l'exprimer en 10⁻² (au dixième).",
+      "answerKey": {
+        "value": 2.8,
+        "tolerance": 0.06,
+        "unit": "×10⁻²"
+      },
+      "explanation": "τ_f2 = 10^(pKₐ₂ − pH₂)\nτ_f2 = 10^(9,9 − 11,45) = 10^(−1,55)\nτ_f2 ≈ 2,8·10⁻², inférieur à 0,05 : B₂ est bien faiblement ionisée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux monobases faibles B₁ et B₂, faiblement ionisées, à 25 °C (Kₑ = 10⁻¹⁴) :\n\n| solution | pH | τ_f | pKₐ (BH⁺/B) |\n|---|---|---|---|\n| (S₁) avec B₁ | 11,10 | 1,26·10⁻² | à trouver |\n| (S₂) avec B₂ | 11,45 | à trouver | 9,9 |\n\nAprès avoir complété le tableau, quelle comparaison des forces de B₁ et B₂ est correctement justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B₁ est plus forte : B₁H⁺ est l'acide le plus fort",
+          "misconceptionTag": "phys.ab.conjuguee-meme-force"
+        },
+        {
+          "id": "b",
+          "text": "B₁ est plus forte : son couple a le plus petit pKₐ"
+        },
+        {
+          "id": "c",
+          "text": "B₂ est plus forte : son couple a le plus grand pKₐ"
+        },
+        {
+          "id": "d",
+          "text": "Forces égales : les deux solutions sont aussi concentrées"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "pKₐ₁ = 9,2 et pKₐ₂ = 9,9.\nPour une base, plus le pKₐ du couple BH⁺/B est grand, plus la base est forte.\nConclusion : B₂ est plus forte que B₁.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Deux monobases faibles B₁ et B₂, faiblement ionisées, à 25 °C (Kₑ = 10⁻¹⁴) :\n\n| solution | pH | τ_f | pKₐ (BH⁺/B) |\n|---|---|---|---|\n| (S₁) avec B₁ | 11,10 | 1,26·10⁻² | à trouver |\n| (S₂) avec B₂ | 11,45 | à trouver | 9,9 |\n\nVérifier la concentration de (S₁) : calculer C₁ en mol·L⁻¹, au centième.",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.005,
+        "unit": "mol·L⁻¹"
+      },
+      "explanation": "[OH⁻] = 10^(pH − 14) = 10^(−2,9) ≈ 1,26·10⁻³ mol·L⁻¹\nC₁ = [OH⁻]/τ_f = 1,26·10⁻³/1,26·10⁻²\nC₁ ≈ 0,10 mol·L⁻¹ ; C₂ se vérifie par la même relation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), ions de l'eau négligés. On dilue (S₂), de pH 11,45, qui contient la base B₂ (pKₐ = 9,9), en exigeant que B₂ reste faiblement ionisée (τ_f ≤ 0,05). Quel raisonnement montre que le pH′ de la solution diluée vérifie pH′ ≥ 11,20 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10^(pH′ − pKₐ) ≤ 0,05, donc pH′ ≤ pKₐ + log 0,05"
+        },
+        {
+          "id": "b",
+          "text": "La dilution abaisse le pH, donc pH′ < 11,45, soit pH′ ≥ 11,20"
+        },
+        {
+          "id": "c",
+          "text": "10^(pKₐ − pH′) ≤ 0,05, donc pH′ ≥ pKₐ + log 0,05"
+        },
+        {
+          "id": "d",
+          "text": "10^(pKₐ − pH′) ≤ 0,05, donc pH′ ≥ pKₐ − log 0,05"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "τ_f = 10^(pKₐ − pH′) ≤ 0,05\nEn prenant le logarithme : pKₐ − pH′ ≤ log 0,05.\npH′ ≥ pKₐ − log 0,05 = 9,9 + 1,30 = 11,2\nLa seule dilution (pH′ < 11,45) ne fixe aucun minimum.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), ions de l'eau négligés. On dilue une solution de la base B₂ (pKₐ du couple B₂H⁺/B₂ : 9,9). Elle reste faiblement ionisée tant que pH′ ≥ 11,20. Déterminer la concentration minimale C₂min, en 10⁻² mol·L⁻¹ (au dixième).",
+      "answerKey": {
+        "value": 3.2,
+        "tolerance": 0.1,
+        "unit": "×10⁻² mol·L⁻¹"
+      },
+      "explanation": "Au seuil, pH′ = 11,20 et τ_f = 0,05.\nC = [OH⁻]/τ_f = 10^(11,20 − 14)/0,05\nC₂min = 1,58·10⁻³/0,05 ≈ 3,2·10⁻² mol·L⁻¹\nEn dessous, B₂ n'est plus faiblement ionisée.",
+      "difficulty": 3
+    }
+  ]
+}

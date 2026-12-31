@@ -540,6 +540,8 @@ Deux explications historiques s'opposent. Pour **Lamarck**, le milieu transforme
 Les mutations sont aléatoires ; la sélection, elle, est **orientée** par le milieu. Si le milieu change, la forme avantagée peut changer : aucune forme n'est la meilleure partout.
 :::
 
+La sélection ne crée aucune variation et ne modifie pas le génome d'un individu : elle trie. Mais dans des milieux différents, elle retient des formes différentes. Les populations divergent alors, ce qui favorise la **biodiversité** : c'est le cas des pinsons, plus bas.
+
 ::: verifie À toi : des bactéries
 Dans une population de bactéries, quelques-unes résistent à un antibiotique avant tout traitement. Après des traitements répétés, presque toutes résistent. Explique.
 

@@ -31,75 +31,75 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé direct, A est le point du cercle trigonométrique d'abscisse (√5 − 1)/4 et d'ordonnée positive, d'affixe a. Que vaut a + ā ?",
+      "prompt": "Dans un repère orthonormé direct, A est le point du cercle trigonométrique d'abscisse (√5 − 1)/4 et d'ordonnée positive, d'affixe a. Quel calcul établit que a + ā = (√5 − 1)/2 ?",
       "options": [
         {
           "id": "a",
-          "text": "−(√5 − 1)/2"
+          "text": "a + ā = Re(a), avec Re(a) = (√5 − 1)/2"
         },
         {
           "id": "b",
-          "text": "(√5 − 1)/4"
+          "text": "a + ā = 2|a|, avec |a| = (√5 − 1)/4"
         },
         {
           "id": "c",
-          "text": "(√5 − 1)/2"
+          "text": "a + ā = 2Re(a), avec Re(a) = (√5 − 1)/4"
         },
         {
           "id": "d",
-          "text": "1"
+          "text": "a + ā = 2Im(a), avec Im(a) = (√5 − 1)/4"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour a = x + iy, on a a + ā = 2x : la somme d'un complexe et de son conjugué est le double de sa partie réelle. Ici x = (√5 − 1)/4, donc a + ā = (√5 − 1)/2 ✓. Le piège courant : oublier le facteur 2 donne la seule partie réelle (√5 − 1)/4 ; confondre la somme a + ā avec le produit aā = |a|² = 1 donne 1 ; le signe moins viendrait de a − ā ou d'une erreur sur la partie réelle.",
+      "explanation": "Pour a = x + iy, on a a + ā = 2x : la somme d'un complexe et de son conjugué est le double de sa partie réelle. Ici x = (√5 − 1)/4, l'abscisse de A, donc a + ā = (√5 − 1)/2 ✓. Le piège courant : oublier le facteur 2 et changer la partie réelle pour retomber sur le résultat ; confondre avec le module, qui vaut 1 car A est sur le cercle trigonométrique ; prendre la partie imaginaire, qui intervient dans a − ā = 2i Im(a).",
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé direct, A est le point du cercle trigonométrique d'abscisse (√5 − 1)/4 et d'ordonnée positive, d'affixe a. Quelle équation du second degré à coefficients réels admet pour solutions a et ā ?",
+      "prompt": "Dans un repère orthonormé direct, A est le point du cercle trigonométrique d'abscisse (√5 − 1)/4 et d'ordonnée positive, d'affixe a. Quel argument établit que a et ā sont les solutions de l'équation z² − ((√5 − 1)/2) z + 1 = 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "z² + ((√5 − 1)/2) z + 1 = 0"
+          "text": "leur somme vaut −(√5 − 1)/2 et leur produit vaut |a|² = 1"
         },
         {
           "id": "b",
-          "text": "z² − ((√5 − 1)/4) z + 1 = 0"
+          "text": "leur somme vaut 1 et leur produit vaut (√5 − 1)/2"
         },
         {
           "id": "c",
-          "text": "z² − ((√5 − 1)/2) z + 1 = 0"
+          "text": "leur somme vaut (√5 − 1)/2 et leur produit vaut |a|² = 1"
         },
         {
           "id": "d",
-          "text": "z² − ((√5 − 1)/2) z − 1 = 0"
+          "text": "l'équation est à coefficients réels et a et ā sont conjugués"
         }
       ],
       "correctOption": "c",
-      "explanation": "Deux nombres de somme S et de produit P sont les solutions de z² − Sz + P = 0. Ici S = a + ā, soit deux fois la partie réelle de a, vaut (√5 − 1)/2 et P = aā = |a|² = 1 (A est sur le cercle trigonométrique) ✓. Le piège courant : écrire z² + Sz + P = 0 change le signe du coefficient de z ; prendre S égal à la seule partie réelle de a oublie le facteur 2 ; confondre aā avec −1 donne le mauvais terme constant.",
+      "explanation": "Deux nombres de somme S et de produit P sont les solutions de z² − Sz + P = 0. Ici S = a + ā, soit deux fois la partie réelle de a, vaut (√5 − 1)/2 et P = aā = |a|² = 1 (A est sur le cercle trigonométrique) ✓. Le piège courant : oublier le signe moins devant S dans z² − Sz + P ; échanger la somme et le produit ; croire que deux conjugués sont toujours solutions d'une équation à coefficients réels donnée, alors que cela n'est vrai que si l'un des deux l'est déjà.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit s = (√5 − 1)/2 et t = (√5 + 1)/2. Pour tout complexe z, quel est le développement du produit\n(z² − sz + 1)(z² + tz + 1) ?",
+      "prompt": "Pour s et t réels et pour tout complexe z, on développe le produit\n(z² − sz + 1)(z² + tz + 1)\nQuelles valeurs de t − s et de st donnent z⁴ + z³ + z² + z + 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "z⁴ + z³ + z² + z + 1"
+          "text": "t − s = 1 et st = 1"
         },
         {
           "id": "b",
-          "text": "z⁴ − z³ + z² − z + 1"
+          "text": "t − s = −1 et st = 1"
         },
         {
           "id": "c",
-          "text": "z⁴ + z³ + 3z² + z + 1"
+          "text": "t − s = 1 et st = −1"
         },
         {
           "id": "d",
-          "text": "z⁴ + 2z² + 1"
+          "text": "t − s = √5 et st = 1"
         }
       ],
       "correctOption": "a",
-      "explanation": "On développe : z⁴ + (t − s)z³ + (1 + 1 − st)z² + (t − s)z + 1. Or t − s = 1 et st = (5 − 1)/4 = 1, donc le produit vaut z⁴ + z³ + z² + z + 1 ✓. Multiplié par (z − 1), il redonne z⁵ − 1, ce qui montre le rôle de ces deux trinômes. Le piège courant : inverser t − s en s − t change les signes de z³ et de z ; écrire 1 + 1 + st au lieu de 1 + 1 − st donne 3 pour le coefficient de z² ; croire que les termes en z³ et en z se compensent supprime les deux termes croisés.",
+      "explanation": "On développe : z⁴ + (t − s)z³ + (1 + 1 − st)z² + (t − s)z + 1. On identifie les coefficients : t − s = 1 et 2 − st = 1, donc st = 1 ✓. C'est le cas de s = (√5 − 1)/2 et t = (√5 + 1)/2 : t − s = 1 et st = (5 − 1)/4 = 1. Multiplié par (z − 1), le produit redonne z⁵ − 1. Le piège courant : inverser t − s en s − t change les signes de z³ et de z ; écrire 2 + st au lieu de 2 − st donne st = −1 ; et √5 est la somme s + t, pas la différence.",
       "difficulty": 2
     },
     {
@@ -151,27 +151,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Parmi les racines cinquièmes de l'unité distinctes de 1, une seule a une partie réelle et une partie imaginaire strictement positives. Laquelle ?",
+      "prompt": "Parmi les racines cinquièmes de l'unité distinctes de 1, d'arguments pris dans [0 ; 2π[, quel argument établit que e^(2iπ/5) est la seule à avoir une partie réelle et une partie imaginaire strictement positives ?",
       "options": [
         {
           "id": "a",
-          "text": "e^(2iπ/5)"
+          "text": "c'est la seule dont l'argument est dans ]0 ; π/2["
         },
         {
           "id": "b",
-          "text": "e^(4iπ/5)"
+          "text": "c'est la seule dont l'argument est dans ]0 ; π["
         },
         {
           "id": "c",
-          "text": "e^(6iπ/5)"
+          "text": "c'est la seule dont le conjugué est aussi une racine"
         },
         {
           "id": "d",
-          "text": "e^(8iπ/5)"
+          "text": "c'est la seule de module 1 dont la puissance 5 vaut 1"
         }
       ],
       "correctOption": "a",
-      "explanation": "Les arguments valent 72°, 144°, 216° et 288°. Une partie réelle et une partie imaginaire strictement positives imposent un argument dans ]0 ; π/2[ = ]0° ; 90°[, ce qui ne laisse que 72°, soit e^(2iπ/5) ✓. Les autres sont dans le deuxième quadrant (144° : partie réelle négative), le troisième (216° : deux parties négatives) ou le quatrième (288° : partie imaginaire négative). Le piège courant : juger au premier coup d'œil d'après la fraction de π sans la convertir en angle, par exemple prendre 4π/5 pour un angle aigu.",
+      "explanation": "Les arguments valent 2π/5, 4π/5, 6π/5 et 8π/5, soit 72°, 144°, 216° et 288°. Une partie réelle et une partie imaginaire strictement positives imposent un argument dans ]0 ; π/2[ = ]0° ; 90°[, ce qui ne laisse que 72° ✓. Le piège courant : l'intervalle ]0 ; π[ impose seulement une partie imaginaire positive et contient aussi 4π/5 (144°) ; les quatre racines ont toutes un conjugué qui est une racine ; et toutes sont de module 1 avec une puissance 5 égale à 1.",
       "difficulty": 3
     },
     {
@@ -247,7 +247,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Les points I, A, C, D et B ont pour affixes respectives 1, e^(2iπ/5), e^(4iπ/5), e^(6iπ/5) et e^(8iπ/5) (figure ci-dessous). Quel argument prouve que ce sont les sommets d'un pentagone régulier ?\n<svg viewBox=\"0 0 170 170\"><title>Cinq points du cercle trigonométrique : I(1), A, C, D et B, symétriques deux à deux par rapport à l'axe des abscisses</title><path d=\"M15 85 H155\" stroke=\"#0f172a\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M85 155 V15\" stroke=\"#0f172a\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155 85 l-6 -3 l0 6 z\" fill=\"#0f172a\"/><path d=\"M85 15 l-3 6 l6 0 z\" fill=\"#0f172a\"/><text x=\"80\" y=\"98\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><circle cx=\"85\" cy=\"85\" r=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"155\" cy=\"85\" r=\"3.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"161\" y=\"79\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">I</text><circle cx=\"106.6\" cy=\"18.4\" r=\"3.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"112.6\" y=\"12.399999999999999\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">A</text><circle cx=\"28.4\" cy=\"43.9\" r=\"3.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"14.399999999999999\" y=\"37.9\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">C</text><circle cx=\"28.4\" cy=\"126.1\" r=\"3.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"14.399999999999999\" y=\"140.1\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">D</text><circle cx=\"106.6\" cy=\"151.6\" r=\"3.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"112.6\" y=\"165.6\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">B</text></svg>",
+      "prompt": "Soit a = e^(2iπ/5). Les points I, A, C, D et B ont pour affixes respectives 1, a, a², ā² et ā (figure ci-dessous). Quel argument prouve que ce sont les sommets d'un pentagone régulier ?\n<svg viewBox=\"0 0 170 170\"><title>Cinq points du cercle trigonométrique : I(1), A, C, D et B, symétriques deux à deux par rapport à l'axe des abscisses</title><path d=\"M15 85 H155\" stroke=\"#0f172a\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M85 155 V15\" stroke=\"#0f172a\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M155 85 l-6 -3 l0 6 z\" fill=\"#0f172a\"/><path d=\"M85 15 l-3 6 l6 0 z\" fill=\"#0f172a\"/><text x=\"80\" y=\"98\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><circle cx=\"85\" cy=\"85\" r=\"70\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><circle cx=\"155\" cy=\"85\" r=\"3.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"161\" y=\"79\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">I</text><circle cx=\"106.6\" cy=\"18.4\" r=\"3.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"112.6\" y=\"12.399999999999999\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">A</text><circle cx=\"28.4\" cy=\"43.9\" r=\"3.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"14.399999999999999\" y=\"37.9\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">C</text><circle cx=\"28.4\" cy=\"126.1\" r=\"3.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"14.399999999999999\" y=\"140.1\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">D</text><circle cx=\"106.6\" cy=\"151.6\" r=\"3.2\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"112.6\" y=\"165.6\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">B</text></svg>",
       "options": [
         {
           "id": "a",

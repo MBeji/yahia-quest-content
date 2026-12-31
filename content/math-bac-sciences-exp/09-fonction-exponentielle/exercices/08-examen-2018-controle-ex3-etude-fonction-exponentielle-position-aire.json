@@ -151,27 +151,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 1)² − xeˣ, de courbe (C_f) dans un repère orthogonal (O, i, j).\nQuelle est la factorisation correcte de eˣ − f(x) ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 1)² − xeˣ, de courbe (C_f) dans un repère orthogonal (O, i, j).\nQuel calcul établit que eˣ − f(x) = (x + 1)(eˣ − x − 1) ?",
       "options": [
         {
           "id": "a",
-          "text": "eˣ − f(x) = x(eˣ − x − 1)"
+          "text": "eˣ − (x + 1)² − xeˣ = (1 − x)eˣ − (x + 1)², où l'on factorise par x + 1"
         },
         {
           "id": "b",
-          "text": "eˣ − f(x) = (x + 1)(eˣ − 1)"
+          "text": "eˣ + (x + 1)² + xeˣ = (x + 1)eˣ + (x + 1)², où l'on factorise par x + 1"
         },
         {
           "id": "c",
-          "text": "eˣ − f(x) = (x + 1)(eˣ − x + 1)"
+          "text": "eˣ × (1 + x) − x² + 1 = (x + 1)eˣ − (x² − 1), où l'on factorise par x + 1"
         },
         {
           "id": "d",
-          "text": "eˣ − f(x) = (x + 1)(eˣ − x − 1)"
+          "text": "eˣ − (x + 1)² + xeˣ = (x + 1)eˣ − (x + 1)², où l'on factorise par x + 1"
         }
       ],
       "correctOption": "d",
-      "explanation": "eˣ − f(x) = eˣ − (x + 1)² + xeˣ = (x + 1)eˣ − (x + 1)² = (x + 1)(eˣ − (x + 1)) = (x + 1)(eˣ − x − 1) ✓. La factorisation x(eˣ − x − 1) est celle de (x + 1) − f(x) ; (x + 1)(eˣ − 1) oublie de retrancher x + 1 en entier ; et (x + 1)(eˣ − x + 1) change le signe du 1 lors de la mise en facteur.",
+      "explanation": "eˣ − f(x) = eˣ − ((x + 1)² − xeˣ) = eˣ − (x + 1)² + xeˣ = (x + 1)eˣ − (x + 1)² = (x + 1)(eˣ − (x + 1)) = (x + 1)(eˣ − x − 1) ✓. En retranchant f(x), les deux termes changent de signe : garder −xeˣ ou garder +(x + 1)² oublie l'un de ces changements ; et (x + 1)² vaut x² + 2x + 1, non x² − 1.",
       "difficulty": 2
     },
     {

@@ -1,0 +1,138 @@
+{
+  "title": "⭐⭐⭐⭐ Défi : justifier jusqu'au bout",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Pile Zn | Zn²⁺ (C) || Cu²⁺ (C) | Cu, de f.é.m. standard E°. On ajoute un volume V_e d'eau du côté du zinc (volume initial V₀). Remets dans l'ordre la démonstration de E = E° + 0,03·log(1 + V_e/V₀).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans ce quotient, l'eau ne dilue que le côté zinc : [Zn²⁺] = C·V₀/(V₀ + V_e)."
+        },
+        {
+          "id": "b",
+          "text": "On part de l'équation associée Zn + Cu²⁺ ⇄ Zn²⁺ + Cu, qui donne E = E° − 0,03·log([Zn²⁺]/[Cu²⁺])."
+        },
+        {
+          "id": "c",
+          "text": "En reportant ce quotient : E = E° − 0,03·log(V₀/(V₀ + V_e))."
+        },
+        {
+          "id": "d",
+          "text": "Comme [Cu²⁺] reste égale à C, le quotient vaut Π = V₀/(V₀ + V_e)."
+        },
+        {
+          "id": "e",
+          "text": "L'opposé du logarithme est le logarithme de l'inverse : E = E° + 0,03·log(1 + V_e/V₀)."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "a", "d", "c", "e"]
+      },
+      "explanation": "Relation de la f.é.m., concentration diluée, quotient, remplacement, puis propriété du logarithme.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pile vérifie, après ajout d'un volume V_e d'eau dans le compartiment de droite : E = 0,015 − 0,03·log(1 + V_e/V₀), avec V₀ = 50 mL. La copie doit donner le volume à partir duquel la polarité s'inverse. Écris-le en mL, à l'unité près.",
+      "answerKey": {
+        "value": 108,
+        "tolerance": 1
+      },
+      "explanation": "La polarité s'inverse quand E < 0 : log(1 + V_e/V₀) > 0,5, soit V_e > (√10 − 1) × 50 ≈ 108 mL.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "À 25 °C, on dose 20 mL d'un monoacide à 0,10 mol·L⁻¹ par la soude à 0,10 mol·L⁻¹ : pH initial 2,9 ; saut de pH vers 20 mL ; pH_E = 8,7. Quelles justifications, chacune seule, prouvent que l'acide est faible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le pH initial 2,9 est supérieur à −log C_A = 1"
+        },
+        {
+          "id": "b",
+          "text": "pH_E = 8,7 est supérieur à 7"
+        },
+        {
+          "id": "c",
+          "text": "La courbe présente un saut de pH"
+        },
+        {
+          "id": "d",
+          "text": "L'équivalence est atteinte pour V_B = V_A"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Un acide fort à 0,10 mol·L⁻¹ aurait pH = 1 et pH_E = 7. Le saut et V_E = V_A se voient aussi avec un acide fort.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un prélèvement de 10 mL d'un mélange de 100 mL est dosé : 2 S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2 I⁻. La réaction étudiée produit une mole de I₂ par avancement. Copie :\nL1 : n(I₂) dosé = C₀·V_E/2.\nL2 : [I₂] = n(I₂) dosé/10 mL.\nL3 : x = [I₂] × 10 mL.\nL4 : v = dx/dt.\nQuelle ligne est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne L1"
+        },
+        {
+          "id": "b",
+          "text": "La ligne L2"
+        },
+        {
+          "id": "c",
+          "text": "La ligne L3"
+        },
+        {
+          "id": "d",
+          "text": "La ligne L4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La ligne L3 oublie le mélange : x est l'avancement du mélange entier : x = [I₂] × 100 mL. Le prélèvement n'en contient que le dixième.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Hydrolyse d'un ester : n₀ mol d'ester et n₀ mol d'eau par tube, n₀ = 0,030 mol, K = 0,25. L'acide formé est dosé par la soude à 2,0 mol·L⁻¹. Une copie écrit τ_f = K/(1 + K) = 0,20. Corrige-la : quel volume de soude, en mL, à l'équilibre, avec deux chiffres significatifs ?",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.05
+      },
+      "explanation": "K = τ_f²/(1 − τ_f)² = 0,25 donne τ_f/(1 − τ_f) = 0,5, soit τ_f = 1/3. x_f = 0,010 mol, V_E = 0,010/2,0 = 5,0·10⁻³ L = 5,0 mL.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pile Fe | Fe²⁺ (0,50 mol·L⁻¹) || Cd²⁺ (0,0050 mol·L⁻¹) | Cd, E° = 0,04 V à 25 °C. Quelle conclusion de copie est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E = −0,02 V : du fer se dépose ; la lame de cadmium est la borne −"
+        },
+        {
+          "id": "b",
+          "text": "E = +0,10 V : du cadmium se dépose ; la lame de fer est la borne −",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        },
+        {
+          "id": "c",
+          "text": "E = −0,02 V : du cadmium se dépose ; la lame de fer est la borne −",
+          "misconceptionTag": "phys.pile.equation-associee-prise-pour-spontanee"
+        },
+        {
+          "id": "d",
+          "text": "E = +0,04 V : du cadmium se dépose ; la lame de fer est la borne −"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Π = [Fe²⁺]/[Cd²⁺] = 100, E = 0,04 − 0,03 × 2 = −0,02 V. Le sens inverse est spontané : Cd + Fe²⁺ → Cd²⁺ + Fe.",
+      "difficulty": 3
+    }
+  ]
+}

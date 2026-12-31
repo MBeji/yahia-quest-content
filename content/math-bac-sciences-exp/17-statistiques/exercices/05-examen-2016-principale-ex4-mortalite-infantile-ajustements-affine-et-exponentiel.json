@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le taux de mortalité infantile en Tunisie (pour 1000 naissances) est donné pour les années 1990, 1993, …, 2014, de rangs xᵢ = 0, 1, …, 8 (un rang par période de trois ans) : yᵢ = 37,3 ; 32,3 ; 29,7 ; 24,2 ; 22,1 ; 20,3 ; 18,4 ; 16,4 ; 16,3. On note (X, Y) la série double.\nPour cette série : X̄ = 4, Ȳ ≈ 24,11, V(X) ≈ 6,67, V(Y) ≈ 49,32 et cov(X, Y) ≈ −17,58. Quelle est l'équation de la droite de régression D de Y en X, coefficients arrondis au centième ?",
+      "prompt": "Le taux de mortalité infantile en Tunisie (pour 1000 naissances) est donné pour les années 1990, 1993, …, 2014, de rangs xᵢ = 0, 1, …, 8 (un rang par période de trois ans) : yᵢ = 37,3 ; 32,3 ; 29,7 ; 24,2 ; 22,1 ; 20,3 ; 18,4 ; 16,4 ; 16,3. On note (X, Y) la série double.\nPour cette série : X̄ = 4, Ȳ ≈ 24,111, V(X) ≈ 6,667, V(Y) ≈ 49,32 et cov(X, Y) ≈ −17,578. Quelle est l'équation de la droite de régression D de Y en X, coefficients arrondis au centième ?",
       "options": [
         {
           "id": "a",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "La pente est a = cov(X, Y)/V(X) ≈ −17,58/6,67 ≈ −2,64 et l'ordonnée à l'origine b = Ȳ − a X̄ ≈ 24,11 + 2,64 × 4 ≈ 34,66 ✓. Diviser par V(Y) donne la pente −0,36, celle de la droite de X en Y ; prendre b = Ȳ oublie le terme a X̄ ; écrire b = Ȳ + a X̄ avec la pente −0,36 de la droite de X en Y cumule les deux erreurs et donne 22,67.",
+      "explanation": "La pente est a = cov(X, Y)/V(X) ≈ −17,578/6,667 ≈ −2,64 et l'ordonnée à l'origine b = Ȳ − a X̄ ≈ 24,111 + 2,6366 × 4 ≈ 34,66 ✓. Diviser par V(Y) donne la pente −0,36, celle de la droite de X en Y ; prendre b = Ȳ oublie le terme a X̄ ; écrire b = Ȳ + a X̄ avec la pente −0,36 de la droite de X en Y cumule les deux erreurs et donne 22,67.",
       "difficulty": 2
     },
     {
-      "prompt": "Le taux de mortalité infantile en Tunisie (pour 1000 naissances) est donné pour les années 1990, 1993, …, 2014, de rangs xᵢ = 0, 1, …, 8 (un rang par période de trois ans) : yᵢ = 37,3 ; 32,3 ; 29,7 ; 24,2 ; 22,1 ; 20,3 ; 18,4 ; 16,4 ; 16,3. On note (X, Y) la série double.\nLa droite de régression de Y en X est y = −2,64x + 34,66. Quelle estimation du taux en 2020 en donne-t-elle, au centième ?",
+      "prompt": "Le taux de mortalité infantile en Tunisie (pour 1000 naissances) est donné pour les années 1990, 1993, …, 2014, de rangs xᵢ = 0, 1, …, 8 (un rang par période de trois ans) : yᵢ = 37,3 ; 32,3 ; 29,7 ; 24,2 ; 22,1 ; 20,3 ; 18,4 ; 16,4 ; 16,3. On note (X, Y) la série double.\nPour cette série : X̄ = 4, Ȳ ≈ 24,111, V(X) ≈ 6,667 et cov(X, Y) ≈ −17,578. Avec la droite de régression de Y en X, de coefficients arrondis au centième, quelle estimation du taux en 2020 obtient-on, au centième ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "L'année 2020 a pour rang x = 10 : y = −2,64 × 10 + 34,66 = 8,26 ✓. Utiliser le rang 9 (2017) ou 11 (2023) donne 10,90 ou 5,62 ; prendre le rang 8, celui de 2014, donne 13,54 : la droite se lit sur le rang de 2020.",
+      "explanation": "La droite a pour pente −17,578/6,667 ≈ −2,64 et pour ordonnée à l'origine Ȳ − a X̄ ≈ 34,66 : y = −2,64x + 34,66. L'année 2020 a pour rang x = 10 : y = −2,64 × 10 + 34,66 = 8,26 ✓. Utiliser le rang 9 (2017) ou 11 (2023) donne 10,90 ou 5,62 ; prendre le rang 8, celui de 2014, donne 13,54 : la droite se lit sur le rang de 2020.",
       "difficulty": 2
     },
     {
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le taux de mortalité infantile en Tunisie (pour 1000 naissances) est donné pour les années 1990, 1993, …, 2014, de rangs xᵢ = 0, 1, …, 8 (un rang par période de trois ans) : yᵢ = 37,3 ; 32,3 ; 29,7 ; 24,2 ; 22,1 ; 20,3 ; 18,4 ; 16,4 ; 16,3. On note (X, Y) la série double.\nLes deux ajustements sont la droite D, y = −2,64x + 34,66 (ρ_XY ≈ −0,97), et le modèle exponentiel y = 35,52 e^(−0,11x) (ρ_XZ ≈ −0,99). Lequel est le plus adapté ?",
+      "prompt": "Le taux de mortalité infantile en Tunisie (pour 1000 naissances) est donné pour les années 1990, 1993, …, 2014, de rangs xᵢ = 0, 1, …, 8 (un rang par période de trois ans) : yᵢ = 37,3 ; 32,3 ; 29,7 ; 24,2 ; 22,1 ; 20,3 ; 18,4 ; 16,4 ; 16,3. On note (X, Y) la série double.\nLes deux ajustements sont la droite de régression D de Y en X et le modèle exponentiel y = 35,52 e^(−0,11x), obtenu à partir de Z = ln Y. Lequel est le plus adapté à une prévision à long terme ?",
       "options": [
         {
           "id": "a",
@@ -143,11 +143,11 @@
         },
         {
           "id": "d",
-          "text": "l'exponentiel : |ρ_XZ| est plus proche de 1, et D devient négative pour x > 13"
+          "text": "l'exponentiel : D finit par donner un taux négatif, ce qui est impossible"
         }
       ],
       "correctOption": "d",
-      "explanation": "Les deux |ρ| dépassent √3/2 ≈ 0,866, mais |ρ_XZ| ≈ 0,99 est plus proche de 1 que |ρ_XY| ≈ 0,97. Surtout, D coupe l'axe des abscisses vers x ≈ 13 et prévoirait ensuite des taux négatifs, impossibles, alors que 35,52 e^(−0,11x) reste positif et décroît de plus en plus lentement, comme le nuage qui s'aplatit (16,4 puis 16,3) ✓. Le signe de ρ ne dit pas si un ajustement est adapté, et ρ = ±1 n'est jamais exigé.",
+      "explanation": "Les deux |ρ| dépassent √3/2 ≈ 0,866, mais |ρ_XZ| ≈ 0,99 est plus proche de 1 que |ρ_XY| ≈ 0,97. Surtout, D, d'équation y = −2,64x + 34,66, coupe l'axe des abscisses vers x ≈ 13 et prévoirait ensuite des taux négatifs, impossibles, alors que 35,52 e^(−0,11x) reste positif et décroît de plus en plus lentement, comme le nuage qui s'aplatit (16,4 puis 16,3) ✓. Le signe de ρ ne dit pas si un ajustement est adapté, et ρ = ±1 n'est jamais exigé.",
       "difficulty": 3
     }
   ]

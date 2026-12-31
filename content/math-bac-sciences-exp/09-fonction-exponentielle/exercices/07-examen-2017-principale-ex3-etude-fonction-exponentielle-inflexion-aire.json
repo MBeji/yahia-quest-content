@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x²)e^(−x), de courbe (C) dans un repère orthogonal (O, i, j).\nQuelle est l'expression de f′(x) pour tout réel x ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x²)e^(−x), de courbe (C) dans un repère orthogonal (O, i, j).\nQuelle expression de f′(x), avant factorisation, conduit à f′(x) = −(x − 1)²e^(−x) pour tout réel x ?",
       "options": [
         {
           "id": "a",
@@ -91,15 +91,15 @@
         },
         {
           "id": "c",
-          "text": "f′(x) = −(x − 1)²e^(−x)"
+          "text": "f′(x) = 2xe^(−x) − (1 + x²)e^(−x)"
         },
         {
           "id": "d",
-          "text": "f′(x) = (x − 1)²e^(−x)"
+          "text": "f′(x) = (1 + x²)e^(−x) − 2xe^(−x)"
         }
       ],
       "correctOption": "c",
-      "explanation": "f est un produit u × v avec u = 1 + x² (u′ = 2x) et v = e^(−x) (v′ = −e^(−x)). Donc f′(x) = 2xe^(−x) − (1 + x²)e^(−x) = −(x² − 2x + 1)e^(−x) = −(x − 1)²e^(−x) ✓. Oublier le signe de v′ donne 2xe^(−x) + (1 + x²)e^(−x) = (x + 1)²e^(−x) ; dériver chaque facteur et multiplier donne −2xe^(−x) ; et (x − 1)²e^(−x) perd le signe moins global.",
+      "explanation": "f est un produit u × v avec u = 1 + x² (u′ = 2x) et v = e^(−x) (v′ = −e^(−x)). Donc f′(x) = 2xe^(−x) − (1 + x²)e^(−x) = −(x² − 2x + 1)e^(−x) = −(x − 1)²e^(−x) ✓. Oublier le signe de v′ donne 2xe^(−x) + (1 + x²)e^(−x) = (x + 1)²e^(−x) ; dériver chaque facteur et multiplier donne −2xe^(−x) ; et (1 + x²)e^(−x) − 2xe^(−x) = (x − 1)²e^(−x) inverse les deux termes, donc le signe.",
       "difficulty": 2
     },
     {
@@ -223,19 +223,19 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x²)e^(−x), de courbe (C) dans un repère orthogonal (O, i, j).\nQuelle est l'expression de la dérivée seconde f″(x) pour tout réel x ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (1 + x²)e^(−x), de courbe (C) dans un repère orthogonal (O, i, j).\nQuelle expression de f″(x), avant factorisation, conduit à f″(x) = (x − 1)(x − 3)e^(−x) pour tout réel x ?",
       "options": [
         {
           "id": "a",
-          "text": "f″(x) = −(x − 1)(x + 1)e^(−x)"
+          "text": "f″(x) = −2(x − 1)e^(−x) − (x − 1)²e^(−x)"
         },
         {
           "id": "b",
-          "text": "f″(x) = (x − 1)(x − 3)e^(−x)"
+          "text": "f″(x) = −2(x − 1)e^(−x) + (x − 1)²e^(−x)"
         },
         {
           "id": "c",
-          "text": "f″(x) = (x − 1)²e^(−x)"
+          "text": "f″(x) = 2(x − 1)e^(−x) − (x − 1)²e^(−x)"
         },
         {
           "id": "d",
@@ -243,7 +243,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On dérive f′(x) = −(x − 1)²e^(−x) : f″(x) = −2(x − 1)e^(−x) + (x − 1)²e^(−x) = (x − 1)(−2 + x − 1)e^(−x) = (x − 1)(x − 3)e^(−x) ✓. Oublier le signe de (e^(−x))′ donne −(x − 1)(x + 1)e^(−x) ; oublier le terme −2(x − 1)e^(−x) donne (x − 1)²e^(−x) ; ne dériver que le carré donne −2(x − 1)e^(−x).",
+      "explanation": "On dérive f′(x) = −(x − 1)²e^(−x) : f″(x) = −2(x − 1)e^(−x) + (x − 1)²e^(−x) = (x − 1)(−2 + x − 1)e^(−x) = (x − 1)(x − 3)e^(−x) ✓. Oublier le signe de (e^(−x))′ donne −(x − 1)(x + 1)e^(−x) ; oublier le signe moins de f′ donne 2(x − 1)e^(−x) − (x − 1)²e^(−x), l'opposé de f″ ; ne dériver que le carré donne −2(x − 1)e^(−x).",
       "difficulty": 3
     },
     {

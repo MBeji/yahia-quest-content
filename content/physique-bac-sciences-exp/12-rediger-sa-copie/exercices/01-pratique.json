@@ -1,0 +1,179 @@
+{
+  "title": "⭐⭐ Lignes, unités et justifications",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un condensateur chargé se décharge dans un résistor R ; les tensions u_C et u_R sont prises avec la convention récepteur et i = C du_C/dt. Remets en ordre la rédaction qui établit l'équation différentielle en u_R.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La loi des mailles s'écrit : u_C + u_R = 0."
+        },
+        {
+          "id": "b",
+          "text": "On la dérive par rapport au temps : du_C/dt + du_R/dt = 0."
+        },
+        {
+          "id": "c",
+          "text": "Dans cette équation dérivée, le premier terme vaut du_C/dt = i/C."
+        },
+        {
+          "id": "d",
+          "text": "Or i = u_R/R, donc ce terme s'écrit u_R/(RC)."
+        },
+        {
+          "id": "e",
+          "text": "En le remplaçant : du_R/dt + u_R/(RC) = 0."
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "Loi des mailles, dérivation, i = C du_C/dt, loi d'Ohm, puis équation en u_R seule. Chaque ligne sert à la suivante.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une copie écrit, pour un dipôle RC avec R = 2 kΩ : « La tangente à l'origine coupe u_C = E à t = 4 ms, donc τ = 4. Puis C = τ/R = 4/2000 = 0,002. » Quels reproches sont fondés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ est écrit sans son unité"
+        },
+        {
+          "id": "b",
+          "text": "La durée n'est pas convertie en secondes dans C = τ/R"
+        },
+        {
+          "id": "c",
+          "text": "La valeur finale de C est écrite sans unité"
+        },
+        {
+          "id": "d",
+          "text": "La tangente à l'origine ne permet pas de lire τ"
+        },
+        {
+          "id": "e",
+          "text": "La relation à utiliser est C = R/τ"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "La méthode et la relation C = τ/R sont justes. Il faut écrire τ = 4·10⁻³ s, puis C = 4·10⁻³/2000 = 2·10⁻⁶ F = 2 µF.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie calcule l'énergie d'une désintégration (masses en u, 1 u = 931,5 MeV·c⁻²) :\nLigne 1 : ²¹⁰₈₄Po → ²⁰⁶₈₂Pb + ⁴₂He (A et Z conservés).\nLigne 2 : Δm = m(Po) − m(Pb) − m(He).\nLigne 3 : Δm = 209,98287 − 205,97447 − 4,00260 = 0,00580 u.\nLigne 4 : W = 0,00580 × 931,5 ≈ 5,40 J.\nÀ quelle ligne la copie perd-elle des points ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À la ligne 1"
+        },
+        {
+          "id": "b",
+          "text": "À la ligne 2"
+        },
+        {
+          "id": "c",
+          "text": "À la ligne 3"
+        },
+        {
+          "id": "d",
+          "text": "À la ligne 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La ligne 4 est fausse : Δm × 931,5 donne une énergie en MeV : W ≈ 5,40 MeV. Écrire J change la valeur d'un facteur énorme. Les trois premières lignes sont justes.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque conclusion à la phrase qui la justifie.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Le circuit RLC en régime forcé est inductif"
+        },
+        {
+          "id": "l2",
+          "text": "Le système {solide, ressort} est conservatif"
+        },
+        {
+          "id": "l3",
+          "text": "La bobine a une résistance non nulle"
+        },
+        {
+          "id": "l4",
+          "text": "L'onde étudiée est transversale"
+        },
+        {
+          "id": "r1",
+          "text": "La tension u est en avance de phase sur l'intensité i"
+        },
+        {
+          "id": "r2",
+          "text": "Les frottements sont négligeables et E_c + E_p reste constante"
+        },
+        {
+          "id": "r3",
+          "text": "En courant continu établi, la tension à ses bornes n'est pas nulle"
+        },
+        {
+          "id": "r4",
+          "text": "Les points se déplacent perpendiculairement à la propagation"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Chaque conclusion se donne avec sa preuve : l'avance de u pour le caractère inductif, l'absence de frottement pour la conservation, u = r·I en régime permanent pour r, la direction du mouvement pour le caractère transversal.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La question : « Déterminer la célérité v de l'onde. » On a lu λ = 2,0 cm et N = 30 Hz. Une copie écrit v = λ/N = 6,7·10⁻⁴ m·s⁻¹ : la relation est fausse. Quelle valeur de v, en m·s⁻¹, doit-elle écrire ?",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.005,
+        "unit": "m·s⁻¹"
+      },
+      "explanation": "λ = v/N, donc v = λ·N = 2,0·10⁻² × 30 = 0,60 m·s⁻¹ : la longueur d'onde se convertit en mètres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une onde progressive a une longueur d'onde λ = 3,0 cm. Le point M, à SM = 7,5 cm de la source S, est atteint par l'onde. La question est : « Comparer, en le justifiant, l'état vibratoire de M à celui de S. » Quelle réponse est complète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "SM = 2,5 λ, donc M vibre en opposition de phase avec S"
+        },
+        {
+          "id": "b",
+          "text": "SM = 2,5 λ, donc M vibre en quadrature de phase avec S"
+        },
+        {
+          "id": "c",
+          "text": "SM = 2,5 λ, donc M vibre en phase avec la source S"
+        },
+        {
+          "id": "d",
+          "text": "M vibre en opposition de phase avec la source S de l'onde"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "SM/λ = 2,5 = 2 + 1/2 : retard d'un nombre impair de demi-périodes, donc opposition de phase. La conclusion sans le calcul de SM/λ ne justifie rien.",
+      "difficulty": 2
+    }
+  ]
+}

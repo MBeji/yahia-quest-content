@@ -1,0 +1,174 @@
+{
+  "title": "🏛️ Bac 2023 principale · Physique, exercice 2 ⭐⭐⭐ : circuit forcé, construction de Fresnel puis voltmètre aux bornes du condensateur",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Un condensateur C, une bobine (L, r), un résistor R = 30 Ω, un interrupteur et un GBF délivrant une tension sinusoïdale de valeur efficace U = 8 V et de fréquence N réglable sont montés en série. À N₁ = 90 Hz, des voltmètres indiquent U_R = 4,2 V aux bornes du résistor et U_b = 8,4 V aux bornes de la bobine. Les oscillations du courant sont-elles libres ou forcées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Libres : le courant oscille à la fréquence propre du circuit"
+        },
+        {
+          "id": "b",
+          "text": "Forcées : le GBF entretient le courant et impose sa fréquence"
+        },
+        {
+          "id": "c",
+          "text": "Libres : le condensateur et la bobine échangent seuls leur énergie"
+        },
+        {
+          "id": "d",
+          "text": "Forcées : la bobine impose au GBF la fréquence du courant"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un générateur (l'excitateur) entretient les oscillations et impose sa fréquence N₁ au circuit (le résonateur) : elles sont forcées.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un condensateur C, une bobine (L, r), un résistor R = 30 Ω, un interrupteur et un GBF délivrant une tension sinusoïdale de valeur efficace U = 8 V et de fréquence N réglable sont montés en série. À N₁ = 90 Hz, des voltmètres indiquent U_R = 4,2 V aux bornes du résistor et U_b = 8,4 V aux bornes de la bobine. Déterminer l'intensité efficace I₁ du courant, en A.",
+      "answerKey": {
+        "value": 0.14,
+        "tolerance": 0.005,
+        "unit": "A"
+      },
+      "explanation": "Le résistor donne I₁ = U_R/R = 4,2/30 = 0,14 A.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un condensateur C, une bobine (L, r), un résistor R = 30 Ω, un interrupteur et un GBF délivrant une tension sinusoïdale de valeur efficace U = 8 V et de fréquence N réglable sont montés en série. À N₁ = 90 Hz, des voltmètres indiquent U_R = 4,2 V aux bornes du résistor et U_b = 8,4 V aux bornes de la bobine.\nSur la construction de Fresnel, à l'échelle 1 cm pour √2 V, OQ⃗ est associé à u_R(t) et OP⃗ à u(t).\n<svg viewBox=\"0 0 310 200\"><path d=\"M10 60 L290 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><path d=\"M40 60 L136.6 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M136.6 60 L129.2 63.1 L129.2 56.9 Z\" fill=\"#0f172a\"/><path d=\"M40 60 L199.3 152\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M199.3 152 L191.4 151 L194.5 145.6 Z\" fill=\"#0f172a\"/><path d=\"M199.3 152 L238.3 174.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M238.3 174.5 L232.4 173.8 L234.7 169.7 Z\" fill=\"#0f172a\"/><text x=\"250\" y=\"185\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">axe origine des phases</text><text x=\"32\" y=\"56\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"136.6\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"197.3\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M95 60 A55 55 0 0 1 87.6 87.5\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"112\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"265\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">sens +</text><path d=\"M280 55 Q290 40 272 34\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M268 33 L276 30 L275 39 Z\" fill=\"#0f172a\"/></svg>\nQuel est le caractère du circuit, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Inductif : u(t) est en retard sur u_R(t), donc sur i(t)"
+        },
+        {
+          "id": "b",
+          "text": "Capacitif : u(t) est en avance sur u_R(t), donc sur i(t)"
+        },
+        {
+          "id": "c",
+          "text": "Inductif : u(t) est en avance sur u_R(t), donc sur i(t)"
+        },
+        {
+          "id": "d",
+          "text": "Capacitif : u(t) est en retard sur u_R(t), donc sur i(t)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Dans le sens positif, OP⃗ est tourné de −30° par rapport à OQ⃗ : u est en retard de π/6 sur u_R, image de i. i est en avance sur u : le circuit est capacitif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un condensateur C, une bobine (L, r), un résistor R = 30 Ω, un interrupteur et un GBF délivrant une tension sinusoïdale de valeur efficace U = 8 V et de fréquence N réglable sont montés en série. À N₁ = 90 Hz, des voltmètres indiquent U_R = 4,2 V aux bornes du résistor et U_b = 8,4 V aux bornes de la bobine.\nSur la construction de Fresnel, à l'échelle 1 cm pour √2 V, OQ⃗ est associé à u_R(t) et OP⃗ à u(t).\n<svg viewBox=\"0 0 310 200\"><path d=\"M10 60 L290 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><path d=\"M40 60 L136.6 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M136.6 60 L129.2 63.1 L129.2 56.9 Z\" fill=\"#0f172a\"/><path d=\"M40 60 L199.3 152\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M199.3 152 L191.4 151 L194.5 145.6 Z\" fill=\"#0f172a\"/><path d=\"M199.3 152 L238.3 174.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M238.3 174.5 L232.4 173.8 L234.7 169.7 Z\" fill=\"#0f172a\"/><text x=\"250\" y=\"185\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">axe origine des phases</text><text x=\"32\" y=\"56\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"136.6\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"197.3\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M95 60 A55 55 0 0 1 87.6 87.5\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"112\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"265\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">sens +</text><path d=\"M280 55 Q290 40 272 34\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M268 33 L276 30 L275 39 Z\" fill=\"#0f172a\"/></svg>\nOn trace QM⃗, associé à la tension u_b(t) de la bobine, puis MP⃗, associé à u_C(t). Comment obtient-on le point M ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au-dessus de P, sur sa verticale, à 8,4 cm du point Q"
+        },
+        {
+          "id": "b",
+          "text": "En dessous de P, sur sa verticale, à 8,4 cm du point O"
+        },
+        {
+          "id": "c",
+          "text": "Au-dessus de P, sur sa verticale, à 8,4 cm du point O"
+        },
+        {
+          "id": "d",
+          "text": "En dessous de P, sur sa verticale, à 8,4 cm du point Q"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "u_b = r·i + L·di/dt a pour longueur 8,4 cm depuis Q (à cette échelle, 1 cm = 1 V efficace). u_C est en retard de π/2 sur i : MP⃗ est vertical vers le bas, donc M est au-dessus de P.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un condensateur C, une bobine (L, r), un résistor R = 30 Ω, un interrupteur et un GBF délivrant une tension sinusoïdale de valeur efficace U = 8 V et de fréquence N réglable sont montés en série. À N₁ = 90 Hz, des voltmètres indiquent U_R = 4,2 V aux bornes du résistor et U_b = 8,4 V aux bornes de la bobine.\nSur la construction de Fresnel, à l'échelle 1 cm pour √2 V, OQ⃗ est associé à u_R(t) et OP⃗ à u(t).\n<svg viewBox=\"0 0 310 200\"><path d=\"M10 60 L290 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><path d=\"M40 60 L136.6 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M136.6 60 L129.2 63.1 L129.2 56.9 Z\" fill=\"#0f172a\"/><path d=\"M40 60 L199.3 152\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M199.3 152 L191.4 151 L194.5 145.6 Z\" fill=\"#0f172a\"/><path d=\"M199.3 152 L238.3 174.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M238.3 174.5 L232.4 173.8 L234.7 169.7 Z\" fill=\"#0f172a\"/><text x=\"250\" y=\"185\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">axe origine des phases</text><text x=\"32\" y=\"56\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"136.6\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"197.3\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M95 60 A55 55 0 0 1 87.6 87.5\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"112\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"265\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">sens +</text><path d=\"M280 55 Q290 40 272 34\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M268 33 L276 30 L275 39 Z\" fill=\"#0f172a\"/></svg>\nEn complétant la construction avec u_b et u_C, déterminer la résistance r de la bobine, en ohm (à 1 Ω près).",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 1,
+        "unit": "Ω"
+      },
+      "explanation": "Projection sur OQ⃗ : (R + r)·I₁ = U·cos 30° = 6,93 V, soit R + r ≈ 49,5 Ω et r ≈ 20 Ω.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un condensateur C, une bobine (L, r), un résistor R = 30 Ω, un interrupteur et un GBF délivrant une tension sinusoïdale de valeur efficace U = 8 V et de fréquence N réglable sont montés en série. À N₁ = 90 Hz, des voltmètres indiquent U_R = 4,2 V aux bornes du résistor et U_b = 8,4 V aux bornes de la bobine.\nSur la construction de Fresnel, à l'échelle 1 cm pour √2 V, OQ⃗ est associé à u_R(t) et OP⃗ à u(t).\n<svg viewBox=\"0 0 310 200\"><path d=\"M10 60 L290 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><path d=\"M40 60 L136.6 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M136.6 60 L129.2 63.1 L129.2 56.9 Z\" fill=\"#0f172a\"/><path d=\"M40 60 L199.3 152\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M199.3 152 L191.4 151 L194.5 145.6 Z\" fill=\"#0f172a\"/><path d=\"M199.3 152 L238.3 174.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M238.3 174.5 L232.4 173.8 L234.7 169.7 Z\" fill=\"#0f172a\"/><text x=\"250\" y=\"185\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">axe origine des phases</text><text x=\"32\" y=\"56\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"136.6\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"197.3\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M95 60 A55 55 0 0 1 87.6 87.5\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"112\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"265\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">sens +</text><path d=\"M280 55 Q290 40 272 34\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M268 33 L276 30 L275 39 Z\" fill=\"#0f172a\"/></svg>\nEn complétant la construction, déterminer l'inductance L, en henry (à 0,006 H près).",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.006,
+        "unit": "H"
+      },
+      "explanation": "Horizontalement, r·I₁ = 8·cos 30° − 4,2 ≈ 2,7 V. Verticalement, L·ω₁·I₁ = √(8,4² − 2,7²) ≈ 7,9 V. Avec ω₁ = 2π × 90 ≈ 565 rad/s et I₁ = 0,14 A : L ≈ 0,10 H.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un condensateur C, une bobine (L, r), un résistor R = 30 Ω, un interrupteur et un GBF délivrant une tension sinusoïdale de valeur efficace U = 8 V et de fréquence N réglable sont montés en série. À N₁ = 90 Hz, des voltmètres indiquent U_R = 4,2 V aux bornes du résistor et U_b = 8,4 V aux bornes de la bobine.\nSur la construction de Fresnel, à l'échelle 1 cm pour √2 V, OQ⃗ est associé à u_R(t) et OP⃗ à u(t).\n<svg viewBox=\"0 0 310 200\"><path d=\"M10 60 L290 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"/><path d=\"M40 60 L136.6 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M136.6 60 L129.2 63.1 L129.2 56.9 Z\" fill=\"#0f172a\"/><path d=\"M40 60 L199.3 152\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M199.3 152 L191.4 151 L194.5 145.6 Z\" fill=\"#0f172a\"/><path d=\"M199.3 152 L238.3 174.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M238.3 174.5 L232.4 173.8 L234.7 169.7 Z\" fill=\"#0f172a\"/><text x=\"250\" y=\"185\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">axe origine des phases</text><text x=\"32\" y=\"56\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">O</text><text x=\"136.6\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">Q</text><text x=\"197.3\" y=\"168\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">P</text><path d=\"M95 60 A55 55 0 0 1 87.6 87.5\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"1.5\"/><text x=\"112\" y=\"78\" text-anchor=\"middle\" font-size=\"11\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">30°</text><text x=\"265\" y=\"28\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\">sens +</text><path d=\"M280 55 Q290 40 272 34\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M268 33 L276 30 L275 39 Z\" fill=\"#0f172a\"/></svg>\nEn complétant la construction, déterminer la capacité C, en µF (à 1 µF près).",
+      "answerKey": {
+        "value": 21,
+        "tolerance": 1,
+        "unit": "µF"
+      },
+      "explanation": "La composante verticale de u_b vaut ≈ 7,9 V et celle de u est −8·sin 30° = −4 V. Donc I₁/(C·ω₁) = 7,9 + 4 = 11,9 V, soit C = 0,14/(11,9 × 565) ≈ 21 µF.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un condensateur C, une bobine (L, r), un résistor R = 30 Ω, un interrupteur et un GBF délivrant une tension sinusoïdale de valeur efficace U = 8 V et de fréquence N réglable sont montés en série. Un voltmètre est maintenant aux bornes du condensateur. En faisant varier N, la tension indiquée prend une valeur maximale U₂ à N = N₂. Quel est le phénomène, et comment N₂ se situe-t-elle par rapport à la fréquence propre N₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Résonance de charge, avec N₂ = N₀"
+        },
+        {
+          "id": "b",
+          "text": "Résonance d'intensité, avec N₂ < N₀"
+        },
+        {
+          "id": "c",
+          "text": "Résonance de charge, avec N₂ < N₀"
+        },
+        {
+          "id": "d",
+          "text": "Résonance d'intensité, avec N₂ = N₀"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u_C = q/C : sa valeur maximale correspond à la résonance de charge. Elle se produit à N₂ = √(N₀² − (R + r)²/(8π²L²)), inférieure à N₀.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un condensateur C, une bobine (L, r), un résistor R = 30 Ω, un interrupteur et un GBF délivrant une tension sinusoïdale de valeur efficace U = 8 V et de fréquence N réglable sont montés en série. Un voltmètre aux bornes du condensateur passe par une valeur maximale U₂ à N = N₂. On remplace le résistor par un autre, de résistance R' < R : le maximum devient U'₂, atteint à N'₂. Comparer.",
+      "options": [
+        {
+          "id": "a",
+          "text": "N'₂ < N₂ et U'₂ > U₂"
+        },
+        {
+          "id": "b",
+          "text": "N'₂ > N₂ et U'₂ < U₂"
+        },
+        {
+          "id": "c",
+          "text": "N'₂ > N₂ et U'₂ > U₂"
+        },
+        {
+          "id": "d",
+          "text": "N'₂ = N₂ et U'₂ > U₂"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Moins de résistance : moins d'amortissement. La résonance de charge est plus aiguë, U'₂ > U₂, et sa fréquence se rapproche de N₀ par valeurs inférieures : N'₂ > N₂.",
+      "difficulty": 3
+    }
+  ]
+}

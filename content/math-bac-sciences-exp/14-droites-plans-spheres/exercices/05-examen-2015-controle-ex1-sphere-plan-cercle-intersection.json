@@ -7,27 +7,27 @@
   "displayOrder": 5,
   "questions": [
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x, y, z) de l'espace tels que :\nx² + y² + z² − 2x + 2y − 23 = 0\nS est une sphère. Quels sont son centre et son rayon ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x, y, z) de l'espace tels que :\nx² + y² + z² − 2x + 2y − 23 = 0\nQuel calcul établit que S est la sphère de centre I(1 ; −1 ; 0) et de rayon 5 ?",
       "options": [
         {
           "id": "a",
-          "text": "centre I(−1 ; 1 ; 0) et rayon 5"
+          "text": "(x + 1)² + (y − 1)² + z² = 23 + 1 + 1 = 25"
         },
         {
           "id": "b",
-          "text": "centre I(1 ; −1 ; 0) et rayon √23"
+          "text": "(x − 1)² + (y + 1)² + z² = 23 − 1 − 1 = 21"
         },
         {
           "id": "c",
-          "text": "centre I(1 ; −1 ; 0) et rayon 5"
+          "text": "(x − 1)² + (y + 1)² + z² = 23 + 1 + 1 = 25"
         },
         {
           "id": "d",
-          "text": "centre I(−1 ; 1 ; 0) et rayon √23"
+          "text": "(x − 2)² + (y + 2)² + z² = 23 + 1 + 1 = 25"
         }
       ],
       "correctOption": "c",
-      "explanation": "On met l'équation sous la forme canonique : (x − 1)² + (y + 1)² + z² = 23 + 1 + 1 = 25. Le centre est I(1 ; −1 ; 0) et le rayon vaut √25 = 5 ✓. Prendre I(−1 ; 1 ; 0) lit le signe des coefficients à l'envers ; oublier d'ajouter 1 + 1 au second membre donne R = √23 ; cumuler les deux erreurs donne le centre (−1 ; 1 ; 0) et R = √23.",
+      "explanation": "On met l'équation sous la forme canonique : x² − 2x = (x − 1)² − 1 et y² + 2y = (y + 1)² − 1, donc (x − 1)² + (y + 1)² + z² = 23 + 1 + 1 = 25. Le centre est I(1 ; −1 ; 0) et le rayon vaut √25 = 5 ✓. Écrire (x + 1)² + (y − 1)² lit le signe des coefficients à l'envers ; retrancher 1 + 1 au second membre se trompe de sens (on ajoute ce que les carrés ont apporté) ; écrire (x − 2)² + (y + 2)² oublie de prendre la moitié des coefficients.",
       "difficulty": 2
     },
     {
@@ -88,12 +88,27 @@
       "difficulty": 3
     },
     {
-      "type": "numeric",
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x, y, z) tels que x² + y² + z² − 2x + 2y − 23 = 0. Soit J(−1 ; 1 ; 1) et P le plan qui passe par J et qui est orthogonal à la droite (IJ), où I est le centre de S. Soit A(−5 ; 5 ; 3). Pour un point M de l'intersection de S et de P, que vaut AM² ?",
-      "answerKey": {
-        "value": 52
-      },
-      "explanation": "Le centre de S est I(1 ; −1 ; 0), de rayon 5 ; la distance de I à P est IJ = 3, donc M décrit le cercle de centre J et de rayon JM = √(25 − 9) = 4. Comme JA⃗ = −2 JI⃗ est normal à P, AJ = 6 et JM⃗ est orthogonal à JA⃗ : le triangle AJM est rectangle en J. Donc AM² = AJ² + JM² = 36 + 16 = 52 ✓. Utiliser le rayon 5 de S à la place de JM = 4 donnerait 61.",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x, y, z) tels que x² + y² + z² − 2x + 2y − 23 = 0. Soit J(−1 ; 1 ; 1) et P le plan qui passe par J et qui est orthogonal à la droite (IJ), où I est le centre de S. Soit A(−5 ; 5 ; 3). Quel raisonnement établit que AM = 2√13 pour tout point M de l'intersection de S et de P ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AIM est rectangle en I, donc AM² = AI² + IM²"
+        },
+        {
+          "id": "b",
+          "text": "AJM est rectangle en J, donc AM² = AJ² + JM²"
+        },
+        {
+          "id": "c",
+          "text": "AJM est rectangle en M, donc AM² = AJ² − JM²"
+        },
+        {
+          "id": "d",
+          "text": "A, J et M sont alignés, donc AM = AJ + JM"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(AJ) est orthogonale à P car A, J et I sont alignés et (IJ) est orthogonale à P. M est dans P, donc JM⃗ est orthogonal à JA⃗ : le triangle AJM est rectangle en J. Avec IJ = 3 et IM = 5, JM = √(25 − 9) = 4 ; et AJ = 6. Donc AM² = AJ² + JM² = 36 + 16 = 52 et AM = 2√13 ✓. Le triangle AIM n'est pas rectangle en I : AI² + IM² = 81 + 25 = 106. Un angle droit en M donnerait 36 − 16 = 20, et des points alignés donneraient AM = 10.",
       "difficulty": 3
     },
     {

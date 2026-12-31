@@ -1,0 +1,117 @@
+{
+  "title": "🏛️ Bac 2020 principale · Physique, exercice 3 ⭐⭐ : document « L'équivalence masse-énergie »",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "prompt": "Document « L'équivalence masse-énergie » : « Langevin propose que le noyau, en se formant à partir de ses composants, libère de l'énergie pour stabiliser sa structure et que cette libération d'énergie s'accompagne d'une perte de masse. »\nComment expliquer le défaut de masse qui accompagne la formation d'un noyau à partir de ses nucléons ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En se formant, le noyau libère de l'énergie, au prix d'une perte de masse"
+        },
+        {
+          "id": "b",
+          "text": "En se formant, le noyau absorbe de l'énergie, au prix d'une perte de masse"
+        },
+        {
+          "id": "c",
+          "text": "Des nucléons disparaissent lorsque le noyau se forme à partir d'eux"
+        },
+        {
+          "id": "d",
+          "text": "Les nucléons perdent leur charge électrique, donc une partie de leur masse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour se stabiliser, le noyau qui se forme libère de l'énergie ; d'après l'équivalence masse-énergie, cette énergie cédée correspond à une perte de masse : le noyau est plus léger que ses nucléons séparés. Aucun nucléon ne disparaît.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Document « L'équivalence masse-énergie » : Quel passage justifie que la fission nucléaire s'accompagne d'une conversion de masse en énergie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "« les neutrons émis lors de la fission pourraient peut-être à leur tour, dans des conditions adéquates, provoquer de nouvelles fissions »"
+        },
+        {
+          "id": "b",
+          "text": "« un élément dont le noyau comporte moins de protons que l'uranium »"
+        },
+        {
+          "id": "c",
+          "text": "« L'énergie libérée correspond à une petite partie de la masse au repos du noyau d'uranium »"
+        },
+        {
+          "id": "d",
+          "text": "« l'uranium, bombardé par des neutrons, se fragmente en deux noyaux plus légers »"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'énergie libérée « correspond à une petite partie de la masse » : une partie de la masse au repos est convertie en énergie. La fragmentation et la réaction en chaîne ne disent rien de la masse.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "La fission décrite dans le document se traduit par :\n¹₀n + ²³⁵₉₂U → ¹⁴¹₅₆Ba + ⁹²_Z Kr + y ¹₀n\nPour déterminer Z et y, quelles grandeurs se conservent entre les deux membres de cette équation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La masse totale des particules, en unités de masse atomique"
+        },
+        {
+          "id": "b",
+          "text": "Le nombre de charge total (somme des Z)"
+        },
+        {
+          "id": "c",
+          "text": "Le nombre de noyaux et de particules"
+        },
+        {
+          "id": "d",
+          "text": "Le nombre de masse total (somme des A)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Lois de conservation : la somme des nombres de charge Z et la somme des nombres de masse A sont les mêmes avant et après la réaction. La masse, elle, diminue (énergie libérée), et le nombre de particules change.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fission décrite dans le document se traduit par :\n¹₀n + ²³⁵₉₂U → ¹⁴¹₅₆Ba + ⁹²_Z Kr + y ¹₀n\nDéterminer le nombre de charge Z du krypton.",
+      "answerKey": {
+        "value": 36
+      },
+      "explanation": "Conservation du nombre de charge : 0 + 92 = 56 + Z + y × 0, donc Z = 36.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fission décrite dans le document se traduit par :\n¹₀n + ²³⁵₉₂U → ¹⁴¹₅₆Ba + ⁹²_Z Kr + y ¹₀n\nDéterminer le nombre y de neutrons émis.",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Conservation du nombre de masse : 1 + 235 = 141 + 92 + y × 1, soit 236 = 233 + y, donc y = 3.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La fission se traduit par :\n¹₀n + ²³⁵₉₂U → ¹⁴¹₅₆Ba + ⁹²_Z Kr + y ¹₀n\nm(U) = 234,9934 u ; m(Ba) = 140,9144 u ; m(Kr) = 91,9261 u ; m(n) = 1,0087 u ; 1 u = 931,5 MeV·c⁻².\nCalculer, en MeV, l'énergie W libérée par la fission d'un noyau d'uranium 235, à 0,5 près.",
+      "answerKey": {
+        "value": 126.2,
+        "tolerance": 0.5,
+        "unit": "MeV"
+      },
+      "explanation": "Il y a y = 3 neutrons émis.\nΔm = (234,9934 + 1,0087) − (140,9144 + 91,9261 + 3 × 1,0087) = 236,0021 − 235,8666 = 0,1355 u.\nW = Δm·c² = 0,1355 × 931,5 ≈ 126,2 MeV.",
+      "difficulty": 2
+    }
+  ]
+}

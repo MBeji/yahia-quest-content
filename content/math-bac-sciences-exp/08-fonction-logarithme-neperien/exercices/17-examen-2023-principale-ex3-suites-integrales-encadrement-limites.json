@@ -55,75 +55,75 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour tout entier n ≥ 1, on pose uₙ = ∫ de 1 à 1 + 1/n de (ln x)/x dx et vₙ = ∫ de 1 à 1 + 1/n de (ln x)/(x√(1 + x)) dx.\nQue vaut la limite de n² uₙ, sachant que uₙ = (1/2) ln²(1 + 1/n) ?",
+      "prompt": "Pour tout entier n ≥ 1, on pose uₙ = ∫ de 1 à 1 + 1/n de (ln x)/x dx et vₙ = ∫ de 1 à 1 + 1/n de (ln x)/(x√(1 + x)) dx.\nOn exprime n² uₙ en fonction de ln(1 + 1/n). Quelle limite usuelle établit alors que n² uₙ → 1/2 ?",
       "options": [
         {
           "id": "a",
-          "text": "1/4"
+          "text": "(ln t)/t → 0 quand t → +∞"
         },
         {
           "id": "b",
-          "text": "1"
+          "text": "t × (ln t) → 0 quand t → 0⁺"
         },
         {
           "id": "c",
-          "text": "0"
+          "text": "eᵗ/t → +∞ quand t → +∞"
         },
         {
           "id": "d",
-          "text": "1/2"
+          "text": "ln(1 + t)/t → 1 quand t → 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "n² uₙ = (1/2) (n ln(1 + 1/n))² = (1/2) (ln(1 + 1/n)/(1/n))². En posant t = 1/n → 0, ln(1 + t)/t → 1 (nombre dérivé de ln en 1), donc n² uₙ → (1/2) × 1² = 1/2 ✓. Conclure 0 parce que uₙ → 0 oublie le facteur n² ; oublier le coefficient 1/2 donne 1 ; l'appliquer à la limite déjà divisée donne 1/4.",
+      "explanation": "uₙ = (1/2) ln²(1 + 1/n), donc n² uₙ = (1/2) (n ln(1 + 1/n))² = (1/2) (ln(1 + 1/n)/(1/n))². En posant t = 1/n → 0, ln(1 + t)/t → 1 (nombre dérivé de ln en 1), donc n² uₙ → (1/2) × 1² = 1/2 ✓. (ln t)/t en +∞ et t ln t en 0⁺ comparent un logarithme non borné à une puissance, alors qu'ici ln(1 + 1/n) tend vers 0 ; et eᵗ/t → +∞ compare l'exponentielle à t, sans lien avec ln(1 + 1/n).",
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout entier n ≥ 1, on pose uₙ = ∫ de 1 à 1 + 1/n de (ln x)/x dx et vₙ = ∫ de 1 à 1 + 1/n de (ln x)/(x√(1 + x)) dx.\nPour tout réel x tel que 1 ≤ x ≤ 1 + 1/n, quel encadrement de 1/√(1 + x) est correct ?",
+      "prompt": "Pour tout entier n ≥ 1, on pose uₙ = ∫ de 1 à 1 + 1/n de (ln x)/x dx et vₙ = ∫ de 1 à 1 + 1/n de (ln x)/(x√(1 + x)) dx.\nQuel raisonnement établit que √(n/(2n + 1)) ≤ 1/√(1 + x) ≤ 1/√2 pour tout réel x tel que 1 ≤ x ≤ 1 + 1/n ?",
       "options": [
         {
           "id": "a",
-          "text": "1/√(2n + 1) ≤ 1/√(1 + x) ≤ 1/2"
+          "text": "2 ≤ 1 + x ≤ (2n + 1)/n, et t ↦ 1/√t est croissante sur ]0 ; +∞["
         },
         {
           "id": "b",
-          "text": "√(n/(2n + 1)) ≤ 1/√(1 + x) ≤ 1/√2"
+          "text": "2 ≤ 1 + x ≤ (2n + 1)/n, et t ↦ 1/√t est décroissante sur ]0 ; +∞["
         },
         {
           "id": "c",
-          "text": "1/√(2n + 1) ≤ 1/√(1 + x) ≤ 1/√2"
+          "text": "2 ≤ 1 + x ≤ 2n + 1, et la fonction t ↦ 1/√t est décroissante sur ]0 ; +∞["
         },
         {
           "id": "d",
-          "text": "√(n/(2n + 1)) ≤ 1/√(1 + x) ≤ 1/2"
+          "text": "1 ≤ 1 + x ≤ (2n + 1)/n, et t ↦ 1/√t est décroissante sur ]0 ; +∞["
         }
       ],
       "correctOption": "b",
-      "explanation": "De 1 ≤ x ≤ 1 + 1/n on tire 2 ≤ 1 + x ≤ 2 + 1/n = (2n + 1)/n. La fonction t ↦ 1/√t est décroissante, donc l'ordre s'inverse : √(n/(2n + 1)) ≤ 1/√(1 + x) ≤ 1/√2 ✓. Écrire 2 + 1/n = 2n + 1 oublie la division par n ; majorer par 1/2 oublie la racine ; cumuler ces deux erreurs donne 1/√(2n + 1) ≤ 1/√(1 + x) ≤ 1/2.",
+      "explanation": "De 1 ≤ x ≤ 1 + 1/n on tire 2 ≤ 1 + x ≤ 2 + 1/n = (2n + 1)/n. La fonction t ↦ 1/√t est décroissante, donc l'ordre s'inverse : √(n/(2n + 1)) ≤ 1/√(1 + x) ≤ 1/√2 ✓. Une fonction croissante conserverait l'ordre, or √2 < √3 donne 1/√2 > 1/√3 ; écrire 2 + 1/n = 2n + 1 oublie la division par n et donnerait le minorant 1/√(2n + 1) ; et 1 ≤ 1 + x ne donnerait que 1/√(1 + x) ≤ 1.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout entier n ≥ 1, on pose uₙ = ∫ de 1 à 1 + 1/n de (ln x)/x dx et vₙ = ∫ de 1 à 1 + 1/n de (ln x)/(x√(1 + x)) dx.\nOn sait que √(n/(2n + 1)) ≤ 1/√(1 + x) ≤ 1/√2 pour 1 ≤ x ≤ 1 + 1/n. Quel encadrement de vₙ en déduit-on ?",
+      "prompt": "Pour tout entier n ≥ 1, on pose uₙ = ∫ de 1 à 1 + 1/n de (ln x)/x dx et vₙ = ∫ de 1 à 1 + 1/n de (ln x)/(x√(1 + x)) dx.\nOn part de √(n/(2n + 1)) ≤ 1/√(1 + x) ≤ 1/√2, vrai pour 1 ≤ x ≤ 1 + 1/n. Quel raisonnement établit que √(n/(2n + 1)) uₙ ≤ vₙ ≤ (1/√2) uₙ ?",
       "options": [
         {
           "id": "a",
-          "text": "√(n/(2n + 1)) ≤ vₙ ≤ 1/√2"
+          "text": "on intègre de 1 à 1 + 1/n, puis on multiplie le résultat par uₙ"
         },
         {
           "id": "b",
-          "text": "√(n/(2n + 1)) uₙ ≤ vₙ ≤ (1/√2) uₙ"
+          "text": "on multiplie par (ln x)/x ≥ 0, puis on intègre de 1 à 1 + 1/n"
         },
         {
           "id": "c",
-          "text": "(1/√2) uₙ ≤ vₙ ≤ √(n/(2n + 1)) uₙ"
+          "text": "on multiplie par ln x ≥ 0, puis on intègre le tout de 1 à 1 + 1/n"
         },
         {
           "id": "d",
-          "text": "0 ≤ vₙ ≤ uₙ/2"
+          "text": "on multiplie par (ln x)/x ≤ 0, puis on intègre de 1 à 1 + 1/n"
         }
       ],
       "correctOption": "b",
-      "explanation": "Sur [1 ; 1 + 1/n], (ln x)/x ≥ 0. On multiplie l'encadrement par (ln x)/x sans changer son sens, puis on intègre sur [1 ; 1 + 1/n] (croissance de l'intégrale, bornes dans l'ordre croissant) : √(n/(2n + 1)) ∫ (ln x)/x dx ≤ vₙ ≤ (1/√2) ∫ (ln x)/x dx, c'est-à-dire √(n/(2n + 1)) uₙ ≤ vₙ ≤ (1/√2) uₙ ✓. Oublier le poids (ln x)/x laisse un encadrement sans uₙ ; intervertir les deux bornes est impossible, car √(n/(2n + 1)) < 1/√2 ; majorer par uₙ/2 est trop fort, puisque 1/√2 > 1/2.",
+      "explanation": "Sur [1 ; 1 + 1/n], (ln x)/x ≥ 0. On multiplie l'encadrement par (ln x)/x sans changer son sens, puis on intègre sur [1 ; 1 + 1/n] (croissance de l'intégrale, bornes dans l'ordre croissant) : √(n/(2n + 1)) ∫ (ln x)/x dx ≤ vₙ ≤ (1/√2) ∫ (ln x)/x dx, c'est-à-dire √(n/(2n + 1)) uₙ ≤ vₙ ≤ (1/√2) uₙ ✓. L'intégrale d'un produit n'est pas le produit des intégrales : multiplier par uₙ après avoir intégré ne donne pas vₙ ; multiplier par ln x seul fait perdre le facteur 1/x de uₙ et de vₙ ; et (ln x)/x est positif pour x ≥ 1 : négatif, il renverserait l'encadrement.",
       "difficulty": 3
     },
     {

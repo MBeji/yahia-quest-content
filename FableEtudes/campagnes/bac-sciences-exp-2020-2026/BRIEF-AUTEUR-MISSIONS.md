@@ -42,3 +42,8 @@ Tableau : mission · chapitre · étage · questions. Puis : questions du sujet 
 doute sur une donnée de la transcription (avec l'image à revérifier), étiquettes d'erreur manquantes au registre.
 
 `content:overflow:check` ne se calibre pas dans ce conteneur (police) : rends tes figures et regarde les textes au bord du cadre.
+
+## Écriture des formules (moteur du 2026-12-30)
+L'application compose fractions, indices, exposants, radicaux et vecteurs à partir du texte habituel (pas de LaTeX). Parenthèses autour de tout numérateur,
+dénominateur ou exposant composé : (x + 1)/2, 1/(2x), e^(−t/τ), √(x² + 1). u_C et x_max s'affichent en indice. Vecteur : lettre(s) puis U+20D7 (F⃗). Unités,
+probabilités p(A/B) et couples NH₄⁺/NH₃ restent sur une ligne.

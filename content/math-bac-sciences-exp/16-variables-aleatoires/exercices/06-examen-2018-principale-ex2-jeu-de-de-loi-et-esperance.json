@@ -83,7 +83,7 @@
       "options": [
         {
           "id": "a",
-          "text": "p(X = 0) = 1/3, p(X = 50) = 1/12, p(X = 100) = 1/6"
+          "text": "p(X = 0) = 2/3, p(X = 50) = 1/6, p(X = 100) = 1/6"
         },
         {
           "id": "b",
@@ -95,15 +95,15 @@
         },
         {
           "id": "d",
-          "text": "p(X = 0) = 3/4, p(X = 50) = 1/12, p(X = 100) = 1/4"
+          "text": "p(X = 0) = 29/36, p(X = 50) = 1/36, p(X = 100) = 1/6"
         }
       ],
       "correctOption": "c",
-      "explanation": "X prend les valeurs 100 (événement G₁, probabilité 1/6), 50 (événement G₂, probabilité 1/12) et 0 (complémentaire) : p(X = 0) = 1 − 1/4 = 3/4. Contrôle : 3/4 + 1/12 + 1/6 = 9/12 + 1/12 + 2/12 = 1 ✓. Compter seulement R pour X = 0 (1/3) fait une somme de 7/12 ; échanger les probabilités de 50 et 100 oublie que 100 DT est le gain le plus probable ; et 1/4 est la probabilité de gagner, non celle de gagner 100 DT.",
+      "explanation": "X prend les valeurs 100 (événement G₁, probabilité 1/6), 50 (événement G₂, probabilité 1/12) et 0 (complémentaire) : p(X = 0) = 1 − 1/4 = 3/4. Contrôle : 3/4 + 1/12 + 1/6 = 9/12 + 1/12 + 2/12 = 1 ✓. Prendre 1/6 pour p(X = 50) oublie qu'il faut d'abord obtenir D ; échanger les probabilités de 50 et 100 oublie que 100 DT est le gain le plus probable ; et 1/36 est la probabilité d'obtenir deux fois G, or le premier lancer doit donner D (probabilité 1/2).",
       "difficulty": 2
     },
     {
-      "prompt": "Dans un magasin, un jeu de hasard utilise un dé cubique équilibré dont une face porte la lettre G, deux faces la lettre R et trois faces la lettre D. Le client lance le dé : G rapporte 100 DT et le jeu s'arrête ; R ne rapporte rien et le jeu s'arrête ; D permet un deuxième lancer, où G rapporte 50 DT et R ou D ne rapportent rien. On note G₁ l'événement « le client reçoit 100 DT » et G₂ l'événement « le client reçoit 50 DT ».\nOn a p(X = 0) = 3/4, p(X = 50) = 1/12, p(X = 100) = 1/6. Quel est le montant moyen E(X) reçu par un client ?",
+      "prompt": "Dans un magasin, un jeu de hasard utilise un dé cubique équilibré dont une face porte la lettre G, deux faces la lettre R et trois faces la lettre D. Le client lance le dé : G rapporte 100 DT et le jeu s'arrête ; R ne rapporte rien et le jeu s'arrête ; D permet un deuxième lancer, où G rapporte 50 DT et R ou D ne rapportent rien. On note G₁ l'événement « le client reçoit 100 DT » et G₂ l'événement « le client reçoit 50 DT ».\nSoit X le montant reçu par un client, en DT (X vaut 0 s'il ne reçoit rien). Quel est le montant moyen E(X) reçu par un client ?",
       "options": [
         {
           "id": "a",
@@ -123,39 +123,39 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "E(X) = 0 × 3/4 + 50 × 1/12 + 100 × 1/6 = 50/12 + 200/12 = 250/12 = 125/6 ≈ 20,83 DT ✓. La moyenne simple (0 + 50 + 100)/3 = 50 ignore les probabilités ; 100 × 1/6 = 50/3 oublie le gain de 50 DT ; et 150 × 1/4 = 37,5 attribue un gain moyen de 150 DT à chaque gagnant, qui ne reçoit que 100 ou 50 DT.",
+      "explanation": "La loi de X est p(X = 0) = 3/4, p(X = 50) = 1/12 et p(X = 100) = 1/6. E(X) = 0 × 3/4 + 50 × 1/12 + 100 × 1/6 = 50/12 + 200/12 = 250/12 = 125/6 ≈ 20,83 DT ✓. La moyenne simple (0 + 50 + 100)/3 = 50 ignore les probabilités ; 100 × 1/6 = 50/3 oublie le gain de 50 DT ; et 150 × 1/4 = 37,5 attribue un gain moyen de 150 DT à chaque gagnant, qui ne reçoit que 100 ou 50 DT.",
       "difficulty": 2
     },
     {
-      "prompt": "200 clients participent, chacun gagnant (montant non nul) avec la probabilité 1/4, indépendamment des autres. Soit Y le nombre de clients gagnants. Que vaut E(Y) ?",
+      "prompt": "Dans un magasin, un jeu de hasard utilise un dé cubique équilibré dont une face porte la lettre G, deux faces la lettre R et trois faces la lettre D. Le client lance le dé : G rapporte 100 DT et le jeu s'arrête ; R ne rapporte rien et le jeu s'arrête ; D permet un deuxième lancer, où G rapporte 50 DT et R ou D ne rapportent rien. On note G₁ l'événement « le client reçoit 100 DT » et G₂ l'événement « le client reçoit 50 DT ».\n200 clients participent à ce jeu, indépendamment les uns des autres. Soit Y le nombre de clients qui reçoivent un montant non nul. Que vaut E(Y) ?",
       "options": [
         {
           "id": "a",
-          "text": "Y suit la loi binomiale ℬ(200 ; 1/4), donc E(Y) = 200 × 1/4 = 50"
+          "text": "E(Y) = 50"
         },
         {
           "id": "b",
-          "text": "E(Y) = 200 × 1/12 = 50/3 ≈ 16,7, car il faut deux lancers pour gagner"
+          "text": "E(Y) ≈ 16,7"
         },
         {
           "id": "c",
-          "text": "E(Y) = 200 × 1/6 ≈ 33,3, car un seul lancer suffit à gagner"
+          "text": "E(Y) ≈ 33,3"
         },
         {
           "id": "d",
-          "text": "E(Y) = 200 × 3/4 = 150, car 3 clients sur 4 sont concernés"
+          "text": "E(Y) = 150"
         }
       ],
       "correctOption": "a",
-      "explanation": "Y compte les succès (gain non nul, probabilité 1/4) sur 200 épreuves identiques et indépendantes : Y suit ℬ(200 ; 1/4) et E(Y) = np = 200 × 1/4 = 50 ✓. La probabilité de succès est celle d'un montant non nul, 1/4, non celle de G₂ (1/12) ni celle de G₁ (1/6) ; et 3/4 est la probabilité de ne rien recevoir.",
+      "explanation": "Un client reçoit un montant non nul avec la probabilité p = 1/6 + 1/12 = 1/4. Y compte les succès sur 200 épreuves identiques et indépendantes : Y suit ℬ(200 ; 1/4) et E(Y) = np = 200 × 1/4 = 50 ✓. Prendre la probabilité de G₂ seule (1/12) donne 16,7 ; prendre celle de G₁ seule (1/6) donne 33,3 ; et 3/4 est la probabilité de ne rien recevoir, d'où 150.",
       "difficulty": 3
     },
     {
-      "prompt": "Dans un magasin, un jeu de hasard utilise un dé cubique équilibré dont une face porte la lettre G, deux faces la lettre R et trois faces la lettre D. Le client lance le dé : G rapporte 100 DT et le jeu s'arrête ; R ne rapporte rien et le jeu s'arrête ; D permet un deuxième lancer, où G rapporte 50 DT et R ou D ne rapportent rien. On note G₁ l'événement « le client reçoit 100 DT » et G₂ l'événement « le client reçoit 50 DT ».\n200 clients participent à ce jeu, de façon indépendante, et le gérant a prévu 1 200 DT comme montant global à distribuer. A-t-il bien estimé ce montant ?",
+      "prompt": "Dans un magasin, un jeu de hasard utilise un dé cubique équilibré dont une face porte la lettre G, deux faces la lettre R et trois faces la lettre D. Le client lance le dé : G rapporte 100 DT et le jeu s'arrête ; R ne rapporte rien et le jeu s'arrête ; D permet un deuxième lancer, où G rapporte 50 DT et R ou D ne rapportent rien. On note G₁ l'événement « le client reçoit 100 DT » et G₂ l'événement « le client reçoit 50 DT ».\nOn note E(X) le montant moyen, en DT, reçu par un client. 200 clients participent à ce jeu, de façon indépendante, et le gérant a prévu 1 200 DT comme montant global à distribuer. A-t-il bien estimé ce montant ?",
       "options": [
         {
           "id": "a",
-          "text": "Oui : le nombre moyen de gagnants fois le gain moyen par client donne 50 × 125/6 ≈ 1 042 DT ≤ 1 200 DT"
+          "text": "Oui : le montant moyen distribué, 200 × E(X), est bien inférieur à 1 200 DT"
         },
         {
           "id": "b",
@@ -163,15 +163,15 @@
         },
         {
           "id": "c",
-          "text": "Oui : le gain moyen par client est 20,83 DT et 1 200 DT ≥ 20,83 DT, donc la somme prévue suffit"
+          "text": "Oui : le gain moyen E(X) d'un client est inférieur à 1 200 DT, donc la somme prévue suffit"
         },
         {
           "id": "d",
-          "text": "Non : le montant moyen distribué est 200 × 125/6 ≈ 4 167 DT, bien supérieur à 1 200 DT"
+          "text": "Non : le montant moyen distribué, 200 × E(X), est bien supérieur à 1 200 DT"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le montant total distribué a pour espérance 200 × E(X) = 200 × 125/6 = 12 500/3 ≈ 4 167 DT (linéarité de l'espérance). La somme prévue de 1 200 DT est donc très insuffisante ✓. Multiplier le nombre de gagnants par le gain moyen par client mélange deux moyennes (50 gagnants ne reçoivent pas tous 125/6 DT) ; 20 000 DT supposerait que tous gagnent 100 DT ; et comparer 1 200 DT au gain d'un seul client n'a pas de sens.",
+      "explanation": "On note E(X) le gain moyen d'un client. Le montant total distribué a pour espérance 200 × E(X) = 200 × 125/6 = 12 500/3 ≈ 4 167 DT (linéarité de l'espérance). La somme prévue de 1 200 DT est donc très insuffisante ✓. Il suffit donc de comparer 4 167 à 1 200, et non E(X) à 1 200 ; 20 000 DT supposerait que tous gagnent 100 DT ; et comparer 1 200 DT au gain d'un seul client oublie que 200 clients jouent.",
       "difficulty": 3
     }
   ]

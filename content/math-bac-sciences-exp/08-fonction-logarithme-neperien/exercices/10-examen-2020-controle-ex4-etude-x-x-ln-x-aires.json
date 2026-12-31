@@ -31,27 +31,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = x − 1 − ln x.\nQuel est le minimum de g sur ]0 ; +∞[, et quelle inégalité en découle ?",
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = x − 1 − ln x.\nQuel argument établit que g(x) ≥ 0 pour tout x > 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "g(1) = 0, donc g(x) ≥ 0 pour tout x > 0"
+          "text": "g décroît sur ]0 ; 1], croît sur [1 ; +∞[ et g(1) = 0"
         },
         {
           "id": "b",
-          "text": "g(1) = 0, donc g(x) ≤ 0 pour tout x > 0"
+          "text": "g croît sur ]0 ; 1], décroît sur [1 ; +∞[ et g(1) = 0"
         },
         {
           "id": "c",
-          "text": "g(1) = −1, donc g(x) ≥ −1 pour tout x > 0"
+          "text": "g est strictement croissante sur ]0 ; +∞[ et g(1) = 0"
         },
         {
           "id": "d",
-          "text": "g(e) = e − 2, donc g(x) ≥ e − 2 pour tout x > 0"
+          "text": "g décroît sur ]0 ; e], croît sur [e ; +∞[ et g(e) = 0"
         }
       ],
       "correctOption": "a",
-      "explanation": "g′(x) = (x − 1)/x est négative sur ]0 ; 1[ et positive sur ]1 ; +∞[ : g est minimale en 1, avec g(1) = 1 − 1 − ln 1 = 0. Donc g(x) ≥ 0 sur ]0 ; +∞[ ✓. Un minimum donne un minorant, jamais un majorant ; et ln 1 = 0, non 1 ; l'extremum n'est pas en e, qui n'annule pas g′.",
+      "explanation": "g′(x) = (x − 1)/x est négative sur ]0 ; 1[ et positive sur ]1 ; +∞[ : g décroît puis croît, elle est minimale en 1 avec g(1) = 1 − 1 − ln 1 = 0. Donc g(x) ≥ 0 sur ]0 ; +∞[ ✓. Le sens inverse ferait de 0 un maximum, donc g(x) ≤ 0 ; si g était croissante, elle serait négative avant 1 ; et l'extremum n'est pas en e, qui n'annule pas g′ (g(e) = e − 2, non 0).",
       "difficulty": 1
     },
     {
@@ -127,7 +127,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nQuelle est l'expression de f′(x) pour tout x > 0 ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nOn pose g(x) = x − 1 − ln x. Quelle expression de f′(x), avant réduction, conduit à f′(x) = x + g(x) pour tout x > 0 ?",
       "options": [
         {
           "id": "a",
@@ -139,63 +139,63 @@
         },
         {
           "id": "c",
-          "text": "f′(x) = 2x + ln x + 1"
+          "text": "f′(x) = 2x − (ln x − x × (1/x))"
         },
         {
           "id": "d",
-          "text": "f′(x) = 2x − ln x − 1"
+          "text": "f′(x) = 2x − (ln x + x × (1/x))"
         }
       ],
       "correctOption": "d",
-      "explanation": "(x²)′ = 2x et (x ln x)′ = ln x + x × 1/x = ln x + 1, donc f′(x) = 2x − ln x − 1 = x + (x − 1 − ln x) = x + g(x) ✓. Oublier le second terme du produit donne 2x − ln x ; dériver x ln x comme 1/x donne 2x − 1/x ; un signe faux donne 2x + ln x + 1.",
+      "explanation": "(x²)′ = 2x et (x ln x)′ = ln x + x × 1/x = ln x + 1, donc f′(x) = 2x − ln x − 1 = x + (x − 1 − ln x) = x + g(x) ✓. Oublier le second terme du produit donne 2x − ln x ; dériver x ln x comme 1/x donne 2x − 1/x ; un signe faux dans la dérivée du produit donne 2x − ln x + 1.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nOn note g(x) = x − 1 − ln x, avec g(x) ≥ 0 pour tout x > 0.\nQuel est le sens de variation de f sur [0 ; +∞[ ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nOn note g(x) = x − 1 − ln x, avec g(x) ≥ 0 pour tout x > 0.\nQuel argument établit que f est strictement croissante sur [0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "f est strictement croissante, car f′(x) = x + g(x) > 0 pour x > 0"
+          "text": "f′(x) = x + g(x), avec x > 0 et g(x) ≥ 0"
         },
         {
           "id": "b",
-          "text": "f est décroissante sur ]0 ; 1] puis croissante sur [1 ; +∞[, car g(1) = 0"
+          "text": "g(1) = 0, donc f′ s'annule en 1 et change de signe"
         },
         {
           "id": "c",
-          "text": "f est croissante sur [0 ; 1] puis décroissante sur [1 ; +∞[, car g(1) = 0"
+          "text": "f(0) = 0 et f(x) → +∞ quand x → +∞"
         },
         {
           "id": "d",
-          "text": "f est strictement décroissante, car −x ln x est négatif pour x > 1"
+          "text": "x² croît plus vite que x ln x quand x → +∞"
         }
       ],
       "correctOption": "a",
-      "explanation": "f′(x) = x + g(x), avec g(x) = x − 1 − ln x ≥ 0 sur ]0 ; +∞[ : pour x > 0, f′(x) ≥ x > 0, donc f est strictement croissante ✓. Le zéro de g en 1 n'est pas un zéro de f′ : f′(1) = 1 + 0 = 1. L'erreur classique est de lire le signe de f′ sur celui de g seul, en oubliant le terme x.",
+      "explanation": "f′(x) = x + g(x), avec g(x) = x − 1 − ln x ≥ 0 sur ]0 ; +∞[ : pour x > 0, f′(x) ≥ x > 0, donc f, continue en 0, est strictement croissante sur [0 ; +∞[ ✓. Le zéro de g en 1 n'est pas un zéro de f′ : f′(1) = 1 + 0 = 1. Une valeur et une limite aux bornes ne disent rien du sens de variation entre les deux ; et comparer x² et x ln x en +∞ ne renseigne que sur les grandes valeurs de x.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nQuelle est l'équation de la tangente à (Γ) au point d'abscisse 1 ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nQuel calcul établit que la tangente à (Γ) au point d'abscisse 1 a pour équation y = x ?",
       "options": [
         {
           "id": "a",
-          "text": "y = x − 1"
+          "text": "f(1) = 0 et f′(1) = 1, donc y = 1 × (x − 0) + 0"
         },
         {
           "id": "b",
-          "text": "y = 2x − 1"
+          "text": "f(1) = 1 et f′(1) = 2, donc y = 2(x − 1) + 1"
         },
         {
           "id": "c",
-          "text": "y = x"
+          "text": "f(1) = 1 et f′(1) = 1, donc y = 1 × (x − 1) + 1"
         },
         {
           "id": "d",
-          "text": "y = 1"
+          "text": "f(1) = 1, donc la droite passe par O et (1 ; 1)"
         }
       ],
       "correctOption": "c",
-      "explanation": "f(1) = 1 − 0 = 1 et f′(1) = 2 − 0 − 1 = 1. La tangente est y = f′(1)(x − 1) + f(1) = (x − 1) + 1 = x ✓. Oublier + f(1) donne x − 1 ; prendre f′(1) = 2 (en oubliant − ln 1 − 1) donne y = 2x − 1 ; une tangente horizontale y = 1 supposerait f′(1) = 0.",
+      "explanation": "f(1) = 1 − 0 = 1 et f′(1) = 2 − 0 − 1 = 1. La tangente est y = f′(1)(x − 1) + f(1) = (x − 1) + 1 = x ✓. f(1) vaut 1, non 0, et la formule porte sur x − 1 ; prendre f′(1) = 2 (en oubliant − ln 1 − 1) donne y = 2x − 1 ; et passer par O et (1 ; 1) ne prouve pas que la droite est tangente : il faut la pente f′(1).",
       "difficulty": 2
     },
     {
@@ -223,27 +223,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour n ≥ 2, on sait que 𝒜ₙ = 1/3 − 1/(3n³) − ∫ de 1/n à 1 de x ln x dx, et que ∫ de 1/n à 1 de x ln x dx tend vers −1/4 quand n tend vers +∞.\nQue vaut la limite de 𝒜ₙ quand n tend vers +∞ ?",
+      "prompt": "Pour n ≥ 2, on sait que 𝒜ₙ = 1/3 − 1/(3n³) − ∫ de 1/n à 1 de x ln x dx.\nQuel calcul établit que 𝒜ₙ tend vers 7/12 quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "7/12"
+          "text": "1/(3n³) → 0 et −∫ de 1/n à 1 de x ln x dx → 1/4"
         },
         {
           "id": "b",
-          "text": "1/12"
+          "text": "1/(3n³) → 0 et −∫ de 1/n à 1 de x ln x dx → −1/4"
         },
         {
           "id": "c",
-          "text": "1/3"
+          "text": "1/(3n³) → 1/3 et −∫ de 1/n à 1 de x ln x dx → 1/4"
         },
         {
           "id": "d",
-          "text": "1/4"
+          "text": "1/(3n³) → 0 et −∫ de 1/n à 1 de x ln x dx → 0"
         }
       ],
       "correctOption": "a",
-      "explanation": "1/(3n³) → 0 et l'intégrale tend vers −1/4 : 𝒜ₙ → 1/3 − 0 − (−1/4) = 1/3 + 1/4 = 7/12 ✓. Le signe − devant l'intégrale la transforme en + 1/4 ; 1/3 serait la limite si l'on oubliait l'intégrale de x ln x, 1/4 celle de cette intégrale seule (au signe près), et 1/12 = 1/3 − 1/4 vient d'un signe faux sur −(−1/4).",
+      "explanation": "Une primitive de x ln x est (1/2)x² ln x − (1/4)x², donc ∫ de 1/n à 1 de x ln x dx = −1/4 + (ln n)/(2n²) + 1/(4n²) → −1/4, et son opposé tend vers 1/4. Comme 1/(3n³) → 0 : 𝒜ₙ → 1/3 + 1/4 = 7/12 ✓. Une limite −1/4 donnerait 1/3 − 1/4 = 1/12 ; 1/(3n³) ne tend pas vers 1/3, sinon on trouverait 1/4 ; et ∫ de 1/n à 1 de x ln x dx ne tend pas vers 0, sinon on trouverait 1/3.",
       "difficulty": 2
     },
     {
@@ -367,7 +367,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nOn sait que f est une bijection de [0 ; +∞[ sur [0 ; +∞[. Pourquoi, pour tout n ≥ 2, existe-t-il un unique réel aₙ > 0 tel que f(aₙ) = 𝒜ₙ ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nOn sait que f est continue et strictement croissante sur [0 ; +∞[ et que f(x) → +∞ quand x → +∞. Pourquoi, pour tout n ≥ 2, existe-t-il un unique réel aₙ > 0 tel que f(aₙ) = 𝒜ₙ, où 𝒜ₙ est une aire non nulle ?",
       "options": [
         {
           "id": "a",
@@ -375,19 +375,19 @@
         },
         {
           "id": "b",
-          "text": "f(0) = 0 et f(1) = 1, donc tout réel de ]0 ; 1[ a un seul antécédent"
+          "text": "f(0) = 0 et 𝒜ₙ > 0, donc l'équation f(x) = 𝒜ₙ a une seule solution"
         },
         {
           "id": "c",
-          "text": "𝒜ₙ > 0 est dans [0 ; +∞[, donc elle a un seul antécédent par f"
+          "text": "𝒜ₙ > 0 est une valeur prise par f, qui est strictement monotone"
         },
         {
           "id": "d",
-          "text": "𝒜ₙ ≤ 1 pour tout n, donc elle est atteinte par f en un seul point"
+          "text": "𝒜ₙ ≤ 1 pour tout n, donc 𝒜ₙ est atteinte par f en un seul point"
         }
       ],
       "correctOption": "c",
-      "explanation": "Une bijection de [0 ; +∞[ sur [0 ; +∞[ donne à tout réel de [0 ; +∞[ exactement un antécédent. Or 𝒜ₙ est une aire strictement positive, donc dans l'ensemble d'arrivée ; elle admet un unique antécédent aₙ > 0 (non nul car f(0) = 0 ≠ 𝒜ₙ) ✓. Être dérivable ne donne pas l'unicité, et la majoration par 1 n'est pas nécessaire.",
+      "explanation": "f est continue, f(0) = 0 et f(x) → +∞ : f prend toutes les valeurs positives, donc la valeur 𝒜ₙ > 0. Comme f est strictement monotone, elle ne la prend qu'une fois : il existe un unique aₙ, et aₙ > 0 car f(0) = 0 ≠ 𝒜ₙ ✓. Être dérivable ne donne pas l'unicité ; f(0) = 0 et 𝒜ₙ > 0 ne donnent, seuls, ni l'existence ni l'unicité ; et la majoration par 1 ne remplace pas la stricte monotonie.",
       "difficulty": 3
     },
     {
@@ -415,27 +415,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nSoit α = f⁻¹(7/12). On donne f(0,4) ≈ 0,527, f(0,5) ≈ 0,597 et 7/12 ≈ 0,583. Quelle conclusion est correcte ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − x ln x si x > 0 et f(0) = 0, de courbe (Γ) dans un repère orthonormé.\nSoit α = f⁻¹(7/12). On a vérifié par le calcul que 7/12 est compris entre f(0,4) et f(0,5). Quelle propriété de f permet d'en déduire que 0,4 < α < 0,5 ?",
       "options": [
         {
           "id": "a",
-          "text": "0,4 < α < 0,5, car f(0,4) < 7/12 < f(0,5) et f croissante"
+          "text": "f est strictement croissante sur [0 ; +∞["
         },
         {
           "id": "b",
-          "text": "α > 0,5, car f(0,5) > 7/12 et f est strictement croissante"
+          "text": "f est positive sur [0 ; +∞[ et f(0) = 0"
         },
         {
           "id": "c",
-          "text": "α < 0,4, car f(0,4) < 7/12 et f est strictement croissante"
+          "text": "f est continue au point 7/12, valeur de f(α)"
         },
         {
           "id": "d",
-          "text": "0,4 < α < 0,5, car f(0,4) et f(0,5) sont proches de 7/12"
+          "text": "f(0,4) et f(0,5) sont proches de 7/12"
         }
       ],
       "correctOption": "a",
-      "explanation": "f(α) = 7/12 avec f(0,4) < 7/12 < f(0,5) : f étant strictement croissante, on rapporte l'encadrement des valeurs à celui des antécédents : 0,4 < α < 0,5 ✓. Comme f(0,5) > f(α), α est avant 0,5 et non après ; comme f(0,4) < f(α), α est après 0,4. La seule proximité des valeurs ne prouve rien.",
+      "explanation": "f(α) = 7/12 avec f(0,4) ≈ 0,527 < 7/12 ≈ 0,583 < f(0,5) ≈ 0,597 : f étant strictement croissante, on rapporte l'encadrement des valeurs à celui des antécédents : 0,4 < α < 0,5 ✓. Le signe de f ne permet pas de comparer des antécédents ; la continuité en 7/12 concerne un autre point que α ; et la seule proximité des valeurs ne prouve rien.",
       "difficulty": 3
     }
   ]

@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "(1/2) ln 2"
+          "text": "ln 2"
         },
         {
           "id": "c",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Par le théorème des gendarmes : 0 ≤ Kₙ ≤ 1/(n + 1) et 1/(n + 1) → 0, donc Kₙ → 0 ✓. 1/2 est la valeur de K₁ + K₃, pas une limite, et (1/2) ln 2 est K₁ : ce sont des valeurs de la suite, non sa limite.",
+      "explanation": "Par le théorème des gendarmes : 0 ≤ Kₙ ≤ 1/(n + 1) et 1/(n + 1) → 0, donc Kₙ → 0 ✓. 1/2 est la valeur de la somme K₁ + K₃, pas une limite ; ln 2 et +∞ ne respectent pas l'encadrement, dont les deux bornes tendent vers 0.",
       "difficulty": 2
     },
     {
-      "prompt": "Pour tout entier n ≥ 1, on pose Kₙ = ∫₀¹ xⁿ/(1 + x²) dx.\nQuelle est la valeur de K₃ ? On rappelle que K₁ = (1/2) ln 2.",
+      "prompt": "Pour tout entier n ≥ 1, on pose Kₙ = ∫₀¹ xⁿ/(1 + x²) dx.\nQuelle est la valeur de K₃ ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La relation Kₙ₊₂ + Kₙ = 1/(n + 1) pour n = 1 donne K₃ + K₁ = 1/2, donc K₃ = 1/2 − (1/2) ln 2 = (1 − ln 2)/2 ✓. Un signe faux donne (1 + ln 2)/2 ; prendre n = 2 au lieu de n = 1 donne 1/3 à la place de 1/2 ; prendre n = 3 donne 1/4, et cumulé avec un signe faux, 1/4 + (ln 2)/2.",
+      "explanation": "K₁ = [(1/2) ln(1 + x²)]₀¹ = (1/2) ln 2. La relation Kₙ₊₂ + Kₙ = 1/(n + 1) pour n = 1 donne K₃ + K₁ = 1/2, donc K₃ = 1/2 − (1/2) ln 2 = (1 − ln 2)/2 ✓. Un signe faux donne (1 + ln 2)/2 ; prendre n = 2 au lieu de n = 1 donne 1/3 à la place de 1/2 ; prendre n = 3 donne 1/4, et cumulé avec un signe faux, 1/4 + (ln 2)/2.",
       "difficulty": 3
     },
     {
@@ -127,27 +127,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout entier n ≥ 1, on pose Iₙ = ∫₀¹ xⁿ ln(1 + x²) dx et Kₙ = ∫₀¹ xⁿ/(1 + x²) dx.\nQuelle relation obtient-on entre Iₙ et Kₙ₊₂ en intégrant Iₙ par parties avec u = ln(1 + x²) et v′ = xⁿ ?",
+      "prompt": "Pour tout entier n ≥ 1, on pose Iₙ = ∫₀¹ xⁿ ln(1 + x²) dx et Kₙ = ∫₀¹ xⁿ/(1 + x²) dx.\nQuelle intégration par parties établit que Iₙ = (ln 2)/(n + 1) − (2/(n + 1)) Kₙ₊₂ ?",
       "options": [
         {
           "id": "a",
-          "text": "Iₙ = (ln 2)/(n + 1) − (2/(n + 1)) Kₙ₊₂"
+          "text": "Iₙ = [(xⁿ⁺¹/(n + 1)) ln(1 + x²)]₀¹ − ∫₀¹ (xⁿ⁺¹/(n + 1)) × (2x/(1 + x²)) dx"
         },
         {
           "id": "b",
-          "text": "Iₙ = (ln 2)/(n + 1) − (2/(n + 1)) Kₙ"
+          "text": "Iₙ = [(xⁿ⁺¹/(n + 1)) ln(1 + x²)]₀¹ − ∫₀¹ (xⁿ⁺¹/(n + 1)) × (1/(1 + x²)) dx"
         },
         {
           "id": "c",
-          "text": "Iₙ = (ln 2)/(n + 1) + (1/(n + 1)) Kₙ₊₂"
+          "text": "Iₙ = [(xⁿ⁺¹/(n + 1)) ln(1 + x²)]₀¹ + ∫₀¹ (xⁿ⁺¹/(n + 1)) × (2x/(1 + x²)) dx"
         },
         {
           "id": "d",
-          "text": "Iₙ = (ln 2)/(n + 1) + (1/(n + 1)) Kₙ"
+          "text": "Iₙ = [(nxⁿ⁻¹) ln(1 + x²)]₀¹ − ∫₀¹ (nxⁿ⁻¹) × (2x/(1 + x²)) dx"
         }
       ],
       "correctOption": "a",
-      "explanation": "u′ = 2x/(1 + x²) et v = xⁿ⁺¹/(n + 1) donnent Iₙ = [xⁿ⁺¹ ln(1 + x²)/(n + 1)]₀¹ − ∫₀¹ (xⁿ⁺¹/(n + 1)) × (2x/(1 + x²)) dx = (ln 2)/(n + 1) − (2/(n + 1)) ∫₀¹ xⁿ⁺²/(1 + x²) dx = (ln 2)/(n + 1) − (2/(n + 1)) Kₙ₊₂ ✓. Le produit xⁿ⁺¹ × x fait monter l'indice à n + 2 (l'oublier donne Kₙ) ; le facteur 2 vient de la dérivée de 1 + x² (l'oublier donne le facteur 1/(n + 1)) ; le signe de l'intégrale restante est − (le signe + vient d'un oubli du signe de la formule d'intégration par parties).",
+      "explanation": "Avec u = ln(1 + x²) et v′ = xⁿ, on a u′ = 2x/(1 + x²) et v = xⁿ⁺¹/(n + 1), donc Iₙ = [(xⁿ⁺¹/(n + 1)) ln(1 + x²)]₀¹ − ∫₀¹ (xⁿ⁺¹/(n + 1)) × (2x/(1 + x²)) dx = (ln 2)/(n + 1) − (2/(n + 1)) ∫₀¹ xⁿ⁺²/(1 + x²) dx = (ln 2)/(n + 1) − (2/(n + 1)) Kₙ₊₂ ✓. Écrire u′ = 1/(1 + x²) oublie la dérivée de 1 + x² et ferait apparaître Kₙ₊₁ ; le signe devant l'intégrale restante est −, non + ; et nxⁿ⁻¹ est la dérivée de xⁿ, non une primitive.",
       "difficulty": 3
     },
     {
@@ -175,7 +175,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout entier n ≥ 1, on pose Iₙ = ∫₀¹ xⁿ ln(1 + x²) dx et Kₙ = ∫₀¹ xⁿ/(1 + x²) dx.\nOn sait que Iₙ = (ln 2)/(n + 1) − (2/(n + 1)) Kₙ₊₂ et que Kₙ₊₂ → 0. Que vaut la limite de n Iₙ ?",
+      "prompt": "Pour tout entier n ≥ 1, on pose Iₙ = ∫₀¹ xⁿ ln(1 + x²) dx et Kₙ = ∫₀¹ xⁿ/(1 + x²) dx.\nOn sait que Iₙ = (ln 2)/(n + 1) − (2/(n + 1)) Kₙ₊₂ et que 0 ≤ Kₙ ≤ 1/(n + 1) pour tout n ≥ 1. Que vaut la limite de n Iₙ ?",
       "options": [
         {
           "id": "a",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "n Iₙ = (n/(n + 1)) ln 2 − (2n/(n + 1)) Kₙ₊₂. Or n/(n + 1) → 1 et Kₙ₊₂ → 0, donc n Iₙ → ln 2 − 0 = ln 2 ✓. Le produit n Iₙ n'est pas une forme « ∞ × 0 » indéterminée à abandonner : on le réécrit avec n/(n + 1), qui tend vers 1. Conclure 0 parce que Iₙ → 0 oublie le facteur n.",
+      "explanation": "n Iₙ = (n/(n + 1)) ln 2 − (2n/(n + 1)) Kₙ₊₂. Or n/(n + 1) → 1 et, comme 0 ≤ Kₙ₊₂ ≤ 1/(n + 3), Kₙ₊₂ → 0, donc n Iₙ → ln 2 − 0 = ln 2 ✓. Le produit n Iₙ n'est pas une forme « ∞ × 0 » indéterminée à abandonner : on le réécrit avec n/(n + 1), qui tend vers 1. Conclure 0 parce que Iₙ → 0 oublie le facteur n.",
       "difficulty": 3
     }
   ]

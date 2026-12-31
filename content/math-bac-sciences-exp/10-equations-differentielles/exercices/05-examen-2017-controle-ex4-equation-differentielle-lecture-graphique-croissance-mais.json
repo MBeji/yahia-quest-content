@@ -31,11 +31,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une fonction f dérivable sur ℝ vérifie y′ = ay + b pour tout x, avec f(0) = 0 et f′(0) = 1/2. Que peut-on en conclure pour b ?",
+      "prompt": "Une fonction f dérivable sur ℝ vérifie f′(x) = af(x) + b pour tout x (a réel non nul, b réel), et sa courbe passe par l'origine O. Quelle relation donne la valeur de b ?",
       "options": [
         {
           "id": "a",
-          "text": "b = 1/2, car af(0) = 0"
+          "text": "b = f′(0), car af(0) = 0"
         },
         {
           "id": "b",
@@ -43,15 +43,15 @@
         },
         {
           "id": "c",
-          "text": "b = −a/2, car −b/a = 1/2"
+          "text": "b = −af′(0), car −b/a = f′(0)"
         },
         {
           "id": "d",
-          "text": "b = 1/(2a), car f′(0) = a × b"
+          "text": "b = f′(0)/a, car f′(0) = ab"
         }
       ],
       "correctOption": "a",
-      "explanation": "On écrit l'équation en x = 0 : f′(0) = a × f(0) + b. Comme f(0) = 0, il reste f′(0) = b, donc b = 1/2. Conclure b = 0 sous prétexte que f(0) = 0 oublie que f(0) ne multiplie que a, pas b ; −a/2 confond f′(0) avec la solution constante −b/a ; 1/(2a) multiplie b par a alors que b est un terme additif.",
+      "explanation": "On écrit l'égalité en x = 0 : f′(0) = a × f(0) + b. La courbe passe par O, donc f(0) = 0 et il reste f′(0) = b ✓. Conclure b = 0 sous prétexte que f(0) = 0 oublie que f(0) ne multiplie que a, pas b ; −af′(0) confond f′(0) avec la solution constante −b/a ; f′(0)/a multiplie b par a alors que b est un terme additif.",
       "difficulty": 2
     },
     {

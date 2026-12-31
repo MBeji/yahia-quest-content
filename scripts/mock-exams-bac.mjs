@@ -130,8 +130,14 @@ for (const e of config.epreuves) {
     console.log(`✓ ${e.prefix}-${session} : ${papers.length} exercices`);
   });
 }
+// Une épreuve déjà inscrite garde sa place : le registre est partagé entre sections, un ordre remanié ferait des conflits.
+const ordered = Object.fromEntries(
+  [...Object.keys(registry), ...Object.keys(next)]
+    .filter((k) => k in next)
+    .map((k) => [k, next[k]]),
+);
 if (flag === "--write")
-  writeFileSync(REGISTRY, `${JSON.stringify(next, null, 2)}\n`);
+  writeFileSync(REGISTRY, `${JSON.stringify(ordered, null, 2)}\n`);
 console.log(
   `${Object.keys(next).length} épreuves au registre${flag === "--write" ? ", écrit" : " (essai à blanc)"} ; ${ko} session(s) non composée(s)`,
 );

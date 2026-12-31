@@ -7,7 +7,7 @@
   "displayOrder": 9,
   "questions": [
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = ln(1 + √x), de courbe C_f dans un repère orthonormé.\nQuelle est l'expression de f′(x) pour tout x > 0 ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = ln(1 + √x), de courbe C_f dans un repère orthonormé.\nQuelle expression de f′(x) conduit à f′(x) = 1/(2(x + √x)) pour tout x > 0 ?",
       "options": [
         {
           "id": "a",
@@ -15,43 +15,43 @@
         },
         {
           "id": "b",
-          "text": "f′(x) = 1/(2√x)"
+          "text": "f′(x) = (1/√x)/(1 + √x)"
         },
         {
           "id": "c",
-          "text": "f′(x) = 1/(2(x + √x))"
+          "text": "f′(x) = (1/(2√x))/(1 + √x)"
         },
         {
           "id": "d",
-          "text": "f′(x) = 1/(2(1 + √x))"
+          "text": "f′(x) = (1/(2√x)) × (1 + √x)"
         }
       ],
       "correctOption": "c",
-      "explanation": "Avec u(x) = 1 + √x, u′(x) = 1/(2√x), donc f′ = u′/u = (1/(2√x))/(1 + √x) = 1/(2√x(1 + √x)) = 1/(2(√x + x)) ✓. Oublier le facteur u′ donne 1/(1 + √x) ; ne garder que u′ donne 1/(2√x) ; prendre u′ = 1/2 donne 1/(2(1 + √x)).",
+      "explanation": "Avec u(x) = 1 + √x, u′(x) = 1/(2√x), donc f′ = u′/u = (1/(2√x))/(1 + √x) = 1/(2√x(1 + √x)) = 1/(2(√x + x)) ✓. Oublier le facteur u′ donne 1/(1 + √x) ; prendre (√x)′ = 1/√x perd le facteur 1/2 ; et multiplier u′ par u au lieu de diviser n'est pas la dérivée de ln u.",
       "difficulty": 1
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = ln(1 + √x), de courbe C_f dans un repère orthonormé.\nQuel est le sens de variation de f sur [0 ; +∞[ ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = ln(1 + √x), de courbe C_f dans un repère orthonormé.\nOn sait que f′(x) = 1/(2(x + √x)) pour tout x > 0. Quel argument établit que f croît strictement de 0 à +∞ sur [0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "strictement croissante, de f(0) = 0 à +∞"
+          "text": "f′ > 0 sur ]0 ; +∞[, ln 1 = 0 et ln(1 + √x) → +∞"
         },
         {
           "id": "b",
-          "text": "strictement décroissante, de +∞ à f(0) = 0"
+          "text": "f ≥ 0 sur [0 ; +∞[, ln 1 = 0 et ln(1 + √x) → +∞"
         },
         {
           "id": "c",
-          "text": "strictement croissante, de f(0) = 0 à ln 2 seulement"
+          "text": "f′ décroît sur ]0 ; +∞[, ln 1 = 0 et f(1) = ln 2"
         },
         {
           "id": "d",
-          "text": "croissante puis décroissante, avec un maximum en x = 1"
+          "text": "f′ > 0 sur ]0 ; +∞[, ln 1 = 0 et f(1) = ln 2 > 0"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour x > 0, f′(x) = 1/(2(x + √x)) > 0, donc f est strictement croissante ; f(0) = ln 1 = 0 et, quand x → +∞, 1 + √x → +∞ donc f(x) → +∞ ✓. Le maximum ln 2 n'est que la valeur en 1 : f continue de croître au-delà. Un quotient dont le dénominateur est positif ne change jamais de signe.",
+      "explanation": "Pour x > 0, f′(x) = 1/(2(x + √x)) > 0, donc f, continue sur [0 ; +∞[, est strictement croissante ; f(0) = ln 1 = 0 et, quand x → +∞, 1 + √x → +∞ donc ln(1 + √x) → +∞ ✓. Une fonction positive n'est pas forcément croissante ; que f′ décroisse ne donne pas son signe ; et la valeur f(1) = ln 2 ne dit rien de la limite en +∞.",
       "difficulty": 2
     },
     {
@@ -151,27 +151,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = ln(1 + √x), de courbe C_f dans un repère orthonormé.\nSur I = [1/4 ; 1], quelle est la valeur maximale de f′ ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = ln(1 + √x), de courbe C_f dans un repère orthonormé.\nOn sait que f′(x) = 1/(2(x + √x)) pour tout x > 0. Quel encadrement établit que f′(x) ≤ 2/3 pour tout x de I = [1/4 ; 1] ?",
       "options": [
         {
           "id": "a",
-          "text": "1/4"
+          "text": "x + √x ≥ 1/4 + 1/4, donc f′(x) ≤ 1/(2 × 1/2)"
         },
         {
           "id": "b",
-          "text": "1"
+          "text": "x + √x ≤ 1 + 1, donc f′(x) ≤ 1/(2 × 2)"
         },
         {
           "id": "c",
-          "text": "2/3"
+          "text": "x + √x ≥ 1/4 + 1/2, donc f′(x) ≤ 1/(2 × 3/4)"
         },
         {
           "id": "d",
-          "text": "3/2"
+          "text": "x + √x ≤ 1/4 + 1/2, donc f′(x) ≤ 1/(2 × 3/4)"
         }
       ],
       "correctOption": "c",
-      "explanation": "f′(x) = 1/(2(x + √x)) est décroissante, puisque son dénominateur croît avec x : son maximum sur I est f′(1/4) = 1/(2(1/4 + 1/2)) = 1/(3/2) = 2/3 ✓. La valeur 1/4 = f′(1) est le minimum ; la valeur 1 vient de √(1/4) pris pour 1/4 ; 3/2 est l'inverse de 2/3.",
+      "explanation": "x ↦ x + √x est croissante : pour x ≥ 1/4, x + √x ≥ 1/4 + √(1/4) = 1/4 + 1/2 = 3/4 > 0. En passant à l'inverse, l'ordre change : f′(x) ≤ 1/(2 × 3/4) = 1/(3/2) = 2/3 ✓. √(1/4) vaut 1/2, non 1/4 : cette erreur donne la majoration 1 ; majorer x + √x par 2 minore f′ (par 1/4), au lieu de la majorer ; et x + √x n'est pas inférieur à 3/4 sur I (il vaut 2 en x = 1).",
       "difficulty": 3
     },
     {
@@ -271,7 +271,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit I = [1/4 ; 1] et (uₙ) la suite définie par u₀ = 1 et uₙ₊₁ = f(uₙ), où f(x) = ln(1 + √x).\nOn note f⁻¹ la fonction réciproque de f ; c'est une bijection de [0 ; +∞[ sur [0 ; +∞[. On pose vₙ = f⁻¹(uₙ) et l'on sait que uₙ → α, avec f(α) = α. Que vaut la limite de (vₙ) ?",
+      "prompt": "Soit I = [1/4 ; 1] et (uₙ) la suite définie par u₀ = 1 et uₙ₊₁ = f(uₙ), où f(x) = ln(1 + √x).\nOn note f⁻¹ la fonction réciproque de f ; c'est une bijection de [0 ; +∞[ sur [0 ; +∞[. On pose vₙ = f⁻¹(uₙ) et l'on sait que |uₙ − α| ≤ (2/3)ⁿ pour tout n, avec f(α) = α. Que vaut la limite de (vₙ) ?",
       "options": [
         {
           "id": "a",
@@ -291,7 +291,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "f⁻¹ est continue sur [0 ; +∞[, donc vₙ = f⁻¹(uₙ) → f⁻¹(α). Or f(α) = α ⟹ f⁻¹(α) = α : la limite est α ✓. Les valeurs √α et α² viennent d'une confusion entre α et √α (qui apparaît dans f(α) = ln(1 + √α)) ; 0 serait la valeur de f⁻¹(0).",
+      "explanation": "(2/3)ⁿ → 0, donc uₙ → α. f⁻¹ est continue sur [0 ; +∞[, donc vₙ = f⁻¹(uₙ) → f⁻¹(α). Or f(α) = α ⟹ f⁻¹(α) = α : la limite est α ✓. Les valeurs √α et α² viennent d'une confusion entre α et √α (qui apparaît dans f(α) = ln(1 + √α)) ; 0 serait la valeur de f⁻¹(0).",
       "difficulty": 3
     },
     {

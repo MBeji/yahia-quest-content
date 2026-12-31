@@ -31,19 +31,19 @@
       "difficulty": 2
     },
     {
-      "prompt": "Lors d'une perfusion, le temps T (en minutes) mis pour atteindre une concentration C (en µg/cm³) du médicament dans le sang est donné par : C = 24 ; 72 ; 104 ; 120 ; 128 ; 144 ; 160 ; 176 ; 184 et T = 70 ; 161 ; 242 ; 294 ; 323 ; 395 ; 495 ; 635 ; 786. La concentration ne dépasse pas 200 µg/cm³. On pose X = ln(200 − C) et l'on considère la série double (X, T), de valeurs de X arrondies à 10⁻¹ : 5,2 ; 4,9 ; 4,6 ; 4,4 ; 4,3 ; 4 ; 3,7 ; 3,2 ; 2,8.\nOn trouve ρ_XT ≈ −0,999. Quel argument permet d'exprimer T en fonction de C par une relation de la forme T = α + β ln(200 − C) ?",
+      "prompt": "Lors d'une perfusion, le temps T (en minutes) mis pour atteindre une concentration C (en µg/cm³) du médicament dans le sang est donné par : C = 24 ; 72 ; 104 ; 120 ; 128 ; 144 ; 160 ; 176 ; 184 et T = 70 ; 161 ; 242 ; 294 ; 323 ; 395 ; 495 ; 635 ; 786. La concentration ne dépasse pas 200 µg/cm³. On pose X = ln(200 − C) et l'on considère la série double (X, T), de valeurs de X arrondies à 10⁻¹ : 5,2 ; 4,9 ; 4,6 ; 4,4 ; 4,3 ; 4 ; 3,7 ; 3,2 ; 2,8.\nQuelle propriété du coefficient de corrélation ρ_XT, vérifiée ici, permet d'exprimer T en fonction de C par une relation de la forme T = α + β ln(200 − C) ?",
       "options": [
         {
           "id": "a",
-          "text": "|ρ_XT| ≈ 1 : T s'ajuste par une droite en X = ln(200 − C)"
+          "text": "|ρ_XT| est proche de 1 : T s'ajuste par une droite en X = ln(200 − C)"
         },
         {
           "id": "b",
-          "text": "ρ_XT est négatif : l'ajustement affine de T en X est impossible"
+          "text": "|ρ_XT| est proche de 0 : T s'ajuste par une droite en X = ln(200 − C)"
         },
         {
           "id": "c",
-          "text": "ρ_XT est négatif : T diminue donc quand C augmente"
+          "text": "ρ_XT n'est pas nul : T s'ajuste par une droite en X, quelle que soit sa valeur"
         },
         {
           "id": "d",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Quand |ρ_XT| est proche de 1 (ici 0,999 > √3/2), le nuage (X, T) est presque aligné : T ≈ α + β X, avec X = ln(200 − C), d'où T = α + β ln(200 − C) ✓. Le signe de ρ ne rend pas l'ajustement impossible, il donne seulement le sens de variation par rapport à X ; et T augmente avec C (de 70 à 786), alors que c'est la série (C, T), non (X, T), qui n'est pas alignée.",
+      "explanation": "On trouve |ρ_XT| ≈ 0,999, proche de 1 (et supérieur à √3/2) : le nuage (X, T) est presque aligné, T ≈ α + β X, avec X = ln(200 − C), d'où T = α + β ln(200 − C) ✓. Un coefficient proche de 0 signalerait au contraire l'absence de lien affine ; un coefficient seulement non nul ne suffit pas à justifier un ajustement ; et ρ_XT décrit la série (X, T), non la série (C, T), dont le nuage n'est pas aligné.",
       "difficulty": 2
     },
     {
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On a T = 1579,3 − 291,4 ln(200 − C). Quel temps, arrondi à l'unité, faut-il pour atteindre la concentration C₁ = 190 µg/cm³ ? On donne ln 10 ≈ 2,303.",
+      "prompt": "Le temps T (en minutes) mis pour atteindre une concentration C (en µg/cm³) d'un médicament s'exprime par T = α + βX, avec X = ln(200 − C) : c'est la droite de régression de T en X. Pour la série (X, T) : X̄ ≈ 4,122, T̄ ≈ 377,9, V(X) ≈ 0,544 et cov(X, T) ≈ −158,53 ; α et β sont arrondis au dixième. Quel temps, arrondi à l'unité, faut-il pour atteindre la concentration C₁ = 190 µg/cm³ ? On donne ln 10 ≈ 2,303.",
       "options": [
         {
           "id": "a",
@@ -99,11 +99,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "200 − 190 = 10, donc T₁ = 1579,3 − 291,4 × ln 10 ≈ 1579,3 − 291,4 × 2,303 ≈ 1579,3 − 671,1 ≈ 908 minutes ✓. Le logarithme s'applique à 200 − C, non à C : ln 190 donnerait 50 ; le signe de β est négatif : le retrancher mal donne 2250 ; ln 10 ≈ 2,303 n'est pas 1 : prendre 1 donnerait 1288.",
+      "explanation": "β = cov(X, T)/V(X) ≈ −291,4 et α = T̄ − βX̄ ≈ 1579,3 avec les valeurs du tableau, donc T = 1579,3 − 291,4 ln(200 − C). 200 − 190 = 10, donc T₁ = 1579,3 − 291,4 × ln 10 ≈ 1579,3 − 291,4 × 2,303 ≈ 1579,3 − 671,1 ≈ 908 minutes ✓. Le logarithme s'applique à 200 − C, non à C : ln 190 donnerait 50 ; le signe de β est négatif : le retrancher mal donne 2250 ; ln 10 ≈ 2,303 n'est pas 1 : prendre 1 donnerait 1288.",
       "difficulty": 3
     },
     {
-      "prompt": "La concentration est optimale entre 190 et 197 µg/cm³. Avec T = 1579,3 − 291,4 ln(200 − C), ln 10 ≈ 2,303 et ln 3 ≈ 1,099, quelle est la durée de l'efficacité optimale, arrondie à l'unité ?",
+      "prompt": "Le temps T (en minutes) mis pour atteindre une concentration C (en µg/cm³) d'un médicament s'exprime par T = α + βX, avec X = ln(200 − C) : c'est la droite de régression de T en X. Pour la série (X, T) : X̄ ≈ 4,122, T̄ ≈ 377,9, V(X) ≈ 0,544 et cov(X, T) ≈ −158,53 ; α et β sont arrondis au dixième. La concentration est optimale entre 190 et 197 µg/cm³. On donne ln 10 ≈ 2,303 et ln 3 ≈ 1,099. Quelle est la durée de l'efficacité optimale, arrondie à l'unité ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "La durée est T(197) − T(190) = −291,4 (ln 3 − ln 10) = 291,4 × (2,303 − 1,099) ≈ 291,4 × 1,204 ≈ 351 minutes ✓. La durée est une différence de deux instants : prendre T(197) seul donne 1259, les additionner donne 2167, et oublier la borne 197, donc le terme ln 3, donne 291,4 × ln 10 ≈ 671.",
+      "explanation": "La pente est β = cov(X, T)/V(X) ≈ −291,4. La durée est T(197) − T(190) = −291,4 (ln 3 − ln 10) = 291,4 × (2,303 − 1,099) ≈ 291,4 × 1,204 ≈ 351 minutes ✓. La durée est une différence de deux instants : prendre T(197) seul donne 1259, les additionner donne 2167, et oublier la borne 197, donc le terme ln 3, donne 291,4 × ln 10 ≈ 671.",
       "difficulty": 3
     }
   ]

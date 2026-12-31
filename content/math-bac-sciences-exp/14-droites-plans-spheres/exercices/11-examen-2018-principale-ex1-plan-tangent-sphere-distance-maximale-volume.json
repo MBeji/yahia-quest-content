@@ -7,51 +7,51 @@
   "displayOrder": 11,
   "questions": [
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit Q le plan d'équation :\nx + y + √2 z − 2 = 0\nEn quel point le plan Q coupe-t-il l'axe (O, k⃗) ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit Q le plan d'équation :\nx + y + √2 z − 2 = 0\nQuel calcul établit que le plan Q coupe l'axe (O, k⃗) au point C(0 ; 0 ; √2) ?",
       "options": [
         {
           "id": "a",
-          "text": "C(0 ; 0 ; √2)"
+          "text": "x = y = 0, donc √2 z = 2 et z = 2/√2"
         },
         {
           "id": "b",
-          "text": "C(0 ; 0 ; 2)"
+          "text": "z = 0, donc x + y = 2 et z = √(x + y)"
         },
         {
           "id": "c",
-          "text": "C(0 ; 0 ; 2√2)"
+          "text": "x = y = 0, donc z = 2 − √2 et C ∈ Q"
         },
         {
           "id": "d",
-          "text": "C(0 ; 0 ; 1/√2)"
+          "text": "x = y = z, donc z = 2/(2 + √2)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un point de l'axe (O, k⃗) a pour coordonnées (0 ; 0 ; z). L'équation de Q donne √2 z − 2 = 0, donc z = 2/√2 = √2 : C(0 ; 0 ; √2) ✓. L'erreur classique est d'oublier le coefficient √2 de z (z = 2), de le multiplier au lieu de diviser (2√2), ou d'inverser la division (1/√2).",
+      "explanation": "Un point de l'axe (O, k⃗) a pour coordonnées (0 ; 0 ; z). L'équation de Q donne √2 z − 2 = 0, donc z = 2/√2 = √2 : C(0 ; 0 ; √2) ✓. Poser z = 0 cherche l'intersection avec le plan (O, i⃗, j⃗) ; retrancher √2 au lieu de diviser par √2 donne z = 2 − √2 ; et x = y = z décrit une autre droite que l'axe (O, k⃗).",
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit Q le plan d'équation x + y + √2 z − 2 = 0 et S la sphère d'équation x² + y² + z² = 1. Quelle est la position de Q par rapport à S ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit Q le plan d'équation x + y + √2 z − 2 = 0 et S la sphère d'équation x² + y² + z² = 1. Quel calcul établit que Q est tangent à S ?",
       "options": [
         {
           "id": "a",
-          "text": "le plan Q coupe la sphère S selon un cercle"
+          "text": "d(O ; Q) = |−2|/(1 + 1 + 2) = 1/2, moitié du rayon de S"
         },
         {
           "id": "b",
-          "text": "le plan Q et la sphère S n'ont aucun point commun"
+          "text": "O n'appartient pas à Q, puisque 0 + 0 + 0 − 2 ≠ 0"
         },
         {
           "id": "c",
-          "text": "le plan Q est tangent à la sphère S"
+          "text": "d(O ; Q) = |−2|/√(1 + 1 + 2) = 1, le rayon de S"
         },
         {
           "id": "d",
-          "text": "le plan Q passe par le centre de la sphère S"
+          "text": "Q et S ont au moins un point commun, puisque C ∈ Q"
         }
       ],
       "correctOption": "c",
-      "explanation": "La sphère S a pour centre O et pour rayon 1. La distance de O à Q est |0 + 0 + 0 − 2|/√(1 + 1 + 2) = 2/2 = 1. Cette distance est égale au rayon : Q est tangent à S ✓. L'erreur classique est de remplacer la norme √4 = 2 du vecteur normal par la somme 1 + 1 + √2 des coefficients : on trouverait 2/(2 + √2) < 1 et on conclurait à une section circulaire ; oublier de diviser par la norme donne 2 > 1, donc aucun point commun.",
+      "explanation": "La sphère S a pour centre O et pour rayon 1. La distance de O à Q est |0 + 0 + 0 − 2|/√(1 + 1 + 2) = 2/2 = 1. Cette distance est égale au rayon : Q est tangent à S ✓. Oublier la racine de la norme donne 1/2, et un plan à cette distance couperait S selon un cercle ; que O ne soit pas dans Q dit seulement que Q ne passe pas par le centre ; et un point commun ne suffit pas : il en faut un seul.",
       "difficulty": 2
     },
     {
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit a un réel strictement positif et les points C(0 ; 0 ; √2), M(a ; 0 ; 0) et N(0 ; 4/a ; 0). Soit d la distance du point O au plan (CMN). Quelle est l'expression de d en fonction de a ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit a un réel strictement positif et les points C(0 ; 0 ; √2), M(a ; 0 ; 0) et N(0 ; 4/a ; 0). Soit d la distance du point O au plan (CMN). Quelle expression de d, obtenue par la formule de la distance, conduit à d = 1 − (a − 2)²/(a² + 4) ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Une équation de (CMN) est 4x + a²y + 2a√2 z − 4a = 0. La norme du vecteur normal est √(16 + a⁴ + 8a²) = √((a² + 4)²) = a² + 4. Donc d = |−4a|/(a² + 4) = 4a/(a² + 4) ✓. L'erreur classique est de ne pas reconnaître le carré parfait 16 + 8a² + a⁴ = (a² + 4)² et de laisser une racine ; oublier le facteur a de la constante donne 4/(a² + 4) ; additionner a² + 4a ne correspond à aucune norme.",
+      "explanation": "Une équation de (CMN) est 4x + a²y + 2a√2 z − 4a = 0. La norme du vecteur normal est √(16 + a⁴ + 8a²) = √((a² + 4)²) = a² + 4. Donc d = |−4a|/(a² + 4) = 4a/(a² + 4), et 1 − (a − 2)²/(a² + 4) = (a² + 4 − a² + 4a − 4)/(a² + 4) = 4a/(a² + 4) ✓. L'erreur classique est de ne pas reconnaître le carré parfait 16 + 8a² + a⁴ = (a² + 4)² et de laisser une racine ; oublier le facteur a de la constante donne 4/(a² + 4) ; additionner a² + 4a ne correspond à aucune norme.",
       "difficulty": 3
     },
     {
@@ -175,27 +175,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit a un réel strictement positif et les points O(0 ; 0 ; 0), C(0 ; 0 ; √2), M(a ; 0 ; 0) et N(0 ; 4/a ; 0). Que vaut le volume du tétraèdre OCMN ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit a un réel strictement positif et les points O(0 ; 0 ; 0), C(0 ; 0 ; √2), M(a ; 0 ; 0) et N(0 ; 4/a ; 0). Quel calcul établit que le volume du tétraèdre OCMN vaut 2√2/3, quel que soit a ?",
       "options": [
         {
           "id": "a",
-          "text": "4√2/3, quel que soit a"
+          "text": "V = (1/3) × OM × ON × OC = (1/3) × a × (4/a) × √2"
         },
         {
           "id": "b",
-          "text": "√2, quel que soit a"
+          "text": "V = (1/2) × OM × ON × OC = (1/2) × a × (4/a) × √2"
         },
         {
           "id": "c",
-          "text": "2√2a/3, et il dépend donc de a"
+          "text": "V = (1/6) × (OM + ON) × OC = (1/6) × (a + 4/a) × √2"
         },
         {
           "id": "d",
-          "text": "2√2/3, quel que soit a"
+          "text": "V = (1/6) × OM × ON × OC = (1/6) × a × (4/a) × √2"
         }
       ],
       "correctOption": "d",
-      "explanation": "La base OMN est un triangle rectangle en O, d'aire (1/2) × a × 4/a = 2, et la hauteur issue de C est OC = √2. Donc V = (1/3) × 2 × √2 = 2√2/3 ✓, et le résultat ne dépend pas de a puisque a × 4/a = 4. L'erreur classique est d'oublier le 1/2 de l'aire du triangle (4√2/3), de prendre 1/2 au lieu de 1/3 (√2), ou de croire que le volume varie avec a.",
+      "explanation": "La base OMN est un triangle rectangle en O, d'aire (1/2) × a × 4/a = 2, et la hauteur issue de C est OC = √2. Donc V = (1/3) × (1/2) × OM × ON × OC = (1/6) × 4 × √2 = 2√2/3 ✓, et le résultat ne dépend pas de a puisque a × 4/a = 4. Oublier le 1/2 de l'aire du triangle donne 4√2/3 ; oublier le 1/3 donne 2√2 ; et additionner OM et ON au lieu de les multiplier donne un nombre qui varie avec a.",
       "difficulty": 3
     },
     {

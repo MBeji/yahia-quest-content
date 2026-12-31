@@ -79,31 +79,31 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne les points A(1 ; 1 ; 2), B(2 ; 1 ; 0) et C(1 ; 2 ; 0). Soit S la sphère de centre I(−1 ; −1 ; 1) et de rayon 3. Quelle est la position de S par rapport au plan (ABC) ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne les points A(1 ; 1 ; 2), B(2 ; 1 ; 0) et C(1 ; 2 ; 0). Soit S la sphère de centre I(−1 ; −1 ; 1) et de rayon 3. Quel calcul établit que S est tangente au plan (ABC) ?",
       "options": [
         {
           "id": "a",
-          "text": "S et le plan sont sécants selon un cercle"
+          "text": "d(I ; (ABC)) = |−2 − 2 + 1 − 6|/(2 + 2 + 1) = 9/5, inférieur au rayon"
         },
         {
           "id": "b",
-          "text": "S et le plan n'ont aucun point commun"
+          "text": "d(I ; (ABC)) = |−2 − 2 + 1 − 6| = 9, le carré du rayon"
         },
         {
           "id": "c",
-          "text": "le plan passe par le centre de S"
+          "text": "I n'appartient pas au plan (ABC), car −2 − 2 + 1 − 6 ≠ 0"
         },
         {
           "id": "d",
-          "text": "S et le plan sont tangents"
+          "text": "d(I ; (ABC)) = |−2 − 2 + 1 − 6|/√(4 + 4 + 1) = 3, le rayon"
         }
       ],
       "correctOption": "d",
-      "explanation": "Une équation du plan (ABC) est 2x + 2y + z − 6 = 0 ; la distance de I à ce plan est |−2 − 2 + 1 − 6|/√9 = 9/3 = 3, égale au rayon : S et le plan sont tangents ✓. Oublier de diviser par la norme 3 donne 9 > 3, donc l'absence de point commun ; diviser par la somme des coefficients 5 donne 9/5 < 3, donc un cercle ; le plan passerait par le centre si la distance était nulle.",
+      "explanation": "Une équation du plan (ABC) est 2x + 2y + z − 6 = 0 ; la distance de I à ce plan est |−2 − 2 + 1 − 6|/√9 = 9/3 = 3, égale au rayon : S et le plan sont tangents ✓. Oublier de diviser par la norme 3 donne 9, à comparer au rayon et non à son carré ; diviser par la somme des coefficients 5 donne 9/5 < 3, ce qui correspondrait à un cercle ; et I hors du plan dit seulement que la distance n'est pas nulle.",
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne les points A(1 ; 1 ; 2), B(2 ; 1 ; 0) et C(1 ; 2 ; 0). Le plan P = (ABC) d'équation 2x + 2y + z − 6 = 0 est tangent en un point à la sphère S de centre I(−1 ; −1 ; 1) et de rayon 3. Quel est ce point de contact ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne les points A(1 ; 1 ; 2), B(2 ; 1 ; 0) et C(1 ; 2 ; 0). Le plan P = (ABC) est tangent en un point à la sphère S de centre I(−1 ; −1 ; 1) et de rayon 3. Quel est ce point de contact ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le point de contact est le projeté orthogonal de I sur P : T = I + k(2 ; 2 ; 1). Dans P : 2(−1 + 2k) + 2(−1 + 2k) + (1 + k) − 6 = 9k − 9 = 0, donc k = 1 et T(1 ; 1 ; 2) = A ✓. Les points B et C sont dans P mais à la distance IB = IC = √14 > 3 du centre : ils ne sont pas sur S. Le point (5 ; 5 ; 4) correspond à k = 3 (on a pris le rayon pour coefficient) et n'est pas dans P.",
+      "explanation": "P a pour équation 2x + 2y + z − 6 = 0. Le point de contact est le projeté orthogonal de I sur P : T = I + k(2 ; 2 ; 1). Dans P : 2(−1 + 2k) + 2(−1 + 2k) + (1 + k) − 6 = 9k − 9 = 0, donc k = 1 et T(1 ; 1 ; 2) = A ✓. Les points B et C sont dans P mais à la distance IB = IC = √14 > 3 du centre : ils ne sont pas sur S. Le point (5 ; 5 ; 4) correspond à k = 3 (on a pris le rayon pour coefficient) et n'est pas dans P.",
       "difficulty": 3
     },
     {
@@ -235,7 +235,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne B(2 ; 1 ; 0), C(1 ; 2 ; 0) et D(1 ; 0 ; 4). Le milieu de [CD] est A(1 ; 1 ; 2) et le plan (BCD) a pour vecteur normal n⃗(2 ; 2 ; 1). Quels sont les centres des sphères de rayon √14 passant par B, C et D ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). On donne B(2 ; 1 ; 0), C(1 ; 2 ; 0) et D(1 ; 0 ; 4). Quels sont les centres des sphères de rayon √14 passant par B, C et D ?",
       "options": [
         {
           "id": "a",
@@ -255,7 +255,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Les centres sont sur la perpendiculaire en A au plan (BCD), à la distance AJ = 3 de A. Comme ‖n⃗‖ = 3, le vecteur unitaire est n⃗/3 et J = A ± 3 × n⃗/3 = A ± (2 ; 2 ; 1). On obtient J(3 ; 3 ; 3) et J′(−1 ; −1 ; 1) ✓ : il y a deux sphères. Oublier de normaliser (A ± 3n⃗) donne les points (7 ; 7 ; 5) et (−5 ; −5 ; −1) ; oublier la deuxième solution ne garde que J(3 ; 3 ; 3) ; prendre la direction de l'axe des cotes (A ± 3k⃗) donne J(1 ; 1 ; 5) et J′(1 ; 1 ; −1).",
+      "explanation": "Le triangle BCD est rectangle en B, d'hypoténuse [CD] de milieu A(1 ; 1 ; 2), et n⃗(2 ; 2 ; 1) est normal au plan (BCD). Les centres sont sur la perpendiculaire en A au plan (BCD), à la distance AJ = 3 de A. Comme ‖n⃗‖ = 3, le vecteur unitaire est n⃗/3 et J = A ± 3 × n⃗/3 = A ± (2 ; 2 ; 1). On obtient J(3 ; 3 ; 3) et J′(−1 ; −1 ; 1) ✓ : il y a deux sphères. Oublier de normaliser (A ± 3n⃗) donne les points (7 ; 7 ; 5) et (−5 ; −5 ; −1) ; oublier la deuxième solution ne garde que J(3 ; 3 ; 3) ; prendre la direction de l'axe des cotes (A ± 3k⃗) donne J(1 ; 1 ; 5) et J′(1 ; 1 ; −1).",
       "difficulty": 3
     }
   ]

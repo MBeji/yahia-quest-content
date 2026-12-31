@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit J = ∫ de √e à e de 1/(x(x² − 1)) dx, avec 1/(x(x² − 1)) = x/(x² − 1) − 1/x. Quelle est la valeur de J ?",
+      "prompt": "Soit J = ∫ de √e à e de 1/(x(x² − 1)) dx. Quelle est la valeur de J ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Une primitive de x/(x² − 1) est (1/2) ln(x² − 1) (forme u′/u avec u = x² − 1, u′ = 2x), et une primitive de 1/x est ln x. Donc J = [(1/2) ln(x² − 1) − ln x] de √e à e = ((1/2) ln(e² − 1) − 1) − ((1/2) ln(e − 1) − 1/2) = (1/2) ln((e² − 1)/(e − 1)) − 1/2 = (1/2) ln(e + 1) − 1/2 ✓. Oublier le facteur 1/2 donne ln(e + 1) − 1/2 ; prendre ln √e = 1 au lieu de 1/2 donne (1/2) ln(e + 1) ; un signe faux sur ln x donne (1/2) ln(e + 1) + 1/2, et cumulé avec le facteur 1/2 oublié, ln(e + 1) + 1/2.",
+      "explanation": "On décompose : 1/(x(x² − 1)) = x/(x² − 1) − 1/x. Une primitive de x/(x² − 1) est (1/2) ln(x² − 1) (forme u′/u avec u = x² − 1, u′ = 2x), et une primitive de 1/x est ln x. Donc J = [(1/2) ln(x² − 1) − ln x] de √e à e = ((1/2) ln(e² − 1) − 1) − ((1/2) ln(e − 1) − 1/2) = (1/2) ln((e² − 1)/(e − 1)) − 1/2 = (1/2) ln(e + 1) − 1/2 ✓. Oublier le facteur 1/2 donne ln(e + 1) − 1/2 ; prendre ln √e = 1 au lieu de 1/2 donne (1/2) ln(e + 1) ; un signe faux sur ln x donne (1/2) ln(e + 1) + 1/2, et cumulé avec le facteur 1/2 oublié, ln(e + 1) + 1/2.",
       "difficulty": 3
     },
     {
@@ -79,7 +79,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Dans l'intégration par parties de K = ∫ de √e à e de (x ln x)/(x² − 1)² dx, avec u = ln x et v = −1/(2(x² − 1)), le terme tout intégré est [−ln x/(2(x² − 1))] de √e à e. Quelle est sa valeur ?",
+      "prompt": "Dans l'intégration par parties de K = ∫ de √e à e de (x ln x)/(x² − 1)² dx, on prend u(x) = ln x et v′(x) = x/(x² − 1)², v étant la primitive de v′ qui tend vers 0 en +∞. Quelle est la valeur du terme tout intégré [u(x)v(x)] de √e à e ?",
       "options": [
         {
           "id": "a",
@@ -99,11 +99,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "En e : −1/(2(e² − 1)). En √e : −(1/2)/(2(e − 1)) = −1/(4(e − 1)). La différence vaut −1/(2(e² − 1)) + 1/(4(e − 1)) = (−2 + (e + 1))/(4(e² − 1)) = (e − 1)/(4(e − 1)(e + 1)) = 1/(4(e + 1)) ✓. Prendre ln √e = 1 donne e/(2(e² − 1)) ; inverser les bornes donne −1/(4(e + 1)) ; ne garder que la valeur en √e (avec son signe d'extrémité inférieure) donne 1/(4(e − 1)).",
+      "explanation": "v(x) = −1/(2(x² − 1)), donc le terme tout intégré est [−ln x/(2(x² − 1))]. En e : −1/(2(e² − 1)). En √e : −(1/2)/(2(e − 1)) = −1/(4(e − 1)). La différence vaut −1/(2(e² − 1)) + 1/(4(e − 1)) = (−2 + (e + 1))/(4(e² − 1)) = (e − 1)/(4(e − 1)(e + 1)) = 1/(4(e + 1)) ✓. Prendre ln √e = 1 donne e/(2(e² − 1)) ; inverser les bornes donne −1/(4(e + 1)) ; ne garder que la valeur en √e (avec son signe d'extrémité inférieure) donne 1/(4(e − 1)).",
       "difficulty": 3
     },
     {
-      "prompt": "On sait que J = (1/2) ln(e + 1) − 1/2 et que K vérifie 2K = J + 1/(2(e + 1)). Quelle est la valeur de K ?",
+      "prompt": "On pose J = ∫ de √e à e de 1/(x(x² − 1)) dx et K = ∫ de √e à e de (x ln x)/(x² − 1)² dx. On sait que 2K = J + 1/(2(e + 1)). Quelle est la valeur de K ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On divise les deux membres par 2 : K = J/2 + 1/(4(e + 1)) = (1/4) ln(e + 1) − 1/4 + 1/(4(e + 1)) ✓. Il faut diviser CHAQUE terme du second membre : oublier le 2 sur 1/(2(e + 1)) laisse 1/(2(e + 1)) ; oublier de diviser J laisse (1/2) ln(e + 1) − 1/2 ; un signe faux sur J change les deux premiers termes, et cumulé avec le terme 1/(2(e + 1)) non divisé, il donne −(1/4) ln(e + 1) + 1/4 + 1/(2(e + 1)).",
+      "explanation": "On a J = (1/2) ln(e + 1) − 1/2. On divise les deux membres par 2 : K = J/2 + 1/(4(e + 1)) = (1/4) ln(e + 1) − 1/4 + 1/(4(e + 1)) ✓. Il faut diviser CHAQUE terme du second membre : oublier le 2 sur 1/(2(e + 1)) laisse 1/(2(e + 1)) ; oublier de diviser J laisse (1/2) ln(e + 1) − 1/2 ; un signe faux sur J change les deux premiers termes, et cumulé avec le terme 1/(2(e + 1)) non divisé, il donne −(1/4) ln(e + 1) + 1/4 + 1/(2(e + 1)).",
       "difficulty": 3
     }
   ]
