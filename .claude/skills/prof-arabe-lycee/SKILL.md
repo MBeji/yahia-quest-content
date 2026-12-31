@@ -116,6 +116,13 @@ Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes s
 - **Une question de difficulté 3 porte sur un passage que le cours ne commente pas.**
 - **Un texte dont parle la question est dans la question**, en entier : « في النصّ » sans texte laisse l'élève
   sans rien quand elle sort seule en duel ou au donjon.
+- **Découpage du texte** : cite les premiers mots de chaque paragraphe ; un numéro de paragraphe seul ne se vérifie pas.
+- **Appariement** : au moins trois paires, et jamais deux réponses qui conviennent à la même ligne.
+- **Titre de mission** : l'auteur et le sujet, jamais la thèse, qui est souvent la clé d'une question.
+- **Production, position libre** (« أبدِ رأيك ») : approuver, nuancer ou réfuter sont recevables ; la question juge la
+  méthode, pas la position.
+- **« لكنّ » dans la seule clé** la désigne : donne une nuance aussi à un distracteur.
+- **Vérifie l'accord et le cas** de tes propres phrases modèles : l'élève les recopie.
 
 ## Workflow
 
