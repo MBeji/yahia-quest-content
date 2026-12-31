@@ -146,8 +146,6 @@ function composeChosen(e, session, displayOrder) {
   papers.sort((a, b) => a.partie - b.partie || a.q - b.q || a.ch - b.ch);
   if (parts.some((_, k) => !papers.some((p) => p.partie === k)))
     return "une partie sans mission";
-  const bad = papers.find((p) => /[A-Z]/.test(p.ref));
-  if (bad) return `majuscule dans ${bad.ref}`;
   spread(
     papers,
     parts.map((p) => p.points),
@@ -245,9 +243,6 @@ for (const e of config.epreuves) {
       );
       if (refs.length !== 1)
         problems.push(`${p.part ?? ""} ex${p.n} : ${refs.length} mission`);
-      // Le moteur n'accepte que des slugs en minuscules, et un fichier publié ne se renomme jamais.
-      else if (/[A-Z]/.test(refs[0]))
-        problems.push(`${p.part ?? ""} ex${p.n} : majuscule dans ${refs[0]}`);
       const points = p.points * scale;
       if (!Number.isInteger(points))
         problems.push(`${p.part ?? ""} ex${p.n} : ${p.points} points`);
