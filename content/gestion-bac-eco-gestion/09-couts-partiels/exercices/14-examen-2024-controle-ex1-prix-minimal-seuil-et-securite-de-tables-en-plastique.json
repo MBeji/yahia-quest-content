@@ -1,0 +1,128 @@
+{
+  "title": "🏛️ Bac 2024 · session de contrôle · Exercice n° 1 ⭐⭐⭐ : prix minimal, seuil de rentabilité et sécurité d'une fabrique de tables",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "« EXCELLENCE » fabrique des tables en plastique, vendues aux seules grandes surfaces. Année 2023 : 7 200 tables fabriquées et vendues au prix de 100 D HTVA ; marge sur coût variable de 50 D par table ; coût fixe total de 108 000 D. Quel est le prix de vente minimal HTVA d'une table, celui qui ne laisse ni bénéfice ni perte sur ces 7 200 tables, en D ?",
+      "answerKey": {
+        "value": 65,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Coût variable unitaire = prix − marge unitaire = 100 − 50 = 50 D.\nCoût fixe unitaire = 108 000 ÷ 7 200 = 15 D.\nPrix minimal = 50 + 15 = 65 D HTVA : en dessous, l'entreprise ne couvre plus toutes ses charges.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les tables d'« EXCELLENCE » sont revendues par les grandes surfaces au prix public moyen de 125 D HTVA (TVA 19 %), avec un taux de marque moyen de 20 %. Quel raisonnement vérifie que l'entreprise les leur facture 100 D HTVA ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La marque vaut 20 % du prix facturé ; on la retire du prix public HTVA",
+          "misconceptionTag": "gestion.prix.base-du-taux-confondue"
+        },
+        {
+          "id": "b",
+          "text": "La marque vaut 20 % du prix public TTC ; on la retire du prix public TTC",
+          "misconceptionTag": "gestion.prix.ht-ttc-confondus"
+        },
+        {
+          "id": "c",
+          "text": "La marque vaut 20 % du prix public HTVA ; on la retire de ce même prix"
+        },
+        {
+          "id": "d",
+          "text": "La marque vaut 20 % du prix public TTC ; on la retire du prix public HTVA"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Taux de marque = marge ÷ prix de vente HTVA du distributeur.\nMarge des grandes surfaces = 125 × 20 % = 25 D.\nPrix facturé par l'entreprise = 125 − 25 = 100 D HTVA ✓.\nPrendre 20 % du prix facturé donnerait 125 ÷ 1,20 ≈ 104,167 D ; la TVA n'intervient pas dans la marge.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« EXCELLENCE » fabrique des tables en plastique, vendues aux seules grandes surfaces. Année 2023 : 7 200 tables fabriquées et vendues au prix de 100 D HTVA ; marge sur coût variable de 50 D par table ; coût fixe total de 108 000 D. Quel est le seuil de rentabilité en valeur, en D HTVA ?",
+      "answerKey": {
+        "value": 216000,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Taux de marge sur coût variable = 50 ÷ 100 = 50 % = 0,50.\nSeuil de rentabilité = charges fixes ÷ taux = 108 000 ÷ 0,50 = 216 000 D.\nPour ce chiffre d'affaires, la marge couvre juste les charges fixes : le résultat est nul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "« EXCELLENCE » fabrique des tables en plastique, vendues aux seules grandes surfaces. Année 2023 : 7 200 tables fabriquées et vendues au prix de 100 D HTVA ; marge sur coût variable de 50 D par table ; coût fixe total de 108 000 D. Les ventes sont régulières sur les 12 mois. En comptant des mois de 30 jours à partir du 1er janvier, à quelle date l'entreprise ne réalise-t-elle ni bénéfice ni perte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le 24 février 2023"
+        },
+        {
+          "id": "b",
+          "text": "Le 6 avril 2023"
+        },
+        {
+          "id": "c",
+          "text": "Le 18 avril 2023"
+        },
+        {
+          "id": "d",
+          "text": "Le 12 septembre 2023"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chiffre d'affaires = 7 200 × 100 = 720 000 D ; seuil = 108 000 ÷ 0,50 = 216 000 D.\nPoint mort = 216 000 × 12 ÷ 720 000 = 3,6 mois, soit 3 mois et 0,6 × 30 = 18 jours : le 18 avril 2023.\nLire 3,6 mois comme 3 mois et 6 jours donne le 6 avril ; mettre les charges fixes à la place du seuil donne le 24 février.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« EXCELLENCE » fabrique des tables en plastique, vendues aux seules grandes surfaces. Année 2023 : 7 200 tables fabriquées et vendues au prix de 100 D HTVA ; marge sur coût variable de 50 D par table ; coût fixe total de 108 000 D. Quelle est la marge de sécurité, en D HTVA ?",
+      "answerKey": {
+        "value": 504000,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Marge de sécurité = chiffre d'affaires − seuil de rentabilité.\nChiffre d'affaires = 7 200 × 100 = 720 000 D ; seuil = 108 000 ÷ (50 ÷ 100) = 216 000 D.\nMarge de sécurité = 720 000 − 216 000 = 504 000 D, soit 70 % du chiffre d'affaires.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "« EXCELLENCE » fabrique des tables en plastique, vendues aux seules grandes surfaces. Année 2023 : 7 200 tables fabriquées et vendues au prix de 100 D HTVA ; marge sur coût variable de 50 D par table ; coût fixe total de 108 000 D. Les ventes sont régulières sur les 12 mois. Quels commentaires de sa rentabilité et de son risque sont exacts ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ses ventes pourraient baisser de moitié sans que l'année soit déficitaire"
+        },
+        {
+          "id": "b",
+          "text": "Elle resterait bénéficiaire en ne vendant que 2 000 tables dans l'année"
+        },
+        {
+          "id": "c",
+          "text": "Elle ne commence à gagner de l'argent qu'au cours du second semestre"
+        },
+        {
+          "id": "d",
+          "text": "Une fois le seuil franchi, chaque table vendue ajoute 50 D au résultat"
+        },
+        {
+          "id": "e",
+          "text": "Des charges fixes deux fois plus lourdes la laisseraient bénéficiaire"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Moitié des ventes : 3 600 tables × 50 = 180 000 D de marge, plus que les 108 000 D de charges fixes : pas de perte.\nAprès le seuil, les charges fixes sont couvertes : les 50 D de marge d'une table vont au résultat.\nCharges fixes doublées : 216 000 D, encore couvertes par la marge de 7 200 × 50 = 360 000 D.\nEn revanche, 2 000 tables n'apportent que 100 000 D de marge ; et le seuil est franchi avant la fin du premier semestre.",
+      "difficulty": 3
+    }
+  ]
+}

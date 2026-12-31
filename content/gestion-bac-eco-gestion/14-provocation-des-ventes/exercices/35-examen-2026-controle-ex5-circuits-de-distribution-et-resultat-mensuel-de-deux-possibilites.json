@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2026 · session de contrôle · Dossier n° 3 ⭐⭐⭐ : circuits de distribution, prix public et résultat de deux possibilités",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 35,
+  "questions": [
+    {
+      "prompt": "« BEST MEUBLE », fabricant de bureaux et de chaises, hésite entre deux possibilités. Possibilité 1 : vendre toute sa production à des professionnels, qui achètent ces meubles pour équiper leurs propres locaux. Possibilité 2 : vendre 40 % de sa production à ces professionnels et le reste à des détaillants, qui revendent au public. Quels circuits de distribution utilise-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Possibilité 1 : circuit direct ; possibilité 2 : circuit court et circuit long"
+        },
+        {
+          "id": "b",
+          "text": "Possibilité 1 : circuit indirect ; possibilité 2 : circuit direct et circuit court"
+        },
+        {
+          "id": "c",
+          "text": "Possibilité 1 : circuit direct ; possibilité 2 : circuit direct et circuit court"
+        },
+        {
+          "id": "d",
+          "text": "Possibilité 1 : circuit indirect ; possibilité 2 : circuit court et circuit long"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On compte les intermédiaires entre le fabricant et l'utilisateur final.\nPossibilité 1 : le professionnel utilise lui-même le meuble, aucun intermédiaire : circuit direct.\nPossibilité 2 : circuit direct pour les 40 % vendus aux professionnels ; circuit court pour le reste, car un seul intermédiaire, le détaillant, sépare le fabricant du consommateur. Un circuit long en compterait au moins deux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » fabrique et vend chaque mois 150 bureaux (BU) et 50 chaises (CH). Coût de revient unitaire : 204 D pour BU, 102 D pour CH. Possibilité 1 : tout vendre aux professionnels, à 270 D HTVA le bureau et 130 D HTVA la chaise. Quel est le résultat global mensuel de cette possibilité, en D ?",
+      "answerKey": {
+        "value": 11300,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Résultat = quantité × (prix de vente HTVA − coût de revient unitaire).\nBU : 150 × (270 − 204) = 150 × 66 = 9 900 D.\nCH : 50 × (130 − 102) = 50 × 28 = 1 400 D.\nRésultat global mensuel = 9 900 + 1 400 = 11 300 D (bénéfice).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des détaillants vendent au public les meubles de « BEST MEUBLE ». Les prix de vente publics TTC (TVA 19 %) sont de 357 D pour un bureau et de 178,500 D pour une chaise ; le taux de marque des détaillants est de 20 %. Quels sont les prix de vente publics HTVA ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bureau 289,170 D et chaise 144,585 D",
+          "misconceptionTag": "gestion.prix.ht-ttc-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Bureau 300,000 D et chaise 150,000 D"
+        },
+        {
+          "id": "c",
+          "text": "Bureau 338,000 D et chaise 159,500 D"
+        },
+        {
+          "id": "d",
+          "text": "Bureau 424,830 D et chaise 212,415 D"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Prix TTC = prix HTVA × 1,19, donc prix HTVA = prix TTC ÷ 1,19.\nBU : 357 ÷ 1,19 = 300 D. CH : 178,500 ÷ 1,19 = 150 D.\nPiège courant : retirer 19 % du prix TTC (289,170 D et 144,585 D), alors que la TVA est calculée sur le prix HTVA, ou multiplier de nouveau par 1,19.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des détaillants vendent au public les meubles de « BEST MEUBLE ». Les prix de vente publics TTC (TVA 19 %) sont de 357 D pour un bureau et de 178,500 D pour une chaise ; le taux de marque des détaillants est de 20 %. Le sujet fait démontrer que l'entreprise vend aux détaillants à 240 D HTVA le bureau et à 120 D HTVA la chaise. Quel calcul le démontre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prix public HTVA × 0,80"
+        },
+        {
+          "id": "b",
+          "text": "Prix public HTVA ÷ 1,20",
+          "misconceptionTag": "gestion.prix.base-du-taux-confondue"
+        },
+        {
+          "id": "c",
+          "text": "Prix public TTC × 0,80"
+        },
+        {
+          "id": "d",
+          "text": "Prix public HTVA − 20 % du coût de revient"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Taux de marque = marge du détaillant ÷ prix de vente HTVA : la marge est de 20 % du prix public HTVA, et l'achat du détaillant de 80 %.\nBU : 357 ÷ 1,19 × 0,80 = 300 × 0,80 = 240 D. CH : 178,500 ÷ 1,19 × 0,80 = 150 × 0,80 = 120 D.\nLe prix d'achat du détaillant est le prix de vente de l'entreprise.\nPiège courant : diviser par 1,20, ce qui traite 20 % comme un taux de marge sur le prix d'achat (250 D et 125 D).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » fabrique et vend chaque mois 150 bureaux (BU) et 50 chaises (CH). Coût de revient unitaire : 204 D pour BU, 102 D pour CH. Possibilité 2 : vendre 40 % des quantités de chaque produit aux professionnels, à 275 D HTVA le bureau et 135 D HTVA la chaise, et le reste aux détaillants. Prix de vente aux détaillants : 240 D HTVA le bureau et 120 D HTVA la chaise. Quel est le résultat global mensuel de cette possibilité, en D ?",
+      "answerKey": {
+        "value": 8700,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Professionnels (40 %) : 60 BU et 20 CH ; détaillants (60 %) : 90 BU et 30 CH.\nProfessionnels : 60 × (275 − 204) + 20 × (135 − 102) = 4 260 + 660 = 4 920 D.\nDétaillants : 90 × (240 − 204) + 30 × (120 − 102) = 3 240 + 540 = 3 780 D.\nRésultat global mensuel = 4 920 + 3 780 = 8 700 D (bénéfice).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« BEST MEUBLE » fabrique et vend chaque mois 150 bureaux (BU) et 50 chaises (CH). Coût de revient unitaire : 204 D pour BU, 102 D pour CH. Possibilité 1 : tout vendre aux professionnels, à 270 D HTVA le bureau et 130 D HTVA la chaise. Possibilité 2 : vendre 40 % des quantités de chaque produit aux professionnels, à 275 D HTVA le bureau et 135 D HTVA la chaise, et le reste aux détaillants. Prix de vente aux détaillants : 240 D HTVA le bureau et 120 D HTVA la chaise. Quelle possibilité choisir, sur le critère de la rentabilité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La possibilité 2 : ses prix de vente aux professionnels sont plus élevés"
+        },
+        {
+          "id": "b",
+          "text": "La possibilité 2 : son résultat global mensuel est le plus élevé des deux"
+        },
+        {
+          "id": "c",
+          "text": "La possibilité 1 : son résultat global mensuel est le plus élevé des deux"
+        },
+        {
+          "id": "d",
+          "text": "La possibilité 1 : elle vend chaque unité plus cher que la possibilité 2"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Possibilité 1 : 150 × 66 + 50 × 28 = 11 300 D par mois.\nPossibilité 2 : 60 × 71 + 20 × 33 + 90 × 36 + 30 × 18 = 8 700 D par mois.\nLa possibilité 1 rapporte 2 600 D de plus par mois : on la choisit.\nLe prix aux professionnels est plus élevé dans la possibilité 2 (275 D contre 270 D), mais 60 % des ventes s'y font au prix plus bas des détaillants.",
+      "difficulty": 3
+    }
+  ]
+}

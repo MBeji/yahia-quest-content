@@ -1,0 +1,192 @@
+{
+  "title": "🏛️ Bac 2026 · session de contrôle · Dossier n° 4 ⭐⭐⭐ : CAF, VAN, délai de récupération et coût net de financement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Quel est le coût de l'investissement HTVA, en D ?",
+      "answerKey": {
+        "value": 200000,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Coût de l'investissement = prix net d'acquisition + frais d'installation, tous deux HTVA.\nCoût = 185 000 + 15 000 = 200 000 D.\nLa TVA de 19 % n'y entre pas : le coût est demandé hors taxe.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Amortissement linéaire sur 5 ans, valeur résiduelle nulle ; impôt sur les bénéfices de 20 %. Résultat d'exploitation avant amortissement : 95 600 D par an. Dans l'annexe de calcul de la CAF, quel est le résultat d'exploitation annuel après impôt, en D ?",
+      "answerKey": {
+        "value": 44480,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Dotation annuelle = (185 000 + 15 000) ÷ 5 = 40 000 D.\nRésultat avant impôt = 95 600 − 40 000 = 55 600 D.\nImpôt = 20 % × 55 600 = 11 120 D.\nRésultat après impôt = 55 600 − 11 120 = 44 480 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Amortissement linéaire sur 5 ans, valeur résiduelle nulle ; impôt sur les bénéfices de 20 %. Résultat d'exploitation avant amortissement : 95 600 D par an. Quelle est la capacité d'autofinancement (CAF) annuelle prévisionnelle, en D ?",
+      "answerKey": {
+        "value": 84480,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Dotation = 200 000 ÷ 5 = 40 000 D ; résultat après impôt = (95 600 − 40 000) × 0,80 = 44 480 D.\nLa dotation est une charge non décaissée : on la rajoute.\nCAF = résultat après impôt + dotation = 44 480 + 40 000 = 84 480 D par an, constante de 2026 à 2030.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Amortissement linéaire sur 5 ans, valeur résiduelle nulle ; impôt sur les bénéfices de 20 %. Résultat d'exploitation avant amortissement : 95 600 D par an. La CAF est constante pendant les 5 ans du projet. Au taux d'actualisation de 13 % l'an, (1 − 1,13⁻⁵) ÷ 0,13 = 3,517231. Quelle est la valeur actuelle nette (VAN) du projet, en D, arrondie au dinar supérieur ?",
+      "answerKey": {
+        "value": 97136,
+        "tolerance": 1,
+        "unit": "D"
+      },
+      "explanation": "CAF = (95 600 − 40 000) × 0,80 + 40 000 = 84 480 D.\nVAN = CAF × (1 − 1,13⁻⁵) ÷ 0,13 − coût de l'investissement.\nVAN = 84 480 × 3,517231 − 200 000 = 297 135,675 − 200 000 = 97 135,675 D, soit 97 136 D.\nLa VAN est positive : l'investissement est rentable.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Amortissement linéaire sur 5 ans, valeur résiduelle nulle ; impôt sur les bénéfices de 20 %. Résultat d'exploitation avant amortissement : 95 600 D par an. La CAF est constante pendant les 5 ans du projet. Quel est, sans actualisation et au mois le plus proche, le délai de récupération du capital investi (DRCI) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 ans et 1 mois"
+        },
+        {
+          "id": "b",
+          "text": "2 ans et 4 mois"
+        },
+        {
+          "id": "c",
+          "text": "3 ans et 7 mois"
+        },
+        {
+          "id": "d",
+          "text": "4 ans et 6 mois"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "CAF = (95 600 − 40 000) × 0,80 + 40 000 = 84 480 D.\nCash-flow constant : DRCI = coût de l'investissement ÷ CAF = 200 000 ÷ 84 480 = 2,37 ans, soit 2 ans et 0,37 × 12 ≈ 4 mois.\nPiège courant : diviser par le résultat avant amortissement et impôt (95 600 D : 2 ans et 1 mois), par le résultat avant impôt (55 600 D : 3 ans et 7 mois) ou par le résultat après impôt sans la dotation (44 480 D : 4 ans et 6 mois).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Ce coût HTVA est financé par une augmentation de capital de 80 000 D en numéraire et, pour le reste, par un emprunt bancaire. Quel est le montant de l'emprunt, en D ?",
+      "answerKey": {
+        "value": 120000,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Emprunt = coût de l'investissement HTVA − augmentation de capital.\nEmprunt = (185 000 + 15 000) − 80 000 = 120 000 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Ce coût HTVA est financé par une augmentation de capital de 80 000 D en numéraire et, pour le reste, par un emprunt remboursé par 5 annuités constantes de fin de période, au taux de 12 % l'an. Tables financières pour n = 5 : i ÷ (1 − (1 + i)⁻ⁿ) vaut 0,2774097 à 12 % et 0,2843145 à 13 %. Quelle est la valeur de l'annuité, en D, arrondie au dinar supérieur ?",
+      "answerKey": {
+        "value": 33290,
+        "tolerance": 1,
+        "unit": "D"
+      },
+      "explanation": "Annuité = emprunt × i ÷ (1 − (1 + i)⁻ⁿ), au taux de l'emprunt, 12 %.\nEmprunt = 200 000 − 80 000 = 120 000 D.\nAnnuité = 120 000 × 0,2774097 = 33 289,164 D, soit 33 290 D au dinar supérieur.\nLe taux de 13 % sert à actualiser les flux, pas à calculer l'annuité.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Le projet est financé par une augmentation de capital en numéraire et par un emprunt bancaire à annuités constantes. Quels éléments s'inscrivent parmi les encaissements dans le tableau des flux nets de trésorerie du financement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le montant de l'emprunt, en année 0"
+        },
+        {
+          "id": "b",
+          "text": "Le remboursement annuel du principal"
+        },
+        {
+          "id": "c",
+          "text": "L'économie d'impôt sur les intérêts"
+        },
+        {
+          "id": "d",
+          "text": "La CAF annuelle dégagée par le projet"
+        },
+        {
+          "id": "e",
+          "text": "L'économie d'impôt sur l'amortissement du bien"
+        },
+        {
+          "id": "f",
+          "text": "Les intérêts versés chaque année à la banque"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Encaissements : le montant de l'emprunt, reçu en année 0 ; l'économie d'impôt sur les intérêts et celle sur l'amortissement du bien, car ces charges sont déductibles (la valeur résiduelle s'y ajoute quand elle n'est pas nulle).\nLes intérêts et le remboursement du principal sont des décaissements.\nLa CAF mesure la rentabilité du projet (VAN, DRCI) ; elle n'entre pas dans le coût du financement.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Financement du coût HTVA : augmentation de capital de 80 000 D en numéraire, le reste par un emprunt à 12 % l'an, remboursé par 5 annuités constantes de fin de période, arrondies au dinar supérieur (0,12 ÷ (1 − 1,12⁻⁵) = 0,2774097). Intérêts des années 1 à 4, imprimés dans l'annexe : 14 400 ; 12 133,200 ; 9 594,384 ; 6 750,910 D. Quel est le remboursement du principal de la 2e année, en D ?",
+      "answerKey": {
+        "value": 21156.8,
+        "tolerance": 1,
+        "unit": "D"
+      },
+      "explanation": "Emprunt = 200 000 − 80 000 = 120 000 D ; annuité = 120 000 × 0,2774097 = 33 289,164, soit 33 290 D.\nRemboursement du principal = annuité − intérêts de l'année.\nAnnée 2 : 33 290 − 12 133,200 = 21 156,800 D.\nContrôle des intérêts : (120 000 − 18 890) × 12 % = 12 133,200 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Amortissement linéaire sur 5 ans, valeur résiduelle nulle ; impôt sur les bénéfices de 20 %. Financement du coût HTVA : augmentation de capital de 80 000 D en numéraire, le reste par un emprunt à 12 % l'an, remboursé par 5 annuités constantes de fin de période, arrondies au dinar supérieur (0,12 ÷ (1 − 1,12⁻⁵) = 0,2774097). Intérêts des années 1 à 4, imprimés dans l'annexe : 14 400 ; 12 133,200 ; 9 594,384 ; 6 750,910 D. Quel est le flux net de trésorerie du financement en 1re année (encaissements − décaissements), avec son signe, en D ?",
+      "answerKey": {
+        "value": -22410,
+        "tolerance": 1,
+        "unit": "D"
+      },
+      "explanation": "Décaissements : intérêts et principal, soit l'annuité de 33 290 D (120 000 × 0,2774097, au dinar supérieur).\nEncaissements : économie d'impôt sur les intérêts 14 400 × 20 % = 2 880 D ; économie d'impôt sur l'amortissement 40 000 × 20 % = 8 000 D.\nFlux net = 2 880 + 8 000 − 33 290 = −22 410 D : une sortie nette d'argent.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Amortissement linéaire sur 5 ans, valeur résiduelle nulle ; impôt sur les bénéfices de 20 %. Financement du coût HTVA : augmentation de capital de 80 000 D en numéraire, le reste par un emprunt à 12 % l'an, remboursé par 5 annuités constantes de fin de période, arrondies au dinar supérieur (0,12 ÷ (1 − 1,12⁻⁵) = 0,2774097). Intérêts des années 1 à 5 : 14 400 ; 12 133,200 ; 9 594,384 ; 6 750,910 ; 3 566,219 D. Coefficients d'actualisation à 13 %, années 1 à 5 : 0,884956 ; 0,783147 ; 0,693050 ; 0,613319 ; 0,542760. (Coquille du sujet corrigée ici : l'annexe imprimée répète en année 5 l'intérêt de l'année 4 et donne, pour les années 4 et 5, les coefficients de 12 %.) Chaque flux net actualisé est arrondi au dinar le plus proche. Quel est le coût net de financement, en valeur absolue, en D ?",
+      "answerKey": {
+        "value": 161956,
+        "tolerance": 5,
+        "unit": "D"
+      },
+      "explanation": "Année 0 : emprunt 120 000 − coût 200 000 = −80 000 D.\nAnnées 1 à 5 : flux net = −33 290 + 20 % des intérêts + 8 000, soit −22 410 ; −22 863,360 ; −23 371,123 ; −23 939,818 ; −24 576,756 D.\nActualisés : −19 832 ; −17 905 ; −16 197 ; −14 683 ; −13 339 D.\nCoût net = 80 000 + 81 956 = 161 956 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Amortissement linéaire sur 5 ans, valeur résiduelle nulle ; impôt sur les bénéfices de 20 %. Résultat d'exploitation avant amortissement : 95 600 D par an. Au taux de 13 %, (1 − 1,13⁻⁵) ÷ 0,13 = 3,517231. Financement du coût HTVA : augmentation de capital de 80 000 D en numéraire, le reste par un emprunt à 12 % l'an, remboursé par 5 annuités constantes de fin de période, arrondies au dinar supérieur (0,12 ÷ (1 − 1,12⁻⁵) = 0,2774097). Intérêts des années 1 à 5 : 14 400 ; 12 133,200 ; 9 594,384 ; 6 750,910 ; 3 566,219 D. Coefficients d'actualisation à 13 %, années 1 à 5 : 0,884956 ; 0,783147 ; 0,693050 ; 0,613319 ; 0,542760. (Coquille du sujet corrigée ici : l'annexe imprimée répète en année 5 l'intérêt de l'année 4 et donne, pour les années 4 et 5, les coefficients de 12 %.) Le projet n'est retenu que si sa VAN dépasse 90 000 D, si son DRCI est inférieur à 2,5 ans et si son coût net de financement est inférieur à 180 000 D en valeur absolue. Que conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rejeter le projet : la VAN et le DRCI conviennent, mais le coût net est trop élevé"
+        },
+        {
+          "id": "b",
+          "text": "Rejeter le projet : la VAN et le coût net conviennent, mais le DRCI est trop long"
+        },
+        {
+          "id": "c",
+          "text": "Adopter le projet : la VAN, le DRCI et le coût net respectent les trois conditions"
+        },
+        {
+          "id": "d",
+          "text": "Adopter le projet : la VAN suffit à elle seule, même si le coût net est trop élevé"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "CAF = 84 480 D ; VAN = 84 480 × 3,517231 − 200 000 = 97 136 D, supérieure à 90 000 D.\nDRCI = 200 000 ÷ 84 480 = 2,37 ans, inférieur à 2,5 ans.\nCoût net de financement = 161 956 D, inférieur à 180 000 D.\nLes trois conditions sont réunies : le projet est à adopter.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "title": "🏛️ Bac 2024 · session principale · Exercice n° 2 ⭐⭐⭐ : programme de fabrication de chaises et de tables avec une capacité limitée",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « CONFORT MEUBLE » fabrique des chaises « CHA » et des tables « TAB » dans un atelier « Assemblage ».\n\n| Éléments | CHA | TAB |\n|---|---|---|\n| Temps d'assemblage par unité | 1 h machine | 2 h machine |\n| Prix de vente unitaire HTVA | 150 D | 350 D |\n| Coût variable unitaire | 82,500 D | 227,500 D |\n| Quantité mensuelle possible à vendre | 5 000 | 3 000 |\n\nCapacité mensuelle maximale de l'atelier : 9 000 heures machine.\n\nCombien d'heures machine faudrait-il chaque mois pour fabriquer toutes les quantités que le marché peut absorber ?",
+      "answerKey": {
+        "value": 11000,
+        "unit": "h"
+      },
+      "explanation": "Heures nécessaires = quantité × temps unitaire, produit par produit.\nCHA : 5 000 × 1 = 5 000 h ; TAB : 3 000 × 2 = 6 000 h.\nTotal = 5 000 + 6 000 = 11 000 heures machine.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'entreprise « CONFORT MEUBLE » fabrique des chaises « CHA » et des tables « TAB » dans un atelier « Assemblage ».\n\n| Éléments | CHA | TAB |\n|---|---|---|\n| Temps d'assemblage par unité | 1 h machine | 2 h machine |\n| Prix de vente unitaire HTVA | 150 D | 350 D |\n| Coût variable unitaire | 82,500 D | 227,500 D |\n| Quantité mensuelle possible à vendre | 5 000 | 3 000 |\n\nCapacité mensuelle maximale de l'atelier : 9 000 heures machine.\n\nL'entreprise voudrait fabriquer toutes les quantités que le marché peut absorber. Que constate-t-on dans l'atelier « Assemblage » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il manque d'heures : une partie de la demande ne sera pas servie"
+        },
+        {
+          "id": "b",
+          "text": "Il garde des heures libres : toute la demande peut être servie"
+        },
+        {
+          "id": "c",
+          "text": "Il est juste saturé : toute la demande est servie, sans heure perdue"
+        },
+        {
+          "id": "d",
+          "text": "Il manque d'heures, même pour servir la demande d'un seul produit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Heures nécessaires : 5 000 × 1 + 3 000 × 2 = 11 000 h, pour une capacité de 9 000 h.\nIl manque 2 000 h : l'atelier est un goulot, il faut choisir un programme de fabrication.\nPris seul, chaque produit tiendrait dans la capacité : 5 000 h pour CHA, 6 000 h pour TAB.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « CONFORT MEUBLE » fabrique des chaises « CHA » et des tables « TAB » dans un atelier « Assemblage ».\n\n| Éléments | CHA | TAB |\n|---|---|---|\n| Temps d'assemblage par unité | 1 h machine | 2 h machine |\n| Prix de vente unitaire HTVA | 150 D | 350 D |\n| Coût variable unitaire | 82,500 D | 227,500 D |\n| Quantité mensuelle possible à vendre | 5 000 | 3 000 |\n\nCapacité mensuelle maximale de l'atelier : 9 000 heures machine.\n\nQuelle est la marge sur coût variable par heure machine du produit TAB, en dinars ?",
+      "answerKey": {
+        "value": 61.25,
+        "tolerance": 0.001,
+        "unit": "D"
+      },
+      "explanation": "Marge sur coût variable unitaire = 350 − 227,500 = 122,500 D.\nUne table occupe l'atelier pendant 2 heures.\nMarge par heure machine = 122,500 ÷ 2 = 61,250 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'entreprise « CONFORT MEUBLE » fabrique des chaises « CHA » et des tables « TAB » dans un atelier « Assemblage ».\n\n| Éléments | CHA | TAB |\n|---|---|---|\n| Temps d'assemblage par unité | 1 h machine | 2 h machine |\n| Prix de vente unitaire HTVA | 150 D | 350 D |\n| Coût variable unitaire | 82,500 D | 227,500 D |\n| Quantité mensuelle possible à vendre | 5 000 | 3 000 |\n\nCapacité mensuelle maximale de l'atelier : 9 000 heures machine.\n\nLes heures de l'atelier sont limitées. Quel produit est le plus rentable, et selon quel critère ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "TAB : sa marge sur coût variable par unité fabriquée est la plus forte"
+        },
+        {
+          "id": "b",
+          "text": "TAB : sa marge sur coût variable par heure machine est la plus forte"
+        },
+        {
+          "id": "c",
+          "text": "CHA : sa marge sur coût variable par unité fabriquée est la plus forte"
+        },
+        {
+          "id": "d",
+          "text": "CHA : sa marge sur coût variable par heure machine est la plus forte"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "CHA : (150 − 82,500) ÷ 1 = 67,500 D par heure machine.\nTAB : (350 − 227,500) ÷ 2 = 61,250 D par heure machine.\nLa ressource rare est l'heure machine : on classe les produits par marge horaire, donc CHA est le plus rentable.\nLa table rapporte plus par unité (122,500 D contre 67,500 D), mais elle prend deux fois plus de temps.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « CONFORT MEUBLE » fabrique des chaises « CHA » et des tables « TAB » dans un atelier « Assemblage ».\n\n| Éléments | CHA | TAB |\n|---|---|---|\n| Temps d'assemblage par unité | 1 h machine | 2 h machine |\n| Prix de vente unitaire HTVA | 150 D | 350 D |\n| Coût variable unitaire | 82,500 D | 227,500 D |\n| Quantité mensuelle possible à vendre | 5 000 | 3 000 |\n\nCapacité mensuelle maximale de l'atelier : 9 000 heures machine.\n\nCombien d'heures machine faut-il pour fabriquer toute la quantité mensuelle vendable du produit dont la marge sur coût variable par heure machine est la plus forte ?",
+      "answerKey": {
+        "value": 5000,
+        "unit": "h"
+      },
+      "explanation": "Marge par heure machine : CHA 67,500 D ; TAB 61,250 D. Le produit prioritaire est CHA.\nHeures nécessaires = 5 000 chaises × 1 h = 5 000 heures machine.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un atelier ne peut pas servir toute la demande de deux produits. Le produit prioritaire, celui qui rapporte le plus par heure machine, est déjà connu. Ordonner les étapes qui donnent le programme de fabrication et sa marge.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diviser les heures restantes par le temps unitaire de l'autre produit"
+        },
+        {
+          "id": "b",
+          "text": "Calculer les heures que prend toute la demande du produit prioritaire"
+        },
+        {
+          "id": "c",
+          "text": "Multiplier les quantités retenues par les marges unitaires, puis additionner"
+        },
+        {
+          "id": "d",
+          "text": "Retrancher ces heures de la capacité maximale de l'atelier"
+        },
+        {
+          "id": "e",
+          "text": "Vérifier que la quantité obtenue ne dépasse pas la demande de cet autre produit"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "e", "c"]
+      },
+      "explanation": "On réserve d'abord les heures du produit prioritaire, on les retire de la capacité, puis on convertit le reste en unités de l'autre produit.\nLa quantité obtenue ne peut pas dépasser ce que le marché absorbe : on le vérifie avant de la retenir.\nLa marge totale ne se calcule qu'à la fin, avec les deux quantités retenues.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « CONFORT MEUBLE » fabrique des chaises « CHA » et des tables « TAB » dans un atelier « Assemblage ».\n\n| Éléments | CHA | TAB |\n|---|---|---|\n| Temps d'assemblage par unité | 1 h machine | 2 h machine |\n| Prix de vente unitaire HTVA | 150 D | 350 D |\n| Coût variable unitaire | 82,500 D | 227,500 D |\n| Quantité mensuelle possible à vendre | 5 000 | 3 000 |\n\nCapacité mensuelle maximale de l'atelier : 9 000 heures machine.\n\nOn sert d'abord toute la demande du produit dont la marge sur coût variable par heure machine est la plus forte ; les heures restantes vont à l'autre produit. Combien d'unités de cet autre produit fabrique-t-on par mois ?",
+      "answerKey": {
+        "value": 2000
+      },
+      "explanation": "CHA est prioritaire (67,500 D par heure contre 61,250 D) et prend 5 000 h.\nHeures restantes = 9 000 − 5 000 = 4 000 heures machine.\nTables fabriquées = 4 000 ÷ 2 = 2 000, quantité inférieure à la demande de 3 000.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « CONFORT MEUBLE » fabrique des chaises « CHA » et des tables « TAB » dans un atelier « Assemblage ».\n\n| Éléments | CHA | TAB |\n|---|---|---|\n| Temps d'assemblage par unité | 1 h machine | 2 h machine |\n| Prix de vente unitaire HTVA | 150 D | 350 D |\n| Coût variable unitaire | 82,500 D | 227,500 D |\n| Quantité mensuelle possible à vendre | 5 000 | 3 000 |\n\nCapacité mensuelle maximale de l'atelier : 9 000 heures machine.\n\nOn sert d'abord toute la demande du produit dont la marge sur coût variable par heure machine est la plus forte ; les heures restantes vont à l'autre produit. Quelle est la marge sur coût variable totale mensuelle de ce programme, en dinars ?",
+      "answerKey": {
+        "value": 582500,
+        "unit": "D"
+      },
+      "explanation": "Programme : 5 000 chaises et (9 000 − 5 000) ÷ 2 = 2 000 tables.\nChaises : 5 000 × 67,500 = 337 500 D.\nTables : 2 000 × 122,500 = 245 000 D.\nMarge sur coût variable totale = 337 500 + 245 000 = 582 500 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'entreprise « CONFORT MEUBLE » fabrique des chaises « CHA » et des tables « TAB » dans un atelier « Assemblage ».\n\n| Éléments | CHA | TAB |\n|---|---|---|\n| Temps d'assemblage par unité | 1 h machine | 2 h machine |\n| Prix de vente unitaire HTVA | 150 D | 350 D |\n| Coût variable unitaire | 82,500 D | 227,500 D |\n| Quantité mensuelle possible à vendre | 5 000 | 3 000 |\n\nCapacité mensuelle maximale de l'atelier : 9 000 heures machine.\n\nOn sert d'abord toute la demande du produit dont la marge sur coût variable par heure machine est la plus forte ; les heures restantes vont à l'autre produit. En situation de plein emploi de l'atelier, la marge sur coût variable globale des deux produits serait de 570 000 D. L'entreprise fait-elle le bon choix en adoptant le programme décrit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : il laisse une partie de la demande sans réponse, alors que le marché peut l'absorber"
+        },
+        {
+          "id": "b",
+          "text": "Oui : sa marge sur coût variable totale est supérieure à celle du plein emploi"
+        },
+        {
+          "id": "c",
+          "text": "Non : sa marge sur coût variable totale est inférieure à celle du plein emploi"
+        },
+        {
+          "id": "d",
+          "text": "Oui : il est le seul des deux programmes qui utilise toute la capacité de l'atelier"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Marge du programme = 5 000 × 67,500 + 2 000 × 122,500 = 582 500 D.\nElle dépasse de 12 500 D les 570 000 D de l'autre solution : le choix est bon.\nLes deux programmes emploient les 9 000 h, et aucun ne peut servir toute la demande : c'est la marge totale qui décide.",
+      "difficulty": 3
+    }
+  ]
+}

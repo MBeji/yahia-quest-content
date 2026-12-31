@@ -1,0 +1,231 @@
+{
+  "title": "🏛️ Bac 2024 · session de contrôle · Dossier n° 1 ⭐⭐⭐⭐ : programme de deux ateliers, coûts complets et rentabilité de deux articles",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Temps de main-d'œuvre directe et capacités mensuelles :\n| Atelier | Pantalon | Veste | Capacité |\n|---|---|---|---|\n| Coupe | 10 min | 12 min | 2 000 h |\n| Confection | 20 min | 30 min | 4 500 h |\nP et V sont les quantités du mois. Quel couple d'inéquations traduit les contraintes des deux ateliers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10P + 12V ≤ 2 000 et 20P + 30V ≤ 4 500"
+        },
+        {
+          "id": "b",
+          "text": "10P + 20V ≤ 120 000 et 12P + 30V ≤ 270 000"
+        },
+        {
+          "id": "c",
+          "text": "10P + 12V ≤ 120 000 et 20P + 30V ≤ 270 000"
+        },
+        {
+          "id": "d",
+          "text": "10P + 20V ≤ 2 000 et 12P + 30V ≤ 4 500"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une contrainte par atelier, tout en minutes : 2 000 h = 120 000 min et 4 500 h = 270 000 min.\nCoupe : 10P + 12V ≤ 120 000. Confection : 20P + 30V ≤ 270 000 (avec P ≥ 0 et V ≥ 0).\nComparer des minutes à des heures, ou mêler les temps des deux ateliers dans une même ligne, fausse la contrainte.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Temps de main-d'œuvre directe et capacités mensuelles :\n| Atelier | Pantalon | Veste | Capacité |\n|---|---|---|---|\n| Coupe | 10 min | 12 min | 2 000 h |\n| Confection | 20 min | 30 min | 4 500 h |\nOn cherche algébriquement les quantités P et V qui assurent le plein emploi des deux ateliers. Remets les étapes dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reporter la quantité trouvée dans une des égalités pour obtenir l'autre quantité"
+        },
+        {
+          "id": "b",
+          "text": "Écrire deux égalités, car chaque atelier utilise toute sa capacité"
+        },
+        {
+          "id": "c",
+          "text": "Contrôler que les deux quantités obtenues saturent bien les deux ateliers"
+        },
+        {
+          "id": "d",
+          "text": "Combiner ces deux égalités pour éliminer une des deux inconnues"
+        },
+        {
+          "id": "e",
+          "text": "Résoudre l'équation obtenue, qui ne contient plus qu'une inconnue"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "d",
+          "e",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Plein emploi : les deux contraintes deviennent des égalités, qui forment un système.\nOn élimine une inconnue, on calcule celle qui reste, puis on la reporte pour trouver l'autre.\nLe contrôle vient en dernier, quand les deux quantités sont connues : elles doivent consommer exactement 2 000 h et 4 500 h.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Charges indirectes de décembre 2023 et clés de répartition des deux sections auxiliaires :\n| Section | Administration | Entretien | Approvisionnement | Coupe | Confection | Distribution |\n|---|---|---|---|---|---|---|\n| Total primaire (D) | 12 500 | 7 300 | 5 650 | 2 650 | 7 250 | 3 370 |\n| Administration | – | 2 | 1 | 1 | 5 | 1 |\n| Entretien | 1 | – | 2 | 2 | 4 | 1 |\nQuel est le total à répartir de la section Administration, prestations réciproques comprises, en D ?",
+      "answerKey": {
+        "value": 13500,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Chaque section cède 10 parts : l'Entretien donne 1/10 de son total à l'Administration et en reçoit 2/10 du sien.\nA = 12 500 + 0,1 E et E = 7 300 + 0,2 A.\nA = 12 500 + 0,1 × (7 300 + 0,2 A) = 13 230 + 0,02 A, d'où 0,98 A = 13 230 et A = 13 500 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Charges indirectes de décembre 2023 et clés de répartition des deux sections auxiliaires :\n| Section | Administration | Entretien | Approvisionnement | Coupe | Confection | Distribution |\n|---|---|---|---|---|---|---|\n| Total primaire (D) | 12 500 | 7 300 | 5 650 | 2 650 | 7 250 | 3 370 |\n| Administration | – | 2 | 1 | 1 | 5 | 1 |\n| Entretien | 1 | – | 2 | 2 | 4 | 1 |\nQuel est le total à répartir de la section Entretien, prestations réciproques comprises, en D ?",
+      "answerKey": {
+        "value": 10000,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "A = 12 500 + 0,1 E et E = 7 300 + 0,2 A.\nE = 7 300 + 0,2 × (12 500 + 0,1 E) = 9 800 + 0,02 E, d'où 0,98 E = 9 800 et E = 10 000 D.\nS'arrêter à 9 800 D oublierait que l'Administration reçoit elle-même une part de l'Entretien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. En décembre 2023 : 18 000 mètres de tissu achetés à 24 D le mètre pour fabriquer 6 000 pantalons et 5 000 vestes ; section Approvisionnement : 5 650 D après répartition primaire, 9 000 D après répartition secondaire ; unité d'œuvre : le mètre de tissu acheté. L'annexe n° 4 valorise le tissu à 24,500 D le mètre. Comment justifier les 0,500 D ajoutés aux 24 D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le total primaire de la section est divisé par le nombre de mètres achetés"
+        },
+        {
+          "id": "b",
+          "text": "Le total secondaire de la section est divisé par le nombre d'articles fabriqués"
+        },
+        {
+          "id": "c",
+          "text": "Le total primaire de la section est divisé par le nombre d'articles fabriqués"
+        },
+        {
+          "id": "d",
+          "text": "Le total secondaire de la section est divisé par le nombre de mètres achetés"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Coût de l'unité d'œuvre = total de la section après répartition secondaire ÷ nombre d'unités d'œuvre = 9 000 ÷ 18 000 = 0,500 D par mètre.\nCoût d'achat d'un mètre = 24 + 0,500 = 24,500 D ✓.\nLe total primaire oublie ce que l'Administration et l'Entretien ont cédé à la section.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Temps de main-d'œuvre directe et capacités mensuelles :\n| Atelier | Pantalon | Veste | Capacité |\n|---|---|---|---|\n| Coupe | 10 min | 12 min | 2 000 h |\n| Confection | 20 min | 30 min | 4 500 h |\nCharges indirectes après répartition secondaire : Coupe 6 000 D et Confection 18 000 D, imputées à l'heure de main-d'œuvre directe (ateliers en plein emploi). Quel montant de charges indirectes des deux ateliers une veste supporte-t-elle, en D ?",
+      "answerKey": {
+        "value": 2.6,
+        "tolerance": 0.001,
+        "unit": "D"
+      },
+      "explanation": "Coût de l'unité d'œuvre : Coupe 6 000 ÷ 2 000 = 3 D l'heure ; Confection 18 000 ÷ 4 500 = 4 D l'heure.\nVeste : 12 min = 0,2 h de coupe et 30 min = 0,5 h de confection.\nCharges indirectes d'atelier = 0,2 × 3 + 0,5 × 4 = 0,600 + 2 = 2,600 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Charges directes d'un article en décembre 2023 :\n| Élément | Pantalon | Veste |\n|---|---|---|\n| Tissu, à 24,500 D le mètre (coût d'achat) | 1,5 m | 1,8 m |\n| Fournitures diverses | 12 D | 20 D |\n| Main-d'œuvre Coupe, à 6,300 D l'heure | 10 min | 12 min |\n| Main-d'œuvre Confection, à 7,100 D l'heure | 20 min | 30 min |\n| Autres frais de production | 11 D | 15,490 D |\nCharges indirectes après répartition secondaire : Coupe 6 000 D et Confection 18 000 D, imputées à l'heure de main-d'œuvre directe. Production de décembre : 6 000 pantalons et 5 000 vestes ; ateliers en plein emploi (2 000 h de coupe, 4 500 h de confection). Quel est le coût de production total des 6 000 pantalons, en D ?",
+      "answerKey": {
+        "value": 390000,
+        "tolerance": 1,
+        "unit": "D"
+      },
+      "explanation": "Tissu : 9 000 m × 24,500 = 220 500 D ; fournitures : 72 000 D ; autres frais : 66 000 D.\nMain-d'œuvre : 1 000 h × 6,300 = 6 300 D et 2 000 h × 7,100 = 14 200 D.\nCharges indirectes : 1 000 h × 3 = 3 000 D et 2 000 h × 4 = 8 000 D.\nCoût de production = 390 000 D, soit 65 D par pantalon.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Charges directes d'un article en décembre 2023 :\n| Élément | Pantalon | Veste |\n|---|---|---|\n| Tissu, à 24,500 D le mètre (coût d'achat) | 1,5 m | 1,8 m |\n| Fournitures diverses | 12 D | 20 D |\n| Main-d'œuvre Coupe, à 6,300 D l'heure | 10 min | 12 min |\n| Main-d'œuvre Confection, à 7,100 D l'heure | 20 min | 30 min |\n| Autres frais de production | 11 D | 15,490 D |\nCharges indirectes après répartition secondaire : Coupe 6 000 D et Confection 18 000 D, imputées à l'heure de main-d'œuvre directe. Production de décembre : 6 000 pantalons et 5 000 vestes ; ateliers en plein emploi (2 000 h de coupe, 4 500 h de confection). Quel est le coût de production unitaire d'une veste, en D ?",
+      "answerKey": {
+        "value": 87,
+        "tolerance": 0.001,
+        "unit": "D"
+      },
+      "explanation": "Tissu : 1,8 × 24,500 = 44,100 D ; fournitures : 20 D ; autres frais : 15,490 D.\nMain-d'œuvre : 0,2 h × 6,300 = 1,260 D et 0,5 h × 7,100 = 3,550 D.\nCharges indirectes : 0,2 × 3 = 0,600 D et 0,5 × 4 = 2 D.\nCoût de production unitaire = 87 D (435 000 D pour 5 000 vestes).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. En décembre 2023, 6 000 pantalons et 5 000 vestes sont fabriqués et vendus. Section Distribution : 3 370 D après répartition primaire, 5 720 D après répartition secondaire ; unité d'œuvre : l'article vendu. Frais directs de distribution : 3 D par article. Une copie écrit : « coût de revient d'un pantalon = coût de production unitaire + 3 + 5 720 ÷ 6 000 ». Quelle correction faut-il y apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supprimer les 3 D, déjà comptés dans le coût de production"
+        },
+        {
+          "id": "b",
+          "text": "Diviser 5 720 D par l'ensemble des articles vendus du mois"
+        },
+        {
+          "id": "c",
+          "text": "Diviser 5 720 D par l'ensemble des mètres de tissu achetés"
+        },
+        {
+          "id": "d",
+          "text": "Remplacer 5 720 D par 3 370 D, le total propre à la section"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'unité d'œuvre est l'article vendu, pantalon ou veste : 5 720 ÷ (6 000 + 5 000) = 0,520 D par article.\nCoût de revient d'un pantalon = coût de production unitaire + 3 + 0,520.\nLes 3 D sont des frais de distribution : ils ne figurent pas dans le coût de production, on les garde.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Charges directes d'un article en décembre 2023 :\n| Élément | Pantalon | Veste |\n|---|---|---|\n| Tissu, à 24,500 D le mètre (coût d'achat) | 1,5 m | 1,8 m |\n| Fournitures diverses | 12 D | 20 D |\n| Main-d'œuvre Coupe, à 6,300 D l'heure | 10 min | 12 min |\n| Main-d'œuvre Confection, à 7,100 D l'heure | 20 min | 30 min |\n| Autres frais de production | 11 D | 15,490 D |\n| Frais directs de distribution | 3 D | 3 D |\nCharges indirectes après répartition secondaire : Coupe 6 000 D et Confection 18 000 D, imputées à l'heure de main-d'œuvre directe ; Distribution 5 720 D, imputée à l'article vendu. Production de décembre : 6 000 pantalons et 5 000 vestes, tous vendus. Prix de vente d'une veste : 124 D HTVA. Quel est le résultat analytique total des 5 000 vestes, en D ?",
+      "answerKey": {
+        "value": 167400,
+        "tolerance": 1,
+        "unit": "D"
+      },
+      "explanation": "Coût de production d'une veste : 44,100 + 20 + 1,260 + 3,550 + 15,490 + 0,600 + 2 = 87 D.\nCoût de revient = 87 + 3 + 5 720 ÷ 11 000 = 90,520 D.\nRésultat = 5 000 × (124 − 90,520) = 620 000 − 452 600 = 167 400 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Charges directes d'un article en décembre 2023 :\n| Élément | Pantalon | Veste |\n|---|---|---|\n| Tissu, à 24,500 D le mètre (coût d'achat) | 1,5 m | 1,8 m |\n| Fournitures diverses | 12 D | 20 D |\n| Main-d'œuvre Coupe, à 6,300 D l'heure | 10 min | 12 min |\n| Main-d'œuvre Confection, à 7,100 D l'heure | 20 min | 30 min |\n| Autres frais de production | 11 D | 15,490 D |\n| Frais directs de distribution | 3 D | 3 D |\nCharges indirectes après répartition secondaire : Coupe 6 000 D et Confection 18 000 D, imputées à l'heure de main-d'œuvre directe ; Distribution 5 720 D, imputée à l'article vendu. Production de décembre : 6 000 pantalons et 5 000 vestes, tous vendus. Prix de vente d'un pantalon : 91,360 D HTVA. Taux de rentabilité = résultat analytique ÷ chiffre d'affaires HTVA. Quel est le taux de rentabilité du pantalon, en % ?",
+      "answerKey": {
+        "value": 25,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "Coût de production d'un pantalon : 36,750 + 12 + 1,050 + 2,367 + 11 + 0,500 + 1,333 = 65 D.\nCoût de revient = 65 + 3 + 0,520 = 68,520 D ; résultat = 91,360 − 68,520 = 22,840 D.\nTaux = 22,840 ÷ 91,360 × 100 = 25 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Charges directes d'un article en décembre 2023 :\n| Élément | Pantalon | Veste |\n|---|---|---|\n| Tissu, à 24,500 D le mètre (coût d'achat) | 1,5 m | 1,8 m |\n| Fournitures diverses | 12 D | 20 D |\n| Main-d'œuvre Coupe, à 6,300 D l'heure | 10 min | 12 min |\n| Main-d'œuvre Confection, à 7,100 D l'heure | 20 min | 30 min |\n| Autres frais de production | 11 D | 15,490 D |\n| Frais directs de distribution | 3 D | 3 D |\nCharges indirectes après répartition secondaire : Coupe 6 000 D et Confection 18 000 D, imputées à l'heure de main-d'œuvre directe ; Distribution 5 720 D, imputée à l'article vendu. Production de décembre : 6 000 pantalons et 5 000 vestes, tous vendus. Prix de vente d'une veste : 124 D HTVA. Taux de rentabilité = résultat analytique ÷ chiffre d'affaires HTVA. Quel est le taux de rentabilité de la veste, en % ?",
+      "answerKey": {
+        "value": 27,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "Coût de revient d'une veste = 87 + 3 + 0,520 = 90,520 D ; résultat = 124 − 90,520 = 33,480 D.\nTaux = 33,480 ÷ 124 × 100 = 27 %.\nLe rapporter au coût de revient (36,99 %) changerait la base du taux.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« TAHAR & Cie » confectionne des pantalons (P) et des vestes (V) dans un même tissu. Charges directes d'un article en décembre 2023 :\n| Élément | Pantalon | Veste |\n|---|---|---|\n| Tissu, à 24,500 D le mètre (coût d'achat) | 1,5 m | 1,8 m |\n| Fournitures diverses | 12 D | 20 D |\n| Main-d'œuvre Coupe, à 6,300 D l'heure | 10 min | 12 min |\n| Main-d'œuvre Confection, à 7,100 D l'heure | 20 min | 30 min |\n| Autres frais de production | 11 D | 15,490 D |\n| Frais directs de distribution | 3 D | 3 D |\nCharges indirectes après répartition secondaire : Coupe 6 000 D et Confection 18 000 D, imputées à l'heure de main-d'œuvre directe ; Distribution 5 720 D, imputée à l'article vendu. Production de décembre : 6 000 pantalons et 5 000 vestes, tous vendus. Prix de vente HTVA : 91,360 D le pantalon et 124 D la veste. Taux de rentabilité = résultat analytique ÷ chiffre d'affaires HTVA. La société s'est fixé un taux minimum de 24 % pour chaque article. Quelle conclusion tirer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'objectif est atteint pour le pantalon et pour la veste"
+        },
+        {
+          "id": "b",
+          "text": "L'objectif est atteint pour la veste, mais pas pour le pantalon"
+        },
+        {
+          "id": "c",
+          "text": "L'objectif est atteint pour le pantalon, mais pas pour la veste"
+        },
+        {
+          "id": "d",
+          "text": "L'objectif n'est atteint ni pour le pantalon ni pour la veste"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pantalon : (91,360 − 68,520) ÷ 91,360 = 25 %. Veste : (124 − 90,520) ÷ 124 = 27 %.\nLes deux taux sont supérieurs à 24 % : l'objectif, fixé article par article, est atteint.\nLa veste est la plus rentable ; le pantalon ne dépasse le minimum que d'un point.",
+      "difficulty": 3
+    }
+  ]
+}
