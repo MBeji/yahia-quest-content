@@ -1,0 +1,174 @@
+{
+  "title": "⭐⭐ Révision (type examen) : justifier, puis conclure",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque conclusion à la ligne qui doit être écrite juste avant elle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Donc le circuit est à la résonance d'intensité"
+        },
+        {
+          "id": "l2",
+          "text": "Donc l'énergie mécanique du système se conserve"
+        },
+        {
+          "id": "l3",
+          "text": "Donc le photon est absorbé par l'atome"
+        },
+        {
+          "id": "l4",
+          "text": "Donc M et S vibrent en opposition de phase"
+        },
+        {
+          "id": "r1",
+          "text": "SM est un multiple impair de la demi-longueur d'onde"
+        },
+        {
+          "id": "r2",
+          "text": "u et i sont en phase"
+        },
+        {
+          "id": "r3",
+          "text": "dE/dt = 0 à tout instant"
+        },
+        {
+          "id": "r4",
+          "text": "Son énergie est égale à l'écart entre deux niveaux"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r3"],
+          ["l3", "r4"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "La phase nulle entre u et i signe la résonance d'intensité. Une dérivée nulle à tout instant donne une énergie constante. L'absorption exige l'écart exact entre deux niveaux. SM = (2k + 1)λ/2 donne l'opposition de phase.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Données : m_p = 1,00728 u ; m_n = 1,00866 u ; m(⁷₃Li) = 7,01436 u ; 1 u = 931,5 MeV·c⁻². Remets dans l'ordre la rédaction de : « Comparer la stabilité du lithium 7 à celle de l'hélium 4, qui a 7,1 MeV par nucléon. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,6 < 7,1 : le lithium 7 est moins stable que l'hélium 4."
+        },
+        {
+          "id": "b",
+          "text": "Son défaut de masse est Δm = 3m_p + 4m_n − m(Li) = 0,0421 u."
+        },
+        {
+          "id": "c",
+          "text": "On la divise par 7 nucléons : E_ℓ/A = 5,6 MeV par nucléon."
+        },
+        {
+          "id": "d",
+          "text": "Le noyau ⁷₃Li contient 3 protons et 4 neutrons."
+        },
+        {
+          "id": "e",
+          "text": "Son énergie de liaison est donc E_ℓ = Δm·c² = 0,0421 × 931,5 = 39,2 MeV."
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "b", "e", "c", "a"]
+      },
+      "explanation": "La composition du noyau donne le défaut de masse, puis l'énergie de liaison. Deux noyaux de tailles différentes se comparent par nucléon : on divise par A avant de conclure.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'activité d'un échantillon est divisée par 8 en 24 jours. Une copie cherche la période radioactive T :\nLigne 1 : « A = A₀·e^(−λt), donc A₀/A = e^(λt) = 8. »\nLigne 2 : « λt = ln 8, avec t = 24 jours. »\nLigne 3 : « Donc λ = 24/(ln 8) = 11,5 jour⁻¹. »\nLigne 4 : « Enfin T = (ln 2)/λ = 0,060 jour. »\nQuelle ligne contient la première erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur la loi de décroissance"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur le logarithme"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la constante λ"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la période"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "λt = ln 8 donne λ = (ln 8)/24 = 8,7·10⁻² jour⁻¹ : le quotient a été retourné. L'unité le montrait, car 24 jours divisés par un nombre donnent des jours, pas des jour⁻¹. Alors T = (ln 2)/λ = 8,0 jours. Contrôle : 8 = 2³, donc trois périodes en 24 jours.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Les niveaux de l'atome d'hydrogène sont E_n = −13,6/n², en eV. Un atome au niveau n = 2 reçoit un photon de 0,66 eV. Une copie écrit : « 0,66 eV = E₄ − E₃ : c'est un écart entre deux niveaux, donc le photon est absorbé. » Quelle correction est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le photon est absorbé, mais l'atome passe de n = 2 à n = 3, le niveau le plus proche"
+        },
+        {
+          "id": "b",
+          "text": "Le photon est absorbé, car −3,40 + 0,66 = −2,74 eV est une énergie négative, donc permise"
+        },
+        {
+          "id": "c",
+          "text": "Le photon n'est pas absorbé : depuis n = 2, il faut au moins 3,40 eV pour une absorption"
+        },
+        {
+          "id": "d",
+          "text": "Le photon n'est pas absorbé : depuis n = 2, le plus petit écart est E₃ − E₂ = 1,89 eV"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'écart doit partir du niveau occupé, ici n = 2. Le plus petit est E₃ − E₂ = −1,51 + 3,40 = 1,89 eV : 0,66 eV ne mène à aucun niveau, et le photon n'est pas absorbé. L'écart E₄ − E₃ ne sert qu'à un atome déjà au niveau n = 3. −2,74 eV n'est pas un niveau, et 3,40 eV est l'énergie d'ionisation depuis n = 2, pas un minimum pour toute absorption.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour déduire C d'une construction de Fresnel, une copie rend quatre flèches bout à bout, tracées à la règle avec les bons angles. Elle n'écrit rien d'autre. Quels éléments indispensables manquent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nom de la tension associée à chaque vecteur"
+        },
+        {
+          "id": "b",
+          "text": "L'échelle, qui relie les centimètres aux volts"
+        },
+        {
+          "id": "c",
+          "text": "La valeur de chaque tension à l'instant t = 0"
+        },
+        {
+          "id": "d",
+          "text": "La valeur efficace de chaque tension, en plus de l'amplitude"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Sans les noms, on ne sait pas quel vecteur mesurer ; sans l'échelle, sa longueur ne donne aucune tension. Les longueurs représentent ici des amplitudes : ni les valeurs à t = 0 ni les valeurs efficaces ne sont nécessaires pour en déduire C.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une onde sinusoïdale de fréquence 10 Hz se propage à 2,0 m·s⁻¹. Le point M se met à vibrer 0,15 s après la source S. Une copie affirme : « M et S vibrent en phase. » Pour la contrôler, calcule le rapport SM/λ, avec deux chiffres significatifs.",
+      "answerKey": {
+        "value": 1.5,
+        "tolerance": 0.01
+      },
+      "explanation": "SM = v·θ = 2,0 × 0,15 = 0,30 m et λ = v/N = 2,0/10 = 0,20 m, donc SM/λ = 1,5. C'est un demi-entier : M et S vibrent en opposition de phase, et la copie se trompe.",
+      "difficulty": 2
+    }
+  ]
+}

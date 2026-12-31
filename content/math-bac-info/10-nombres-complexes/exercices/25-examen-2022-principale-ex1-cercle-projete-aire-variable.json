@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "B, C, M et H ont pour affixes 1 − 2i, 1 + 3i, x + iy et 1 + iy, et M n'est pas sur la droite (BC).\nQuelle est l'aire S du triangle MBC ?",
+      "prompt": "B, C et M ont pour affixes 1 − 2i, 1 + 3i et x + iy (x et y réels), et M n'est pas sur la droite (BC).\nQuelle est l'aire S du triangle MBC ?",
       "options": [
         {
           "id": "a",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La base est BC = 5 et la hauteur issue de M est MH = |x − 1|. L'aire vaut (5 × MH)/2. La valeur absolue est nécessaire : M peut être à gauche de (BC) ✓.",
+      "explanation": "La base est BC = |5i| = 5. La droite (BC) a pour équation x = 1, donc la hauteur issue de M est la distance |x − 1|. L'aire vaut (5 × |x − 1|)/2. La valeur absolue est nécessaire : M peut être à gauche de (BC) ✓.",
       "difficulty": 2
     },
     {
-      "prompt": "Le point M(x + iy) décrit le cercle d'équation (x − 1)² + (y − 1/2)² = 25/4, et l'aire du triangle MBC vaut S = (5/2)|x − 1|.\nQuelles sont les affixes des points M pour lesquels S = 5 ?",
+      "prompt": "B et C ont pour affixes 1 − 2i et 1 + 3i. Le point M(x + iy) décrit le cercle d'équation (x − 1)² + (y − 1/2)² = 25/4.\nQuelles sont les affixes des points M pour lesquels l'aire du triangle MBC vaut 5 ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,31 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "S = 5 donne |x − 1| = 2, soit x = 3 ou x = −1. Le cercle impose alors (y − 1/2)² = 25/4 − 4 = 9/4, donc y = 2 ou y = −1. Il y a quatre points ✓.",
+      "explanation": "BC = 5 et la distance de M à la droite (BC), d'équation x = 1, est |x − 1| : l'aire vaut (5/2)|x − 1|. Elle vaut 5 si |x − 1| = 2, soit x = 3 ou x = −1. Le cercle impose alors (y − 1/2)² = 25/4 − 4 = 9/4, donc y = 2 ou y = −1. Il y a quatre points ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rappelle que (2 + i)² = 3 + 4i. P et Q sont les images des deux solutions de l'équation z² − (4 − 3i)z + 1 − 7i = 0.\nQuelle est la nature du triangle OPQ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Équilatéral, de côté √5"
+        },
+        {
+          "id": "b",
+          "text": "Rectangle et isocèle, d'hypoténuse 2√10"
+        },
+        {
+          "id": "c",
+          "text": "Rectangle et isocèle, d'hypoténuse √10"
+        },
+        {
+          "id": "d",
+          "text": "Rectangle non isocèle, d'hypoténuse √10"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Δ = (4 − 3i)² − 4(1 − 7i) = 7 − 24i − 4 + 28i = 3 + 4i = (2 + i)², donc z = (4 − 3i ± (2 + i))/2, soit 3 − i ou 1 − 2i. Les côtés sont |3 − i| = √10, |1 − 2i| = √5 et PQ = |2 + i| = √5. Deux côtés sont égaux et 5 + 5 = 10 : le triangle est isocèle et rectangle, d'hypoténuse √10 ✓. Oublier de diviser par 2 doublerait toutes les longueurs.",
       "difficulty": 3
     }
   ]

@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour ajuster le nuage de points de la série (X, Y) par la droite de Mayer, on utilise G(5,5 ; 0,82) et G₁(3 ; 0,60). Quel est le coefficient directeur de la droite (GG₁) ? On donne la valeur exacte, sans arrondir.",
+      "prompt": "Dans un pays, on a recensé les dépenses Y (en 10⁶ dinars) des ménages en produits informatiques et téléphoniques, de l'année 2004 (rang X = 1) à l'année 2013 (rang X = 10) : pour X = 1, 2, …, 10, Y vaut 0,38 ; 0,46 ; 0,52 ; 0,78 ; 0,86 ; 0,92 ; 0,96 ; 1,02 ; 1,08 ; 1,20. Soit G le point moyen du nuage et G₁ celui de ses cinq premiers points, leurs coordonnées étant arrondies au centième. Quel est le coefficient directeur de la droite de Mayer (GG₁) ? On ne l'arrondit pas.",
       "options": [
         {
           "id": "a",
@@ -102,23 +102,23 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le coefficient directeur de la droite passant par deux points est le quotient des écarts des ordonnées et des abscisses, dans le même ordre : a = (0,82 − 0,60)/(5,5 − 3) = 0,22/2,5 = 0,088. Le seul écart des ordonnées (0,22) n'est pas un quotient ; additionner les coordonnées au lieu de les soustraire donnerait (0,82 + 0,60)/(5,5 + 3) ≈ 0,167 ; le quotient inversé 2,5/0,22 ≈ 11,36 est l'inverse de la pente. Vérification : 0,088 × 2,5 = 0,22 ✓.",
+      "explanation": "Les points moyens sont G(5,5 ; 0,82) et G₁(3 ; 0,60). Le coefficient directeur de la droite passant par deux points est le quotient des écarts des ordonnées et des abscisses, dans le même ordre : a = (0,82 − 0,60)/(5,5 − 3) = 0,22/2,5 = 0,088. Le seul écart des ordonnées (0,22) n'est pas un quotient ; additionner les coordonnées au lieu de les soustraire donnerait (0,82 + 0,60)/(5,5 + 3) ≈ 0,167 ; le quotient inversé 2,5/0,22 ≈ 11,36 est l'inverse de la pente. Vérification : 0,088 × 2,5 = 0,22 ✓.",
       "difficulty": 3
     },
     {
-      "prompt": "La droite de Mayer (GG₁) passe par G(5,5 ; 0,82) et G₁(3 ; 0,60) et a pour coefficient directeur 0,088. Quelle est son équation y = ax + b ?",
+      "prompt": "Dans un pays, on a recensé les dépenses Y (en 10⁶ dinars) des ménages en produits informatiques et téléphoniques, de l'année 2004 (rang X = 1) à l'année 2013 (rang X = 10) : pour X = 1, 2, …, 10, Y vaut 0,38 ; 0,46 ; 0,52 ; 0,78 ; 0,86 ; 0,92 ; 0,96 ; 1,02 ; 1,08 ; 1,20. Soit G le point moyen du nuage et G₁ celui de ses cinq premiers points, leurs coordonnées étant arrondies au centième. Quelle est l'équation y = ax + b de la droite de Mayer (GG₁), coefficients non arrondis ?",
       "options": [
         {
           "id": "a",
-          "text": "y = 0,088x + 0,556"
+          "text": "y = 0,22x + 0,82"
         },
         {
           "id": "b",
-          "text": "y = 0,088x + 0,82"
+          "text": "y = 0,088x + 0,864"
         },
         {
           "id": "c",
-          "text": "y = 0,088x + 0,864"
+          "text": "y = 0,22x − 0,06"
         },
         {
           "id": "d",
@@ -126,11 +126,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Il reste à déterminer b : G₁ est sur la droite, donc 0,60 = 0,088 × 3 + b, soit b = 0,60 − 0,264 = 0,336. La droite est y = 0,088x + 0,336. Vérification avec G : 0,088 × 5,5 + 0,336 = 0,484 + 0,336 = 0,82 ✓. Mélanger l'ordonnée de G et l'abscisse de G₁ donne 0,82 − 0,264 = 0,556 ; ajouter 0,264 au lieu de le retrancher donne 0,864 ; prendre l'ordonnée de G comme ordonnée à l'origine donne 0,82.",
+      "explanation": "Les points moyens sont G(5,5 ; 0,82) et G₁(3 ; 0,60), donc a = (0,82 − 0,60)/(5,5 − 3) = 0,22/2,5 = 0,088. Il reste à déterminer b : G₁ est sur la droite, donc 0,60 = 0,088 × 3 + b, soit b = 0,60 − 0,264 = 0,336. La droite est y = 0,088x + 0,336. Vérification avec G : 0,088 × 5,5 + 0,336 = 0,484 + 0,336 = 0,82 ✓. Prendre l'écart 0,22 des ordonnées pour coefficient directeur donne b = 0,60 − 0,66 = −0,06 ; prendre en plus l'ordonnée 0,82 de G pour ordonnée à l'origine oublie que G n'est pas sur l'axe des ordonnées ; ajouter 0,264 au lieu de le retrancher donne b = 0,864.",
       "difficulty": 3
     },
     {
-      "prompt": "La droite de Mayer a pour équation y = 0,088x + 0,336. En utilisant cet ajustement, quelle est la prévision des dépenses (en 10⁶ dinars, arrondie au centième) pour l'année 2019, de rang 16 ?",
+      "prompt": "Dans un pays, on a recensé les dépenses Y (en 10⁶ dinars) des ménages en produits informatiques et téléphoniques, de l'année 2004 (rang X = 1) à l'année 2013 (rang X = 10) : pour X = 1, 2, …, 10, Y vaut 0,38 ; 0,46 ; 0,52 ; 0,78 ; 0,86 ; 0,92 ; 0,96 ; 1,02 ; 1,08 ; 1,20. Soit G le point moyen du nuage et G₁ celui de ses cinq premiers points, leurs coordonnées étant arrondies au centième. On ajuste le nuage par la droite de Mayer (GG₁), coefficients non arrondis. Quelle est la prévision des dépenses (en 10⁶ dinars, arrondie au centième) pour l'année 2019 ?",
       "options": [
         {
           "id": "a",
@@ -150,7 +150,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour l'année 2019, X = 16 : y = 0,088 × 16 + 0,336 = 1,408 + 0,336 = 1,744, soit environ 1,74 million de dinars. Utiliser le rang 15 donnerait 1,656 ≈ 1,66 ; le rang 19 donnerait 2,008 ≈ 2,01 ; arrondir la pente à 0,09 et l'ordonnée à 0,34 avant de calculer donnerait 1,78. Vérification : 1,744 est cohérent avec Y = 1,20 pour le rang 10 et la croissance régulière de 0,088 par an : 1,20 + 6 × 0,088 ≈ 1,73 ✓.",
+      "explanation": "La droite passe par G(5,5 ; 0,82) et G₁(3 ; 0,60) : son équation est y = 0,088x + 0,336. L'année 2019 a pour rang X = 2019 − 2003 = 16 : y = 0,088 × 16 + 0,336 = 1,408 + 0,336 = 1,744, soit environ 1,74 million de dinars. Utiliser le rang 15 donnerait 1,656 ≈ 1,66 ; le rang 19 donnerait 2,008 ≈ 2,01 ; arrondir la pente à 0,09 et l'ordonnée à 0,34 avant de calculer donnerait 1,78. Vérification : 1,744 est cohérent avec Y = 1,20 pour le rang 10 et la croissance régulière de 0,088 par an : 1,20 + 6 × 0,088 ≈ 1,73 ✓.",
       "difficulty": 3
     },
     {
@@ -178,31 +178,31 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le coefficient de corrélation linéaire de la série (X, Z) est ρ ≈ 0,99. Que peut-on conclure sur l'ajustement affine de Z en X ?",
+      "prompt": "On pose Z = e^Y. Pour la série (X, Z), on donne cov(X, Z) = 1,661, V(X) = 8,25 et V(Z) = 0,3433. On note ρ le coefficient de corrélation linéaire de (X, Z). Que peut-on conclure sur l'ajustement affine de Z en X ?",
       "options": [
         {
           "id": "a",
-          "text": "Justifié, car |ρ| > √3/2 ≈ 0,866"
+          "text": "Justifié, car |ρ| est supérieur à √3/2 ≈ 0,866"
         },
         {
           "id": "b",
-          "text": "Non justifié, car ρ n'est pas exactement égal à 1"
+          "text": "Non justifié, car |ρ| est inférieur à √3/2 ≈ 0,866"
         },
         {
           "id": "c",
-          "text": "Justifié, car ρ est très proche de zéro"
+          "text": "Justifié, car cov(X, Z) est un nombre positif"
         },
         {
           "id": "d",
-          "text": "Non justifié, car ρ est de signe positif"
+          "text": "Non justifié, car |ρ| n'est pas exactement égal à 1"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un ajustement affine est accepté lorsque |ρ_XY| > √3/2 ≈ 0,866. Ici 0,99 > 0,866, donc la droite des moindres carrés de Z en X rend bien compte du nuage. Exiger ρ = 1 serait trop strict (cela voudrait dire que les points sont exactement alignés) ; un ρ proche de 0 indiquerait au contraire l'absence de lien linéaire ; le signe de ρ renseigne le sens de variation, pas la qualité de l'ajustement. Vérification : 0,99 > 0,87 ✓.",
+      "explanation": "ρ = cov(X, Z)/(σ_X × σ_Z) = 1,661/√(8,25 × 0,3433) ≈ 0,99. Un ajustement affine est accepté lorsque |ρ| > √3/2 ≈ 0,866. Ici 0,99 > 0,866, donc la droite des moindres carrés de Z en X rend bien compte du nuage. Exiger |ρ| = 1 serait trop strict (cela voudrait dire que les points sont exactement alignés) ; le signe de la covariance renseigne sur le sens de variation, pas sur la qualité de l'ajustement ; et on trouve |ρ| sous le seuil si l'on oublie les racines carrées (≈ 0,59). Vérification : 0,99 > 0,87 ✓.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour la série (X, Z), on donne cov(X, Z) = 1,661, V(X) = 8,25, X̄ = 5,5 et Z̄ = 2,342. Quelle est la droite des moindres carrés de Z en X, coefficients arrondis au centième ?",
+      "prompt": "On pose Z = e^Y. Pour la série (X, Z), où X prend les valeurs 1, 2, …, 10, on donne cov(X, Z) = 1,661, V(X) = 8,25 et Z̄ = 2,342. Quelle est la droite des moindres carrés de Z en X, coefficients arrondis au centième en fin de calcul ?",
       "options": [
         {
           "id": "a",
@@ -215,7 +215,7 @@
         },
         {
           "id": "c",
-          "text": "Z = 0,20X + 3,44"
+          "text": "Z = 0,20X + 3,45"
         },
         {
           "id": "d",
@@ -223,11 +223,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "a = cov(X, Z)/V(X) = 1,661/8,25 ≈ 0,2013, soit 0,20. b = Z̄ − a·X̄ = 2,342 − 0,2013 × 5,5 ≈ 2,342 − 1,107 = 1,235, soit 1,23 (la droite passe par le point moyen G(5,5 ; 2,342)). Prendre b = Z̄ = 2,34 oublie le terme a·X̄ ; la pente 4,97 est l'inverse V(X)/cov ; 3,44 ajouterait a·X̄ au lieu de le retrancher. Vérification : 0,2013 × 5,5 + 1,2347 = 2,342 ✓.",
+      "explanation": "a = cov(X, Z)/V(X) = 1,661/8,25 ≈ 0,2013, soit 0,20. X̄ = 55/10 = 5,5, donc b = Z̄ − a·X̄ = 2,342 − 0,2013 × 5,5 ≈ 2,342 − 1,1073 = 1,2347, soit 1,23 (la droite passe par le point moyen G(5,5 ; 2,342)). Prendre b = Z̄ = 2,34 oublie le terme a·X̄ ; la pente 4,97 est l'inverse V(X)/cov ; 3,45 ajouterait a·X̄ au lieu de le retrancher. Vérification : 0,2013 × 5,5 + 1,2347 = 2,342 ✓.",
       "difficulty": 3
     },
     {
-      "prompt": "L'ajustement affine de Z = e^Y en X par les moindres carrés est Z = 0,20X + 1,23. Quelle est la prévision des dépenses Y (en 10⁶ dinars, arrondie au centième) pour l'année 2019, de rang X = 16 ?",
+      "prompt": "On pose Z = e^Y. Pour la série (X, Z), où X prend les valeurs 1, 2, …, 10, on donne cov(X, Z) = 1,661, V(X) = 8,25 et Z̄ = 2,342. X est le rang de l'année (X = 1 pour 2004) et Y la dépense en 10⁶ dinars. En ajustant Z en X par la droite des moindres carrés, coefficients arrondis au centième, quelle est la prévision de Y pour l'année 2019, arrondie au centième ?",
       "options": [
         {
           "id": "a",
@@ -235,7 +235,7 @@
         },
         {
           "id": "b",
-          "text": "1,74"
+          "text": "1,44"
         },
         {
           "id": "c",
@@ -247,7 +247,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour X = 16 : Z = 0,20 × 16 + 1,23 = 3,20 + 1,23 = 4,43. Or Z = e^Y, donc Y = ln Z = ln 4,43 ≈ 1,49 million de dinars. La valeur 4,43 est celle de Z, pas des dépenses ; appliquer l'exponentielle (e^4,43 ≈ 84) au lieu du logarithme est le piège classique ; 1,74 est la prévision de l'ajustement de Mayer, issue d'un autre modèle. Vérification : ln(4,43) ≈ 1,49 ✓.",
+      "explanation": "a = 1,661/8,25 ≈ 0,20 et b = 2,342 − (1,661/8,25) × 5,5 ≈ 1,23 : la droite est Z = 0,20X + 1,23. L'année 2019 a pour rang 16. Pour X = 16 : Z = 0,20 × 16 + 1,23 = 3,20 + 1,23 = 4,43. Or Z = e^Y, donc Y = ln Z = ln 4,43 ≈ 1,49 million de dinars. La valeur 4,43 est celle de Z, pas des dépenses ; appliquer l'exponentielle (e^4,43 ≈ 84) au lieu du logarithme est le piège classique ; 1,44 ≈ ln 4,23 vient du rang 15, en oubliant que 2004 est déjà le rang 1. Vérification : ln(4,43) ≈ 1,49 ✓.",
       "difficulty": 3
     }
   ]

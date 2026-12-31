@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit x₀ une solution de x^19 ≡ −2 (mod 29), avec x₀^28 ≡ 1 (mod 29). Que vaut x₀ modulo 29 ?",
+      "prompt": "Soit x₀ une solution de x^19 ≡ −2 (mod 29), avec x₀^28 ≡ 1 (mod 29). Quel argument établit que x₀ ≡ −8 (mod 29) ?",
       "options": [
         {
           "id": "a",
-          "text": "x₀ ≡ −8 (mod 29)"
+          "text": "x₀^57 = (x₀^19)³ ≡ −8 (mod 29), et x₀^57 = (x₀^28)² × x₀ ≡ x₀ (mod 29)"
         },
         {
           "id": "b",
-          "text": "x₀ ≡ 8 (mod 29)"
+          "text": "(x₀^19)³ ≡ −8 (mod 29), et (x₀^19)³ = x₀^(19 + 3) = x₀^22 ≡ x₀ (mod 29)"
         },
         {
           "id": "c",
-          "text": "x₀ ≡ −6 (mod 29)"
+          "text": "x₀^19 ≡ −2 donne x₀ ≡ −2 (mod 29), donc x₀ ≡ (−2)³ = −8 (mod 29)"
         },
         {
           "id": "d",
-          "text": "x₀ ≡ −2 (mod 29)"
+          "text": "(−8)^19 ≡ x₀^19 (mod 29), et deux puissances de même exposant congrues ont des bases congrues"
         }
       ],
       "correctOption": "a",
-      "explanation": "On calcule x₀^57 de deux façons. D'abord x₀^57 = (x₀^19)^3 ≡ (−2)^3 = −8 (mod 29). Ensuite 57 = 2 × 28 + 1, donc x₀^57 = (x₀^28)² × x₀ ≡ x₀ (mod 29). Donc x₀ ≡ −8 (mod 29) ✓. Contrôle : (−8)^19 ≡ −2 (mod 29), comme on l'a vérifié. Les autres valeurs échouent : (−2)^3 vaut −8 et non 8 (signe) ni −6 (on multiplie 3 fois −2, on n'en fait pas 3 × (−2)) ; et −2 est le résultat de x₀^19, non celui de x₀.",
+      "explanation": "On calcule x₀^57 de deux façons. D'abord x₀^57 = (x₀^19)³ ≡ (−2)³ = −8 (mod 29). Ensuite 57 = 2 × 28 + 1, donc x₀^57 = (x₀^28)² × x₀ ≡ x₀ (mod 29). Donc x₀ ≡ −8 (mod 29) ✓. Les autres arguments sont faux : une puissance de puissance se multiplie, 19 × 3 = 57 et non 22 ; on ne « simplifie » pas un exposant pour passer de x₀^19 ≡ −2 à x₀ ≡ −2 ; et deux puissances congrues de même exposant n'ont pas toujours des bases congrues (1² ≡ (−1)², alors que 1 et −1 ne sont pas congrus modulo 29) : pour l'exposant 19, c'est justement le calcul de x₀^57 qui le démontre.",
       "difficulty": 3
     },
     {
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'ensemble des solutions de x^19 ≡ −2 (mod 29) est {−8 + 29k, k ∈ ℤ}. Quel est l'ensemble des entiers x tels que (x − 3)^19 ≡ −2 (mod 29) ?",
+      "prompt": "On sait qu'un entier y vérifie y^19 ≡ −2 (mod 29) si et seulement si y ≡ −8 (mod 29). Quel est l'ensemble des entiers x tels que (x − 3)^19 ≡ −2 (mod 29) ?",
       "options": [
         {
           "id": "a",
@@ -175,7 +175,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Résoudre dans ℤ le système { (x − 3)^19 ≡ −2 (mod 29) ; (x − 3)^13 ≡ −2 (mod 13) }, sachant que la première équation équivaut à x ≡ −5 (mod 29), que la seconde équivaut à x ≡ 1 (mod 13) et que 29 × 2 − 13 × 4 = 6.",
+      "prompt": "Résoudre dans ℤ le système { (x − 3)^19 ≡ −2 (mod 29) ; (x − 3)^13 ≡ −2 (mod 13) }, sachant que y^19 ≡ −2 (mod 29) équivaut à y ≡ −8 (mod 29), que y^13 ≡ y (mod 13) pour tout entier y et que 29 × 2 − 13 × 4 = 6.",
       "options": [
         {
           "id": "a",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On écrit x = 1 + 13a = −5 + 29b, donc 29b − 13a = 6, équation (E) dont (2 ; 4) est solution (b ; a). Alors a = 4 + 29k, et x = 1 + 13(4 + 29k) = 53 + 377k ✓. Vérification : 53 = 29 × 2 − 5 ✓ (53 ≡ −5 modulo 29) et 53 = 13 × 4 + 1 ✓. Les erreurs : omettre la translation de 3 dans les deux congruences (on obtient x ≡ 50 : −8 modulo 29 et −2 modulo 13) ou dans une seule (x ≡ 24) ; et lire a = 2 dans le couple (2 ; 4), ce qui donne x = 1 + 13 × 2 = 27 : cette valeur vérifie la congruence modulo 13 mais pas celle modulo 29 (27 ≢ −5 modulo 29).",
+      "explanation": "Avec y = x − 3, la première équation donne x − 3 ≡ −8, soit x ≡ −5 (mod 29), et la seconde x − 3 ≡ −2, soit x ≡ 1 (mod 13). On écrit x = 1 + 13a = −5 + 29b, donc 29b − 13a = 6, équation (E) dont (2 ; 4) est solution (b ; a). Alors a = 4 + 29k, et x = 1 + 13(4 + 29k) = 53 + 377k ✓. Vérification : 53 = 29 × 2 − 5 ✓ (53 ≡ −5 modulo 29) et 53 = 13 × 4 + 1 ✓. Les erreurs : omettre la translation de 3 dans les deux congruences (on obtient x ≡ 50 : −8 modulo 29 et −2 modulo 13) ou dans une seule (x ≡ 24) ; et lire a = 2 dans le couple (2 ; 4), ce qui donne x = 1 + 13 × 2 = 27 : cette valeur vérifie la congruence modulo 13 mais pas celle modulo 29 (27 ≢ −5 modulo 29).",
       "difficulty": 3
     }
   ]

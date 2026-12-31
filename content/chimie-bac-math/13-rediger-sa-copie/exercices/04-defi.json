@@ -1,0 +1,140 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "N₂O₄(g) ⇄ 2 NO₂(g) est en équilibre. On double brusquement le volume, à température constante. Remets dans l'ordre la rédaction qui donne le sens d'évolution, puis le contrôle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La nouvelle fonction vaut ([NO₂]/2)²/([N₂O₄]/2) = K/2."
+        },
+        {
+          "id": "b",
+          "text": "À l'équilibre, avant de changer le volume, K = [NO₂]²/[N₂O₄]."
+        },
+        {
+          "id": "c",
+          "text": "Donc Π < K : le système évolue dans le sens direct."
+        },
+        {
+          "id": "d",
+          "text": "Contrôle : ce sens augmente la quantité de gaz, comme le veut la loi de modération quand la pression baisse."
+        },
+        {
+          "id": "e",
+          "text": "Le volume double : chaque concentration est divisée par 2."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "e", "a", "c", "d"]
+      },
+      "explanation": "On part de K, on écrit ce que deviennent les concentrations, puis la nouvelle valeur de Π, que l'on compare à K. La loi de modération confirme le sens trouvé.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 30 mL d'acide chlorhydrique et 20 mL de soude, tous deux à 0,10 mol·L⁻¹, à 25 °C. Une copie écrit : « Le pH est la moyenne de 1,0 et de 13,0, soit 7,0. » Quel pH doit-elle trouver, avec une décimale ?",
+      "answerKey": {
+        "value": 1.7,
+        "tolerance": 0.05
+      },
+      "explanation": "H₃O⁺ + OH⁻ → 2 H₂O est totale. n(H₃O⁺) = 3,0·10⁻³ mol et n(OH⁻) = 2,0·10⁻³ mol : il reste 1,0·10⁻³ mol de H₃O⁺ dans 50 mL, soit 2,0·10⁻² mol·L⁻¹. pH = −log(2,0·10⁻²) = 1,7. Ce sont les quantités qui réagissent ; des pH ne se moyennent pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La pile M₁ | M₁²⁺ || M₂²⁺ | M₂ a une f.é.m. E > 0 au départ. On ferme le circuit. Quelles affirmations restent vraies pour toute pile de ce type, tant qu'elle débite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fonction Π augmente"
+        },
+        {
+          "id": "b",
+          "text": "La f.é.m. standard E° diminue"
+        },
+        {
+          "id": "c",
+          "text": "La masse de la lame de gauche diminue"
+        },
+        {
+          "id": "d",
+          "text": "La f.é.m. E diminue"
+        },
+        {
+          "id": "e",
+          "text": "Les deux concentrations deviennent égales à la fin"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "E > 0 : la réaction directe M₁ + M₂²⁺ → M₁²⁺ + M₂ se produit. M₁ s'oxyde, sa lame perd de la masse ; [M₁²⁺] augmente et [M₂²⁺] diminue, donc Π augmente et E = E° − 0,03·log Π diminue. E° ne dépend que des couples et de la température. À la fin, Π = K, et K n'a pas de raison de valoir 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pile à 25 °C : Fe | Fe²⁺ (0,10 mol·L⁻¹) || Ni²⁺ (0,10 mol·L⁻¹) | Ni, avec E°(Fe²⁺/Fe) = −0,44 V et E°(Ni²⁺/Ni) = −0,26 V. Les volumes sont égaux et constants. Une copie cherche les concentrations finales :\nLigne 1 : « E° = −0,26 + 0,44 = 0,18 V, donc log K = 0,18/0,03 = 6. »\nLigne 2 : « E > 0 au départ et K > 10⁴ : la réaction directe est pratiquement totale. »\nLigne 3 : « La pile est usée quand [Fe²⁺] = [Ni²⁺] = 0,10 mol·L⁻¹. »\nLigne 4 : « Alors E = 0 et la pile ne débite plus. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur la constante K"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur l'avancement de la réaction"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur les concentrations finales"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur l'état de la pile usée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Des concentrations égales sont l'état de départ, où E = E° = 0,18 V. La pile est usée quand Π = K = 10⁶ : presque tous les ions Ni²⁺ ont réagi, [Fe²⁺] ≈ 0,20 mol·L⁻¹ et [Ni²⁺] = 0,20/10⁶ = 2,0·10⁻⁷ mol·L⁻¹. Une pile usée a bien E = 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pile à 25 °C : Sn | Sn²⁺ (0,10 mol·L⁻¹) || Pb²⁺ (C) | Pb, avec E° = 0,01 V. Une copie écrit : « La pile ne débite pas si les concentrations sont égales : C = 0,10 mol·L⁻¹. » Pour quelle valeur de C, en mol·L⁻¹, sa f.é.m. est-elle vraiment nulle ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 0.046,
+        "tolerance": 0.001
+      },
+      "explanation": "E = 0 quand Π = K, avec log K = E°/0,03 = 1/3, donc K = 10^(1/3) = 2,15. Π = [Sn²⁺]/[Pb²⁺] = 0,10/C = 2,15 donne C = 0,046 mol·L⁻¹. À concentrations égales, E = E° = 0,01 V, qui n'est pas nulle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La réaction A + B → D est totale ; A est limitant et B est en large excès. (1) est l'expérience de référence. Pour obtenir (2), puis (3), on a changé un seul paramètre par rapport à (1).\n<svg viewBox=\"0 0 340 236\"><title>Trois courbes x(t) : (1) atteint vite le palier 4, (2) atteint plus lentement le palier 4, (3) tend vers le palier 2</title><path d=\"M44 196 L330 196\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"330,196 323,193.1 323,198.9\" fill=\"#0f172a\"/><path d=\"M44 196 L44 14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"44,14 41.1,21 46.9,21\" fill=\"#0f172a\"/><path d=\"M44 40 L314.6 40\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><path d=\"M44 118 L314.6 118\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polyline points=\"44,196 48.5,171.5 53,150.9 57.5,133.4 62,118.8 66.5,106.4 71.1,96 75.6,87.2 80.1,79.8 84.6,73.5 89.1,68.3 93.6,63.8 98.1,60.1 102.6,56.9 107.1,54.3 111.6,52 116.2,50.1 120.7,48.5 125.2,47.2 129.7,46.1 134.2,45.1 138.7,44.3 143.2,43.6 147.7,43.1 152.2,42.6 156.8,42.2 161.3,41.8 165.8,41.5 170.3,41.3 174.8,41.1 179.3,40.9 183.8,40.8 188.3,40.7 192.8,40.6 197.3,40.5 201.8,40.4 206.4,40.3 210.9,40.3 215.4,40.2 219.9,40.2 224.4,40.2 228.9,40.1 233.4,40.1 237.9,40.1 242.4,40.1 246.9,40.1 251.5,40.1 256,40.1 260.5,40 265,40 269.5,40 274,40 278.5,40 283,40 287.5,40 292.1,40 296.6,40 301.1,40 305.6,40 310.1,40 314.6,40\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"44,196 48.5,185.7 53,176.1 57.5,167.1 62,158.7 66.5,150.9 71.1,143.5 75.6,136.7 80.1,130.3 84.6,124.3 89.1,118.8 93.6,113.6 98.1,108.7 102.6,104.2 107.1,99.9 111.6,96 116.2,92.3 120.7,88.8 125.2,85.6 129.7,82.6 134.2,79.8 138.7,77.1 143.2,74.7 147.7,72.4 152.2,70.3 156.8,68.3 161.3,66.4 165.8,64.7 170.3,63 174.8,61.5 179.3,60.1 183.8,58.8 188.3,57.5 192.8,56.4 197.3,55.3 201.8,54.3 206.4,53.3 210.9,52.4 215.4,51.6 219.9,50.9 224.4,50.1 228.9,49.5 233.4,48.8 237.9,48.3 242.4,47.7 246.9,47.2 251.5,46.7 256,46.3 260.5,45.9 265,45.5 269.5,45.1 274,44.8 278.5,44.5 283,44.2 287.5,43.9 292.1,43.6 296.6,43.4 301.1,43.2 305.6,43 310.1,42.8 314.6,42.6\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"44,196 48.5,187.6 53,180.1 57.5,173.4 62,167.5 66.5,162.1 71.1,157.4 75.6,153.1 80.1,149.4 84.6,146 89.1,143 93.6,140.3 98.1,137.9 102.6,135.7 107.1,133.8 111.6,132.1 116.2,130.6 120.7,129.3 125.2,128 129.7,127 134.2,126 138.7,125.1 143.2,124.4 147.7,123.7 152.2,123.1 156.8,122.5 161.3,122 165.8,121.6 170.3,121.2 174.8,120.9 179.3,120.6 183.8,120.3 188.3,120 192.8,119.8 197.3,119.6 201.8,119.4 206.4,119.3 210.9,119.2 215.4,119 219.9,118.9 224.4,118.8 228.9,118.7 233.4,118.7 237.9,118.6 242.4,118.5 246.9,118.5 251.5,118.4 256,118.4 260.5,118.3 265,118.3 269.5,118.3 274,118.2 278.5,118.2 283,118.2 287.5,118.2 292.1,118.1 296.6,118.1 301.1,118.1 305.6,118.1 310.1,118.1 314.6,118.1\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 193 L110 199\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M176 193 L176 199\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M242 193 L242 199\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M308 193 L308 199\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"330\" y=\"228\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">t (min)</text><text x=\"50\" y=\"18\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">x (mmol)</text><text x=\"37\" y=\"44\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">4</text><text x=\"37\" y=\"122\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">2</text><text x=\"37\" y=\"200\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"110\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">10</text><text x=\"176\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">20</text><text x=\"242\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">30</text><text x=\"308\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">40</text><text x=\"74.4\" y=\"63.4\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">(1)</text><text x=\"152.9\" y=\"84.8\" text-anchor=\"middle\" font-size=\"12\" fill=\"#b45309\">(2)</text><text x=\"202.4\" y=\"133.6\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f6e56\">(3)</text></g></svg>\nQuelle interprétation est compatible avec les courbes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2) : quantité de A divisée par 2 ; (3) : température plus basse"
+        },
+        {
+          "id": "b",
+          "text": "(2) : ajout d'un catalyseur ; (3) : quantité de A divisée par 2"
+        },
+        {
+          "id": "c",
+          "text": "(2) : température plus basse ; (3) : quantité de B divisée par 2"
+        },
+        {
+          "id": "d",
+          "text": "(2) : température plus basse ; (3) : quantité de A divisée par 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(2) a le même palier que (1), donc la même quantité de A, et elle monte moins vite : une température plus basse convient, un catalyseur l'aurait accélérée. (3) a un palier deux fois plus bas : il y a deux fois moins de réactif limitant A. Diviser B, en large excès, ne changerait pas le palier.",
+      "difficulty": 3
+    }
+  ]
+}

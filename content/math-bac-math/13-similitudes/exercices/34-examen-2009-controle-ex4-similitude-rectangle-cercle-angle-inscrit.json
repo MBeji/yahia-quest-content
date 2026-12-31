@@ -7,51 +7,51 @@
   "displayOrder": 34,
   "questions": [
     {
-      "prompt": "Le plan est orienté. ABCD est un rectangle de centre O avec (AB⃗, AC⃗) ≡ π/6 [2π] ; E est le symétrique de A par rapport à D. S est la similitude directe de centre C, de rapport 1/2 et d'angle π/3. Quelle est l'image de A par S ? <svg viewBox=\"0 0 250 280\"><path d=\"M25.0 255.0 L224.2 255.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M224.2 255.0 L224.2 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M224.2 140.0 L25.0 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 140.0 L25.0 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 140.0 L25.0 255.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 255.0 L224.2 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"25.0\" cy=\"255.0\" r=\"3.6\"/><circle cx=\"224.2\" cy=\"255.0\" r=\"3.6\"/><circle cx=\"224.2\" cy=\"140.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"140.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"124.6\" cy=\"197.5\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"15.0\" y=\"267.5\" text-anchor=\"middle\">A</text><text x=\"234.2\" y=\"267.5\" text-anchor=\"middle\">B</text><text x=\"235.2\" y=\"140.5\" text-anchor=\"middle\">C</text><text x=\"14.0\" y=\"144.5\" text-anchor=\"middle\">D</text><text x=\"15.0\" y=\"23.5\" text-anchor=\"middle\">E</text><text x=\"126.6\" y=\"217.0\" text-anchor=\"middle\">O</text></g></svg>",
+      "prompt": "Le plan est orienté. ABCD est un rectangle de centre O avec (AB⃗, AC⃗) ≡ π/6 [2π] ; E est le symétrique de A par rapport à D. S est la similitude directe de centre C, de rapport 1/2 et d'angle π/3. Quelles relations, dans le triangle ABC rectangle en B, établissent que S(A) = B ? <svg viewBox=\"0 0 250 280\"><path d=\"M25.0 255.0 L224.2 255.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M224.2 255.0 L224.2 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M224.2 140.0 L25.0 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 140.0 L25.0 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 140.0 L25.0 255.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 255.0 L224.2 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"25.0\" cy=\"255.0\" r=\"3.6\"/><circle cx=\"224.2\" cy=\"255.0\" r=\"3.6\"/><circle cx=\"224.2\" cy=\"140.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"140.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"124.6\" cy=\"197.5\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"15.0\" y=\"267.5\" text-anchor=\"middle\">A</text><text x=\"234.2\" y=\"267.5\" text-anchor=\"middle\">B</text><text x=\"235.2\" y=\"140.5\" text-anchor=\"middle\">C</text><text x=\"14.0\" y=\"144.5\" text-anchor=\"middle\">D</text><text x=\"15.0\" y=\"23.5\" text-anchor=\"middle\">E</text><text x=\"126.6\" y=\"217.0\" text-anchor=\"middle\">O</text></g></svg>",
       "options": [
         {
           "id": "a",
-          "text": "le point D"
+          "text": "CB = CA·cos(π/6), et l'angle en C vaut π/2 − π/6"
         },
         {
           "id": "b",
-          "text": "le point O"
+          "text": "CB = CA·cos(π/6), et l'angle en C vaut π/6"
         },
         {
           "id": "c",
-          "text": "le point B"
+          "text": "CB = CA·sin(π/6), et l'angle en C vaut π/2 − π/6"
         },
         {
           "id": "d",
-          "text": "le point E"
+          "text": "CB = CA·sin(π/6), et l'angle en C vaut π/6"
         }
       ],
       "correctOption": "c",
-      "explanation": "Il faut CB = (1/2)·CA et (CA⃗, CB⃗) ≡ π/3. Dans ABC rectangle en B, l'angle en A vaut π/6 : CB = CA·sin(π/6) = CA/2, et l'angle en C vaut π/2 − π/6 = π/3. AB vaut CA·√3/2, pas CA/2. Donc S(A) = B.",
+      "explanation": "Dans ABC rectangle en B, l'angle en A vaut π/6 : le côté opposé est CB = CA·sin(π/6) = CA/2, et l'angle en C vaut π/2 − π/6 = π/3, avec (CA⃗, CB⃗) dans le sens direct. Donc CB = (1/2)·CA et (CA⃗, CB⃗) ≡ π/3 : ce sont le rapport et l'angle de S, de centre C, et S(A) = B. CA·cos(π/6) est la longueur AB, et π/6 est l'angle en A.",
       "difficulty": 2
     },
     {
-      "prompt": "Le plan est orienté. ABCD est un rectangle de centre O avec (AB⃗, AC⃗) ≡ π/6 [2π] ; E est le symétrique de A par rapport à D. Le triangle ACE est équilatéral. S est la similitude directe de centre C, de rapport 1/2 et d'angle π/3. Quelle est l'image de E par S ? <svg viewBox=\"0 0 250 280\"><path d=\"M25.0 255.0 L224.2 255.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M224.2 255.0 L224.2 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M224.2 140.0 L25.0 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 140.0 L25.0 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 140.0 L25.0 255.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 255.0 L224.2 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"25.0\" cy=\"255.0\" r=\"3.6\"/><circle cx=\"224.2\" cy=\"255.0\" r=\"3.6\"/><circle cx=\"224.2\" cy=\"140.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"140.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"124.6\" cy=\"197.5\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"15.0\" y=\"267.5\" text-anchor=\"middle\">A</text><text x=\"234.2\" y=\"267.5\" text-anchor=\"middle\">B</text><text x=\"235.2\" y=\"140.5\" text-anchor=\"middle\">C</text><text x=\"14.0\" y=\"144.5\" text-anchor=\"middle\">D</text><text x=\"15.0\" y=\"23.5\" text-anchor=\"middle\">E</text><text x=\"126.6\" y=\"217.0\" text-anchor=\"middle\">O</text></g></svg>",
+      "prompt": "Le plan est orienté. ABCD est un rectangle de centre O avec (AB⃗, AC⃗) ≡ π/6 [2π] ; E est le symétrique de A par rapport à D. Le triangle ACE est équilatéral. S est la similitude directe de centre C, de rapport 1/2 et d'angle π/3. Quel argument établit que S(E) = O ? <svg viewBox=\"0 0 250 280\"><path d=\"M25.0 255.0 L224.2 255.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M224.2 255.0 L224.2 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M224.2 140.0 L25.0 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 140.0 L25.0 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 140.0 L25.0 255.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M25.0 255.0 L224.2 140.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"25.0\" cy=\"255.0\" r=\"3.6\"/><circle cx=\"224.2\" cy=\"255.0\" r=\"3.6\"/><circle cx=\"224.2\" cy=\"140.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"140.0\" r=\"3.6\"/><circle cx=\"25.0\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"124.6\" cy=\"197.5\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"15.0\" y=\"267.5\" text-anchor=\"middle\">A</text><text x=\"234.2\" y=\"267.5\" text-anchor=\"middle\">B</text><text x=\"235.2\" y=\"140.5\" text-anchor=\"middle\">C</text><text x=\"14.0\" y=\"144.5\" text-anchor=\"middle\">D</text><text x=\"15.0\" y=\"23.5\" text-anchor=\"middle\">E</text><text x=\"126.6\" y=\"217.0\" text-anchor=\"middle\">O</text></g></svg>",
       "options": [
         {
           "id": "a",
-          "text": "le point O"
+          "text": "la rotation de centre C et d'angle π/3 envoie E sur A, et O est le milieu de [CA]"
         },
         {
           "id": "b",
-          "text": "le point D"
+          "text": "la rotation de centre C et d'angle π/3 envoie A sur E, et O est le milieu de [CE]"
         },
         {
           "id": "c",
-          "text": "le point B"
+          "text": "la rotation de centre C et d'angle π/3 envoie E sur A, et O est le milieu de [AE]"
         },
         {
           "id": "d",
-          "text": "le point A"
+          "text": "la distance CO est la moitié de CE, et tout point à cette distance de C est l'image de E"
         }
       ],
       "correctOption": "a",
-      "explanation": "CE = CA et (CE⃗, CA⃗) ≡ π/3 : la rotation de centre C et d'angle π/3 envoie E sur A, puis l'homothétie de rapport 1/2 envoie A sur le milieu de [CA], qui est O. Donc S(E) = O.",
+      "explanation": "CE = CA et (CE⃗, CA⃗) ≡ π/3 : la rotation de centre C et d'angle π/3 envoie E sur A, puis l'homothétie de rapport 1/2 envoie A sur le milieu de [CA], qui est O. Donc S(E) = O. O n'est le milieu ni de [CE] ni de [AE] (celui de [AE] est D), et la distance CO = CE/2 ne suffit pas : il faut aussi l'angle π/3.",
       "difficulty": 2
     },
     {
@@ -103,27 +103,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est orienté. ABCD est un rectangle de centre O avec (AB⃗, AC⃗) ≡ π/6 [2π] ; E est le symétrique de A par rapport à D. (Γ) est un cercle de centre I passant par A, où I est un point de ]EO[ ; (Γ) recoupe (AD) en M et (AB) en P. N est le projeté orthogonal de C sur (MP) et (MP⃗, MC⃗) ≡ π/6 [2π]. S est la similitude directe de centre C, de rapport 1/2 et d'angle π/3. Quelle est l'image de M par S ? <svg viewBox=\"0 0 270 274\"><circle cx=\"135.0\" cy=\"138.6\" r=\"110.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><path d=\"M69.4 226.9 L244.3 226.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M244.3 226.9 L244.3 125.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M244.3 125.9 L69.4 125.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69.4 226.9 L69.4 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69.4 226.9 L244.3 125.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69.4 50.2 L200.6 226.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69.4 50.2 L244.3 125.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69.4 25.0 L156.9 176.4\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"69.4\" cy=\"226.9\" r=\"3.6\"/><circle cx=\"244.3\" cy=\"226.9\" r=\"3.6\"/><circle cx=\"244.3\" cy=\"125.9\" r=\"3.6\"/><circle cx=\"69.4\" cy=\"125.9\" r=\"3.6\"/><circle cx=\"69.4\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"156.9\" cy=\"176.4\" r=\"3.6\"/><circle cx=\"135.0\" cy=\"138.6\" r=\"3.6\"/><circle cx=\"69.4\" cy=\"50.2\" r=\"3.6\"/><circle cx=\"200.6\" cy=\"226.9\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"59.4\" y=\"240.4\" text-anchor=\"middle\">A</text><text x=\"254.3\" y=\"240.4\" text-anchor=\"middle\">B</text><text x=\"255.3\" y=\"126.4\" text-anchor=\"middle\">C</text><text x=\"58.4\" y=\"130.4\" text-anchor=\"middle\">D</text><text x=\"59.4\" y=\"23.5\" text-anchor=\"middle\">E</text><text x=\"159.9\" y=\"195.9\" text-anchor=\"middle\">O</text><text x=\"146.0\" y=\"138.1\" text-anchor=\"middle\">I</text><text x=\"57.4\" y=\"51.7\" text-anchor=\"middle\">M</text><text x=\"203.6\" y=\"245.4\" text-anchor=\"middle\">P</text></g></svg>",
+      "prompt": "Le plan est orienté. ABCD est un rectangle de centre O avec (AB⃗, AC⃗) ≡ π/6 [2π] ; E est le symétrique de A par rapport à D. (Γ) est un cercle de centre I passant par A, où I est un point de ]EO[ ; (Γ) recoupe (AD) en M et (AB) en P. N est le projeté orthogonal de C sur (MP) et (MP⃗, MC⃗) ≡ π/6 [2π]. S est la similitude directe de centre C, de rapport 1/2 et d'angle π/3. Quel argument établit que S(M) = N ? <svg viewBox=\"0 0 270 274\"><circle cx=\"135.0\" cy=\"138.6\" r=\"110.0\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><path d=\"M69.4 226.9 L244.3 226.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M244.3 226.9 L244.3 125.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M244.3 125.9 L69.4 125.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69.4 226.9 L69.4 25.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69.4 226.9 L244.3 125.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69.4 50.2 L200.6 226.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69.4 50.2 L244.3 125.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M69.4 25.0 L156.9 176.4\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"69.4\" cy=\"226.9\" r=\"3.6\"/><circle cx=\"244.3\" cy=\"226.9\" r=\"3.6\"/><circle cx=\"244.3\" cy=\"125.9\" r=\"3.6\"/><circle cx=\"69.4\" cy=\"125.9\" r=\"3.6\"/><circle cx=\"69.4\" cy=\"25.0\" r=\"3.6\"/><circle cx=\"156.9\" cy=\"176.4\" r=\"3.6\"/><circle cx=\"135.0\" cy=\"138.6\" r=\"3.6\"/><circle cx=\"69.4\" cy=\"50.2\" r=\"3.6\"/><circle cx=\"200.6\" cy=\"226.9\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"59.4\" y=\"240.4\" text-anchor=\"middle\">A</text><text x=\"254.3\" y=\"240.4\" text-anchor=\"middle\">B</text><text x=\"255.3\" y=\"126.4\" text-anchor=\"middle\">C</text><text x=\"58.4\" y=\"130.4\" text-anchor=\"middle\">D</text><text x=\"59.4\" y=\"23.5\" text-anchor=\"middle\">E</text><text x=\"159.9\" y=\"195.9\" text-anchor=\"middle\">O</text><text x=\"146.0\" y=\"138.1\" text-anchor=\"middle\">I</text><text x=\"57.4\" y=\"51.7\" text-anchor=\"middle\">M</text><text x=\"203.6\" y=\"245.4\" text-anchor=\"middle\">P</text></g></svg>",
       "options": [
         {
           "id": "a",
-          "text": "le point P"
+          "text": "MNC est rectangle en N : CN = CM·cos(π/6) et (CM⃗, CN⃗) ≡ π/6"
         },
         {
           "id": "b",
-          "text": "le point I"
+          "text": "MNC est isocèle en N : CN = CM/2 et (CM⃗, CN⃗) ≡ π/6"
         },
         {
           "id": "c",
-          "text": "le point A"
+          "text": "N est le milieu de [MP] : CN = CM/2 et (CM⃗, CN⃗) ≡ π/3"
         },
         {
           "id": "d",
-          "text": "le point N"
+          "text": "MNC est rectangle en N : CN = CM·sin(π/6) et (CM⃗, CN⃗) ≡ π/3"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le triangle MNC est rectangle en N, et N est sur la demi-droite [MP) : (MN⃗, MC⃗) = (MP⃗, MC⃗) ≡ π/6. Donc CN = CM·sin(π/6) = CM/2, et la somme des angles donne (CM⃗, CN⃗) ≡ π/3. Ce sont le rapport et l'angle de S : S(M) = N.",
+      "explanation": "Le triangle MNC est rectangle en N, et N est sur la demi-droite [MP) : (MN⃗, MC⃗) = (MP⃗, MC⃗) ≡ π/6. Donc CN = CM·sin(π/6) = CM/2, et la somme des angles donne (CM⃗, CN⃗) ≡ π/3. Ce sont le rapport et l'angle de S : S(M) = N. CM·cos(π/6) est la longueur MN ; MNC n'est pas isocèle, et N est un projeté orthogonal, pas le milieu de [MP] en général.",
       "difficulty": 3
     },
     {

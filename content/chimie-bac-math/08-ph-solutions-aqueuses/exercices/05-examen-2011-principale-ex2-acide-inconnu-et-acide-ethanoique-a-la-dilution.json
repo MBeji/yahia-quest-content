@@ -32,25 +32,24 @@
       "difficulty": 1
     },
     {
-      "prompt": "Dans une fiole jaugée de 100 mL, on verse 20 mL d'une solution S₁ d'acide de concentration C, puis on ajoute 80 mL d'eau distillée. Quelle est la concentration C′ de la solution obtenue ?",
+      "prompt": "Dans une fiole jaugée de 100 mL, on verse 20 mL d'une solution S₁ d'acide de concentration C, puis on ajoute 80 mL d'eau distillée. Avec les volumes en mL, quelle égalité établit que la solution obtenue a pour concentration C′ = C/5 ?",
       "options": [
         {
           "id": "a",
-          "text": "C′ = C/4",
+          "text": "C × 20 = C′ × 80",
           "misconceptionTag": "phys.qm.facteur-dilution-volume-ajoute"
         },
         {
           "id": "b",
-          "text": "C′ = 5 C",
-          "misconceptionTag": "phys.qm.dilution-concentration-multipliee"
+          "text": "C × 80 = C′ × 20"
         },
         {
           "id": "c",
-          "text": "C′ = C/5"
+          "text": "C × 20 = C′ × 100"
         },
         {
           "id": "d",
-          "text": "C′ = 4C/5"
+          "text": "C × 80 = C′ × 100"
         }
       ],
       "correctOption": "c",
@@ -83,13 +82,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "À 25 °C (pKₑ = 14), une solution d'un acide AH a pour pH 2,0 et le taux d'avancement final de la réaction de AH avec l'eau vaut 1. Calculer sa concentration C, en 10⁻² mol·L⁻¹, arrondie au dixième.",
+      "prompt": "À 25 °C (pKₑ = 14), une solution d'un acide A₁H a pour pH 2,0 ; diluée 5 fois, son pH devient 2,0 + log 5. En déduire sa concentration C avant dilution, en 10⁻² mol·L⁻¹, arrondie au dixième.",
       "answerKey": {
         "value": 1.0,
         "tolerance": 0.05,
         "unit": "10⁻² mol·L⁻¹"
       },
-      "explanation": "Avec τ = 1, [H₃O⁺] = C, donc C = 10^(−pH) = 10^(−2,0) = 1,0·10⁻² mol·L⁻¹, soit 1 en 10⁻² mol·L⁻¹ ✓.",
+      "explanation": "La dilution divise [H₃O⁺] par 5, comme la concentration : le taux d'avancement final ne change pas, donc A₁H est un acide fort et τ = 1. Alors [H₃O⁺] = C, d'où C = 10^(−pH) = 10^(−2,0) = 1,0·10⁻² mol·L⁻¹, soit 1 en 10⁻² mol·L⁻¹ ✓.",
       "difficulty": 2
     },
     {
@@ -104,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C (pKₑ = 14), le taux d'avancement final de la réaction de l'acide éthanoïque avec l'eau vaut τ_F = 4,0·10⁻². Quel calcul du rapport [CH₃CO₂⁻]/[CH₃CO₂H] montre que cet acide est faiblement ionisé ?",
+      "prompt": "À 25 °C (pKₑ = 14), une solution d'acide éthanoïque de concentration 1,0·10⁻² mol·L⁻¹ a pour pH 3,4 ; on note τ_F le taux d'avancement final de sa réaction avec l'eau. L'acide est faiblement ionisé si le rapport [CH₃CO₂⁻]/[CH₃CO₂H] est inférieur à 5·10⁻². À quelle expression ce rapport est-il égal ?",
       "options": [
         {
           "id": "a",
-          "text": "Car (1 − τ_F)/τ_F ≈ 24, soit beaucoup plus que 5·10⁻²"
+          "text": "(1 − τ_F)/τ_F"
         },
         {
           "id": "b",
-          "text": "Car τ_F/(1 + τ_F) ≈ 3,8·10⁻², soit moins de 5·10⁻²"
+          "text": "τ_F/(1 + τ_F)"
         },
         {
           "id": "c",
-          "text": "Car 1 − τ_F = 0,96, soit une valeur très proche de 1"
+          "text": "τ_F × (1 − τ_F)"
         },
         {
           "id": "d",
-          "text": "Car τ_F/(1 − τ_F) ≈ 4,2·10⁻², soit moins de 5·10⁻²"
+          "text": "τ_F/(1 − τ_F)"
         }
       ],
       "correctOption": "d",
-      "explanation": "[CH₃CO₂⁻] = τ_F C et [CH₃CO₂H] = (1 − τ_F)C : le rapport vaut τ_F/(1 − τ_F) = 0,040/0,960 = 4,2·10⁻², inférieur à 5·10⁻² ✓. La fraction inverse, 24, dirait le contraire.",
+      "explanation": "[CH₃CO₂⁻] = τ_F C et [CH₃CO₂H] = (1 − τ_F)C : le rapport vaut τ_F/(1 − τ_F). Avec τ_F = 10^(−3,4)/1,0·10⁻² = 0,040, il vaut 0,040/0,960 = 4,2·10⁻², inférieur à 5·10⁻² : l'acide est faiblement ionisé ✓. La fraction inverse, 24, dirait le contraire.",
       "difficulty": 2
     },
     {
@@ -138,27 +137,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C (pKₑ = 14), le taux d'avancement final d'un acide A₁H est le même avant et après une dilution 5 fois. Que peut-on en conclure sur A₁H ?",
+      "prompt": "À 25 °C (pKₑ = 14), une solution d'un acide A₁H a pour pH 2,0 ; diluée 5 fois, son pH devient 2,0 + log 5. Que peut-on en conclure sur A₁H ?",
       "options": [
         {
           "id": "a",
-          "text": "Il est faible : un acide fort dilué verrait τ diminuer"
+          "text": "Il est faible : un acide fort dilué garderait le même pH"
         },
         {
           "id": "b",
-          "text": "Il est fort : un acide faible dilué verrait τ augmenter"
+          "text": "Il est fort : un acide faible verrait son pH monter moins"
         },
         {
           "id": "c",
-          "text": "Il est faible : τ ne dépend que de la constante d'acidité"
+          "text": "Il est faible : un acide fort verrait son pH monter de 5"
         },
         {
           "id": "d",
-          "text": "Il est fort : sa solution a un pH inférieur à 7 après dilution"
+          "text": "Il est fort : son pH reste inférieur à 7 après la dilution"
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour un acide faible, la dilution favorise l'ionisation et τ augmente. Ici τ ne change pas : la réaction était déjà totale (τ = 1), A₁H est un acide fort ✓. Un pH inférieur à 7 ne distingue pas un acide fort d'un acide faible.",
+      "explanation": "Pour un acide fort, pH = −log C : diluer 5 fois fait monter le pH de log 5, ce qu'on observe. Le taux d'avancement final reste alors le même, égal à 1 : A₁H est un acide fort ✓. La dilution favorise l'ionisation d'un acide faible, dont le pH monterait moins. Un pH inférieur à 7 ne distingue pas un acide fort d'un acide faible.",
       "difficulty": 3
     }
   ]

@@ -11,23 +11,23 @@
       "options": [
         {
           "id": "a",
-          "text": "(I) : dipôle RC ; (II) : amplificateur de tension linéaire"
+          "text": "(I) : dipôle RC ; (II) : comparateur à deux seuils non inverseur"
         },
         {
           "id": "b",
-          "text": "(I) : pont diviseur ; (II) : comparateur à deux seuils"
+          "text": "(I) : pont diviseur ; (II) : comparateur à deux seuils inverseur"
         },
         {
           "id": "c",
-          "text": "(I) : dipôle RC ; (II) : comparateur à deux seuils"
+          "text": "(I) : dipôle RC ; (II) : comparateur à deux seuils inverseur"
         },
         {
           "id": "d",
-          "text": "(I) : pont diviseur ; (II) : amplificateur de tension linéaire"
+          "text": "(I) : pont diviseur ; (II) : comparateur à deux seuils non inverseur"
         }
       ],
       "correctOption": "c",
-      "explanation": "(I) réunit R et C : c'est le dipôle RC, réservoir d'énergie qui fixe le rythme. (II) réunit l'A.O. et le pont R₂, R₁ qui renvoie une fraction de la sortie sur l'entrée + : c'est un comparateur à deux seuils (à hystérésis) ✓. Le piège courant : prendre tout montage à A.O. pour un amplificateur, alors que la réaction va ici sur l'entrée +.",
+      "explanation": "(I) réunit R et C : c'est le dipôle RC, réservoir d'énergie qui fixe le rythme. (II) réunit l'A.O. et le pont R₂, R₁ qui renvoie une fraction de la sortie sur l'entrée + : c'est un comparateur à deux seuils (à hystérésis). Il est inverseur, car la tension u_EM arrive sur l'entrée − : la sortie est basse quand u_EM est grande ✓. Le piège courant : le croire non inverseur parce que le pont R₂, R₁ aboutit à l'entrée +.",
       "difficulty": 2
     },
     {
@@ -135,7 +135,7 @@
         },
         {
           "id": "b",
-          "text": "T = RC·Log((U_sat + U_HB) / (U_sat − U_HB))"
+          "text": "T = 2RC·Log(U_sat / (U_sat − U_HB))"
         },
         {
           "id": "c",
@@ -143,11 +143,11 @@
         },
         {
           "id": "d",
-          "text": "T = RC·Log((U_sat + 2U_HB) / (U_sat − U_HB))"
+          "text": "T = 2RC·Log((U_sat − U_HB) / (U_sat + U_HB))"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pendant l'état haut, U_i = −U_HB, U_0 = +U_HB et U_f = +U_sat : T₁ = RC·Log((U_sat + U_HB) / (U_sat − U_HB)). Par symétrie, l'état bas dure autant, donc T = T₁ + T₂ = 2T₁ ✓. Le piège courant : s'arrêter à une seule des deux phases.",
+      "explanation": "Pendant l'état haut, U_i = −U_HB, U_0 = +U_HB et U_f = +U_sat : T₁ = RC·Log((U_sat + U_HB) / (U_sat − U_HB)). Par symétrie, l'état bas dure autant, donc T = T₁ + T₂ = 2T₁ ✓. Le piège courant : faire partir la charge de 0 V au lieu de −U_HB, ce qui donne U_sat au numérateur.",
       "difficulty": 3
     },
     {

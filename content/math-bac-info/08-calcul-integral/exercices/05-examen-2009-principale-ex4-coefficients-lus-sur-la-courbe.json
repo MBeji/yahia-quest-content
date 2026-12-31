@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "f(x) = (x² − x − 1)e⁻ˣ est définie sur ℝ. Sa courbe admet un minimum en 0 et un maximum en un autre point, avec une tangente horizontale.\nQuelle est l'abscisse de ce maximum ?",
+      "prompt": "f(x) = (x² + ax + b)e⁻ˣ est définie sur ℝ, où a et b sont deux réels. Sa courbe, dans un repère orthonormé, passe par le point (0 ; −1) et y admet une tangente horizontale. Elle présente aussi un maximum en un autre point.\nQuelle est l'abscisse de ce maximum ?",
       "options": [
         {
           "id": "a",
@@ -51,11 +51,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "f′(x) = (2x − 1)e⁻ˣ − (x² − x − 1)e⁻ˣ = −x(x − 3)e⁻ˣ : la dérivée s'annule en 0 et en 3, et passe de positive à négative en 3 ✓. Le nombre (1 + √5)/2 annule f et non f′.",
-      "difficulty": 2
+      "explanation": "f(0) = b = −1 et f′(0) = a − b = 0 donnent a = b = −1. Alors f′(x) = (2x − 1)e⁻ˣ − (x² − x − 1)e⁻ˣ = −x(x − 3)e⁻ˣ : la dérivée s'annule en 0 et en 3, et passe de positive à négative en 3 ✓. Le nombre (1 + √5)/2 annule f et non f′.",
+      "difficulty": 3
     },
     {
-      "prompt": "f(x) = (x² − x − 1)e⁻ˣ est définie sur ℝ.\nQuelle est la primitive F de f sur ℝ qui vérifie F(0) = 0 ?",
+      "prompt": "f(x) = (x² + ax + b)e⁻ˣ est définie sur ℝ, où a et b sont deux réels. Sa courbe, dans un repère orthonormé, passe par le point (0 ; −1) et y admet une tangente horizontale.\nQuelle est la primitive F de f sur ℝ qui vérifie F(0) = 0 ?",
       "options": [
         {
           "id": "a",
@@ -71,15 +71,15 @@
         },
         {
           "id": "d",
-          "text": "F(x) = (x³/3 − x²/2 − x)e⁻ˣ"
+          "text": "F(x) = (x² − 3x)e⁻ˣ"
         }
       ],
       "correctOption": "a",
-      "explanation": "En dérivant (−x² − x)e⁻ˣ : (−2x − 1)e⁻ˣ + (x² + x)e⁻ˣ = (x² − x − 1)e⁻ˣ ✓, et la valeur en 0 est nulle. On contrôle toujours une primitive en la dérivant : la primitive d'un produit n'est pas le produit des primitives.",
+      "explanation": "f(0) = b = −1 et f′(0) = a − b = 0 donnent f(x) = (x² − x − 1)e⁻ˣ. En dérivant (−x² − x)e⁻ˣ : (−2x − 1)e⁻ˣ + (x² + x)e⁻ˣ = (x² − x − 1)e⁻ˣ ✓, et la valeur en 0 est nulle. On contrôle toujours une primitive en la dérivant, sans oublier le signe moins de la dérivée de e⁻ˣ.",
       "difficulty": 3
     },
     {
-      "prompt": "f(x) = (x² − x − 1)e⁻ˣ admet pour primitive F(x) = (−x² − x)e⁻ˣ. Dans un repère orthonormé, f(0) = −1 et la courbe de f reste sous l'axe des abscisses sur [0 ; 1].\nQuelle est, en u.a, l'aire du domaine limité par la courbe, les deux axes et la droite x = 1 ?",
+      "prompt": "f(x) = (x² + ax + b)e⁻ˣ est définie sur ℝ, où a et b sont deux réels. Sa courbe, dans un repère orthonormé, passe par le point (0 ; −1) et y admet une tangente horizontale. Elle reste sous l'axe des abscisses sur [0 ; 1].\nQuelle est, en u.a, l'aire du domaine limité par la courbe, les deux axes et la droite x = 1 ?",
       "options": [
         {
           "id": "a",
@@ -95,11 +95,11 @@
         },
         {
           "id": "d",
-          "text": "2/e − 1/2"
+          "text": "1/e"
         }
       ],
       "correctOption": "c",
-      "explanation": "f ≤ 0 sur [0 ; 1], donc l'aire est −∫₀¹ f = F(0) − F(1). Or F(0) = 0 et F(1) = −2/e : l'aire vaut 2/e u.a ✓. La valeur 1 − 1/e vient de f(1) − f(0), comme si f était sa propre primitive ; 1 − 2/e vient de F(1) − F(0) en prenant F(0) = −1, la valeur de f(0).",
+      "explanation": "f(0) = b = −1 et f′(0) = a − b = 0 donnent f(x) = (x² − x − 1)e⁻ˣ, dont une primitive est F(x) = (−x² − x)e⁻ˣ. Comme f ≤ 0 sur [0 ; 1], l'aire est −∫₀¹ f = F(0) − F(1). Or F(0) = 0 et F(1) = −2/e : l'aire vaut 2/e u.a ✓. La valeur 1 − 1/e vient de f(1) − f(0), comme si f était sa propre primitive ; 1 − 2/e vient de F(1) − F(0) en prenant F(0) = −1, la valeur de f(0) ; 1/e est −f(1), une hauteur et non une aire.",
       "difficulty": 3
     }
   ]

@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) a pour dérivée f′(x) = g(x), avec g(x) ≥ 0 sur ℝ et g nulle seulement en 0.\nQue peut-on en déduire sur f ?",
+      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) a pour dérivée f′ = g, où g(x) = 1 − (2x + 1)e^(−2x) et g′(x) = 4x·e^(−2x).\nQue peut-on en déduire sur f ?",
       "options": [
         {
           "id": "a",
@@ -75,8 +75,8 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Une dérivée positive qui ne s'annule qu'en un point isolé donne une fonction strictement croissante ✓. En 0, f′ s'annule sans changer de signe : ce n'est pas un extremum.",
-      "difficulty": 2
+      "explanation": "g décroît sur ]−∞ ; 0] puis croît, avec g(0) = 0 : f′ est positive et ne s'annule qu'en 0. Une dérivée positive qui ne s'annule qu'en un point isolé donne une fonction strictement croissante ✓. En 0, f′ s'annule sans changer de signe : ce n'est pas un extremum.",
+      "difficulty": 3
     },
     {
       "prompt": "Pour α > −1, A_α est l'aire entre la courbe de f(x) = x + 1 + (x + 1)e^(−2x), la droite y = x + 1 et les droites x = −1 et x = α.\nQuelle est l'expression de A_α ?",
@@ -100,6 +100,54 @@
       ],
       "correctOption": "c",
       "explanation": "L'écart (x + 1)e^(−2x) est positif. Par parties (u = x + 1, v = −e^(−2x)/2), une primitive est −(x/2 + 3/4)e^(−2x). Entre −1 et α : e²/4 − (α/2 + 3/4)e^(−2α) ✓. Le crochet seul oublie l'intégrale restante.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = x + 1 + (x + 1)e^(−2x) est définie sur ℝ.\nQuelle est l'équation de la tangente à sa courbe au point A(0 ; 2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = x + 2"
+        },
+        {
+          "id": "b",
+          "text": "y = 2"
+        },
+        {
+          "id": "c",
+          "text": "y = 2x + 2"
+        },
+        {
+          "id": "d",
+          "text": "y = −x + 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f′(x) = 1 + e^(−2x) − 2(x + 1)e^(−2x), donc f′(0) = 1 + 1 − 2 = 0 : la tangente est horizontale, d'équation y = 2 ✓. Oublier le facteur 2 de l'exposant donne la pente 1 ; oublier le dernier terme donne la pente 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "(C) est la courbe de f(x) = x + 1 + (x + 1)e^(−2x), et D la droite d'équation y = x + 1.\nQuelle est la position de (C) par rapport à D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "au-dessus de D sur ℝ tout entier"
+        },
+        {
+          "id": "b",
+          "text": "au-dessous avant 0, au-dessus après 0"
+        },
+        {
+          "id": "c",
+          "text": "au-dessus avant −1, au-dessous après −1"
+        },
+        {
+          "id": "d",
+          "text": "au-dessous avant −1, au-dessus après −1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) − (x + 1) = (x + 1)e^(−2x) a le signe de x + 1, car e^(−2x) > 0 : négatif avant −1, nul en −1, positif après ✓. L'exponentielle est positive, mais son facteur x + 1 change de signe.",
       "difficulty": 3
     }
   ]

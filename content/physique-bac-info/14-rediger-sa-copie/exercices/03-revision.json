@@ -1,0 +1,178 @@
+{
+  "title": "⭐⭐ Révision (type examen) : justifier, puis conclure",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque conclusion à la ligne qui doit être écrite juste avant elle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Donc le filtre est passant pour ce signal"
+        },
+        {
+          "id": "l2",
+          "text": "Donc la modulation est de bonne qualité"
+        },
+        {
+          "id": "l3",
+          "text": "Donc la sortie du comparateur bascule"
+        },
+        {
+          "id": "l4",
+          "text": "Donc le milieu est dispersif"
+        },
+        {
+          "id": "r1",
+          "text": "La tension du condensateur atteint un seuil"
+        },
+        {
+          "id": "r2",
+          "text": "La célérité change avec la fréquence"
+        },
+        {
+          "id": "r3",
+          "text": "À sa fréquence, G est supérieur à G₀ − 3 dB"
+        },
+        {
+          "id": "r4",
+          "text": "La tension de décalage dépasse l'amplitude U_m"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "Le filtre est passant si G ≥ G₀ − 3 dB. U₀ > U_m donne m < 1. La sortie change d'état quand ε change de signe, c'est-à-dire quand un seuil est atteint. Un milieu est dispersif quand la célérité dépend de la fréquence.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Consigne : « Justifier qu'un son de fréquence 1,0 kHz n'est pas transmis directement par voie hertzienne. » Une antenne mesure en général la moitié de la longueur d'onde. Remets la rédaction dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'antenne devrait donc mesurer λ/2 = 1,5·10⁵ m, soit 150 km."
+        },
+        {
+          "id": "b",
+          "text": "Une onde hertzienne se propage à c = 3,0·10⁸ m·s⁻¹."
+        },
+        {
+          "id": "c",
+          "text": "C'est pourquoi on fait porter le signal par une tension de haute fréquence."
+        },
+        {
+          "id": "d",
+          "text": "À cette célérité, une onde de 1,0 kHz aurait λ = c/N = 3,0·10⁵ m."
+        },
+        {
+          "id": "e",
+          "text": "Une antenne de cette taille est irréalisable."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "e", "c"]
+      },
+      "explanation": "La célérité donne la longueur d'onde, qui donne la taille de l'antenne. On constate qu'elle est irréalisable, puis on conclut par le recours à la porteuse.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un oscillogramme réglé à 2 V par division, l'enveloppe d'une tension modulée a une amplitude maximale de 4 divisions et minimale de 1 division. Le signal modulant a pour amplitude U_m = 3 V. Une copie écrit :\nLigne 1 : « U_Smax = 8 V et U_Smin = 2 V. »\nLigne 2 : « m = (8 − 2)/(8 + 2) = 0,6. »\nLigne 3 : « U₀ = m·U_m = 1,8 V. »\nLigne 4 : « m < 1 : la modulation est bonne. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur les amplitudes"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur le taux de modulation"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur le calcul de U₀"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la qualité"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "m = U_m/U₀, donc U₀ = U_m/m = 3/0,6 = 5 V. La copie pouvait se contrôler : pour m < 1, il faut U₀ > U_m, ce que 1,8 V ne vérifie pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le spectre d'une tension modulée en amplitude montre trois raies : 0,60 V à 99 kHz, 2,0 V à 100 kHz et 0,60 V à 101 kHz. Quelles lignes de copie sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La porteuse a pour fréquence 100 kHz"
+        },
+        {
+          "id": "b",
+          "text": "Le signal modulant a pour fréquence 99 kHz"
+        },
+        {
+          "id": "c",
+          "text": "Le signal modulant a pour fréquence 1 kHz"
+        },
+        {
+          "id": "d",
+          "text": "Le taux de modulation vaut m = 0,60/2,0 = 0,30"
+        },
+        {
+          "id": "e",
+          "text": "La bande occupée a pour largeur 2 kHz"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "La raie la plus haute est celle de la porteuse. L'écart entre deux raies voisines donne la fréquence du signal modulant, 1 kHz, et la bande va de 99 à 101 kHz. Une raie latérale a pour hauteur m·A/2, donc m = 2 × 0,60/2,0 = 0,60.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document : « Un casque à réduction de bruit capte le bruit ambiant avec un microphone, puis émet l'onde opposée, qui la compense à l'oreille. Le procédé est efficace pour les sons graves et réguliers. »\nConsigne : « Justifier, à partir du texte, que ce casque convient à un passager d'avion. » Le moteur d'un avion produit un bruit grave et continu. Quelle réponse est complète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le casque contient un microphone, donc il capte tous les bruits de l'avion et il les compense"
+        },
+        {
+          "id": "b",
+          "text": "Le bruit du moteur est très fort, donc il faut l'onde opposée d'un casque pour le compenser"
+        },
+        {
+          "id": "c",
+          "text": "Le procédé est efficace pour les sons graves et réguliers, comme le dit le texte"
+        },
+        {
+          "id": "d",
+          "text": "Le bruit du moteur est grave et régulier, type de son pour lequel le procédé est efficace"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Justifier, c'est relier un fait à une règle du texte. Le fait : le bruit du moteur est grave et continu. La règle : le procédé est efficace pour ces sons. Citer la règle seule ne parle pas de l'avion ; la présence d'un microphone ou le niveau du bruit ne prouvent rien.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un faisceau laser éclaire une fente de largeur a = 0,15 mm. Sur un écran placé à D = 1,8 m, la tache centrale a pour largeur L = 15 mm. La demi-largeur angulaire de cette tache est θ = λ/a. Une copie écrit : « θ = L/D, donc λ = a·L/D = 1250 nm. » Quelle longueur d'onde, en nm, doit-elle trouver ? Trois chiffres significatifs.",
+      "answerKey": {
+        "value": 625,
+        "tolerance": 2
+      },
+      "explanation": "θ est la demi-largeur angulaire : elle correspond à L/2, donc θ = L/(2D). Alors λ = a·L/(2D) = 1,5·10⁻⁴ × 1,5·10⁻²/(2 × 1,8) = 6,25·10⁻⁷ m = 625 nm. La valeur 1250 nm n'est pas dans le domaine visible : la copie pouvait s'en apercevoir.",
+      "difficulty": 2
+    }
+  ]
+}

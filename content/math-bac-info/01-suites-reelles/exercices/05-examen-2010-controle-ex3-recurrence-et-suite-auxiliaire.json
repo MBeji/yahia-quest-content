@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = uₙ/2 + 3. On admet que (uₙ) converge vers un réel ℓ.\nQuelle est la valeur de ℓ ?",
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = uₙ/2 + 3. On admet que (uₙ) converge vers un réel ℓ.\nQuel raisonnement établit que ℓ = 6 ?",
       "options": [
         {
           "id": "a",
-          "text": "ℓ = 3"
+          "text": "uₙ < 6 pour tout n, et la limite est égale à ce majorant"
         },
         {
           "id": "b",
-          "text": "ℓ = 2"
+          "text": "u₀, u₁ et u₂ valent 2, 4 et 5, et se rapprochent ainsi de 6"
         },
         {
           "id": "c",
-          "text": "ℓ = 0"
+          "text": "uₙ₊₁ − uₙ tend vers 3, qui est la moitié de la limite"
         },
         {
           "id": "d",
-          "text": "ℓ = 6"
+          "text": "uₙ₊₁ et uₙ ont pour limite ℓ, donc ℓ = ℓ/2 + 3"
         }
       ],
       "correctOption": "d",
-      "explanation": "La suite uₙ₊₁ tend aussi vers ℓ. En passant à la limite dans uₙ₊₁ = uₙ/2 + 3, on obtient ℓ = ℓ/2 + 3, soit ℓ/2 = 3 et ℓ = 6 ✓. 2 n'est que le premier terme, 3 le terme constant de la relation, et ℓ = 0 oublierait ce terme constant.",
+      "explanation": "La suite (uₙ₊₁) tend aussi vers ℓ. En passant à la limite dans uₙ₊₁ = uₙ/2 + 3, on obtient ℓ = ℓ/2 + 3, soit ℓ/2 = 3 et ℓ = 6 ✓. Un majorant n'est pas forcément la limite : 10 majore aussi la suite. Quelques termes ne prouvent rien, et uₙ₊₁ − uₙ tend vers ℓ − ℓ = 0, non vers 3.",
       "difficulty": 2
     },
     {

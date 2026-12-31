@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Quelle est l'expression de f′(x) pour x > 0 ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Quel calcul établit que f′(x) = 1/x − ln x pour x > 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = 1/x − ln x"
+          "text": "f′(x) = 1/x − (ln x + 1) + 1"
         },
         {
           "id": "b",
-          "text": "f′(x) = 1/x − ln x + 2"
+          "text": "f′(x) = 1/x − (ln x − 1) + 1"
         },
         {
           "id": "c",
-          "text": "f′(x) = 1/x + ln x + 2"
+          "text": "f′(x) = 1/x + (ln x + 1) + 1"
         },
         {
           "id": "d",
-          "text": "f′(x) = 1/x + ln x"
+          "text": "f′(x) = 1/x − (1/x) × 1 + 1"
         }
       ],
       "correctOption": "a",
-      "explanation": "(ln x)′ = 1/x ; (x ln x)′ = ln x + 1 ; (x)′ = 1. Donc f′(x) = 1/x − ln x − 1 + 1 = 1/x − ln x ✓. Piège classique : se tromper de signe en dérivant −x ln x (on trouve 1/x + ln x + 2), ne retrancher que ln x en laissant +1 en trop, ou se tromper de signe sur le seul terme en ln (on trouve 1/x + ln x).",
+      "explanation": "(ln x)′ = 1/x ; (x ln x)′ = ln x + 1 ; (x)′ = 1. Donc f′(x) = 1/x − ln x − 1 + 1 = 1/x − ln x ✓. Piège classique : perdre le signe moins devant x ln x (on trouve 1/x + ln x + 2), écrire (x ln x)′ = ln x − 1 (on trouve 1/x − ln x + 2), ou multiplier les deux dérivées pour dériver le produit x ln x.",
       "difficulty": 2
     },
     {
@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Cette fonction atteint son maximum en β, solution de l'équation ln x = 1/x. Quelle est la valeur de f(β) ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Soit β la solution de l'équation ln x = 1/x. Quel calcul établit que f(β) = β + 1/β − 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "β − 1/β − 1"
+          "text": "f(β) = 1/β − (1/β) × (1/β) + β"
         },
         {
           "id": "b",
-          "text": "β + 1/β − 1"
+          "text": "f(β) = 1/β − β × (1/β) + β"
         },
         {
           "id": "c",
-          "text": "β + 1/β + 1"
+          "text": "f(β) = 1/β − β × β + β"
         },
         {
           "id": "d",
-          "text": "1/β + β − β²"
+          "text": "f(β) = −1/β + β × (1/β) + β"
         }
       ],
       "correctOption": "b",
-      "explanation": "Comme ln β = 1/β : f(β) = ln β − β ln β + β = 1/β − β × (1/β) + β = β + 1/β − 1 ✓. C'est le maximum de f. Piège classique : se tromper de signe devant 1/β ou devant le 1, ou remplacer ln β par 1/β dans le premier terme seulement et lire β ln β comme β².",
+      "explanation": "Comme ln β = 1/β : f(β) = ln β − β ln β + β = 1/β − β × (1/β) + β = β + 1/β − 1 ✓. Piège classique : remplacer aussi le facteur β par 1/β, lire β ln β comme β², ou inverser les signes des deux premiers termes.",
       "difficulty": 2
     },
     {
@@ -151,7 +151,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. On sait que f croît sur ]0 ; β] puis décroît sur [β ; +∞[, avec f(β) > 0 et des limites égales à −∞ aux deux bornes. Lesquels de ces encadrements situent les deux zéros x₁ < x₂ de f ? (ln 0,4 ≈ −0,916 ; ln 0,5 ≈ −0,693 ; ln 3,8 ≈ 1,335 ; ln 3,9 ≈ 1,361)",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. L'équation f(x) = 0 a exactement deux solutions x₁ < x₂. Lesquels de ces encadrements les situent ? (ln 0,4 ≈ −0,916 ; ln 0,5 ≈ −0,693 ; ln 3,8 ≈ 1,335 ; ln 3,9 ≈ 1,361)",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On calcule : f(0,4) ≈ −0,916 × 0,6 + 0,4 ≈ −0,15 et f(0,5) ≈ −0,693 × 0,5 + 0,5 ≈ 0,15 ; f(3,8) ≈ 1,335 × (−2,8) + 3,8 ≈ 0,06 et f(3,9) ≈ 1,361 × (−2,9) + 3,9 ≈ −0,05. Sur chacun des deux intervalles de monotonie, f est continue et change de signe : une solution et une seule, avec 0,4 < x₁ < 0,5 et 3,8 < x₂ < 3,9 ✓. Piège classique : se tromper de signe dans un produit par un logarithme négatif.",
+      "explanation": "On calcule : f(0,4) ≈ −0,916 × 0,6 + 0,4 ≈ −0,15 et f(0,5) ≈ −0,693 × 0,5 + 0,5 ≈ 0,15 ; f(3,8) ≈ 1,335 × (−2,8) + 3,8 ≈ 0,06 et f(3,9) ≈ 1,361 × (−2,9) + 3,9 ≈ −0,05. f est continue et change de signe sur [0,4 ; 0,5] et sur [3,8 ; 3,9] : chacun contient une solution, et il n'y en a que deux, donc 0,4 < x₁ < 0,5 et 3,8 < x₂ < 3,9 ✓. Piège classique : se tromper de signe dans un produit par un logarithme négatif.",
       "difficulty": 2
     },
     {
@@ -223,31 +223,31 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Soit β la solution de ln x = 1/x et 𝒜(t) l'aire, en unités d'aire, limitée par les courbes de x ↦ 1/x et x ↦ ln x et par la droite x = t, avec t ≠ β. Quelle justification permet d'exprimer 𝒜(t) à l'aide de f pour tout t > 0 distinct de β ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. Soit β la solution de ln x = 1/x et 𝒜(t) l'aire, en unités d'aire, limitée par les courbes de x ↦ 1/x et x ↦ ln x et par la droite x = t. Quelle justification établit que 𝒜(t) = f(β) − f(t) pour tout t > 0 distinct de β ?",
       "options": [
         {
           "id": "a",
-          "text": "𝒜(t) = |∫ de β à t de f′(x) dx| = f(β) − f(t), car f(β) est le maximum de f"
+          "text": "𝒜(t) = |∫ de β à t de f′(x) dx| = |f(t) − f(β)|, et f(β) est le maximum de f"
         },
         {
           "id": "b",
-          "text": "𝒜(t) = ∫ de β à t de f′(x) dx = f(t) − f(β), une intégrale étant toujours une aire"
+          "text": "𝒜(t) = |∫ de 1 à t de f′(x) dx| = |f(t) − f(β)|, et f(β) est le maximum de f"
         },
         {
           "id": "c",
-          "text": "𝒜(t) = |∫ de 1 à t de f′(x) dx| = |f(t) − f(1)|, et f(1) est le maximum de f"
+          "text": "𝒜(t) = |∫ de β à t de f′(x) dx| = |f(t) − f(β)|, et f(β) est le minimum de f"
         },
         {
           "id": "d",
-          "text": "𝒜(t) = |∫ de β à t de f(x) dx|, et f(x) = 1/x − ln x sur l'intervalle entier"
+          "text": "𝒜(t) = |∫ de β à t de f(x) dx| = |f(t) − f(β)|, et f(β) est le maximum de f"
         }
       ],
       "correctOption": "a",
-      "explanation": "La différence des deux fonctions est 1/x − ln x = f′(x). Entre β et t elle garde un signe constant, donc 𝒜(t) = |∫ de β à t de f′(x) dx| = |f(t) − f(β)|. Comme f(β) est le maximum de f, 𝒜(t) = f(β) − f(t) des deux côtés de β ✓. Piège classique : oublier la valeur absolue (pour t > β l'intégrale est négative), partir de 1 au lieu de l'abscisse β où les courbes se coupent, ou intégrer f à la place de f′.",
+      "explanation": "La différence des deux fonctions est 1/x − ln x = f′(x). Entre β et t elle garde un signe constant, donc 𝒜(t) = |∫ de β à t de f′(x) dx| = |f(t) − f(β)|. Comme f(β) est le maximum de f, 𝒜(t) = f(β) − f(t) des deux côtés de β ✓. Piège classique : se tromper sur la nature de l'extremum (un minimum donnerait f(t) − f(β)), partir de 1 au lieu de l'abscisse β où les courbes se coupent, ou intégrer f à la place de f′.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x. La fonction f croît strictement sur ]0 ; β] de −∞ à f(β), puis décroît sur [β ; +∞[. On admet que l'aire 𝒜(t) vaut f(β) − f(t). Pour t₀ > β fixé, quelle justification donne un unique t₁ ∈ ]0 ; β[ tel que 𝒜(t₁) = 𝒜(t₀) ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x − x ln x + x, et β la solution de ln x = 1/x. On admet que l'aire 𝒜(t) vaut f(β) − f(t) pour t > 0 distinct de β. Pour t₀ > β fixé, quelle justification donne un unique t₁ ∈ ]0 ; β[ tel que 𝒜(t₁) = 𝒜(t₀) ?",
       "options": [
         {
           "id": "a",
@@ -259,7 +259,7 @@
         },
         {
           "id": "c",
-          "text": "f est décroissante sur [β ; +∞[, donc t₁ est le symétrique de t₀ par rapport à β"
+          "text": "f(t₁) = f(t₀) et la droite x = β est un axe de symétrie de la courbe de f"
         },
         {
           "id": "d",
@@ -267,7 +267,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "𝒜(t₁) = 𝒜(t₀) équivaut à f(t₁) = f(t₀). Or t₀ > β, donc f(t₀) < f(β). Sur ]0 ; β[, f est continue et strictement croissante de lim f = −∞ à f(β) : elle prend la valeur f(t₀) une fois et une seule ✓. Piège classique : supposer la courbe symétrique autour de son maximum, ou prendre 0 pour limite en 0⁺.",
+      "explanation": "𝒜(t₁) = 𝒜(t₀) équivaut à f(t₁) = f(t₀). Comme f′(x) = 1/x − ln x, positive avant β et négative après, f(β) est le maximum de f, donc f(t₀) < f(β). Sur ]0 ; β[, f est continue et strictement croissante de lim f = −∞ à f(β) : elle prend la valeur f(t₀) une fois et une seule ✓. Piège classique : supposer la courbe symétrique autour de son maximum, ou prendre 0 pour limite en 0⁺.",
       "difficulty": 3
     }
   ]

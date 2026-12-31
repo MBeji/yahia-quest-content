@@ -47,7 +47,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Pour résoudre le problème des tours de Hanoï à 3 disques, quel est le nombre minimal de déplacements ?",
+      "prompt": "Pour résoudre le problème des tours de Hanoï à 3 disques, quel est le nombre minimal de déplacements ? (hors programme actuel)",
       "options": [
         {
           "id": "a",
@@ -71,7 +71,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On résout les tours de Hanoï à 3 disques en un minimum de coups. Les disques sont numérotés 1 (petit), 2 et 3 (grand). Quel disque déplace-t-on au quatrième coup ?",
+      "prompt": "On résout les tours de Hanoï à 3 disques en un minimum de coups. Les disques sont numérotés 1 (petit), 2 et 3 (grand). Quel disque déplace-t-on au quatrième coup ? (hors programme actuel)",
       "options": [
         {
           "id": "a",
@@ -91,7 +91,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nUn appel avec N = 0 se termine. Que se passe-t-il ensuite ?",
+      "prompt": "```\nProcédure Hanoi (N : Entier, D : Caractère,\n                 A, Inter : Caractère)\nDEBUT\n    Si N > 0 Alors\n        Hanoi (N - 1, D, Inter, A)\n        Ecrire (D, \" à \", A)\n        Hanoi (N - 1, Inter, A, D)\n    FinSi\nFIN\n```\n\nUn appel avec N = 0 se termine. Que se passe-t-il ensuite ? (Hanoï est hors programme actuel ; suivre les appels d'une procédure récursive ne l'est pas.)",
       "options": [
         {
           "id": "a",
@@ -116,7 +116,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "0) DEF PROC Hanoi (N : entier ; D, A, Inter : caractère)\n1) Si (N > 0) Alors\n      PROC Hanoi (N−1, D, Inter, A)\n      Ecrire (\"Déplacer un disque de \", D, \" à \", A)\n      PROC Hanoi (N−1, Inter, A, D)\n   Fin Si\n2) Fin Hanoi\n\nLors de l'appel Hanoi (3, 'D', 'A', 'I'), combien d'appels ont N = 0 ?",
+      "prompt": "```\nProcédure Hanoi (N : Entier, D : Caractère,\n                 A, Inter : Caractère)\nDEBUT\n    Si N > 0 Alors\n        Hanoi (N - 1, D, Inter, A)\n        Ecrire (D, \" à \", A)\n        Hanoi (N - 1, Inter, A, D)\n    FinSi\nFIN\n```\n\nLors de l'appel Hanoi (3, 'D', 'A', 'I'), combien d'appels ont N = 0 ? (Hanoï est hors programme actuel ; suivre les appels d'une procédure récursive ne l'est pas.)",
       "answerKey": {
         "value": 8,
         "unit": "appels"

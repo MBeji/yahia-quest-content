@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un état donné, l'atome d'hydrogène possède l'énergie Eₙ = −13,6/n² (en eV), n étant un entier non nul. L'atome passe d'un niveau E_q à un niveau E_p, avec p inférieur à q. Quel raisonnement donne le sens de l'échange d'énergie et sa forme ?",
+      "prompt": "Dans un état donné, l'atome d'hydrogène possède l'énergie Eₙ = −13,6/n² (en eV), n étant un entier non nul. L'atome passe d'un niveau E_q à un niveau E_p, avec p inférieur à q, en émettant un photon. Quel raisonnement établit que l'atome perd de l'énergie, et quelle énergie le photon emporte-t-il ?",
       "options": [
         {
           "id": "a",
-          "text": "1/p² > 1/q², donc E_p < E_q : l'atome éjecte son électron"
+          "text": "1/p² < 1/q², donc E_p < E_q : le photon emporte E_q − E_p"
         },
         {
           "id": "b",
-          "text": "1/p² > 1/q², donc E_p < E_q : l'atome émet un photon"
+          "text": "1/p² > 1/q², donc E_p < E_q : le photon emporte E_q − E_p"
         },
         {
           "id": "c",
-          "text": "p² < q², donc E_p > E_q : l'atome absorbe un photon"
+          "text": "1/p² > 1/q², donc E_p < E_q : le photon emporte E_q + E_p"
         },
         {
           "id": "d",
-          "text": "p² < q², donc E_p > E_q : l'atome capte un électron"
+          "text": "1/p² < 1/q², donc E_p < E_q : le photon emporte E_q + E_p"
         }
       ],
       "correctOption": "b",
-      "explanation": "p < q entraîne 1/p² > 1/q² ; le signe moins renverse l'ordre : E_p < E_q. L'énergie de l'atome diminue, il en libère donc sous forme de rayonnement : un photon d'énergie E_q − E_p ✓. L'électron reste lié à l'atome : il change seulement de niveau.",
+      "explanation": "p < q entraîne 1/p² > 1/q² ; le signe moins de Eₙ = −13,6/n² renverse l'ordre : E_p < E_q. L'énergie de l'atome diminue, et elle se conserve au total : le photon emporte ce que l'atome perd, E_q − E_p, quantité positive ✓. La somme E_q + E_p est négative : elle ne peut pas être l'énergie d'un photon.",
       "difficulty": 2
     },
     {

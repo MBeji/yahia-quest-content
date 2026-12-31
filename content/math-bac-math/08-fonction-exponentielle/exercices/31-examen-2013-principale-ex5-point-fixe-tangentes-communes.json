@@ -127,51 +127,51 @@
       "difficulty": 3
     },
     {
-      "prompt": "Δₐ a pour équation y = (e^a − 1)x + (1 − a)e^a et D_b : y = (1/b − 1)x + ln b, avec b > 0. À quelle condition ces droites sont-elles parallèles ?",
+      "prompt": "Soit f(x) = e^x − x sur ℝ, de courbe C_f, et g(x) = 1 − x + ln x sur ]0 ; +∞[, de courbe C_g. Δₐ désigne la tangente à C_f au point d'abscisse a et D_b la tangente à C_g au point d'abscisse b > 0. Quel argument établit que ces droites sont parallèles si et seulement si b = e^(−a) ?",
       "options": [
         {
           "id": "a",
-          "text": "b = e^a"
+          "text": "Les nombres f(a) et g(b) sont égaux si et seulement si 1/b = e^a"
         },
         {
           "id": "b",
-          "text": "b = −a"
+          "text": "Le produit f′(a) × g′(b) vaut −1 si et seulement si 1/b = e^a"
         },
         {
           "id": "c",
-          "text": "b = e^(−a)"
+          "text": "Les nombres f′(a) et g′(b) sont égaux si et seulement si 1/b = e^a"
         },
         {
           "id": "d",
-          "text": "b = 1/(e^a − 1)"
+          "text": "Les ordonnées à l'origine de Δₐ et D_b sont égales si et seulement si 1/b = e^a"
         }
       ],
       "correctOption": "c",
-      "explanation": "Les coefficients directeurs sont égaux si et seulement si e^a − 1 = 1/b − 1, soit 1/b = e^a, donc b = e^(−a).\nL'erreur classique : oublier d'inverser, ou égaler les ordonnées à l'origine.",
+      "explanation": "Deux droites sont parallèles si et seulement si leurs coefficients directeurs sont égaux. Celui de Δₐ est f′(a) = e^a − 1, celui de D_b est g′(b) = 1/b − 1. L'égalité équivaut à 1/b = e^a, donc à b = e^(−a).\nL'erreur classique : égaler les ordonnées des points de contact, ou employer la condition de perpendicularité.",
       "difficulty": 3
     },
     {
-      "prompt": "Avec b = e^(−a), les droites parallèles Δₐ : y = (e^a − 1)x + (1 − a)e^a et D_b : y = (e^a − 1)x + ln b sont confondues si et seulement si a vérifie quelle condition ?",
+      "prompt": "Soit f(x) = e^x − x sur ℝ, de courbe C_f, et g(x) = 1 − x + ln x sur ]0 ; +∞[, de courbe C_g. Δₐ désigne la tangente à C_f au point d'abscisse a et D_b la tangente à C_g au point d'abscisse b = e^(−a) : elles sont donc parallèles. Quel raisonnement établit qu'elles sont confondues si et seulement si a ≠ 0 et a = e^a/(e^a − 1) ?",
       "options": [
         {
           "id": "a",
-          "text": "a ≠ 0 et a = 1/(e^a − 1)"
+          "text": "On égale f(a) et g(e^(−a)), puis on divise par e^a − 1, non nul si a ≠ 0"
         },
         {
           "id": "b",
-          "text": "a = 0 ou a = e^a/(e^a − 1)"
+          "text": "On égale les coefficients directeurs, puis on divise par e^a − 1, non nul si a ≠ 0"
         },
         {
           "id": "c",
-          "text": "a ≠ 1 et a = e^a/(e^a + 1)"
+          "text": "On égale les abscisses de contact a et e^(−a), puis on divise par e^a − 1, non nul si a ≠ 0"
         },
         {
           "id": "d",
-          "text": "a ≠ 0 et a = e^a/(e^a − 1)"
+          "text": "On égale les ordonnées à l'origine, puis on divise par e^a − 1, non nul si a ≠ 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "On égale les ordonnées à l'origine : (1 − a)e^a = ln b = −a, soit e^a = a(e^a − 1). a = 0 ne convient pas (1 ≠ 0), donc a = e^a/(e^a − 1).\nL'erreur classique : accepter a = 0, où les deux droites horizontales ont pour équations y = 1 et y = 0.",
+      "explanation": "Deux droites parallèles sont confondues si et seulement si elles ont la même ordonnée à l'origine : (1 − a)e^a = ln b = −a, soit e^a = a(e^a − 1). a = 0 ne convient pas (1 ≠ 0), donc on peut diviser par e^a − 1 : a = e^a/(e^a − 1).\nL'erreur classique : égaler les coefficients directeurs, déjà égaux, ou accepter a = 0, où les deux droites horizontales ont pour équations y = 1 et y = 0.",
       "difficulty": 3
     },
     {

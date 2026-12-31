@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 3 ⭐⭐⭐ : fonction auxiliaire, deux solutions et aire",
+  "title": "🏛️ Bac 2019 · session de contrôle · Exercice 3 ⭐⭐⭐ : fonction auxiliaire, équation f(x) = 0 et aire",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "f a pour minimum f(1) = −1, décroît sur ]−∞ ; 1] et croît sur [1 ; +∞[ ; f(x) → +∞ en −∞ et en +∞.\nCombien l'équation f(x) = 0 a-t-elle de solutions ?",
+      "prompt": "f(x) = (x − 1)e^(x−1) − x a pour minimum f(1) = −1, décroît sur ]−∞ ; 1] et croît sur [1 ; +∞[ ; f(x) → +∞ en −∞ et en +∞.\nCombien l'équation f(x) = 0 a-t-elle de solutions ?",
       "options": [
         {
           "id": "a",
@@ -79,7 +79,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "f(x) = (x − 1)e^(x−1) − x est sous Δ : y = −x pour x < 1. Pour λ < −1, A(λ) est l'aire entre la courbe et Δ, de x = λ à x = −1.\nQuelle est l'expression de A(λ) ?",
+      "prompt": "f(x) = (x − 1)e^(x−1) − x et Δ : y = −x. Pour λ < −1, A(λ) est l'aire entre la courbe de f et Δ, de x = λ à x = −1.\nQuelle est l'expression de A(λ) ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,55 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Par parties, une primitive de (x − 1)e^(x−1) est (x − 2)e^(x−1). A(λ) = G(λ) − G(−1), où G(x) = (x − 2)e^(x−1) : A(λ) = (λ − 2)e^(λ−1) + 3e^(−2) ✓. Une aire est positive : on intègre l'opposé de l'écart.",
+      "explanation": "Pour x < 1, l'écart f(x) + x = (x − 1)e^(x−1) est négatif : on intègre son opposé. Par parties, une primitive de (x − 1)e^(x−1) est G(x) = (x − 2)e^(x−1). A(λ) = G(λ) − G(−1) = (λ − 2)e^(λ−1) + 3e^(−2) ✓. Une aire est positive : garder l'écart lui-même donne l'opposé du résultat.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On veut prouver que la droite Δ : y = −x est asymptote en −∞ à la courbe de f(x) = (x − 1)e^(x−1) − x.\nQuel résultat suffit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x)/x tend vers −1 en −∞"
+        },
+        {
+          "id": "b",
+          "text": "f(x) − x tend vers 0 en −∞"
+        },
+        {
+          "id": "c",
+          "text": "f(x) + x tend vers 0 en −∞"
+        },
+        {
+          "id": "d",
+          "text": "f(x) tend vers +∞ en −∞"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Δ est asymptote quand f(x) − (−x) = f(x) + x tend vers 0. Ici f(x) + x = (x − 1)e^(x−1) → 0 en −∞, car X·e^X → 0 quand X → −∞ ✓. La limite −1 de f(x)/x est exacte, mais elle ne donne qu'une direction.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour λ < −1, A(λ) est l'aire entre la courbe de f(x) = (x − 1)e^(x−1) − x et la droite y = −x, de x = λ à x = −1.\nVers quoi A(λ) tend-elle quand λ tend vers −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/e²"
+        },
+        {
+          "id": "b",
+          "text": "2/e²"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "+∞"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sur [λ ; −1], la courbe est sous la droite et A(λ) = (λ − 2)e^(λ−1) + 3e^(−2). Comme λ·e^(λ−1) et e^(λ−1) tendent vers 0 en −∞, la limite est 3e^(−2) = 3/e² ✓. Une partie illimitée peut avoir une aire finie.",
       "difficulty": 3
     }
   ]

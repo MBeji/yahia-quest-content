@@ -31,11 +31,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les niveaux de l'atome d'hydrogène sont donnés par Eₙ = −E₀/n², avec E₀ = 13,60 eV. Un atome fondamental absorbe un photon de 12,75 eV, puis se désexcite, directement ou par étapes. Parmi les radiations qu'il peut alors émettre, quelle transition donne la plus grande longueur d'onde ?",
+      "prompt": "Les niveaux de l'atome d'hydrogène sont donnés par Eₙ = −E₀/n², avec E₀ = 13,60 eV. Un atome pris dans son état fondamental interagit avec un photon de 12,75 eV, puis se désexcite, directement ou par étapes. Parmi les radiations qu'il peut alors émettre, quelle transition donne la plus grande longueur d'onde ?",
       "options": [
         {
           "id": "a",
-          "text": "La transition 4 → 1"
+          "text": "La transition 5 → 4"
         },
         {
           "id": "b",
@@ -124,6 +124,30 @@
       ],
       "correctOption": "b",
       "explanation": "hc/λ ≈ 2,55 eV = E₄ − E₂ : la raie vient de la transition 4 → 2, portée par la flèche (1). Comme c'est une émission, la flèche descend du niveau 4 au niveau 2 ; la flèche montante entre ces niveaux représenterait une absorption ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les niveaux de l'atome d'hydrogène sont donnés par Eₙ = −E₀/n². Quand l'atome passe d'un niveau p à un niveau m < p, il émet une radiation de fréquence ν. Quel calcul établit que ν = (E₀/h) × (1/m² − 1/p²) ? (h : constante de Planck)",
+      "options": [
+        {
+          "id": "a",
+          "text": "hν = E_m − E_p = −E₀/m² + E₀/p²"
+        },
+        {
+          "id": "b",
+          "text": "hν = E_p + E_m = −E₀/p² − E₀/m²"
+        },
+        {
+          "id": "c",
+          "text": "hν = E_p − E_m = −E₀/p² + E₀/m²"
+        },
+        {
+          "id": "d",
+          "text": "h/ν = E_p − E_m = −E₀/p² + E₀/m²"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le photon émis emporte l'énergie perdue par l'atome : hν = E_p − E_m = −E₀/p² + E₀/m² = E₀ × (1/m² − 1/p²). On divise par h : ν = (E₀/h) × (1/m² − 1/p²) ✓. Comme m < p, cette fréquence est bien positive ; l'écart pris dans l'autre sens donnerait une fréquence négative.",
       "difficulty": 3
     }
   ]

@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une entreprise fabrique des pièces électroniques dont 6 % sont défectueuses. L'unité de contrôle rejette 97 % des pièces défectueuses et 2 % des pièces non défectueuses. On choisit une pièce au hasard et on la soumet au contrôle ; D est l'événement « la pièce est défectueuse » et R « la pièce est rejetée ». Quelle est la probabilité que la pièce soit acceptée, c'est-à-dire p(R̄) ?",
+      "prompt": "Une entreprise fabrique des pièces électroniques dont 6 % sont défectueuses. L'unité de contrôle rejette 97 % des pièces défectueuses et 2 % des pièces non défectueuses. On choisit une pièce au hasard et on la soumet au contrôle ; D est l'événement « la pièce est défectueuse » et R « la pièce est rejetée ». Quelle égalité établit que la pièce est acceptée avec la probabilité 0,923 ?",
       "options": [
         {
           "id": "a",
-          "text": "0,9212"
+          "text": "p(R̄) = p(R̄/D) × p(R̄/D̄)"
         },
         {
           "id": "b",
-          "text": "0,077"
+          "text": "p(R̄) = p(D) × p(R/D) + p(D̄) × p(R/D̄)"
         },
         {
           "id": "c",
-          "text": "0,9818"
+          "text": "p(R̄) = p(D) × p(R̄/D̄) + p(D̄) × p(R̄/D)"
         },
         {
           "id": "d",
-          "text": "0,923"
+          "text": "p(R̄) = p(D) × p(R̄/D) + p(D̄) × p(R̄/D̄)"
         }
       ],
       "correctOption": "d",
-      "explanation": "D et D̄ forment une partition : p(R̄) = p(D) × p(R̄/D) + p(D̄) × p(R̄/D̄) = 0,06 × 0,03 + 0,94 × 0,98 = 0,0018 + 0,9212 = 0,923 ✓. Contrôle par le contraire : p(R) = 0,06 × 0,97 + 0,94 × 0,02 = 0,0582 + 0,0188 = 0,077, et 0,923 + 0,077 = 1 ✓. Les autres valeurs : 0,9212 oublie la branche des défectueuses acceptées ; 0,077 est la probabilité de rejeter (pas d'accepter) ; 0,9818 = 0,0018 + 0,98 additionne sans pondérer par p(D̄) = 0,94.",
+      "explanation": "D et D̄ forment une partition : p(R̄) = p(D) × p(R̄/D) + p(D̄) × p(R̄/D̄) = 0,06 × 0,03 + 0,94 × 0,98 = 0,0018 + 0,9212 = 0,923 ✓. Contrôle par le contraire : p(R) = 0,06 × 0,97 + 0,94 × 0,02 = 0,0582 + 0,0188 = 0,077, et 0,923 + 0,077 = 1 ✓. Les erreurs : multiplier les deux conditionnelles entre elles, ce qui ne correspond à aucun chemin de l'arbre ; suivre les branches de R, ce qui donne 0,077, la probabilité de rejeter ; ou croiser les branches en associant p(D) à la conditionnelle sachant D̄.",
       "difficulty": 3
     },
     {

@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "f est une bijection décroissante de [1 ; e] sur [0 ; 1], avec f(1) = 1 et une demi-tangente de coefficient directeur −3/2 au point d'abscisse 1. C′ est la courbe de f⁻¹.\nQuel est le coefficient directeur de la demi-tangente à C′ au point d'abscisse 1 ?",
+      "prompt": "f est une bijection décroissante de [1 ; e] sur [0 ; 1], avec f(1) = 1. La demi-tangente à sa courbe C au point d'abscisse 1 passe par le point (2 ; −1/2). C′ est la courbe de f⁻¹.\nQuel est le coefficient directeur de la demi-tangente à C′ au point d'abscisse 1 ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "C et C′ sont symétriques par rapport à la droite y = x : la pente −3/2 devient son inverse −2/3 ✓, au point (1 ; 1) qui est sur l'axe de symétrie. L'inverse, pas l'opposé.",
+      "explanation": "La demi-tangente à C passe par (1 ; 1) et (2 ; −1/2) : sa pente est −3/2. C et C′ sont symétriques par rapport à la droite y = x : cette pente devient son inverse −2/3 ✓, au point (1 ; 1) qui est sur l'axe de symétrie. L'inverse, pas l'opposé.",
       "difficulty": 2
     },
     {
@@ -101,6 +101,54 @@
       ],
       "correctOption": "b",
       "explanation": "Le domaine se découpe en trois : le carré [0 ; 1] × [0 ; 1] (1 u.a), la partie sous C entre x = 1 et x = e (2/3 u.a) et sa symétrique au-dessus de y = 1, à gauche de C′ (2/3 u.a). Total 7/3 u.a, soit 7/3 × 9 = 21 cm² ✓. Doubler l'aire sous C oublie le carré.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe de f(x) = √(1 − ln x)/x, définie sur [1 ; e], admet une demi-tangente verticale au point (e ; 0).\nQue vaut la limite de f(x)/(x − e) quand x tend vers e par la gauche ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "+∞"
+        },
+        {
+          "id": "b",
+          "text": "−∞"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "−1/e"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Comme f(e) = 0, f(x)/(x − e) est le taux d'accroissement de f en e. La demi-tangente est verticale, donc il tend vers l'infini ; or f(x) > 0 et x − e < 0 pour x < e : le quotient est négatif et tend vers −∞ ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Sur [1 ; e[, on pose u(x) = 1 − ln x. On veut démontrer que F = −(2/3)u√u est une primitive de f(x) = √(1 − ln x)/x.\nQuelle formule de dérivation faut-il appliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(u√u)′ = u′√u"
+        },
+        {
+          "id": "b",
+          "text": "(u√u)′ = u′/(2√u)"
+        },
+        {
+          "id": "c",
+          "text": "(u√u)′ = (3/2)u′√u"
+        },
+        {
+          "id": "d",
+          "text": "(u√u)′ = (2/3)u′√u"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(u√u)′ = u′√u + u × u′/(2√u) = u′√u + (1/2)u′√u = (3/2)u′√u. Avec u′(x) = −1/x : F′(x) = −(2/3) × (3/2) × (−1/x)√(1 − ln x) = √(1 − ln x)/x = f(x) ✓. Dériver u seul en gardant √u oublie le second terme du produit.",
       "difficulty": 3
     }
   ]

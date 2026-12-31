@@ -101,6 +101,54 @@
       "correctOption": "c",
       "explanation": "h < 0, l'aire vaut H(1) − H(α) = 1/3 − α³/3 + α²·ln α ✓. H(1) = 1/3 n'est pas nul.",
       "difficulty": 3
+    },
+    {
+      "prompt": "g(x) = 2x − 2 − 2 ln x est définie sur ]0 ; +∞[, avec g′(x) = (2x − 2)/x.\nQue peut-on affirmer sur g ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g(x) ≤ 0 sur ]0 ; +∞[, et g(1) = 0"
+        },
+        {
+          "id": "b",
+          "text": "g est négative avant 1, positive après 1"
+        },
+        {
+          "id": "c",
+          "text": "g(x) ≥ 0 sur ]0 ; +∞[, et g(1) = 0"
+        },
+        {
+          "id": "d",
+          "text": "g est positive avant 1, négative après 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "g′ a le signe de x − 1 : g décroît sur ]0 ; 1] puis croît. Son minimum est g(1) = 2 − 2 − 0 = 0, donc g(x) ≥ 0 ✓. C'est g′, et non g, qui change de signe en 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = x² − 2x·ln x pour x > 0, et A est le point d'abscisse 1 de sa courbe.\nQuelle est l'équation de la tangente en A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 1"
+        },
+        {
+          "id": "b",
+          "text": "y = x"
+        },
+        {
+          "id": "c",
+          "text": "y = 2x − 1"
+        },
+        {
+          "id": "d",
+          "text": "y = −2x + 3"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f′(x) = 2x − 2 ln x − 2, donc f′(1) = 2 − 0 − 2 = 0 et la tangente en A est horizontale. Comme f(1) = 1, son équation est y = 1 ✓. La pente 2 oublie la dérivée de 2x·ln x ; la pente −2 oublie celle de x².",
+      "difficulty": 3
     }
   ]
 }

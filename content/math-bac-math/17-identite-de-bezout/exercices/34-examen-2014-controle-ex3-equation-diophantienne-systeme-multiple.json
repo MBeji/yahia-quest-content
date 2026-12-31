@@ -7,11 +7,11 @@
   "displayOrder": 34,
   "questions": [
     {
-      "prompt": "On considère dans ℤ × ℤ l'équation (E) : 1111x − 10⁴y = 1. Lequel de ces couples est solution de (E) ?",
+      "prompt": "On considère dans ℤ × ℤ l'équation (E) : 1111x − 10⁴y = 1, dont (−9 ; −1) est une solution. Lequel de ces couples est une autre solution de (E) ?",
       "options": [
         {
           "id": "a",
-          "text": "(−9 ; −1)"
+          "text": "(−10009 ; −1112)"
         },
         {
           "id": "b",
@@ -19,15 +19,15 @@
         },
         {
           "id": "c",
-          "text": "(−9 ; 1)"
+          "text": "(−10009 ; 1110)"
         },
         {
           "id": "d",
-          "text": "(−1 ; −9)"
+          "text": "(−1120 ; −10001)"
         }
       ],
       "correctOption": "a",
-      "explanation": "1111 × (−9) − 10⁴ × (−1) = −9999 + 10000 = 1 ✓. Le couple (9 ; 1) donne −1.",
+      "explanation": "1111 × (−10009) − 10⁴ × (−1112) = −11119999 + 11120000 = 1 ✓. Le couple (9 ; 1) donne −1. Avec (−10009 ; 1110), les deux termes sont négatifs et le résultat aussi ; (−1120 ; −10001) échange les pas 10⁴ et 1111, et donne 98765680.",
       "difficulty": 1
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On cherche les entiers n tels que n ≡ 0 (mod 1111) et n ≡ 1 (mod 10⁴). Pour un tel n, on écrit n = 1111p et n = 1 + 10⁴q. Les solutions de 1111x − 10⁴y = 1 sont (−9 + 10⁴k ; −1 + 1111k). Quel est l'ensemble des n cherchés ?",
+      "prompt": "On cherche les entiers n tels que n ≡ 0 (mod 1111) et n ≡ 1 (mod 10⁴). Pour un tel n, on écrit n = 1111p et n = 1 + 10⁴q. On rappelle que (−9 ; −1) est une solution de 1111x − 10⁴y = 1. Quel est l'ensemble des n cherchés ?",
       "options": [
         {
           "id": "a",
@@ -123,11 +123,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Les deux écritures donnent 1111p − 10⁴q = 1, donc p = −9 + 10⁴k et n = 1111p = −9999 + 11110000k. Réciproquement, un tel n est multiple de 1111 et vaut 1 modulo 10⁴. L'écriture 11110000 − 9999k échange le terme constant et le pas.",
+      "explanation": "Les deux écritures donnent 1111p − 10⁴q = 1, soit 1111(p + 9) = 10⁴(q + 1). Comme 1111 ∧ 10⁴ = 1, le lemme de Gauss donne p = −9 + 10⁴k et n = 1111p = −9999 + 11110000k. Réciproquement, un tel n est multiple de 1111 et vaut 1 modulo 10⁴. L'écriture 11110000 − 9999k échange le terme constant et le pas.",
       "difficulty": 2
     },
     {
-      "prompt": "Les entiers multiples de 1111 dont le reste modulo 10⁴ vaut 1 sont les n = −9999 + 11110000k, k ∈ ℤ. Quel est le plus petit d'entre eux qui soit un entier naturel ?",
+      "prompt": "On cherche les entiers multiples de 1111 dont le reste dans la division euclidienne par 10⁴ vaut 1. On rappelle que (−9 ; −1) est une solution de 1111x − 10⁴y = 1. Quel est le plus petit d'entre eux qui soit un entier naturel ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "k = 0 donne un nombre négatif ; k = 1 donne 11110000 − 9999 = 11100001. Contrôle : 11100001 = 1111 × 9991 et son écriture se termine par 0001 ✓. 22210001 est la solution suivante.",
+      "explanation": "Le couple (−9 ; −1) donne l'entier 1111 × (−9) = −9999 = 1 + 10⁴ × (−1), et comme 1111 ∧ 10⁴ = 1, les entiers cherchés sont les −9999 + 11110000k, k ∈ ℤ. k = 0 donne un nombre négatif ; k = 1 donne 11110000 − 9999 = 11100001. Contrôle : 11100001 = 1111 × 9991 et son écriture se termine par 0001 ✓. 22210001 est la solution suivante.",
       "difficulty": 3
     }
   ]

@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quelle est la décomposition de 209 en produit de facteurs premiers ?",
+      "prompt": "Soit x une solution de x² ≡ x (mod 209). Quel argument établit que 11 et 19 divisent x(x − 1) ?",
       "options": [
         {
           "id": "a",
-          "text": "209 = 13 × 17"
+          "text": "209 est premier et divise x(x − 1), donc tout entier inférieur à 209 le divise aussi"
         },
         {
           "id": "b",
-          "text": "209 = 11 × 19"
+          "text": "209 divise x² − x = x(x − 1), et 11 et 19 sont des diviseurs de 209"
         },
         {
           "id": "c",
-          "text": "209 = 7 × 29"
+          "text": "209 divise x ou 209 divise x − 1, et 11 et 19 sont des diviseurs de 209"
         },
         {
           "id": "d",
-          "text": "209 = 11 × 21"
+          "text": "x et x − 1 sont consécutifs, et 11 et 19 divisent tout produit de deux entiers consécutifs"
         }
       ],
       "correctOption": "b",
-      "explanation": "On teste les petits nombres premiers : 209 n'est divisible ni par 2, 3, 5 (chiffre des unités 9, somme des chiffres 11) ni par 7 (7 × 29 = 203). Par 11 : 209 = 11 × 19 ✓ (11 × 19 = 209). Les deux facteurs 11 et 19 sont premiers, donc 209 = 11 × 19. Les autres produits sont faux : 13 × 17 = 221, 7 × 29 = 203, et 11 × 21 = 231 (de plus 21 = 3 × 7 n'est pas premier).",
+      "explanation": "La congruence x² ≡ x (mod 209) signifie que 209 divise x² − x = x(x − 1). La décomposition de 209 en facteurs premiers est 209 = 11 × 19 : 11 et 19 divisent 209, qui divise x(x − 1), donc 11 et 19 divisent x(x − 1) ✓. Les autres arguments sont faux : 209 n'est pas premier ; il peut diviser le produit x(x − 1) sans diviser aucun des deux facteurs, justement parce qu'il n'est pas premier (6 divise 3 × 4 sans diviser ni 3 ni 4) ; et 11 ne divise pas 2 × 3 = 6, produit de deux entiers consécutifs.",
       "difficulty": 2
     },
     {
@@ -175,27 +175,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "On sait que les solutions de x² ≡ x (mod 209) dans {2, 3, …, 208} sont uniquement 77 et 133. Quelles sont les solutions de l'équation x² ≡ x (mod 209) appartenant à {0, 1, …, 208} ?",
+      "prompt": "Une solution x de x² ≡ x (mod 209) appartenant à {2, 3, …, 208} vérifie : 19 | x et 11 | x − 1, ou bien 11 | x et 19 | x − 1. Chacun de ces deux cas donne une seule valeur de x. Combien l'équation x² ≡ x (mod 209) a-t-elle de solutions dans {0, 1, …, 208} ?",
       "options": [
         {
           "id": "a",
-          "text": "0 et 1 seulement"
+          "text": "2, car une équation du second degré a au plus deux racines"
         },
         {
           "id": "b",
-          "text": "1, 77 et 133"
+          "text": "3, car il faut ajouter la solution 1 aux deux précédentes"
         },
         {
           "id": "c",
-          "text": "0, 1, 77 et 133"
+          "text": "4, car il faut ajouter 0 et 1 aux deux précédentes"
         },
         {
           "id": "d",
-          "text": "0, 1, 76 et 132"
+          "text": "1, car les deux cas donnent la même valeur de x"
         }
       ],
       "correctOption": "c",
-      "explanation": "L'ensemble {0, 1, …, 208} est la réunion de {0, 1} et de {2, …, 208}. Les solutions de {2, …, 208} sont 77 et 133, auxquelles s'ajoutent 0 et 1, qui sont bien solutions (0² = 0 et 1² = 1) : l'ensemble est {0, 1, 77, 133} ✓. Vérification : 77 × 76 = 5852 = 209 × 28 ✓, 133 × 132 = 17556 = 209 × 84 ✓, et 0 × (−1) = 0, 1 × 0 = 0 ✓. Les erreurs : oublier les solutions de {2, …, 208} (réponse 0 et 1), oublier 0 (qu'on oublie souvent, 0 ∈ {0, …, 208}), ou remplacer 77 et 133 par leurs prédécesseurs 76 et 132 (76 × 75 = 5700, qui n'est pas multiple de 209).",
+      "explanation": "L'ensemble {0, 1, …, 208} est la réunion de {0, 1} et de {2, …, 208}. Dans {2, …, 208}, le cas 19 | x et 11 | x − 1 donne x = 133, le cas 11 | x et 19 | x − 1 donne x = 77. S'y ajoutent 0 et 1, qui sont bien solutions (0² = 0 et 1² = 1) : l'ensemble est {0, 1, 77, 133}, soit quatre solutions ✓. Vérification : 77 × 76 = 5852 = 209 × 28 ✓, 133 × 132 = 17556 = 209 × 84 ✓. Les erreurs : appliquer aux congruences la règle des deux racines, qui vaut dans ℝ mais pas modulo 209, qui n'est pas premier ; oublier 0, qui appartient pourtant à {0, …, 208} ; ou confondre les deux cas, alors qu'un même x ne peut pas les vérifier tous les deux (11 diviserait x et x − 1).",
       "difficulty": 3
     },
     {
@@ -223,27 +223,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Les solutions de x² ≡ x (mod 209) dans {0, 1, …, 208} sont 0, 1, 77 et 133. Quel est l'ensemble des solutions de x² ≡ x (mod 209) dans ℤ ?",
+      "prompt": "On note R l'ensemble des solutions de x² ≡ x (mod 209) appartenant à {0, 1, …, 208}. Quel est l'ensemble des solutions de x² ≡ x (mod 209) dans ℤ ?",
       "options": [
         {
           "id": "a",
-          "text": "{0, 1, 77, 133}, c'est-à-dire les quatre restes seulement"
+          "text": "{r, r ∈ R}, sans autre entier"
         },
         {
           "id": "b",
-          "text": "{209k, 1 + 209k, k ∈ ℤ}, soit les restes 0 et 1 seulement"
+          "text": "{209r + k, r ∈ R et k ∈ ℤ}"
         },
         {
           "id": "c",
-          "text": "{209k, 1 + 209k, 77 + 209k, 133 + 209k}, k ∈ ℤ"
+          "text": "{r + 209k, r ∈ R et k ∈ ℤ}"
         },
         {
           "id": "d",
-          "text": "{77 + 209k, 133 + 209k, k ∈ ℤ}, soit les restes 77 et 133 seulement"
+          "text": "{r + 208k, r ∈ R et k ∈ ℤ}"
         }
       ],
       "correctOption": "c",
-      "explanation": "Un entier y est solution si et seulement si son reste r modulo 209 est dans {0, 1, 77, 133}, c'est-à-dire y = 209k, 1 + 209k, 77 + 209k ou 133 + 209k avec k ∈ ℤ ✓. Contrôle avec un grand entier : y = 77 + 209 × 5 = 1122 ; 1122 × 1121 = 1257762 = 209 × 6018 ✓. Les erreurs : se limiter aux quatre restes (il y a une infinité de solutions dans ℤ), ne garder que les solutions triviales 0 et 1, ou oublier 0 et 1 (qui sont solutions, donc leurs classes aussi).",
+      "explanation": "Un entier y est solution si et seulement si son reste r modulo 209 est solution, c'est-à-dire r ∈ R. Donc y = r + 209k avec r ∈ R et k ∈ ℤ ✓. Comme R = {0, 1, 77, 133}, les solutions dans ℤ sont les entiers 209k, 1 + 209k, 77 + 209k et 133 + 209k. Contrôle avec un grand entier : y = 77 + 209 × 5 = 1122 ; 1122 × 1121 = 1257762 = 209 × 6018 ✓. Les erreurs : se limiter aux restes (il y a une infinité de solutions dans ℤ) ; échanger le reste et le module (209r + k décrit tous les entiers) ; ou prendre pour pas le plus grand reste 208 au lieu du module 209 (0 + 208 = 208 n'est pas solution : 208 ≡ −1 et (−1)² = 1).",
       "difficulty": 3
     }
   ]

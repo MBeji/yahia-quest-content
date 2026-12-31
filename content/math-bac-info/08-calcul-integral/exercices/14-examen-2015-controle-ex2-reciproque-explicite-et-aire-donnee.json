@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Sur [0 ; +∞[, g(x) = (eˣ − 1)² − 1 réalise une bijection sur [−1 ; +∞[.\nQue vaut g⁻¹(x) pour x de [−1 ; +∞[ ?",
+      "prompt": "Sur [0 ; +∞[, g(x) = (eˣ − 1)² − 1 réalise une bijection sur un intervalle J.\nQue vaut g⁻¹(x) pour x de J ?",
       "options": [
         {
           "id": "a",
@@ -100,6 +100,54 @@
       ],
       "correctOption": "c",
       "explanation": "Cette aire vaut −∫ₐ⁰ f = 3/2 + e^(2a)/2 − 2eᵃ. Avec t = eᵃ, l'équation devient t² − 4t + 2 = 0, soit t = 2 ± √2. Comme a < 0, il faut t < 1 : t = 2 − √2 et a = ln(2 − √2) ✓. La racine 2 + √2 donne a > 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = e^(2x) − 2eˣ est définie sur ℝ.\nQuelles branches infinies sa courbe admet-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 0 en −∞ ; direction (Ox) en +∞"
+        },
+        {
+          "id": "b",
+          "text": "y = −2 en −∞ ; direction (Oy) en +∞"
+        },
+        {
+          "id": "c",
+          "text": "direction (Oy) en −∞ ; y = 0 en +∞"
+        },
+        {
+          "id": "d",
+          "text": "y = 0 en −∞ ; direction (Oy) en +∞"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En −∞, e^(2x) et eˣ tendent vers 0 : f(x) → 0, asymptote y = 0. En +∞, f(x) = eˣ(eˣ − 2) → +∞ et f(x)/x = (eˣ/x)(eˣ − 2) → +∞ : branche parabolique de direction l'axe des ordonnées ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On considère f(x) = e^(2x) − 2eˣ sur ℝ.\nEn quel point sa courbe coupe-t-elle l'axe des abscisses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "au point d'abscisse 0"
+        },
+        {
+          "id": "b",
+          "text": "au point d'abscisse ln 2"
+        },
+        {
+          "id": "c",
+          "text": "au point d'abscisse 2"
+        },
+        {
+          "id": "d",
+          "text": "au point d'abscisse (ln 2)/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) = eˣ(eˣ − 2) et eˣ > 0, donc f(x) = 0 équivaut à eˣ = 2, soit x = ln 2 ✓. En 0, f vaut 1 − 2 = −1. Le nombre 2 est la valeur de eˣ, pas celle de x.",
       "difficulty": 3
     }
   ]

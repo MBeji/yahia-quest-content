@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit g la fonction définie sur ℝ par g(x) = x e^x. Soit α et β les réels tels que g(α) = 1 et g(β) = 1/2. On sait que g décroît sur ]−∞ ; −1] (en restant négative, car g(x) = x e^x < 0 pour x < 0) puis croît sur [−1 ; +∞[. Résoudre dans ℝ les inéquations g(x) < 1/2 et g(x) < 1.",
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = x e^x. Soit α et β les réels tels que g(α) = 1 et g(β) = 1/2. Résoudre dans ℝ les inéquations g(x) < 1/2 et g(x) < 1.",
       "options": [
         {
           "id": "a",
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit g la fonction définie sur ℝ par g(x) = x e^x. Soit α et β les réels tels que g(α) = 1 et g(β) = 1/2. On sait que g est strictement croissante sur [−1 ; +∞[. Quelle justification établit que α > 1/2 ?",
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = x e^x. Soit α et β les réels tels que g(α) = 1 et g(β) = 1/2. On sait que g est strictement croissante sur [0 ; +∞[. Quelle justification établit que α > 1/2 ?",
       "options": [
         {
           "id": "a",
@@ -63,19 +63,19 @@
         },
         {
           "id": "b",
-          "text": "g(1/2) = √e > 1 = g(α), et g est strictement croissante sur [−1 ; +∞[ : donc α < 1/2"
+          "text": "g(1/2) = √e > 1 = g(α), et g est strictement croissante sur [0 ; +∞[ : donc α < 1/2"
         },
         {
           "id": "c",
-          "text": "g(1/2) = √e/2 > 1/2 = g(β), et g est strictement croissante sur [−1 ; +∞[ : donc α > 1/2"
+          "text": "g(1/2) = √e/2 > 1/2 = g(β), et g est strictement croissante sur [0 ; +∞[ : donc α > 1/2"
         },
         {
           "id": "d",
-          "text": "g(1/2) = √e/2 < 1 = g(α), et g est strictement croissante sur [−1 ; +∞[ : donc 1/2 < α"
+          "text": "g(1/2) = √e/2 < 1 = g(α), et g est strictement croissante sur [0 ; +∞[ : donc 1/2 < α"
         }
       ],
       "correctOption": "d",
-      "explanation": "On a g(1/2) = (1/2)e^(1/2) = √e/2, et comme e < 4, √e < 2 donc g(1/2) < 1 = g(α). Comme 1/2 et α sont dans [−1 ; +∞[ où g est strictement croissante, g(1/2) < g(α) entraîne 1/2 < α ✓. Piège classique : oublier le facteur 1/2 de x dans g(1/2) (on trouve √e > 1), appliquer la croissance sur ℝ tout entier (g décroît avant −1), ou comparer avec g(β) au lieu de g(α).",
+      "explanation": "On a g(1/2) = (1/2)e^(1/2) = √e/2, et comme e < 4, √e < 2 donc g(1/2) < 1 = g(α). Comme α > 0 (car g(α) > 0), 1/2 et α sont dans [0 ; +∞[ où g est strictement croissante, g(1/2) < g(α) entraîne 1/2 < α ✓. Piège classique : oublier le facteur 1/2 de x dans g(1/2) (on trouve √e > 1), appliquer la croissance sur ℝ tout entier (g décroît avant −1), ou comparer avec g(β) au lieu de g(α).",
       "difficulty": 2
     },
     {
@@ -111,7 +111,7 @@
         },
         {
           "id": "b",
-          "text": "0 : mais la courbe de f n'a pas d'asymptote, car f ne s'annule qu'en α"
+          "text": "0 : mais la courbe de f n'a pas d'asymptote en −∞, car f s'annule en 0"
         },
         {
           "id": "c",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Par croissances comparées, g(x) = x e^x tend vers 0 quand x → −∞ (l'exponentielle écrase x). Donc g(x)² → 0 et f(x) = g(x) − g(x)² → 0 ✓. Une limite finie ℓ en −∞ donne l'asymptote horizontale y = ℓ : ici l'axe des abscisses. Piège classique : traiter « −∞ × 0 » comme −∞, confondre la limite avec la valeur minimale de g (−1/e) ou croire qu'une asymptote ne peut pas être coupée : le fait que f s'annule en α n'empêche pas l'asymptote en −∞.",
+      "explanation": "Par croissances comparées, g(x) = x e^x tend vers 0 quand x → −∞ (l'exponentielle écrase x). Donc g(x)² → 0 et f(x) = g(x) − g(x)² → 0 ✓. Une limite finie ℓ en −∞ donne l'asymptote horizontale y = ℓ : ici l'axe des abscisses. Piège classique : traiter « −∞ × 0 » comme −∞, confondre la limite avec la valeur minimale de g (−1/e) ou croire qu'une asymptote ne peut pas être coupée : le fait que f s'annule en 0 n'empêche pas l'asymptote en −∞.",
       "difficulty": 2
     },
     {
@@ -175,7 +175,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f = g − g² avec g(x) = x e^x, f′(x) = 2g′(x)(1/2 − g(x)), g décroissante sur ]−∞ ; −1] et croissante sur [−1 ; +∞[, g(x) < 1/2 ⟺ x < β. Quel est le tableau de variation de f ?",
+      "prompt": "Soit f = g − g² avec g(x) = x e^x, et α et β les réels tels que g(α) = 1 et g(β) = 1/2. Quel est le tableau de variation de f ?",
       "options": [
         {
           "id": "a",
@@ -183,7 +183,7 @@
         },
         {
           "id": "b",
-          "text": "f croît sur ]−∞ ; −1], décroît sur [−1 ; β], puis croît sur [β ; +∞["
+          "text": "f décroît sur ]−∞ ; −1], croît sur [−1 ; α], puis décroît sur [α ; +∞["
         },
         {
           "id": "c",
@@ -191,35 +191,35 @@
         },
         {
           "id": "d",
-          "text": "f décroît sur ]−∞ ; −1], croît sur [−1 ; α], puis décroît sur [α ; +∞["
+          "text": "f décroît sur ]−∞ ; 0], croît sur [0 ; β], puis décroît sur [β ; +∞["
         }
       ],
       "correctOption": "a",
-      "explanation": "Le signe de f′ est celui du produit g′(x) × (1/2 − g(x)). Pour x < −1 : g′ < 0 et g < 0 donc 1/2 − g > 0, d'où f′ < 0. Pour −1 < x < β : g′ > 0 et g < 1/2 donc f′ > 0. Pour x > β : g′ > 0 et g > 1/2 donc f′ < 0 ✓. Ainsi f décroît, croît, puis décroît, avec les changements de sens en −1 et en β (maximum f(β) = 1/4). Piège classique : ne pas voir que g′ change de signe en −1 (le facteur 1/2 − g, lui, ne change pas de signe là), ou écrire α à la place de β (g(α) = 1 annule 1 − g, pas 1/2 − g).",
+      "explanation": "On a f′ = g′ − 2gg′ = 2g′(1/2 − g), et g′(x) = (1 + x)e^x a le signe de 1 + x. Pour x < −1 : g′ < 0 et g < 0 donc 1/2 − g > 0, d'où f′ < 0. Pour −1 < x < β : g′ > 0 et g < 1/2 donc f′ > 0. Pour x > β : g′ > 0 et g > 1/2 donc f′ < 0 ✓. Ainsi f décroît, croît, puis décroît, avec les changements de sens en −1 et en β (maximum local f(β) = 1/2 − 1/4 = 1/4). Piège classique : ne pas voir que g′ change de signe en −1, placer ce changement en 0, où c'est g et non g′ qui s'annule, ou écrire α à la place de β (g(α) = 1 annule 1 − g, pas 1/2 − g).",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f = g − g² avec g(x) = x e^x, de courbe 𝒞_f, et 𝒞_g la courbe de g. Sachant que g − f = g², l'aire 𝒜 du domaine limité par 𝒞_f, 𝒞_g et les droites x = 0 et x = α (avec g(α) = 1) est 𝒜 = ∫ de 0 à α de x²e^(2x) dx. Quelle expression obtient-on en intégrant par parties ?",
+      "prompt": "Soit f = g − g² avec g(x) = x e^x, de courbe 𝒞_f, et 𝒞_g la courbe de g. Sachant que g − f = g², l'aire 𝒜 du domaine limité par 𝒞_f, 𝒞_g et les droites x = 0 et x = α (avec g(α) = 1) est 𝒜 = ∫ de 0 à α de x²e^(2x) dx. Quelle intégration par parties, 𝒜 = [uv] − ∫ de 0 à α de u′v, établit que 𝒜 = 1/2 − ∫ de 0 à α de x e^(2x) dx ?",
       "options": [
         {
           "id": "a",
-          "text": "𝒜 = 1/2 − ∫ de 0 à α de x e^(2x) dx"
+          "text": "u(x) = x² et v(x) = e^(2x)/2, avec [uv] = g(α)²/2 = 1/2 et u′(x)v(x) = x e^(2x)"
         },
         {
           "id": "b",
-          "text": "𝒜 = 1 − ∫ de 0 à α de x e^(2x) dx"
+          "text": "u(x) = x² et v(x) = e^(2x)/2, avec [uv] = α²/2 = 1/2 et u′(x)v(x) = x e^(2x)"
         },
         {
           "id": "c",
-          "text": "𝒜 = 1/2 + ∫ de 0 à α de x e^(2x) dx"
+          "text": "u(x) = x² et v(x) = 2e^(2x), avec [uv] = 2g(α)² = 1/2 et u′(x)v(x) = x e^(2x)"
         },
         {
           "id": "d",
-          "text": "𝒜 = 1/2 − 2∫ de 0 à α de x e^(2x) dx"
+          "text": "u(x) = e^(2x) et v(x) = x³/3, avec [uv] = g(α)²/2 = 1/2 et u′(x)v(x) = x e^(2x)"
         }
       ],
       "correctOption": "a",
-      "explanation": "On pose u(x) = x² et v′(x) = e^(2x), donc u′(x) = 2x et v(x) = e^(2x)/2. Alors ∫ de 0 à α de x²e^(2x) dx = [x²e^(2x)/2] entre 0 et α − ∫ de 0 à α de x e^(2x) dx. Le crochet vaut α²e^(2α)/2 = (αe^α)²/2 = g(α)²/2 = 1/2, d'où 𝒜 = 1/2 − ∫ de 0 à α de x e^(2x) dx ✓. Piège classique : oublier le /2 de la primitive de e^(2x) dans le crochet (on trouve 1), perdre le signe moins de l'intégration par parties, ou mal reporter le facteur 2 de u′ et du 1/2 de v.",
+      "explanation": "On pose u(x) = x² et v′(x) = e^(2x), donc u′(x) = 2x et v(x) = e^(2x)/2. Le crochet vaut [x²e^(2x)/2] entre 0 et α = α²e^(2α)/2 = (αe^α)²/2 = g(α)²/2 = 1/2, et u′(x)v(x) = 2x × e^(2x)/2 = x e^(2x), d'où 𝒜 = 1/2 − ∫ de 0 à α de x e^(2x) dx ✓. Piège classique : oublier le facteur e^(2α) dans le crochet (α² ne vaut pas 1), multiplier par 2 au lieu de diviser en primitivant e^(2x), ou choisir v(x) = x³/3 : le degré augmente et l'intégrale devient plus compliquée.",
       "difficulty": 3
     },
     {
@@ -319,27 +319,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit g(x) = x e^x, strictement croissante et positive sur [0 ; α], avec g(α) = 1, et J_n = ∫ de 0 à α de g(x)^n dx pour n ≥ 2. Quelle minoration de J_n obtient-on avec l'intervalle [α − 1/n ; α] ?",
+      "prompt": "Soit g(x) = x e^x, strictement croissante et positive sur [0 ; α], avec g(α) = 1 et α > 1/2, et J_n = ∫ de 0 à α de g(x)^n dx pour n ≥ 2. On sait que J_n ≥ ∫ de α − 1/n à α de g(x)^n dx. Quel argument établit que J_n ≥ (1/n) g(α − 1/n)^n ?",
       "options": [
         {
           "id": "a",
-          "text": "J_n ≥ (1/n) g(α − 1/n)^n, car g(x) ≥ g(α − 1/n) sur un intervalle de longueur 1/n"
+          "text": "Sur [α − 1/n ; α], de longueur 1/n, g(x) ≥ g(α − 1/n) ≥ 0, donc g(x)^n ≥ g(α − 1/n)^n"
         },
         {
           "id": "b",
-          "text": "J_n ≥ (1/n) g(α)^n = 1/n, car g(x) ≥ g(α) sur tout l'intervalle [α − 1/n ; α]"
+          "text": "Sur [α − 1/n ; α], de longueur 1/n, g(x) ≥ g(α) = 1 ≥ 0, donc g(x)^n ≥ g(α − 1/n)^n"
         },
         {
           "id": "c",
-          "text": "J_n ≥ (1/n) g(α − 1/n), car g(x)^n ≥ g(α − 1/n) sur [α − 1/n ; α]"
+          "text": "Sur [0 ; α], de longueur α ≥ 1/n, g(x) ≥ g(α − 1/n) ≥ 0, donc g(x)^n ≥ g(α − 1/n)^n"
         },
         {
           "id": "d",
-          "text": "J_n ≥ n g(α − 1/n)^n, car g(x) ≥ g(α − 1/n) sur un intervalle de longueur égale à n"
+          "text": "Sur [α − 1/n ; α], de longueur égale à n, g(x) ≥ g(α − 1/n) ≥ 0, donc g(x)^n ≥ g(α − 1/n)^n"
         }
       ],
       "correctOption": "a",
-      "explanation": "g est croissante et positive : pour x ∈ [α − 1/n ; α], g(x) ≥ g(α − 1/n) ≥ 0, donc g(x)^n ≥ g(α − 1/n)^n. En intégrant sur un intervalle de longueur 1/n : ∫ de α − 1/n à α de g^n ≥ (1/n) g(α − 1/n)^n, et J_n ≥ cette quantité ✓. Piège classique : minorer par la valeur à droite g(α) (c'est le maximum de g sur l'intervalle), oublier l'exposant n ou prendre la longueur n au lieu de 1/n.",
+      "explanation": "g est croissante et positive : pour x ∈ [α − 1/n ; α], g(x) ≥ g(α − 1/n) ≥ 0, donc g(x)^n ≥ g(α − 1/n)^n. En intégrant cette constante sur un intervalle de longueur 1/n : J_n ≥ ∫ de α − 1/n à α de g(x)^n dx ≥ (1/n) g(α − 1/n)^n ✓. Piège classique : minorer par la valeur à droite g(α) (c'est le maximum de g sur l'intervalle), étendre la minoration à [0 ; α] tout entier (près de 0, g(x) est plus petit que g(α − 1/n)), ou prendre la longueur n au lieu de 1/n.",
       "difficulty": 3
     },
     {
@@ -367,7 +367,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 2, J_n = ∫ de 0 à α de g(x)^n dx vérifie (1/n) g(α − 1/n)^n ≤ J_n ≤ 1, avec g continue, g(α) = 1, et ⁿ√n → 1. Que vaut la limite de ⁿ√(J_n) quand n tend vers +∞ ?",
+      "prompt": "Pour n ≥ 2, J_n = ∫ de 0 à α de g(x)^n dx vérifie (1/n) g(α − 1/n)^n ≤ J_n ≤ 1, avec g continue et g(α) = 1. Que vaut la limite de ⁿ√(J_n) quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -387,7 +387,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "On prend la racine n-ième (croissante) de l'encadrement : g(α − 1/n)/ⁿ√n ≤ ⁿ√(J_n) ≤ 1. Quand n → +∞, α − 1/n → α et g est continue, donc g(α − 1/n) → g(α) = 1 ; avec ⁿ√n → 1, le membre de gauche tend vers 1/1 = 1. Le théorème des gendarmes donne ⁿ√(J_n) → 1 ✓. Piège classique : croire que ⁿ√(J_n) tend vers 0 parce que J_n tend vers 0 : une racine n-ième d'un nombre qui tend lentement vers 0 peut très bien tendre vers 1 (ici J_n ≥ (1/n)·(quelque chose proche de 1)^n, de l'ordre de 1/n).",
+      "explanation": "On prend la racine n-ième (croissante) de l'encadrement : g(α − 1/n)/ⁿ√n ≤ ⁿ√(J_n) ≤ 1. Quand n → +∞, α − 1/n → α et g est continue, donc g(α − 1/n) → g(α) = 1 ; et ⁿ√n = e^((ln n)/n) → e^0 = 1 par croissances comparées, donc le membre de gauche tend vers 1/1 = 1. Le théorème des gendarmes donne ⁿ√(J_n) → 1 ✓. Piège classique : croire que ⁿ√(J_n) tend vers 0 parce que J_n tend vers 0 : une racine n-ième d'un nombre qui tend lentement vers 0 peut très bien tendre vers 1 (ici J_n ≥ (1/n)·(quelque chose proche de 1)^n, de l'ordre de 1/n).",
       "difficulty": 3
     }
   ]

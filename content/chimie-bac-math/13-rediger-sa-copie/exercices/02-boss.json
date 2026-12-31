@@ -1,0 +1,141 @@
+{
+  "title": "⭐⭐⭐ Boss : équilibres et pH",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On dose par la soude un acide faible AH, à 25 °C. Remets dans l'ordre la rédaction qui montre que la réaction du dosage est pratiquement totale.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il apparaît Kₐ = [A⁻]·[H₃O⁺]/[AH] et K_e = [H₃O⁺]·[OH⁻], donc K = Kₐ/K_e."
+        },
+        {
+          "id": "b",
+          "text": "Sa constante d'équilibre s'écrit K = [A⁻]/([AH]·[OH⁻])."
+        },
+        {
+          "id": "c",
+          "text": "Avec pKₐ = 4,8, ce rapport vaut 10^(14 − 4,8) = 10^(9,2), supérieur à 10⁴ : la réaction est pratiquement totale."
+        },
+        {
+          "id": "d",
+          "text": "L'équation du dosage est AH + OH⁻ ⇄ A⁻ + H₂O."
+        },
+        {
+          "id": "e",
+          "text": "Je multiplie par [H₃O⁺] le numérateur et le dénominateur de ce quotient."
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "b", "e", "a", "c"]
+      },
+      "explanation": "L'équation donne l'expression de K, sans l'eau. Multiplier par [H₃O⁺] fait apparaître les deux constantes connues, puis la valeur de K se compare au repère 10⁴.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une solution d'un acide AH a pour concentration C = 1,0·10⁻² mol·L⁻¹ et pour pH 3,4. Une copie écrit :\nLigne 1 : « [H₃O⁺] = 10^(−3,4) = 4,0·10⁻⁴ mol·L⁻¹. »\nLigne 2 : « τ_f = [H₃O⁺]/C = 0,040. »\nLigne 3 : « τ_f < 1, donc AH est un acide faible. »\nLigne 4 : « Kₐ = τ_f·C = 4,0·10⁻⁴. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur [H₃O⁺]"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur le taux τ_f"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la nature de l'acide"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la constante Kₐ"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "τ_f·C redonne [H₃O⁺], pas Kₐ. Kₐ = [H₃O⁺]·[A⁻]/[AH] = C·τ_f²/(1 − τ_f) = 1,0·10⁻² × 0,0016/0,96 ≈ 1,7·10⁻⁵. Les trois premières lignes sont justes.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La réaction PCl₅(g) ⇄ PCl₃(g) + Cl₂(g) est endothermique dans le sens direct. Le système est en équilibre. Quels moyens une copie peut-elle citer pour favoriser la réaction directe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Élever la température à pression constante"
+        },
+        {
+          "id": "b",
+          "text": "Ajouter un catalyseur au mélange"
+        },
+        {
+          "id": "c",
+          "text": "Baisser la pression à température constante"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter du dichlore Cl₂ à volume constant"
+        },
+        {
+          "id": "e",
+          "text": "Retirer PCl₃ au fur et à mesure"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Loi de modération : une hausse de température favorise le sens endothermique, une baisse de pression le sens qui augmente la quantité de gaz, et le système reforme l'espèce retirée. Ajouter Cl₂ favorise le sens inverse. Un catalyseur ne déplace pas l'équilibre.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On mélange 1,0 mol de H₂ et 1,0 mol de I₂ gazeux : H₂ + I₂ ⇄ 2 HI. À l'équilibre, il y a 1,6 mol de HI. Une copie écrit : « K = 1,6/(0,20 × 0,20) = 40. » Quelle valeur de K doit-elle trouver ?",
+      "answerKey": {
+        "value": 64,
+        "tolerance": 0.5
+      },
+      "explanation": "2·x_f = 1,6 mol, donc x_f = 0,80 mol et il reste 0,20 mol de H₂ et de I₂. HI a le coefficient 2 : K = [HI]²/([H₂]·[I₂]), et le volume se simplifie. K = 1,6²/(0,20 × 0,20) = 64. La copie a oublié l'exposant 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, deux acides faibles : AH, de concentration 0,10 mol·L⁻¹ et de pH 2,9 ; BH, de concentration 1,0·10⁻² mol·L⁻¹ et de pH 3,2. On calcule Kₐ(AH) = 1,6·10⁻⁵ et Kₐ(BH) = 4,2·10⁻⁵. Quelle conclusion est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AH est l'acide le plus fort, car sa solution a le plus petit pH"
+        },
+        {
+          "id": "b",
+          "text": "BH est l'acide le plus fort, car il a la plus grande constante Kₐ"
+        },
+        {
+          "id": "c",
+          "text": "BH est un acide fort, car sa constante Kₐ dépasse celle de AH",
+          "misconceptionTag": "phys.ff.plus-fort-pris-pour-fort"
+        },
+        {
+          "id": "d",
+          "text": "On ne peut pas conclure, car les deux concentrations sont différentes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les concentrations diffèrent : les pH ne se comparent pas. La constante Kₐ, elle, ne dépend pas de la concentration : la plus grande désigne l'acide le plus fort, BH. « Plus fort que AH » ne veut pas dire « fort » : BH reste un acide faible, avec τ_f ≈ 0,06.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Estérification, K = 4 : on mélange 1,0 mol d'acide et 2,0 mol d'alcool. Une copie arrive à 3x_f² − 12x_f + 8 = 0 et conclut : « x_f = 3,15 mol. » Quelle valeur de x_f, en mol, doit-elle garder ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 0.85,
+        "tolerance": 0.01
+      },
+      "explanation": "K = x_f²/((1,0 − x_f)(2,0 − x_f)) = 4 donne bien cette équation, de racines 2 + 2/√3 ≈ 3,15 et 2 − 2/√3 ≈ 0,85. L'acide est limitant, donc x_f ne peut pas dépasser 1,0 mol : seule 0,85 mol convient. Le rejet de l'autre racine s'écrit sur la copie.",
+      "difficulty": 3
+    }
+  ]
+}

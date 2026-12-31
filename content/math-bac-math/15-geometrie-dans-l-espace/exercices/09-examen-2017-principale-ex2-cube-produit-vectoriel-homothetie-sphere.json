@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est orienté et ABCDEFGH est un cube d'arête 1, avec (A, AB, AD, AE) repère orthonormé direct (vecteurs notés AB, AD, AE). On a EC ∧ ED = AH, de coordonnées (0 ; 1 ; 1). Quelle est l'aire du triangle ECD ?",
+      "prompt": "L'espace est orienté et ABCDEFGH est un cube d'arête 1, avec (A, AB, AD, AE) repère orthonormé direct (vecteurs notés AB, AD, AE). Quelle est l'aire du triangle ECD ?",
       "options": [
         {
           "id": "a",
@@ -51,11 +51,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "L'aire d'un triangle est la moitié de la norme du produit vectoriel de deux côtés : aire(ECD) = (1/2)‖EC ∧ ED‖ = (1/2)‖AH‖ = (1/2)√(0² + 1² + 1²) = √2/2 ✓. Contrôle : en D, DE = (0 ; −1 ; 1) et DC = (1 ; 0 ; 0) sont orthogonaux, et DE = √2, DC = 1, d'où (1/2)√2 × 1 = √2/2. Piège classique : oublier le facteur 1/2 (on trouve l'aire du parallélogramme, √2), ou confondre avec un triangle équilatéral.",
+      "explanation": "Avec EC = (1 ; 1 ; −1) et ED = (0 ; 1 ; −1), on trouve EC ∧ ED = (0 ; 1 ; 1) = AH. L'aire d'un triangle est la moitié de la norme du produit vectoriel de deux côtés : aire(ECD) = (1/2)‖EC ∧ ED‖ = (1/2)‖AH‖ = (1/2)√(0² + 1² + 1²) = √2/2 ✓. Contrôle : en D, DE = (0 ; −1 ; 1) et DC = (1 ; 0 ; 0) sont orthogonaux, et DE = √2, DC = 1, d'où (1/2)√2 × 1 = √2/2. Piège classique : oublier le facteur 1/2 (on trouve l'aire du parallélogramme, √2), ou confondre avec un triangle équilatéral.",
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est orienté et ABCDEFGH est un cube d'arête 1, avec (A, AB, AD, AE) repère orthonormé direct (vecteurs notés AB, AD, AE). Quel est le volume du tétraèdre AECD ? On donne EC ∧ ED = AH, de coordonnées (0 ; 1 ; 1).",
+      "prompt": "L'espace est orienté et ABCDEFGH est un cube d'arête 1, avec (A, AB, AD, AE) repère orthonormé direct (vecteurs notés AB, AD, AE). Quel est le volume du tétraèdre AECD ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le volume du tétraèdre est (1/6)|(EC ∧ ED) · EA|. Avec EA = (0 ; 0 ; −1) et EC ∧ ED = (0 ; 1 ; 1), le produit scalaire vaut −1, donc V = 1/6 ✓. Contrôle : le triangle ACD, d'aire 1/2, a pour hauteur AE = 1 vers le sommet E, et (1/3) × (1/2) × 1 = 1/6. Piège classique : prendre le facteur 1/2 d'un triangle pour celui d'un tétraèdre (1/6 et non 1/2), ou oublier de diviser par 3 dans la formule base × hauteur.",
+      "explanation": "Le volume du tétraèdre est (1/6)|(EC ∧ ED) · EA|. Avec EA = (0 ; 0 ; −1), EC = (1 ; 1 ; −1) et ED = (0 ; 1 ; −1), on a EC ∧ ED = (0 ; 1 ; 1), le produit scalaire vaut −1, donc V = 1/6 ✓. Contrôle : le triangle ACD, d'aire 1/2, a pour hauteur AE = 1 vers le sommet E, et (1/3) × (1/2) × 1 = 1/6. Piège classique : prendre le facteur 1/2 d'un triangle pour celui d'un tétraèdre (1/6 et non 1/2), ou oublier de diviser par 3 dans la formule base × hauteur.",
       "difficulty": 3
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est orienté et ABCDEFGH est un cube d'arête 1, avec (A, AB, AD, AE) repère orthonormé direct (vecteurs notés AB, AD, AE). Soit h l'homothétie de centre A et de rapport 3/4, et K le point où le plan passant par M = h(D) et parallèle à (ECD) coupe (AE). On a h(E) = K, h(C) = N et h(D) = M, et le volume de AECD est 1/6. Quel est le volume du tétraèdre AKNM ?",
+      "prompt": "L'espace est orienté et ABCDEFGH est un cube d'arête 1, avec (A, AB, AD, AE) repère orthonormé direct (vecteurs notés AB, AD, AE). Soit h l'homothétie de centre A et de rapport 3/4, et K le point où le plan passant par M = h(D) et parallèle à (ECD) coupe (AE). On a h(E) = K, h(C) = N et h(D) = M. Quel est le volume du tétraèdre AKNM ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le tétraèdre AKNM est l'image de AECD par h (h(A) = A, h(E) = K, h(C) = N, h(D) = M). Une homothétie de rapport k multiplie les volumes par |k|³ : V(AKNM) = (3/4)³ × (1/6) = (27/64) × (1/6) = 27/384 = 9/128 ✓. Piège classique : multiplier par k² (rapport des aires, 3/32) ou par k (1/8), ou s'arrêter à (3/4)³ en oubliant le volume 1/6 de départ.",
+      "explanation": "Le tétraèdre AKNM est l'image de AECD par h (h(A) = A, h(E) = K, h(C) = N, h(D) = M). Le volume de AECD est (1/3) × aire(ACD) × AE = (1/3) × (1/2) × 1 = 1/6. Une homothétie de rapport k multiplie les volumes par |k|³ : V(AKNM) = (3/4)³ × (1/6) = (27/64) × (1/6) = 27/384 = 9/128 ✓. Piège classique : multiplier par k² (rapport des aires, 3/32) ou par k (1/8), ou s'arrêter à (3/4)³ en oubliant le volume 1/6 de départ.",
       "difficulty": 3
     },
     {
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est orienté et ABCDEFGH est un cube d'arête 1, avec (A, AB, AD, AE) repère orthonormé direct (vecteurs notés AB, AD, AE). Soit S′ l'image de la sphère S (de centre I(1/2 ; 1/2 ; 1/2) et de rayon √3/2) par l'homothétie h de centre A et de rapport 3/4. Le plan (MNP) est l'image de (DCG) par h, et S ∩ (DCG) est le cercle de centre (1/2 ; 1 ; 1/2) et de rayon √2/2. Quels sont le centre et le rayon du cercle S′ ∩ (MNP) ?",
+      "prompt": "L'espace est orienté et ABCDEFGH est un cube d'arête 1, avec (A, AB, AD, AE) repère orthonormé direct (vecteurs notés AB, AD, AE). Soit S′ l'image de la sphère S de centre I(1/2 ; 1/2 ; 1/2) et de rayon √3/2, par l'homothétie h de centre A et de rapport 3/4. Le plan (MNP) est l'image par h du plan (DCG). Quels sont le centre et le rayon du cercle S′ ∩ (MNP) ?",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Comme h(S) = S′ et h((DCG)) = (MNP), h transforme le cercle S ∩ (DCG) en le cercle S′ ∩ (MNP). Le centre est l'image (3/4)(1/2 ; 1 ; 1/2) = (3/8 ; 3/4 ; 3/8), le rayon est multiplié par 3/4 : (3/4)(√2/2) = 3√2/8 ✓. Contrôle : S′ a pour centre (3/8 ; 3/8 ; 3/8) et rayon 3√3/8, le plan y = 3/4 est à la distance 3/8 de son centre, et √(27/64 − 9/64) = 3√2/8. Piège classique : ne pas transformer le centre, laisser le rayon inchangé, ou multiplier le rayon par k² comme une aire.",
+      "explanation": "Comme h(S) = S′ et h((DCG)) = (MNP), h transforme le cercle S ∩ (DCG) en le cercle S′ ∩ (MNP). Le plan (DCG), d'équation y = 1, est à la distance 1/2 de I : S ∩ (DCG) a pour centre le projeté (1/2 ; 1 ; 1/2) de I et pour rayon √(3/4 − 1/4) = √2/2. Le centre cherché est l'image (3/4)(1/2 ; 1 ; 1/2) = (3/8 ; 3/4 ; 3/8), le rayon est multiplié par 3/4 : (3/4)(√2/2) = 3√2/8 ✓. Contrôle : S′ a pour centre (3/8 ; 3/8 ; 3/8) et rayon 3√3/8, le plan y = 3/4 est à la distance 3/8 de son centre, et √(27/64 − 9/64) = 3√2/8. Piège classique : ne pas transformer le centre, laisser le rayon inchangé, ou multiplier le rayon par k² comme une aire.",
       "difficulty": 3
     }
   ]

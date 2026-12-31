@@ -7,27 +7,27 @@
   "displayOrder": 5,
   "questions": [
     {
-      "prompt": "Soit g la fonction définie sur ℝ par g(x) = (x − 1)eˣ + 1.\nQuel est le signe de g sur ℝ ?",
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = (x − 1)eˣ + 1.\nQuel argument établit que g(x) ≥ 0 pour tout réel x ?",
       "options": [
         {
           "id": "a",
-          "text": "g(x) < 0 pour x < 0 et g(x) > 0 pour x > 0"
+          "text": "g(0) = 0, et g croît sur ℝ, car eˣ est toujours positif"
         },
         {
           "id": "b",
-          "text": "g(x) ≤ 0 sur ℝ, et g ne s'annule qu'en 0"
+          "text": "eˣ > 0 et 1 > 0, donc la somme (x − 1)eˣ + 1 est positive"
         },
         {
           "id": "c",
-          "text": "g(x) ≥ 0 sur ℝ, et g ne s'annule qu'en 0"
+          "text": "g(0) = 0, g décroît sur ]−∞ ; 0] et croît sur [0 ; +∞["
         },
         {
           "id": "d",
-          "text": "g(x) > 0 pour x < 0 et g(x) < 0 pour x > 0"
+          "text": "g(0) = 0, g croît sur ]−∞ ; 0] et décroît sur [0 ; +∞["
         }
       ],
       "correctOption": "c",
-      "explanation": "g′(x) = xeˣ a le signe de x : g décroît sur ]−∞ ; 0] puis croît sur [0 ; +∞[. Son minimum est g(0) = −1 + 1 = 0 : g est positive ou nulle, nulle seulement en 0 ✓. Le signe de g′ n'est pas celui de g.",
+      "explanation": "g′(x) = eˣ + (x − 1)eˣ = xeˣ a le signe de x : g décroît sur ]−∞ ; 0] puis croît sur [0 ; +∞[. Son minimum est g(0) = −1 + 1 = 0, donc g(x) ≥ 0 pour tout réel x ✓. Si g croissait sur ℝ, elle serait négative avant 0 ; et (x − 1)eˣ est négatif pour x < 1, donc on ne peut pas conclure en ajoutant deux nombres positifs.",
       "difficulty": 2
     },
     {
@@ -83,7 +83,7 @@
       "options": [
         {
           "id": "a",
-          "text": "f(0) = 1 et f est définie pour tout réel x"
+          "text": "f est définie sur ℝ, et chaque réel x a une seule image"
         },
         {
           "id": "b",
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La courbe d'une bijection f de ℝ sur ℝ admet la droite y = x + 3 pour asymptote en −∞, avec f(x) → −∞.\nQuelle asymptote la courbe de la réciproque f⁻¹ admet-elle alors ?",
+      "prompt": "La courbe d'une bijection f de ℝ sur ℝ admet la droite y = x + 3 pour asymptote en −∞.\nQuelle asymptote la courbe de la réciproque f⁻¹ admet-elle alors ?",
       "options": [
         {
           "id": "a",

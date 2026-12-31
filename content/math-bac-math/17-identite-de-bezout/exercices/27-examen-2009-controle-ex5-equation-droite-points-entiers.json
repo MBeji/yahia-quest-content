@@ -7,27 +7,27 @@
   "displayOrder": 27,
   "questions": [
     {
-      "prompt": "On considère dans ℤ × ℤ l'équation (E) : 3x + 4y = −8. Lequel de ces couples est une solution particulière de (E) ?",
+      "prompt": "On considère dans ℤ × ℤ l'équation (E) : 3x + 4y = −8, dont (0 ; −2) est une solution. Lequel de ces couples est une autre solution de (E) ?",
       "options": [
         {
           "id": "a",
-          "text": "(−2 ; 0)"
+          "text": "(−12 ; −11)"
         },
         {
           "id": "b",
-          "text": "(0 ; −2)"
+          "text": "(−12 ; 7)"
         },
         {
           "id": "c",
-          "text": "(0 ; 2)"
+          "text": "(7 ; −12)"
         },
         {
           "id": "d",
-          "text": "(2 ; −2)"
+          "text": "(12 ; 7)"
         }
       ],
       "correctOption": "b",
-      "explanation": "On remplace : 3 × 0 + 4 × (−2) = −8 ✓. Les autres couples donnent −6, 8 et −2.",
+      "explanation": "On remplace : 3 × (−12) + 4 × 7 = −36 + 28 = −8 ✓. Les autres couples donnent −80, −27 et 64.",
       "difficulty": 1
     },
     {
@@ -55,51 +55,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé, Δ est la droite d'équation 3x + 4y + 8 = 0 et A est le point de Δ d'abscisse 0. Un point M de Δ à coordonnées entières s'écrit M(4k ; −2 − 3k) avec k ∈ ℤ. Que vaut la distance AM ?",
+      "prompt": "Dans un repère orthonormé, Δ est la droite d'équation 3x + 4y + 8 = 0 et A est le point de Δ d'abscisse 0. On admet que AM = (5/4) × |x| pour tout point M(x ; y) de Δ. Pourquoi AM est-il un multiple de 5 lorsque x et y sont entiers ?",
       "options": [
         {
           "id": "a",
-          "text": "5 |k|"
+          "text": "On a 3x = −4(y + 2) et 3 ∧ 4 = 1, donc 4 divise x, et AM = 5 × |x/4|"
         },
         {
           "id": "b",
-          "text": "7 |k|"
+          "text": "AM = 5 × |x/4|, et ce produit est un multiple de 5 quel que soit l'entier x"
         },
         {
           "id": "c",
-          "text": "25 k²"
+          "text": "Deux points à coordonnées entières sont à une distance entière, et (5/4) × |x| est alors multiple de 5"
         },
         {
           "id": "d",
-          "text": "|k|"
+          "text": "3² + 4² = 5², donc la distance entre deux points quelconques de Δ est un multiple de 5"
         }
       ],
       "correctOption": "a",
-      "explanation": "A a pour coordonnées (0 ; −2). Donc AM² = (4k)² + (−3k)² = 25k², d'où AM = 5 |k| : AM est un multiple de 5. Les erreurs : 7 |k| additionne les longueurs 4 |k| et 3 |k|, 25 k² est AM², et |k| vient de la différence 4 |k| − 3 |k|.",
+      "explanation": "M est sur Δ, donc 3x = −4y − 8 = −4(y + 2) avec y entier. Comme 3 ∧ 4 = 1, le lemme de Gauss donne 4 | x : |x| = 4n avec n entier naturel, d'où AM = (5/4) × 4n = 5n, multiple de 5 ✓. Les autres arguments ne suffisent pas : 5 × |x/4| n'est un multiple de 5 que si 4 divise x (x = 1 donnerait 5/4) ; deux points à coordonnées entières ne sont pas toujours à une distance entière (de (0 ; 0) à (1 ; 1), la distance est √2) ; et deux points quelconques de Δ peuvent être à une distance de 1.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé, Δ est la droite d'équation 3x + 4y + 8 = 0 et A est le point de Δ d'abscisse 0. Soit N un point de Δ de coordonnées (x ; y), réelles quelconques. Quelle égalité exprime AN en fonction de x ?",
+      "prompt": "Dans un repère orthonormé, Δ est la droite d'équation 3x + 4y + 8 = 0 et A est le point de Δ d'abscisse 0. Soit N un point de Δ de coordonnées (x ; y), réelles quelconques. Quel calcul établit que AN = (5/4) × |x| ?",
       "options": [
         {
           "id": "a",
-          "text": "AN = (1/4) × |x|"
+          "text": "y + 2 = −3x/4, donc AN² = x² − 9x²/16 = 25x²/16"
         },
         {
           "id": "b",
-          "text": "AN = (7/4) × |x|"
+          "text": "y + 2 = −3x/4, donc AN = |x| + 3|x|/4 = (5/4) × |x|"
         },
         {
           "id": "c",
-          "text": "AN = (25/16) × x²"
+          "text": "y + 2 = −4x/3, donc AN² = x² + 16x²/9 = 25x²/16"
         },
         {
           "id": "d",
-          "text": "AN = (5/4) × |x|"
+          "text": "y + 2 = −3x/4, donc AN² = x² + 9x²/16 = 25x²/16"
         }
       ],
       "correctOption": "d",
-      "explanation": "Sur Δ, y + 2 = −3x/4. Donc AN² = x² + (y + 2)² = x² + 9x²/16 = 25x²/16, et AN = (5/4) × |x|. L'expression (25/16) × x² est AN², et (7/4) × |x| additionne les deux côtés au lieu d'appliquer Pythagore.",
+      "explanation": "A a pour coordonnées (0 ; −2). Sur Δ, 4(y + 2) = −3x, donc y + 2 = −3x/4. Alors AN² = x² + (y + 2)² = x² + 9x²/16 = 25x²/16, et AN = (5/4) × |x| ✓. Les autres calculs sont faux : x² − 9x²/16 vaut 7x²/16 ; |x| + 3|x|/4 vaut (7/4) × |x|, et on n'additionne pas les deux côtés, on applique Pythagore ; et l'équation de Δ donne y + 2 = −3x/4, pas −4x/3.",
       "difficulty": 2
     },
     {
@@ -107,19 +107,19 @@
       "options": [
         {
           "id": "a",
-          "text": "x = 4p/5 n'est entier que si 5 divise p"
+          "text": "x n'est entier que si 5 divise p, car |x| = 4p/5"
         },
         {
           "id": "b",
-          "text": "x = ±4p et y = −2 ∓ 3p sont entiers"
+          "text": "x et y sont entiers, car |x| = 4p et 4 divise 3x"
         },
         {
           "id": "c",
-          "text": "x = ±4p est entier, mais y peut ne pas l'être"
+          "text": "x est entier mais y peut ne pas l'être, car 4y = −3x − 8"
         },
         {
           "id": "d",
-          "text": "x = ±25p/4 n'est entier que si 4 divise p"
+          "text": "x n'est entier que si 4 divise p, car |x| = 25p/4"
         }
       ],
       "correctOption": "b",
@@ -151,7 +151,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les points à coordonnées entières de la droite Δ : 3x + 4y + 8 = 0 sont les M(4k ; −2 − 3k), k ∈ ℤ, et A est celui qu'on obtient pour k = 0. Combien de ces points vérifient AM ≤ 20 ?",
+      "prompt": "Δ est la droite d'équation 3x + 4y + 8 = 0 dans un repère orthonormé, et A est le point de Δ d'abscisse 0. Combien de points M de Δ à coordonnées entières vérifient AM ≤ 20 ?",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "AM = 5 |k|, donc AM ≤ 20 équivaut à |k| ≤ 4, soit k de −4 à 4 : 9 points, A compris. Répondre 4 ne compte qu'un côté de A, 8 oublie A, et 41 prend |k| ≤ 20 en oubliant le facteur 5.",
+      "explanation": "Les points de Δ à coordonnées entières sont les M(4k ; −2 − 3k), k ∈ ℤ, et A(0 ; −2) correspond à k = 0. On a AM² = (4k)² + (3k)² = 25k², donc AM = 5 |k|. Alors AM ≤ 20 équivaut à |k| ≤ 4, soit k de −4 à 4 : 9 points, A compris. Répondre 4 ne compte qu'un côté de A, 8 oublie A, et 41 prend |k| ≤ 20 en oubliant le facteur 5.",
       "difficulty": 2
     }
   ]

@@ -107,23 +107,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Fausse : p(A ∪ B) = p(A) + p(B), qui vaut 0,76"
+          "text": "Fausse : p(A ∪ B) est égale à p(A) + p(B)"
         },
         {
           "id": "b",
-          "text": "Fausse : p(A ∪ B) = 1 − p(Ā ∩ B), qui vaut 0,76"
+          "text": "Fausse : p(A ∪ B) est égale à 1 − p(Ā ∩ B)"
         },
         {
           "id": "c",
-          "text": "Vraie : p(A ∪ B) = p(A) + p(Ā ∩ B)"
+          "text": "Vraie : p(A ∪ B) est égale à p(A) + p(Ā ∩ B)"
         },
         {
           "id": "d",
-          "text": "Vraie : p(A ∪ B) = 1 − p(B)"
+          "text": "Vraie : p(A ∪ B) est égale à p(A) + p(B) − p(A) × p(B)"
         }
       ],
       "correctOption": "c",
-      "explanation": "p(Ā ∩ B) = 0,6 × 0,4 = 0,24. A ∪ B est la réunion disjointe de A et de Ā ∩ B, donc p(A ∪ B) = 0,4 + 0,24 = 0,64 : vrai ✓. Contrôle : 0,4 + 0,36 − 0,12 = 0,64. Piège classique : oublier de retrancher p(A ∩ B) (0,76), prendre le complémentaire du mauvais événement (le contraire de A ∪ B est Ā ∩ B̄), ou justifier par 1 − p(B), qui est la probabilité de B̄.",
+      "explanation": "p(Ā ∩ B) = 0,6 × 0,4 = 0,24. A ∪ B est la réunion disjointe de A et de Ā ∩ B, donc p(A ∪ B) = 0,4 + 0,24 = 0,64 : vrai ✓. Contrôle : 0,4 + 0,36 − 0,12 = 0,64. Piège classique : oublier de retrancher p(A ∩ B) (0,76), prendre le complémentaire du mauvais événement (le contraire de A ∪ B est Ā ∩ B̄), ou retrancher p(A) × p(B) = 0,144 à la place de p(A ∩ B) = 0,12, comme si A et B étaient indépendants (on trouverait 0,616).",
       "difficulty": 3
     }
   ]

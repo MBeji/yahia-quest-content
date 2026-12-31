@@ -134,6 +134,30 @@
       "correctOption": "d",
       "explanation": "N_C = 1/(2πτ) est inversement proportionnelle à τ : doubler τ la divise par 2. La nouvelle coupure est donc la moitié de celle que la courbe donne à −3 dB : elle tombe au-dessous de 4 kHz, et ce signal sort de la bande passante ✓. Le piège courant : croire qu'un condensateur plus lent à charger repousse la coupure vers les hautes fréquences.",
       "difficulty": 3
+    },
+    {
+      "prompt": "Un filtre RC (R en série, sortie aux bornes de C) reçoit une tension sinusoïdale u_E de fréquence N ; sa tension de sortie u_S vérifie : RC du_S/dt + u_S = u_E. On établit sa transmittance T = U_Sm/U_Em par la construction de Fresnel, puis on cherche la fréquence de coupure N_C, pour laquelle T est égale à sa valeur maximale divisée par √2. Quelle expression obtient-on ?\n\n<svg viewBox=\"0 0 334 166\"><title>Filtre RC : R en série, sortie aux bornes du condensateur variable C</title><line x1=\"40.0\" y1=\"40.0\" x2=\"90.0\" y2=\"40.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"90.0\" y=\"32.0\" width=\"56\" height=\"16\" fill=\"#fff7ed\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"118.0\" y=\"26.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">R</text><line x1=\"146.0\" y1=\"40.0\" x2=\"290.0\" y2=\"40.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"40.0\" y1=\"150.0\" x2=\"290.0\" y2=\"150.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"220.0\" y1=\"40.0\" x2=\"220.0\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"204.0\" y1=\"88.0\" x2=\"236.0\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"204.0\" y1=\"100.0\" x2=\"236.0\" y2=\"100.0\" stroke=\"#0f172a\" stroke-width=\"3\"/><line x1=\"220.0\" y1=\"100.0\" x2=\"220.0\" y2=\"150.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"220.0\" cy=\"40.0\" r=\"2.6\" fill=\"#0f172a\"/><circle cx=\"220.0\" cy=\"150.0\" r=\"2.6\" fill=\"#0f172a\"/><line x1=\"202.0\" y1=\"112.0\" x2=\"238.0\" y2=\"78.0\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"241,75 237.9,83 233,78.1\" fill=\"#0f172a\"/><text x=\"250.0\" y=\"98.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><circle cx=\"40.0\" cy=\"40.0\" r=\"3.2\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"40.0\" cy=\"150.0\" r=\"3.2\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"290.0\" cy=\"40.0\" r=\"3.2\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"290.0\" cy=\"150.0\" r=\"3.2\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"20.0\" y1=\"144.0\" x2=\"20.0\" y2=\"48.0\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><polygon points=\"20.0,48.0 23.5,55.0 16.5,55.0\" fill=\"#2563eb\"/><text x=\"20.0\" y=\"40.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_E</text><line x1=\"312.0\" y1=\"144.0\" x2=\"312.0\" y2=\"48.0\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><polygon points=\"312.0,48.0 315.5,55.0 308.5,55.0\" fill=\"#2563eb\"/><text x=\"312.0\" y=\"40.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">u_S</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "N_C = RC/(2π)"
+        },
+        {
+          "id": "b",
+          "text": "N_C = 1/(2πRC)"
+        },
+        {
+          "id": "c",
+          "text": "N_C = √2/(2πRC)"
+        },
+        {
+          "id": "d",
+          "text": "N_C = 2πRC"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le triangle de Fresnel est rectangle : U_Em² = U_Sm² + (2πNRC·U_Sm)², d'où T = 1/√(1 + (2πNRC)²), de valeur maximale 1. À la coupure T = 1/√2, donc 1 + (2πN_C·RC)² = 2, soit 2πN_C·RC = 1 et N_C = 1/(2πRC) ✓, bien en hertz puisque RC est en secondes. Le piège courant : oublier le 1 sous la racine et écrire (2πN_C·RC)² = 2.",
+      "difficulty": 3
     }
   ]
 }

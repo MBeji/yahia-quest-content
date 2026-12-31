@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un entier n vérifie n = 11p + 2 = 7q + 6, et les couples (p ; q) possibles sont (7k + 1 ; 11k + 1), avec k entier.\nQue peut-on en déduire ?",
+      "prompt": "Un entier n vérifie à la fois n ≡ 2 [11] et n ≡ 6 [7].\nQue peut-on en déduire ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "On remplace p : n = 11(7k + 1) + 2 = 77k + 13, donc n ≡ 13 [77] ✓. Avec q : 7(11k + 1) + 6 = 77k + 13, le même résultat. Le module est le produit 11 × 7, pas la somme.",
+      "explanation": "On écrit n = 11p + 2 = 7q + 6, donc 11p − 7q = 4. Le couple (1 ; 1) est une solution, d'où 11(p − 1) = 7(q − 1) ; comme 7 ∧ 11 = 1, le lemme de Gauss donne p = 7k + 1. Alors n = 11(7k + 1) + 2 = 77k + 13, donc n ≡ 13 [77] ✓. Le module est le produit 11 × 7, pas la somme.",
       "difficulty": 3
     },
     {

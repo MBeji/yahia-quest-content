@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour tout t ≥ 0, on a 1 − t ≤ e^(−t) ≤ 1. En intégrant sur [0 ; x], avec x ≥ 0, quel encadrement de 1 − e^(−x) obtient-on ?",
+      "prompt": "Pour tout x ≥ 0, on a 1 − x ≤ e^(−x) ≤ 1. Quelle opération sur cet encadrement établit que x − x²/2 ≤ 1 − e^(−x) ≤ x ?",
       "options": [
         {
           "id": "a",
-          "text": "1 − x ≤ 1 − e^(−x) ≤ 1"
+          "text": "On multiplie par le réel positif x les trois membres de 1 − x ≤ e^(−x) ≤ 1"
         },
         {
           "id": "b",
-          "text": "x − x² ≤ 1 − e^(−x) ≤ x"
+          "text": "On dérive par rapport à t les trois membres de 1 − t ≤ e^(−t) ≤ 1, pour t = x"
         },
         {
           "id": "c",
-          "text": "0 ≤ 1 − e^(−x) ≤ x − x²/2"
+          "text": "On retranche au nombre 1 chacun des trois membres de 1 − x ≤ e^(−x) ≤ 1"
         },
         {
           "id": "d",
-          "text": "x − x²/2 ≤ 1 − e^(−x) ≤ x"
+          "text": "On intègre de t = 0 à t = x les trois membres de 1 − t ≤ e^(−t) ≤ 1"
         }
       ],
       "correctOption": "d",
-      "explanation": "∫ de 0 à x de (1 − t) dt = x − x²/2, ∫ de 0 à x de e^(−t) dt = 1 − e^(−x) et ∫ de 0 à x de 1 dt = x. L'ordre est conservé car 0 ≤ x.\nL'erreur classique : garder les bornes de départ sans les intégrer, ou primitiver t en t².",
+      "explanation": "∫ de 0 à x de (1 − t) dt = x − x²/2, ∫ de 0 à x de e^(−t) dt = 1 − e^(−x) et ∫ de 0 à x de 1 dt = x. L'ordre est conservé car 0 ≤ x.\nL'erreur classique : retrancher à 1, ce qui donne seulement 0 ≤ 1 − e^(−x) ≤ x : le majorant est bon, mais pas le minorant.",
       "difficulty": 2
     },
     {
@@ -151,27 +151,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit Aₖ l'aire du domaine limité par la courbe de f(x) = e^(−1/x), la droite y = 1 et les droites x = k et x = k + 1, k entier non nul. En utilisant u − u²/2 ≤ 1 − e^(−u) ≤ u pour u ≥ 0, quel encadrement de Aₖ obtient-on ?",
+      "prompt": "Soit Aₖ l'aire du domaine limité par la courbe de f(x) = e^(−1/x), la droite y = 1 et les droites x = k et x = k + 1, k entier non nul. On a u − u²/2 ≤ 1 − e^(−u) ≤ u pour tout u ≥ 0. Quelle démarche établit que ln((k+1)/k) − (1/2)(1/k − 1/(k+1)) ≤ Aₖ ≤ ln((k+1)/k) ?",
       "options": [
         {
           "id": "a",
-          "text": "ln((k+1)/k) − (1/2)(1/(k+1) − 1/k) ≤ Aₖ ≤ ln((k+1)/k)"
+          "text": "Aₖ est l'intégrale de f(x) de k à k + 1 : on prend u = 1/x, puis on intègre"
         },
         {
           "id": "b",
-          "text": "ln(k+1) − (1/2)(1/k²) ≤ Aₖ ≤ ln(k+1)"
+          "text": "Aₖ est l'intégrale de 1 − f(x) de k à k + 1 : on prend u = 1/k, puis on intègre"
         },
         {
           "id": "c",
-          "text": "ln((k+1)/k) − (1/2)(1/k − 1/(k+1)) ≤ Aₖ ≤ ln((k+1)/k)"
+          "text": "Aₖ est l'intégrale de 1 − f(x) de k à k + 1 : on prend u = 1/x, puis on intègre"
         },
         {
           "id": "d",
-          "text": "1/k − 1/(2k²) ≤ Aₖ ≤ 1/k"
+          "text": "Aₖ est l'intégrale de 1 − f(x) de k à k + 1 : on prend u = x, puis on intègre"
         }
       ],
       "correctOption": "c",
-      "explanation": "f < 1, donc Aₖ = ∫ de k à k+1 de (1 − e^(−1/x)) dx. Avec u = 1/x : 1/x − 1/(2x²) ≤ 1 − e^(−1/x) ≤ 1/x. On intègre : ∫ dx/x = ln((k+1)/k) et ∫ dx/(2x²) = (1/2)(1/k − 1/(k+1)).\nL'erreur classique : remplacer x par k sans intégrer, ou renverser le terme correctif.",
+      "explanation": "f < 1, donc Aₖ = ∫ de k à k+1 de (1 − e^(−1/x)) dx. Avec u = 1/x : 1/x − 1/(2x²) ≤ 1 − e^(−1/x) ≤ 1/x. On intègre : ∫ dx/x = ln((k+1)/k) et ∫ dx/(2x²) = (1/2)(1/k − 1/(k+1)).\nL'erreur classique : remplacer x par k avant d'intégrer, ce qui fait disparaître le logarithme, ou intégrer f au lieu de 1 − f.",
       "difficulty": 3
     },
     {
@@ -223,7 +223,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 1, soit Sₙ = A₁ + A₂ + … + Aₙ, où Aₖ est l'aire entre la courbe de f(x) = e^(−1/x), la droite y = 1 et les droites x = k et x = k + 1. On sait que ln(n+1) − 1/2 ≤ Sₙ ≤ ln(n+1) pour tout n ≥ 1. Que valent les limites de Sₙ et de Sₙ/ln n ?",
+      "prompt": "Pour n ≥ 1, soit Sₙ = A₁ + A₂ + … + Aₙ, où Aₖ est l'aire entre la courbe de f(x) = e^(−1/x), la droite y = 1 et les droites x = k et x = k + 1. On sait que ln((k+1)/k) − (1/2)(1/k − 1/(k+1)) ≤ Aₖ ≤ ln((k+1)/k) pour tout k ≥ 1. Que valent les limites de Sₙ et de Sₙ/ln n ?",
       "options": [
         {
           "id": "a",
@@ -243,7 +243,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La minoration donne Sₙ → +∞. Ensuite ln(n+1)/ln n = 1 + ln(1 + 1/n)/ln n → 1 et (1/2)/ln n → 0 : par les gendarmes, Sₙ/ln n → 1.\nL'erreur classique : déduire de Aₖ → 0 que la somme reste bornée.",
+      "explanation": "En sommant de k = 1 à n, les termes se simplifient et ln(n+1) − 1/2 ≤ Sₙ ≤ ln(n+1). La minoration donne Sₙ → +∞. Ensuite ln(n+1)/ln n = 1 + ln(1 + 1/n)/ln n → 1 et (1/2)/ln n → 0 : par les gendarmes, Sₙ/ln n → 1.\nL'erreur classique : déduire de Aₖ → 0 que la somme reste bornée.",
       "difficulty": 3
     }
   ]

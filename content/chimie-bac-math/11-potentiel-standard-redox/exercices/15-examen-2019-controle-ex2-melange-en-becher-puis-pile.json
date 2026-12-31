@@ -19,11 +19,11 @@
         },
         {
           "id": "c",
-          "text": "Sens direct : C₂ dépasse C₁"
+          "text": "Sens direct : [Co²⁺]₀ dépasse [Ni²⁺]₀"
         },
         {
           "id": "d",
-          "text": "Sens inverse : C₂ dépasse C₁"
+          "text": "Sens inverse : [Co²⁺]₀ dépasse [Ni²⁺]₀"
         }
       ],
       "correctOption": "a",
@@ -31,13 +31,28 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "On étudie l'équilibre Ni²⁺ + Co ⇄ Ni + Co²⁺ à une température θ. On mélange 100 mL d'une solution de Ni²⁺ à 5·10⁻² mol·L⁻¹ et 100 mL d'une solution de Co²⁺ à 6·10⁻² mol·L⁻¹, avec de la poudre de cobalt en excès et de la grenaille de nickel. À l'équilibre, il reste 10⁻³ mol d'ions Ni²⁺. Calculer la constante d'équilibre K de l'équation Ni²⁺ + Co ⇄ Ni + Co²⁺.",
-      "answerKey": {
-        "value": 10,
-        "tolerance": 0.1
-      },
-      "explanation": "Il a disparu 4·10⁻³ mol d'ions Ni²⁺ : il s'en est formé autant de Co²⁺, soit 6·10⁻³ + 4·10⁻³ = 10⁻² mol. Les deux ions occupant le même volume, K = [Co²⁺]/[Ni²⁺] = 10⁻²/10⁻³ = 10.",
+      "prompt": "On étudie l'équilibre Ni²⁺ + Co ⇄ Ni + Co²⁺ à une température θ. On mélange V₁ = 100 mL d'une solution de Ni²⁺ à C₁ = 5·10⁻² mol·L⁻¹ et V₂ = 100 mL d'une solution de Co²⁺ à C₂ = 6·10⁻² mol·L⁻¹, avec de la poudre de cobalt en excès et de la grenaille de nickel. À l'équilibre, il reste n_f = 10⁻³ mol d'ions Ni²⁺. Quelle expression de la constante d'équilibre K établit que K = 10 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "K = (C₂V₂ − n_f)/n_f"
+        },
+        {
+          "id": "b",
+          "text": "K = (C₁V₁ + C₂V₂ − n_f)/n_f"
+        },
+        {
+          "id": "c",
+          "text": "K = (C₁V₁ + C₂V₂ + n_f)/n_f"
+        },
+        {
+          "id": "d",
+          "text": "K = n_f/(C₁V₁ + C₂V₂ − n_f)",
+          "misconceptionTag": "phys.eq.pi-inverse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il a disparu C₁V₁ − n_f mol d'ions Ni²⁺ et il s'est formé autant d'ions Co²⁺ : n(Co²⁺) = C₂V₂ + C₁V₁ − n_f. Les deux ions occupent le même volume, donc K = [Co²⁺]/[Ni²⁺] = (C₁V₁ + C₂V₂ − n_f)/n_f = (5 + 6 − 1)·10⁻³/10⁻³ = 10. Les autres expressions donnent 5, 12 et 0,1.",
       "difficulty": 2
     },
     {
@@ -52,7 +67,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On étudie l'équilibre Ni²⁺ + Co ⇄ Ni + Co²⁺ à une température θ. Avec le même équilibre, de constante K = 10, on réalise à θ la pile Co | Co²⁺ (6·10⁻² mol·L⁻¹) || Ni²⁺ (5·10⁻² mol·L⁻¹) | Ni, chaque solution ayant 100 mL ; on admet que la loi E = E° − 0,03 log Π reste valable. Avec E° = 0,03 V, quelle est la f.é.m. initiale et la réaction spontanée ?",
+      "prompt": "On étudie l'équilibre Ni²⁺ + Co ⇄ Ni + Co²⁺ à une température θ. Avec le même équilibre, de constante K = 10, on réalise à θ la pile Co | Co²⁺ (6·10⁻² mol·L⁻¹) || Ni²⁺ (5·10⁻² mol·L⁻¹) | Ni, chaque solution ayant 100 mL ; on admet que la loi E = E° − 0,03 log Π reste valable. Quelles sont la f.é.m. initiale et la réaction spontanée ?",
       "options": [
         {
           "id": "a",
@@ -73,7 +88,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Π = [Co²⁺]/[Ni²⁺] = 6/5 = 1,2 et E = 0,03 − 0,03 log 1,2 ≈ 0,028 V. E > 0 : la réaction directe a lieu, le cobalt s'oxyde et les ions Ni²⁺ sont réduits sur le nickel.",
+      "explanation": "E° = 0,03 log K = 0,03 V. Π = [Co²⁺]/[Ni²⁺] = 6/5 = 1,2 et E = 0,03 − 0,03 log 1,2 ≈ 0,028 V. E > 0 : la réaction directe a lieu, le cobalt s'oxyde et les ions Ni²⁺ sont réduits sur le nickel.",
       "difficulty": 2
     },
     {

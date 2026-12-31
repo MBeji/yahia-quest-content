@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. Soit f l'unique déplacement qui envoie O sur I et D sur B. Quelle justification établit que f est une rotation d'angle π/6 ?",
+      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. Soit f l'unique déplacement qui envoie O sur I et D sur B. Quel argument établit que f est une rotation d'angle π/6 ?",
       "options": [
         {
           "id": "a",
-          "text": "IB et OB ont même direction, donc (OD, IB) ≡ −π/6 : f est une rotation d'angle −π/6"
+          "text": "OD⃗ et OA⃗ ont même sens, DB⃗ et OB⃗ aussi : (OD⃗, DB⃗) ≡ (OA⃗, OB⃗) ≡ π/6"
         },
         {
           "id": "b",
-          "text": "IB et OB ont même direction, donc (OD, IB) ≡ (OA, OB) ≡ π/6 ≠ 0 : f est une rotation d'angle π/6"
+          "text": "OD⃗ et OA⃗ ont même sens, IB⃗ et OB⃗ aussi : (OD⃗, IB⃗) ≡ (OA⃗, OB⃗) ≡ π/6"
         },
         {
           "id": "c",
-          "text": "(OD, IB) ≡ π/3, car I est le milieu de [OB] : f est une rotation d'angle π/3"
+          "text": "OI⃗ et OA⃗ ont même sens, DB⃗ et OB⃗ aussi : (OI⃗, DB⃗) ≡ (OA⃗, OB⃗) ≡ π/6"
         },
         {
           "id": "d",
-          "text": "OD = IB, donc (OD, IB) ≡ 0 : f est une translation"
+          "text": "DO⃗ et OA⃗ ont même sens, IB⃗ et OB⃗ aussi : (DO⃗, IB⃗) ≡ (OA⃗, OB⃗) ≡ π/6"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'angle d'un déplacement qui envoie O sur I et D sur B est (OD, IB). I est le milieu de [OB] : le vecteur IB a la direction et le sens de OB, et OD a la direction et le sens de OA. Donc (OD, IB) ≡ (OA, OB) ≡ π/6. Cet angle est non nul : f n'est pas une translation, c'est une rotation d'angle π/6 ✓. Piège classique : oublier que IB est colinéaire à OB, se tromper de signe d'angle, ou croire que l'égalité des longueurs OD = IB implique une translation.",
+      "explanation": "L'angle d'un déplacement qui envoie O sur I et D sur B est (OD, IB). I est le milieu de [OB] : le vecteur IB a la direction et le sens de OB, et OD a la direction et le sens de OA. Donc (OD, IB) ≡ (OA, OB) ≡ π/6. Cet angle est non nul : f n'est pas une translation, c'est une rotation d'angle π/6 ✓. Piège classique : former l'angle avec un vecteur qui joint un point à l'image d'un autre (DB⃗, OI⃗) au lieu d'un vecteur et de son image, ou renverser OD⃗ en DO⃗, qui est de sens contraire à OA⃗.",
       "difficulty": 2
     },
     {
@@ -79,51 +79,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. Soit g l'antidéplacement qui envoie O sur I et D sur B ; c'est une symétrie glissante. Où se trouve son axe ?",
+      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. Soit g l'antidéplacement qui envoie O sur I et D sur B ; c'est une symétrie glissante. J et K sont les milieux de [OI] et de [DB]. Quel argument établit que l'axe de g est la droite (JK) ?",
       "options": [
         {
           "id": "a",
-          "text": "La médiatrice de [OI]"
+          "text": "g(O) = I et g(D) = B, et l'axe est perpendiculaire à tout segment joignant un point à son image"
         },
         {
           "id": "b",
-          "text": "La médiatrice de [DB]"
+          "text": "J et K sont invariants par g, et l'axe d'une symétrie glissante est l'ensemble de ses points invariants"
         },
         {
           "id": "c",
-          "text": "La droite (OB)"
+          "text": "g échange les segments [OI] et [DB], donc elle échange aussi leurs milieux J et K, qui sont sur l'axe"
         },
         {
           "id": "d",
-          "text": "La droite (JK), où J et K sont les milieux de [OI] et [DB]"
+          "text": "g(O) = I et g(D) = B, et l'axe passe par le milieu de tout segment joignant un point à son image"
         }
       ],
       "correctOption": "d",
-      "explanation": "Pour une symétrie glissante, le milieu de [M g(M)] appartient à l'axe quel que soit M. Avec M = O et M = D, le milieu J de [OI] et le milieu K de [DB] sont sur l'axe : c'est la droite (JK) ✓. Ce n'est pas une médiatrice : si l'axe était la médiatrice de [OI] (g(O) = I) et aussi celle de [DB] (g(D) = B), ces deux droites devraient être confondues, or elles ne sont pas parallèles ; g serait alors une symétrie orthogonale, ce qu'elle n'est pas. Piège classique : prendre la médiatrice d'un seul des deux segments, ou la droite (OB), qui porte O, I et B mais n'est pas l'axe.",
+      "explanation": "Pour une symétrie glissante, le milieu de [M g(M)] appartient à l'axe quel que soit M. Avec M = O et M = D, le milieu J de [OI] et le milieu K de [DB] sont sur l'axe : c'est la droite (JK) ✓. Piège classique : raisonner comme pour une symétrie orthogonale, dont l'axe est perpendiculaire à [M g(M)] (ici (JK) n'est perpendiculaire ni à (OI) ni à (DB)) et formé de points invariants (une symétrie glissante n'a aucun point invariant), ou croire que g échange [OI] et [DB] alors qu'elle envoie [OD] sur [IB].",
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. g est l'antidéplacement qui envoie O sur I et D sur B (symétrie glissante d'axe (JK)), J et K étant les milieux de [OI] et [BD]. Les droites (JK) et (OA) se coupent en E. Comment montre-t-on que g(E) = J ?",
+      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. g est l'antidéplacement qui envoie O sur I et D sur B (symétrie glissante d'axe (JK)), J et K étant les milieux de [OI] et [BD]. Les droites (JK) et (OA) se coupent en E. Quelles propriétés établissent que g(E) = J ?",
       "options": [
         {
           "id": "a",
-          "text": "E ∈ (OD) donc g(E) ∈ (IB) = (OB) ; E ∈ (JK), axe, donc g(E) ∈ (JK) : g(E) est le point commun de (OB) et (JK), soit J"
+          "text": "E ∈ (OD), donc g(E) ∈ (IB) ; E ∈ (JK), donc g(E) ∈ (JK)"
         },
         {
           "id": "b",
-          "text": "E est sur l'axe (JK), donc g(E) = E"
+          "text": "E ∈ (OD), donc g(E) ∈ (DB) ; E ∈ (JK), donc g(E) = E"
         },
         {
           "id": "c",
-          "text": "E ∈ (OD), donc g(E) ∈ (IB) ; g(E) = I, car I est l'image de O"
+          "text": "E ∈ (OD), donc g(E) ∈ (IB) ; E ∈ (JK), donc g(E) = E"
         },
         {
           "id": "d",
-          "text": "E ∈ (OD), donc g(E) ∈ (IB) = (OB) ; g(E) est le point commun de (OB) et de (DB), c'est-à-dire K, puisque K ∈ (DB) est le milieu de [DB]"
+          "text": "E ∈ (OD), donc g(E) ∈ (DB) ; E ∈ (JK), donc g(E) ∈ (JK)"
         }
       ],
       "correctOption": "a",
-      "explanation": "E est sur (OA) = (OD), dont l'image par g est la droite (IB), c'est-à-dire (OB). E est aussi sur l'axe (JK), donc g(E) est sur (JK) (une symétrie glissante transforme son axe en lui-même). Les droites (OB) et (JK) se coupent en J (J est le milieu de [OI] ⊂ (OB)) ; elles sont distinctes, donc g(E) = J ✓. Piège classique : croire que tout point de l'axe est fixe (seule la symétrie orthogonale fixe son axe ; la symétrie glissante le translate), confondre g(E) avec g(O) = I, ou intersecter avec la droite (DB).",
+      "explanation": "E est sur (OA) = (OD), dont l'image par g est la droite (IB), c'est-à-dire (OB). E est aussi sur l'axe (JK), donc g(E) est sur (JK) (une symétrie glissante transforme son axe en lui-même). Les droites (OB) et (JK) se coupent en J (J est le milieu de [OI] ⊂ (OB)) ; elles sont distinctes, donc g(E) = J ✓. Piège classique : croire que tout point de l'axe est fixe (seule la symétrie orthogonale fixe son axe ; la symétrie glissante le translate), ou se tromper d'image pour la droite (OD) : g(O) = I et g(D) = B, donc c'est (IB) et non (DB) (on trouverait K au lieu de J).",
       "difficulty": 3
     },
     {
@@ -151,55 +151,55 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. f est la rotation d'angle π/6 qui envoie O sur I et D sur B ; g est l'antidéplacement qui envoie O sur I et D sur B. Quelle justification donne f⁻¹∘g = S_(OA), puis f(E) = J pour E ∈ (OA) avec g(E) = J ?",
+      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. f est la rotation d'angle π/6 qui envoie O sur I et D sur B ; g est l'antidéplacement qui envoie O sur I et D sur B. Quelle propriété de f⁻¹∘g établit que f⁻¹∘g = S_(OA), d'où f(E) = g(E) = J pour le point E de (OA) tel que g(E) = J ?",
       "options": [
         {
           "id": "a",
-          "text": "f⁻¹∘g est un déplacement qui fixe O et D : c'est l'identité, donc f = g et f(E) = g(E) = J, directement par unicité"
+          "text": "f⁻¹∘g est un déplacement qui laisse fixes O et D"
         },
         {
           "id": "b",
-          "text": "f⁻¹∘g est un antidéplacement qui fixe O et D, donc c'est S_(JK), l'axe de g ; alors f(E) = g(E) = J"
+          "text": "f⁻¹∘g est un antidéplacement qui laisse fixes J et K"
         },
         {
           "id": "c",
-          "text": "f⁻¹∘g est un antidéplacement qui fixe O et D : c'est S_(OA) ; E ∈ (OA) donc f(E) = f(S_(OA)(E)) = g(E) = J"
+          "text": "f⁻¹∘g est un antidéplacement qui laisse fixes O et D"
         },
         {
           "id": "d",
-          "text": "f⁻¹∘g = S_(OA) ; mais f(E) = I, car I est l'image de O"
+          "text": "f⁻¹∘g est un déplacement qui laisse fixes J et K"
         }
       ],
       "correctOption": "c",
-      "explanation": "f⁻¹∘g envoie O sur f⁻¹(I) = O et D sur f⁻¹(B) = D : il fixe O et D. C'est un antidéplacement (déplacement⁻¹ ∘ antidéplacement), donc la symétrie orthogonale d'axe (OD) = (OA). Donc g = f∘S_(OA). Pour E ∈ (OA), S_(OA)(E) = E et g(E) = f(E) : f(E) = J ✓. Piège classique : conclure f = g alors qu'un déplacement et un antidéplacement ne sont jamais égaux, prendre (JK) pour l'axe (les points fixes O et D sont sur (OA)), ou confondre f(E) avec f(O) = I.",
+      "explanation": "f⁻¹∘g envoie O sur f⁻¹(I) = O et D sur f⁻¹(B) = D : il fixe O et D. C'est un antidéplacement (déplacement⁻¹ ∘ antidéplacement), donc la symétrie orthogonale d'axe (OD) = (OA). Donc g = f∘S_(OA). Pour E ∈ (OA), S_(OA)(E) = E et g(E) = f(E) : f(E) = J ✓. Piège classique : croire que f⁻¹∘g est un déplacement (ce serait l'identité, et f = g), ou prendre pour points fixes J et K, qui sont sur l'axe de g mais pas sur celui de f⁻¹∘g.",
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. f est la rotation de centre Ω qui envoie O sur I et E sur J (f(E) = J), avec J et K milieux de [OI] et [BD], E = (JK) ∩ (OA), et OI = 1. Comment établit-on que (OΩ) ⟂ (JK) ?",
+      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. f est la rotation de centre Ω qui envoie O sur I et E sur J (f(E) = J), avec J et K milieux de [OI] et [BD] et E = (JK) ∩ (OA). Quel argument établit que (OΩ) ⟂ (JK) ?",
       "options": [
         {
           "id": "a",
-          "text": "OE = IJ = 1 ; donc (OΩ) est la médiatrice de [EJ], perpendiculaire à (JK)"
+          "text": "O et Ω sont équidistants de J et de K : (OΩ) est la médiatrice de [JK]"
         },
         {
           "id": "b",
-          "text": "OE = OJ ; donc (OΩ) est parallèle à (EJ)"
+          "text": "Ω est le milieu de [EJ] et OE = OJ : (OΩ) est la médiatrice de [EJ]"
         },
         {
           "id": "c",
-          "text": "OE = OJ, mais Ω n'est pas équidistant de E et de J : on ne peut rien conclure"
+          "text": "O et Ω sont équidistants de E et de K : (OΩ) est la médiatrice de [EK]"
         },
         {
           "id": "d",
-          "text": "OE = IJ = 1/2 = OJ ; Ω équidistant de E et J (f(E) = J), comme O : (OΩ) est la médiatrice de [EJ], donc ⟂ (JK)"
+          "text": "O et Ω sont équidistants de E et de J : (OΩ) est la médiatrice de [EJ]"
         }
       ],
       "correctOption": "d",
-      "explanation": "f est une isométrie avec f(O) = I et f(E) = J : OE = IJ. Comme J est le milieu de [OI] avec OI = 1, IJ = 1/2 = OJ : OE = OJ. O est donc équidistant de E et de J, et Ω aussi (ΩE = ΩJ car J = f(E)) : la droite (OΩ) est la médiatrice de [EJ]. Comme E, J ∈ (JK), (OΩ) ⟂ (JK) ✓. Piège classique : oublier que J est le milieu de [OI] (IJ = 1/2 et non 1), confondre médiatrice (perpendiculaire) et parallèle, ou négliger que le centre d'une rotation est équidistant d'un point et de son image.",
+      "explanation": "f est une isométrie avec f(O) = I et f(E) = J : OE = IJ. Comme J est le milieu de [OI], IJ = OJ : OE = OJ (= 1/2). O est donc équidistant de E et de J, et Ω aussi (ΩE = ΩJ car J = f(E)) : la droite (OΩ) est la médiatrice de [EJ]. Comme E, J ∈ (JK), (OΩ) ⟂ (JK) ✓. Piège classique : faire intervenir K, qui n'est l'image par f ni de E ni de J (OK et ΩK sont différents de OJ et ΩJ), ou placer Ω au milieu de [EJ] : le centre d'une rotation est équidistant d'un point et de son image, mais n'est leur milieu que si l'angle est π.",
       "difficulty": 3
     },
     {
-      "prompt": "Dans le repère orthonormé direct (O, OD, OC), on note z_I, z_J, z_K les affixes de I, J, K, avec z_I = e^(iπ/6), J milieu de [OI], K milieu de [BD], B d'affixe 2e^(iπ/6) et D d'affixe 1. Que vaut z_K − z_J, et quelle mesure de (OD, JK) en déduit-on ?",
+      "prompt": "OABC est un rectangle direct de centre I tel que OC = 1 et (OA⃗, OB⃗) ≡ π/6 [2π] ; D est le point de [OA] tel que OD = OC ; J et K sont les milieux de [OI] et de [BD]. Dans le repère orthonormé direct (O, OD⃗, OC⃗), I a pour affixe e^(iπ/6). Que vaut z_K − z_J, et quelle mesure de (OD⃗, JK⃗) en déduit-on ?",
       "options": [
         {
           "id": "a",
@@ -219,31 +219,31 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "z_J = e^(iπ/6)/2 et z_K = (2e^(iπ/6) + 1)/2 = e^(iπ/6) + 1/2. Donc z_K − z_J = e^(iπ/6)/2 + 1/2 = (1/2)(1 + e^(iπ/6)). Avec 1 + e^(iθ) = 2cos(θ/2)e^(iθ/2) et θ = π/6, on obtient cos(π/12) e^(iπ/12). Comme cos(π/12) > 0, l'argument de z_K − z_J est π/12 : (OD, JK) ≡ π/12 ✓. Piège classique : factoriser avec un sinus, garder l'argument π/6 au lieu de la moitié π/12, ou utiliser 1 − e^(iθ) au lieu de 1 + e^(iθ).",
+      "explanation": "I est le milieu de [OB], donc z_B = 2e^(iπ/6), et z_D = 1. z_J = e^(iπ/6)/2 et z_K = (2e^(iπ/6) + 1)/2 = e^(iπ/6) + 1/2. Donc z_K − z_J = e^(iπ/6)/2 + 1/2 = (1/2)(1 + e^(iπ/6)). Avec 1 + e^(iθ) = 2cos(θ/2)e^(iθ/2) et θ = π/6, on obtient cos(π/12) e^(iπ/12). Comme cos(π/12) > 0, l'argument de z_K − z_J est π/12 : (OD, JK) ≡ π/12 ✓. Piège classique : factoriser avec un sinus, garder l'argument π/6 au lieu de la moitié π/12, ou utiliser 1 − e^(iθ) au lieu de 1 + e^(iθ).",
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. J et K sont les milieux de [OI] et [DB], et E est le point d'intersection de (JK) et (OA), avec (OD, JK) ≡ π/12. Soit M ∈ (JK) et N = S_(OA)(M). Quelle rotation r de centre E envoie M sur N ?",
+      "prompt": "Le plan est orienté dans le sens direct. OABC est un rectangle de centre I tel que OC = 1 et (OA, OB) ≡ π/6 [2π] ; D est le point du segment [OA] tel que OD = OC. J et K sont les milieux de [OI] et [DB], et E est le point d'intersection de (JK) et (OA). Soit M un point de (JK) distinct de E et N = S_(OA)(M). Quel est l'angle de la rotation de centre E qui envoie M sur N ?",
       "options": [
         {
           "id": "a",
-          "text": "r de centre E et d'angle π/6 : (EM, EN) ≡ 2 × π/12"
+          "text": "π/6"
         },
         {
           "id": "b",
-          "text": "r de centre E et d'angle −π/6 : EM = EN et (EM, EN) ≡ 2 × (−π/12) = −π/6"
+          "text": "−π/6"
         },
         {
           "id": "c",
-          "text": "r de centre E et d'angle −π/12 : (EM, EN) ≡ −π/12"
+          "text": "−π/12"
         },
         {
           "id": "d",
-          "text": "r de centre E et d'angle −5π/6 : (EM, EN) ≡ −π + π/6"
+          "text": "−5π/6"
         }
       ],
       "correctOption": "b",
-      "explanation": "E est sur l'axe (OA) de S, donc EM = EN (la symétrie conserve les distances et fixe E). La droite (EM) = (JK) fait l'angle π/12 avec (OA) : l'image de la direction d'angle π/12 par la symétrie est la direction d'angle −π/12. L'angle (EM, EN) est donc −π/12 − π/12 = −π/6 (double de l'écart à l'axe, pris dans le sens indirect). Ainsi r(M) = N pour la rotation de centre E et d'angle −π/6 ✓. Piège classique : oublier le doublement de l'écart à l'axe (on trouve −π/12), se tromper de signe (on trouve π/6), ou compléter par π (on trouve −5π/6).",
+      "explanation": "E est sur l'axe (OA) de S, donc EM = EN (la symétrie conserve les distances et fixe E). Dans le repère (O, OD⃗, OC⃗), z_K − z_J = (1/2)(1 + e^(iπ/6)) = cos(π/12) e^(iπ/12) : la droite (EM) = (JK) fait l'angle π/12 avec (OA), et l'image de la direction d'angle π/12 par la symétrie est la direction d'angle −π/12. L'angle (EM, EN) est donc −π/12 − π/12 = −π/6 (double de l'écart à l'axe, pris dans le sens indirect). Ainsi r(M) = N pour la rotation de centre E et d'angle −π/6 ✓. Piège classique : oublier le doublement de l'écart à l'axe (on trouve −π/12), se tromper de signe (on trouve π/6), ou compléter par π (on trouve −5π/6).",
       "difficulty": 3
     }
   ]

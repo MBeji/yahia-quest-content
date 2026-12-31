@@ -7,27 +7,27 @@
   "displayOrder": 13,
   "questions": [
     {
-      "prompt": "Le plan est rapporté à un repère orthonormé direct (O, u, v). A, B et C sont les points d'affixes i, 1 + i et −1 + i. À tout point M d'affixe z ≠ i, on associe le point M′ d'affixe z′ = (iz + 2)/(z − i). Que vaut le produit (z − i)(z′ − i) ?",
+      "prompt": "Le plan est rapporté à un repère orthonormé direct (O, u, v). A, B et C sont les points d'affixes i, 1 + i et −1 + i. À tout point M d'affixe z ≠ i, on associe le point M′ d'affixe z′ = (iz + 2)/(z − i). Quelle expression de (z − i)(z′ − i), une fois développée, établit que ce produit vaut 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "3"
+          "text": "(iz + 2) − i(z + i)"
         },
         {
           "id": "b",
-          "text": "1"
+          "text": "(iz + 2) − i(z − i)"
         },
         {
           "id": "c",
-          "text": "2 − i"
+          "text": "(iz + 2) − (z − i)"
         },
         {
           "id": "d",
-          "text": "2"
+          "text": "(iz + 2) − i"
         }
       ],
       "correctOption": "b",
-      "explanation": "On calcule (z − i)(z′ − i) = (z − i) × [(iz + 2)/(z − i) − i] = (iz + 2) − i(z − i) = iz + 2 − iz + i² = 2 + i² = 2 − 1 = 1 ✓. Les termes en z se compensent, et le résultat est une constante. Piège classique : oublier que i² = −1 (on trouve 3), ne pas distribuer le facteur i sur −i (on trouve 2 − i), ou oublier le terme i² (on trouve 2).",
+      "explanation": "On calcule (z − i)(z′ − i) = (z − i) × [(iz + 2)/(z − i) − i] = (iz + 2) − i(z − i) = iz + 2 − iz + i² = 2 − 1 = 1 ✓. Les termes en z se compensent, et le résultat est une constante. Piège classique : se tromper de signe dans la parenthèse (iz + 2 − i(z + i) vaut 3), réduire au même dénominateur en oubliant le facteur i, ou retrancher i sans le multiplier par z − i (le résultat dépend alors de z).",
       "difficulty": 2
     },
     {
@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le plan est rapporté à un repère orthonormé direct (O, u, v). A, B et C sont les points d'affixes i, 1 + i et −1 + i. À tout point M d'affixe z ≠ i, on associe le point M′ d'affixe z′ = (iz + 2)/(z − i). Quelle condition équivaut à « A, M et M′ sont alignés » ?",
+      "prompt": "Le plan est rapporté à un repère orthonormé direct (O, u, v). A, B et C sont les points d'affixes i, 1 + i et −1 + i. À tout point M d'affixe z ≠ i, on associe le point M′ d'affixe z′ = (iz + 2)/(z − i). Quel argument établit que A, M et M′ sont alignés si et seulement si (z − i)² est réel ?",
       "options": [
         {
           "id": "a",
-          "text": "(z′ − i)/(z − i) = 1/(z − i)² est réel, c'est-à-dire z − i est réel"
+          "text": "(z′ − i)/(z − i) = −1/(z − i)², et ce quotient doit être réel"
         },
         {
           "id": "b",
-          "text": "(z′ − i)/(z − i) = 1/(z − i)² est réel, c'est-à-dire (z − i)² est réel"
+          "text": "(z′ − i)/(z − i) = 1/(z − i)², et ce quotient doit être réel"
         },
         {
           "id": "c",
-          "text": "(z′ − i)(z − i) = 1 est réel, donc A, M et M′ sont alignés pour tout M"
+          "text": "z′/z = 1/(z − i)², et ce quotient doit être réel"
         },
         {
           "id": "d",
-          "text": "z′/z est réel, c'est-à-dire O, M et M′ sont alignés"
+          "text": "z′/z = −1/(z − i)², et ce quotient doit être réel"
         }
       ],
       "correctOption": "b",
-      "explanation": "A, M et M′ sont alignés si et seulement si les vecteurs AM et AM′ sont colinéaires, c'est-à-dire si le quotient (z′ − i)/(z − i) est réel. Or z′ − i = 1/(z − i), donc ce quotient vaut 1/(z − i)². Il est réel si et seulement si (z − i)² est réel ✓. Piège classique : oublier le carré (on exigerait seulement z − i réel), confondre le produit (qui vaut 1) avec le quotient pertinent, ou raisonner avec O au lieu de A.",
+      "explanation": "A, M et M′ sont alignés si et seulement si les vecteurs AM⃗ et AM′⃗ sont colinéaires, c'est-à-dire si le quotient (z′ − i)/(z − i) est réel. Or z′ − i = 1/(z − i), donc ce quotient vaut 1/(z − i)². Il est réel si et seulement si son inverse (z − i)² est réel ✓. Piège classique : se tromper de signe (z′ − i est l'inverse de z − i, pas l'opposé de cet inverse), ou raisonner avec z′/z, qui traduit l'alignement de O, M et M′ et n'est pas égal à 1/(z − i)².",
       "difficulty": 3
     },
     {
@@ -175,7 +175,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est rapporté à un repère orthonormé direct (O, u, v). A, B et C sont les points d'affixes i, 1 + i et −1 + i. À tout point M d'affixe z ≠ i, on associe le point M′ d'affixe z′ = (iz + 2)/(z − i). Quand M décrit la demi-droite [AK) privée de A, avec K d'affixe i + e^(iπ/4), quel ensemble décrit M′ ?",
+      "prompt": "Le plan est rapporté à un repère orthonormé direct (O, u, v). A, B et C sont les points d'affixes i, 1 + i et −1 + i. À tout point M d'affixe z ≠ i, on associe le point M′ d'affixe z′ = (iz + 2)/(z − i). Quand M décrit la demi-droite [AK) privée de A, avec K d'affixe i + e^(iπ/4) et K′ le point associé à K, quel ensemble décrit M′ ?",
       "options": [
         {
           "id": "a",
@@ -199,27 +199,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est rapporté à un repère orthonormé direct (O, u, v). A, B et C sont les points d'affixes i, 1 + i et −1 + i. À tout point M d'affixe z ≠ i, on associe le point M′ d'affixe z′ = (iz + 2)/(z − i). ζ est le cercle de centre A et de rayon 1 ; Q est un point de la demi-droite [AK) tel que AQ = r > 1 ; H est le point de ζ tel que le triangle AHQ soit rectangle en H ; E est le projeté orthogonal de H sur (AK) (voir la figure). Comment établit-on AQ · AE = 1 et comment en déduit-on le point Q′ ? <svg viewBox=\"0 0 280 230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"13\"><circle cx=\"90\" cy=\"180\" r=\"60\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"180\" x2=\"204.6\" y2=\"65.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"180\" x2=\"71.5\" y2=\"122.9\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"71.5\" y1=\"122.9\" x2=\"183.3\" y2=\"86.7\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"71.5\" y1=\"122.9\" x2=\"109.3\" y2=\"160.7\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><g fill=\"#0f172a\"><circle cx=\"90\" cy=\"180\" r=\"3\"/><circle cx=\"183.3\" cy=\"86.7\" r=\"3\"/><circle cx=\"71.5\" cy=\"122.9\" r=\"3\"/><circle cx=\"109.3\" cy=\"160.7\" r=\"3\"/><circle cx=\"132.4\" cy=\"137.6\" r=\"3\"/></g><g font-weight=\"700\" fill=\"#0f172a\"><text x=\"74\" y=\"196\">A</text><text x=\"191.3\" y=\"84.7\">Q</text><text x=\"53.5\" y=\"118.9\">H</text><text x=\"115.3\" y=\"176.7\">E</text><text x=\"28\" y=\"186\">ζ</text><text x=\"138.4\" y=\"153.6\">K</text></g></svg>",
+      "prompt": "Le plan est rapporté à un repère orthonormé direct (O, u, v). A, B et C sont les points d'affixes i, 1 + i et −1 + i. À tout point M d'affixe z ≠ i, on associe le point M′ d'affixe z′ = (iz + 2)/(z − i). ζ est le cercle de centre A et de rayon 1 ; Q est un point de la demi-droite [AK) tel que AQ = r > 1 ; H est le point de ζ tel que le triangle AHQ soit rectangle en H ; E est le projeté orthogonal de H sur (AK) (voir la figure). On note K′ et Q′ les points associés à K et à Q. Quelle relation établit AQ · AE = 1, et comment construit-on Q′ ? <svg viewBox=\"0 0 280 230\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"13\"><circle cx=\"90\" cy=\"180\" r=\"60\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"180\" x2=\"204.6\" y2=\"65.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"180\" x2=\"71.5\" y2=\"122.9\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"71.5\" y1=\"122.9\" x2=\"183.3\" y2=\"86.7\" stroke=\"#475569\" stroke-width=\"1.4\"/><line x1=\"71.5\" y1=\"122.9\" x2=\"109.3\" y2=\"160.7\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><g fill=\"#0f172a\"><circle cx=\"90\" cy=\"180\" r=\"3\"/><circle cx=\"183.3\" cy=\"86.7\" r=\"3\"/><circle cx=\"71.5\" cy=\"122.9\" r=\"3\"/><circle cx=\"109.3\" cy=\"160.7\" r=\"3\"/><circle cx=\"132.4\" cy=\"137.6\" r=\"3\"/></g><g font-weight=\"700\" fill=\"#0f172a\"><text x=\"74\" y=\"196\">A</text><text x=\"191.3\" y=\"84.7\">Q</text><text x=\"53.5\" y=\"118.9\">H</text><text x=\"115.3\" y=\"176.7\">E</text><text x=\"28\" y=\"186\">ζ</text><text x=\"138.4\" y=\"153.6\">K</text></g></svg>",
       "options": [
         {
           "id": "a",
-          "text": "AH² = AE × AQ, AH = 1 ; donc AQ · AE = 1 et Q′ est le point de [AK) tel que AQ′ = AE"
+          "text": "AH² = AE × AQ, et Q′ est le point de [AK) tel que AQ′ = AE"
         },
         {
           "id": "b",
-          "text": "AH² = AE × AQ (AHQ rectangle en H), AH = 1 : AQ · AE = 1 = AQ · AQ′, donc Q′ ∈ [AK′) avec AQ′ = AE"
+          "text": "AH² = AE × AQ, et Q′ est le point de [AK′) tel que AQ′ = AE"
         },
         {
           "id": "c",
-          "text": "AH = AE × AQ, et AH = 1 ; Q′ est le point de [AK′) tel que AQ′ = AQ, car AQ · AQ′ = 1"
+          "text": "AH² = AE² + AQ², et Q′ est le point de [AK′) tel que AQ′ = AQ"
         },
         {
           "id": "d",
-          "text": "AH² = AE² + AQ², et AH = 1 ; Q′ est le symétrique de Q par rapport à (AB), tel que AQ′ = AQ"
+          "text": "AH² = AE² + AQ², et Q′ est le point de [AK) tel que AQ′ = AQ"
         }
       ],
       "correctOption": "b",
-      "explanation": "H est sur ζ donc AH = 1. Dans le triangle AHQ rectangle en H, E est le pied de la hauteur issue de H sur l'hypoténuse [AQ] : AH² = AE × AQ, soit AQ · AE = 1. Comme AQ · AQ′ = 1, AQ′ = AE, et Q′ est sur la demi-droite [AK′) (même argument que K′) : on le construit en reportant AE sur [AK′) ✓. Piège classique : oublier le carré dans la relation métrique, appliquer Pythagore (AE² + AQ² n'est pas AH²), ou placer Q′ sur [AK) au lieu de [AK′).",
+      "explanation": "H est sur ζ donc AH = 1. Dans le triangle AHQ rectangle en H, E est le pied de la hauteur issue de H sur l'hypoténuse [AQ] : AH² = AE × AQ, soit AQ · AE = 1. Comme (z_Q − i)(z′_Q − i) = 1, on a aussi AQ · AQ′ = 1, donc AQ′ = AE, et Q′ est sur la demi-droite [AK′) (même argument que K′) : on le construit en reportant AE sur [AK′) ✓. Piège classique : appliquer Pythagore (AE² + AQ² n'est pas AH²), reporter AQ au lieu de AE (or AQ′ = 1/AQ < 1), ou placer Q′ sur [AK) au lieu de [AK′).",
       "difficulty": 3
     }
   ]
