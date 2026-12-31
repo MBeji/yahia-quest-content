@@ -1,0 +1,160 @@
+{
+  "title": "🏛️ Bac 2020 · session de contrôle · Dossier 3 ⭐⭐⭐ : coût, prix d'acceptabilité et choix du prix d'une nouvelle gamme",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 23,
+  "questions": [
+    {
+      "prompt": "COULEURS DE LA JOIE, qui fabrique ses peintures, lance la gamme « Enduit », vendue directement aux professionnels qui l'utilisent sur leurs chantiers. Quel canal de distribution emploie-t-elle pour cette gamme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un canal long, avec un grossiste puis un détaillant",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
+        },
+        {
+          "id": "b",
+          "text": "Un canal court, avec un détaillant entre elle et l'utilisateur",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
+        },
+        {
+          "id": "c",
+          "text": "Un canal ultra-court, sans aucun intermédiaire"
+        },
+        {
+          "id": "d",
+          "text": "Un canal ultra long, avec trois intermédiaires successifs",
+          "misconceptionTag": "gestion.distribution.intermediaires-mal-comptes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La gamme est vendue par le producteur directement à ses utilisateurs professionnels : aucun commerçant n'intervient.\nC'est un canal ultra-court (vente directe), de longueur zéro.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût prévisionnel d'un seau de 25 kg de peinture « Enduit » (production de 10 000 seaux par an) : matières premières 17,500 D ; frais de fabrication 9,000 D, dont 30 % fixes ; conditionnement 4,500 D ; frais de distribution 4,000 D, dont 1,000 D fixes. Quel est le coût variable prévisionnel d'un seau, en dinars ?",
+      "answerKey": {
+        "value": 31.3,
+        "tolerance": 0.001,
+        "unit": "D"
+      },
+      "explanation": "Fabrication variable : 9,000 × 70 % = 6,300 D ; distribution variable : 4,000 − 1,000 = 3,000 D.\nCoût variable = 17,500 + 6,300 + 4,500 + 3,000 = 31,300 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût prévisionnel d'un seau de 25 kg de peinture « Enduit » (production de 10 000 seaux par an) : matières premières 17,500 D ; frais de fabrication 9,000 D, dont 30 % fixes ; conditionnement 4,500 D ; frais de distribution 4,000 D, dont 1,000 D fixes. Quel est le coût fixe prévisionnel d'un seau, en dinars ?",
+      "answerKey": {
+        "value": 3.7,
+        "tolerance": 0.001,
+        "unit": "D"
+      },
+      "explanation": "Fabrication fixe : 9,000 × 30 % = 2,700 D ; distribution fixe : 1,000 D.\nCoût fixe unitaire = 3,700 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût prévisionnel d'un seau de 25 kg de peinture « Enduit » (production de 10 000 seaux par an) : matières premières 17,500 D ; frais de fabrication 9,000 D, dont 30 % fixes ; conditionnement 4,500 D ; frais de distribution 4,000 D, dont 1,000 D fixes. Quel est le coût de revient prévisionnel d'un seau, en dinars ?",
+      "answerKey": {
+        "value": 35,
+        "tolerance": 0.001,
+        "unit": "D"
+      },
+      "explanation": "Coût de revient = 17,500 + 9,000 + 4,500 + 4,000 = 35,000 D (part variable + part fixe).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût prévisionnel d'un seau de 25 kg de peinture « Enduit » (production de 10 000 seaux par an) : matières premières 17,500 D ; frais de fabrication 9,000 D, dont 30 % fixes ; conditionnement 4,500 D ; frais de distribution 4,000 D, dont 1,000 D fixes. La marge bénéficiaire minimale est de 20 % du coût de revient. Quel est le prix de vente prévisionnel HTVA d'un seau, en dinars ?",
+      "answerKey": {
+        "value": 42,
+        "tolerance": 0.001,
+        "unit": "D"
+      },
+      "explanation": "Coût de revient : 35,000 D ; marge : 35,000 × 20 % = 7,000 D.\nPrix = 35,000 × 1,20 = 42,000 D HTVA.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Enquête auprès de 500 professionnels, prix TTC (TVA 19 %) :\n| Prix TTC (D) | Cumul « trop cher » | Cumul « mauvaise qualité » |\n|---|---|---|\n| 41,650 | 0 | 500 |\n| 47,600 | 80 | 330 |\n| 51,170 | 205 | 190 |\n| 53,550 | 350 | 80 |\n| 57,120 | 500 | 0 |\nQuel prix d'acceptabilité HTVA se déduit de cette enquête, en dinars ?",
+      "answerKey": {
+        "value": 43,
+        "tolerance": 0.01,
+        "unit": "D"
+      },
+      "explanation": "Acheteurs potentiels = 500 − (trop cher + mauvaise qualité) : 0 ; 90 ; 105 ; 70 ; 0.\nLe maximum (105) est à 51,170 D TTC, soit 51,170 ÷ 1,19 = 43,000 D HTVA.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Coût prévisionnel d'un seau de 25 kg de peinture « Enduit » (production de 10 000 seaux par an) : matières premières 17,500 D ; frais de fabrication 9,000 D, dont 30 % fixes ; conditionnement 4,500 D ; frais de distribution 4,000 D, dont 1,000 D fixes. Enquête auprès de 500 professionnels, prix TTC (TVA 19 %) :\n| Prix TTC (D) | Cumul « trop cher » | Cumul « mauvaise qualité » |\n|---|---|---|\n| 41,650 | 0 | 500 |\n| 47,600 | 80 | 330 |\n| 51,170 | 205 | 190 |\n| 53,550 | 350 | 80 |\n| 57,120 | 500 | 0 |\nLa marge bénéficiaire minimale est de 20 % du coût de revient. Le prix d'acceptabilité HTVA la garantit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : rapportée au prix de vente, la marge reste sous les 20 % exigés"
+        },
+        {
+          "id": "b",
+          "text": "Oui : ce prix dépasse celui qui assure exactement 20 % du coût de revient"
+        },
+        {
+          "id": "c",
+          "text": "Non : le prix HTVA tiré de l'enquête reste inférieur à son coût de revient"
+        },
+        {
+          "id": "d",
+          "text": "Oui : ce prix dépasse le seul coût variable, ce qui assure les 20 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Prix d'acceptabilité : 43 D HTVA ; coût de revient : 35 D. Taux de marge = (43 − 35) ÷ 35 = 22,86 % ≥ 20 %.\nLe taux s'apprécie sur le coût de revient ; rapporté au prix, ce serait un taux de marque.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût prévisionnel d'un seau de 25 kg de peinture « Enduit » (production de 10 000 seaux par an) : matières premières 17,500 D ; frais de fabrication 9,000 D, dont 30 % fixes ; conditionnement 4,500 D ; frais de distribution 4,000 D, dont 1,000 D fixes. Les concurrents pratiquent 45 D HTVA. L'entreprise vendrait 9 000 seaux à ce prix, ou 10 000 seaux au prix d'acceptabilité issu de l'enquête. Quel est le résultat d'exploitation prévisionnel au prix des concurrents, en dinars ?",
+      "answerKey": {
+        "value": 86300,
+        "unit": "D"
+      },
+      "explanation": "Coût variable unitaire 31,300 D ; marge sur coût variable : 45 − 31,300 = 13,700 D.\n9 000 × 13,700 = 123 300 D ; coût fixe : 10 000 × 3,700 = 37 000 D.\nRésultat = 86 300 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût prévisionnel d'un seau de 25 kg de peinture « Enduit » (production de 10 000 seaux par an) : matières premières 17,500 D ; frais de fabrication 9,000 D, dont 30 % fixes ; conditionnement 4,500 D ; frais de distribution 4,000 D, dont 1,000 D fixes. Enquête auprès de 500 professionnels, prix TTC (TVA 19 %) :\n| Prix TTC (D) | Cumul « trop cher » | Cumul « mauvaise qualité » |\n|---|---|---|\n| 41,650 | 0 | 500 |\n| 47,600 | 80 | 330 |\n| 51,170 | 205 | 190 |\n| 53,550 | 350 | 80 |\n| 57,120 | 500 | 0 |\nLes concurrents pratiquent 45 D HTVA. L'entreprise vendrait 9 000 seaux à ce prix, ou 10 000 seaux au prix d'acceptabilité issu de l'enquête. Quel est le résultat d'exploitation prévisionnel au prix d'acceptabilité, en dinars ?",
+      "answerKey": {
+        "value": 80000,
+        "unit": "D"
+      },
+      "explanation": "Prix d'acceptabilité : 43 D HTVA ; marge sur coût variable : 43 − 31,300 = 11,700 D.\n10 000 × 11,700 = 117 000 D ; coût fixe : 37 000 D.\nRésultat = 80 000 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Coût prévisionnel d'un seau de 25 kg de peinture « Enduit » (production de 10 000 seaux par an) : matières premières 17,500 D ; frais de fabrication 9,000 D, dont 30 % fixes ; conditionnement 4,500 D ; frais de distribution 4,000 D, dont 1,000 D fixes. Enquête auprès de 500 professionnels, prix TTC (TVA 19 %) :\n| Prix TTC (D) | Cumul « trop cher » | Cumul « mauvaise qualité » |\n|---|---|---|\n| 41,650 | 0 | 500 |\n| 47,600 | 80 | 330 |\n| 51,170 | 205 | 190 |\n| 53,550 | 350 | 80 |\n| 57,120 | 500 | 0 |\nLes concurrents pratiquent 45 D HTVA. L'entreprise vendrait 9 000 seaux à ce prix, ou 10 000 seaux au prix d'acceptabilité issu de l'enquête. Quel niveau de prix l'entreprise doit-elle retenir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le prix d'acceptabilité : il fait vendre la plus grande quantité de seaux"
+        },
+        {
+          "id": "b",
+          "text": "Le prix d'acceptabilité : c'est le plus bas des deux prix comparés"
+        },
+        {
+          "id": "c",
+          "text": "Le prix des concurrents : il donne le résultat d'exploitation le plus élevé"
+        },
+        {
+          "id": "d",
+          "text": "Le prix des concurrents : il permet de vendre la plus grande quantité de seaux"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Résultat au prix des concurrents : 86 300 D ; au prix d'acceptabilité : 80 000 D.\nVendre davantage ne compense pas la marge unitaire plus faible : on retient le prix des concurrents.",
+      "difficulty": 3
+    }
+  ]
+}
