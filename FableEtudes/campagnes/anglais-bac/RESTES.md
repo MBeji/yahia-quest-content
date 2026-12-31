@@ -18,3 +18,12 @@ une par sujet et par volet (lecture, écriture, langue), auditées puis revérif
   comme sujet Techniques.
 - Des corrigés hébergés par des tiers accompagnent certains sujets ; leur origine n'est pas établie. Ils n'ont
   servi qu'à contrôler des clés après résolution à l'aveugle, rien n'en est repris.
+
+## Sessions 2020-2026 (complété le 2026-12-30)
+
+- 26 sujets transcrits depuis des sites publics (en-tête du Ministère constaté, lien et empreinte dans chaque
+  transcription) : 14 communs, 12 de la section Techniques ; 77 missions, une par volet.
+- Techniques, contrôles 2020 et 2022 : introuvables. Contrôle 2025 : la page 2 sur 4 (questions de
+  compréhension) manque au scan, donc ni mission de lecture ni examen blanc pour cette session.
+- 2021 contrôle Techniques, question du titre : clé établie par le titre d'origine de l'article (The Guardian,
+  18 mars 2020, « e-learning is no substitute for the real thing »).
