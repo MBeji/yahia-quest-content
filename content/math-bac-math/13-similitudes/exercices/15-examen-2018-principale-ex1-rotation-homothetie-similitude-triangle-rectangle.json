@@ -222,6 +222,93 @@
       "correctOption": "d",
       "explanation": "f est la composée d'une rotation d'angle π/2 et d'une homothétie de rapport 2 : c'est une similitude directe d'angle π/2 et de rapport 2. f(I) = I et f(C) = A : IA = 2·IC (rapport 2) et (IC⃗, IA⃗) ≡ π/2 (angle de f). Le triangle ICA est donc rectangle en I, avec IA = 2·IC, donc non isocèle. Il ne peut pas être rectangle isocèle (IA ≠ IC) ni équilatéral, et l'angle droit est en I, sommet commun des deux côtés IC et IA. Vérification : IA² + IC² = 5·IC² = CA² ✓.",
       "difficulty": 3
+    },
+    {
+      "type": "matching",
+      "prompt": "Le plan est orienté. DBC est un triangle rectangle en D tel que (DB⃗, DC⃗) ≡ π/2 [2π] et DB = 2DC ; H est le milieu de [DB], I le projeté orthogonal de H sur (BC), E le milieu de [ID], et les droites (IH) et (CD) se coupent en A. R est la rotation de centre H et d'angle π/2 avec R(I) = E, h l'homothétie de centre D et de rapport 2, et f = h∘R. La droite (CH) coupe (AB) en F, et les points B, I, H et F sont sur le cercle de diamètre [BH]. Associe à chaque image par f la droite qui lui est égale. <svg viewBox=\"0 0 230 240\"><path d=\"M52.3 88.7 L177.7 88.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 88.7 L52.3 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 26 L177.7 88.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 88.7 L127.5 63.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 214 L115 88.7\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M115 88.7 L127.5 63.6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M52.3 214 L52.3 88.7\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><g fill=\"#0f172a\"><circle cx=\"52.3\" cy=\"88.7\" r=\"3.6\"/><circle cx=\"177.7\" cy=\"88.7\" r=\"3.6\"/><circle cx=\"52.3\" cy=\"26\" r=\"3.6\"/><circle cx=\"115\" cy=\"88.7\" r=\"3.6\"/><circle cx=\"127.5\" cy=\"63.6\" r=\"3.6\"/><circle cx=\"89.9\" cy=\"76.1\" r=\"3.6\"/><circle cx=\"52.3\" cy=\"214\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"41.3\" y=\"86.7\" text-anchor=\"middle\">D</text><text x=\"187.7\" y=\"100.7\" text-anchor=\"middle\">B</text><text x=\"42.3\" y=\"28\" text-anchor=\"middle\">C</text><text x=\"115\" y=\"104.7\" text-anchor=\"middle\">H</text><text x=\"139.5\" y=\"59.6\" text-anchor=\"middle\">I</text><text x=\"85.9\" y=\"67.1\" text-anchor=\"middle\">E</text><text x=\"42.3\" y=\"220\" text-anchor=\"middle\">A</text></g></svg>",
+      "options": [
+        {
+          "id": "l1",
+          "text": "L'image par f de (ID)"
+        },
+        {
+          "id": "l2",
+          "text": "L'image par f de (IF)"
+        },
+        {
+          "id": "l3",
+          "text": "L'image par f de (CF)"
+        },
+        {
+          "id": "r1",
+          "text": "La droite (AB)"
+        },
+        {
+          "id": "r2",
+          "text": "La droite (ID)"
+        },
+        {
+          "id": "r3",
+          "text": "La droite (IF)"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r2"],
+          ["l3", "r1"]
+        ]
+      },
+      "explanation": "f est la similitude directe de centre I, de rapport 2 et d'angle π/2 : l'image d'une droite passant par I est la perpendiculaire à cette droite en I. Le triangle HIE est rectangle isocèle en H (R(I) = E) et E est sur [ID], donc (ID⃗, IH⃗) ≡ π/4 [2π]. Dans le cercle de diamètre [BH], ∠HIF = ∠HBF = π/4 (le triangle DAB est rectangle isocèle en D), et (IH⃗, IF⃗) ≡ π/4 [2π]. Par Chasles, (ID⃗, IF⃗) ≡ π/4 + π/4 = π/2 [2π] : les droites (ID) et (IF) sont perpendiculaires en I, donc f((ID)) = (IF) et f((IF)) = (ID). Enfin (CF) = (CH), f(C) = A et f(H) = B, donc f((CF)) = (AB). Vérification : (CF) ne passe pas par I, son image non plus ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan est orienté. DBC est un triangle rectangle en D tel que (DB⃗, DC⃗) ≡ π/2 [2π] et DB = 2DC ; H est le milieu de [DB], I le projeté orthogonal de H sur (BC), E le milieu de [ID], et les droites (IH) et (CD) se coupent en A. R est la rotation de centre H et d'angle π/2 avec R(I) = E, h l'homothétie de centre D et de rapport 2, et f = h∘R. La droite (CH) coupe (AB) en F ; la droite (ID) coupe (CF) en J et (AB) en Ω. Quelles sont les images de J et de F par f ? <svg viewBox=\"0 0 230 240\"><path d=\"M52.3 88.7 L177.7 88.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 88.7 L52.3 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 26 L177.7 88.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 88.7 L127.5 63.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 214 L115 88.7\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M115 88.7 L127.5 63.6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M52.3 214 L52.3 88.7\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><g fill=\"#0f172a\"><circle cx=\"52.3\" cy=\"88.7\" r=\"3.6\"/><circle cx=\"177.7\" cy=\"88.7\" r=\"3.6\"/><circle cx=\"52.3\" cy=\"26\" r=\"3.6\"/><circle cx=\"115\" cy=\"88.7\" r=\"3.6\"/><circle cx=\"127.5\" cy=\"63.6\" r=\"3.6\"/><circle cx=\"89.9\" cy=\"76.1\" r=\"3.6\"/><circle cx=\"52.3\" cy=\"214\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"41.3\" y=\"86.7\" text-anchor=\"middle\">D</text><text x=\"187.7\" y=\"100.7\" text-anchor=\"middle\">B</text><text x=\"42.3\" y=\"28\" text-anchor=\"middle\">C</text><text x=\"115\" y=\"104.7\" text-anchor=\"middle\">H</text><text x=\"139.5\" y=\"59.6\" text-anchor=\"middle\">I</text><text x=\"85.9\" y=\"67.1\" text-anchor=\"middle\">E</text><text x=\"42.3\" y=\"220\" text-anchor=\"middle\">A</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(J) = Ω et f(F) = J"
+        },
+        {
+          "id": "b",
+          "text": "f(J) = Ω et f(F) = A"
+        },
+        {
+          "id": "c",
+          "text": "f(J) = F et f(F) = J"
+        },
+        {
+          "id": "d",
+          "text": "f(J) = F et f(F) = Ω"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f, de centre I et d'angle π/2, échange les droites (ID) et (IF), perpendiculaires en I ; et f((CF)) = (AB), car f(C) = A et f(H) = B avec H sur (CF). J est commun à (ID) et (CF) : f(J) est commun à (IF) et (AB), c'est F. F est commun à (CF) et (IF) : f(F) est commun à (AB) et (ID), c'est Ω. Croire que f(F) = J, c'est traiter f comme une symétrie parce qu'elle échange deux droites ; or f∘f est l'homothétie de centre I et de rapport −4. Et A est l'image de C, pas celle de F. Vérification : IF = 2·IJ et IΩ = 2·IF, comme l'impose le rapport 2 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan est orienté. DBC est un triangle rectangle en D tel que (DB⃗, DC⃗) ≡ π/2 [2π] et DB = 2DC ; H est le milieu de [DB], I le projeté orthogonal de H sur (BC), E le milieu de [ID], et les droites (IH) et (CD) se coupent en A. R est la rotation de centre H et d'angle π/2 avec R(I) = E, h l'homothétie de centre D et de rapport 2, et f = h∘R. On a f(C) = A et (CH) ⊥ (AB). La droite (CH) coupe (AB) en F, et la droite (ID) coupe (AB) en Ω. Quel raisonnement établit que le triangle CAΩ est rectangle ? <svg viewBox=\"0 0 230 240\"><path d=\"M52.3 88.7 L177.7 88.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 88.7 L52.3 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 26 L177.7 88.7\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 88.7 L127.5 63.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M52.3 214 L115 88.7\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M115 88.7 L127.5 63.6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M52.3 214 L52.3 88.7\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><g fill=\"#0f172a\"><circle cx=\"52.3\" cy=\"88.7\" r=\"3.6\"/><circle cx=\"177.7\" cy=\"88.7\" r=\"3.6\"/><circle cx=\"52.3\" cy=\"26\" r=\"3.6\"/><circle cx=\"115\" cy=\"88.7\" r=\"3.6\"/><circle cx=\"127.5\" cy=\"63.6\" r=\"3.6\"/><circle cx=\"89.9\" cy=\"76.1\" r=\"3.6\"/><circle cx=\"52.3\" cy=\"214\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"41.3\" y=\"86.7\" text-anchor=\"middle\">D</text><text x=\"187.7\" y=\"100.7\" text-anchor=\"middle\">B</text><text x=\"42.3\" y=\"28\" text-anchor=\"middle\">C</text><text x=\"115\" y=\"104.7\" text-anchor=\"middle\">H</text><text x=\"139.5\" y=\"59.6\" text-anchor=\"middle\">I</text><text x=\"85.9\" y=\"67.1\" text-anchor=\"middle\">E</text><text x=\"42.3\" y=\"220\" text-anchor=\"middle\">A</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "AΩ = 2·CF et CF = FA, donc FC = FA = FΩ : le triangle CAΩ est rectangle en C"
+        },
+        {
+          "id": "b",
+          "text": "AΩ = 2·CF et CF = FA, donc FC = FA = FΩ : le triangle CAΩ est rectangle en Ω"
+        },
+        {
+          "id": "c",
+          "text": "(CF) ⊥ (AΩ) et CF = FA, donc ∠CAΩ = π/4 : le triangle CAΩ est rectangle en C"
+        },
+        {
+          "id": "d",
+          "text": "(CF) ⊥ (AΩ) et CF = FA, donc ∠CAΩ = π/4 : le triangle CAΩ est rectangle en Ω"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f a pour rapport 2, f(C) = A et f(F) = Ω, donc AΩ = 2·CF. Comme HD = DC et (HD) ⊥ (DC), ∠HCD = π/4 ; le triangle CFA, rectangle en F, a donc un angle de π/4 en C : il est isocèle et CF = FA. Ainsi AΩ = 2·FA, avec F entre A et Ω : F est le milieu de [AΩ], et FC = FA = FΩ. C est sur le cercle de diamètre [AΩ] : CAΩ est rectangle en C, le sommet opposé à ce diamètre. Il est vrai que (CF) ⊥ (AΩ) et que ∠CAΩ = π/4, mais un seul angle de π/4 ne dit pas où est l'angle droit, ni même qu'il y en a un. Vérification : dans le repère (D ; DB⃗/2, DC⃗), CA⃗(0 ; −3) et CΩ⃗(3 ; 0) sont orthogonaux ✓.",
+      "difficulty": 3
     }
   ]
 }

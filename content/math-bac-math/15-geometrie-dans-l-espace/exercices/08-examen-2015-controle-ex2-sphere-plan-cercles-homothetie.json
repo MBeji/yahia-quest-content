@@ -35,23 +35,23 @@
       "options": [
         {
           "id": "a",
-          "text": "A et B vérifient l'équation de S : toute corde de S est un diamètre"
+          "text": "I est équidistant de A et de B, et la distance AB vaut 2R"
         },
         {
           "id": "b",
-          "text": "AB = 2R : tout segment de longueur 2R est un diamètre de S"
+          "text": "A et B sont sur S, et I est équidistant de A et de B"
         },
         {
           "id": "c",
-          "text": "Le milieu de [AB] est I : tout segment de milieu I est un diamètre de S"
+          "text": "I est le milieu de [AB], et I est équidistant de A et de B"
         },
         {
           "id": "d",
-          "text": "Le milieu de [AB] est I, et IA = R : A et B sont sur S"
+          "text": "I est le milieu de [AB], et la distance IA vaut R"
         }
       ],
       "correctOption": "d",
-      "explanation": "L'équation de S s'écrit x² + (y − 3)² + (z − 2)² = 4 : I(0 ; 3 ; 2) et R = 2. Le milieu de [AB] a pour coordonnées ((−2 + 2)/2 ; 3 ; 2) = (0 ; 3 ; 2), qui sont celles de I. De plus IA = √((−2)² + 0 + 0) = 2 = R, donc A et B sont sur S et symétriques par rapport à I : [AB] est un diamètre ✓. Aucune des deux conditions ne suffit seule : un segment de milieu I peut être plus court ou plus long que le diamètre, et un segment de longueur 2R peut être placé n'importe où. Deux points de la sphère ne donnent qu'une corde, qui passe ou non par le centre.",
+      "explanation": "L'équation de S s'écrit x² + (y − 3)² + (z − 2)² = 4 : I(0 ; 3 ; 2) et R = 2. Le milieu de [AB] a pour coordonnées ((−2 + 2)/2 ; 3 ; 2) = (0 ; 3 ; 2), qui sont celles de I. De plus IA = √((−2)² + 0 + 0) = 2 = R, donc A et B sont sur S et symétriques par rapport à I : [AB] est un diamètre ✓. Les deux conditions sont nécessaires : un segment de milieu I peut être plus court ou plus long que le diamètre. Dire que I est équidistant de A et de B ne place pas I sur [AB] : c'est vrai pour toute corde de S, et pour bien des segments de longueur 2R qui ne passent pas par I.",
       "difficulty": 2
     },
     {
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "L'équation de S s'écrit x² + (y − 3)² + (z − 2)² = 4 : I(0 ; 3 ; 2) et R = 2. Les coordonnées de I vérifient z = 2 : I ∈ P, et la distance de I au plan est d = 0. L'intersection est alors un grand cercle, de centre I et de rayon √(R² − d²) = √(4 − 0) = 2. Comme A et B sont dans P (leur cote vaut 2) et sont diamétralement opposés, [AB] est un diamètre de ce cercle Γ ✓. Piège classique : confondre « plan passant par le centre » et « plan tangent » (le plan tangent est à distance R du centre), ou doubler le rayon.",
+      "explanation": "L'équation de S s'écrit x² + (y − 3)² + (z − 2)² = 4 : I(0 ; 3 ; 2) et R = 2. Les coordonnées de I vérifient z = 2 : I ∈ P, et la distance de I au plan est d = 0. L'intersection est alors un grand cercle, de centre I et de rayon √(R² − d²) = √(4 − 0) = 2. Comme A et B sont dans P (leur cote vaut 2) et sont diamétralement opposés, [AB] est un diamètre de ce cercle ✓. Piège classique : confondre « plan passant par le centre » et « plan tangent » (le plan tangent est à distance R du centre), ou doubler le rayon.",
       "difficulty": 2
     },
     {
@@ -171,11 +171,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Comme A ∈ S, h(A) ∈ h(S) = S′ ; et h(A) = E + (5/2)·EA appartient à la droite (EA). Cette droite coupe S′ en deux points : A lui-même (A ∈ Γ′ ⊂ S′) et un autre point. Comme h(A) ≠ A (A ≠ E et le rapport est différent de 1), A′ = h(A) = (4 + (5/2)(−6) ; 3 ; 0 + (5/2)(2)) = (−11 ; 3 ; 5) ✓. Piège classique : prendre A lui-même (c'est le premier point d'intersection, pas le second), confondre avec l'image de B, ou donner le vecteur (−15 ; 0 ; 5) sans ajouter E.",
+      "explanation": "Comme A ∈ S, h(A) ∈ h(S) = S′ ; et h(A) = E + (5/2)·EA appartient à la droite (EA). Cette droite coupe S′ en deux points : A lui-même (commun à S et à S′) et un autre point. Comme h(A) ≠ A (A ≠ E et le rapport est différent de 1), A′ = h(A) = (4 + (5/2)(−6) ; 3 ; 0 + (5/2)(2)) = (−11 ; 3 ; 5) ✓. Piège classique : prendre A lui-même (c'est le premier point d'intersection, pas le second), confondre avec l'image de B, ou donner le vecteur (−15 ; 0 ; 5) sans ajouter E.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit S une sphère de diamètre [AB], h l'homothétie de centre E et de rapport 5/2, et S′ = h(S), de centre I′. A est aussi sur S′, et la droite (EA) recoupe S′ en A′. B′ est le point diamétralement opposé à A′ sur S′. Pourquoi B′ = h(B) ?",
+      "prompt": "Soit S une sphère de centre I et de diamètre [AB], h l'homothétie de centre E et de rapport 5/2, et S′ = h(S), de centre I′. A est aussi sur S′, et la droite (EA) recoupe S′ en A′. B′ est le point diamétralement opposé à A′ sur S′. Pourquoi B′ = h(B) ?",
       "options": [
         {
           "id": "a",

@@ -295,7 +295,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour x = ⁿ√α, on a xⁿ = α avec f(α) = 0, et Gₙ(x) vérifie ln(1/2)(x − 1) ≤ Gₙ(x) ≤ f(xⁿ)(x − 1). Quelle est la limite de Gₙ(ⁿ√α) quand n tend vers +∞ ?",
+      "prompt": "Soit f(s) = ln(s²/(s + 1)) pour s > 0 et α = (1 + √5)/2, de sorte que f(α) = 0. Pour n ≥ 1 et x ≥ 1, Gₙ(x) = ∫ de 1 à x de f(tⁿ) dt vérifie ln(1/2)(x − 1) ≤ Gₙ(x) ≤ f(xⁿ)(x − 1). Quelle est la limite de Gₙ(ⁿ√α) quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -319,7 +319,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "On fixe α = (1 + √5)/2 et on pose t = ⁿ√α, de sorte que ln t = (ln α)/n et t → 1. Quel argument établit que (ⁿ√α − 1)/(1/n) = n(t − 1) tend vers ln α quand n tend vers +∞ ?",
+      "prompt": "On fixe α = (1 + √5)/2 et on pose t = ⁿ√α, soit tⁿ = α. On admet que t tend vers 1 quand n tend vers +∞. Quel argument établit que (ⁿ√α − 1)/(1/n) = n(t − 1) tend vers ln α ?",
       "options": [
         {
           "id": "a",
@@ -339,7 +339,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On écrit n(t − 1) = ln α × (t − 1)/ln t, car n = ln α/ln t. Quand t → 1, ln t/(t − 1) → 1 (c'est la dérivée de ln en 1, égale à 1), donc (t − 1)/ln t → 1 et n(ⁿ√α − 1) → ln α ✓. Piège classique : inverser le quotient en remplaçant n, perdre le facteur ln t ou le facteur ln α. Les écritures correspondantes ne sont pas égales à n(t − 1).",
+      "explanation": "De tⁿ = α on tire n ln t = ln α, soit n = ln α/ln t. On écrit alors n(t − 1) = ln α × (t − 1)/ln t. Quand t → 1, ln t/(t − 1) → 1 (c'est la dérivée de ln en 1, égale à 1), donc (t − 1)/ln t → 1 et n(ⁿ√α − 1) → ln α ✓. Piège classique : inverser le quotient en remplaçant n, perdre le facteur ln t ou le facteur ln α. Les écritures correspondantes ne sont pas égales à n(t − 1).",
       "difficulty": 3
     },
     {

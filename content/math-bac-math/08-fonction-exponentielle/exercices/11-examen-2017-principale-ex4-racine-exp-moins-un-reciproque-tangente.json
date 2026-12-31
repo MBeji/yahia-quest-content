@@ -295,6 +295,30 @@
       "difficulty": 3
     },
     {
+      "prompt": "Soit n un entier avec n ≥ 2, f_n(x) = √(e^x − n) et G_n(x) = 2(f_n(x) − √n g⁻¹(f_n(x)/√n)) sur [ln n ; +∞[, où g⁻¹ est la réciproque de la tangente sur [0 ; π/2[, avec (g⁻¹)′(t) = 1/(1 + t²). Les fonctions f_n et G_n sont continues sur [ln n ; +∞[ et dérivables sur ]ln n ; +∞[. Quels arguments établissent que G_n(x) = ∫ de ln n à x de f_n(t) dt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La dérivée de √n g⁻¹(f_n(x)/√n) est n f_n′(x)/e^x, d'où G_n′ = f_n ; et G_n(0) = 0"
+        },
+        {
+          "id": "b",
+          "text": "La dérivée de √n g⁻¹(f_n(x)/√n) est n f_n′(x)/e^x, d'où G_n′ = f_n ; et G_n(ln n) = 0"
+        },
+        {
+          "id": "c",
+          "text": "La dérivée de √n g⁻¹(f_n(x)/√n) est √n f_n′(x)/e^x, d'où G_n′ = f_n ; et G_n(ln n) = 0"
+        },
+        {
+          "id": "d",
+          "text": "La dérivée de √n g⁻¹(f_n(x)/√n) est √n f_n′(x)/e^x, d'où G_n′ = f_n ; et G_n(0) = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On dérive la composée : (g⁻¹(f_n/√n))′ = (f_n′/√n)/(1 + f_n²/n) = √n f_n′/(n + f_n²). Or n + f_n(x)² = e^x. En multipliant par √n, la dérivée de √n g⁻¹(f_n/√n) est n f_n′(x)/e^x. Donc G_n′(x) = 2f_n′(x)(1 − n/e^x) = 2f_n′(x)(e^x − n)/e^x, et comme 2f_n′(x) = e^x/f_n(x), on trouve G_n′(x) = f_n(x)²/f_n(x) = f_n(x). Enfin f_n(ln n) = √(n − n) = 0 et g⁻¹(0) = 0, donc G_n(ln n) = 0 : G_n est la primitive de f_n qui s'annule en ln n ✓. Piège classique : oublier l'un des deux facteurs √n (celui de la parenthèse ou celui placé devant), ce qui ne redonne pas f_n ; ou recopier la condition en 0, alors que 0 n'est pas dans [ln n ; +∞[ puisque ln n ≥ ln 2.",
+      "difficulty": 3
+    },
+    {
       "prompt": "Soit n un entier avec n ≥ 2 et f_n(x) = √(e^x − n) sur [ln n ; +∞[. On pose G_n(x) = 2(f_n(x) − √n g⁻¹(f_n(x)/√n)), avec g⁻¹ la réciproque de la tangente et G_n(x) = ∫ de ln n à x de f_n(t) dt. Que vaut G_n(ln(n + 1)) ?",
       "options": [
         {

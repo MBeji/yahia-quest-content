@@ -175,6 +175,16 @@
       "difficulty": 3
     },
     {
+      "type": "numeric",
+      "prompt": "Le plan est orienté dans le sens direct. OAB est un triangle rectangle isocèle en O tel que (BO⃗, BA⃗) ≡ π/4 [2π] ; CBA est un triangle isocèle en C tel que (AC⃗, AB⃗) ≡ π/12 [2π]. D est le point du segment [BO] tel que le triangle ACD est rectangle isocèle en C, avec (CA⃗, CD⃗) ≡ −π/2 [2π]. Soit f la similitude directe telle que f(B) = A, f(O) = C et f(A) = D ; on pose E = f(D). Quelle est, en degrés, la mesure de l'angle géométrique AED ? <svg viewBox=\"0 0 240 240\"><path d=\"M26 214 L214 214\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 26 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.2 94.8 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"26\" cy=\"214\" r=\"3.6\"/><circle cx=\"214\" cy=\"214\" r=\"3.6\"/><circle cx=\"26\" cy=\"26\" r=\"3.6\"/><circle cx=\"145.2\" cy=\"94.8\" r=\"3.6\"/><circle cx=\"26\" cy=\"163.6\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"17\" y=\"228\" text-anchor=\"middle\">O</text><text x=\"224\" y=\"228\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"28\" text-anchor=\"middle\">B</text><text x=\"157.2\" y=\"90.8\" text-anchor=\"middle\">C</text><text x=\"16\" y=\"167.6\" text-anchor=\"middle\">D</text></g></svg>",
+      "answerKey": {
+        "value": 105,
+        "unit": "°"
+      },
+      "explanation": "Position de E : f envoie B sur A et O sur C, donc f([BO]) = [AC] ; D est sur [BO], donc E = f(D) est sur [AC]. Angle en D : f envoie A sur D, B sur A et D sur E, et une similitude directe conserve les angles orientés, donc (DA⃗, DE⃗) ≡ (AB⃗, AD⃗) = (AB⃗, AC⃗) + (AC⃗, AD⃗) ≡ −π/12 + π/4 = π/6 [2π], soit 30°. Angle en A : E est sur [AC], donc ∠DAE = ∠DAC = 45° (ACD est rectangle isocèle en C). Dans le triangle ADE, ∠AED = 180 − 30 − 45 = 105°. L'erreur fréquente est d'ajouter π/12 au lieu de le retrancher, ce qui donne 60° en D et 75° en E. Vérification : 105 + 30 + 45 = 180 ✓.",
+      "difficulty": 3
+    },
+    {
       "prompt": "Le plan est orienté dans le sens direct. OAB est un triangle rectangle isocèle en O tel que (BO⃗, BA⃗) ≡ π/4 [2π] ; CBA est un triangle isocèle en C tel que (AC⃗, AB⃗) ≡ π/12 [2π]. Soit f la similitude directe de centre Ω telle que f(B) = A, f(A) = D et f(D) = E. On note θ une mesure de l'angle de f. Quel argument établit que (ΩB⃗, ΩE⃗) ≡ −π/2 [2π] ? <svg viewBox=\"0 0 240 240\"><path d=\"M26 214 L214 214\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 26 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.2 94.8 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"26\" cy=\"214\" r=\"3.6\"/><circle cx=\"214\" cy=\"214\" r=\"3.6\"/><circle cx=\"26\" cy=\"26\" r=\"3.6\"/><circle cx=\"145.2\" cy=\"94.8\" r=\"3.6\"/><circle cx=\"26\" cy=\"163.6\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"17\" y=\"228\" text-anchor=\"middle\">O</text><text x=\"224\" y=\"228\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"28\" text-anchor=\"middle\">B</text><text x=\"157.2\" y=\"90.8\" text-anchor=\"middle\">C</text><text x=\"16\" y=\"167.6\" text-anchor=\"middle\">D</text></g></svg>",
       "options": [
         {
@@ -196,6 +206,30 @@
       ],
       "correctOption": "d",
       "explanation": "E = f(D) = f(f(A)) = f(f(f(B))) : E est l'image de B par f∘f∘f, similitude directe de centre Ω et d'angle 3θ. Donc (ΩB⃗, ΩE⃗) ≡ 3θ [2π]. L'angle de f est θ = (BO⃗, AC⃗) ≡ π/4 + π − π/12 = 7π/6 ≡ −5π/6 [2π], donc 3θ ≡ −5π/2 ≡ −π/2 [2π]. L'angle θ est celui d'un seul passage, (ΩD⃗, ΩE⃗) ; 2θ ≡ π/3 est celui de deux passages, (ΩA⃗, ΩE⃗) ; et f∘f∘f va de B vers E, donc son angle est (ΩB⃗, ΩE⃗) et non son opposé. Vérification : −5π/2 + 2π = −π/2 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan est orienté dans le sens direct. OAB est un triangle rectangle isocèle en O tel que (BO⃗, BA⃗) ≡ π/4 [2π] ; CBA est un triangle isocèle en C tel que (AC⃗, AB⃗) ≡ π/12 [2π]. Dans le repère orthonormé direct (O ; OA⃗, OB⃗), avec OA = OB = 1, on note z_C l'affixe de C et z_Ω celle du centre Ω de la similitude directe f telle que f(B) = A et f(O) = C. On admet que z_Ω ≠ 0 et que (z_Ω − i)/z_Ω = (1 − i)/z_C. Quelle suite d'égalités établit que (ΩO⃗, ΩB⃗) ≡ −π/2 [2π] ? <svg viewBox=\"0 0 240 240\"><path d=\"M26 214 L214 214\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 26 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"26\" cy=\"214\" r=\"3.6\"/><circle cx=\"214\" cy=\"214\" r=\"3.6\"/><circle cx=\"26\" cy=\"26\" r=\"3.6\"/><circle cx=\"145.2\" cy=\"94.8\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"17\" y=\"228\" text-anchor=\"middle\">O</text><text x=\"224\" y=\"228\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"28\" text-anchor=\"middle\">B</text><text x=\"157.2\" y=\"90.8\" text-anchor=\"middle\">C</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(ΩO⃗, ΩB⃗) ≡ arg(z_Ω/(z_Ω − i)) ≡ arg(z_C) − arg(1 − i) ≡ π/4 − 3π/4"
+        },
+        {
+          "id": "b",
+          "text": "(ΩO⃗, ΩB⃗) ≡ arg((z_Ω − i)/z_Ω) ≡ arg(1 − i) − arg(z_C) ≡ −π/4 − π/4"
+        },
+        {
+          "id": "c",
+          "text": "(ΩO⃗, ΩB⃗) ≡ arg((z_Ω − i)/z_Ω) ≡ arg(1 − i) + arg(z_C) ≡ −3π/4 + π/4"
+        },
+        {
+          "id": "d",
+          "text": "(ΩO⃗, ΩB⃗) ≡ arg(z_Ω/(z_Ω − i)) ≡ arg(1 − i) − arg(z_C) ≡ −π/4 − π/4"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(ΩO⃗, ΩB⃗) ≡ arg((z_B − z_Ω)/(z_O − z_Ω)) = arg((i − z_Ω)/(−z_Ω)) = arg((z_Ω − i)/z_Ω) [2π] : l'affixe du second vecteur est au numérateur. L'argument d'un quotient est la différence des arguments, donc cet angle vaut arg(1 − i) − arg(z_C). Or arg(1 − i) ≡ −π/4, et arg(z_C) ≡ π/4, car C est sur la médiatrice de [AB], la droite y = x, du côté des coordonnées positives. D'où −π/4 − π/4 = −π/2 [2π]. Le quotient z_Ω/(z_Ω − i) donne l'angle opposé (ΩB⃗, ΩO⃗) ; et 1 − i n'a pour argument ni 3π/4 ni −3π/4, puisque sa partie réelle est positive. L'égalité admise vient de l'écriture z′ = az + b de f : z_Ω(1 − a) = b et (z_Ω − i)(1 − a) = b − i + ai = 1 − i. Vérification : (1 − i)/(1 + i) = −i, d'argument −π/2 ✓.",
       "difficulty": 3
     },
     {

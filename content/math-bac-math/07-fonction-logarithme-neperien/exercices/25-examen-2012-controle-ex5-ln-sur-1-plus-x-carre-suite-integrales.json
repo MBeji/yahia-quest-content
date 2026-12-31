@@ -251,11 +251,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Elle converge, et sa limite est exactement égale à 1"
+          "text": "Elle converge, et sa limite est dans [−1 ; −1/2]"
         },
         {
           "id": "b",
-          "text": "Elle converge, et sa limite est exactement égale à 1/2"
+          "text": "Elle converge, et sa limite est dans [1 ; 2]"
         },
         {
           "id": "c",
@@ -267,7 +267,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Avec Iₙ = ∫ de 1/n à 1 de (−ln t) dt = 1 − (1 + ln n)/n, on a Iₙ/2 ≤ aₙ ≤ Iₙ. De plus f ≤ 0 sur ]0 ; 1], donc (aₙ) est croissante ; comme aₙ ≤ Iₙ ≤ 1, elle converge vers un réel ℓ. Or (ln n)/n → 0 et 1/n → 0 : le majorant tend vers 1, le minorant vers 1/2 et, par passage à la limite, 1/2 ≤ ℓ ≤ 1 ✓. Les deux bornes n'ayant pas la même limite, le théorème des gendarmes ne donne pas la valeur de ℓ.",
+      "explanation": "Avec Iₙ = ∫ de 1/n à 1 de (−ln t) dt = 1 − (1 + ln n)/n, on a Iₙ/2 ≤ aₙ ≤ Iₙ. De plus f ≤ 0 sur ]0 ; 1], donc (aₙ) est croissante ; comme aₙ ≤ Iₙ ≤ 1, elle converge vers un réel ℓ. Or (ln n)/n → 0 et 1/n → 0 : le majorant tend vers 1, le minorant vers 1/2 et, par passage à la limite, 1/2 ≤ ℓ ≤ 1 ✓. Les deux bornes n'ayant pas la même limite, le théorème des gendarmes ne donne pas la valeur de ℓ. Piège classique : oublier que les bornes de aₙ sont dans l'ordre décroissant (on trouve [−1 ; −1/2]), ou encadrer f(t) entre 2 ln t et ln t (on trouve [1 ; 2]).",
       "difficulty": 3
     }
   ]

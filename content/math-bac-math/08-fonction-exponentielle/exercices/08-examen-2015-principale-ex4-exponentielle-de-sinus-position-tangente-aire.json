@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "f(0) = 1 et f′(0) = 1, portés dans y = f(0)(x − 0) + f′(0)"
+          "text": "f′ = f, donc f′(0) = f(0) = 1, portés dans y = f′(0)(x − 0) + f(0)"
         },
         {
           "id": "c",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "L'équation de la tangente au point d'abscisse 0 est y = f′(0)(x − 0) + f(0). On a f(0) = e^(sin 0) = e^0 = 1 et f′(0) = cos 0 · e^(sin 0) = 1 × 1 = 1, donc y = 1 × x + 1 = x + 1 ✓. Piège classique : échanger les rôles de f(0) et de f′(0) dans la formule (le résultat ne tombe juste ici que parce que les deux nombres sont égaux), se contenter d'un point (une infinité de droites passent par (0 ; 1), il faut aussi la pente), ou prendre une sécante pour une tangente.",
+      "explanation": "L'équation de la tangente au point d'abscisse 0 est y = f′(0)(x − 0) + f(0). On a f(0) = e^(sin 0) = e^0 = 1 et f′(0) = cos 0 · e^(sin 0) = 1 × 1 = 1, donc y = 1 × x + 1 = x + 1 ✓. Piège classique : écrire f′ = f en oubliant le facteur cos x (la valeur f′(0) = 1 ne tombe alors juste que parce que cos 0 = 1), se contenter d'un point (une infinité de droites passent par (0 ; 1), il faut aussi la pente), ou prendre une sécante pour une tangente.",
       "difficulty": 2
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit g(x) = e^x √(1 − x²) − 1 sur [0 ; 1], qui croît de g(0) = 0 jusqu'à son maximum g(x₀) > 0, puis décroît jusqu'à g(1) = −1. On note α l'unique solution de g(x) = 0 dans ]0 ; 1[. Quel est le signe de g(x) sur [0 ; 1] ?",
+      "prompt": "Soit g(x) = e^x √(1 − x²) − 1 sur [0 ; 1], qui croît de g(0) = 0 jusqu'à son maximum g(x₀) > 0, atteint en x₀ ∈ ]0 ; 1[, puis décroît jusqu'à g(1) = −1. On note α l'unique solution de g(x) = 0 dans ]0 ; 1[. Quel est le signe de g(x) sur [0 ; 1] ?",
       "options": [
         {
           "id": "a",
@@ -199,7 +199,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit h(x) = e^(sin x) − (x + 1) sur [0 ; π/2], de dérivée h′(x) = g(sin x). La fonction g croît à partir de g(0) = 0 sur [0 ; x₀], décroît jusqu'à g(1) = −1 sur [x₀ ; 1], et s'annule en un seul réel α de ]0 ; 1[. On note β le réel de ]0 ; π/2[ tel que sin β = α. Quel est le tableau de variation de h ?",
+      "prompt": "Soit h(x) = e^(sin x) − (x + 1) sur [0 ; π/2], de dérivée h′(x) = g(sin x). Pour un certain réel x₀ de ]0 ; 1[, la fonction g croît à partir de g(0) = 0 sur [0 ; x₀], décroît jusqu'à g(1) = −1 sur [x₀ ; 1], et s'annule en un seul réel α de ]0 ; 1[. On note β le réel de ]0 ; π/2[ tel que sin β = α. Quel est le tableau de variation de h ?",
       "options": [
         {
           "id": "a",
@@ -223,7 +223,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = e^(sin x), de courbe C_f, et (T) sa tangente d'équation y = x + 1. Sur [0 ; π/2], la fonction h(x) = f(x) − (x + 1) a pour dérivée g(sin x), où g croît à partir de g(0) = 0 sur [0 ; x₀], puis décroît jusqu'à g(1) = −1 sur [x₀ ; 1]. Quelle est la position de C_f par rapport à (T) sur [0 ; π/2] ?",
+      "prompt": "Soit f(x) = e^(sin x), de courbe C_f, et (T) sa tangente d'équation y = x + 1. Sur [0 ; π/2], la fonction h(x) = f(x) − (x + 1) a pour dérivée g(sin x), où, pour un certain réel x₀ de ]0 ; 1[, g croît à partir de g(0) = 0 sur [0 ; x₀], puis décroît jusqu'à g(1) = −1 sur [x₀ ; 1]. Quelle est la position de C_f par rapport à (T) sur [0 ; π/2] ?",
       "options": [
         {
           "id": "a",

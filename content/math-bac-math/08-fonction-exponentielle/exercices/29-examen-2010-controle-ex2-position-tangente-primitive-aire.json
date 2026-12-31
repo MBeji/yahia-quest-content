@@ -79,6 +79,30 @@
       "difficulty": 2
     },
     {
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = e^x / x³. Son tableau de variation montre que g décroît strictement sur ]0 ; 3], puis croît strictement sur [3 ; +∞[. Quels arguments établissent que l'équation g(x) = g(2) a dans ]3 ; +∞[ une solution unique α, et que 4,2 < α < 4,3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "g est continue et strictement croissante sur ]3 ; +∞[, et g(4,2) × g(4,3) < 0"
+        },
+        {
+          "id": "b",
+          "text": "g est continue sur ]0 ; +∞[ et admet g(3) pour minimum, et g(4,2) × g(4,3) < 0"
+        },
+        {
+          "id": "c",
+          "text": "g est continue sur ]0 ; +∞[ et admet g(3) pour minimum, et g(4,2) < g(2) < g(4,3)"
+        },
+        {
+          "id": "d",
+          "text": "g est continue et strictement croissante sur ]3 ; +∞[, et g(4,2) < g(2) < g(4,3)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "g est continue sur [4,2 ; 4,3], et la calculatrice donne g(4,2) ≈ 0,900, g(2) ≈ 0,924 et g(4,3) ≈ 0,927 : g(2) est compris entre g(4,2) et g(4,3). D'après le théorème des valeurs intermédiaires, l'équation g(x) = g(2) a une solution α dans ]4,2 ; 4,3[. Comme g est strictement croissante sur ]3 ; +∞[, elle n'y prend pas deux fois la même valeur : α est unique.\nL'erreur classique : tester le signe de g(4,2) × g(4,3), ce qui sert pour une équation de la forme u(x) = 0 ; ici g est strictement positive et ce produit l'est aussi. Un minimum en 3 et la continuité donnent l'existence, mais pas l'unicité.",
+      "difficulty": 2
+    },
+    {
       "prompt": "Soit f(x) = (x − 2)e^x / x³ sur ]0 ; +∞[, C_f sa courbe et Δ sa tangente au point d'abscisse 2. La fonction g(x) = e^x / x³ est décroissante sur ]0 ; 3], croissante sur [3 ; +∞[, et elle reprend la valeur g(2) en un seul réel α de ]3 ; +∞[. Quelle est la position de C_f par rapport à Δ ?",
       "options": [
         {

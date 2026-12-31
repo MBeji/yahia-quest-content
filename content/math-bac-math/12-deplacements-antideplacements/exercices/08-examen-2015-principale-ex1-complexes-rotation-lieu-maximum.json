@@ -79,31 +79,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "(Γ) est le cercle de centre O et de rayon 2. Soit B(1 + i√3), C(1 − i√3), M(2e^(iθ)), N le point de (Γ) tel que (OM⃗, ON⃗) ≡ π/3 [2π], et r la rotation de centre A(2) et d'angle π/3. Que valent r(B) et r(M) ?",
+      "prompt": "(Γ) est le cercle de centre O et de rayon 2. Soit B(1 + i√3), C(1 − i√3), M(2e^(iθ)) avec θ réel, N le point de (Γ) tel que (OM⃗, ON⃗) ≡ π/3 [2π], et r la rotation de centre A(2) et d'angle π/3. Que valent r(B) et r(M) ?",
       "options": [
         {
           "id": "a",
-          "text": "r(B) = A, centre de la rotation, et r(M) = N"
+          "text": "r(B) = C, et r(M) = N"
         },
         {
           "id": "b",
-          "text": "r(B) = C, et r(M) = N, car r conserve le cercle"
+          "text": "r(B) = C, et r(M) a pour affixe z_N + z_C"
         },
         {
           "id": "c",
-          "text": "r(B) = O, et r(M) = N (comme pour la rotation de centre O)"
+          "text": "r(B) = O, et r(M) = N"
         },
         {
           "id": "d",
-          "text": "r(B) = O et r(M) d'affixe z_N + z_C"
+          "text": "r(B) = O, et r(M) a pour affixe z_N + z_C"
         }
       ],
       "correctOption": "d",
-      "explanation": "r a pour expression z′ = e^(iπ/3) z + 2 − 2e^(iπ/3), et B a pour affixe 1 + i√3 = 2e^(iπ/3). r(B) a donc pour affixe e^(iπ/3) × 2e^(iπ/3) + 2 − 2e^(iπ/3) = 2(e^(i2π/3) − e^(iπ/3)) + 2 = 2 × (−1) + 2 = 0 : r(B) = O. Ensuite r(M) a pour affixe e^(iπ/3) × 2e^(iθ) + 2 − 2e^(iπ/3) = z_N + (2 − 2e^(iπ/3)), car z_N = 2e^(i(θ + π/3)), soit z_N + (2 − (1 + i√3)) = z_N + (1 − i√3) = z_N + z_C ✓. Piège classique : prendre r(M) = N (c'est la rotation de centre O, pas de centre A), ou croire que le centre A est l'image de B.",
+      "explanation": "r a pour expression z′ = e^(iπ/3) z + 2 − 2e^(iπ/3), et B a pour affixe 1 + i√3 = 2e^(iπ/3). r(B) a donc pour affixe e^(iπ/3) × 2e^(iπ/3) + 2 − 2e^(iπ/3) = 2(e^(i2π/3) − e^(iπ/3)) + 2 = 2 × (−1) + 2 = 0 : r(B) = O. Ensuite r(M) a pour affixe e^(iπ/3) × 2e^(iθ) + 2 − 2e^(iπ/3) = z_N + (2 − 2e^(iπ/3)), car z_N = 2e^(i(θ + π/3)), soit z_N + (2 − (1 + i√3)) = z_N + (1 − i√3) = z_N + z_C ✓. Piège classique : prendre r(M) = N (c'est la rotation de centre O, pas de centre A), ou croire que r(B) = C parce que B et C sont symétriques par rapport à l'axe des abscisses (r est une rotation, pas cette symétrie).",
       "difficulty": 3
     },
     {
-      "prompt": "(Γ) est le cercle de centre O et de rayon 2. Soit B(1 + i√3), C(1 − i√3), M(2e^(iθ)) et N le point de (Γ) tel que (OM⃗, ON⃗) ≡ π/3 [2π]. F est le milieu de [BM], K celui de [CN], et r est la rotation de centre A(2) et d'angle π/3. Comment montre-t-on que r(F) = K ?",
+      "prompt": "(Γ) est le cercle de centre O et de rayon 2. Soit B(1 + i√3), C(1 − i√3), M(2e^(iθ)) avec θ réel, et N le point de (Γ) tel que (OM⃗, ON⃗) ≡ π/3 [2π]. F est le milieu de [BM], K celui de [CN], et r est la rotation de centre A(2) et d'angle π/3. Comment montre-t-on que r(F) = K ?",
       "options": [
         {
           "id": "a",
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "B(1 + i√3) et M(2e^(iθ)) ont pour milieu F, et A est le point d'affixe 2. Quel développement de |z_F − 2|² établit que AF² = 4 − 2√3 cos(θ + π/6) ?",
+      "prompt": "B(1 + i√3) et M(2e^(iθ)), avec θ réel, ont pour milieu F, et A est le point d'affixe 2. Quel développement de |z_F − 2|² établit que AF² = 4 − 2√3 cos(θ + π/6) ?",
       "options": [
         {
           "id": "a",
