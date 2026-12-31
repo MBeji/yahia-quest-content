@@ -35,7 +35,7 @@
       "options": [
         {
           "id": "a",
-          "text": "γ = 4 : le plus grand degré vaut 3, plus une couleur"
+          "text": "γ = 4 : le plus grand degré vaut 3, et on ajoute une couleur"
         },
         {
           "id": "b",
@@ -47,11 +47,11 @@
         },
         {
           "id": "d",
-          "text": "γ = 3 : B, C, D en exigent trois, et trois suffisent"
+          "text": "γ = 3 : un sous-graphe en exige trois, et trois suffisent"
         }
       ],
       "correctOption": "d",
-      "explanation": "B, C et D sont deux à deux adjacents : γ ≥ 3. Le plus grand degré vaut 3 : γ ≤ 4. La coloration A : 1, B : 2, C : 3, D : 1, E : 2 n'utilise que trois couleurs, donc γ = 3. La majoration par Δ + 1 n'est pas toujours atteinte.",
+      "explanation": "Le sous-graphe formé par B, C et D, deux à deux adjacents, exige trois couleurs : γ ≥ 3. Le plus grand degré vaut 3 : γ ≤ 4. La coloration A : 1, B : 2, C : 3, D : 1, E : 2 n'utilise que trois couleurs, donc γ = 3. La majoration par Δ + 1 n'est pas toujours atteinte.",
       "difficulty": 2
     },
     {
@@ -67,7 +67,7 @@
         },
         {
           "id": "c",
-          "text": "G contient un triangle qui relie B, C et D entre eux"
+          "text": "G contient un cycle qui passe par ses cinq sommets"
         },
         {
           "id": "d",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Les degrés de A, B, C, D et E sont 2, 3, 2, 3 et 2. Un graphe connexe qui a exactement deux sommets de degré impair admet une chaîne eulérienne, ici de B à D. La parité de la somme des degrés vaut pour tout graphe et ne prouve rien.",
+      "explanation": "Les degrés de A, B, C, D et E sont 2, 3, 2, 3 et 2. Un graphe connexe qui a exactement deux sommets de degré impair admet une chaîne eulérienne, ici de B à D. Un cycle qui passe par tous les sommets, comme A-B-C-D-E-A, laisse l'allée B-D de côté. La parité de la somme des degrés vaut pour tout graphe et ne prouve rien.",
       "difficulty": 2
     },
     {

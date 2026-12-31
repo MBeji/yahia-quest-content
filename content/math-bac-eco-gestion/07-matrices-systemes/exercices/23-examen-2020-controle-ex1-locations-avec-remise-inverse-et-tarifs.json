@@ -32,23 +32,23 @@
     },
     {
       "type": "multi",
-      "prompt": "Soit A = (3 1 2 ; 1 2 3 ; 2 3 1) et B = (7 −5 1 ; −5 1 7 ; 1 7 −5). Parmi ces égalités, lesquelles sont exactes ?",
+      "prompt": "Soit A = (3 1 2 ; 1 2 3 ; 2 3 1) et B = (7 −5 1 ; −5 1 7 ; 1 7 −5). Il existe un réel k, différent de 0 et de 1, qui rend exactes certaines de ces égalités. Lesquelles ?",
       "options": [
         {
           "id": "a",
-          "text": "A × B = 18 I₃"
+          "text": "A × B = k × I₃"
         },
         {
           "id": "b",
-          "text": "A⁻¹ = (1/18) × B"
+          "text": "A⁻¹ = (1/k) × B"
         },
         {
           "id": "c",
-          "text": "B × A = 18 I₃"
+          "text": "B × A = k × I₃"
         },
         {
           "id": "d",
-          "text": "A⁻¹ = 18 × B"
+          "text": "A⁻¹ = k × B"
         },
         {
           "id": "e",
@@ -62,7 +62,7 @@
           "c"
         ]
       },
-      "explanation": "La ligne 1 de A par la colonne 1 de B donne 21 − 5 + 2 = 18, et au total A × B = 18 I₃. Donc A⁻¹ = (1/18) × B, et l'inverse commute avec A : B × A = 18 I₃ aussi.",
+      "explanation": "La ligne 1 de A par la colonne 1 de B donne 21 − 5 + 2 = 18, et au total A × B = 18 I₃ : k = 18. Donc A⁻¹ = (1/18) × B, et l'inverse commute avec A : B × A = 18 I₃ aussi. Multiplier B par 18 au lieu de diviser donnerait un produit égal à 324 I₃.",
       "difficulty": 2
     },
     {

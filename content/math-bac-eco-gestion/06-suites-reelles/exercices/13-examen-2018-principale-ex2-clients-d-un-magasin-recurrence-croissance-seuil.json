@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un magasin compte 800 clients le premier mois. Chaque mois, 70 % des clients du mois précédent reviennent et 300 nouveaux s'ajoutent. On note Uₙ le nombre de clients du n-ième mois.\nQue prévoit ce modèle à long terme ?",
+      "prompt": "Un magasin compte 800 clients le premier mois. Chaque mois, 70 % des clients du mois précédent reviennent et 300 nouveaux s'ajoutent. On note Uₙ le nombre de clients du n-ième mois.\nOn admet que (Uₙ) est croissante et majorée. Que peut-on en déduire pour la clientèle à long terme ?",
       "options": [
         {
           "id": "a",
-          "text": "Une clientèle qui grandit de 300 personnes par mois, sans aucune limite"
+          "text": "Elle grandit sans limite : une suite croissante tend vers +∞"
         },
         {
           "id": "b",
-          "text": "Une clientèle qui grandit puis s'éteint, car 30 % partent chaque mois"
+          "text": "Elle finit par baisser : une suite majorée ne reste pas croissante"
         },
         {
           "id": "c",
-          "text": "Une clientèle qui grandit, puis se stabilise vers 1000 clients"
+          "text": "Elle se stabilise : une suite croissante et majorée converge"
         },
         {
           "id": "d",
-          "text": "Une clientèle qui grandit, puis se stabilise vers 800 clients environ"
+          "text": "Elle se stabilise : une suite croissante est toujours convergente"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le modèle est Uₙ₊₁ = 0,7Uₙ + 300. Comme −1 < 0,7 < 1, la suite converge vers le point fixe ℓ = 0,7ℓ + 300, soit ℓ = 1000 ; partie de 800, elle s'en approche en croissant ✓. Les 300 arrivées sont en partie compensées par les départs de 30 %, qui croissent avec la clientèle ; 800 est le point de départ d'une suite croissante, qui ne peut y rester.",
+      "explanation": "Une suite croissante et majorée est convergente : le nombre de clients se rapproche d'une valeur fixe ✓. La croissance seule ne suffit pas : la suite de terme général n est croissante et tend vers +∞. Être majorée n'empêche pas de croître, avec des hausses de plus en plus petites : les départs de 30 % compensent peu à peu les 300 arrivées.",
       "difficulty": 2
     },
     {

@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f définie sur ℝ par f(x) = 1 + (a x + b) e^(−x), où a et b sont des réels. Sa courbe passe par A(0 ; 4) et sa tangente en A passe par B(4 ; 0). Quelles sont les valeurs de a et b ?",
+      "prompt": "Soit f définie sur ℝ par f(x) = 1 + (a x + b) e^(−x), où a et b sont des réels. Sa courbe passe par A(0 ; 4) et sa tangente en A passe par B(4 ; 0). Quelles conditions permettent de calculer a et b ?",
       "options": [
         {
           "id": "a",
-          "text": "a = −1 et b = 3"
+          "text": "f(0) = 4 et f(4) = 0, car la tangente passe par B"
         },
         {
           "id": "b",
-          "text": "a = 4 et b = 3"
+          "text": "f(0) = 4 et f′(4) = 0, car B est sur l'axe"
         },
         {
           "id": "c",
-          "text": "a = 2 et b = 3"
+          "text": "f(0) = 4 et f′(0) est la pente de (AB)"
         },
         {
           "id": "d",
-          "text": "a = 3 et b = 4"
+          "text": "f(0) = 4 et f′(0) = 4, car la tangente passe par A"
         }
       ],
       "correctOption": "c",
-      "explanation": "f(0) = 1 + b = 4 donne b = 3. La pente de la tangente (AB) est −1, et la dérivée de f en 0 vaut a − b : a − 3 = −1, donc a = 2 ✓. Prendre a égal à la pente oublie le terme venant de la dérivée de l'exponentielle.",
+      "explanation": "A est sur la courbe : f(0) = 1 + b = 4 donne b = 3. La droite (AB) est la tangente en A : f′(0) est sa pente, −1. Or la dérivée de f en 0 vaut a − b : a − 3 = −1, donc a = 2 et f(x) = 1 + (2x + 3) e^(−x) ✓. B est sur la tangente, pas sur la courbe : rien ne permet d'écrire f(4) = 0.",
       "difficulty": 3
     }
   ]

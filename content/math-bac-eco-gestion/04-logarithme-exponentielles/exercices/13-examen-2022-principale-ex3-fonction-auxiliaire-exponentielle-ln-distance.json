@@ -79,11 +79,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = x eˣ − 1. On veut montrer que g(x) = 0 a une unique solution α avec 0,5 < α < 0,6. On donne g(0,5) ≈ −0,18 et g(0,6) ≈ 0,09. Quel argument est complet ?",
+      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = x eˣ − 1. On veut montrer que g(x) = 0 a une unique solution α avec 0,5 < α < 0,6. On donne e^(0,5) ≈ 1,65 et e^(0,6) ≈ 1,82. Quel argument est complet ?",
       "options": [
         {
           "id": "a",
-          "text": "g est continue sur [0 ; +∞[, et g(0,5) et g(0,6) sont de signes contraires, donc α est unique"
+          "text": "g est continue sur [0 ; +∞[, et g(0,5) × g(0,6) < 0, donc l'équation a une seule solution α"
         },
         {
           "id": "b",
@@ -91,15 +91,15 @@
         },
         {
           "id": "c",
-          "text": "g(0) = −1 est négatif et g tend vers +∞, donc la solution unique α est entre 0,5 et 0,6"
+          "text": "g(0) et g(0,6) sont de signes contraires, donc la solution unique α est entre 0,5 et 0,6"
         },
         {
           "id": "d",
-          "text": "g est continue, strictement croissante sur [0 ; +∞[, et g(0,5) < 0 < g(0,6), donc α est unique"
+          "text": "g est continue, strictement croissante, et g(0,5) × g(0,6) < 0, donc α est unique"
         }
       ],
       "correctOption": "d",
-      "explanation": "La continuité et le changement de signe entre 0,5 et 0,6 donnent l'existence d'une solution dans cet intervalle ; la stricte croissance sur [0 ; +∞[ garantit qu'il n'y en a pas d'autre. Sans la monotonie, l'unicité n'est pas prouvée ; sans les deux valeurs encadrantes, rien ne situe α entre 0,5 et 0,6.",
+      "explanation": "On calcule g(0,5) ≈ −0,18 et g(0,6) ≈ 0,09. La continuité et le changement de signe entre 0,5 et 0,6 donnent l'existence d'une solution dans cet intervalle ; la stricte croissance sur [0 ; +∞[ garantit qu'il n'y en a pas d'autre. Sans la monotonie, l'unicité n'est pas prouvée ; sans les deux valeurs encadrantes, rien ne situe α entre 0,5 et 0,6.",
       "difficulty": 2
     },
     {
