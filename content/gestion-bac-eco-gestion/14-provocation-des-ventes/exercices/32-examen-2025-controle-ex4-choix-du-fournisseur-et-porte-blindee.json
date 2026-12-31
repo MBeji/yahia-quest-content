@@ -1,0 +1,234 @@
+{
+  "title": "🏛️ Bac 2025 · session de contrôle · Dossier n° 2 ⭐⭐⭐ : choisir un fournisseur et lancer une porte blindée",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 32,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Barème du prix d'un fournisseur : 20 points pour un prix de 25 D, moins 2 points pour chaque fraction de 0,500 D au-dessus de 25 D. TUNALU propose 26 D. Quelle est sa note de prix ?",
+      "answerKey": {
+        "value": 16,
+        "tolerance": 0
+      },
+      "explanation": "26 − 25 = 1 D, soit deux fractions de 0,500 D : 20 − 2 × 2 = 16 points.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Offres pour l'aluminium :\n\n| Éléments | ALULUX | TUNALU | ALUMED |\n| --- | --- | --- | --- |\n| Prix HTVA | 25 D | 26 D | 25,500 D |\n| Délai de livraison | 18 jours | 24 jours | 30 jours |\n| Délai de règlement | 60 jours | 45 jours | 55 jours |\n\nBarème : prix (coefficient 5) : 20 points à 25 D, moins 2 points par fraction de 0,500 D au-dessus. Livraison (coefficient 3) : 10 points de 15 à 20 jours, 5 points de 21 à 25 jours, 0 point à partir de 26 jours. Règlement (coefficient 4) : 10 points à 60 jours, 7 points à 55 jours, 5 points à 45 jours.\n\nAssociez chaque fournisseur à son total pondéré.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "ALULUX"
+        },
+        {
+          "id": "l2",
+          "text": "TUNALU"
+        },
+        {
+          "id": "l3",
+          "text": "ALUMED"
+        },
+        {
+          "id": "r1",
+          "text": "115 points"
+        },
+        {
+          "id": "r2",
+          "text": "118 points"
+        },
+        {
+          "id": "r3",
+          "text": "170 points"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r1"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Total = somme (note × coefficient).\nALULUX : 20 × 5 + 10 × 3 + 10 × 4 = 170.\nTUNALU : 16 × 5 + 5 × 3 + 5 × 4 = 115.\nALUMED : 18 × 5 + 0 × 3 + 7 × 4 = 118.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Offres pour l'aluminium :\n\n| Éléments | ALULUX | TUNALU | ALUMED |\n| --- | --- | --- | --- |\n| Prix HTVA | 25 D | 26 D | 25,500 D |\n| Délai de livraison | 18 jours | 24 jours | 30 jours |\n| Délai de règlement | 60 jours | 45 jours | 55 jours |\n\nBarème : prix (coefficient 5) : 20 points à 25 D, moins 2 points par fraction de 0,500 D au-dessus. Livraison (coefficient 3) : 10 points de 15 à 20 jours, 5 points de 21 à 25 jours, 0 point à partir de 26 jours. Règlement (coefficient 4) : 10 points à 60 jours, 7 points à 55 jours, 5 points à 45 jours.\n\nQuel fournisseur retenir, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ALULUX, qui obtient le total pondéré le plus élevé"
+        },
+        {
+          "id": "b",
+          "text": "ALUMED, qui obtient le total pondéré le plus élevé"
+        },
+        {
+          "id": "c",
+          "text": "TUNALU, qui obtient le total pondéré le plus faible"
+        },
+        {
+          "id": "d",
+          "text": "ALUMED, dont le prix est le plus proche de celui d'ALULUX"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Selon la méthode des scores, on retient l'offre au total le plus élevé : ALULUX (170 points, contre 118 pour ALUMED et 115 pour TUNALU).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "« HORIZON » envisage de vendre ses portes blindées dans ses propres points de vente. Quel canal de distribution adopte-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un canal direct : aucun intermédiaire entre elle et le client"
+        },
+        {
+          "id": "b",
+          "text": "Un canal court : un détaillant s'intercale entre elle et le client"
+        },
+        {
+          "id": "c",
+          "text": "Un canal long : un grossiste puis un détaillant s'intercalent"
+        },
+        {
+          "id": "d",
+          "text": "Un canal mixte : ses magasins et des grossistes indépendants"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les points de vente appartiennent à l'entreprise : le fabricant vend lui-même au client final, sans intermédiaire indépendant. C'est un canal direct.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Porte blindée standard (PBS) : prix de vente 1 750 D HTVA ; charges variables par porte : matière première 400 D, accessoires 300 D, main-d'œuvre directe 200 D, autres charges de production 40 D, distribution 10 D ; charges fixes par porte : production 210 D, distribution 90 D, calculées pour 200 portes. Quelle est la marge sur coût variable d'une porte, en D ?",
+      "answerKey": {
+        "value": 800,
+        "tolerance": 0
+      },
+      "explanation": "Coût variable = 400 + 300 + 200 + 40 + 10 = 950 D.\nMCV = 1 750 − 950 = 800 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Porte blindée standard (PBS) : prix de vente 1 750 D HTVA ; charges variables par porte : matière première 400 D, accessoires 300 D, main-d'œuvre directe 200 D, autres charges de production 40 D, distribution 10 D ; charges fixes par porte : production 210 D, distribution 90 D, calculées pour 200 portes. Quel est le coût fixe global, en D ?",
+      "answerKey": {
+        "value": 60000,
+        "tolerance": 0
+      },
+      "explanation": "Coût fixe unitaire = 210 + 90 = 300 D.\nCoût fixe global = 300 × 200 = 60 000 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Porte blindée standard (PBS) : prix de vente 1 750 D HTVA ; charges variables par porte : matière première 400 D, accessoires 300 D, main-d'œuvre directe 200 D, autres charges de production 40 D, distribution 10 D ; charges fixes par porte : production 210 D, distribution 90 D, calculées pour 200 portes. Objectif annuel : 200 portes. Quel est le résultat global d'exploitation prévu, en D ?",
+      "answerKey": {
+        "value": 100000,
+        "tolerance": 0
+      },
+      "explanation": "MCV = 200 × (1 750 − 950) = 160 000 D ; coût fixe = 300 × 200 = 60 000 D.\nRésultat = 100 000 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Porte blindée standard (PBS) : prix de vente 1 750 D HTVA ; charges variables par porte : matière première 400 D, accessoires 300 D, main-d'œuvre directe 200 D, autres charges de production 40 D, distribution 10 D ; charges fixes par porte : production 210 D, distribution 90 D, calculées pour 200 portes. Quel est le seuil de rentabilité en quantité, en portes ?",
+      "answerKey": {
+        "value": 75,
+        "tolerance": 0
+      },
+      "explanation": "Coût fixe global = 300 × 200 = 60 000 D ; MCV unitaire = 800 D.\nSeuil = 60 000 ÷ 800 = 75 portes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Porte blindée standard (PBS) : prix de vente 1 750 D HTVA ; charges variables par porte : matière première 400 D, accessoires 300 D, main-d'œuvre directe 200 D, autres charges de production 40 D, distribution 10 D ; charges fixes par porte : production 210 D, distribution 90 D, calculées pour 200 portes. Quel est le seuil de rentabilité en valeur, en D ?",
+      "answerKey": {
+        "value": 131250,
+        "tolerance": 0
+      },
+      "explanation": "Seuil en quantité = 60 000 ÷ 800 = 75 portes.\nEn valeur : 75 × 1 750 = 131 250 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Porte blindée standard (PBS) : prix de vente 1 750 D HTVA ; charges variables par porte : matière première 400 D, accessoires 300 D, main-d'œuvre directe 200 D, autres charges de production 40 D, distribution 10 D ; charges fixes par porte : production 210 D, distribution 90 D, calculées pour 200 portes. Objectif annuel : 200 portes. L'activité s'étale régulièrement de janvier à décembre. Vers quelle date le seuil de rentabilité est-il atteint ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vers le 15 mars"
+        },
+        {
+          "id": "b",
+          "text": "Vers le 15 avril"
+        },
+        {
+          "id": "c",
+          "text": "Vers le 15 mai"
+        },
+        {
+          "id": "d",
+          "text": "Vers le 15 juin"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Seuil = 75 portes sur 200 vendues dans l'année : 75 ÷ 200 × 12 = 4,5 mois, soit vers le 15 mai.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Porte blindée standard (PBS) : prix de vente 1 750 D HTVA ; charges variables par porte : matière première 400 D, accessoires 300 D, main-d'œuvre directe 200 D, autres charges de production 40 D, distribution 10 D ; charges fixes par porte : production 210 D, distribution 90 D, calculées pour 200 portes. Les ventes attendues sont inférieures de 25 % à l'objectif de 200 portes. Une campagne publicitaire de 20 000 D permettrait de vendre 225 portes en 2025. Le coût fixe global, hors campagne, reste inchangé. Sans la campagne, quel serait le résultat global d'exploitation, en D ?",
+      "answerKey": {
+        "value": 60000,
+        "tolerance": 0
+      },
+      "explanation": "Ventes sans campagne : 200 × 75 % = 150 portes.\nRésultat = 150 × 800 − 60 000 = 60 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Porte blindée standard (PBS) : prix de vente 1 750 D HTVA ; charges variables par porte : matière première 400 D, accessoires 300 D, main-d'œuvre directe 200 D, autres charges de production 40 D, distribution 10 D ; charges fixes par porte : production 210 D, distribution 90 D, calculées pour 200 portes. Les ventes attendues sont inférieures de 25 % à l'objectif de 200 portes. Une campagne publicitaire de 20 000 D permettrait de vendre 225 portes en 2025. Le coût fixe global, hors campagne, reste inchangé. Avec la campagne, quel serait le résultat global d'exploitation, en D ?",
+      "answerKey": {
+        "value": 100000,
+        "tolerance": 0
+      },
+      "explanation": "MCV = 225 × 800 = 180 000 D.\nRésultat = 180 000 − 60 000 − 20 000 = 100 000 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Porte blindée standard (PBS) : prix de vente 1 750 D HTVA ; charges variables par porte : matière première 400 D, accessoires 300 D, main-d'œuvre directe 200 D, autres charges de production 40 D, distribution 10 D ; charges fixes par porte : production 210 D, distribution 90 D, calculées pour 200 portes. Les ventes attendues sont inférieures de 25 % à l'objectif de 200 portes. Une campagne publicitaire de 20 000 D permettrait de vendre 225 portes en 2025. Le coût fixe global, hors campagne, reste inchangé. Que penser de la décision de faire la campagne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bonne : le résultat est plus élevé avec la campagne que sans elle"
+        },
+        {
+          "id": "b",
+          "text": "Mauvaise : le résultat est moins élevé avec la campagne que sans elle"
+        },
+        {
+          "id": "c",
+          "text": "Mauvaise : le coût de la campagne dépasse la marge qu'elle ajoute"
+        },
+        {
+          "id": "d",
+          "text": "Sans effet : le résultat est le même avec ou sans la campagne"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Sans campagne : 60 000 D ; avec : 100 000 D. Les 75 portes supplémentaires apportent 60 000 D de marge pour 20 000 D de publicité : la décision est bonne.",
+      "difficulty": 3
+    }
+  ]
+}
