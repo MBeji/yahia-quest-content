@@ -8,33 +8,33 @@
   "questions": [
     {
       "type": "ordering",
-      "prompt": "Un pendule élastique horizontal subit une force de frottement visqueux f⃗ = −h·v⃗. On commence par la dynamique, puis on passe à l'énergie. Remets dans l'ordre la rédaction qui montre que son énergie mécanique E diminue.",
+      "prompt": "Un pendule élastique horizontal oscille sans frottement avec l'amplitude X_m = 4,0 cm. Remets dans l'ordre la rédaction qui trouve les positions où l'énergie cinétique E_c est égale à l'énergie potentielle élastique E_p.",
       "options": [
         {
           "id": "a",
-          "text": "Je passe à l'énergie : E = ½m·v² + ½k·x², donc dE/dt = v·(m d²x/dt² + k·x)."
+          "text": "J'y remplace E_p par ½k·x² : k·x² = ½k·X_m²."
         },
         {
           "id": "b",
-          "text": "Comme h > 0, dE/dt est négative ou nulle : E diminue."
+          "text": "Avec X_m = 4,0 cm, cela donne deux positions : x = −2,8 cm et x = +2,8 cm."
         },
         {
           "id": "c",
-          "text": "Le solide est soumis à P⃗, R⃗, T⃗ = −k·x·i⃗ et f⃗ = −h·v⃗."
+          "text": "Sans frottement, l'énergie mécanique E est constante ; quand x = ±X_m, v = 0, donc E = ½k·X_m²."
         },
         {
           "id": "d",
-          "text": "D'après l'équation du mouvement, cette parenthèse vaut −h·v, donc dE/dt = −h·v²."
+          "text": "Je simplifie par k : x² = X_m²/2, donc |x| = X_m/√2."
         },
         {
           "id": "e",
-          "text": "La relation fondamentale, projetée sur l'axe, donne m d²x/dt² + h dx/dt + k·x = 0."
+          "text": "Aux positions cherchées, E_c = E_p, donc cette énergie E vaut aussi 2E_p : 2E_p = ½k·X_m²."
         }
       ],
       "answerKey": {
         "order": ["c", "e", "a", "d", "b"]
       },
-      "explanation": "Le bilan des forces donne l'équation du mouvement. On dérive ensuite E en mettant v en facteur, puis l'équation remplace la parenthèse par −h·v. Le signe de −h·v² donne la conclusion.",
+      "explanation": "On écrit d'abord la valeur constante de E, puis on l'égale à E_c + E_p = 2E_p. On remplace E_p par ½k·x², on isole |x| = X_m/√2, et le calcul vient en dernier : 4,0/√2 = 2,8 cm.",
       "difficulty": 2
     },
     {

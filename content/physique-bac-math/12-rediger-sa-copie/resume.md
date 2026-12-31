@@ -10,5 +10,5 @@
 - **Énergie du pendule sans frottement** : dériver E, mettre v en facteur, utiliser l'équation du mouvement. T₀ se lit sur x ou v ; E_c et E_p ont pour période T₀/2. Phase initiale : x(0) et le signe de v(0).
 - **Ondes** : compter les longueurs d'onde ; v = λ/T = λ·N ; retard θ = distance/v, repos avant θ ; ce qu'on voit derrière le front donne le premier mouvement ; distance/λ entier : en phase, demi-entier : en opposition.
 - **Noyau** : nombre de masse et nombre de charge conservés ; |Δm| avec tous les produits et toutes les décimales ; W (en MeV) = |Δm| (en u) × 931,5.
-- **Atome** : W = hν = hc/λ, λ en mètres, joules convertis en eV ; un photon est absorbé si son énergie est égale à l'écart entre deux niveaux, ou suffit à ioniser l'atome.
+- **Atome** : W = hν = hc/λ, λ en mètres, joules convertis en eV ; un photon est absorbé si son énergie est égale à l'écart entre le niveau occupé par l'atome et un niveau supérieur, ou suffit à ioniser l'atome.
 - **Le temps** : 3 heures pour chimie et physique, environ 8 minutes par point ; physique 13 points, chimie 7 points.

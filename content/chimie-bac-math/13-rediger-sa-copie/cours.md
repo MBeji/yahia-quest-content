@@ -40,7 +40,7 @@ _Le correcteur cherche : l'équation, les trois états, les coefficients 2._
 
 _Le correcteur cherche : la quantité nulle à la fin, comparée à celle de l'autre réactif._
 
-3. **Volume et concentrations.** Le mélange a pour volume 2V. [I⁻]_f = n_f(I⁻)/(2V), donc V = 1,0·10⁻³/(2 × 10⁻²) = 5,0·10⁻² L = 50 mL. C₁ = n₀₁/V = 5,0·10⁻³/(5,0·10⁻²) = 0,10 mol·L⁻¹ et C₂ = n₀₂/V = 0,040 mol·L⁻¹.
+3. **Volume et concentrations.** Le mélange a pour volume 2V. [I⁻]_f = n_f(I⁻)/(2V), donc V = 1,0·10⁻³/(2 × 10⁻²) = 5,0·10⁻² L = 50 mL. C₁ = n₀₁/V = 5,0·10⁻³/(5,0·10⁻²) = 0,10 mol·L⁻¹ et C₂ = n₀₂/V = 2,0·10⁻³/(5,0·10⁻²) = 0,040 mol·L⁻¹.
 
 _Le correcteur cherche : le volume total pour le mélange, le volume V pour chaque solution de départ._
 
@@ -48,7 +48,7 @@ _Le correcteur cherche : le volume total pour le mélange, le volume V pour chaq
 
 _Le correcteur cherche : la définition, puis le tableau utilisé avant de dériver._
 
-5. **Vitesse à t = 0.** La tangente à t = 0 passe par (0 ; 5,0·10⁻³ mol) et (5 min ; 0). Sa pente vaut (0 − 5,0·10⁻³)/(5 − 0) = −1,0·10⁻³ mol·min⁻¹. Donc v(0) = 5,0·10⁻⁴ mol·min⁻¹.
+5. **Vitesse à t = 0.** La tangente à t = 0 passe par (0 ; 5,0·10⁻³ mol) et (5 min ; 0). Sa pente vaut (0 − 5,0·10⁻³)/(5 − 0) = −1,0·10⁻³ mol·min⁻¹ : c'est dn(I⁻)/dt à t = 0. Donc v(0) = −½ × (−1,0·10⁻³) = 5,0·10⁻⁴ mol·min⁻¹.
 
 _Le correcteur cherche : deux points de la tangente, la pente avec son signe, l'unité et la date._
 
@@ -71,19 +71,25 @@ _Le correcteur cherche : deux points de la tangente, la pente avec son signe, l'
 ::: verifie Rédige sur ta feuille
 Session principale 2016, exercice 1. H₂O₂ + 2 I⁻ + 2 H₃O⁺ → 4 H₂O + I₂, réaction lente et totale. On mélange V₁ = 100 mL d'eau oxygénée (C₁ inconnue) et V₂ = 100 mL d'iodure de potassium à C₂ = 0,1 mol·L⁻¹ ; l'acide, supposé en excès, a un volume négligeable. La courbe donne l'avancement volumique y. Calculer [I⁻]₀, dresser le tableau en y, déterminer [I₂]_f et [I⁻]_f, justifier que H₂O₂ est limitant, en déduire C₁. Déterminer enfin la vitesse volumique à t = 0.
 
-<svg viewBox="0 0 340 236"><title>y(t) croît vers le palier 2,0 ; la tangente à l origine passe par le point (4 min ; 1,5), en centièmes de mole par litre</title><path d="M50 196 L330 196" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><polygon points="330,196 323,193.1 323,198.9" fill="#0f172a"/><path d="M50 196 L50 14" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><polygon points="50,14 47.1,21 52.9,21" fill="#0f172a"/><path d="M50 36 L316 36" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/><polyline points="50,196 54.4,179.6 58.9,165.2 63.3,152.5 67.7,141.2 72.2,131.3 76.6,122.4 81,114.5 85.5,107.5 89.9,101.2 94.3,95.5 98.8,90.4 103.2,85.8 107.6,81.7 112.1,77.9 116.5,74.5 120.9,71.4 125.4,68.6 129.8,66.1 134.2,63.7 138.7,61.6 143.1,59.6 147.5,57.8 152,56.2 156.4,54.7 160.8,53.3 165.3,52 169.7,50.8 174.1,49.7 178.6,48.6 183,47.7 187.4,46.8 191.9,46 196.3,45.2 200.7,44.5 205.2,43.8 209.6,43.2 214,42.6 218.5,42.1 222.9,41.5 227.3,41.1 231.8,40.6 236.2,40.2 240.6,39.7 245.1,39.4 249.5,39 253.9,38.6 258.4,38.3 262.8,38 267.2,37.7 271.7,37.4 276.1,37.2 280.5,36.9 285,36.7 289.4,36.4 293.8,36.2 298.3,36 302.7,35.9 307.1,35.8 311.6,35.6 316,35.5" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 196 L91 34" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linecap="round"/><path d="M80.4 76 L80.4 196" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><path d="M50 76 L80.4 76" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><circle cx="80.4" cy="76" r="3.6" fill="#0f6e56"/><path d="M80.4 193 L80.4 199" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M110.8 193 L110.8 199" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M171.6 193 L171.6 199" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M232.4 193 L232.4 199" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M293.2 193 L293.2 199" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="330" y="228" text-anchor="end" font-size="12" fill="#0f172a">t (min)</text><text x="56" y="18" text-anchor="start" font-size="12" fill="#0f172a">y (10⁻² mol·L⁻¹)</text><text x="43" y="40" text-anchor="end" font-size="12" fill="#0f172a">2,0</text><text x="43" y="80" text-anchor="end" font-size="12" fill="#0f172a">1,5</text><text x="43" y="200" text-anchor="end" font-size="12" fill="#0f172a">0</text><text x="80.4" y="213" text-anchor="middle" font-size="12" fill="#0f172a">4</text><text x="110.8" y="213" text-anchor="middle" font-size="12" fill="#0f172a">8</text><text x="171.6" y="213" text-anchor="middle" font-size="12" fill="#0f172a">16</text><text x="232.4" y="213" text-anchor="middle" font-size="12" fill="#0f172a">24</text><text x="293.2" y="213" text-anchor="middle" font-size="12" fill="#0f172a">32</text></g></svg>
+<svg viewBox="0 0 340 236"><title>y(t) croît vers le palier 2,0 ; la tangente à l origine passe par le point (4 min ; 1,5), en centièmes de mole par litre</title><path d="M50 196 L330 196" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><polygon points="330,196 323,193.1 323,198.9" fill="#0f172a"/><path d="M50 196 L50 14" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><polygon points="50,14 47.1,21 52.9,21" fill="#0f172a"/><path d="M50 36 L316 36" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/><polyline points="50,196 54.4,179.6 58.9,165.2 63.3,152.5 67.7,141.2 72.2,131.3 76.6,122.4 81,114.5 85.5,107.5 89.9,101.2 94.3,95.5 98.8,90.4 103.2,85.8 107.6,81.7 112.1,77.9 116.5,74.5 120.9,71.4 125.4,68.6 129.8,66.1 134.2,63.7 138.7,61.6 143.1,59.6 147.5,57.8 152,56.2 156.4,54.7 160.8,53.3 165.3,52 169.7,50.8 174.1,49.7 178.6,48.6 183,47.7 187.4,46.8 191.9,46 196.3,45.2 200.7,44.5 205.2,43.8 209.6,43.2 214,42.6 218.5,42.1 222.9,41.5 227.3,41.1 231.8,40.6 236.2,40.2 240.6,39.7 245.1,39.4 249.5,39 253.9,38.6 258.4,38.3 262.8,38 267.2,37.7 271.7,37.4 276.1,37.2 280.5,36.9 285,36.7 289.4,36.4 293.8,36.2 298.3,36 302.7,36 307.1,36 311.6,36 316,36" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 196 L91 34" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linecap="round"/><path d="M80.4 76 L80.4 196" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><path d="M50 76 L80.4 76" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><circle cx="80.4" cy="76" r="3.6" fill="#0f6e56"/><path d="M80.4 193 L80.4 199" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M110.8 193 L110.8 199" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M171.6 193 L171.6 199" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M232.4 193 L232.4 199" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M293.2 193 L293.2 199" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="330" y="228" text-anchor="end" font-size="12" fill="#0f172a">t (min)</text><text x="56" y="18" text-anchor="start" font-size="12" fill="#0f172a">y (10⁻² mol·L⁻¹)</text><text x="43" y="40" text-anchor="end" font-size="12" fill="#0f172a">2,0</text><text x="43" y="80" text-anchor="end" font-size="12" fill="#0f172a">1,5</text><text x="43" y="200" text-anchor="end" font-size="12" fill="#0f172a">0</text><text x="80.4" y="213" text-anchor="middle" font-size="12" fill="#0f172a">4</text><text x="110.8" y="213" text-anchor="middle" font-size="12" fill="#0f172a">8</text><text x="171.6" y="213" text-anchor="middle" font-size="12" fill="#0f172a">16</text><text x="232.4" y="213" text-anchor="middle" font-size="12" fill="#0f172a">24</text><text x="293.2" y="213" text-anchor="middle" font-size="12" fill="#0f172a">32</text></g></svg>
 
 ---
 
 [I⁻]₀ = C₂V₂/(V₁ + V₂) = 0,1 × 100/200 = 5,0·10⁻² mol·L⁻¹. De même [H₂O₂]₀ = C₁V₁/(V₁ + V₂) = C₁/2.
 
-H₂O₂ + 2 I⁻ + 2 H₃O⁺ → 4 H₂O + I₂, concentrations en mol·L⁻¹ ; H₃O⁺ est en excès, H₂O est le solvant et [I₂] vaut 0, puis y, puis y_f :
+H₂O₂ + 2 I⁻ + 2 H₃O⁺ → 4 H₂O + I₂, concentrations en mol·L⁻¹ ; H₂O est le solvant (sur ta feuille, un seul tableau) :
 
 | état (avancement) | H₂O₂          | I⁻           |
 | ----------------- | ------------- | ------------ |
 | initial (0)       | [H₂O₂]₀       | [I⁻]₀        |
 | en cours (y)      | [H₂O₂]₀ − y   | [I⁻]₀ − 2y   |
 | final (y_f)       | [H₂O₂]₀ − y_f | [I⁻]₀ − 2y_f |
+
+| état (avancement) | H₃O⁺  | I₂  |
+| ----------------- | ----- | --- |
+| initial (0)       | excès | 0   |
+| en cours (y)      | excès | y   |
+| final (y_f)       | excès | y_f |
 
 Le palier donne y_f = 2,0·10⁻² mol·L⁻¹. Donc [I₂]_f = y_f = 2,0·10⁻² mol·L⁻¹ et [I⁻]_f = 5,0·10⁻² − 2 × 2,0·10⁻² = 1,0·10⁻² mol·L⁻¹. La réaction est totale et il reste des ions I⁻ et H₃O⁺ : H₂O₂ est le réactif limitant. Donc [H₂O₂]₀ = y_f et C₁ = 2y_f = 4,0·10⁻² mol·L⁻¹.
 
@@ -106,10 +112,10 @@ Le tableau d'abord : il donne le réactif limitant, puis le coefficient qui reli
 
 ## 🏁 Comparer deux expériences : le facteur cinétique
 
-Session de contrôle 2015, exercice 1. Deux groupes étudient H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O, supposée totale, à 25 °C, avec le même excès d'acide sulfurique. (M_a) contient 90 mL de KI à 0,1 mol·L⁻¹ et 10 mL de H₂O₂ à 0,1 mol·L⁻¹. (M_b) contient 50 mL de la même solution de KI, 40 mL d'eau distillée et 10 mL de la même solution de H₂O₂. On obtient les courbes f₁ et f₂. « Vérifier que, dans les deux mélanges (M_a) et (M_b), l'eau oxygénée est le réactif limitant de la réaction. » Puis il faut déterminer la vitesse à t = 0 pour chaque courbe, nommer le facteur cinétique, attribuer les courbes, et dire si chaque réaction est terminée à 40 min. Comment justifier chaque choix ?
+Session de contrôle 2015, exercice 1. Deux groupes, (G_a) et (G_b), étudient H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O, supposée totale, à 25 °C. Ils préparent respectivement les mélanges (M_a) et (M_b), chacun avec un excès d'acide sulfurique, que nous supposons identique. (M_a) contient 90 mL de KI à 0,1 mol·L⁻¹ et 10 mL de H₂O₂ à 0,1 mol·L⁻¹. (M_b) contient 50 mL de la même solution de KI, 40 mL d'eau distillée et 10 mL de la même solution de H₂O₂. On obtient les courbes f₁ et f₂. « Vérifier que, dans les deux mélanges (M_a) et (M_b), l'eau oxygénée est le réactif limitant de la réaction. » Puis il faut déterminer la vitesse à t = 0 pour chaque courbe, nommer le facteur cinétique, attribuer les courbes, et dire si chaque réaction est terminée à 40 min. Comment justifier chaque choix ?
 
 ::: figure Courbes redessinées d'après le sujet, avec leurs tangentes à l'origine : même départ, pentes différentes
-<svg viewBox="0 0 340 240"><title>Deux courbes x(t) : f₁ atteint le palier 10 vers 35 min ; f₂ passe par 4 à 20 min et 5,5 à 40 min ; tangentes à l origine passant par (5 ; 5,7) et (5 ; 2)</title><path d="M46 200 L330 200" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><polygon points="330,200 323,197.1 323,202.9" fill="#0f172a"/><path d="M46 200 L46 12" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><polygon points="46,12 43.1,19 48.9,19" fill="#0f172a"/><path d="M46 30 L321.2 30" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/><polyline points="46,200 50.6,186.7 55.2,174.4 59.8,163 64.3,152.6 68.9,143 73.5,134.1 78.1,126 82.7,118.4 87.3,111.5 91.9,105.1 96.5,99.2 101,93.8 105.6,88.8 110.2,84.2 114.8,79.9 119.4,76 124,72.4 128.6,69.1 133.1,66 137.7,63.2 142.3,60.6 146.9,58.2 151.5,56 156.1,53.9 160.7,52 165.3,50.3 169.8,48.7 174.4,47.3 179,45.9 183.6,44.7 188.2,43.5 192.8,42.4 197.4,41.5 201.9,40.6 206.5,39.7 211.1,39 215.7,38.3 220.3,37.6 224.9,37 229.5,36.5 234.1,36 238.6,35.5 243.2,35.1 247.8,34.7 252.4,34.3 257,34 261.6,33.7 266.2,33.4 270.7,33.1 275.3,32.9 279.9,32.6 284.5,32.4 289.1,32.2 293.7,32.1 298.3,31.9 302.9,31.8 307.4,31.6 312,31.5 316.6,31.4 321.2,31.3" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><polyline points="46,200 50.6,195.3 55.2,190.9 59.8,186.8 64.3,182.9 68.9,179.3 73.5,175.9 78.1,172.6 82.7,169.6 87.3,166.7 91.9,163.9 96.5,161.3 101,158.8 105.6,156.4 110.2,154.2 114.8,152 119.4,149.9 124,147.9 128.6,146 133.1,144.2 137.7,142.4 142.3,140.7 146.9,139.1 151.5,137.5 156.1,136 160.7,134.5 165.3,133.1 169.8,131.7 174.4,130.4 179,129.1 183.6,127.8 188.2,126.6 192.8,125.5 197.4,124.3 201.9,123.2 206.5,122.2 211.1,121.1 215.7,120.1 220.3,119.1 224.9,118.2 229.5,117.2 234.1,116.3 238.6,115.5 243.2,114.6 247.8,113.7 252.4,112.9 257,112.1 261.6,111.3 266.2,110.6 270.7,109.8 275.3,109.1 279.9,108.4 284.5,107.7 289.1,107 293.7,106.4 298.3,105.7 302.9,105.1 307.4,104.4 312,103.8 316.6,103.2 321.2,102.6" fill="none" stroke="#0f6e56" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M46 200 L94 54.6" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round"/><path d="M46 200 L148.4 91.2" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round"/><path d="M78 103.1 L78 200" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><circle cx="78" cy="103.1" r="3" fill="#b45309"/><circle cx="78" cy="166" r="3" fill="#b45309"/><path d="M46 103.1 L78 103.1" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><path d="M46 166 L78 166" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><path d="M78 197 L78 203" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M174 197 L174 203" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M302 197 L302 203" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M302 106.5 L302 200" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="330" y="232" text-anchor="end" font-size="12" fill="#0f172a">t (min)</text><text x="52" y="16" text-anchor="start" font-size="12" fill="#0f172a">x (10⁻⁴ mol)</text><text x="39" y="170" text-anchor="end" font-size="12" fill="#0f172a">2,0</text><text x="39" y="107.1" text-anchor="end" font-size="12" fill="#0f172a">5,7</text><text x="39" y="34" text-anchor="end" font-size="12" fill="#0f172a">10</text><text x="39" y="204" text-anchor="end" font-size="12" fill="#0f172a">0</text><text x="78" y="217" text-anchor="middle" font-size="12" fill="#0f172a">5</text><text x="174" y="217" text-anchor="middle" font-size="12" fill="#0f172a">20</text><text x="302" y="217" text-anchor="middle" font-size="12" fill="#0f172a">40</text><text x="212.4" y="62" text-anchor="middle" font-size="12" fill="#0f172a">f₁</text><text x="257.2" y="131.6" text-anchor="middle" font-size="12" fill="#0f6e56">f₂</text></g></svg>
+<svg viewBox="0 0 340 240"><title>Deux courbes x(t) : f₁ atteint le palier 10 vers 35 min ; f₂ passe par 4 à 20 min et 5,5 à 40 min ; tangentes à l origine passant par (5 ; 5,7) et (5 ; 2)</title><path d="M46 200 L330 200" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><polygon points="330,200 323,197.1 323,202.9" fill="#0f172a"/><path d="M46 200 L46 12" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><polygon points="46,12 43.1,19 48.9,19" fill="#0f172a"/><path d="M46 30 L321.2 30" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="5 4"/><polyline points="46,200 50.6,187 55.2,175.6 59.8,165.6 64.3,156.6 68.9,148.5 73.5,140.9 78.1,133.5 82.7,126.3 87.3,119.4 91.9,112.7 96.5,106.3 101,100.3 105.6,94.6 110.2,89.3 114.8,84.3 119.4,79.8 124,75.5 128.6,71.6 133.1,68 137.7,64.7 142.3,61.7 146.9,58.9 151.5,56.4 156.1,54.1 160.7,52 165.3,50.1 169.8,48.4 174.4,46.9 179,45.4 183.6,44 188.2,42.7 192.8,41.4 197.4,40.2 201.9,39 206.5,37.9 211.1,36.9 215.7,35.9 220.3,35 224.9,34.2 229.5,33.4 234.1,32.7 238.6,32.1 243.2,31.5 247.8,31 252.4,30.7 257,30.4 261.6,30.2 266.2,30 270.7,30 275.3,30 279.9,30 284.5,30 289.1,30 293.7,30 298.3,30 302.9,30 307.4,30 312,30 316.6,30 321.2,30" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><polyline points="46,200 50.6,195.3 55.2,190.9 59.8,186.8 64.3,182.9 68.9,179.3 73.5,175.9 78.1,172.6 82.7,169.6 87.3,166.7 91.9,163.9 96.5,161.3 101,158.8 105.6,156.4 110.2,154.2 114.8,152 119.4,149.9 124,147.9 128.6,146 133.1,144.2 137.7,142.4 142.3,140.7 146.9,139.1 151.5,137.5 156.1,136 160.7,134.5 165.3,133.1 169.8,131.7 174.4,130.4 179,129.1 183.6,127.8 188.2,126.6 192.8,125.5 197.4,124.3 201.9,123.2 206.5,122.2 211.1,121.1 215.7,120.1 220.3,119.1 224.9,118.2 229.5,117.2 234.1,116.3 238.6,115.5 243.2,114.6 247.8,113.7 252.4,112.9 257,112.1 261.6,111.3 266.2,110.6 270.7,109.8 275.3,109.1 279.9,108.4 284.5,107.7 289.1,107 293.7,106.4 298.3,105.7 302.9,105.1 307.4,104.4 312,103.8 316.6,103.2 321.2,102.6" fill="none" stroke="#0f6e56" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M46 200 L94 54.6" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round"/><path d="M46 200 L148.4 91.2" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round"/><path d="M78 103.1 L78 200" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><circle cx="78" cy="103.1" r="3" fill="#b45309"/><circle cx="78" cy="166" r="3" fill="#b45309"/><path d="M46 103.1 L78 103.1" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><path d="M46 166 L78 166" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><path d="M78 197 L78 203" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M174 197 L174 203" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M302 197 L302 203" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M302 106.5 L302 200" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="3 3"/><g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="330" y="232" text-anchor="end" font-size="12" fill="#0f172a">t (min)</text><text x="52" y="16" text-anchor="start" font-size="12" fill="#0f172a">x (10⁻⁴ mol)</text><text x="39" y="170" text-anchor="end" font-size="12" fill="#0f172a">2,0</text><text x="39" y="107.1" text-anchor="end" font-size="12" fill="#0f172a">5,7</text><text x="39" y="34" text-anchor="end" font-size="12" fill="#0f172a">10</text><text x="39" y="204" text-anchor="end" font-size="12" fill="#0f172a">0</text><text x="78" y="217" text-anchor="middle" font-size="12" fill="#0f172a">5</text><text x="174" y="217" text-anchor="middle" font-size="12" fill="#0f172a">20</text><text x="302" y="217" text-anchor="middle" font-size="12" fill="#0f172a">40</text><text x="212.4" y="62" text-anchor="middle" font-size="12" fill="#0f172a">f₁</text><text x="257.2" y="131.6" text-anchor="middle" font-size="12" fill="#0f6e56">f₂</text></g></svg>
 :::
 
 ::: exemple La copie modèle
@@ -157,19 +163,21 @@ Session principale 2014, exercice 2. S₂O₈²⁻ + 2 I⁻ → I₂ + 2 SO₄²
 
 ---
 
-G₁ et G₃ : n(S₂O₈²⁻) = 5·10⁻³ × 20·10⁻³ = 1,0·10⁻⁴ mol et n(I⁻) = 2,0·10⁻³ mol. G₂ : deux fois moins, 5,0·10⁻⁵ mol et 1,0·10⁻³ mol. n(S₂O₈²⁻)/1 < n(I⁻)/2 partout : S₂O₈²⁻ est limitant. x_max = 1,0·10⁻⁴ mol pour G₁ et G₃, 0,5·10⁻⁴ mol pour G₂.
+G₁ et G₃ : n(S₂O₈²⁻) = 5·10⁻³ × 20·10⁻³ = 1,0·10⁻⁴ mol et n(I⁻) = 2,0·10⁻³ mol. G₂ : deux fois moins, 5,0·10⁻⁵ mol et 1,0·10⁻³ mol. n(S₂O₈²⁻)/1 < n(I⁻)/2 partout : S₂O₈²⁻ est limitant. x_max = 1,0·10⁻⁴ mol pour G₁ et G₃, 0,5·10⁻⁴ mol pour G₂. La réaction étant pratiquement totale, chaque palier vaut x_max.
 
-Entre G₁ et G₂, même température et même volume total : seules les concentrations des réactifs changent. Entre G₁ et G₃, même composition : seule la température change.
+Entre G₁ et G₂, même température, même volume total et pas de catalyseur : seules les concentrations initiales des réactifs changent, deux fois plus grandes pour G₁. Le facteur cinétique est la concentration des réactifs : quand elle augmente, la vitesse augmente.
 
-(a) a son palier à 0,5·10⁻⁴ mol : c'est G₂. (b) et (c) ont le même palier, 1,0·10⁻⁴ mol. La vitesse augmente avec la température, donc la plus raide, (c), est celle de G₃ ; (b) est celle de G₁.
+Entre G₁ et G₃, même composition et pas de catalyseur : seule la température change. Le facteur cinétique est la température : quand elle augmente, la vitesse augmente.
+
+(a) a son palier à 0,5·10⁻⁴ mol : c'est G₂. (b) et (c) ont le même palier, 1,0·10⁻⁴ mol. La plus raide à l'origine, (c), est celle du mélange le plus chaud, G₃ ; (b) est celle de G₁.
 
 Entre G₁ et G₄, seule change la présence de Fe²⁺, un catalyseur : il augmente la vitesse sans changer x_f. G₄ termine le premier.
 
 **Compte tes points** (5 éléments attendus) :
 
 - réactif limitant et x_max de chaque groupe ;
-- facteur « concentration », avec ce qui reste identique ;
-- facteur « température », avec ce qui reste identique ;
+- facteur « concentration », avec ce qui reste identique et le sens de l'effet ;
+- facteur « température », avec ce qui reste identique et le sens de l'effet ;
 - (a) par le palier, (b) et (c) par la pente ;
 - rôle de Fe²⁺, puis G₄.
 
@@ -199,15 +207,15 @@ _Le correcteur cherche : deux calculs, puis l'égalité écrite._
 
 _Le correcteur cherche : l'avancement maximal justifié, et chaque quantité écrite avec le taux final._
 
-3. **Expression et valeur de K.** Loi d'action de masse : à l'équilibre, K = [Fe(SCN)²⁺]/([Fe³⁺]·[SCN⁻]). Chaque concentration est une quantité divisée par V, donc K = (n₀·τ_f/V)/((n₀(1 − τ_f)/V)²) = V·τ_f/(n₀(1 − τ_f)²). τ_f = 4,4/6,0 = 0,733 et V = 60 mL = 0,060 L : K = 0,060 × 0,733/(6,0·10⁻³ × 0,267²) ≈ 103.
+3. **Expression et valeur de K.** Loi d'action de masse : à l'équilibre, K = [Fe(SCN)²⁺]/([Fe³⁺]·[SCN⁻]). Chaque concentration est une quantité divisée par V, donc K = (n₀·τ_f/V)/((n₀(1 − τ_f)/V)²) = V·τ_f/(n₀(1 − τ_f)²). x_f = 4,4·10⁻³ mol, donc τ_f = x_f/n₀ = 4,4/6,0 = 0,733, et V = V₁ + V₂ = 60 mL = 0,060 L : K = 0,060 × 0,733/(6,0·10⁻³ × 0,267²) ≈ 103.
 
 _Le correcteur cherche : les concentrations avant la simplification, le volume en litres, K sans unité._
 
-4. **F₁ : dilution.** La moitié du mélange contient 2,2·10⁻³ mol de complexe et 0,80·10⁻³ mol de chaque réactif. Juste après l'ajout d'eau, V′ = 0,100 L et Π = (2,2·10⁻³/V′)/((0,80·10⁻³/V′)²) = 2,2·10⁻³ × 0,100/(0,80·10⁻³)² ≈ 344. Π > K : le système évolue dans le sens inverse.
+4. **F₁ : dilution.** La moitié du mélange contient 2,2·10⁻³ mol de complexe et 0,80·10⁻³ mol de chaque réactif. Juste après l'ajout d'eau, V′ = 0,100 L et Π = (2,2·10⁻³/V′)/((0,80·10⁻³/V′)²) = 2,2·10⁻³ × 0,100/(0,80·10⁻³)² ≈ 344. La température n'a pas changé, donc K ≈ 103 non plus. Π > K : le système évolue dans le sens inverse.
 
 _Le correcteur cherche : la fonction Π calculée juste après la dilution, comparée à K, puis le sens nommé._
 
-5. **F₂ : ajout de Fe³⁺.** Le volume ne change pas : seule [Fe³⁺] augmente. Au dénominateur de Π, elle fait diminuer Π : Π < K, le système évolue dans le sens direct. La loi de modération le confirme : le système consomme une partie des ions Fe³⁺ ajoutés.
+5. **F₂ : ajout de Fe³⁺.** Avant l'ajout, le système est en équilibre : Π = K. Le volume ne change pas : seule [Fe³⁺] augmente. Elle est au dénominateur de Π = [Fe(SCN)²⁺]/([Fe³⁺]·[SCN⁻]), donc Π diminue. K ne change pas : Π < K, le système évolue dans le sens direct. La loi de modération le confirme : le système consomme une partie des ions Fe³⁺ ajoutés.
 
 _Le correcteur cherche : la comparaison de Π à K, ou la loi de modération, parce qu'une seule concentration change._
 
@@ -271,7 +279,7 @@ Le sens se prouve en comparant Π à K ; la loi de modération ne vaut que si un
 
 ## 🧪 pH, force d'un acide et approximations
 
-Session de contrôle 2016, exercice 1. À 25 °C, les ions de l'eau étant négligés, trois solutions de même concentration C et de volume V = 20 mL contiennent les acides A₁H, A₂H et A₃H, de pH 3,60, 1,70 et 3,45. Un seul des trois acides est fort. On demande τ_f en fonction du pH et de C, le classement des acides, C, puis, pour un acide faiblement dissocié, τ_f = 10^(pH − pKₐ) et les pKₐ. Enfin on dilue l'une des solutions (S₁) ou (S₃) pour leur donner le même pH : laquelle, et avec quel volume V_e d'eau ? Où faut-il écrire une approximation ?
+Session de contrôle 2016, exercice 1. À 25 °C, les ions de l'eau étant négligés, trois solutions de même concentration C et de volume V = 20 mL contiennent les acides A₁H, A₂H et A₃H, de pH 3,60, 1,70 et 3,45. Un seul des trois acides est fort. On demande τ_f en fonction du pH et de C, le classement des acides, C, puis, pour un acide faiblement dissocié, τ_f = 10^(pH − pKₐ) et les pKₐ. Enfin on dilue l'une des solutions (S₁) ou (S₃) pour leur donner le même pH : laquelle, et avec quel volume V_e d'eau, sachant que l'acide y reste faiblement dissocié ? Où faut-il écrire une approximation ?
 
 ::: exemple La copie modèle
 
@@ -291,13 +299,13 @@ _Le correcteur cherche : la réaction totale de l'acide fort, puis la valeur et 
 
 _Le correcteur cherche : l'approximation écrite, avec sa raison, à la ligne où elle sert._
 
-5. **Valeurs des pKₐ.** pKₐ = pH − log τ_f. Pour A₁H : τ_f = 10^(−3,60)/(2,0·10⁻²) = 1,26·10⁻² et pKₐ₁ = 3,60 + 1,90 = 5,5. Pour A₃H : τ_f = 10^(−3,45)/(2,0·10⁻²) = 1,77·10⁻² et pKₐ₃ = 3,45 + 1,75 = 5,2. Les deux taux sont inférieurs à 1 : A₁H et A₃H sont faibles. pKₐ₃ < pKₐ₁ : A₃H est bien plus fort que A₁H.
+5. **Valeurs des pKₐ.** pKₐ = pH − log τ_f. Pour A₁H : τ_f = 10^(−3,60)/(2,0·10⁻²) = 1,26·10⁻² et pKₐ₁ = 3,60 + 1,90 = 5,5. Pour A₃H : τ_f = 10^(−3,45)/(2,0·10⁻²) = 1,77·10⁻² et pKₐ₃ = 3,45 + 1,75 = 5,2. Les deux taux sont inférieurs à 1 : A₁H et A₃H sont faibles. Ils sont même très petits devant 1 : l'approximation [AH] ≈ C est justifiée. pKₐ₃ < pKₐ₁ : A₃H est plus fort que A₁H, en accord avec le classement.
 
 _Le correcteur cherche : les deux taux, petits devant 1, puis l'accord avec le classement._
 
-6. **Dilution.** Diluer une solution acide augmente son pH : il faut diluer (S₃), la plus acide des deux. En égalant les deux expressions de τ_f, 10^(−pH)/C = 10^(pH − pKₐ), donc pH = ½(pKₐ − log C). Si C est divisée par n, le pH augmente de ½·log n. On veut 3,60 − 3,45 = 0,15, donc log n = 0,30 et n = 2,0. Le volume final est 2 × 20 = 40 mL : V_e = 20 mL.
+6. **Dilution.** Diluer une solution acide augmente son pH : il faut diluer (S₃), la plus acide des deux. L'acide reste faiblement dissocié dans la solution diluée : la relation de l'étape 4 y est encore valable. En égalant les deux expressions de τ_f, 10^(−pH)/C = 10^(pH − pKₐ), donc pH = ½(pKₐ − log C). Si C est divisée par n, le pH augmente de ½·log n. On veut 3,60 − 3,45 = 0,15, donc log n = 0,30 et n = 2,0. Le volume final est 2 × 20 = 40 mL : V_e = 20 mL.
 
-_Le correcteur cherche : le choix justifié, la relation, puis le volume ajouté et non le volume final._
+_Le correcteur cherche : le choix justifié, l'approximation encore valable après dilution, la relation, puis le volume ajouté et non le volume final._
 
 :::
 
@@ -324,9 +332,9 @@ B + H₂O ⇄ BH⁺ + OH⁻. L'eau est en excès, donc y_max = C₀. Les ions de
 
 K_b = [BH⁺]·[OH⁻]/[B], avec [BH⁺] = [OH⁻] et [B] = C₀(1 − τ_f0). Comme τ_f0 = 0,025 est négligeable devant 1, [B] ≈ C₀. Donc [OH⁻]² = K_b·C₀, soit 2(pH₀ − pK_e) = −pK_b + log C₀, et pH₀ = ½(2pK_e − pK_b + log C₀).
 
-Après dilution, C = C₀V₀/(V₀ + V_e) = C₀/(1 + 5/4) = C₀/2,25. La relation donne pH = pH₀ − ½·log 2,25 = 11,40 − 0,18 = 11,22.
+Après dilution, C = C₀V₀/(V₀ + V_e) = C₀/(1 + 5/4) = C₀/2,25. B reste faiblement ionisée : l'approximation [B] ≈ C, donc la relation, est encore valable. Elle donne pH = pH₀ − ½·log 2,25 = 11,40 − 0,176 = 11,224, soit 11,22.
 
-τ_f = 10^(pH − pK_e)/C = 10^(−2,78)/(10⁻¹/2,25) = 3,7·10⁻². τ_f a augmenté : la dilution favorise l'ionisation de B.
+τ_f = 10^(pH − pK_e)/C = 10^(−2,776)/(10⁻¹/2,25) = 3,8·10⁻². Ce taux est plus grand que τ_f0 = 2,5·10⁻² : la dilution favorise l'ionisation de B.
 
 **Compte tes points** (6 éléments attendus) :
 
@@ -334,7 +342,7 @@ Après dilution, C = C₀V₀/(V₀ + V_e) = C₀/(1 + 5/4) = C₀/2,25. La rela
 - τ_f0 littéral, puis sa valeur ;
 - K_b, puis [B] ≈ C₀ avec sa raison ;
 - passage au logarithme jusqu'à la forme imprimée ;
-- C après dilution avec le volume total, puis le pH ;
+- C après dilution avec le volume total, l'approximation encore valable, puis le pH ;
 - τ_f plus grand, puis la conclusion.
 
 :::
@@ -359,7 +367,7 @@ Session de contrôle 2018, exercice 2. À 25 °C, on réalise la pile Ni | Ni²�
 
 _Le correcteur cherche : les deux lames, les deux solutions, le pont salin, chacun à sa place et nommé._
 
-2. **Équation associée.** Le réducteur de gauche est à gauche : Ni + Co²⁺ ⇄ Ni²⁺ + Co.
+2. **Équation associée.** Par convention, le réducteur de la demi-pile de gauche, Ni, s'écrit à gauche dans l'équation : Ni + Co²⁺ ⇄ Ni²⁺ + Co.
 
 _Le correcteur cherche : une équation tirée du symbole, avec la double flèche._
 
@@ -367,7 +375,7 @@ _Le correcteur cherche : une équation tirée du symbole, avec la double flèche
 
 _Le correcteur cherche : le signe de la f.é.m. cité, puis le sens et les bornes._
 
-4. **E° et K.** À 25 °C, avec deux électrons échangés, E = E° − 0,03·log Π. Pour log Π = 0, on lit E = E° = −0,02 V. À l'équilibre, E = 0 et Π = K : log K = E°/0,03 = −0,67, donc K = 0,215.
+4. **E° et K.** À 25 °C, avec deux électrons échangés, E = E° − 0,03·log Π. Pour log Π = 0, on lit E = E° = −0,02 V. À l'équilibre, E = 0 et Π = K : log K = E°/0,03 = −0,667, donc K = 0,215.
 
 _Le correcteur cherche : la relation, la lecture en zéro, puis « à l'équilibre, la f.é.m. est nulle »._
 
@@ -383,7 +391,7 @@ _Le correcteur cherche : la droite moins la gauche du schéma, écrite avant les
 | en cours (y)      | C₁ − y   | C₂ + y   |
 | équilibre (y_f)   | C₁ − y_f | C₂ + y_f |
 
-(C₁ + C₂)·V = 2,2·10⁻² mol, donc C₁ + C₂ = 2,2·10⁻²/0,200 = 0,11 mol·L⁻¹. Ni²⁺ est le seul réactif qui peut s'épuiser : y_max = C₁ et y_f = 0,8·C₁. À l'équilibre, K = [Ni²⁺]/[Co²⁺] = 0,2·C₁/(C₂ + 0,8·C₁) = 0,215, donc C₂ = 0,13·C₁. Avec C₁ + C₂ = 0,11 : C₁ ≈ 9,7·10⁻² mol·L⁻¹ et C₂ ≈ 1,3·10⁻² mol·L⁻¹.
+D'après le tableau, la somme des deux concentrations reste égale à C₁ + C₂ : (C₁ − y_f) + (C₂ + y_f) = C₁ + C₂. À l'équilibre, la quantité totale d'ions est donc (C₁ + C₂)·V = 2,2·10⁻² mol, d'où C₁ + C₂ = 2,2·10⁻²/0,200 = 0,11 mol·L⁻¹. Ni²⁺ est le seul réactif qui peut s'épuiser : y_max = C₁ et y_f = 0,8·C₁. À l'équilibre, K = [Ni²⁺]/[Co²⁺] = 0,2·C₁/(C₂ + 0,8·C₁) = 0,215, donc C₂ = 0,13·C₁. Avec C₁ + C₂ = 0,11 : C₁ ≈ 9,7·10⁻² mol·L⁻¹ et C₂ ≈ 1,3·10⁻² mol·L⁻¹.
 
 _Le correcteur cherche : le tableau de la réaction qui a lieu, l'avancement maximal justifié, puis Π = K._
 
@@ -410,13 +418,21 @@ Session principale 2017, exercice 2. À 25 °C, une pile est formée à gauche d
 
 Équation associée : Sn + Fe²⁺ ⇄ Sn²⁺ + Fe.
 
-E° = E°(Fe²⁺/Fe) − E°(Sn²⁺/Sn) = −0,44 − (−0,14) = −0,30 V. Π = [Sn²⁺]/[Fe²⁺] = 0,25/0,05 = 5,0. E_i = E° − 0,03·log Π = −0,30 − 0,02 = −0,32 V.
+E° = E°(Fe²⁺/Fe) − E°(Sn²⁺/Sn) = −0,44 − (−0,14) = −0,30 V. Π = [Sn²⁺]/[Fe²⁺] = 0,25/0,05 = 5,0. À 25 °C, avec deux électrons échangés, E_i = E° − 0,03·log Π = −0,30 − 0,02 = −0,32 V.
 
 E_i < 0 : la réaction inverse est spontanée, Fe + Sn²⁺ → Fe²⁺ + Sn.
 
 À l'équilibre, E = 0 et Π = K : log K = E°/0,03 = −10, donc K = 1,0·10⁻¹⁰.
 
-La réaction spontanée a pour constante 1/K = 10¹⁰, supérieure à 10⁴ : elle est pratiquement totale. Sn²⁺ est le réactif limitant : n(Sn²⁺) ≈ 0. n(Fe²⁺) = 0,05 × 0,100 + 0,25 × 0,100 = 3,0·10⁻² mol.
+La réaction spontanée a pour constante 1/K = 10¹⁰, supérieure à 10⁴ : elle est pratiquement totale. Son tableau, en mol, avec 0,25 × 0,100 = 2,5·10⁻² mol de Sn²⁺ et 0,05 × 0,100 = 5,0·10⁻³ mol de Fe²⁺ au départ :
+
+| état (avancement) | Sn²⁺           | Fe²⁺           |
+| ----------------- | -------------- | -------------- |
+| initial (0)       | 2,5·10⁻²       | 5,0·10⁻³       |
+| en cours (x)      | 2,5·10⁻² − x   | 5,0·10⁻³ + x   |
+| équilibre (x_f)   | 2,5·10⁻² − x_f | 5,0·10⁻³ + x_f |
+
+La lame de fer ne s'épuise pas : Sn²⁺ est le réactif limitant et x_f ≈ 2,5·10⁻² mol. Donc n(Fe²⁺) = 5,0·10⁻³ + 2,5·10⁻² = 3,0·10⁻² mol. Les volumes étant égaux, Π = K donne n(Sn²⁺) = 1,0·10⁻¹⁰ × 3,0·10⁻² = 3,0·10⁻¹² mol : n(Sn²⁺) ≈ 0.
 
 **Compte tes points** (6 éléments attendus) :
 
@@ -425,7 +441,7 @@ La réaction spontanée a pour constante 1/K = 10¹⁰, supérieure à 10⁴ : e
 - Π écrit dans le bon sens, puis E_i en volts ;
 - réaction spontanée justifiée par le signe de E_i ;
 - K par E = 0 et Π = K ;
-- réaction pratiquement totale, puis les deux quantités.
+- réaction pratiquement totale, tableau, puis les deux quantités.
 
 :::
 

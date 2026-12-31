@@ -22,6 +22,6 @@ for f in [a for a in sys.argv[1:] if not a.startswith("--")]:
             if k in ("prompt", "type", "difficulty") or (aveugle and k in CLES): continue
             if k == "options":
                 for o in v:
-                    x = "" if aveugle or not o.get("misconceptionTag") else f"  «{o["misconceptionTag"]}»"
+                    x = "" if aveugle or not o.get("misconceptionTag") else f"  «{o['misconceptionTag']}»"
                     print(f"    {o['id']}) {net(o['text'])}{x}")
             else: print(f"    {k}: {net(v) if isinstance(v, str) else json.dumps(v, ensure_ascii=False)}")

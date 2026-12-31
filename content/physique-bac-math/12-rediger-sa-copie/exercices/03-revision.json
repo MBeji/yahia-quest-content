@@ -110,27 +110,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'atome d'hydrogène est dans son état fondamental : E_n = −13,6/n², en eV. La question est : « Un photon de 11,0 eV est-il absorbé ? Justifier. » Quelle réponse est juste et complète ?",
+      "prompt": "Les niveaux de l'atome d'hydrogène sont E_n = −13,6/n², en eV. Un atome au niveau n = 2 reçoit un photon de 0,66 eV. Une copie écrit : « 0,66 eV = E₄ − E₃ : c'est un écart entre deux niveaux, donc le photon est absorbé. » Quelle correction est juste ?",
       "options": [
         {
           "id": "a",
-          "text": "Oui : 11,0 eV dépasse E₂ − E₁ = 10,2 eV, l'atome passe à n = 2 et garde le reste"
+          "text": "Le photon est absorbé, mais l'atome passe de n = 2 à n = 3, le niveau le plus proche"
         },
         {
           "id": "b",
-          "text": "Oui : −13,6 + 11,0 = −2,6 eV est une énergie négative, donc permise pour l'atome"
+          "text": "Le photon est absorbé, car −3,40 + 0,66 = −2,74 eV est une énergie négative, donc permise"
         },
         {
           "id": "c",
-          "text": "Non : 11,0 eV est inférieur à 13,6 eV, et il faut au moins 13,6 eV pour une absorption"
+          "text": "Le photon n'est pas absorbé : depuis n = 2, il faut au moins 3,40 eV pour une absorption"
         },
         {
           "id": "d",
-          "text": "Non : 11,0 eV est entre E₂ − E₁ = 10,2 eV et E₃ − E₁ = 12,1 eV, sans égaler un écart"
+          "text": "Le photon n'est pas absorbé : depuis n = 2, le plus petit écart est E₃ − E₂ = 1,89 eV"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le photon est absorbé en entier ou pas du tout. 11,0 eV est compris entre deux écarts successifs, 10,2 et 12,1 eV, et n'en égale aucun : il n'est pas absorbé. −2,6 eV n'est pas un niveau de l'atome, et 13,6 eV est l'énergie d'ionisation, pas un minimum pour toute absorption.",
+      "explanation": "L'écart doit partir du niveau occupé, ici n = 2. Le plus petit est E₃ − E₂ = −1,51 + 3,40 = 1,89 eV : 0,66 eV ne mène à aucun niveau, et le photon n'est pas absorbé. L'écart E₄ − E₃ ne sert qu'à un atome déjà au niveau n = 3. −2,74 eV n'est pas un niveau, et 3,40 eV est l'énergie d'ionisation depuis n = 2, pas un minimum pour toute absorption.",
       "difficulty": 2
     },
     {
@@ -151,13 +151,13 @@
         },
         {
           "id": "d",
-          "text": "L'expression de i(t) pendant le régime transitoire"
+          "text": "La valeur efficace de chaque tension, en plus de l'amplitude"
         }
       ],
       "answerKey": {
         "correct": ["a", "b"]
       },
-      "explanation": "Sans les noms, on ne sait pas quel vecteur mesurer ; sans l'échelle, sa longueur ne donne aucune tension. La construction utilise des amplitudes et des phases : ni les valeurs à t = 0 ni le régime transitoire n'y servent.",
+      "explanation": "Sans les noms, on ne sait pas quel vecteur mesurer ; sans l'échelle, sa longueur ne donne aucune tension. Les longueurs représentent ici des amplitudes : ni les valeurs à t = 0 ni les valeurs efficaces ne sont nécessaires pour en déduire C.",
       "difficulty": 2
     },
     {
@@ -167,7 +167,7 @@
         "value": 1.5,
         "tolerance": 0.01
       },
-      "explanation": "SM = v·θ = 2,0 × 0,15 = 0,30 m et λ = v/N = 2,0/10 = 0,20 m, donc SM/λ = 1,5. Ce n'est pas un entier : M et S vibrent en opposition de phase, et la copie se trompe.",
+      "explanation": "SM = v·θ = 2,0 × 0,15 = 0,30 m et λ = v/N = 2,0/10 = 0,20 m, donc SM/λ = 1,5. C'est un demi-entier : M et S vibrent en opposition de phase, et la copie se trompe.",
       "difficulty": 2
     }
   ]
