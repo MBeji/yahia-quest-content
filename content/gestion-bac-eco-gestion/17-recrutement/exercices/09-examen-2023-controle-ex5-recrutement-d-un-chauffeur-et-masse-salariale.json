@@ -1,0 +1,92 @@
+{
+  "title": "🏛️ Bac 2023 · session de contrôle · Dossier 3 ⭐⭐⭐ : mode et coût du recrutement d'un chauffeur, net et masse salariale",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 9,
+  "questions": [
+    {
+      "prompt": "Pour sa distribution, l'entreprise « La propreté » recrute un chauffeur. Elle a publié une annonce dans la presse (500 D) puis mené des entretiens (900 D). Quel mode de recrutement a-t-elle adopté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le recrutement interne : le gérant mène lui-même les entretiens dans l'entreprise",
+          "misconceptionTag": "gestion.rh.interne-externe-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Le recrutement interne : la presse fait connaître le poste aux salariés en place",
+          "misconceptionTag": "gestion.rh.interne-externe-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Le recrutement externe : elle cherche des candidats hors de l'entreprise"
+        },
+        {
+          "id": "d",
+          "text": "La promotion : le chauffeur retenu change de poste à l'intérieur de l'entreprise"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une annonce dans la presse s'adresse à des candidats extérieurs : c'est un recrutement externe ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour sa distribution, l'entreprise « La propreté » recrute un chauffeur. Elle a publié une annonce dans la presse (500 D) puis mené des entretiens (900 D). Quel coût le recrutement du chauffeur a-t-il engendré, en D ?",
+      "answerKey": {
+        "value": 1400,
+        "unit": "D"
+      },
+      "explanation": "Coût du recrutement = annonce + entretiens = 500 + 900 = 1 400 D ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour sa distribution, l'entreprise « La propreté » recrute un chauffeur. Elle a publié une annonce dans la presse (500 D) puis mené des entretiens (900 D). Le premier candidat demande un salaire brut mensuel de 1 500 D. La cotisation ouvrière à la CNSS est de 9,18 % du brut ; l'IRPP et la CSS s'élèvent à 222,700 D. Quel salaire net mensuel le candidat percevrait-il, en D, au millime près ?",
+      "answerKey": {
+        "value": 1139.6,
+        "tolerance": 0.001,
+        "unit": "D"
+      },
+      "explanation": "Cotisation CNSS = 1 500 × 9,18 % = 137,700 D.\nSalaire net = 1 500 − 137,700 − 222,700 = 1 139,600 D ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour sa distribution, l'entreprise « La propreté » recrute un chauffeur. Elle a publié une annonce dans la presse (500 D) puis mené des entretiens (900 D). Le premier candidat demande un salaire brut mensuel de 1 500 D. Charges de l'employeur sur le salaire brut : cotisation patronale CNSS 16,57 %, TFP 1 %, FOPROLOS 1 %. Quelle est la masse salariale annuelle liée à ce candidat, en D, au dinar près (12 mois) ?",
+      "answerKey": {
+        "value": 21343,
+        "tolerance": 1,
+        "unit": "D"
+      },
+      "explanation": "Salaire brut annuel = 1 500 × 12 = 18 000 D.\nCharges patronales = 18 000 × (16,57 % + 1 % + 1 %) = 18 000 × 18,57 % = 3 342,600 D.\nMasse salariale = 18 000 + 3 342,600 = 21 342,600 D, soit 21 343 D ✓. La retenue CNSS du salarié est déjà comprise dans le brut.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour sa distribution, l'entreprise « La propreté » recrute un chauffeur. Elle a publié une annonce dans la presse (500 D) puis mené des entretiens (900 D). Le premier candidat demande un salaire brut mensuel de 1 500 D. Charges de l'employeur sur le brut : 16,57 % (CNSS), 1 % (TFP) et 1 % (FOPROLOS). Le gérant recrute ce candidat si sa masse salariale annuelle ne dépasse pas 22 000 D. Peut-il le recruter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : le salaire brut annuel et les charges de l'employeur dépassent le plafond de 22 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Oui : le salaire brut annuel et les charges de l'employeur restent sous le plafond de 22 000 D"
+        },
+        {
+          "id": "c",
+          "text": "Oui : seul le salaire net annuel compte, et il est très inférieur au plafond"
+        },
+        {
+          "id": "d",
+          "text": "Non : le plafond se compare au salaire brut annuel augmenté du coût de recrutement, qui le dépasse"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La masse salariale annuelle, brut et charges patronales, vaut 21 342,600 D, inférieure à 22 000 D : le recrutement est possible. Le salaire net et le coût de recrutement n'entrent pas dans cette masse ✓.",
+      "difficulty": 3
+    }
+  ]
+}

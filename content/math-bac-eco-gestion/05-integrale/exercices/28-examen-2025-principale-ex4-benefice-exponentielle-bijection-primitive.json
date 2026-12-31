@@ -45,8 +45,7 @@
         },
         {
           "id": "c",
-          "text": "f′(x) = 3e^(2 − x) + 3x e^(2 − x)",
-          "misconceptionTag": "math.ana.derivee-interieure-oubliee"
+          "text": "f′(x) = 3e^(2 − x) + 3x e^(2 − x)"
         },
         {
           "id": "d",
@@ -71,7 +70,7 @@
         },
         {
           "id": "c",
-          "text": "Croissante sur [0 ; 2], décroissante ensuite ; maximum 6 en 2"
+          "text": "Croissante sur [0 ; 2], décroissante ensuite ; maximum 3 en 2"
         },
         {
           "id": "d",
@@ -118,7 +117,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). On a f′(x) = 3(1 − x) e^(2 − x), f(2) = 6, et α est l'unique solution de f(x) = 6 dans [0 ; 1]. Quel est l'ensemble des solutions de f(x) > 6 ?",
+      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). On a f′(x) = 3(1 − x) e^(2 − x), et α est l'unique solution de f(x) = 6 dans [0 ; 1]. Quel est l'ensemble des solutions de f(x) > 6 ?",
       "options": [
         {
           "id": "a",
@@ -146,8 +145,7 @@
       "options": [
         {
           "id": "a",
-          "text": "F′(x) = −3e^(2 − x) − 3(x + 1) e^(2 − x)",
-          "misconceptionTag": "math.ana.derivee-interieure-oubliee"
+          "text": "F′(x) = −3e^(2 − x) − 3(x + 1) e^(2 − x)"
         },
         {
           "id": "b",
@@ -168,23 +166,23 @@
       "difficulty": 2
     },
     {
-      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). F(x) = −3(x + 1) e^(2 − x) est une primitive de f. Quelle différence donne l'intégrale de f entre 1 et 3, égale à 6e − 12/e ?",
+      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). F(x) = −3(x + 1) e^(2 − x) est une primitive de f. Quelle ligne justifie que l'intégrale de f entre 1 et 3 vaut 6e − 12/e ?",
       "options": [
         {
           "id": "a",
-          "text": "(−6e) − (−12/e)"
+          "text": "F(1) − F(3), avec F(1) = 6e et F(3) = 12/e"
         },
         {
           "id": "b",
-          "text": "(−12/e) − (−6e)"
+          "text": "F(3) − F(1), avec F(3) = −12/e et F(1) = −6e"
         },
         {
           "id": "c",
-          "text": "(−12/e) + (−6e)"
+          "text": "F(3) + F(1), avec F(3) = −12/e et F(1) = 6e"
         },
         {
           "id": "d",
-          "text": "(−9/e) − (−3e)"
+          "text": "F(1) − F(3), avec F(1) = −6e et F(3) = −12/e"
         }
       ],
       "correctOption": "b",
@@ -210,11 +208,11 @@
         "tolerance": 0,
         "unit": "dinars"
       },
-      "explanation": "De 100 à 300 pièces, x varie de 1 à 3.\nBénéfice moyen = (1/(3 − 1)) × ∫₁³ f(x)dx = 3e − 6/e.\n≈ 8,15485 − 2,20728 = 5,94757 milliers, soit environ 5 948 dinars (par excès).",
+      "explanation": "De 100 à 300 pièces, x varie de 1 à 3.\nBénéfice moyen = (1/(3 − 1)) × ∫₁³ f(x)dx = 3e − 6/e.\n≈ 8,15484 − 2,20728 = 5,94756 milliers, soit environ 5 948 dinars (par excès).",
       "difficulty": 3
     },
     {
-      "prompt": "Le bénéfice mensuel d'une pâtisserie, en milliers de dinars, est f(x) = 3x e^(2 − x), x en centaines de pièces, x ∈ [0 ; 6]. On a f′(x) = 3(1 − x) e^(2 − x). L'équation f(x) = 6 a dans [0 ; 1] une solution α ≈ 0,4. Pour dépasser 6 000 dinars, combien de pièces faut-il produire ?",
+      "prompt": "Le bénéfice mensuel d'une pâtisserie, en milliers de dinars, est f(x) = 3x e^(2 − x), x en centaines de pièces, x ∈ [0 ; 6]. On a f′(x) = 3(1 − x) e^(2 − x). L'équation f(x) = 6 a dans [0 ; 1] une solution α ≈ 0,4. Quel est l'ensemble des productions dont le bénéfice dépasse 6 000 dinars ?",
       "options": [
         {
           "id": "a",

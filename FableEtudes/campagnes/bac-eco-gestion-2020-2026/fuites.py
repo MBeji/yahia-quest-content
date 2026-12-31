@@ -6,10 +6,13 @@ N = re.compile(r"(?<![\w,.])[−-]?\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:,\d+)?|(?<
 def nums(t): return {re.sub(r"[ \u00a0\u202f]", "", x).replace("−", "-").replace(".", ",") for x in N.findall(t or "")}
 def opts(q): return [(o.get("id"), o.get("text", "")) for o in q.get("options", []) or []]
 def cle(q):
-    k = q.get("correctOption"); ks = q.get("correctOptions") or ([k] if k else [])
+    k = q.get("correctOption"); ks = q.get("correctOptions") or ([k] if k else [])  # answerKey (numeric, multi) : plus bas ; matching : à juger à l'œil
     t = [x for i, x in opts(q) if i in ks]
     for c in ("answer", "correctAnswer", "numericAnswer", "correctValue", "value"):
         if isinstance(q.get(c), (int, float, str)): t.append(str(q[c]).replace(".", ","))
+    ak = q.get("answerKey") or {}
+    if isinstance(ak.get("value"), (int, float)): t.append(f"{ak['value']:.9g}".replace(".", ",") if abs(ak["value"]) < 1e5 else str(ak["value"]).replace(".", ","))
+    t += [x for i, x in opts(q) if i in (ak.get("correct") or []) and isinstance(ak.get("correct"), list)]
     return t
 tot = 0
 for f in sys.argv[1:]:

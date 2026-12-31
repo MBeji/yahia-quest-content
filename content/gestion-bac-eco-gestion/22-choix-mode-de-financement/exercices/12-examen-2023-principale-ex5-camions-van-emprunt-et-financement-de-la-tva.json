@@ -1,0 +1,240 @@
+{
+  "title": "🏛️ Bac 2023 · session principale · Dossier 3 ⭐⭐⭐ : rentabilité de deux camions, emprunt et financement de la TVA",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 12,
+  "questions": [
+    {
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. Sur ce canal, le résultat avant charges supplémentaires serait de 220 000 D par an ; ces charges (chauffeurs, carburant, entretien, assurances, amortissement des camions) sont de 150 000 D. Impôt sur les bénéfices : 15 %. Le sujet demande de vérifier que la capacité d'autofinancement annuelle vaut 99 500 D. Quel calcul le justifie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(220 000 − 150 000) × 0,85",
+          "misconceptionTag": "gestion.financement.caf-autofinancement-confondus"
+        },
+        {
+          "id": "b",
+          "text": "(220 000 − 150 000 + 40 000) × 0,85"
+        },
+        {
+          "id": "c",
+          "text": "(220 000 − 150 000) × 0,85 + 40 000"
+        },
+        {
+          "id": "d",
+          "text": "220 000 × 0,85 − 150 000 + 40 000"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Résultat avant impôt = 220 000 − 150 000 = 70 000 D ; impôt 15 % = 10 500 D ; résultat net = 59 500 D.\nL'amortissement (200 000 ÷ 5 = 40 000 D) n'est pas décaissé : on l'ajoute.\nCAF = 59 500 + 40 000 = 99 500 D ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. La capacité d'autofinancement est constante : 99 500 D par an. Taux d'actualisation : 12 % ; (1,12)⁻¹ = 0,892857 ; (1,12)⁻² = 0,797194 ; (1,12)⁻³ = 0,711780 ; coefficient de la série sur 5 ans : 3,604776. Quelle est la valeur actuelle nette (VAN) de l'investissement, en D, à un dinar près ?",
+      "answerKey": {
+        "value": 158675,
+        "tolerance": 1,
+        "unit": "D"
+      },
+      "explanation": "VAN = CAF × coefficient de la série − coût.\n99 500 × 3,604776 = 358 675,212 D.\nVAN = 358 675,212 − 200 000 = 158 675,212 D, soit 158 675 D ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. La capacité d'autofinancement est constante : 99 500 D par an. Quel est le délai de récupération du capital investi, en années, à deux décimales près (méthode du manuel, sans actualisation) ?",
+      "answerKey": {
+        "value": 2.01,
+        "tolerance": 0.01,
+        "unit": "ans"
+      },
+      "explanation": "Cash-flow constant : DRCI = coût de l'investissement ÷ cash-flow.\n200 000 ÷ 99 500 = 2,01 ans, soit un peu plus de 2 ans ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. La capacité d'autofinancement annuelle est de 99 500 D pendant 5 ans, actualisée à 12 %. Faut-il adopter le canal court ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : les encaissements actualisés restent inférieurs à la mise, ce qui limite le risque"
+        },
+        {
+          "id": "b",
+          "text": "Non : la mise n'est récupérée qu'au-delà de la durée de vie des camions"
+        },
+        {
+          "id": "c",
+          "text": "Non : la VAN est négative, les flux actualisés ne couvrent pas le coût des camions"
+        },
+        {
+          "id": "d",
+          "text": "Oui : la VAN est positive et la mise est récupérée bien avant la fin des 5 ans"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La VAN est positive : les flux actualisés dépassent les 200 000 D investis. Le délai de récupération, environ 2 ans, est nettement inférieur à la durée du projet : le canal court est à adopter ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. La banque prête 80 % du coût hors TVA, à 10 % l'an, remboursé par 5 amortissements constants. Le reste est autofinancé. Quel est le montant de l'autofinancement, en D ?",
+      "answerKey": {
+        "value": 40000,
+        "unit": "D"
+      },
+      "explanation": "Emprunt = 80 % × 200 000 = 160 000 D.\nAutofinancement = 20 % × 200 000 = 40 000 D ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. La banque prête 80 % du coût hors TVA, à 10 % l'an, remboursé par 5 amortissements constants. Présente la première et la dernière ligne du tableau d'amortissement : associe chaque case à son montant.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Intérêts de la 1ʳᵉ année"
+        },
+        {
+          "id": "l2",
+          "text": "Annuité de la 1ʳᵉ année"
+        },
+        {
+          "id": "l3",
+          "text": "Intérêts de la 5ᵉ année"
+        },
+        {
+          "id": "l4",
+          "text": "Annuité de la 5ᵉ année"
+        },
+        {
+          "id": "r1",
+          "text": "3 200 D"
+        },
+        {
+          "id": "r2",
+          "text": "16 000 D"
+        },
+        {
+          "id": "r3",
+          "text": "35 200 D"
+        },
+        {
+          "id": "r4",
+          "text": "48 000 D"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Emprunt 160 000 D ; amortissement constant 160 000 ÷ 5 = 32 000 D.\nLigne 1 : intérêts 16 000 D, annuité 48 000 D, reste dû 128 000 D.\nLigne 5 : reste dû en début 32 000 D, intérêts 3 200 D, annuité 35 200 D, reste dû 0 ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. La TVA est au taux de 19 %. Quelle TVA est exigible sur les camions, en D ?",
+      "answerKey": {
+        "value": 38000,
+        "unit": "D"
+      },
+      "explanation": "TVA = 200 000 × 19 % = 38 000 D ✓. Elle porte sur le coût hors TVA.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. Elle escompte ses effets pour payer la TVA. Effets escomptables le 02/01/2023 : n° 1221 de 20 000 D, échéant dans 52 jours ; n° 1222 de 19 800 D, échéant dans 48 jours. Escompte à 12 % l'an, année de 360 jours, 2 jours de banque, commission de 12 D hors TVA par effet (TVA 19 %). Quel est le montant de l'agio total hors TVA, en D ?",
+      "answerKey": {
+        "value": 714,
+        "unit": "D"
+      },
+      "explanation": "Jours = échéance + 2 jours de banque : 54 et 50.\nEscompte : 20 000 × 12 × 54 ÷ 36 000 = 360 D ; 19 800 × 12 × 50 ÷ 36 000 = 330 D.\nCommissions : 2 × 12 = 24 D.\nAgio hors TVA = 360 + 330 + 24 = 714 D ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. Effets escomptables le 02/01/2023 : n° 1221 de 20 000 D, échéant dans 52 jours ; n° 1222 de 19 800 D, échéant dans 48 jours. Escompte à 12 % l'an, année de 360 jours, 2 jours de banque, commission de 12 D hors TVA par effet (TVA 19 %). Quel est le net d'escompte des deux effets, en D, au millime près ?",
+      "answerKey": {
+        "value": 39081.44,
+        "tolerance": 0.01,
+        "unit": "D"
+      },
+      "explanation": "Agio hors TVA = 360 + 330 + 24 = 714 D.\nTVA sur les commissions : 24 × 19 % = 4,560 D, donc agio TTC = 718,560 D.\nNet = 20 000 + 19 800 − 718,560 = 39 081,440 D ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. La TVA à payer est de 19 % du coût hors TVA. Effets escomptables le 02/01/2023 : n° 1221 de 20 000 D, échéant dans 52 jours ; n° 1222 de 19 800 D, échéant dans 48 jours. Escompte à 12 % l'an, année de 360 jours, 2 jours de banque, commission de 12 D hors TVA par effet (TVA 19 %). Après escompte des deux effets, que peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le net encaissé ne suffit pas, il faut un second financement pour le solde de TVA"
+        },
+        {
+          "id": "b",
+          "text": "Le net encaissé est exactement égal à la TVA, sans excédent ni manque"
+        },
+        {
+          "id": "c",
+          "text": "Le net encaissé suffit à payer la TVA et laisse un excédent en trésorerie"
+        },
+        {
+          "id": "d",
+          "text": "Le net encaissé dépasse la valeur nominale des effets, grâce à l'escompte"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le net d'escompte (39 081,440 D) est supérieur à la TVA de 38 000 D : la société règle la TVA et garde 1 081,440 D. L'agio retire une somme à la valeur nominale, il ne l'ajoute pas ✓.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. Autre solution : un découvert égal à la TVA sur les camions (19 % de 200 000 D), pendant 45 jours, à 14 % l'an, avec une commission fixe de 30 D hors TVA par mois ou fraction de mois. Quel est l'agio hors TVA du découvert, en D ?",
+      "answerKey": {
+        "value": 725,
+        "unit": "D"
+      },
+      "explanation": "Montant = 19 % × 200 000 = 38 000 D.\nIntérêts = 38 000 × 14 × 45 ÷ 36 000 = 665 D.\nCommission : 45 jours font 2 mois commencés, soit 2 × 30 = 60 D.\nAgio hors TVA = 665 + 60 = 725 D ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. Effets escomptables le 02/01/2023 : n° 1221 de 20 000 D, échéant dans 52 jours ; n° 1222 de 19 800 D, échéant dans 48 jours. Escompte à 12 % l'an, année de 360 jours, 2 jours de banque, commission de 12 D hors TVA par effet (TVA 19 %). Autre solution : un découvert égal à la TVA sur les camions (19 % de 200 000 D), pendant 45 jours, à 14 % l'an, avec une commission fixe de 30 D hors TVA par mois ou fraction de mois. Quelle proposition est la plus intéressante pour financer la TVA ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le découvert : son agio est inférieur à celui de l'escompte"
+        },
+        {
+          "id": "b",
+          "text": "L'escompte : son agio est inférieur au coût du découvert"
+        },
+        {
+          "id": "c",
+          "text": "Le découvert : son taux d'intérêt est plus élevé que le taux d'escompte"
+        },
+        {
+          "id": "d",
+          "text": "L'escompte : la banque n'y prélève aucune commission"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On compare les coûts en dinars : agio d'escompte 714 D hors TVA contre 725 D pour le découvert. L'escompte coûte moins cher et son net couvre la TVA ; il est à retenir. Un taux plus élevé n'est pas un avantage, et l'escompte comporte bien des commissions ✓.",
+      "difficulty": 3
+    }
+  ]
+}
