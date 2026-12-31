@@ -175,27 +175,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour tout entier k ≥ 2, on pose fₖ(x) = xᵏ − ln x sur ]0 ; +∞[. On considère les points Mₖ(x ; xᵏ) et M(x ; ln x). Quelle est la valeur minimale de la distance MMₖ quand x décrit ]0 ; +∞[ ?",
+      "prompt": "Pour tout entier k ≥ 2, on pose fₖ(x) = xᵏ − ln x sur ]0 ; +∞[ et on note uₖ la racine k-ième de 1/k. On considère les points Mₖ(x ; xᵏ) et M(x ; ln x). Quelle est la valeur minimale de la distance MMₖ quand x décrit ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "(1 + ln k)/k"
+          "text": "fₖ(uₖ)"
         },
         {
           "id": "b",
-          "text": "(1 − ln k)/k"
+          "text": "fₖ(1/k)"
         },
         {
           "id": "c",
-          "text": "la racine k-ième de 1/k"
+          "text": "uₖ"
         },
         {
           "id": "d",
-          "text": "(ln k)/k"
+          "text": "0"
         }
       ],
       "correctOption": "a",
-      "explanation": "MMₖ = |xᵏ − ln x|. Comme fₖ a un minimum positif (1 + ln k)/k, atteint en x = uₖ (racine k-ième de 1/k), on a MMₖ = fₖ(x) et la distance minimale vaut (1 + ln k)/k ✓. Piège classique : donner l'abscisse où le minimum est atteint à la place de la distance, ou oublier le terme xᵏ = 1/k.",
+      "explanation": "MMₖ = |xᵏ − ln x| = |fₖ(x)|. La dérivée (k xᵏ − 1)/x s'annule en x = uₖ, où fₖ atteint son minimum (1 + ln k)/k, qui est strictement positif. Donc MMₖ = fₖ(x) et la distance minimale vaut fₖ(uₖ) = (1 + ln k)/k ✓. Piège classique : donner l'abscisse uₖ à la place de la distance, résoudre k xᵏ = 1 en oubliant la racine k-ième (x = 1/k donne une valeur plus grande que le minimum), ou croire que les deux courbes se coupent.",
       "difficulty": 2
     },
     {
@@ -203,27 +203,27 @@
       "options": [
         {
           "id": "a",
-          "text": "0, car ln uₖ = −(ln k)/k tend vers 0"
+          "text": "0"
         },
         {
           "id": "b",
-          "text": "e, car ln uₖ = (ln k)/k tend vers 1"
+          "text": "e"
         },
         {
           "id": "c",
-          "text": "0, car 1/k tend vers 0 quand k → +∞"
+          "text": "+∞"
         },
         {
           "id": "d",
-          "text": "1, car ln uₖ = −(ln k)/k tend vers 0"
+          "text": "1"
         }
       ],
       "correctOption": "d",
-      "explanation": "ln uₖ = (1/k) ln(1/k) = −(ln k)/k, qui tend vers 0. Donc uₖ, dont le logarithme tend vers 0, tend vers 1 ✓. Piège classique : confondre la limite de ln uₖ avec celle de uₖ, ou croire que la racine k-ième d'un nombre qui tend vers 0 tend vers 0.",
+      "explanation": "ln uₖ = (1/k) ln(1/k) = −(ln k)/k, qui tend vers 0. Donc uₖ, dont le logarithme tend vers 0, tend vers 1 ✓. Piège classique : confondre la limite de ln uₖ avec celle de uₖ, croire que (ln k)/k tend vers 1 ou vers +∞, ou croire que la racine k-ième d'un nombre qui tend vers 0 tend vers 0.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit A(1 ; 0) et, pour k ≥ 2, Aₖ le point de coordonnées (uₖ ; (1 + ln k)/k), où uₖ tend vers 1. Quelle est la limite de la distance AAₖ quand k tend vers +∞ ?",
+      "prompt": "Soit A(1 ; 0) et, pour k ≥ 2, Aₖ le point de coordonnées (uₖ ; fₖ(uₖ)), où fₖ(x) = xᵏ − ln x et où uₖ est la racine k-ième de 1/k. Quelle est la limite de la distance AAₖ quand k tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -243,7 +243,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "uₖ → 1 et (1 + ln k)/k = 1/k + (ln k)/k → 0. Donc AAₖ = √((uₖ − 1)² + ((1 + ln k)/k)²) → 0 : les points Aₖ se rapprochent de A ✓. Piège classique : prendre (ln k)/k → 1, oublier l'abscisse 1 de A, ou croire que ln k/k diverge.",
+      "explanation": "ln uₖ = −(ln k)/k → 0, donc uₖ → 1. Et fₖ(uₖ) = 1/k + (ln k)/k → 0. Donc AAₖ = √((uₖ − 1)² + ((1 + ln k)/k)²) → 0 : les points Aₖ se rapprochent de A ✓. Piège classique : prendre (ln k)/k → 1, oublier l'abscisse 1 de A, ou croire que ln k/k diverge.",
       "difficulty": 3
     }
   ]

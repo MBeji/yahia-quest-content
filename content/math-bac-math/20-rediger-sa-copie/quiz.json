@@ -1,0 +1,161 @@
+{
+  "title": "Test de compréhension ⭐ : rédiger sa copie",
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque consigne à la ligne de copie qui y répond.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Vérifier que (2 ; 1) est solution de 3x − 5y = 1"
+        },
+        {
+          "id": "l2",
+          "text": "Justifier que 3 et 5 sont premiers entre eux"
+        },
+        {
+          "id": "l3",
+          "text": "Résoudre 3x − 5y = 1 dans ℤ × ℤ"
+        },
+        {
+          "id": "l4",
+          "text": "En déduire un entier x tel que 3x ≡ 1 (mod 5)"
+        },
+        {
+          "id": "r1",
+          "text": "L'ensemble cherché est {(2 + 5k ; 1 + 3k), k ∈ ℤ}"
+        },
+        {
+          "id": "r2",
+          "text": "D'après l'égalité déjà trouvée, x = 2 convient"
+        },
+        {
+          "id": "r3",
+          "text": "3 × 2 − 5 × 1 = 6 − 5 = 1"
+        },
+        {
+          "id": "r4",
+          "text": "On a 3 × 2 + 5 × (−1) = 1 : le théorème de Bézout conclut"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "« Vérifier » : on remplace et on calcule. « Justifier » : on nomme le théorème, ici celui de Bézout. « Résoudre » : on écrit l'ensemble de toutes les solutions. « En déduire » : on s'appuie sur un résultat déjà obtenu et on le dit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On étudie f(x) = 3x − ln x quand x tend vers +∞. Quelle ligne de copie justifie correctement la limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3x → +∞ et ln x → +∞ ; la différence +∞ − ∞ vaut 0, donc f(x) → 0",
+          "misconceptionTag": "math.ana.infini-moins-infini-nul"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = x (3 − (ln x)/x) et (ln x)/x → 0, donc f(x) → +∞"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = 3 − 1/x > 0 pour x > 1, donc f est croissante et f(x) → +∞"
+        },
+        {
+          "id": "d",
+          "text": "f(10) ≈ 27,7 et f(100) ≈ 295,4, donc les images grandissent et f(x) → +∞"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La différence est une forme indéterminée : on factorise par x, la parenthèse tend vers 3 et f(x) → +∞. Une fonction croissante peut avoir une limite finie, et deux valeurs ne prouvent rien.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie a établi que les solutions de 7x ≡ 11 (mod 12) sont les entiers x = 5 + 12k, avec k ∈ ℤ. L'énoncé demande la solution comprise entre 100 et 110. Quel entier la copie doit-elle écrire ?",
+      "answerKey": {
+        "value": 101
+      },
+      "explanation": "100 ≤ 5 + 12k ≤ 110 donne 95 ≤ 12k ≤ 105, donc k = 8 et x = 5 + 96 = 101. L'encadrement de k s'écrit : il prouve que la solution est unique.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une copie n'a établi que ceci : « pour tout n ≥ 1, vₙ ≤ 3/n ». Quelle propriété, ajoutée à cette ligne, permet de conclure que vₙ → 0 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La suite (vₙ) est décroissante"
+        },
+        {
+          "id": "b",
+          "text": "Pour tout n ≥ 1, vₙ ≥ −1"
+        },
+        {
+          "id": "c",
+          "text": "Aucune : 3/n → 0 suffit déjà",
+          "misconceptionTag": "math.suite.majoration-non-concluante"
+        },
+        {
+          "id": "d",
+          "text": "Pour tout n ≥ 1, vₙ ≥ 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avec 0 ≤ vₙ ≤ 3/n, les deux bornes tendent vers 0 et le théorème des gendarmes conclut. La suite vₙ = −1 + 1/n vérifie toutes les autres propriétés et tend vers −1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie conclut : « La courbe de f admet une branche parabolique de direction (O, i⃗) au voisinage de +∞. » Quels résultats doit-elle avoir établis juste avant, pour x → +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) → −∞ et f(x)/x → −∞",
+          "misconceptionTag": "math.ana.branche-parabolique-direction-inversee"
+        },
+        {
+          "id": "b",
+          "text": "f(x) → 0 et f(x)/x → 0"
+        },
+        {
+          "id": "c",
+          "text": "f(x) → −∞ et f(x)/x → 0"
+        },
+        {
+          "id": "d",
+          "text": "f(x) → −∞ et f(x)/x → −1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut une limite infinie de f(x) et une limite nulle de f(x)/x. Si f(x)/x → −∞, la direction est (O, j⃗). Si f(x) → 0, la droite y = 0 est asymptote. Si f(x)/x → −1, il reste à étudier f(x) + x.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f et g sont deux similitudes indirectes, de rapports 3 et 1/2. Une copie commence : « La composée g ∘ f est une similitude… ». Quelle fin de phrase est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "directe de rapport 3/2"
+        },
+        {
+          "id": "b",
+          "text": "indirecte de rapport 3/2"
+        },
+        {
+          "id": "c",
+          "text": "directe de rapport 7/2"
+        },
+        {
+          "id": "d",
+          "text": "indirecte de rapport 7/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Deux similitudes indirectes composées donnent une similitude directe : le sens change deux fois. Les rapports se multiplient : 3 × 1/2 = 3/2.",
+      "difficulty": 2
+    }
+  ]
+}

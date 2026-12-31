@@ -1,0 +1,156 @@
+{
+  "title": "⭐⭐⭐ Boss : similitudes, entiers, complexes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "f est une similitude directe de centre Ω. On sait que f(E) = F, f(F) = G, ΩE = 2 et ΩG = 18. Une copie écrit : « Le rapport de f est ΩG/ΩE = 9. » Quel est le rapport de f ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "G est l'image de E par f ∘ f, de rapport k². Donc k² = 18/2 = 9 et, comme k > 0, k = 3. Le quotient écrit par la copie est le rapport de f ∘ f.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une copie résout 9x − 7y = 4 dans ℤ × ℤ : « 9 × 2 − 7 × 2 = 4, donc 9(x − 2) = 7(y − 2). Donc 7 divise x − 2 : x = 2 + 7k. De même, 9 divise y − 2 : y = 2 + 9k. Réciproquement, ces couples conviennent. » Quels éléments indispensables manquent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'égalité 9 ∧ 7 = 1, avant d'utiliser le lemme de Gauss"
+        },
+        {
+          "id": "b",
+          "text": "Le report de x = 2 + 7k, qui prouve que y utilise le même entier k"
+        },
+        {
+          "id": "c",
+          "text": "La preuve que 9 et 7 sont tous les deux des nombres premiers"
+        },
+        {
+          "id": "d",
+          "text": "Le calcul du plus petit commun multiple de 9 et de 7"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Sans 9 ∧ 7 = 1, on ne peut pas passer de « 7 divise 9(x − 2) » à « 7 divise x − 2 ». Et « de même » donne un autre entier k′ : seul le report 9 × 7k = 7(y − 2) montre que y = 2 + 9k. 9 n'est pas premier, et le PPCM ne sert pas ici.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des entiers x et y vérifient 6(x − 1) = 4(y + 2). Quelle suite de la copie est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 divise 4(y + 2), donc, d'après Gauss, 6 divise y + 2",
+          "misconceptionTag": "math.arith.gauss-sans-premiers-entre-eux"
+        },
+        {
+          "id": "b",
+          "text": "4 divise 6(x − 1), donc, d'après Gauss, 4 divise x − 1",
+          "misconceptionTag": "math.arith.gauss-sans-premiers-entre-eux"
+        },
+        {
+          "id": "c",
+          "text": "3(x − 1) = 2(y + 2) et 3 ∧ 2 = 1, donc 3 divise y + 2"
+        },
+        {
+          "id": "d",
+          "text": "3(x − 1) = 2(y + 2) et 3 ∧ 2 = 1, donc 3 divise x − 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "6 et 4 ne sont pas premiers entre eux : on simplifie d'abord par 2. Alors 3 divise 2(y + 2) et 3 ∧ 2 = 1, donc 3 divise y + 2. Le couple x = 3, y = 1 vérifie l'égalité et contredit les autres lignes.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Le plan est rapporté à un repère orthonormé direct. f a pour écriture complexe z′ = (1 − i√3)z + 3. Remets dans l'ordre la rédaction qui détermine sa nature et ses éléments caractéristiques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le rapport étant différent de 1, f a un unique point fixe, son centre : il vérifie z = az + 3."
+        },
+        {
+          "id": "b",
+          "text": "f est de la forme z′ = az + b, avec a = 1 − i√3 et b = 3."
+        },
+        {
+          "id": "c",
+          "text": "On en tire z = 3/(1 − a) = 3/(i√3) = −i√3."
+        },
+        {
+          "id": "d",
+          "text": "On calcule |a| = 2 et arg a ≡ −π/3 [2π]."
+        },
+        {
+          "id": "e",
+          "text": "Le centre de f est donc le point Ω d'affixe −i√3."
+        },
+        {
+          "id": "f",
+          "text": "Donc f est une similitude directe de rapport 2 et d'angle −π/3."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "f", "a", "c", "e"]
+      },
+      "explanation": "On reconnaît la forme, on calcule module et argument de a, on en déduit nature, rapport et angle. Le rapport différent de 1 assure un seul point fixe, que l'on calcule puis que l'on nomme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose z = 1 + e^(i4π/3). Une copie écrit : « z = 2 cos(2π/3) e^(i2π/3) = −e^(i2π/3), donc |z| = −1 et arg z ≡ 2π/3 [2π]. » Quelle conclusion doit remplacer la sienne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|z| = 1 et arg z ≡ 2π/3 [2π]",
+          "misconceptionTag": "math.cplx.facteur-negatif-ignore"
+        },
+        {
+          "id": "b",
+          "text": "|z| = 1 et arg z ≡ −π/3 [2π]"
+        },
+        {
+          "id": "c",
+          "text": "|z| = 1 et arg z ≡ −2π/3 [2π]"
+        },
+        {
+          "id": "d",
+          "text": "|z| = 1 et arg z ≡ π/3 [2π]"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le facteur −1 s'écrit e^(iπ) : z = e^(i(2π/3 + π)) = e^(i5π/3) = e^(−iπ/3). Le module vaut 1 et l'argument −π/3. Contrôle : z = 1 − 1/2 − i√3/2 = 1/2 − i√3/2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "g est la similitude indirecte d'écriture complexe z′ = 3i z̄, de centre O et de rapport 3. Une copie écrit : « L'axe de g est l'ensemble des points M tels que OM′⃗ = 3 OM⃗. » Quelle droite doit-elle trouver ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite d'équation y = x"
+        },
+        {
+          "id": "b",
+          "text": "La droite d'équation y = −x"
+        },
+        {
+          "id": "c",
+          "text": "La droite d'équation x = 0"
+        },
+        {
+          "id": "d",
+          "text": "La droite d'équation y = 0"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On résout 3i z̄ = 3z, soit i z̄ = z. Avec z = x + iy, i(x − iy) = y + ix, donc x = y. Sur la droite y = −x, on trouve OM′⃗ = −3 OM⃗ : c'est la perpendiculaire à l'axe, pas l'axe.",
+      "difficulty": 3
+    }
+  ]
+}

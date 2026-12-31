@@ -31,19 +31,19 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 1 + x − x ln x. g croît sur ]0 ; 1] de 1 (limite en 0⁺) à 2, puis décroît vers −∞. Quelle justification établit que g(x) = 0 a une unique solution x₀, avec 3,5 < x₀ < 3,6 ? (ln 3,5 ≈ 1,253 ; ln 3,6 ≈ 1,281)",
+      "prompt": "Soit g la fonction définie et continue sur ]0 ; +∞[ par g(x) = 1 + x − x ln x. Quelle justification établit que g(x) = 0 a une unique solution x₀, avec 3,5 < x₀ < 3,6 ? (ln 3,5 ≈ 1,253 ; ln 3,6 ≈ 1,281)",
       "options": [
         {
           "id": "a",
-          "text": "g > 1 sur ]0 ; 1], g décroît de 2 à −∞ sur [1 ; +∞[, et g(3,5) < 0 < g(3,6)"
+          "text": "g ≠ 0 sur ]0 ; 3,5], g strictement monotone sur [3,5 ; +∞[, et g(3,5) < 0 < g(3,6)"
         },
         {
           "id": "b",
-          "text": "g s'annule sur ]0 ; 1], g décroît de 2 à −∞ sur [1 ; +∞[, et g(3,5) > 0 > g(3,6)"
+          "text": "g ≠ 0 sur ]0 ; 3,5], g continue sur [3,5 ; +∞[ tout entier, et g(3,5) > 0 > g(3,6)"
         },
         {
           "id": "c",
-          "text": "g > 1 sur ]0 ; 1], g décroît de 2 à −∞ sur [1 ; +∞[, et g(3,5) > 0 > g(3,6)"
+          "text": "g ≠ 0 sur ]0 ; 3,5], g strictement monotone sur [3,5 ; +∞[, et g(3,5) > 0 > g(3,6)"
         },
         {
           "id": "d",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Sur ]0 ; 1], g prend ses valeurs dans ]1 ; 2] : pas de zéro. Sur [1 ; +∞[, g est continue et strictement décroissante de 2 à −∞ : un seul zéro. g(3,5) ≈ 4,5 − 4,385 = 0,115 > 0 et g(3,6) ≈ 4,6 − 4,611 = −0,011 < 0, donc 3,5 < x₀ < 3,6 ✓. Piège classique : un changement de signe prouve l'existence, pas l'unicité.",
+      "explanation": "g′(x) = −ln x : g croît sur ]0 ; 1] (de la limite 1 en 0⁺ à g(1) = 2), puis décroît strictement sur [1 ; +∞[. Donc g > 1 sur ]0 ; 1] et g ≥ g(3,5) sur [1 ; 3,5]. Or g(3,5) ≈ 4,5 − 4,385 = 0,115 > 0 : pas de zéro avant 3,5. Sur [3,5 ; +∞[, g est continue et strictement décroissante, et g(3,6) ≈ 4,6 − 4,611 = −0,011 < 0 : un seul zéro, avec 3,5 < x₀ < 3,6 ✓. Piège classique : un changement de signe prouve l'existence, pas l'unicité ; il faut la stricte monotonie.",
       "difficulty": 2
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x / (1 + x²). On sait que f′(x) a le signe de g(x²), où g est positive avant x₀ et négative après (3,5 < x₀ < 3,6). Quel est le tableau de variation de f ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ln x / (1 + x²), et x₀ l'unique solution de 1 + x − x ln x = 0 (3,5 < x₀ < 3,6). Quel est le tableau de variation de f ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "g(x²) > 0 équivaut à x² < x₀, soit x < √x₀. Aux bornes : en 0⁺, ln x → −∞ et 1 + x² → 1, donc f → −∞ ; en +∞, ln x/(1 + x²) → 0. Donc f croît de −∞ jusqu'à f(√x₀), puis décroît vers 0 ✓. Piège classique : oublier que l'argument de g est x² (on écrit x₀ au lieu de √x₀), ou se tromper sur la limite en 0⁺.",
+      "explanation": "Avec g(x) = 1 + x − x ln x, f′(x) = g(x²)/(x (1 + x²)²) a le signe de g(x²), et g est positive avant x₀, négative après. Donc g(x²) > 0 équivaut à x² < x₀, soit x < √x₀. Aux bornes : en 0⁺, ln x → −∞ et 1 + x² → 1, donc f → −∞ ; en +∞, ln x/(1 + x²) → 0. Donc f croît de −∞ jusqu'à f(√x₀), puis décroît vers 0 ✓. Piège classique : oublier que l'argument de g est x² (on écrit x₀ au lieu de √x₀), ou se tromper sur la limite en 0⁺.",
       "difficulty": 2
     },
     {
@@ -223,7 +223,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour n ≥ 1, on pose aₙ = ∫ de 1 à 1/n de f(t) dt, avec f(t) = ln t / (1 + t²). On admet que ln t ≤ f(t) ≤ (1/2) ln t sur ]0 ; 1] et que ∫ de 1/n à 1 de (−ln t) dt = 1 − (1 + ln n)/n. On note Iₙ ce dernier nombre. Quel encadrement de aₙ en déduit-on ?",
+      "prompt": "Pour n ≥ 1, on pose aₙ = ∫ de 1 à 1/n de f(t) dt, avec f(t) = ln t / (1 + t²). On note Iₙ = ∫ de 1/n à 1 de (−ln t) dt. Quel encadrement de aₙ obtient-on en comparant f(t) à ln t sur ]0 ; 1] ?",
       "options": [
         {
           "id": "a",
@@ -243,31 +243,31 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "aₙ = ∫ de 1 à 1/n de f = ∫ de 1/n à 1 de (−f). Or −(1/2) ln t ≤ −f(t) ≤ −ln t. En intégrant avec des bornes croissantes : Iₙ/2 ≤ aₙ ≤ Iₙ ✓. Piège classique : oublier le changement de signe dû à l'ordre des bornes, ou confondre le coefficient 1/2 avec 2.",
+      "explanation": "aₙ = ∫ de 1 à 1/n de f = ∫ de 1/n à 1 de (−f). Sur ]0 ; 1], 1 ≤ 1 + t² ≤ 2 et −ln t ≥ 0, donc −(1/2) ln t ≤ −f(t) ≤ −ln t. En intégrant avec des bornes croissantes : Iₙ/2 ≤ aₙ ≤ Iₙ ✓. Piège classique : oublier le changement de signe dû à l'ordre des bornes, ou confondre le coefficient 1/2 avec 2.",
       "difficulty": 3
     },
     {
-      "prompt": "Une suite (aₙ) est croissante et vérifie (1/2)(1 − (1 + ln n)/n) ≤ aₙ ≤ 1 − (1 + ln n)/n pour tout n ≥ 1. Que peut-on conclure ?",
+      "prompt": "Pour n ≥ 1, on pose aₙ = ∫ de 1 à 1/n de f(t) dt, avec f(t) = ln t / (1 + t²). On pourra encadrer f(t) à l'aide de ln t sur ]0 ; 1]. Que peut-on établir ainsi pour la suite (aₙ) ?",
       "options": [
         {
           "id": "a",
-          "text": "(aₙ) converge vers 1, car le majorant tend vers 1"
+          "text": "Elle converge, et sa limite est exactement égale à 1"
         },
         {
           "id": "b",
-          "text": "(aₙ) converge vers 1/2, car le minorant tend vers 1/2"
+          "text": "Elle converge, et sa limite est exactement égale à 1/2"
         },
         {
           "id": "c",
-          "text": "(aₙ) diverge, car les deux bornes n'ont pas la même limite"
+          "text": "Elle diverge, et sa limite est égale à +∞"
         },
         {
           "id": "d",
-          "text": "(aₙ) converge vers un réel de [1/2 ; 1]"
+          "text": "Elle converge, et sa limite est dans [1/2 ; 1]"
         }
       ],
       "correctOption": "d",
-      "explanation": "(ln n)/n → 0 et 1/n → 0 : le majorant tend vers 1, le minorant vers 1/2. La suite est croissante et 1 − (1 + ln n)/n ≤ 1, donc elle converge vers ℓ ; par passage à la limite, 1/2 ≤ ℓ ≤ 1 ✓. Les deux bornes n'ayant pas la même limite, le théorème des gendarmes ne donne pas la valeur de ℓ.",
+      "explanation": "Avec Iₙ = ∫ de 1/n à 1 de (−ln t) dt = 1 − (1 + ln n)/n, on a Iₙ/2 ≤ aₙ ≤ Iₙ. De plus f ≤ 0 sur ]0 ; 1], donc (aₙ) est croissante ; comme aₙ ≤ Iₙ ≤ 1, elle converge vers un réel ℓ. Or (ln n)/n → 0 et 1/n → 0 : le majorant tend vers 1, le minorant vers 1/2 et, par passage à la limite, 1/2 ≤ ℓ ≤ 1 ✓. Les deux bornes n'ayant pas la même limite, le théorème des gendarmes ne donne pas la valeur de ℓ.",
       "difficulty": 3
     }
   ]

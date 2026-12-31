@@ -35,23 +35,23 @@
       "options": [
         {
           "id": "a",
-          "text": "H′(x) = e^(−√x) = F′(x) sur ]0 ; +∞[, ce qui suffit à conclure F = H"
+          "text": "F et H ont la même dérivée sur ]0 ; +∞[, et cela suffit à établir leur égalité"
         },
         {
           "id": "b",
-          "text": "H(1) = 0 = F(1), ce qui suffit à conclure que F = H sur ]0 ; +∞["
+          "text": "F et H sont continues sur ]0 ; +∞[ et F(1) = H(1) = 0, ce qui suffit à établir leur égalité"
         },
         {
           "id": "c",
-          "text": "H′(x) = e^(−√x) = F′(x) sur ]0 ; +∞[, et H(1) = 4/e − 4/e = 0 = F(1)"
+          "text": "F et H ont la même dérivée sur ]0 ; +∞[, et de plus F(1) = H(1) = 0"
         },
         {
           "id": "d",
-          "text": "H′(x) = e^(−√x)/(2√x) = F′(x) sur ]0 ; +∞[, et H(1) = 0 = F(1)"
+          "text": "F et H ont la même dérivée sur ]0 ; +∞[, et de plus F(0) = H(0) = 0"
         }
       ],
       "correctOption": "c",
-      "explanation": "On dérive H : (1 + √x)e^(−√x) a pour dérivée (1/(2√x))e^(−√x) − (1 + √x)(1/(2√x))e^(−√x) = −(1/2)e^(−√x), donc H′(x) = −2 × (−(1/2)e^(−√x)) = e^(−√x) = F′(x). Deux fonctions de même dérivée sur l'intervalle ]0 ; +∞[ diffèrent d'une constante, fixée par H(1) = 4/e − 2(1 + 1)e^(−1) = 0 = F(1) ✓. Piège classique : conclure avec les seules dérivées (la constante reste inconnue), ou seulement avec la valeur en un point, ou se tromper dans la dérivée de H (le facteur 1/(2√x) se simplifie).",
+      "explanation": "On dérive H : (1 + √x)e^(−√x) a pour dérivée (1/(2√x))e^(−√x) − (1 + √x)(1/(2√x))e^(−√x) = −(1/2)e^(−√x), donc H′(x) = −2 × (−(1/2)e^(−√x)) = e^(−√x) = F′(x). Deux fonctions de même dérivée sur l'intervalle ]0 ; +∞[ diffèrent d'une constante, fixée par H(1) = 4/e − 2(1 + 1)e^(−1) = 0 = F(1) ✓. Piège classique : conclure avec les seules dérivées (la constante reste inconnue), ou seulement avec la valeur en un point, ou croire que F s'annule en 0 : ses bornes coïncident en 1, pas en 0.",
       "difficulty": 2
     },
     {
@@ -79,31 +79,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit G la fonction définie sur [0 ; +∞[ par G(x) = ∫ de 1 à x de √t e^(−√t) dt, et F(x) = ∫ de 1 à x de e^(−√t) dt. En écrivant √t = t/√t, on intègre par parties avec u(t) = t et v′(t) = e^(−√t)/√t. Quelle est l'expression de G(x) pour x > 0 ?",
+      "prompt": "Soit G la fonction définie sur [0 ; +∞[ par G(x) = ∫ de 1 à x de √t e^(−√t) dt, et F(x) = ∫ de 1 à x de e^(−√t) dt. En écrivant √t = t/√t, on intègre par parties avec u(t) = t et v′(t) = e^(−√t)/√t. Quel calcul établit que G(x) = 2/e − 2x e^(−√x) + 2F(x) pour x > 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "G(x) = 2/e + 2x e^(−√x) − 2F(x)"
+          "text": "v(t) = 2e^(−√t), donc G(x) = [2t e^(−√t)] entre 1 et x, moins 2F(x)"
         },
         {
           "id": "b",
-          "text": "G(x) = −2x e^(−√x) + 2F(x)"
+          "text": "v(t) = −e^(−√t)/2, donc G(x) = [−t e^(−√t)/2] entre 1 et x, plus F(x)/2"
         },
         {
           "id": "c",
-          "text": "G(x) = 2/e − 2x e^(−√x) − 2F(x)"
+          "text": "v(t) = −2e^(−√t), donc G(x) = [−2t e^(−√t)] entre 1 et x, moins 2F(x)"
         },
         {
           "id": "d",
-          "text": "G(x) = 2/e − 2x e^(−√x) + 2F(x)"
+          "text": "v(t) = −2e^(−√t), donc G(x) = [−2t e^(−√t)] entre 1 et x, plus 2F(x)"
         }
       ],
       "correctOption": "d",
-      "explanation": "Une primitive de v′(t) = e^(−√t)/√t est v(t) = −2e^(−√t). Alors G(x) = [u v] de 1 à x − ∫ de 1 à x de u′ v = [−2t e^(−√t)] de 1 à x + 2∫ de 1 à x de e^(−√t) dt = (−2x e^(−√x) + 2e^(−1)) + 2F(x) = 2/e − 2x e^(−√x) + 2F(x) ✓. Piège classique : oublier la contribution de la borne basse (+2/e), ou se tromper de signe en retranchant ∫ u′v (le signe moins de v s'ajoute à celui de l'intégration par parties).",
+      "explanation": "Une primitive de v′(t) = e^(−√t)/√t est v(t) = −2e^(−√t), car (e^(−√t))′ = −e^(−√t)/(2√t). Alors G(x) = [uv] entre 1 et x − ∫ de 1 à x de u′v = [−2t e^(−√t)] entre 1 et x + 2∫ de 1 à x de e^(−√t) dt = (−2x e^(−√x) + 2e^(−1)) + 2F(x) = 2/e − 2x e^(−√x) + 2F(x) ✓. Piège classique : perdre le signe ou le facteur 2 de v, ou se tromper de signe en retranchant ∫ u′v : le signe moins de v s'ajoute à celui de l'intégration par parties et donne un plus.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit G(x) = ∫ de 1 à x de √t e^(−√t) dt, avec G(x) = 2/e − 2x e^(−√x) + 2F(x) pour x > 0, et F(0) = 4/e − 2. Que vaut G(0) ?",
+      "prompt": "Soit G(x) = ∫ de 1 à x de √t e^(−√t) dt, avec G(x) = 2/e − 2x e^(−√x) + 2F(x) pour x > 0, où F est continue sur [0 ; +∞[ et F(0) = H(0), avec H(x) = 4/e − 2(1 + √x)e^(−√x). Que vaut G(0) ?",
       "options": [
         {
           "id": "a",
@@ -123,55 +123,55 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "G est continue en 0 et, quand x → 0⁺, x e^(−√x) → 0, tandis que F(x) → F(0). Donc G(0) = 2/e + 2F(0) = 2/e + 2(4/e − 2) = 2/e + 8/e − 4 = 10/e − 4 ✓. Piège classique : oublier de doubler le −2 de F(0) (on trouve 10/e − 2), oublier ce terme (10/e), ou changer le signe de 2F(0).",
+      "explanation": "G est continue en 0 et, quand x → 0⁺, x e^(−√x) → 0, tandis que F(x) → F(0). Or F(0) = H(0) = 4/e − 2(1 + 0)e^0 = 4/e − 2. Donc G(0) = 2/e + 2F(0) = 2/e + 2(4/e − 2) = 2/e + 8/e − 4 = 10/e − 4 ✓. Piège classique : oublier de doubler le −2 de F(0) (on trouve 10/e − 2), oublier ce terme (10/e), ou changer le signe de 2F(0).",
       "difficulty": 3
     },
     {
-      "prompt": "Soit 𝒞_f et 𝒞_g les courbes de f(x) = e^(−√x) et g(x) = √x e^(−√x) sur [0 ; +∞[, avec 𝒞_g sous 𝒞_f sur [0 ; 1[, F(x) = ∫ de 1 à x de f, G(x) = ∫ de 1 à x de g, F(0) = 4/e − 2 et G(0) = 10/e − 4. Quelle est l'aire 𝒜₁ du domaine limité par 𝒞_f, 𝒞_g et les droites x = 0 et x = 1 ?",
+      "prompt": "Soit 𝒞_f et 𝒞_g les courbes de f(x) = e^(−√x) et g(x) = √x e^(−√x) sur [0 ; +∞[, avec 𝒞_g sous 𝒞_f sur [0 ; 1[. On pose F(x) = ∫ de 1 à x de f(t) dt, G(x) = ∫ de 1 à x de g(t) dt et H(x) = 4/e − 2(1 + √x)e^(−√x). Quel calcul établit que l'aire 𝒜₁ du domaine limité par 𝒞_f, 𝒞_g et les droites x = 0 et x = 1 vaut 6/e − 2 ?",
       "options": [
         {
           "id": "a",
-          "text": "𝒜₁ = 6/e − 2"
+          "text": "∫ de 0 à 1 de (f − g) = G(0) − F(0), avec G(0) = 2/e + 2F(0) et F(0) = H(0)"
         },
         {
           "id": "b",
-          "text": "𝒜₁ = 2 − 6/e"
+          "text": "∫ de 0 à 1 de (f − g) = F(0) − G(0), avec G(0) = 2/e + 2F(0) et F(0) = H(0)"
         },
         {
           "id": "c",
-          "text": "𝒜₁ = 14/e − 6"
+          "text": "∫ de 0 à 1 de (g − f) = G(0) − F(0), avec G(0) = 2/e + 2F(0) et F(0) = H(0)"
         },
         {
           "id": "d",
-          "text": "𝒜₁ = 2 − 4/e"
+          "text": "∫ de 0 à 1 de (f + g) = −F(0) − G(0), avec G(0) = 2/e + 2F(0) et F(0) = H(0)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Sur [0 ; 1], f ≥ g, donc 𝒜₁ = ∫ de 0 à 1 de (f − g) dx = (F(1) − F(0)) − (G(1) − G(0)). Comme F(1) = G(1) = 0, 𝒜₁ = −F(0) + G(0) = −(4/e − 2) + (10/e − 4) = 6/e − 2 ✓. Piège classique : inverser f et g (on trouve une aire négative), additionner au lieu de soustraire, ou oublier la courbe 𝒞_g : 2 − 4/e est l'aire sous 𝒞_f seule.",
+      "explanation": "Sur [0 ; 1], f ≥ g, donc 𝒜₁ = ∫ de 0 à 1 de (f − g) dx = (F(1) − F(0)) − (G(1) − G(0)). Comme F(1) = G(1) = 0, 𝒜₁ = G(0) − F(0). Avec F(0) = H(0) = 4/e − 2 et G(0) = 2/e + 2F(0), on obtient 𝒜₁ = 2/e + F(0) = 2/e + 4/e − 2 = 6/e − 2 ≈ 0,21 ✓. Piège classique : oublier que F(0) et G(0) sont des intégrales de 1 à 0, donc de signe opposé aux aires sous les courbes, intervertir f et g, ou additionner les deux aires au lieu de les soustraire.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour λ > 1, 𝒞_g est au-dessus de 𝒞_f sur ]1 ; λ] et 𝒞_f est au-dessus de 𝒞_g sur [0 ; 1[. On note 𝒜_λ l'aire du domaine limité par 𝒞_f, 𝒞_g et les droites x = 0 et x = λ, et 𝒜₁ l'aire correspondant à λ = 1. Quelle est l'expression de 𝒜_λ ?",
+      "prompt": "Pour λ > 1, 𝒞_g est au-dessus de 𝒞_f sur ]1 ; λ] et 𝒞_f est au-dessus de 𝒞_g sur [0 ; 1[. On pose F(x) = ∫ de 1 à x de f(t) dt et G(x) = ∫ de 1 à x de g(t) dt. On note 𝒜_λ l'aire du domaine limité par 𝒞_f, 𝒞_g et les droites x = 0 et x = λ, et 𝒜₁ l'aire correspondant à λ = 1. Quel argument établit que 𝒜_λ = 𝒜₁ + G(λ) − F(λ) ?",
       "options": [
         {
           "id": "a",
-          "text": "𝒜_λ = 𝒜₁ + F(λ) − G(λ)"
+          "text": "Sur [1 ; λ], l'aire est ∫ de 1 à λ de (f − g), et F et G s'annulent en 1"
         },
         {
           "id": "b",
-          "text": "𝒜_λ = 𝒜₁ + G(λ) − F(λ)"
+          "text": "Sur [1 ; λ], l'aire est ∫ de 1 à λ de (g − f), et F et G s'annulent en 1"
         },
         {
           "id": "c",
-          "text": "𝒜_λ = G(λ) − F(λ)"
+          "text": "Sur [0 ; λ], l'aire est ∫ de 0 à λ de (g − f), et F et G s'annulent en 0"
         },
         {
           "id": "d",
-          "text": "𝒜_λ = 𝒜₁ + G(λ) + F(λ)"
+          "text": "Sur [1 ; λ], l'aire est ∫ de 1 à λ de (g − f), avec G(1) = 𝒜₁ et F(1) = 0"
         }
       ],
       "correctOption": "b",
-      "explanation": "On découpe en 1, point où les courbes se croisent : 𝒜_λ = 𝒜₁ + ∫ de 1 à λ de (g − f) dx, car g ≥ f sur [1 ; λ]. Comme G(1) = F(1) = 0, ∫ de 1 à λ de (g − f) = G(λ) − F(λ), d'où 𝒜_λ = 𝒜₁ + G(λ) − F(λ) ✓. Piège classique : prendre f − g sur [1 ; λ] (l'aire doit être positive), oublier 𝒜₁ ou additionner F et G.",
+      "explanation": "On découpe en 1, point où les courbes se croisent : 𝒜_λ = 𝒜₁ + ∫ de 1 à λ de (g − f) dx, car g ≥ f sur [1 ; λ]. Comme G(1) = F(1) = 0 (bornes égales), ∫ de 1 à λ de (g − f) = G(λ) − F(λ), d'où 𝒜_λ = 𝒜₁ + G(λ) − F(λ) ✓. Piège classique : garder f − g sur [1 ; λ] (l'aire ajoutée serait négative), intégrer g − f depuis 0 sans tenir compte du croisement en 1, ou faire entrer 𝒜₁ dans G(1), qui est nul.",
       "difficulty": 3
     },
     {

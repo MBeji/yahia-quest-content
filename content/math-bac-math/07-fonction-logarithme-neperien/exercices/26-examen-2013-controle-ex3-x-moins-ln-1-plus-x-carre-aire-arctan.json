@@ -199,7 +199,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit G la fonction définie sur [0 ; π/2[ par G(x) = ∫ de 0 à tan x de dt/(1 + t²). On admet que G est dérivable et que G′(x) = 1. Que vaut ∫ de 0 à 1 de dt/(1 + t²) ?",
+      "prompt": "Soit G la fonction définie sur [0 ; π/2[ par G(x) = ∫ de 0 à tan x de dt/(1 + t²). On pourra calculer G′(x). Que vaut ∫ de 0 à 1 de dt/(1 + t²) ?",
       "options": [
         {
           "id": "a",
@@ -219,11 +219,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "G′ = 1 et G(0) = 0, donc G(x) = x sur [0 ; π/2[. Comme tan(π/4) = 1, ∫ de 0 à 1 de dt/(1 + t²) = G(π/4) = π/4 ✓. Piège classique : primitiver 1/(1 + t²) en ln(1 + t²), prendre la valeur de l'intégrande en 1, ou confondre tan x = 1 avec x = π/2.",
+      "explanation": "G′(x) = (1 + tan² x)/(1 + tan² x) = 1 et G(0) = 0, donc G(x) = x sur [0 ; π/2[. Comme tan(π/4) = 1, ∫ de 0 à 1 de dt/(1 + t²) = G(π/4) = π/4 ✓. Piège classique : primitiver 1/(1 + t²) en ln(1 + t²), prendre la valeur de l'intégrande en 1, ou confondre tan x = 1 avec x = π/2.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit Δ la droite d'équation y = x et (C) la courbe de f(x) = x − ln(1 + x²). On donne ∫ de 0 à 1 de dx/(1 + x²) = π/4. Quelle est l'aire 𝒜, en unités d'aire, limitée par (C), Δ et les droites x = 0 et x = 1 ?",
+      "prompt": "Soit (C) la courbe de la fonction f définie sur [0 ; +∞[ par f(x) = x − ln(1 + x²), et Δ la tangente à (C) au point O. Quelle est l'aire 𝒜, en unités d'aire, limitée par (C), Δ et les droites x = 0 et x = 1 ?",
       "options": [
         {
           "id": "a",
@@ -243,7 +243,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "(C) est sous Δ, donc 𝒜 = ∫ de 0 à 1 de (x − f(x)) dx = ∫ de 0 à 1 de ln(1 + x²) dx = ln 2 − 2 + 2 × π/4 = ln 2 − 2 + π/2 ≈ 0,26 ✓. Piège classique : soustraire dans l'ordre inverse (aire négative), oublier le facteur 2 (on trouve une valeur négative), ou calculer l'intégrale de f au lieu de x − f.",
+      "explanation": "f(0) = 0 et f′(0) = 1, donc Δ : y = x, et f(x) − x = −ln(1 + x²) ≤ 0 : (C) est sous Δ. Donc 𝒜 = ∫ de 0 à 1 de (x − f(x)) dx = ∫ de 0 à 1 de ln(1 + x²) dx = ln 2 − 2 + 2 ∫ de 0 à 1 de dx/(1 + x²) = ln 2 − 2 + 2 × π/4 = ln 2 − 2 + π/2 ≈ 0,26 ✓. Piège classique : soustraire dans l'ordre inverse (aire négative), oublier le facteur 2 (on trouve une valeur négative), ou calculer l'intégrale de f au lieu de x − f.",
       "difficulty": 3
     }
   ]

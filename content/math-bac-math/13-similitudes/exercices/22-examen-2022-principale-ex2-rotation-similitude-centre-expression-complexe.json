@@ -7,27 +7,27 @@
   "displayOrder": 22,
   "questions": [
     {
-      "prompt": "Le plan est orienté dans le sens direct. OAB est un triangle rectangle isocèle en O tel que (BO⃗, BA⃗) ≡ π/4 [2π] ; CBA est un triangle isocèle en C tel que (AC⃗, AB⃗) ≡ π/12 [2π]. Quelle est une mesure de l'angle orienté (BC⃗, BO⃗) ? <svg viewBox=\"0 0 240 240\"><path d=\"M26 214 L214 214\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 26 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"26\" cy=\"214\" r=\"3.6\"/><circle cx=\"214\" cy=\"214\" r=\"3.6\"/><circle cx=\"26\" cy=\"26\" r=\"3.6\"/><circle cx=\"145.2\" cy=\"94.8\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"17\" y=\"228\" text-anchor=\"middle\">O</text><text x=\"224\" y=\"228\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"28\" text-anchor=\"middle\">B</text><text x=\"157.2\" y=\"90.8\" text-anchor=\"middle\">C</text></g></svg>",
+      "prompt": "Le plan est orienté dans le sens direct. OAB est un triangle rectangle isocèle en O tel que (BO⃗, BA⃗) ≡ π/4 [2π] ; CBA est un triangle isocèle en C tel que (AC⃗, AB⃗) ≡ π/12 [2π]. Quel calcul établit que (BC⃗, BO⃗) ≡ −π/3 [2π] ? <svg viewBox=\"0 0 240 240\"><path d=\"M26 214 L214 214\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 26 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"26\" cy=\"214\" r=\"3.6\"/><circle cx=\"214\" cy=\"214\" r=\"3.6\"/><circle cx=\"26\" cy=\"26\" r=\"3.6\"/><circle cx=\"145.2\" cy=\"94.8\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"17\" y=\"228\" text-anchor=\"middle\">O</text><text x=\"224\" y=\"228\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"28\" text-anchor=\"middle\">B</text><text x=\"157.2\" y=\"90.8\" text-anchor=\"middle\">C</text></g></svg>",
       "options": [
         {
           "id": "a",
-          "text": "−π/6"
+          "text": "(BC⃗, BA⃗) + (BO⃗, BA⃗) ≡ −π/12 − π/4 [2π]"
         },
         {
           "id": "b",
-          "text": "−π/12"
+          "text": "(BA⃗, BC⃗) + (BO⃗, BA⃗) ≡ −π/12 − π/4 [2π]"
         },
         {
           "id": "c",
-          "text": "π/3"
+          "text": "(BC⃗, BA⃗) + (BA⃗, BO⃗) ≡ π/12 − 5π/12 [2π]"
         },
         {
           "id": "d",
-          "text": "−π/3"
+          "text": "(BC⃗, BA⃗) + (BA⃗, BO⃗) ≡ −π/12 − π/4 [2π]"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le triangle CBA est isocèle en C : ses angles à la base sont égaux, donc (BA⃗, BC⃗) ≡ (AC⃗, AB⃗) = π/12, soit (BC⃗, BA⃗) ≡ −π/12. De plus (BO⃗, BA⃗) ≡ π/4, donc (BA⃗, BO⃗) ≡ −π/4. Par la relation de Chasles, (BC⃗, BO⃗) = (BC⃗, BA⃗) + (BA⃗, BO⃗) = −π/12 − π/4 = −π/3. Oublier le second terme donnerait −π/12 ; les signes mal orientés donneraient π/3. Vérification : −π/12 − 3π/12 = −4π/12 = −π/3 ✓.",
+      "explanation": "Par la relation de Chasles, (BC⃗, BO⃗) = (BC⃗, BA⃗) + (BA⃗, BO⃗). Le triangle CBA est isocèle en C : ses angles à la base sont égaux, donc (BA⃗, BC⃗) ≡ (AC⃗, AB⃗) = π/12, soit (BC⃗, BA⃗) ≡ −π/12. De plus (BO⃗, BA⃗) ≡ π/4, donc (BA⃗, BO⃗) ≡ −π/4. Ainsi (BC⃗, BO⃗) ≡ −π/12 − π/4 = −π/3. Les sommes qui contiennent (BO⃗, BA⃗) ne suivent pas la relation de Chasles, et cet angle vaut +π/4, pas −π/4. L'écriture π/12 − 5π/12 donne aussi −π/3, mais aucun des deux angles n'a cette mesure. Vérification : −π/12 − 3π/12 = −4π/12 = −π/3 ✓.",
       "difficulty": 2
     },
     {
@@ -127,27 +127,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est orienté dans le sens direct. OAB est un triangle rectangle isocèle en O tel que (BO⃗, BA⃗) ≡ π/4 [2π] ; CBA est un triangle isocèle en C tel que (AC⃗, AB⃗) ≡ π/12 [2π]. Soit f la similitude directe telle que f(B) = A et f(O) = C, D le point tel que le triangle ACD est rectangle isocèle en C avec (CA⃗, CD⃗) ≡ −π/2 [2π]. Quelle est l'image de A par f ? <svg viewBox=\"0 0 240 240\"><path d=\"M26 214 L214 214\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 26 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.2 94.8 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"26\" cy=\"214\" r=\"3.6\"/><circle cx=\"214\" cy=\"214\" r=\"3.6\"/><circle cx=\"26\" cy=\"26\" r=\"3.6\"/><circle cx=\"145.2\" cy=\"94.8\" r=\"3.6\"/><circle cx=\"26\" cy=\"163.6\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"17\" y=\"228\" text-anchor=\"middle\">O</text><text x=\"224\" y=\"228\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"28\" text-anchor=\"middle\">B</text><text x=\"157.2\" y=\"90.8\" text-anchor=\"middle\">C</text><text x=\"16\" y=\"167.6\" text-anchor=\"middle\">D</text></g></svg>",
+      "prompt": "Le plan est orienté dans le sens direct. OAB est un triangle rectangle isocèle en O tel que (BO⃗, BA⃗) ≡ π/4 [2π] ; CBA est un triangle isocèle en C tel que (AC⃗, AB⃗) ≡ π/12 [2π]. Soit f la similitude directe telle que f(B) = A et f(O) = C, D le point tel que le triangle ACD est rectangle isocèle en C avec (CA⃗, CD⃗) ≡ −π/2 [2π]. Quel argument établit que f(A) = D ? <svg viewBox=\"0 0 240 240\"><path d=\"M26 214 L214 214\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 26 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.2 94.8 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"26\" cy=\"214\" r=\"3.6\"/><circle cx=\"214\" cy=\"214\" r=\"3.6\"/><circle cx=\"26\" cy=\"26\" r=\"3.6\"/><circle cx=\"145.2\" cy=\"94.8\" r=\"3.6\"/><circle cx=\"26\" cy=\"163.6\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"17\" y=\"228\" text-anchor=\"middle\">O</text><text x=\"224\" y=\"228\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"28\" text-anchor=\"middle\">B</text><text x=\"157.2\" y=\"90.8\" text-anchor=\"middle\">C</text><text x=\"16\" y=\"167.6\" text-anchor=\"middle\">D</text></g></svg>",
       "options": [
         {
           "id": "a",
-          "text": "Le point B"
+          "text": "OBA et CAD sont rectangles isocèles en O et en C, avec (OB⃗, OA⃗) ≡ −(CA⃗, CD⃗) : f, directe, envoie O sur C, B sur A, donc A sur D"
         },
         {
           "id": "b",
-          "text": "Le point C"
+          "text": "OBA et CAD sont rectangles isocèles, et f conserve les distances : CD = OA et AD = BA, donc f envoie O sur C, B sur A et A sur D"
         },
         {
           "id": "c",
-          "text": "Le point D"
+          "text": "OBA et CAD sont rectangles isocèles en O et en C, avec (OB⃗, OA⃗) ≡ (CA⃗, CD⃗) : f, directe, envoie O sur C, B sur A, donc A sur D"
         },
         {
           "id": "d",
-          "text": "Le point O"
+          "text": "OBA et CAD sont rectangles isocèles en B et en A, avec (BO⃗, BA⃗) ≡ (AC⃗, AD⃗) : f, directe, envoie O sur C, B sur A, donc A sur D"
         }
       ],
       "correctOption": "c",
-      "explanation": "f envoie le triangle OBA sur le triangle C A f(A) (O ↦ C, B ↦ A). OBA est rectangle isocèle en O avec (OB⃗, OA⃗) ≡ −π/2. Une similitude directe conserve les angles orientés et multiplie les longueurs par le même rapport : f(A) est le point P tel que CP = CA et (CA⃗, CP⃗) ≡ −π/2. C'est D. Les points B et O sont les antécédents, C est f(O). Vérification : CD = CA et (CA⃗, CD⃗) ≡ −π/2 ✓.",
+      "explanation": "f envoie O sur C et B sur A. Une similitude directe conserve les angles orientés et multiplie les longueurs par un même rapport : f(A) est donc le point P tel que CP/CA = OA/OB = 1 et (CA⃗, CP⃗) ≡ (OB⃗, OA⃗). Dans le triangle OAB, rectangle isocèle en O, (OB⃗, OA⃗) ≡ −π/2. Le triangle CAD est rectangle isocèle en C et (CA⃗, CD⃗) ≡ −π/2 : D vérifie les deux conditions, donc f(A) = D. Avec des angles opposés, ce serait une similitude indirecte qui enverrait A sur D. f ne conserve pas les distances (CA ≠ OB), et les angles droits sont en O et en C, pas en B et en A. Vérification : CD = CA et OA = OB ✓.",
       "difficulty": 3
     },
     {
@@ -175,27 +175,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est orienté dans le sens direct. OAB est un triangle rectangle isocèle en O tel que (BO⃗, BA⃗) ≡ π/4 [2π] ; CBA est un triangle isocèle en C tel que (AC⃗, AB⃗) ≡ π/12 [2π]. Soit f la similitude directe de centre Ω telle que f(B) = A, f(A) = D et f(D) = E, d'angle −5π/6. Quelle est une mesure de (ΩB⃗, ΩE⃗) ? <svg viewBox=\"0 0 240 240\"><path d=\"M26 214 L214 214\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 26 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.2 94.8 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"26\" cy=\"214\" r=\"3.6\"/><circle cx=\"214\" cy=\"214\" r=\"3.6\"/><circle cx=\"26\" cy=\"26\" r=\"3.6\"/><circle cx=\"145.2\" cy=\"94.8\" r=\"3.6\"/><circle cx=\"26\" cy=\"163.6\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"17\" y=\"228\" text-anchor=\"middle\">O</text><text x=\"224\" y=\"228\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"28\" text-anchor=\"middle\">B</text><text x=\"157.2\" y=\"90.8\" text-anchor=\"middle\">C</text><text x=\"16\" y=\"167.6\" text-anchor=\"middle\">D</text></g></svg>",
+      "prompt": "Le plan est orienté dans le sens direct. OAB est un triangle rectangle isocèle en O tel que (BO⃗, BA⃗) ≡ π/4 [2π] ; CBA est un triangle isocèle en C tel que (AC⃗, AB⃗) ≡ π/12 [2π]. Soit f la similitude directe de centre Ω telle que f(B) = A, f(A) = D et f(D) = E. On note θ une mesure de l'angle de f. Quel argument établit que (ΩB⃗, ΩE⃗) ≡ −π/2 [2π] ? <svg viewBox=\"0 0 240 240\"><path d=\"M26 214 L214 214\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 26\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 26 L145.2 94.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M145.2 94.8 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M214 214 L26 163.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><g fill=\"#0f172a\"><circle cx=\"26\" cy=\"214\" r=\"3.6\"/><circle cx=\"214\" cy=\"214\" r=\"3.6\"/><circle cx=\"26\" cy=\"26\" r=\"3.6\"/><circle cx=\"145.2\" cy=\"94.8\" r=\"3.6\"/><circle cx=\"26\" cy=\"163.6\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"17\" y=\"228\" text-anchor=\"middle\">O</text><text x=\"224\" y=\"228\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"28\" text-anchor=\"middle\">B</text><text x=\"157.2\" y=\"90.8\" text-anchor=\"middle\">C</text><text x=\"16\" y=\"167.6\" text-anchor=\"middle\">D</text></g></svg>",
       "options": [
         {
           "id": "a",
-          "text": "π/2"
+          "text": "E = f(D) : (ΩB⃗, ΩE⃗) est l'angle de f, et θ ≡ −π/2 [2π]"
         },
         {
           "id": "b",
-          "text": "−5π/6"
+          "text": "E = f∘f(B) : (ΩB⃗, ΩE⃗) est l'angle de f∘f, et 2θ ≡ −π/2 [2π]"
         },
         {
           "id": "c",
-          "text": "−5π/3"
+          "text": "E = f∘f∘f(B) : (ΩE⃗, ΩB⃗) est l'angle de f∘f∘f, et −3θ ≡ −π/2 [2π]"
         },
         {
           "id": "d",
-          "text": "−π/2"
+          "text": "E = f∘f∘f(B) : (ΩB⃗, ΩE⃗) est l'angle de f∘f∘f, et 3θ ≡ −π/2 [2π]"
         }
       ],
       "correctOption": "d",
-      "explanation": "E = f(D) = f(f(A)) = f(f(f(B))) : E est l'image de B par f∘f∘f, de centre Ω et d'angle 3 × (−5π/6) = −5π/2. Donc (ΩB⃗, ΩE⃗) ≡ −5π/2 ≡ −π/2 [2π]. L'angle −5π/6 est celui d'un seul passage ; −5π/3 serait celui de deux passages ; π/2 oublierait le signe. Vérification : −5π/2 + 2π = −π/2 ✓.",
+      "explanation": "E = f(D) = f(f(A)) = f(f(f(B))) : E est l'image de B par f∘f∘f, similitude directe de centre Ω et d'angle 3θ. Donc (ΩB⃗, ΩE⃗) ≡ 3θ [2π]. L'angle de f est θ = (BO⃗, AC⃗) ≡ π/4 + π − π/12 = 7π/6 ≡ −5π/6 [2π], donc 3θ ≡ −5π/2 ≡ −π/2 [2π]. L'angle θ est celui d'un seul passage, (ΩD⃗, ΩE⃗) ; 2θ ≡ π/3 est celui de deux passages, (ΩA⃗, ΩE⃗) ; et f∘f∘f va de B vers E, donc son angle est (ΩB⃗, ΩE⃗) et non son opposé. Vérification : −5π/2 + 2π = −π/2 ✓.",
       "difficulty": 3
     },
     {

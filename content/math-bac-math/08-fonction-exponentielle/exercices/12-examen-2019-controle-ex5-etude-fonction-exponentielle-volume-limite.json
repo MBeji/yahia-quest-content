@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit g la fonction définie sur ℝ par g(x) = e^(−1/(2x²)) si x ≠ 0 et g(0) = 0, de courbe 𝒞. Sachant que g′(x) = g(x)/x³ sur ℝ*, g(0) = 0, et que g(x) tend vers 1 en +∞ et en −∞, quel est le tableau de variation de g ?",
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = e^(−1/(2x²)) si x ≠ 0 et g(0) = 0, de courbe 𝒞. Quel est le tableau de variation de g ?",
       "options": [
         {
           "id": "a",
@@ -123,11 +123,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Comme g(x) > 0 pour x ≠ 0, g′(x) = g(x)/x³ a le signe de x³, donc celui de x : négative sur ]−∞ ; 0[, positive sur ]0 ; +∞[. g décroît donc de lim_{−∞} g = e^0 = 1 jusqu'à g(0) = 0, puis croît de 0 jusqu'à lim_{+∞} g = 1 ✓ (en ±∞, −1/(2x²) tend vers 0). Piège classique : lire g′ > 0 parce que g > 0 (on oublie le facteur x³ qui change de signe en 0), ou faire tendre l'exposant vers +∞ au lieu de 0.",
+      "explanation": "Pour x ≠ 0, g′(x) = g(x)/x³ avec g(x) > 0 : g′(x) a le signe de x³, donc celui de x : négative sur ]−∞ ; 0[, positive sur ]0 ; +∞[. g décroît donc de lim_{−∞} g = e^0 = 1 jusqu'à g(0) = 0, puis croît de 0 jusqu'à lim_{+∞} g = 1 ✓ (en ±∞, −1/(2x²) tend vers 0). Piège classique : lire g′ > 0 parce que g > 0 (on oublie le facteur x³ qui change de signe en 0), ou faire tendre l'exposant vers +∞ au lieu de 0.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit g(x) = e^(−1/(2x²)) pour x ≠ 0 et g(0) = 0 : g est continue et strictement croissante sur [0 ; +∞[, avec g(0) = 0 et lim_{x→+∞} g(x) = 1. Quel est l'intervalle image g([0 ; +∞[) sur lequel g réalise une bijection ?",
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = e^(−1/(2x²)) si x ≠ 0 et g(0) = 0. La restriction de g à [0 ; +∞[ réalise une bijection sur un intervalle J. Quel est cet intervalle ?",
       "options": [
         {
           "id": "a",
@@ -147,11 +147,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Une fonction continue et strictement croissante sur [0 ; +∞[ réalise une bijection sur [g(0) ; lim_{+∞} g[ = [0 ; 1[ ✓. La borne 0 est atteinte (g(0) = 0), donc fermée ; la borne 1 n'est qu'une limite, jamais atteinte puisque −1/(2x²) < 0 donne g(x) < 1, donc ouverte. Piège classique : fermer la borne 1 ou ouvrir la borne 0 : on confond valeur atteinte et valeur limite.",
+      "explanation": "g est continue sur [0 ; +∞[ et g′(x) = g(x)/x³ > 0 pour x > 0 : elle y est strictement croissante et réalise une bijection sur [g(0) ; lim_{+∞} g[ = [0 ; 1[ ✓. La borne 0 est atteinte (g(0) = 0), donc fermée ; la borne 1 n'est qu'une limite, jamais atteinte puisque −1/(2x²) < 0 donne g(x) < 1, donc ouverte. Piège classique : fermer la borne 1 ou ouvrir la borne 0 : on confond valeur atteinte et valeur limite.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit g(x) = e^(−1/(2x²)) pour x ≠ 0 et g(0) = 0, bijection de [0 ; +∞[ sur [0 ; 1[. Quelle est l'expression de sa réciproque g⁻¹(x) pour x dans ]0 ; 1[ ?",
+      "prompt": "Soit g(x) = e^(−1/(2x²)) pour x ≠ 0 et g(0) = 0. La restriction de g à [0 ; +∞[ réalise une bijection sur son intervalle image. Quelle est l'expression de sa réciproque g⁻¹(x), pour x non nul dans cet intervalle image ?",
       "options": [
         {
           "id": "a",
@@ -199,27 +199,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit g une fonction positive et croissante sur [0 ; +∞[ et f = g². Quelle justification montre que f est croissante sur [0 ; +∞[ ?",
+      "prompt": "Soit u une fonction dérivable, positive et croissante sur [0 ; +∞[, et f = u². Quelle justification montre que f est croissante sur [0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "g est croissante, donc g² l'est aussi : le carré conserve toujours le sens de variation"
+          "text": "u est croissante, donc u² l'est aussi : le carré conserve toujours le sens de variation"
         },
         {
           "id": "b",
-          "text": "f′ = (g′)² est positive, comme un carré"
+          "text": "f′ = (u′)² est positive, comme un carré"
         },
         {
           "id": "c",
-          "text": "f′ = 2g′ est positive, car g est croissante"
+          "text": "f′ = 2u′ est positive, car u est croissante"
         },
         {
           "id": "d",
-          "text": "f′ = 2 g g′ est positive, car g ≥ 0 et g′ ≥ 0"
+          "text": "f′ = 2 u u′ est positive, car u ≥ 0 et u′ ≥ 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "La dérivée d'un carré est (g²)′ = 2 g g′ : c'est un produit de deux facteurs positifs sur [0 ; +∞[ (g ≥ 0 par hypothèse et g′ ≥ 0 car g est croissante), donc f′ ≥ 0 et f est croissante ✓. Piège classique : affirmer que le carré conserve toujours les variations : c'est faux pour une fonction négative (x ↦ x est croissante, mais x ↦ x² décroît sur ]−∞ ; 0]) ; la positivité de g est indispensable. Autres erreurs : dériver g² en (g′)² ou en 2g′.",
+      "explanation": "La dérivée d'un carré est (u²)′ = 2 u u′ : c'est un produit de facteurs positifs sur [0 ; +∞[ (u ≥ 0 par hypothèse et u′ ≥ 0 car u est croissante), donc f′ ≥ 0 et f est croissante ✓. Piège classique : affirmer que le carré conserve toujours les variations : c'est faux pour une fonction négative (x ↦ x est croissante, mais x ↦ x² décroît sur ]−∞ ; 0]) ; la positivité de u est indispensable. Autres erreurs : dériver u² en (u′)² ou en 2u′.",
       "difficulty": 3
     },
     {
@@ -227,7 +227,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Le volume du solide engendré par la rotation du même domaine autour de l'axe des ordonnées"
+          "text": "Le volume du solide engendré par la rotation, autour de l'axe des ordonnées, du domaine limité par 𝒞, l'axe (Ox) et les droites x = 0 et x = n"
         },
         {
           "id": "b",
@@ -271,7 +271,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f = g² croissante sur [0 ; +∞[, avec f(√n) = e^(−1/n). Pour n ≥ 2, on sait que V(n) ≥ π ∫ de √n à n de f(t) dt. Quelle démarche établit que V(n) tend vers +∞ ?",
+      "prompt": "Soit f(t) = e^(−1/t²) pour t > 0 et f(0) = 0, croissante sur [0 ; +∞[, et V(n) = π ∫ de 0 à n de f(t) dt. Pour n ≥ 2, on sait que V(n) ≥ π ∫ de √n à n de f(t) dt. Quelle démarche établit que V(n) tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -295,15 +295,15 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit g la fonction définie sur ℝ par g(x) = e^(−1/(2x²)) si x ≠ 0 et g(0) = 0, de courbe 𝒞. Soit f = g² et V(n) = π ∫ de 0 à n de f(t) dt. Quelle majoration de f sur [0 ; n] conduit à V(n) ≤ nπ ?",
+      "prompt": "Soit g la fonction définie sur ℝ par g(x) = e^(−1/(2x²)) si x ≠ 0 et g(0) = 0, de courbe 𝒞. Soit f = g² et, pour n ≥ 2, V(n) = π ∫ de 0 à n de f(t) dt. Quelle majoration de f sur [0 ; n] conduit à V(n) ≤ nπ ?",
       "options": [
         {
           "id": "a",
-          "text": "f(t) ≤ 1/2, car g(t) ≤ 1/√2 sur [0 ; n]"
+          "text": "f(t) ≤ 1/2, car −1/t² ≤ −ln 2 sur ]0 ; n]"
         },
         {
           "id": "b",
-          "text": "f(t) ≤ e^(−1/2), car g(t) ≤ e^(−1/4) sur [0 ; n]"
+          "text": "f(t) ≤ e^(−1/2), car −1/t² ≤ −1/2 sur ]0 ; n]"
         },
         {
           "id": "c",
@@ -311,15 +311,15 @@
         },
         {
           "id": "d",
-          "text": "f(t) ≤ 1, car 0 ≤ g(t) < 1"
+          "text": "f(t) ≤ 1, car −1/t² ≤ 0 sur ]0 ; n]"
         }
       ],
       "correctOption": "d",
-      "explanation": "Pour tout t, g(t) = e^(−1/(2t²)) ∈ [0 ; 1[, donc f(t) = g(t)² ∈ [0 ; 1[ et ∫₀ⁿ f(t) dt ≤ ∫₀ⁿ 1 dt = n. Donc V(n) ≤ nπ ✓. Les autres majorations sont fausses : f(t) tend vers 1 en +∞, donc dépasse 1/2 et e^(−1/2) pour t grand, et f(0) = 0 est son minimum, pas son maximum. Piège classique : prendre la valeur en 0 pour un majorant d'une fonction croissante.",
+      "explanation": "Pour t ∈ ]0 ; n], f(t) = g(t)² = e^(−1/t²) avec −1/t² ≤ 0, donc f(t) ≤ e^0 = 1, et f(0) = 0 ≤ 1. Par croissance de l'intégrale, ∫ de 0 à n de f(t) dt ≤ ∫ de 0 à n de 1 dt = n, donc V(n) ≤ nπ ✓. Les autres majorations sont fausses : pour t = 2, −1/t² = −1/4 est supérieur à −1/2 et à −ln 2 ; et f(0) = 0 est le minimum de f, pas son maximum. Piège classique : prendre la valeur en 0 pour un majorant d'une fonction croissante.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 2, on a π(n − √n)e^(−1/n) ≤ V(n) ≤ nπ. Quelle est la limite de V(n)/n quand n tend vers +∞ ?",
+      "prompt": "Soit f(t) = e^(−1/t²) pour t > 0 et f(0) = 0, croissante sur [0 ; +∞[, et V(n) = π ∫ de 0 à n de f(t) dt. On sait que, pour n ≥ 2, V(n) ≥ π ∫ de √n à n de f(t) dt et V(n) ≤ nπ. Quelle est la limite de V(n)/n quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -339,7 +339,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "On divise l'encadrement par n > 0 : π(1 − 1/√n)e^(−1/n) ≤ V(n)/n ≤ π. Quand n → +∞, 1/√n → 0 et e^(−1/n) → 1, donc le membre de gauche tend vers π, comme celui de droite. Le théorème des gendarmes donne V(n)/n → π ✓. Piège classique : conclure +∞ parce que V(n) tend vers +∞ (le quotient par n compense), ou oublier le facteur π.",
+      "explanation": "Sur [√n ; n], f(t) ≥ f(√n) = e^(−1/n), donc π(n − √n)e^(−1/n) ≤ V(n) ≤ nπ. On divise par n > 0 : π(1 − 1/√n)e^(−1/n) ≤ V(n)/n ≤ π. Quand n → +∞, 1/√n → 0 et e^(−1/n) → 1, donc le membre de gauche tend vers π, comme celui de droite. Le théorème des gendarmes donne V(n)/n → π ✓. Piège classique : conclure +∞ parce que V(n) tend vers +∞ (le quotient par n compense), ou oublier le facteur π.",
       "difficulty": 3
     }
   ]

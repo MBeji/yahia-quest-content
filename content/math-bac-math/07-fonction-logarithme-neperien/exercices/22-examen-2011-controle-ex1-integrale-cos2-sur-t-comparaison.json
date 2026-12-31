@@ -7,27 +7,27 @@
   "displayOrder": 22,
   "questions": [
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ∫ de 1 à x de (cos² t / t) dt. Quelle est l'expression de f′(x) ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ∫ de 1 à x de (cos² t / t) dt. Quel argument établit que f est dérivable et que f′(x) = cos² x / x pour tout x > 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = cos² x / x − cos² 1"
+          "text": "t ↦ cos² t / t est dérivable sur ]0 ; +∞[, donc f en est la dérivée"
         },
         {
           "id": "b",
-          "text": "f′(x) = −2 sin x cos x / x"
+          "text": "t ↦ cos² t / t est définie sur ]0 ; +∞[, donc f en est la primitive nulle en 1"
         },
         {
           "id": "c",
-          "text": "f′(x) = cos² x / x"
+          "text": "t ↦ cos² t / t est continue sur ]0 ; +∞[, donc f en est la primitive nulle en 1"
         },
         {
           "id": "d",
-          "text": "f′(x) = sin² x / x"
+          "text": "t ↦ cos² t / t est continue sur ]0 ; +∞[, donc f en est la primitive nulle en 0"
         }
       ],
       "correctOption": "c",
-      "explanation": "La fonction t ↦ cos² t / t est continue sur ]0 ; +∞[ : f est sa primitive qui s'annule en 1, donc f′(x) = cos² x / x ✓. Piège classique : retrancher la valeur de l'intégrande en 1, dériver seulement le cos² (en laissant t au dénominateur), ou remplacer cos² par sin².",
+      "explanation": "La fonction t ↦ cos² t / t est continue sur ]0 ; +∞[ : f est sa primitive qui s'annule en 1, donc f est dérivable et f′(x) = cos² x / x ✓. Piège classique : se contenter d'une fonction définie (c'est la continuité qui garantit une primitive), confondre primitive et dérivée, ou se tromper sur le réel où f s'annule : f(1) = 0, puisque les deux bornes sont alors égales.",
       "difficulty": 1
     },
     {
@@ -127,7 +127,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ∫ de 1 à x de (cos² t / t) dt. Soit x un réel tel que 0 < x < 1. Quelle comparaison de f(x) avec ln x obtient-on en intégrant 0 ≤ cos² t / t ≤ 1/t sur [x ; 1] ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = ∫ de 1 à x de (cos² t / t) dt. Soit x un réel tel que 0 < x < 1. Quelle comparaison de f(x) avec ln x obtient-on en intégrant sur [x ; 1] un encadrement de cos² t / t ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "En intégrant de x à 1 (bornes croissantes) : 0 ≤ ∫ de x à 1 de (cos² t / t) dt ≤ ∫ de x à 1 de dt/t = −ln x. Or f(x) est l'opposé de cette intégrale : ln x ≤ f(x) ≤ 0 ✓. Piège classique : oublier l'opposé dû aux bornes, ou ne pas renverser les inégalités en multipliant par −1.",
+      "explanation": "Pour t > 0, 0 ≤ cos² t / t ≤ 1/t. En intégrant de x à 1 (bornes croissantes) : 0 ≤ ∫ de x à 1 de (cos² t / t) dt ≤ ∫ de x à 1 de dt/t = −ln x. Or f(x) est l'opposé de cette intégrale : ln x ≤ f(x) ≤ 0 ✓. Piège classique : oublier l'opposé dû aux bornes, ou ne pas renverser les inégalités en multipliant par −1.",
       "difficulty": 3
     }
   ]
