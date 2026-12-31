@@ -1,0 +1,17 @@
+# Reprise — Bac section Sciences techniques (maths, physique-chimie, technologie)
+
+Branche de réservation : `wip/duet-techniques`, partie de `wip/bac-techniques-2020-2026` (session précédente archivée ; Mohamed a confié la section le 2026-12-31).
+Un agent doit pouvoir continuer avec ce seul fichier.
+
+## État
+
+- **Méthode** : `BRIEF-FUITES.md` (correcteurs), `BRIEF-AUTEUR-REDACTION.md` (chapitre « rédiger »), `BRIEF-AUDITEUR.md` (relecture à l'aveugle), puis
+  `node scripts/mock-exams-bac.mjs scripts/mock-exams-bac.techniques.json --write`. Outils : `voir.py`, `modifiees.py`, `appliquer.py`, `fuites.py`.
+- **Maths** : 28 sujets 2009-2023, 112 missions. En cours.
+- **Sciences physiques** : 22 sujets 2009-2019, 99 missions ; 18 examens blancs possibles (2009 et 2010 ont des exercices hors programme, sans mission). À faire.
+- **Technologie** : 22 sujets 2009-2019, 113 missions sur des questions choisies. À faire.
+- **PILOTAGE.md** : ne pas y passer Prettier.
+
+## Journal
+
+- 2026-12-31, 13 h 45 UTC : section réservée, `main` fusionné, consignes écrites.
