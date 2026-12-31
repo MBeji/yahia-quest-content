@@ -106,7 +106,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nOn sait que f′(x) = −2e^(−2x)g(x), avec g(x) > 0 pour tout réel x. Quel est le sens de variation de f ?",
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nOn admet que xeˣ + 1 > 0 pour tout réel x. Quel est le sens de variation de f ?",
       "options": [
         {
           "id": "a",
@@ -114,7 +114,7 @@
         },
         {
           "id": "b",
-          "text": "f est strictement croissante sur ℝ, car e^(−2x) > 0 et g(x) > 0.",
+          "text": "f est strictement croissante sur ℝ, car f′(x) > 0 pour tout réel x.",
           "misconceptionTag": "math.int.produit-signes-negatifs"
         },
         {
@@ -127,7 +127,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "e^(−2x) > 0 et g(x) > 0, et le facteur −2 est négatif : f′(x) < 0 pour tout réel x. f est donc strictement décroissante sur ℝ ✓. Le piège courant : oublier le facteur −2 dans le signe du produit, ce qui rend f croissante ; recopier les variations de g, qui change de sens en −1, au lieu d'étudier le signe de f′ ; ou attribuer à f les variations de −g, croissante puis décroissante, alors que f′ a seulement le signe de −g.",
+      "explanation": "f′(x) = 2e^(−x) − 2(x + 1)e^(−x) − 2e^(−2x) = −2xe^(−x) − 2e^(−2x). On met −2e^(−2x) en facteur : f′(x) = −2e^(−2x)(xeˣ + 1). Or e^(−2x) > 0 et xeˣ + 1 > 0, et le facteur −2 est négatif : f′(x) < 0 pour tout réel x. f est donc strictement décroissante sur ℝ ✓. Le piège courant : oublier le facteur −2 dans le signe du produit, ce qui rend f croissante ; recopier les variations de x ↦ xeˣ + 1, qui change de sens en −1, au lieu d'étudier le signe de f′ ; ou leur donner le sens contraire, croissante puis décroissante, alors que f′ ne change jamais de signe.",
       "difficulty": 3
     },
     {
@@ -155,7 +155,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nLa tangente (T) en 0 a pour équation y = −2x + 3. On pose h(x) = f(x) + 2x − 3 ; h est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[. Quelle est la position de (C) par rapport à (T) ?",
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\net (C) sa courbe dans un repère orthonormé.\nOn note y = ax + b l'équation réduite de la tangente (T) à (C) au point d'abscisse 0, et l'on pose h(x) = f(x) − (ax + b). On admet que h est décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[. Quelle est la position de (C) par rapport à (T) ?",
       "options": [
         {
           "id": "a",
@@ -175,7 +175,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "h(0) = f(0) + 0 − 3 = 3 − 3 = 0. D'après les variations, h(0) est le minimum de h sur ℝ, donc h(x) ≥ 0 pour tout x. Or h(x) = f(x) − (−2x + 3) est l'écart entre la courbe et la tangente : f(x) ≥ −2x + 3, et (C) est au-dessus de (T) ✓, avec un seul point commun. Le piège courant : lire un maximum dans un tableau « décroissante puis croissante » ; mal traduire h(x) ≥ 0, alors que h(x) est l'ordonnée de la courbe moins celle de la tangente ; ou croire qu'une courbe traverse toujours sa tangente au point de contact.",
+      "explanation": "(T) passe par le point de (C) d'abscisse 0, donc b = f(0) et h(0) = f(0) − b = 0. D'après les variations, h(0) est le minimum de h sur ℝ, donc h(x) ≥ 0 pour tout x. Or h(x) = f(x) − (ax + b) est l'écart entre la courbe et la tangente : f(x) ≥ ax + b, et (C) est au-dessus de (T) ✓. Le piège courant : lire un maximum dans un tableau « décroissante puis croissante » ; mal traduire h(x) ≥ 0, alors que h(x) est l'ordonnée de la courbe moins celle de la tangente ; ou croire qu'une courbe traverse toujours sa tangente au point de contact.",
       "difficulty": 3
     },
     {
@@ -227,11 +227,11 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 2(x + 1)e^(−x) + e^(−2x). Pour n entier naturel non nul,\nUₙ = 9/2 − 2e^(−n) + (1/2)e^(−2n) − f(n)\nOn admet que si une fonction φ tend vers ℓ quand x tend vers +∞, alors φ(n) tend vers ℓ quand n tend vers +∞.\nQuelle est la limite de Uₙ quand n tend vers +∞ ?",
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = 2(x + 1)e^(−x) + e^(−2x)\nPour tout réel x, f(x) = 2e^(−x) − e^(−2x) − f′(x). On pose Uₙ = ∫₀ⁿ f(t) dt, pour n entier naturel non nul.\nOn admet que si une fonction φ tend vers ℓ quand x tend vers +∞, alors φ(n) tend vers ℓ quand n tend vers +∞.\nQuelle est la limite de Uₙ quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "5/2"
+          "text": "3/2"
         },
         {
           "id": "b",
@@ -247,7 +247,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Quand n tend vers +∞, e^(−n) et e^(−2n) tendent vers 0, et f(n) = 2ne^(−n) + 2e^(−n) + e^(−2n) tend vers 0 (croissance comparée). Donc Uₙ tend vers 9/2 ✓ : l'aire sous (C) entre 0 et n reste bornée et se rapproche de 9/2 unités d'aire. Le piège courant : croire qu'une aire sur un intervalle de plus en plus long devient forcément infinie ; 5/2 = 9/2 − 2 remplace e^(−n) par e⁰ = 1 dans le seul terme −2e^(−n), les autres termes tendant bien vers 0 ; ou annuler tous les termes, constante comprise.",
+      "explanation": "Une primitive de f est F(t) = −2e^(−t) + (1/2)e^(−2t) − f(t), donc Uₙ = F(n) − F(0). Quand n tend vers +∞, e^(−n) et e^(−2n) tendent vers 0, et f(n) = 2ne^(−n) + 2e^(−n) + e^(−2n) tend vers 0 (croissance comparée) : F(n) tend vers 0. Or F(0) = −2 + 1/2 − f(0) = −2 + 1/2 − 3 = −9/2, donc Uₙ tend vers 9/2 ✓ : l'aire sous (C) entre 0 et n reste bornée et se rapproche de 9/2 unités d'aire. Le piège courant : oublier −f(0) dans F(0) donne 3/2 ; croire qu'une aire sur un intervalle de plus en plus long devient forcément infinie ; ou s'arrêter à la limite de F(n), qui est 0, sans retrancher F(0).",
       "difficulty": 3
     }
   ]

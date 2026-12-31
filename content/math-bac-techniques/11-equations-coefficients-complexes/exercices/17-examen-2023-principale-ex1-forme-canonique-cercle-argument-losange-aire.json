@@ -153,6 +153,30 @@
       "correctOption": "b",
       "explanation": "L'aire d'un losange est le demi-produit de ses diagonales. On a AD = |2 − 2i| = √8 et BC = |z_B − z_C| = |2√3(1 + i)| = √24. Aire : (√8 × √24)/2 = √192/2 = 8√3/2 = 4√3 ✓. Le piège courant : oublier la moitié donne 8√3 ; 2√6 = √24 est la longueur de la diagonale [BC], pas une aire ; 8 = AD² est le carré d'une seule diagonale, ce n'est pas l'aire du losange.",
       "difficulty": 3
+    },
+    {
+      "prompt": "Dans ℂ, on considère l'équation\n(E′) : z³ − (2 + 4i)z² − 4z − 8 = 0\nOn admet que, pour tout z ∈ ℂ, z³ − (2 + 4i)z² − 4z − 8 = (z − 2i)(z² − 2(1 + i)z − 4i). Que valent la somme S et le produit P des trois solutions de (E′) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "S = 2 + 2i et P = −4i"
+        },
+        {
+          "id": "b",
+          "text": "S = 2 + 4i et P = −8"
+        },
+        {
+          "id": "c",
+          "text": "S = −2 et P = 8"
+        },
+        {
+          "id": "d",
+          "text": "S = 2 + 4i et P = 8"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un produit est nul si et seulement si l'un de ses facteurs est nul : (E′) a pour solutions 2i et les deux solutions z₁ et z₂ de z² − 2(1 + i)z − 4i = 0. Pour cette équation du second degré, z₁ + z₂ = −b/a = 2(1 + i) = 2 + 2i et z₁z₂ = c/a = −4i. Donc S = 2i + 2 + 2i = 2 + 4i et P = 2i × (−4i) = −8i² = 8 ✓. Le piège courant : oublier la solution 2i donne S = 2 + 2i et P = −4i ; prendre i² = 1 donne P = −8 ; et prendre b/a pour la somme z₁ + z₂ donne S = 2i − 2 − 2i = −2.",
+      "difficulty": 3
     }
   ]
 }

@@ -15,7 +15,7 @@
         },
         {
           "id": "b",
-          "text": "AB⃗ ∧ AC⃗ = (−3 ; 0 ; −5), vecteur non nul"
+          "text": "AB⃗ ∧ AC⃗ = (5 ; 0 ; 5), vecteur non nul"
         },
         {
           "id": "c",
@@ -23,35 +23,35 @@
         },
         {
           "id": "d",
-          "text": "AB = √6 et AC = 3, longueurs différentes"
+          "text": "AB = √6 et AC = 3, deux longueurs différentes"
         }
       ],
       "correctOption": "a",
-      "explanation": "On a AB⃗(1 ; −2 ; −1) et AC⃗(−2 ; −1 ; 2). Les composantes de AB⃗ ∧ AC⃗ sont (−2) × 2 − (−1) × (−1) = −5, puis (−1) × (−2) − 1 × 2 = 0, puis 1 × (−1) − (−2) × (−2) = −5 : AB⃗ ∧ AC⃗ = (−5 ; 0 ; −5) ✓. Ce vecteur est non nul, donc A, B, C ne sont pas alignés. Le piège courant est une faute de signe dans la première composante, −4 + 1 au lieu de −4 − 1, qui donne (−3 ; 0 ; −5) : la conclusion serait la même, mais le calcul est faux. Un produit scalaire non nul ou des longueurs différentes ne prouvent rien : des points alignés peuvent avoir AB⃗ . AC⃗ ≠ 0 et AB ≠ AC.",
+      "explanation": "On a AB⃗(1 ; −2 ; −1) et AC⃗(−2 ; −1 ; 2). Les composantes de AB⃗ ∧ AC⃗ sont (−2) × 2 − (−1) × (−1) = −5, puis (−1) × (−2) − 1 × 2 = 0, puis 1 × (−1) − (−2) × (−2) = −5 : AB⃗ ∧ AC⃗ = (−5 ; 0 ; −5) ✓. Ce vecteur est non nul, donc A, B, C ne sont pas alignés. Le piège courant est de calculer AC⃗ ∧ AB⃗ à la place de AB⃗ ∧ AC⃗, ce qui donne l'opposé, (5 ; 0 ; 5) : la conclusion serait la même, mais l'égalité écrite est fausse. Un produit scalaire non nul ou des longueurs différentes ne prouvent rien : des points alignés peuvent avoir AB⃗ . AC⃗ ≠ 0 et AB ≠ AC.",
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; −1), B(2 ; 0 ; −2) et C(−1 ; 1 ; 1), qui ne sont pas alignés. Quelle est une équation cartésienne du plan P passant par A, B et C ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 2 ; −1), B(2 ; 0 ; −2) et C(−1 ; 1 ; 1), qui ne sont pas alignés. Soit P le plan passant par A, B et C. Quel argument suffit à établir que x + z = 0 est une équation cartésienne de P ?",
       "options": [
         {
           "id": "a",
-          "text": "x + z = 0"
+          "text": "les coordonnées de A, de B et de C vérifient cette équation"
         },
         {
           "id": "b",
-          "text": "x − z − 2 = 0"
+          "text": "les coordonnées de A, de B et du milieu de [AB] vérifient cette équation"
         },
         {
           "id": "c",
-          "text": "x − 2y − z + 2 = 0"
+          "text": "les coordonnées de O, de A et de B vérifient cette équation"
         },
         {
           "id": "d",
-          "text": "3x + 5z + 2 = 0"
+          "text": "les coordonnées de A et de B vérifient cette équation, et (AB) est incluse dans P"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le vecteur AB⃗ ∧ AC⃗ = (−5 ; 0 ; −5) est normal à P, ainsi que (1 ; 0 ; 1). Le plan a donc une équation x + z + d = 0, et A donne 1 − 1 + d = 0, soit d = 0 : x + z = 0 ✓. Contrôle : B donne 2 − 2 = 0 et C donne −1 + 1 = 0. Le piège courant est une faute de signe dans le produit vectoriel : avec (−5 ; 0 ; 5), on obtient x − z − 2 = 0, qui passe par A mais pas par B. Prendre AB⃗ comme vecteur normal donne x − 2y − z + 2 = 0 ; partir du vecteur faux (−3 ; 0 ; −5) donne 3x + 5z + 2 = 0.",
+      "explanation": "x + z = 0 est l'équation d'un plan. A donne 1 − 1 = 0, B donne 2 − 2 = 0 et C donne −1 + 1 = 0 : ce plan contient les trois points A, B et C. Comme ils ne sont pas alignés, un seul plan les contient, et c'est P ✓. Le piège courant est de s'arrêter à deux points, ou d'en prendre un troisième sur la même droite, comme le milieu de [AB] : une infinité de plans contiennent la droite (AB). O, A et B vérifient aussi l'équation, mais cela ne montre pas que C est dans ce plan. On peut aussi partir du vecteur normal AB⃗ ∧ AC⃗, puis utiliser un point de P.",
       "difficulty": 2
     },
     {
@@ -152,7 +152,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S_1 a pour centre I_1(2 ; 2 ; 0) et pour rayon 2√2 ; le plan P a pour équation x + z = 0 et A est le point (1 ; 2 ; −1). Quelle est l'intersection de S_1 et de P ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit P le plan d'équation x + z = 0, et les points A(1 ; 2 ; −1) et B(2 ; 0 ; −2) de P. Pour α réel, S_α est la sphère de centre I_α(α + 1 ; 2 ; α − 1) et de rayon 2√2. On choisit α de sorte que B appartienne à S_α. Quelle est alors l'intersection de S_α et de P ?",
       "options": [
         {
           "id": "a",
@@ -164,15 +164,15 @@
         },
         {
           "id": "c",
-          "text": "le cercle de centre I_1 et de rayon √6"
+          "text": "le cercle de centre I_α et de rayon √6"
         },
         {
           "id": "d",
-          "text": "le cercle de centre I_1 et de rayon √2"
+          "text": "le cercle de centre I_α et de rayon √2"
         }
       ],
       "correctOption": "a",
-      "explanation": "La distance du centre au plan vaut d = |2 + 0|/√2 = √2, inférieure à 2√2 : la section est un cercle. Son centre est le projeté de I_1 sur P ; or I_1A⃗ = (−1 ; 0 ; −1) est colinéaire au vecteur normal (1 ; 0 ; 1) et A est dans P, donc ce projeté est A. Le rayon vaut √(R² − d²) = √(8 − 2) = √6 ✓ ; contrôle : AB = √(1 + 4 + 1) = √6 pour le point B(2 ; 0 ; −2), qui est bien sur S_1 et dans P. Le piège courant est d'écrire r = R − d = 2√2 − √2 = √2. Le centre de la sphère I_1 n'est pas dans P (2 + 0 = 2 ≠ 0), il ne peut pas être le centre du cercle.",
+      "explanation": "Le vecteur d'origine A et d'extrémité I_α a pour composantes (α ; 0 ; α) : il est colinéaire au vecteur (1 ; 0 ; 1), normal à P, et A est dans P : A est le projeté orthogonal du centre I_α sur P. B appartient à S_α et à P, donc la section est le cercle de centre A qui passe par B, de rayon AB = √(1² + (−2)² + (−1)²) = √6 ✓. Contrôle : I_αB² = (1 − α)² + 4 + (1 + α)² = 2α² + 6 = 8 donne α² = 1, donc d = √2|α| = √2 et √(R² − d²) = √(8 − 2) = √6. Le piège courant est d'écrire r = R − d = 2√2 − √2 = √2. Le centre I_α n'est pas dans P (sa distance à P vaut √2) : il ne peut pas être le centre du cercle.",
       "difficulty": 3
     }
   ]

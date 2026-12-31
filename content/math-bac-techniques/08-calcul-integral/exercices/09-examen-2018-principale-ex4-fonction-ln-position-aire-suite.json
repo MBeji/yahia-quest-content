@@ -63,11 +63,11 @@
         },
         {
           "id": "b",
-          "text": "f′ > 0 sur ]0 ; 1[ et f′ < 0 sur ]1 ; +∞[ ; maximum de f : 1"
+          "text": "f′ < 0 sur ]0 ; e^(−2)[ et f′ > 0 sur ]e^(−2) ; +∞[ ; minimum de f : 3 − 2e^(−2)"
         },
         {
           "id": "c",
-          "text": "f′ > 0 sur ]0 ; 1[ et f′ < 0 sur ]1 ; +∞[ ; maximum de f : 0"
+          "text": "f′ > 0 sur ]0 ; e^(−2)[ et f′ < 0 sur ]e^(−2) ; +∞[ ; maximum de f : 3 − 2e^(−2)"
         },
         {
           "id": "d",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "h(1) = 0, et d'après ses variations h(x) < 0 sur ]0 ; 1[ et h(x) > 0 sur ]1 ; +∞[ ; comme x > 0, f′(x) a le signe de h(x). f′ < 0 sur ]0 ; 1[ et f′ > 0 sur ]1 ; +∞[ : f décroît puis croît, et son minimum vaut f(1) = 1 + 0 × ln 1 = 1 ✓. La valeur 0 oublie la constante 1 de f(x) = 1 + (x − 1) ln x. Le piège courant est de recopier le signe de h(x) à l'envers : une dérivée négative donne une fonction décroissante.",
+      "explanation": "h(1) = 0, et d'après ses variations h(x) < 0 sur ]0 ; 1[ et h(x) > 0 sur ]1 ; +∞[ ; comme x > 0, f′(x) a le signe de h(x). f′ < 0 sur ]0 ; 1[ et f′ > 0 sur ]1 ; +∞[ : f décroît puis croît, et son minimum vaut f(1) = 1 + 0 × ln 1 = 1 ✓. La valeur 0 oublie la constante 1 de f(x) = 1 + (x − 1) ln x. Le piège courant est de prendre e^(−2), où h atteint son minimum, pour le point où h change de signe : c'est h′ qui s'annule en e^(−2), pas h ; f(e^(−2)) = 3 − 2e^(−2) n'est donc pas un extremum de f.",
       "difficulty": 2
     },
     {
@@ -132,7 +132,7 @@
       "options": [
         {
           "id": "a",
-          "text": "f est croissante sur [1 ; e], avec f(1) = 1 et f(e) = e"
+          "text": "f est monotone sur [1 ; e], avec f(1) = 1 et f(e) = e"
         },
         {
           "id": "b",
@@ -140,15 +140,15 @@
         },
         {
           "id": "c",
-          "text": "f est croissante sur [1 ; e] et f(1) = 1, donc f(uₙ) ≥ 1"
+          "text": "f est continue sur [1 ; e], avec f(1) = 1 et f(e) = e"
         },
         {
           "id": "d",
-          "text": "f admet un minimum égal à 1, donc f(uₙ) ≥ 1"
+          "text": "f est monotone sur [1 ; e] et f(1) = 1, donc f(uₙ) ≥ 1"
         }
       ],
       "correctOption": "a",
-      "explanation": "Si 1 ≤ uₙ ≤ e, la croissance de f sur [1 ; e] conserve l'ordre : f(1) ≤ f(uₙ) ≤ f(e), c'est-à-dire 1 ≤ uₙ₊₁ ≤ e, car f(1) = 1 et f(e) = 1 + (e − 1) × 1 = e ✓. Les seules valeurs aux bornes ne suffisent pas sans la monotonie ; la croissance et la seule borne f(1) = 1 ne donnent que uₙ₊₁ ≥ 1 ; le minimum donne uₙ₊₁ ≥ 1 mais pas uₙ₊₁ ≤ e. Le piège courant est de ne vérifier qu'une des deux inégalités.",
+      "explanation": "f(1) = 1 et f(e) = 1 + (e − 1) × 1 = e. Comme f est monotone sur [1 ; e] et que f(1) < f(e), elle y est croissante : si 1 ≤ uₙ ≤ e, alors f(1) ≤ f(uₙ) ≤ f(e), c'est-à-dire 1 ≤ uₙ₊₁ ≤ e ✓. Les seules valeurs aux bornes ne suffisent pas : entre 1 et e, une fonction, même continue, peut prendre des valeurs hors de [1 ; e]. La monotonie avec la seule borne f(1) = 1 ne donne aucune majoration par e. Le piège courant est de ne vérifier qu'une des deux inégalités.",
       "difficulty": 2
     },
     {

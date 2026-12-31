@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "La suite (Uₙ) vérifie Uₙ > 0 pour tout n ∈ ℕ, et l'on pose Sₙ = U₀ + U₁ + … + Uₙ. Quel argument établit le sens de variation de la suite (Sₙ) ?",
+      "prompt": "La suite (Uₙ) vérifie Uₙ > 0 pour tout n ∈ ℕ, et l'on pose Sₙ = U₀ + U₁ + … + Uₙ. Quel argument établit que la suite (Sₙ) est strictement croissante ?",
       "options": [
         {
           "id": "a",
-          "text": "Sₙ₊₁ − Sₙ = Uₙ₊₁ − Uₙ, qui est négatif : (Sₙ) est décroissante."
+          "text": "Pour tout n, Sₙ₊₁ − Sₙ = Uₙ₊₁ − Uₙ, qui est strictement positif."
         },
         {
           "id": "b",
-          "text": "Sₙ₊₁ − Sₙ = Uₙ₊₁, qui est strictement positif : (Sₙ) est strictement croissante."
+          "text": "Pour tout n, Sₙ₊₁ − Sₙ = Uₙ₊₁, qui est strictement positif."
         },
         {
           "id": "c",
-          "text": "La suite (Uₙ) est décroissante, donc la suite (Sₙ) de ses sommes est décroissante."
+          "text": "Pour tout n ≥ 1, Sₙ est strictement supérieur au premier terme S₀."
         },
         {
           "id": "d",
-          "text": "Sₙ₊₁/Sₙ = Uₙ₊₁/Uₙ, qui est inférieur à 1 : (Sₙ) est strictement décroissante."
+          "text": "Pour tout n, Sₙ est une somme de termes strictement positifs, donc Sₙ > 0."
         }
       ],
       "correctOption": "b",
-      "explanation": "Sₙ₊₁ = U₀ + … + Uₙ + Uₙ₊₁ = Sₙ + Uₙ₊₁, donc Sₙ₊₁ − Sₙ = Uₙ₊₁ > 0 : (Sₙ) est strictement croissante ✓. Le piège courant : transporter à (Sₙ) le sens de variation de (Uₙ). Que les termes ajoutés diminuent ne change rien : chacun est positif, donc la somme augmente à chaque rang. Sₙ₊₁ − Sₙ n'est pas Uₙ₊₁ − Uₙ, et le rapport Sₙ₊₁/Sₙ n'est pas Uₙ₊₁/Uₙ.",
+      "explanation": "Sₙ₊₁ = U₀ + … + Uₙ + Uₙ₊₁ = Sₙ + Uₙ₊₁, donc Sₙ₊₁ − Sₙ = Uₙ₊₁ > 0 pour tout n : (Sₙ) est strictement croissante ✓. Le piège courant : écrire Sₙ₊₁ − Sₙ = Uₙ₊₁ − Uₙ, alors que la différence de deux sommes consécutives est le seul terme ajouté. Le signe de Sₙ ne dit rien de son sens de variation : une suite positive peut décroître. Et comparer chaque terme au premier ne suffit pas : il faut comparer deux termes consécutifs.",
       "difficulty": 2
     },
     {
@@ -151,23 +151,23 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout k ∈ ℕ, Uₖ ≤ (3/2)(1/2)ᵏ. En additionnant ces inégalités pour k allant de 0 à n, on majore Sₙ = U₀ + U₁ + … + Uₙ par la somme\n(3/2)(1/2)⁰ + (3/2)(1/2)¹ + … + (3/2)(1/2)ⁿ\nQue vaut cette somme ?",
+      "prompt": "Pour tout k ∈ ℕ, Uₖ ≤ (3/2)(1/2)ᵏ. En additionnant ces inégalités pour k allant de 0 à n, on majore Sₙ = U₀ + U₁ + … + Uₙ par la somme\n(3/2)(1/2)⁰ + (3/2)(1/2)¹ + … + (3/2)(1/2)ⁿ\nQuel calcul donne la valeur de cette somme ?",
       "options": [
         {
           "id": "a",
-          "text": "3 − 3(1/2)ⁿ"
+          "text": "(3/2) × (1 − (1/2)ⁿ)/(1 − 1/2)"
         },
         {
           "id": "b",
-          "text": "1 − (1/2)ⁿ⁺¹"
+          "text": "(3/2) × (1 − (1/2)ⁿ⁺¹)/(1 + 1/2)"
         },
         {
           "id": "c",
-          "text": "3/2 − (3/2)(1/2)ⁿ⁺¹"
+          "text": "(3/2) × (1 − (1/2)ⁿ⁺¹)"
         },
         {
           "id": "d",
-          "text": "3 − (3/2)(1/2)ⁿ"
+          "text": "(3/2) × (1 − (1/2)ⁿ⁺¹)/(1 − 1/2)"
         }
       ],
       "correctOption": "d",
@@ -187,7 +187,7 @@
         },
         {
           "id": "c",
-          "text": "(Sₙ) converge, car ses termes ajoutés Uₙ = Sₙ − Sₙ₋₁ tendent vers 0."
+          "text": "(Sₙ) converge, car les termes Uₙ que l'on additionne tendent vers 0."
         },
         {
           "id": "d",

@@ -31,28 +31,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = ax + b − 4eˣ/(eˣ + 3), où a et b sont deux réels. Dans un repère orthonormé (O, i⃗, j⃗), sa courbe (C) admet au point A(ln 3 ; ln 3) une tangente horizontale.\nOn admet que f′(x) = a − 12eˣ/(eˣ + 3)² pour tout réel x. Quelles sont les valeurs de a et de b ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = ax + b − 4eˣ/(eˣ + 3), où a et b sont deux réels. Dans un repère orthonormé (O, i⃗, j⃗), sa courbe (C) admet au point A(ln 3 ; ln 3) une tangente horizontale.\nOn admet que f′(x) = a − 12eˣ/(eˣ + 3)² pour tout réel x. Quel système vérifient a et b ?",
       "options": [
         {
           "id": "a",
-          "text": "a = 1 et b = −2",
-          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+          "text": "a − 1 = 0 et a ln 3 + b − 2 = 0"
         },
         {
           "id": "b",
-          "text": "a = 1 et b = 2"
+          "text": "a − 1 = 0 et a ln 3 + b − 2 = ln 3"
         },
         {
           "id": "c",
-          "text": "a = 1 et b = 2 − ln 3"
+          "text": "a − 6 = 0 et a ln 3 + b − 2 = ln 3"
         },
         {
           "id": "d",
-          "text": "a = 6 et b = 2 − 5 ln 3"
+          "text": "a − 1 = ln 3 et a ln 3 + b − 2 = 0"
         }
       ],
       "correctOption": "b",
-      "explanation": "En x = ln 3, e^(ln 3) = 3. f′(ln 3) = a − 12 × 3/(3 + 3)² = a − 36/36 = a − 1 = 0, donc a = 1. Puis f(ln 3) = ln 3 + b − 4 × 3/(3 + 3) = ln 3 + b − 2 = ln 3, donc b = 2 ✓. Oublier le carré du dénominateur donne 36/6 = 6, d'où a = 6 puis b = 2 − 5 ln 3 ; écrire f(ln 3) = 0 au lieu de ln 3 donne b = 2 − ln 3 ; et faire passer −2 de l'autre côté sans changer son signe donne b = −2.",
+      "explanation": "En x = ln 3, eˣ = 3. A est sur (C) et la tangente en A est horizontale : f′(ln 3) = a − 12 × 3/(3 + 3)² = a − 36/36 = a − 1 doit valoir 0, et f(ln 3) = a ln 3 + b − 4 × 3/(3 + 3) = a ln 3 + b − 2 doit valoir ln 3 ✓. On en tire a = 1, puis ln 3 + b − 2 = ln 3, soit b = 2. Oublier le carré du dénominateur donne 36/6 = 6, d'où a − 6 = 0 ; écrire f(ln 3) = 0, c'est confondre le point A avec un point de l'axe des abscisses ; et échanger les seconds membres, c'est confondre l'image f(ln 3) avec le coefficient directeur f′(ln 3).",
       "difficulty": 2
     },
     {
@@ -80,51 +79,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − 2 + 12/(eˣ + 3), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nPour tout réel x, f′(x) = ((eˣ − 3)/(eˣ + 3))². Quel est le sens de variation de f sur ℝ ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − 2 + 12/(eˣ + 3), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nPour tout réel x, f′(x) = ((eˣ − 3)/(eˣ + 3))². Quel argument prouve que f réalise une bijection de ℝ sur ℝ ?",
       "options": [
         {
           "id": "a",
-          "text": "f admet un maximum local en ln 3"
+          "text": "f est continue, et f′(x) > 0 pour tout réel x : f est strictement croissante, de limites −∞ et +∞"
         },
         {
           "id": "b",
-          "text": "f est décroissante sur ]−∞ ; ln 3] puis croissante"
+          "text": "f est continue, de limites −∞ en −∞ et +∞ en +∞ : chaque réel a donc un antécédent par f, et un seul"
         },
         {
           "id": "c",
-          "text": "f n'est pas strictement monotone, car f′(ln 3) = 0"
+          "text": "f est continue et strictement croissante sur ℝ : une telle fonction prend toujours toutes les valeurs réelles"
         },
         {
           "id": "d",
-          "text": "f est strictement croissante sur ℝ"
+          "text": "f est continue, et f′ ≥ 0 ne s'annule qu'en un point : f est strictement croissante, de limites −∞ et +∞"
         }
       ],
       "correctOption": "d",
-      "explanation": "f′(x) est un carré : f′(x) ≥ 0, et f′(x) = 0 seulement si eˣ = 3, c'est-à-dire en x = ln 3. Une dérivée positive qui ne s'annule qu'en un point isolé donne une fonction strictement croissante sur ℝ ✓ ; avec ses limites −∞ en −∞ et +∞ en +∞, f réalise une bijection de ℝ sur ℝ. Le piège courant est de voir un extremum en ln 3 parce que la tangente y est horizontale : f′ ne change pas de signe, il n'y a ni maximum ni minimum, et un zéro isolé de f′ n'empêche pas la stricte croissance.",
+      "explanation": "f′(x) est un carré : f′(x) ≥ 0, et f′(x) = 0 seulement si eˣ = 3, c'est-à-dire en x = ln 3. Une dérivée positive qui ne s'annule qu'en un point isolé donne une fonction strictement croissante sur ℝ. De plus f est continue, f(x) → −∞ en −∞ et f(x) → +∞ en +∞ : f réalise une bijection de ℝ sur ℝ ✓. Le piège courant est d'écrire f′(x) > 0 pour tout x, alors que f′ s'annule en ln 3. Les limites et la continuité donnent l'existence d'un antécédent, pas son unicité ; et la stricte croissance sans les limites ne suffit pas : la fonction exponentielle est strictement croissante sur ℝ, mais ne prend que des valeurs positives.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − 2 + 12/(eˣ + 3), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nf réalise une bijection de ℝ sur ℝ ; on note f⁻¹ sa fonction réciproque. Que vaut f⁻¹(1) ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = x − 2 + 12/(eˣ + 3), de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nf réalise une bijection de ℝ sur ℝ, de réciproque f⁻¹, et f′(x) = ((eˣ − 3)/(eˣ + 3))² pour tout réel x. Que vaut le nombre dérivé (f⁻¹)′(1) ?",
       "options": [
         {
           "id": "a",
-          "text": "(e + 3)/(9 − e)"
+          "text": "1/4"
         },
         {
           "id": "b",
-          "text": "(9 − e)/(e + 3)"
+          "text": "−2"
         },
         {
           "id": "c",
-          "text": "0"
+          "text": "4"
         },
         {
           "id": "d",
-          "text": "(e − 9)/(e + 3)"
+          "text": "((e + 3)/(e − 3))²"
         }
       ],
       "correctOption": "c",
-      "explanation": "f⁻¹(1) est l'unique réel x tel que f(x) = 1. Or f(0) = 0 − 2 + 12/(1 + 3) = −2 + 3 = 1, donc f⁻¹(1) = 0 ✓. (9 − e)/(e + 3) = −1 + 12/(e + 3) est f(1), l'image de 1 et non son antécédent ; (e + 3)/(9 − e) est 1/f(1), car f⁻¹ n'est pas l'inverse 1/f ; et (e − 9)/(e + 3) est −f(1), qui confond la réciproque f⁻¹ avec l'opposée −f.",
+      "explanation": "On cherche d'abord l'antécédent de 1 : f(0) = 0 − 2 + 12/(1 + 3) = −2 + 3 = 1, donc f⁻¹(1) = 0. Puis f′(0) = ((1 − 3)/(1 + 3))² = (−1/2)² = 1/4 ≠ 0 : f⁻¹ est dérivable en 1 et (f⁻¹)′(1) = 1/f′(f⁻¹(1)) = 1/f′(0) = 4 ✓. 1/4 est f′(0) : il reste à prendre l'inverse ; −2 oublie le carré de f′(0) ; et ((e + 3)/(e − 3))² est 1/f′(1), qui évalue f′ en 1 au lieu de l'évaluer en f⁻¹(1) = 0.",
       "difficulty": 2
     },
     {

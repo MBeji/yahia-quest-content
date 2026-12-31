@@ -1,0 +1,172 @@
+{
+  "title": "⭐⭐ Révision (type examen) : probabilités et hypothèses",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Cinq pièces sont prélevées, avec remise, dans une production dont 10 % des pièces sont défectueuses. Associe chaque question à la ligne de copie qui y répond.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Quelle est la probabilité qu'aucune pièce ne soit défectueuse ?"
+        },
+        {
+          "id": "l2",
+          "text": "Quelle est la probabilité qu'au moins une pièce soit défectueuse ?"
+        },
+        {
+          "id": "l3",
+          "text": "Quelle est la probabilité qu'une seule pièce soit défectueuse ?"
+        },
+        {
+          "id": "l4",
+          "text": "Quelle est la probabilité que toutes les pièces soient défectueuses ?"
+        },
+        {
+          "id": "r1",
+          "text": "p = 5 × 0,1 × 0,9⁴"
+        },
+        {
+          "id": "r2",
+          "text": "p = 0,1⁵"
+        },
+        {
+          "id": "r3",
+          "text": "p = 1 − 0,9⁵"
+        },
+        {
+          "id": "r4",
+          "text": "p = 0,9⁵"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r4"],
+          ["l2", "r3"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "Une pièce est bonne avec la probabilité 0,9, et les prélèvements sont indépendants : aucune défectueuse donne 0,9⁵. « Au moins une » est le contraire de « aucune » : 1 − 0,9⁵. Pour une seule, on compte les 5 places possibles : 5 × 0,1 × 0,9⁴. Toutes défectueuses : 0,1⁵.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un repère orthonormé, A(3 ; 0 ; 0), B(1 ; 1 ; 1) et C(−1 ; 2 ; 2). Une copie écrit : « Les coordonnées de A, B et C vérifient x + y + z − 3 = 0, donc A, B et C déterminent un plan, et c'est son équation. » Quelle raison rend cette conclusion fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB⃗ . AC⃗ ≠ 0, donc AB⃗ et AC⃗ ne sont pas orthogonaux"
+        },
+        {
+          "id": "b",
+          "text": "−1 + 2 + 2 − 3 ≠ 0, donc C n'est pas dans ce plan"
+        },
+        {
+          "id": "c",
+          "text": "AC⃗ = 2AB⃗, donc les points A, B et C sont alignés"
+        },
+        {
+          "id": "d",
+          "text": "x + y + z − 3 = 0 est l'équation d'une droite de l'espace"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "AB⃗(−2 ; 1 ; 1) et AC⃗(−4 ; 2 ; 2) = 2AB⃗ : les points sont alignés, donc une infinité de plans les contiennent. Les trois vérifications sont justes, mais elles ne suffisent que si A, B et C ne sont pas alignés. Les vecteurs AB⃗ et AC⃗ n'ont pas besoin d'être orthogonaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boîte contient 4 pièces conformes et 2 défectueuses. On tire successivement et sans remise deux pièces ; X est le nombre de pièces défectueuses tirées. Une copie a trouvé, sans erreur, p(X = 0) = 2/5 et p(X = 2) = 1/15. Quelle ligne complète la loi de X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(X = 1) = 4/6 × 2/5 = 4/15",
+          "misconceptionTag": "math.prob.un-seul-chemin-compte"
+        },
+        {
+          "id": "b",
+          "text": "p(X = 1) = 2 × 4/6 × 2/5 = 8/15"
+        },
+        {
+          "id": "c",
+          "text": "p(X = 1) = 2 × 4/6 × 2/6 = 4/9",
+          "misconceptionTag": "math.prob.tirage-avec-et-sans-remise-confondus"
+        },
+        {
+          "id": "d",
+          "text": "p(X = 1) = 1 − p(X = 2) = 14/15"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "X = 1 se réalise par deux chemins : conforme puis défectueuse, 4/6 × 2/5 = 4/15, et défectueuse puis conforme, 2/6 × 4/5 = 4/15. Donc p(X = 1) = 8/15. Contrôle : 6/15 + 8/15 + 1/15 = 1. Aucune autre valeur proposée ne donne une somme égale à 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine fabrique 1 000 pièces par jour. Une pièce est défectueuse avec la probabilité 0,02. Une pièce bonne rapporte 5 dinars, une pièce défectueuse fait perdre 20 dinars. Une copie écrit : « En moyenne, 20 pièces sont défectueuses, donc le bénéfice moyen est 1 000 × 5 − 20 × 20 = 4 600 dinars. » Quel est le bénéfice moyen correct, en dinars par jour ?",
+      "answerKey": {
+        "value": 4500
+      },
+      "explanation": "Les 20 pièces défectueuses ne rapportent rien : seules 980 pièces rapportent 5 dinars. Le bénéfice moyen est 980 × 5 − 20 × 20 = 4 900 − 400 = 4 500 dinars. Avec l'espérance par pièce : 0,98 × 5 − 0,02 × 20 = 4,5, puis 1 000 × 4,5 = 4 500.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une machine a 5 % de chances de tomber en panne lors d'une mise à jour. On fait la mise à jour de 30 machines, indépendamment. Y est le nombre de pannes. Remets dans l'ordre la rédaction de : « Justifier que Y suit une loi binomiale, puis calculer la probabilité d'au moins une panne. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "Donc Y suit la loi binomiale de paramètres 30 et 0,05."
+        },
+        {
+          "id": "b",
+          "text": "Or p(Y = 0) = 0,95³⁰, donc p(Y ≥ 1) = 1 − 0,95³⁰ ≈ 0,79."
+        },
+        {
+          "id": "c",
+          "text": "Une mise à jour est une épreuve à deux issues : panne, de probabilité 0,05, ou non."
+        },
+        {
+          "id": "d",
+          "text": "Le contraire de l'événement (Y ≥ 1) est (Y = 0), donc p(Y ≥ 1) = 1 − p(Y = 0)."
+        },
+        {
+          "id": "e",
+          "text": "Cette épreuve est répétée 30 fois, de façon indépendante."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "e", "a", "d", "b"]
+      },
+      "explanation": "Une loi binomiale se justifie avant de se nommer : une épreuve à deux issues, répétée n fois de façon indépendante. On passe ensuite par l'événement contraire, puis on calcule : 0,95³⁰ ≈ 0,21, donc 1 − 0,95³⁰ ≈ 0,79.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La durée de vie X d'un composant, en heures, suit une loi exponentielle de paramètre λ > 0, et p(X ≥ 1000) = 0,8. Quelle ligne de copie donne λ correctement ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−1000λ) = 0,8, donc λ = (ln 0,8)/1000 ≈ 2,2 × 10⁻⁴"
+        },
+        {
+          "id": "b",
+          "text": "1 − e^(−1000λ) = 0,8, donc λ = −(ln 0,2)/1000 ≈ 1,6 × 10⁻³"
+        },
+        {
+          "id": "c",
+          "text": "λ e^(−1000λ) = 0,8, donc λ = 0,8/1000 = 8 × 10⁻⁴"
+        },
+        {
+          "id": "d",
+          "text": "e^(−1000λ) = 0,8, donc λ = −(ln 0,8)/1000 ≈ 2,2 × 10⁻⁴"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "p(X ≥ t) = e^(−λt), donc −1000λ = ln 0,8. Comme ln 0,8 ≈ −0,223 est négatif, λ = −(ln 0,8)/1000 ≈ 2,2 × 10⁻⁴, bien positif. 1 − e^(−1000λ) est p(X ≤ 1000), et λe^(−λt) est la densité, pas une probabilité.",
+      "difficulty": 2
+    }
+  ]
+}

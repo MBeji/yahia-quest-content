@@ -7,27 +7,27 @@
   "displayOrder": 16,
   "questions": [
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; −2 ; 3), B(1 ; 0 ; 5) et C(3 ; −2 ; 3). Quel vecteur est normal au plan (ABC) ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; −2 ; 3), B(1 ; 0 ; 5) et C(3 ; −2 ; 3). Quel argument prouve que y − z + 5 = 0 est une équation du plan (ABC) ?",
       "options": [
         {
           "id": "a",
-          "text": "(0 ; 1 ; −1)"
+          "text": "A, B et C la vérifient, et AB⃗ et AC⃗ ne sont pas colinéaires"
         },
         {
           "id": "b",
-          "text": "(0 ; 1 ; 1)"
+          "text": "A et C la vérifient, et deux points suffisent pour déterminer un plan"
         },
         {
           "id": "c",
-          "text": "(1 ; 0 ; 0)"
+          "text": "(0 ; 1 ; −1) est orthogonal à AB⃗ et à AC⃗, quel que soit le terme constant"
         },
         {
           "id": "d",
-          "text": "(1 ; 1 ; −1)"
+          "text": "A la vérifie, et le vecteur (0 ; 1 ; −1) est orthogonal à AC⃗"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un vecteur normal est orthogonal à AB⃗(0 ; 2 ; 2) et à AC⃗(2 ; 0 ; 0). AB⃗ ∧ AC⃗ = (0 ; 4 ; −4) = 4(0 ; 1 ; −1) ✓ ; contrôle : 0 + 2 − 2 = 0 et 0 + 0 + 0 = 0. Le piège courant est de prendre un vecteur du plan pour un vecteur normal : (0 ; 1 ; 1) est colinéaire à AB⃗ et (1 ; 0 ; 0) à AC⃗. Le vecteur (1 ; 1 ; −1) est orthogonal à AB⃗ mais pas à AC⃗ : une seule direction du plan ne suffit pas.",
+      "explanation": "y − z + 5 = 0 est l'équation d'un plan. A donne −2 − 3 + 5 = 0, B donne 0 − 5 + 5 = 0 et C donne −2 − 3 + 5 = 0 : ce plan contient les trois points. AB⃗(0 ; 2 ; 2) et AC⃗(2 ; 0 ; 0) ne sont pas colinéaires, donc A, B et C ne sont pas alignés et un seul plan les contient : c'est (ABC) ✓. On le retrouve par AB⃗ ∧ AC⃗ = (0 ; 4 ; −4) = 4(0 ; 1 ; −1), vecteur normal, puis avec A. Le piège courant est de s'arrêter trop tôt : une infinité de plans passent par A et C ; un vecteur normal sans point du plan ne fixe pas la constante, y − z + 1 = 0 a le même ; et l'orthogonalité à AC⃗ seule ne donne qu'une direction du plan.",
       "difficulty": 2
     },
     {
@@ -130,12 +130,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S a pour centre K(2 ; 0 ; 3) et pour rayon √5 ; le plan 𝒫 d'équation y − z + 5 = 0 la coupe suivant un cercle 𝒞. Calcule le rayon de 𝒞. Donne la valeur décimale arrondie au centième.",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). La sphère S a pour équation x² + y² + z² − 4x − 6z + 8 = 0 ; le plan 𝒫 d'équation y − z + 5 = 0 la coupe suivant un cercle 𝒞. Calcule le rayon de 𝒞. Donne la valeur décimale arrondie au centième.",
       "answerKey": {
         "value": 1.73,
         "tolerance": 0.005
       },
-      "explanation": "La distance du centre au plan vaut d = |0 − 3 + 5|/√2 = 2/√2 = √2. Le rayon du cercle vaut √(R² − d²) = √(5 − 2) = √3 ≈ 1,73 ✓. Le piège courant est d'écrire r = R − d = √5 − √2, environ 0,82.",
+      "explanation": "L'équation de S s'écrit (x − 2)² + y² + (z − 3)² = 4 + 9 − 8 = 5 : centre K(2 ; 0 ; 3), R² = 5. La distance du centre au plan vaut d = |0 − 3 + 5|/√2 = 2/√2 = √2. Le rayon du cercle vaut √(R² − d²) = √(5 − 2) = √3 ≈ 1,73 ✓. Le piège courant est d'écrire r = R − d = √5 − √2, environ 0,82.",
       "difficulty": 3
     },
     {
@@ -167,15 +167,15 @@
       "options": [
         {
           "id": "a",
-          "text": "le cercle de centre (2 ; −1 ; 4) et de rayon √3"
+          "text": "le cercle de centre (2 ; −1 ; 4) passant par C"
         },
         {
           "id": "b",
-          "text": "un cercle dont le centre et le rayon dépendent de m"
+          "text": "un cercle passant par C, dont le centre et le rayon dépendent de m"
         },
         {
           "id": "c",
-          "text": "le cercle de centre le milieu de [CD_m]"
+          "text": "le cercle de centre (2 ; (m − 2)/2 ; (8 − m)/2) passant par C"
         },
         {
           "id": "d",

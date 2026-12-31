@@ -15,20 +15,19 @@
         },
         {
           "id": "b",
-          "text": "f′(x) = (8x − 7)/(4x − 3)²"
+          "text": "f′(x) = 1/4"
         },
         {
           "id": "c",
-          "text": "f′(x) = −7/(4x − 3)²",
-          "misconceptionTag": "math.alg.moins-devant-parenthese"
+          "text": "f′(x) = 7/(4x − 3)²"
         },
         {
           "id": "d",
-          "text": "f′(x) = −1/(4x − 3)²"
+          "text": "f′(x) = 1/(4x − 3)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Avec u = x − 1 et v = 4x − 3, f′ = (u′v − uv′)/v² = (1 × (4x − 3) − 4(x − 1))/(4x − 3)² = (4x − 3 − 4x + 4)/(4x − 3)² = 1/(4x − 3)² ✓. Développer −4(x − 1) en −4x − 4 donne −7 au numérateur ; additionner u′v + uv′ au lieu de les soustraire donne 8x − 7 ; et −1/(4x − 3)² inverse l'ordre de la soustraction, uv′ − u′v.",
+      "explanation": "Avec u = x − 1 et v = 4x − 3, f′ = (u′v − uv′)/v² = (1 × (4x − 3) − 4(x − 1))/(4x − 3)² = (4x − 3 − 4x + 4)/(4x − 3)² = 1/(4x − 3)² ✓. Dériver un quotient comme u′/v′ donne 1/4 ; diviser par v au lieu de v² donne 1/(4x − 3) ; et la formule directe (ad − bc)/(cx + d)² avec d = 3 au lieu de −3 donne (1 × 3 − (−1) × 4)/(4x − 3)² = 7/(4x − 3)².",
       "difficulty": 1
     },
     {
@@ -83,7 +82,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; 1/2] par\nf(x) = (x − 1)/(4x − 3)\nElle est strictement croissante sur [0 ; 1/2], et f([0 ; 1/2]) = [1/3 ; 1/2]. La suite (uₙ) est définie par u₀ = 0 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. On démontre par récurrence que 0 ≤ uₙ ≤ 1/2 pour tout n ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
+      "prompt": "Soit f la fonction définie sur [0 ; 1/2] par\nf(x) = (x − 1)/(4x − 3)\nElle est strictement croissante sur [0 ; 1/2]. La suite (uₙ) est définie par u₀ = 0 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. On démontre par récurrence que 0 ≤ uₙ ≤ 1/2 pour tout n ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
       "options": [
         {
           "id": "a",
@@ -91,7 +90,7 @@
         },
         {
           "id": "b",
-          "text": "Si 0 ≤ uₙ ≤ 1/2, alors −1 ≤ uₙ − 1 ≤ −1/2 et −3 ≤ 4uₙ − 3 ≤ −1 : en divisant membre à membre, 1/3 ≤ uₙ₊₁ ≤ 1/2"
+          "text": "Si 0 ≤ uₙ ≤ 1/2, alors −1 ≤ uₙ − 1 ≤ −1/2 et −3 ≤ 4uₙ − 3 ≤ −1 : en divisant membre à membre, on obtient 0 ≤ uₙ₊₁ ≤ 1/2"
         },
         {
           "id": "c",
@@ -99,15 +98,15 @@
         },
         {
           "id": "d",
-          "text": "Si 0 ≤ uₙ ≤ 1/2, alors uₙ₊₁ = f(uₙ) ∈ f([0 ; 1/2]) = [1/3 ; 1/2], contenu dans [0 ; 1/2] : donc 0 ≤ uₙ₊₁ ≤ 1/2"
+          "text": "Si 0 ≤ uₙ ≤ 1/2, alors uₙ₊₁ = f(uₙ) appartient à f([0 ; 1/2]), intervalle contenu dans [0 ; 1/2] : donc 0 ≤ uₙ₊₁ ≤ 1/2"
         }
       ],
       "correctOption": "d",
-      "explanation": "Si uₙ ∈ [0 ; 1/2], alors uₙ₊₁ = f(uₙ) ∈ f([0 ; 1/2]) = [1/3 ; 1/2] ⊂ [0 ; 1/2] : 0 ≤ uₙ₊₁ ≤ 1/2 ✓. Le signe du quotient ne donne que la minoration uₙ₊₁ ≥ 0, pas la majoration ; partir de uₙ₊₁ démontre l'implication à l'envers ; et diviser membre à membre deux encadrements n'est pas permis : de −1 ≤ uₙ − 1 ≤ −1/2 et −3 ≤ 4uₙ − 3 ≤ −1, on tire seulement 1/6 ≤ uₙ₊₁ ≤ 1.",
+      "explanation": "Si uₙ ∈ [0 ; 1/2], alors uₙ₊₁ = f(uₙ) ∈ f([0 ; 1/2]). Comme f est continue et croissante, f([0 ; 1/2]) = [f(0) ; f(1/2)] = [1/3 ; 1/2] ⊂ [0 ; 1/2] : 0 ≤ uₙ₊₁ ≤ 1/2 ✓. Le signe du quotient ne donne que la minoration uₙ₊₁ ≥ 0, pas la majoration ; partir de uₙ₊₁ démontre l'implication à l'envers ; et diviser membre à membre deux encadrements n'est pas permis : de −1 ≤ uₙ − 1 ≤ −1/2 et −3 ≤ 4uₙ − 3 ≤ −1, on tire seulement 1/6 ≤ uₙ₊₁ ≤ 1.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; 1/2] par\nf(x) = (x − 1)/(4x − 3)\nLa suite (uₙ) est définie par u₀ = 0 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. Pour tout n, 0 ≤ uₙ ≤ 1/2, et pour tout x de [0 ; 1/2], f(x) − x = (2x − 1)²/(3 − 4x). Quel raisonnement établit que la suite (uₙ) est croissante ?",
+      "prompt": "Soit f la fonction définie sur [0 ; 1/2] par\nf(x) = (x − 1)/(4x − 3)\nLa suite (uₙ) est définie par u₀ = 0 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. Pour tout n, 0 ≤ uₙ ≤ 1/2, et pour tout x de [0 ; 1/2], f(x) − x ≥ 0. Quel raisonnement établit que la suite (uₙ) est croissante ?",
       "options": [
         {
           "id": "a",
@@ -115,7 +114,7 @@
         },
         {
           "id": "b",
-          "text": "uₙ₊₁ − uₙ = (2uₙ − 1)²/(3 − 4uₙ) a un numérateur carré, donc positif, et cela suffit pour conclure"
+          "text": "uₙ₊₁ − uₙ = f(uₙ) − uₙ, positif : f(uₙ) et uₙ sont tous deux positifs, donc leur différence l'est aussi"
         },
         {
           "id": "c",
@@ -123,15 +122,15 @@
         },
         {
           "id": "d",
-          "text": "uₙ₊₁ − uₙ = f(uₙ) − uₙ = (2uₙ − 1)²/(3 − 4uₙ), positif : carré positif et 3 − 4uₙ > 0 car uₙ ≤ 1/2"
+          "text": "uₙ₊₁ − uₙ = f(uₙ) − uₙ, positif : uₙ appartient à [0 ; 1/2], intervalle où f(x) − x ≥ 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "uₙ₊₁ − uₙ = f(uₙ) − uₙ = (2uₙ − 1)²/(3 − 4uₙ). Le numérateur est un carré, donc positif, et uₙ ≤ 1/2 donne 4uₙ ≤ 2 < 3 : le dénominateur est strictement positif. Donc uₙ₊₁ ≥ uₙ pour tout n ✓. La croissance de f rend la suite monotone, mais son sens dépend de la comparaison de u₀ et u₁, qu'il faudrait encore démontrer par récurrence ; un numérateur positif ne suffit pas : il faut aussi le signe du dénominateur 3 − 4uₙ ; et une suite majorée n'est pas forcément croissante.",
+      "explanation": "Pour tout n, uₙ₊₁ − uₙ = f(uₙ) − uₙ. Comme uₙ ∈ [0 ; 1/2] et que f(x) − x ≥ 0 pour tout x de cet intervalle, on remplace x par uₙ : f(uₙ) − uₙ ≥ 0, donc uₙ₊₁ ≥ uₙ pour tout n ✓. La croissance de f rend la suite monotone, mais son sens dépend de la comparaison de u₀ et u₁, qu'il faudrait encore démontrer par récurrence ; la différence de deux nombres positifs peut être négative (1 − 2 = −1) ; et une suite majorée n'est pas forcément croissante.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; 1/2] par\nf(x) = (x − 1)/(4x − 3)\nLa suite (uₙ) est définie par u₀ = 0 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. La suite (uₙ) est croissante et 0 ≤ uₙ ≤ 1/2 pour tout n ; de plus f(x) − x = (2x − 1)²/(3 − 4x) sur [0 ; 1/2]. Quel raisonnement établit sa convergence et sa limite ?",
+      "prompt": "Soit f la fonction définie sur [0 ; 1/2] par\nf(x) = (x − 1)/(4x − 3)\nLa suite (uₙ) est définie par u₀ = 0 et uₙ₊₁ = f(uₙ) pour tout n ∈ ℕ. La suite (uₙ) est croissante et 0 ≤ uₙ ≤ 1/2 pour tout n. Quel raisonnement établit sa convergence et permet de calculer sa limite ?",
       "options": [
         {
           "id": "a",
@@ -139,19 +138,19 @@
         },
         {
           "id": "b",
-          "text": "Croissante et majorée, elle converge vers ℓ ∈ [0 ; 1/2] ; par continuité de f, f(ℓ) = ℓ, soit (2ℓ − 1)² = 0, d'où ℓ = 1/2"
+          "text": "Croissante et majorée, elle converge vers un réel ℓ de [0 ; 1/2] ; f étant continue, ℓ est solution de f(x) = x"
         },
         {
           "id": "c",
-          "text": "Croissante et minorée par 0, elle converge vers un réel ℓ ; f(ℓ) = ℓ donne alors (2ℓ − 1)² = 0, et ℓ = 1/2"
+          "text": "Croissante et minorée par 0, elle converge vers un réel ℓ de [0 ; 1/2] ; f étant continue, ℓ est solution de f(x) = x"
         },
         {
           "id": "d",
-          "text": "Elle converge vers 1/2, puisque uₙ₊₁ − uₙ = (2uₙ − 1)²/(3 − 4uₙ) est positif et ne s'annule que pour uₙ = 1/2"
+          "text": "Croissante et majorée, elle converge vers un réel ℓ de [0 ; 1/2] ; f étant continue, ℓ est solution de f(x) = 0, car uₙ₊₁ − uₙ tend vers 0"
         }
       ],
       "correctOption": "b",
-      "explanation": "Une suite croissante et majorée converge ; sa limite ℓ vérifie 0 ≤ ℓ ≤ 1/2. f étant continue en ℓ, le passage à la limite dans uₙ₊₁ = f(uₙ) donne f(ℓ) = ℓ, soit (2ℓ − 1)²/(3 − 4ℓ) = 0, d'où ℓ = 1/2 ✓. Une suite croissante majorée ne converge pas vers n'importe quel majorant (elle est aussi majorée par 1, vers lequel elle ne tend pas) ; une suite croissante et minorée peut tendre vers +∞ ; et le signe de uₙ₊₁ − uₙ donne le sens de variation, pas la limite.",
+      "explanation": "Une suite croissante et majorée converge ; sa limite ℓ vérifie 0 ≤ ℓ ≤ 1/2. f étant continue en ℓ, le passage à la limite dans uₙ₊₁ = f(uₙ) donne f(ℓ) = ℓ ✓. On résout : f(ℓ) − ℓ = (2ℓ − 1)²/(3 − 4ℓ) = 0, d'où ℓ = 1/2. Une suite croissante majorée ne converge pas vers n'importe quel majorant (elle est aussi majorée par 1, vers lequel elle ne tend pas) ; une suite croissante et minorée peut tendre vers +∞ ; et si uₙ₊₁ − uₙ tend vers 0, c'est f(ℓ) − ℓ qui est nul, pas f(ℓ).",
       "difficulty": 3
     }
   ]

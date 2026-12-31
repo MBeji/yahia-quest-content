@@ -59,19 +59,19 @@
       "options": [
         {
           "id": "a",
-          "text": "OA = OB = 2 rend le triangle OAB isocèle en O, et ce triangle isocèle suffit à faire de OACB un losange"
+          "text": "OA = OB rend le triangle OAB isocèle en O, et ce triangle isocèle suffit à faire de OACB un losange"
         },
         {
           "id": "b",
-          "text": "OC⃗ = OA⃗ + OB⃗ fait de OACB un parallélogramme, et OA = OB = 2 lui donne deux côtés consécutifs égaux"
+          "text": "OC⃗ = OA⃗ + OB⃗ fait de OACB un parallélogramme, et OA = OB lui donne deux côtés consécutifs égaux"
         },
         {
           "id": "c",
-          "text": "OC⃗ = OA⃗ + OB⃗ fait de OACB un parallélogramme, et OA = BC = 2 lui donne deux côtés opposés égaux"
+          "text": "OC⃗ = OA⃗ + OB⃗ fait de OACB un parallélogramme, et OA = BC lui donne deux côtés opposés égaux"
         },
         {
           "id": "d",
-          "text": "OA = OB = AC = 2 : le quadrilatère OACB a trois côtés de même longueur, et cela suffit à conclure",
+          "text": "OA = OB = AC : le quadrilatère OACB a trois côtés de même longueur, et cela suffit à conclure",
           "misconceptionTag": "math.geo.quadrilatere-mal-identifie"
         }
       ],
@@ -129,7 +129,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "OACB est un losange de côté 2 dont l'angle AOB mesure 5π/6. On rappelle que l'aire d'un parallélogramme dont deux côtés consécutifs mesurent a et b et forment un angle θ vaut ab sin θ. Quelle est l'aire de OACB ?",
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). A et B sont les points d'affixes z_A = 2i et z_B = 1 − i√3, et C est le point tel que OACB soit un losange. On rappelle que l'aire d'un parallélogramme dont deux côtés consécutifs mesurent a et b et forment un angle θ vaut ab sin θ. Quelle est l'aire de OACB ?",
       "options": [
         {
           "id": "a",
@@ -150,7 +150,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Les côtés consécutifs [OA] et [OB] mesurent 2 et forment un angle de 5π/6. L'aire d'un parallélogramme est le produit de deux côtés consécutifs par le sinus de l'angle qu'ils forment : 2 × 2 × sin(5π/6) = 4 × 1/2 = 2 ✓. Le même résultat s'obtient par le demi-produit des diagonales [OC] et [AB]. Le piège courant : avec les diagonales, oublier la moitié donne 4 ; s'arrêter à l'aire du triangle OAB donne 1 ; prendre le cosinus au lieu du sinus donne, en valeur absolue, 4 × √3/2 = 2√3.",
+      "explanation": "z_A = 2e^(iπ/2) et z_B = 2e^(−iπ/3) : les côtés consécutifs [OA] et [OB] mesurent 2 et forment un angle de π/2 + π/3 = 5π/6. L'aire d'un parallélogramme est le produit de deux côtés consécutifs par le sinus de l'angle qu'ils forment : 2 × 2 × sin(5π/6) = 4 × 1/2 = 2 ✓. Le même résultat s'obtient par le demi-produit des diagonales [OC] et [AB]. Le piège courant : avec les diagonales, oublier la moitié donne 4 ; s'arrêter à l'aire du triangle OAB donne 1 ; prendre le cosinus au lieu du sinus donne, en valeur absolue, 4 × √3/2 = 2√3.",
       "difficulty": 3
     }
   ]

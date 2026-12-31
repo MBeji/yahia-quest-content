@@ -7,27 +7,27 @@
   "displayOrder": 7,
   "questions": [
     {
-      "prompt": "Soit f la fonction définie sur [0 ; 2] par\nf(x) = √((3/4)x² + 1)\nQuelle est l'expression de f′(x) pour x dans [0 ; 2] ?",
+      "prompt": "Soit f la fonction définie sur [0 ; 2] par\nf(x) = √((3/4)x² + 1)\nOn pose u(x) = (3/4)x² + 1, de sorte que f = √u. Quel calcul établit que f′(x) = (3/4)x/√((3/4)x² + 1) ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = (3/2)x/√((3/4)x² + 1)"
+          "text": "f′ = u′/√u, avec u′(x) = (3/4)x"
         },
         {
           "id": "b",
-          "text": "f′(x) = (3/4)x/√((3/4)x² + 1)"
+          "text": "f′ = u′/(2√u), avec u′(x) = (3/2)x"
         },
         {
           "id": "c",
-          "text": "f′(x) = 1/(2√((3/4)x² + 1))"
+          "text": "f′ = u′/(2√u), avec u′(x) = (3/4)x"
         },
         {
           "id": "d",
-          "text": "f′(x) = (3/8)x/√((3/4)x² + 1)"
+          "text": "f′ = u′/√u, avec u′(x) = (3/2)x"
         }
       ],
       "correctOption": "b",
-      "explanation": "Avec u(x) = (3/4)x² + 1, strictement positive, la dérivée de √u est u′/(2√u), et u′(x) = (3/4) × 2x = (3/2)x. Donc f′(x) = (3/2)x/(2√((3/4)x² + 1)) = (3/4)x/√((3/4)x² + 1) ✓. Le piège courant : oublier le 2 du dénominateur de u′/(2√u) laisse (3/2)x au numérateur ; oublier le facteur u′ donne 1/(2√(…)) ; dériver x² en x au lieu de 2x donne (3/8)x au numérateur.",
+      "explanation": "u est dérivable et strictement positive sur [0 ; 2], donc f = √u est dérivable et f′ = u′/(2√u). Comme u′(x) = (3/4) × 2x = (3/2)x, on obtient f′(x) = (3/2)x/(2√((3/4)x² + 1)) = (3/4)x/√((3/4)x² + 1) ✓. Le piège courant : dériver x² en x donne u′(x) = (3/4)x ; oublier le 2 du dénominateur donne u′/√u. Ces deux fautes réunies redonnent l'expression annoncée, mais par deux égalités fausses : ce n'est pas une démonstration.",
       "difficulty": 2
     },
     {
@@ -202,7 +202,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La suite (Sₙ) vérifie, pour tout entier n ≥ 1,\n2n − 4(1 − (3/4)ⁿ) ≤ Sₙ ≤ 2n\nQuelle est la limite de Sₙ/n quand n tend vers +∞ ?",
+      "prompt": "La suite (Sₙ) vérifie, pour tout entier n ≥ 1,\n2n − Tₙ ≤ Sₙ ≤ 2n\noù Tₙ est la somme\nTₙ = 1 + (3/4) + … + (3/4)ⁿ⁻¹\nQuelle est la limite de Sₙ/n quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -222,7 +222,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "En divisant par n > 0 : 2 − 4(1 − (3/4)ⁿ)/n ≤ Sₙ/n ≤ 2. Comme 0 ≤ 1 − (3/4)ⁿ ≤ 1, la quantité 4(1 − (3/4)ⁿ)/n tend vers 0, et la borne de gauche tend vers 2 : par le théorème des gendarmes, Sₙ/n tend vers 2 ✓. Le piège courant : diviser 2n par n en oubliant de diviser 4(1 − (3/4)ⁿ) donne 2 − 4 = −2 ; répondre +∞ confond la limite de Sₙ, qui est bien +∞, avec celle du quotient Sₙ/n ; 1/2 est la limite de l'inverse n/Sₙ.",
+      "explanation": "Tₙ est la somme des n premiers termes d'une suite géométrique de premier terme 1 et de raison 3/4 : Tₙ = (1 − (3/4)ⁿ)/(1 − 3/4) = 4(1 − (3/4)ⁿ), donc 0 ≤ Tₙ ≤ 4. En divisant par n > 0 : 2 − Tₙ/n ≤ Sₙ/n ≤ 2, et Tₙ/n tend vers 0 puisque 0 ≤ Tₙ/n ≤ 4/n. Par le théorème des gendarmes, Sₙ/n tend vers 2 ✓. Le piège courant : diviser 2n par n en oubliant de diviser Tₙ, qui tend vers 4, donne 2 − 4 = −2 ; répondre +∞ confond la limite de Sₙ, qui est bien +∞, avec celle du quotient Sₙ/n ; 1/2 est la limite de l'inverse n/Sₙ.",
       "difficulty": 3
     }
   ]

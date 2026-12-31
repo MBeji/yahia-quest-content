@@ -36,11 +36,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Sur ]−∞ ; 0], f(x) > 1 ; sur [0 ; +∞[, g est une bijection sur ]−∞ ; 2], qui contient 0"
+          "text": "Sur ]−∞ ; 0], f(x) > 1 ; sur [0 ; +∞[, g est une bijection sur un intervalle qui contient 0"
         },
         {
           "id": "b",
-          "text": "Sur [0 ; +∞[, g est une bijection sur ]−∞ ; 2], qui contient 0 : rien à voir ailleurs"
+          "text": "Sur [0 ; +∞[, g est une bijection sur un intervalle qui contient 0 : il n'y a rien à voir ailleurs"
         },
         {
           "id": "c",
@@ -104,27 +104,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 1 + eˣ − xeˣ, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est la position relative de (C) et de la droite Δ d'équation y = x ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 1 + eˣ − xeˣ, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuel calcul établit la position relative de (C) et de la droite Δ d'équation y = x ?",
       "options": [
         {
           "id": "a",
-          "text": "(C) est au-dessus de Δ sur ]−∞ ; 1[ et au-dessous sur ]1 ; +∞["
+          "text": "f(x) − x = (1 − x)(1 + eˣ), du signe de 1 − x : (C) est au-dessus de Δ avant 1, au-dessous après"
         },
         {
           "id": "b",
-          "text": "(C) est au-dessous de Δ sur ]−∞ ; 1[ et au-dessus sur ]1 ; +∞["
+          "text": "f(x) − x = (1 − x)(1 + eˣ), du signe de x − 1 : (C) est au-dessous de Δ avant 1, au-dessus après"
         },
         {
           "id": "c",
-          "text": "(C) est au-dessus de Δ sur ]−∞ ; 0[ et au-dessous sur ]0 ; +∞["
+          "text": "f(x) − x = (1 − x)eˣ, du signe de 1 − x : (C) est au-dessus de Δ avant 1, au-dessous après"
         },
         {
           "id": "d",
-          "text": "(C) est au-dessous de Δ sur ]−∞ ; 0[ et au-dessus sur ]0 ; +∞["
+          "text": "f′(x) est positif avant 0 et négatif après : (C) est au-dessus de Δ avant 0, puis au-dessous après"
         }
       ],
       "correctOption": "a",
-      "explanation": "On étudie le signe de f(x) − x = 1 − x + eˣ − xeˣ = (1 − x) + eˣ(1 − x) = (1 − x)(1 + eˣ). Comme 1 + eˣ > 0, f(x) − x a le signe de 1 − x : positif sur ]−∞ ; 1[ et négatif sur ]1 ; +∞[. Donc (C) est au-dessus de Δ sur ]−∞ ; 1[ et au-dessous sur ]1 ; +∞[ ✓, et les deux se coupent au point (1 ; 1). Le piège courant est d'étudier le signe d'une autre fonction : le signe de f′ (changement en 0) dit les variations, pas la position ; lire le signe de 1 − x à l'envers donne « au-dessous puis au-dessus » autour de 1 ; et cumuler ces deux erreurs donne « au-dessous puis au-dessus » autour de 0.",
+      "explanation": "La position se lit sur le signe de l'écart : f(x) − x = 1 − x + eˣ − xeˣ = (1 − x) + eˣ(1 − x) = (1 − x)(1 + eˣ). Comme 1 + eˣ > 0, f(x) − x a le signe de 1 − x : positif sur ]−∞ ; 1[ et négatif sur ]1 ; +∞[. Donc (C) est au-dessus de Δ sur ]−∞ ; 1[ et au-dessous sur ]1 ; +∞[ ✓, et les deux se coupent au point (1 ; 1). Écrire f(x) − x = (1 − x)eˣ perd le terme 1 − x : en 0, l'écart vaut 2 et non 1. Le facteur 1 + eˣ ne change pas le signe de 1 − x, il ne le renverse pas. Et le signe de f′ dit les variations de f, pas la position de (C) par rapport à Δ.",
       "difficulty": 2
     },
     {

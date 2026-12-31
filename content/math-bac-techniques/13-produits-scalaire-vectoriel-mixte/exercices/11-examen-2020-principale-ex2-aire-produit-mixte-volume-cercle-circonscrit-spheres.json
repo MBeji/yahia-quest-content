@@ -131,27 +131,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est muni d'un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 0 ; 2), B(2 ; 1 ; 1), C(1 ; 2 ; 1) et E(−1 ; −1 ; 0). Quel point est le centre du cercle circonscrit au triangle ABC ?",
+      "prompt": "L'espace est muni d'un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points A(2 ; 0 ; 2), B(2 ; 1 ; 1), C(1 ; 2 ; 1), E(−1 ; −1 ; 0) et I(1 ; 1 ; 2). Quel argument suffit à établir que I est le centre du cercle circonscrit au triangle ABC ?",
       "options": [
         {
           "id": "a",
-          "text": "(1 ; 1 ; 2)"
+          "text": "IA = IB = IC, et I appartient au plan (ABC)"
         },
         {
           "id": "b",
-          "text": "E(−1 ; −1 ; 0)"
+          "text": "IA = IB = IC, donc I est équidistant des trois sommets"
         },
         {
           "id": "c",
-          "text": "(5/3 ; 1 ; 4/3)"
+          "text": "IA = IB, et I appartient au plan (ABC)"
         },
         {
           "id": "d",
-          "text": "(3/2 ; 3/2 ; 1)"
+          "text": "I appartient à la perpendiculaire au plan (ABC) passant par E"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le centre cherché est dans le plan (ABC), d'équation x + y + z − 4 = 0, et à égale distance de A, B et C. Pour (1 ; 1 ; 2) : 1 + 1 + 2 − 4 = 0, et les carrés des distances à A, B, C valent 1 + 1 + 0 = 2, 1 + 0 + 1 = 2 et 0 + 1 + 1 = 2 ✓. Le piège courant est de prendre E : EA² = EB² = EC² = 14, mais E n'est pas dans le plan (ABC) ; il est seulement sur l'axe du cercle. Le point (5/3 ; 1 ; 4/3) est le centre de gravité, et (3/2 ; 3/2 ; 1) est le milieu de [BC] : le triangle n'est pas rectangle en A, ce milieu n'est donc pas équidistant des trois sommets.",
+      "explanation": "Les carrés des distances de I à A, B et C valent 1 + 1 + 0 = 2, 1 + 0 + 1 = 2 et 0 + 1 + 1 = 2 : IA = IB = IC. De plus I est dans le plan (ABC), d'équation x + y + z − 4 = 0, car 1 + 1 + 2 − 4 = 0. Un point du plan du triangle équidistant des trois sommets est le centre du cercle circonscrit ✓. Le piège courant est d'oublier le plan : EA² = EB² = EC² = 14, et pourtant E n'est pas ce centre, car −1 − 1 + 0 − 4 ≠ 0. Tous les points de la perpendiculaire au plan (ABC) passant par E sont équidistants de A, B et C ; un seul est dans le plan. L'égalité IA = IB place seulement I sur la médiatrice de [AB] dans le plan (ABC).",
       "difficulty": 3
     },
     {

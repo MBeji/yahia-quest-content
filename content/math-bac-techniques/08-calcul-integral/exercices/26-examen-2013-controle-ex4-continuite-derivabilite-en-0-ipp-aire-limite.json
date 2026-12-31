@@ -104,29 +104,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − 2x² ln x pour x > 0 et f(0) = 0, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nPour quelle(s) valeur(s) de x la courbe (C) coupe-t-elle l'axe des abscisses ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x² − 2x² ln x pour x > 0 et f(0) = 0, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuel raisonnement établit que (C) coupe l'axe des abscisses aux points d'abscisses 0 et √e, et en aucun autre point ?",
       "options": [
         {
           "id": "a",
-          "text": "x = √e seulement",
+          "text": "x² − 2x² ln x = 0 ; en divisant par x², 1 − 2 ln x = 0, c'est-à-dire ln x = 1/2 et x = √e",
           "misconceptionTag": "math.alg.division-par-inconnue-perd-solution"
         },
         {
           "id": "b",
-          "text": "x = e seulement"
+          "text": "f(0) = 0 et f(√e) = e − 2e × 1/2 = 0 : les deux abscisses vérifient f(x) = 0, ce sont donc les seules"
         },
         {
           "id": "c",
-          "text": "x = 0 ou x = 1/√e",
-          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+          "text": "f(0) = 0 ; pour x > 0, f(x) = x²(1 − 2 ln x) et x² ≠ 0, donc f(x) = 0 équivaut à ln x = 2, soit x = √e"
         },
         {
           "id": "d",
-          "text": "x = 0 ou x = √e"
+          "text": "f(0) = 0 ; pour x > 0, f(x) = x²(1 − 2 ln x) et x² ≠ 0, donc f(x) = 0 équivaut à ln x = 1/2"
         }
       ],
       "correctOption": "d",
-      "explanation": "f(0) = 0, et pour x > 0, f(x) = x²(1 − 2 ln x) = 0 équivaut à 1 − 2 ln x = 0, soit ln x = 1/2 et x = e^(1/2) = √e. Les abscisses sont 0 et √e ✓. Diviser par x² fait perdre la solution 0 ; cumuler cette perte et ln x = 1 au lieu de 1/2 donne e seulement ; et écrire ln x = −1/2 donne 1/√e.",
+      "explanation": "f(0) = 0 : 0 convient. Pour x > 0, f(x) = x²(1 − 2 ln x) et x² ≠ 0, donc f(x) = 0 équivaut à 1 − 2 ln x = 0, soit ln x = 1/2 et x = e^(1/2) = √e ✓. Ce sont les deux seules abscisses, car on a raisonné par équivalences sur tout [0 ; +∞[. Diviser par x² dès le départ fait perdre la solution 0 ; vérifier que 0 et √e conviennent ne prouve pas qu'il n'y en a pas d'autre ; et ln x = 2 donnerait x = e², pas √e.",
       "difficulty": 2
     },
     {

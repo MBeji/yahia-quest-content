@@ -59,29 +59,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), A, B et C ont pour affixes z_A = 3 + 3i, z_B = −1 − i et z_C = (1 − 2√3) + (1 + 2√3)i, et l'on a\nz_C − z_A = (1/2 − i√3/2)(z_B − z_A)\nQuel raisonnement établit la nature du triangle ABC ?",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), A, B et C ont pour affixes z_A = 3 + 3i, z_B = −1 − i et z_C = (1 − 2√3) + (1 + 2√3)i, et l'on a\nz_C − z_A = (1/2 − i√3/2)(z_B − z_A)\nQuel raisonnement établit que le triangle ABC est équilatéral ?",
       "options": [
         {
           "id": "a",
-          "text": "|1/2 − i√3/2| = 1 donne AC = AB : ABC est isocèle en A, sans plus de précision",
-          "misconceptionTag": "math.geo.description-la-plus-precise-manquee"
+          "text": "|1/2 − i√3/2| = 1 donne AC = AB, et deux côtés égaux suffisent pour un triangle équilatéral",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
         },
         {
           "id": "b",
-          "text": "|1/2 − i√3/2| = 1 donne AC = AB, et (AB⃗, AC⃗) ≡ −π/3 [2π] : ABC est équilatéral"
+          "text": "|1/2 − i√3/2| = 1 donne AC = AB, et l'argument de ce nombre donne l'angle en A"
         },
         {
           "id": "c",
-          "text": "|1/2 − i√3/2| = 1 donne BC = BA : le triangle ABC est isocèle en B, sans plus"
+          "text": "|1/2 − i√3/2| = 1 donne BC = BA, et l'argument de ce nombre donne l'angle en B"
         },
         {
           "id": "d",
-          "text": "(AB⃗, AC⃗) ≡ −π/3 [2π] : un angle de mesure π/3 suffit pour un triangle équilatéral",
+          "text": "L'argument de 1/2 − i√3/2 donne l'angle en A, et cet angle suffit pour un triangle équilatéral",
           "misconceptionTag": "math.geo.condition-suffisante-supposee"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le quotient (z_C − z_A)/(z_B − z_A) vaut 1/2 − i√3/2 = e^(−iπ/3). Son module 1 donne AC/AB = 1, donc AC = AB ; son argument donne (AB⃗, AC⃗) ≡ −π/3 [2π]. Un triangle isocèle en A dont l'angle au sommet A mesure π/3 a ses deux autres angles égaux à (π − π/3)/2 = π/3 : il est équilatéral ✓. Le piège courant : s'arrêter à « isocèle en A » donne une description vraie mais pas la plus précise ; le quotient compare AC à AB, deux côtés issus de A, et non BC à BA ; un seul angle de π/3 ne suffit pas, il faut aussi les deux côtés égaux.",
+      "explanation": "Le quotient (z_C − z_A)/(z_B − z_A) vaut 1/2 − i√3/2 = e^(−iπ/3). Son module 1 donne AC/AB = 1, donc AC = AB ; son argument donne (AB⃗, AC⃗) ≡ −π/3 [2π]. Un triangle isocèle en A dont l'angle au sommet A mesure π/3 a ses deux autres angles égaux à (π − π/3)/2 = π/3 : il est équilatéral ✓. Le piège courant : AC = AB seul prouve seulement que ABC est isocèle en A ; le quotient compare AC à AB, deux côtés issus de A, et non BC à BA ; un seul angle de π/3 ne suffit pas, il faut aussi les deux côtés égaux.",
       "difficulty": 3
     },
     {
