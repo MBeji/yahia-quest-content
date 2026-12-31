@@ -495,7 +495,7 @@ Notation : M ou m, allèle de la maladie (dominant ou récessif) ; n ou N, allè
 
 **Récessif sur X.** II₃ Xᵐ//Xᵐ reçoit un Xᵐ de I₁ (Xᵐ//Y) et un de I₂ (Xᴺ//Xᵐ). II₂ Xᴺ//Y et II₄ Xᵐ//Y reçoivent leur X de I₂. II₁ Xᵐ//Xᵐ et II₂ donnent III₁ Xᴺ//Xᵐ et III₂ Xᵐ//Y. II₄ et II₅ Xᴺ//Xᵐ donnent III₃ Xᴺ//Y et III₄ Xᵐ//Xᵐ. Acceptée.
 
-**Dominant autosomal.** Les sains I₂, II₂, II₅, III₁ et III₃ sont n//n. I₁ est M//n, car II₂ est sain : il donne M à II₃ et à II₄, qui sont M//n. II₁ est M//n, car III₁ est saine : elle donne M à III₂. II₄ donne M à III₄ et n à III₃. Acceptée.
+**Dominant autosomal.** Les sains I₂, II₂, II₅, III₁ et III₃ sont n//n. I₁ est M//n, car II₂ est sain. I₁ donne M à II₃ et à II₄, qui sont M//n. II₁ est M//n, car III₁ est saine. II₁ donne M à III₂. II₄ donne M à III₄ et n à III₃. Acceptée.
 
 **Dominant sur X.** II₄, atteint, serait Xᴹ//Y : son Xᴹ viendrait de sa mère I₂. Or I₂ est saine, donc Xⁿ//Xⁿ. Rejetée.
 
