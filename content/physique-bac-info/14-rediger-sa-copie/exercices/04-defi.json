@@ -1,0 +1,140 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un filtre passe-bas RC a pour transmittance 1/√(1 + (2πRCN)²) ; sa sortie est en retard sur son entrée. Remets dans l'ordre la rédaction qui trouve le retard Δt de u_S sur u_E à la fréquence de coupure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur la construction de Fresnel, tg|Δφ| = 2πRCN : ce produit étant égal à 1, |Δφ| = π/4."
+        },
+        {
+          "id": "b",
+          "text": "À la coupure, la transmittance vaut 1/√2, donc 1 + (2πRCN_C)² = 2."
+        },
+        {
+          "id": "c",
+          "text": "Un déphasage de 2π correspond à une période 1/N_C ; ce déphasage de π/4 en représente un huitième."
+        },
+        {
+          "id": "d",
+          "text": "J'en tire 2πRCN_C = 1."
+        },
+        {
+          "id": "e",
+          "text": "La sortie est donc en retard de Δt = 1/(8N_C)."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "c", "e"]
+      },
+      "explanation": "La condition de coupure donne 2πRCN_C = 1, qui donne la tangente du déphasage, donc π/4. On convertit cet angle en fraction de période, puis on conclut.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'intensité dans un circuit RL s'établit selon i = I₀(1 − e^(−t/τ)), avec τ = 5,00 ms. On cherche la date où i = 0,90·I₀. Une copie écrit : « i = 0,63·I₀ à t = τ, donc t = (0,90/0,63) × 5,00 = 7,1 ms. » Quelle date, en ms, doit-elle trouver ? Trois chiffres significatifs.",
+      "answerKey": {
+        "value": 11.5,
+        "tolerance": 0.1
+      },
+      "explanation": "0,90 = 1 − e^(−t/τ) donne e^(−t/τ) = 0,10, donc t = τ·Log 10 = 5,00 × 2,303 = 11,5 ms. La règle de trois suppose une droite ; ici la croissance ralentit, et la fin de l'établissement prend bien plus de temps que le début.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un passe-bas actif a pour gain maximal G₀ = 6,0 dB et pour transmittance T = T₀/√(1 + (N/N_C)²), avec N_C = 1,0 kHz. Son signal d'entrée a pour amplitude 1,0 V à toute fréquence. Quelles affirmations de copie sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À 2,0 kHz, le filtre n'est pas passant"
+        },
+        {
+          "id": "b",
+          "text": "À 2,0 kHz, le gain vaut 6,0 − 3,0 = 3,0 dB"
+        },
+        {
+          "id": "c",
+          "text": "À 2,0 kHz, l'amplitude de sortie est inférieure à 1,0 V"
+        },
+        {
+          "id": "d",
+          "text": "À 1,0 kHz, l'amplitude de sortie vaut 1,4 V"
+        },
+        {
+          "id": "e",
+          "text": "À 1,0 kHz, la sortie a la même amplitude que l'entrée"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "G₀ = 6,0 dB donne T₀ = 2,0. À N_C, T = 2,0/√2 = 1,4 : la sortie vaut 1,4 V, et le gain 3,0 dB. À 2N_C, T = 2,0/√5 = 0,89 : la sortie vaut 0,89 V, le gain est d'environ −1 dB, inférieur à 3,0 dB, donc le filtre n'est pas passant.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un astable délivre u_S = 12 V à l'état haut et u_S = 0 à l'état bas ; ses seuils sont 4,0 V et 6,0 V. Le condensateur se charge et se décharge à travers le même résistor R. Une copie écrit :\nLigne 1 : « Pendant l'état haut, u_C va de 4,0 V à 6,0 V en visant 12 V. »\nLigne 2 : « T₁ = RC·Log((4 − 12)/(6 − 12)) = RC·Log(4/3). »\nLigne 3 : « À l'état bas, u_C parcourt le même écart à travers le même R, donc T₂ = T₁. »\nLigne 4 : « Donc T = 2T₁ et δ = 0,5. »\nQuelle ligne contient la première erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur la charge du condensateur"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur la durée de l'état haut"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la durée de l'état bas"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur le rapport cyclique"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À l'état bas, u_C va de 6,0 V à 4,0 V en visant 0 : T₂ = RC·Log(6/4) = RC·Log 1,5 = 0,41·RC, alors que T₁ = RC·Log(4/3) = 0,29·RC. L'écart est le même, mais pas la distance à la tension visée. Donc δ = 0,29/(0,29 + 0,41) = 0,42.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une tension est modulée en amplitude par un signal d'amplitude U_m = 2,0 V, avec un taux m = 0,80. On augmente la tension de décalage de 1,5 V, sans rien changer d'autre. Une copie écrit : « U₀ augmente, donc m augmente. » Quel est le nouveau taux de modulation ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 0.5,
+        "tolerance": 0.005
+      },
+      "explanation": "Au départ, U₀ = U_m/m = 2,0/0,80 = 2,5 V. Ensuite U₀ = 2,5 + 1,5 = 4,0 V et m = U_m/U₀ = 2,0/4,0 = 0,50. Le taux diminue : il est inversement proportionnel à la tension de décalage.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un C.N.A. à 3 bits a une pleine échelle de 14 V, obtenue pour N = 7. La figure donne sa tension de sortie pendant quatre mots successifs.\n<svg viewBox=\"0 0 340 210\"><title>Tension de sortie en escalier : 4 V de 0 à 1 ms, 10 V de 1 à 2 ms, 6 V de 2 à 3 ms, 12 V de 3 à 4 ms</title><path d=\"M44 170 V26 M113.5 170 V26 M183 170 V26 M252.5 170 V26 M322 170 V26 M44 170 H322 M44 149.4 H322 M44 128.9 H322 M44 108.3 H322 M44 87.7 H322 M44 67.1 H322 M44 46.6 H322 M44 26 H322\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 170 V20\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 170 H326\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 167 V173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M113.5 167 V173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M183 167 V173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M252.5 167 V173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M322 167 V173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"44,128.9 113.5,128.9 113.5,67.1 183,67.1 183,108.3 252.5,108.3 252.5,46.6 322,46.6\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"44\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"113.5\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">1</text><text x=\"183\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">2</text><text x=\"252.5\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">3</text><text x=\"322\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">4</text><text x=\"37\" y=\"174\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"37\" y=\"153.4\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">2</text><text x=\"37\" y=\"132.9\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">4</text><text x=\"37\" y=\"112.3\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">6</text><text x=\"37\" y=\"91.7\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">8</text><text x=\"37\" y=\"71.1\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">10</text><text x=\"37\" y=\"50.6\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">12</text><text x=\"37\" y=\"30\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">14</text><text x=\"322\" y=\"203\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">t (ms)</text><text x=\"4\" y=\"13\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">u<tspan dy=\"3\" font-size=\"9\">S</tspan></text><text x=\"22\" y=\"13\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">(V)</text></g></svg>\nQuelle suite de mots [a₂a₁a₀] une copie doit-elle écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[010], [101], [011], [110]"
+        },
+        {
+          "id": "b",
+          "text": "[011], [110], [100], [111]"
+        },
+        {
+          "id": "c",
+          "text": "[010], [101], [110], [011]"
+        },
+        {
+          "id": "d",
+          "text": "[001], [100], [010], [101]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le quantum est q = 14/7 = 2 V. Les tensions 4, 10, 6 et 12 V correspondent à N = u_S/q = 2, 5, 3 et 6, soit [010], [101], [011] et [110]. Le bit a₂, écrit à gauche, vaut 4 : 3 = 2 + 1 s'écrit [011] et 6 = 4 + 2 s'écrit [110]. Le mot [000] donne 0 V : on ne décale pas la numérotation.",
+      "difficulty": 3
+    }
+  ]
+}

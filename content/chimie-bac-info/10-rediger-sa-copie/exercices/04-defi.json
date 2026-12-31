@@ -1,0 +1,137 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "On compare trois alcools de formule C₄H₁₀O.\nX : CH₃–CH₂–CH₂–CH₂–OH\nY : CH₃–CH(OH)–CH₂–CH₃\nZ : CH₃–CH(CH₃)–CH₂–OH\nQuelle ligne de copie est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X et Y sont isomères de position ; X et Z sont isomères de chaîne"
+        },
+        {
+          "id": "b",
+          "text": "X et Y sont isomères de chaîne ; X et Z sont isomères de position",
+          "misconceptionTag": "phys.alc.isomeres-chaine-position-inverses"
+        },
+        {
+          "id": "c",
+          "text": "X et Y sont isomères de position ; X et Z sont isomères de position"
+        },
+        {
+          "id": "d",
+          "text": "X et Y sont isomères de chaîne ; X et Z sont isomères de chaîne"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "X et Y ont la même chaîne linéaire de 4 carbones, seule la place de –OH change : isomérie de position. X et Z portent –OH sur le premier carbone, mais Z a une chaîne ramifiée : isomérie de chaîne. La copie doit écrire ce qui est identique, puis ce qui change.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "L'alcool A est l'un des deux isomères de formule C₃H₈O. On isole un produit organique de son oxydation ménagée et on le teste. Quelles observations suffisent, chacune à elle seule, pour conclure que A est le propan-1-ol ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le produit rosit le réactif de Schiff"
+        },
+        {
+          "id": "b",
+          "text": "Le produit précipite en jaune orangé avec la DNPH"
+        },
+        {
+          "id": "c",
+          "text": "Le produit compte trois atomes de carbone"
+        },
+        {
+          "id": "d",
+          "text": "Le produit rougit le papier pH humide"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "d"]
+      },
+      "explanation": "Le réactif de Schiff désigne un aldéhyde, le papier pH un acide carboxylique : seul un alcool primaire donne l'un ou l'autre, donc le propan-1-ol. Le précipité avec la DNPH convient aussi à la cétone du propan-2-ol, et les deux isomères gardent leurs trois carbones.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "On électrolyse 100 mL de chlorure d'étain (II) entre électrodes de graphite, à volume constant : 23,8 mg d'étain se déposent (M(Sn) = 119 g·mol⁻¹). On dose ensuite la solution restante. Remets dans l'ordre la rédaction qui donne la concentration C de départ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rapportée aux 0,100 L de solution, cette quantité vaut 2,0·10⁻³ mol·L⁻¹."
+        },
+        {
+          "id": "b",
+          "text": "Le dosage de la solution restante donne [Sn²⁺] = 6,0·10⁻³ mol·L⁻¹."
+        },
+        {
+          "id": "c",
+          "text": "En ajoutant les ions restants et les ions disparus, C = 8,0·10⁻³ mol·L⁻¹."
+        },
+        {
+          "id": "d",
+          "text": "Ce dépôt représente 23,8·10⁻³/119 = 2,0·10⁻⁴ mol."
+        },
+        {
+          "id": "e",
+          "text": "Mais des ions Sn²⁺ avaient déjà disparu avant ce dosage, un par atome du dépôt d'étain."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "e", "d", "a", "c"]
+      },
+      "explanation": "Le dosage ne voit que les ions restants. La copie doit dire que d'autres ont été consommés, les compter par la masse déposée, les ramener à une concentration, puis additionner : 6,0·10⁻³ + 2,0·10⁻³ = 8,0·10⁻³ mol·L⁻¹.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une pile Daniell, le compartiment du cuivre contient 100 mL de solution et celui du zinc 200 mL ; les deux ions sont à 0,10 mol·L⁻¹ au départ. Après fonctionnement, [Cu²⁺] = 0,060 mol·L⁻¹. Une copie écrit :\nLigne 1 : « Ions Cu²⁺ disparus : 0,040 × 0,100 = 4,0·10⁻³ mol. »\nLigne 2 : « Il s'est formé autant d'ions Zn²⁺ : 4,0·10⁻³ mol. »\nLigne 3 : « [Zn²⁺] a donc augmenté de 0,040 mol·L⁻¹. »\nLigne 4 : « Cuivre déposé : 4,0·10⁻³ × 63,5 = 0,254 g. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur les ions Cu²⁺"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur la quantité d'ions Zn²⁺"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la concentration"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la masse de cuivre"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le bilan égale des quantités, pas des concentrations. Les 4,0·10⁻³ mol d'ions Zn²⁺ se répartissent dans 200 mL : [Zn²⁺] augmente de 4,0·10⁻³/0,200 = 0,020 mol·L⁻¹ et vaut 0,12 mol·L⁻¹. Les deux variations ne seraient égales que si les deux volumes l'étaient.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Par un excès de permanganate acidifié, 3,00 g de propan-1-ol C₃H₈O sont entièrement oxydés en acide CH₃–CH₂–COOH. M(H) = 1, M(C) = 12 et M(O) = 16 g·mol⁻¹. Une copie écrit : « La chaîne carbonée est conservée, donc la masse aussi : il se forme 3,00 g d'acide. » Quelle masse d'acide doit-elle trouver, en g, avec trois chiffres significatifs ?",
+      "answerKey": {
+        "value": 3.7,
+        "tolerance": 0.02
+      },
+      "explanation": "Conserver la chaîne veut dire : une molécule d'alcool donne une molécule d'acide à trois carbones. Ce sont donc les quantités qui sont égales : n = 3,00/60 = 0,0500 mol. L'acide C₃H₆O₂ a pour masse molaire 74 g·mol⁻¹, d'où m = 0,0500 × 74 = 3,70 g.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On électrolyse 200 mL de sulfate de cuivre (II) entre électrodes de graphite, sous 1,93 A pendant 500 s, à volume constant. À l'anode : 6 H₂O → O₂ + 4 H₃O⁺ + 4 e⁻ ; F = 96 500 C·mol⁻¹. On néglige les ions H₃O⁺ présents au départ. On dose ensuite ceux de 10,0 mL de la solution par de la soude à 0,10 mol·L⁻¹. Une copie prévoit : « Q = 965 C, n(H₃O⁺) = 0,010 mol, donc V_BE = 0,010/0,10 = 0,10 L. » Quel volume V_BE doit-elle prévoir, en mL ?",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.1
+      },
+      "explanation": "n(e⁻) = 965/96 500 = 0,010 mol, et l'anode forme 4 H₃O⁺ pour 4 e⁻ : n(H₃O⁺) = 0,010 mol, mais dans les 200 mL. La prise d'essai de 10,0 mL en contient 20 fois moins, 5,0·10⁻⁴ mol. Donc V_BE = 5,0·10⁻⁴/0,10 = 5,0·10⁻³ L = 5,0 mL.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -20,11 +20,11 @@
         },
         {
           "id": "c",
-          "text": "Elle transmet directement les signaux B.F."
+          "text": "Elle se propage plus vite quand sa fréquence augmente"
         },
         {
           "id": "d",
-          "text": "Elle se contente d'une antenne de taille quelconque"
+          "text": "Elle garde secret le message pour les autres récepteurs"
         },
         {
           "id": "e",
@@ -32,12 +32,9 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "b"
-        ]
+        "correct": ["a", "b"]
       },
-      "explanation": "Le texte cite « l'absence de support matériel et la possibilité de transmission à longue portée sans trop d'amortissement » ✓. Il ajoute au contraire que la taille de l'antenne dépend de λ et que les signaux B.F. se transmettent mal directement. Le piège courant : prendre une limite de la transmission pour l'une de ses propriétés.",
+      "explanation": "Le texte cite « l'absence de support matériel et la possibilité de transmission à longue portée sans trop d'amortissement » ✓. Il ne dit rien du secret : toute antenne accordée peut capter l'onde. Quant à la célérité dans l'air, elle ne dépend pas de la fréquence. Le piège courant : ajouter au texte des avantages qu'il ne cite pas.",
       "difficulty": 2
     },
     {
@@ -52,27 +49,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Document « Transmission des signaux ». « Pour les signaux basse fréquence [...] cela nécessiterait des antennes démesurées. » Quelle chaîne de raisonnement justifie cette affirmation ?",
+      "prompt": "Document « Transmission des signaux ». « Pour les signaux basse fréquence [...] cela nécessiterait des antennes démesurées. » La dimension d'une antenne est de l'ordre de λ/2. Quelle chaîne de raisonnement justifie cette affirmation ?",
       "options": [
         {
           "id": "a",
-          "text": "N petite, donc λ = c·N petite, donc antenne λ/2 très longue"
+          "text": "N petite, donc onde plus lente, donc λ = c·T grande et λ/2 aussi"
         },
         {
           "id": "b",
-          "text": "N petite, donc λ = c/N grande, donc antenne 2/λ très longue"
+          "text": "N petite, donc période T petite, donc λ = c·T grande et λ/2 aussi"
         },
         {
           "id": "c",
-          "text": "N petite, donc λ = c/N grande, donc antenne λ/2 très longue"
+          "text": "N petite, donc période T grande, donc λ = c·T grande et λ/2 aussi"
         },
         {
           "id": "d",
-          "text": "N petite, donc λ = c·N grande, donc antenne 2/λ très longue"
+          "text": "N petite, donc onde plus rapide, donc λ = c·T grande et λ/2 aussi"
         }
       ],
       "correctOption": "c",
-      "explanation": "La longueur d'onde λ = c/N est d'autant plus grande que la fréquence est basse, et l'antenne a une dimension de l'ordre de λ/2 : pour un son de 1 kHz, λ/2 = 150 km ✓. Le piège courant : faire varier λ comme la fréquence.",
+      "explanation": "La période T = 1/N est d'autant plus grande que la fréquence est basse, et la célérité c reste la même : λ = c·T = c/N est donc grande, et l'antenne, de l'ordre de λ/2, aussi. Pour un son de 1 kHz, λ/2 = 150 km ✓. Le piège courant : croire que la célérité de l'onde change avec sa fréquence.",
       "difficulty": 2
     },
     {

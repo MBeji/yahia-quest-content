@@ -56,13 +56,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un filtre CR est formé d'un condensateur de capacité C en série avec l'entrée et d'un résistor R = 100 Ω aux bornes duquel on prend la sortie. Sa fréquence de coupure à −3 dB vaut N_C = 1/(2πRC) et il est passant pour les fréquences N ≥ N_C. On garde R = 100 Ω et l'on fait varier C. Deux signaux de fréquences 100 Hz et 1 kHz sont appliqués à l'entrée. À partir de quelle capacité C les deux sont-ils transmis ? Répondre en µF.",
+      "prompt": "Un filtre CR est formé d'un condensateur de capacité C en série avec l'entrée et d'un résistor R = 100 Ω aux bornes duquel on prend la sortie. Sa fréquence de coupure à −3 dB vaut N_C = 1/(2πRC). On garde R = 100 Ω et l'on fait varier C. Deux signaux de fréquences 100 Hz et 1 kHz sont appliqués à l'entrée. À partir de quelle capacité C les deux sont-ils transmis ? Répondre en µF.",
       "answerKey": {
         "value": 15.9,
         "tolerance": 0.2,
         "unit": "µF"
       },
-      "explanation": "Il faut transmettre aussi le signal le plus grave : N_C ≤ 100 Hz, soit 1/(2πRC) ≤ 100. On en tire C ≥ 1/(2π × 100 × 100) = 1,59 × 10⁻⁵ F ≈ 15,9 µF ✓. Le piège courant : calculer avec 1 kHz, qui laisse passer seulement le signal le plus aigu.",
+      "explanation": "Ce filtre CR est passant pour N ≥ N_C. Il faut transmettre aussi le signal le plus grave : N_C ≤ 100 Hz, soit 1/(2πRC) ≤ 100. On en tire C ≥ 1/(2π × 100 × 100) = 1,59 × 10⁻⁵ F ≈ 15,9 µF ✓. Le piège courant : calculer avec 1 kHz, qui laisse passer seulement le signal le plus aigu.",
       "difficulty": 2
     },
     {

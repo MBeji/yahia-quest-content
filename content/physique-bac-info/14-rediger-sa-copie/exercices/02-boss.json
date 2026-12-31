@@ -1,0 +1,135 @@
+{
+  "title": "⭐⭐⭐ Boss : convertisseur, multivibrateur et ondes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une lame vibre à 25 Hz dans une cuve à ondes. On éclaire la surface avec un stroboscope réglé sur 24 Hz. Quelle ligne de copie décrit et justifie ce que l'on voit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T_e est un peu plus grande que T : les rides avancent lentement, dans le sens réel"
+        },
+        {
+          "id": "b",
+          "text": "T_e est un peu plus petite que T : les rides avancent lentement, dans le sens réel"
+        },
+        {
+          "id": "c",
+          "text": "T_e est un peu plus petite que T : les rides reculent lentement, en sens inverse"
+        },
+        {
+          "id": "d",
+          "text": "T_e est un peu plus grande que T : les rides reculent lentement, en sens inverse"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "T_e = 1/24 s est un peu plus grande que T = 1/25 s. Entre deux éclairs, chaque ride avance d'un peu plus d'une longueur d'onde : on la voit un peu en avant de la précédente, donc le mouvement apparent est lent et dans le sens réel.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un C.N.A. pondéré à 4 bits a R = 10 kΩ et E_ref = 8,0 V ; son A.O. sature à 12 V. Remets dans l'ordre la rédaction qui cherche les valeurs permises de la résistance de contre-réaction R′.",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'isole R′ dans cette inégalité : R′ ≤ 96R/(15·E_ref)."
+        },
+        {
+          "id": "b",
+          "text": "Pour ce mot, u_S vaut 15q, avec q = R′·E_ref/(8R)."
+        },
+        {
+          "id": "c",
+          "text": "Avec les valeurs numériques, cette borne donne R′ ≤ 8,0 kΩ."
+        },
+        {
+          "id": "d",
+          "text": "La plus grande tension de sortie correspond au mot 1111, soit N = 15."
+        },
+        {
+          "id": "e",
+          "text": "L'A.O. reste linéaire si cette tension ne dépasse pas 12 V : 15R′·E_ref/(8R) ≤ 12."
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "b", "e", "a", "c"]
+      },
+      "explanation": "On repère le cas le plus défavorable, le mot 1111. On exprime sa tension, on écrit la condition de linéarité, on isole R′, puis on calcule : 96 × 10/(15 × 8,0) = 8,0 kΩ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un C.N.A. pondéré à 4 bits a R′ = R et une tension de référence de valeur absolue U = 8,0 V ; les résistances 8R, 4R, 2R et R correspondent à a₀, a₁, a₂ et a₃. Pour le mot [1001], une copie travaille en valeurs absolues :\nLigne 1 : « N = 8 + 1 = 9. »\nLigne 2 : « I₃ = U/R et I₀ = U/(8R). »\nLigne 3 : « I = I₃ + I₀ = 2U/(9R). »\nLigne 4 : « u_S = R·I = 2U/9 = 1,8 V. »\nQuelle ligne contient la première erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur l'équivalent décimal"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur les intensités I₃ et I₀"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la somme des deux"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la tension de sortie"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "U/R + U/(8R) = 8U/(8R) + U/(8R) = 9U/(8R) : on réduit au même dénominateur. Alors u_S = R·I = 9U/8 = 9,0 V. Contrôle : q = U/8 = 1,0 V et N = 9, donc u_S = 9,0 V. La ligne 4 applique une relation juste à une intensité fausse.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans une cuve à ondes, on mesure λ = 2,4 cm à 10 Hz et λ = 1,5 cm à 20 Hz. Une copie écrit : « λ diminue quand N augmente, donc l'eau est un milieu dispersif. » Quels reproches sont fondés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "λ diminue aussi quand N augmente dans un milieu non dispersif"
+        },
+        {
+          "id": "b",
+          "text": "La conclusion est fausse : l'eau n'est pas un milieu dispersif"
+        },
+        {
+          "id": "c",
+          "text": "Il manque les deux célérités, 0,24 m·s⁻¹ et 0,30 m·s⁻¹, et leur comparaison"
+        },
+        {
+          "id": "d",
+          "text": "La célérité est imposée par la lame, et non par l'eau"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Dans un milieu non dispersif, v est constante et λ = v/N diminue déjà quand N augmente : l'argument ne prouve rien. Il faut calculer v = λ·N dans les deux cas, 0,24 puis 0,30 m·s⁻¹ : la célérité dépend de la fréquence, donc l'eau est dispersive. La conclusion était juste, sa justification ne l'était pas.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un astable à A.O. a pour niveaux ±12 V, pour seuils ±6,0 V et pour constante de temps RC = 2,0 ms. L'état haut commence quand u_C = −6,0 V. Une copie écrit : « u_C s'annule au milieu de l'état haut. » Au bout de quelle durée, en ms, s'annule-t-elle en réalité ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 0.81,
+        "tolerance": 0.01
+      },
+      "explanation": "u_C va de −6,0 V à 0 en visant +12 V : Δt = RC·Log((−6 − 12)/(0 − 12)) = 2,0 × Log 1,5 = 0,81 ms. L'état haut dure RC·Log 3 = 2,2 ms, dont la moitié vaut 1,1 ms : la charge est plus rapide au début, elle n'est pas proportionnelle au temps.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un C.N.A. à 5 bits a un quantum q = 0,30 V. On cherche le plus grand nombre N dont la tension de sortie ne dépasse pas 5,0 V. Une copie écrit : « N = 5,0/0,30 = 16,7, que j'arrondis à 17. » Quelle valeur de N doit-elle donner ?",
+      "answerKey": {
+        "value": 16
+      },
+      "explanation": "N est un entier. Pour N = 17, u_S = 17 × 0,30 = 5,1 V, ce qui dépasse 5,0 V. Pour N = 16, u_S = 4,8 V : la bonne valeur est 16, soit le mot 10000. On arrondit ici par défaut, à cause de la condition « ne dépasse pas ».",
+      "difficulty": 3
+    }
+  ]
+}

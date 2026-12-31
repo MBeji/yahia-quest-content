@@ -1,0 +1,158 @@
+{
+  "title": "⭐⭐⭐ Boss : électrolyses à justifier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On électrolyse 250 mL de sulfate de nickel (II) à 0,120 mol·L⁻¹ entre deux électrodes de graphite, à volume constant, et on s'arrête quand [Ni²⁺] = 0,080 mol·L⁻¹. Remets dans l'ordre la rédaction qui donne le volume de dioxygène dégagé.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il s'est donc formé 0,0050 mol de dioxygène."
+        },
+        {
+          "id": "b",
+          "text": "Cette baisse, dans 0,250 L, correspond à 0,010 mol d'ions Ni²⁺ disparus."
+        },
+        {
+          "id": "c",
+          "text": "La concentration a baissé de 0,120 − 0,080 = 0,040 mol·L⁻¹."
+        },
+        {
+          "id": "d",
+          "text": "Ce gaz occupe un volume 0,0050 × 24 = 0,12 L."
+        },
+        {
+          "id": "e",
+          "text": "Or le bilan 2 Ni²⁺ + 6 H₂O → 2 Ni + O₂ + 4 H₃O⁺ donne 1 mol de O₂ pour 2 mol de ces ions."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "b", "e", "a", "d"]
+      },
+      "explanation": "La baisse de concentration donne une quantité d'ions disparus, grâce au volume. Le bilan la relie au dioxygène, avec le rapport 1 pour 2, puis V = n × V_M donne 0,12 L. Le bilan doit être écrit avant le passage des ions au gaz.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On veut recouvrir de zinc une vis en acier par électrolyse d'une solution de sulfate de zinc, l'anode étant en zinc. La question : « Préciser, en le justifiant, à quel pôle du générateur relier la vis. » Quelle réponse est juste et bien justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au pôle positif, car le métal se dépose toujours à la borne positive, comme dans une pile",
+          "misconceptionTag": "phys.elyse.signes-de-la-pile-conserves"
+        },
+        {
+          "id": "b",
+          "text": "Au pôle positif, car la vis doit s'oxyder pour que le zinc puisse s'y fixer",
+          "misconceptionTag": "phys.elyse.objet-a-recouvrir-s-oxyde"
+        },
+        {
+          "id": "c",
+          "text": "Au pôle négatif, car la vis est la cathode, où les ions Zn²⁺ sont réduits en zinc"
+        },
+        {
+          "id": "d",
+          "text": "Au pôle négatif, car la vis est l'anode, où les ions Zn²⁺ sont oxydés en zinc",
+          "misconceptionTag": "phys.redox.anode-cathode-inversees"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le dépôt vient de Zn²⁺ + 2 e⁻ → Zn : c'est une réduction, donc la vis est la cathode. Dans une électrolyse, les électrons sortent du pôle négatif du générateur : la cathode y est reliée. Dans une pile, la cathode est la borne positive : ce signe ne se transporte pas ici.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La question : « Donner le schéma annoté du dispositif qui recouvre de nickel une plaque de fer, l'autre électrode étant en graphite. » Voici le schéma d'une copie. Quelles corrections faut-il lui apporter ?\n<svg viewBox=\"0 0 340 251\"><title>Montage proposé par un élève</title><rect x=\"41\" y=\"122\" width=\"258\" height=\"84\" fill=\"#dcfce7\"/><path d=\"M40 96 L40 207 L300 207 L300 96\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 122 L300 122\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"72\" y=\"86\" width=\"16\" height=\"96\" rx=\"0\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"252\" y=\"86\" width=\"16\" height=\"96\" rx=\"0\" fill=\"#475569\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M80 86 L80 32 L140 32\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M200 32 L260 32 L260 86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"140\" y=\"16\" width=\"60\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"150\" y=\"38\" text-anchor=\"middle\" font-size=\"15\" fill=\"#0f172a\">+</text><text x=\"190\" y=\"38\" text-anchor=\"middle\" font-size=\"15\" fill=\"#0f172a\">−</text><text x=\"170\" y=\"37\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\">G</text><text x=\"170\" y=\"168\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\">Ni²⁺ + SO₄²⁻</text><text x=\"80\" y=\"225\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">plaque de fer</text><text x=\"80\" y=\"242\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">anode</text><text x=\"260\" y=\"225\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">graphite</text><text x=\"260\" y=\"242\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">cathode</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Relier la plaque de fer au pôle − et le graphite au pôle +"
+        },
+        {
+          "id": "b",
+          "text": "Ajouter un pont salin dans la cuve"
+        },
+        {
+          "id": "c",
+          "text": "Échanger les mots « anode » et « cathode »"
+        },
+        {
+          "id": "d",
+          "text": "Remplacer la solution par du sulfate de fer (II)"
+        },
+        {
+          "id": "e",
+          "text": "Remplacer le générateur G par un voltmètre"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "La plaque reçoit le nickel : Ni²⁺ + 2 e⁻ → Ni est une réduction, donc la plaque est la cathode, reliée au pôle −. Le graphite est l'anode, reliée au pôle +. Une seule solution suffit, sans pont salin, et ses ions Ni²⁺ fournissent le dépôt. Sans générateur, rien ne se produit.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On nickelle une clé dans 500 mL de sulfate de nickel (II), avec une anode en nickel, à volume constant ; M(Ni) = 59 g·mol⁻¹. Une copie écrit :\nLigne 1 : « La clé est la cathode : Ni²⁺ + 2 e⁻ → Ni. »\nLigne 2 : « L'anode s'amincit : Ni → Ni²⁺ + 2 e⁻. »\nLigne 3 : « Le dépôt pèse 1,18 g, donc n(Ni) = 1,18/59 = 0,020 mol. »\nLigne 4 : « [Ni²⁺] a baissé de 0,020/0,500 = 0,040 mol·L⁻¹. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur la cathode"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur l'anode"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la quantité déposée"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la concentration"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'anode en nickel forme autant d'ions Ni²⁺ que la clé en consomme, car les deux demi-équations échangent 2 électrons. À volume constant, [Ni²⁺] ne varie pas. Le calcul de la ligne 4 conviendrait avec une anode en graphite, qui ne fournit aucun ion Ni²⁺.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une solution de chlorure d'étain (II) est électrolysée pendant 1 930 s sous 0,50 A ; à la cathode, Sn²⁺ + 2 e⁻ → Sn. On donne F = 96 500 C·mol⁻¹ et M(Sn) = 119 g·mol⁻¹. Une copie écrit : « Q = 965 C, donc n(Sn) = 965/96 500 = 0,010 mol et m = 1,19 g. » Quelle masse doit-elle trouver, en g, avec trois chiffres significatifs ?",
+      "answerKey": {
+        "value": 0.595,
+        "tolerance": 0.005
+      },
+      "explanation": "965/96 500 = 0,010 mol est la quantité d'électrons. Un atome d'étain en demande 2 : n(Sn) = 0,010/2 = 0,0050 mol, et m = 0,0050 × 119 = 0,595 g. La copie a oublié la ligne qui lit le nombre d'électrons dans la demi-équation.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On électrolyse du sulfate de cuivre (II) entre deux électrodes de graphite. À la cathode, Cu²⁺ + 2 e⁻ → Cu ; à l'anode, 6 H₂O → O₂ + 4 H₃O⁺ + 4 e⁻. Il s'est déposé 0,254 g de cuivre (M(Cu) = 63,5 g·mol⁻¹). Quelle ligne donne les quantités formées à l'anode ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n(O₂) = 0,0010 mol et n(H₃O⁺) = 0,0040 mol"
+        },
+        {
+          "id": "b",
+          "text": "n(O₂) = 0,0020 mol et n(H₃O⁺) = 0,0080 mol"
+        },
+        {
+          "id": "c",
+          "text": "n(O₂) = 0,0040 mol et n(H₃O⁺) = 0,0160 mol",
+          "misconceptionTag": "phys.elyse.electrons-o2-non-comptes"
+        },
+        {
+          "id": "d",
+          "text": "n(O₂) = 0,0080 mol et n(H₃O⁺) = 0,0320 mol"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "n(Cu) = 0,254/63,5 = 0,0040 mol. Bilan : 2 Cu²⁺ + 6 H₂O → 2 Cu + O₂ + 4 H₃O⁺. Donc n(O₂) = n(Cu)/2 = 0,0020 mol et n(H₃O⁺) = 2 n(Cu) = 0,0080 mol. Prendre n(O₂) = n(Cu) oublie que O₂ correspond à 4 électrons et Cu à 2.",
+      "difficulty": 3
+    }
+  ]
+}
