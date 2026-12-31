@@ -1,0 +1,179 @@
+{
+  "title": "⭐⭐ Révision (type examen) : la bonne ligne au bon endroit",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque conclusion à la ligne qui doit être écrite juste avant elle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Donc le frein est serré"
+        },
+        {
+          "id": "l2",
+          "text": "Donc la sortie de l'A.L.I. est saturée"
+        },
+        {
+          "id": "l3",
+          "text": "Donc le moteur a 6 pôles"
+        },
+        {
+          "id": "l4",
+          "text": "Donc l'ajustement a toujours du jeu"
+        },
+        {
+          "id": "r1",
+          "text": "n = 950 tr/min sous 50 Hz, et ns = 1 000 tr/min"
+        },
+        {
+          "id": "r2",
+          "text": "Sans courant, les ressorts plaquent le plateau sur le disque"
+        },
+        {
+          "id": "r3",
+          "text": "Le plus grand arbre reste sous le plus petit alésage"
+        },
+        {
+          "id": "r4",
+          "text": "Aucune liaison vers e−, et Vd est positive"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r3"]
+        ]
+      },
+      "explanation": "Un frein à manque de courant est serré par ses ressorts. Sans réaction négative, le signe de Vd fixe la limite atteinte. ns = 60 × f/p donne p = 3 paires, donc 6 pôles. Un arbre maxi plus petit que l'alésage mini laisse un jeu dans tous les cas.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un arbre moteur (2) entraîne le pignon arbré (8) par un accouplement (3, 4, 5). La denture de (8) engrène avec la roue (12), clavetée sur l'arbre (15), que deux roulements (14) portent. Une copie complète la colonne « composants » :\nLigne 1, transmettre la rotation de (2) à (8) : « Accouplement (3), (4), (5) »\nLigne 2, transmettre la rotation de (8) à (12) : « Engrenage : pignon arbré (8) »\nLigne 3, lier en rotation (12) et (15) : « Clavette parallèle (13) »\nLigne 4, guider (15) en rotation : « Deux roulements (14) »\nÀ quelle ligne manque-t-il un composant indispensable ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À la ligne 1, entre (2) et (8)"
+        },
+        {
+          "id": "b",
+          "text": "À la ligne 2, entre (8) et (12)"
+        },
+        {
+          "id": "c",
+          "text": "À la ligne 3, entre (12) et (15)"
+        },
+        {
+          "id": "d",
+          "text": "À la ligne 4, sous l'arbre (15)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À la ligne 2, il manque la roue (12). Un engrenage est formé de deux roues : la case attendue est « Engrenage : pignon arbré (8), roue (12) ». Les autres lignes nomment toutes les pièces qui réalisent la fonction, avec leurs repères.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un ventilateur demande un couple utile de 8,0 N·m à 1 430 tr/min. On doit choisir un moteur dans un catalogue qui donne, pour chaque type, la puissance, la vitesse, le couple et le courant nominaux. Remets la rédaction dans l'ordre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour atteindre cette puissance, je retiens au catalogue le type de 1,5 kW, le plus petit qui suffit."
+        },
+        {
+          "id": "b",
+          "text": "Je convertis la vitesse demandée : Ω = (2π × 1 430)/60 = 150 rad/s."
+        },
+        {
+          "id": "c",
+          "text": "Tout est vérifié : je relève sur cette ligne la référence et le courant nominal."
+        },
+        {
+          "id": "d",
+          "text": "Le couple nominal de ce type, 10 N·m, dépasse aussi les 8,0 N·m demandés."
+        },
+        {
+          "id": "e",
+          "text": "Avec cette vitesse angulaire, Pu = Tu × Ω = 8,0 × 150 = 1 200 W."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "e", "a", "d", "c"]
+      },
+      "explanation": "Le catalogue classe les moteurs par puissance : il faut donc Pu, qui demande Ω en rad/s. On retient ensuite le plus petit type suffisant, on contrôle son couple, et on relève les valeurs demandées en dernier.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur à courant continu à aimant permanent est alimenté sous U = 48 V ; il absorbe I = 5,0 A et la résistance de son induit est Ra = 1,2 Ω. Une copie écrit : « E′ = U + Ra × I = 54 V, donc Pem = E′ × I = 270 W ». Quelle puissance électromagnétique, en watts, devait-elle trouver ?",
+      "answerKey": {
+        "value": 210,
+        "tolerance": 0.5,
+        "unit": "W"
+      },
+      "explanation": "Pour un moteur, U = E′ + Ra × I, donc E′ = 48 − 1,2 × 5,0 = 42 V et Pem = 42 × 5,0 = 210 W. Le bilan alertait : 270 W dépasse la puissance absorbée, 48 × 5,0 = 240 W.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une copie a tracé la chaîne de cotes d'une condition J. Quels constats, faits sur le tracé, prouvent qu'il contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Une même pièce est traversée par deux cotes de la chaîne"
+        },
+        {
+          "id": "b",
+          "text": "Une cote est dirigée en sens contraire de la condition"
+        },
+        {
+          "id": "c",
+          "text": "Une cote se termine sur une face qui ne touche aucune autre pièce ni la condition"
+        },
+        {
+          "id": "d",
+          "text": "Une pièce du dessin n'est traversée par aucune cote"
+        },
+        {
+          "id": "e",
+          "text": "La chaîne se referme sur les deux extrémités de la condition"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Une pièce apporte une seule cote, et l'on change de pièce sur une surface de contact. En revanche, une cote de sens contraire est normale : elle est retranchée. Une pièce qui n'influence pas la condition reste hors de la chaîne, et la fermeture sur les deux extrémités est exigée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un programme, X3 et X5 sont des variables d'étape et la broche RB2 commande le contacteur KM2. Quel commentaire décrit correctement cette instruction ?\nif (X3=1) or (X5=1) then\nportb.2 := 1 else portb.2 := 0;",
+      "options": [
+        {
+          "id": "a",
+          "text": "KM2 est alimenté aux étapes 3 et 5, et coupé aux autres"
+        },
+        {
+          "id": "b",
+          "text": "KM2 est alimenté si les étapes 3 et 5 sont actives ensemble"
+        },
+        {
+          "id": "c",
+          "text": "KM2 est alimenté de l'étape 3 jusqu'à la fin de l'étape 5"
+        },
+        {
+          "id": "d",
+          "text": "KM2 est alimenté, puis l'étape 3 ou l'étape 5 est activée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "« or » : il suffit que l'une des deux étapes soit active, et « else » coupe le contacteur dans tous les autres cas, l'étape 4 comprise. L'instruction lit les étapes et écrit la sortie ; elle n'active aucune étape.",
+      "difficulty": 2
+    }
+  ]
+}

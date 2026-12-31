@@ -123,27 +123,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Fauteuil roulant électrique : chaque roue arrière est entraînée par son moto-réducteur à deux étages à dentures droites.\nLe fauteuil roule à sa vitesse maximale V = 6 km/h ; diamètre de la roue arrière dR = 350 mm, roulement sans glissement.\nEngrenages : (8, 24) avec Z8 = 13 et Z24 = 80 dents ; (25, 27) avec Z25 = 12 et Z27 = 52 dents.\nLa roue doit recevoir 140 W ; rendement du réducteur η = 0,72 ; batterie de 24 V.\nExtrait du tableau constructeur (type : puissance utile ; vitesse ; tension) :\nMBT 65 L : 90 W ; 2 400 tr/min ; 24 V\nMBT 82 S : 150 W ; 2 500 tr/min ; 24 V\nMBT 82 M : 200 W ; 2 500 tr/min ; 24 V\nMBT 82 L : 250 W ; 3 000 tr/min ; 24 V\nOn compare ici la puissance utile et la vitesse. On retient le moteur le moins puissant qui fournit la puissance nécessaire et permet d'atteindre la vitesse du fauteuil. Lequel ?",
+      "prompt": "Fauteuil roulant électrique : chaque roue arrière est entraînée par son moto-réducteur à deux étages à dentures droites.\nLe fauteuil roule à sa vitesse maximale V = 6 km/h ; diamètre de la roue arrière dR = 350 mm, roulement sans glissement.\nEngrenages : (8, 24) avec Z8 = 13 et Z24 = 80 dents ; (25, 27) avec Z25 = 12 et Z27 = 52 dents.\nLa roue doit recevoir 140 W ; rendement du réducteur η = 0,72 ; batterie de 24 V.\nExtrait du tableau constructeur (type : puissance utile ; vitesse ; tension) :\nMBT 65 L : 90 W ; 2 400 tr/min ; 24 V\nMBT 82 S : 150 W ; 2 500 tr/min ; 24 V\nMBT 82 M : 200 W ; 2 500 tr/min ; 24 V\nMBT 82 L : 250 W ; 3 000 tr/min ; 24 V\nOn compare la puissance utile du moteur à celle qu'il doit fournir, et sa vitesse à celle qu'il doit atteindre. On retient le MBT 82 M. Quelle raison d'écarter un autre moteur est exacte ?",
       "options": [
         {
           "id": "a",
-          "text": "MBT 82 L"
+          "text": "MBT 65 L : seule sa puissance est insuffisante"
         },
         {
           "id": "b",
-          "text": "MBT 82 S"
+          "text": "MBT 82 S : seule sa vitesse est insuffisante"
         },
         {
           "id": "c",
-          "text": "MBT 65 L"
+          "text": "MBT 65 L : seule sa vitesse est insuffisante"
         },
         {
           "id": "d",
-          "text": "MBT 82 M"
+          "text": "MBT 82 S : seule sa puissance est insuffisante"
         }
       ],
       "correctOption": "d",
-      "explanation": "Il faut tenir compte des pertes (puissance à la roue divisée par η), puis de la vitesse moteur imposée par le réducteur. Les moteurs MBT 65 L et MBT 82 S n'ont pas assez de puissance ; le MBT 82 L convient mais il est surdimensionné. Le MBT 82 M est le plus petit qui satisfait les deux exigences sous 24 V.",
+      "explanation": "Puissance à fournir : 140 / 0,72 ≈ 194 W. Vitesse à atteindre : NR = 60 × V / (π × dR) ≈ 91 tr/min à la roue, soit 91 / 0,0375 ≈ 2 425 tr/min au moteur. Le MBT 82 S tourne assez vite (2 500 tr/min), mais 150 W ne suffisent pas. Le MBT 65 L manque à la fois de puissance (90 W) et de vitesse (2 400 tr/min). Le MBT 82 M satisfait les deux exigences.",
       "difficulty": 3
     }
   ]

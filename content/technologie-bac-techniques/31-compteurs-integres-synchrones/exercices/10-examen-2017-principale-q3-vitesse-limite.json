@@ -64,27 +64,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Fauteuil roulant électrique (bac 2017, principale). La vitesse limite est choisie avec un compteur 74193 : la valeur N (1 à 8) allume N diodes, chaque diode valant 0,75 km/h. S1 augmente N, S2 le diminue. Le bouton S2 passe par la porte CPDOWN = S2·(QD + QC + QB + /QA). Pour quelle valeur de N les appuis sur S2 sont-ils sans effet ?",
+      "prompt": "Fauteuil roulant électrique (bac 2017, principale). La vitesse limite est choisie avec un compteur 74193 : la valeur N (1 à 8) allume N diodes, chaque diode valant 0,75 km/h. S1 augmente N, S2 le diminue. On veut que S2 soit sans effet à N = 1, avec CPDOWN = S2·(QD + QC + QB + /QA). Quel argument montre que cette équation convient ?",
       "options": [
         {
           "id": "a",
-          "text": "0"
+          "text": "À N = 1, seul /QA vaut 1 : CPDOWN suit S2"
         },
         {
           "id": "b",
-          "text": "1"
+          "text": "À N = 1, la somme vaut 0 : CPDOWN reste à 0"
         },
         {
           "id": "c",
-          "text": "2"
+          "text": "À N = 0, la somme vaut 0 : CPDOWN reste à 0"
         },
         {
           "id": "d",
-          "text": "8"
+          "text": "À N = 1, la somme vaut 1 : CPDOWN reste à 1"
         }
       ],
       "correctOption": "b",
-      "explanation": "La parenthèse ne vaut 0 que si QD = QC = QB = 0 et QA = 1, soit 0001 : à N = 1, CPDOWN reste à 0 et la vitesse ne descend pas sous 0,75 km/h.",
+      "explanation": "À N = 1, on a QD = QC = QB = 0 et QA = 1, donc /QA = 0 : la somme vaut 0 et CPDOWN = S2·0 = 0. Les impulsions de S2 n'arrivent plus au compteur, la vitesse ne descend pas sous 0,75 km/h. Pour toute autre valeur de 2 à 8, un des termes vaut 1 et CPDOWN suit S2.",
       "difficulty": 3
     },
     {

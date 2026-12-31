@@ -7,7 +7,7 @@
   "displayOrder": 13,
   "questions": [
     {
-      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Tâche 1 : C1 descend le presseur (14M1) jusqu'à l11 ; après 5 s le moteur plateau (KMP) tourne ; après 20 s l'étape 14 est activée ; elle garde le plateau en rotation, C1 sorti et active l'étape 2 de conduite. Tâche 2 : C2 sort (14M2) jusqu'à l21 ; après 5 s la colle (EV) coule 20 s ; C2 reste sorti, puis l'étape 24 active l'étape 3. Tâche 3 : C3 sort (14M3) jusqu'à l31 ; après 30 s, l'étape 4 est activée ; C3 reste sorti. Les vérins sont à simple effet. Dans le GRAFCET de conduite, l'étape 1 lance la tâche 1. Quelle réceptivité fait passer de l'étape 1 à l'étape 2 (la tâche 1 a les étapes 10 à 17) ?",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Tâche 1 : C1 sort (14M1) jusqu'à l11 ; après 5 s le moteur (KMP) tourne ; après 20 s l'étape 14 est activée ; elle garde le moteur en marche, C1 sorti et active l'étape 2 de conduite. Tâche 2 : C2 sort (14M2) jusqu'à l21 ; après 5 s l'électrovanne (EV) s'ouvre 20 s ; C2 reste sorti, puis l'étape 24 active l'étape 3. Tâche 3 : C3 sort (14M3) jusqu'à l31 ; après 30 s, l'étape 4 est activée ; C3 reste sorti. Les vérins sont à simple effet. Dans le GRAFCET de conduite, l'étape 1 lance la tâche 1. Quelle réceptivité fait passer de l'étape 1 à l'étape 2 (la tâche 1 a les étapes 10 à 17) ?",
       "options": [
         {
           "id": "a",
@@ -32,7 +32,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Tâche 1 : C1 descend le presseur (14M1) jusqu'à l11 ; après 5 s le moteur plateau (KMP) tourne ; après 20 s l'étape 14 est activée ; elle garde le plateau en rotation, C1 sorti et active l'étape 2 de conduite. Tâche 2 : C2 sort (14M2) jusqu'à l21 ; après 5 s la colle (EV) coule 20 s ; C2 reste sorti, puis l'étape 24 active l'étape 3. Tâche 3 : C3 sort (14M3) jusqu'à l31 ; après 30 s, l'étape 4 est activée ; C3 reste sorti. Les vérins sont à simple effet. Une étape de la tâche 2 fait couler la colle pendant les 20 s. Quelles sont les actions de cette étape ? Coche toutes les bonnes réponses.",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Tâche 1 : C1 sort (14M1) jusqu'à l11 ; après 5 s le moteur (KMP) tourne ; après 20 s l'étape 14 est activée ; elle garde le moteur en marche, C1 sorti et active l'étape 2 de conduite. Tâche 2 : C2 sort (14M2) jusqu'à l21 ; après 5 s l'électrovanne (EV) s'ouvre 20 s ; C2 reste sorti, puis l'étape 24 active l'étape 3. Tâche 3 : C3 sort (14M3) jusqu'à l31 ; après 30 s, l'étape 4 est activée ; C3 reste sorti. Les vérins sont à simple effet. Quelles sont les actions de l'étape de la tâche 2 qui dure 20 s ? Coche toutes les bonnes réponses.",
       "options": [
         {
           "id": "a",
@@ -56,13 +56,9 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "b",
-          "c"
-        ]
+        "correct": ["a", "b", "c"]
       },
-      "explanation": "Pendant le collage, C2 reste sorti (14M2), l'électrovanne est ouverte (EV) et la temporisation T4 mesure les 20 s. C3 n'intervient qu'à la tâche 3 et le plateau est entraîné par la tâche 1.",
+      "explanation": "Pendant ces 20 s, la colle coule : C2 reste sorti (14M2), l'électrovanne est ouverte (EV) et la temporisation T4 mesure les 20 s. C3 n'intervient qu'à la tâche 3 et le plateau est entraîné par la tâche 1.",
       "difficulty": 2
     },
     {
@@ -77,7 +73,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Le poste assemble le fond et le flanc : un presseur les maintient sur un plateau tournant, une molette préforme le flanc, une buse met la colle d'étanchéité, une autre molette sertit. Remets les opérations dans l'ordre.",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Le poste assemble le fond et le flanc : il comporte une molette de finition, une buse qui dépose la colle d'étanchéité dans le joint préformé, un plateau qui entraîne les pièces par adhérence, une molette de préformage et un presseur. Remets les opérations dans l'ordre.",
       "options": [
         {
           "id": "c",
@@ -105,20 +101,13 @@
         }
       ],
       "answerKey": {
-        "order": [
-          "a",
-          "b",
-          "c",
-          "d",
-          "e",
-          "f"
-        ]
+        "order": ["a", "b", "c", "d", "e", "f"]
       },
       "explanation": "On serre d'abord, puis on tourne ; le flanc est préformé, la colle est mise dans le joint préparé, le sertissage le ferme, puis on arrête et on évacue.",
       "difficulty": 2
     },
     {
-      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Les vérins sont à simple effet. Après le sertissage, la tâche 3 passe par une étape 34 sans action, pour que C3 rentre. Capteurs : l31 C3 sorti, l30 C3 rentré. Quelle réceptivité suit l'étape 34 ?",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Les vérins sont à simple effet. La tâche 3 commande C3. Vers sa fin, elle passe par une étape 34 sans action, pour que C3 rentre. Capteurs : l31 C3 sorti, l30 C3 rentré. Quelle réceptivité suit l'étape 34 ?",
       "options": [
         {
           "id": "a",
@@ -167,7 +156,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Conduite : l'étape 1 lance la tâche 1, l'étape 2 la tâche 2, l'étape 3 la tâche 3. Tâche 1 : descente de C1, 5 s d'attente, puis 20 s de rotation, et l'étape 2 est activée. Tâche 2 : sortie de C2, 5 s d'attente, puis 20 s de collage, et l'étape 3 est activée. Tâche 3 : sortie de C3, puis 30 s, et l'étape 4 est activée. On néglige la durée des mouvements des vérins. Combien de secondes séparent l'activation de l'étape 1 de celle de l'étape 4 ?",
+      "prompt": "Poste d'assemblage et de sertissage de fûts (bac 2019, principale). Conduite : l'étape 1 lance la tâche 1, l'étape 2 la tâche 2, l'étape 3 la tâche 3. Tâche 1 : sortie de C1, 5 s d'attente, puis KMP commandé 20 s, et l'étape 2 est activée. Tâche 2 : sortie de C2, 5 s d'attente, puis EV ouverte 20 s, et l'étape 3 est activée. Tâche 3 : sortie de C3, puis 30 s, et l'étape 4 est activée. On néglige la durée des mouvements des vérins. Combien de secondes séparent l'activation de l'étape 1 de celle de l'étape 4 ?",
       "answerKey": {
         "value": 80,
         "unit": "s"

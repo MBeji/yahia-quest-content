@@ -36,20 +36,13 @@
         }
       ],
       "answerKey": {
-        "order": [
-          "a",
-          "b",
-          "c",
-          "d",
-          "e",
-          "f"
-        ]
+        "order": ["a", "b", "c", "d", "e", "f"]
       },
       "explanation": "On descend, on saisit, on remonte, on se déplace à gauche, on redescend puis on relâche.",
       "difficulty": 1
     },
     {
-      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : descendre jusqu'à MB ; prendre la bobine pendant 2 s ; monter jusqu'à MH ; aller à gauche jusqu'à Br1 ; descendre jusqu'à MB ; relâcher pendant 2 s ; monter jusqu'à MH ; revenir à droite jusqu'à MD0. Dans le GRAFCET de la tâche 1, l'étape 32 suit l'arrivée en bas sur le basculeur et porte la temporisation t/32/2s. Quelles sont ses actions ?",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : elle la prend sur le basculeur, à droite, et la pose sur la palette, à gauche ; le transport se fait mandrin en haut. Dans le GRAFCET de la tâche 1, l'étape 32 suit l'arrivée en bas sur le basculeur et lance une temporisation T de 2 s (t/32/2s). Quelles sont ses actions ?",
       "options": [
         {
           "id": "a",
@@ -73,7 +66,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : descendre jusqu'à MB ; prendre la bobine pendant 2 s ; monter jusqu'à MH ; aller à gauche jusqu'à Br1 ; descendre jusqu'à MB ; relâcher pendant 2 s ; monter jusqu'à MH ; revenir à droite jusqu'à MD0. À l'étape 36, le mandrin est en bas sur la palette et la temporisation t/36/2s tourne. Pourquoi l'étape n'a-t-elle que l'action T ?",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : elle la prend sur le basculeur, à droite, et la pose sur la palette, à gauche ; le transport se fait mandrin en haut. À l'étape 36, le mandrin est en bas sur la palette et une temporisation T de 2 s tourne (t/36/2s). Pourquoi l'étape n'a-t-elle que l'action T ?",
       "options": [
         {
           "id": "a",
@@ -122,7 +115,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : descendre jusqu'à MB ; prendre la bobine pendant 2 s ; monter jusqu'à MH ; aller à gauche jusqu'à Br1 ; descendre jusqu'à MB ; relâcher pendant 2 s ; monter jusqu'à MH ; revenir à droite jusqu'à MD0. Une étape de la tâche 1 transporte la bobine saisie vers la gauche. Quelles sorties doivent être à 1 à cette étape ? Coche toutes les bonnes réponses.",
+      "prompt": "Palettisation de bobines (bac 2018, contrôle). Déplacement vertical du mandrin : KM21 (descendre), KM22 (monter) ; horizontal : KM11 (droite), KM12 (gauche) ; préhension : 14M, vérin simple effet ; plateau : KM31 (recul), KM32 (avance). La tâche 1 charge une bobine : elle la prend sur le basculeur, à droite, et la pose sur la palette, à gauche ; le transport se fait mandrin en haut. Une étape de la tâche 1 transporte la bobine saisie vers la gauche. Quelles sorties doivent être à 1 à cette étape ? Coche toutes les bonnes réponses.",
       "options": [
         {
           "id": "a",
@@ -146,10 +139,7 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "b"
-        ]
+        "correct": ["a", "b"]
       },
       "explanation": "Le vérin simple effet doit rester commandé (14M), sinon la bobine tombe, et le mandrin va à gauche (KM12). KM11 va à droite, KM22 monte et KM31 recule le plateau.",
       "difficulty": 2

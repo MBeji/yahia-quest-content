@@ -32,7 +32,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. Port C : LED sur RC0 et RC1, interrupteur d'affichage sur RC2, commande de la résistance sur RC3, RC4 à RC7 non connectées (considérées comme des entrées). Un bit de TRISC à 1 met la broche en entrée. Quelle valeur décimale faut-il écrire dans TRISC ?",
+      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. Port C : LED sur RC0 et RC1, interrupteur d'affichage sur RC2, commande de la résistance sur RC3, RC4 à RC7 non connectées (considérées comme des entrées). Quelle valeur décimale faut-il écrire dans TRISC ?",
       "answerKey": {
         "value": 244
       },
@@ -108,41 +108,37 @@
     },
     {
       "type": "multi",
-      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. La résistance est mise sous tension pour Te < Tc − 5 et hors tension pour Te > Tc + 5. La consigne calculée est Tc = 60 °C. Pour quelles températures de l'eau les deux instructions de commande laissent-elles la résistance dans son état précédent ?",
+      "prompt": "Lavage de bacs (bac 2015, contrôle) : un PIC16F876A, programmé en MikroPascal, règle la température de l'eau. La résistance est mise sous tension pour Te < Tc − 5 et hors tension pour Te > Tc + 5. La consigne calculée est Tc = 40 °C. Pour quelles températures de l'eau les deux instructions de commande laissent-elles la résistance dans son état précédent ?",
       "options": [
         {
           "id": "a",
-          "text": "Te = 52 °C"
+          "text": "Te = 32 °C"
         },
         {
           "id": "b",
-          "text": "Te = 55 °C"
+          "text": "Te = 35 °C"
         },
         {
           "id": "c",
-          "text": "Te = 58 °C"
+          "text": "Te = 38 °C"
         },
         {
           "id": "d",
-          "text": "Te = 65 °C"
+          "text": "Te = 45 °C"
         },
         {
           "id": "e",
-          "text": "Te = 66 °C"
+          "text": "Te = 46 °C"
         },
         {
           "id": "f",
-          "text": "Te = 70 °C"
+          "text": "Te = 50 °C"
         }
       ],
       "answerKey": {
-        "correct": [
-          "b",
-          "c",
-          "d"
-        ]
+        "correct": ["b", "c", "d"]
       },
-      "explanation": "Les seuils sont 55 et 65 °C avec des inégalités strictes : 55, 58 et 65 ne vérifient ni Te < 55 ni Te > 65, l'état est conservé. 52 met en marche ; 66 et 70 coupent.",
+      "explanation": "Les seuils sont 35 et 45 °C avec des inégalités strictes : 35, 38 et 45 ne vérifient ni Te < 35 ni Te > 45, l'état est conservé. 32 met en marche ; 46 et 50 coupent.",
       "difficulty": 3
     }
   ]
