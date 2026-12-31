@@ -126,7 +126,11 @@
         }
       ],
       "answerKey": {
-        "correct": ["a", "c", "e"]
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
       },
       "explanation": "Encaissements : le montant de l'emprunt, reçu en année 0 ; l'économie d'impôt sur les intérêts et celle sur l'amortissement du bien, car ces charges sont déductibles (la valeur résiduelle s'y ajoute quand elle n'est pas nulle).\nLes intérêts et le remboursement du principal sont des décaissements.\nLa CAF mesure la rentabilité du projet (VAN, DRCI) ; elle n'entre pas dans le coût du financement.",
       "difficulty": 2
@@ -155,13 +159,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Amortissement linéaire sur 5 ans, valeur résiduelle nulle ; impôt sur les bénéfices de 20 %. Financement du coût HTVA : augmentation de capital de 80 000 D en numéraire, le reste par un emprunt à 12 % l'an, remboursé par 5 annuités constantes de fin de période, arrondies au dinar supérieur (0,12 ÷ (1 − 1,12⁻⁵) = 0,2774097). Intérêts des années 1 à 5 : 14 400 ; 12 133,200 ; 9 594,384 ; 6 750,910 ; 3 566,219 D. Coefficients d'actualisation à 13 %, années 1 à 5 : 0,884956 ; 0,783147 ; 0,693050 ; 0,613319 ; 0,542760. (Coquille du sujet corrigée ici : l'annexe imprimée répète en année 5 l'intérêt de l'année 4 et donne, pour les années 4 et 5, les coefficients de 12 %.) Chaque flux net actualisé est arrondi au dinar le plus proche. Quel est le coût net de financement, en valeur absolue, en D ?",
+      "prompt": "« BEST MEUBLE » étudie l'implantation d'une unité de production : prix net d'acquisition 185 000 D et frais d'installation 15 000 D, HTVA (TVA 19 %). Amortissement linéaire sur 5 ans, valeur résiduelle nulle ; impôt sur les bénéfices de 20 %. Financement du coût HTVA : augmentation de capital de 80 000 D en numéraire, le reste par un emprunt à 12 % l'an, remboursé par 5 annuités constantes de fin de période, arrondies au dinar supérieur (0,12 ÷ (1 − 1,12⁻⁵) = 0,2774097). Intérêts des années 1 à 5 : 14 400 ; 12 133,200 ; 9 594,384 ; 6 750,910 ; 3 566,219 D. Coefficients d'actualisation à 13 %, années 1 à 5 : 0,884956 ; 0,783147 ; 0,693050 ; 0,613319 ; 0,542760. (Coquille du sujet corrigée ici : l'annexe imprimée répète en année 5 l'intérêt de l'année 4 et donne, pour les années 4 et 5, les coefficients de 12 %.) L'augmentation de capital n'est pas comptée comme un encaissement. Chaque flux net actualisé est arrondi au dinar le plus proche. Quel est le coût net de financement, en valeur absolue, en D ?",
       "answerKey": {
         "value": 161956,
         "tolerance": 5,
         "unit": "D"
       },
-      "explanation": "Année 0 : emprunt 120 000 − coût 200 000 = −80 000 D.\nAnnées 1 à 5 : flux net = −33 290 + 20 % des intérêts + 8 000, soit −22 410 ; −22 863,360 ; −23 371,123 ; −23 939,818 ; −24 576,756 D.\nActualisés : −19 832 ; −17 905 ; −16 197 ; −14 683 ; −13 339 D.\nCoût net = 80 000 + 81 956 = 161 956 D.",
+      "explanation": "Année 0 : emprunt 120 000 − coût 200 000 = −80 000 D, soit la part payée sur fonds propres.\nAnnées 1 à 5 : flux net = −33 290 + 20 % des intérêts + 8 000, soit −22 410 ; −22 863,360 ; −23 371,123 ; −23 939,818 ; −24 576,756 D.\nActualisés : −19 832 ; −17 905 ; −16 197 ; −14 683 ; −13 339 D.\nCoût net = 80 000 + 81 956 = 161 956 D.",
       "difficulty": 3
     },
     {

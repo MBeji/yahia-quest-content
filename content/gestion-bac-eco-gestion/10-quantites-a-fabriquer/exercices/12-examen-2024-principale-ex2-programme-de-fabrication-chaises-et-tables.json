@@ -87,7 +87,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Un atelier ne peut pas servir toute la demande de deux produits. Le produit prioritaire, celui qui rapporte le plus par heure machine, est déjà connu. Ordonner les étapes qui donnent le programme de fabrication et sa marge.",
+      "prompt": "Un atelier de capacité limitée fabrique deux produits. Le produit prioritaire, celui qui rapporte le plus par heure machine, est déjà connu. Ordonner les étapes qui donnent le programme de fabrication et sa marge.",
       "options": [
         {
           "id": "a",
@@ -111,7 +111,13 @@
         }
       ],
       "answerKey": {
-        "order": ["b", "d", "a", "e", "c"]
+        "order": [
+          "b",
+          "d",
+          "a",
+          "e",
+          "c"
+        ]
       },
       "explanation": "On réserve d'abord les heures du produit prioritaire, on les retire de la capacité, puis on convertit le reste en unités de l'autre produit.\nLa quantité obtenue ne peut pas dépasser ce que le marché absorbe : on le vérifie avant de la retenir.\nLa marge totale ne se calcule qu'à la fin, avec les deux quantités retenues.",
       "difficulty": 2
@@ -140,7 +146,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Non : il laisse une partie de la demande sans réponse, alors que le marché peut l'absorber"
+          "text": "Non : il devrait servir d'abord les tables, dont la marge unitaire est la plus forte"
         },
         {
           "id": "b",

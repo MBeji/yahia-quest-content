@@ -27,63 +27,13 @@
       "difficulty": 1
     },
     {
-      "type": "matching",
-      "prompt": "La société Tunisienne des boissons gazeuses prévoit de vendre en 2023 300 000 bouteilles de boisson pure naturelle à 2,200 D l'une. Charges prévues en 2023, en D (extrait de deux trimestres et total annuel) :\n\n| Élément | 1ᵉʳ trimestre | 2ᵉ trimestre | Année |\n|---|---|---|---|\n| Bouteilles vendues | 65 000 | 80 000 | 300 000 |\n| Matières premières | 58 500 | 72 000 | 270 000 |\n| Bouteilles et étiquettes | 7 800 | 9 600 | 36 000 |\n| Main-d'œuvre | 13 000 | 16 000 | 60 000 |\n| Autres charges (A) | 13 650 | 16 800 | 63 000 |\n| Charges financières | 5 000 | 5 000 | 20 000 |\n| Amortissements | 9 000 | 9 000 | 36 000 |\n| Autres charges (B) | 11 025 | 11 025 | 44 100 |\n\nÉtablis le tableau de résultat différentiel : associe chaque ligne à sa valeur.",
-      "options": [
-        {
-          "id": "l1",
-          "text": "Chiffre d'affaires"
-        },
-        {
-          "id": "l2",
-          "text": "Marge sur coût variable"
-        },
-        {
-          "id": "l3",
-          "text": "Résultat"
-        },
-        {
-          "id": "l4",
-          "text": "Taux de marge sur coût variable"
-        },
-        {
-          "id": "r1",
-          "text": "130 900 D"
-        },
-        {
-          "id": "r2",
-          "text": "660 000 D"
-        },
-        {
-          "id": "r3",
-          "text": "35 %"
-        },
-        {
-          "id": "r4",
-          "text": "231 000 D"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "La société Tunisienne des boissons gazeuses prévoit de vendre en 2023 300 000 bouteilles de boisson pure naturelle à 2,200 D l'une. Charges prévues en 2023, en D (extrait de deux trimestres et total annuel) :\n\n| Élément | 1ᵉʳ trimestre | 2ᵉ trimestre | Année |\n|---|---|---|---|\n| Bouteilles vendues | 65 000 | 80 000 | 300 000 |\n| Matières premières | 58 500 | 72 000 | 270 000 |\n| Bouteilles et étiquettes | 7 800 | 9 600 | 36 000 |\n| Main-d'œuvre | 13 000 | 16 000 | 60 000 |\n| Autres charges (A) | 13 650 | 16 800 | 63 000 |\n| Charges financières | 5 000 | 5 000 | 20 000 |\n| Amortissements | 9 000 | 9 000 | 36 000 |\n| Autres charges (B) | 11 025 | 11 025 | 44 100 |\n\nÉtablis le tableau de résultat différentiel. Quel résultat fait-il apparaître pour 2023, en D ?",
       "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r2"
-          ],
-          [
-            "l2",
-            "r4"
-          ],
-          [
-            "l3",
-            "r1"
-          ],
-          [
-            "l4",
-            "r3"
-          ]
-        ]
+        "value": 130900,
+        "unit": "D"
       },
-      "explanation": "Chiffre d'affaires = 300 000 × 2,200 = 660 000 D.\nMarge sur coût variable = 660 000 − 429 000 = 231 000 D, soit 231 000 ÷ 660 000 = 35 %.\nRésultat = 231 000 − 100 100 = 130 900 D (bénéfice) ✓.",
+      "explanation": "Chiffre d'affaires = 300 000 × 2,200 = 660 000 D (100 %).\nCharges variables = 270 000 + 36 000 + 60 000 + 63 000 = 429 000 D (65 %).\nMarge sur coût variable = 660 000 − 429 000 = 231 000 D (35 %).\nCharges fixes = 20 000 + 36 000 + 44 100 = 100 100 D.\nRésultat = 231 000 − 100 100 = 130 900 D (bénéfice) ✓.",
       "difficulty": 2
     },
     {

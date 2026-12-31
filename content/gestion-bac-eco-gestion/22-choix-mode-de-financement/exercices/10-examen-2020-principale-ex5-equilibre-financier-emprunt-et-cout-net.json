@@ -71,13 +71,27 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "Bilan fonctionnel d'ART & ARTISANAT au 31/12/2019 : emplois stables 3 525 000 D ; actifs courants 1 850 000 D, dont trésorerie de l'actif 250 000 D ; ressources stables 4 500 000 D ; passifs courants 875 000 D (trésorerie du passif nulle). Les ressources stables comprennent 55 % de ressources propres. Pour investir 1 200 000 D, l'entreprise garde 150 000 D de trésorerie, vend d'anciennes machines 250 000 D et complète par une augmentation de capital en numéraire et un emprunt. Elle veut un ratio d'autonomie financière (ressources propres ÷ ressources stables) de 50 %. Quel doit être le montant de l'augmentation de capital, en dinars ?",
-      "answerKey": {
-        "value": 200000,
-        "unit": "D"
-      },
-      "explanation": "Ressources propres actuelles : 4 500 000 × 55 % = 2 475 000 D. Insuffisance externe : 1 200 000 − 350 000 = 850 000 D.\n(2 475 000 + C) ÷ (4 500 000 + 850 000) = 0,50, d'où C = 2 675 000 − 2 475 000 = 200 000 D.",
+      "prompt": "Bilan fonctionnel d'ART & ARTISANAT au 31/12/2019 : ressources stables 4 500 000 D, dont 55 % de ressources propres. Pour investir 1 200 000 D, l'entreprise utilise une partie de sa trésorerie et le prix de cession d'anciennes machines ; l'insuffisance externe, c'est-à-dire le reste à financer, est couverte par une augmentation de capital en numéraire et par un emprunt. Après l'opération, elle veut un ratio d'autonomie financière (ressources propres ÷ ressources stables) de 50 %. Quel calcul donne le montant de l'augmentation de capital ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "55 % × (4 500 000 + insuffisance externe) − 50 % × 4 500 000"
+        },
+        {
+          "id": "b",
+          "text": "50 % × (4 500 000 + coût de l'investissement) − 55 % × 4 500 000"
+        },
+        {
+          "id": "c",
+          "text": "55 % × (4 500 000 + coût de l'investissement) − 50 % × 4 500 000"
+        },
+        {
+          "id": "d",
+          "text": "50 % × (4 500 000 + insuffisance externe) − 55 % × 4 500 000"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Seules les ressources externes nouvelles (capital et emprunt) s'ajoutent aux ressources stables : elles valent 1 200 000 − 100 000 − 250 000 = 850 000 D, et non le coût total.\nRessources propres à atteindre : 50 % × (4 500 000 + 850 000) = 2 675 000 D ; ressources propres actuelles : 55 % × 4 500 000 = 2 475 000 D.\nAugmentation de capital = 2 675 000 − 2 475 000 = 200 000 D.",
       "difficulty": 3
     },
     {
@@ -126,7 +140,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "ART & ARTISANAT emprunte 650 000 D remboursés par 5 amortissements constants ; les intérêts de la 1re année sont de 71 500 D, à taux constant. Elle finance par là une unité de 1 200 000 D, amortie linéairement sur 5 ans, sans valeur résiduelle ; impôt sur les bénéfices de 25 %. Dans le tableau des flux nets de trésorerie du financement (encaissements − décaissements), quel est le flux net de la 1re année ? Donnez-le avec son signe, en dinars.",
+      "prompt": "ART & ARTISANAT emprunte 650 000 D remboursés par 5 amortissements constants ; les intérêts de la 1re année sont de 71 500 D, à taux constant. Cet emprunt finance en partie une unité de production de 1 200 000 D, payée à l'année 0 et amortie linéairement sur 5 ans, sans valeur résiduelle ; impôt sur les bénéfices de 25 %. Dans le tableau des flux nets de trésorerie du financement (encaissements − décaissements), quel est le flux net de la 1re année ? Donnez-le avec son signe, en dinars.",
       "answerKey": {
         "value": -123625,
         "unit": "D"
@@ -136,7 +150,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "ART & ARTISANAT emprunte 650 000 D remboursés par 5 amortissements constants ; les intérêts de la 1re année sont de 71 500 D, à taux constant. Elle finance par là une unité de 1 200 000 D, amortie linéairement sur 5 ans, sans valeur résiduelle ; impôt sur les bénéfices de 25 %. Coefficients d'actualisation à 12 %, années 1 à 5 : 0,892857 ; 0,797194 ; 0,711780 ; 0,635518 ; 0,567427. Chaque flux actualisé est arrondi au dinar inférieur. Quel est le coût net de financement (somme des flux nets actualisés, avec son signe), en dinars ?",
+      "prompt": "ART & ARTISANAT emprunte 650 000 D remboursés par 5 amortissements constants ; les intérêts de la 1re année sont de 71 500 D, à taux constant. Cet emprunt finance en partie une unité de production de 1 200 000 D, payée à l'année 0 et amortie linéairement sur 5 ans, sans valeur résiduelle ; impôt sur les bénéfices de 25 %. Coefficients d'actualisation à 12 %, années 1 à 5 : 0,892857 ; 0,797194 ; 0,711780 ; 0,635518 ; 0,567427. Chaque flux actualisé est arrondi au dinar inférieur. Quel est le coût net de financement (somme des flux nets actualisés des années 0 à 5, avec son signe), en dinars ?",
       "answerKey": {
         "value": -927036,
         "tolerance": 6,

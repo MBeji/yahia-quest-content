@@ -152,55 +152,32 @@
       "difficulty": 2
     },
     {
-      "type": "matching",
-      "prompt": "L'entreprise « La propreté » lance une lessive en capsules vendue par lot de 100 capsules. La société vend le lot 60 D hors TVA ; son coût variable est de 35 D et ses coûts fixes de 150 000 D par an. La société envisage de produire et vendre 10 000 lots. Associe chaque grandeur à sa valeur.",
+      "type": "mcq",
+      "prompt": "L'entreprise « La propreté » lance une lessive en capsules vendue par lot de 100 capsules. La société vend le lot 60 D hors TVA ; son coût variable est de 35 D et ses coûts fixes de 150 000 D par an. La société envisage de produire et vendre 10 000 lots. Quels sont le seuil de rentabilité en quantité, le seuil de rentabilité en valeur et le bénéfice sur 10 000 lots ?",
       "options": [
         {
-          "id": "l1",
-          "text": "Seuil de rentabilité en quantité"
+          "id": "a",
+          "text": "2 500 lots ; 150 000 D ; 450 000 D"
         },
         {
-          "id": "l2",
-          "text": "Seuil de rentabilité en valeur"
+          "id": "b",
+          "text": "6 000 lots ; 210 000 D ; 250 000 D"
         },
         {
-          "id": "l3",
-          "text": "Bénéfice sur 10 000 lots"
+          "id": "c",
+          "text": "4 286 lots ; 257 143 D ; 200 000 D"
         },
         {
-          "id": "r1",
-          "text": "100 000 D"
-        },
-        {
-          "id": "r2",
-          "text": "6 000 lots"
-        },
-        {
-          "id": "r3",
-          "text": "360 000 D"
+          "id": "d",
+          "text": "6 000 lots ; 360 000 D ; 100 000 D"
         }
       ],
-      "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r2"
-          ],
-          [
-            "l2",
-            "r3"
-          ],
-          [
-            "l3",
-            "r1"
-          ]
-        ]
-      },
-      "explanation": "Marge sur coût variable unitaire = 60 − 35 = 25 D.\nSeuil en quantité = 150 000 ÷ 25 = 6 000 lots ; en valeur = 6 000 × 60 = 360 000 D.\nBénéfice = 10 000 × 25 − 150 000 = 100 000 D ✓.",
+      "correctOption": "d",
+      "explanation": "Marge sur coût variable unitaire = 60 − 35 = 25 D.\nSeuil en quantité = 150 000 ÷ 25 = 6 000 lots ; en valeur = 6 000 × 60 = 360 000 D.\nBénéfice = 10 000 × 25 − 150 000 = 100 000 D ✓.\nLes coûts fixes se divisent par la marge unitaire, ni par le prix (2 500 lots) ni par le coût variable (4 286 lots) ; le seuil en valeur s'évalue au prix de vente, pas au coût variable.",
       "difficulty": 2
     },
     {
-      "prompt": "L'entreprise « La propreté » lance une lessive en capsules vendue par lot de 100 capsules. La société démarre la fabrication de ce produit nouveau pour elle avec une première série de 10 000 lots. Comment caractériser la phase de son cycle de vie ?",
+      "prompt": "L'entreprise « La propreté » ajoute à sa gamme une lessive en capsules vendue par lot de 100 capsules. Elle n'en a encore jamais vendu et prévoit une première série de 10 000 lots. À quelle phase de son cycle de vie ce produit se trouve-t-il ?",
       "options": [
         {
           "id": "a",
@@ -212,7 +189,7 @@
         },
         {
           "id": "c",
-          "text": "La phase de lancement : le produit est nouveau sur la gamme et les ventes commencent"
+          "text": "La phase de lancement : les ventes commencent et le produit reste à faire connaître"
         },
         {
           "id": "d",
@@ -295,7 +272,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'entreprise « La propreté » lance une lessive en capsules vendue par lot de 100 capsules. Investissement : 500 000 D, durée 5 ans, valeur résiduelle nulle, actualisation à 12 % l'an. CAF cumulées, en D : année 1 : 185 000 ; année 2 : 391 250 ; année 3 : 618 750 ; année 4 : 856 875 ; année 5 : 1 105 625. Coefficients d'actualisation à 12 %, années 1 à 5 : 0,892857 ; 0,797194 ; 0,711780 ; 0,635518 ; 0,567427. Quel est le délai de récupération selon la méthode du manuel (sans actualisation, année de 360 jours), et la société a-t-elle intérêt à lancer la production au vu de cette étude ?",
+      "prompt": "L'entreprise « La propreté » lance une lessive en capsules vendue par lot de 100 capsules. Investissement : 500 000 D, durée 5 ans, valeur résiduelle nulle, actualisation à 12 % l'an. CAF cumulées, en D : année 1 : 185 000 ; année 2 : 391 250 ; année 3 : 618 750 ; année 4 : 856 875 ; année 5 : 1 105 625. Coefficients d'actualisation à 12 %, années 1 à 5 : 0,892857 ; 0,797194 ; 0,711780 ; 0,635518 ; 0,567427. Quel est le délai de récupération (flux non actualisés, année de 360 jours), et la société a-t-elle intérêt à lancer la production au vu de cette étude ?",
       "options": [
         {
           "id": "a",
@@ -437,63 +414,14 @@
       "difficulty": 3
     },
     {
-      "type": "matching",
-      "prompt": "L'entreprise « La propreté » lance une lessive en capsules vendue par lot de 100 capsules. Investissement de 500 000 D amorti linéairement sur 5 ans, sans valeur résiduelle ; impôt 15 % ; actualisation à 12 %. On note les décaissements en négatif. Emprunt de 375 000 D (75 % de l'investissement). Tableau (capital en début ; intérêts ; amortissement ; annuité ; capital en fin) : ligne 1 : 375 000 ; 37 500 ; 75 000 ; 112 500 ; 300 000. Ligne 2 : 300 000 ; 30 000 ; 75 000 ; 105 000 ; 225 000. Ligne 3 : 225 000 ; 22 500 ; 75 000 ; 97 500 ; 150 000. Ligne 4 : 150 000 ; 15 000 ; 75 000 ; 90 000 ; 75 000. La 5ᵉ ligne suit la même règle. Associe chaque case du tableau des flux à son montant ; les valeurs actualisées s'arrondissent au dinar inférieur en valeur absolue.",
-      "options": [
-        {
-          "id": "l1",
-          "text": "Flux net de l'époque 0"
-        },
-        {
-          "id": "l2",
-          "text": "Flux net de l'année 1"
-        },
-        {
-          "id": "l3",
-          "text": "Flux net de l'année 5"
-        },
-        {
-          "id": "l4",
-          "text": "Coût net du financement, en valeur absolue"
-        },
-        {
-          "id": "r1",
-          "text": "−66 375 D"
-        },
-        {
-          "id": "r2",
-          "text": "−125 000 D"
-        },
-        {
-          "id": "r3",
-          "text": "415 405 D"
-        },
-        {
-          "id": "r4",
-          "text": "−91 875 D"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "L'entreprise « La propreté » lance une lessive en capsules vendue par lot de 100 capsules. Investissement de 500 000 D amorti linéairement sur 5 ans, sans valeur résiduelle ; impôt 15 % ; actualisation à 12 %. Emprunt de 375 000 D (75 % de l'investissement). Tableau (capital en début ; intérêts ; amortissement ; annuité ; capital en fin) : ligne 1 : 375 000 ; 37 500 ; 75 000 ; 112 500 ; 300 000. Ligne 2 : 300 000 ; 30 000 ; 75 000 ; 105 000 ; 225 000. Ligne 3 : 225 000 ; 22 500 ; 75 000 ; 97 500 ; 150 000. Ligne 4 : 150 000 ; 15 000 ; 75 000 ; 90 000 ; 75 000. La 5ᵉ ligne suit la même règle. Quel est le coût net de ce financement (apport et emprunt), en valeur absolue, en D ? Arrondis chaque flux net actualisé au dinar inférieur ; coefficients des années 1 à 5 : 0,892857 ; 0,797194 ; 0,711780 ; 0,635518 ; 0,567427.",
       "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r2"
-          ],
-          [
-            "l2",
-            "r4"
-          ],
-          [
-            "l3",
-            "r1"
-          ],
-          [
-            "l4",
-            "r3"
-          ]
-        ]
+        "value": 415405,
+        "tolerance": 5,
+        "unit": "D"
       },
-      "explanation": "Époque 0 : emprunt 375 000 − coût 500 000 = −125 000.\nAnnée p : −(amortissement + intérêts) + économie d'impôt 15 % sur la dotation (100 000 × 15 % = 15 000) et sur les intérêts.\nAnnée 1 : −112 500 + 15 000 + 5 625 = −91 875 ; année 5 : −82 500 + 15 000 + 1 125 = −66 375.\nCoût net = 125 000 + 82 031 + 68 160 + 56 319 + 46 233 + 37 662 = 415 405 D ✓.",
+      "explanation": "Époque 0 : décaissement 500 000 − emprunt 375 000 = 125 000 D à la charge de la société.\nAnnée p : amortissement + intérêts − 15 % de la dotation (100 000 × 15 % = 15 000) − 15 % des intérêts.\nDécaissements nets des années 1 à 5 : 91 875 ; 85 500 ; 79 125 ; 72 750 ; 66 375 D.\nActualisés : 82 031 ; 68 160 ; 56 319 ; 46 233 ; 37 662 D.\nCoût net = 125 000 + 82 031 + 68 160 + 56 319 + 46 233 + 37 662 = 415 405 D ✓.",
       "difficulty": 3
     },
     {

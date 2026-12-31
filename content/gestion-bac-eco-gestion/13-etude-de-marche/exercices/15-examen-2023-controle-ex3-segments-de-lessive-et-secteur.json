@@ -7,99 +7,24 @@
   "displayOrder": 15,
   "questions": [
     {
-      "type": "matching",
-      "prompt": "L'entreprise « La propreté » fabrique des lessives. Chiffre d'affaires, en D, en 2021 puis 2022 : lessive à la main 1 000 000 puis 900 000 ; liquide standard 1 750 000 puis 1 767 500 ; liquide concentré 2 000 000 puis 2 240 000. Associe chaque segment à sa part dans les ventes de 2022.",
-      "options": [
-        {
-          "id": "l1",
-          "text": "Lessive à la main"
-        },
-        {
-          "id": "l2",
-          "text": "Liquide standard"
-        },
-        {
-          "id": "l3",
-          "text": "Liquide concentré"
-        },
-        {
-          "id": "r1",
-          "text": "45,64 %"
-        },
-        {
-          "id": "r2",
-          "text": "18,34 %"
-        },
-        {
-          "id": "r3",
-          "text": "36,02 %"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "L'entreprise « La propreté » fabrique des lessives. Chiffre d'affaires, en D, en 2021 puis 2022 : lessive à la main 1 000 000 puis 900 000 ; liquide standard 1 750 000 puis 1 767 500 ; liquide concentré 2 000 000 puis 2 240 000. Quelle part des ventes de 2022 le liquide standard représente-t-il, en %, à deux décimales près ?",
       "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r2"
-          ],
-          [
-            "l2",
-            "r3"
-          ],
-          [
-            "l3",
-            "r1"
-          ]
-        ]
+        "value": 36.02,
+        "tolerance": 0.01,
+        "unit": "%"
       },
-      "explanation": "Total 2022 = 900 000 + 1 767 500 + 2 240 000 = 4 907 500 D.\nMain : 900 000 ÷ 4 907 500 = 18,34 % ; standard : 1 767 500 ÷ 4 907 500 = 36,02 % ; concentré : 2 240 000 ÷ 4 907 500 = 45,64 % ✓.",
+      "explanation": "Total 2022 = 900 000 + 1 767 500 + 2 240 000 = 4 907 500 D.\nLiquide standard : 1 767 500 ÷ 4 907 500 × 100 = 36,02 % ✓.\nMême calcul : lessive à la main 900 000 ÷ 4 907 500 = 18,34 % ; liquide concentré 2 240 000 ÷ 4 907 500 = 45,64 %. La somme des trois parts fait 100 %.",
       "difficulty": 1
     },
     {
-      "type": "matching",
-      "prompt": "L'entreprise « La propreté » fabrique des lessives. Chiffre d'affaires, en D, en 2021 puis 2022 : lessive à la main 1 000 000 puis 900 000 ; liquide standard 1 750 000 puis 1 767 500 ; liquide concentré 2 000 000 puis 2 240 000. Associe chaque segment à son taux d'évolution de 2021 à 2022.",
-      "options": [
-        {
-          "id": "l1",
-          "text": "Lessive à la main"
-        },
-        {
-          "id": "l2",
-          "text": "Liquide standard"
-        },
-        {
-          "id": "l3",
-          "text": "Liquide concentré"
-        },
-        {
-          "id": "r1",
-          "text": "+12 %"
-        },
-        {
-          "id": "r2",
-          "text": "−10 %"
-        },
-        {
-          "id": "r3",
-          "text": "+1 %"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "L'entreprise « La propreté » fabrique des lessives. Chiffre d'affaires, en D, en 2021 puis 2022 : lessive à la main 1 000 000 puis 900 000 ; liquide standard 1 750 000 puis 1 767 500 ; liquide concentré 2 000 000 puis 2 240 000. Quel est le taux d'évolution du chiffre d'affaires du liquide concentré de 2021 à 2022, en % ?",
       "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r2"
-          ],
-          [
-            "l2",
-            "r3"
-          ],
-          [
-            "l3",
-            "r1"
-          ]
-        ]
+        "value": 12,
+        "unit": "%"
       },
-      "explanation": "Taux d'évolution = (CA 2022 − CA 2021) ÷ CA 2021.\nMain : −100 000 ÷ 1 000 000 = −10 % ; standard : 17 500 ÷ 1 750 000 = +1 % ; concentré : 240 000 ÷ 2 000 000 = +12 % ✓.",
+      "explanation": "Taux d'évolution = (CA 2022 − CA 2021) ÷ CA 2021 × 100.\nLiquide concentré : (2 240 000 − 2 000 000) ÷ 2 000 000 = 240 000 ÷ 2 000 000 = +12 % ✓.\nMême calcul : lessive à la main −100 000 ÷ 1 000 000 = −10 % ; liquide standard 17 500 ÷ 1 750 000 = +1 %.",
       "difficulty": 2
     },
     {

@@ -6,7 +6,7 @@ Au baccalauréat, tu rédiges. Ce chapitre prend six questions types, tirées de
 
 **Comment l'utiliser.** Prends du papier, un stylo, ta calculatrice et un chronomètre. Pour chaque section, lis la copie modèle, cache-la, puis rédige seul la question du bloc « Rédige sur ta feuille » avant d'ouvrir la réponse. Compare ligne à ligne et compte tes points. Travaille une section par séance. La grille « compte tes points » est celle du portail, pas un barème du Ministère : les sujets impriment seulement les points par partie. Plusieurs sujets précisent : « Les calculs ayant un intérêt particulier doivent figurer sur la copie. »
 
-**Lire la consigne.** « Calculer », « déterminer » : écrire la relation, le calcul et l'unité. « Vérifier que » : refaire le calcul et constater le montant imprimé, sans partir de lui. « En déduire » : partir d'un résultat précédent et dire lequel. « Compléter l'annexe » : remplir chaque case et laisser voir les calculs. « Commenter », « analyser » : comparer des nombres et dire ce qu'ils signifient. « Justifier » : donner la raison, chiffrée si elle peut l'être. « Proposer », « conseiller » : une solution pour chaque cause trouvée.
+**Lire la consigne.** « Calculer », « déterminer » : écrire la relation, le calcul et l'unité. « Vérifier que », « montrer que » : refaire le calcul et constater le montant imprimé, sans partir de lui. « En déduire » : partir d'un résultat précédent et dire lequel. « Compléter l'annexe » : remplir chaque case et laisser voir les calculs. « Commenter », « analyser » : comparer des nombres et dire ce qu'ils signifient. « Justifier » : donner la raison, chiffrée si elle peut l'être. « Proposer », « conseiller » : une solution pour chaque cause trouvée.
 
 **Gérer les 3 h 30.** L'épreuve dure 210 minutes et elle est notée sur 20 : 5 points pour les deux exercices de la première partie, 15 points pour les dossiers de la deuxième. Voici un partage qui en découle ; c'est un repère, pas une règle officielle. Garde 20 minutes pour lire tout le sujet et 10 minutes pour relire : il reste 180 minutes, soit 9 minutes par point. La première partie reçoit donc 45 minutes et les dossiers 135 minutes, à répartir selon le nombre de questions. Si une question « vérifier que » te bloque, écris « on admet le résultat de la question… » et continue : son montant est imprimé. Rends les annexes avec ta copie.
 
@@ -39,7 +39,7 @@ _Le correcteur cherche : le calcul détaillé, puis une phrase avec l'unité et 
 :::
 
 ::: piege
-**Erreur : appliquer le taux de marque au coût d'achat.** Une copie écrit : « Coût d'achat = 20 ÷ 1,20 = 16,667 D, soit environ 16 D ». Elle tente parce que le résultat ressemble au montant du sujet. Mais 20 ÷ 1,20 suppose une marge de 20 % du coût d'achat, et « vérifier » demande de retrouver exactement 16 D. Un écart de 0,667 D signale une mauvaise base.
+**Erreur : appliquer le taux de marque au coût d'achat.** Une copie écrit : « Coût d'achat = 20 ÷ 1,20 ≈ 16,667 D, proche des 16 D du sujet ». L'erreur tente parce que le résultat ressemble au montant du sujet. Mais 20 ÷ 1,20 suppose une marge de 20 % du coût d'achat, et « vérifier » demande de retrouver exactement 16 D. Un écart de 0,667 D signale une mauvaise base.
 :::
 
 ::: methode
@@ -53,7 +53,7 @@ _Le correcteur cherche : le calcul détaillé, puis une phrase avec l'unité et 
 :::
 
 ::: verifie Rédige sur ta feuille
-Session de contrôle 2022, dossier 1 : voici, pour les lavabos d'une entreprise, les données de l'année 2021. Chiffre d'affaires HT : 3 600 000 D. Coût de production de l'année : 3 000 000 D. Stock de produits finis : 525 000 D au 31/12/2020 et 825 000 D au 31/12/2021. Coût de distribution : 5 % du chiffre d'affaires. Calculer le coût de production des unités vendues, puis la rotation du stock. Vérifier que le coût de revient s'élève à 2 880 000 D.
+Session de contrôle 2022, dossier 1 : voici, pour les lavabos d'une entreprise, les données de l'année 2021. Ventes en valeur, c'est-à-dire chiffre d'affaires HT (12 000 lavabos à 300 D hors TVA) : 3 600 000 D. Coût de production de l'année : 3 000 000 D. Stock de produits finis : 525 000 D au 31/12/2020 et 825 000 D au 31/12/2021. Coût de distribution : 5 % du chiffre d'affaires. Calculer le coût de production des unités vendues, puis la rotation du stock. Vérifier que le coût de revient s'élève à 2 880 000 D.
 
 ---
 
@@ -121,7 +121,7 @@ _Le correcteur cherche : aucune case vide, la même précision partout, et une c
 :::
 
 ::: piege
-**Erreur : calculer la CNSS sur le salaire de base.** Une copie écrit : « CNSS 2016 = 8 400 × 16,57 % = 1 391,880 D ». Elle tente parce que l'augmentation porte sur le salaire de base. Mais la cotisation porte sur les salaires bruts, primes comprises. La case imprimée de 2015 le montrait : 1 657 D, c'est 16,57 % de 10 000 D, pas de 8 000 D.
+**Erreur : calculer la CNSS sur le salaire de base.** Une copie écrit : « CNSS 2016 = 8 400 × 16,57 % = 1 391,880 D ». L'erreur tente parce que l'augmentation porte sur le salaire de base. Mais la cotisation porte sur les salaires bruts, primes comprises. La case imprimée de 2015 le montrait : 1 657 D, c'est 16,57 % de 10 000 D, pas de 8 000 D.
 :::
 
 ::: methode
@@ -135,9 +135,9 @@ _Le correcteur cherche : aucune case vide, la même précision partout, et une c
 :::
 
 ::: verifie Rédige sur ta feuille
-Session de contrôle 2021, exercice 1, question 3 : une annexe prévoit, mois par mois, le stock d'un fromage en kg. Ses lignes sont : stock initial, achats prévus, ventes prévues, stock final, stock moyen, coefficient de rotation. Pour janvier, elle imprime seulement un stock initial de 205 et des achats de 90 ; pour février, des achats de 540, un stock final de 135 et un stock moyen de 90.
+Session de contrôle 2021, exercice 1, question 3 : une annexe prévoit, mois par mois, le stock d'un fromage en kg. Ses lignes sont : stock initial, achats prévus, ventes prévues, stock final, stock moyen, coefficient de rotation. Nous prenons ici janvier et février. Pour janvier, elle imprime seulement un stock initial de 205 et des achats de 90 ; pour février, un stock final de 135 et un stock moyen de 90.
 
-Les ventes prévues sont de 250 kg en janvier et de 450 kg en février. Le coefficient de rotation se calcule sur le mois. Dresse le tableau et complète-le, en justifiant tes calculs.
+Le texte du sujet donne aussi les achats de février, 540 kg, et les ventes prévues : 250 kg en janvier et 450 kg en février. Le coefficient de rotation se calcule sur le mois. Dresse le tableau et complète-le, en justifiant tes calculs.
 
 ---
 
@@ -161,7 +161,7 @@ Coefficient de rotation = ventes du mois ÷ stock moyen : 250 ÷ 125 = 2 fois en
 - stock moyen : la demi-somme, 125 kg ;
 - relation du coefficient de rotation, puis 2 fois et 5 fois ;
 - contrôle avec 135 kg ou 90 kg, déjà imprimés ;
-- toutes les cases remplies, ventes comprises.
+- toutes les cases remplies, ventes et achats compris.
 
 :::
 
@@ -183,7 +183,7 @@ On demande de compléter le tableau des résultats différentiels, des seuils de
 
 ::: exemple La copie modèle
 
-1. **Coûts variables et marges.** Comme tout calcul de résultat, celui-ci se fait hors TVA. Coût variable = chiffre d'affaires × taux. Politique 1 : 1 140 000 × 52,50 % = 598 500 D. Politique 2 : 1 080 000 × 55 % = 594 000 D. Marge sur coût variable = chiffre d'affaires − coût variable, soit 541 500 D et 486 000 D.
+1. **Coûts variables et marges.** Le sujet ne précise pas la base : comme pour tout calcul de résultat, je lis ces montants hors TVA. Coût variable = chiffre d'affaires × taux. Politique 1 : 1 140 000 × 52,50 % = 598 500 D. Politique 2 : 1 080 000 × 55 % = 594 000 D. Marge sur coût variable = chiffre d'affaires − coût variable, soit 541 500 D et 486 000 D.
 
 _Le correcteur cherche : les deux solutions traitées avec les mêmes relations._
 
@@ -214,7 +214,7 @@ _Le correcteur cherche : le critère, les deux nombres comparés, l'écart, puis
 :::
 
 ::: piege
-**Erreur : choisir le plus petit seuil.** Une copie écrit : « Le seuil de la politique 2 est de 555 556 D contre 589 474 D, donc elle est rentable plus tôt et je la retiens ». Elle tente parce que les deux seuils sont justes. Mais un seuil dit où commence le bénéfice, pas combien l'entreprise gagne. Il manque la ligne qui compare les résultats : la politique 2 rapporte 25 500 D de moins.
+**Erreur : choisir le plus petit seuil.** Une copie écrit : « Le seuil de la politique 2 est de 555 556 D contre 589 474 D, donc elle est rentable plus tôt et je la retiens ». L'erreur tente parce que les deux seuils sont justes. Mais un seuil dit où commence le bénéfice, pas combien l'entreprise gagne. Il manque la ligne qui compare les résultats : la politique 2 rapporte 25 500 D de moins.
 :::
 
 ::: methode
@@ -228,7 +228,7 @@ _Le correcteur cherche : le critère, les deux nombres comparés, l'écart, puis
 :::
 
 ::: verifie Rédige sur ta feuille
-Session de contrôle 2019, dossier 3, question 1 : une entreprise de meubles veut faire capitonner ses têtes de lit. Elle exige une livraison en 20 jours au plus. Elle préfère le sous-traitant le plus proche si la différence de coût unitaire ne dépasse pas 12 D. Le sujet ne parle pas de TVA : les coûts se comparent tels quels. Quel sous-traitant retenir ? Justifie.
+Session de contrôle 2019, dossier 3, question 1 : une entreprise de meubles veut faire capitonner ses têtes de lit. Elle exige une livraison en 20 jours au plus. Elle préfère le sous-traitant le plus proche si la différence de coût unitaire ne dépasse pas 12 D. Ce dossier ne parle pas de TVA : les coûts se comparent tels quels. Quel sous-traitant retenir ? Justifie.
 
 - Sous-traitant 1 : 79 D par tête de lit, livraison en 15 jours, 20 km parcourus.
 - Sous-traitant 2 : 74,600 D, 25 jours, 60 km.
@@ -295,7 +295,7 @@ _Le correcteur cherche : le signe du FDR, sa comparaison avec le BFR, la conséq
 :::
 
 ::: piege
-**Erreur : s'arrêter au signe du FDR.** Une copie écrit : « Le FDR est de +200 000 D, donc la société dispose de 200 000 D de liquidités et son équilibre financier est assuré ». Elle tente parce qu'un FDR positif est bon signe. Mais le FDR n'est pas de l'argent en caisse : le cycle d'exploitation l'absorbe en entier et réclame 150 000 D de plus. La phrase qui manque compare le FDR au BFR.
+**Erreur : s'arrêter au signe du FDR.** Une copie écrit : « Le FDR est de +200 000 D, donc la société dispose de 200 000 D de liquidités et son équilibre financier est assuré ». L'erreur tente parce qu'un FDR positif est bon signe. Mais le FDR n'est pas de l'argent en caisse : le cycle d'exploitation l'absorbe en entier et réclame 150 000 D de plus. La phrase qui manque compare le FDR au BFR.
 :::
 
 ::: methode
@@ -365,14 +365,14 @@ _Le correcteur cherche : les deux taux cités, la comparaison, puis son effet su
 
 _Le correcteur cherche : une baisse des ventes et une hausse de la part, expliquées ensemble._
 
-5. **Conclusion.** Les tablettes sont le segment à défendre : le marché y progresse et la société y perd du terrain. Sur le cacao, elle améliore sa position, sans croissance du marché.
+5. **Conclusion.** Les tablettes sont le segment à défendre, car le marché y progresse et la société y perd du terrain, tandis que sur le cacao elle améliore sa position dans un marché qui recule.
 
 _Le correcteur cherche : une phrase qui répond pour la société, pas une nouvelle liste de nombres._
 
 :::
 
 ::: piege
-**Erreur : lire la part de marché dans les seules ventes.** Une copie écrit : « Le chiffre d'affaires du cacao baisse de 3,33 %, donc la société perd des parts de marché ». Elle tente parce que le taux est juste. Mais une part de marché compare la société au marché entier, et le secteur baisse davantage (−4,58 %). La phrase qui manque est cette comparaison : la part passe de 12,50 % à 12,66 %.
+**Erreur : lire la part de marché dans les seules ventes.** Une copie écrit : « Le chiffre d'affaires du cacao baisse de 3,33 %, donc la société perd des parts de marché ». L'erreur tente parce que le taux est juste. Mais une part de marché compare la société au marché entier, et le secteur baisse davantage (−4,58 %). La phrase qui manque est cette comparaison : la part passe de 12,50 % à 12,66 %.
 :::
 
 ::: methode
@@ -386,7 +386,7 @@ _Le correcteur cherche : une phrase qui répond pour la société, pas une nouve
 :::
 
 ::: verifie Rédige sur ta feuille
-Session principale 2022, dossier 1 : une société vend des parfums synthétiques et des parfums naturels. Pour les parfums naturels, en dinars : chiffre d'affaires de la société, 1 400 000 en 2020 et 1 680 000 en 2021 ; coût de revient, 980 000 puis 1 159 200 ; chiffre d'affaires des concurrents, 8 750 000 puis 11 000 000. En 2020, le résultat était de 420 000 D et le taux de rentabilité commerciale de 30 %. Pour les parfums naturels, calcule le résultat de 2021, le taux de rentabilité commerciale de 2021, le taux d'évolution du chiffre d'affaires de la société et celui des concurrents. Analyse ensuite la performance commerciale et la rentabilité du produit.
+Session principale 2022, dossier 1 : une société vend des parfums synthétiques et des parfums naturels. Pour les parfums naturels, en dinars : chiffre d'affaires de la société, 1 400 000 en 2020 et 1 680 000 en 2021 ; coût de revient, 980 000 puis 1 159 200 ; chiffre d'affaires des concurrents, 8 750 000 puis 11 000 000. Le sujet ne dit pas si ces montants sont HT ou TTC : on les lit hors TVA, comme pour tout calcul de résultat. En 2020, le résultat était de 420 000 D et le taux de rentabilité commerciale de 30 %. Pour les parfums naturels, calcule le résultat de 2021, le taux de rentabilité commerciale de 2021, le taux d'évolution du chiffre d'affaires de la société et celui des concurrents. Analyse ensuite la performance commerciale et la rentabilité du produit.
 
 ---
 
@@ -398,7 +398,7 @@ Taux d'évolution du chiffre d'affaires. Société : (1 680 000 − 1 400 00
 
 Performance commerciale : les ventes de la société augmentent de 20 %, une forte hausse. Mais celles des concurrents augmentent de 25,71 % : la société progresse moins vite que le marché et perd donc des parts de marché sur ce produit.
 
-Rentabilité : le résultat passe de 420 000 D à 520 800 D et le taux de 30 % à 31 %. Chaque tranche de 100 D de ventes laisse 31 D de résultat, contre 30 D en 2020 : le coût de revient a augmenté moins vite que les ventes. La rentabilité s'améliore.
+Rentabilité : le résultat passe de 420 000 D à 520 800 D et le taux de 30 % à 31 %. Chaque tranche de 100 D de ventes laisse 31 D de résultat, contre 30 D en 2020. En effet, le coût de revient n'a augmenté que de (1 159 200 − 980 000) ÷ 980 000 × 100 ≈ 18,29 %, moins vite que les ventes (+20 %). La rentabilité s'améliore.
 
 Conclusion : le produit est de plus en plus rentable, mais la société doit vendre davantage pour suivre un marché en forte croissance.
 
@@ -408,7 +408,7 @@ Conclusion : le produit est de plus en plus rentable, mais la société doit ven
 - taux de rentabilité calculé sur le chiffre d'affaires ;
 - deux taux d'évolution, chacun divisé par sa valeur de 2020 ;
 - 20 % comparés à 25,71 %, puis la perte de parts de marché ;
-- 31 % comparés à 30 %, puis l'explication par le coût ;
+- 31 % comparés à 30 %, puis l'explication par le coût de revient, +18,29 % ;
 - une conclusion qui réunit les deux analyses.
 
 :::
@@ -461,7 +461,7 @@ _Le correcteur cherche : la comparaison avec le minimum voulu, puis le besoin en
 :::
 
 ::: piege
-**Erreur : repartir chaque mois de la trésorerie du début.** Une copie écrit : « Novembre : 8 950 + 230 546 − 236 546 = 2 950 D ». Elle tente parce que 8 950 D est la seule trésorerie initiale donnée. Mais c'est celle d'octobre. Au début de novembre, l'entreprise a ce qui lui restait à la fin d'octobre : 12 000 D. L'erreur gonfle le besoin de novembre, puis fausse tous les mois suivants.
+**Erreur : repartir chaque mois de la trésorerie du début.** Une copie écrit : « Novembre : 8 950 + 230 546 − 236 546 = 2 950 D ». L'erreur tente parce que 8 950 D est la seule trésorerie initiale donnée. Mais c'est celle d'octobre. Au début de novembre, l'entreprise a ce qui lui restait à la fin d'octobre : 12 000 D. L'erreur gonfle le besoin de novembre, puis fausse tous les mois suivants.
 :::
 
 ::: methode
@@ -475,7 +475,7 @@ _Le correcteur cherche : la comparaison avec le minimum voulu, puis le besoin en
 :::
 
 ::: verifie Rédige sur ta feuille
-Session de contrôle 2023, dossier 2, partie B : un investissement coûte 500 000 D et dure 5 ans, avec une valeur résiduelle nulle. Ses capacités d'autofinancement (CAF) cumulées, de l'année 1 à l'année 5, sont : 185 000 ; 391 250 ; 618 750 ; 856 875 ; 1 105 625 D. Les coefficients d'actualisation à 12 % sont : 0,892 857 ; 0,797 194 ; 0,711 780 ; 0,635 518 ; 0,567 427. Calcule la CAF de chaque année, puis la valeur actuelle nette (VAN) et dis si le projet est rentable. Détermine enfin le délai de récupération du capital investi (DRCI).
+Session de contrôle 2023, dossier 2, partie B : un investissement coûte 500 000 D et dure 5 ans, avec une valeur résiduelle nulle. Ses capacités d'autofinancement (CAF) cumulées, de l'année 1 à l'année 5, sont : 185 000 ; 391 250 ; 618 750 ; 856 875 ; 1 105 625 D. Les coefficients d'actualisation à 12 % sont : 0,892 857 ; 0,797 194 ; 0,711 780 ; 0,635 518 ; 0,567 427. Calcule la CAF de chaque année, puis la valeur actualisée nette (VAN) et dis si le projet est rentable. Détermine enfin le délai de récupération du capital investi (DRCI).
 
 ---
 
@@ -494,7 +494,7 @@ La CAF d'une année est la différence entre deux cumuls. Année 2 : 391 250 �
 
 VAN = total des CAF actualisées − coût de l'investissement = 784 010 − 500 000 = 284 010 D. La VAN est positive : le projet est rentable.
 
-DRCI : après 2 ans, le cumul des CAF est de 391 250 D, inférieur à 500 000 D ; après 3 ans, il est de 618 750 D. Il manque 500 000 − 391 250 = 108 750 D, à prendre sur la CAF de l'année 3 : 108 750 × 360 ÷ 227 500 ≈ 172 jours. Le capital est récupéré en 2 ans et 172 jours environ, soit 2 ans, 5 mois et 22 jours.
+DRCI : après 2 ans, le cumul des CAF est de 391 250 D, inférieur à 500 000 D ; après 3 ans, il est de 618 750 D. Il manque 500 000 − 391 250 = 108 750 D, à prendre sur la CAF de l'année 3 : 108 750 × 360 ÷ 227 500 ≈ 172 jours, pour une année de 360 jours. Le capital est récupéré en 2 ans et 172 jours environ, soit 2 ans, 5 mois et 22 jours.
 
 **Compte tes points** (6 éléments attendus) :
 

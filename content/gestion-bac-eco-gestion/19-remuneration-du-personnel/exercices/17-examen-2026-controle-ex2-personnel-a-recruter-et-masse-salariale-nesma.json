@@ -56,10 +56,22 @@
       ],
       "answerKey": {
         "pairs": [
-          ["l1", "r2"],
-          ["l2", "r4"],
-          ["l3", "r1"],
-          ["l4", "r3"]
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
         ]
       },
       "explanation": "Un promu reçu par une catégorie quitte la catégorie juste en dessous.\nLes 3 agents de maîtrise promus viennent des employés, les 5 employés des ouvriers qualifiés, les 6 ouvriers qualifiés des ouvriers spécialisés.\nAucun agent de maîtrise ne devient cadre : 0.",
@@ -136,18 +148,33 @@
       ],
       "answerKey": {
         "pairs": [
-          ["l1", "r4"],
-          ["l2", "r5"],
-          ["l3", "r2"],
-          ["l4", "r1"],
-          ["l5", "r3"]
+          [
+            "l1",
+            "r4"
+          ],
+          [
+            "l2",
+            "r5"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ],
+          [
+            "l5",
+            "r3"
+          ]
         ]
       },
       "explanation": "Personnes à recruter = besoin théorique − effectif prévisionnel.\nCadres : 10 − (6 − 1) = 5 ; agents de maîtrise : 16 − (15 − 4 + 3) = 2 ; employés : 30 − (25 − 6 + 5 − 3) = 9.\nOuvriers qualifiés : 45 − (40 − 10 + 6 − 5) = 14 ; ouvriers spécialisés : 90 − (80 − 22 − 6) = 38.",
       "difficulty": 2
     },
     {
-      "prompt": "« NESMA » prévoit pour janvier 2026 les mouvements de personnel suivants (démissions : 10 % de l'effectif 2025).\n\n| Éléments | Cadres | Agents de maîtrise | Employés | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|---|\n| Effectif en 2025 | 6 | 15 | 25 | 40 | 80 |\n| Départs à la retraite | 1 | 4 | 6 | 10 | 14 |\n| Démissions | – | – | – | – | 10 % |\n| Promus venus de la catégorie inférieure | – | 3 | 5 | 6 | – |\n| Besoin théorique 2026 | 10 | 16 | 30 | 45 | 90 |\n| Salaire brut mensuel moyen 2025 | 2 000 D | 1 800 D | 1 400 D | 1 000 D | 800 D |\n\nLe salaire brut mensuel des salariés en place ne change pas ; celui d'un nouveau recruté est de 75 % du salaire 2025 de sa catégorie. Les mouvements ont lieu au début de janvier et l'année compte 12 mois. Quel est le salaire brut annuel de l'ensemble des cadres en 2026 ?",
+      "prompt": "« NESMA » prévoit pour janvier 2026 les mouvements de personnel suivants (démissions : 10 % de l'effectif 2025).\n\n| Éléments | Cadres | Agents de maîtrise | Employés | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|---|\n| Effectif en 2025 | 6 | 15 | 25 | 40 | 80 |\n| Départs à la retraite | 1 | 4 | 6 | 10 | 14 |\n| Démissions | – | – | – | – | 10 % |\n| Promus venus de la catégorie inférieure | – | 3 | 5 | 6 | – |\n| Besoin théorique 2026 | 10 | 16 | 30 | 45 | 90 |\n| Salaire brut mensuel moyen 2025 | 2 000 D | 1 800 D | 1 400 D | 1 000 D | 800 D |\n\nLe salaire brut mensuel moyen de chaque catégorie ne change pas et vaut aussi pour les promus qu'elle reçoit ; celui d'un nouveau recruté est de 75 % du salaire 2025 de sa catégorie. Les mouvements ont lieu au début de janvier et l'année compte 12 mois. Quel est le salaire brut annuel de l'ensemble des cadres en 2026 ?",
       "options": [
         {
           "id": "a",
@@ -172,18 +199,18 @@
     },
     {
       "type": "numeric",
-      "prompt": "« NESMA » prévoit pour janvier 2026 les mouvements de personnel suivants (démissions : 10 % de l'effectif 2025).\n\n| Éléments | Cadres | Agents de maîtrise | Employés | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|---|\n| Effectif en 2025 | 6 | 15 | 25 | 40 | 80 |\n| Départs à la retraite | 1 | 4 | 6 | 10 | 14 |\n| Démissions | – | – | – | – | 10 % |\n| Promus venus de la catégorie inférieure | – | 3 | 5 | 6 | – |\n| Besoin théorique 2026 | 10 | 16 | 30 | 45 | 90 |\n| Salaire brut mensuel moyen 2025 | 2 000 D | 1 800 D | 1 400 D | 1 000 D | 800 D |\n\nLe salaire brut mensuel des salariés en place ne change pas ; celui d'un nouveau recruté est de 75 % du salaire 2025 de sa catégorie. Les mouvements ont lieu au début de janvier et l'année compte 12 mois. Quel est le salaire brut annuel de l'ensemble des ouvriers qualifiés en 2026, en D ?",
+      "prompt": "« NESMA » prévoit pour janvier 2026 les mouvements de personnel suivants (démissions : 10 % de l'effectif 2025).\n\n| Éléments | Cadres | Agents de maîtrise | Employés | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|---|\n| Effectif en 2025 | 6 | 15 | 25 | 40 | 80 |\n| Départs à la retraite | 1 | 4 | 6 | 10 | 14 |\n| Démissions | – | – | – | – | 10 % |\n| Promus venus de la catégorie inférieure | – | 3 | 5 | 6 | – |\n| Besoin théorique 2026 | 10 | 16 | 30 | 45 | 90 |\n| Salaire brut mensuel moyen 2025 | 2 000 D | 1 800 D | 1 400 D | 1 000 D | 800 D |\n\nLe salaire brut mensuel moyen de chaque catégorie ne change pas et vaut aussi pour les promus qu'elle reçoit ; celui d'un nouveau recruté est de 75 % du salaire 2025 de sa catégorie. Les mouvements ont lieu au début de janvier et l'année compte 12 mois. Quel est le salaire brut annuel de l'ensemble des ouvriers qualifiés en 2026, en D ?",
       "answerKey": {
         "value": 498000,
         "tolerance": 0,
         "unit": "D"
       },
-      "explanation": "En place : 40 − 10 + 6 − 5 = 31 ouvriers à 1 000 D ; recrutés : 45 − 31 = 14 à 1 000 × 75 % = 750 D.\nSalaire brut mensuel = 31 × 1 000 + 14 × 750 = 41 500 D.\nSalaire brut annuel = 41 500 × 12 = 498 000 D.",
+      "explanation": "En place, promus compris : 40 − 10 + 6 − 5 = 31 ouvriers à 1 000 D ; recrutés : 45 − 31 = 14 à 1 000 × 75 % = 750 D.\nSalaire brut mensuel = 31 × 1 000 + 14 × 750 = 41 500 D.\nSalaire brut annuel = 41 500 × 12 = 498 000 D.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "« NESMA » prévoit pour janvier 2026 les mouvements de personnel suivants (démissions : 10 % de l'effectif 2025).\n\n| Éléments | Cadres | Agents de maîtrise | Employés | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|---|\n| Effectif en 2025 | 6 | 15 | 25 | 40 | 80 |\n| Départs à la retraite | 1 | 4 | 6 | 10 | 14 |\n| Démissions | – | – | – | – | 10 % |\n| Promus venus de la catégorie inférieure | – | 3 | 5 | 6 | – |\n| Besoin théorique 2026 | 10 | 16 | 30 | 45 | 90 |\n| Salaire brut mensuel moyen 2025 | 2 000 D | 1 800 D | 1 400 D | 1 000 D | 800 D |\n\nLe salaire brut mensuel des salariés en place ne change pas ; celui d'un nouveau recruté est de 75 % du salaire 2025 de sa catégorie. Les mouvements ont lieu au début de janvier et l'année compte 12 mois. Les charges connexes, calculées sur les salaires bruts, sont : CNSS 17,07 %, TFP 1 % et FOPROLOS 1 %. Quelle est la masse salariale globale de 2026 (salaires bruts annuels et charges connexes), en D ?",
+      "prompt": "« NESMA » prévoit pour janvier 2026 les mouvements de personnel suivants (démissions : 10 % de l'effectif 2025).\n\n| Éléments | Cadres | Agents de maîtrise | Employés | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|---|\n| Effectif en 2025 | 6 | 15 | 25 | 40 | 80 |\n| Départs à la retraite | 1 | 4 | 6 | 10 | 14 |\n| Démissions | – | – | – | – | 10 % |\n| Promus venus de la catégorie inférieure | – | 3 | 5 | 6 | – |\n| Besoin théorique 2026 | 10 | 16 | 30 | 45 | 90 |\n| Salaire brut mensuel moyen 2025 | 2 000 D | 1 800 D | 1 400 D | 1 000 D | 800 D |\n\nLe salaire brut mensuel moyen de chaque catégorie ne change pas et vaut aussi pour les promus qu'elle reçoit ; celui d'un nouveau recruté est de 75 % du salaire 2025 de sa catégorie. Les mouvements ont lieu au début de janvier et l'année compte 12 mois. Les charges connexes, calculées sur les salaires bruts, sont : CNSS 17,07 %, TFP 1 % et FOPROLOS 1 %. Quelle est la masse salariale globale de 2026 (salaires bruts annuels et charges connexes), en D ?",
       "answerKey": {
         "value": 2716939.26,
         "tolerance": 1,
@@ -194,7 +221,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "« NESMA » prévoit pour janvier 2026 les mouvements de personnel suivants (démissions : 10 % de l'effectif 2025).\n\n| Éléments | Cadres | Agents de maîtrise | Employés | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|---|\n| Effectif en 2025 | 6 | 15 | 25 | 40 | 80 |\n| Départs à la retraite | 1 | 4 | 6 | 10 | 14 |\n| Démissions | – | – | – | – | 10 % |\n| Promus venus de la catégorie inférieure | – | 3 | 5 | 6 | – |\n| Besoin théorique 2026 | 10 | 16 | 30 | 45 | 90 |\n| Salaire brut mensuel moyen 2025 | 2 000 D | 1 800 D | 1 400 D | 1 000 D | 800 D |\n\nLe salaire brut mensuel des salariés en place ne change pas ; celui d'un nouveau recruté est de 75 % du salaire 2025 de sa catégorie. Les mouvements ont lieu au début de janvier et l'année compte 12 mois. Les charges connexes, calculées sur les salaires bruts, sont : CNSS 17,07 %, TFP 1 % et FOPROLOS 1 %. La masse salariale globale de 2025 est de 2 543 335,200 D. Quel est le taux d'évolution de la masse salariale globale de 2025 à 2026, en % (à deux décimales près) ?",
+      "prompt": "« NESMA » prévoit pour janvier 2026 les mouvements de personnel suivants (démissions : 10 % de l'effectif 2025).\n\n| Éléments | Cadres | Agents de maîtrise | Employés | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|---|\n| Effectif en 2025 | 6 | 15 | 25 | 40 | 80 |\n| Départs à la retraite | 1 | 4 | 6 | 10 | 14 |\n| Démissions | – | – | – | – | 10 % |\n| Promus venus de la catégorie inférieure | – | 3 | 5 | 6 | – |\n| Besoin théorique 2026 | 10 | 16 | 30 | 45 | 90 |\n| Salaire brut mensuel moyen 2025 | 2 000 D | 1 800 D | 1 400 D | 1 000 D | 800 D |\n\nLe salaire brut mensuel moyen de chaque catégorie ne change pas et vaut aussi pour les promus qu'elle reçoit ; celui d'un nouveau recruté est de 75 % du salaire 2025 de sa catégorie. Les mouvements ont lieu au début de janvier et l'année compte 12 mois. Les charges connexes, calculées sur les salaires bruts, sont : CNSS 17,07 %, TFP 1 % et FOPROLOS 1 %. La masse salariale globale de 2025 est de 2 543 335,200 D. Quel est le taux d'évolution de la masse salariale globale de 2025 à 2026, en % (à deux décimales près) ?",
       "answerKey": {
         "value": 6.83,
         "tolerance": 0.02,
@@ -204,7 +231,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "« NESMA » prévoit pour janvier 2026 les mouvements de personnel suivants (démissions : 10 % de l'effectif 2025).\n\n| Éléments | Cadres | Agents de maîtrise | Employés | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|---|\n| Effectif en 2025 | 6 | 15 | 25 | 40 | 80 |\n| Départs à la retraite | 1 | 4 | 6 | 10 | 14 |\n| Démissions | – | – | – | – | 10 % |\n| Promus venus de la catégorie inférieure | – | 3 | 5 | 6 | – |\n| Besoin théorique 2026 | 10 | 16 | 30 | 45 | 90 |\n| Salaire brut mensuel moyen 2025 | 2 000 D | 1 800 D | 1 400 D | 1 000 D | 800 D |\n\nLe salaire brut mensuel des salariés en place ne change pas ; celui d'un nouveau recruté est de 75 % du salaire 2025 de sa catégorie. Les mouvements ont lieu au début de janvier et l'année compte 12 mois. Les charges connexes, calculées sur les salaires bruts, sont : CNSS 17,07 %, TFP 1 % et FOPROLOS 1 %. La masse salariale globale de 2025 est de 2 543 335,200 D. « NESMA » veut recruter sans que la masse salariale augmente de plus de 10 % par rapport à 2025. Peut-elle atteindre cet objectif, et pourquoi ?",
+      "prompt": "« NESMA » prévoit pour janvier 2026 les mouvements de personnel suivants (démissions : 10 % de l'effectif 2025).\n\n| Éléments | Cadres | Agents de maîtrise | Employés | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|---|\n| Effectif en 2025 | 6 | 15 | 25 | 40 | 80 |\n| Départs à la retraite | 1 | 4 | 6 | 10 | 14 |\n| Démissions | – | – | – | – | 10 % |\n| Promus venus de la catégorie inférieure | – | 3 | 5 | 6 | – |\n| Besoin théorique 2026 | 10 | 16 | 30 | 45 | 90 |\n| Salaire brut mensuel moyen 2025 | 2 000 D | 1 800 D | 1 400 D | 1 000 D | 800 D |\n\nLe salaire brut mensuel moyen de chaque catégorie ne change pas et vaut aussi pour les promus qu'elle reçoit ; celui d'un nouveau recruté est de 75 % du salaire 2025 de sa catégorie. Les mouvements ont lieu au début de janvier et l'année compte 12 mois. Les charges connexes, calculées sur les salaires bruts, sont : CNSS 17,07 %, TFP 1 % et FOPROLOS 1 %. La masse salariale globale de 2025 est de 2 543 335,200 D. « NESMA » veut recruter sans que la masse salariale augmente de plus de 10 % par rapport à 2025. Peut-elle atteindre cet objectif, et pourquoi ?",
       "options": [
         {
           "id": "a",

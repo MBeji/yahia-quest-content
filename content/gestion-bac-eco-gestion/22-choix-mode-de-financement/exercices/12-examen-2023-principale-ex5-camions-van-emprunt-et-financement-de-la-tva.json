@@ -44,10 +44,10 @@
     },
     {
       "type": "numeric",
-      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. La capacité d'autofinancement est constante : 99 500 D par an. Quel est le délai de récupération du capital investi, en années, à deux décimales près (méthode du manuel, sans actualisation) ?",
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. La capacité d'autofinancement est constante : 99 500 D par an. Quel est le délai de récupération du capital investi, en années, à deux décimales près (flux non actualisés) ?",
       "answerKey": {
         "value": 2.01,
-        "tolerance": 0.01,
+        "tolerance": 0.005,
         "unit": "ans"
       },
       "explanation": "Cash-flow constant : DRCI = coût de l'investissement ÷ cash-flow.\n200 000 ÷ 99 500 = 2,01 ans, soit un peu plus de 2 ans ✓.",
@@ -204,7 +204,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. Autre solution : un découvert égal à la TVA sur les camions (19 % de 200 000 D), pendant 45 jours, à 14 % l'an, avec une commission fixe de 30 D hors TVA par mois ou fraction de mois. Quel est l'agio hors TVA du découvert, en D ?",
+      "prompt": "La société Tunisienne des boissons gazeuses veut acheter deux camions pour livrer les détaillants : 200 000 D hors TVA, amortis linéairement sur 5 ans, valeur résiduelle nulle. Pour payer la TVA sur les camions (19 % de 200 000 D), elle envisage un découvert de ce montant pendant 45 jours, à 14 % l'an (année de 360 jours), avec une commission fixe de 30 D hors TVA par mois ou fraction de mois. Quel est l'agio hors TVA du découvert, en D ?",
       "answerKey": {
         "value": 725,
         "unit": "D"

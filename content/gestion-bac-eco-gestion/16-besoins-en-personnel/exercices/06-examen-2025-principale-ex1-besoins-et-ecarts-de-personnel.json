@@ -57,68 +57,18 @@
       "difficulty": 2
     },
     {
-      "type": "matching",
-      "prompt": "Effectifs au 31/12/2024 et départs prévus sur quatre ans :\n\n| Désignations | Cadres | TAM | Ouvriers qualifiés | Ouvriers non qualifiés |\n| --- | --- | --- | --- | --- |\n| Effectifs | 10 | 30 | 40 | 120 |\n| Retraites | 1 | 4 | 3 | 8 |\n| Démissions | 1 | 2 | 1 | 2 |\n\nPromotions prévues : 6 ouvriers non qualifiés deviennent qualifiés, 4 ouvriers qualifiés deviennent TAM, 2 TAM deviennent cadres.\n\nAssociez chaque catégorie à son effectif prévu au 31/12/2028 (colonne « Effectif au 31/12/2028 » du tableau des écarts).",
-      "options": [
-        {
-          "id": "l1",
-          "text": "Cadres"
-        },
-        {
-          "id": "l2",
-          "text": "TAM"
-        },
-        {
-          "id": "l3",
-          "text": "Ouvriers qualifiés"
-        },
-        {
-          "id": "l4",
-          "text": "Ouvriers non qualifiés"
-        },
-        {
-          "id": "r1",
-          "text": "104 personnes"
-        },
-        {
-          "id": "r2",
-          "text": "26 personnes"
-        },
-        {
-          "id": "r3",
-          "text": "10 personnes"
-        },
-        {
-          "id": "r4",
-          "text": "38 personnes"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "Effectifs au 31/12/2024 et départs prévus sur quatre ans :\n\n| Désignations | Cadres | TAM | Ouvriers qualifiés | Ouvriers non qualifiés |\n| --- | --- | --- | --- | --- |\n| Effectifs | 10 | 30 | 40 | 120 |\n| Retraites | 1 | 4 | 3 | 8 |\n| Démissions | 1 | 2 | 1 | 2 |\n\nPromotions prévues : 6 ouvriers non qualifiés deviennent qualifiés, 4 ouvriers qualifiés deviennent TAM, 2 TAM deviennent cadres.\n\nQuel est l'effectif prévu des ouvriers qualifiés au 31/12/2028 ?",
       "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r3"
-          ],
-          [
-            "l2",
-            "r2"
-          ],
-          [
-            "l3",
-            "r4"
-          ],
-          [
-            "l4",
-            "r1"
-          ]
-        ]
+        "value": 38,
+        "tolerance": 0
       },
-      "explanation": "Effectif 2028 = effectif 2024 − départs − promus vers la catégorie supérieure + promus de la catégorie inférieure.\nCadres : 10 − 2 + 2 = 10 ; TAM : 30 − 6 − 2 + 4 = 26.\nQualifiés : 40 − 4 − 4 + 6 = 38 ; non qualifiés : 120 − 10 − 6 = 104.",
+      "explanation": "Effectif 2028 = effectif 2024 − départs − promus vers la catégorie supérieure + promus de la catégorie inférieure.\nOuvriers qualifiés : 40 − (3 + 1) − 4 + 6 = 38.\nMême calcul pour les autres : cadres 10 − 2 + 2 = 10 ; TAM 30 − 6 − 2 + 4 = 26 ; non qualifiés 120 − 10 − 6 = 104.",
       "difficulty": 2
     },
     {
       "type": "matching",
-      "prompt": "L'entreprise « PLA-ELEC » fabrique des plaques chauffantes (2 heures de main-d'œuvre directe par plaque). Elle vise 200 000 plaques par an dans 4 ans (2028). Chaque ouvrier travaille 2 500 heures par an. Composition prévue des ouvriers au 31/12/2028 : 70 % de non qualifiés et 30 % de qualifiés. Besoins au 31/12/2028 : les TAM représentent 25 % du besoin en ouvriers non qualifiés ; les cadres représentent 90 % de leur effectif au 31/12/2024.\n\nEffectifs au 31/12/2024 et départs prévus sur quatre ans :\n\n| Désignations | Cadres | TAM | Ouvriers qualifiés | Ouvriers non qualifiés |\n| --- | --- | --- | --- | --- |\n| Effectifs | 10 | 30 | 40 | 120 |\n| Retraites | 1 | 4 | 3 | 8 |\n| Démissions | 1 | 2 | 1 | 2 |\n\nPromotions prévues : 6 ouvriers non qualifiés deviennent qualifiés, 4 ouvriers qualifiés deviennent TAM, 2 TAM deviennent cadres.\n\nAssociez chaque catégorie à l'écart à inscrire au tableau (effectif prévu au 31/12/2028 comparé au besoin).",
+      "prompt": "L'entreprise « PLA-ELEC » fabrique des plaques chauffantes (2 heures de main-d'œuvre directe par plaque). Elle vise 200 000 plaques par an dans 4 ans (2028). Chaque ouvrier travaille 2 500 heures par an. Composition prévue des ouvriers au 31/12/2028 : 70 % de non qualifiés et 30 % de qualifiés. Besoins au 31/12/2028 : les TAM représentent 25 % du besoin en ouvriers non qualifiés ; les cadres représentent 90 % de leur effectif au 31/12/2024.\n\nEffectifs au 31/12/2024 et départs prévus sur quatre ans :\n\n| Désignations | Cadres | TAM | Ouvriers qualifiés | Ouvriers non qualifiés |\n| --- | --- | --- | --- | --- |\n| Effectifs | 10 | 30 | 40 | 120 |\n| Retraites | 1 | 4 | 3 | 8 |\n| Démissions | 1 | 2 | 1 | 2 |\n\nPromotions prévues : 6 ouvriers non qualifiés deviennent qualifiés, 4 ouvriers qualifiés deviennent TAM, 2 TAM deviennent cadres.\n\nAssociez chaque catégorie à la taille de son écart (différence entre l'effectif prévu et le besoin au 31/12/2028, sans préciser le sens).",
       "options": [
         {
           "id": "l1",
@@ -138,19 +88,19 @@
         },
         {
           "id": "r1",
-          "text": "Sous-effectif de 8"
+          "text": "Écart de 8 personnes"
         },
         {
           "id": "r2",
-          "text": "Sureffectif de 1"
+          "text": "Écart de 1 personne"
         },
         {
           "id": "r3",
-          "text": "Sous-effectif de 10"
+          "text": "Écart de 10 personnes"
         },
         {
           "id": "r4",
-          "text": "Sous-effectif de 2"
+          "text": "Écart de 2 personnes"
         }
       ],
       "answerKey": {
@@ -181,19 +131,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Un cadre en trop à redéployer ; il manque des TAM et des ouvriers : recruter et former"
+          "text": "Sureffectif de cadres à redéployer ; il manque des TAM et des ouvriers : recruter et former"
         },
         {
           "id": "b",
-          "text": "Un cadre manque à recruter ; il manque des TAM et des ouvriers : recruter et former"
+          "text": "Sous-effectif de cadres à combler ; il manque des TAM et des ouvriers : recruter et former"
         },
         {
           "id": "c",
-          "text": "Un cadre en trop à redéployer ; les TAM et les ouvriers sont en trop : geler l'embauche"
+          "text": "Sureffectif de cadres à redéployer ; les TAM et les ouvriers sont en trop : geler l'embauche"
         },
         {
           "id": "d",
-          "text": "Un cadre manque à recruter ; les TAM sont en trop et les ouvriers manquent : muter des TAM"
+          "text": "Sous-effectif de cadres à combler ; les TAM sont en trop et les ouvriers manquent : muter des TAM"
         }
       ],
       "correctOption": "a",

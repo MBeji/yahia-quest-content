@@ -65,7 +65,7 @@
         },
         {
           "id": "d",
-          "text": "Le 9 février 2022"
+          "text": "Le 10 février 2022"
         }
       ],
       "correctOption": "a",
@@ -93,32 +93,32 @@
       "difficulty": 3
     },
     {
-      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Coût de passation et de réception d'une commande : 1 355 D ; coût de possession : 1 D par mètre et par an. Le modèle de Wilson est appliqué, mais le fournisseur ne vend que par multiples de 100 mètres et toute rupture est interdite. Quelle politique retenir ?",
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Coût de passation et de réception d'une commande : 1 355 D ; coût de possession : 1 D par mètre et par an. Le modèle de Wilson donne la quantité optimale q* par commande, mais le fournisseur ne vend que par multiples de 100 mètres et toute rupture est interdite. Quelle politique retenir, au coût global le plus bas ?",
       "options": [
         {
           "id": "a",
-          "text": "Commander 16 300 m, sans changer le rythme des commandes"
+          "text": "Arrondir q* à la centaine supérieure, sans changer le rythme"
         },
         {
           "id": "b",
-          "text": "Commander 16 200 m, sans changer le rythme des commandes"
+          "text": "Arrondir q* à la centaine inférieure, sans changer le rythme"
         },
         {
           "id": "c",
-          "text": "Commander 16 300 m, avec une commande de moins dans l'année"
+          "text": "Arrondir q* à la centaine supérieure, avec une commande de moins"
         },
         {
           "id": "d",
-          "text": "Commander 16 200 m, avec une demi-commande de plus par an"
+          "text": "Arrondir q* à la centaine inférieure, avec une commande de plus"
         }
       ],
       "correctOption": "a",
-      "explanation": "La quantité optimale, 97 560 ÷ 6 = 16 260 m, n'est pas un multiple de 100. Avec 16 200 m, six commandes ne livrent que 97 200 m : rupture. On retient 16 300 m ; six commandes livrent 97 800 m, et une de moins ne suffirait pas (81 500 m) : le rythme reste d'une commande tous les 2 mois.",
+      "explanation": "La quantité optimale, 97 560 ÷ 6 = 16 260 m, n'est pas un multiple de 100. Avec 16 200 m, six commandes ne livrent que 97 200 m : rupture. On retient 16 300 m ; six commandes livrent 97 800 m, et une de moins ne suffirait pas (81 500 m). Sept commandes de 16 200 m éviteraient la rupture, mais coûteraient 7 × 1 355 + 8 100 = 17 585 D au lieu de 16 280 D. Le rythme reste d'une commande tous les 2 mois.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Coût de passation et de réception d'une commande : 1 355 D ; coût de possession : 1 D par mètre et par an. La gestion suit le modèle de Wilson, avec des commandes par multiples de 100 mètres et aucune rupture. Calculez le coût global annuel : passation plus possession du stock moyen q ÷ 2 (stock de sécurité non compris), en dinars.",
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Coût de passation et de réception d'une commande : 1 355 D ; coût de possession : 1 D par mètre et par an. La gestion suit le modèle de Wilson, avec un nombre entier de commandes, par multiples de 100 mètres, et aucune rupture. Calculez le coût global annuel : passation plus possession du stock moyen q ÷ 2 (stock de sécurité non compris), en dinars.",
       "answerKey": {
         "value": 16280,
         "unit": "D"
