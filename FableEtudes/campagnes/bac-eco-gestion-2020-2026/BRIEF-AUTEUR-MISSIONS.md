@@ -1,6 +1,6 @@
 # Consigne — auteur des missions d'examen 2020-2026, Bac Économie et gestion
 
-Le moteur est dans `/home/user/engine` (son `content/` est un lien vers ce dépôt). Lis en entier, dans cet ordre :
+Le moteur est dans `/home/claude/engine` (son `content/` est un lien vers ce dépôt). Lis en entier, dans cet ordre :
 1. `.claude/skills/content-ingest/references/gisement-auteur-examen.md` (consigne de rôle ; ses points propres à l'arabe ne te concernent pas) ;
 2. `.claude/skills/content-engine/references/` : `content-schema.md`, `quality-bar.md`, `lecons-des-audits.md`, `rewards-and-modes.md`,
    `math-and-notation.md`, `course-figures.md` ;
@@ -30,13 +30,13 @@ Le moteur est dans `/home/user/engine` (son `content/` est un lien vers ce dép�
   2. si le sujet imprime le résultat (« montrer que … »), la question correspondante fait **justifier** : quel calcul, quel argument, quelle étape,
      étapes à ordonner, avec des distracteurs vraiment faux ou vraiment insuffisants. Le résultat peut alors resservir ensuite.
   Une option ne livre pas non plus la réponse d'une voisine, et la clé ne se reconnaît pas parce qu'elle seule contient la valeur de l'énoncé.
-- **Ton dossier de brouillon à toi** : `/tmp/claude-0/s/790749684716/scratchpad/auteur-<sujet>-<chapitres>/`. Le scratchpad est partagé : deux `gen.py`
+- **Ton dossier de brouillon à toi** : `/tmp/eco/auteur-<sujet>-<chapitres>/`. Le scratchpad est partagé : deux `gen.py`
   s'y sont déjà écrasés.
 - Playwright : `executablePath: '/opt/pw-browsers/chromium'` si la version épinglée manque.
 
 - `python3 FableEtudes/campagnes/bac-eco-gestion-2020-2026/fuites.py <tes fichiers>` : chaque candidat se corrige ou se justifie (donnée imprimée du sujet).
 
-## Valider, depuis /home/user/engine
+## Valider, depuis /home/claude/engine
 `npm run -s content:check` · `npm run -s content:qa:strict` · `npm run -s content:figures:check` · `npm run -s content:tranche -- --changed --fresh` ;
 puis `node FableEtudes/36-gisement-examens-devoirs/outils/lot-lint.mjs <tes fichiers>` depuis ce dépôt. D'autres auteurs écrivent en même temps :
 un rouge qui ne nomme pas tes fichiers n'est pas le tien. Pas de commit, pas de push, pas de sous-agent, rien hors de tes chapitres.

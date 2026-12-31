@@ -4,7 +4,7 @@ Tu ne modifies aucun fichier. Lis `.claude/skills/content-ingest/references/gise
 `lecons-des-audits.md`, puis la consigne donnée à l'auteur (`BRIEF-AUTEUR-MISSIONS.md` ou `BRIEF-AUTEUR-REDACTION.md`, à côté de ce fichier).
 
 1. **La transcription d'abord** : pour chaque exercice audité, confronte la transcription `content/programmes-officiels/examens-nationaux/bac-eco-gestion/…` à l'image
-   du sujet (`/tmp/claude-0/s/790749684716/scratchpad/img/<m>-<année>-<session>-<n>.png`, `m` = `gestion`, `maths` ; PDF dans `../pdf/`, `pdftoppm -r 220` pour un détail).
+   du sujet (`/tmp/eco/img/<m>-<année>-<session>-<n>.png`, `m` = `gestion`, `maths` ; PDF dans `../pdf/`, `pdftoppm -r 220` pour un détail).
    Nombre, signe, exposant ou numéro différent = BLOCKER.
 2. **Re-résous chaque question à l'aveugle** avant de lire la clé, calculs par script ; teste la vérité de **chaque** option ; `numeric` : valeur, tolérance, unité.
 3. **Couverture** : toutes les questions du sujet sont-elles reprises, ou l'écart est-il justifié ? La mission doit tenir comme exercice d'un examen blanc.

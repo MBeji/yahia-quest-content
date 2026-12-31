@@ -19,8 +19,8 @@ Pour chaque session :
 **Corrige toi-même**, au plus petit changement : redonner les données brutes à la place du résultat, changer un distracteur, faire porter la question sur l'argument.
 Après chaque correction : clé unique, distracteurs faux et plausibles, énoncé autonome, clé jamais strictement la plus longue, explication accordée, pas de nouvelle fuite.
 Ne change ni le nom des fichiers, ni l'ordre ou le nombre des questions, ni les récompenses. Ne touche qu'aux missions de ton lot.
-Valide depuis `/home/user/engine` : `npm run -s content:check`, `npm run -s content:qa:strict` (un rouge qui ne nomme pas tes fichiers n'est pas le tien).
-Pas de commit, pas de sous-agent. Brouillon : `/tmp/claude-0/s/790749684716/scratchpad/relecture-<lot>/`.
+Valide depuis `/home/claude/engine` : `npm run -s content:check`, `npm run -s content:qa:strict` (un rouge qui ne nomme pas tes fichiers n'est pas le tien).
+Pas de commit, pas de sous-agent. Brouillon : `/tmp/eco/relecture-<lot>/`.
 
 Écris le rapport dans `FableEtudes/campagnes/bac-eco-gestion-2020-2026/audits/relecture-<lot>.md` (court : questions relues, clés fausses, corrections en tableau
 mission · question · défaut · correction, écarts de couverture), et réponds en dix lignes.
