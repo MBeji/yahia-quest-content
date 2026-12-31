@@ -1,0 +1,101 @@
+{
+  "title": "🏛️ Bac 2020 contrôle · Exercice 4 ⭐⭐ : Fabriquer une matrice par cumuls",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 21,
+  "questions": [
+    {
+      "prompt": "M1 est une matrice de n x m entiers, M2 une matrice de m x p entiers, avec n, m et p dans [2, 50]. M3 a n x p entiers.\nOn dresse le tableau de déclaration d'un type unique pour M1, M2 et M3. Quelle déclaration convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mat = Tableau de 50 lignes * 2 colonnes Entier"
+        },
+        {
+          "id": "b",
+          "text": "Mat = Tableau de 2 lignes * 50 colonnes Entier"
+        },
+        {
+          "id": "c",
+          "text": "Mat = Tableau de 50 lignes * 50 colonnes Booléen"
+        },
+        {
+          "id": "d",
+          "text": "Mat = Tableau de 50 lignes * 50 colonnes Entier"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chaque dimension, n, m ou p, peut atteindre 50 : le type doit prévoir 50 lignes et 50 colonnes ✓. La valeur 2 est la plus petite dimension permise, pas la taille à réserver. Les éléments sont des entiers et non des booléens.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "M1 est une matrice de n x m entiers, M2 une matrice de m x p entiers, avec n, m et p dans [2, 50]. La matrice M3 de n x p entiers est définie par :\n```\nM3[i,j] = M1[i,1] * M2[1,j]\n        + M1[i,2] * M2[2,j]\n        + … + M1[i,m] * M2[m,j]\n```\nLes indices partent de 1, comme dans le sujet. Avec :\n```\nM1 :  1  2  3\n      4  0  5\n\nM2 :  2  1  5  3\n      3  0  2 -2\n      1  4 -1  0\n```\nQue vaut M3[2,3] ?",
+      "answerKey": {
+        "value": 15
+      },
+      "explanation": "La ligne 2 de M1 est 4, 0, 5 et la colonne 3 de M2 est 5, 2, -1. M3[2,3] = 4 × 5 + 0 × 2 + 5 × (-1) = 20 - 5 = 15 ✓.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "M1 est une matrice de n x m entiers, M2 une matrice de m x p entiers, avec n, m et p dans [2, 50]. La matrice M3 de n x p entiers est définie par :\n```\nM3[i,j] = M1[i,1] * M2[1,j]\n        + M1[i,2] * M2[2,j]\n        + … + M1[i,m] * M2[m,j]\n```\nLes indices partent de 1. Quel traitement calcule correctement la case M3[i,j] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nPour k de 1 à m Faire\n    S ← 0\n    S ← S + M1[i,k] * M2[k,j]\nFin Pour\nM3[i,j] ← S\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nS ← 0\nPour k de 1 à m Faire\n    S ← S + M1[i,k] * M2[k,j]\nFin Pour\nM3[i,j] ← S\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nS ← 0\nPour k de 1 à m Faire\n    S ← S + M1[k,i] * M2[j,k]\nFin Pour\nM3[i,j] ← S\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nS ← 0\nPour k de 1 à p Faire\n    S ← S + M1[i,k] * M2[k,j]\nFin Pour\nM3[i,j] ← S\n```"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le cumul part de 0 avant la boucle, et k parcourt les m colonnes de M1, qui sont aussi les m lignes de M2 ✓. Remettre S à 0 dans la boucle ne garde que le dernier produit. Inverser les indices lit d'autres cases. Aller jusqu'à p se trompe de dimension.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le module Prod_Mat (M1, M2, M3, n, m, p) génère M3 à partir de M1 (n x m) et M2 (m x p). M1, M2, n, m et p sont saisis dans le programme appelant. Le type des matrices est Mat.\nQuel en-tête convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nProcédure Prod_Mat (M1, M2, M3 : Mat,\n    n, m, p : Entier)\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nProcédure Prod_Mat (@M1, @M2 : Mat,\n    M3 : Mat, n, m, p : Entier)\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nProcédure Prod_Mat (M1, M2 : Mat,\n    @M3 : Mat, n, m, p : Entier)\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nFonction Prod_Mat (M1, M2 : Mat,\n    n, m, p : Entier) : Mat\n```"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M3 est le résultat produit par le module : c'est le seul paramètre modifié, donc marqué par @ ✓. M1 et M2 sont seulement lues. Une fonction ne rend qu'une valeur d'un type simple, pas une matrice.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "M1 est une matrice de n x m entiers, M2 une matrice de m x p entiers, avec n, m et p dans [2, 50]. La matrice M3 de n x p entiers est définie par :\n```\nM3[i,j] = M1[i,1] * M2[1,j]\n        + M1[i,2] * M2[2,j]\n        + … + M1[i,m] * M2[m,j]\n```\nLe module parcourt chaque case de M3 et fait un produit par terme de la somme. Pour n = 2, m = 3 et p = 4, combien de multiplications sont exécutées ?",
+      "answerKey": {
+        "value": 24,
+        "unit": "multiplications"
+      },
+      "explanation": "M3 a n × p = 8 cases, et chacune demande m = 3 produits : 8 × 3 = 24 ✓. Les trois boucles imbriquées font n × p × m tours.",
+      "difficulty": 2
+    }
+  ]
+}

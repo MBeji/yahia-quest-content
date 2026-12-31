@@ -7,7 +7,7 @@
   "displayOrder": 17,
   "questions": [
     {
-      "prompt": "La fonction Surface(a, n) approche, par n rectangles à gauche, l'aire sous la courbe de f(x) = 1/x entre x = 1 et x = a.\n\nSon début est incomplet. Après S ← 0 vient une ligne manquante, puis h ← (a − 1) / n. Chaque tour de boucle ajoute ensuite la hauteur lue en x, puis fait x ← x + h.\n\nQuelle est la ligne manquante ?",
+      "prompt": "La fonction Surface(a, n) approche, par n rectangles à gauche, l'aire sous la courbe de f(x) = 1/x entre x = 1 et x = a.\n\nSon début est incomplet. Après S ← 0 vient une ligne manquante, puis h ← (a − 1) / n et la boucle, qui fait avancer x avec x ← x + h.\n\nQuelle est la ligne manquante ?",
       "options": [
         {
           "id": "a",
@@ -31,23 +31,23 @@
       "difficulty": 2
     },
     {
-      "prompt": "La fonction Surface(a, n) approche, par n rectangles à gauche, l'aire sous la courbe de f(x) = 1/x entre x = 1 et x = a.\n\n0) DEF FN Surface (a : Réel ; n : Entier) : Réel\n1) S ← 0\n(1) ……\nh ← (a − 1) / n\nPour i de 1 à n Faire\n  (2) ……\n  x ← x + h\nFin Pour\n2) (3) ……\n3) Fin Surface\n\nQuelles instructions faut-il écrire aux lignes (2) et (3) ?",
+      "prompt": "La fonction Surface(a, n) approche, par n rectangles à gauche, l'aire sous la courbe de f(x) = 1/x entre x = 1 et x = a.\n\n\n```\n0) DEF FN Surface (a : Réel ;\n        n : Entier) : Réel\n1) S ← 0\n   (1) ……\n   h ← (a − 1) / n\n   Pour i de 1 à n Faire\n       (2) ……\n       x ← x + h\n   Fin Pour\n2) (3) ……\n3) Fin Surface\n```\nNotation de l'époque : DEF FN s'écrit aujourd'hui Fonction ; Surface ← … (le résultat) s'écrit Retourner … ; Fin Surface s'écrit FIN.\n\nQuelles instructions faut-il écrire aux lignes (2) et (3) ?",
       "options": [
         {
           "id": "a",
-          "text": "(2) S ← S + 1/x\n(3) Surface ← S × n × h"
+          "text": "\n```\n(2) S ← S + 1/x\n(3) Surface ← S × n × h\n```\n"
         },
         {
           "id": "b",
-          "text": "(2) S ← S + (1/x + 1/(x+h))/2\n(3) Surface ← S × h"
+          "text": "\n```\n(2) S ← S + (1/x + 1/(x+h))/2\n(3) Surface ← S × h\n```\n"
         },
         {
           "id": "c",
-          "text": "(2) S ← S + 1/x\n(3) Surface ← S × h"
+          "text": "\n```\n(2) S ← S + 1/x\n(3) Surface ← S × h\n```\n"
         },
         {
           "id": "d",
-          "text": "(2) S ← S + (1/x + 1/(x+h))/2\n(3) Surface ← S × n × h"
+          "text": "\n```\n(2) S ← S + (1/x + 1/(x+h))/2\n(3) Surface ← S × n × h\n```\n"
         }
       ],
       "correctOption": "c",

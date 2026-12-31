@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "multi",
-      "prompt": "0) DEF FN Inconnue (E, k : Entier) : Booléen\n1) Si (E < 2) OU (E mod k = 0) Alors Inconnue ← Faux\nSinon Si k > Racine_carrée(E) Alors Inconnue ← Vrai\nSinon Inconnue ← FN Inconnue (E, k+1)\nFin Si\n2) Fin Inconnue\n\nQuels appels retournent Vrai ?",
+      "prompt": "\n```\n0) DEF FN Inconnue (E, k : Entier)\n        : Booléen\n1) Si (E < 2) OU (E mod k = 0) Alors\n       Inconnue ← Faux\n   Sinon Si k > Racine_carrée(E) Alors\n       Inconnue ← Vrai\n   Sinon\n       Inconnue ← FN Inconnue (E, k+1)\n   Fin Si\n2) Fin Inconnue\n```\nNotation de l'époque : DEF FN s'écrit aujourd'hui Fonction ; FN Inconnue (…) s'écrit Inconnue (…) ; Inconnue ← x s'écrit Retourner x ; OU s'écrit Ou ; mod s'écrit Mod ; Racine_carrée s'écrit RacineCarré.\n\nQuels appels retournent Vrai ?",
       "options": [
         {
           "id": "a",

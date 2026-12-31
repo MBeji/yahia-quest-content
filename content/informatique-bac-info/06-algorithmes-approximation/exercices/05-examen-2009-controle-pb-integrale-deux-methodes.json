@@ -11,23 +11,23 @@
       "options": [
         {
           "id": "a",
-          "text": "Répéter Lire (n) Jusqu'à (n > 100) OU (n < 1000)"
+          "text": "Répéter Lire (n) Jusqu'à (n > 100) Ou (n < 1000)"
         },
         {
           "id": "b",
-          "text": "Répéter Lire (n) Jusqu'à (n ≥ 100) ET (n ≤ 1000)"
+          "text": "Répéter Lire (n) Jusqu'à (n ≥ 100) Et (n ≤ 1000)"
         },
         {
           "id": "c",
-          "text": "Répéter Lire (n) Jusqu'à (n > 100) ET (n < 1000)"
+          "text": "Répéter Lire (n) Jusqu'à (n > 100) Et (n < 1000)"
         },
         {
           "id": "d",
-          "text": "Répéter Lire (n) Jusqu'à (n ≤ 100) OU (n ≥ 1000)"
+          "text": "Répéter Lire (n) Jusqu'à (n ≤ 100) Ou (n ≥ 1000)"
         }
       ],
       "correctOption": "c",
-      "explanation": "La boucle doit s'arrêter seulement quand les deux inégalités strictes sont vraies : (n > 100) ET (n < 1000) ✓. Avec OU, tout entier est accepté, par exemple 50. Avec ≥ et ≤, les bornes 100 et 1000 passent. La dernière écriture accepte justement les valeurs interdites. L'erreur typique est de confondre la condition de sortie avec la condition de rejet.",
+      "explanation": "La boucle doit s'arrêter seulement quand les deux inégalités strictes sont vraies : (n > 100) Et (n < 1000) ✓. Avec Ou, tout entier est accepté, par exemple 50. Avec ≥ et ≤, les bornes 100 et 1000 passent. Sortir sur (n ≤ 100) Ou (n ≥ 1000) accepte justement les valeurs interdites. L'erreur typique est de confondre la condition de sortie avec la condition de rejet.",
       "difficulty": 1
     },
     {
@@ -35,19 +35,19 @@
       "options": [
         {
           "id": "a",
-          "text": "Répéter\n  x ← 1 + RANDOM\nJusqu'à (i = 1) OU (x ≠ V[i−1])"
+          "text": "\n```\nRépéter\n    x ← 1 + RANDOM\nJusqu'à (i = 1) Ou (x ≠ V[i−1])\n```\n"
         },
         {
           "id": "b",
-          "text": "Répéter\n  x ← 1 + RANDOM ; j ← 1\n  Tant que (j < i) ET (V[j] ≠ x) Faire j ← j + 1 Fin Tant que\nJusqu'à j = i"
+          "text": "\n```\nRépéter\n    x ← 1 + RANDOM\n    j ← 1\n    Tant que (j < i) Et (V[j] ≠ x) Faire\n        j ← j + 1\n    Fin Tant que\nJusqu'à j = i\n```\n"
         },
         {
           "id": "c",
-          "text": "Répéter\n  x ← 1 + RANDOM ; d ← (i = 1)\n  Pour j de 1 à i−1 Faire Si x ≠ V[j] Alors d ← Vrai Fin Si Fin Pour\nJusqu'à d"
+          "text": "\n```\nRépéter\n    x ← 1 + RANDOM\n    d ← (i = 1)\n    Pour j de 1 à i−1 Faire\n        Si x ≠ V[j] Alors\n            d ← Vrai\n        FinSi\n    Fin Pour\nJusqu'à d\n```\n"
         },
         {
           "id": "d",
-          "text": "Répéter\n  x ← 1 + RANDOM ; j ← 1\n  Tant que (j < i) ET (V[j] ≠ x) Faire j ← j + 1 Fin Tant que\nJusqu'à j < i"
+          "text": "\n```\nRépéter\n    x ← 1 + RANDOM\n    j ← 1\n    Tant que (j < i) Et (V[j] ≠ x) Faire\n        j ← j + 1\n    Fin Tant que\nJusqu'à j < i\n```\n"
         }
       ],
       "correctOption": "b",
@@ -59,19 +59,19 @@
       "options": [
         {
           "id": "a",
-          "text": "S ← (f(1) + f(2)) / 2\nPour i de 1 à n−1 Faire S ← S + f(1 + i × h) Fin Pour\nI1 ← S × h"
+          "text": "\n```\nS ← (f(1) + f(2)) / 2\nPour i de 1 à n−1 Faire\n    S ← S + f(1 + i × h)\nFin Pour\nI1 ← S × h\n```\n"
         },
         {
           "id": "b",
-          "text": "S ← f(1) + f(2)\nPour i de 1 à n−1 Faire S ← S + f(1 + i × h) Fin Pour\nI1 ← S × h"
+          "text": "\n```\nS ← f(1) + f(2)\nPour i de 1 à n−1 Faire\n    S ← S + f(1 + i × h)\nFin Pour\nI1 ← S × h\n```\n"
         },
         {
           "id": "c",
-          "text": "S ← (f(1) + f(2)) / 2\nPour i de 1 à n Faire S ← S + f(1 + i × h) Fin Pour\nI1 ← S × h"
+          "text": "\n```\nS ← (f(1) + f(2)) / 2\nPour i de 1 à n Faire\n    S ← S + f(1 + i × h)\nFin Pour\nI1 ← S × h\n```\n"
         },
         {
           "id": "d",
-          "text": "S ← (f(1) + f(2)) / 2\nPour i de 1 à n−1 Faire S ← S + f((i − 1) × h) Fin Pour\nI1 ← S × h"
+          "text": "\n```\nS ← (f(1) + f(2)) / 2\nPour i de 1 à n−1 Faire\n    S ← S + f((i − 1) × h)\nFin Pour\nI1 ← S × h\n```\n"
         }
       ],
       "correctOption": "a",

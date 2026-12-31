@@ -1,0 +1,76 @@
+{
+  "title": "🏛️ Bac 2020 contrôle · Exercice 3 ⭐⭐ : Une suite à puissances",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Soient n un entier naturel et U la suite définie par :\n```\nU0 = 1\nU(n+1) = (-2)^(n+1) / (2 * U(n))\n```\nQuel est l'ordre de récurrence de U, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordre 2 : la formule combine une puissance et un terme"
+        },
+        {
+          "id": "b",
+          "text": "Ordre 1 : U(n+1) n'utilise qu'un terme précédent, U(n)"
+        },
+        {
+          "id": "c",
+          "text": "Ordre n : l'exposant de la puissance grandit avec n"
+        },
+        {
+          "id": "d",
+          "text": "Ordre n + 1 : la puissance a n + 1 facteurs égaux"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'ordre compte les termes précédents nécessaires. Pour calculer U(n+1), il suffit de connaître U(n) et le rang : un seul terme, donc ordre 1 ✓. La puissance (-2)^(n+1) n'est pas un terme de la suite : elle se calcule à partir du rang.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soient n un entier naturel et U la suite définie par :\n```\nU0 = 1\nU(n+1) = (-2)^(n+1) / (2 * U(n))\n```\nCalculer U4.",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "U1 = -2 / 2 = -1. U2 = 4 / (-2) = -2. U3 = -8 / (-4) = 2. U4 = 16 / 4 = 4 ✓. Une erreur de signe sur une puissance impaire fausse tous les termes suivants.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soient n un entier naturel et U la suite définie par :\n```\nU0 = 1\nU(n+1) = (-2)^(n+1) / (2 * U(n))\n```\nLe module Suite calcule U(n) ; n est saisi dans le programme appelant. Quel corps de fonction convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "```\nU ← 1\np ← 1\nPour i de 1 à n Faire\n    p ← p * (-2)\n    U ← p / (2 * U)\nFin Pour\nRetourner U\n```"
+        },
+        {
+          "id": "b",
+          "text": "```\nU ← 1\np ← -2\nPour i de 1 à n Faire\n    p ← p * (-2)\n    U ← p / (2 * U)\nFin Pour\nRetourner U\n```"
+        },
+        {
+          "id": "c",
+          "text": "```\nU ← 1\np ← 1\nPour i de 1 à n Faire\n    p ← p * (-2)\n    U ← p / 2 * U\nFin Pour\nRetourner U\n```"
+        },
+        {
+          "id": "d",
+          "text": "```\nU ← 1\np ← 1\nPour i de 0 à n Faire\n    p ← p * (-2)\n    U ← p / (2 * U)\nFin Pour\nRetourner U\n```"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Au tour i, p doit valoir (-2)^i et U doit passer de U(i-1) à U(i). Partir de p = 1 et faire n tours convient ✓. Partir de p = -2 donne une puissance de trop. p / 2 * U se lit (p / 2) * U : le terme multiplie au lieu de diviser. La boucle de 0 à n fait n + 1 tours.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soient n un entier naturel et U la suite définie par :\n```\nU0 = 1\nU(n+1) = (-2)^(n+1) / (2 * U(n))\n```\nQue vaut le produit U(6) * U(7) ?",
+      "answerKey": {
+        "value": -64
+      },
+      "explanation": "La définition donne U(n+1) * U(n) = (-2)^(n+1) / 2. Pour n = 6 : (-2)^7 / 2 = -128 / 2 = -64 ✓. Contrôle : U6 = -8 et U7 = 8.",
+      "difficulty": 2
+    }
+  ]
+}
