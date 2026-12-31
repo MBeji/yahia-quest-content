@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**135 subjects · 1617 chapters · 9940 exercises · 6 themes · 0 stub(s)**
+**135 subjects · 1618 chapters · 9964 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -125,7 +125,7 @@
 | `svt` | العلوم الفيزيائية | 9eme-base | ar | 13 | 63 | 13 |
 | `english` | English | 9eme-base | en | 10 | 66 | 10 |
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
-| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 164 | 10 |
+| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 11 | 188 | 11 |
 | `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
 | `math-bac-info` | Mathématiques | bac-info | fr | 14 | 177 | 14 |
 | `physique-bac-info` | Physique | bac-info | fr | 14 | 122 | 14 |
