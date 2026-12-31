@@ -19,7 +19,7 @@
         },
         {
           "id": "c",
-          "text": "f(x) − x = (x − 1)e^(−x) reste positif dès que x > 1"
+          "text": "f(x)/x = 1 + (1 − 1/x)e^(−x) tend vers 1 en +∞"
         },
         {
           "id": "d",
@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Δ est asymptote à C lorsque f(x) − x → 0. Ici f(x) − x = (x − 1)e^(−x) = x e^(−x) − e^(−x), et x e^(−x) → 0 par croissances comparées.\nL'erreur classique : se contenter du fait que f(x) et x tendent tous deux vers +∞, ou d'une dérivée qui tend vers 1 : une droite parallèle à Δ vérifierait cela aussi.",
+      "explanation": "Δ est asymptote à C lorsque f(x) − x → 0. Ici f(x) − x = (x − 1)e^(−x) = x e^(−x) − e^(−x), et x e^(−x) → 0 par croissances comparées.\nL'erreur classique : se contenter du fait que f(x) et x tendent tous deux vers +∞, ou d'une limite égale à 1 pour f′(x) ou pour f(x)/x : une droite parallèle à Δ vérifierait cela aussi.",
       "difficulty": 2
     },
     {
@@ -95,11 +95,11 @@
         },
         {
           "id": "d",
-          "text": "f′(0) = 3 > 0 et f′ reste positive sur [0 ; 1/2]"
+          "text": "f(1/2) = 1/2 − e^(−1/2)/2 > 0 et f′ reste positive sur [0 ; 1/2]"
         }
       ],
       "correctOption": "b",
-      "explanation": "f(0) = −1 et f(1/2) = 1/2 − (1/2)e^(−1/2) = (1 − e^(−1/2))/2 > 0. Continue et strictement croissante, f s'annule une fois et une seule, entre 0 et 1/2.\nL'erreur classique : invoquer la seule croissance, qui donne l'unicité mais pas l'existence dans l'intervalle.",
+      "explanation": "f(0) = −1 et f(1/2) = 1/2 − (1/2)e^(−1/2) = (1 − e^(−1/2))/2 > 0. Continue et strictement croissante, f s'annule une fois et une seule, entre 0 et 1/2.\nL'erreur classique : oublier le signe de f(0), sans lequel rien ne prouve que f s'annule avant 1/2.",
       "difficulty": 2
     },
     {
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = x + (x − 1)e^(−x), de primitive x²/2 − x e^(−x), et α le réel de ]0 ; 1/2[ tel que f(α) = 0. Que vaut u₁ = ∫ de α à 1 de f(x) dx ?",
+      "prompt": "Soit f(x) = x + (x − 1)e^(−x) et α le réel de ]0 ; 1/2[ tel que f(α) = 0. Que vaut u₁ = ∫ de α à 1 de f(x) dx ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "u₁ = (1/2 − 1/e) − (α²/2 − α e^(−α)). Or f(α) = 0 donne α = (1 − α)e^(−α), donc e^(−α) = α/(1 − α). Ainsi\nu₁ = 1/2 − 1/e − α²/2 + α²/(1 − α) ≈ 0,32 pour α ≈ 0,4.\nL'erreur classique : changer le signe de la borne inférieure, ou inverser le quotient tiré de f(α) = 0.",
+      "explanation": "Une primitive de f est x²/2 − x e^(−x), donc u₁ = (1/2 − 1/e) − (α²/2 − α e^(−α)). Or f(α) = 0 donne α = (1 − α)e^(−α), donc e^(−α) = α/(1 − α). Ainsi\nu₁ = 1/2 − 1/e − α²/2 + α²/(1 − α) ≈ 0,32 pour α ≈ 0,4.\nL'erreur classique : changer le signe de la borne inférieure, ou inverser le quotient tiré de f(α) = 0.",
       "difficulty": 3
     },
     {

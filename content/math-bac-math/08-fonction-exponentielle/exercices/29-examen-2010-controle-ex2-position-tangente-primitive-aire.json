@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 2)e^x / x³. On sait que f′(x) = e^x (x² − 4x + 6)/x⁴. Quel est le tableau de variation de f ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 2)e^x / x³. Quel est le tableau de variation de f ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Le discriminant de x² − 4x + 6 vaut −8 : ce trinôme est positif, donc f′ > 0. En 0⁺, (x − 2)e^x → −2 et x³ → 0⁺ : f → −∞. En +∞, e^x l'emporte sur les puissances : f → +∞.\nL'erreur classique : chercher un extremum en 2, où c'est f qui s'annule et non f′.",
+      "explanation": "f′(x) = e^x (x² − 4x + 6)/x⁴. Le discriminant de x² − 4x + 6 vaut −8 : ce trinôme est positif, donc f′ > 0. En 0⁺, (x − 2)e^x → −2 et x³ → 0⁺ : f → −∞. En +∞, e^x l'emporte sur les puissances : f → +∞.\nL'erreur classique : chercher un extremum en 2, où c'est f qui s'annule et non f′.",
       "difficulty": 2
     },
     {
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = (x − 2)e^x / x³ sur ]0 ; +∞[, C_f sa courbe et Δ : y = (e²/8)(x − 2) sa tangente au point d'abscisse 2. La fonction g(x) = e^x / x³ est décroissante sur ]0 ; 3], croissante sur [3 ; +∞[, avec g(2) = e²/8 ; α est la solution de g(x) = e²/8 dans ]3 ; +∞[. On a f(x) − (e²/8)(x − 2) = (x − 2)(g(x) − e²/8). Quelle est la position de C_f par rapport à Δ ?",
+      "prompt": "Soit f(x) = (x − 2)e^x / x³ sur ]0 ; +∞[, C_f sa courbe et Δ sa tangente au point d'abscisse 2. La fonction g(x) = e^x / x³ est décroissante sur ]0 ; 3], croissante sur [3 ; +∞[, et elle reprend la valeur g(2) en un seul réel α de ]3 ; +∞[. Quelle est la position de C_f par rapport à Δ ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Sur ]0 ; 2[ : x − 2 < 0 et g(x) > e²/8, produit négatif. Sur ]2 ; α[ : x − 2 > 0 et g(x) < e²/8, produit négatif. Sur ]α ; +∞[ : les deux facteurs sont positifs. La courbe touche Δ en 2 sans la traverser, puis la traverse en α.\nL'erreur classique : ne regarder que le signe de x − 2, alors que g(x) − e²/8 change aussi de signe en 2.",
+      "explanation": "Δ a pour équation y = (e²/8)(x − 2) et g(2) = e²/8, donc f(x) − (e²/8)(x − 2) = (x − 2)(g(x) − e²/8). Sur ]0 ; 2[ : x − 2 < 0 et g(x) > e²/8, produit négatif. Sur ]2 ; α[ : x − 2 > 0 et g(x) < e²/8, produit négatif. Sur ]α ; +∞[ : les deux facteurs sont positifs. La courbe touche Δ en 2 sans la traverser, puis la traverse en α.\nL'erreur classique : ne regarder que le signe de x − 2, alors que g(x) − e²/8 change aussi de signe en 2.",
       "difficulty": 3
     },
     {
@@ -111,7 +111,7 @@
         },
         {
           "id": "b",
-          "text": "f est croissante sur ]0 ; +∞[ et la valeur en 1 fixe la constante"
+          "text": "f est définie sur ]0 ; +∞[ et la valeur en 1 fixe la constante"
         },
         {
           "id": "c",
@@ -123,11 +123,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Toute fonction continue sur un intervalle y admet des primitives, qui diffèrent d'une constante. La condition F(1) = e en sélectionne une seule.\nL'erreur classique : croire que la condition est vérifiée par toutes les primitives, ou que la monotonie de f suffit à justifier l'existence.",
+      "explanation": "Toute fonction continue sur un intervalle y admet des primitives, qui diffèrent d'une constante. La condition F(1) = e en sélectionne une seule.\nL'erreur classique : croire que la condition est vérifiée par toutes les primitives, ou qu'il suffit à f d'être définie pour avoir une primitive.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = (x − 2)e^x / x³ et F la primitive de f sur ]0 ; +∞[ telle que F(1) = e. Que dire des branches infinies de la courbe de f ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 2)e^x / x³. Que dire des branches infinies de la courbe de f ?",
       "options": [
         {
           "id": "a",
@@ -139,7 +139,7 @@
         },
         {
           "id": "c",
-          "text": "Asymptote y = 0 ; asymptote oblique de pente e²/8 en +∞"
+          "text": "Asymptote y = 0 ; asymptote oblique y = x − 2 en +∞"
         },
         {
           "id": "d",
@@ -179,11 +179,11 @@
       "options": [
         {
           "id": "a",
-          "text": "𝒜(1) = e × F(2), et le rectangle a pour côtés e et F(2)"
+          "text": "𝒜(1) = F(2) − e, et le rectangle a pour côtés 1 et F(2) − e"
         },
         {
           "id": "b",
-          "text": "𝒜(1) = e − F(2), et le rectangle a pour côtés 2 et e − F(2)"
+          "text": "𝒜(1) = e + F(2), et le rectangle a pour côtés 1 et e + F(2)"
         },
         {
           "id": "c",
@@ -199,7 +199,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = (x − 2)e^x / x³ et F la primitive de f sur ]0 ; +∞[ telle que F(1) = e. F est strictement décroissante sur [1 ; 2], de e à F(2). Un réel t₀ de [1 ; 2[ vérifie F(t₀) − F(2) = (e − F(2))/2. Comment le construit-on à partir de la courbe C_F ?",
+      "prompt": "Soit f(x) = (x − 2)e^x / x³ et F la primitive de f sur ]0 ; +∞[ telle que F(1) = e. F est strictement décroissante sur [1 ; 2]. Pour t ∈ [1 ; 2[, soit 𝒜(t) l'aire du domaine limité par la courbe de f, l'axe (Ox) et les droites x = t et x = 2. Comment construit-on, à partir de la courbe C_F de F, le réel t₀ de [1 ; 2[ tel que 𝒜(t₀) = 𝒜(1)/2 ?",
       "options": [
         {
           "id": "a",
@@ -219,7 +219,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "L'égalité donne F(t₀) = F(2) + (e − F(2))/2 = (e + F(2))/2. Ce nombre est entre F(2) et e : F étant continue et strictement décroissante, t₀ existe et il est unique. On coupe C_F par la droite parallèle à (Ox) passant à mi-hauteur du rectangle, on lit t₀, puis on place le point de la courbe de f.\nL'erreur classique : couper à la demi-hauteur mesurée depuis (Ox), ou croire que la moitié de l'aire correspond au milieu de l'intervalle.",
+      "explanation": "𝒜(t) = F(t) − F(2), donc l'égalité s'écrit F(t₀) − F(2) = (e − F(2))/2, soit F(t₀) = F(2) + (e − F(2))/2 = (e + F(2))/2. Ce nombre est entre F(2) et e : F étant continue et strictement décroissante, t₀ existe et il est unique. On coupe C_F par la droite parallèle à (Ox) passant à mi-hauteur du rectangle, on lit t₀, puis on place le point de la courbe de f.\nL'erreur classique : couper à la demi-hauteur mesurée depuis (Ox), ou croire que la moitié de l'aire correspond au milieu de l'intervalle.",
       "difficulty": 3
     }
   ]

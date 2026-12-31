@@ -7,27 +7,27 @@
   "displayOrder": 22,
   "questions": [
     {
-      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), M, N et P sont les points d'affixes z, z² et z³, où z est un complexe non nul différent de 1 et de −1. Que vaut le quotient (z − z³)/(z² − z³), rapport des affixes des vecteurs PM⃗ et PN⃗ ?",
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), M, N et P sont les points d'affixes z, z² et z³, où z est un complexe non nul différent de 1 et de −1. Quelles factorisations établissent que (z − z³)/(z² − z³), rapport des affixes des vecteurs PM⃗ et PN⃗, est égal à (1 + z)/z ?",
       "options": [
         {
           "id": "a",
-          "text": "(1 − z)/z"
+          "text": "z − z³ = z(1 − z)² et z² − z³ = z²(1 − z)"
         },
         {
           "id": "b",
-          "text": "(1 + z)/z"
+          "text": "z − z³ = z(1 − z)(1 + z) et z² − z³ = z²(1 − z)"
         },
         {
           "id": "c",
-          "text": "z/(1 + z)"
+          "text": "z − z³ = z(1 − z)(1 + z) et z² − z³ = z²(1 − z²)"
         },
         {
           "id": "d",
-          "text": "1 + z"
+          "text": "z − z³ = z(1 − z)² et z² − z³ = z²(1 − z²)"
         }
       ],
       "correctOption": "b",
-      "explanation": "z − z³ = z(1 − z²) = z(1 − z)(1 + z) et z² − z³ = z²(1 − z). Comme z ≠ 0 et z ≠ 1, on simplifie par z(1 − z) : le quotient vaut (1 + z)/z ✓. Piège classique : factoriser 1 − z² en (1 − z)², renverser le quotient, ou oublier le facteur z qui reste au dénominateur.",
+      "explanation": "z − z³ = z(1 − z²) = z(1 − z)(1 + z) et z² − z³ = z²(1 − z). Comme z ≠ 0 et z ≠ 1, on simplifie par z(1 − z) : le quotient vaut (1 + z)/z ✓. Piège classique : factoriser 1 − z² en (1 − z)² (on trouve (1 − z)/z), ou écrire z³ = z² × z² dans la seconde factorisation (on trouve 1/z).",
       "difficulty": 2
     },
     {
@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), A a pour affixe −1. Quel est l'ensemble des points M d'affixe z, avec z ∉ {0 ; −1}, pour lesquels (1 + z)/z est imaginaire pur ?",
+      "prompt": "Dans un repère orthonormé direct (O, u⃗, v⃗), A est le point d'affixe −1 et M, N, P sont les points d'affixes z, z² et z³, où z = x + iy (x et y réels) est non nul et différent de 1 et de −1. Quelle condition sur (1 + z)/z établit que MNP est rectangle en P si et seulement si M est sur le cercle de diamètre [OA] privé de O et de A ?",
       "options": [
         {
           "id": "a",
-          "text": "Le cercle de centre O et de rayon 1 privé de A"
+          "text": "Sa partie imaginaire est nulle, soit x² + y² + x = 0"
         },
         {
           "id": "b",
-          "text": "La médiatrice du segment [OA]"
+          "text": "Sa partie imaginaire est nulle, soit x² + y² − x = 0"
         },
         {
           "id": "c",
-          "text": "Le cercle de centre A et de rayon 1 privé de O"
+          "text": "Sa partie réelle est nulle, soit x² + y² − x = 0"
         },
         {
           "id": "d",
-          "text": "Le cercle de diamètre [OA] privé de O et de A"
+          "text": "Sa partie réelle est nulle, soit x² + y² + x = 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "Avec z = x + iy, la partie réelle de (1 + z)/z = 1 + 1/z est (x² + y² + x)/(x² + y²). Elle doit être nulle : x² + y² + x = 0, soit (x + 1/2)² + y² = 1/4. C'est le cercle de centre (−1/2 ; 0) et de rayon 1/2, donc de diamètre [OA]. On retire O (z = 0) et A (z = −1) ✓. Piège classique : se tromper sur le centre ou le rayon (cercle de rayon 1 centré en O ou en A), ou remplacer le cercle par la médiatrice x = −1/2, qui correspond à |z| = |z + 1|.",
+      "explanation": "(1 + z)/z est le rapport des affixes de PM⃗ et PN⃗ : MNP est rectangle en P si et seulement si ce nombre est imaginaire pur. Or la partie réelle de (1 + z)/z = 1 + 1/z est 1 + x/(x² + y²) = (x² + y² + x)/(x² + y²). Elle est nulle si et seulement si x² + y² + x = 0, soit (x + 1/2)² + y² = 1/4 : c'est le cercle de centre (−1/2 ; 0) et de rayon 1/2, donc de diamètre [OA]. On retire O (z = 0) et A (z = −1) ✓. Piège classique : annuler la partie imaginaire (le quotient serait réel : M, N et P alignés), ou se tromper de signe sur x (le cercle x² + y² − x = 0 a pour diamètre le segment joignant O au point d'affixe 1).",
       "difficulty": 2
     },
     {

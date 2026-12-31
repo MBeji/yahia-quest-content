@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (S) le système 3x − 2y − 2z = 1 et 4x − 11y + 2z = 0, d'inconnues entières x, y, z. Quelle équation obtient-on en additionnant membre à membre les deux équations de (S) ?",
+      "prompt": "Soit x, y et z trois entiers, et (S) le système formé de 3x − 2y − 2z = 1 et de 4x − 11y + 2z = 0. Pourquoi (S) équivaut-il au système formé de 7x − 13y = 1 et de 2z = 11y − 4x ?",
       "options": [
         {
           "id": "a",
-          "text": "−x + 9y − 4z = 1"
+          "text": "7x − 13y = 1 est la différence des deux équations de (S), et l'autre égalité isole 2z"
         },
         {
           "id": "b",
-          "text": "7x − 13y = 1"
+          "text": "7x − 13y = 1 est la somme des deux équations de (S), et l'autre égalité isole 2z"
         },
         {
           "id": "c",
-          "text": "7x − 13y = 0"
+          "text": "7x − 13y = 1 est vérifiée par toute solution de (S), et une seule implication suffit ici"
         },
         {
           "id": "d",
-          "text": "7x − 9y = 1"
+          "text": "7x − 13y = 1 ne contient plus z : deux équations sans z ont les mêmes solutions que (S)"
         }
       ],
       "correctOption": "b",
-      "explanation": "On additionne terme à terme : les x donnent 3x + 4x = 7x, les y donnent −2y − 11y = −13y, les z donnent −2z + 2z = 0 (ils s'éliminent), et les seconds membres 1 + 0 = 1. On obtient 7x − 13y = 1 ✓, d'où, avec la seconde équation de (S) écrite 2z = 11y − 4x, un système équivalent à (S). La forme −x + 9y − 4z = 1 est le résultat d'une soustraction (qui n'élimine pas z) ; 7x − 13y = 0 oublie le second membre 1 ; et 7x − 9y = 1 additionne mal les coefficients de y (−2 − 11 = −13, non −9).",
+      "explanation": "On additionne terme à terme : 3x + 4x = 7x, −2y − 11y = −13y, −2z + 2z = 0 et 1 + 0 = 1, d'où 7x − 13y = 1. La seconde équation de (S) s'écrit 2z = 11y − 4x ✓. Réciproquement, 2z = 11y − 4x redonne la seconde équation de (S), et en la retranchant de 7x − 13y = 1 on retrouve la première : les deux systèmes ont les mêmes solutions. La différence des deux équations donne −x + 9y − 4z = 1, qui n'élimine pas z ; une seule implication ne prouve pas une équivalence ; et le nouveau système contient encore z, dans 2z = 11y − 4x.",
       "difficulty": 2
     },
     {
@@ -127,51 +127,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (x ; y ; z) ∈ ℤ³ solution du système 7x − 13y = 1 et 2z = 11y − 4x. On sait que x = 2 + 13k et y = 1 + 7k, avec k ∈ ℤ. Pour quelles valeurs de k l'entier z est-il un entier ?",
+      "prompt": "Soit x et y deux entiers tels que 7x − 13y = 1, et z le réel défini par 2z = 11y − 4x. À quelle condition z est-il un entier ?",
       "options": [
         {
           "id": "a",
-          "text": "Pour k impair, car z est entier si et seulement si y est pair"
+          "text": "z est entier si et seulement si y est pair, car 4x est pair et 11 est impair"
         },
         {
           "id": "b",
-          "text": "Pour k pair, car z = (11y − 4x)/2 est entier si et seulement si y est pair"
+          "text": "z est entier si et seulement si x est pair, car 4x doit se diviser par 2"
         },
         {
           "id": "c",
-          "text": "Pour tout entier k, car 11y − 4x est toujours pair"
+          "text": "z est toujours entier, car 11y − 4x est pair dès que 7x − 13y = 1"
         },
         {
           "id": "d",
-          "text": "Pour k multiple de 7, car y = 1 + 7k doit être multiple de 7"
+          "text": "z est entier si et seulement si x et y sont pairs, car on divise 11y − 4x par 2"
         }
       ],
       "correctOption": "a",
-      "explanation": "Comme 2z = 11y − 4x et que 4x est pair, z est entier si et seulement si 11y est pair, c'est-à-dire si et seulement si y est pair (11 est impair). Or y = 1 + 7k est pair si et seulement si 7k est impair, soit k impair ✓. Contrôle : k = 1 donne x = 15, y = 8, z = (88 − 60)/2 = 14 ✓ ; k = 0 donne x = 2, y = 1, z = (11 − 8)/2 = 3/2, non entier. Pour k pair, y est impair, donc 11y − 4x est impair et z n'est pas entier ; 11y − 4x n'est pas toujours pair (k = 0 donne 3) ; et la parité de y ne dépend pas du fait que k soit multiple de 7.",
+      "explanation": "Comme 2z = 11y − 4x et que 4x est pair, z est entier si et seulement si 11y est pair, c'est-à-dire si et seulement si y est pair (11 est impair) ✓. Avec les solutions x = 2 + 13k et y = 1 + 7k de 7x − 13y = 1, y est pair si et seulement si k est impair. Contrôle : k = 1 donne x = 15, y = 8, z = (88 − 60)/2 = 14 ✓ ; k = 0 donne x = 2, y = 1, z = (11 − 8)/2 = 3/2, non entier. Ce dernier cas montre aussi que x pair ne convient pas et que z n'est pas toujours entier ; et le couple (15 ; 8) donne z entier alors que x est impair.",
       "difficulty": 3
     },
     {
-      "prompt": "Les points de la droite Δ intersection des plans 3x − 2y − 2z = 1 et 4x − 11y + 2z = 0 ont des coordonnées (2 + 13k ; 1 + 7k ; z) avec z = (11y − 4x)/2, k décrivant ℤ. Quel est l'ensemble des points de Δ à coordonnées entières ?",
+      "prompt": "Les points de la droite Δ, intersection des plans 3x − 2y − 2z = 1 et 4x − 11y + 2z = 0, sont ceux qui vérifient 7x − 13y = 1 et 2z = 11y − 4x. On rappelle que (2 ; 1) est solution de 7x − 13y = 1. Combien de points de Δ à coordonnées toutes entières ont une abscisse comprise entre 0 et 110 ?",
       "options": [
         {
           "id": "a",
-          "text": "{(2 + 26j ; 1 + 14j ; 1 + 25j), j ∈ ℤ}"
+          "text": "5"
         },
         {
           "id": "b",
-          "text": "{(15 + 13j ; 8 + 7j ; 14 + 12j), j ∈ ℤ}"
+          "text": "9"
         },
         {
           "id": "c",
-          "text": "{(15 + 26j ; 8 + 14j ; 14 + 25j), j ∈ ℤ}"
+          "text": "4"
         },
         {
           "id": "d",
-          "text": "{(2 + 13j ; 1 + 7j ; 1 + 12j), j ∈ ℤ}"
+          "text": "8"
         }
       ],
       "correctOption": "c",
-      "explanation": "L'entier z n'existe que pour k impair, donc k = 2j + 1 avec j ∈ ℤ. Alors x = 2 + 13(2j + 1) = 15 + 26j et y = 1 + 7(2j + 1) = 8 + 14j. Puis z = (11y − 4x)/2 = (88 + 154j − 60 − 104j)/2 = (28 + 50j)/2 = 14 + 25j ✓. Vérification pour j = 0 : (15 ; 8 ; 14) vérifie 3 × 15 − 16 − 28 = 1 ✓ et 4 × 15 − 88 + 28 = 0 ✓ ; et pour j = 1 : (41 ; 22 ; 39) donne 123 − 44 − 78 = 1 ✓ et 164 − 242 + 78 = 0 ✓. Les erreurs : poser k = 2j au lieu de 2j + 1 (z non entier) ; garder le pas 13 au lieu de 26 pour x (le pas double quand k varie de 2 en 2), ce qui donne (28 ; 15 ; 26) hors de Δ ; ou garder tous les k (départ (2 ; 1), pas (13 ; 7)) en arrondissant z, ce qui sort de Δ : pour j = 0, (2 ; 1 ; 1) donne 3 × 2 − 2 − 2 = 2 ≠ 1.",
+      "explanation": "Les solutions entières de 7x − 13y = 1 sont x = 2 + 13k et y = 1 + 7k. L'entier z n'existe que si 11y − 4x est pair, donc si y est pair, soit k impair : k = 2j + 1 avec j ∈ ℤ. Alors x = 15 + 26j, y = 8 + 14j et z = (11y − 4x)/2 = (28 + 50j)/2 = 14 + 25j ✓. Les points de Δ à coordonnées entières sont donc les (15 + 26j ; 8 + 14j ; 14 + 25j), j ∈ ℤ. Vérification pour j = 0 : 3 × 15 − 16 − 28 = 1 ✓ et 4 × 15 − 88 + 28 = 0 ✓. Entre 0 et 110, les abscisses sont 15, 41, 67 et 93 : quatre points. Les erreurs : prendre k pair (2, 28, 54, 80, 106 : cinq valeurs, mais z n'est pas entier) ; oublier la condition sur z (neuf valeurs de k) ; ou échanger les pas 13 et 7 (x = 2 + 7k avec k impair, huit valeurs).",
       "difficulty": 3
     }
   ]

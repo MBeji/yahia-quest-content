@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans le plan orienté, AIJ est un triangle ; BAJ et CIJ sont isocèles en B et en C, avec (BA⃗, BJ⃗) ≡ π/6 et (CI⃗, CJ⃗) ≡ π/6 [2π]. On note t la translation de vecteur IA⃗, r_B et r_C les rotations d'angle π/6 de centres B et C. On sait que r_B ∘ t et r_C donnent la même image de I. Pourquoi a-t-on r_B ∘ t = r_C ?\n<svg viewBox=\"0 0 320 325\"><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"><path d=\"M30 300 L180 300 L117.5 225 Z\"/><path d=\"M288.75 146 L117.5 225\"/><path d=\"M288.75 146 L180 300\"/><path d=\"M105 20 L30 300\"/><path d=\"M105 20 L180 300\"/></g><g fill=\"#0f172a\"><circle cx=\"30\" cy=\"300\" r=\"3.5\"/><circle cx=\"180\" cy=\"300\" r=\"3.5\"/><circle cx=\"117.5\" cy=\"225\" r=\"3.5\"/><circle cx=\"288.75\" cy=\"146\" r=\"3.5\"/><circle cx=\"105\" cy=\"20\" r=\"3.5\"/></g><g font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"14\" y=\"312\">I</text><text x=\"186\" y=\"312\">J</text><text x=\"96\" y=\"220\">A</text><text x=\"296\" y=\"145\">B</text><text x=\"112\" y=\"16\">C</text></g></svg>",
+      "prompt": "Dans le plan orienté, AIJ est un triangle ; BAJ et CIJ sont isocèles en B et en C, avec (BA⃗, BJ⃗) ≡ π/6 et (CI⃗, CJ⃗) ≡ π/6 [2π]. On note t la translation de vecteur IA⃗, r_B et r_C les rotations d'angle π/6 de centres B et C. Pour démontrer que r_B ∘ t = r_C, il suffit de comparer les images d'un seul point. Pourquoi ?\n<svg viewBox=\"0 0 320 325\"><g fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"><path d=\"M30 300 L180 300 L117.5 225 Z\"/><path d=\"M288.75 146 L117.5 225\"/><path d=\"M288.75 146 L180 300\"/><path d=\"M105 20 L30 300\"/><path d=\"M105 20 L180 300\"/></g><g fill=\"#0f172a\"><circle cx=\"30\" cy=\"300\" r=\"3.5\"/><circle cx=\"180\" cy=\"300\" r=\"3.5\"/><circle cx=\"117.5\" cy=\"225\" r=\"3.5\"/><circle cx=\"288.75\" cy=\"146\" r=\"3.5\"/><circle cx=\"105\" cy=\"20\" r=\"3.5\"/></g><g font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\"><text x=\"14\" y=\"312\">I</text><text x=\"186\" y=\"312\">J</text><text x=\"96\" y=\"220\">A</text><text x=\"296\" y=\"145\">B</text><text x=\"112\" y=\"16\">C</text></g></svg>",
       "options": [
         {
           "id": "a",
-          "text": "Deux rotations d'angle π/6 qui donnent la même image de I sont égales"
+          "text": "r_B ∘ t et r_C sont deux rotations de même angle"
         },
         {
           "id": "b",
-          "text": "Deux déplacements qui donnent la même image de I sont toujours égaux"
+          "text": "r_B ∘ t et r_C sont deux déplacements du même plan"
         },
         {
           "id": "c",
-          "text": "Deux isométries qui donnent la même image de I ont toujours le même centre"
+          "text": "r_B ∘ t et r_C sont deux translations du plan"
         },
         {
           "id": "d",
-          "text": "La composée r_B ∘ t est une translation qui donne de I la même image que r_C"
+          "text": "r_B ∘ t et r_C conservent toutes les distances"
         }
       ],
       "correctOption": "a",
-      "explanation": "La composée d'une translation et d'une rotation d'angle π/6 est une rotation d'angle π/6. r_B ∘ t et r_C sont deux rotations de même angle envoyant I sur J : (r_B ∘ t) ∘ r_C⁻¹ est un déplacement d'angle nul qui fixe J, c'est l'identité ✓. Piège classique : un seul point et son image ne suffisent pas pour deux déplacements quelconques, et la composée d'une rotation non triviale avec une translation n'est jamais une translation.",
+      "explanation": "La composée d'une translation et d'une rotation d'angle π/6 est une rotation d'angle π/6. r_B ∘ t et r_C sont donc deux rotations de même angle, et r_B ∘ t(I) = J = r_C(I) : (r_B ∘ t) ∘ r_C⁻¹ est un déplacement d'angle nul qui fixe J, c'est l'identité, d'où r_B ∘ t = r_C ✓. Piège classique : un seul point et son image ne suffisent ni pour deux déplacements quelconques, ni pour deux isométries quelconques, et la composée d'une rotation d'angle π/6 avec une translation n'est jamais une translation.",
       "difficulty": 2
     },
     {

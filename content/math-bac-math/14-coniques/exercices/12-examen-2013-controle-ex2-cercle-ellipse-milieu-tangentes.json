@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le plan est muni d'un repère orthonormé (O, i⃗, j⃗). (C) est le cercle de centre O passant par A(2 ; 0) et A′(−2 ; 0). À tout point P de (C), hors de l'axe des abscisses, on associe M, milieu de [PH], où H est le projeté orthogonal de P sur cet axe. Sur quelle ellipse M se déplace-t-il ?",
+      "prompt": "Le plan est muni d'un repère orthonormé (O, i⃗, j⃗). (C) est le cercle de centre O passant par A(2 ; 0) et A′(−2 ; 0). À tout point P(x ; y) de (C), hors de l'axe des abscisses, on associe M(X ; Y), milieu de [PH], où H est le projeté orthogonal de P sur cet axe. Quel calcul établit que M est sur l'ellipse d'équation X²/4 + Y² = 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "X² + 4Y² = 1"
+          "text": "x² + y² = 4 avec x = 2X et y = 2Y, puis on divise par 4"
         },
         {
           "id": "b",
-          "text": "X²/4 + Y²/4 = 1"
+          "text": "x² + y² = 4 avec x = 2X et y = Y, puis on divise par 4"
         },
         {
           "id": "c",
-          "text": "X²/4 + Y² = 1"
+          "text": "x² + y² = 4 avec x = X et y = 2Y, puis on divise par 4"
         },
         {
           "id": "d",
-          "text": "X² + Y²/4 = 1"
+          "text": "x² + y² = 4 avec x = X et y = Y/2, puis on divise par 4"
         }
       ],
       "correctOption": "c",
-      "explanation": "M(X ; Y) vérifie X = x et Y = y/2, donc x = X et y = 2Y. P est sur (C) : x² + y² = 4, d'où X² + 4Y² = 4, c'est-à-dire X²/4 + Y² = 1.",
+      "explanation": "H a pour coordonnées (x ; 0), donc le milieu M de [PH] vérifie X = x et Y = y/2, d'où x = X et y = 2Y. P est sur (C) : x² + y² = 4, d'où X² + 4Y² = 4, c'est-à-dire X²/4 + Y² = 1 ✓. Les autres remplacements donnent X² + Y² = 1, X² + Y²/4 = 1 et X²/4 + Y²/16 = 1 : aucun n'est l'équation annoncée.",
       "difficulty": 2
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé, la droite (T) d'équation x + √3 y − 4 = 0 est tangente en (1 ; √3) au cercle de centre O et de rayon 2. En quel point I coupe-t-elle l'axe des abscisses ?",
+      "prompt": "Dans un repère orthonormé, (C) est le cercle de centre O et de rayon 2, et (T) sa tangente au point P₀(1 ; √3). En quel point I la droite (T) coupe-t-elle l'axe des abscisses ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Sur l'axe des abscisses, y = 0 : x − 4 = 0, donc I(4 ; 0). La valeur 4√3/3 est l'ordonnée du point où (T) coupe l'autre axe.",
+      "explanation": "(T) a pour équation 1 × x + √3 × y = 4, soit x + √3 y − 4 = 0. Sur l'axe des abscisses, y = 0 : x − 4 = 0, donc I(4 ; 0). La valeur 4√3/3 est l'ordonnée du point où (T) coupe l'autre axe.",
       "difficulty": 2
     },
     {
@@ -151,7 +151,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le plan est muni d'un repère orthonormé (O, i⃗, j⃗). (C) est le cercle de centre O passant par A(2 ; 0) et A′(−2 ; 0). (E) est l'ellipse d'équation x²/4 + y² = 1. Soit P(x₀ ; y₀) un point de (C) avec x₀ ≠ 0 et y₀ ≠ 0, et M(x₀ ; y₀/2) sur (E). Où la tangente à (C) en P et la tangente à (E) en M coupent-elles l'axe des abscisses ?",
+      "prompt": "Le plan est muni d'un repère orthonormé (O, i⃗, j⃗). (C) est le cercle de centre O passant par A(2 ; 0) et A′(−2 ; 0). (E) est l'ellipse d'équation x²/4 + y² = 1. Soit P(x₀ ; y₀) un point de (C) avec x₀ ≠ 0 et y₀ ≠ 0, H son projeté orthogonal sur l'axe des abscisses et M le milieu de [PH], situé sur (E). Où la tangente à (C) en P et la tangente à (E) en M coupent-elles l'axe des abscisses ?",
       "options": [
         {
           "id": "a",
@@ -167,11 +167,11 @@
         },
         {
           "id": "d",
-          "text": "En (4/x₀ ; 0) pour le cercle et (8/x₀ ; 0) pour l'ellipse"
+          "text": "En (2/x₀ ; 0) pour le cercle et (4/x₀ ; 0) pour l'ellipse"
         }
       ],
       "correctOption": "a",
-      "explanation": "La tangente au cercle est x₀x + y₀y = 4. La tangente à l'ellipse est x₀x/4 + (y₀/2) y = 1, soit x₀x + 2y₀y = 4. Pour y = 0, les deux donnent x = 4/x₀ : les tangentes se coupent sur l'axe des abscisses.",
+      "explanation": "M a pour coordonnées (x₀ ; y₀/2). La tangente au cercle est x₀x + y₀y = 4, car le second membre est le carré du rayon. La tangente à l'ellipse est x₀x/4 + (y₀/2) y = 1, soit x₀x + 2y₀y = 4. Pour y = 0, les deux donnent x = 4/x₀ : les tangentes se coupent sur l'axe des abscisses.",
       "difficulty": 3
     }
   ]

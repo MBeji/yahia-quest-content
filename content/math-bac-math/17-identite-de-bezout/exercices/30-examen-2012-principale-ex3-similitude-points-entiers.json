@@ -31,31 +31,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé direct, A(3 ; 2), E(3 ; 0) et F(0 ; 2). S est la similitude directe de centre A, de rapport 3/2 et d'angle −π/2. On sait que S(E) = F. Quelle est l'image de l'axe des abscisses par S ?",
+      "prompt": "Dans un repère orthonormé direct, A(3 ; 2), E(3 ; 0) et F(0 ; 2). S est la similitude directe de centre A qui transforme E en F. Quel argument établit que S transforme l'axe des abscisses en l'axe des ordonnées ?",
       "options": [
         {
           "id": "a",
-          "text": "l'axe des ordonnées"
+          "text": "L'image passe par F et elle est perpendiculaire à l'axe des abscisses, car (AE) ⊥ (AF)"
         },
         {
           "id": "b",
-          "text": "l'axe des abscisses"
+          "text": "L'image passe par F, et l'image d'un seul point suffit à déterminer celle d'une droite"
         },
         {
           "id": "c",
-          "text": "la droite d'équation x = 3"
+          "text": "L'image passe par F et elle est parallèle à l'axe des abscisses, comme pour toute similitude"
         },
         {
           "id": "d",
-          "text": "la droite d'équation y = 2"
+          "text": "Le centre A n'est sur aucun des deux axes, donc S échange l'axe des abscisses et l'axe des ordonnées"
         }
       ],
       "correctOption": "a",
-      "explanation": "L'axe des abscisses est la droite passant par E de direction horizontale. Son image est la droite passant par S(E) = F, perpendiculaire à cette direction puisque l'angle est −π/2 : la droite verticale passant par F(0 ; 2), c'est-à-dire l'axe des ordonnées.",
+      "explanation": "L'axe des abscisses est la droite passant par E de direction horizontale. Son image est une droite qui passe par S(E) = F. La droite (AE) est verticale et (AF) est horizontale : l'angle de S est donc un angle droit, et l'image de l'axe des abscisses lui est perpendiculaire. C'est la droite verticale passant par F(0 ; 2), c'est-à-dire l'axe des ordonnées ✓. Les autres arguments sont faux : par F passent une infinité de droites, il faut aussi la direction ; une similitude ne conserve pas la direction des droites en général, et la parallèle à l'axe des abscisses passant par F est la droite y = 2 ; et la position de A ne suffit pas à dire que S échange les axes.",
       "difficulty": 2
     },
     {
-      "prompt": "N est un point de l'axe des abscisses, P un point de l'axe des ordonnées et ANP est rectangle en A, avec A(3 ; 2). S est la similitude directe de centre A, de rapport 3/2 et d'angle −π/2. S transforme l'axe des abscisses en l'axe des ordonnées. Quel argument prouve que S(N) = P ?",
+      "prompt": "N est un point de l'axe des abscisses, P un point de l'axe des ordonnées et ANP est rectangle en A, avec A(3 ; 2). S est la similitude directe de centre A qui transforme E(3 ; 0) en F(0 ; 2) et l'axe des abscisses en l'axe des ordonnées. Quel argument prouve que S(N) = P ?",
       "options": [
         {
           "id": "a",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "N est sur l'axe des abscisses, donc S(N) est sur l'axe des ordonnées, et l'angle de S étant −π/2, (AS(N)) est perpendiculaire à (AN). Le point P vérifie ces deux mêmes conditions, et la perpendiculaire à (AN) en A ne coupe l'axe des ordonnées qu'en un point : S(N) = P.",
+      "explanation": "N est sur l'axe des abscisses, donc S(N) est sur l'axe des ordonnées. La droite (AE) est verticale et (AF) est horizontale : l'angle de S est un angle droit, donc (AS(N)) est perpendiculaire à (AN). Le point P vérifie ces deux mêmes conditions, et la perpendiculaire à (AN) en A ne coupe l'axe des ordonnées qu'en un point : S(N) = P ✓. Les autres arguments ne suffisent pas : S multiplie les distances par AF/AE = 3/2 ; S(E) = F ne renseigne que sur le point E ; et l'axe des ordonnées contient une infinité de points.",
       "difficulty": 2
     },
     {
-      "prompt": "S est la similitude directe de centre A, de rapport 3/2 et d'angle −π/2. Le centre A a pour affixe 3 + 2i. Quelle est l'écriture complexe de S, qui au point d'affixe z associe le point d'affixe z′ ?",
+      "prompt": "Dans un repère orthonormé direct, A(3 ; 2), E(3 ; 0) et F(0 ; 2). S est la similitude directe de centre A qui transforme E en F. Quelle est l'écriture complexe de S, qui au point d'affixe z associe le point d'affixe z′ ?",
       "options": [
         {
           "id": "a",
@@ -91,7 +91,7 @@
         },
         {
           "id": "c",
-          "text": "z′ = −(3/2) i z − 3 + (9/2) i"
+          "text": "z′ = (2/3) i z + 13/3"
         },
         {
           "id": "d",
@@ -99,31 +99,31 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "z′ − (3 + 2i) = (3/2) e^(−iπ/2) (z − 3 − 2i) = −(3/2) i (z − 3 − 2i). Or (3/2) i (3 + 2i) = (9/2) i − 3. Donc z′ = −(3/2) i z + (13/2) i. Contrôle avec E : z = 3 donne z′ = 2i, l'affixe de F ✓.",
+      "explanation": "Le rapport de S est AF/AE = 3/2 et son angle est (AE, AF) = −π/2. A a pour affixe 3 + 2i, donc z′ − (3 + 2i) = (3/2) e^(−iπ/2) (z − 3 − 2i) = −(3/2) i (z − 3 − 2i). Or (3/2) i (3 + 2i) = (9/2) i − 3. Donc z′ = −(3/2) i z + (13/2) i. Contrôle avec E : z = 3 donne z′ = 2i, l'affixe de F ✓. Les autres écritures laissent bien A fixe, mais elles changent le sens de l'angle (π/2), renversent le rapport (2/3 au lieu de 3/2), ou les deux : aucune n'envoie E sur F.",
       "difficulty": 2
     },
     {
-      "prompt": "N est un point de l'axe des abscisses, P un point de l'axe des ordonnées et ANP est rectangle en A, avec A(3 ; 2). On note x l'abscisse de N et y l'ordonnée de P. Quelle relation lie x et y ?",
+      "prompt": "N est un point de l'axe des abscisses, P un point de l'axe des ordonnées et ANP est rectangle en A, avec A(3 ; 2). On note x l'abscisse de N et y l'ordonnée de P. Quel calcul établit que 3x + 2y = 13 ?",
       "options": [
         {
           "id": "a",
-          "text": "3x + 2y = 13"
+          "text": "AN⃗ (x − 3 ; −2) et AP⃗ (−3 ; y − 2) orthogonaux : −3(x − 3) − 2(y − 2) = 0"
         },
         {
           "id": "b",
-          "text": "2x + 3y = 13"
+          "text": "AN⃗ (x − 3 ; 2) et AP⃗ (−3 ; y − 2) orthogonaux : −3(x − 3) + 2(y − 2) = 0"
         },
         {
           "id": "c",
-          "text": "3x − 2y = 13"
+          "text": "AN⃗ (x − 3 ; −2) et AP⃗ (−3 ; y − 2) de même norme : (x − 3)² + 4 = 9 + (y − 2)²"
         },
         {
           "id": "d",
-          "text": "2x − 3y = 13"
+          "text": "AN⃗ (x − 3 ; −2) et AP⃗ (−3 ; y − 2) orthogonaux : (x − 3)(y − 2) − 6 = 0"
         }
       ],
       "correctOption": "a",
-      "explanation": "Les vecteurs AN (x − 3 ; −2) et AP (−3 ; y − 2) sont orthogonaux : −3(x − 3) − 2(y − 2) = 0, soit 3x + 2y = 13. On retrouve ce résultat avec z′ = −(3/2) i x + (13/2) i = i y.",
+      "explanation": "N(x ; 0) et P(0 ; y), donc les vecteurs AN⃗ (x − 3 ; −2) et AP⃗ (−3 ; y − 2) sont orthogonaux : −3(x − 3) − 2(y − 2) = 0, soit −3x + 9 − 2y + 4 = 0, c'est-à-dire 3x + 2y = 13 ✓. On retrouve ce résultat avec z′ = −(3/2) i x + (13/2) i = i y. Les autres calculs sont faux : la seconde coordonnée de AN⃗ est 0 − 2 = −2, pas 2 ; un triangle rectangle en A n'est pas forcément isocèle en A ; et (x − 3)(y − 2) − 6 = 0 est la condition de colinéarité, pas celle d'orthogonalité.",
       "difficulty": 2
     },
     {

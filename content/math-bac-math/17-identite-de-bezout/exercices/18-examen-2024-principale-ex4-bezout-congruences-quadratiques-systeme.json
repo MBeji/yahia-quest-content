@@ -59,75 +59,75 @@
       "options": [
         {
           "id": "a",
-          "text": "(x − 27)² = x² − 54x + 729 ≡ x² − x + 13, car 54 ≡ 1 et 729 ≡ 13 (mod 53)"
+          "text": "(x − 27)² = x² − 54x + 729, avec 54 ≡ 1 et 729 ≡ 13 (mod 53)"
         },
         {
           "id": "b",
-          "text": "(x − 27)² = x² − 729 ≡ x² − x − 13, car 729 ≡ 40 et 40 ≡ x (mod 53)"
+          "text": "(x − 27)² = x² − 27x + 729, avec 27 ≡ 1 et 729 ≡ −13 (mod 53)"
         },
         {
           "id": "c",
-          "text": "(x − 27)² = x² − 54x + 729 ≡ x² − x − 13, car 54 ≡ 1 et 729 ≡ −13"
+          "text": "(x − 27)² = x² − 54x + 729, avec 54 ≡ 1 et 729 ≡ −13 (mod 53)"
         },
         {
           "id": "d",
-          "text": "(x − 27)² = x² − 54x + 54 ≡ x² − x + 1, car 54 ≡ 1 et 27² = 54 (mod 53)"
+          "text": "(x − 27)² = x² − 54x − 729, avec 54 ≡ 1 et 729 ≡ 13 (mod 53)"
         }
       ],
       "correctOption": "c",
-      "explanation": "On développe : (x − 27)² = x² − 2 × 27x + 27² = x² − 54x + 729. Modulo 53, 54 ≡ 1, donc −54x ≡ −x ; et 729 = 13 × 53 + 40, d'où 729 ≡ 40 = 53 − 13 ≡ −13. Donc (x − 27)² ≡ x² − x − 13 (mod 53) ✓. Contrôle avec x = 0 : 27² = 729 ≡ 40 et −13 ≡ 40 ✓. Les erreurs : écrire 729 ≡ +13 (le reste est 40, qui vaut −13 et non 13), oublier le terme −54x par l'identité fausse (a − b)² = a² − b², ou prendre 27² = 54 (c'est 729).",
+      "explanation": "On développe : (x − 27)² = x² − 2 × 27x + 27² = x² − 54x + 729. Modulo 53, 54 ≡ 1, donc −54x ≡ −x ; et 729 = 13 × 53 + 40, d'où 729 ≡ 40 = 53 − 13 ≡ −13. Donc (x − 27)² ≡ x² − x − 13 (mod 53) ✓. Contrôle avec x = 0 : 27² = 729 ≡ 40 et −13 ≡ 40 ✓. Les erreurs : écrire 729 ≡ 13 (le reste est 40, qui vaut −13 et non 13) ; oublier le facteur 2 du double produit (et 27 n'est pas congru à 1) ; ou donner le signe − au carré de 27.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans ℤ, on a (x − 27)² ≡ x² − x − 13 (mod 53), et 53 est premier. Quelle condition équivaut à x² − x ≡ 13 (mod 53) ?",
+      "prompt": "Dans ℤ, on a (x − 27)² ≡ x² − x − 13 (mod 53). Quel argument établit que x² − x ≡ 13 (mod 53) équivaut à x ≡ 27 (mod 53) ?",
       "options": [
         {
           "id": "a",
-          "text": "(x − 27)² ≡ 0 (mod 53), donc x ≡ 0 (mod 53)"
+          "text": "(x − 27)² ≡ 0, et modulo un entier quelconque seul un multiple du module a un carré nul"
         },
         {
           "id": "b",
-          "text": "(x − 27)² ≡ 0 (mod 53), donc x ≡ 27 ou x ≡ −27 (mod 53)"
+          "text": "27² − 27 = 702 ≡ 13 (mod 53), donc 27 convient et les entiers x ≡ 27 sont les solutions"
         },
         {
           "id": "c",
-          "text": "(x − 27)² ≡ 13 (mod 53), donc x ≡ 27 ± √13 (mod 53)"
+          "text": "(x − 27)² ≡ 0, et 53 est premier avec x − 27, donc 53 divise x − 27"
         },
         {
           "id": "d",
-          "text": "(x − 27)² ≡ 0 (mod 53), donc x ≡ 27 (mod 53)"
+          "text": "(x − 27)² ≡ 0, et 53, premier, divise ce carré si et seulement s'il divise x − 27"
         }
       ],
       "correctOption": "d",
-      "explanation": "x² − x ≡ 13 équivaut à x² − x − 13 ≡ 0, soit (x − 27)² ≡ 0 (mod 53). Donc 53 divise (x − 27)(x − 27) ; 53 étant premier, 53 divise x − 27 (lemme d'Euclide), c'est-à-dire x ≡ 27 (mod 53) ✓, racine double unique. Vérification : x = 27 donne 27² − 27 = 702 = 13 × 53 + 13 ✓. Les erreurs : lire 27 comme terme à supprimer (x ≡ 0), croire qu'un carré nul modulo un nombre premier a deux racines opposées (le seul entier dont le carré est nul modulo 53 est 0), ou oublier que (x − 27)² ≡ x² − x − 13 ≡ 0, non 13.",
+      "explanation": "x² − x ≡ 13 équivaut à x² − x − 13 ≡ 0, soit (x − 27)² ≡ 0 (mod 53). Donc 53 divise (x − 27)(x − 27) ; 53 étant premier, 53 divise x − 27 (lemme d'Euclide), c'est-à-dire x ≡ 27 (mod 53) ✓ ; la réciproque est immédiate. Vérification : x = 27 donne 27² − 27 = 702 = 13 × 53 + 13 ✓. Les autres arguments ne conviennent pas : modulo 16, 4² ≡ 0 alors que 16 ne divise pas 4, c'est la primalité de 53 qui compte ; vérifier que 27 convient ne montre pas qu'il n'y a pas d'autre solution ; et si 53 était premier avec x − 27, il ne le diviserait pas.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit (S) le système x² − x ≡ 1 (mod 5) et x² − x ≡ 13 (mod 53), avec x ∈ ℤ, sachant que la première équation équivaut à x ≡ 3 (mod 5) et la seconde à x ≡ 27 (mod 53). Quel système équivaut à (S) ?",
+      "prompt": "Soit (S) le système x² − x ≡ 1 (mod 5) et x² − x ≡ 13 (mod 53), avec x ∈ ℤ. Quel argument établit que la première congruence de (S) équivaut à « x = 3 + 5u, avec u ∈ ℤ » ?",
       "options": [
         {
           "id": "a",
-          "text": "Il existe (u ; v) ∈ ℤ² tel que x = 1 + 5u et x = 13 + 53v"
+          "text": "3² − 3 = 6 ≡ 1 (mod 5) : 3 convient, donc les solutions sont les entiers 3 + 5u"
         },
         {
           "id": "b",
-          "text": "Il existe (u ; v) ∈ ℤ² tel que x = 3 + 5u et x = 27 + 53v"
+          "text": "Parmi les restes 0, 1, 2, 3 et 4 de x, seul 3 donne x² − x ≡ 1 (mod 5)"
         },
         {
           "id": "c",
-          "text": "Il existe (u ; v) ∈ ℤ² tel que x = 3 + 5u et x = 13 + 53v"
+          "text": "5 est premier, donc x² − x prend chaque reste une seule fois, et 3 donne le reste 1"
         },
         {
           "id": "d",
-          "text": "Il existe (u ; v) ∈ ℤ² tel que x = 3 + 53u et x = 27 + 5v"
+          "text": "x² − x ≡ (x − 3)² (mod 5), et ce carré est nul seulement si 5 divise x − 3"
         }
       ],
       "correctOption": "b",
-      "explanation": "Dire x ≡ 3 (mod 5) revient à écrire x = 3 + 5u avec u entier, et x ≡ 27 (mod 53) à écrire x = 27 + 53v avec v entier ✓. Les deux écritures décrivent le même x, d'où 3 + 5u = 27 + 53v, soit 5u − 53v = 24. Les erreurs : prendre les seconds membres 1 et 13 comme restes (c'est la valeur de x² − x, pas celle de x) ; garder 13 au lieu de 27 pour le second reste ; ou échanger les modules (x = 3 + 53u donne x ≡ 3 modulo 53, non modulo 5).",
+      "explanation": "Le reste de x² − x modulo 5 ne dépend que du reste de x : pour 0, 1, 2, 3 et 4, on trouve 0, 0, 2, 1 et 2. Seul le reste 3 donne 1, donc x² − x ≡ 1 (mod 5) équivaut à x ≡ 3 (mod 5), soit x = 3 + 5u avec u entier ✓. De même, x² − x ≡ 13 (mod 53) équivaut à (x − 27)² ≡ 0, soit x = 27 + 53v : (S) équivaut donc à l'existence de (u ; v) ∈ ℤ² tel que x = 3 + 5u et x = 27 + 53v. Les autres arguments ne conviennent pas : vérifier que 3 convient n'exclut pas les autres restes ; x² − x ne prend pas chaque reste une seule fois (0 et 1 donnent tous deux 0) ; et pour x = 0, x² − x = 0 alors que (0 − 3)² = 9 ≡ 4 (mod 5).",
       "difficulty": 3
     },
     {
-      "prompt": "Résoudre dans ℤ le système { x = 3 + 5u ; x = 27 + 53v } avec (u ; v) ∈ ℤ², sachant que les solutions de 5u − 53v = 24 sont (26 + 53k ; 2 + 5k), k ∈ ℤ.",
+      "prompt": "Résoudre dans ℤ le système { x = 3 + 5u ; x = 27 + 53v } avec (u ; v) ∈ ℤ², sachant que (26 ; 2) est une solution de 5u − 53v = 24.",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "L'égalité 3 + 5u = 27 + 53v donne 5u − 53v = 24, dont les solutions sont u = 26 + 53k. Alors x = 3 + 5(26 + 53k) = 133 + 265k ✓. Vérification : 133 = 5 × 26 + 3 ✓ et 133 = 53 × 2 + 27 ✓. Le module est le produit 5 × 53 = 265 (5 et 53 sont premiers entre eux), et 133 < 265 est le reste réduit. Les erreurs : lire v = 2 au lieu de u = 26 donne 3 + 5 × 2 = 13, qui vérifie x ≡ 3 (mod 5) mais pas x ≡ 27 (mod 53) ; reporter u = 26 dans x = 27 + 53v donne 27 + 53 × 26 ≡ 80 (mod 265), qui vérifie x ≡ 27 (mod 53) mais pas x ≡ 3 (mod 5) ; prendre la somme 58 des modules comme module donne 133 ≡ 17 (mod 58), qui ne satisfait aucune des deux congruences (17 ≡ 2 (mod 5) et 17 ≢ 27 (mod 53)).",
+      "explanation": "L'égalité 3 + 5u = 27 + 53v donne 5u − 53v = 24, soit 5(u − 26) = 53(v − 2) ; comme 5 ∧ 53 = 1, le lemme de Gauss donne u = 26 + 53k. Alors x = 3 + 5(26 + 53k) = 133 + 265k ✓. Vérification : 133 = 5 × 26 + 3 ✓ et 133 = 53 × 2 + 27 ✓. Le module est le produit 5 × 53 = 265 (5 et 53 sont premiers entre eux), et 133 < 265 est le reste réduit. Les erreurs : lire v = 2 au lieu de u = 26 donne 3 + 5 × 2 = 13, qui vérifie x ≡ 3 (mod 5) mais pas x ≡ 27 (mod 53) ; reporter u = 26 dans x = 27 + 53v donne 27 + 53 × 26 ≡ 80 (mod 265), qui vérifie x ≡ 27 (mod 53) mais pas x ≡ 3 (mod 5) ; prendre la somme 58 des modules comme module donne 133 ≡ 17 (mod 58), qui ne satisfait aucune des deux congruences (17 ≡ 2 (mod 5) et 17 ≢ 27 (mod 53)).",
       "difficulty": 3
     },
     {

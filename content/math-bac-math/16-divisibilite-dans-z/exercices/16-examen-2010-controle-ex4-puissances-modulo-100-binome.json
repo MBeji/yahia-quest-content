@@ -32,7 +32,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On pose a = 7^2009 + 7^2010 + 7^2011. Les restes de 7ⁿ modulo 100 sont 1, 7, 49, 43 selon que n ≡ 0, 1, 2, 3 (mod 4). Quel est le reste de a modulo 100 ?",
+      "prompt": "On pose a = 7^2009 + 7^2010 + 7^2011. Quel est le reste de a modulo 100 ?",
       "options": [
         {
           "id": "a",
@@ -52,11 +52,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "2009 ≡ 1, 2010 ≡ 2 et 2011 ≡ 3 (mod 4). Donc a ≡ 7 + 49 + 43 = 99 ≡ −1 (mod 100). Comme a > 0, il existe un entier naturel k tel que a = 100k − 1. 57 = 1 + 7 + 49 oublie de multiplier par le reste de 7^2009.",
+      "explanation": "7² = 49, 7³ = 343 ≡ 43 et 7⁴ = 2401 ≡ 1 (mod 100) : les restes de 7ⁿ se répètent de 4 en 4, soit 1, 7, 49, 43 pour n ≡ 0, 1, 2, 3 (mod 4). Or 2009 ≡ 1, 2010 ≡ 2 et 2011 ≡ 3 (mod 4). Donc a ≡ 7 + 49 + 43 = 99 ≡ −1 (mod 100). Comme a > 0, il existe un entier naturel k tel que a = 100k − 1. 57 = 1 + 7 + 49 oublie de multiplier par le reste de 7^2009.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit a = 100k − 1, où k est un entier naturel non nul. Quelle écriture la formule du binôme donne-t-elle pour a^100 ? (j varie de 0 à 100)",
+      "prompt": "Soit c = 100k − 1, où k est un entier naturel non nul. Quelle écriture la formule du binôme donne-t-elle pour c^100 ? (j varie de 0 à 100)",
       "options": [
         {
           "id": "a",
@@ -76,11 +76,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "a^100 = (100k + (−1))^100 = Σ C(100, j) (100k)^j (−1)^(100−j). La somme des deux puissances oublie tous les termes croisés ; on ne peut pas non plus perdre le signe de −1 ni l'exposant de k.",
+      "explanation": "c^100 = (100k + (−1))^100 = Σ C(100, j) (100k)^j (−1)^(100−j). La somme des deux puissances oublie tous les termes croisés ; on ne peut pas non plus perdre le signe de −1 ni l'exposant de k.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit a = 100k − 1, où k est un entier naturel non nul. Dans le développement de a^100 par la formule du binôme, pourquoi le terme en (100k)¹ est-il divisible par 10⁴ ?",
+      "prompt": "Soit c = 100k − 1, où k est un entier naturel non nul. Dans le développement de c^100 par la formule du binôme, pourquoi le terme en (100k)¹ est-il divisible par 10⁴ ?",
       "options": [
         {
           "id": "a",
@@ -104,7 +104,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit a = 100k − 1, où k est un entier naturel non nul. On sait que a^100 ≡ 1 (mod 100²). Quels sont les quatre derniers chiffres de a^100 ?",
+      "prompt": "Soit c = 100k − 1, où k est un entier naturel non nul. On sait que c^100 ≡ 1 (mod 100²). Quels sont les quatre derniers chiffres de c^100 ?",
       "options": [
         {
           "id": "a",
@@ -124,11 +124,11 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "100² = 10⁴ : a^100 ≡ 1 (mod 10⁴) signifie que le nombre formé par ses quatre derniers chiffres est 1, écrit 0001. 9999 correspondrait à a^100 ≡ −1, ce que l'exposant pair interdit.",
+      "explanation": "100² = 10⁴ : c^100 ≡ 1 (mod 10⁴) signifie que le nombre formé par ses quatre derniers chiffres est 1, écrit 0001. 9999 correspondrait à c^100 ≡ −1, ce que l'exposant pair interdit.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit a = 100k − 1, où k est un entier naturel non nul. Dans le développement de a^100, pourquoi les termes en (100k)^j, avec j ≥ 2, sont-ils nuls modulo 10⁴ ?",
+      "prompt": "Soit c = 100k − 1, où k est un entier naturel non nul. Dans le développement de c^100, pourquoi les termes en (100k)^j, avec j ≥ 2, sont-ils nuls modulo 10⁴ ?",
       "options": [
         {
           "id": "a",

@@ -7,27 +7,27 @@
   "displayOrder": 10,
   "questions": [
     {
-      "prompt": "Soit x un entier non nul premier avec 53. Quel est le reste de x^52 dans la division euclidienne par 53 ?",
+      "prompt": "Soit x un entier non nul premier avec 53. Quel argument établit que le reste de x^52 dans la division euclidienne par 53 est 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "0"
+          "text": "52 est pair, donc x^52 est un carré, et tout carré non nul est ≡ 1 (mod 53)"
         },
         {
           "id": "b",
-          "text": "1"
+          "text": "53 est premier et ne divise pas x : Fermat s'applique avec l'exposant 53 − 1"
         },
         {
           "id": "c",
-          "text": "52"
+          "text": "x est premier avec 53, donc x ≡ 1 ou x ≡ −1 (mod 53), et l'exposant 52 est pair"
         },
         {
           "id": "d",
-          "text": "le reste de x"
+          "text": "53 est premier, donc x^53 ≡ 1 (mod 53), et on divise les deux membres par x"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le nombre 53 est premier et x n'en est pas un multiple (x ∧ 53 = 1). Le petit théorème de Fermat s'applique avec l'exposant p − 1 = 52 : x^52 ≡ 1 (mod 53) ✓. Le reste est donc 1. Contrôle numérique avec x = 2 : 2^52 = (2^26)² ; 2^26 ≡ −1 (mod 53) car 2^13 = 8192 = 53 × 154 + 30 et 30² = 900 = 53 × 17 − 1, donc 2^52 ≡ (−1)² = 1 ✓. Le reste 0 supposerait que 53 divise x ; 52 est la valeur de l'exposant, pas un reste ; et le reste de x serait celui de x^53 (Fermat sous la forme a^p ≡ a), pas celui de x^52.",
+      "explanation": "Le nombre 53 est premier et x n'en est pas un multiple (x ∧ 53 = 1). Le petit théorème de Fermat s'applique avec l'exposant p − 1 = 52 : x^52 ≡ 1 (mod 53) ✓. Le reste est donc 1. Contrôle numérique avec x = 2 : 2^52 = (2^26)² ; 2^26 ≡ −1 (mod 53) car 2^13 = 8192 = 53 × 154 + 30 et 30² = 900 = 53 × 17 − 1, donc 2^52 ≡ (−1)² = 1 ✓. Les autres arguments sont faux : 2² = 4 est un carré non congru à 1 ; x = 2 est premier avec 53 sans être congru à 1 ni à −1 ; et Fermat donne x^53 ≡ x (mod 53), pas x^53 ≡ 1.",
       "difficulty": 2
     },
     {
@@ -63,7 +63,7 @@
         },
         {
           "id": "b",
-          "text": "(2^9)^29 = 2^261 = (2^52)^5 × 2 ≡ 2^5 (mod 53)"
+          "text": "(2^9)^29 = 2^261 = (2^52)^5 + 2 ≡ 2 (mod 53)"
         },
         {
           "id": "c",
@@ -71,11 +71,11 @@
         },
         {
           "id": "d",
-          "text": "(2^9)^29 = 2^261 = (2^52)^5 ≡ 1 (mod 53)"
+          "text": "(2^9)^29 ≡ 2^29 ≡ 2 (mod 53), car 2^9 ≡ 2"
         }
       ],
       "correctOption": "c",
-      "explanation": "On élève la puissance : (2^9)^29 = 2^(9 × 29) = 2^261. Or 261 = 52 × 5 + 1, donc 2^261 = (2^52)^5 × 2 ≡ 1^5 × 2 = 2 (mod 53) ✓. Ainsi 2^9 vérifie (E1). Les erreurs : une puissance de puissance se multiplie (9 × 29), on ne l'additionne pas ; (2^52)^5 vaut 1 mais il reste le facteur 2 (sans lui on obtiendrait 1, et non 2) ; et on ne remplace pas 1^5 par 5.",
+      "explanation": "On élève la puissance : (2^9)^29 = 2^(9 × 29) = 2^261. Or 261 = 52 × 5 + 1, donc 2^261 = (2^52)^5 × 2 ≡ 1^5 × 2 = 2 (mod 53) ✓. Ainsi 2^9 vérifie (E1). Les autres écritures sont fausses : une puissance de puissance se multiplie (9 × 29), on n'additionne pas les exposants ; 2^(260 + 1) est un produit, 2^260 × 2, pas une somme (la somme vaudrait 1 + 2 = 3 modulo 53) ; et 2^9 = 512 n'est pas congru à 2 modulo 53 (512 − 2 = 510 = 53 × 9 + 33).",
       "difficulty": 2
     },
     {
@@ -127,27 +127,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit x un entier tel que x^29 ≡ 2 (mod 53). On sait que x^261 ≡ x (mod 53) (car 261 = 52 × 5 + 1 et x ∧ 53 = 1). Que peut-on en déduire pour x ?",
+      "prompt": "Soit x un entier tel que x^29 ≡ 2 (mod 53). On sait que x^261 ≡ x (mod 53) (car 261 = 52 × 5 + 1 et x ∧ 53 = 1). Quel argument établit que x ≡ 2^9 (mod 53) ?",
       "options": [
         {
           "id": "a",
-          "text": "x ≡ 2 (mod 53), car x^29 ≡ 2 donne x ≡ 2"
+          "text": "x^29 ≡ 2 donne x ≡ 2 (mod 53), et 2 ≡ 2^9 (mod 53) puisque 9 est impair"
         },
         {
           "id": "b",
-          "text": "x ≡ 2^29 (mod 53), car x^261 = x^(29 × 9) ≡ 2^29"
+          "text": "x^261 = x^29 × x^9 ≡ 2 × x^9 (mod 53), et on compare avec x^261 ≡ x"
         },
         {
           "id": "c",
-          "text": "x ≡ 2^38 (mod 53), car x^261 = x^(29 + 9) ≡ 2^(29 + 9)"
+          "text": "2^9 est solution, et une équation x^n ≡ c (mod 53) n'a jamais deux solutions modulo 53"
         },
         {
           "id": "d",
-          "text": "x ≡ 2^9 (mod 53), car x^261 = (x^29)^9 ≡ 2^9"
+          "text": "x^261 = (x^29)^9 ≡ 2^9 (mod 53), et on compare avec x^261 ≡ x"
         }
       ],
       "correctOption": "d",
-      "explanation": "On calcule x^261 de deux manières. D'une part x^261 ≡ x (mod 53). D'autre part x^261 = x^(29 × 9) = (x^29)^9 ≡ 2^9 (mod 53), puisque x^29 ≡ 2. Donc x ≡ 2^9 (mod 53) ✓. Les alternatives sont fausses : x ≡ 2 oublie l'exposant, et ni 2^29 ni 2^38 ne vérifient x^29 ≡ 2. L'erreur classique est de croire que x^29 ≡ 2 entraîne x ≡ 2 ; il faut l'exposant 9, inverse de 29 modulo 52 (29 × 9 = 261 = 5 × 52 + 1).",
+      "explanation": "On calcule x^261 de deux manières. D'une part x^261 ≡ x (mod 53). D'autre part x^261 = x^(29 × 9) = (x^29)^9 ≡ 2^9 (mod 53), puisque x^29 ≡ 2. Donc x ≡ 2^9 (mod 53) ✓. Les autres arguments sont faux : x^29 ≡ 2 n'entraîne pas x ≡ 2, on ne « simplifie » pas un exposant (et 2^9 = 512 n'est pas congru à 2) ; x^29 × x^9 vaut x^38, pas x^261 ; et une équation de cette forme peut avoir plusieurs solutions modulo 53 (x² ≡ 1 a pour solutions 1 et −1) : l'unicité est justement ce qu'il faut démontrer. L'exposant 9 convient parce qu'il est l'inverse de 29 modulo 52 (29 × 9 = 261 = 5 × 52 + 1).",
       "difficulty": 3
     },
     {
