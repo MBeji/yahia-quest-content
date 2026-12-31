@@ -3,7 +3,7 @@
 usage : python3 voir.py [--aveugle] <mission.json>…   (--aveugle : sans clé ni explication, pour l'auditeur)"""
 import json, re, sys
 aveugle = "--aveugle" in sys.argv
-CLES = ("correctOption", "correctOptions", "correctValue", "tolerance", "correctOrder", "correctPairs", "acceptedAnswers", "answer", "explanation", "misconception", "hint")
+CLES = ("correctOption", "correctOptions", "correctValue", "tolerance", "correctOrder", "correctPairs", "answerKey", "acceptedAnswers", "answer", "explanation", "misconception", "hint")
 
 def fig(m):
     s = m.group(0)

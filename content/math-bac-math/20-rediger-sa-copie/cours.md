@@ -12,7 +12,7 @@ Au baccalauréat, tu rédiges. Ce chapitre prend sept questions types, tirées d
 
 ## 📈 Étude de fonction : limites, branche infinie, tableau
 
-Session principale 2024, exercice 3 : f(x) = x − (x − 1) ln(x + 1) sur ]−1 ; +∞[, de courbe (C). On demande les limites aux bornes, celle de f(x)/x, leur interprétation graphique, puis le tableau de variation avec f(0) et f(1). Le sujet donne f′ strictement décroissante, et f′(x) = 0 admet une unique solution α, avec 1,3 < α < 1,4. Comment passer du calcul à la courbe ?
+Session principale 2024, exercice 3 : f(x) = x − (x − 1) ln(x + 1) sur ]−1 ; +∞[, de courbe (C). On demande les limites aux bornes, celle de f(x)/x, leur interprétation graphique, puis le tableau de variation avec f(0) et f(1). Le sujet donne le tableau de f′, strictement décroissante ; une question précédente établit que f′(x) = 0 admet une unique solution α, avec 1,3 < α < 1,4. Comment passer du calcul à la courbe ?
 
 ::: exemple La copie modèle
 
@@ -34,10 +34,10 @@ _Le correcteur cherche : le signe de f′ justifié par le sens de variation de 
 
 5. **Tableau de variation.** f(0) = 0 et f(1) = 1, avec 0 < 1 < α.
 
-| x     | −1  | 0 et 1    | α    |     | +∞  |
-| ----- | --- | --------- | ---- | --- | --- |
-| f′(x) |     | +         | 0    | −   |     |
-| f(x)  | −∞  | ↗ 0 ↗ 1 ↗ | f(α) | ↘   | −∞  |
+| x     | −1  | 0   | 1   | α      |     | +∞  |
+| ----- | --- | --- | --- | ------ | --- | --- |
+| f′(x) |     | +   | +   | 0      | −   |     |
+| f(x)  | −∞  | ↗ 0 | ↗ 1 | ↗ f(α) | ↘   | −∞  |
 
 _Le correcteur cherche : les limites aux bouts, les flèches et les deux valeurs demandées._
 
@@ -102,7 +102,7 @@ _Le correcteur cherche : « continue » et « strictement », avec l'intervalle.
 
 _Le correcteur cherche : les deux limites, puis J avec les bons crochets : 0 et 1 ne sont pas atteints._
 
-3. **Réciproque.** f⁻¹ est définie sur ]0 ; 1[. Comme f(0) = 1/√2 = √2/2, on a f⁻¹(√2/2) = 0. La courbe de f⁻¹ est la symétrique de celle de f par rapport à la droite y = x : elle passe par le point (√2/2 ; 0).
+3. **Réciproque.** f⁻¹ est définie sur ]0 ; 1[ et, pour x ∈ ℝ et y ∈ ]0 ; 1[, f(x) = y ⟺ f⁻¹(y) = x. Comme f(0) = 1/√2 = √2/2, on a f⁻¹(√2/2) = 0. La courbe de f⁻¹ est la symétrique de celle de f par rapport à la droite y = x : elle passe par le point (√2/2 ; 0).
 
 _Le correcteur cherche : l'équivalence f(x) = y ⟺ f⁻¹(y) = x, et la symétrie citée._
 
@@ -135,11 +135,11 @@ Session principale 2019 : f(x) = √(1 − e^(−x)) sur [0 ; +∞[. Montrer que
 
 ---
 
-x ↦ 1 − e^(−x) est continue, positive et strictement croissante sur [0 ; +∞[, et la fonction racine carrée est continue et strictement croissante sur [0 ; +∞[ : f est donc continue et strictement croissante. f(0) = 0 et, en +∞, e^(−x) → 0, donc f(x) → 1 sans l'atteindre. Ainsi f réalise une bijection de [0 ; +∞[ sur [0 ; 1[, et sa réciproque g est définie sur [0 ; 1[.
+x ↦ 1 − e^(−x) est continue, positive et strictement croissante sur [0 ; +∞[, et la fonction racine carrée est continue et strictement croissante sur [0 ; +∞[ : f est donc continue et strictement croissante. f(0) = 0 et, en +∞, e^(−x) → 0, donc f(x) → 1, et f(x) < 1 car e^(−x) > 0 : 1 n'est pas atteint. Ainsi f réalise une bijection de [0 ; +∞[ sur [0 ; 1[, et sa réciproque g est définie sur [0 ; 1[.
 
-Soit x ∈ [0 ; 1[ et y ≥ 0. g(x) = y ⟺ f(y) = x ⟺ 1 − e^(−y) = x² (les deux membres sont positifs) ⟺ e^(−y) = 1 − x² ⟺ y = −ln(1 − x²), car 1 − x² > 0. Donc g(x) = −ln(1 − x²).
+Soit x ∈ [0 ; 1[ et y ≥ 0. g(x) = y ⟺ f(y) = x ⟺ 1 − e^(−y) = x² (les deux membres sont positifs) ⟺ e^(−y) = 1 − x² ⟺ y = −ln(1 − x²), car 1 − x² > 0. Cette valeur est bien positive ou nulle, puisque 1 − x² ≤ 1. Donc g(x) = −ln(1 − x²).
 
-Je pose h(x) = g(x) − x. h est continue sur [0,7 ; 0,8], h(0,7) ≈ −0,03 < 0 et h(0,8) ≈ 0,22 > 0. Donc h s'annule au moins une fois : g(x) = x admet une solution α dans [0,7 ; 0,8].
+Je pose h(x) = g(x) − x. g est continue sur [0 ; 1[, comme réciproque d'une fonction continue et strictement monotone, donc h est continue sur [0,7 ; 0,8]. De plus h(0,7) ≈ −0,03 < 0 et h(0,8) ≈ 0,22 > 0. Donc h s'annule au moins une fois : g(x) = x admet une solution α dans [0,7 ; 0,8].
 
 **Compte tes points** (6 éléments attendus) :
 
@@ -158,7 +158,7 @@ Une bijection résout f(x) = k ; pour f(x) = x, on étudie g(x) = f(x) − x.
 
 ## 🧮 Suite d'intégrales : encadrer, puis passer à la limite
 
-Session de contrôle 2023, exercice 3 : f(x) = e^(−1/(x + 1)) sur ]−1 ; +∞[. Les questions précédentes donnent f′(x) = f(x)/(x + 1)², f croissante, et α > 0 l'unique solution de f(x) = x. On pose uₙ = ∫₀^α f(x)/(x + 1)^(n+2) dx. On demande u₀, puis : « Montrer que pour tout n ≥ 0, 0 ≤ uₙ ≤ α/(n + 1) », la limite de uₙ, une relation par intégration par parties, et la limite de n uₙ. Dans quel ordre écrire les arguments ?
+Session de contrôle 2023, exercice 3 : f(x) = e^(−1/(x + 1)) si x > −1, et f(−1) = 0. Les questions précédentes donnent f′(x) = f(x)/(x + 1)², f croissante, et α > 0 l'unique solution de f(x) = x. On pose uₙ = ∫₀^α f(x)/(x + 1)^(n+2) dx. On demande u₀, puis : « Montrer que pour tout n ≥ 0, 0 ≤ uₙ ≤ α/(n + 1) », la limite de uₙ, une relation par intégration par parties, et la limite de n uₙ. Dans quel ordre écrire les arguments ?
 
 ::: exemple La copie modèle
 
@@ -166,11 +166,11 @@ Session de contrôle 2023, exercice 3 : f(x) = e^(−1/(x + 1)) sur ]−1 ; +∞
 
 _Le correcteur cherche : la dérivée reconnue, le crochet, puis f(α) = α._
 
-2. **Encadrement.** Soit n ∈ ℕ. Pour tout x ∈ [0 ; α], f est croissante et f(0) = 1/e > 0, donc 0 ≤ f(x) ≤ f(α) = α. Comme (x + 1)^(n+2) > 0, 0 ≤ f(x)/(x + 1)^(n+2) ≤ α/(x + 1)^(n+2). Les fonctions sont continues et 0 < α, donc on intègre de 0 à α : 0 ≤ uₙ ≤ α [−1/((n + 1)(x + 1)^(n+1))]₀^α = (α/(n + 1)) (1 − 1/(α + 1)^(n+1)) ≤ α/(n + 1).
+2. **Encadrement.** Soit n ∈ ℕ. f est croissante sur [0 ; α] et f(0) = 1/e > 0, donc, pour tout x ∈ [0 ; α], 0 ≤ f(x) ≤ f(α) = α. Comme (x + 1)^(n+2) > 0, 0 ≤ f(x)/(x + 1)^(n+2) ≤ α/(x + 1)^(n+2). Les fonctions sont continues et 0 < α, donc on intègre de 0 à α : 0 ≤ uₙ ≤ α [−1/((n + 1)(x + 1)^(n+1))]₀^α = (α/(n + 1)) (1 − 1/(α + 1)^(n+1)) ≤ α/(n + 1), car 1/(α + 1)^(n+1) > 0.
 
 _Le correcteur cherche : l'encadrement de la fonction « pour tout x », puis l'ordre des bornes avant d'intégrer._
 
-3. **Limite de uₙ.** α/(n + 1) → 0. Les deux bornes tendent vers 0, donc, par le théorème des gendarmes, uₙ → 0.
+3. **Limite de uₙ.** Pour tout n, 0 ≤ uₙ ≤ α/(n + 1), et α/(n + 1) → 0. Les deux bornes tendent vers 0, donc, par le théorème des gendarmes, uₙ → 0.
 
 _Le correcteur cherche : les deux bornes de même limite et le nom du théorème._
 
@@ -199,11 +199,11 @@ _Le correcteur cherche : le terme isolé dans la relation, puis la limite de cha
 :::
 
 ::: verifie Rédige sur ta feuille
-Session principale 2023 : pour n ≥ 1, Uₙ = ∫₁ᵉ √t (1 − ln t)ⁿ dt. Montrer que 1/(n + 1) ≤ Uₙ ≤ e^(3/2)/(n + 1), puis en déduire la limite de Uₙ. Indication : √t = (t√t)/t.
+Session principale 2023 : pour n ≥ 1, Uₙ = ∫₁ᵉ √t (1 − ln t)ⁿ dt. Montrer que 1/(n + 1) ≤ Uₙ ≤ e^(3/2)/(n + 1), puis en déduire la limite de Uₙ. Indication ajoutée ici : √t = (t√t)/t.
 
 ---
 
-Soit n ≥ 1. Pour tout t ∈ [1 ; e], 0 ≤ ln t ≤ 1, donc (1 − ln t)ⁿ ≥ 0. De plus t ↦ t√t est croissante, donc 1 ≤ t√t ≤ e√e = e^(3/2). On multiplie par (1 − ln t)ⁿ/t ≥ 0 : (1 − ln t)ⁿ/t ≤ √t (1 − ln t)ⁿ ≤ e^(3/2) (1 − ln t)ⁿ/t.
+Soit n ≥ 1. Pour tout t ∈ [1 ; e], 0 ≤ ln t ≤ 1, donc (1 − ln t)ⁿ ≥ 0. De plus t ↦ t√t est croissante, comme produit de deux fonctions positives et croissantes, donc 1 ≤ t√t ≤ e√e = e^(3/2). On multiplie par (1 − ln t)ⁿ/t ≥ 0 : (1 − ln t)ⁿ/t ≤ √t (1 − ln t)ⁿ ≤ e^(3/2) (1 − ln t)ⁿ/t.
 
 Les fonctions sont continues et 1 < e, donc on intègre de 1 à e. Une primitive de (1 − ln t)ⁿ/t est −(1 − ln t)^(n+1)/(n + 1), donc ∫₁ᵉ (1 − ln t)ⁿ/t dt = [−(1 − ln t)^(n+1)/(n + 1)]₁ᵉ = 0 + 1/(n + 1). D'où 1/(n + 1) ≤ Uₙ ≤ e^(3/2)/(n + 1).
 
@@ -242,11 +242,11 @@ _Le correcteur cherche : le vecteur de départ écrit en premier, puis le signe 
 
 _Le correcteur cherche : la longueur d'arrivée divisée par celle de départ, puis la valeur calculée._
 
-3. **Image de K.** O est sur [BJ] et BO = (2/3) BJ = (√3/3) BC, tandis que BK = BC/2. Donc BO/BK = 2√3/3. De plus (BK⃗, BO⃗) ≡ (BA⃗, BJ⃗) ≡ −π/6 [2π]. Le rapport et l'angle conviennent : S(K) = O.
+3. **Image de K.** O est le centre de gravité du triangle, donc O est sur [BJ] et BO = (2/3) BJ = (√3/3) BC, tandis que BK = BC/2. Donc BO/BK = 2√3/3. De plus (BK⃗, BO⃗) ≡ (BA⃗, BJ⃗) ≡ −π/6 [2π]. Le rapport et l'angle conviennent : S(K) = O.
 
 _Le correcteur cherche : les deux vérifications, la distance et l'angle._
 
-4. **Nature, rapport et centre de σ.** S est directe et S_(AB) est indirecte, de rapport 1, donc σ est une similitude indirecte de rapport 2√3/3 × 1 = 2√3/3. σ(B) = S(B) = B et le rapport est différent de 1, donc B est le centre de σ.
+4. **Nature, rapport et centre de σ.** S est directe et S_(AB) est indirecte, de rapport 1, donc σ est une similitude indirecte de rapport 2√3/3 × 1 = 2√3/3. B ∈ (AB), donc S_(AB)(B) = B et σ(B) = S(B) = B. Le rapport est différent de 1, donc σ a un unique point fixe : B est le centre de σ.
 
 _Le correcteur cherche : la nature de la composée, le produit des rapports, puis le point fixe._
 
@@ -376,7 +376,7 @@ Session principale 2024, exercice 1 : (E) : 2√3 z² − (7 − i√3) z + 2√
 
 _Le correcteur cherche : le remplacement écrit, puis le résultat 0._
 
-2. **Autre solution.** Le produit des solutions est (2√3 − 2i)/(2√3) = 1 − i/√3. Donc z₂ = (√3/2)(1 − i/√3) = √3/2 − i/2. |z₂| = 1, cos φ = √3/2 et sin φ = −1/2, donc φ = −π/6 convient et z₂ = e^(−iπ/6).
+2. **Autre solution.** Le produit des solutions est (2√3 − 2i)/(2√3) = 1 − i/√3. Donc z₂ = (√3/2)(1 − i/√3) = √3/2 − i/2. |z₂| = √(3/4 + 1/4) = 1, cos φ = √3/2 et sin φ = −1/2, donc φ = −π/6 convient et z₂ = e^(−iπ/6).
 
 _Le correcteur cherche : le produit c/a, puis le module, le cosinus et le sinus ensemble._
 
@@ -440,11 +440,11 @@ Un module est positif, un angle demande des points distincts, un modulo se garde
 
 ## 🎲 Probabilités : tous les chemins, puis la loi
 
-Session de contrôle 2023, exercice 2 : un dé équilibré a deux faces −2 et quatre faces 1 ; une boîte contient deux cartes vertes et trois rouges. On lance le dé deux fois. Si le produit est positif (événement A), on tire simultanément trois cartes ; sinon, deux cartes. B est « avoir deux cartes vertes » et X est la réduction : 20 dinars par carte verte tirée. On demande p(A), p(B), p(A/B), la loi de X et son espérance. Comment ne perdre aucun cas ?
+Session de contrôle 2023, exercice 2 : un dé équilibré a deux faces −2 et quatre faces 1 ; une boîte contient deux cartes vertes et trois rouges, indiscernables au toucher. On lance le dé deux fois. Si le produit est positif (événement A), on tire simultanément trois cartes ; sinon, deux cartes. B est « avoir deux cartes vertes » et X est la réduction : 20 dinars par carte verte tirée. On demande p(A), p(B), p(A/B), la loi de X et son espérance. Comment ne perdre aucun cas ?
 
 ::: exemple La copie modèle
 
-1. **Événement A.** À chaque lancer, p(−2) = 2/6 = 1/3 et p(1) = 4/6 = 2/3. Les deux lancers sont indépendants et le produit est positif si les deux nombres sont égaux : p(A) = (1/3)² + (2/3)² = 5/9, donc p(Ā) = 4/9.
+1. **Événement A.** Le dé est équilibré : à chaque lancer, p(−2) = 2/6 = 1/3 et p(1) = 4/6 = 2/3. Les deux lancers sont indépendants et le produit est positif si et seulement si les deux nombres sont égaux : p(A) = (1/3)² + (2/3)² = 5/9, donc p(Ā) = 4/9.
 
 _Le correcteur cherche : l'indépendance citée et les deux cas favorables._
 
@@ -492,7 +492,7 @@ _Le correcteur cherche : la somme des produits, puis la valeur avec son unité._
 :::
 
 ::: verifie Rédige sur ta feuille
-Session de contrôle 2020 : U₁ contient deux boules noires et deux blanches ; U₂ contient une noire et trois blanches. On tire une boule de U₁. Si elle est blanche (événement A), on la remet dans U₁ ; si elle est noire, on la met dans U₂. Puis on tire simultanément deux boules de U₂. B est « tirer deux boules blanches de U₂ » et X le nombre de boules noires restantes dans U₂. Calculer p(B), puis donner la loi de X.
+Session de contrôle 2020 : U₁ contient deux boules noires et deux blanches ; U₂ contient une noire et trois blanches ; toutes les boules sont indiscernables au toucher. On tire au hasard une boule de U₁. Si elle est blanche (événement A), on la remet dans U₁ ; si elle est noire, on la met dans U₂. Puis on tire simultanément deux boules de U₂. B est « tirer deux boules blanches de U₂ » et X le nombre de boules noires restantes dans U₂. Calculer p(B), puis donner la loi de X.
 
 ---
 

@@ -155,27 +155,27 @@
       "options": [
         {
           "id": "a",
-          "text": "f((AC)) = (AC) ; f conserve l'orthogonalité : f((BJ)) est la perpendiculaire à (AC) passant par f(B) = C, soit la droite (CA)"
+          "text": "f((AC)) = (AC) ; f conserve l'orthogonalité : f((BJ)) est la perpendiculaire à (AC) passant par f(B) = C"
         },
         {
           "id": "b",
-          "text": "f((AC)) = (BC) ; f conserve l'orthogonalité : f((BJ)) est la perpendiculaire à (BC) passant par f(B) = C, soit la droite (BA)"
+          "text": "f((AC)) = (BC) ; f conserve l'orthogonalité : f((BJ)) est la perpendiculaire à (BC) passant par f(B) = C"
         },
         {
           "id": "c",
-          "text": "f((AC)) = (AB) ; f conserve l'orthogonalité : f((BJ)) est la perpendiculaire à (AB) passant par f(B) = C, soit la droite (CK)"
+          "text": "f((AC)) = (AB) ; f conserve l'orthogonalité : f((BJ)) est la perpendiculaire à (AB) passant par f(B) = C"
         },
         {
           "id": "d",
-          "text": "f((AC)) = (AB) ; f conserve le parallélisme : f((BJ)) est la parallèle à (AB) passant par f(B) = C, soit la parallèle à (AB) par C"
+          "text": "f((AC)) = (AB) ; f conserve le parallélisme : f((BJ)) est la parallèle à (AB) passant par f(B) = C"
         }
       ],
       "correctOption": "c",
-      "explanation": "f(A) = A et f(C) = f(f(B)), qui est l'image de B par l'homothétie f∘f de centre A : f(C) est donc sur (AB), et f((AC)) = (AB). (BJ) est perpendiculaire à (AC) (J est le pied de la hauteur issue de B) ; une similitude conserve l'orthogonalité, donc f((BJ)) est perpendiculaire à f((AC)) = (AB) et passe par f(B) = C : c'est la hauteur issue de C, la droite (CK). La droite (BJ) est orthogonale à (AC), pas parallèle à une droite qui en est l'image : f((BJ)) ne peut pas être la parallèle à (AB) par C ; et (AC) n'est pas globalement invariante, ni envoyée sur (BC), donc les droites (CA) et (BA) ne conviennent pas. Vérification : (CK) est bien perpendiculaire à (AB) ✓.",
+      "explanation": "f(A) = A et f(C) = f(f(B)), qui est l'image de B par l'homothétie f∘f de centre A : f(C) est donc sur (AB), et f((AC)) = (AB). (BJ) est perpendiculaire à (AC) (J est le pied de la hauteur issue de B) ; une similitude conserve l'orthogonalité, donc f((BJ)) est perpendiculaire à f((AC)) = (AB) et passe par f(B) = C : c'est la hauteur issue de C, la droite (CK). La droite (BJ) est orthogonale à (AC), pas parallèle à une droite qui en est l'image : f((BJ)) ne peut pas être la parallèle à (AB) par C ; et (AC) n'est pas globalement invariante, ni envoyée sur (BC) : f((BJ)) n'est perpendiculaire ni à (AC) ni à (BC). Vérification : (CK) est bien perpendiculaire à (AB) ✓.",
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est orienté. ABC est un triangle direct tel que (BC⃗, BA⃗) ≡ π/4 [2π] et (CA⃗, CB⃗) ≡ π/6 [2π] ; I, J et K sont les pieds des hauteurs issues de A, B et C, et E est le milieu de [AC]. f est la similitude indirecte de centre A qui envoie E sur B et B sur C. Sachant que f((BJ)) = (CK) et f((AC)) = (AB), quelle est l'image de J par f ? <svg viewBox=\"0 0 250 220\"><path d=\"M26 159.5 L224 159.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 159.5 L125 60.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M224 159.5 L98.5 87\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M98.5 87 L75.5 73.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M98.5 87 L98.5 159.5\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M26 159.5 L75.5 73.8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M224 159.5 L125 60.5\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><g fill=\"#0f172a\"><circle cx=\"98.5\" cy=\"87\" r=\"3.6\"/><circle cx=\"26\" cy=\"159.5\" r=\"3.6\"/><circle cx=\"224\" cy=\"159.5\" r=\"3.6\"/><circle cx=\"98.5\" cy=\"159.5\" r=\"3.6\"/><circle cx=\"161.2\" cy=\"123.3\" r=\"3.6\"/><circle cx=\"75.5\" cy=\"73.8\" r=\"3.6\"/><circle cx=\"125\" cy=\"60.5\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"86.5\" y=\"83\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"171.5\" text-anchor=\"middle\">B</text><text x=\"234\" y=\"171.5\" text-anchor=\"middle\">C</text><text x=\"98.5\" y=\"175.5\" text-anchor=\"middle\">I</text><text x=\"173.2\" y=\"121.3\" text-anchor=\"middle\">E</text><text x=\"63.5\" y=\"73.8\" text-anchor=\"middle\">J</text><text x=\"137\" y=\"58.5\" text-anchor=\"middle\">K</text></g></svg>",
+      "prompt": "Le plan est orienté. ABC est un triangle direct tel que (BC⃗, BA⃗) ≡ π/4 [2π] et (CA⃗, CB⃗) ≡ π/6 [2π] ; I, J et K sont les pieds des hauteurs issues de A, B et C, et E est le milieu de [AC]. f est la similitude indirecte de centre A qui envoie E sur B et B sur C. Sachant que f((BJ)) = (CK), quelle est l'image de J par f ? <svg viewBox=\"0 0 250 220\"><path d=\"M26 159.5 L224 159.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M26 159.5 L125 60.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M224 159.5 L98.5 87\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M98.5 87 L75.5 73.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M98.5 87 L98.5 159.5\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M26 159.5 L75.5 73.8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><path d=\"M224 159.5 L125 60.5\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><g fill=\"#0f172a\"><circle cx=\"98.5\" cy=\"87\" r=\"3.6\"/><circle cx=\"26\" cy=\"159.5\" r=\"3.6\"/><circle cx=\"224\" cy=\"159.5\" r=\"3.6\"/><circle cx=\"98.5\" cy=\"159.5\" r=\"3.6\"/><circle cx=\"161.2\" cy=\"123.3\" r=\"3.6\"/><circle cx=\"75.5\" cy=\"73.8\" r=\"3.6\"/><circle cx=\"125\" cy=\"60.5\" r=\"3.6\"/></g><g font-size=\"13\" font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" fill=\"#0f172a\"><text x=\"86.5\" y=\"83\" text-anchor=\"middle\">A</text><text x=\"16\" y=\"171.5\" text-anchor=\"middle\">B</text><text x=\"234\" y=\"171.5\" text-anchor=\"middle\">C</text><text x=\"98.5\" y=\"175.5\" text-anchor=\"middle\">I</text><text x=\"173.2\" y=\"121.3\" text-anchor=\"middle\">E</text><text x=\"63.5\" y=\"73.8\" text-anchor=\"middle\">J</text><text x=\"137\" y=\"58.5\" text-anchor=\"middle\">K</text></g></svg>",
       "options": [
         {
           "id": "a",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "J est le point commun de (BJ) et (AC). Son image est donc commune à f((BJ)) = (CK) et à f((AC)) = (AB). Or (CK) et (AB) se coupent en K (K est le pied de la hauteur issue de C sur (BA)). Donc f(J) = K. Le point A est fixe mais J ≠ A ; C est sur (CK) mais pas sur (AB) ; I n'est ni sur (CK) ni sur (AB). Vérification : K est bien sur (CK) et sur (AB) ✓.",
+      "explanation": "J est le point commun de (BJ) et (AC). Son image est donc commune à f((BJ)) = (CK) et à f((AC)) = (AB) : f fixe A et envoie E, point de (AC), sur B. Or (CK) et (AB) se coupent en K (K est le pied de la hauteur issue de C sur (BA)). Donc f(J) = K. Le point A est fixe mais J ≠ A ; C est sur (CK) mais pas sur (AB) ; I n'est ni sur (CK) ni sur (AB). Vérification : K est bien sur (CK) et sur (AB) ✓.",
       "difficulty": 3
     },
     {
@@ -392,7 +392,10 @@
         }
       ],
       "answerKey": {
-        "correct": ["b", "d"]
+        "correct": [
+          "b",
+          "d"
+        ]
       },
       "explanation": "φ envoie E sur B, B sur A et A sur D, donc φ∘φ∘φ(E) = D ; et F = φ∘φ∘φ(J). La similitude directe φ∘φ∘φ a pour centre Ω et pour angle 3 × 7π/6 ≡ −π/2 [2π]. Donc (ΩE⃗, ΩD⃗) ≡ −π/2 et (ΩJ⃗, ΩF⃗) ≡ −π/2 [2π] : les angles EΩD et JΩF sont droits, et Ω est sur les cercles de diamètres [ED] et [JF]. Leur autre point commun est l'intersection de (JE) et (FD), qui sont perpendiculaires : on l'écarte pour construire Ω. Pour [AD], φ n'est appliquée qu'une fois et (ΩA⃗, ΩD⃗) ≡ 7π/6, qui n'est pas droit. Pour [EF] et [JD], on a croisé les points et leurs images : F est l'image de J, pas de E, et D est l'image de E, pas de J. Vérification : −π/2 est bien l'angle entre un point et son image par φ∘φ∘φ ✓.",
       "difficulty": 3
