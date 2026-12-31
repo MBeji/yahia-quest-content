@@ -7,27 +7,27 @@
   "displayOrder": 17,
   "questions": [
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par\nf(x) = x e^(1−x)\nPour tout x ≥ 0, f′(x) = (1 − x)e^(1−x). Sur quel intervalle la fonction f est-elle croissante ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par\nf(x) = x e^(1−x)\nPour tout x ≥ 0, f′(x) = (1 − x)e^(1−x). Quel argument établit que f est croissante sur [0 ; 1] et décroissante sur [1 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "[0 ; e]"
+          "text": "f′(1) = 0 : une fonction change toujours de sens de variation là où sa dérivée s'annule"
         },
         {
           "id": "b",
-          "text": "[1 ; +∞["
+          "text": "e^(1−x) ≥ 1 sur [0 ; 1] et e^(1−x) ≤ 1 sur [1 ; +∞[ : f′(x) change donc de signe en 1"
         },
         {
           "id": "c",
-          "text": "[0 ; +∞["
+          "text": "f(0) = 0, f(1) = 1 et f(2) = 2/e, soit environ 0,74 : f monte puis descend"
         },
         {
           "id": "d",
-          "text": "[0 ; 1]"
+          "text": "e^(1−x) > 0, donc f′(x) a le signe de 1 − x, positif avant 1 et négatif après"
         }
       ],
       "correctOption": "d",
-      "explanation": "Comme e^(1−x) > 0, f′(x) a le signe de 1 − x : f′(x) ≥ 0 pour 0 ≤ x ≤ 1 et f′(x) ≤ 0 pour x ≥ 1. f est donc croissante sur [0 ; 1] et décroissante sur [1 ; +∞[ ✓. L'intervalle [1 ; +∞[ se trompe sur le signe de 1 − x ; [0 ; +∞[ ne regarde que le facteur e^(1−x), toujours positif ; et e n'a aucun rôle ici, f′ s'annulant en 1.",
+      "explanation": "Comme e^(1−x) > 0, f′(x) a le signe de 1 − x : f′(x) ≥ 0 pour 0 ≤ x ≤ 1 et f′(x) ≤ 0 pour x ≥ 1. f est donc croissante sur [0 ; 1] et décroissante sur [1 ; +∞[ ✓. Une dérivée peut s'annuler sans changer de signe, comme celle de x³ en 0. Comparer e^(1−x) à 1 ne donne pas le signe de f′(x) : ce facteur est toujours positif. Et trois valeurs ne disent rien de ce que fait f entre elles.",
       "difficulty": 1
     },
     {

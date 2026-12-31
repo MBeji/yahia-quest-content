@@ -71,7 +71,7 @@
         },
         {
           "id": "d",
-          "text": "f(0) = 1 et f tend vers −∞ en 1, donc f décroît sur ]−∞ ; 1["
+          "text": "f(−2) = 5 + ln 3 est supérieur à f(−1) = 2 + ln 2, donc f décroît sur ]−∞ ; 1["
         }
       ],
       "correctOption": "b",
@@ -79,28 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]−∞ ; 1[ par f(x) = x² + 1 + ln(1 − x), de courbe C_f dans un repère orthonormé (O, i, j).\nQuelle est une équation de la tangente T à C_f au point d'abscisse 0 ?",
+      "prompt": "Soit f la fonction définie sur ]−∞ ; 1[ par f(x) = x² + 1 + ln(1 − x), de courbe C_f dans un repère orthonormé (O, i, j).\nLa tangente T à C_f au point d'abscisse 0 a pour équation y = −x + 1. Quels calculs le justifient ?",
       "options": [
         {
           "id": "a",
-          "text": "y = −x − 1",
-          "misconceptionTag": "math.alg.transposition-sans-changer-signe"
+          "text": "f(0) = 1 et f′(x) = 2x − (1 − x)"
         },
         {
           "id": "b",
-          "text": "y = −x + 1"
+          "text": "f(0) = 1 et f′(x) = 2x − 1/(1 − x)"
         },
         {
           "id": "c",
-          "text": "y = −x + 2"
+          "text": "f(0) = 1 et f′(x) = x − 1/(1 − x)"
         },
         {
           "id": "d",
-          "text": "y = −x"
+          "text": "f(0) = 1 et f′(x) = 2x − 1/(1 − x)²"
         }
       ],
       "correctOption": "b",
-      "explanation": "f(0) = 0 + 1 + ln 1 = 1 et f′(x) = 2x − 1/(1 − x), car la dérivée de ln(1 − x) est −1/(1 − x). D'où f′(0) = 0 − 1 = −1 et T : y = f′(0)(x − 0) + f(0) = −x + 1 ✓. y = −x + 2 prend ln 1 pour 1 dans f(0) ; y = −x oublie le terme f(0), comme si T passait par l'origine ; et y = −x − 1 fait passer f(0) de l'autre côté de l'égalité y − f(0) = f′(0)x sans changer son signe.",
+      "explanation": "f(0) = 0 + 1 + ln 1 = 1. La dérivée de ln(1 − x) est u′/u = −1/(1 − x), avec u(x) = 1 − x et u′(x) = −1 : f′(x) = 2x − 1/(1 − x), et f′(0) = 0 − 1 = −1. D'où T : y = f′(0)(x − 0) + f(0) = −x + 1 ✓. Les trois autres expressions valent aussi −1 en 0, mais ce ne sont pas f′ : 2x − (1 − x) multiplie u′ par u au lieu de diviser ; x − 1/(1 − x) oublie le facteur 2 dans la dérivée de x² ; et 2x − 1/(1 − x)² confond la dérivée de ln u avec celle de 1/u, au signe près.",
       "difficulty": 2
     },
     {
@@ -108,24 +107,24 @@
       "options": [
         {
           "id": "a",
-          "text": "(f⁻¹)′(1) = −f′(0) = 1",
+          "text": "1",
           "misconceptionTag": "math.num.oppose-inverse-confondus"
         },
         {
           "id": "b",
-          "text": "(f⁻¹)′(1) = f⁻¹(1) = 0"
+          "text": "0"
         },
         {
           "id": "c",
-          "text": "(f⁻¹)′(1) = 1/f′(0) = −1"
+          "text": "−1"
         },
         {
           "id": "d",
-          "text": "(f⁻¹)′(1) = 1/f′(1), qui n'existe pas : f⁻¹ n'est pas dérivable en 1"
+          "text": "Il n'existe pas : f⁻¹ n'est pas dérivable en 1"
         }
       ],
       "correctOption": "c",
-      "explanation": "f(0) = 0 + 1 + ln 1 = 1, donc f⁻¹(1) = 0. f est dérivable en 0 avec f′(0) = 0 − 1/(1 − 0) = −1 ≠ 0, donc f⁻¹ est dérivable en 1 et (f⁻¹)′(1) = 1/f′(f⁻¹(1)) = 1/f′(0) = 1/(−1) = −1 ✓. −f′(0) = 1 prend l'opposé au lieu de l'inverse 1/f′(0) ; 0 est f⁻¹(1), l'antécédent de 1, et non le nombre dérivé ; et 1/f′(1) évalue f′ en 1 au lieu de l'évaluer en f⁻¹(1) = 0 — f n'a pas à être définie en 1.",
+      "explanation": "f(0) = 0 + 1 + ln 1 = 1, donc f⁻¹(1) = 0. f est dérivable en 0 avec f′(0) = 0 − 1/(1 − 0) = −1 ≠ 0, donc f⁻¹ est dérivable en 1 et (f⁻¹)′(1) = 1/f′(f⁻¹(1)) = 1/f′(0) = 1/(−1) = −1 ✓. 1 = −f′(0) prend l'opposé au lieu de l'inverse 1/f′(0) ; 0 est f⁻¹(1), l'antécédent de 1, et non le nombre dérivé ; et conclure que le nombre dérivé n'existe pas, c'est évaluer f′ en 1 au lieu de l'évaluer en f⁻¹(1) = 0 — f n'a pas à être définie en 1.",
       "difficulty": 2
     },
     {

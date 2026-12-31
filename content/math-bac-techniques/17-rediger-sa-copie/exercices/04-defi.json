@@ -1,0 +1,140 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Soit f(x) = x + x e^(−x) sur ℝ, et g(x) = eˣ − x + 1. Remets dans l'ordre la rédaction qui étudie g, puis prouve que f est strictement croissante sur ℝ.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Donc le minimum de g est g(0) = 2, et g(x) > 0 pour tout réel x."
+        },
+        {
+          "id": "b",
+          "text": "Un produit de deux facteurs strictement positifs l'est aussi : f′(x) > 0, et f est strictement croissante sur ℝ."
+        },
+        {
+          "id": "c",
+          "text": "g est dérivable et g′(x) = eˣ − 1, du même signe que x."
+        },
+        {
+          "id": "d",
+          "text": "Passons à f : f′(x) = 1 + e^(−x) − x e^(−x) = e^(−x) g(x)."
+        },
+        {
+          "id": "e",
+          "text": "Donc g décroît sur ]−∞ ; 0] et croît sur [0 ; +∞[."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "e", "a", "d", "b"]
+      },
+      "explanation": "La dérivée de g donne ses variations, donc son minimum, donc son signe. On dérive ensuite f et l'on fait apparaître g(x) : e^(−x)(eˣ + 1 − x) = 1 + e^(−x) − x e^(−x). Le signe de f′ vient alors de celui de g.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'aire de la partie limitée par la courbe de x ↦ 2x e^(−x²), l'axe des abscisses et les droites x = 0 et x = λ, avec λ > 0, est 𝒜(λ) = 1 − e^(−λ²), en u.a. Une copie cherche λ pour que 𝒜(λ) = 0,75 : « e^(−λ²) = 0,25, donc −λ² = ln 0,25, donc λ = −ln 0,25 ≈ 1,39. » Quelle est la bonne valeur de λ, arrondie au centième ?",
+      "answerKey": {
+        "value": 1.18,
+        "tolerance": 0.005
+      },
+      "explanation": "λ² = −ln 0,25 = ln 4 ≈ 1,386. Il reste à prendre la racine carrée, et λ > 0 : λ = √(ln 4) ≈ 1,18. Contrôle : 1,18² ≈ 1,39 et e^(−1,39) ≈ 0,25. La copie a donné λ² à la place de λ.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un repère orthonormé, P : x − 2y + 2z − 3 = 0. Le triangle ABC est dans P et son aire est 9. Pour t réel, on note D_t(t ; 0 ; 0). Une copie cherche t pour que le tétraèdre de sommets A, B, C et D_t ait pour volume 5 : « d(D_t, P) = (t − 3)/3, donc (1/3) × 9 × (t − 3)/3 = 5, donc t = 8. » Quelle autre valeur de t a-t-elle oubliée ?",
+      "answerKey": {
+        "value": -2
+      },
+      "explanation": "La distance est |t − 3|/3, avec une valeur absolue. Le volume est donc (1/3) × 9 × |t − 3|/3 = |t − 3|, et |t − 3| = 5 donne t = 8 ou t = −2. Contrôle : pour t = −2, la distance est 5/3 et le volume (1/3) × 9 × 5/3 = 5.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "f est continue et strictement croissante sur [0 ; +∞[, avec f(0) = −1, et f(x) − (x − 2) → 0 quand x → +∞. On ne sait rien d'autre. Quelles affirmations sont vraies pour toute fonction f de ce type ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) → +∞ quand x → +∞"
+        },
+        {
+          "id": "b",
+          "text": "f(x)/x → 0 quand x → +∞"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = 0 admet une unique solution dans [0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "f réalise une bijection de [0 ; +∞[ sur [−1 ; +∞["
+        },
+        {
+          "id": "e",
+          "text": "La courbe de f est au-dessus de la droite y = x − 2 sur [0 ; +∞["
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "f(x) = (x − 2) + (un terme de limite 0), donc f(x) → +∞ et f(x)/x → 1. f est continue et strictement croissante, d'image [−1 ; +∞[ : c'est une bijection, et 0 est atteint une seule fois. L'écart f(x) − (x − 2) vaut 1 en 0 et tend vers 0, mais il peut devenir négatif entre les deux.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A est le point d'affixe 2 et M le point d'affixe 2 + 2e^(iθ), avec θ ∈ ]0 ; π[, dans un repère orthonormé direct (O, u⃗, v⃗). Une copie cherche θ pour que le triangle OAM soit équilatéral : « AO = AM = 2, donc OAM est isocèle en A. L'angle en A est θ, donc θ = π/3. » La seconde phrase est fausse. Quelle valeur de θ convient ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "θ = π/6"
+        },
+        {
+          "id": "b",
+          "text": "θ = π/2"
+        },
+        {
+          "id": "c",
+          "text": "θ = 2π/3"
+        },
+        {
+          "id": "d",
+          "text": "θ = 5π/6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "θ mesure l'angle (u⃗, AM⃗), alors que AO⃗ a le sens de −u⃗ : l'angle en A du triangle vaut π − θ. OAM est équilatéral si π − θ = π/3, donc θ = 2π/3. Contrôle : M a pour affixe 2 + 2(−1/2 + i√3/2) = 1 + i√3, de module 2, donc OM = 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit uₙ l'aire, en u.a, limitée par la courbe de x ↦ 2e^(−x), l'axe des abscisses et les droites x = n et x = n + 1. Une copie écrit :\n(1) « uₙ = 2(e^(−n) − e^(−n−1)) = 2(1 − 1/e)e^(−n). »\n(2) « (uₙ) est géométrique de raison 1/e et u₀ = 2(1 − 1/e). »\n(3) « Sₙ = u₀ + u₁ + … + uₙ = 2(1 − e^(−n)). »\n(4) « Donc Sₙ → 2. »\nQuelle correction faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne (1) : uₙ = 2(e^(−n−1) − e^(−n)), par la primitive −2e^(−x)"
+        },
+        {
+          "id": "b",
+          "text": "Ligne (2) : la raison est −1/e, car l'exposant est négatif"
+        },
+        {
+          "id": "c",
+          "text": "Ligne (3) : Sₙ = 2(1 − e^(−n−1)), car il y a n + 1 termes"
+        },
+        {
+          "id": "d",
+          "text": "Ligne (4) : Sₙ → +∞, car on additionne une infinité d'aires",
+          "misconceptionTag": "math.suite.operation-limite-mal-appliquee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sₙ a n + 1 termes : Sₙ = u₀(1 − (1/e)^(n+1))/(1 − 1/e) = 2(1 − e^(−n−1)). C'est aussi l'aire entre x = 0 et x = n + 1, c'est-à-dire ∫₀^(n+1) 2e^(−x) dx. Contrôle pour n = 0 : S₀ = 2(1 − 1/e) = u₀, alors que la formule de la copie donne 0. La limite 2 reste juste.",
+      "difficulty": 3
+    }
+  ]
+}

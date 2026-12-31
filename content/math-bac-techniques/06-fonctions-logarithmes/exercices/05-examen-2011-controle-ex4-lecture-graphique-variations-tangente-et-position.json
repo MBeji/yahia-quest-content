@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit g une fonction définie, continue, dérivable et strictement croissante sur ]0 ; +∞[, dont la courbe (Γ) coupe l'axe des abscisses au point d'abscisse 1. On sait que g(x) < 0 sur ]0 ; 1[, g(1) = 0 et g(x) > 0 sur ]1 ; +∞[.\nPourquoi a-t-on (x − 1)g(x) ≥ 0 pour tout x de ]0 ; +∞[ ?",
+      "prompt": "Soit g une fonction définie, continue, dérivable et strictement croissante sur ]0 ; +∞[, dont la courbe (Γ) coupe l'axe des abscisses au point d'abscisse 1.\nPourquoi a-t-on (x − 1)g(x) ≥ 0 pour tout x de ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
@@ -51,31 +51,31 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Sur ]0 ; 1[, x − 1 < 0 et g(x) < 0 : leur produit est positif. Sur ]1 ; +∞[, x − 1 > 0 et g(x) > 0 : produit positif. En 1, il est nul. Donc (x − 1)g(x) ≥ 0 sur ]0 ; +∞[ ✓ : x − 1 et g(x) ont toujours le même signe. Le produit de deux fonctions croissantes n'est pas forcément positif ; une comparaison entre g(x) et x − 1 ne dit rien du signe du produit ; et une racine commune ne fixe pas le signe du produit ailleurs.",
+      "explanation": "g est strictement croissante et g(1) = 0. Sur ]0 ; 1[, x − 1 < 0 et g(x) < 0 : leur produit est positif. Sur ]1 ; +∞[, x − 1 > 0 et g(x) > 0 : produit positif. En 1, il est nul. Donc (x − 1)g(x) ≥ 0 sur ]0 ; +∞[ ✓ : x − 1 et g(x) ont toujours le même signe. Le produit de deux fonctions croissantes n'est pas forcément positif ; une comparaison entre g(x) et x − 1 ne dit rien du signe du produit ; et une racine commune ne fixe pas le signe du produit ailleurs.",
       "difficulty": 1
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 1)² ln x + x − 1, de courbe (C_f) dans un repère orthonormé (O, i⃗, j⃗). On note g(x) = 2 ln x + (x − 1)/x.\nQuelle est l'expression de f′(x) pour tout x de ]0 ; +∞[ ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 1)² ln x + x − 1, de courbe (C_f) dans un repère orthonormé (O, i⃗, j⃗). On note g(x) = 2 ln x + (x − 1)/x.\nQuel calcul établit que f′(x) = (x − 1)g(x) + 1 pour tout x de ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = (x − 1)g(x)"
+          "text": "f′(x) = 2(x − 1) ln x + (x − 1)²/x, puis on met x − 1 en facteur"
         },
         {
           "id": "b",
-          "text": "f′(x) = 2(x − 1)/x + 1"
+          "text": "f′(x) = 2(x − 1) ln x − (x − 1)²/x, puis on met x − 1 en facteur"
         },
         {
           "id": "c",
-          "text": "f′(x) = 2(x − 1) ln x + 1"
+          "text": "f′(x) = 2(x − 1) ln x − (x − 1)²/x + 1, puis on met x − 1 en facteur"
         },
         {
           "id": "d",
-          "text": "f′(x) = (x − 1)g(x) + 1"
+          "text": "f′(x) = 2(x − 1) ln x + (x − 1)²/x + 1, puis on met x − 1 en facteur"
         }
       ],
       "correctOption": "d",
-      "explanation": "La dérivée de (x − 1)² ln x est 2(x − 1) ln x + (x − 1)² × (1/x), et celle de x − 1 est 1. En factorisant x − 1 : f′(x) = (x − 1)(2 ln x + (x − 1)/x) + 1 = (x − 1)g(x) + 1 ✓. Oublier la dérivée de x − 1 donne (x − 1)g(x) ; ne garder que le terme 2(x − 1) ln x donne 2(x − 1) ln x + 1 ; et dériver le produit comme u′v′ donne 2(x − 1) × (1/x) + 1.",
+      "explanation": "Avec u(x) = (x − 1)² et v(x) = ln x, (uv)′ = u′v + uv′ = 2(x − 1) ln x + (x − 1)² × (1/x), et la dérivée de x − 1 est 1. Donc f′(x) = 2(x − 1) ln x + (x − 1)²/x + 1 = (x − 1)(2 ln x + (x − 1)/x) + 1 = (x − 1)g(x) + 1 ✓. Omettre le + 1 oublie la dérivée du terme x − 1 ; mettre un signe moins devant (x − 1)²/x applique au produit la soustraction de la formule du quotient.",
       "difficulty": 2
     },
     {
@@ -127,7 +127,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 1)² ln x + x − 1, de courbe (C_f) dans un repère orthonormé (O, i⃗, j⃗). La tangente (T) à (C_f) au point I d'abscisse 1 a pour équation y = x − 1.\nQuelle est la position relative de (C_f) et de (T) ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x − 1)² ln x + x − 1, de courbe (C_f) dans un repère orthonormé (O, i⃗, j⃗). On note (T) la tangente à (C_f) au point I d'abscisse 1.\nQuelle est la position relative de (C_f) et de (T) ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "f(x) − (x − 1) = (x − 1)² ln x. Comme (x − 1)² ≥ 0, l'écart a le signe de ln x : négatif sur ]0 ; 1[, positif sur ]1 ; +∞[. (C_f) est au-dessous de (T) sur ]0 ; 1[, au-dessus sur ]1 ; +∞[, et la traverse en I ✓. Le carré ne décide pas du signe : c'est le facteur ln x qui le fait ; et ln x n'est négatif que sur ]0 ; 1[.",
+      "explanation": "f(1) = 0 et f′(1) = 1, donc (T) : y = x − 1, et f(x) − (x − 1) = (x − 1)² ln x. Comme (x − 1)² ≥ 0, l'écart a le signe de ln x : négatif sur ]0 ; 1[, positif sur ]1 ; +∞[. (C_f) est au-dessous de (T) sur ]0 ; 1[, au-dessus sur ]1 ; +∞[, et la traverse en I ✓. Le carré ne décide pas du signe : c'est le facteur ln x qui le fait ; et ln x n'est négatif que sur ]0 ; 1[.",
       "difficulty": 3
     }
   ]

@@ -158,28 +158,28 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 0 ; −1) et J(0 ; 0 ; 1), et la sphère S d'équation x² + y² + z² − 4y − 2z + 1 = 0, de centre I et de rayon R. On dit qu'une droite est tangente à une sphère lorsqu'elle n'a qu'un seul point commun avec elle. Quel argument prouve que la droite (AJ) est tangente à S ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 0 ; −1) et J(0 ; 0 ; 1), et la sphère S d'équation x² + y² + z² − 4y − 2z + 1 = 0, de centre I et de rayon R. On dit qu'une droite est tangente à une sphère lorsqu'elle n'a qu'un seul point commun avec elle. Quelle est la position relative de la droite (AJ) et de S, et quel argument le prouve ?",
       "options": [
         {
           "id": "a",
-          "text": "la distance de I à la droite (AJ) est égale au rayon R"
+          "text": "tangente à S : la distance de I à (AJ) est égale à R"
         },
         {
           "id": "b",
-          "text": "le point J appartient à la fois à S et à la droite (AJ)",
+          "text": "sécante en deux points : J est à la fois sur S et sur (AJ)",
           "misconceptionTag": "math.geo.condition-suffisante-supposee"
         },
         {
           "id": "c",
-          "text": "le point A est extérieur à S, car IA = 3 est plus grand que R"
+          "text": "sans point commun : A est extérieur à S, car IA est plus grand que R"
         },
         {
           "id": "d",
-          "text": "la distance de I à la droite (AJ) est inférieure à IA"
+          "text": "sécante en deux points : la distance de I à (AJ) est inférieure à R"
         }
       ],
       "correctOption": "a",
-      "explanation": "Soit K le projeté orthogonal de I sur (AJ). Pour tout point M de (AJ), IM² = IK² + KM² ≥ IK² (Pythagore). Avec I(0 ; 2 ; 1) et AI⃗ ∧ AJ⃗ = (4 ; 0 ; 2), IK = 2√5/√5 = 2, égale à R = 2 : tout point M ≠ K vérifie IM > R et n'est pas sur S, tandis que K est sur S. La droite n'a qu'un point commun avec S, elle lui est tangente ✓. Le piège courant est de croire qu'un point commun suffit : une droite qui passe par J pourrait recouper S en un second point. Que A soit extérieur à S, ou que la distance soit plus petite que IA, n'empêche pas une droite de traverser la sphère.",
+      "explanation": "Soit K le projeté orthogonal de I sur (AJ). Avec I(0 ; 2 ; 1) et AI⃗ ∧ AJ⃗ = (4 ; 0 ; 2), IK = 2√5/√5 = 2, égale à R = 2. Pour tout point M de (AJ), IM² = IK² + KM² (Pythagore) : tout point M ≠ K vérifie IM > R et n'est pas sur S, tandis que K est sur S. La droite n'a qu'un point commun avec S, elle lui est tangente ✓. Le piège courant est de conclure à partir d'un seul point : J est bien sur S, mais cela ne dit pas si la droite recoupe S ailleurs ; et A est bien extérieur à S, mais une droite qui passe par un point extérieur peut rencontrer la sphère. Une distance inférieure à R donnerait deux points communs ; ici elle vaut exactement R.",
       "difficulty": 3
     },
     {

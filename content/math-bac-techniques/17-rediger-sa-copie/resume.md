@@ -1,0 +1,10 @@
+# 📜 Résumé : rédiger sa copie
+
+- **Étude de fonction** : limite de chaque terme, écriture transformée si la forme est indéterminée ; x = a si la limite est infinie en a, y = ax + b si f(x) − (ax + b) → 0, sinon limite de f(x)/x et direction de la branche ; position : signe de l'écart et point commun ; signe de f′ justifié, tableau complet ; bijection : continue, strictement monotone, image par les limites.
+- **Aire** : position d'abord ; fonction du haut moins celle du bas ; par parties : quatre fonctions, dérivées continues, crochet, seconde intégrale ; u.a, ou cm² avec 1 u.a = ‖i⃗‖ × ‖j⃗‖ ; résultat positif.
+- **Suite récurrente** : rang 0, hypothèse pour un n, rang n + 1, conclusion pour tout n ; signe de uₙ₊₁ − uₙ ; décroissante et minorée (ou croissante et majorée), puis encadrement de ℓ ; fonction continue, équation en ℓ, rejet justifié ; suite auxiliaire : raison, premier terme, vₙ.
+- **Complexes** : solution donnée vérifiée jusqu'à 0 ; autre solution par c/a ou −b/a, sinon Δ et une racine carrée ; module, puis cosinus et sinus ensemble ; quotient : module pour les longueurs, argument pour l'angle ; parallélogramme d'abord, puis angle droit ou côtés égaux.
+- **Plan, aire, volume** : trois composantes du produit vectoriel ; non nul, donc points non alignés ; AM⃗ . n⃗ = 0 ; aire du triangle : la moitié de la norme ; distance : valeur absolue en haut, racine carrée en bas ; volume : (1/3) × base × hauteur, nommées.
+- **Sphère et plan** : carrés complétés, centre, R ; d comparée à R, les trois cas ; centre du cercle : projeté orthogonal, avec ses deux conditions ; rayon √(R² − d²) ; phrase avec centre et rayon.
+- **Probabilités** : arbre de somme 1 à chaque nœud ; partition et formule citées ; « sachant B » : quotient par p(B) ; loi : une valeur, tous ses chemins, somme égale à 1 ; loi connue nommée avec ses paramètres ; « au moins un » passe par « aucun ».
+- **Le temps** : 8 minutes par point imprimé, et une vingtaine de minutes pour lire et relire ; l'annexe se rend avec la copie.

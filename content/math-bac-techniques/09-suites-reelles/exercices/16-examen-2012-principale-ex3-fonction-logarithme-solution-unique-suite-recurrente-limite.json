@@ -7,28 +7,28 @@
   "displayOrder": 16,
   "questions": [
     {
-      "prompt": "Soit f la fonction définie sur [1 ; +∞[ par\nf(x) = 2 − x + ln x\nSon tableau de variation indique que f est strictement décroissante sur [1 ; +∞[, avec f(1) = 1 et une limite −∞ en +∞. On admet que l'équation f(x) = 0 admet dans ]1 ; +∞[ une unique solution, notée α. Quelle égalité vérifie α ?",
+      "prompt": "Soit f la fonction définie sur [1 ; +∞[ par\nf(x) = 2 − x + ln x\nSon tableau de variation indique que f est strictement décroissante sur [1 ; +∞[, avec f(1) = 1 et une limite −∞ en +∞. On admet que l'équation f(x) = 0 admet dans ]1 ; +∞[ une unique solution, notée α. Quel calcul établit que ln α = α − 2 ?",
       "options": [
         {
           "id": "a",
-          "text": "ln α = −α − 2"
+          "text": "f(α) = α s'écrit 2 − α + ln α = α, d'où ln α = α − 2"
         },
         {
           "id": "b",
-          "text": "α = e^α − 2"
+          "text": "f′(α) = 0 s'écrit −1 + 1/α = 0, d'où ln α = α − 2"
         },
         {
           "id": "c",
-          "text": "ln α = 2 − α",
+          "text": "f(α) = 0 s'écrit 2 − α = ln α, d'où ln α = α − 2",
           "misconceptionTag": "math.alg.transposition-sans-changer-signe"
         },
         {
           "id": "d",
-          "text": "ln α = α − 2"
+          "text": "f(α) = 0 s'écrit 2 − α + ln α = 0, d'où ln α = α − 2"
         }
       ],
       "correctOption": "d",
-      "explanation": "f(α) = 0 s'écrit 2 − α + ln α = 0 ; en faisant passer 2 et −α dans l'autre membre, avec changement de signe, on obtient ln α = α − 2 ✓. L'égalité ln α = 2 − α déplace les termes sans changer leur signe ; ln α = −α − 2 ne change le signe que de 2 ; et α = e^α − 2 applique l'exponentielle terme à terme, alors que ln α = α − 2 équivaut à α = e^(α − 2).",
+      "explanation": "α est la solution de f(x) = 0 : f(α) = 0 s'écrit 2 − α + ln α = 0 ; en faisant passer 2 et −α dans l'autre membre, avec changement de signe, on obtient ln α = α − 2 ✓. Écrire 2 − α = ln α déplace ln α sans changer son signe. f(α) = α traduirait un point fixe de f, pas une solution de f(x) = 0, et donnerait ln α = 2α − 2. f′(α) = 0 donnerait α = 1, or f(1) = 1 n'est pas nul.",
       "difficulty": 1
     },
     {
@@ -56,27 +56,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [1 ; +∞[ par\nf(x) = 2 − x + ln x\nSon tableau de variation indique que f est strictement décroissante sur [1 ; +∞[. L'équation f(x) = 0 admet dans ]1 ; +∞[ une unique solution α. Quel raisonnement donne le signe de f sur [1 ; +∞[ ?",
+      "prompt": "Soit f la fonction définie sur [1 ; +∞[ par\nf(x) = 2 − x + ln x\nSon tableau de variation indique que f est strictement décroissante sur [1 ; +∞[. L'équation f(x) = 0 admet dans ]1 ; +∞[ une unique solution α. Quel raisonnement établit que f est positive sur [1 ; α] et négative sur [α ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "f(1) = 1 > 0 et f est décroissante, donc f(x) ≤ f(1) = 1 pour tout x ≥ 1, et f est positive sur [1 ; +∞["
+          "text": "f est strictement décroissante et f(1) = 1 : pour tout x ≥ 1, f(x) ≤ 1, ce qui donne le signe de f avant et après α"
         },
         {
           "id": "b",
-          "text": "f est strictement décroissante et f(α) = 0 : pour 1 ≤ x < α, f(x) < f(α) = 0, et pour x > α, f(x) > f(α) = 0"
+          "text": "f s'annule une seule fois sur [1 ; +∞[, en α ; or une fonction qui s'annule une seule fois change de signe en ce point"
         },
         {
           "id": "c",
-          "text": "ln x ≥ 0 pour x ≥ 1, donc f(x) ≥ 2 − x pour x ≥ 1, et f est donc positive sur tout l'intervalle [1 ; +∞["
+          "text": "ln x ≥ 0 pour x ≥ 1, donc f(x) ≥ 2 − x : f est positive tant que 2 − x est positif, et elle est négative ensuite"
         },
         {
           "id": "d",
-          "text": "f est strictement décroissante et f(α) = 0 : pour 1 ≤ x < α, f(x) > f(α) = 0, et pour x > α, f(x) < f(α) = 0"
+          "text": "f est strictement décroissante et f(α) = 0 : si 1 ≤ x < α, f(x) > f(α) = 0, et si x > α, f(x) < f(α) = 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "Une fonction strictement décroissante renverse l'ordre : si 1 ≤ x < α, alors f(x) > f(α) = 0 ; si x > α, alors f(x) < f(α) = 0. Donc f est positive sur [1 ; α] et négative sur [α ; +∞[ ✓. La rédaction qui conclut f(x) < 0 pour x < α garde l'ordre, comme pour une fonction croissante ; f(x) ≤ 1 est une majoration, qui ne donne aucun signe ; et 2 − x est négatif dès que x > 2, donc la minoration f(x) ≥ 2 − x ne prouve rien au-delà.",
+      "explanation": "Une fonction strictement décroissante renverse l'ordre : si 1 ≤ x < α, alors f(x) > f(α) = 0 ; si x > α, alors f(x) < f(α) = 0. Donc f est positive sur [1 ; α] et négative sur [α ; +∞[ ✓. f(x) ≤ 1 est une majoration, qui ne donne aucun signe. S'annuler une seule fois ne suffit pas pour changer de signe : x ↦ (x − 2)² s'annule seulement en 2 et reste positive. Et f(x) ≥ 2 − x prouve que f est positive sur [1 ; 2], mais ne dit rien quand 2 − x est négatif : f(3) = ln 3 − 1 est encore positif.",
       "difficulty": 2
     },
     {

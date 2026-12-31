@@ -7,53 +7,51 @@
   "displayOrder": 10,
   "questions": [
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; −2 ; 2), B(2 ; 0 ; 0) et C(6/5 ; 0 ; 2/5). Le triangle ABC est rectangle. En quel sommet ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; −2 ; 2), B(2 ; 0 ; 0) et C(6/5 ; 0 ; 2/5). Quel calcul prouve, à lui seul, que le triangle ABC est rectangle en C ?",
       "options": [
         {
           "id": "a",
-          "text": "en C"
+          "text": "CA⃗ . CB⃗ = 16/25 + 0 − 16/25 = 0"
         },
         {
           "id": "b",
-          "text": "en A",
-          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+          "text": "CA = 6/√5 et CB = 2/√5, nombres distincts"
         },
         {
           "id": "c",
-          "text": "en B",
-          "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
+          "text": "AB² = 8, carré du plus grand côté"
         },
         {
           "id": "d",
-          "text": "il n'est rectangle en aucun sommet"
+          "text": "AB⃗ . AC⃗ = 36/5 et BA⃗ . BC⃗ = 4/5, réels non nuls"
         }
       ],
       "correctOption": "a",
-      "explanation": "On a CA⃗(4/5 ; −2 ; 8/5) et CB⃗(4/5 ; 0 ; −2/5), donc CA⃗ . CB⃗ = 16/25 + 0 − 16/25 = 0 : le triangle est rectangle en C ✓. Aux autres sommets le produit scalaire n'est pas nul : AB⃗ . AC⃗ = 36/5 et BA⃗ . BC⃗ = 4/5. Le piège courant est de tester un produit scalaire dont les deux vecteurs ne partent pas du même sommet, ou de placer l'angle droit au sommet commun aux deux plus longs côtés, alors qu'il est opposé à l'hypoténuse [AB].",
+      "explanation": "On a CA⃗(4/5 ; −2 ; 8/5) et CB⃗(4/5 ; 0 ; −2/5), donc CA⃗ . CB⃗ = 16/25 + 0 − 16/25 = 0 : les vecteurs issus de C sont orthogonaux et le triangle est rectangle en C ✓. Les autres calculs sont exacts mais ne suffisent pas. Les produits scalaires non nuls en A et en B excluent ces deux sommets, sans prouver qu'il y a un angle droit : un triangle peut n'être rectangle nulle part. Le plus grand côté [AB] dit seulement où l'angle droit pourrait être ; il faudrait vérifier AB² = CA² + CB². Des côtés de longueurs différentes disent que le triangle n'est pas isocèle en C.",
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; −2 ; 2), B(2 ; 0 ; 0) et C(6/5 ; 0 ; 2/5). Quelle est une équation cartésienne du plan (ABC) ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(2 ; −2 ; 2), B(2 ; 0 ; 0) et C(6/5 ; 0 ; 2/5), qui ne sont pas alignés. Quelle vérification suffit pour établir que le plan (ABC) a pour équation x + 2y + 2z − 2 = 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "x + 2y + 2z − 2 = 0"
+          "text": "les trois points A, B et C vérifient l'équation"
         },
         {
           "id": "b",
-          "text": "2x + y + z − 4 = 0"
+          "text": "les points A, B et le milieu de [AB] vérifient l'équation"
         },
         {
           "id": "c",
-          "text": "x − 2y − 2z − 2 = 0"
+          "text": "les points B et C vérifient l'équation, et O ne la vérifie pas"
         },
         {
           "id": "d",
-          "text": "x + 2y + 2z + 2 = 0"
+          "text": "les points A et B vérifient l'équation, et C n'est pas sur (AB)"
         }
       ],
       "correctOption": "a",
-      "explanation": "On vérifie que chaque point annule l'équation. Pour x + 2y + 2z − 2 = 0 : A donne 2 − 4 + 4 − 2 = 0, B donne 2 − 2 = 0, C donne 6/5 + 4/5 − 2 = 0 ✓. Le piège courant est de ne tester que deux points : 2x + y + z − 4 = 0 et x − 2y − 2z − 2 = 0 passent par A et B, mais pas par C (on trouve respectivement −6/5 et −8/5). Quant à x + 2y + 2z + 2 = 0, il a le bon vecteur normal mais ne passe par aucun des trois points.",
+      "explanation": "L'équation x + 2y + 2z − 2 = 0 est celle d'un plan. A donne 2 − 4 + 4 − 2 = 0, B donne 2 − 2 = 0 et C donne 6/5 + 4/5 − 2 = 0 : ce plan contient A, B et C, qui ne sont pas alignés, donc c'est (ABC) ✓. Le piège courant est de ne tester que deux points, ou trois points d'une même droite comme A, B et le milieu de [AB] : une infinité de plans contiennent la droite (AB), par exemple 2x + y + z − 4 = 0, qui ne passe pas par C. De même, B, C et l'exclusion de O laissent une infinité de plans possibles.",
       "difficulty": 2
     },
     {
@@ -91,28 +89,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Le plan (ABC) a pour équation x + 2y + 2z − 2 = 0 et contient le point A(2 ; −2 ; 2). Soit S la sphère tangente au plan (ABC) en A et dont le centre appartient au plan P d'équation 4x + 8y − z − 8 = 0. Quels sont le centre et le rayon de S ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit Δ la droite perpendiculaire au plan (ABC) au point A(2 ; −2 ; 2). Elle coupe le plan P d'équation 4x + 8y − z − 8 = 0 au point I(3 ; 0 ; 4). Soit S la sphère tangente au plan (ABC) en A et dont le centre appartient à P. Pourquoi le centre de S est-il I, et quel est le rayon R de S ?",
       "options": [
         {
           "id": "a",
-          "text": "centre (3 ; 0 ; 4) et rayon 3"
+          "text": "le centre est à la fois sur Δ et dans P ; R = 3"
         },
         {
           "id": "b",
-          "text": "centre (3 ; 0 ; 4) et rayon 9",
+          "text": "le centre est à la fois sur Δ et dans P ; R = 9",
           "misconceptionTag": "math.vec.distance-sans-racine"
         },
         {
           "id": "c",
-          "text": "centre (1 ; −4 ; 0) et rayon 3"
+          "text": "I est le point du plan P le plus proche de A ; R = 3"
         },
         {
           "id": "d",
-          "text": "centre (1 ; −4 ; 0) et rayon 9"
+          "text": "I est le point du plan P le plus proche de A ; R = 9"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le rayon aboutissant au point de contact est perpendiculaire au plan tangent : le centre est sur la droite x = 2 + α ; y = −2 + 2α ; z = 2 + 2α. Il est aussi dans P : 4(2 + α) + 8(−2 + 2α) − (2 + 2α) − 8 = 18α − 18 = 0, donc α = 1 et le centre est I(3 ; 0 ; 4). Le rayon vaut IA = √(1 + 4 + 4) = 3 ✓. Le piège courant est de s'arrêter à IA² = 9. Le point (1 ; −4 ; 0), obtenu pour α = −1, est aussi à distance 3 de A sur cette droite, mais il n'est pas dans P : 4 − 32 − 0 − 8 = −36 ≠ 0.",
+      "explanation": "Le rayon qui aboutit au point de contact est perpendiculaire au plan tangent : le centre de S est sur la perpendiculaire à (ABC) en A, c'est-à-dire sur Δ. Il est aussi dans P. Or Δ et P n'ont que I en commun : le centre est I. Le rayon vaut R = IA = √((2 − 3)² + (−2 − 0)² + (2 − 4)²) = √(1 + 4 + 4) = 3 ✓. Le piège courant est de s'arrêter à IA² = 9. I n'est pas le point de P le plus proche de A : AI⃗(1 ; 2 ; 2) n'est pas colinéaire au vecteur (4 ; 8 ; −1), normal à P.",
       "difficulty": 3
     },
     {

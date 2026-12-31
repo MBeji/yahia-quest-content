@@ -1,0 +1,155 @@
+{
+  "title": "⭐⭐ Fonctions, aires et suites : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Soit f(x) = ln(eˣ + 2) sur ℝ, de courbe (C). Remets dans l'ordre la rédaction de : « Montrer que la droite Δ : y = x est une asymptote à (C) au voisinage de +∞, puis étudier la position de (C) par rapport à Δ. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "En +∞, e^(−x) → 0, donc cet écart tend vers ln 1 = 0 : Δ est une asymptote à (C)."
+        },
+        {
+          "id": "b",
+          "text": "Donc l'écart f(x) − x est strictement positif : (C) est au-dessus de Δ sur ℝ."
+        },
+        {
+          "id": "c",
+          "text": "On met eˣ en facteur : eˣ + 2 = eˣ(1 + 2e^(−x)), où les deux facteurs sont strictement positifs."
+        },
+        {
+          "id": "d",
+          "text": "Pour la position, on remarque que 1 + 2e^(−x) > 1 pour tout réel x."
+        },
+        {
+          "id": "e",
+          "text": "Donc f(x) = ln(eˣ) + ln(1 + 2e^(−x)), et l'écart cherché est f(x) − x = ln(1 + 2e^(−x))."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "e", "a", "d", "b"]
+      },
+      "explanation": "La limite de f(x) − x est d'abord une forme indéterminée : on factorise par eˣ dans le logarithme pour la lever. L'écart obtenu, ln(1 + 2e^(−x)), sert deux fois : sa limite 0 donne l'asymptote, son signe donne la position.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie calcule l'aire 𝒜(λ), en u.a, de la partie limitée par la courbe de x ↦ 4x e^(−2x), l'axe des abscisses et les droites x = 0 et x = λ, avec λ > 0. Elle trouve, sans erreur, 𝒜(λ) = 1 − (2λ + 1)e^(−2λ). Elle ajoute : « 2λ + 1 → +∞, donc 𝒜(λ) → −∞ quand λ → +∞. » Une aire ne peut pas tendre vers −∞. Quelle est la limite correcte ?",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "(2λ + 1)e^(−2λ) = 2λ e^(−2λ) + e^(−2λ). Quand λ → +∞, chacun des deux termes tend vers 0, car l'exponentielle l'emporte sur λ. Donc 𝒜(λ) → 1. La copie a oublié le facteur e^(−2λ).",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "(uₙ) est définie par u₀ = 1 et uₙ₊₁ = √(2uₙ + 3), et tous ses termes sont positifs. Pour montrer que uₙ ≤ 3 pour tout n, une copie écrit seulement : « Soit n ∈ ℕ ; je suppose que uₙ ≤ 3. Alors 0 ≤ 2uₙ + 3 ≤ 9 et, la racine carrée étant croissante, uₙ₊₁ ≤ 3. » Quels éléments indispensables manquent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le sens de variation de la suite (uₙ)"
+        },
+        {
+          "id": "b",
+          "text": "Le rang 0 : u₀ = 1 et 1 ≤ 3"
+        },
+        {
+          "id": "c",
+          "text": "Le calcul de u₁ et de u₂, comparés à 3"
+        },
+        {
+          "id": "d",
+          "text": "La conclusion : par récurrence, uₙ ≤ 3 pour tout n"
+        },
+        {
+          "id": "e",
+          "text": "La limite de la suite (uₙ)"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "d"]
+      },
+      "explanation": "Une récurrence a quatre parties : le rang 0, l'hypothèse, le rang n + 1 et la conclusion pour tout n. La copie n'a écrit que les deux du milieu. Ni le sens de variation, ni la limite, ni d'autres termes ne servent à prouver cette inégalité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie étudie f(x) = x² − 2 ln x sur ]0 ; +∞[ :\n(1) « En 0⁺, x² → 0 et −2 ln x → +∞, donc f(x) → +∞ : la droite x = 0 est une asymptote. »\n(2) « En +∞, f(x)/x = x − 2(ln x)/x → +∞ : branche parabolique de direction (O, j⃗). »\n(3) « f′(x) = 2(x² − 1)/x : f décroît sur ]0 ; 1], croît sur [1 ; +∞[, et f(1) = 1. »\n(4) « f est continue et 2 appartient à [1 ; +∞[, donc f(x) = 2 admet une unique solution. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1), sur l'asymptote"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2), sur la branche"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3), sur les variations"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4), sur l'équation"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La ligne (4) oublie que f n'est pas monotone sur ]0 ; +∞[. Sur ]0 ; 1], f décroît de +∞ à 1 : elle prend une fois la valeur 2. Sur [1 ; +∞[, elle croît de 1 à +∞ : elle prend encore une fois la valeur 2. L'équation a donc deux solutions. Les trois premières lignes sont justes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est croissante sur [0 ; 6], tous les termes de la suite définie par uₙ₊₁ = f(uₙ) sont dans [0 ; 6], u₀ = 5 et u₁ = 3. Quelle ligne de copie prouve le sens de variation de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est croissante sur [0 ; 6] et uₙ₊₁ = f(uₙ) pour tout n, donc la suite (uₙ) est croissante",
+          "misconceptionTag": "math.suite.fonction-croissante-prise-pour-suite-croissante"
+        },
+        {
+          "id": "b",
+          "text": "u₁ < u₀ et, si uₙ₊₁ ≤ uₙ, alors f(uₙ₊₁) ≥ f(uₙ), donc la suite (uₙ) n'est pas monotone"
+        },
+        {
+          "id": "c",
+          "text": "u₁ < u₀ et, si uₙ₊₁ ≤ uₙ, alors f(uₙ₊₁) ≤ f(uₙ), donc la suite (uₙ) est décroissante"
+        },
+        {
+          "id": "d",
+          "text": "u₁ − u₀ = −2 et −2 est négatif, donc la suite (uₙ) est décroissante à partir du rang 0",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On raisonne par récurrence sur la propriété uₙ₊₁ ≤ uₙ. Elle est vraie au rang 0, car 3 ≤ 5. Si elle est vraie au rang n, f croissante conserve l'ordre : uₙ₊₂ ≤ uₙ₊₁. Donc (uₙ) est décroissante, alors que f est croissante. Comparer u₁ et u₀ seulement ne suffit pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit f(x) = x + (1 − x)eˣ sur [0 ; 2]. Pour l'aire 𝒜 entre la courbe de f, la droite y = x et les droites x = 0 et x = 2, une copie écrit : « x ↦ (2 − x)eˣ est une primitive de x ↦ (1 − x)eˣ, donc 𝒜 = ∫₀² (1 − x)eˣ dx = 0 − 2 = −2 u.a. » La primitive est juste, pas l'aire. Quelle ligne doit remplacer la fin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'écart change de signe en 1 : 𝒜 = (e − 2) + e = (2e − 2) u.a"
+        },
+        {
+          "id": "b",
+          "text": "L'écart change de signe en 1 : 𝒜 = (e − 2) − e = −2 u.a"
+        },
+        {
+          "id": "c",
+          "text": "La droite est au-dessus sur [0 ; 2] : 𝒜 = −(−2) = 2 u.a"
+        },
+        {
+          "id": "d",
+          "text": "Une aire est positive, on prend la valeur absolue : 𝒜 = |−2| = 2 u.a"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(1 − x)eˣ a le signe de 1 − x : positif sur [0 ; 1], négatif sur [1 ; 2]. Donc 𝒜 = ∫₀¹ (1 − x)eˣ dx − ∫₁² (1 − x)eˣ dx = (e − 2) − (0 − e) = 2e − 2, soit environ 3,44 u.a. Changer le signe du total ne suffit pas : les deux morceaux se compensent en partie.",
+      "difficulty": 2
+    }
+  ]
+}

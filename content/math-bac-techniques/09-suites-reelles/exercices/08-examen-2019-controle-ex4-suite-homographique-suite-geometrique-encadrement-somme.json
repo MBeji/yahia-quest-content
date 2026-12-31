@@ -31,75 +31,75 @@
       "difficulty": 2
     },
     {
-      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = uₙ/(2 − uₙ)\nOn sait que 0 < uₙ < 1 pour tout n. Que vaut uₙ₊₁ − uₙ, et quel est le sens de variation de (uₙ) ?",
+      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = uₙ/(2 − uₙ)\nOn sait que 0 < uₙ < 1 pour tout n. Quel calcul prouve que (uₙ) est décroissante ?",
       "options": [
         {
           "id": "a",
-          "text": "uₙ₊₁ − uₙ = uₙ(1 − uₙ)/(2 − uₙ), positif : (uₙ) est croissante"
+          "text": "uₙ₊₁ − uₙ = uₙ(1 − uₙ)/(2 − uₙ), négatif du seul fait que uₙ < 2"
         },
         {
           "id": "b",
-          "text": "uₙ₊₁ − uₙ = uₙ(uₙ − 1)/(2 − uₙ), positif : (uₙ) est croissante"
+          "text": "uₙ₊₁ − uₙ = uₙ(uₙ − 1)/(2 − uₙ), négatif du seul fait que uₙ < 2"
         },
         {
           "id": "c",
-          "text": "uₙ₊₁ − uₙ = uₙ(uₙ − 1)/(2 − uₙ), négatif : (uₙ) est décroissante"
+          "text": "uₙ₊₁ − uₙ = uₙ(uₙ − 1)/(2 − uₙ), négatif puisque 0 < uₙ < 1"
         },
         {
           "id": "d",
-          "text": "uₙ₊₁ − uₙ = uₙ(1 − uₙ)/(2 − uₙ), négatif : (uₙ) est décroissante"
+          "text": "uₙ₊₁ − uₙ = uₙ(1 − uₙ)/(2 − uₙ), négatif puisque 0 < uₙ < 1"
         }
       ],
       "correctOption": "c",
-      "explanation": "uₙ₊₁ − uₙ = uₙ/(2 − uₙ) − uₙ = (uₙ − uₙ(2 − uₙ))/(2 − uₙ) = (uₙ² − uₙ)/(2 − uₙ) = uₙ(uₙ − 1)/(2 − uₙ). Avec 0 < uₙ < 1 : uₙ > 0, uₙ − 1 < 0 et 2 − uₙ > 0, donc la différence est négative et (uₙ) est décroissante ✓. Le piège courant : calculer uₙ − uₙ₊₁ au lieu de uₙ₊₁ − uₙ, ce qui change le signe ; ou se tromper sur le signe du facteur uₙ − 1, négatif puisque uₙ < 1.",
+      "explanation": "uₙ₊₁ − uₙ = uₙ/(2 − uₙ) − uₙ = (uₙ − uₙ(2 − uₙ))/(2 − uₙ) = (uₙ² − uₙ)/(2 − uₙ) = uₙ(uₙ − 1)/(2 − uₙ). Avec 0 < uₙ < 1 : uₙ > 0, uₙ − 1 < 0 et 2 − uₙ > 0, donc la différence est négative et (uₙ) est décroissante ✓. Le piège courant : écrire le facteur 1 − uₙ, c'est calculer uₙ − uₙ₊₁, et ce quotient est positif ; se contenter de uₙ < 2 ne donne que le signe du dénominateur : pour uₙ = 3/2, le quotient uₙ(uₙ − 1)/(2 − uₙ) serait positif.",
       "difficulty": 2
     },
     {
-      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = uₙ/(2 − uₙ)\nOn pose vₙ = uₙ/(1 − uₙ). Quelle expression de vₙ₊₁ en fonction de uₙ est correcte ?",
+      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et, pour tout n ∈ ℕ,\nuₙ₊₁ = uₙ/(2 − uₙ)\nPour montrer que la suite de terme général vₙ = uₙ/(1 − uₙ) est géométrique, on calcule d'abord 1 − uₙ₊₁ en fonction de uₙ. Que trouve-t-on ?",
       "options": [
         {
           "id": "a",
-          "text": "vₙ₊₁ = uₙ/(1 − uₙ)"
+          "text": "1 − uₙ₊₁ = (1 − uₙ)/(2 − uₙ)"
         },
         {
           "id": "b",
-          "text": "vₙ₊₁ = uₙ/(2 − 2uₙ)"
+          "text": "1 − uₙ₊₁ = (2 − 2uₙ)/(2 − uₙ)"
         },
         {
           "id": "c",
-          "text": "vₙ₊₁ = uₙ/2"
+          "text": "1 − uₙ₊₁ = 2/(2 − uₙ)"
         },
         {
           "id": "d",
-          "text": "vₙ₊₁ = 2uₙ/(1 − uₙ)"
+          "text": "1 − uₙ₊₁ = (1 − 2uₙ)/(2 − uₙ)"
         }
       ],
       "correctOption": "b",
-      "explanation": "1 − uₙ₊₁ = 1 − uₙ/(2 − uₙ) = (2 − uₙ − uₙ)/(2 − uₙ) = (2 − 2uₙ)/(2 − uₙ). Donc vₙ₊₁ = uₙ₊₁/(1 − uₙ₊₁) = [uₙ/(2 − uₙ)] × [(2 − uₙ)/(2 − 2uₙ)] = uₙ/(2 − 2uₙ) ✓, soit (1/2) × uₙ/(1 − uₙ) = (1/2)vₙ : (vₙ) est géométrique de raison 1/2. Le piège courant : écrire 1 − uₙ₊₁ = (1 − uₙ)/(2 − uₙ), sans réduire 1 au dénominateur 2 − uₙ, ce qui donne uₙ/(1 − uₙ) ; ajouter uₙ au lieu de le retrancher, ce qui donne 1 − uₙ₊₁ = 2/(2 − uₙ) puis uₙ/2 ; ou retourner le rapport 1/2 en 2.",
+      "explanation": "On réduit au même dénominateur : 1 − uₙ₊₁ = 1 − uₙ/(2 − uₙ) = (2 − uₙ − uₙ)/(2 − uₙ) = (2 − 2uₙ)/(2 − uₙ) ✓. On en tire vₙ₊₁ = uₙ₊₁/(1 − uₙ₊₁) = uₙ/(2 − 2uₙ) = (1/2) × uₙ/(1 − uₙ) = (1/2)vₙ : (vₙ) est géométrique. Contrôle pour n = 0 : u₁ = (1/2)/(3/2) = 1/3, et (2 − 1)/(3/2) = 2/3 = 1 − 1/3. Le piège courant : écrire 1 − uₙ au numérateur sans réduire 1 au dénominateur 2 − uₙ ; ajouter uₙ au lieu de le retrancher, ce qui laisse 2 ; écrire 1 − uₙ à la place de 2 − uₙ avant de retrancher uₙ donne 1 − 2uₙ.",
       "difficulty": 2
     },
     {
-      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et uₙ₊₁ = uₙ/(2 − uₙ). La suite (vₙ), définie par vₙ = uₙ/(1 − uₙ), est géométrique de raison 1/2. Quelle est l'expression de uₙ en fonction de n ?",
+      "prompt": "La suite (uₙ) est définie par u₀ = 1/2 et uₙ₊₁ = uₙ/(2 − uₙ). La suite (vₙ), définie par vₙ = uₙ/(1 − uₙ), est géométrique de raison 1/2, et v₀ = 1. Quel calcul établit que uₙ = 1/(1 + 2ⁿ) ?",
       "options": [
         {
           "id": "a",
-          "text": "1/(1 + 2ⁿ⁺¹)"
+          "text": "vₙ = (1/2)ⁿ et, en isolant uₙ, uₙ = vₙ/(1 − vₙ)"
         },
         {
           "id": "b",
-          "text": "2ⁿ/(1 + 2ⁿ)"
+          "text": "vₙ = (1/2)ⁿ et, en isolant uₙ, uₙ = 1/(1 + vₙ)"
         },
         {
           "id": "c",
-          "text": "(1/2)ⁿ − (1/4)ⁿ"
+          "text": "vₙ = (1/2)ⁿ et, en isolant uₙ, uₙ = vₙ(1 − vₙ)"
         },
         {
           "id": "d",
-          "text": "1/(1 + 2ⁿ)"
+          "text": "vₙ = (1/2)ⁿ et, en isolant uₙ, uₙ = vₙ/(1 + vₙ)"
         }
       ],
       "correctOption": "d",
-      "explanation": "v₀ = u₀/(1 − u₀) = (1/2)/(1/2) = 1, donc vₙ = (1/2)ⁿ. De vₙ = uₙ/(1 − uₙ), on tire vₙ − vₙuₙ = uₙ, soit uₙ = vₙ/(1 + vₙ) = (1/2)ⁿ/(1 + (1/2)ⁿ) = 1/(2ⁿ + 1) en multipliant numérateur et dénominateur par 2ⁿ ✓. Contrôle : la formule donne u₁ = 1/3, et u₀/(2 − u₀) = (1/2)/(3/2) = 1/3. Le piège courant : prendre v₀ = u₀ = 1/2 donne vₙ = (1/2)ⁿ⁺¹ et 1/(1 + 2ⁿ⁺¹) ; écrire uₙ = 1/(1 + vₙ) donne 2ⁿ/(1 + 2ⁿ), qui vaut bien 1/2 pour n = 0 mais 2/3 pour n = 1 ; et uₙ = vₙ(1 − vₙ) ne résout pas l'équation vₙ = uₙ/(1 − uₙ).",
+      "explanation": "vₙ = v₀ × (1/2)ⁿ = (1/2)ⁿ. De vₙ = uₙ/(1 − uₙ), on tire vₙ − vₙuₙ = uₙ, soit vₙ = uₙ(1 + vₙ) et uₙ = vₙ/(1 + vₙ) = (1/2)ⁿ/(1 + (1/2)ⁿ) = 1/(2ⁿ + 1) en multipliant numérateur et dénominateur par 2ⁿ ✓. Contrôle : la formule donne u₁ = 1/3, et u₀/(2 − u₀) = (1/2)/(3/2) = 1/3. Le piège courant : faire passer vₙuₙ dans l'autre membre sans changer son signe donne vₙ/(1 − vₙ), qui n'a pas de sens pour n = 0 ; oublier vₙ au numérateur donne 1/(1 + vₙ), qui vaut bien 1/2 pour n = 0 mais 2/3 pour n = 1 ; et vₙ(1 − vₙ) échange les rôles de uₙ et de vₙ.",
       "difficulty": 2
     },
     {
@@ -151,24 +151,24 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout n ∈ ℕ, uₙ = 1/(1 + 2ⁿ) et vₙ = (1/2)ⁿ ; de plus, 2ⁿ ≤ 2ⁿ + 1 ≤ 2ⁿ⁺¹. Quel encadrement de uₙ en découle, et pourquoi ?",
+      "prompt": "Pour tout n ∈ ℕ, uₙ = 1/(1 + 2ⁿ) et vₙ = (1/2)ⁿ ; de plus, 2ⁿ ≤ 2ⁿ + 1 ≤ 2ⁿ⁺¹. On passe aux inverses, ces nombres étant strictement positifs. Quel argument mène à (1/2)vₙ ≤ uₙ ≤ vₙ ?",
       "options": [
         {
           "id": "a",
-          "text": "Les inverses de nombres positifs se rangent dans l'ordre contraire : (1/2)vₙ ≤ uₙ ≤ vₙ."
+          "text": "Les inverses se rangent dans l'ordre contraire, et 1/2ⁿ⁺¹ = (1/2)vₙ."
         },
         {
           "id": "b",
-          "text": "Les inverses de nombres positifs se rangent dans le même ordre : vₙ ≤ uₙ ≤ (1/2)vₙ.",
+          "text": "Les inverses se rangent dans le même ordre qu'eux, et 1/2ⁿ⁺¹ = (1/2)vₙ.",
           "misconceptionTag": "math.num.inverse-conserve-l-ordre"
         },
         {
           "id": "c",
-          "text": "Les inverses de nombres strictement positifs se rangent dans l'ordre contraire : 2vₙ ≤ uₙ ≤ vₙ."
+          "text": "Les inverses se rangent dans l'ordre contraire, et 1/2ⁿ⁺¹ = 2vₙ."
         },
         {
           "id": "d",
-          "text": "Les inverses de nombres positifs se rangent dans le même ordre : vₙ ≤ uₙ ≤ 2vₙ."
+          "text": "Les inverses se rangent dans le même ordre qu'eux, et 1/2ⁿ⁺¹ = 2vₙ."
         }
       ],
       "correctOption": "a",
@@ -176,7 +176,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "On pose Sₙ = u₀ + u₁ + … + uₙ et S′ₙ = v₀ + v₁ + … + vₙ. Pour tout n ∈ ℕ,\n(1/2)S′ₙ ≤ Sₙ ≤ S′ₙ\navec S′ₙ = 2 − (1/2)ⁿ, et la suite (Sₙ) est croissante. Que peut-on dire de sa limite L ?",
+      "prompt": "La suite (vₙ) est géométrique, de premier terme v₀ = 1 et de raison 1/2. On pose Sₙ = u₀ + u₁ + … + uₙ et S′ₙ = v₀ + v₁ + … + vₙ. On sait que, pour tout n ∈ ℕ,\n(1/2)S′ₙ ≤ Sₙ ≤ S′ₙ\net que la suite (Sₙ) est croissante. Que peut-on dire de la limite L de (Sₙ) ?",
       "options": [
         {
           "id": "a",
@@ -184,7 +184,7 @@
         },
         {
           "id": "b",
-          "text": "Elle existe, et L = 3/2, moyenne des deux bornes 1 et 2."
+          "text": "Elle existe, et L = 3/2, moyenne des limites des deux bornes."
         },
         {
           "id": "c",
@@ -196,7 +196,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Sₙ ≤ S′ₙ = 2 − (1/2)ⁿ < 2 : la suite (Sₙ), croissante et majorée par 2, converge vers un réel L. Comme (1/2)ⁿ tend vers 0, S′ₙ tend vers 2 ; en passant à la limite dans (1/2)S′ₙ ≤ Sₙ ≤ S′ₙ, on obtient (1/2) × 2 ≤ L ≤ 2, soit 1 ≤ L ≤ 2 ✓. Le piège courant : invoquer les gendarmes alors que les deux bornes ont des limites différentes, 1 et 2 : on obtient un encadrement de L, pas sa valeur, et rien ne dit qu'il s'agit de la moyenne des bornes ; prendre 1 pour limite de S′ₙ (en oubliant de diviser par 1 − q) donne l'encadrement faux entre 1/2 et 1.",
+      "explanation": "S′ₙ est la somme de n + 1 termes d'une suite géométrique : S′ₙ = (1 − (1/2)ⁿ⁺¹)/(1 − 1/2) = 2 − (1/2)ⁿ < 2. La suite (Sₙ), croissante et majorée par 2, converge donc vers un réel L. Comme (1/2)ⁿ tend vers 0, S′ₙ tend vers 2 ; en passant à la limite dans (1/2)S′ₙ ≤ Sₙ ≤ S′ₙ, on obtient (1/2) × 2 ≤ L ≤ 2, soit 1 ≤ L ≤ 2 ✓. Le piège courant : invoquer les gendarmes alors que les deux bornes ont des limites différentes, 1 et 2 : on obtient un encadrement de L, pas sa valeur, et rien ne dit qu'il s'agit de la moyenne des deux limites ; prendre 1 pour limite de S′ₙ (en oubliant de diviser par 1 − q) donne l'encadrement faux entre 1/2 et 1.",
       "difficulty": 3
     }
   ]

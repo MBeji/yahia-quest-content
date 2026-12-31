@@ -91,7 +91,7 @@
         },
         {
           "id": "b",
-          "text": "K(0 ; 2)"
+          "text": "K(2 ; 4e)"
         },
         {
           "id": "c",
@@ -99,36 +99,35 @@
         },
         {
           "id": "d",
-          "text": "K(−2 ; 0)",
-          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+          "text": "K(6 ; 8/e³)"
         }
       ],
       "correctOption": "c",
-      "explanation": "e^(−x/2) > 0, donc f″(x) a le signe de x − 2 : elle s'annule en 2 en changeant de signe. K a pour abscisse 2 et pour ordonnée f(2) = 4e^(−1) = 4/e ✓ (environ 1,47). e^(−1) est l'inverse de e, pas son opposé : −4e est faux. (0 ; 2) est le maximum de f, où c'est f′, et non f″, qui s'annule ; et la racine de x − 2 est 2, pas −2.",
+      "explanation": "e^(−x/2) > 0, donc f″(x) a le signe de x − 2 : elle s'annule en 2 en changeant de signe. K a pour abscisse 2 et pour ordonnée f(2) = 4e^(−1) = 4/e ✓ (environ 1,47). e^(−1) est l'inverse de e, pas son opposé : −4e est faux. 4e vient de e^(−2/2) écrit e¹, en oubliant le signe moins ; et l'abscisse 6 vient de (x − 2)/4 = 1 au lieu de (x − 2)/4 = 0, d'où f(6) = 8e^(−3).",
       "difficulty": 2
     },
     {
-      "prompt": "Pour tout entier naturel n, on pose Iₙ = ∫ de −2 à 2 de (t + 2)ⁿ e^(−t) dt ; en particulier I₀ = ∫ de −2 à 2 de e^(−t) dt = e² − 1/e².\nÀ l'aide d'une intégration par parties, quelle relation lie Iₙ₊₁ à Iₙ pour tout entier naturel n ?",
+      "prompt": "Pour tout entier naturel n, on pose Iₙ = ∫ de −2 à 2 de (t + 2)ⁿ e^(−t) dt ; en particulier I₀ = ∫ de −2 à 2 de e^(−t) dt = e² − 1/e².\nQuel choix, dans une intégration par parties de Iₙ₊₁, établit que Iₙ₊₁ = (n + 1)Iₙ − 4ⁿ⁺¹/e² pour tout entier naturel n ?",
       "options": [
         {
           "id": "a",
-          "text": "Iₙ₊₁ = (n + 1)Iₙ − 4ⁿ⁺¹/e²"
+          "text": "u(t) = (t + 2)ⁿ⁺¹ et v′(t) = e^(−t), d'où u′(t) = (n + 1)(t + 2)ⁿ et v(t) = −e^(−t)"
         },
         {
           "id": "b",
-          "text": "Iₙ₊₁ = 4ⁿ⁺¹/e² − (n + 1)Iₙ"
+          "text": "u(t) = (t + 2)ⁿ⁺¹ et v′(t) = e^(−t), d'où u′(t) = (n + 1)(t + 2)ⁿ et v(t) = e^(−t)"
         },
         {
           "id": "c",
-          "text": "Iₙ₊₁ = (n + 1)Iₙ + 4ⁿ⁺¹/e²"
+          "text": "u(t) = e^(−t) et v′(t) = (t + 2)ⁿ⁺¹, d'où u′(t) = −e^(−t) et v(t) = (t + 2)ⁿ⁺²/(n + 2)"
         },
         {
           "id": "d",
-          "text": "Iₙ₊₁ = nIₙ − 4ⁿ⁺¹/e²"
+          "text": "u(t) = (t + 2)ⁿ⁺¹ et v′(t) = e^(−t), d'où u′(t) = n(t + 2)ⁿ et v(t) = −e^(−t)"
         }
       ],
       "correctOption": "a",
-      "explanation": "u(t) = (t + 2)ⁿ⁺¹, v′(t) = e^(−t), u′(t) = (n + 1)(t + 2)ⁿ, v(t) = −e^(−t). Iₙ₊₁ = [−(t + 2)ⁿ⁺¹e^(−t)] de −2 à 2 + (n + 1)∫ de −2 à 2 de (t + 2)ⁿe^(−t) dt = −4ⁿ⁺¹e^(−2) + 0 + (n + 1)Iₙ ✓. Prendre v(t) = e^(−t) renverse les deux signes : 4ⁿ⁺¹/e² − (n + 1)Iₙ. Calculer le crochet à l'envers, valeur en −2 moins valeur en 2, donne + 4ⁿ⁺¹/e² ; et dériver (t + 2)ⁿ⁺¹ en n(t + 2)ⁿ donne nIₙ.",
+      "explanation": "Avec u(t) = (t + 2)ⁿ⁺¹, v′(t) = e^(−t), u′(t) = (n + 1)(t + 2)ⁿ et v(t) = −e^(−t) : Iₙ₊₁ = [−(t + 2)ⁿ⁺¹e^(−t)] de −2 à 2 + (n + 1)∫ de −2 à 2 de (t + 2)ⁿe^(−t) dt = −4ⁿ⁺¹e^(−2) + 0 + (n + 1)Iₙ ✓. e^(−t) n'est pas une primitive d'elle-même : prendre v(t) = e^(−t) renverse les deux signes. La dérivée de (t + 2)ⁿ⁺¹ a pour coefficient n + 1, pas n. Et dériver e^(−t) en intégrant (t + 2)ⁿ⁺¹ est un calcul juste, mais il fait monter l'exposant et relie Iₙ₊₁ à Iₙ₊₂.",
       "difficulty": 2
     },
     {

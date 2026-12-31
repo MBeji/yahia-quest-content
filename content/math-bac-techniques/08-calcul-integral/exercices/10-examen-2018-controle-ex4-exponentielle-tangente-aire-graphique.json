@@ -67,7 +67,7 @@
         },
         {
           "id": "c",
-          "text": "f′(2) = e^(−1) et f″(2) = 0"
+          "text": "f′(2) = e^(−1), pente de D, quelle que soit la valeur de f(2)"
         },
         {
           "id": "d",
@@ -76,7 +76,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "La tangente en I est la droite qui passe par I(2 ; f(2)) et a pour pente f′(2). Ici f(2) = 1 − 2e^(−1) et f′(2) = (2 − 1)e^(−1) = e^(−1), qui est bien le coefficient de x dans D ✓ ; et D passe par I puisque 2/e + 1 − 4/e = 1 − 2/e. Passer par I ne suffit pas : une infinité de droites passent par I. Le piège courant est de comparer f′(2) au terme constant 1 − 4/e, qui est l'ordonnée à l'origine de D et non sa pente.",
+      "explanation": "La tangente en I est la droite qui passe par I(2 ; f(2)) et a pour pente f′(2). Ici f(2) = 1 − 2e^(−1) et f′(2) = (2 − 1)e^(−1) = e^(−1), qui est bien le coefficient de x dans D ✓ ; et D passe par I puisque 2/e + 1 − 4/e = 1 − 2/e. Passer par I ne suffit pas : une infinité de droites passent par I. La pente seule ne suffit pas non plus : toutes les parallèles à D ont la même. Le piège courant est de comparer f′(2) au terme constant 1 − 4/e, qui est l'ordonnée à l'origine de D et non sa pente.",
       "difficulty": 2
     },
     {
@@ -104,27 +104,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 1 − x e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j).\nOn admet que, pour tout réel x, f(x) = 1 − e^(1−x) − f′(x). Laquelle de ces fonctions F est une primitive de f sur ℝ ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 1 − x e^(1−x), de courbe (C) dans un repère orthonormé (O, i, j).\nOn admet que, pour tout réel x, f(x) = 1 − e^(1−x) − f′(x). Quelle primitive F de f sur ℝ cette égalité fournit-elle ?",
       "options": [
         {
           "id": "a",
-          "text": "F(x) = x − 1 + (x − 1)e^(1−x)"
+          "text": "F(x) = x − e^(1−x) − f(x)"
         },
         {
           "id": "b",
-          "text": "F(x) = x + 1 − (x + 1)e^(1−x)"
+          "text": "F(x) = x − e^(1−x) + f(x)"
         },
         {
           "id": "c",
-          "text": "F(x) = x + 1 + (1 − x)e^(1−x)"
+          "text": "F(x) = x + e^(1−x) + f(x)"
         },
         {
           "id": "d",
-          "text": "F(x) = x − 1 + (x + 1)e^(1−x)"
+          "text": "F(x) = x + e^(1−x) − f(x)"
         }
       ],
       "correctOption": "d",
-      "explanation": "Une primitive de 1 est x ; une primitive de −e^(1−x) est e^(1−x), car la dérivée de e^(1−x) est −e^(1−x) ; une primitive de −f′ est −f. D'où F(x) = x + e^(1−x) − f(x) = x + e^(1−x) − 1 + x e^(1−x) = x − 1 + (x + 1)e^(1−x) ✓ ; on peut vérifier que F′(x) = 1 − x e^(1−x). Ajouter f au lieu de la soustraire donne x + 1 + (1 − x)e^(1−x). Le piège courant est de « primitiver » e^(1−x) en e^(1−x) sans le facteur −1 de la composée, ce qui donne x − 1 + (x − 1)e^(1−x).",
+      "explanation": "On prend une primitive de chaque terme : x pour 1 ; e^(1−x) pour −e^(1−x), car la dérivée de e^(1−x) est −e^(1−x) ; −f pour −f′. D'où F(x) = x + e^(1−x) − f(x) ✓, et l'on contrôle : F′(x) = 1 − e^(1−x) − f′(x) = f(x). Ajouter f au lieu de la soustraire donnerait +f′(x) dans la dérivée. Le piège courant est de prendre −e^(1−x) pour primitive de −e^(1−x), en oubliant le facteur −1 de la composée.",
       "difficulty": 2
     },
     {
