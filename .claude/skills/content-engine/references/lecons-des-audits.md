@@ -109,6 +109,9 @@ dans une copie, cas limite nouveau, choix de méthode, deux notions combinées.
 - **`multi`** : au moins deux distracteurs plausibles ; le nombre de bonnes réponses varie d'une
   question à l'autre et l'énoncé ne l'annonce pas.
 - **`numeric`** : données suffisantes, unité, arrondi et tolérance annoncés.
+- **QCM officiel « une ou deux réponses exactes »** : un `multi` réservé aux items à deux réponses trahit
+  leur nombre. Une seule forme pour tous : propositions ①-④ dans l'énoncé, options « ① seule »… et deux
+  paires complémentaires, placées sans rapport avec la clé.
 
 ## 9. Étiquettes d'erreur
 
