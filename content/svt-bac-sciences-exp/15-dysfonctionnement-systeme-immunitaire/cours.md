@@ -184,6 +184,8 @@ Quel agent cause le sida, et comment est-il construit ?
 
 L'**enveloppe** est lipidique et porte des protéines ; les **capsides**, en dessous, sont faites de protéines.
 
+Le manuel réunit ces couches sous un seul nom : le VIH est limité par une « **capsule protéique et lipidique** ». Chacun des deux ARN porte une transcriptase inverse (ou réverse) : le virus en contient donc **deux molécules**.
+
 ::: exemple Déduire le rôle de la transcriptase inverse
 
 1. Dans la cellule, la transcription fabrique un ARN à partir d'un ADN.
@@ -368,6 +370,8 @@ Pourquoi le virus s'en prend-il à certaines cellules seulement ?
 :::
 
 À l'étape 3, l'ARN est recopié en ADN simple brin (ADNc), puis le second brin est formé : on obtient un ADN double brin.
+
+La transcriptase inverse écrit le premier brin. Le manuel attribue le second à « une enzyme » et appelle déjà **provirus** l'ADN double brin, avant son intégration ; en réalité, la transcriptase inverse fait aussi le second brin. Pour un item d'examen sur le rôle de cette enzyme, retiens : ARN viral → ADN simple brin.
 
 ::: exemple Suivre l'information du virus dans un LT4
 

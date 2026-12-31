@@ -141,11 +141,11 @@ Les flèches des canaux suivent le **gradient** (du milieu le plus concentré ve
 :::
 
 ::: verifie À toi : sans ATP
-Un poison arrête la production d'ATP dans un axone. Comment évoluent à la longue [Na⁺] et [K⁺] à l'intérieur ?
+Un poison arrête la production d'ATP dans un axone. Comment évoluent à la longue [Na⁺] et [K⁺] à l'intérieur, et la différence de potentiel (ddp) de repos ?
 
 ---
 
-La pompe s'arrête faute d'ATP, mais les canaux de fuite restent ouverts : Na⁺ entre et s'accumule, K⁺ sort. Les concentrations intracellulaires se rapprochent de celles du LEC : [Na⁺] monte, [K⁺] baisse.
+La pompe s'arrête faute d'ATP, mais les canaux de fuite restent ouverts : Na⁺ entre et s'accumule, K⁺ sort. Les concentrations intracellulaires se rapprochent de celles du LEC : [Na⁺] monte, [K⁺] baisse. La ddp de repos dépend de cette inégalité : elle s'affaiblit peu à peu et tend vers **0 mV**. Il en va de même si un inhibiteur bloque l'hydrolyse de l'ATP.
 :::
 
 ::: retenir

@@ -650,6 +650,8 @@ La figure se lit comme une boucle : la commande descend, le frein remonte.
 La rétroaction négative stabilise le taux de testostérone et la production de spermatozoïdes. Elle agit en permanence, pas seulement quand le taux est anormal.
 :::
 
+**Où sont les récepteurs de la testostérone ?** Dans le testicule, sur les cellules de Sertoli, qui entourent et soutiennent les cellules germinales ; hors du testicule, sur les organes des caractères sexuels, et dans l'hypothalamus et l'antéhypophyse, qu'elle freine. Les cellules de Leydig, elles, la sécrètent et répondent à la LH. Le manuel parle de « réception de la testostérone par les cellules germinales », grâce à l'ABP : dans une copie, cite l'ABP.
+
 ::: verifie À toi : une injection d'inhibine
 On injecte de l'inhibine à un mâle adulte normal (cas d'illustration). Quelle gonadostimuline baisse, et avec quelle conséquence probable ?
 
