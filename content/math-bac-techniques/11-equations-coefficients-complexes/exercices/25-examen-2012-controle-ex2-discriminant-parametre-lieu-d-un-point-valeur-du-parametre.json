@@ -58,29 +58,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points I et A d'affixes respectives 2 et 3/2 − i√3/2. Quel raisonnement établit que le triangle OAI est rectangle, et en quel sommet ?",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points I et A d'affixes respectives 2 et 3/2 − i√3/2. Quel raisonnement établit que le triangle OAI est rectangle en A ?",
       "options": [
         {
           "id": "a",
-          "text": "En I, car OI² = OA² + AI²",
+          "text": "OI² = 4, OA² = 3 et AI² = 1, donc OA² = OI² + AI²",
           "misconceptionTag": "math.geo.angle-droit-mauvais-sommet"
         },
         {
           "id": "b",
-          "text": "En A, car OI² = OA² + AI²"
+          "text": "OI² = 4, OA² = 3 et AI² = 1, donc OI² = OA² + AI²"
         },
         {
           "id": "c",
-          "text": "En A, car AI = 1 et OI = 2, soit AI = OI/2",
+          "text": "OI = 2 et AI = 1, donc AI est la moitié du côté OI",
           "misconceptionTag": "math.geo.condition-suffisante-supposee"
         },
         {
           "id": "d",
-          "text": "En I, car AI = 1 et OI = 2, soit AI = OI/2"
+          "text": "AI = 1, donc A est sur le cercle de centre I et de rayon 1",
+          "misconceptionTag": "math.geo.condition-suffisante-supposee"
         }
       ],
       "correctOption": "b",
-      "explanation": "OA² = (3/2)² + (√3/2)² = 9/4 + 3/4 = 3, AI² = |2 − 3/2 + i√3/2|² = 1/4 + 3/4 = 1 et OI² = 4. Comme 4 = 3 + 1, OI² = OA² + AI² : d'après la réciproque de Pythagore, le triangle est rectangle au sommet opposé au plus grand côté [OI], c'est-à-dire en A ✓. Le piège courant : placer l'angle droit en I, une extrémité de l'hypoténuse [OI], alors qu'il est au sommet qui lui fait face ; AI = OI/2 ne prouve rien seul, beaucoup de triangles non rectangles vérifient cette égalité.",
+      "explanation": "OA² = (3/2)² + (√3/2)² = 9/4 + 3/4 = 3, AI² = |2 − 3/2 + i√3/2|² = 1/4 + 3/4 = 1 et OI² = 4. Comme 4 = 3 + 1, OI² = OA² + AI² : d'après la réciproque de Pythagore, le triangle est rectangle au sommet opposé au plus grand côté [OI], c'est-à-dire en A ✓. Le piège courant : écrire OA² = OI² + AI², soit 3 = 4 + 1, qui est faux et placerait l'angle droit en I. AI = OI/2 ne prouve rien seul, beaucoup de triangles non rectangles vérifient cette égalité ; et le cercle de centre I et de rayon 1 n'est pas le cercle de diamètre [OI], de centre le milieu de [OI].",
       "difficulty": 2
     },
     {

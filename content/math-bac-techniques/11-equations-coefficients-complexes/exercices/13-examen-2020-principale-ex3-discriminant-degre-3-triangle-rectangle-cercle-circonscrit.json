@@ -128,6 +128,54 @@
       "correctOption": "c",
       "explanation": "Le triangle OIC est rectangle en I, et l'angle (u⃗, OI⃗) vaut π/4 : il est donc isocèle rectangle en I, avec IC = OI = |e^(iπ/4)| = 1. L'hypoténuse mesure OC = OI × √2 = √2, et C est sur le demi-axe des réels positifs : z_C = √2 ✓. Contrôle : avec C d'affixe x réelle, le produit scalaire OI⃗ · IC⃗ = (√2/2)(x − √2/2) + (√2/2)(−√2/2) s'annule pour x = √2. Le piège courant : prendre OC = OI = 1, c'est confondre un côté de l'angle droit avec l'hypoténuse ; diviser par √2 au lieu de multiplier donne √2/2, la partie réelle de I ; 2 double OI sans raison.",
       "difficulty": 3
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). A est le point d'affixe z_A = 1 + √2/2 + i(√2/2), et B le point d'affixe z_B = i(√2 − 1) z_A. Quelle est la forme algébrique de z_B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_B = −1 + √2/2 + i(√2/2)"
+        },
+        {
+          "id": "b",
+          "text": "z_B = 1 − √2/2 + i(√2/2)"
+        },
+        {
+          "id": "c",
+          "text": "z_B = −1 + √2/2 + i(3√2/2)"
+        },
+        {
+          "id": "d",
+          "text": "z_B = 1 − √2/2 + i(3√2/2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On développe d'abord le facteur réel : (√2 − 1)(1 + √2/2) = √2 + 1 − 1 − √2/2 = √2/2 et (√2 − 1)(√2/2) = 1 − √2/2, donc (√2 − 1) z_A = √2/2 + i(1 − √2/2). On multiplie par i, avec i² = −1 : z_B = i(√2/2) − (1 − √2/2) = −1 + √2/2 + i(√2/2) ✓. Le piège courant : prendre i² = 1 change le signe de la partie réelle ; ne pas distribuer le signe moins sur √2/2 donne √2 + 1 − 1 + √2/2 = 3√2/2 pour la partie imaginaire.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct (O, u⃗, v⃗). A est le point d'affixe z_A = 1 + √2/2 + i(√2/2), et I le point d'affixe z_I = √2/2 + i(√2/2). Quel argument prouve que la droite (AI) est parallèle à l'axe des abscisses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "|z_A − z_I| = 1, donc AI⃗ a la même norme que u⃗"
+        },
+        {
+          "id": "b",
+          "text": "|z_I| = 1, donc I est sur le cercle de centre O et de rayon 1"
+        },
+        {
+          "id": "c",
+          "text": "z_A/z_I n'est pas réel, donc O, A et I ne sont pas alignés"
+        },
+        {
+          "id": "d",
+          "text": "z_A − z_I = 1, réel non nul, donc IA⃗ est colinéaire à u⃗"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'affixe du vecteur IA⃗ est z_A − z_I = 1, un réel non nul : IA⃗ = u⃗, donc la droite (AI) est dirigée par u⃗ et parallèle à l'axe des abscisses ✓. On peut dire aussi que A et I sont distincts et ont la même ordonnée √2/2. Le piège courant est de ne regarder que le module : |z_A − z_I| = 1 donne une longueur, pas une direction, et le vecteur d'affixe i a lui aussi une norme égale à 1. Les deux autres faits sont exacts, mais ne disent rien de la direction de (AI).",
+      "difficulty": 3
     }
   ]
 }

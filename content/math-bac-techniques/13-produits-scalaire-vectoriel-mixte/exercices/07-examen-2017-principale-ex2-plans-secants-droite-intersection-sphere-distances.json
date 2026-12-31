@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S la sphère d'équation x² + y² + z² + 2x − 2z + 4/3 = 0, de centre I(−1 ; 0 ; 1), et les plans P : 2x − y + z − 1 = 0 et Q : x + y − 2z + 1 = 0. Quelle est la distance de I à chacun de ces plans, et que peut-on en conclure ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S la sphère d'équation x² + y² + z² + 2x − 2z + 4/3 = 0, de centre I(−1 ; 0 ; 1), et les plans P : 2x − y + z − 1 = 0 et Q : x + y − 2z + 1 = 0. En comparant au rayon de S les distances de I à ces deux plans, que peut-on affirmer ?",
       "options": [
         {
           "id": "a",
-          "text": "√6/3 pour chacun : S est tangente à P et à Q"
+          "text": "S est tangente à P et elle est aussi tangente à Q"
         },
         {
           "id": "b",
-          "text": "√6/3 pour chacun : S coupe P et Q selon des cercles"
+          "text": "S coupe P selon un cercle et elle coupe Q selon un cercle"
         },
         {
           "id": "c",
-          "text": "1/3 pour chacun : S coupe P et Q selon des cercles"
+          "text": "S coupe P selon un cercle et elle est tangente à Q"
         },
         {
           "id": "d",
-          "text": "1/3 pour chacun : S est tangente à P et à Q"
+          "text": "S est tangente à P et elle ne rencontre pas Q"
         }
       ],
       "correctOption": "a",
-      "explanation": "On a d(I, P) = |2 × (−1) − 0 + 1 − 1|/√(4 + 1 + 1) = 2/√6 = √6/3 et d(I, Q) = |−1 + 0 − 2 + 1|/√(1 + 1 + 4) = 2/√6 = √6/3. Le rayon vaut √(2/3) = √6/3, car l'équation s'écrit (x + 1)² + y² + (z − 1)² = 2/3. Distance et rayon sont égaux : S est tangente à P et à Q ✓. Le piège courant est de diviser par 6, le carré de la norme, au lieu de √6 : on trouve 1/3, plus petit que le rayon, et l'on croit à deux cercles de section. Avec la bonne distance, conclure à des cercles oublie que d = R signifie un seul point commun.",
+      "explanation": "On a d(I, P) = |2 × (−1) − 0 + 1 − 1|/√(4 + 1 + 1) = 2/√6 = √6/3 et d(I, Q) = |−1 + 0 − 2 + 1|/√(1 + 1 + 4) = 2/√6 = √6/3. Le rayon vaut √(2/3) = √6/3, car l'équation s'écrit (x + 1)² + y² + (z − 1)² = 2/3. Distance et rayon sont égaux : S est tangente à P et à Q ✓. Le piège courant est de diviser par 6, le carré de la norme, au lieu de √6 : on trouve 1/3, plus petit que le rayon, et l'on croit à deux cercles de section. Une faute de signe sur la constante fausse aussi la conclusion : |−2 + 1 + 1| = 0 placerait I dans P, et |−1 − 2 − 1|/√6 = 4/√6 mettrait Q trop loin de S.",
       "difficulty": 3
     },
     {
@@ -143,11 +143,11 @@
         },
         {
           "id": "d",
-          "text": "il contient I, J et K, et l'on a IJ = IK"
+          "text": "il contient le point I, qui n'appartient pas à P"
         }
       ],
       "correctOption": "a",
-      "explanation": "J est le projeté orthogonal de I sur P, donc IJ⃗ est colinéaire au vecteur normal (2 ; −1 ; 1) de P. Un vecteur normal n⃗ de (IJK) est orthogonal à IJ⃗, donc aussi à (2 ; −1 ; 1) : le produit scalaire des deux normales est nul et les plans sont perpendiculaires ✓. Autrement dit, un plan qui contient une droite perpendiculaire à P est perpendiculaire à P. Le piège courant est d'invoquer (IK) : elle prouve que (IJK) est perpendiculaire à Q, pas à P. Avoir le point J en commun avec P dit seulement que les plans se coupent ; l'égalité IJ = IK ne parle pas de direction.",
+      "explanation": "J est le projeté orthogonal de I sur P, donc IJ⃗ est colinéaire au vecteur normal (2 ; −1 ; 1) de P. Un vecteur normal n⃗ de (IJK) est orthogonal à IJ⃗, donc aussi à (2 ; −1 ; 1) : le produit scalaire des deux normales est nul et les plans sont perpendiculaires ✓. Autrement dit, un plan qui contient une droite perpendiculaire à P est perpendiculaire à P. Le piège courant est d'invoquer (IK) : elle prouve que (IJK) est perpendiculaire à Q, pas à P. Avoir le point J en commun avec P dit seulement que les plans se coupent ; et passer par un point I extérieur à P ne donne aucune direction.",
       "difficulty": 3
     },
     {

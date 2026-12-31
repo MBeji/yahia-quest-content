@@ -32,7 +32,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 2x³ − 1 + 2 ln x. Elle est strictement croissante sur ]0 ; +∞[ et s'annule en un unique réel α, compris entre 0,75 et 1.\nQuel est le signe de g(x) suivant les valeurs de x ?",
+      "prompt": "Soit g la fonction définie sur ]0 ; +∞[ par g(x) = 2x³ − 1 + 2 ln x. Elle est strictement croissante sur ]0 ; +∞[ et s'annule en un unique réel α.\nQuel est le signe de g(x) suivant les valeurs de x ?",
       "options": [
         {
           "id": "a",
@@ -128,31 +128,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 2x − 1 − ln x/x², de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est l'expression de f′(x) pour tout x de ]0 ; +∞[ ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 2x − 1 − ln x/x², de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nOn note g(x) = 2x³ − 1 + 2 ln x. Quelle dérivée de x ↦ ln x/x² permet d'établir que f′(x) = g(x)/x³ pour tout x de ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = (2x³ − 1 − 2 ln x)/x³"
+          "text": "(ln x/x²)′ = (1 + 2 ln x)/x³"
         },
         {
           "id": "b",
-          "text": "f′(x) = (2x − 1 + 2 ln x)/x"
+          "text": "(ln x/x²)′ = (1 − 2 ln x)/x"
         },
         {
           "id": "c",
-          "text": "f′(x) = (2x³ − 1 + 2 ln x)/x³"
+          "text": "(ln x/x²)′ = (1 − 2 ln x)/x³"
         },
         {
           "id": "d",
-          "text": "f′(x) = 2 − 1/(2x²)"
+          "text": "(ln x/x²)′ = (1/x)/(2x) = 1/(2x²)"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour u(x) = ln x et v(x) = x² : (u/v)′ = (u′v − uv′)/v² = (x − 2x ln x)/x⁴ = (1 − 2 ln x)/x³. Donc f′(x) = 2 − (1 − 2 ln x)/x³ = (2x³ − 1 + 2 ln x)/x³ ✓, c'est-à-dire g(x)/x³ avec g(x) = 2x³ − 1 + 2 ln x. Inverser le signe dans le numérateur, (u′v + uv′), donne (2x³ − 1 − 2 ln x)/x³ ; diviser par v au lieu de v² donne (2x − 1 + 2 ln x)/x ; et dériver un quotient comme u′/v′ = (1/x)/(2x) donne 2 − 1/(2x²).",
+      "explanation": "Pour u(x) = ln x et v(x) = x² : (u/v)′ = (u′v − uv′)/v² = (x − 2x ln x)/x⁴ = (1 − 2 ln x)/x³ ✓. Donc f′(x) = 2 − (1 − 2 ln x)/x³ = (2x³ − 1 + 2 ln x)/x³ = g(x)/x³. Ajouter uv′ au lieu de le retrancher donne (1 + 2 ln x)/x³ ; diviser par v au lieu de v² donne (1 − 2 ln x)/x ; et dériver un quotient comme u′/v′ donne 1/(2x²).",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 2x − 1 − ln x/x², de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). On admet que f est décroissante sur ]0 ; α] et croissante sur [α ; +∞[, où α est l'unique réel tel que g(α) = 0, avec g(x) = 2x³ − 1 + 2 ln x.\nQuelle expression du minimum f(α) ne fait plus intervenir de logarithme ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 2x − 1 − ln x/x², de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). On note α l'unique réel tel que g(α) = 0, avec g(x) = 2x³ − 1 + 2 ln x.\nQuelle expression de f(α) ne fait plus intervenir de logarithme ?",
       "options": [
         {
           "id": "a",

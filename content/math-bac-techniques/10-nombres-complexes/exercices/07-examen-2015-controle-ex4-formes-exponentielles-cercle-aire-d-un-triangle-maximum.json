@@ -11,7 +11,7 @@
       "options": [
         {
           "id": "a",
-          "text": "4e^(i5π/6)"
+          "text": "2e^(−iπ/6)"
         },
         {
           "id": "b",
@@ -19,8 +19,7 @@
         },
         {
           "id": "c",
-          "text": "4e^(−i5π/6)",
-          "misconceptionTag": "math.vec.distance-sans-racine"
+          "text": "2e^(−i2π/3)"
         },
         {
           "id": "d",
@@ -28,7 +27,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "√3 + i = 2(√3/2 + i/2) = 2e^(iπ/6). Son opposé a le même module et un argument augmenté de π : −(√3 + i) = 2e^(i(π/6 + π)) = 2e^(i7π/6) = 2e^(−i5π/6) ✓. Contrôle : −√3 − i a ses deux parties négatives, son argument est bien dans ]−π ; −π/2[. Le piège courant : changer seulement le signe de la partie réelle donne −√3 + i = 2e^(i5π/6) ; oublier la racine dans le module, 3 + 1 = 4, donne 4e^(−i5π/6) ; les deux erreurs ensemble, racine oubliée et partie réelle seule changée de signe, donnent 4e^(i5π/6).",
+      "explanation": "√3 + i = 2(√3/2 + i/2) = 2e^(iπ/6). Son opposé a le même module et un argument augmenté de π : −(√3 + i) = 2e^(i(π/6 + π)) = 2e^(i7π/6) = 2e^(−i5π/6) ✓. Contrôle : −√3 − i a ses deux parties négatives, son argument est bien dans ]−π ; −π/2[. Le piège courant : changer seulement le signe de la partie réelle donne −√3 + i = 2e^(i5π/6) ; changer seulement celui de la partie imaginaire donne √3 − i = 2e^(−iπ/6) ; échanger cosinus et sinus dans la lecture de l'argument donne 2e^(−i2π/3), qui est −1 − i√3.",
       "difficulty": 2
     },
     {
@@ -49,7 +48,7 @@
         },
         {
           "id": "d",
-          "text": "AB = AC = 2√2 : le triangle est isocèle en A, et donc rectangle en A"
+          "text": "AB = AC : le triangle est isocèle en A, et il est donc rectangle en A"
         }
       ],
       "correctOption": "c",
@@ -83,29 +82,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points B et C d'affixes z_B = √3 + i et z_C = −√3 − i, et, pour θ ∈ ]π/6 ; 7π/6[, le point M d'affixe 2e^(iθ). On note S l'aire du triangle MBC, rectangle en M. Quelle expression de S est exacte ?",
+      "prompt": "Dans le plan complexe rapporté à un repère orthonormé direct (O, u⃗, v⃗), on considère les points B et C d'affixes z_B = √3 + i et z_C = −√3 − i, et, pour θ ∈ ]π/6 ; 7π/6[, le point M d'affixe 2e^(iθ). On note S l'aire du triangle MBC, rectangle en M. Quel calcul établit que S = 2|e^(2iθ) − e^(iπ/3)| ?",
       "options": [
         {
           "id": "a",
-          "text": "S = 4|e^(2iθ) − e^(iπ/3)|",
-          "misconceptionTag": "math.mes.aire-triangle-sans-moitie"
+          "text": "S = |z_M − z_B| × |z_M + z_B|, puis (u − v)(u + v) = u² − v²"
         },
         {
           "id": "b",
-          "text": "S = 2|e^(2iθ) − e^(iπ/3)|"
+          "text": "S = (1/2)|z_M − z_B| × |z_M + z_B|, puis (u − v)(u + v) = u² − v²"
         },
         {
           "id": "c",
-          "text": "S = 2|e^(2iθ) + e^(iπ/3)|",
-          "misconceptionTag": "math.alg.difference-carres-somme-au-lieu-de-difference"
+          "text": "S = (1/2)|z_M − z_B| × |z_M − z_B|, puis (u − v)(u − v) = u² − v²"
         },
         {
           "id": "d",
-          "text": "S = 4|e^(2iθ) + e^(iπ/3)|"
+          "text": "S = (1/2)|z_M − z_B| × |z_C − z_B|, avec |z_C − z_B| = BC = 4"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le triangle étant rectangle en M, S = (MB × MC)/2. Avec z_B = 2e^(iπ/6) et z_C = −2e^(iπ/6) : MB × MC = |2e^(iθ) − 2e^(iπ/6)| × |2e^(iθ) + 2e^(iπ/6)| = 4|(e^(iθ) − e^(iπ/6))(e^(iθ) + e^(iπ/6))| = 4|e^(2iθ) − e^(iπ/3)|. D'où S = 2|e^(2iθ) − e^(iπ/3)| ✓. Le piège courant : oublier la moitié donne 4|e^(2iθ) − e^(iπ/3)| ; développer (u − v)(u + v) en u² + v² donne 2|e^(2iθ) + e^(iπ/3)| ; les deux erreurs ensemble donnent 4|e^(2iθ) + e^(iπ/3)|.",
+      "explanation": "Le triangle étant rectangle en M, S = (MB × MC)/2. Comme z_C = −z_B, MB = |z_M − z_B| et MC = |z_M + z_B|. Avec z_M = 2e^(iθ) et z_B = 2e^(iπ/6) : MB × MC = |(z_M)² − (z_B)²| = |4e^(2iθ) − 4e^(iπ/3)| = 4|e^(2iθ) − e^(iπ/3)|, d'où S = 2|e^(2iθ) − e^(iπ/3)| ✓. Le piège courant : oublier la moitié donne 4|e^(2iθ) − e^(iπ/3)| ; prendre deux fois MB oublie que z_C = −z_B change le signe, et (u − v)² n'est pas u² − v² ; enfin (MB × BC)/2 prend pour côtés de l'angle droit deux côtés qui se coupent en B, alors que l'angle droit est en M.",
       "difficulty": 3
     },
     {

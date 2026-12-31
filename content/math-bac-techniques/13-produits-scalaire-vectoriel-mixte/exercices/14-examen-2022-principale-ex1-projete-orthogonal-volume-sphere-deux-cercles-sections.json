@@ -67,27 +67,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x ; y ; z) tels que x² + y² + z² − 2x − 4z − 9 = 0. Quelle est la nature de S ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x ; y ; z) tels que x² + y² + z² − 2x − 4z − 9 = 0. Quelles égalités montrent que S est la sphère de centre E(1 ; 0 ; 2) et de rayon √14 ?",
       "options": [
         {
           "id": "a",
-          "text": "la sphère de centre (1 ; 0 ; 2) et de rayon √14"
+          "text": "x² − 2x = (x − 1)² − 1 et z² − 4z = (z − 2)² − 4"
         },
         {
           "id": "b",
-          "text": "la sphère de centre (1 ; 0 ; 2) et de rayon 3"
+          "text": "x² − 2x = (x − 1)² + 1 et z² − 4z = (z − 2)² + 4"
         },
         {
           "id": "c",
-          "text": "la sphère de centre (−1 ; 0 ; −2) et de rayon √14"
+          "text": "x² − 2x = (x + 1)² − 1 et z² − 4z = (z + 2)² − 4"
         },
         {
           "id": "d",
-          "text": "la sphère de centre (−1 ; 0 ; −2) et de rayon 3"
+          "text": "x² − 2x = (x − 1)² − 1 et z² − 4z = (z − 2)² − 2"
         }
       ],
       "correctOption": "a",
-      "explanation": "On complète les carrés : (x − 1)² − 1 + y² + (z − 2)² − 4 − 9 = 0, soit (x − 1)² + y² + (z − 2)² = 14 : sphère de centre (1 ; 0 ; 2) et de rayon √14 ✓. Le piège courant est de prendre la constante pour R², ce qui donne le rayon √9 = 3, ou de lire le centre avec les signes des coefficients, (−1 ; 0 ; −2).",
+      "explanation": "On complète les carrés : (x − 1)² = x² − 2x + 1, donc x² − 2x = (x − 1)² − 1 ; (z − 2)² = z² − 4z + 4, donc z² − 4z = (z − 2)² − 4 ✓. L'équation devient (x − 1)² − 1 + y² + (z − 2)² − 4 − 9 = 0, soit (x − 1)² + y² + (z − 2)² = 14 : c'est la sphère de centre E(1 ; 0 ; 2) et de rayon √14. Le piège courant est d'ajouter le carré au lieu de le retrancher, ce qui donnerait 9 − 1 − 4 = 4 au second membre ; de changer le signe dans le carré, alors que (x + 1)² contient +2x ; ou de retrancher 2 au lieu de 2² = 4.",
       "difficulty": 2
     },
     {
@@ -123,7 +123,7 @@
         },
         {
           "id": "b",
-          "text": "A et B appartiennent à P et à Q"
+          "text": "A appartient à P et à Q, et B appartient à P"
         },
         {
           "id": "c",
@@ -135,7 +135,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "A et B sont dans P (−3 + 3 = 0 et −3 + 3 = 0) et dans Q (−1 + 5 − 1 − 3 = 0 et −2 + 5 + 0 − 3 = 0). Les vecteurs normaux (1 ; 1 ; 1) et (1 ; −5 ; 1) ne sont pas colinéaires, donc P et Q sont distincts et sécants ; leur intersection est une droite qui contient A et B : c'est (AB) ✓. Le piège courant est de s'arrêter à l'un des deux faits : deux points communs ne suffisent pas si les plans pouvaient être confondus, et des plans sécants ne disent pas suivant quelle droite. L'orthogonalité de (1 ; −5 ; 1) avec AB⃗ dit seulement que (AB) est parallèle à Q.",
+      "explanation": "A et B sont dans P (−3 + 3 = 0 et −3 + 3 = 0) et dans Q (−1 + 5 − 1 − 3 = 0 et −2 + 5 + 0 − 3 = 0). Les vecteurs normaux (1 ; 1 ; 1) et (1 ; −5 ; 1) ne sont pas colinéaires, donc P et Q sont distincts et sécants ; leur intersection est une droite qui contient A et B : c'est (AB) ✓. Le piège courant est de s'arrêter trop tôt : un seul point commun, A, ne fixe pas la droite d'intersection (il faut vérifier que B est aussi dans Q) ; et savoir que les plans sont sécants ne dit pas suivant quelle droite. L'orthogonalité de (1 ; −5 ; 1) avec AB⃗ dit seulement que (AB) est parallèle à Q.",
       "difficulty": 3
     },
     {

@@ -47,7 +47,7 @@ function readPaper(file, parties) {
         throw new Error(`${file} : numérotation rompue — ${line}`);
       continue;
     }
-    const m = /^## (?:(Chimie|Physique) — )?Exercice (\d+)\b(.*)$/.exec(line);
+    const m = /^## (?:(Chimie|Physique)(?: \([^)]*\))? — )?Exercice (?:N° ?)?(\d+)\b(.*)$/.exec(line);
     if (!m) continue;
     const pts = /(\d+(?:[.,]\d+)?)\s*points?\b/.exec(m[3]);
     if (!pts) throw new Error(`${file} : barème illisible — ${line}`);

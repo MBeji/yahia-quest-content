@@ -31,11 +31,11 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un nourrisson est pesé chaque jour durant le premier mois qui suit sa naissance. On note X le nombre de jours écoulés depuis la naissance et Y le poids du nourrisson, en kilogrammes. Les relevés sont, pour xᵢ : 4 ; 6 ; 9 ; 14 ; 17 ; 19 ; 22, et pour yᵢ, dans le même ordre : 3,6 ; 3,75 ; 3,80 ; 3,90 ; 4 ; 4,25 ; 4,5. Pour cette série, on a calculé X̄ = 13 ; Ȳ ≈ 3,971 ; V(X) = 40 ; V(Y) ≈ 0,0828 et Cov(X, Y) ≈ 1,721. Quelle est la valeur, arrondie au centième, du coefficient de corrélation linéaire r de la série (X, Y) ?",
+      "prompt": "Un nourrisson est pesé chaque jour durant le premier mois qui suit sa naissance. On note X le nombre de jours écoulés depuis la naissance et Y le poids du nourrisson, en kilogrammes. Les relevés sont, pour xᵢ : 4 ; 6 ; 9 ; 14 ; 17 ; 19 ; 22, et pour yᵢ, dans le même ordre : 3,6 ; 3,75 ; 3,80 ; 3,90 ; 4 ; 4,25 ; 4,5. Quelle est la valeur, arrondie au centième, du coefficient de corrélation linéaire r de la série (X, Y) ?",
       "options": [
         {
           "id": "a",
-          "text": "0,89"
+          "text": "0,90"
         },
         {
           "id": "b",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "r = Cov(X, Y)/(σ(X) × σ(Y)) = Cov(X, Y)/√(V(X) × V(Y)) ≈ 1,721/√(40 × 0,0828) ≈ 1,721/1,820 ≈ 0,95 ✓ : comme 0,75 ≤ |r| ≤ 1, la corrélation est forte. La valeur 0,89 est r² ≈ 0,894, sans extraire la racine carrée ; 0,52 ≈ 1,721/(40 × 0,0828) divise par le produit des variances au lieu du produit des écarts types ; 0,04 ≈ 1,721/40 = Cov(X, Y)/V(X) est le coefficient directeur de la droite de régression de Y en X, pas r.",
+      "explanation": "Le tableau donne X̄ = 13 ; Ȳ ≈ 3,971 ; V(X) = 40 ; V(Y) ≈ 0,0828 et Cov(X, Y) ≈ 1,721. Alors r = Cov(X, Y)/(σ(X) × σ(Y)) = Cov(X, Y)/√(V(X) × V(Y)) ≈ 1,721/√(40 × 0,0828) ≈ 1,721/1,820 ≈ 0,95 ✓ : comme 0,75 ≤ |r| ≤ 1, la corrélation est forte. La valeur 0,90 est r² ≈ 0,895, sans extraire la racine carrée ; 0,52 ≈ 1,721/(40 × 0,0828) divise par le produit des variances au lieu du produit des écarts types ; 0,04 ≈ 1,721/40 = Cov(X, Y)/V(X) est le coefficient directeur de la droite de régression de Y en X, pas r.",
       "difficulty": 2
     },
     {
@@ -80,11 +80,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un nourrisson est pesé chaque jour durant le premier mois qui suit sa naissance. On note X le nombre de jours écoulés depuis la naissance et Y le poids du nourrisson, en kilogrammes. Les relevés sont, pour xᵢ : 4 ; 6 ; 9 ; 14 ; 17 ; 19 ; 22, et pour yᵢ, dans le même ordre : 3,6 ; 3,75 ; 3,80 ; 3,90 ; 4 ; 4,25 ; 4,5. Pour cette série, on a calculé X̄ = 13 ; Ȳ ≈ 3,971 ; V(X) = 40 ; V(Y) ≈ 0,0828 et Cov(X, Y) ≈ 1,721. On admet qu'une équation de la droite de régression de Y en X est y = 0,04x + 3,41. Le nourrisson pèse 3,85 kg ; on veut estimer son âge à l'aide de la droite de régression de X en Y, d'équation x = a′y + b′ avec a′ = Cov(X, Y)/V(Y) et b′ = X̄ − a′Ȳ. Quelle estimation de son âge, en jours et arrondie au dixième, obtient-on ?",
+      "prompt": "Un nourrisson est pesé chaque jour durant le premier mois qui suit sa naissance. On note X le nombre de jours écoulés depuis la naissance et Y le poids du nourrisson, en kilogrammes. Les relevés sont, pour xᵢ : 4 ; 6 ; 9 ; 14 ; 17 ; 19 ; 22, et pour yᵢ, dans le même ordre : 3,6 ; 3,75 ; 3,80 ; 3,90 ; 4 ; 4,25 ; 4,5. On admet qu'une équation de la droite de régression de Y en X est y = 0,04x + 3,41. Le nourrisson pèse 3,85 kg ; on veut estimer son âge à l'aide de la droite de régression de X en Y, d'équation x = a′y + b′ avec a′ = Cov(X, Y)/V(Y) et b′ = X̄ − a′Ȳ. Quelle estimation de son âge, en jours et arrondie au dixième, obtient-on ?",
       "options": [
         {
           "id": "a",
-          "text": "80,0"
+          "text": "80,1"
         },
         {
           "id": "b",
@@ -96,11 +96,60 @@
         },
         {
           "id": "d",
-          "text": "149,6"
+          "text": "149,7"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour estimer X à partir de Y, on utilise la droite de régression de X en Y : a′ = Cov(X, Y)/V(Y) ≈ 1,721/0,0828 ≈ 20,785 et b′ = X̄ − a′Ȳ ≈ 13 − 20,785 × 3,971 ≈ −69,54. Pour y = 3,85 : x ≈ 20,785 × 3,85 − 69,54 ≈ 80,02 − 69,54 ≈ 10,5 jours ✓. La valeur 11,0 retourne la droite de régression de Y en X, en résolvant 3,85 = 0,04x + 3,41 : les deux droites ne se déduisent pas l'une de l'autre, et c'est celle de X en Y qui prévoit X ; 80,0 ≈ 20,785 × 3,85 oublie b′ ; 149,6 ≈ 80,02 + 69,54 ajoute |b′| au lieu de le retrancher.",
+      "explanation": "Pour estimer X à partir de Y, on utilise la droite de régression de X en Y. Le tableau donne X̄ = 13 ; Ȳ ≈ 3,971 ; V(Y) ≈ 0,08276 et Cov(X, Y) ≈ 1,7214, d'où a′ = Cov(X, Y)/V(Y) ≈ 1,7214/0,08276 ≈ 20,80 et b′ = X̄ − a′Ȳ ≈ 13 − 20,80 × 3,9714 ≈ −69,61. Pour y = 3,85 : x ≈ 20,80 × 3,85 − 69,61 ≈ 80,08 − 69,61 ≈ 10,5 jours ✓. La valeur 11,0 retourne la droite de régression de Y en X, en résolvant 3,85 = 0,04x + 3,41 : les deux droites ne se déduisent pas l'une de l'autre, et c'est celle de X en Y qui prévoit X ; 80,1 ≈ 20,80 × 3,85 oublie b′ ; 149,7 ≈ 80,08 + 69,61 ajoute |b′| au lieu de le retrancher.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un nourrisson est pesé chaque jour durant le premier mois qui suit sa naissance. On note X le nombre de jours écoulés depuis la naissance et Y le poids du nourrisson, en kilogrammes. Les relevés sont, pour xᵢ : 4 ; 6 ; 9 ; 14 ; 17 ; 19 ; 22, et pour yᵢ, dans le même ordre : 3,6 ; 3,75 ; 3,80 ; 3,90 ; 4 ; 4,25 ; 4,5. Que valent la moyenne X̄ et l'écart type σ(X) de la variable X, arrondi au centième si besoin ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "X̄ = 13 et σ(X) = 40",
+          "misconceptionTag": "math.stat.ecart-type-et-variance-confondus"
+        },
+        {
+          "id": "b",
+          "text": "X̄ = 14 et σ(X) ≈ 6,32"
+        },
+        {
+          "id": "c",
+          "text": "X̄ = 13 et σ(X) ≈ 6,32"
+        },
+        {
+          "id": "d",
+          "text": "X̄ = 14 et σ(X) = 40"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "X̄ = (4 + 6 + 9 + 14 + 17 + 19 + 22)/7 = 91/7 = 13. La moyenne des carrés vaut (16 + 36 + 81 + 196 + 289 + 361 + 484)/7 = 1463/7 = 209, donc V(X) = 209 − 13² = 40 et σ(X) = √40 ≈ 6,32 jours ✓. La valeur 40 est la variance, dont il reste à prendre la racine carrée ; 14 est la médiane, la valeur du milieu de la liste rangée, et non la moyenne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un nourrisson est pesé chaque jour durant le premier mois qui suit sa naissance. On note X le nombre de jours écoulés depuis la naissance et Y le poids du nourrisson, en kilogrammes. Les relevés sont, pour xᵢ : 4 ; 6 ; 9 ; 14 ; 17 ; 19 ; 22, et pour yᵢ, dans le même ordre : 3,6 ; 3,75 ; 3,80 ; 3,90 ; 4 ; 4,25 ; 4,5. Quelle est la covariance du couple (X, Y), arrondie au centième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "53,35"
+        },
+        {
+          "id": "b",
+          "text": "1,72"
+        },
+        {
+          "id": "c",
+          "text": "1,82"
+        },
+        {
+          "id": "d",
+          "text": "12,05"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La covariance est la moyenne des produits moins le produit des moyennes. Σxᵢyᵢ = 14,4 + 22,5 + 34,2 + 54,6 + 68 + 80,75 + 99 = 373,45, donc la moyenne des produits vaut 373,45/7 = 53,35. Avec X̄ = 91/7 = 13 et Ȳ = 27,8/7 ≈ 3,9714, X̄ × Ȳ ≈ 51,63. Donc Cov(X, Y) ≈ 53,35 − 51,63 ≈ 1,72 ✓. La valeur 53,35 est la moyenne des produits seule, sans retrancher X̄ × Ȳ ; 1,82 est σ(X) × σ(Y), le dénominateur du coefficient de corrélation ; 12,05 = 373,45 − 7 × X̄ × Ȳ oublie de diviser par l'effectif 7.",
       "difficulty": 2
     }
   ]

@@ -7,27 +7,27 @@
   "displayOrder": 13,
   "questions": [
     {
-      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nQuelle est l'expression de f′(x) pour tout réel x ?",
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (1/2)ln(1 + e^(−x))\nQuel calcul établit que f′(x) = −(1/2) × 1/(1 + eˣ) pour tout réel x ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = (1/2) × 1/(1 + eˣ)"
+          "text": "(ln u)′ = u′/u avec u′(x) = e^(−x), puis on multiplie le numérateur et le dénominateur par eˣ"
         },
         {
           "id": "b",
-          "text": "f′(x) = −(1/2) × 1/(1 + e^(−x))"
+          "text": "(ln u)′ = 1/u avec u(x) = 1 + e^(−x), puis on remplace e^(−x) par −eˣ au dénominateur du quotient"
         },
         {
           "id": "c",
-          "text": "f′(x) = (1/2) × 1/(1 + e^(−x))"
+          "text": "(ln u)′ = u′ × u avec u′(x) = −e^(−x), puis on divise le numérateur et le dénominateur par eˣ"
         },
         {
           "id": "d",
-          "text": "f′(x) = −(1/2) × 1/(1 + eˣ)"
+          "text": "(ln u)′ = u′/u avec u′(x) = −e^(−x), puis on multiplie le numérateur et le dénominateur par eˣ"
         }
       ],
       "correctOption": "d",
-      "explanation": "f = (1/2)ln u avec u(x) = 1 + e^(−x) > 0 et u′(x) = −e^(−x). Donc f′(x) = (1/2) × u′(x)/u(x) = −(1/2) × e^(−x)/(1 + e^(−x)). En multipliant numérateur et dénominateur par eˣ : e^(−x)/(1 + e^(−x)) = 1/(eˣ + 1), d'où f′(x) = −(1/2) × 1/(1 + eˣ) ✓. L'expression positive (1/2) × 1/(1 + eˣ) oublie le signe moins de la dérivée de e^(−x) ; −(1/2) × 1/(1 + e^(−x)) remplace u′(x) par −1, comme si la dérivée de e^(−x) était −1 ; (1/2) × 1/(1 + e^(−x)) oublie entièrement le facteur u′(x).",
+      "explanation": "f = (1/2)ln u avec u(x) = 1 + e^(−x) > 0 et u′(x) = −e^(−x). Donc f′(x) = (1/2) × u′(x)/u(x) = −(1/2) × e^(−x)/(1 + e^(−x)). En multipliant numérateur et dénominateur par eˣ : e^(−x)/(1 + e^(−x)) = 1/(eˣ + 1), d'où f′(x) = −(1/2) × 1/(1 + eˣ) ✓. Prendre u′(x) = e^(−x) oublie le signe moins de la dérivée et donne une expression positive ; (ln u)′ = 1/u oublie le facteur u′, et e^(−x) = 1/eˣ n'est pas −eˣ ; (ln u)′ = u′ × u confond la dérivée de ln u, qui est un quotient, avec un produit.",
       "difficulty": 2
     },
     {
@@ -190,7 +190,7 @@
         },
         {
           "id": "c",
-          "text": "f est continue et strictement positive sur ℝ, avec f(0) = (1/2)ln 2 > 0 : sa courbe coupe donc la droite d'équation y = x en un point, et en un seul"
+          "text": "f est continue et strictement positive sur ℝ, alors que x change de signe : sa courbe coupe donc la droite d'équation y = x en un point, et en un seul"
         },
         {
           "id": "d",

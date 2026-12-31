@@ -31,28 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (4/5)(x + e^(−x))\nPour tout réel x ≥ 0, quel encadrement de 1 − e^(−x) est vrai ?",
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (4/5)(x + e^(−x))\nQuelle démarche établit que 0 ≤ f′(x) ≤ 4/5 pour tout réel x ≥ 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "0 < 1 − e^(−x) ≤ 1",
-          "misconceptionTag": "math.num.encadrement-bornes-mal-appariees"
+          "text": "f est croissante sur ℝ₊ : on calcule f(0) et la limite de f(x) en +∞"
         },
         {
           "id": "b",
-          "text": "0 ≤ 1 − e^(−x) < 1"
+          "text": "f′ est croissante sur ℝ₊ : on calcule f′(0) et la limite de f′(x) en +∞"
         },
         {
           "id": "c",
-          "text": "1 < 1 − e^(−x) ≤ 2"
+          "text": "f′ est continue et positive sur ℝ₊ : on calcule f′(0) et la limite de f′(x) en +∞"
         },
         {
           "id": "d",
-          "text": "0 ≤ 1 − e^(−x) ≤ 4/5"
+          "text": "f′ est croissante sur ℝ₊ : on calcule les deux valeurs f′(0) et f′(1)"
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour x ≥ 0, −x ≤ 0, donc 0 < e^(−x) ≤ e⁰ = 1. En multipliant par −1, l'ordre s'inverse : −1 ≤ −e^(−x) < 0 ; en ajoutant 1 : 0 ≤ 1 − e^(−x) < 1 ✓. C'est cet encadrement qui permet de borner la dérivée de f sur ℝ₊. Le piège courant : garder chaque borne à sa place en changeant de signe. La borne stricte « 0 < e^(−x) » devient « 1 − e^(−x) < 1 », et la borne large « e^(−x) ≤ 1 » devient « 0 ≤ 1 − e^(−x) » : écrire 0 < 1 − e^(−x) est faux en x = 0. Ajouter e^(−x) au lieu de le retrancher donne 1 < … ≤ 2, et 4/5 borne f′(x), pas 1 − e^(−x) (pour x = 5, 1 − e^(−5) dépasse 0,99).",
+      "explanation": "f′(x) = (4/5)(1 − e^(−x)) et f″(x) = (4/5)e^(−x) > 0 : f′ est croissante sur ℝ₊, de f′(0) = (4/5)(1 − 1) = 0 vers sa limite (4/5)(1 − 0) = 4/5 en +∞. Donc 0 ≤ f′(x) ≤ 4/5 pour tout x ≥ 0 ✓. On retrouve le même encadrement en partant de 0 < e^(−x) ≤ 1. Le piège courant : étudier f au lieu de f′, qui est la fonction à encadrer ; se contenter d'une fonction continue et positive, qui pourrait dépasser 4/5 avant de revenir vers sa limite ; ou s'arrêter en x = 1, alors que f′ continue de croître après 1.",
       "difficulty": 2
     },
     {
@@ -105,7 +104,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (4/5)(x + e^(−x))\nOn pose φ(x) = f(x) − x = (4/5)e^(−x) − x/5. On a φ(0) = 4/5 et φ(x) tend vers −∞ quand x tend vers +∞. Quelle propriété assure que l'équation f(x) = x n'a pas plus d'une solution dans ℝ₊ ?",
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = (4/5)(x + e^(−x))\nOn pose φ(x) = f(x) − x = (4/5)e^(−x) − x/5. On a φ(1,2) > 0 et φ(1,3) < 0. Quelle propriété assure que l'équation f(x) = x n'a pas plus d'une solution dans ℝ₊ ?",
       "options": [
         {
           "id": "a",
@@ -125,7 +124,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "φ′(x) = −(4/5)e^(−x) − 1/5 < 0 : φ est strictement décroissante sur ℝ₊, donc elle ne peut pas s'annuler en deux réels distincts ✓. La continuité et le changement de signe (φ(0) = 4/5 > 0 et lim φ = −∞) donnent l'EXISTENCE d'une solution, par le théorème des valeurs intermédiaires, mais pas son unicité. Le piège courant : croire que la croissance de f suffit ; une fonction croissante peut couper plusieurs fois la droite y = x, comme x ↦ x³, qui la coupe en −1, 0 et 1.",
+      "explanation": "φ′(x) = −(4/5)e^(−x) − 1/5 < 0 : φ est strictement décroissante sur ℝ₊, donc elle ne peut pas s'annuler en deux réels distincts ✓. La continuité et le changement de signe (φ(1,2) > 0 et φ(1,3) < 0) donnent l'EXISTENCE d'une solution, par le théorème des valeurs intermédiaires, mais pas son unicité. Le piège courant : croire que la croissance de f suffit ; une fonction croissante peut couper plusieurs fois la droite y = x, comme x ↦ x³, qui la coupe en −1, 0 et 1.",
       "difficulty": 3
     },
     {
@@ -153,28 +152,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "La suite (uₙ) et le réel α vérifient, pour tout n ∈ ℕ,\n|uₙ₊₁ − α| ≤ (4/5)|uₙ − α|\nQuelle majoration de |uₙ − α| obtient-on par récurrence, pour tout n ∈ ℕ ?",
+      "prompt": "La suite (uₙ) et le réel α vérifient, pour tout n ∈ ℕ,\n|uₙ₊₁ − α| ≤ (4/5)|uₙ − α|\nOn démontre par récurrence que |uₙ − α| ≤ (4/5)ⁿ pour tout n ∈ ℕ ; l'initialisation est faite. Quelle rédaction de l'hérédité est correcte ?",
       "options": [
         {
           "id": "a",
-          "text": "(4/5)ⁿ⁺¹ × |u₀ − α|"
+          "text": "Si |uₙ − α| ≤ (4/5)ⁿ, alors |uₙ₊₁ − α| ≤ (4/5)|uₙ − α| ≤ |uₙ − α| ≤ (4/5)ⁿ."
         },
         {
           "id": "b",
-          "text": "(4/5) × n × |u₀ − α|",
-          "misconceptionTag": "math.num.puissance-confondue-avec-produit"
+          "text": "Si |uₙ − α| ≤ (4/5)ⁿ, alors |uₙ₊₁ − α| ≤ (4/5)ⁿ + 4/5 = (4/5)ⁿ⁺¹."
         },
         {
           "id": "c",
-          "text": "(4/5)ⁿ × |u₀ − α|"
+          "text": "Si |uₙ − α| ≤ (4/5)ⁿ, alors |uₙ₊₁ − α| ≤ (4/5)|uₙ − α| ≤ (4/5)ⁿ⁺¹."
         },
         {
           "id": "d",
-          "text": "(4/5) × |u₀ − α|ⁿ"
+          "text": "Si |uₙ₊₁ − α| ≤ (4/5)ⁿ⁺¹, alors (4/5)|uₙ − α| ≤ (4/5)ⁿ⁺¹, donc |uₙ − α| ≤ (4/5)ⁿ."
         }
       ],
       "correctOption": "c",
-      "explanation": "Initialisation : |u₀ − α| ≤ (4/5)⁰ × |u₀ − α|, car (4/5)⁰ = 1. Hérédité : si |uₙ − α| ≤ (4/5)ⁿ|u₀ − α|, alors |uₙ₊₁ − α| ≤ (4/5)|uₙ − α| ≤ (4/5)ⁿ⁺¹|u₀ − α|. Donc |uₙ − α| ≤ (4/5)ⁿ × |u₀ − α| ✓ : chaque rang multiplie la majoration de l'écart par 4/5, et n rangs la multiplient par (4/5)ⁿ. Le piège courant : l'exposant n + 1 décale d'un rang (il est faux dès n = 0) ; n facteurs égaux à 4/5 font (4/5)ⁿ et non 4/5 multiplié par n ; et c'est le coefficient 4/5, pas l'écart initial, qui est élevé à la puissance n.",
+      "explanation": "Hérédité : si |uₙ − α| ≤ (4/5)ⁿ, on multiplie par 4/5 > 0 : (4/5)|uₙ − α| ≤ (4/5) × (4/5)ⁿ = (4/5)ⁿ⁺¹. Avec |uₙ₊₁ − α| ≤ (4/5)|uₙ − α|, on obtient |uₙ₊₁ − α| ≤ (4/5)ⁿ⁺¹ ✓, la propriété au rang n + 1. Le piège courant : s'arrêter au majorant (4/5)ⁿ, celui du rang n ; passer de (4/5)ⁿ à (4/5)ⁿ⁺¹ en ajoutant 4/5, alors que l'on multiplie ; ou partir du rang n + 1 pour revenir au rang n, ce qui démontre l'implication à l'envers.",
       "difficulty": 3
     },
     {

@@ -128,27 +128,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = −1 + (x − 1) ln x.\nQuelle est l'expression de f′(x) pour tout x de ]0 ; +∞[ ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = −1 + (x − 1) ln x.\nQuel calcul établit que f′(x) = 1 − 1/x + ln x pour tout x de ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = 1 − 1/x + ln x"
+          "text": "f′(x) = 1 × ln x + (x − 1) × 1/x = 1 − 1/x + ln x"
         },
         {
           "id": "b",
-          "text": "f′(x) = 1/x"
+          "text": "f′(x) = 1 × 1/x + ln x = 1 − 1/x + ln x"
         },
         {
           "id": "c",
-          "text": "f′(x) = ln x − (x − 1)/x"
+          "text": "f′(x) = 1 × ln x − (x − 1) × 1/x = 1 − 1/x + ln x"
         },
         {
           "id": "d",
-          "text": "f′(x) = (x − 1)/x"
+          "text": "f′(x) = −1 + 1 × ln x + (x − 1) × 1/x = 1 − 1/x + ln x"
         }
       ],
       "correctOption": "a",
-      "explanation": "Avec u(x) = x − 1 et v(x) = ln x : (uv)′ = u′v + uv′ = ln x + (x − 1)/x = ln x + 1 − 1/x ✓. C'est la fonction g de l'exercice : f est une primitive de g. Dériver un produit comme u′v′ donne 1 × 1/x = 1/x ; appliquer la formule du quotient, u′v − uv′, donne ln x − (x − 1)/x ; et ne garder que uv′ donne (x − 1)/x.",
+      "explanation": "La constante −1 a pour dérivée 0. Avec u(x) = x − 1 et v(x) = ln x : (uv)′ = u′v + uv′ = 1 × ln x + (x − 1) × 1/x = ln x + 1 − 1/x ✓. Dans les autres calculs, la dernière égalité est fausse : 1 × 1/x + ln x mélange u′v′ et v ; u′v − uv′ est le numérateur de la dérivée d'un quotient et donnerait ln x − 1 + 1/x ; et garder −1, dont la dérivée est 0, donnerait ln x − 1/x.",
       "difficulty": 2
     },
     {

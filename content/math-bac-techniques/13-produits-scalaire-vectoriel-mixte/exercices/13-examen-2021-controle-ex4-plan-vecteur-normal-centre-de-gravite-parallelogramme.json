@@ -133,7 +133,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit P le plan d'équation 2x − 2y + z − 1 = 0 et la droite de représentation paramétrique x = 1/2 − α ; y = 2α ; z = −1/2 + 7α (α réel). En quel point cette droite coupe-t-elle P ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(0 ; 0 ; 1), B(1 ; 0 ; −1) et C(1 ; 1 ; 1). Soient I le milieu du segment [OB] et G le centre de gravité du triangle OAC. En quel point la droite (IG) coupe-t-elle le plan P passant par A, B et C ?",
       "options": [
         {
           "id": "a",
@@ -145,15 +145,15 @@
         },
         {
           "id": "c",
-          "text": "(1/4 ; 1/2 ; 5/4)"
+          "text": "(0 ; 1 ; 4)"
         },
         {
           "id": "d",
-          "text": "(1/3 ; 1/3 ; 2/3)"
+          "text": "(1 ; −1 ; 3)"
         }
       ],
       "correctOption": "a",
-      "explanation": "On remplace dans l'équation de P : 2(1/2 − α) − 2 × 2α + (−1/2 + 7α) − 1 = 1 − 2α − 4α − 1/2 + 7α − 1 = α − 1/2 = 0, donc α = 1/2 et le point est (1/2 − 1/2 ; 1 ; −1/2 + 7/2) = (0 ; 1 ; 3) ✓. Contrôle : 0 − 2 + 3 − 1 = 0. Le piège courant est une faute de signe qui donne α = −1/2, soit (1 ; −1 ; −4). Le point (1/4 ; 1/2 ; 5/4) correspond à α = 1/4 et (1/3 ; 1/3 ; 2/3) à α = 1/6 : ils sont sur la droite mais pas dans P.",
+      "explanation": "Le plan P a pour équation 2x − 2y + z − 1 = 0 (vecteur normal AB⃗ ∧ AC⃗ = (2 ; −2 ; 1), et A ∈ P). Avec I(1/2 ; 0 ; −1/2) et G(1/3 ; 1/3 ; 2/3), 6IG⃗ = (−1 ; 2 ; 7) dirige (IG) : x = 1/2 − α ; y = 2α ; z = −1/2 + 7α, α réel. On remplace dans l'équation de P : 2(1/2 − α) − 2 × 2α + (−1/2 + 7α) − 1 = α − 1/2 = 0, donc α = 1/2 et le point est (0 ; 1 ; 3) ✓. Contrôle : 0 − 2 + 3 − 1 = 0. Le piège courant est une faute de signe qui donne α = −1/2, soit (1 ; −1 ; −4). Le point (0 ; 1 ; 4) part de z = +1/2 au lieu de −1/2, et (1 ; −1 ; 3) porte α = 1/2 dans x = 1/2 + α et y = −2α : aucun des trois n'est dans P.",
       "difficulty": 3
     },
     {

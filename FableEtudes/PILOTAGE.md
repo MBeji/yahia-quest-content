@@ -217,7 +217,7 @@ Lecture des colonnes :
 | mathematiques (`math-bac-math`) | ✅ validée R-7 | 20/20 (ch.20 : rédiger sa copie, 2026-12-31) | ✅ 31 sujets 2009-2024 transcrits · 131 missions (77 sur 2015-2024, 54 sur 2009-2014) · 31 examens blancs 2009-2024 ; + 69 missions de devoirs (salle blanche : vague 1, 35, PR privé#1089 ; vague 2, 34, PR privé#1142) | séries thématiques de la collection, sur demande ; sujets à transcrire : contrôle 2024, 2025 et 2026 (`campagnes/bac-math-2020-2026/REPRISE.md`) |
 | mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 18/18 | ✅ 23 sujets 2015-2026 · 92 missions · 23 examens blancs | session principale 2015 illisible à la source |
 | chimie (`chimie-bac-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 10/10 (publiés le 2026-12-23) | ✅ 22 sujets 2009-2019 (partie chimie) · 43 missions sur 43 | — (réponses imprimées fausses listées au §6 de la fiche) |
-| mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 16/16 | ✅ 28 sujets 2009-2023 transcrits · 112 missions (2009-2023) | — ; principales 2015 et 2021 absentes à la source (PR privé#1077, tranche 2 privé#1081) |
+| mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 17/17 (ch.17 : rédiger sa copie, 2026-12-31) | ✅ 28 sujets 2009-2023 transcrits · 112 missions · 28 examens blancs 2009-2023 | principales 2015 et 2021, et sujets 2024-2026, à transcrire (`campagnes/bac-techniques-2020-2026/REPRISE.md`) |
 | philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ✅ 18 sujets 2009-2019 · 54 missions | — (contrôles 2011, 2017, 2018, 2019 et sessions 2020 et suivantes absents à la source ; corrigés non lus, origine à établir) |
 | philosophie (`philosophie-…` × 5 sections) | ✅ validée R-7 | 6/6 (ch.06 : écrire la محاولة) | ✅ 18 sujets 2009-2026 (sessions principales) · 71 missions · 7 examens blancs 2020-2026 par section | — (sessions de contrôle absentes à la source ; corrigés non lus, origine à établir) |
 | physique (`physique-bac-info`) | ✅ validée R-7 | 14/14 (ch.14 : rédiger sa copie, 2026-12-31) | ✅ 22 sujets 2009-2019 (partie physique) · 66 missions sur 66 · 22 examens blancs avec la chimie | sujets 2020-2026 à transcrire (`campagnes/bac-info-2020-2026/REPRISE.md`) (annexe p. 5 du contrôle 2016 absente à la source) ; étiquettes d'erreur de filtres, d'ondes et de bobines absentes du registre |
@@ -354,6 +354,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | Bac Mathématiques : examens blancs, fuites entre questions, « rédiger sa copie » (consignes, outils, reprise) | `campagnes/bac-math-2020-2026/` |
 | Bac Informatique (maths, physique, chimie) : même chantier | `campagnes/bac-info-2020-2026/` |
 | Bac Économie et gestion (maths, gestion) : même chantier | `campagnes/bac-eco-gestion-2020-2026/` |
+| Bac Sciences techniques (maths, physique-chimie, technologie) : même chantier | `campagnes/bac-techniques-2020-2026/` |
 | Bac Sciences expérimentales : sujets 2020-2026, examens blancs, « rédiger sa copie » (consignes, affectations, audits) | `campagnes/bac-sciences-exp-2020-2026/` |
 | 2ᵉ secondaire Sciences : physique (consignes, notes de lecture, relectures R-7, audits) | `campagnes/physique-2eme-sec-sciences/` |
 | 2ᵉ secondaire Sciences : SVT (consignes, notes de lecture, relectures R-7) | `campagnes/svt-2eme-sec-sciences/` |

@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; −1 ; 3), B(0 ; −3 ; 1) et C(−3 ; 0 ; 1). Quelle est une équation cartésienne du plan P passant par A, B et C ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). On considère les points A(−1 ; −1 ; 3), B(0 ; −3 ; 1) et C(−3 ; 0 ; 1), qui déterminent un plan P. Quel argument suffit à établir que 2x + 2y − z + 7 = 0 est une équation cartésienne de P ?",
       "options": [
         {
           "id": "a",
-          "text": "2x + 2y − z + 7 = 0"
+          "text": "n⃗(2 ; 2 ; −1) est orthogonal à AB⃗ et à AC⃗, et A vérifie l'équation"
         },
         {
           "id": "b",
-          "text": "2x + 2y − z − 7 = 0"
+          "text": "n⃗(2 ; 2 ; −1) est orthogonal à AB⃗ et à AC⃗, vecteurs non colinéaires de P"
         },
         {
           "id": "c",
-          "text": "6x + 6y − 3z + 7 = 0"
+          "text": "n⃗(2 ; 2 ; −1) est orthogonal à AB⃗, et A et B vérifient l'équation"
         },
         {
           "id": "d",
-          "text": "x − 2y − 2z + 5 = 0"
+          "text": "A et B vérifient l'équation, et le point C n'appartient pas à la droite (AB)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un vecteur normal est AB⃗ ∧ AC⃗ = (6 ; 6 ; −3) = 3(2 ; 2 ; −1). Le plan a une équation 2x + 2y − z + d = 0, et A donne −2 − 2 − 3 + d = 0, soit d = 7 : 2x + 2y − z + 7 = 0 ✓. Contrôle : B donne 0 − 6 − 1 + 7 = 0 et C donne −6 + 0 − 1 + 7 = 0. Le piège courant est une faute de signe sur la constante, 2x + 2y − z − 7 = 0. L'équation 6x + 6y − 3z + 7 = 0 garde la constante 7 après avoir multiplié les coefficients par 3 : A n'y est plus. Prendre AB⃗ comme vecteur normal donne x − 2y − 2z + 5 = 0, qui passe par A seulement.",
+      "explanation": "On a AB⃗(1 ; −2 ; −2) et AC⃗(−2 ; 1 ; −2). n⃗ . AB⃗ = 2 − 4 + 2 = 0 et n⃗ . AC⃗ = −4 + 2 + 2 = 0 : n⃗ est normal à P, qui a donc une équation 2x + 2y − z + d = 0. A donne −2 − 2 − 3 + 7 = 0, donc d = 7 convient ✓. Contrôle : B donne 0 − 6 − 1 + 7 = 0 et C donne −6 + 0 − 1 + 7 = 0. Le piège courant est d'oublier la constante : le vecteur normal seul convient à tous les plans parallèles à P. À l'inverse, savoir que A et B sont dans le plan, ce qui entraîne déjà n⃗ . AB⃗ = 0, ne dit rien du point C : une infinité de plans contiennent la droite (AB).",
       "difficulty": 2
     },
     {
@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Soit P le plan d'équation 2x + 2y − z + 7 = 0 et Q le plan d'équation x − 2y − 2z + 11 = 0. Quel vecteur dirige la droite d'intersection de P et Q ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé (O, i⃗, j⃗, k⃗). Les plans P d'équation 2x + 2y − z + 7 = 0 et Q d'équation x − 2y − 2z + 11 = 0 sont sécants suivant une droite Δ. Pour α réel, on note M_α le point (−1 − 2α ; α ; 5 − 2α). Quel argument suffit à établir que la droite décrite par M_α est Δ ?",
       "options": [
         {
           "id": "a",
-          "text": "(−2 ; 1 ; −2)"
+          "text": "pour tout réel α, M_α vérifie les équations des plans P et Q"
         },
         {
           "id": "b",
-          "text": "(2 ; 2 ; −1)"
+          "text": "pour α = 0, le point (−1 ; 0 ; 5) vérifie les équations de P et de Q"
         },
         {
           "id": "c",
-          "text": "(1 ; −2 ; −2)"
+          "text": "pour tout réel α, M_α vérifie l'équation du plan P, qui contient Δ"
         },
         {
           "id": "d",
-          "text": "(2 ; 1 ; 2)"
+          "text": "le vecteur (−2 ; 1 ; −2) est orthogonal aux vecteurs normaux à P et à Q"
         }
       ],
       "correctOption": "a",
-      "explanation": "Un vecteur directeur de la droite commune est orthogonal aux deux vecteurs normaux : n⃗ ∧ n′⃗ = (2 × (−2) − (−1) × (−2) ; (−1) × 1 − 2 × (−2) ; 2 × (−2) − 2 × 1) = (−6 ; 3 ; −6) = 3(−2 ; 1 ; −2) ✓. Contrôle : 2 × (−2) + 2 × 1 − (−2) = 0 et −2 − 2 + 4 = 0. Le piège courant est de prendre un vecteur normal pour un vecteur directeur : (2 ; 2 ; −1) est normal à P et (1 ; −2 ; −2) normal à Q. Le vecteur (2 ; 1 ; 2) vient d'une faute de signe : il n'est orthogonal à aucun des deux vecteurs normaux.",
+      "explanation": "Dans P : 2(−1 − 2α) + 2α − (5 − 2α) + 7 = −2 − 4α + 2α − 5 + 2α + 7 = 0. Dans Q : (−1 − 2α) − 2α − 2(5 − 2α) + 11 = −1 − 2α − 2α − 10 + 4α + 11 = 0. Pour tout α, M_α est dans les deux plans : la droite qu'il décrit est contenue dans P ∩ Q = Δ, donc c'est Δ ✓. Le piège courant est de s'arrêter à un seul point commun : une infinité de droites passent par (−1 ; 0 ; 5). Rester dans P ne suffit pas : P contient une infinité de droites. Le vecteur orthogonal aux deux vecteurs normaux donne la direction de Δ, mais toutes les parallèles à Δ ont la même direction.",
       "difficulty": 2
     },
     {

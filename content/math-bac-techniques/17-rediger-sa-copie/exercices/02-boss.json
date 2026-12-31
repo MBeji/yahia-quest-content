@@ -1,0 +1,171 @@
+{
+  "title": "⭐⭐⭐ Boss : complexes et espace",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Dans un repère orthonormé direct, le plan (ABC) a pour équation 2x − y + 2z + 3 = 0, ‖AB⃗ ∧ AC⃗‖ = 6, et D a pour coordonnées (1 ; −3 ; 2). Quelle ligne de copie donne le volume v du tétraèdre ABCD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aire de base 6, hauteur 12/3 = 4, donc v = (1/3) × 6 × 4 = 8",
+          "misconceptionTag": "math.vec.aire-triangle-sans-demi"
+        },
+        {
+          "id": "b",
+          "text": "Aire de base 3, hauteur 12/9 = 4/3, donc v = (1/3) × 3 × 4/3 = 4/3",
+          "misconceptionTag": "math.esp.distance-plan-denominateur-sans-racine"
+        },
+        {
+          "id": "c",
+          "text": "Aire de base 3, hauteur 12/3 = 4, donc v = (1/3) × 3 × 4 = 4"
+        },
+        {
+          "id": "d",
+          "text": "Aire de base 3, hauteur 12/3 = 4, donc v = (1/2) × 3 × 4 = 6"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'aire du triangle ABC est la moitié de 6, soit 3 : la norme seule est l'aire du parallélogramme. La hauteur est d(D, (ABC)) = |2 + 3 + 4 + 3|/√(4 + 1 + 4) = 12/3 = 4 ; sans la racine, on diviserait par 9. Le volume est (1/3) × 3 × 4 = 4.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "A, B et C sont trois points distincts du plan complexe, rapporté à un repère orthonormé direct, tels que z_B − z_A = 2i(z_C − z_A). Quelles conclusions une copie peut-elle justifier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "AB = 2AC"
+        },
+        {
+          "id": "b",
+          "text": "ABC est isocèle en A"
+        },
+        {
+          "id": "c",
+          "text": "ABC est rectangle en A"
+        },
+        {
+          "id": "d",
+          "text": "BC = √5 × AC"
+        },
+        {
+          "id": "e",
+          "text": "(AB⃗, AC⃗) ≡ π/2 [2π]"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "(z_B − z_A)/(z_C − z_A) = 2i. Son module est 2 : AB = 2AC. Il est imaginaire pur : l'angle en A est droit, et Pythagore donne BC² = 4AC² + AC² = 5AC². Son argument π/2 est une mesure de (AC⃗, AB⃗) ; donc (AB⃗, AC⃗) ≡ −π/2 [2π].",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Dans un repère orthonormé, S est la sphère de centre I(2 ; 1 ; −1), tangente au plan P : 2x − y + 2z + 8 = 0. Remets dans l'ordre la rédaction qui détermine le rayon R de S, puis son point de contact H avec P.",
+      "options": [
+        {
+          "id": "a",
+          "text": "H appartient aussi à P : en remplaçant, on obtient 9 + 9t = 0."
+        },
+        {
+          "id": "b",
+          "text": "S est tangente à P, donc R est égal à la distance de I à P."
+        },
+        {
+          "id": "c",
+          "text": "On trouve t = −1, donc H a pour coordonnées (0 ; 2 ; −3)."
+        },
+        {
+          "id": "d",
+          "text": "R = |4 − 1 − 2 + 8|/√(4 + 1 + 4) = 9/3 = 3, ce qui répond à la première question."
+        },
+        {
+          "id": "e",
+          "text": "Le point de contact H est le projeté orthogonal de I sur P : H(2 + 2t ; 1 − t ; −1 + 2t), où t est un réel."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "e", "a", "c"]
+      },
+      "explanation": "La tangence donne R = d(I, P), que l'on calcule. Ensuite, (IH) est dirigée par le vecteur normal (2 ; −1 ; 2), ce qui donne les coordonnées de H en fonction de t. L'équation de P donne t = −1. Contrôle : IH⃗(−2 ; 1 ; −2) a pour norme 3 = R.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans un repère orthonormé, S est la sphère de centre I(1 ; 1 ; 0) et de rayon 2, et P_m : 2x − 2y + z + m = 0, où m est un réel. Une copie cherche m pour que P_m coupe S suivant un cercle de rayon √3 : « d(I, P_m) = |m|/3, donc √(4 − m²/9) = √3, donc m²/9 = 1, donc m = 1. » Tout est juste jusqu'à m²/9 = 1. Quelle fin est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m² = 9, et une distance est positive, donc m = 3"
+        },
+        {
+          "id": "b",
+          "text": "m² = 9, et les deux signes conviennent, donc m = 3 ou m = −3"
+        },
+        {
+          "id": "c",
+          "text": "m² = 1/9, et les deux signes conviennent, donc m = 1/3 ou m = −1/3"
+        },
+        {
+          "id": "d",
+          "text": "m² = 81, et les deux signes conviennent, donc m = 9 ou m = −9"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "m²/9 = 1 équivaut à m² = 9, donc m = 3 ou m = −3. La distance |m|/3 vaut 1 dans les deux cas : c'est elle qui est positive, pas le réel m. Il y a deux plans parallèles, de part et d'autre de I.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "(E) : i z² + (1 − 3i)z − 2 + 2i = 0. Une copie écrit :\n(1) « i × 4 + (1 − 3i) × 2 − 2 + 2i = 0, donc 2 est une solution. »\n(2) « Le produit des deux solutions est −2 + 2i. »\n(3) « Donc l'autre solution est z₂ = −1 + i = √2 e^(i3π/4). »\nLa ligne (2) est fausse. Quelle est la forme exponentielle correcte de z₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "√2 e^(−iπ/4)"
+        },
+        {
+          "id": "b",
+          "text": "2√2 e^(iπ/4)"
+        },
+        {
+          "id": "c",
+          "text": "2 e^(iπ/4)"
+        },
+        {
+          "id": "d",
+          "text": "√2 e^(iπ/4)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le produit des solutions est c/a, et ici a = i : (−2 + 2i)/i = 2 + 2i. Donc 2z₂ = 2 + 2i et z₂ = 1 + i, de module √2 et d'argument π/4. Contrôle : la somme des solutions est −(1 − 3i)/i = 3 + i, et 2 + 1 + i = 3 + i.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "A, B et C ont pour affixes 1 + i, 4 + 2i et 5 + 5i. Pour que ABCD soit un parallélogramme, une copie écrit : « AB⃗ = CD⃗, donc z_D = z_C + z_B − z_A = 8 + 6i. » Quelle conclusion doit-elle écrire après correction, en donnant la nature la plus précise de ABCD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "z_D = 2 + 4i, AB = AD = √10 et l'angle en A n'est pas droit : ABCD est un losange"
+        },
+        {
+          "id": "b",
+          "text": "z_D = 2 + 4i, AB = AD = √10 et l'angle en A est un angle droit : ABCD est un carré"
+        },
+        {
+          "id": "c",
+          "text": "z_D = 2 + 4i, AB ≠ AD et l'angle en A est un angle droit : ABCD est un rectangle"
+        },
+        {
+          "id": "d",
+          "text": "z_D = 8 + 6i, AB = CD = √10 et AD ≠ AB : ABCD est un parallélogramme",
+          "misconceptionTag": "math.geo.parallelogramme-sommets-mal-ordonnes"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "ABCD est un parallélogramme si AB⃗ = DC⃗, donc z_D = z_A + z_C − z_B = 2 + 4i. AB = |3 + i| = √10 et AD = |1 + 3i| = √10. Mais (1 + 3i)/(3 + i) = (3 + 4i)/5 n'est pas imaginaire pur : l'angle en A n'est pas droit. Avec 8 + 6i, c'est ABDC qui serait un parallélogramme.",
+      "difficulty": 3
+    }
+  ]
+}

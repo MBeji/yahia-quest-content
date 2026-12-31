@@ -56,57 +56,55 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 2)e^(−x) + x − 2, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). La droite Δ d'équation y = x − 2 est asymptote à (C) au voisinage de +∞.\nQuelle est la position relative de (C) et de Δ ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 2)e^(−x) + x − 2, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). La droite Δ d'équation y = x − 2 est asymptote à (C) au voisinage de +∞.\nQuel argument établit que (C) est au-dessus de Δ sur ]−2 ; +∞[ et au-dessous sur ]−∞ ; −2[ ?",
       "options": [
         {
           "id": "a",
-          "text": "(C) est au-dessus de Δ sur ]−2 ; +∞[ et au-dessous sur ]−∞ ; −2["
+          "text": "f(x) − (x − 2) = (x + 2)e^(−x), et ce produit a le signe de x + 2 car e^(−x) > 0"
         },
         {
           "id": "b",
-          "text": "(C) est au-dessus de Δ sur ]2 ; +∞[ et au-dessous sur ]−∞ ; 2[",
-          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+          "text": "f(x) − (x − 2) = (x + 2)e^(−x), et ce produit tend vers 0 en +∞ et vers −∞ en −∞"
         },
         {
           "id": "c",
-          "text": "(C) est au-dessous de Δ sur ]2 ; +∞[ et au-dessus sur ]−∞ ; 2["
+          "text": "f(−2) = −4 = −2 − 2 : (C) et Δ se coupent au point d'abscisse −2, et deux courbes se traversent là où elles se coupent"
         },
         {
           "id": "d",
-          "text": "(C) est au-dessous de Δ sur ]−2 ; +∞[ et au-dessus sur ]−∞ ; −2["
+          "text": "f(1) ≈ 0,1 est supérieur à 1 − 2 = −1, et f(−3) ≈ −25,1 est inférieur à −3 − 2 = −5"
         }
       ],
       "correctOption": "a",
-      "explanation": "f(x) − (x − 2) = (x + 2)e^(−x), et e^(−x) > 0 : l'écart a le signe de x + 2. (C) est au-dessus de Δ pour x > −2, au-dessous pour x < −2, et les deux se coupent au point d'abscisse −2 ✓. La racine de x + 2 est −2, pas 2 ; un écart positif signifie que (C) est au-dessus, pas au-dessous ; et cumuler ces deux erreurs donne « au-dessous sur ]2 ; +∞[ ».",
+      "explanation": "f(x) − (x − 2) = (x + 2)e^(−x), et e^(−x) > 0 : l'écart a le signe de x + 2. (C) est donc au-dessus de Δ pour x > −2, au-dessous pour x < −2, et les deux se coupent au point d'abscisse −2 ✓. Les limites de l'écart renseignent au voisinage de l'infini, pas sur chaque intervalle entier ; deux courbes peuvent se toucher en un point sans se traverser ; et une valeur prise de chaque côté de −2 ne prouve rien pour les autres.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 2)e^(−x) + x − 2, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuelle est l'expression de f′(x) pour tout réel x ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 2)e^(−x) + x − 2, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗).\nQuel calcul établit que f′(x) = e^(−x)(eˣ − x − 1) pour tout réel x ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = 1 + (x + 3)e^(−x)"
+          "text": "f′(x) = e^(−x) + (x + 2)e^(−x) + 1, puis on met e^(−x) en facteur"
         },
         {
           "id": "b",
-          "text": "f′(x) = 1 − e^(−x)"
+          "text": "f′(x) = 1 × (−e^(−x)) + 1, puis on met e^(−x) en facteur"
         },
         {
           "id": "c",
-          "text": "f′(x) = 1 − (x + 1)e^(−x)"
+          "text": "f′(x) = e^(−x) − (x + 2)e^(−x) + 1, puis on met e^(−x) en facteur"
         },
         {
           "id": "d",
-          "text": "f′(x) = 1 + (3 − x)e^(−x)",
-          "misconceptionTag": "math.alg.moins-devant-parenthese"
+          "text": "f′(x) = −(x + 2)e^(−x) + 1, puis on met e^(−x) en facteur"
         }
       ],
       "correctOption": "c",
-      "explanation": "La dérivée de (x + 2)e^(−x) est e^(−x) − (x + 2)e^(−x) = −(x + 1)e^(−x), et celle de x − 2 est 1. Donc f′(x) = 1 − (x + 1)e^(−x) = e^(−x)(eˣ − x − 1) ✓. Prendre e^(−x) pour sa propre dérivée donne 1 + (x + 3)e^(−x) ; dériver le produit comme u′v′ donne 1 − e^(−x) ; et écrire 1 − (x + 2) = 1 − x + 2 donne 1 + (3 − x)e^(−x).",
+      "explanation": "La dérivée de (x + 2)e^(−x) est 1 × e^(−x) + (x + 2) × (−e^(−x)), et celle de x − 2 est 1. Donc f′(x) = e^(−x) − (x + 2)e^(−x) + 1 = 1 − (x + 1)e^(−x) = e^(−x)(eˣ − x − 1) ✓, car 1 = e^(−x) × eˣ. Prendre e^(−x) pour sa propre dérivée donne 1 + (x + 3)e^(−x) ; dériver le produit comme u′v′ donne 1 − e^(−x) ; et ne garder que le terme uv′ donne 1 − (x + 2)e^(−x) : aucune de ces expressions n'est égale à e^(−x)(eˣ − x − 1).",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 2)e^(−x) + x − 2, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Pour tout réel x, f′(x) = e^(−x) g(x), où g(x) = eˣ − x − 1 est positive sur ℝ et ne s'annule qu'en 0.\nQuelles sont les variations de f ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = (x + 2)e^(−x) + x − 2, de courbe (C) dans un repère orthonormé (O, i⃗, j⃗). Pour tout réel x, f′(x) = e^(−x) g(x), où g(x) = eˣ − x − 1. La fonction g est strictement décroissante sur ]−∞ ; 0] et strictement croissante sur [0 ; +∞[.\nQuelles sont les variations de f ?",
       "options": [
         {
           "id": "a",
@@ -114,11 +112,11 @@
         },
         {
           "id": "b",
-          "text": "f est strictement croissante sur ℝ"
+          "text": "f est strictement croissante sur ℝ, sans aucun extremum"
         },
         {
           "id": "c",
-          "text": "f est croissante sur ℝ et admet un extremum en 0, où f′ s'annule"
+          "text": "f est croissante sur ℝ et admet un extremum au point d'abscisse 0"
         },
         {
           "id": "d",
@@ -126,7 +124,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "e^(−x) > 0 et g(x) ≥ 0, donc f′(x) ≥ 0, et f′ ne s'annule qu'en 0 : f est strictement croissante sur ℝ ✓. Le piège courant est de recopier les variations de g, alors que c'est le signe de g qui compte. Une dérivée qui s'annule en un point isolé sans changer de signe ne donne pas d'extremum ; et la décroissance de e^(−x) ne dit rien du signe de f′.",
+      "explanation": "g admet en 0 un minimum, égal à e⁰ − 0 − 1 = 0 : g(x) > 0 pour x ≠ 0. Comme e^(−x) > 0, f′(x) ≥ 0, et f′ ne s'annule qu'en 0 : f est strictement croissante sur ℝ ✓. Le piège courant est de recopier les variations de g, alors que c'est le signe de g qui compte. Une dérivée qui s'annule en un point isolé sans changer de signe ne donne pas d'extremum ; et la décroissance de e^(−x) ne dit rien du signe de f′.",
       "difficulty": 2
     },
     {
