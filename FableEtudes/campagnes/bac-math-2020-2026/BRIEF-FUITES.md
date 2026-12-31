@@ -47,3 +47,12 @@ qui ne nomme pas tes fichiers n'est pas le tien. Pas de commit, pas de push, pas
 
 Clés fausses ou doubles réponses d'abord. Puis une ligne par mission modifiée : `chapitre/NN : Q… D|J|O, trois mots`. Puis les missions sans
 changement, les fuites faibles laissées, les parties du sujet non couvertes.
+
+## Sciences physiques : ce qui change
+
+- Sujet : `…/bac-math/sciences-physiques/<session>.md`. Une seule épreuve, chimie puis physique ; `exN` est le numéro **dans sa partie**.
+- Leçons déjà apprises sur l'autre section : `campagnes/bac-sciences-exp-2020-2026/audits/fuites-physique-chimie-2012-2019.md` (types de fuites, remèdes).
+- Fuites typiques : une valeur trouvée plus haut redonnée comme donnée (r, τ, N, pH, K) ; un titre ou un énoncé qui nomme le phénomène demandé ;
+  une figure ou une graduation qui livre la valeur ; deux courbes déjà identifiées. Redonne plutôt la courbe, le tableau ou la mesure d'origine.
+- Une constante ou une donnée imprimée en tête du sujet se garde. Chiffres significatifs, unités et tolérances des `numeric` restent justes après ta correction.
+- Une partie importante de l'exercice absente de la mission (plus d'un quart de l'exercice, hors tracés) : ajoute 1 ou 2 questions, **à la fin** du fichier, et signale-les.

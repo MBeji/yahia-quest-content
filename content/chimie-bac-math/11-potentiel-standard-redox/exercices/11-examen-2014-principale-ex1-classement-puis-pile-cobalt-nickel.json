@@ -56,14 +56,28 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "À 25 °C, on réalise la pile (B) : Co | Co²⁺ (C₁) || Ni²⁺ (0,1 mol·L⁻¹) | Ni. On donne E°(Ni²⁺/Ni) = −0,26 V et E°(Co²⁺/Co) = −0,28 V. Calculer la f.é.m. standard de (B), en volts, au centième.",
-      "answerKey": {
-        "value": 0.02,
-        "tolerance": 0.002,
-        "unit": "V"
-      },
-      "explanation": "E° = E°_D − E°_G = −0,26 − (−0,28) = +0,02 V.",
+      "prompt": "À 25 °C, on réalise la pile (B) : Co | Co²⁺ (C₁) || Ni²⁺ (0,1 mol·L⁻¹) | Ni. Sa f.é.m. standard vaut 0,02 V. Quel calcul, fait avec les potentiels standards des deux couples, établit cette valeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E°(Co²⁺/Co) − E°(Ni²⁺/Ni)",
+          "misconceptionTag": "phys.pile.e0-gauche-moins-droite"
+        },
+        {
+          "id": "b",
+          "text": "E°(Ni²⁺/Ni) − E°(Co²⁺/Co)"
+        },
+        {
+          "id": "c",
+          "text": "E°(Ni²⁺/Ni) + E°(Co²⁺/Co)"
+        },
+        {
+          "id": "d",
+          "text": "E°(Ni²⁺/Ni) − E°(Co²⁺/Co) − 0,03 log 0,1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La f.é.m. standard est la différence E°(droite) − E°(gauche), le nickel étant à droite dans le symbole : E° = −0,26 − (−0,28) = +0,02 V. L'ordre inverse donne −0,02 V ; la somme n'a pas de sens ici ; le terme en log corrige des concentrations qui ne sont pas standards, il ne fait pas partie de E°.",
       "difficulty": 2
     },
     {
@@ -110,7 +124,7 @@
         },
         {
           "id": "b",
-          "text": "C₁ = 0,46"
+          "text": "C₁ = 0,2"
         },
         {
           "id": "c",
@@ -122,11 +136,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "E = E° quand Π = C₁/0,1 = 1, soit C₁ = 0,1 mol·L⁻¹. Avec C₁ = 1, Π vaut 10 ; avec 0,46, Π vaut 4,6 ; avec 0,01, Π vaut 0,1.",
+      "explanation": "E = E° quand Π = C₁/0,1 = 1, soit C₁ = 0,1 mol·L⁻¹. Avec C₁ = 1, Π vaut 10 ; avec 0,2, Π vaut 2 ; avec 0,01, Π vaut 0,1.",
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, on réalise la pile (B) : Co | Co²⁺ (C₁) || Ni²⁺ (0,1 mol·L⁻¹) | Ni. Sa f.é.m. standard vaut 0,02 V. Dans (B₁), C₁ = 0,1 ; dans (B₃), C₁ = 1 mol·L⁻¹. Quelles réactions spontanées s'y produisent ?",
+      "prompt": "À 25 °C, on réalise la pile (B) : Co | Co²⁺ (C₁) || Ni²⁺ (0,1 mol·L⁻¹) | Ni. Sa f.é.m. standard vaut 0,02 V. Dans la pile (B₁), C₁ est réglée pour que la f.é.m. vaille 0,02 V ; dans la pile (B₃), C₁ = 1 mol·L⁻¹. Quelles réactions spontanées s'y produisent ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +161,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Dans (B₁), E = +0,02 V : Co + Ni²⁺ → Co²⁺ + Ni. Dans (B₃), E = −0,01 V : Ni + Co²⁺ → Ni²⁺ + Co. C'est le signe de E qui change, E° restant égale à 0,02 V.",
+      "explanation": "Dans (B₁), E = +0,02 V : Co + Ni²⁺ → Co²⁺ + Ni. Dans (B₃), E = 0,02 − 0,03 log(1/0,1) = −0,01 V : Ni + Co²⁺ → Ni²⁺ + Co. C'est le signe de E qui change, E° restant égale à 0,02 V.",
       "difficulty": 3
     }
   ]
