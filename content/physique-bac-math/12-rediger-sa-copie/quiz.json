@@ -1,0 +1,163 @@
+{
+  "title": "Test de compréhension ⭐ : rédiger sa copie de physique",
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Quatre copies ont écrit chacune une ligne. Associe chaque consigne à la ligne qui y répond.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Vérifier que u = 5·e^(−t/τ) est solution de du/dt + u/τ = 0"
+        },
+        {
+          "id": "l2",
+          "text": "Justifier que le circuit est inductif"
+        },
+        {
+          "id": "l3",
+          "text": "Calculer la période propre T₀ du pendule"
+        },
+        {
+          "id": "l4",
+          "text": "En déduire la célérité de l'onde"
+        },
+        {
+          "id": "r1",
+          "text": "T₀ = 2π√(m/k) = 2π√(0,10/40) = 0,31 s"
+        },
+        {
+          "id": "r2",
+          "text": "Avec la longueur d'onde déjà trouvée, v = λ·N = 0,30 m·s⁻¹"
+        },
+        {
+          "id": "r3",
+          "text": "(−5/τ)·e^(−t/τ) + (5/τ)·e^(−t/τ) = 0"
+        },
+        {
+          "id": "r4",
+          "text": "La tension u est en avance de phase sur l'intensité i"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "« Vérifier » : on dérive, on remplace, on trouve le second membre. « Justifier » : on donne la raison, ici le signe du déphasage. « Calculer » : relation, valeurs, unité. « En déduire » : on s'appuie sur un résultat déjà trouvé et on le dit.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un circuit LC idéal, on demande de vérifier que u_C = U_m·cos(ω₀t) est solution de d²u_C/dt² + u_C/(LC) = 0. Quelle ligne de copie fait cette vérification ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u_C(0) = U_m, la valeur initiale connue, et u_C reste entre −U_m et U_m : u_C est donc solution"
+        },
+        {
+          "id": "b",
+          "text": "d²u_C/dt² = ω₀²·u_C, donc la somme vaut (ω₀² + 1/(LC))·u_C : elle est nulle si ω₀² = −1/(LC)"
+        },
+        {
+          "id": "c",
+          "text": "d²u_C/dt² = −ω₀²·u_C, donc la somme vaut (1/(LC) − ω₀²)·u_C : elle est nulle si ω₀² = 1/(LC)"
+        },
+        {
+          "id": "d",
+          "text": "u_C est une fonction sinusoïdale, et un circuit LC idéal oscille sans s'amortir : u_C est donc solution"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On dérive deux fois : d²u_C/dt² = −ω₀²·U_m·cos(ω₀t) = −ω₀²·u_C, puis on remplace dans le premier membre. Il est nul à tout instant si ω₀² = 1/(LC). Contrôler t = 0 ou dire que u_C oscille ne remplace pas ce calcul, et un carré n'est jamais négatif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur un écran réglé à 4 ms par division, trois périodes d'une tension sinusoïdale couvrent 7,5 divisions. Quelle ligne donne correctement sa fréquence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N = 1/T = 1/10 = 0,10 Hz, avec T = 10 ms",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "b",
+          "text": "N = 1/T = 1/(1,0·10⁻²) = 100 Hz, avec T = 10 ms"
+        },
+        {
+          "id": "c",
+          "text": "N = 1/T = 1/(3,0·10⁻²) = 33 Hz, avec T = 30 ms"
+        },
+        {
+          "id": "d",
+          "text": "N = 2π/T = 2π/(1,0·10⁻²) = 628 Hz, avec T = 10 ms"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "7,5 × 4 = 30 ms pour trois périodes, donc T = 10 ms = 1,0·10⁻² s et N = 1/T = 100 Hz. Sans la conversion, 1/10 donne des kilohertz et non des hertz ; 2π/T est la pulsation.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "L'équation à compléter est ¹₀n + ²³⁵₉₂U → ⁹⁴₃₈Sr + ¹⁴⁰₅₄Xe + k ¹₀n. Quelle ligne de copie détermine k ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Masse : 235 = 94 + 140 + k, donc k = 1"
+        },
+        {
+          "id": "b",
+          "text": "Masse : 1 + 235 = 94 + 140 + k, donc k = 2"
+        },
+        {
+          "id": "c",
+          "text": "Charge : 92 = 38 + 54 + k, donc k = 0"
+        },
+        {
+          "id": "d",
+          "text": "Neutrons : 1 + 143 = 94 + 140 − k, donc k = 90"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le nombre de masse se conserve, neutron incident compris : 236 = 234 + k, donc k = 2. Le nombre de charge, 92 = 38 + 54, est vérifié pour toute valeur de k, car un neutron a une charge nulle. 94 et 140 comptent tous les nucléons, pas les seuls neutrons.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un solide (S), attaché à un ressort horizontal, glisse sur un plan horizontal et subit une force de frottement visqueux. Une copie écrit : « Système : le solide (S). Forces extérieures : le poids P⃗ et la tension T⃗ du ressort. » Quelles forces faut-il ajouter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La réaction R⃗ exercée par le plan sur (S)"
+        },
+        {
+          "id": "b",
+          "text": "La force de frottement f⃗ = −h·v⃗ exercée par le fluide"
+        },
+        {
+          "id": "c",
+          "text": "La force exercée par le solide (S) sur le ressort"
+        },
+        {
+          "id": "d",
+          "text": "Une force dirigée comme v⃗, qui entretient le mouvement"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Le bilan contient toutes les forces extérieures exercées sur (S), et rien d'autre : P⃗, R⃗, T⃗ et f⃗. La force de (S) sur le ressort s'exerce sur le ressort. Aucune force n'accompagne la vitesse : le solide continue par inertie.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un vibreur de fréquence 20 Hz démarre à t = 0 au bout d'une corde. Après trois périodes, le front de l'onde est à 7,5 cm du vibreur. Quelle célérité v, en m·s⁻¹, la copie doit-elle écrire, avec deux chiffres significatifs ?",
+      "answerKey": {
+        "value": 0.5,
+        "tolerance": 0.005
+      },
+      "explanation": "En trois périodes, l'onde parcourt 3λ = 7,5 cm, donc λ = 2,5 cm = 2,5·10⁻² m. Puis v = λ·N = 2,5·10⁻² × 20 = 0,50 m·s⁻¹. Autre voie : 3T = 0,15 s et v = 0,075/0,15 = 0,50 m·s⁻¹.",
+      "difficulty": 2
+    }
+  ]
+}

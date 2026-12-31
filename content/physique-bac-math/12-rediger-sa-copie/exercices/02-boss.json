@@ -1,0 +1,136 @@
+{
+  "title": "⭐⭐⭐ Boss : pendule et ondes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un pendule élastique horizontal subit une force de frottement visqueux f⃗ = −h·v⃗. On commence par la dynamique, puis on passe à l'énergie. Remets dans l'ordre la rédaction qui montre que son énergie mécanique E diminue.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je passe à l'énergie : E = ½m·v² + ½k·x², donc dE/dt = v·(m d²x/dt² + k·x)."
+        },
+        {
+          "id": "b",
+          "text": "Comme h > 0, dE/dt est négative ou nulle : E diminue."
+        },
+        {
+          "id": "c",
+          "text": "Le solide est soumis à P⃗, R⃗, T⃗ = −k·x·i⃗ et f⃗ = −h·v⃗."
+        },
+        {
+          "id": "d",
+          "text": "D'après l'équation du mouvement, cette parenthèse vaut −h·v, donc dE/dt = −h·v²."
+        },
+        {
+          "id": "e",
+          "text": "La relation fondamentale, projetée sur l'axe, donne m d²x/dt² + h dx/dt + k·x = 0."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "e", "a", "d", "b"]
+      },
+      "explanation": "Le bilan des forces donne l'équation du mouvement. On dérive ensuite E en mettant v en facteur, puis l'équation remplace la parenthèse par −h·v. Le signe de −h·v² donne la conclusion.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un solide oscille avec l'amplitude 3 cm et la pulsation 10 rad·s⁻¹ ; à t = 0, il passe par O dans le sens négatif. Une copie écrit : « x(0) = 0, donc sin φ = 0 et φ = 0. Donc x(t) = 3·sin(10t), en cm. » Quels reproches sont fondés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sin φ = 0 laisse deux valeurs possibles, 0 et π"
+        },
+        {
+          "id": "b",
+          "text": "L'amplitude se mesure du creux à la crête, soit 6 cm"
+        },
+        {
+          "id": "c",
+          "text": "Le sens de la vitesse à t = 0 n'est pas utilisé"
+        },
+        {
+          "id": "d",
+          "text": "Dans le sinus, il faut la fréquence et non la pulsation"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "x(0) = 0 donne φ = 0 ou φ = π. La vitesse initiale v(0) = X_m·ω₀·cos φ est négative, donc cos φ < 0 et φ = π : x(t) = 3·sin(10t + π), en cm. L'amplitude se mesure depuis O, et c'est bien la pulsation qui multiplie t.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pendule élastique sans frottement oscille avec l'amplitude X_m = 5,0 cm et la vitesse maximale V_m = 0,50 m·s⁻¹. Au point d'abscisse x = 3,0 cm, une copie écrit : « v = V_m·(1 − x/X_m) = 0,20 m·s⁻¹. » Quelle valeur de v, en m·s⁻¹, donne la conservation de l'énergie ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 0.4,
+        "tolerance": 0.01
+      },
+      "explanation": "½m·v² + ½k·x² = ½m·V_m² et ½k·X_m² = ½m·V_m², donc v² = V_m²·(1 − x²/X_m²). Ici 1 − 0,36 = 0,64, donc v = 0,50 × 0,80 = 0,40 m·s⁻¹. L'énergie dépend du carré de x : la vitesse ne diminue pas proportionnellement à x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une source S vibre à partir de t = 0 : y_S(t) = a·sin(50πt). La célérité est 0,50 m·s⁻¹ et M est à 7,5 cm de S. Une copie écrit :\nLigne 1 : « N = 25 Hz, donc λ = v/N = 2,0 cm. »\nLigne 2 : « M est atteint à θ = 0,075/0,50 = 0,15 s. »\nLigne 3 : « Pour t ≥ θ, y_M(t) = a·sin(50πt + 7,5π). »\nLigne 4 : « SM = 3,75·λ, donc M et S vibrent en quadrature de phase. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur la longueur d'onde"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur le retard"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur l'équation horaire"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la comparaison des phases"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "M reproduit S avec un retard : y_M(t) = y_S(t − θ) = a·sin(50πt − 7,5π). Le signe plus décrirait un point en avance sur la source, et ici les deux écritures donnent des valeurs opposées, car 15π est un multiple impair de π. Les trois autres lignes sont justes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le vibreur S d'une corde démarre à t = 0 vers le haut : y_S(t) = a·sin(2πt/T), avec a > 0. On demande de décrire la corde à la date t₁ = 2,5T. Quelle description est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Juste derrière le front, un creux ; S remonte en passant par 0"
+        },
+        {
+          "id": "b",
+          "text": "Juste derrière le front, une crête ; S remonte en passant par 0"
+        },
+        {
+          "id": "c",
+          "text": "Juste derrière le front, un creux ; S redescend en passant par 0"
+        },
+        {
+          "id": "d",
+          "text": "Juste derrière le front, une crête ; S descend en passant par 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le front répète le premier mouvement de S, vers le haut : juste derrière lui, il y a une crête. À t₁ = 2,5T, S a fini deux périodes et une demi-période vers le haut : son élongation est nulle et il commence à descendre.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On accroche un solide (S) à un ressort vertical : à l'équilibre, le ressort s'est allongé de 4,0 cm. On donne ‖g⃗‖ = 10 N·kg⁻¹. Une copie écrit : « On ne connaît ni m ni k, donc on ne peut pas calculer la période propre T₀. » Quelle valeur de T₀, en secondes, peut-elle pourtant écrire ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 0.4,
+        "tolerance": 0.005
+      },
+      "explanation": "À l'équilibre, k·Δl = m·‖g⃗‖, donc m/k = Δl/‖g⃗‖ = 4,0·10⁻²/10 = 4,0·10⁻³ s². T₀ = 2π√(m/k) = 2π√(4,0·10⁻³) = 0,40 s : le quotient m/k suffit.",
+      "difficulty": 3
+    }
+  ]
+}

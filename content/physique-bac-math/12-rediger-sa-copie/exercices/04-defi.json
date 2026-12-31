@@ -1,0 +1,140 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un circuit RLC série, de résistance totale R, est alimenté sous une tension efficace U. Remets dans l'ordre la rédaction qui étudie la surtension aux bornes du condensateur à la résonance d'intensité.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'impédance se réduit alors à la résistance totale : Z = R."
+        },
+        {
+          "id": "b",
+          "text": "On en tire la tension efficace du condensateur : U_C = I₀/(Cω₀) = U/(RCω₀)."
+        },
+        {
+          "id": "c",
+          "text": "À la résonance d'intensité, la pulsation ω₀ vérifie Lω₀ = 1/(Cω₀)."
+        },
+        {
+          "id": "d",
+          "text": "Le rapport U_C/U = 1/(RCω₀) dépasse 1 si R < 1/(Cω₀) : il y a alors surtension."
+        },
+        {
+          "id": "e",
+          "text": "L'intensité efficace vaut donc I₀ = U/R."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "a", "e", "b", "d"]
+      },
+      "explanation": "La condition de résonance simplifie Z, qui donne I₀, qui donne U_C. Le rapport U_C/U s'écrit en dernier, car il utilise l'expression de U_C.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un pendule élastique horizontal, sans frottement, est écarté puis lancé. Une copie dresse une liste d'affirmations sur son mouvement. Lesquelles sont vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x et l'accélération sont en opposition de phase"
+        },
+        {
+          "id": "b",
+          "text": "Doubler X_m double l'énergie mécanique"
+        },
+        {
+          "id": "c",
+          "text": "E_c et E_p varient avec la même période T₀/2"
+        },
+        {
+          "id": "d",
+          "text": "La période propre dépend de la vitesse de lancement"
+        },
+        {
+          "id": "e",
+          "text": "La vitesse est maximale quand la tension du ressort est nulle"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "a = −ω₀²·x : accélération et élongation sont opposées à tout instant. E_c et E_p sont des carrés de sinusoïdes, de période T₀/2. La tension du ressort est nulle en O, où toute l'énergie est cinétique. L'énergie est proportionnelle à X_m² : elle est multipliée par 4. T₀ = 2π√(m/k) ne dépend pas du lancement.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un circuit RLC série a une résistance totale de 40 Ω. À la fréquence utilisée, Lω = 90 Ω et 1/(Cω) = 60 Ω ; la tension efficace du GBF est 10 V. Une copie écrit : « Z = 40 + 90 − 60 = 70 Ω, donc I = 0,14 A. » Quelle intensité efficace, en ampères, doit-elle trouver ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 0.2,
+        "tolerance": 0.005
+      },
+      "explanation": "Sur la construction de Fresnel, la tension du résistor est perpendiculaire à celles de la bobine et du condensateur : Z = √(40² + (90 − 60)²) = √2500 = 50 Ω. Donc I = U/Z = 10/50 = 0,20 A. On ne peut ajouter directement que des vecteurs de même direction.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un photon de longueur d'onde 82,8 nm arrive sur un atome d'hydrogène dans son état fondamental, E₁ = −13,6 eV. Données : h = 6,62·10⁻³⁴ J·s ; c = 3·10⁸ m·s⁻¹ ; 1 eV = 1,6·10⁻¹⁹ J ; masse de l'électron 9,1·10⁻³¹ kg. Une copie écrit :\nLigne 1 : « W = hc/λ = 2,4·10⁻¹⁸ J = 15,0 eV. »\nLigne 2 : « 15,0 > 13,6 : le photon est absorbé et l'atome est ionisé. »\nLigne 3 : « L'électron libéré emporte E_c = 15,0 eV = 2,4·10⁻¹⁸ J. »\nLigne 4 : « ½m·v² = E_c, donc v = √(2E_c/m) = 2,3·10⁶ m·s⁻¹. »\nQuelle ligne contient la première erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur l'énergie du photon"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur l'ionisation de l'atome"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur l'énergie de l'électron"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la vitesse de l'électron"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il faut 13,6 eV pour arracher l'électron ; il n'emporte que l'excédent : E_c = 15,0 − 13,6 = 1,4 eV = 2,2·10⁻¹⁹ J. Alors v = √(2 × 2,2·10⁻¹⁹/(9,1·10⁻³¹)) = 7,0·10⁵ m·s⁻¹. La ligne 4 applique une relation juste à une énergie fausse.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pendule élastique amorti (h inconnu) est soumis à une force excitatrice sinusoïdale d'amplitude F_m = 0,60 N. À la pulsation propre ω₀ = 20 rad·s⁻¹, l'élongation a pour amplitude 5,0 cm. Une copie écrit : « h = F_m/X_m = 12. » À cette pulsation, k·x compense m d²x/dt² à tout instant. Quelle valeur de h, en kg·s⁻¹, doit-elle trouver ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 0.6,
+        "tolerance": 0.01
+      },
+      "explanation": "L'équation est m d²x/dt² + h·v + k·x = F(t). À ω₀, les deux termes extrêmes se compensent : il reste h·v = F, donc h = F_m/V_m. Or V_m = X_m·ω₀ = 0,050 × 20 = 1,0 m·s⁻¹, donc h = 0,60/1,0 = 0,60 kg·s⁻¹. Diviser par X_m confond l'élongation et la vitesse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe donne l'énergie potentielle élastique d'un pendule sans frottement, de raideur k = 25 N·m⁻¹.\n<svg viewBox=\"0 0 340 210\"><title>Énergie potentielle élastique en fonction du temps : maximum 20 mJ à t = 0, puis tous les 0,25 s, nulle entre deux maximums</title><path d=\"M50 170 L330 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"330,170 323,167.1 323,172.9\" fill=\"#0f172a\"/><path d=\"M50 170 L50 14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"50,14 47.1,21 52.9,21\" fill=\"#0f172a\"/><polyline points=\"50,38 52.7,39.3 55.3,43 58,49.1 60.6,57.3 63.3,67.2 65.9,78.6 68.6,91 71.2,103.8 73.9,116.7 76.5,129.1 79.2,140.5 81.8,150.5 84.5,158.7 87.1,164.9 89.8,168.7 92.4,170 95.1,168.8 97.7,165.1 100.4,159.1 103,151 105.7,141 108.3,129.7 111,117.3 113.6,104.5 116.3,91.6 119,79.2 121.6,67.8 124.3,57.7 126.9,49.5 129.6,43.3 132.2,39.4 134.9,38 137.5,39.1 140.2,42.8 142.8,48.7 145.5,56.8 148.1,66.7 150.8,78 153.4,90.3 156.1,103.2 158.7,116 161.4,128.5 164,139.9 166.7,150 169.3,158.4 172,164.6 174.6,168.5 177.3,170 179.9,168.9 182.6,165.4 185.3,159.5 187.9,151.4 190.6,141.6 193.2,130.3 195.9,118 198.5,105.2 201.2,92.3 203.8,79.9 206.5,68.4 209.1,58.2 211.8,49.8 214.4,43.5 217.1,39.5 219.7,38 222.4,39 225,42.5 227.7,48.4 230.3,56.3 233,66.2 235.6,77.4 238.3,89.7 240.9,102.5 243.6,115.4 246.2,127.8 248.9,139.4 251.6,149.5 254.2,158 256.9,164.3 259.5,168.4 262.2,170 264.8,169 267.5,165.6 270.1,159.8 272.8,151.9 275.4,142.1 278.1,130.9 280.7,118.6 283.4,105.8 286,92.9 288.7,80.5 291.3,68.9 294,58.7 296.6,50.2 299.3,43.8 301.9,39.7 304.6,38 307.2,38.9 309.9,42.3 312.5,48 315.2,55.9\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 38 L305 38\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><path d=\"M135 167 L135 173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M135 38 L135 170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><path d=\"M220 167 L220 173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M220 38 L220 170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><path d=\"M305 167 L305 173\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M305 38 L305 170\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"3 3\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"330\" y=\"202\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">t (s)</text><text x=\"56\" y=\"18\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">E_p (mJ)</text><text x=\"43\" y=\"42\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">20</text><text x=\"43\" y=\"174\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"135\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0,25</text><text x=\"220\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0,50</text><text x=\"305\" y=\"187\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0,75</text></g></svg>\nQuelle équation horaire de x, en cm, une copie peut-elle proposer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x(t) = 4,0·sin(8πt + π/2)"
+        },
+        {
+          "id": "b",
+          "text": "x(t) = 4,0·sin(4πt + π/2)"
+        },
+        {
+          "id": "c",
+          "text": "x(t) = 4,0·sin(4πt)"
+        },
+        {
+          "id": "d",
+          "text": "x(t) = 8,0·sin(4πt + π/2)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Deux maximums de E_p sont séparés de 0,25 s = T₀/2, donc T₀ = 0,50 s et ω₀ = 4π rad·s⁻¹. ½k·X_m² = 2,0·10⁻² J donne X_m² = 1,6·10⁻³ m², soit X_m = 4,0 cm. E_p est maximale à t = 0, donc x(0) = +X_m ou −X_m : la phase π/2 convient, la phase nulle donnerait x(0) = 0.",
+      "difficulty": 3
+    }
+  ]
+}

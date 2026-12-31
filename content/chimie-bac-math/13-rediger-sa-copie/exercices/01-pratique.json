@@ -1,0 +1,137 @@
+{
+  "title": "⭐⭐ Avancement et vitesse : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Dans un mélange de volume V constant, 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻. Remets dans l'ordre la rédaction qui relie la vitesse volumique à [I⁻].",
+      "options": [
+        {
+          "id": "a",
+          "text": "Je dérive cette relation par rapport au temps : d[I⁻]/dt = −2 dy/dt."
+        },
+        {
+          "id": "b",
+          "text": "J'isole donc v_vol = −½ d[I⁻]/dt."
+        },
+        {
+          "id": "c",
+          "text": "Je divise par V : [I⁻] = [I⁻]₀ − 2y, avec y = x/V."
+        },
+        {
+          "id": "d",
+          "text": "Le tableau en mol donne n(I⁻) = n₀ − 2x."
+        },
+        {
+          "id": "e",
+          "text": "Dans ce résultat, dy/dt est la vitesse volumique v_vol."
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "c", "a", "e", "b"]
+      },
+      "explanation": "Le tableau donne la relation entre n(I⁻) et x ; on passe aux concentrations, puis on dérive. On reconnaît alors dy/dt, et on isole la vitesse volumique. Le facteur ½ vient du coefficient 2 de I⁻.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "2 Al + 6 H₃O⁺ → 2 Al³⁺ + 3 H₂ + 6 H₂O est totale. Au départ : 0,040 mol de Al et 0,090 mol de H₃O⁺. Une copie écrit :\nLigne 1 : « n(Al)/2 = 0,020 mol et n(H₃O⁺)/6 = 0,015 mol. »\nLigne 2 : « H₃O⁺ est limitant et x_f = 0,015 mol. »\nLigne 3 : « Il se forme n(H₂) = x_f = 0,015 mol. »\nLigne 4 : « Il reste n(Al) = 0,040 − 2 × 0,015 = 0,010 mol. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur les quotients"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur le réactif limitant"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur le gaz formé"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur l'aluminium restant"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "H₂ a le coefficient 3 : n(H₂) = 3·x_f = 0,045 mol. Les quotients de la ligne 1 désignent bien H₃O⁺, et la ligne 4 utilise correctement le coefficient 2 de l'aluminium.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O. On mesure le volume V(H₂) dégagé, avec un volume molaire de 24 L·mol⁻¹. La tangente à t = 0 à la courbe V(H₂) passe par l'origine et par (4,0 min ; 48 mL). Une copie écrit : « v(0) = 48/4,0 = 12 mL·min⁻¹. » Quelle vitesse de réaction v(0) doit-elle écrire, en 10⁻⁴ mol·min⁻¹, avec deux chiffres significatifs ?",
+      "answerKey": {
+        "value": 5.0,
+        "tolerance": 0.05
+      },
+      "explanation": "H₂ a le coefficient 1 : x = n(H₂) = V(H₂)/V_m. Donc v = (1/V_m) dV(H₂)/dt = 12·10⁻³/24 = 5,0·10⁻⁴ mol·min⁻¹. La pente est un débit de gaz : il faut la convertir en litres, puis la diviser par le volume molaire.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Expérience A : [réactif]₀ = 0,10 mol·L⁻¹, à 20 °C. Expérience B : [réactif]₀ = 0,20 mol·L⁻¹, à 40 °C. B est la plus rapide. Une copie conclut : « Donc la température est un facteur cinétique de cette réaction. » Quelles remarques sont fondées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Deux paramètres changent à la fois : cette comparaison ne prouve rien sur chacun"
+        },
+        {
+          "id": "b",
+          "text": "La concentration des réactifs n'a pas d'effet sur la vitesse"
+        },
+        {
+          "id": "c",
+          "text": "Il faut comparer A à une expérience à 0,10 mol·L⁻¹ et à 40 °C"
+        },
+        {
+          "id": "d",
+          "text": "Il faut comparer A à une expérience à 0,20 mol·L⁻¹ et à 40 °C"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Pour montrer l'effet de la température, elle seule doit changer : même concentration, 0,10 mol·L⁻¹, et 40 °C. L'expérience à 0,20 mol·L⁻¹ et à 40 °C est justement B. La concentration des réactifs est elle aussi un facteur cinétique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une courbe x(t) atteint son palier, 8,0 mmol, vers 30 min. Elle passe par 4,0 mmol à la date 6 min. Quelle ligne donne correctement le temps de demi-réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "t₁/₂ = 15 min, la moitié de la durée de la réaction"
+        },
+        {
+          "id": "b",
+          "text": "t₁/₂ = 6 min, la date où l'avancement vaut x_f/2"
+        },
+        {
+          "id": "c",
+          "text": "t₁/₂ = 12 min, le double de la date où x vaut x_f/2",
+          "misconceptionTag": "phys.av.t-demi-confondu-avec-fin"
+        },
+        {
+          "id": "d",
+          "text": "t₁/₂ = 3 min, la moitié de la date où x vaut x_f/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le temps de demi-réaction est la durée pour atteindre x_f/2 = 4,0 mmol : on lit 6 min. La réaction ralentit au cours du temps, donc la moitié de l'avancement est faite bien avant la moitié de la durée.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour suivre la formation de I₂ (coefficient 1) dans 200 mL de mélange, on dose un prélèvement de 10 mL : 2 S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2 I⁻. Il faut 8,0 mL de solution de S₂O₃²⁻ à 5,0·10⁻³ mol·L⁻¹. Une copie écrit : « x = 5,0·10⁻³ × 8,0·10⁻³ = 4,0·10⁻⁵ mol. » Quel avancement x du mélange entier doit-elle écrire, en 10⁻⁴ mol, avec deux chiffres significatifs ?",
+      "answerKey": {
+        "value": 4.0,
+        "tolerance": 0.05
+      },
+      "explanation": "À l'équivalence, n(I₂) dans le prélèvement est la moitié de n(S₂O₃²⁻) : 2,0·10⁻⁵ mol. Le mélange a un volume 20 fois plus grand que le prélèvement : x = 20 × 2,0·10⁻⁵ = 4,0·10⁻⁴ mol. La copie oublie le coefficient 2, puis le passage au mélange entier.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -14,7 +14,7 @@ for n, c in enumerate(json.load(open([a for a in sys.argv[1:] if not a.startswit
     if cible[cle].count(c["avant"]) != 1:
         ko += 1; print(f"✗ {n} {c['fichier']} Q{c['q']} {c['champ']} : « {c['avant'][:60]} » trouvé {cible[cle].count(c['avant'])} fois"); continue
     cible[cle] = cible[cle].replace(c["avant"], c["apres"])
-    if c.get("retirer_etiquette"): cible.pop("misconception", None)
+    if c.get("retirer_etiquette"): cible.pop("misconceptionTag", None)
 if not essai:
     for f, d in docs.items(): open(f, "w").write(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
 print(f"{n - ko} appliquées, {ko} refusées, {len(docs)} fichiers{' (essai)' if essai else ''}")
