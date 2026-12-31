@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 1/√(1 + e^(2x)), de courbe (ζ). Sachant que f est continue et strictement décroissante sur ℝ, de limite 1 en −∞ et de limite 0 en +∞, quel est l'intervalle J sur lequel f réalise une bijection de ℝ ?",
+      "prompt": "Soit f la fonction définie sur ℝ par f(x) = 1/√(1 + e^(2x)), de courbe (ζ). Quel est l'intervalle J tel que f réalise une bijection de ℝ sur J ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Une fonction continue strictement décroissante sur ℝ réalise une bijection de ℝ sur l'intervalle ouvert ]lim_{+∞} f ; lim_{−∞} f[ = ]0 ; 1[ ✓. Les bornes 0 et 1 sont des limites jamais atteintes (f(x) > 0 et f(x) < 1 pour tout x), donc les crochets sont ouverts. Piège classique : fermer les bornes, ou prendre pour borne une valeur de x.",
+      "explanation": "f est continue sur ℝ et f′(x) = −e^(2x)/((1 + e^(2x))√(1 + e^(2x))) < 0. Une fonction continue strictement décroissante sur ℝ réalise une bijection de ℝ sur l'intervalle ouvert ]lim_{+∞} f ; lim_{−∞} f[ = ]0 ; 1[ ✓. Les bornes 0 et 1 sont des limites jamais atteintes (f(x) > 0 et f(x) < 1 pour tout x), donc les crochets sont ouverts. Piège classique : fermer les bornes, ou prendre pour borne une valeur de x.",
       "difficulty": 2
     },
     {
@@ -91,11 +91,11 @@
         },
         {
           "id": "c",
-          "text": "f(0,5) et f(0,6) appartiennent à J = ]0 ; 1[, donc f(x) = x admet une unique solution entre 0,5 et 0,6"
+          "text": "f(0,5) et f(0,6) appartiennent à l'intervalle image J de f, donc f(x) = x admet une unique solution entre 0,5 et 0,6"
         },
         {
           "id": "d",
-          "text": "f est dérivable et décroissante, donc l'équation f′(x) = 1 admet une solution unique entre 0,5 et 0,6"
+          "text": "f est dérivable sur ℝ, donc l'équation f′(x) = 1 admet une solution unique entre 0,5 et 0,6, et c'est aussi celle de f(x) = x"
         }
       ],
       "correctOption": "a",
@@ -127,27 +127,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit h(x) = x − ln(1 + √(1 + e^(2x))) sur ℝ. Que vaut h′(x) ?",
+      "prompt": "Soit h(x) = x − ln(1 + s(x)) sur ℝ, où s(x) = √(1 + e^(2x)), et f(x) = 1/s(x). Quel calcul établit que h est une primitive de f sur ℝ ?",
       "options": [
         {
           "id": "a",
-          "text": "h′(x) = 1/(1 + √(1 + e^(2x)))"
+          "text": "s′ = (s² − 1)/(2s), donc h′ = 1 − s′/(1 + s) = 1 − (s − 1)/(2s)"
         },
         {
           "id": "b",
-          "text": "h′(x) = 1/√(1 + e^(2x))"
+          "text": "s′ = (s² − 1)/s, donc h′ = 1 − s′/(1 + s) = 1 − (s − 1)/s"
         },
         {
           "id": "c",
-          "text": "h′(x) = −e^(2x)/((1 + e^(2x))√(1 + e^(2x)))"
+          "text": "s′ = (s² − 1)/s, donc h′ = 1 + s′/(1 + s) = 1 + (s − 1)/s"
         },
         {
           "id": "d",
-          "text": "h′(x) = 1 − 1/√(1 + e^(2x))"
+          "text": "s′ = (s² − 1)/s, donc h′ = 1 − 1/(1 + s), dérivée de x − ln(1 + s)"
         }
       ],
       "correctOption": "b",
-      "explanation": "Posons s(x) = √(1 + e^(2x)). Alors s′(x) = e^(2x)/s(x) = (s² − 1)/s, et h′(x) = 1 − s′/(1 + s) = 1 − (s² − 1)/(s(1 + s)) = 1 − (s − 1)/s = 1/s ✓ car s² − 1 = (s − 1)(s + 1). Donc h est une primitive de f. Piège classique : oublier le facteur s′ de la dérivée intérieure, confondre h′ avec la dérivée f′ de f, ou ne pas simplifier (s − 1)/s : on obtient alors 1 − f(x) à la place de f(x).",
+      "explanation": "s = √u avec u(x) = 1 + e^(2x) et u′(x) = 2e^(2x), donc s′ = 2e^(2x)/(2s) = e^(2x)/s = (s² − 1)/s. Alors h′ = 1 − s′/(1 + s) = 1 − (s² − 1)/(s(1 + s)) = 1 − (s − 1)/s = 1/s = f ✓, car s² − 1 = (s − 1)(s + 1). Piège classique : oublier le facteur 2 de la dérivée de e^(2x), oublier s′ en dérivant ln(1 + s), ou perdre le signe moins placé devant le logarithme.",
       "difficulty": 3
     },
     {
@@ -247,23 +247,23 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout k ≥ 1, I_k est la limite finie de F_k(x) quand x tend vers +∞, avec 0 ≤ F_k(x) ≤ 1/k pour tout x ≥ 0. Que dire de la limite de (I_k) quand k tend vers +∞ ?",
+      "prompt": "Pour tout k ≥ 1, I_k est la limite finie de F_k(x) quand x tend vers +∞, avec 0 ≤ F_k(x) ≤ 1/k pour tout x ≥ 0. Quel argument établit que I_k tend vers 0 quand k tend vers +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "F_k(x) ≤ 1/k donne I_k = 1/k, qui tend vers 0"
+          "text": "F_k(x) ≤ 1/k pour tout x donne I_k = 1/k, qui tend vers 0"
         },
         {
           "id": "b",
-          "text": "I_k ≥ 0 pour tout k, donc I_k tend vers +∞"
+          "text": "I_k ≥ 0 pour tout k, et une suite minorée par 0 tend vers 0"
         },
         {
           "id": "c",
-          "text": "I_k ≤ 1/k, donc I_k tend vers 0 sans avoir besoin de minorer I_k"
+          "text": "I_k ≤ 1/k pour tout k, sans qu'il soit utile de minorer I_k"
         },
         {
           "id": "d",
-          "text": "0 ≤ I_k ≤ 1/k, donc I_k tend vers 0 (gendarmes)"
+          "text": "0 ≤ I_k ≤ 1/k pour tout k, et on applique les gendarmes"
         }
       ],
       "correctOption": "d",
@@ -271,27 +271,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit I_1 = lim de F_1(x) quand x tend vers +∞, où F_1(x) = ∫ de 0 à x de f(t) dt, avec h primitive de f, h(x) = x − ln(1 + √(1 + e^(2x))) et h(x) tend vers 0 quand x tend vers +∞. Que vaut I_1 ?",
+      "prompt": "Soit f(t) = 1/√(1 + e^(2t)), de primitive h(x) = x − ln(1 + √(1 + e^(2x))), et F_1(x) = ∫ de 0 à x de f(t) dt. Quel raisonnement établit que I_1, limite de F_1(x) quand x tend vers +∞, vaut ln(1 + √2) ?",
       "options": [
         {
           "id": "a",
-          "text": "I_1 = −ln(1 + √2)"
+          "text": "F_1(x) = h(x), avec h(x) → ln(1 + √2) quand x → +∞"
         },
         {
           "id": "b",
-          "text": "I_1 = ln(1 + √2)"
+          "text": "F_1(x) = h(x) − h(0), avec h(x) → 0 quand x → +∞ et h(0) = −ln(1 + √2)"
         },
         {
           "id": "c",
-          "text": "I_1 = ln 2"
+          "text": "F_1(x) = h(x) − h(0), avec h(x) → ln(1 + √2) quand x → +∞ et h(0) = ln 1 = 0"
         },
         {
           "id": "d",
-          "text": "I_1 = ln(1 + √2) − 1"
+          "text": "F_1(x) = h(x) + h(0), avec h(x) → 0 quand x → +∞ et h(0) = ln(1 + √2)"
         }
       ],
       "correctOption": "b",
-      "explanation": "On a F_1(x) = h(x) − h(0). Quand x → +∞, h(x) → 0 (on écrit h(x) = −ln(e^(−x) + √(1 + e^(−2x))), qui tend vers −ln(0 + 1) = 0), donc I_1 = −h(0). Or h(0) = 0 − ln(1 + √(1 + 1)) = −ln(1 + √2), donc I_1 = ln(1 + √2) ✓. Piège classique : prendre I_1 = h(0) (signe opposé), ou oublier le terme h(0) en confondant intégrale et limite d'une primitive.",
+      "explanation": "On a F_1(x) = h(x) − h(0). Quand x → +∞, on écrit x = −ln(e^(−x)), d'où h(x) = −ln(e^(−x) + √(1 + e^(−2x))), qui tend vers −ln(0 + 1) = 0. Or h(0) = 0 − ln(1 + √(1 + 1)) = −ln(1 + √2). Donc I_1 = 0 − h(0) = ln(1 + √2) ✓. Piège classique : confondre l'intégrale avec la primitive h, en oubliant h(0), se tromper sur la limite de h (x et le logarithme se compensent exactement), ou additionner h(0) au lieu de le retrancher.",
       "difficulty": 3
     },
     {
@@ -319,51 +319,51 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit F_k(x) = ∫ de 0 à x de f(t)^k dt, avec f³ = f + f′ sur [0 ; +∞[, I_1 = ln(1 + √2), f(x) → 0 quand x → +∞ et f(0) = 1/√2. Que vaut I_3 = lim de F_3(x) quand x tend vers +∞ ?",
+      "prompt": "Soit f(t) = 1/√(1 + e^(2t)), F_k(x) = ∫ de 0 à x de f(t)^k dt et I_k la limite de F_k(x) quand x tend vers +∞. On sait que I_1 = ln(1 + √2). Quel calcul établit que I_3 = ln(1 + √2) − √2/2 ?",
       "options": [
         {
           "id": "a",
-          "text": "I_3 = ln(1 + √2) − √2/2"
+          "text": "F_3(x) = F_1(x) + f(x) − f(0), avec f(x) → 0 en +∞ et f(0) = √2/2"
         },
         {
           "id": "b",
-          "text": "I_3 = ln(1 + √2) + √2/2"
+          "text": "F_3(x) = F_1(x) − f(x) + f(0), avec f(x) → √2/2 en +∞ et f(0) = 0"
         },
         {
           "id": "c",
-          "text": "I_3 = ln(1 + √2) − 1"
+          "text": "F_3(x) = F_1(x) − f(x), avec f(x) → √2/2 quand x tend vers +∞"
         },
         {
           "id": "d",
-          "text": "I_3 = ln(1 + √2)"
+          "text": "F_3(x) = F_1(x) + f(x) + f(0), avec f(x) → 0 en +∞ et f(0) = −√2/2"
         }
       ],
       "correctOption": "a",
-      "explanation": "En intégrant f³ = f + f′ sur [0 ; x], F_3(x) = F_1(x) + f(x) − f(0). En +∞, F_1(x) → I_1 = ln(1 + √2) et f(x) → 0, avec f(0) = 1/√(1 + 1) = 1/√2 = √2/2. Donc I_3 = ln(1 + √2) − √2/2 ✓. Piège classique : oublier que f(x) tend vers 0 mais f(0) ne s'annule pas (on perd le terme −f(0)), prendre f(0) = 1 en oubliant le dénominateur √2, ou changer le signe de f(0).",
+      "explanation": "On vérifie que f³ − f = f′, donc f³ = f + f′. En intégrant sur [0 ; x], F_3(x) = F_1(x) + f(x) − f(0). En +∞, F_1(x) → I_1 = ln(1 + √2) et f(x) → 0, avec f(0) = 1/√(1 + 1) = 1/√2 = √2/2. Donc I_3 = ln(1 + √2) + 0 − √2/2 ✓. Piège classique : oublier le terme −f(0) de l'intégrale de f′, échanger la limite de f en +∞ et sa valeur en 0, ou donner une valeur négative à f(0) alors que f est strictement positive.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour k ≥ 2, F_(2k+1)(x) − F_(2k−1)(x) = (1/(2k − 1)) (f(x)^(2k−1) − f(0)^(2k−1)), et f(x) → 0 quand x → +∞, avec f(0) = 1/√2. Que vaut I_(2k+1) − I_(2k−1) ?",
+      "prompt": "Soit f(x) = 1/√(1 + e^(2x)) et, pour k ≥ 2, F_(2k+1)(x) − F_(2k−1)(x) = (1/(2k − 1)) (f(x)^(2k−1) − f(0)^(2k−1)). On note I_k la limite de F_k(x) quand x tend vers +∞. Quel calcul établit que I_(2k+1) − I_(2k−1) = −1/((2k − 1)(√2)^(2k−1)) ?",
       "options": [
         {
           "id": "a",
-          "text": "I_(2k+1) − I_(2k−1) = 1/((2k − 1)(√2)^(2k−1))"
+          "text": "f(x)^(2k−1) → 0 en +∞ et f(0)^(2k−1) = −1/(√2)^(2k−1)"
         },
         {
           "id": "b",
-          "text": "I_(2k+1) − I_(2k−1) = −1/((2k − 1)√2)"
+          "text": "f(x)^(2k−1) → −1/(√2)^(2k−1) en +∞ et f(0)^(2k−1) = 0"
         },
         {
           "id": "c",
-          "text": "I_(2k+1) − I_(2k−1) = −1/((2k − 1)(√2)^(2k−1))"
+          "text": "f(x)^(2k−1) → 0 en +∞ et f(0)^(2k−1) = 1/(√2)^(2k−1)"
         },
         {
           "id": "d",
-          "text": "I_(2k+1) − I_(2k−1) = −1/((2k + 1)(√2)^(2k+1))"
+          "text": "f(x)^(2k−1) → 0 en +∞ et f(0)^(2k−1) = (2k − 1)/√2"
         }
       ],
       "correctOption": "c",
-      "explanation": "On fait tendre x vers +∞ : f(x)^(2k−1) → 0 car 2k − 1 ≥ 1, et f(0)^(2k−1) = (1/√2)^(2k−1) = 1/(√2)^(2k−1). Donc I_(2k+1) − I_(2k−1) = (1/(2k − 1))(0 − 1/(√2)^(2k−1)) = −1/((2k − 1)(√2)^(2k−1)) ✓. Piège classique : changer le signe du terme −f(0)^(2k−1), oublier d'élever √2 à la puissance 2k − 1 (on laisse √2), ou décaler l'indice.",
+      "explanation": "On fait tendre x vers +∞ : f(x) → 0, donc f(x)^(2k−1) → 0 car 2k − 1 ≥ 1. De plus f(0) = 1/√(1 + 1) = 1/√2, donc f(0)^(2k−1) = 1/(√2)^(2k−1). D'où I_(2k+1) − I_(2k−1) = (1/(2k − 1))(0 − 1/(√2)^(2k−1)) = −1/((2k − 1)(√2)^(2k−1)) ✓. Piège classique : attribuer le signe moins à f(0)^(2k−1), qui est positif (il vient de la soustraction), échanger la limite en +∞ et la valeur en 0, ou multiplier par l'exposant au lieu d'élever à la puissance.",
       "difficulty": 3
     },
     {

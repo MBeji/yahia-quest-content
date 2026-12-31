@@ -5,7 +5,7 @@
 > with `chapter.json`; a subject with 0 chapters is a ⚠ stub). Check here whether a subject /
 > grade already exists before creating one, and which slugs are taken.
 
-**135 subjects · 1611 chapters · 9916 exercises · 6 themes · 0 stub(s)**
+**135 subjects · 1619 chapters · 10046 exercises · 6 themes · 0 stub(s)**
 
 ## anglais
 
@@ -125,17 +125,17 @@
 | `svt` | العلوم الفيزيائية | 9eme-base | ar | 13 | 63 | 13 |
 | `english` | English | 9eme-base | en | 10 | 66 | 10 |
 | `sciences-vie-terre` | علوم الحياة والأرض | 9eme-base | ar | 21 | 172 | 21 |
-| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 10 | 164 | 10 |
-| `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 29 | 230 | 29 |
-| `math-bac-info` | Mathématiques | bac-info | fr | 13 | 173 | 13 |
-| `physique-bac-info` | Physique | bac-info | fr | 13 | 118 | 13 |
+| `math-bac-eco-gestion` | Mathématiques | bac-eco-gestion | fr | 11 | 188 | 11 |
+| `gestion-bac-eco-gestion` | Gestion | bac-eco-gestion | fr | 30 | 312 | 30 |
+| `math-bac-info` | Mathématiques | bac-info | fr | 14 | 177 | 14 |
+| `physique-bac-info` | Physique | bac-info | fr | 14 | 122 | 14 |
 | `informatique-bac-info` | Informatique | bac-info | fr | 11 | 172 | 11 |
-| `chimie-bac-info` | Chimie | bac-info | fr | 9 | 58 | 9 |
+| `chimie-bac-info` | Chimie | bac-info | fr | 10 | 62 | 10 |
 | `arabic-bac-lettres` | العربية | bac-lettres | ar | 20 | 146 | 20 |
 | `philosophie-bac-lettres` | الفلسفة | bac-lettres | ar | 8 | 86 | 8 |
-| `math-bac-math` | Mathématiques | bac-math | fr | 19 | 333 | 19 |
-| `physique-bac-math` | Physique | bac-math | fr | 11 | 110 | 11 |
-| `chimie-bac-math` | Chimie | bac-math | fr | 12 | 92 | 12 |
+| `math-bac-math` | Mathématiques | bac-math | fr | 20 | 337 | 20 |
+| `physique-bac-math` | Physique | bac-math | fr | 12 | 114 | 12 |
+| `chimie-bac-math` | Chimie | bac-math | fr | 13 | 96 | 13 |
 | `math-bac-sciences-exp` | Mathématiques | bac-sciences-exp | fr | 18 | 164 | 18 |
 | `physique-bac-sciences-exp` | Physique | bac-sciences-exp | fr | 12 | 155 | 12 |
 | `chimie-bac-sciences-exp` | Chimie | bac-sciences-exp | fr | 14 | 128 | 14 |

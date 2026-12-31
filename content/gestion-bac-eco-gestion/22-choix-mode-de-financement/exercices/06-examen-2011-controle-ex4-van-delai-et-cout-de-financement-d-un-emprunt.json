@@ -79,11 +79,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une ligne de production coûte 250 000 D, avec 50 000 D de valeur résiduelle reçue à la fin de la 5e année. Les CAF annuelles sont : 54 700 ; 64 500 ; 74 300 ; 93 900 et 98 800 D. Table financière à 12 % : coefficients (1 + i)⁻ⁿ pour n = 1 à 5 : 0,892857 ; 0,797194 ; 0,711780 ; 0,635518 ; 0,567427. Quelle est la VAN du projet à 12 % ?",
+      "prompt": "Une ligne de production coûte 250 000 D, avec 50 000 D de valeur résiduelle reçue à la fin de la 5e année. La 1re année, l'entreprise vend 65 000 unités à 3 D, avec 134 000 D de dépenses d'exploitation ; l'amortissement est de 40 000 D par an et l'impôt sur les bénéfices de 30 %. Les CAF des années 2 à 5 sont : 64 500 ; 74 300 ; 93 900 et 98 800 D. Table financière à 12 % : coefficients (1 + i)⁻ⁿ pour n = 1 à 5 : 0,892857 ; 0,797194 ; 0,711780 ; 0,635518 ; 0,567427. Quelle est la VAN du projet à 12 % ?",
       "options": [
         {
           "id": "a",
-          "text": "18 880,47 D"
+          "text": "68 880,47 D"
         },
         {
           "id": "b",
@@ -99,11 +99,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Flux actualisés : 48 839,28 + 51 419,01 + 52 885,25 + 59 675,14 + 56 061,79 = 268 880,47 D. Valeur résiduelle actualisée : 50 000 × 0,567427 = 28 371,35 D. VAN = 268 880,47 + 28 371,35 − 250 000 = 47 251,82 D ✓. Piège courant : oublier la valeur résiduelle (18 880,47 D), oublier l'investissement (297 251,82 D) ou ne pas actualiser (186 200 D).",
+      "explanation": "CAF de la 1re année : résultat avant impôts = 195 000 − 134 000 − 40 000 = 21 000 D, après impôts 14 700 D, plus l'amortissement de 40 000 D, soit 54 700 D. Flux actualisés : 48 839,28 + 51 419,01 + 52 885,25 + 59 675,14 + 56 061,79 = 268 880,47 D. Valeur résiduelle actualisée : 50 000 × 0,567427 = 28 371,35 D. VAN = 268 880,47 + 28 371,35 − 250 000 = 47 251,82 D ✓. Piège courant : ajouter la valeur résiduelle sans l'actualiser (68 880,47 D), oublier l'investissement (297 251,82 D) ou ne pas actualiser (186 200 D).",
       "difficulty": 3
     },
     {
-      "prompt": "Une ligne de production coûte 250 000 D. Ses CAF annuelles sont : 54 700 ; 64 500 ; 74 300 ; 93 900 et 98 800 D. Quel est le délai de récupération du capital investi (année de 360 jours) ?",
+      "prompt": "Une ligne de production coûte 250 000 D. La 1re année, l'entreprise vend 65 000 unités à 3 D, avec 134 000 D de dépenses d'exploitation ; l'amortissement est de 40 000 D par an et l'impôt sur les bénéfices de 30 %. Les CAF des années 2 à 5 sont : 64 500 ; 74 300 ; 93 900 et 98 800 D. Quel est le délai de récupération du capital investi (année de 360 jours) ?",
       "options": [
         {
           "id": "a",
@@ -119,11 +119,11 @@
         },
         {
           "id": "d",
-          "text": "4 ans"
+          "text": "3 ans et 60 jours"
         }
       ],
       "correctOption": "c",
-      "explanation": "Flux cumulés : 54 700 ; 119 200 ; 193 500 ; 287 400 D. Le coût de 250 000 D est couvert dans la 4e année. Reste à récupérer : 250 000 − 193 500 = 56 500 D. Jours : 56 500 × 360 ÷ 93 900 = 217 jours. Délai : 3 ans et 217 jours ✓ (environ 3 ans et 7 mois). Piège courant : diviser le coût par le flux moyen (3 ans et 85 jours), prendre le flux de la 5e année (3 ans et 206 jours) ou arrondir à l'année entière (4 ans).",
+      "explanation": "CAF de la 1re année : résultat avant impôts = 195 000 − 134 000 − 40 000 = 21 000 D, après impôts 14 700 D, plus l'amortissement de 40 000 D, soit 54 700 D. Flux cumulés : 54 700 ; 119 200 ; 193 500 ; 287 400 D. Le coût de 250 000 D est couvert dans la 4e année. Reste à récupérer : 250 000 − 193 500 = 56 500 D. Jours : 56 500 × 360 ÷ 93 900 = 217 jours. Délai : 3 ans et 217 jours ✓ (environ 3 ans et 7 mois). Piège courant : diviser le coût par le flux moyen (3 ans et 85 jours), prendre le flux de la 5e année (3 ans et 206 jours) ou lire 56 500 ÷ 93 900 ≈ 0,60 année comme 60 jours (3 ans et 60 jours).",
       "difficulty": 3
     },
     {
@@ -179,7 +179,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Retenu : les trois conditions sont remplies, le coût passant de peu"
+          "text": "Retenu : les trois conditions sont remplies, y compris celle du coût"
         },
         {
           "id": "b",

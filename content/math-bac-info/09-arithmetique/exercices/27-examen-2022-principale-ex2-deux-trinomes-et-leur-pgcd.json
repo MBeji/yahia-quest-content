@@ -7,51 +7,51 @@
   "displayOrder": 27,
   "questions": [
     {
-      "prompt": "On pose aₙ = 4n² + 8n − 3 et bₙ = 3n² + 6n − 4, avec n entier naturel. À quoi est égale la différence aₙ − bₙ ?",
+      "prompt": "On note dₙ le PGCD de aₙ = 4n² + 8n − 3 et bₙ = 3n² + 6n − 4, avec n entier naturel. Quel argument prouve que dₙ divise (n + 1)² ?",
       "options": [
         {
           "id": "a",
-          "text": "(n − 1)²"
+          "text": "dₙ divise aₙ − 2bₙ, et aₙ − 2bₙ = (n + 1)²"
         },
         {
           "id": "b",
-          "text": "n² + 2n − 7"
+          "text": "dₙ divise 2aₙ − bₙ, et 2aₙ − bₙ = (n + 1)²"
         },
         {
           "id": "c",
-          "text": "(n + 1)²"
+          "text": "dₙ divise aₙ − bₙ, et aₙ − bₙ = (n + 1)²"
         },
         {
           "id": "d",
-          "text": "(n + 7)²"
+          "text": "(n + 1)² divise aₙ et bₙ, donc divise dₙ"
         }
       ],
       "correctOption": "c",
-      "explanation": "aₙ − bₙ = (4 − 3)n² + (8 − 6)n + (−3 + 4) = n² + 2n + 1 = (n + 1)² ✓. Il faut changer le signe de −4 en retranchant bₙ.",
+      "explanation": "aₙ − bₙ = (4 − 3)n² + (8 − 6)n + (−3 + 4) = n² + 2n + 1 = (n + 1)². Un diviseur commun à aₙ et bₙ divise leur différence, donc dₙ divise (n + 1)² ✓. Pour n = 1, on a aₙ = 9, bₙ = 5 et (n + 1)² = 4 : aₙ − 2bₙ = −1 et 2aₙ − bₙ = 13 ne valent pas 4, et 4 ne divise ni 9 ni 5.",
       "difficulty": 2
     },
     {
-      "prompt": "Les entiers aₙ = 4n² + 8n − 3 et bₙ = 3n² + 6n − 4 vérifient 3aₙ − 4bₙ = c pour un entier constant c, que leur PGCD divise donc. Que vaut c ?",
+      "prompt": "On note dₙ le PGCD de aₙ = 4n² + 8n − 3 et bₙ = 3n² + 6n − 4, avec n entier naturel. Quel calcul prouve que dₙ ne peut valoir que 1 ou 7 ?",
       "options": [
         {
           "id": "a",
-          "text": "7"
+          "text": "3aₙ − 4bₙ = 7, donc dₙ divise 7"
         },
         {
           "id": "b",
-          "text": "−25"
+          "text": "4aₙ − 3bₙ = 7n(n + 2), donc dₙ divise 7"
         },
         {
           "id": "c",
-          "text": "1"
+          "text": "3aₙ + 4bₙ = 7, donc dₙ divise 7"
         },
         {
           "id": "d",
-          "text": "12"
+          "text": "aₙ + bₙ = 7(n² + 2n − 1), donc dₙ divise 7"
         }
       ],
       "correctOption": "a",
-      "explanation": "3aₙ = 12n² + 24n − 9 et 4bₙ = 12n² + 24n − 16, donc 3aₙ − 4bₙ = −9 + 16 = 7 ✓. La valeur −25 retranche 16 au lieu de l'ajouter.",
+      "explanation": "3aₙ = 12n² + 24n − 9 et 4bₙ = 12n² + 24n − 16, donc 3aₙ − 4bₙ = −9 + 16 = 7 : dₙ divise 7, qui est premier, et vaut 1 ou 7 ✓. Les égalités 4aₙ − 3bₙ = 7n(n + 2) et aₙ + bₙ = 7(n² + 2n − 1) sont justes, mais dₙ y divise un multiple de 7, pas forcément 7. La somme 3aₙ + 4bₙ dépend de n.",
       "difficulty": 2
     },
     {

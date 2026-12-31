@@ -1,0 +1,198 @@
+{
+  "title": "🏛️ Bac 2026 · session de contrôle · Dossier n° 2 ⭐⭐⭐ : contraintes d'ateliers, zone d'acceptabilité et programme de production",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "« BEST MEUBLE » fabrique chaque mois BU bureaux et CH chaises dans deux ateliers. Un bureau demande 1 h à la Coupe et 2 h à l'Assemblage-finition ; une chaise demande 48 mn à la Coupe et 1 h à l'Assemblage-finition. Capacités mensuelles maximales : 220 h à la Coupe, 350 h à l'Assemblage-finition. Quelles inéquations expriment les contraintes des deux ateliers, en heures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "BU + 0,48 CH ≤ 220 et 2 BU + CH ≤ 350"
+        },
+        {
+          "id": "b",
+          "text": "BU + 2 CH ≤ 220 et 0,8 BU + CH ≤ 350"
+        },
+        {
+          "id": "c",
+          "text": "BU + 0,8 CH ≥ 220 et 2 BU + CH ≥ 350"
+        },
+        {
+          "id": "d",
+          "text": "BU + 0,8 CH ≤ 220 et 2 BU + CH ≤ 350"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "48 mn = 48 ÷ 60 = 0,8 h.\nCoupe : 1 × BU + 0,8 × CH ≤ 220.\nAssemblage-finition : 2 × BU + 1 × CH ≤ 350.\nLe temps utilisé ne peut pas dépasser la capacité (≤) ; chaque inéquation concerne un seul atelier.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » fabrique chaque mois BU bureaux et CH chaises dans deux ateliers. Un bureau demande 1 h à la Coupe et 2 h à l'Assemblage-finition ; une chaise demande 48 mn à la Coupe et 1 h à l'Assemblage-finition. Capacités mensuelles maximales : 220 h à la Coupe, 350 h à l'Assemblage-finition. Combien de bureaux faut-il fabriquer par mois pour assurer le plein emploi des deux ateliers ?",
+      "answerKey": {
+        "value": 100,
+        "tolerance": 0,
+        "unit": "bureaux"
+      },
+      "explanation": "Plein emploi : BU + 0,8 CH = 220 et 2 BU + CH = 350.\nDe la seconde égalité, CH = 350 − 2 BU. On reporte : BU + 0,8 × (350 − 2 BU) = 220, soit 280 − 0,6 BU = 220, d'où BU = 60 ÷ 0,6 = 100 bureaux.\nOn a alors CH = 350 − 200 = 150 chaises. Contrôle à la Coupe : 100 + 0,8 × 150 = 220 h.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » fabrique chaque mois BU bureaux et CH chaises dans deux ateliers. Un bureau demande 1 h à la Coupe et 2 h à l'Assemblage-finition ; une chaise demande 48 mn à la Coupe et 1 h à l'Assemblage-finition. Capacités mensuelles maximales : 220 h à la Coupe, 350 h à l'Assemblage-finition. Marge sur coût variable (MCV) unitaire : 90 D par bureau, 43 D par chaise. Écrivez la fonction-objectif Z (MCV totale mensuelle), puis calculez sa valeur au plein emploi des deux ateliers, en D.",
+      "answerKey": {
+        "value": 15450,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Fonction-objectif : Z = 90 BU + 43 CH, à maximiser.\nPlein emploi : BU + 0,8 CH = 220 et 2 BU + CH = 350, d'où BU = 100 et CH = 150.\nZ = 90 × 100 + 43 × 150 = 9 000 + 6 450 = 15 450 D par mois.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "« BEST MEUBLE » fabrique chaque mois BU bureaux et CH chaises dans deux ateliers. Un bureau demande 1 h à la Coupe et 2 h à l'Assemblage-finition ; une chaise demande 48 mn à la Coupe et 1 h à l'Assemblage-finition. Capacités mensuelles maximales : 220 h à la Coupe, 350 h à l'Assemblage-finition. BU se lit en abscisse et CH en ordonnée. Le sujet fait démontrer que la droite D1 (Coupe) passe par A (0 ; 275) et B (220 ; 0), et la droite D2 (Assemblage-finition) par C (0 ; 350) et D (175 ; 0). Associez chaque point au calcul de sa coordonnée non nulle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "A (0 ; 275)"
+        },
+        {
+          "id": "l2",
+          "text": "B (220 ; 0)"
+        },
+        {
+          "id": "l3",
+          "text": "C (0 ; 350)"
+        },
+        {
+          "id": "l4",
+          "text": "D (175 ; 0)"
+        },
+        {
+          "id": "r1",
+          "text": "350 h ÷ temps d'assemblage-finition d'un bureau"
+        },
+        {
+          "id": "r2",
+          "text": "220 h ÷ temps de coupe d'une chaise"
+        },
+        {
+          "id": "r3",
+          "text": "350 h ÷ temps d'assemblage-finition d'une chaise"
+        },
+        {
+          "id": "r4",
+          "text": "220 h ÷ temps de coupe d'un bureau"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r3"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Chaque extrémité suppose que l'atelier ne fabrique qu'un seul produit.\nD1 : si BU = 0, CH = 220 ÷ 0,8 = 275 (A) ; si CH = 0, BU = 220 ÷ 1 = 220 (B).\nD2 : si BU = 0, CH = 350 ÷ 1 = 350 (C) ; si CH = 0, BU = 350 ÷ 2 = 175 (D).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "« BEST MEUBLE » fabrique chaque mois BU bureaux et CH chaises. D1 est la limite de capacité de l'atelier Coupe, D2 celle de l'atelier Assemblage-finition. Contraintes commerciales : BU ≤ 150 (limite D3) et CH ≤ 200 (limite D4). Quelle zone numérotée est la zone d'acceptabilité, qui vérifie toutes les contraintes ? <svg viewBox=\"0 0 360 290\"><g font-family=\"sans-serif\" font-size=\"10\" fill=\"#0f172a\"><path d=\"M50 22 V260 H340\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><path d=\"M50 89.5 L292 260\" stroke=\"#c2410c\" stroke-width=\"1.8\"/><path d=\"M50 43 L242.5 260\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/><path d=\"M215 260 L215 36.8\" stroke=\"#0f6e56\" stroke-width=\"1.8\"/><path d=\"M50 136 L330.5 136\" stroke=\"#7e22ce\" stroke-width=\"1.8\"/><text x=\"44\" y=\"140\" text-anchor=\"end\">200</text><text x=\"44\" y=\"93.5\" text-anchor=\"end\">275</text><text x=\"44\" y=\"47\" text-anchor=\"end\">350</text><text x=\"215\" y=\"274\" text-anchor=\"middle\">150</text><text x=\"242.5\" y=\"274\" text-anchor=\"middle\">175</text><text x=\"292\" y=\"274\" text-anchor=\"middle\">220</text><text x=\"50\" y=\"14\" text-anchor=\"middle\">CH</text><text x=\"350\" y=\"264\" text-anchor=\"middle\">BU</text><g font-weight=\"700\"><text x=\"272\" y=\"236\" fill=\"#c2410c\">D1</text><text x=\"70\" y=\"50\" fill=\"#1d4ed8\">D2</text><text x=\"221\" y=\"44\" fill=\"#0f6e56\">D3</text><text x=\"318\" y=\"131\" fill=\"#7e22ce\">D4</text></g><g font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"66\" y=\"125\">1</text><text x=\"188\" y=\"166\">2</text><text x=\"110\" y=\"212\">3</text><text x=\"224\" y=\"256\">4</text></g></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La zone 1"
+        },
+        {
+          "id": "b",
+          "text": "La zone 2"
+        },
+        {
+          "id": "c",
+          "text": "La zone 3"
+        },
+        {
+          "id": "d",
+          "text": "La zone 4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque contrainte « ≤ » garde les points situés du côté de l'origine.\nLa zone d'acceptabilité est donc au-dessous de D1 et de D2, à gauche de D3 et au-dessous de D4 : c'est la zone 3.\nLa zone 1 dépasse les commandes de chaises (D4), la zone 4 celles de bureaux (D3) ; la zone 2 respecte les commandes mais dépasse les deux capacités.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » fabrique chaque mois BU bureaux et CH chaises dans deux ateliers. Un bureau demande 1 h à la Coupe et 2 h à l'Assemblage-finition ; une chaise demande 48 mn à la Coupe et 1 h à l'Assemblage-finition. Capacités mensuelles maximales : 220 h à la Coupe, 350 h à l'Assemblage-finition. Marge sur coût variable (MCV) unitaire : 90 D par bureau, 43 D par chaise. Commandes mensuelles : 150 bureaux et 200 chaises au plus. F est le sommet de la zone d'acceptabilité où la limite des commandes de chaises (CH = 200) rencontre la droite de l'atelier Coupe. Quelle est la valeur mensuelle de Z (MCV totale) en F, en D ?",
+      "answerKey": {
+        "value": 14000,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Coordonnées de F : CH = 200, donc BU = 220 − 0,8 × 200 = 60 ; F (60 ; 200).\nContrôle à l'Assemblage-finition : 2 × 60 + 200 = 320 h, au plus 350 h.\nZ = 90 × 60 + 43 × 200 = 5 400 + 8 600 = 14 000 D par mois.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« BEST MEUBLE » fabrique chaque mois BU bureaux et CH chaises dans deux ateliers. Un bureau demande 1 h à la Coupe et 2 h à l'Assemblage-finition ; une chaise demande 48 mn à la Coupe et 1 h à l'Assemblage-finition. Capacités mensuelles maximales : 220 h à la Coupe, 350 h à l'Assemblage-finition. Commandes mensuelles : 150 bureaux et 200 chaises au plus. Le sommet H de la zone d'acceptabilité a pour coordonnées (150 ; 50), BU en abscisse et CH en ordonnée. Quelle démarche établit ces coordonnées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On porte BU = 150 dans l'équation de l'atelier Assemblage-finition"
+        },
+        {
+          "id": "b",
+          "text": "On porte BU = 150 dans l'équation de l'atelier Coupe"
+        },
+        {
+          "id": "c",
+          "text": "On porte CH = 200 dans l'équation de l'atelier Assemblage-finition"
+        },
+        {
+          "id": "d",
+          "text": "On résout le système formé par les équations des deux ateliers"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "H est à l'intersection de la limite des commandes de bureaux, BU = 150, et de la droite de l'Assemblage-finition : 2 × 150 + CH = 350, d'où CH = 50.\nContrôle à la Coupe : 150 + 0,8 × 50 = 190 h, au plus 220 h : H est bien dans la zone.\nAvec l'équation de la Coupe, on trouverait CH = 87,5, ce qui dépasse la capacité de l'Assemblage-finition ; CH = 200 donne BU = 75.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« BEST MEUBLE » fabrique chaque mois BU bureaux et CH chaises dans deux ateliers. Un bureau demande 1 h à la Coupe et 2 h à l'Assemblage-finition ; une chaise demande 48 mn à la Coupe et 1 h à l'Assemblage-finition. Capacités mensuelles maximales : 220 h à la Coupe, 350 h à l'Assemblage-finition. Marge sur coût variable (MCV) unitaire : 90 D par bureau, 43 D par chaise. Comparez deux programmes mensuels : (1) 150 bureaux et 50 chaises ; (2) les quantités de plein emploi des deux ateliers. Quelle est la différence « Z du programme (1) − Z du programme (2) », avec son signe, en D ?",
+      "answerKey": {
+        "value": 200,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Programme (1) : Z = 90 × 150 + 43 × 50 = 13 500 + 2 150 = 15 650 D.\nProgramme (2) : BU + 0,8 CH = 220 et 2 BU + CH = 350 donnent BU = 100 et CH = 150, donc Z = 9 000 + 6 450 = 15 450 D.\nDifférence = 15 650 − 15 450 = 200 D par mois : le programme (1) rapporte davantage, bien que la Coupe n'y soit pas saturée.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« BEST MEUBLE » fabrique chaque mois BU bureaux et CH chaises dans deux ateliers. Un bureau demande 1 h à la Coupe et 2 h à l'Assemblage-finition ; une chaise demande 48 mn à la Coupe et 1 h à l'Assemblage-finition. Capacités mensuelles maximales : 220 h à la Coupe, 350 h à l'Assemblage-finition. Marge sur coût variable (MCV) unitaire : 90 D par bureau, 43 D par chaise. Commandes mensuelles : 150 bureaux et 200 chaises au plus. L'entreprise retient le programme mensuel de 150 bureaux et 50 chaises. Quel argument justifie ce choix ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il emploie à plein les deux ateliers, Coupe et Assemblage-finition"
+        },
+        {
+          "id": "b",
+          "text": "Sa MCV totale est la plus élevée de tous les sommets de la zone"
+        },
+        {
+          "id": "c",
+          "text": "Il satisfait la totalité des commandes mensuelles des deux produits"
+        },
+        {
+          "id": "d",
+          "text": "Il donne le plus grand nombre total de meubles que permet la zone"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On calcule Z aux cinq sommets : E (0 ; 200) 8 600 D ; F (60 ; 200) 14 000 D ; G (100 ; 150) 15 450 D ; H (150 ; 50) 15 650 D ; K (150 ; 0) 13 500 D.\nLe maximum est en H : 150 bureaux et 50 chaises par mois.\nCe programme laisse 30 h libres à la Coupe, ne sert que 50 chaises sur 200 commandées et totalise 200 meubles, contre 260 en F : seul l'argument de la MCV tient.",
+      "difficulty": 3
+    }
+  ]
+}

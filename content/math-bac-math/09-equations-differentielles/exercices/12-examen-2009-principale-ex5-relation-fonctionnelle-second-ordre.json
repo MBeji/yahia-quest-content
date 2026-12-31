@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "E désigne l'ensemble des fonctions f deux fois dérivables sur ℝ telles que, pour tout réel x, f′(x) + f(π/2 − x) = 0. Soit f un élément de E. Quelle égalité obtient-on en dérivant la relation f′(x) = −f(π/2 − x) ?",
+      "prompt": "E désigne l'ensemble des fonctions f deux fois dérivables sur ℝ telles que, pour tout réel x, f′(x) + f(π/2 − x) = 0. Soit f un élément de E : f′(x) = −f(π/2 − x). Quel argument établit que f″(x) = f′(π/2 − x) pour tout réel x ?",
       "options": [
         {
           "id": "a",
-          "text": "f″(x) = −f′(π/2 − x)"
+          "text": "(f(π/2 − x))′ = f′(π/2 − x), car la dérivée de la constante π/2 est 0"
         },
         {
           "id": "b",
-          "text": "f″(x) = f′(π/2 − x)"
+          "text": "(f(π/2 − x))′ = −f′(π/2 − x), car la dérivée de x ↦ π/2 − x est −1"
         },
         {
           "id": "c",
-          "text": "f″(x) = f′(x − π/2)"
+          "text": "(f(π/2 − x))′ = −f′(π/2 − x), car f′ est une fonction impaire sur ℝ"
         },
         {
           "id": "d",
-          "text": "f″(x) = −f(π/2 − x)"
+          "text": "(f(π/2 − x))′ = f′(π/2 − x), car x ↦ π/2 − x est dérivable sur ℝ"
         }
       ],
       "correctOption": "b",
-      "explanation": "La dérivée de x ↦ f(π/2 − x) est −f′(π/2 − x). Avec le signe moins de la relation : f″(x) = f′(π/2 − x).\nL'erreur classique : oublier la dérivée −1 de π/2 − x.",
+      "explanation": "La fonction x ↦ f(π/2 − x) est une composée : sa dérivée est −1 × f′(π/2 − x). Avec le signe moins de la relation : f″(x) = −(−f′(π/2 − x)) = f′(π/2 − x).\nL'erreur classique : oublier la dérivée −1 de π/2 − x, ou inventer une parité que rien ne donne.",
       "difficulty": 3
     },
     {
@@ -103,11 +103,11 @@
       "difficulty": 3
     },
     {
-      "prompt": "E désigne l'ensemble des fonctions f deux fois dérivables sur ℝ telles que, pour tout réel x, f′(x) + f(π/2 − x) = 0. Tout élément de E s'écrit f(x) = A cos x + B sin x. Que vaut f′(x) + f(π/2 − x) pour une telle fonction ?",
+      "prompt": "E désigne l'ensemble des fonctions f deux fois dérivables sur ℝ telles que, pour tout réel x, f′(x) + f(π/2 − x) = 0. Tout élément de E est solution de y″ + y = 0. Pour une solution quelconque f de y″ + y = 0, que vaut f′(x) + f(π/2 − x) ?",
       "options": [
         {
           "id": "a",
-          "text": "2A sin x"
+          "text": "2f(0) sin x"
         },
         {
           "id": "b",
@@ -115,19 +115,19 @@
         },
         {
           "id": "c",
-          "text": "2B cos x − 2A sin x"
+          "text": "2f′(0) cos x − 2f(0) sin x"
         },
         {
           "id": "d",
-          "text": "2B cos x"
+          "text": "2f′(0) cos x"
         }
       ],
       "correctOption": "d",
-      "explanation": "f′(x) = −A sin x + B cos x et f(π/2 − x) = A sin x + B cos x. La somme vaut 2B cos x.\nL'erreur classique : croire que toute solution de y″ + y = 0 vérifie la relation de départ : la réciproque doit être contrôlée.",
+      "explanation": "Une solution s'écrit f(x) = A cos x + B sin x, avec A = f(0) et B = f′(0). Alors f′(x) = −A sin x + B cos x et f(π/2 − x) = A sin x + B cos x. La somme vaut 2B cos x = 2f′(0) cos x.\nL'erreur classique : croire que toute solution de y″ + y = 0 vérifie la relation de départ : la réciproque doit être contrôlée.",
       "difficulty": 3
     },
     {
-      "prompt": "E désigne l'ensemble des fonctions f deux fois dérivables sur ℝ telles que, pour tout réel x, f′(x) + f(π/2 − x) = 0. On sait que tout élément de E est solution de y″ + y = 0 et que, pour f(x) = A cos x + B sin x, f′(x) + f(π/2 − x) = 2B cos x. Quel est l'ensemble E ?",
+      "prompt": "E désigne l'ensemble des fonctions f deux fois dérivables sur ℝ telles que, pour tout réel x, f′(x) + f(π/2 − x) = 0. On sait que tout élément de E est solution de y″ + y = 0. Quel est l'ensemble E ?",
       "options": [
         {
           "id": "a",
@@ -139,7 +139,7 @@
         },
         {
           "id": "c",
-          "text": "Les fonctions x ↦ A cos x + B sin x, avec A et B réels"
+          "text": "Toutes les solutions sur ℝ de y″ + y = 0"
         },
         {
           "id": "d",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Il faut 2B cos x = 0 pour tout x, donc B = 0 ; A reste libre. Réciproquement, x ↦ k cos x vérifie la relation. E est l'ensemble de ces fonctions.\nL'erreur classique : conclure que E contient toutes les solutions de l'équation différentielle, ou seulement la fonction cos.",
+      "explanation": "Un élément de E s'écrit f(x) = A cos x + B sin x, et f′(x) + f(π/2 − x) = 2B cos x. Il faut 2B cos x = 0 pour tout x, donc B = 0 ; A reste libre. Réciproquement, x ↦ k cos x vérifie la relation. E est l'ensemble de ces fonctions.\nL'erreur classique : conclure que E contient toutes les solutions de l'équation différentielle, ou seulement la fonction cos.",
       "difficulty": 3
     }
   ]

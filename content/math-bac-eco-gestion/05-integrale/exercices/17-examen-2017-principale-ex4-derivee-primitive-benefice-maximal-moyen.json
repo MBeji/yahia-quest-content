@@ -107,15 +107,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Une seule, entre 1 et 3"
+          "text": "Une seule, inférieure à 2"
         },
         {
           "id": "b",
-          "text": "Une seule, entre 3 et 4"
+          "text": "Une seule, supérieure à 2"
         },
         {
           "id": "c",
-          "text": "Deux, de part et d'autre de 3"
+          "text": "Deux, de part et d'autre de 2"
         },
         {
           "id": "d",
@@ -123,11 +123,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "f′(x) = (3 − x) eˣ : f croît sur [1 ; 3], puis décroît strictement. f(1) = 3e − 5 > 0, donc f reste positive sur [1 ; 3]. Sur [3 ; +∞[, f est continue et strictement décroissante, avec f(3) > 0 et f(4) = −5 < 0 : une seule solution, entre 3 et 4 ✓. Croire f(1) négatif ferait compter deux solutions.",
+      "explanation": "f′(x) = (3 − x) eˣ : f croît sur [1 ; 3], puis décroît strictement. f(1) = 3e − 5 > 0, donc f reste positive sur [1 ; 3]. Sur [3 ; +∞[, f est continue et strictement décroissante, avec f(3) > 0 et f(4) = −5 < 0 : une seule solution, entre 3 et 4, donc supérieure à 2 ✓. Croire f(1) négatif ferait compter deux solutions.",
       "difficulty": 3
     },
     {
-      "prompt": "Une entreprise produit chaque jour x centaines d'objets, avec 1 ≤ x ≤ 5, et son bénéfice, en milliers de dinars, est f(x) = (4 − x) eˣ − 5. On donne f(3,89) ≈ 0,38 et f(3,90) ≈ −0,06. Quel est le plus grand nombre d'objets que l'entreprise peut produire par jour sans perdre ?",
+      "prompt": "Une entreprise produit chaque jour x centaines d'objets, avec 1 ≤ x ≤ 5, et son bénéfice, en milliers de dinars, est f(x) = (4 − x) eˣ − 5. On donne e^(3,89) ≈ 48,91 et e^(3,90) ≈ 49,40. Quel est le plus grand nombre d'objets que l'entreprise peut produire par jour sans perdre ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "f(1) = 3e − 5 > 0, f croît jusqu'à 3 puis décroît. Le bénéfice ne s'annule donc qu'une fois, en un réel entre 3,89 et 3,90, et devient négatif ensuite. Le dernier nombre entier d'objets sans perte est 389 ✓ : à 390 objets, le bénéfice est déjà négatif.",
+      "explanation": "f(3,89) ≈ 0,11 × 48,91 − 5 ≈ 0,38 et f(3,90) ≈ 0,10 × 49,40 − 5 = −0,06. Or f(1) = 3e − 5 > 0, f croît jusqu'à 3 puis décroît. Le bénéfice ne s'annule donc qu'une fois, en un réel entre 3,89 et 3,90, et devient négatif ensuite. Le dernier nombre entier d'objets sans perte est 389 ✓ : à 390 objets, le bénéfice est déjà négatif.",
       "difficulty": 3
     },
     {

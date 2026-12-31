@@ -1,0 +1,122 @@
+{
+  "title": "🏛️ Bac 2024 · session de contrôle · Exercice 2 ⭐⭐⭐ : nuage de points, droite de régression et ajustement exponentiel des crédits",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 22,
+  "questions": [
+    {
+      "prompt": "Total des crédits à l'économie en Tunisie, en milliards de dinars, de 2015 à 2022. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Totaux yᵢ : 65,5 ; 72 ; 81,5 ; 89 ; 92,5 ; 99 ; 108 ; 112 (source : Banque centrale de Tunisie). Le point de rang 5 manque sur le nuage ci-dessous. Quelle croix le marque ?\n<svg viewBox=\"0 0 360 270\"><title>Nuage sans le point de rang 5, et quatre positions P, Q, R, S</title><line x1=\"83.6\" y1=\"30\" x2=\"83.6\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"115.1\" y1=\"30\" x2=\"115.1\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"146.7\" y1=\"30\" x2=\"146.7\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"178.2\" y1=\"30\" x2=\"178.2\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"209.8\" y1=\"30\" x2=\"209.8\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"241.3\" y1=\"30\" x2=\"241.3\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"272.9\" y1=\"30\" x2=\"272.9\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"304.4\" y1=\"30\" x2=\"304.4\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"336.0\" y1=\"30\" x2=\"336.0\" y2=\"222\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"52\" y1=\"222.0\" x2=\"336\" y2=\"222.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"46\" y=\"226.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">60</text><line x1=\"52\" y1=\"190.0\" x2=\"336\" y2=\"190.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"46\" y=\"194.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">70</text><line x1=\"52\" y1=\"158.0\" x2=\"336\" y2=\"158.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"46\" y=\"162.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">80</text><line x1=\"52\" y1=\"126.0\" x2=\"336\" y2=\"126.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"46\" y=\"130.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">90</text><line x1=\"52\" y1=\"94.0\" x2=\"336\" y2=\"94.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"46\" y=\"98.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">100</text><line x1=\"52\" y1=\"62.0\" x2=\"336\" y2=\"62.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"46\" y=\"66.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">110</text><line x1=\"52\" y1=\"30.0\" x2=\"336\" y2=\"30.0\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><text x=\"46\" y=\"34.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">120</text><path d=\"M52 22 L52 222 L346 222\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"83.6\" y=\"237\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">1</text><text x=\"115.1\" y=\"237\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">2</text><text x=\"146.7\" y=\"237\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><text x=\"178.2\" y=\"237\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">4</text><text x=\"209.8\" y=\"237\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">5</text><text x=\"241.3\" y=\"237\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><text x=\"272.9\" y=\"237\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">7</text><text x=\"304.4\" y=\"237\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">8</text><text x=\"336.0\" y=\"237\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">9</text><text x=\"346\" y=\"256\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">rang de l'année</text><text x=\"10\" y=\"13\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">total des crédits</text><circle cx=\"83.6\" cy=\"204.4\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"115.1\" cy=\"183.6\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"146.7\" cy=\"153.2\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"178.2\" cy=\"129.2\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"241.3\" cy=\"97.2\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"272.9\" cy=\"68.4\" r=\"3.6\" fill=\"#0f172a\"/><circle cx=\"304.4\" cy=\"55.6\" r=\"3.6\" fill=\"#0f172a\"/><path d=\"M205.8 149.2 L213.8 157.2 M205.8 157.2 L213.8 149.2\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"216.8\" y=\"149.2\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">P</text><path d=\"M205.8 114.0 L213.8 122.0 M205.8 122.0 L213.8 114.0\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"216.8\" y=\"114.0\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">Q</text><path d=\"M205.8 80.4 L213.8 88.4 M205.8 88.4 L213.8 80.4\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"216.8\" y=\"80.4\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">R</text><path d=\"M237.3 134.8 L245.3 142.8 M237.3 142.8 L245.3 134.8\" stroke=\"#b45309\" stroke-width=\"2.2\" fill=\"none\"/><text x=\"248.3\" y=\"134.8\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\">S</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "P"
+        },
+        {
+          "id": "b",
+          "text": "Q"
+        },
+        {
+          "id": "c",
+          "text": "R"
+        },
+        {
+          "id": "d",
+          "text": "S"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le point de rang 5 a pour abscisse 5 et pour ordonnée le total de 2019, soit 92,5 : c'est la croix Q.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Total des crédits à l'économie en Tunisie, en milliards de dinars, de 2015 à 2022. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Totaux yᵢ : 65,5 ; 72 ; 81,5 ; 89 ; 92,5 ; 99 ; 108 ; 112 (source : Banque centrale de Tunisie). Quelle observation sur le nuage de points permet d'envisager un ajustement affine entre x et y ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les points sont disposés à peu près le long d'une droite"
+        },
+        {
+          "id": "b",
+          "text": "Les totaux des crédits sont tous positifs sur la période"
+        },
+        {
+          "id": "c",
+          "text": "Les rangs des années se suivent de un en un, sans aucun trou"
+        },
+        {
+          "id": "d",
+          "text": "Les points sont tous situés exactement sur une même droite"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le nuage a une forme allongée, les points sont proches d'une même droite sans être exactement alignés.\nUn ajustement affine est donc envisageable.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Total des crédits à l'économie en Tunisie, en milliards de dinars, de 2015 à 2022. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Totaux yᵢ : 65,5 ; 72 ; 81,5 ; 89 ; 92,5 ; 99 ; 108 ; 112 (source : Banque centrale de Tunisie). On ajuste y par la droite de régression de y en x (moindres carrés), y = ax + b. Calculer le coefficient a, arrondi au centième.",
+      "answerKey": {
+        "value": 6.68,
+        "tolerance": 0.005
+      },
+      "explanation": "x̄ = 4,5 ; ȳ ≈ 89,94 ; V(x) = 5,25 ; cov(x ; y) ≈ 35,09.\na = cov(x ; y)/V(x) ≈ 6,68 milliards de dinars par an.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Total des crédits à l'économie en Tunisie, en milliards de dinars, de 2015 à 2022. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Totaux yᵢ : 65,5 ; 72 ; 81,5 ; 89 ; 92,5 ; 99 ; 108 ; 112 (source : Banque centrale de Tunisie). La droite de régression de y en x (moindres carrés) s'écrit y = ax + b. Calculer b, arrondi au centième, avant tout arrondi de a.",
+      "answerKey": {
+        "value": 59.86,
+        "tolerance": 0.025
+      },
+      "explanation": "La droite passe par G(4,5 ; 89,9375) : b = ȳ − a × x̄ ≈ 59,86.\nL'équation est y ≈ 6,68x + 59,86.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Total des crédits à l'économie en Tunisie, en milliards de dinars, de 2015 à 2022. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Totaux yᵢ : 65,5 ; 72 ; 81,5 ; 89 ; 92,5 ; 99 ; 108 ; 112 (source : Banque centrale de Tunisie). D'après la droite de régression de y en x par les moindres carrés, quel total des crédits, en milliards de dinars, prévoit-on pour 2023 ? (arrondir à l'unité)",
+      "answerKey": {
+        "value": 120,
+        "tolerance": 0.5
+      },
+      "explanation": "2023 a le rang 9. Avec y ≈ 6,68x + 59,86, on obtient 6,68 × 9 + 59,86 ≈ 119,98.\nLe total prévu pour 2023 est d'environ 120 milliards de dinars.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Total des crédits à l'économie en Tunisie, en milliards de dinars, de 2015 à 2022. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Totaux yᵢ : 65,5 ; 72 ; 81,5 ; 89 ; 92,5 ; 99 ; 108 ; 112 (source : Banque centrale de Tunisie). On considère l'ajustement exponentiel\ny = 62,85 e^(0,08x)\nSelon lui, quel total des crédits, en milliards de dinars, prévoit-on pour 2023 ? (arrondir au centième)",
+      "answerKey": {
+        "value": 129.12,
+        "tolerance": 0.02
+      },
+      "explanation": "2023 a le rang 9 : y = 62,85 × e^(0,08 × 9) = 62,85 × e^(0,72) ≈ 129,12.\nLe total prévu est d'environ 129,12 milliards de dinars.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Total des crédits à l'économie en Tunisie, en milliards de dinars, de 2015 à 2022. Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7 ; 8. Totaux yᵢ : 65,5 ; 72 ; 81,5 ; 89 ; 92,5 ; 99 ; 108 ; 112 (source : Banque centrale de Tunisie). Le total de 2023 a été estimé entre 125 et 130 milliards de dinars. On compare la droite de régression de y en x et la courbe de l'ajustement y = 62,85 e^(0,08x). Lequel a-t-on adopté pour cette estimation, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite : au rang 9, elle est la seule à donner une valeur dans cet intervalle"
+        },
+        {
+          "id": "b",
+          "text": "La courbe : au rang 9, elle est la seule à donner une valeur dans cet intervalle"
+        },
+        {
+          "id": "c",
+          "text": "Les deux : au rang 9, la droite et la courbe donnent une valeur dans cet intervalle"
+        },
+        {
+          "id": "d",
+          "text": "Aucun : au rang 9, ni la droite ni la courbe ne donnent une valeur dans cet intervalle"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au rang 9, la droite de régression donne environ 120 milliards, hors de [125 ; 130] ; la courbe exponentielle donne environ 129,12, qui y appartient.\nOn a donc adopté l'ajustement exponentiel.",
+      "difficulty": 3
+    }
+  ]
+}

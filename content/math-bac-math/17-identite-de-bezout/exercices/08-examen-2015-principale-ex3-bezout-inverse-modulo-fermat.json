@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit N = 1 + 45 + 45² + … + 45^105. On rappelle que 44N = 45^106 − 1, que 45^52 ≡ 1 (mod 53) et que 47 × 44 ≡ 1 (mod 53). Quel est le reste de N modulo 53 ?",
+      "prompt": "Soit N = 1 + 45 + 45² + … + 45^105. On sait que 45^52 ≡ 1 (mod 53) et que 47 × (−9) + 53 × 8 = 1. Quel est le reste de N modulo 53 ?",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "D'abord 45^106 = (45^52)² × 45² ≡ 45² = 2025 ≡ 11 (mod 53), donc 44N = 45^106 − 1 ≡ 10 (mod 53). Comme 47 est un inverse de 44, on multiplie par 47 : N ≡ 47 × 44N ≡ 47 × 10 = 470 = 53 × 8 + 46, donc N ≡ 46 (mod 53) ✓. Vérification ✓ : 44 × 46 = 2024 = 53 × 38 + 10, qui est bien le reste attendu pour 44N. L'erreur classique est de s'arrêter à 44N ≡ 10 (reste 10) ou de multiplier par 44 au lieu de son inverse 47 (440 ≡ 16) ; et 43 correspond à un signe perdu (−10 ≡ 43).",
+      "explanation": "N est la somme de 106 termes d'une suite géométrique de raison 45, donc 44N = 45^106 − 1. Or 45^106 = (45^52)² × 45² ≡ 45² = 2025 ≡ 11 (mod 53), d'où 44N ≡ 10 (mod 53). Il faut un inverse de 44 : comme 44 = 53 − 9 ≡ −9, l'égalité 47 × (−9) + 53 × 8 = 1 donne 47 × 44 ≡ 1 (mod 53). On multiplie par 47 : N ≡ 47 × 10 = 470 = 53 × 8 + 46, donc N ≡ 46 (mod 53) ✓. Vérification ✓ : 44 × 46 = 2024 = 53 × 38 + 10, qui est bien le reste attendu pour 44N. L'erreur classique est de s'arrêter à 44N ≡ 10 (reste 10) ou de multiplier par 44 au lieu de son inverse 47 (440 ≡ 16) ; et 43 correspond à un signe perdu (−10 ≡ 43).",
       "difficulty": 3
     }
   ]

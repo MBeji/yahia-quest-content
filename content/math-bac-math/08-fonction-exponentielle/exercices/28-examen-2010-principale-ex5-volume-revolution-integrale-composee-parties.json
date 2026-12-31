@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour x ≥ 1, on pose F(x) = ∫ de 1 à x de e^(√(4t)) dt et G(x) = ∫ de 1 à √(4x) de t e^t dt. Que vaut G′(x) ?",
+      "prompt": "Pour x ≥ 1, on pose F(x) = ∫ de 1 à x de e^(√(4t)) dt et G(x) = ∫ de 1 à √(4x) de t e^t dt. Quel calcul donne G′(x) et établit que G′(x) = 2F′(x) ?",
       "options": [
         {
           "id": "a",
-          "text": "√(4x) e^(√(4x))"
+          "text": "La dérivée de t e^t prise en √(4x), multipliée par la dérivée de √(4x)"
         },
         {
           "id": "b",
-          "text": "e^(√(4x))"
+          "text": "La fonction t e^t prise en √(4x), sans multiplier par un autre facteur"
         },
         {
           "id": "c",
-          "text": "2e^(√(4x))"
+          "text": "La fonction t e^t prise en √(4x), multipliée par la dérivée de √(4x)"
         },
         {
           "id": "d",
-          "text": "(1 + √(4x)) e^(√(4x))"
+          "text": "Une primitive de t e^t prise en √(4x), multipliée par la dérivée de √(4x)"
         }
       ],
       "correctOption": "c",
-      "explanation": "G est la composée de t₀ ↦ ∫ de 1 à t₀ de t e^t dt, de dérivée t₀ e^(t₀), avec x ↦ √(4x), de dérivée 2/√(4x). Donc\nG′(x) = √(4x) e^(√(4x)) × 2/√(4x) = 2e^(√(4x)), c'est-à-dire 2F′(x).\nL'erreur classique : remplacer la borne sans multiplier par sa dérivée.",
+      "explanation": "G est la composée de X ↦ ∫ de 1 à X de t e^t dt, de dérivée X e^X, avec x ↦ √(4x), de dérivée 2/√(4x). Donc\nG′(x) = √(4x) e^(√(4x)) × 2/√(4x) = 2e^(√(4x)), c'est-à-dire 2F′(x).\nL'erreur classique : remplacer la borne sans multiplier par sa dérivée, ou dériver aussi la fonction sous l'intégrale.",
       "difficulty": 2
     },
     {
@@ -103,31 +103,31 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour x ≥ 1, soit G(x) = ∫ de 1 à √(4x) de t e^t dt. Quelle expression de G(x) donne l'intégration par parties ?",
+      "prompt": "Pour x ≥ 1, soit G(x) = ∫ de 1 à √(4x) de t e^t dt. Quelle intégration par parties établit que G(x) = (√(4x) − 1) e^(√(4x)) ? Crochets et intégrales sont pris entre 1 et √(4x).",
       "options": [
         {
           "id": "a",
-          "text": "(√(4x) − 1) e^(√(4x)) + 1"
+          "text": "G(x) = [t e^t] + ∫ e^t dt"
         },
         {
           "id": "b",
-          "text": "(√(4x) − 1) e^(√(4x))"
+          "text": "G(x) = [t e^t] − ∫ e^t dt"
         },
         {
           "id": "c",
-          "text": "√(4x) e^(√(4x)) − e"
+          "text": "G(x) = [t e^t] − ∫ t e^t dt"
         },
         {
           "id": "d",
-          "text": "(√(4x) + 1) e^(√(4x)) − 2e"
+          "text": "G(x) = [t² e^t] − ∫ 2t e^t dt"
         }
       ],
       "correctOption": "b",
-      "explanation": "Avec u = t et v′ = e^t : ∫ t e^t dt = t e^t − e^t = (t − 1)e^t. Entre 1 et √(4x) : (√(4x) − 1)e^(√(4x)) − 0.\nL'erreur classique : mal évaluer la borne 1, où (t − 1)e^t est nul, ou se tromper de signe dans la primitive.",
+      "explanation": "Avec u = t et v′ = e^t, on a u′ = 1 et v = e^t : G(x) = [t e^t] − ∫ e^t dt = [(t − 1)e^t], pris entre 1 et √(4x). En 1, (t − 1)e^t est nul, donc G(x) = (√(4x) − 1)e^(√(4x)).\nL'erreur classique : se tromper de signe devant la seconde intégrale, ou oublier de dériver le facteur t.",
       "difficulty": 3
     },
     {
-      "prompt": "On a G(x) = (√(4x) − 1) e^(√(4x)). Que vaut G(1) ?",
+      "prompt": "Pour x ≥ 1, soit G(x) = ∫ de 1 à √(4x) de t e^t dt. Que vaut G(1) ?",
       "options": [
         {
           "id": "a",
@@ -135,7 +135,7 @@
         },
         {
           "id": "b",
-          "text": "3e⁴"
+          "text": "3e² − 2e"
         },
         {
           "id": "c",
@@ -143,15 +143,15 @@
         },
         {
           "id": "d",
-          "text": "e⁴"
+          "text": "2e² − e"
         }
       ],
       "correctOption": "c",
-      "explanation": "En x = 1, √4 = 2, donc G(1) = (2 − 1)e² = e².\nL'erreur classique : croire G(1) = 0 comme F(1), alors que la borne supérieure de l'intégrale vaut 2 et non 1 ; ou oublier la racine et poser √(4x) = 4.",
+      "explanation": "En x = 1, la borne supérieure est √4 = 2. Donc G(1) = ∫ de 1 à 2 de t e^t dt = [(t − 1)e^t] = (2 − 1)e² − 0 = e².\nL'erreur classique : croire G(1) = 0 comme F(1), alors que la borne supérieure de l'intégrale vaut 2 et non 1 ; ou s'arrêter au crochet [t e^t], qui donne 2e² − e.",
       "difficulty": 3
     },
     {
-      "prompt": "V = πF(2), avec 2F(x) = G(x) − G(1) et G(x) = (√(4x) − 1) e^(√(4x)). Quelle est la valeur exacte de V ?",
+      "prompt": "La portion de la courbe y = e^(√x), x ∈ [1 ; 2], tourne autour de (Ox) et engendre un solide de volume V. Pour x ≥ 1, on pose F(x) = ∫ de 1 à x de e^(√(4t)) dt et G(x) = (√(4x) − 1) e^(√(4x)), et on a G′(x) = 2F′(x). Quelle est la valeur exacte de V ?",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "√8 = 2√2 et G(1) = e². Donc F(2) = [G(2) − G(1)]/2 et\nV = (π/2)[(2√2 − 1)e^(2√2) − e²] ≈ 37 unités de volume.\nContrôle : e^(2√x) varie de e² ≈ 7,4 à e^(2√2) ≈ 16,9 sur une longueur 1.\nL'erreur classique : oublier le facteur 1/2 ou le terme G(1).",
+      "explanation": "V = π∫ de 1 à 2 de (e^(√x))² dx = πF(2). Comme G′ = 2F′ et F(1) = 0, 2F(2) = G(2) − G(1), avec √8 = 2√2 et G(1) = e². Donc\nV = (π/2)[(2√2 − 1)e^(2√2) − e²] ≈ 37 unités de volume.\nContrôle : e^(2√x) varie de e² ≈ 7,4 à e^(2√2) ≈ 16,9 sur une longueur 1.\nL'erreur classique : oublier le facteur 1/2 ou le terme G(1).",
       "difficulty": 3
     }
   ]

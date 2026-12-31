@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "f est dérivable sur ℝ et vérifie f(x) = e⁻ˣ − f′(x) pour tout réel x.\nQuelle fonction F est alors une primitive de f sur ℝ ?",
+      "prompt": "f(x) = (x + 2)e⁻ˣ est définie sur ℝ. On commence par écrire f(x) à l'aide de f′(x) et de e⁻ˣ.\nQuelle fonction F est alors une primitive de f sur ℝ ?",
       "options": [
         {
           "id": "a",
@@ -51,11 +51,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Une primitive de e⁻ˣ est −e⁻ˣ et une primitive de f′ est f. Donc F(x) = −e⁻ˣ − f(x) ✓. On primitive chaque terme séparément (linéarité), en gardant le signe de la relation.",
+      "explanation": "f′(x) = e⁻ˣ − (x + 2)e⁻ˣ = e⁻ˣ − f(x), donc f(x) = e⁻ˣ − f′(x). Une primitive de e⁻ˣ est −e⁻ˣ et une primitive de f′ est f : F(x) = −e⁻ˣ − f(x) ✓. On primitive chaque terme séparément (linéarité), en gardant le signe de la relation.",
       "difficulty": 2
     },
     {
-      "prompt": "F(x) = −(x + 3)e⁻ˣ est une primitive de f(x) = (x + 2)e⁻ˣ, positive sur [−2 ; 0].\nQuelle est, en u.a, l'aire du domaine limité par la courbe de f, les deux axes et la droite x = −2 ?",
+      "prompt": "f(x) = (x + 2)e⁻ˣ est positive sur [−2 ; 0].\nQuelle est, en u.a, l'aire du domaine limité par la courbe de f, les deux axes et la droite x = −2 ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,55 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "L'aire est F(0) − F(−2) = −3 − (−e²) = e² − 3 ✓, car F(−2) = −e². Écrire F(0) = +3 donne e² + 3 ; le signe de −3 vient de la primitive.",
+      "explanation": "Une primitive de f est F(x) = −e⁻ˣ − (x + 2)e⁻ˣ = −(x + 3)e⁻ˣ. L'aire est F(0) − F(−2) = −3 − (−e²) = e² − 3 ✓, car F(−2) = −e². Écrire F(0) = +3 donne e² + 3 ; le signe de −3 vient de la primitive.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (x + 2)e⁻ˣ est définie sur ℝ.\nComment sa courbe se comporte-t-elle en −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) → +∞ et f(x)/x → −∞ : branche parabolique de direction (Oy)"
+        },
+        {
+          "id": "b",
+          "text": "f(x) → −∞ et f(x)/x → 0 : branche parabolique de direction (Ox)"
+        },
+        {
+          "id": "c",
+          "text": "f(x) → −∞ et f(x)/x → +∞ : branche parabolique de direction (Oy)"
+        },
+        {
+          "id": "d",
+          "text": "f(x) → 0 et f(x)/x → 0 : asymptote horizontale d'équation y = 0"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En −∞, x + 2 → −∞ et e⁻ˣ → +∞, donc f(x) → −∞. De plus f(x)/x = (1 + 2/x)e⁻ˣ → +∞ : branche parabolique de direction l'axe des ordonnées ✓. L'asymptote y = 0 est celle de +∞.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe de f(x) = (x + 2)e⁻ˣ admet une seule tangente horizontale.\nQuelle est l'équation de cette tangente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = e"
+        },
+        {
+          "id": "b",
+          "text": "y = 1/e"
+        },
+        {
+          "id": "c",
+          "text": "y = −1"
+        },
+        {
+          "id": "d",
+          "text": "y = 2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f′(x) = e⁻ˣ − (x + 2)e⁻ˣ = −(x + 1)e⁻ˣ s'annule en −1 seulement, et f(−1) = 1 × e¹ = e : la tangente a pour équation y = e ✓. Le nombre −1 est l'abscisse du point de contact, et 2 est f(0).",
       "difficulty": 3
     }
   ]

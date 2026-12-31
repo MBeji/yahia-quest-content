@@ -1,0 +1,116 @@
+{
+  "title": "🏛️ Bac 2025 · session de contrôle · Exercice 3 ⭐⭐ : écoles étatiques ou privées, graphe probabiliste et état stable",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 31,
+  "questions": [
+    {
+      "prompt": "Des élèves s'inscrivent dans une école étatique ou privée et ne peuvent changer qu'à la rentrée de septembre. En septembre 2010, 10 % sont dans le privé. D'une année scolaire à l'autre, 10 % des élèves des écoles étatiques passent dans le privé et 40 % de ceux du privé passent dans l'étatique ; l'effectif total ne change pas. A : « l'élève choisi est dans une école étatique » ; B : « il est dans une école privée ». On complète le graphe probabiliste G ci-dessous. Quelle est sa matrice de transition M, les états étant pris dans l'ordre A, B ?\n<svg viewBox=\"0 0 360 185\"><title>Graphe probabiliste G à deux sommets A et B</title><path d=\"M 101.2 82.5 Q 180 30 258.8 82.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"258.8,82.5 253.5,74.0 248.9,80.8\" fill=\"#0f172a\"/><path d=\"M 258.8 97.5 Q 180 150 101.2 97.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"101.2,97.5 106.5,106.0 111.1,99.2\" fill=\"#0f172a\"/><path d=\"M 80 81 C 30 45 30 135 78.5 98\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"78.5,98.0 68.8,100.3 73.7,106.8\" fill=\"#0f172a\"/><path d=\"M 280 81 C 330 45 330 135 281.5 98\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polygon points=\"281.5,98.0 286.3,106.8 291.2,100.3\" fill=\"#0f172a\"/><circle cx=\"90\" cy=\"90\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"90\" y=\"94.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><circle cx=\"270\" cy=\"90\" r=\"13\" fill=\"#ecfdf5\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><text x=\"270\" y=\"94.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><text x=\"180\" y=\"48\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">0,1</text><text x=\"180\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text><text x=\"30\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text><text x=\"330\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0,9 0,1 ; 0,4 0,6)"
+        },
+        {
+          "id": "b",
+          "text": "(0,9 0,1 ; 0,6 0,4)"
+        },
+        {
+          "id": "c",
+          "text": "(0,1 0,9 ; 0,4 0,6)"
+        },
+        {
+          "id": "d",
+          "text": "(0,1 0,9 ; 0,6 0,4)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La boucle en A porte 1 − 0,1 = 0,9, l'arc de B vers A porte 0,4 et la boucle en B porte 1 − 0,4 = 0,6. La ligne de l'état de départ a pour somme 1 : M = (0,9 0,1 ; 0,4 0,6).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des élèves s'inscrivent dans une école étatique ou privée et ne peuvent changer qu'à la rentrée de septembre. En septembre 2010, 10 % sont dans le privé. D'une année scolaire à l'autre, 10 % des élèves des écoles étatiques passent dans le privé et 40 % de ceux du privé passent dans l'étatique ; l'effectif total ne change pas. A : « l'élève choisi est dans une école étatique » ; B : « il est dans une école privée ». pₙ = (aₙ bₙ) est l'état probabiliste de septembre de l'année 2010 + n. \nQuel est l'état initial p₀ = (a₀ b₀) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(0,1 0,9)"
+        },
+        {
+          "id": "b",
+          "text": "(0,4 0,6)"
+        },
+        {
+          "id": "c",
+          "text": "(0,6 0,4)"
+        },
+        {
+          "id": "d",
+          "text": "(0,9 0,1)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "n = 0 correspond à septembre 2010 : 10 % des élèves sont dans le privé, donc b₀ = 0,1 et a₀ = 1 − 0,1 = 0,9, soit p₀ = (0,9 0,1).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des élèves s'inscrivent dans une école étatique ou privée et ne peuvent changer qu'à la rentrée de septembre. En septembre 2010, 10 % sont dans le privé. D'une année scolaire à l'autre, 10 % des élèves des écoles étatiques passent dans le privé et 40 % de ceux du privé passent dans l'étatique ; l'effectif total ne change pas. A : « l'élève choisi est dans une école étatique » ; B : « il est dans une école privée ». pₙ = (aₙ bₙ) est l'état probabiliste de septembre de l'année 2010 + n. On donne, pour tout entier naturel n :\nMⁿ = (4/5 + (1/5)(1/2)ⁿ   1/5 − (1/5)(1/2)ⁿ ; 4/5 − (4/5)(1/2)ⁿ   1/5 + (4/5)(1/2)ⁿ)\nEn septembre 2013, quelle est la probabilité que l'élève choisi soit dans une école étatique ? Donner la valeur décimale exacte.",
+      "answerKey": {
+        "value": 0.8125,
+        "tolerance": 5e-05
+      },
+      "explanation": "2013 = 2010 + 3, donc p₃ = p₀ × M³ avec p₀ = (0,9 0,1). La première colonne de M³ est 0,825 et 0,7, d'où a₃ = 0,9 × 0,825 + 0,1 × 0,7 = 0,8125 et p₃ = (0,8125 0,1875).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des élèves s'inscrivent dans une école étatique ou privée et ne peuvent changer qu'à la rentrée de septembre. En septembre 2010, 10 % sont dans le privé. D'une année scolaire à l'autre, 10 % des élèves des écoles étatiques passent dans le privé et 40 % de ceux du privé passent dans l'étatique ; l'effectif total ne change pas. A : « l'élève choisi est dans une école étatique » ; B : « il est dans une école privée ». M est la matrice de transition et p₀ l'état initial.\nQuelle vérification établit que p = (4/5 1/5) est l'état stable ? (Les coefficients de M sont tous non nuls.)",
+      "options": [
+        {
+          "id": "a",
+          "text": "p₀ × M = p, avec des coefficients de p positifs de somme 1"
+        },
+        {
+          "id": "b",
+          "text": "p × M = p, avec des coefficients de p positifs de somme 1"
+        },
+        {
+          "id": "c",
+          "text": "p × M = p₀, avec des coefficients de p positifs de somme 1"
+        },
+        {
+          "id": "d",
+          "text": "p₀ × M³ = p, avec des coefficients de p positifs de somme 1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un état stable est un état probabiliste que la transition ne change pas : p × M = (0,8 × 0,9 + 0,2 × 0,4   0,8 × 0,1 + 0,2 × 0,6) = (0,8 0,2) = p, et 4/5 + 1/5 = 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des élèves s'inscrivent dans une école étatique ou privée et ne peuvent changer qu'à la rentrée de septembre. En septembre 2010, 10 % sont dans le privé. D'une année scolaire à l'autre, 10 % des élèves des écoles étatiques passent dans le privé et 40 % de ceux du privé passent dans l'étatique ; l'effectif total ne change pas. A : « l'élève choisi est dans une école étatique » ; B : « il est dans une école privée ». L'état stable de la situation est p = (4/5 1/5).\nQue traduit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chaque année, 80 % des élèves des écoles étatiques y restent inscrits"
+        },
+        {
+          "id": "b",
+          "text": "À long terme, plus aucun élève ne change d'école d'une année à l'autre"
+        },
+        {
+          "id": "c",
+          "text": "À long terme, environ 80 % des élèves seront dans les écoles étatiques"
+        },
+        {
+          "id": "d",
+          "text": "Dès septembre 2013, exactement 80 % des élèves sont dans l'étatique"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'état stable est la limite des états pₙ : à long terme, la répartition se rapproche de 80 % dans l'étatique et 20 % dans le privé. Des élèves changent toujours, mais les deux flux se compensent.",
+      "difficulty": 2
+    }
+  ]
+}

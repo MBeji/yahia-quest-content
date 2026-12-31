@@ -55,39 +55,39 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = x − (x − 1) ln(x + 1) sur ]−1 ; +∞[. Quelle est l'expression de f′(x) ?",
+      "prompt": "Soit f(x) = x − (x − 1) ln(x + 1) sur ]−1 ; +∞[. Quel calcul établit que f′(x) = 2/(x + 1) − ln(x + 1) ?",
       "options": [
         {
           "id": "a",
-          "text": "1 − ln(x + 1) − 1/(x + 1)"
+          "text": "f′(x) = 1 − ln(x + 1) + (x − 1)/(x + 1)"
         },
         {
           "id": "b",
-          "text": "2/(x + 1) − ln(x + 1)"
+          "text": "f′(x) = 1 − ln(x + 1) − (x − 1)/(x + 1)"
         },
         {
           "id": "c",
-          "text": "2x/(x + 1) − ln(x + 1)"
+          "text": "f′(x) = 1 − ln(x + 1) − 1/(x + 1)"
         },
         {
           "id": "d",
-          "text": "2/(x + 1) + ln(x + 1)"
+          "text": "f′(x) = 1 − (x − 1) ln(x + 1) − 1/(x + 1)"
         }
       ],
       "correctOption": "b",
-      "explanation": "On dérive le produit (x − 1) ln(x + 1) : ln(x + 1) + (x − 1)/(x + 1). Donc f′(x) = 1 − ln(x + 1) − (x − 1)/(x + 1) = ((x + 1) − (x − 1))/(x + 1) − ln(x + 1) = 2/(x + 1) − ln(x + 1) ✓. Piège classique : dériver ln(x + 1) en 1/(x + 1) sans le facteur (x − 1) du produit, se tromper de signe en réduisant 1 − (x − 1)/(x + 1) (on trouve 2x/(x + 1)), ou perdre le signe moins devant le terme en ln.",
+      "explanation": "On dérive le produit (x − 1) ln(x + 1) : ln(x + 1) + (x − 1)/(x + 1). Donc f′(x) = 1 − ln(x + 1) − (x − 1)/(x + 1) = ((x + 1) − (x − 1))/(x + 1) − ln(x + 1) = 2/(x + 1) − ln(x + 1) ✓. Piège classique : dériver ln(x + 1) en 1/(x + 1) sans le facteur (x − 1) du produit, distribuer mal le signe moins sur les deux termes de la dérivée du produit (on trouve 2x/(x + 1) − ln(x + 1)), ou garder le facteur x − 1 devant ln(x + 1).",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f′(x) = 2/(x + 1) − ln(x + 1) sur ]−1 ; +∞[, strictement décroissante de +∞ à −∞. On donne ln 2,3 ≈ 0,8329 et ln 2,4 ≈ 0,8755. Quelles valeurs approchées de f′(1,3) et f′(1,4) obtient-on, pour situer l'unique solution α de f′(x) = 0 ?",
+      "prompt": "Soit f′(x) = 2/(x + 1) − ln(x + 1) sur ]−1 ; +∞[, strictement décroissante de +∞ à −∞. On donne ln 2,3 ≈ 0,8329 et ln 2,4 ≈ 0,8755. Quelles valeurs approchées établissent que la solution α de f′(x) = 0 vérifie 1,3 < α < 1,4 ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(1,3) ≈ −0,04 et f′(1,4) ≈ 0,04"
+          "text": "f′(1,3) ≈ 0,37 et f′(1,4) ≈ −0,42"
         },
         {
           "id": "b",
-          "text": "f′(1,3) ≈ 0,71 et f′(1,4) ≈ 0,55"
+          "text": "f′(1,3) ≈ 0,37 et f′(1,4) ≈ −0,04"
         },
         {
           "id": "c",
@@ -95,35 +95,35 @@
         },
         {
           "id": "d",
-          "text": "f′(1,3) ≈ 1,70 et f′(1,4) ≈ 1,71"
+          "text": "f′(1,3) ≈ 0,04 et f′(1,4) ≈ −0,42"
         }
       ],
       "correctOption": "c",
-      "explanation": "f′ est continue et strictement décroissante, de limite +∞ en −1⁺ et −∞ en +∞ : elle s'annule une seule fois, en α. On calcule f′(1,3) = 2/2,3 − ln 2,3 ≈ 0,8696 − 0,8329 = 0,0367 ≈ 0,04 et f′(1,4) = 2/2,4 − ln 2,4 ≈ 0,8333 − 0,8755 = −0,0422 ≈ −0,04. Le signe change entre 1,3 et 1,4, donc 1,3 < α < 1,4 ✓. Piège classique : échanger les signes (la décroissance impose f′(1,3) > f′(1,4)), écrire 2/x au lieu de 2/(x + 1) (on trouve ≈ 0,71 et ≈ 0,55), ou ajouter ln(x + 1) au lieu de le retrancher (on trouve ≈ 1,70 et ≈ 1,71).",
+      "explanation": "f′ est continue et strictement décroissante, de limite +∞ en −1⁺ et −∞ en +∞ : elle s'annule une seule fois, en α. On calcule f′(1,3) = 2/2,3 − ln 2,3 ≈ 0,8696 − 0,8329 = 0,0367 ≈ 0,04 et f′(1,4) = 2/2,4 − ln 2,4 ≈ 0,8333 − 0,8755 = −0,0422 ≈ −0,04. Le signe change entre 1,3 et 1,4, donc 1,3 < α < 1,4 ✓. Piège classique : décaler la virgule dans une différence de nombres voisins (0,8696 − 0,8329 vaut 0,0367, pas 0,367), ou écrire 2/x au lieu de 2/(x + 1), ce qui donne deux valeurs positives et ne situe plus α.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = x − (x − 1) ln(x + 1) sur ]−1 ; +∞[, de dérivée f′ positive sur ]−1 ; α[ et négative sur ]α ; +∞[ avec 1,3 < α < 1,4 et lim f = −∞ aux deux bornes. Quel est le tableau de variation de f, avec f(0) et f(1) ?",
+      "prompt": "Soit f(x) = x − (x − 1) ln(x + 1) sur ]−1 ; +∞[. Sa dérivée f′ est strictement décroissante et s'annule en un seul réel α, avec 1,3 < α < 1,4. Quel est le sens de variation de f, avec son extremum et les valeurs f(0) et f(1) ?",
       "options": [
         {
           "id": "a",
-          "text": "f croît sur ]−1 ; α] de −∞ à f(α), puis décroît vers −∞ ; f(0) = 1 et f(1) = 1 − ln 2"
+          "text": "f croît sur ]−1 ; 1], puis décroît ; son maximum est f(1) = 1, et f(0) = 0"
         },
         {
           "id": "b",
-          "text": "f croît sur ]−1 ; α] de −∞ à f(α), puis décroît vers −∞ ; f(0) = 1 et f(1) = 1"
+          "text": "f décroît sur ]−1 ; α], puis croît ; son minimum est f(α), avec f(0) = 1 et f(1) = 0"
         },
         {
           "id": "c",
-          "text": "f croît sur ]−1 ; α] de −∞ à f(α), puis décroît vers −∞ ; f(0) = 0 et f(1) = 1 − ln 2"
+          "text": "f décroît sur ]−1 ; +∞[ ; elle n'a pas d'extremum, avec f(0) = 1 et f(1) = 0"
         },
         {
           "id": "d",
-          "text": "f croît sur ]−1 ; α] de −∞ à f(α), puis décroît vers −∞ ; f(0) = 0 et f(1) = 1"
+          "text": "f croît sur ]−1 ; α], puis décroît ; son maximum est f(α), avec f(0) = 0 et f(1) = 1"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le signe de f′ donne : f croissante sur ]−1 ; α] (maximum f(α)), puis décroissante sur [α ; +∞[. Les valeurs : f(0) = 0 − (−1) ln 1 = 0 (ln 1 = 0) et f(1) = 1 − 0 × ln 2 = 1 ✓ ; comme 0 < 1 < α, f est croissante entre ces points. Piège classique : inverser les variations, croire que ln 1 = 1 (on trouve f(0) = 1), ou oublier que le facteur x − 1 s'annule en 1 (on trouve 1 − ln 2).",
+      "explanation": "f′ est strictement décroissante et f′(α) = 0 : f′ est positive sur ]−1 ; α[ et négative sur ]α ; +∞[. Donc f est croissante sur ]−1 ; α] (maximum f(α)), puis décroissante sur [α ; +∞[. Les valeurs : f(0) = 0 − (−1) ln 1 = 0 (ln 1 = 0) et f(1) = 1 − 0 × ln 2 = 1 ✓ ; comme 0 < 1 < α, on a bien f(0) < f(1) < f(α). Piège classique : donner à f le sens de variation de f′, lire le signe de f′ à l'envers, ou placer le maximum en 1, où x − 1 s'annule mais pas f′.",
       "difficulty": 2
     },
     {
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = x − (x − 1) ln(x + 1), avec f ≥ 0 sur [0 ; 1], et ∫ de 0 à x de (t − 1) ln(t + 1) dt = (1/2)(x² − 2x − 3) ln(x + 1) + (1/4)(6x − x²). Quelle est l'aire, en unités d'aire, de la partie du plan limitée par la courbe de f, les droites x = 0, x = 1 et l'axe des abscisses ?",
+      "prompt": "Soit f(x) = x − (x − 1) ln(x + 1), avec f ≥ 0 sur [0 ; 1]. On pourra intégrer (x − 1) ln(x + 1) par parties. Quelle est l'aire, en unités d'aire, de la partie du plan limitée par la courbe de f, les droites x = 0, x = 1 et l'axe des abscisses ?",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Comme f ≥ 0 sur [0 ; 1], l'aire est ∫ de 0 à 1 de f(x) dx = ∫ de 0 à 1 de x dx − ∫ de 0 à 1 de (x − 1) ln(x + 1) dx. Le premier terme vaut 1/2 ; le second vaut (1/2)(1 − 2 − 3) ln 2 + (1/4)(6 − 1) = −2 ln 2 + 5/4. Donc l'aire vaut 1/2 − (−2 ln 2 + 5/4) = 2 ln 2 − 3/4 ✓ (≈ 0,64). Piège classique : ne pas retrancher l'intégrale du terme en ln (on trouve 7/4 − 2 ln 2), oublier l'intégrale de x (on trouve 2 ln 2 − 5/4), ou se tromper de signe sur la constante finale (on trouve 2 ln 2 + 3/4).",
+      "explanation": "Comme f ≥ 0 sur [0 ; 1], l'aire est ∫ de 0 à 1 de f(x) dx = ∫ de 0 à 1 de x dx − ∫ de 0 à 1 de (x − 1) ln(x + 1) dx. Le premier terme vaut 1/2. Par parties, ∫ de 0 à x de (t − 1) ln(t + 1) dt = (1/2)(x² − 2x − 3) ln(x + 1) + (1/4)(6x − x²) ; en x = 1, le second terme vaut (1/2)(1 − 2 − 3) ln 2 + (1/4)(6 − 1) = −2 ln 2 + 5/4. Donc l'aire vaut 1/2 − (−2 ln 2 + 5/4) = 2 ln 2 − 3/4 ✓ (≈ 0,64). Piège classique : ne pas retrancher l'intégrale du terme en ln (on trouve 7/4 − 2 ln 2), oublier l'intégrale de x (on trouve 2 ln 2 − 5/4), ou se tromper de signe sur la constante finale (on trouve 2 ln 2 + 3/4).",
       "difficulty": 3
     },
     {
@@ -199,59 +199,59 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit n ≥ 2 et x = 1 − 1/√n, avec f(1) = 1 et f′(t) ≥ 1 − ln 2 sur ]−1 ; 1]. Quelle inégalité en déduit-on pour f(x) ?",
+      "prompt": "Soit n ≥ 2, x = 1 − 1/√n et f(t) = t − (t − 1) ln(t + 1), avec f′(t) ≥ 1 − ln 2 sur ]−1 ; 1]. Quel argument établit que f(x) ≤ 1 − (1 − ln 2)/√n ?",
       "options": [
         {
           "id": "a",
-          "text": "f(1 − 1/√n) ≥ 1 − (1 − ln 2)/√n"
+          "text": "f(1) − f(x) ≤ (1 − ln 2)(1 − x), avec f(1) = 1 et 1 − x = 1/√n"
         },
         {
           "id": "b",
-          "text": "f(1 − 1/√n) ≤ 1 − (1 − ln 2)√n"
+          "text": "f(1) − f(x) ≥ (1 − ln 2)(1 − x), avec f(1) = 1 et 1 − x = √n"
         },
         {
           "id": "c",
-          "text": "f(1 − 1/√n) ≥ 1 − (1 − ln 2)√n"
+          "text": "f(1) − f(x) ≤ (1 − ln 2)(1 − x), avec f(1) = 1 et 1 − x = √n"
         },
         {
           "id": "d",
-          "text": "f(1 − 1/√n) ≤ 1 − (1 − ln 2)/√n"
+          "text": "f(1) − f(x) ≥ (1 − ln 2)(1 − x), avec f(1) = 1 et 1 − x = 1/√n"
         }
       ],
       "correctOption": "d",
-      "explanation": "f′ ≥ 1 − ln 2 sur [x ; 1] donne, en intégrant, f(1) − f(x) ≥ (1 − ln 2)(1 − x). Avec 1 − x = 1/√n et f(1) = 1 : f(x) ≤ 1 − (1 − ln 2)/√n ✓. Piège classique : renverser le sens de l'inégalité, se tromper sur la longueur 1 − x = 1/√n (c'est 1/√n, pas √n), ou oublier que f(1) = 1.",
+      "explanation": "f′ ≥ 1 − ln 2 sur [x ; 1] donne, en intégrant, f(1) − f(x) ≥ (1 − ln 2)(1 − x). Avec 1 − x = 1/√n et f(1) = 1 : f(x) ≤ 1 − (1 − ln 2)/√n ✓. Piège classique : renverser le sens de l'inégalité, se tromper sur la longueur 1 − x = 1/√n (c'est 1/√n, pas √n), ou oublier qu'une minoration de f′ minore l'accroissement f(1) − f(x).",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = x − (x − 1) ln(x + 1), avec 1 < α, f(0) = 0 et f(1) = 1. Que peut-on dire de f sur [0 ; 1] ?",
+      "prompt": "Soit f(x) = x − (x − 1) ln(x + 1) sur ]−1 ; +∞[. Sa dérivée f′ est strictement décroissante et s'annule en un seul réel α, avec 1,3 < α < 1,4. Quel argument établit que 0 ≤ f(x) ≤ 1 pour tout x de [0 ; 1] ?",
       "options": [
         {
           "id": "a",
-          "text": "f est strictement croissante sur [0 ; 1] (car 1 < α), donc 0 ≤ f(x) ≤ 1"
+          "text": "[0 ; 1] ⊂ ]−1 ; α], où f est croissante, avec f(0) = 0 et f(1) = 1"
         },
         {
           "id": "b",
-          "text": "f est strictement décroissante sur [0 ; 1], donc 0 ≤ f(x) ≤ 1"
+          "text": "[0 ; 1] ⊂ ]−1 ; α], où f est décroissante, avec f(0) = 1 et f(1) = 0"
         },
         {
           "id": "c",
-          "text": "f est strictement croissante sur [0 ; 1] mais f(1) = 1 − ln 2, donc 0 ≤ f(x) ≤ 1 − ln 2"
+          "text": "f est continue sur [0 ; 1], avec f(0) = 0 et f(1) = 1 : f(x) reste entre 0 et 1"
         },
         {
           "id": "d",
-          "text": "f(x) ≤ 1 car x ≤ 1 et le terme −(x − 1) ln(x + 1) est négatif sur [0 ; 1]"
+          "text": "(x − 1) ln(x + 1) ≥ 0 sur [0 ; 1], donc f(x) ≤ x ≤ 1, et f(0) = 0"
         }
       ],
       "correctOption": "a",
-      "explanation": "f est croissante sur ]−1 ; α] et [0 ; 1] ⊂ ]−1 ; α] puisque α > 1 : f est strictement croissante sur [0 ; 1], de f(0) = 0 à f(1) = 1. Donc 0 ≤ f(x) ≤ 1 sur [0 ; 1] ✓, ce qui permet d'écrire 0 ≤ f(x)ⁿ ≤ 1. Piège classique : inverser la monotonie, mal calculer f(1) (1 − 0 × ln 2 = 1), ou majorer en jugeant le signe du terme en ln (sur [0 ; 1], −(x − 1) ln(x + 1) est positif, car x − 1 ≤ 0 et ln(x + 1) ≥ 0).",
+      "explanation": "f′ est décroissante et nulle en α, donc positive sur ]−1 ; α[ : f est croissante sur ]−1 ; α]. Or [0 ; 1] ⊂ ]−1 ; α] puisque α > 1, donc f est strictement croissante sur [0 ; 1], de f(0) = 0 à f(1) = 1. Donc 0 ≤ f(x) ≤ 1 sur [0 ; 1] ✓, ce qui permet d'écrire 0 ≤ f(x)ⁿ ≤ 1. Piège classique : inverser la monotonie, croire qu'une fonction continue reste entre ses valeurs aux deux bornes (il faut la monotonie), ou majorer en se trompant sur le signe du terme en ln (sur [0 ; 1], −(x − 1) ln(x + 1) est positif, car x − 1 ≤ 0 et ln(x + 1) ≥ 0).",
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 2, soit x₀ = 1 − 1/√n. On sait que f est croissante sur [0 ; 1], f(0) = 0 et f(x₀) ≤ 1 − (1 − ln 2)/√n. Quelle justification établit que ∫ de 0 à x₀ de f(x)ⁿ dx ≤ (1 − (1 − ln 2)/√n)ⁿ ?",
+      "prompt": "Soit f(x) = x − (x − 1) ln(x + 1) sur [0 ; 1] et, pour n ≥ 2, x₀ = 1 − 1/√n. On sait que f(x₀) ≤ 1 − (1 − ln 2)/√n. Quelle justification établit que ∫ de 0 à x₀ de f(x)ⁿ dx ≤ (1 − (1 − ln 2)/√n)ⁿ ?",
       "options": [
         {
           "id": "a",
-          "text": "Pour x ∈ [0 ; x₀], f(x) ≥ f(x₀) car f est croissante, donc f(x)ⁿ ≥ (1 − (1 − ln 2)/√n)ⁿ"
+          "text": "Pour x ∈ [0 ; x₀], f(x) ≥ f(x₀), donc f(x)ⁿ ≥ (1 − (1 − ln 2)/√n)ⁿ ; l'intervalle est de longueur au plus 1"
         },
         {
           "id": "b",
@@ -271,51 +271,51 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 2, ∫ de 0 à x₀ de f(x)ⁿ dx ≤ (1 − (1 − ln 2)/√n)ⁿ avec x₀ = 1 − 1/√n, et 0 ≤ f ≤ 1 sur [0 ; 1]. Quel encadrement de aₙ = ∫ de 0 à 1 de f(x)ⁿ dx en déduit-on ?",
+      "prompt": "Soit f(x) = x − (x − 1) ln(x + 1) et, pour n ≥ 2, x₀ = 1 − 1/√n. On sait que ∫ de 0 à x₀ de f(x)ⁿ dx ≤ (1 − (1 − ln 2)/√n)ⁿ et que 0 ≤ f ≤ 1 sur [0 ; 1]. Soit aₙ = ∫ de 0 à 1 de f(x)ⁿ dx. Quel argument, appliqué au morceau de x₀ à 1, établit que 0 ≤ aₙ ≤ (1 − (1 − ln 2)/√n)ⁿ + 1/√n ?",
       "options": [
         {
           "id": "a",
-          "text": "0 ≤ aₙ ≤ (1 − (1 − ln 2)/√n)ⁿ + 1"
+          "text": "Sur [x₀ ; 1], f(x)ⁿ ≤ 1/√n, et l'intervalle a une longueur inférieure à 1"
         },
         {
           "id": "b",
-          "text": "0 ≤ aₙ ≤ (1 − (1 − ln 2)/√n)ⁿ/√n"
+          "text": "Sur [x₀ ; 1], f(x)ⁿ ≤ f(x₀)ⁿ, et l'intervalle a pour longueur 1/√n"
         },
         {
           "id": "c",
-          "text": "0 ≤ aₙ ≤ (1 − (1 − ln 2)/√n)ⁿ + 1/√n"
+          "text": "Sur [x₀ ; 1], f(x)ⁿ ≤ 1, et l'intervalle a pour longueur 1/√n"
         },
         {
           "id": "d",
-          "text": "0 ≤ aₙ ≤ (1 − (1 − ln 2)/√n)ⁿ − 1/√n"
+          "text": "Sur [x₀ ; 1], f(x)ⁿ ≤ 1, et l'intervalle a pour longueur 1 − 1/√n"
         }
       ],
       "correctOption": "c",
-      "explanation": "On découpe aₙ = ∫ de 0 à x₀ + ∫ de x₀ à 1. Le premier morceau est majoré par (1 − (1 − ln 2)/√n)ⁿ. Sur [x₀ ; 1], 0 ≤ f ≤ 1 donc 0 ≤ f(x)ⁿ ≤ 1, et la longueur de l'intervalle est 1 − x₀ = 1/√n : le second morceau est majoré par 1/√n. Donc 0 ≤ aₙ ≤ (1 − (1 − ln 2)/√n)ⁿ + 1/√n ✓. Piège classique : majorer le second morceau par 1 en oubliant la longueur 1/√n, multiplier au lieu d'additionner les deux majorations, ou soustraire.",
+      "explanation": "On découpe aₙ = ∫ de 0 à x₀ + ∫ de x₀ à 1. Le premier morceau est majoré par (1 − (1 − ln 2)/√n)ⁿ. Sur [x₀ ; 1], 0 ≤ f ≤ 1 donc 0 ≤ f(x)ⁿ ≤ 1, et la longueur de l'intervalle est 1 − x₀ = 1/√n : le second morceau est majoré par 1/√n. Donc 0 ≤ aₙ ≤ (1 − (1 − ln 2)/√n)ⁿ + 1/√n ✓. Piège classique : majorer f(x)ⁿ par 1/√n (faux en x = 1, où f vaut 1), majorer par f(x₀) alors que f est croissante, ou prendre la longueur de [0 ; x₀] pour celle de [x₀ ; 1].",
       "difficulty": 3
     },
     {
-      "prompt": "Quelle est la limite de n ln(1 − (1 − ln 2)/√n) quand n tend vers +∞ ?",
+      "prompt": "On pose u = (1 − ln 2)/√n, et on rappelle que ln(1 − u)/(−u) tend vers 1 quand u tend vers 0. Quelle écriture établit que n ln(1 − u) tend vers −∞ quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "0, car ln(1 − (1 − ln 2)/√n) tend vers 0, donc n ln(...) tend vers 0 aussi"
+          "text": "n ln(1 − u) = −(1 − ln 2) × ln(1 − u)/(−u)"
         },
         {
           "id": "b",
-          "text": "−(1 − ln 2), car n × (1/√n) vaut 1 et ln(1 − u) vaut −u"
+          "text": "n ln(1 − u) = (1 − ln 2)√n × ln(1 − u)/(−u)"
         },
         {
           "id": "c",
-          "text": "+∞, car n tend vers +∞ et le logarithme est ignoré"
+          "text": "n ln(1 − u) = −(1 − ln 2)/√n × ln(1 − u)/(−u)"
         },
         {
           "id": "d",
-          "text": "−∞, car en posant u = (1 − ln 2)/√n, n ln(1 − u) = −(1 − ln 2)√n × ln(1 − u)/(−u), avec ln(1 − u)/(−u) → 1"
+          "text": "n ln(1 − u) = −(1 − ln 2)√n × ln(1 − u)/(−u)"
         }
       ],
       "correctOption": "d",
-      "explanation": "Posons u = (1 − ln 2)/√n, qui tend vers 0. Alors n ln(1 − u) = −nu × ln(1 − u)/(−u) = −(1 − ln 2)√n × ln(1 − u)/(−u), car nu = n(1 − ln 2)/√n = (1 − ln 2)√n. Or ln(1 − u)/(−u) tend vers 1 (c'est la limite de (ln x)/(x − 1) en x = 1, avec x = 1 − u). Comme 1 − ln 2 > 0, le produit tend vers −∞ ✓. Piège classique : traiter la forme n × 0 comme 0, simplifier n/√n en 1 au lieu de √n, ou oublier le signe moins devant u.",
+      "explanation": "Le nombre u = (1 − ln 2)/√n tend vers 0. Alors n ln(1 − u) = −nu × ln(1 − u)/(−u) = −(1 − ln 2)√n × ln(1 − u)/(−u), car nu = n(1 − ln 2)/√n = (1 − ln 2)√n. Or ln(1 − u)/(−u) tend vers 1 (c'est la limite de (ln x)/(x − 1) en x = 1, avec x = 1 − u). Comme 1 − ln 2 > 0, le produit tend vers −∞ ✓. Piège classique : simplifier n/√n en 1 au lieu de √n, oublier le facteur n, ou oublier le signe moins devant u.",
       "difficulty": 3
     },
     {
@@ -323,19 +323,19 @@
       "options": [
         {
           "id": "a",
-          "text": "0, car ln((1 − (1 − ln 2)/√n)ⁿ) = n ln(1 − (1 − ln 2)/√n) → −∞, donc (1 − (1 − ln 2)/√n)ⁿ → 0, et 1/√n → 0"
+          "text": "0"
         },
         {
           "id": "b",
-          "text": "1, car la base 1 − (1 − ln 2)/√n tend vers 1, donc sa puissance n tend vers 1"
+          "text": "1"
         },
         {
           "id": "c",
-          "text": "1 − ln 2, valeur de f′(1) qui apparaît dans la base"
+          "text": "1 − ln 2"
         },
         {
           "id": "d",
-          "text": "+∞, car l'exposant n tend vers +∞"
+          "text": "+∞"
         }
       ],
       "correctOption": "a",

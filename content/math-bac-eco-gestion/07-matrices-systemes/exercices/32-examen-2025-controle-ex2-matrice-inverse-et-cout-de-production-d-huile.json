@@ -1,0 +1,185 @@
+{
+  "title": "🏛️ Bac 2025 · session de contrôle · Exercice 2 ⭐⭐⭐ : matrice inverse, système et coût de production d'huile d'olive",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 32,
+  "questions": [
+    {
+      "prompt": "On donne A = (1 1 1 ; 4 2 1 ; 9 3 1) et B = (0,5 −1 0,5 ; −2,5 4 −1,5 ; 3 −3 1). Quel argument montre que B est la matrice inverse de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dét(A) est non nul, et cela suffit pour que B soit l'inverse de A"
+        },
+        {
+          "id": "b",
+          "text": "Le produit A × B des deux matrices est égal à la matrice unité I₃"
+        },
+        {
+          "id": "c",
+          "text": "Chaque coefficient de B est l'inverse de celui de A à la même place"
+        },
+        {
+          "id": "d",
+          "text": "La somme A + B des deux matrices est égale à la matrice unité I₃"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On calcule A × B : on trouve 1 sur la diagonale et 0 ailleurs, donc A × B = I₃.\nAinsi A est inversible et A⁻¹ = B. Un déterminant non nul prouve seulement que A a un inverse, pas que c'est B.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Voici un système.\n(S) : a + b + c = 10 ; 4a + 2b + c = 29 ; 9a + 3b + c = 58\nQuelle en est l'écriture matricielle, avec X = (a ; b ; c) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 4 9 ; 1 2 3 ; 1 1 1) × X = (10 ; 29 ; 58)"
+        },
+        {
+          "id": "b",
+          "text": "(1 1 1 ; 4 2 1 ; 9 3 1) × X = (58 ; 29 ; 10)"
+        },
+        {
+          "id": "c",
+          "text": "(1 1 1 ; 4 2 1 ; 9 3 1) × X = (10 ; 29 ; 58)"
+        },
+        {
+          "id": "d",
+          "text": "X × (1 1 1 ; 4 2 1 ; 9 3 1) = (10 ; 29 ; 58)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La matrice range les coefficients de a, b, c ligne par ligne, et le second membre suit l'ordre des équations.\nOn obtient A × X = (10 ; 29 ; 58).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Voici un système.\n(S) : a + b + c = 10 ; 4a + 2b + c = 29 ; 9a + 3b + c = 58\nSa matrice A a pour inverse B = (0,5 −1 0,5 ; −2,5 4 −1,5 ; 3 −3 1). Quel calcul donne la solution (a ; b ; c) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A × (10 ; 29 ; 58)"
+        },
+        {
+          "id": "b",
+          "text": "B × (10 ; 29 ; 58)"
+        },
+        {
+          "id": "c",
+          "text": "(10 ; 29 ; 58) × B"
+        },
+        {
+          "id": "d",
+          "text": "B × (58 ; 29 ; 10)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le système s'écrit A × X = V avec V = (10 ; 29 ; 58), donc X = A⁻¹ × V = B × V.\nOn trouve (a ; b ; c) = (5 ; 4 ; 1), que l'on contrôle dans la première équation : 5 + 4 + 1 = 10.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un office met en bouteilles d'un litre de l'huile d'olive. Le coût total de production, en millions de dinars, est C(x) = ax³ + bx² + cx + 100, où x est le nombre de bouteilles en dizaines de millions (x dans [0 ; 5]). On a C(1) = 110, C(2) = 158 et C(3) = 274. Parmi ces égalités, lesquelles établissent que (a ; b ; c) vérifie le système suivant ?\n(S) : a + b + c = 10 ; 4a + 2b + c = 29 ; 9a + 3b + c = 58",
+      "options": [
+        {
+          "id": "a",
+          "text": "a + b + c + 100 = 110"
+        },
+        {
+          "id": "b",
+          "text": "a + b + c = 110"
+        },
+        {
+          "id": "c",
+          "text": "8a + 4b + 2c + 100 = 158"
+        },
+        {
+          "id": "d",
+          "text": "27a + 9b + 3c + 100 = 274"
+        },
+        {
+          "id": "e",
+          "text": "6a + 4b + 2c + 100 = 158"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      "explanation": "On remplace x par 1, 2 puis 3 : a + b + c + 100 = 110, 8a + 4b + 2c + 100 = 158 et 27a + 9b + 3c + 100 = 274.\nOn retranche ensuite 100 à chaque membre, puis on simplifie pour reconnaître (S).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un office met en bouteilles d'un litre de l'huile d'olive. Le coût total de production, en millions de dinars, est C(x) = ax³ + bx² + cx + 100, où x est le nombre de bouteilles en dizaines de millions (x dans [0 ; 5]). On a C(1) = 110, C(2) = 158 et C(3) = 274. On écrit ces trois égalités, dans cet ordre, avec a, b et c, puis on retranche 100 à chaque membre. Comment retrouve-t-on ensuite le système (S) suivant ?\n(S) : a + b + c = 10 ; 4a + 2b + c = 29 ; 9a + 3b + c = 58",
+      "options": [
+        {
+          "id": "a",
+          "text": "On divise la 2ᵉ égalité par 3 et la 3ᵉ par 2"
+        },
+        {
+          "id": "b",
+          "text": "On retranche la 1ʳᵉ égalité aux deux autres"
+        },
+        {
+          "id": "c",
+          "text": "On divise la 2ᵉ et la 3ᵉ égalité par 2"
+        },
+        {
+          "id": "d",
+          "text": "On divise la 2ᵉ égalité par 2 et la 3ᵉ par 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "8a + 4b + 2c = 58 divisée par 2 donne 4a + 2b + c = 29, et 27a + 9b + 3c = 174 divisée par 3 donne 9a + 3b + c = 58.\nLe triplet (a ; b ; c) est donc solution de (S).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un office met en bouteilles d'un litre de l'huile d'olive. Le coût total de production, en millions de dinars, est C(x) = ax³ + bx² + cx + 100, où x est le nombre de bouteilles en dizaines de millions (x dans [0 ; 5]). On a C(1) = 110, C(2) = 158 et C(3) = 274. Le triplet (a ; b ; c) vérifie le système suivant, dont la matrice a pour inverse B = (0,5 −1 0,5 ; −2,5 4 −1,5 ; 3 −3 1).\n(S) : a + b + c = 10 ; 4a + 2b + c = 29 ; 9a + 3b + c = 58\nPour justifier la formule de C(x), quel calcul donne le coefficient b ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "b = −1 × 10 + 4 × 29 − 3 × 58"
+        },
+        {
+          "id": "b",
+          "text": "b = 0,5 × 10 + (−1) × 29 + 0,5 × 58"
+        },
+        {
+          "id": "c",
+          "text": "b = 3 × 10 − 3 × 29 + 1 × 58"
+        },
+        {
+          "id": "d",
+          "text": "b = −2,5 × 10 + 4 × 29 − 1,5 × 58"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le système a une solution unique, X = B × (10 ; 29 ; 58), et b est la deuxième ligne : b = −2,5 × 10 + 4 × 29 − 1,5 × 58 = 4.\nLes lignes 1 et 3 donnent a = 5 et c = 1, d'où C(x) = 5x³ + 4x² + x + 100.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le coût total de production de bouteilles d'huile d'olive, en millions de dinars, est C(x) = 5x³ + 4x² + x + 100, où x est le nombre de bouteilles en dizaines de millions. En 2024, la production a été de 40 millions de bouteilles. Quel a été le coût total de production, en millions de dinars ?",
+      "answerKey": {
+        "value": 488,
+        "tolerance": 0
+      },
+      "explanation": "40 millions de bouteilles correspondent à x = 4 (dizaines de millions).\nC(4) = 5 × 64 + 4 × 16 + 4 + 100 = 488 : le coût total est de 488 millions de dinars.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le coût total de production de bouteilles d'huile d'olive, en millions de dinars, est C(x) = 5x³ + 4x² + x + 100, où x est le nombre de bouteilles en dizaines de millions. En 2024, la production a été de 40 millions de bouteilles. Le bénéfice total a été de 12 millions de dinars. Quel était le prix de vente d'une bouteille, en dinars ?",
+      "answerKey": {
+        "value": 12.5,
+        "tolerance": 0.01
+      },
+      "explanation": "Le coût vaut C(4) = 488 millions de dinars, et la recette est le coût plus le bénéfice, soit 500 millions de dinars.\nOn divise par 40 millions de bouteilles : 500/40 = 12,5 dinars la bouteille.",
+      "difficulty": 3
+    }
+  ]
+}

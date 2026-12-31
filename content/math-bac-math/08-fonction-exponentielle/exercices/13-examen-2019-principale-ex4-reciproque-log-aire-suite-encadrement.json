@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = √(1 − e^(−x)), bijection de [0 ; +∞[ sur [0 ; 1[, et g sa réciproque. Quelle est l'expression de g(x) pour x dans [0 ; 1[ ?",
+      "prompt": "Soit f(x) = √(1 − e^(−x)), bijection de [0 ; +∞[ sur [0 ; 1[, et g sa réciproque. Pour y dans [0 ; 1[, on résout y = f(x) d'inconnue x ≥ 0. Quel calcul établit que g(x) = −ln(1 − x²) pour tout x de [0 ; 1[ ?",
       "options": [
         {
           "id": "a",
-          "text": "g(x) = ln(1 − x²)"
+          "text": "y = f(x) équivaut à e^(−x) = 1 − y², puis à x = ln(1 − y²), où 1 − y² > 0"
         },
         {
           "id": "b",
-          "text": "g(x) = −ln(1 + x²)"
+          "text": "y = f(x) équivaut à 2 ln y = ln 1 − ln(e^(−x)), puis à x = −ln(1 − y²)"
         },
         {
           "id": "c",
-          "text": "g(x) = −ln(1 − √x)"
+          "text": "g(y) = 1/f(y) = 1/√(1 − e^(−y)), puis on prend le logarithme du dénominateur"
         },
         {
           "id": "d",
-          "text": "g(x) = −ln(1 − x²)"
+          "text": "y = f(x) équivaut à e^(−x) = 1 − y², puis à −x = ln(1 − y²), où 1 − y² > 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "On résout y = √(1 − e^(−x)) d'inconnue x ≥ 0 : en élevant au carré, y² = 1 − e^(−x), donc e^(−x) = 1 − y² (positif car y < 1), puis −x = ln(1 − y²) et x = −ln(1 − y²). Ainsi g(x) = −ln(1 − x²) ✓. Contrôle : g(0) = −ln 1 = 0 = f⁻¹(0) ✓. Piège classique : perdre le signe moins en passant de −x à x, écrire 1 + y² au lieu de 1 − y², ou confondre le carré et la racine.",
+      "explanation": "On résout y = √(1 − e^(−x)) d'inconnue x ≥ 0 : comme y ≥ 0, cela équivaut à y² = 1 − e^(−x), donc à e^(−x) = 1 − y² (strictement positif car y < 1), puis à −x = ln(1 − y²), soit x = −ln(1 − y²). Ainsi g(x) = −ln(1 − x²) ✓. Contrôle : g(0) = −ln 1 = 0 et f(0) = 0 ✓. Piège classique : perdre le signe moins de l'exposant en passant au logarithme, écrire ln(a − b) = ln a − ln b, ou confondre la réciproque de f avec l'inverse 1/f.",
       "difficulty": 2
     },
     {
@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = √(1 − e^(−x)), g sa réciproque sur [0 ; 1[ avec g′(x) = 2x/(1 − x²), et φ(x) = ∫ de 0 à g(x) de f(t) dt. Quelle est φ′(x) pour x ∈ [0 ; 1[ ?",
+      "prompt": "Soit f(x) = √(1 − e^(−x)), g sa réciproque sur [0 ; 1[, avec g(x) = −ln(1 − x²), et φ(x) = ∫ de 0 à g(x) de f(t) dt. Quel calcul établit que φ′(x) = 2x²/(1 − x²) pour x ∈ [0 ; 1[ ?",
       "options": [
         {
           "id": "a",
-          "text": "φ′(x) = 2x/(1 − x²)"
+          "text": "φ′(x) = g′(x) × f(x), avec f(x) = x"
         },
         {
           "id": "b",
-          "text": "φ′(x) = 2x²/(1 − x²)"
+          "text": "φ′(x) = g′(x) × f(g(x)), avec f(g(x)) = x"
         },
         {
           "id": "c",
-          "text": "φ′(x) = −2x ln(1 − x²)/(1 − x²)"
+          "text": "φ′(x) = f(g(x)) − f(0), avec f(g(x)) = x et f(0) = 0"
         },
         {
           "id": "d",
-          "text": "φ′(x) = 2x√(1 − e^(−x))/(1 − x²)"
+          "text": "φ′(x) = g(x) × f(g(x)), avec f(g(x)) = x"
         }
       ],
       "correctOption": "b",
-      "explanation": "φ = Φ ∘ g où Φ(y) = ∫ de 0 à y de f(t) dt a pour dérivée f. Donc φ′(x) = g′(x) × f(g(x)). Comme g est la réciproque de f, f(g(x)) = x, d'où φ′(x) = 2x/(1 − x²) × x = 2x²/(1 − x²) ✓. Piège classique : oublier de composer f avec g (calculer f(x) au lieu de f(g(x))), prendre f(g(x)) = g(x) ou oublier tout le facteur f(g(x)).",
+      "explanation": "φ = Φ ∘ g où Φ(y) = ∫ de 0 à y de f(t) dt a pour dérivée f. Donc φ′(x) = g′(x) × f(g(x)). Comme g est la réciproque de f, f(g(x)) = x ; et g(x) = −ln(1 − x²) donne g′(x) = 2x/(1 − x²). D'où φ′(x) = 2x/(1 − x²) × x = 2x²/(1 − x²) ✓. Piège classique : oublier de composer f avec g (écrire f(x) au lieu de f(g(x))), oublier la dérivée g′(x) de la borne, ou retrancher f(0) comme si l'on calculait une intégrale.",
       "difficulty": 3
     },
     {
@@ -151,11 +151,11 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit φ la primitive de x ↦ 2x²/(1 − x²) = −2 + 1/(1 + x) + 1/(1 − x) qui s'annule en 0, sur [0 ; 1[. Quelle est l'expression de φ(x) ?",
+      "prompt": "Soit φ la primitive de x ↦ 2x²/(1 − x²) qui s'annule en 0, sur [0 ; 1[. Quelle est l'expression de φ(x) ? (On pourra décomposer 2x²/(1 − x²) en une constante et deux fractions de dénominateurs 1 + x et 1 − x.)",
       "options": [
         {
           "id": "a",
-          "text": "φ(x) = −2x + ln(1 − x²)"
+          "text": "φ(x) = 2x + ln((1 − x)/(1 + x))"
         },
         {
           "id": "b",
@@ -163,15 +163,15 @@
         },
         {
           "id": "c",
-          "text": "φ(x) = −2x + ln((1 − x)/(1 + x))"
+          "text": "φ(x) = ln((1 + x)/(1 − x))"
         },
         {
           "id": "d",
-          "text": "φ(x) = −2x − ln((1 + x)/(1 − x))"
+          "text": "φ(x) = −2x + (1/2) ln((1 + x)/(1 − x))"
         }
       ],
       "correctOption": "b",
-      "explanation": "Les primitives sont −2x, ln(1 + x) (car 1 + x > 0) et −ln(1 − x) (car (ln(1 − x))′ = −1/(1 − x)). Donc φ(x) = −2x + ln(1 + x) − ln(1 − x) + k = −2x + ln((1 + x)/(1 − x)) + k, et φ(0) = 0 impose k = 0 ✓. Piège classique : primitiver 1/(1 − x) en +ln(1 − x) (oubli du signe de la dérivée intérieure −1), qui transforme le quotient en produit ; inverser le signe de 1/(1 − x) dans les deux termes (−ln(1 + x) + ln(1 − x)) donne ln((1 − x)/(1 + x)), l'inverse du bon quotient ; ou oublier de fixer la constante avec φ(0) = 0.",
+      "explanation": "On a 2x²/(1 − x²) = −2 + 2/(1 − x²) = −2 + 1/(1 + x) + 1/(1 − x). Une primitive de 1/(1 + x) est ln(1 + x) (car 1 + x > 0), et une primitive de 1/(1 − x) est −ln(1 − x) (car (ln(1 − x))′ = −1/(1 − x)). Donc φ(x) = −2x + ln(1 + x) − ln(1 − x) + k = −2x + ln((1 + x)/(1 − x)) + k, et φ(0) = 0 impose k = 0 ✓. Piège classique : omettre la constante −2 de la décomposition (φ perd son terme −2x), prendre des coefficients deux fois trop petits (le facteur 1/2 devant le logarithme), ou se tromper de signe partout : φ serait décroissante alors que sa dérivée 2x²/(1 − x²) est positive.",
       "difficulty": 3
     },
     {
@@ -199,99 +199,99 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit u_n = Σ de k = 1 à n de 1/(k · 3^k) et S_n(t) = 2 Σ de k = 1 à n de t^(2k − 1). Que vaut ∫ de 0 à √3/3 de S_n(t) dt ?",
+      "prompt": "Soit u_n = Σ de k = 1 à n de 1/(k · 3^k) et S_n(t) = 2 Σ de k = 1 à n de t^(2k − 1). Quel calcul établit que ∫ de 0 à √3/3 de S_n(t) dt = u_n ?",
       "options": [
         {
           "id": "a",
-          "text": "u_n"
+          "text": "L'intégrale du terme de rang k vaut 2 × (√3/3)^(2k)/(2k), avec (√3/3)² = 1/3"
         },
         {
           "id": "b",
-          "text": "2u_n"
+          "text": "L'intégrale du terme de rang k vaut 2 × (√3/3)^(2k − 1)/(2k − 1), avec (√3/3)² = 1/3"
         },
         {
           "id": "c",
-          "text": "u_n/2"
+          "text": "L'intégrale du terme de rang k vaut 2 × (2k − 1)(√3/3)^(2k − 2), avec (√3/3)² = 1/3"
         },
         {
           "id": "d",
-          "text": "3u_n"
+          "text": "L'intégrale du terme de rang k vaut 2 × (√3/3)^(2k)/k, avec (√3/3)² = 1/3"
         }
       ],
       "correctOption": "a",
-      "explanation": "On intègre terme à terme : ∫ de 0 à √3/3 de 2t^(2k − 1) dt = 2 × (√3/3)^(2k)/(2k) = (1/3)^k/k = 1/(k · 3^k), puisque (√3/3)² = 1/3. En sommant de k = 1 à n, on obtient u_n ✓. Piège classique : oublier la division par 2k lors de l'intégration ou la compenser deux fois (on trouve 2u_n), ou mal calculer (√3/3)^(2k), qui vaut 3^(−k) et non 3^k.",
+      "explanation": "On intègre terme à terme : une primitive de 2t^(2k − 1) est 2t^(2k)/(2k), nulle en 0, donc ∫ de 0 à √3/3 de 2t^(2k − 1) dt = 2 × (√3/3)^(2k)/(2k) = (1/3)^k/k = 1/(k · 3^k), puisque (√3/3)² = 1/3. En sommant de k = 1 à n, on obtient u_n ✓. Piège classique : oublier d'augmenter l'exposant de 1 en primitivant, dériver au lieu de primitiver, ou diviser par k au lieu de 2k (on trouve 2u_n).",
       "difficulty": 3
     },
     {
-      "prompt": "Pour t ∈ [0 ; 1[ et n entier non nul, S_n(t) = 2 Σ de k = 1 à n de t^(2k − 1). Quelle est la forme simplifiée de S_n(t) ?",
+      "prompt": "Pour t ∈ [0 ; 1[ et n entier non nul, S_n(t) = 2 Σ de k = 1 à n de t^(2k − 1), et g′ est la dérivée de g(t) = −ln(1 − t²). Quel calcul établit que S_n(t) = (1 − t^(2n)) g′(t) ?",
       "options": [
         {
           "id": "a",
-          "text": "S_n(t) = 2t(1 − t^(2n + 2))/(1 − t²) = (1 − t^(2n + 2)) g′(t)"
+          "text": "On factorise 2t : il reste une somme géométrique de raison t², de premier terme 1 et de n + 1 termes"
         },
         {
           "id": "b",
-          "text": "S_n(t) = 2(1 − t^(2n))/(1 − t²) = (1 − t^(2n))g′(t)/t"
+          "text": "On factorise 2t : il reste une somme géométrique de raison t, de premier terme 1 et de 2n termes"
         },
         {
           "id": "c",
-          "text": "S_n(t) = 2t(1 − t^(2n))/(1 − t²) = (1 − t^(2n)) g′(t)"
+          "text": "On factorise 2t : il reste une somme géométrique de raison t², de premier terme 1 et de n termes"
         },
         {
           "id": "d",
-          "text": "S_n(t) = 2t(1 − t^(2n))/(1 + t²) = (1 − t^(2n)) g′(t)(1 − t²)/(1 + t²)"
+          "text": "On factorise 2t² : il reste une somme géométrique de raison t², de premier terme 1 et de n termes"
         }
       ],
       "correctOption": "c",
-      "explanation": "On factorise : S_n(t) = 2t Σ de k = 1 à n de (t²)^(k − 1) = 2t × (1 − (t²)^n)/(1 − t²), somme de n termes d'une suite géométrique de raison t² ≠ 1 et de premier terme 1. Comme g′(t) = 2t/(1 − t²), S_n(t) = (1 − t^(2n)) g′(t) ✓. Piège classique : compter n + 1 termes (exposant 2n + 2), oublier le facteur t de 2t^(2k − 1) ou écrire 1 + t² au dénominateur.",
+      "explanation": "On factorise : S_n(t) = 2t Σ de k = 1 à n de (t²)^(k − 1) = 2t × (1 − (t²)^n)/(1 − t²), somme de n termes d'une suite géométrique de raison t² ≠ 1 et de premier terme 1. Comme g′(t) = 2t/(1 − t²), S_n(t) = (1 − t^(2n)) g′(t) ✓. Piège classique : compter n + 1 termes (on trouverait l'exposant 2n + 2), prendre t pour raison alors que l'exposant 2k − 1 augmente de 2 à chaque rang, ou factoriser 2t², alors que le premier terme de S_n(t) est 2t.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour 0 ≤ t ≤ √3/3 et n entier non nul, S_n(t) = (1 − t^(2n)) g′(t) avec g′(t) ≥ 0. Quel encadrement de S_n(t) en déduit-on ?",
+      "prompt": "Soit n un entier non nul et S_n(t) = (1 − t^(2n)) g′(t), avec g′(t) ≥ 0. Quel argument établit que (1 − 1/3^n) g′(t) ≤ S_n(t) ≤ g′(t) pour tout t de [0 ; √3/3] ?",
       "options": [
         {
           "id": "a",
-          "text": "g′(t) ≤ S_n(t) ≤ (1 + 1/3^n) g′(t)"
+          "text": "0 ≤ t² ≤ 1/3 donne 0 ≤ t^(2n) ≤ 1/3^n, puis on multiplie 1 − t^(2n) par g′(t), sans que le signe de g′(t) intervienne"
         },
         {
           "id": "b",
-          "text": "(1 − 1/3^n) g′(t) ≤ S_n(t) ≤ g′(t)"
+          "text": "0 ≤ t² ≤ 1/3 donne 0 ≤ t^(2n) ≤ 1/3^n, donc 1 − 1/3^n ≤ 1 − t^(2n) ≤ 1, puis on multiplie par g′(t) ≥ 0"
         },
         {
           "id": "c",
-          "text": "(1 − 3^n) g′(t) ≤ S_n(t) ≤ g′(t)"
+          "text": "0 ≤ t² ≤ 1/3 donne t^(2n) ≥ 1/3^n, donc 1 − t^(2n) ≥ 1 − 1/3^n, puis on multiplie par g′(t) ≥ 0"
         },
         {
           "id": "d",
-          "text": "(1 − 1/3^n) g′(t) ≤ S_n(t) ≤ g′(t)/3^n"
+          "text": "1 − t^(2n) est croissante sur [0 ; √3/3], de la valeur 1 − 1/3^n à la valeur 1, puis on multiplie par g′(t) ≥ 0"
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour t ∈ [0 ; √3/3], 0 ≤ t² ≤ 1/3, donc 0 ≤ t^(2n) ≤ 1/3^n, d'où 1 − 1/3^n ≤ 1 − t^(2n) ≤ 1. On multiplie par g′(t) ≥ 0, ce qui conserve le sens des inégalités : (1 − 1/3^n) g′(t) ≤ S_n(t) ≤ g′(t) ✓. Piège classique : écrire 3^n au lieu de 1/3^n (puissance d'un nombre plus petit que 1) ou inverser les bornes parce que t^(2n) est soustrait.",
+      "explanation": "Pour t ∈ [0 ; √3/3], 0 ≤ t² ≤ 1/3, donc 0 ≤ t^(2n) ≤ 1/3^n, d'où 1 − 1/3^n ≤ 1 − t^(2n) ≤ 1. On multiplie par g′(t) ≥ 0, ce qui conserve le sens des inégalités : (1 − 1/3^n) g′(t) ≤ S_n(t) ≤ g′(t) ✓. Piège classique : ne pas citer le signe de g′(t) (un facteur négatif renverserait l'encadrement), se tromper de sens en élevant t² ≤ 1/3 à la puissance n, ou croire que 1 − t^(2n) croît : elle décroît de 1 à 1 − 1/3^n.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour t ∈ [0 ; √3/3], (1 − 1/3^n) g′(t) ≤ S_n(t) ≤ g′(t), avec g(0) = 0 et ∫ de 0 à √3/3 de S_n = u_n. Quel encadrement de u_n obtient-on en intégrant sur [0 ; √3/3] ?",
+      "prompt": "Pour t ∈ [0 ; √3/3], (1 − 1/3^n) g′(t) ≤ S_n(t) ≤ g′(t), avec g(0) = 0 et ∫ de 0 à √3/3 de S_n(t) dt = u_n. Quelle étape permet d'en déduire que (1 − 1/3^n) g(√3/3) ≤ u_n ≤ g(√3/3) ?",
       "options": [
         {
           "id": "a",
-          "text": "(1 − 1/3^n) g′(√3/3) ≤ u_n ≤ g′(√3/3)"
+          "text": "On remplace t par √3/3 dans l'encadrement, car S_n(√3/3) = u_n et g′(√3/3) = g(√3/3)"
         },
         {
           "id": "b",
-          "text": "g(√3/3) − 1/3^n ≤ u_n ≤ g(√3/3)"
+          "text": "On prend une primitive de chaque membre : l'ordre se conserve, quelles que soient les constantes choisies"
         },
         {
           "id": "c",
-          "text": "(1 − 1/3^n) g(√3/3) ≥ u_n ≥ g(√3/3)"
+          "text": "On intègre entre 0 et 1, où ∫ de 0 à 1 de S_n(t) dt = u_n et ∫ de 0 à 1 de g′(t) dt = g(√3/3)"
         },
         {
           "id": "d",
-          "text": "(1 − 1/3^n) g(√3/3) ≤ u_n ≤ g(√3/3)"
+          "text": "On intègre entre 0 et √3/3, où ∫ de 0 à √3/3 de g′(t) dt = g(√3/3) − g(0) = g(√3/3)"
         }
       ],
       "correctOption": "d",
-      "explanation": "L'intégrale conserve l'ordre. ∫ de 0 à √3/3 de g′ = g(√3/3) − g(0) = g(√3/3), et la constante 1 − 1/3^n sort de l'intégrale : (1 − 1/3^n) g(√3/3) ≤ u_n ≤ g(√3/3) ✓. Piège classique : oublier d'intégrer g′ (on laisse g′ à la place de g), distribuer mal la constante (1 − 1/3^n)g ≠ g − 1/3^n, ou inverser les inégalités.",
+      "explanation": "L'intégrale conserve l'ordre, les bornes étant rangées (0 < √3/3). Or ∫ de 0 à √3/3 de g′(t) dt = g(√3/3) − g(0) = g(√3/3), et la constante 1 − 1/3^n sort de l'intégrale : (1 − 1/3^n) g(√3/3) ≤ u_n ≤ g(√3/3) ✓. Piège classique : remplacer t par √3/3 sans intégrer (g′(√3/3) n'est pas g(√3/3)), primitiver sans fixer les constantes (l'ordre n'est alors plus garanti), ou intégrer sur [0 ; 1], où g′ n'est pas définie en 1.",
       "difficulty": 3
     },
     {
@@ -319,7 +319,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour tout n ≥ 1, (1 − 1/3^n) g(√3/3) ≤ u_n ≤ g(√3/3) avec g(√3/3) = ln(3/2). Que dire de la suite (u_n) ?",
+      "prompt": "Soit u_n = Σ de k = 1 à n de 1/(k · 3^k) et g(x) = −ln(1 − x²) sur [0 ; 1[. Pour tout n ≥ 1, (1 − 1/3^n) g(√3/3) ≤ u_n ≤ g(√3/3). Que dire de la suite (u_n) ?",
       "options": [
         {
           "id": "a",
@@ -335,11 +335,11 @@
         },
         {
           "id": "d",
-          "text": "Elle converge vers ln 2"
+          "text": "Elle converge vers ln 3"
         }
       ],
       "correctOption": "c",
-      "explanation": "Quand n → +∞, 1/3^n → 0, donc (1 − 1/3^n) ln(3/2) → ln(3/2). La suite (u_n) est encadrée entre une suite qui tend vers ln(3/2) et une suite constante égale à ln(3/2) : par le théorème des gendarmes, u_n converge vers ln(3/2) ✓. Piège classique : croire qu'une somme de termes positifs diverge toujours (ici les termes 1/(k·3^k) décroissent très vite), ou confondre avec la limite des termes (qui est 0).",
+      "explanation": "On a g(√3/3) = −ln(1 − 1/3) = −ln(2/3) = ln(3/2). Quand n → +∞, 1/3^n → 0, donc (1 − 1/3^n) ln(3/2) → ln(3/2). La suite (u_n) est encadrée entre une suite qui tend vers ln(3/2) et une suite constante égale à ln(3/2) : par le théorème des gendarmes, u_n converge vers ln(3/2) ✓. Piège classique : croire qu'une somme de termes positifs diverge toujours (ici les termes 1/(k · 3^k) décroissent très vite), confondre avec la limite des termes (qui est 0), ou calculer −ln(1/3) = ln 3 en oubliant le « 1 − » de g.",
       "difficulty": 3
     }
   ]

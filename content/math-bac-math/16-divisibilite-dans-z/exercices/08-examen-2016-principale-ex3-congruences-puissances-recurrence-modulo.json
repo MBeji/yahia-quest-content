@@ -7,51 +7,51 @@
   "displayOrder": 8,
   "questions": [
     {
-      "prompt": "On pose b = (9217)⁴. Quel est le reste de la division de b par 5 ?",
+      "prompt": "On pose b = (9217)⁴. Quel calcul établit que b ≡ 1 (mod 5) ?",
       "options": [
         {
           "id": "a",
-          "text": "2"
+          "text": "9217 ≡ 1 (mod 5), donc b ≡ 1⁴ = 1 (mod 5)"
         },
         {
           "id": "b",
-          "text": "1"
+          "text": "9217 ≡ 2 (mod 5), donc b ≡ 2⁴ = 16 ≡ 1 (mod 5)"
         },
         {
           "id": "c",
-          "text": "4"
+          "text": "9217 ≡ 3 (mod 5), donc b ≡ 3⁴ = 81 ≡ 1 (mod 5)"
         },
         {
           "id": "d",
-          "text": "0"
+          "text": "9217 ≡ 4 (mod 5), donc b ≡ 4⁴ = 256 ≡ 1 (mod 5)"
         }
       ],
       "correctOption": "b",
-      "explanation": "On réduit d'abord la base : 9217 = 9215 + 2 ≡ 2 (mod 5). Par compatibilité avec le produit, 9217⁴ ≡ 2⁴ = 16 ≡ 1 (mod 5), puisque 16 = 3 × 5 + 1 ✓. C'est aussi une conséquence du théorème de Fermat : 5 est premier et ne divise pas 9217, donc 9217⁴ ≡ 1 (mod 5). Piège classique : oublier l'exposant et garder le reste 2 de la base, se tromper dans le reste de 16 (16 ≡ 1 et non 4), ou conclure à une divisibilité par 5 qui n'existe pas, 9217 n'étant pas un multiple de 5.",
+      "explanation": "On réduit d'abord la base : 9217 = 9215 + 2 et 9215 = 5 × 1843, donc 9217 ≡ 2 (mod 5). Par compatibilité avec le produit, b = 9217⁴ ≡ 2⁴ = 16 ≡ 1 (mod 5), puisque 16 = 3 × 5 + 1 ✓. C'est aussi une conséquence du théorème de Fermat : 5 est premier et ne divise pas 9217, donc 9217⁴ ≡ 1 (mod 5). C'est pourquoi les bases 1, 3 et 4 mènent elles aussi à 1 : arriver au bon reste ne prouve pas que la première étape est juste.",
       "difficulty": 2
     },
     {
-      "prompt": "On pose b = (9217)⁴. Quel est le reste de la division de b par 2⁴ = 16 ?",
+      "prompt": "On pose b = (9217)⁴. Quel calcul établit que b ≡ 1 (mod 2⁴), c'est-à-dire modulo 16 ?",
       "options": [
         {
           "id": "a",
-          "text": "4"
+          "text": "9217 = 16 × 576 − 1, donc b ≡ (−1)⁴ = 1 (mod 16)"
         },
         {
           "id": "b",
-          "text": "9"
+          "text": "9217 = 16 × 575 + 7, donc b ≡ 7⁴ = 49² ≡ 1² = 1 (mod 16)"
         },
         {
           "id": "c",
-          "text": "15"
+          "text": "9217 = 16 × 575 + 9, donc b ≡ 9⁴ = 81² ≡ 1² = 1 (mod 16)"
         },
         {
           "id": "d",
-          "text": "1"
+          "text": "9217 = 16 × 576 + 1, donc b ≡ 1⁴ = 1 (mod 16)"
         }
       ],
       "correctOption": "d",
-      "explanation": "On remarque que 9216 = 16 × 576, donc 9217 = 16 × 576 + 1 ≡ 1 (mod 16). Par compatibilité avec le produit, b = 9217⁴ ≡ 1⁴ = 1 (mod 16) ✓. Piège classique : multiplier le reste de la base par l'exposant (1 × 4 = 4) au lieu de l'élever, se tromper de 1 sur 9216 (le reste serait alors 15 ≡ −1), ou réduire 9217 modulo 10 au lieu de 16.",
+      "explanation": "16 × 576 = 9216, donc 9217 = 16 × 576 + 1 ≡ 1 (mod 16). Par compatibilité avec le produit, b = 9217⁴ ≡ 1⁴ = 1 (mod 16) ✓. Les autres divisions sont fausses : 16 × 576 − 1 = 9215, 16 × 575 + 7 = 9207 et 16 × 575 + 9 = 9209. Les restes 7, 9 et −1 ont eux aussi une puissance quatrième congrue à 1 : le bon résultat final ne rattrape pas une division fausse.",
       "difficulty": 2
     },
     {
@@ -127,11 +127,11 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit n un entier naturel, bₙ = b^(5ⁿ) − 1 avec b = 9217⁴ ≡ 1 (mod 5), et bₙ₊₁ = bₙ⁵ + 5bₙ⁴ + 10bₙ³ + 10bₙ² + 5bₙ. Quelle est la bonne démarche pour montrer par récurrence que bₙ ≡ 0 (mod 5^(n+1)) pour tout n ?",
+      "prompt": "Soit n un entier naturel, bₙ = b^(5ⁿ) − 1 avec b = 9217⁴ ≡ 1 (mod 5), et bₙ₊₁ = (bₙ + 1)⁵ − 1. Quelle est la bonne démarche pour montrer par récurrence que bₙ ≡ 0 (mod 5^(n+1)) pour tout n ?",
       "options": [
         {
           "id": "a",
-          "text": "Initialisation : b₀ ≡ 0 (mod 5) ; hérédité : chaque terme de bₙ₊₁ est multiple de 5^(n+2), donc bₙ₊₁ aussi"
+          "text": "Initialisation : b₀ ≡ 0 (mod 5) ; hérédité : chaque terme du développement de bₙ₊₁ est multiple de 5^(n+2), donc bₙ₊₁ aussi"
         },
         {
           "id": "b",
@@ -143,11 +143,11 @@
         },
         {
           "id": "d",
-          "text": "Hérédité : si 5^(n+1) divise bₙ, chaque terme de bₙ₊₁ est multiple de 5^(n+1), donc bₙ₊₁ est multiple de 5^(n+2)"
+          "text": "Hérédité : si 5^(n+1) divise bₙ, chaque terme du développement de bₙ₊₁ est multiple de 5^(n+1), donc bₙ₊₁ est multiple de 5^(n+2)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Initialisation (n = 0) : b₀ = b^(5⁰) − 1 = b − 1 ≡ 1 − 1 = 0 (mod 5) ✓. Hérédité : on suppose 5^(n+1) | bₙ. Alors bₙ⁵ est multiple de 5^(5n+5), donc de 5^(n+2) ; 5bₙ⁴, 10bₙ³ et 10bₙ² sont multiples de 5 × 5^(4n+4), 5 × 5^(3n+3), 5 × 5^(2n+2), tous multiples de 5^(n+2) ; et 5bₙ est multiple de 5 × 5^(n+1) = 5^(n+2). La somme bₙ₊₁ est donc multiple de 5^(n+2) ✓. Piège classique : omettre l'initialisation (une hérédité sans premier rang ne prouve rien), ou dire que la somme de multiples de 5^(n+1) est un multiple de 5^(n+2) : il faut que chaque terme soit multiple de 5^(n+2).",
+      "explanation": "Initialisation (n = 0) : b₀ = b^(5⁰) − 1 = b − 1 ≡ 1 − 1 = 0 (mod 5) ✓. Hérédité : la formule du binôme donne bₙ₊₁ = bₙ⁵ + 5bₙ⁴ + 10bₙ³ + 10bₙ² + 5bₙ. On suppose 5^(n+1) | bₙ. Alors bₙ⁵ est multiple de 5^(5n+5), donc de 5^(n+2) ; 5bₙ⁴, 10bₙ³ et 10bₙ² sont multiples de 5 × 5^(4n+4), 5 × 5^(3n+3), 5 × 5^(2n+2), tous multiples de 5^(n+2) ; et 5bₙ est multiple de 5 × 5^(n+1) = 5^(n+2). La somme bₙ₊₁ est donc multiple de 5^(n+2) ✓. Piège classique : omettre l'initialisation (une hérédité sans premier rang ne prouve rien), ou dire que la somme de multiples de 5^(n+1) est un multiple de 5^(n+2) : il faut que chaque terme soit multiple de 5^(n+2).",
       "difficulty": 3
     },
     {
@@ -167,35 +167,35 @@
         },
         {
           "id": "d",
-          "text": "9217⁴ ≡ 1 (mod 5), donc en élevant à la puissance 125 on obtient (9217⁴)^125 ≡ 1 (mod 625)"
+          "text": "9217⁴ ≡ 1 (mod 5), donc 9217⁴ ≡ 1 (mod 5⁴), et (9217⁴)^125 ≡ 1^125 = 1 (mod 625)"
         }
       ],
       "correctOption": "c",
-      "explanation": "On a 500 = 4 × 125 = 4 × 5³, donc 9217^500 = (9217⁴)^(5³) = b^(5³) = b₃ + 1. Par la propriété bₙ ≡ 0 (mod 5^(n+1)) donnée dans l'énoncé (avec n = 3), b₃ ≡ 0 (mod 5^(3+1) = 5⁴ = 625). Donc 9217^500 ≡ 1 (mod 625) ✓. Piège classique : décaler l'indice (b₂ n'est divisible que par 5³), appliquer le théorème de Fermat à un module non premier (625 = 5⁴ ne l'est pas), ou croire qu'une congruence modulo 5 se conserve modulo 625 en élevant à une puissance.",
+      "explanation": "On a 500 = 4 × 125 = 4 × 5³, donc 9217^500 = (9217⁴)^(5³) = b^(5³) = b₃ + 1. Par la propriété bₙ ≡ 0 (mod 5^(n+1)) donnée dans l'énoncé (avec n = 3), b₃ ≡ 0 (mod 5^(3+1) = 5⁴ = 625). Donc 9217^500 ≡ 1 (mod 625) ✓. Piège classique : décaler l'indice (b₂ n'est divisible que par 5³), appliquer le théorème de Fermat à un module non premier (625 = 5⁴ ne l'est pas), ou passer du module 5 au module 5⁴ sans justification : 6 ≡ 1 (mod 5), mais 6 n'est pas congru à 1 modulo 625.",
       "difficulty": 3
     },
     {
-      "prompt": "On admet : si un entier N vérifie N ≡ 1 (mod m) et N ≡ 1 (mod m′) avec m et m′ sans diviseur commun autre que 1, alors N ≡ 1 (mod mm′). On a N = 9217^500 ≡ 1 (mod 625) et 9217 ≡ 1 (mod 16). Que peut-on conclure modulo 10⁴ ?",
+      "prompt": "On admet : si un entier N vérifie N ≡ 1 (mod m) et N ≡ 1 (mod m′) avec m et m′ sans diviseur commun autre que 1, alors N ≡ 1 (mod mm′). On pose b = 9217⁴ et N = 9217^500 = b^125. On sait que b ≡ 1 (mod 16) et N ≡ 1 (mod 625). Quel argument établit que N ≡ 1 (mod 10⁴) ?",
       "options": [
         {
           "id": "a",
-          "text": "N ≡ 1 (mod 16) et N ≡ 1 (mod 625), donc N ≡ 1 modulo la somme des modules, soit 16 + 625 = 641"
+          "text": "N ≡ 1 (mod 16) et N ≡ 1 (mod 25), avec 16 et 25 sans diviseur commun"
         },
         {
           "id": "b",
-          "text": "N ≡ 1 (mod 16) car 9217 ≡ 1 ; 16 et 625 sans diviseur commun : N ≡ 1 (mod 10⁴)"
+          "text": "N ≡ 1 (mod 16) et N ≡ 1 (mod 625), avec 16 et 625 sans diviseur commun"
         },
         {
           "id": "c",
-          "text": "N ≡ 1 (mod 5) et N ≡ 1 (mod 2), donc N ≡ 1 (mod 10), ce qui est tout ce qu'on peut affirmer ici"
+          "text": "N ≡ 1 (mod 5) et N ≡ 1 (mod 2), et 10⁴ = 2⁴ × 5⁴ n'a pas d'autre diviseur premier"
         },
         {
           "id": "d",
-          "text": "N ≡ 1 (mod 625) et 625 > 16, donc N ≡ 1 (mod 10⁴) sans rien vérifier de plus sur le module 16"
+          "text": "N ≡ 1 (mod 625), et 625 divise 10⁴ puisque 10⁴ = 16 × 625"
         }
       ],
       "correctOption": "b",
-      "explanation": "Comme 9217 ≡ 1 (mod 16), N = 9217^500 ≡ 1^500 = 1 (mod 16). Les modules 16 = 2⁴ et 625 = 5⁴ n'ont aucun diviseur commun autre que 1 (2 et 5 sont deux nombres premiers distincts), donc la propriété admise donne N ≡ 1 (mod 16 × 625) ; or 16 × 625 = 10 000 = 10⁴ ✓. Piège classique : additionner les modules au lieu de les multiplier, se contenter d'un module plus petit, ou oublier de vérifier que les deux modules sont premiers entre eux.",
+      "explanation": "Comme b ≡ 1 (mod 16), N = b^125 ≡ 1^125 = 1 (mod 16). Les modules 16 = 2⁴ et 625 = 5⁴ n'ont aucun diviseur commun autre que 1, donc la propriété admise donne N ≡ 1 (mod 16 × 625), et 16 × 625 = 10 000 = 10⁴ ✓. Les modules 5 et 2 donnent seulement N ≡ 1 (mod 10) : 11 le vérifie aussi, sans être congru à 1 modulo 10⁴. Le module 625 seul ne suffit pas non plus : 626 ≡ 1 (mod 625). Avec 16 et 25, on n'obtient qu'une congruence modulo 16 × 25 = 400.",
       "difficulty": 3
     },
     {

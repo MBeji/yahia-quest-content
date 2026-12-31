@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soient x et y deux entiers naturels non nuls, avec x³ ≡ 0, 1 ou 6 (mod 7) et y³ ≡ 0, 1 ou 6 (mod 7). Quels sont les restes possibles de x³ + y³ modulo 7 ?",
+      "prompt": "Soient x et y deux entiers naturels non nuls. Quels sont les restes possibles de x³ + y³ modulo 7 ?",
       "options": [
         {
           "id": "a",
@@ -51,15 +51,15 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "On additionne tous les couples de restes possibles : 0 + 0 = 0 ; 0 + 1 = 1 ; 0 + 6 = 6 ; 1 + 1 = 2 ; 1 + 6 = 7 ≡ 0 ; 6 + 6 = 12 ≡ 5. Les restes obtenus sont donc 0, 1, 2, 5 et 6 ✓. Piège classique : oublier la somme 6 + 6 = 12 ≡ 5, écrire 7 comme reste (un reste modulo 7 est dans {0, …, 6}) ou oublier que 0 est aussi obtenu par 0 + 0.",
+      "explanation": "Les cubes ont pour restes modulo 7 : 0³ ≡ 0 ; 1³, 2³, 4³ ≡ 1 ; 3³, 5³, 6³ ≡ 6. On additionne tous les couples de restes possibles : 0 + 0 = 0 ; 0 + 1 = 1 ; 0 + 6 = 6 ; 1 + 1 = 2 ; 1 + 6 = 7 ≡ 0 ; 6 + 6 = 12 ≡ 5. Les restes obtenus sont donc 0, 1, 2, 5 et 6 ✓. Piège classique : oublier la somme 6 + 6 = 12 ≡ 5, écrire 7 comme reste (un reste modulo 7 est dans {0, …, 6}) ou oublier que 0 est aussi obtenu par 0 + 0.",
       "difficulty": 2
     },
     {
-      "prompt": "Pour x, y entiers naturels non nuls, les restes de x³ et de y³ modulo 7 valent 0, 1 ou 6. Quel argument montre que les équations x³ + y³ ≡ 3 (mod 7) et x³ + y³ ≡ 4 (mod 7) n'ont pas de solution ?",
+      "prompt": "Soient x et y deux entiers naturels non nuls. Quel argument montre que les équations x³ + y³ ≡ 3 (mod 7) et x³ + y³ ≡ 4 (mod 7) n'ont pas de solution ?",
       "options": [
         {
           "id": "a",
-          "text": "Le reste d'un cube est 0, 1 ou 6 ; 3 et 4 n'en font pas partie, donc la somme x³ + y³ ne peut valoir ni 3 ni 4"
+          "text": "Ni 3 ni 4 n'est le reste d'un cube modulo 7, donc la somme de deux cubes ne peut avoir ni l'un ni l'autre pour reste"
         },
         {
           "id": "b",
@@ -71,15 +71,15 @@
         },
         {
           "id": "d",
-          "text": "3 et 4 ne figurent pas parmi les restes possibles 0, 1, 2, 5, 6 de x³ + y³ modulo 7"
+          "text": "Parmi toutes les sommes de deux restes de cubes modulo 7, aucune n'est congrue à 3 ni à 4"
         }
       ],
       "correctOption": "d",
-      "explanation": "Les restes de x³ et y³ étant dans {0, 1, 6}, la somme vaut 0+0=0, 0+1=1, 0+6=6, 1+1=2, 1+6=7≡0, 6+6=12≡5 : x³ + y³ ne prend que les restes {0, 1, 2, 5, 6}. Or 3 et 4 n'y sont pas : aucune solution ✓. Piège classique : comparer 3 et 4 aux restes d'un seul cube (0, 1, 6) : c'est la somme de deux cubes qui compte, et son ensemble de restes est plus large (il contient 2 et 5 que l'on n'obtient pas avec un seul cube) ; ou invoquer des propriétés de 3, 4 et 7 qui n'ont aucun rapport.",
+      "explanation": "Le tableau des cubes modulo 7 donne les restes 0, 1 et 6. La somme vaut 0+0=0, 0+1=1, 0+6=6, 1+1=2, 1+6=7≡0, 6+6=12≡5 : x³ + y³ ne prend que les restes {0, 1, 2, 5, 6}. Or 3 et 4 n'y sont pas : aucune solution ✓. Piège classique : comparer 3 et 4 aux restes d'un seul cube (0, 1, 6) : c'est la somme de deux cubes qui compte, et son ensemble de restes est plus large (2 et 5 ne sont pas des restes de cubes, et pourtant 1 + 1 = 2 et 6 + 6 ≡ 5) ; ou invoquer des propriétés de 3, 4 et 7 qui n'ont aucun rapport.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour a ∈ ℕ*, on note E_a l'ensemble des couples (x ; y) d'entiers non nuls vérifiant x³ + y³ = a. On suppose que (x ; y) ∈ E_9990. Que peut-on dire de x et y modulo 7 ?",
+      "prompt": "Pour a ∈ ℕ*, on note E_a l'ensemble des couples (x ; y) d'entiers naturels non nuls vérifiant x³ + y³ = a. On suppose que (x ; y) ∈ E_9990. Que peut-on dire de x et y modulo 7 ?",
       "options": [
         {
           "id": "a",
@@ -103,7 +103,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soient x et y deux entiers naturels non nuls tels que x³ + y³ = 9990, et x ou y est un multiple de 7. Quel est l'ensemble E_9990 ?",
+      "prompt": "Soit E_9990 l'ensemble des couples (x ; y) d'entiers naturels non nuls tels que x³ + y³ = 9990. Quel est cet ensemble ?",
       "options": [
         {
           "id": "a",
@@ -123,31 +123,31 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Comme 22³ = 10648 > 9990, x et y sont inférieurs ou égaux à 21. Supposons x multiple de 7 : x ∈ {7, 14, 21}. Pour x = 7, y³ = 9990 − 343 = 9647 n'est pas un cube (21³ = 9261 < 9647 < 22³) ; pour x = 14, y³ = 9990 − 2744 = 7246 n'est pas un cube (19³ = 6859 < 7246 < 20³) ; pour x = 21, y³ = 9990 − 9261 = 729 = 9³ : y = 9 ✓. Le cas « y multiple de 7 » est symétrique, donc E_9990 = {(9 ; 21), (21 ; 9)}. Piège classique : oublier le couple symétrique, conclure à l'absence de solution (la condition modulo 7 est nécessaire, pas suffisante) ou ne pas tester x = 21, le plus grand multiple de 7 possible.",
+      "explanation": "9990 = 7 × 1427 + 1 ≡ 1 (mod 7), et la seule somme de deux restes de cubes (0, 1 ou 6) qui donne 1 est 0 + 1 : x ou y est multiple de 7. Comme 22³ = 10648 > 9990, x et y sont inférieurs ou égaux à 21. Supposons x multiple de 7 : x ∈ {7, 14, 21}. Pour x = 7, y³ = 9990 − 343 = 9647 n'est pas un cube (21³ = 9261 < 9647 < 22³) ; pour x = 14, y³ = 9990 − 2744 = 7246 n'est pas un cube (19³ = 6859 < 7246 < 20³) ; pour x = 21, y³ = 9990 − 9261 = 729 = 9³ : y = 9 ✓. Le cas « y multiple de 7 » est symétrique, donc E_9990 = {(9 ; 21), (21 ; 9)}. Piège classique : oublier le couple symétrique, conclure à l'absence de solution (la condition modulo 7 est nécessaire, pas suffisante) ou ne pas tester x = 21, le plus grand multiple de 7 possible.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour k ∈ ℕ*, k³ a pour reste 0, 1 ou 6 modulo 7. Quel est le rôle de cette étude de restes dans l'exercice, si l'on veut décider si l'équation x³ + y³ = a admet des solutions entières ?",
+      "prompt": "Dans un exercice, on étudie les restes modulo 7 des sommes x³ + y³, où x et y sont des entiers naturels non nuls. On dit qu'un entier a « passe le test » si son reste modulo 7 est l'un de ceux obtenus. Quel est le rôle de ce test, si l'on veut décider si l'équation x³ + y³ = a admet des solutions ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle fournit une condition nécessaire et suffisante : l'équation a des solutions si et seulement si le reste de a est dans {0, 1, 2, 5, 6}"
+          "text": "C'est une condition nécessaire et suffisante : l'équation a des solutions si et seulement si a passe le test"
         },
         {
           "id": "b",
-          "text": "Elle donne une condition nécessaire sur a (reste dans {0, 1, 2, 5, 6}) : elle peut prouver l'absence de solution, pas leur existence"
+          "text": "C'est une condition nécessaire : le test peut prouver l'absence de solution, mais pas leur existence"
         },
         {
           "id": "c",
-          "text": "Elle fournit toutes les solutions de l'équation, puisque les restes de x et de y sont alors connus"
+          "text": "Il fournit toutes les solutions de l'équation, puisque les restes de x et de y sont alors connus"
         },
         {
           "id": "d",
-          "text": "Elle fournit une condition suffisante : si le reste de a est dans {0, 1, 2, 5, 6}, l'équation a toujours au moins une solution"
+          "text": "C'est une condition suffisante : si a passe le test, l'équation a toujours au moins une solution"
         }
       ],
       "correctOption": "b",
-      "explanation": "Une congruence est une conséquence d'une égalité : si x³ + y³ = a, alors x³ + y³ ≡ a (mod 7). Donc le reste de a modulo 7 doit être l'un des restes possibles d'une somme de deux cubes. Cette condition est nécessaire. Elle est insuffisante : par exemple, 9990 ≡ 1 passe le test, mais il faut ensuite chercher les couples ; et un reste interdit (3 ou 4) prouve qu'il n'y a pas de solution ✓. Piège classique : prendre une condition nécessaire pour une équivalence, ou croire qu'un balayage de restes donne les solutions elles-mêmes.",
+      "explanation": "Une congruence est une conséquence d'une égalité : si x³ + y³ = a, alors x³ + y³ ≡ a (mod 7), donc a passe le test. La condition est nécessaire : un entier qui échoue, par exemple 10 ≡ 3 (mod 7), n'est pas la somme de deux cubes ✓. Elle n'est pas suffisante : 8 ≡ 1 (mod 7) passe le test, car 0 + 1 = 1, mais les sommes de deux cubes non nuls sont 2, 9, 16, 28… : 8 n'en est pas une. Piège classique : prendre une condition nécessaire pour une équivalence, ou croire qu'un balayage de restes donne les solutions elles-mêmes.",
       "difficulty": 3
     }
   ]

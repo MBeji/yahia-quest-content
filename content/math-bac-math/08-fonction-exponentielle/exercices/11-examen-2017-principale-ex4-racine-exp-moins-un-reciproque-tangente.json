@@ -55,31 +55,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = √(e^x − 1), de courbe C_f. Quelle est la dérivée de f sur ]0 ; +∞[ ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = √(e^x − 1), de courbe C_f. Quel calcul établit que f′(x) = e^x / (2√(e^x − 1)) sur ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = e^x / (2√(e^x − 1))"
+          "text": "(√u)′ = u′/(2√u), avec u(x) = e^x − 1 et u′(x) = e^x"
         },
         {
           "id": "b",
-          "text": "f′(x) = 1 / (2√(e^x − 1))"
+          "text": "(√u)′ = 1/(2√u), avec u(x) = e^x − 1 et u′(x) = e^x"
         },
         {
           "id": "c",
-          "text": "f′(x) = e^x / √(e^x − 1)"
+          "text": "(√u)′ = u′/(2√u), avec u(x) = e^x − 1 et u′(x) = e^x − 1"
         },
         {
           "id": "d",
-          "text": "f′(x) = e^x / (2 × (e^x − 1))"
+          "text": "(√u)′ = u′/√u, avec u(x) = e^x − 1 et u′(x) = e^x/2"
         }
       ],
       "correctOption": "a",
-      "explanation": "On dérive √u avec u(x) = e^x − 1 : (√u)′ = u′/(2√u), donc f′(x) = e^x/(2√(e^x − 1)) ✓. Piège classique : oublier le facteur u′ = e^x, oublier le 2 au dénominateur, ou perdre la racine.",
+      "explanation": "On dérive √u avec u(x) = e^x − 1, strictement positive sur ]0 ; +∞[ : (√u)′ = u′/(2√u) et u′(x) = e^x, donc f′(x) = e^x/(2√(e^x − 1)) ✓. Piège classique : oublier le facteur u′ dans la formule, garder le « − 1 » en dérivant e^x − 1 (la dérivée d'une constante est nulle), ou déplacer le 2 du dénominateur dans u′ : la dérivée de e^x est e^x, pas e^x/2.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = √(e^x − 1), de courbe C_f. Sachant que f(0) = 0 et que f′(x) = e^x/(2√(e^x − 1)) sur ]0 ; +∞[, quel est le tableau de variation de f ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = √(e^x − 1), de courbe C_f. Sachant que f′(x) = e^x/(2√(e^x − 1)) sur ]0 ; +∞[, quel est le tableau de variation de f ?",
       "options": [
         {
           "id": "a",
@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour x ≥ 0, quelles sont les valeurs de x vérifiant e^x − 1 ≤ √(e^x − 1) ?",
+      "prompt": "Pour x ≥ 0, on pose s = e^x − 1. Quel raisonnement établit que e^x − 1 ≤ √(e^x − 1) équivaut à x ≤ ln 2 ?",
       "options": [
         {
           "id": "a",
-          "text": "x ≥ ln 2"
+          "text": "s ≤ √s est vraie pour tout s ≥ 0, puisqu'une racine carrée est positive, et e^x − 1 ≥ 0 donne x ≤ ln 2"
         },
         {
           "id": "b",
-          "text": "x ≤ ln 2"
+          "text": "s ≤ √s équivaut à s ≤ 1 pour s ≥ 0, donc à e^x ≤ 2, et la fonction ln est strictement croissante"
         },
         {
           "id": "c",
-          "text": "x ≤ 1"
+          "text": "s ≤ √s équivaut à √s ≥ 1 en divisant par √s, donc à e^x ≥ 2, et la fonction ln est strictement croissante"
         },
         {
           "id": "d",
-          "text": "x ≤ 0"
+          "text": "s = √s pour x = 0 et pour x = ln 2, donc l'inégalité est vraie entre ces deux valeurs et fausse au-delà"
         }
       ],
       "correctOption": "b",
-      "explanation": "Posons s = e^x − 1 ≥ 0. Alors s ≤ √s équivaut à s = 0 ou (s > 0 et √s ≤ 1), donc à s ≤ 1. Cela donne e^x ≤ 2, soit x ≤ ln 2 puisque ln est strictement croissante ✓. Piège classique : prendre s ≤ 1 pour x ≤ 1 (on a oublié que s = e^x − 1, pas x), ou inverser le sens de l'inégalité : pour s > 1, c'est au contraire s > √s.",
+      "explanation": "Si s = 0, l'inégalité est vraie (et x = 0 ≤ ln 2). Si s > 0, on divise par √s > 0 : s ≤ √s équivaut à √s ≤ 1, soit s ≤ 1. Donc e^x − 1 ≤ 1, c'est-à-dire e^x ≤ 2, soit x ≤ ln 2 puisque ln est strictement croissante ✓. Piège classique : croire que √s ≥ s pour tout s ≥ 0 (c'est faux dès que s > 1 : √4 = 2 < 4), se tromper de sens en divisant, ou se contenter des cas d'égalité, qui ne disent pas de quel côté l'inégalité est vraie.",
       "difficulty": 2
     },
     {
@@ -139,7 +139,7 @@
         },
         {
           "id": "c",
-          "text": "f est concave sur [0 ; +∞[ puisque f′ est strictement positive : B est un point d'inflexion à tangente non horizontale"
+          "text": "f″(x) = e^x(e^x − 2)/(4(e^x − 1)^(3/2)) s'annule en ln 2, ce qui suffit pour conclure, et f(ln 2) = 1"
         },
         {
           "id": "d",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "En dérivant f′(x) = e^x/(2√(e^x − 1)), on obtient f″(x) = e^x(e^x − 2)/(4(e^x − 1)^(3/2)) : son signe est celui de e^x − 2, négatif avant ln 2 et positif après. f″ s'annule donc en ln 2 en changeant de signe, et f(ln 2) = √(2 − 1) = 1 ✓. Piège classique : confondre monotonie (signe de f′) et concavité (signe de f″), ou croire que f′ s'annule : ici f′ ne s'annule jamais.",
+      "explanation": "En dérivant f′(x) = e^x/(2√(e^x − 1)), on obtient f″(x) = e^x(e^x − 2)/(4(e^x − 1)^(3/2)) : son signe est celui de e^x − 2, négatif avant ln 2 et positif après. f″ s'annule donc en ln 2 en changeant de signe, et f(ln 2) = √(2 − 1) = 1 ✓. Piège classique : se contenter de f″(ln 2) = 0 sans étudier le changement de signe, s'en remettre au tracé, ou croire que f′ s'annule : ici f′ ne s'annule jamais.",
       "difficulty": 2
     },
     {
@@ -175,79 +175,79 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit g la fonction tangente restreinte à [0 ; π/2[ : c'est une bijection de [0 ; π/2[ sur [0 ; +∞[, de réciproque g⁻¹. Quelle est la dérivée de g⁻¹ sur ]0 ; +∞[ ?",
+      "prompt": "Soit g la fonction tangente restreinte à [0 ; π/2[ : c'est une bijection de [0 ; π/2[ sur [0 ; +∞[, de réciproque g⁻¹. Quel calcul établit que (g⁻¹)′(x) = 1/(1 + x²) sur ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "(g⁻¹)′(x) = 1/(1 − x²)"
+          "text": "(g⁻¹)′(x) = 1/g′(x), avec g′(x) = 1 + tan²(x) = 1 + x²"
         },
         {
           "id": "b",
-          "text": "(g⁻¹)′(x) = 1 + x²"
+          "text": "(g⁻¹)′(x) = g′(g⁻¹(x)), avec g′(g⁻¹(x)) = 1/(1 + tan²(g⁻¹(x))) = 1/(1 + x²)"
         },
         {
           "id": "c",
-          "text": "(g⁻¹)′(x) = 1/(1 + x²)"
+          "text": "(g⁻¹)′(x) = 1/g′(g⁻¹(x)), avec g′(g⁻¹(x)) = 1 + tan²(g⁻¹(x)) = 1 + x²"
         },
         {
           "id": "d",
-          "text": "(g⁻¹)′(x) = 1/√(1 + x²)"
+          "text": "(g⁻¹)′(x) = −g′(x)/g²(x), avec g′(x) = 1 + tan²(x), puis on simplifie par tan²(x)"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour une réciproque, (g⁻¹)′(x) = 1/g′(g⁻¹(x)). Comme g′ = 1 + tan², g′(g⁻¹(x)) = 1 + tan²(g⁻¹(x)) = 1 + x². Donc (g⁻¹)′(x) = 1/(1 + x²) ✓. Piège classique : ne pas inverser (écrire g′(g⁻¹(x)) au lieu de son inverse), écrire 1 − x² au lieu de 1 + x² (cos et sin interverties) ou ajouter une racine.",
+      "explanation": "Pour une réciproque, (g⁻¹)′(x) = 1/g′(g⁻¹(x)). Comme g′ = 1 + tan², g′(g⁻¹(x)) = 1 + tan²(g⁻¹(x)) = 1 + x², car tan(g⁻¹(x)) = x. Donc (g⁻¹)′(x) = 1/(1 + x²) ✓. Piège classique : calculer g′ en x au lieu de g⁻¹(x) (tan²(x) n'est pas x²), oublier l'inverse, ou confondre la réciproque g⁻¹ avec 1/g, dont la dérivée est −g′/g².",
       "difficulty": 3
     },
     {
-      "prompt": "Soit g⁻¹ la réciproque de la tangente sur [0 ; π/2[, avec g⁻¹(0) = 0 et (g⁻¹)′(x) = 1/(1 + x²). Que vaut la limite de g⁻¹(x)/x quand x tend vers 0⁺ ?",
+      "prompt": "Soit g⁻¹ la réciproque de la tangente sur [0 ; π/2[, avec (g⁻¹)′(x) = 1/(1 + x²) pour x ≥ 0. Quel argument établit que g⁻¹(x)/x tend vers 1 quand x tend vers 0⁺ ?",
       "options": [
         {
           "id": "a",
-          "text": "1, car c'est le nombre dérivé de g⁻¹ en 0"
+          "text": "g⁻¹(0) = 0, donc ce quotient est un taux d'accroissement de g⁻¹ en 0, de limite (g⁻¹)′(0)"
         },
         {
           "id": "b",
-          "text": "0, car g⁻¹(0) = 0"
+          "text": "g⁻¹(0) = 0, donc le numérateur et le dénominateur ont la même limite 0, et leur quotient tend vers 1"
         },
         {
           "id": "c",
-          "text": "+∞, car le numérateur et le dénominateur tendent vers 0"
+          "text": "g⁻¹(x) = 1/tan x pour x > 0, donc ce quotient se ramène à x/tan x, dont la limite en 0 est 1"
         },
         {
           "id": "d",
-          "text": "π/4, car g⁻¹(1) = π/4"
+          "text": "g⁻¹ est continue en 0, donc on peut remplacer g⁻¹(x) par x au voisinage de 0, et x/x = 1"
         }
       ],
       "correctOption": "a",
-      "explanation": "Comme g⁻¹(0) = 0, le quotient g⁻¹(x)/x = (g⁻¹(x) − g⁻¹(0))/(x − 0) est un taux d'accroissement : il tend vers (g⁻¹)′(0) = 1/(1 + 0²) = 1 ✓. Piège classique : conclure 0 ou +∞ sur la seule vue de « 0/0 » : cette forme est indéterminée, et ici on la lève en reconnaissant un nombre dérivé.",
+      "explanation": "Comme g⁻¹(0) = 0, le quotient g⁻¹(x)/x = (g⁻¹(x) − g⁻¹(0))/(x − 0) est un taux d'accroissement : il tend vers (g⁻¹)′(0) = 1/(1 + 0²) = 1 ✓. Piège classique : croire que « 0/0 » vaut 1 : cette forme est indéterminée (sin(2x)/x tend vers 2) ; confondre la réciproque g⁻¹ avec l'inverse 1/tan ; ou remplacer g⁻¹(x) par x sans justification, ce que la seule continuité ne permet pas.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = √(e^x − 1) et G(x) = 2(f(x) − g⁻¹(f(x))) pour x > 0, où g⁻¹ est la réciproque de la tangente, avec (g⁻¹)′(t) = 1/(1 + t²). On a f′(x) = e^x/(2f(x)) et f(x)² = e^x − 1. Que vaut G′(x) ?",
+      "prompt": "Soit f(x) = √(e^x − 1) et G(x) = 2(f(x) − g⁻¹(f(x))) pour x > 0, où g⁻¹ est la réciproque de la tangente, avec (g⁻¹)′(t) = 1/(1 + t²). On a f′(x) = e^x/(2f(x)) et f(x)² = e^x − 1. Quel calcul établit que G′(x) = f(x) ?",
       "options": [
         {
           "id": "a",
-          "text": "G′(x) = √(e^x − 1)"
+          "text": "G′(x) = 2(f′(x) − f′(x)/(1 + f(x)²)) = 2f′(x) × f(x)²/e^x"
         },
         {
           "id": "b",
-          "text": "G′(x) = e^x/√(e^x − 1)"
+          "text": "G′(x) = 2(f′(x) − 1/(1 + f(x)²)) = 2f′(x) × f(x)²/(1 + f(x)²)"
         },
         {
           "id": "c",
-          "text": "G′(x) = 2√(e^x − 1)"
+          "text": "G′(x) = 2(f′(x) − f′(x)/(1 + x²)) = 2f′(x) × x²/(1 + x²)"
         },
         {
           "id": "d",
-          "text": "G′(x) = e^x − 1"
+          "text": "G′(x) = 2(f′(x) − f′(x)(1 + f(x)²)) = 2f′(x) × (1 − e^x)"
         }
       ],
       "correctOption": "a",
-      "explanation": "On dérive la composée : G′(x) = 2(f′(x) − f′(x)/(1 + f(x)²)) = 2f′(x) · f(x)²/(1 + f(x)²). Or 1 + f(x)² = e^x et f(x)² = e^x − 1, donc G′(x) = 2 × e^x/(2f(x)) × (e^x − 1)/e^x = (e^x − 1)/f(x) = f(x)²/f(x) = f(x) = √(e^x − 1) ✓. Piège classique : ne dériver que 2f (on obtient 2f′ = e^x/√(e^x − 1)) en oubliant la dérivée de la composée g⁻¹ ∘ f, ou laisser le facteur 2 non compensé.",
+      "explanation": "On dérive la composée : (g⁻¹ ∘ f)′(x) = f′(x)/(1 + f(x)²), donc G′(x) = 2(f′(x) − f′(x)/(1 + f(x)²)) = 2f′(x) · f(x)²/(1 + f(x)²). Or 1 + f(x)² = e^x, donc G′(x) = 2 × e^x/(2f(x)) × f(x)²/e^x = f(x) ✓. Piège classique : oublier le facteur f′(x) en dérivant g⁻¹(f(x)), garder x² au lieu de f(x)² au dénominateur, ou multiplier par 1 + f(x)² au lieu de diviser.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit F(x) = ∫ de 0 à x de f(t) dt et G(x) = 2(f(x) − g⁻¹(f(x))), avec F′(x) = G′(x) = f(x) sur ]0 ; +∞[, f(0) = 0 et g⁻¹(0) = 0. Quelle conclusion tire-t-on pour tout x ≥ 0 ?",
+      "prompt": "Soit f(x) = √(e^x − 1) sur [0 ; +∞[ et g⁻¹ la réciproque de la tangente sur [0 ; π/2[. On pose F(x) = ∫ de 0 à x de f(t) dt et G(x) = 2(f(x) − g⁻¹(f(x))), avec F′(x) = G′(x) = f(x) sur ]0 ; +∞[ et g⁻¹(0) = 0. Quelle conclusion tire-t-on pour tout x ≥ 0 ?",
       "options": [
         {
           "id": "a",
@@ -271,7 +271,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit A l'aire du domaine limité par C_f (f(x) = √(e^x − 1)), la courbe Γ de x ↦ e^x − 1 et les droites x = 0 et x = ln 2 ; on sait que C_f est au-dessus de Γ sur [0 ; ln 2], que ∫ de 0 à x de f(t) dt = 2(f(x) − g⁻¹(f(x))), que f(ln 2) = 1 et que g⁻¹(1) = π/4. Que vaut A ?",
+      "prompt": "Soit A l'aire du domaine limité par C_f (f(x) = √(e^x − 1)), la courbe Γ de x ↦ e^x − 1 et les droites x = 0 et x = ln 2. On rappelle que, pour x ≥ 0, e^x − 1 ≤ √(e^x − 1) équivaut à x ≤ ln 2, et que ∫ de 0 à x de f(t) dt = 2(f(x) − g⁻¹(f(x))), où g⁻¹ est la réciproque de la tangente. Que vaut A ?",
       "options": [
         {
           "id": "a",
@@ -291,7 +291,31 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "A = ∫ de 0 à ln 2 de (f(x) − (e^x − 1)) dx = ∫ f − [e^x − x] entre 0 et ln 2. D'une part ∫ de 0 à ln 2 de f = 2(f(ln 2) − g⁻¹(f(ln 2))) = 2(1 − π/4) = 2 − π/2. D'autre part [e^x − x] entre 0 et ln 2 = (2 − ln 2) − 1 = 1 − ln 2. Donc A = 2 − π/2 − 1 + ln 2 = 1 + ln 2 − π/2 ✓. Piège classique : oublier de retrancher l'aire sous Γ (on obtient 2 − π/2), changer le signe de l'intégrale de e^x − 1, ou oublier le facteur 2 devant π/4.",
+      "explanation": "Sur [0 ; ln 2], f(x) ≥ e^x − 1, donc A = ∫ de 0 à ln 2 de (f(x) − (e^x − 1)) dx = ∫ f − [e^x − x] entre 0 et ln 2. D'une part ∫ de 0 à ln 2 de f = 2(f(ln 2) − g⁻¹(f(ln 2))) = 2(1 − g⁻¹(1)) = 2(1 − π/4) = 2 − π/2. D'autre part [e^x − x] entre 0 et ln 2 = (2 − ln 2) − 1 = 1 − ln 2. Donc A = 2 − π/2 − 1 + ln 2 = 1 + ln 2 − π/2 ✓. Piège classique : oublier de retrancher l'aire sous Γ (on obtient 2 − π/2), changer le signe de l'intégrale de e^x − 1, ou oublier le facteur 2 devant π/4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit n un entier avec n ≥ 2, f_n(x) = √(e^x − n) et G_n(x) = 2(f_n(x) − √n g⁻¹(f_n(x)/√n)) sur [ln n ; +∞[, où g⁻¹ est la réciproque de la tangente sur [0 ; π/2[, avec (g⁻¹)′(t) = 1/(1 + t²). Les fonctions f_n et G_n sont continues sur [ln n ; +∞[ et dérivables sur ]ln n ; +∞[. Quels arguments établissent que G_n(x) = ∫ de ln n à x de f_n(t) dt ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La dérivée de √n g⁻¹(f_n(x)/√n) est n f_n′(x)/e^x, d'où G_n′ = f_n ; et G_n(0) = 0"
+        },
+        {
+          "id": "b",
+          "text": "La dérivée de √n g⁻¹(f_n(x)/√n) est n f_n′(x)/e^x, d'où G_n′ = f_n ; et G_n(ln n) = 0"
+        },
+        {
+          "id": "c",
+          "text": "La dérivée de √n g⁻¹(f_n(x)/√n) est √n f_n′(x)/e^x, d'où G_n′ = f_n ; et G_n(ln n) = 0"
+        },
+        {
+          "id": "d",
+          "text": "La dérivée de √n g⁻¹(f_n(x)/√n) est √n f_n′(x)/e^x, d'où G_n′ = f_n ; et G_n(0) = 0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On dérive la composée : (g⁻¹(f_n/√n))′ = (f_n′/√n)/(1 + f_n²/n) = √n f_n′/(n + f_n²). Or n + f_n(x)² = e^x. En multipliant par √n, la dérivée de √n g⁻¹(f_n/√n) est n f_n′(x)/e^x. Donc G_n′(x) = 2f_n′(x)(1 − n/e^x) = 2f_n′(x)(e^x − n)/e^x, et comme 2f_n′(x) = e^x/f_n(x), on trouve G_n′(x) = f_n(x)²/f_n(x) = f_n(x). Enfin f_n(ln n) = √(n − n) = 0 et g⁻¹(0) = 0, donc G_n(ln n) = 0 : G_n est la primitive de f_n qui s'annule en ln n ✓. Piège classique : oublier l'un des deux facteurs √n (celui de la parenthèse ou celui placé devant), ce qui ne redonne pas f_n ; ou recopier la condition en 0, alors que 0 n'est pas dans [ln n ; +∞[ puisque ln n ≥ ln 2.",
       "difficulty": 3
     },
     {
@@ -299,15 +323,15 @@
       "options": [
         {
           "id": "a",
-          "text": "G_n(ln(n + 1)) = 2(1 − g⁻¹(1))"
+          "text": "G_n(ln(n + 1)) = 2(1 − g⁻¹(1/√n))"
         },
         {
           "id": "b",
-          "text": "G_n(ln(n + 1)) = 2(√(n + 1) − √n g⁻¹(√(n + 1)/√n))"
+          "text": "G_n(ln(n + 1)) = 2(√n − √n g⁻¹(1/√n))"
         },
         {
           "id": "c",
-          "text": "G_n(ln(n + 1)) = 2(1 − √n g⁻¹(√n))"
+          "text": "G_n(ln(n + 1)) = 1 − √n g⁻¹(1/√n)"
         },
         {
           "id": "d",
@@ -315,7 +339,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "En x = ln(n + 1), e^x = n + 1 et f_n(x) = √(n + 1 − n) = 1. Donc f_n(x)/√n = 1/√n et G_n(ln(n + 1)) = 2(1 − √n g⁻¹(1/√n)) ✓. Piège classique : oublier la mise à l'échelle par √n (on retombe sur le cas n = 1 : 2(1 − π/4)), prendre f_n(x) = √(n + 1) (c'est f(x) = √(e^x − 1) qui vaut √n, pas f_n), ou inverser le rapport en √n/1.",
+      "explanation": "En x = ln(n + 1), e^x = n + 1 et f_n(x) = √(n + 1 − n) = 1. Donc f_n(x)/√n = 1/√n et G_n(ln(n + 1)) = 2(1 − √n g⁻¹(1/√n)) ✓. Piège classique : oublier le facteur √n devant g⁻¹, prendre f_n(ln(n + 1)) = √n (c'est √(e^x − 1) qui vaut √n en ce point, pas √(e^x − n)), ou perdre le facteur 2 placé devant la parenthèse.",
       "difficulty": 3
     },
     {
@@ -343,27 +367,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit Aₙ l'aire du domaine limité par la courbe de f_n(x) = √(e^x − n), la courbe Γ de x ↦ e^x − 1 et les droites x = ln n et x = ln(n + 1), où f_n ≤ e^x − 1. On a ∫ de ln n à x de f_n(t) dt = 2(f_n(x) − √n g⁻¹(f_n(x)/√n)), et f_n(ln(n + 1)) = 1. Quelle est l'expression de Aₙ ?",
+      "prompt": "Soit Aₙ l'aire du domaine limité par la courbe de f_n(x) = √(e^x − n), la courbe Γ de x ↦ e^x − 1 et les droites x = ln n et x = ln(n + 1), où f_n(x) ≤ e^x − 1. On a G_n(x) = ∫ de ln n à x de f_n(t) dt = 2(f_n(x) − √n g⁻¹(f_n(x)/√n)). Quel calcul établit que Aₙ = 2√n g⁻¹(1/√n) + ln(n/(n + 1)) − 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "Aₙ = 2√n g⁻¹(1/√n) + ln(n/(n + 1)) − 1"
+          "text": "Le crochet [e^x − x] pris entre ln n et ln(n + 1) vaut 1 + ln(n/(n + 1)), et on en retranche G_n(ln(n + 1))"
         },
         {
           "id": "b",
-          "text": "Aₙ = 2√n g⁻¹(1/√n) − ln(n/(n + 1)) − 1"
+          "text": "Le crochet [e^x − x] pris entre ln n et ln(n + 1) vaut 1 − ln(n/(n + 1)), et on en retranche G_n(ln(n + 1))"
         },
         {
           "id": "c",
-          "text": "Aₙ = 2√n g⁻¹(1/√n) − 1"
+          "text": "Le crochet [e^x − x] pris entre ln n et ln(n + 1) vaut 1 + ln(n/(n + 1)), et on le retranche de G_n(ln(n + 1))"
         },
         {
           "id": "d",
-          "text": "Aₙ = 3 + ln(n/(n + 1)) − 2√n g⁻¹(1/√n)"
+          "text": "Le crochet [e^x] pris entre ln n et ln(n + 1) vaut 1, et on en retranche G_n(ln(n + 1)), ce qui fait apparaître le logarithme"
         }
       ],
       "correctOption": "a",
-      "explanation": "Aₙ = ∫ de ln n à ln(n + 1) de (e^x − 1 − f_n(x)) dx = [e^x − x] − G_n(ln(n + 1)). Le crochet vaut (n + 1 − ln(n + 1)) − (n − ln n) = 1 − ln((n + 1)/n) = 1 + ln(n/(n + 1)), et G_n(ln(n + 1)) = 2 − 2√n g⁻¹(1/√n). Donc Aₙ = 1 + ln(n/(n + 1)) − 2 + 2√n g⁻¹(1/√n) = 2√n g⁻¹(1/√n) + ln(n/(n + 1)) − 1 ✓. Piège classique : oublier le terme − x de la primitive de e^x − 1 (disparition du logarithme) ou changer le signe de l'intégrale de f_n, qui doit être retranchée.",
+      "explanation": "Aₙ = ∫ de ln n à ln(n + 1) de (e^x − 1 − f_n(x)) dx = [e^x − x] − G_n(ln(n + 1)). Le crochet vaut (n + 1 − ln(n + 1)) − (n − ln n) = 1 + ln n − ln(n + 1) = 1 + ln(n/(n + 1)). En ln(n + 1), f_n vaut √(n + 1 − n) = 1, donc G_n(ln(n + 1)) = 2 − 2√n g⁻¹(1/√n). D'où Aₙ = 1 + ln(n/(n + 1)) − 2 + 2√n g⁻¹(1/√n) = 2√n g⁻¹(1/√n) + ln(n/(n + 1)) − 1 ✓. Piège classique : oublier le terme − x de la primitive de e^x − 1 (le logarithme disparaît), se tromper de signe en regroupant ln n et ln(n + 1), ou inverser les deux courbes : l'aire serait négative.",
       "difficulty": 3
     },
     {

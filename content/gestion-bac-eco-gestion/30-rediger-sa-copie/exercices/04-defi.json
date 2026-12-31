@@ -1,0 +1,139 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un investissement de 90 000 D HT dure 5 ans, sans valeur résiduelle, et rapporte un résultat net de 12 000 D par an. Au taux choisi, [1 − (1 + i)⁻⁵] ÷ i = 3,604 776. L'entreprise pose deux exigences : d'abord une VAN supérieure à 15 000 D, ensuite un délai de récupération (DRCI) de 3 ans et 6 mois au plus. Remets dans l'ordre la rédaction qui mène à la décision.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cette CAF, une fois actualisée, donne VAN = 30 000 × 3,604 776 − 90 000 ≈ 18 143 D."
+        },
+        {
+          "id": "b",
+          "text": "Les deux exigences étant remplies, je conseille de réaliser le projet."
+        },
+        {
+          "id": "c",
+          "text": "Dotation annuelle aux amortissements : 90 000 ÷ 5 = 18 000 D."
+        },
+        {
+          "id": "d",
+          "text": "18 143 > 15 000 : la première exigence est remplie. Pour la seconde, DRCI = 90 000 ÷ 30 000 = 3 ans."
+        },
+        {
+          "id": "e",
+          "text": "J'ajoute cette dotation au résultat net : CAF = 12 000 + 18 000 = 30 000 D par an."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "e", "a", "d", "b"]
+      },
+      "explanation": "La dotation permet de passer du résultat net à la CAF. La CAF donne la VAN, que l'on compare à 15 000 D, puis le délai, 3 ans, inférieur à 3 ans et 6 mois. La décision vient en dernier, car elle s'appuie sur les deux comparaisons.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "En 2025, le chiffre d'affaires HT d'une entreprise augmente de 10 % et celui du marché entier aussi. Son taux de rentabilité commerciale (résultat ÷ chiffre d'affaires) reste égal à 8 %. Le résultat est le chiffre d'affaires moins le coût de revient. On ne sait rien d'autre. Quelles conclusions une copie peut-elle justifier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa part de marché est restée stable"
+        },
+        {
+          "id": "b",
+          "text": "Ses quantités vendues ont augmenté de 10 %"
+        },
+        {
+          "id": "c",
+          "text": "Son résultat, en dinars, a augmenté de 10 %"
+        },
+        {
+          "id": "d",
+          "text": "Son coût de revient a augmenté de 10 %"
+        },
+        {
+          "id": "e",
+          "text": "Son seuil de rentabilité a augmenté de 10 %"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "L'entreprise et le marché avancent au même rythme : la part est stable. Le résultat vaut 8 % du chiffre d'affaires et le coût de revient 92 % : les deux augmentent de 10 %, comme lui. Mais le chiffre d'affaires a pu augmenter par les prix, sans vendre plus. Et sans la répartition entre coûts fixes et variables, on ne peut rien dire du seuil de rentabilité.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un produit est vendu 119 D TTC au consommateur (TVA 19 %). Le distributeur applique un taux de marque de 20 %. Le coût de revient du fabricant est de 64 D HT. Une copie écrit : « Prix du fabricant : 119 × 0,80 = 95,200 D. Marge : 95,200 − 64 = 31,200 D, soit 48,75 % du coût de revient. » Quel est le vrai taux de la marge du fabricant, en pourcentage de son coût de revient ?",
+      "answerKey": {
+        "value": 25
+      },
+      "explanation": "La copie applique le taux de marque à un prix TTC. Prix public HT : 119 ÷ 1,19 = 100 D. Le distributeur garde 20 % de ce prix, donc le fabricant lui vend à 80 D HT. Sa marge est 80 − 64 = 16 D, et 16 ÷ 64 = 25 % du coût de revient.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les ventes de mars sont de 50 000 D HT (TVA 19 %), encaissées à 60 % en mars et à 40 % en avril. La TVA déductible de mars est de 4 000 D, sans crédit antérieur. Une copie prépare les budgets :\n(1) « Ventes TTC de mars : 50 000 × 1,19 = 59 500 D »\n(2) « Encaissement de mars : 59 500 × 60 % = 35 700 D »\n(3) « TVA collectée de mars : 35 700 × 19 ÷ 119 = 5 700 D »\n(4) « TVA versée en avril : TVA collectée − 4 000 D »\nQuelle correction faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne (1) : les ventes de mars s'inscrivent pour leur montant HT, 50 000 D"
+        },
+        {
+          "id": "b",
+          "text": "Ligne (2) : l'encaissement de mars est de 50 000 × 60 % = 30 000 D",
+          "misconceptionTag": "gestion.prix.ht-ttc-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Ligne (3) : la TVA collectée de mars est de 50 000 × 19 % = 9 500 D"
+        },
+        {
+          "id": "d",
+          "text": "Ligne (4) : la TVA de mars se verse en mars, avec les achats du mois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le budget de TVA porte sur toutes les ventes du mois, payées ou non : 50 000 × 19 % = 9 500 D. La TVA versée en avril est donc 9 500 − 4 000 = 5 500 D. L'échéancier de 60 % et 40 % sert seulement aux encaissements, qui se comptent TTC, comme à la ligne (2).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une entreprise exige un résultat d'au moins 38 000 D et une marge de sécurité d'au moins 150 000 D. Elle compare deux hypothèses :\n\n| Éléments | Hypothèse A | Hypothèse B |\n|---|---|---|\n| Chiffre d'affaires HT | 500 000 D | 600 000 D |\n| Taux de marge sur coût variable | 20 % | 40 % |\n| Coûts fixes | 60 000 D | 192 000 D |\n\nQuelle conclusion est juste et bien justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B : son résultat, 48 000 D, est le plus élevé, et sa marge de sécurité, 120 000 D, est positive"
+        },
+        {
+          "id": "b",
+          "text": "A : son résultat, 40 000 D, et sa marge de sécurité, 200 000 D, respectent les exigences"
+        },
+        {
+          "id": "c",
+          "text": "B : son taux de marge, 40 %, est le double de celui de A, donc elle supporte mieux une baisse"
+        },
+        {
+          "id": "d",
+          "text": "A : son seuil, 300 000 D, est le plus bas, et son résultat, 40 000 D, est le plus élevé"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "A : résultat 500 000 × 20 % − 60 000 = 40 000 D ; seuil 60 000 ÷ 0,20 = 300 000 D ; marge de sécurité 200 000 D. B : résultat 240 000 − 192 000 = 48 000 D ; seuil 192 000 ÷ 0,40 = 480 000 D ; marge de sécurité 120 000 D. B rapporte plus, mais sa marge de sécurité est inférieure à 150 000 D : seule A remplit les deux exigences.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise vend des marchandises qui lui coûtent 480 000 D par an (360 jours). Son FDR est de 100 000 D et son BFR de 110 000 D. Elle réduit la durée de stockage de 60 à 45 jours ; rien d'autre ne change. Une copie écrit : « Le stock ne modifie pas le FDR, donc la trésorerie nette reste de −10 000 D. » Quelle est la nouvelle trésorerie nette, en dinars, si le stock compté dans le BFR est le stock moyen ?",
+      "answerKey": {
+        "value": 10000
+      },
+      "explanation": "Stock moyen = coût annuel × durée ÷ 360 : 480 000 × 60 ÷ 360 = 80 000 D, puis 480 000 × 45 ÷ 360 = 60 000 D. Le BFR baisse de 20 000 D et passe à 90 000 D. La trésorerie nette devient 100 000 − 90 000 = 10 000 D. Le FDR ne change pas, en effet, mais la trésorerie nette dépend aussi du BFR.",
+      "difficulty": 3
+    }
+  ]
+}

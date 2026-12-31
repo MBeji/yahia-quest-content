@@ -7,51 +7,51 @@
   "displayOrder": 11,
   "questions": [
     {
-      "prompt": "Deux suites (aₙ) et (bₙ) sont telles que dₙ = bₙ − aₙ vérifie d₀ = 1 et dₙ₊₁ = q dₙ, avec 0 < q < 1. Que peut-on en conclure ?",
+      "prompt": "Deux suites (aₙ) et (bₙ) sont telles que dₙ = bₙ − aₙ vérifie d₀ = 1 et dₙ₊₁ = q dₙ, avec 0 < q < 1. Quel argument établit que aₙ ≤ bₙ pour tout n et que bₙ − aₙ tend vers 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "aₙ ≥ bₙ pour tout n, et bₙ − aₙ tend vers 0"
+          "text": "dₙ = 1 − nq : suite arithmétique, positive et de limite 0"
         },
         {
           "id": "b",
-          "text": "aₙ ≤ bₙ pour tout n, et bₙ − aₙ tend vers q"
+          "text": "dₙ₊₁ ≤ dₙ : une suite décroissante est positive et de limite 0"
         },
         {
           "id": "c",
-          "text": "aₙ ≤ bₙ pour tout n, et bₙ − aₙ tend vers 0"
+          "text": "dₙ = qⁿ : suite géométrique, positive et de limite 0"
         },
         {
           "id": "d",
-          "text": "aₙ ≤ bₙ pour tout n, et bₙ − aₙ tend vers +∞"
+          "text": "dₙ = qⁿ⁺¹ : suite géométrique, positive et de limite 0"
         }
       ],
       "correctOption": "c",
-      "explanation": "(dₙ) est géométrique de raison q et de premier terme 1 : dₙ = qⁿ > 0. Donc aₙ < bₙ, et dₙ → 0 car 0 < q < 1 ✓. Piège classique : prendre la raison pour la limite, ou inverser l'ordre en lisant d = a − b.",
+      "explanation": "(dₙ) est géométrique de raison q et de premier terme d₀ = 1 : dₙ = qⁿ > 0, donc aₙ < bₙ, et dₙ → 0 car 0 < q < 1 ✓. Piège classique : lire q comme une raison arithmétique, décaler l'exposant (qⁿ⁺¹ donnerait d₀ = q), ou croire que la décroissance suffit (une suite décroissante peut devenir négative ou avoir une limite non nulle).",
       "difficulty": 1
     },
     {
-      "prompt": "Deux suites vérifient : aₙ ≤ bₙ, (aₙ) croissante, (bₙ) décroissante et bₙ − aₙ = qⁿ, avec 0 < q < 1. Que peut-on affirmer ?",
+      "prompt": "Deux suites (aₙ) et (bₙ) vérifient aₙ ≤ bₙ pour tout n. Quelles conditions supplémentaires suffisent pour affirmer qu'elles convergent vers une même limite ?",
       "options": [
         {
           "id": "a",
-          "text": "Elles convergent, mais leurs deux limites diffèrent l'une de l'autre de q"
+          "text": "(aₙ) et (bₙ) sont croissantes, et (bₙ − aₙ) est décroissante"
         },
         {
           "id": "b",
-          "text": "Elles sont bornées, mais rien ne prouve qu'elles convergent"
+          "text": "(aₙ) est croissante, (bₙ) décroissante, et (bₙ − aₙ) est décroissante"
         },
         {
           "id": "c",
-          "text": "Elles sont adjacentes : leur limite commune est forcément 0"
+          "text": "(aₙ) et (bₙ) sont croissantes, et bₙ − aₙ tend vers 0"
         },
         {
           "id": "d",
-          "text": "Elles sont adjacentes : elles convergent vers une même limite"
+          "text": "(aₙ) est croissante, (bₙ) décroissante, et bₙ − aₙ tend vers 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "aₙ ≤ bₙ, l'une croît, l'autre décroît et l'écart qⁿ tend vers 0 : les suites sont adjacentes, donc elles convergent vers la même limite ✓. Cette limite n'est pas donnée par l'écart : 0 est la limite de bₙ − aₙ, pas celle des suites.",
+      "explanation": "aₙ ≤ bₙ, l'une croît, l'autre décroît et l'écart tend vers 0 : les suites sont adjacentes, donc elles convergent vers la même limite ✓. Deux suites croissantes dont l'écart tend vers 0 peuvent tendre toutes deux vers +∞ ; un écart seulement décroissant peut tendre vers un réel non nul, et les deux limites diffèrent alors.",
       "difficulty": 1
     },
     {
@@ -79,51 +79,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "On définit (uₙ) et (vₙ) par u₀ = 0, v₀ = 1, uₙ₊₁ = (2uₙ + vₙ)/3 et vₙ₊₁ = (3uₙ + 2vₙ)/5. On admet que uₙ ≤ vₙ pour tout n. Quel est le sens de variation de (uₙ) et de (vₙ) ?",
+      "prompt": "On définit (uₙ) et (vₙ) par u₀ = 0, v₀ = 1, uₙ₊₁ = (2uₙ + vₙ)/3 et vₙ₊₁ = (3uₙ + 2vₙ)/5. On admet que uₙ ≤ vₙ pour tout n. Quels calculs établissent que (uₙ) est croissante et (vₙ) décroissante ?",
       "options": [
         {
           "id": "a",
-          "text": "(uₙ) est décroissante et (vₙ) est croissante"
+          "text": "uₙ₊₁ − uₙ = (vₙ − uₙ)/3 ≥ 0 et vₙ₊₁ − vₙ = 2(uₙ − vₙ)/5 ≤ 0"
         },
         {
           "id": "b",
-          "text": "(uₙ) est croissante et (vₙ) est décroissante"
+          "text": "uₙ₊₁ − uₙ = (vₙ − uₙ)/3 ≥ 0 et vₙ₊₁ − vₙ = 3(uₙ − vₙ)/5 ≤ 0"
         },
         {
           "id": "c",
-          "text": "(uₙ) est croissante et (vₙ) est croissante"
+          "text": "uₙ₊₁ − uₙ = 2(vₙ − uₙ)/3 ≥ 0 et vₙ₊₁ − vₙ = 3(uₙ − vₙ)/5 ≤ 0"
         },
         {
           "id": "d",
-          "text": "(uₙ) est décroissante et (vₙ) est décroissante"
+          "text": "uₙ₊₁ − uₙ = 2(vₙ − uₙ)/3 ≥ 0 et vₙ₊₁ − vₙ = 2(uₙ − vₙ)/5 ≤ 0"
         }
       ],
       "correctOption": "b",
-      "explanation": "uₙ₊₁ − uₙ = (vₙ − uₙ)/3 ≥ 0 et vₙ₊₁ − vₙ = 3(uₙ − vₙ)/5 ≤ 0. Donc (uₙ) croît et (vₙ) décroît ✓. Piège classique : se tromper de signe en retranchant uₙ ou vₙ au numérateur.",
+      "explanation": "uₙ₊₁ − uₙ = (2uₙ + vₙ − 3uₙ)/3 = (vₙ − uₙ)/3 ≥ 0 et vₙ₊₁ − vₙ = (3uₙ + 2vₙ − 5vₙ)/5 = 3(uₙ − vₙ)/5 ≤ 0. Donc (uₙ) croît et (vₙ) décroît ✓. Piège classique : garder le coefficient 2 de la formule de récurrence sans retrancher uₙ ou vₙ au même dénominateur.",
       "difficulty": 2
     },
     {
-      "prompt": "On définit (uₙ) et (vₙ) par u₀ = 0, v₀ = 1, uₙ₊₁ = (2uₙ + vₙ)/3 et vₙ₊₁ = (3uₙ + 2vₙ)/5. Pour quelle combinaison (wₙ) la suite est-elle constante ?",
+      "prompt": "On définit (uₙ) et (vₙ) par u₀ = 0, v₀ = 1, uₙ₊₁ = (2uₙ + vₙ)/3 et vₙ₊₁ = (3uₙ + 2vₙ)/5. On pose wₙ = 9uₙ + 5vₙ. Quel calcul établit que la suite (wₙ) est constante ?",
       "options": [
         {
           "id": "a",
-          "text": "wₙ = 5uₙ + 9vₙ"
+          "text": "wₙ₊₁ = 3(2uₙ + vₙ) + 5(3uₙ + 2vₙ) = 9uₙ + 5vₙ = wₙ"
         },
         {
           "id": "b",
-          "text": "wₙ = 3uₙ + 5vₙ"
+          "text": "wₙ₊₁ = 9(2uₙ + vₙ) + (3uₙ + 2vₙ) = 9uₙ + 5vₙ = wₙ"
         },
         {
           "id": "c",
-          "text": "wₙ = 9uₙ + 5vₙ"
+          "text": "wₙ₊₁ = 3(2uₙ + vₙ) + (3uₙ + 2vₙ) = 9uₙ + 5vₙ = wₙ"
         },
         {
           "id": "d",
-          "text": "wₙ = uₙ + vₙ"
+          "text": "w₁ = w₀, donc wₙ₊₁ = wₙ pour tout entier naturel n"
         }
       ],
       "correctOption": "c",
-      "explanation": "wₙ₊₁ = 9uₙ₊₁ + 5vₙ₊₁ = 3(2uₙ + vₙ) + (3uₙ + 2vₙ) = 9uₙ + 5vₙ = wₙ ✓. Les autres combinaisons changent d'un rang à l'autre : les coefficients doivent compenser les deux dénominateurs 3 et 5, ce n'est ni la somme ni le choix inversé.",
+      "explanation": "wₙ₊₁ = 9uₙ₊₁ + 5vₙ₊₁ = 9(2uₙ + vₙ)/3 + 5(3uₙ + 2vₙ)/5 = 3(2uₙ + vₙ) + (3uₙ + 2vₙ) = 9uₙ + 5vₙ = wₙ ✓. Piège classique : oublier de simplifier l'un des coefficients 9 et 5 par le dénominateur 3 ou 5, ou conclure pour tout n à partir de l'égalité des deux premiers termes.",
       "difficulty": 2
     },
     {
@@ -151,7 +151,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les suites (uₙ) et (vₙ), adjacentes, vérifient vₙ − uₙ = (1/15)ⁿ et encadrent leur limite ℓ. Quel est le plus petit entier n tel que uₙ approche ℓ avec une erreur garantie inférieure à 10⁻³ par cet encadrement ?",
+      "prompt": "On définit (uₙ) et (vₙ) par u₀ = 0, v₀ = 1, uₙ₊₁ = (2uₙ + vₙ)/3 et vₙ₊₁ = (3uₙ + 2vₙ)/5. Ces suites encadrent leur limite commune ℓ : uₙ ≤ ℓ ≤ vₙ. Quel est le plus petit entier n pour lequel cet encadrement garantit ℓ − uₙ < 10⁻³ ?",
       "options": [
         {
           "id": "a",
@@ -171,15 +171,15 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "uₙ ≤ ℓ ≤ vₙ, donc 0 ≤ ℓ − uₙ ≤ (1/15)ⁿ. Il faut 15ⁿ > 1000 : 15² = 225 ne suffit pas, 15³ = 3375 convient, donc n = 3 ✓. Piège classique : s'arrêter à 225, ou diviser 1000 par 15 au lieu de chercher une puissance.",
+      "explanation": "La suite (vₙ − uₙ) est géométrique de raison 1/15 et de premier terme 1, donc 0 ≤ ℓ − uₙ ≤ vₙ − uₙ = (1/15)ⁿ. Il faut 15ⁿ > 1000 : 15² = 225 ne suffit pas, 15³ = 3375 convient, donc n = 3 ✓. Piège classique : s'arrêter à 225, ou diviser 1000 par 15 au lieu de chercher une puissance.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit dₙ = vₙ − uₙ = (1/15)ⁿ et 9uₙ + 5vₙ = 5 pour tout n. Quelle est l'expression de uₙ en fonction de n ?",
+      "prompt": "On définit (uₙ) et (vₙ) par u₀ = 0, v₀ = 1, uₙ₊₁ = (2uₙ + vₙ)/3 et vₙ₊₁ = (3uₙ + 2vₙ)/5. La suite de terme général 9uₙ + 5vₙ est constante. Quelle est l'expression de uₙ en fonction de n ?",
       "options": [
         {
           "id": "a",
-          "text": "uₙ = (5/14)(1 + (1/15)ⁿ)"
+          "text": "uₙ = (9/14)(1 − (1/15)ⁿ)"
         },
         {
           "id": "b",
@@ -187,15 +187,15 @@
         },
         {
           "id": "c",
-          "text": "uₙ = 5/14 − (9/14)(1/15)ⁿ"
+          "text": "uₙ = (5/14)(1 − (1/5)ⁿ)"
         },
         {
           "id": "d",
-          "text": "uₙ = (5/14)(1 − (1/15)ⁿ⁺¹)"
+          "text": "uₙ = (9/14)(1 − (1/5)ⁿ)"
         }
       ],
       "correctOption": "b",
-      "explanation": "On remplace vₙ par uₙ + dₙ : 14uₙ + 5dₙ = 5, donc uₙ = (5 − 5dₙ)/14 = (5/14)(1 − (1/15)ⁿ) ✓. Vérification : u₀ = 0. Piège classique : se tromper de signe, utiliser le coefficient 9 à la place de 5, ou décaler l'indice de la suite géométrique.",
+      "explanation": "9uₙ + 5vₙ = 9u₀ + 5v₀ = 5, et dₙ = vₙ − uₙ est géométrique de raison 1/15 et de premier terme 1 : dₙ = (1/15)ⁿ. On remplace vₙ par uₙ + dₙ : 14uₙ + 5dₙ = 5, donc uₙ = (5 − 5dₙ)/14 = (5/14)(1 − (1/15)ⁿ) ✓. Vérification : u₁ = (5/14)(14/15) = 1/3. Piège classique : échanger les coefficients 9 et 5, ou se tromper de raison en réduisant vₙ₊₁ − uₙ₊₁.",
       "difficulty": 3
     }
   ]

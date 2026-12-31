@@ -1,0 +1,150 @@
+{
+  "title": "⭐⭐ Circuits et courbes : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Une copie calcule une résistance à partir de deux lectures : U = 6,0 V et I = 0,35 A. Quelle ligne finale est correctement présentée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "R = U/I = 6,0/0,35 = 17,142857 Ω"
+        },
+        {
+          "id": "b",
+          "text": "R = U/I = 6,0/0,35 = 17 Ω"
+        },
+        {
+          "id": "c",
+          "text": "R = U·I = 6,0 × 0,35 = 2,1 Ω"
+        },
+        {
+          "id": "d",
+          "text": "R = U/I = 6,0/0,35 = 17,14 Ω"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les deux lectures ont deux chiffres significatifs : le résultat aussi, R = 6,0/0,35 = 17 Ω. Recopier l'écran de la calculatrice annonce une précision que la mesure n'a pas. Le produit U·I est une puissance, pas une résistance.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un générateur idéal (fem E) charge un condensateur C à travers un résistor R. Remets dans l'ordre la rédaction qui établit l'équation différentielle en q, la charge de l'armature A.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans cette égalité, i = dq/dt, car i arrive sur A : R dq/dt + q/C = E."
+        },
+        {
+          "id": "b",
+          "text": "J'oriente i vers l'armature A, qui porte la charge q, et je flèche u_R et u_C en convention récepteur."
+        },
+        {
+          "id": "c",
+          "text": "Je divise par R et je pose τ = RC : dq/dt + q/τ = E/R."
+        },
+        {
+          "id": "d",
+          "text": "J'y remplace u_R par R·i et u_C par q/C : R·i + q/C = E."
+        },
+        {
+          "id": "e",
+          "text": "Avec ces flèches, la loi des mailles s'écrit u_R + u_C − E = 0."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "e", "d", "a", "c"]
+      },
+      "explanation": "On oriente avant d'écrire la loi des mailles. On remplace ensuite chaque tension par sa loi, puis i par dq/dt pour ne garder que q. La division par R donne la forme finale, avec τ = RC.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un condensateur chargé sous 8,0 V se décharge dans un résistor ; u_C(t) décroît vers 0. Une copie doit dire comment elle lit la constante de temps τ. Quelles phrases conviennent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ est l'abscisse du point de la courbe d'ordonnée 0,37 × 8,0 ≈ 3,0 V"
+        },
+        {
+          "id": "b",
+          "text": "τ est l'abscisse du point de la courbe d'ordonnée 0,63 × 8,0 ≈ 5,0 V"
+        },
+        {
+          "id": "c",
+          "text": "τ est l'abscisse où la tangente à l'origine coupe l'axe des temps"
+        },
+        {
+          "id": "d",
+          "text": "τ est l'abscisse où la courbe elle-même rejoint l'axe des temps"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "À la décharge, u_C(τ) = 8,0 × e^(−1) ≈ 0,37 × 8,0 ≈ 3,0 V, et la tangente à l'origine coupe l'asymptote, ici l'axe des temps, à t = τ. La valeur 63 % sert à la charge. La courbe ne semble rejoindre l'axe qu'après environ 5τ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur idéal E = 6,0 V alimente en série un résistor R = 20 Ω et une bobine (L, r). Une copie écrit :\nLigne 1 : « En régime permanent, di/dt = 0, donc E = (R + r)·I₀. »\nLigne 2 : « I₀ = 0,20 A, donc R + r = 6,0/0,20 = 30 Ω et r = 10 Ω. »\nLigne 3 : « La tangente à l'origine de i(t) coupe l'asymptote à 15 ms : τ = 1,5·10⁻² s. »\nLigne 4 : « L = τ·R = 1,5·10⁻² × 20 = 0,30 H. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur le régime permanent"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur la résistance r"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la constante de temps"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur l'inductance L"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La constante de temps du circuit est τ = L/(R + r) : la bobine a une résistance. Donc L = τ·(R + r) = 1,5·10⁻² × 30 = 0,45 H. Les trois premières lignes sont justes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un circuit RLC série est alimenté sous une tension efficace U = 5,0 V ; la bobine a une résistance négligeable. Les voltmètres indiquent U_R = 3,0 V, U_L = 3,0 V et U_C = 7,0 V. Quelle phrase de copie est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "U_C > U_L, donc i est en avance de phase sur u : le circuit est capacitif"
+        },
+        {
+          "id": "b",
+          "text": "U_C > U_L, donc i est en retard de phase sur u : le circuit est inductif"
+        },
+        {
+          "id": "c",
+          "text": "U_C > U, donc le circuit est à la résonance d'intensité : i et u sont en phase"
+        },
+        {
+          "id": "d",
+          "text": "U = U_R + U_L + U_C, donc un des voltmètres est mal lu : on attend 13 V"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "u_C est en retard de π/2 sur i, u_L en avance : comme U_C l'emporte, u est en retard sur i, et le circuit est capacitif. Les valeurs efficaces ne s'ajoutent pas : U² = 3,0² + (7,0 − 3,0)² = 25, soit 5,0 V. La résonance exigerait U_C = U_L.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À l'oscilloscope, une copie lit pour une tension sinusoïdale une amplitude de 4,0 divisions, à 5,0 V par division. Elle écrit : « Le voltmètre indiquera 20 V. » Quelle valeur, en volts, doit-elle écrire, avec trois chiffres significatifs ?",
+      "answerKey": {
+        "value": 14.1,
+        "tolerance": 0.1
+      },
+      "explanation": "L'amplitude est U_m = 4,0 × 5,0 = 20 V. Un voltmètre indique la valeur efficace : U = U_m/√2 = 20/1,414 = 14,1 V.",
+      "difficulty": 2
+    }
+  ]
+}

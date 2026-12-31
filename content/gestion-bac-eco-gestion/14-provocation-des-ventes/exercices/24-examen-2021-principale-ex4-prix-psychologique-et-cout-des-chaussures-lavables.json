@@ -1,0 +1,210 @@
+{
+  "title": "🏛️ Bac 2021 · session principale · Dossier n° 2 ⭐⭐⭐ : lancer des chaussures lavables en cuir, du prix accepté au coût de revient",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 24,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Enquête auprès de 600 consommateurs sur les chaussures lavables en cuir (prix TTC en D, nombre de réponses « trop cher » et « mauvaise qualité ») :\n\n| Prix TTC | Trop cher | Mauvaise qualité |\n|---|---|---|\n| 42,840 | 0 | 135 |\n| 47,600 | 0 | 105 |\n| 52,360 | 30 | 90 |\n| 57,120 | 54 | 69 |\n| 61,880 | 63 | 54 |\n| 66,640 | 66 | 51 |\n| 71,400 | 78 | 45 |\n| 76,160 | 93 | 36 |\n| 80,920 | 102 | 15 |\n| 85,680 | 114 | 0 |\n\nAu prix de 71,400 D, quel est le cumul croissant des réponses « trop cher » ?",
+      "answerKey": {
+        "value": 291,
+        "tolerance": 0
+      },
+      "explanation": "On additionne les réponses « trop cher » depuis le prix le plus bas jusqu'à 71,400 D : 0 + 0 + 30 + 54 + 63 + 66 + 78 = 291 personnes.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Enquête auprès de 600 consommateurs sur les chaussures lavables en cuir (prix TTC en D, nombre de réponses « trop cher » et « mauvaise qualité ») :\n\n| Prix TTC | Trop cher | Mauvaise qualité |\n|---|---|---|\n| 42,840 | 0 | 135 |\n| 47,600 | 0 | 105 |\n| 52,360 | 30 | 90 |\n| 57,120 | 54 | 69 |\n| 61,880 | 63 | 54 |\n| 66,640 | 66 | 51 |\n| 71,400 | 78 | 45 |\n| 76,160 | 93 | 36 |\n| 80,920 | 102 | 15 |\n| 85,680 | 114 | 0 |\n\nAu prix de 57,120 D, quel est le cumul décroissant des réponses « mauvaise qualité » ?",
+      "answerKey": {
+        "value": 270,
+        "tolerance": 0
+      },
+      "explanation": "On additionne les réponses « mauvaise qualité » depuis le prix le plus élevé jusqu'à 57,120 D : 0 + 15 + 36 + 45 + 51 + 54 + 69 = 270 personnes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Enquête auprès de 600 consommateurs sur les chaussures lavables en cuir (prix TTC en D, nombre de réponses « trop cher » et « mauvaise qualité ») :\n\n| Prix TTC | Trop cher | Mauvaise qualité |\n|---|---|---|\n| 42,840 | 0 | 135 |\n| 47,600 | 0 | 105 |\n| 52,360 | 30 | 90 |\n| 57,120 | 54 | 69 |\n| 61,880 | 63 | 54 |\n| 66,640 | 66 | 51 |\n| 71,400 | 78 | 45 |\n| 76,160 | 93 | 36 |\n| 80,920 | 102 | 15 |\n| 85,680 | 114 | 0 |\n\nDans le tableau de calcul, F désigne le nombre de personnes qui n'achètent pas (cumul croissant C + cumul décroissant E). Comment calcule-t-on la colonne G des acheteurs potentiels ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G = C − E"
+        },
+        {
+          "id": "b",
+          "text": "G = 600 − C"
+        },
+        {
+          "id": "c",
+          "text": "G = 600 − F"
+        },
+        {
+          "id": "d",
+          "text": "G = F − 600"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les acheteurs potentiels sont les personnes interrogées qui ne refusent pas le prix : G = effectif total − non-acheteurs = 600 − (C + E).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Enquête auprès de 600 consommateurs sur les chaussures lavables en cuir (prix TTC en D, nombre de réponses « trop cher » et « mauvaise qualité ») :\n\n| Prix TTC | Trop cher | Mauvaise qualité |\n|---|---|---|\n| 42,840 | 0 | 135 |\n| 47,600 | 0 | 105 |\n| 52,360 | 30 | 90 |\n| 57,120 | 54 | 69 |\n| 61,880 | 63 | 54 |\n| 66,640 | 66 | 51 |\n| 71,400 | 78 | 45 |\n| 76,160 | 93 | 36 |\n| 80,920 | 102 | 15 |\n| 85,680 | 114 | 0 |\n\nQuel est le prix psychologique des chaussures lavables, en D TTC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "85,680"
+        },
+        {
+          "id": "b",
+          "text": "57,120"
+        },
+        {
+          "id": "c",
+          "text": "66,640"
+        },
+        {
+          "id": "d",
+          "text": "61,880"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "G = 600 − (C + E) vaut successivement 0 ; 135 ; 210 ; 246 ; 252 ; 240 ; 213 ; 165 ; 99 ; 0. Le maximum, 252 acheteurs potentiels, correspond à 61,880 D TTC.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société compte vendre ses chaussures lavables aux distributeurs 40 D hors TVA ; ceux-ci appliquent un taux de marge de 30 % sur ce prix d'achat hors TVA. TVA : 19 %. Quel est le prix de vente TTC au consommateur final, en D (trois décimales) ?",
+      "answerKey": {
+        "value": 61.88,
+        "tolerance": 0.001
+      },
+      "explanation": "Prix HT au consommateur = 40 × 1,30 = 52 D. Prix TTC = 52 × 1,19 = 61,880 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Enquête auprès de 600 consommateurs sur les chaussures lavables en cuir (prix TTC en D, nombre de réponses « trop cher » et « mauvaise qualité ») :\n\n| Prix TTC | Trop cher | Mauvaise qualité |\n|---|---|---|\n| 42,840 | 0 | 135 |\n| 47,600 | 0 | 105 |\n| 52,360 | 30 | 90 |\n| 57,120 | 54 | 69 |\n| 61,880 | 63 | 54 |\n| 66,640 | 66 | 51 |\n| 71,400 | 78 | 45 |\n| 76,160 | 93 | 36 |\n| 80,920 | 102 | 15 |\n| 85,680 | 114 | 0 |\n\nLa société compte vendre ses chaussures lavables aux distributeurs 40 D hors TVA ; ceux-ci appliquent un taux de marge de 30 % sur ce prix d'achat hors TVA. TVA : 19 %. Le prix au consommateur final ne doit pas dépasser 65 D TTC. Que constate-t-on sur le prix TTC ainsi obtenu ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il dépasse le plafond alors qu'il coïncide avec le prix psychologique"
+        },
+        {
+          "id": "b",
+          "text": "Il respecte le plafond mais se situe au-dessus du prix psychologique"
+        },
+        {
+          "id": "c",
+          "text": "Il respecte le plafond mais reste en dessous du prix psychologique"
+        },
+        {
+          "id": "d",
+          "text": "Il respecte le plafond et coïncide avec le prix psychologique"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "40 × 1,30 × 1,19 = 61,880 D TTC, inférieur à 65 D. C'est aussi le prix qui réunit le plus d'acheteurs potentiels (252) : le prix de 40 D HT aux distributeurs est donc cohérent avec le marché.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société fixe un objectif de marge sur coût de revient égale à 20 % du prix de vente hors TVA. Pour un prix de vente aux distributeurs de 40 D hors TVA, quel doit être le coût de revient d'une paire, en D ?",
+      "answerKey": {
+        "value": 32,
+        "tolerance": 0
+      },
+      "explanation": "Marge visée = 20 % × 40 = 8 D. Coût de revient à ne pas dépasser = 40 − 8 = 32 D. La marge est ici rapportée au prix de vente.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fabrication et distribution d'une paire de chaussures lavables : matières premières 14 D ; main-d'œuvre directe 10 minutes à 6 D l'heure ; fournitures diverses 3,500 D ; atelier coupe 2 minutes à 30 D l'heure ; piquage 20 minutes à 9 D l'heure ; montage 15 minutes à 12 D l'heure ; finition et conditionnement 10 minutes à 21 D l'heure ; distribution 2 D. Quel est le coût de production prévisionnel d'une paire, en D (trois décimales) ?",
+      "answerKey": {
+        "value": 29,
+        "tolerance": 0.001
+      },
+      "explanation": "Charges indirectes : coupe 1 + piquage 3 + montage 3 + finition 3,500 = 10,500 D. Coût de production = 14 + 1 (main-d'œuvre) + 3,500 + 10,500 = 29 D, sans la distribution.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fabrication et distribution d'une paire de chaussures lavables : matières premières 14 D ; main-d'œuvre directe 10 minutes à 6 D l'heure ; fournitures diverses 3,500 D ; atelier coupe 2 minutes à 30 D l'heure ; piquage 20 minutes à 9 D l'heure ; montage 15 minutes à 12 D l'heure ; finition et conditionnement 10 minutes à 21 D l'heure ; distribution 2 D. Quel est le coût de revient prévisionnel d'une paire, en D (trois décimales) ?",
+      "answerKey": {
+        "value": 31,
+        "tolerance": 0.001
+      },
+      "explanation": "Coût de revient = coût de production + charges de distribution. Coût de production = 14 + 1 + 3,500 + 10,500 = 29 D ; coût de revient = 29 + 2 = 31 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fabrication et distribution d'une paire de chaussures lavables : matières premières 14 D ; main-d'œuvre directe 10 minutes à 6 D l'heure ; fournitures diverses 3,500 D ; atelier coupe 2 minutes à 30 D l'heure ; piquage 20 minutes à 9 D l'heure ; montage 15 minutes à 12 D l'heure ; finition et conditionnement 10 minutes à 21 D l'heure ; distribution 2 D. La paire est vendue 40 D hors TVA aux distributeurs. Quel est le résultat réalisé sur une paire, en D (trois décimales) ?",
+      "answerKey": {
+        "value": 9,
+        "tolerance": 0.001
+      },
+      "explanation": "Résultat unitaire = prix de vente HT − coût de revient = 40 − 31 = 9 D (bénéfice).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fabrication et distribution d'une paire de chaussures lavables : matières premières 14 D ; main-d'œuvre directe 10 minutes à 6 D l'heure ; fournitures diverses 3,500 D ; atelier coupe 2 minutes à 30 D l'heure ; piquage 20 minutes à 9 D l'heure ; montage 15 minutes à 12 D l'heure ; finition et conditionnement 10 minutes à 21 D l'heure ; distribution 2 D. La paire est vendue 40 D hors TVA. Pour juger l'objectif d'une marge d'au moins 20 % du prix de vente, quel taux de marge sur ce prix la société obtient-elle, en % ?",
+      "answerKey": {
+        "value": 22.5,
+        "tolerance": 0.05
+      },
+      "explanation": "Coût de revient = 31 D, résultat = 40 − 31 = 9 D ; taux = 9 ÷ 40 × 100 = 22,5 %. L'objectif de 20 % est atteint : le coût de revient est inférieur au coût maximal de 32 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La Société Tunisienne de Chaussures n'utilise sa capacité de production qu'à 70 %. Elle envisage de fabriquer 15 000 paires de chaussures lavables en plus des modèles « Lina » et « Feyrouz », avec les équipements existants et sans charge fixe nouvelle. Quel est l'effet sur la structure des coûts des deux modèles existants ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leur part de charges fixes par paire diminue"
+        },
+        {
+          "id": "b",
+          "text": "Leur part de charges fixes par paire augmente"
+        },
+        {
+          "id": "c",
+          "text": "Leurs charges fixes totales augmentent"
+        },
+        {
+          "id": "d",
+          "text": "Leur coût variable par paire diminue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les charges fixes, inchangées au total, se répartissent sur un volume plus grand : chaque paire « Lina » ou « Feyrouz » en supporte une part plus faible. Le coût variable unitaire, lui, ne change pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Enquête auprès de 600 consommateurs sur les chaussures lavables en cuir (prix TTC en D, nombre de réponses « trop cher » et « mauvaise qualité ») :\n\n| Prix TTC | Trop cher | Mauvaise qualité |\n|---|---|---|\n| 42,840 | 0 | 135 |\n| 47,600 | 0 | 105 |\n| 52,360 | 30 | 90 |\n| 57,120 | 54 | 69 |\n| 61,880 | 63 | 54 |\n| 66,640 | 66 | 51 |\n| 71,400 | 78 | 45 |\n| 76,160 | 93 | 36 |\n| 80,920 | 102 | 15 |\n| 85,680 | 114 | 0 |\n\nFabrication et distribution d'une paire de chaussures lavables : matières premières 14 D ; main-d'œuvre directe 10 minutes à 6 D l'heure ; fournitures diverses 3,500 D ; atelier coupe 2 minutes à 30 D l'heure ; piquage 20 minutes à 9 D l'heure ; montage 15 minutes à 12 D l'heure ; finition et conditionnement 10 minutes à 21 D l'heure ; distribution 2 D. La société compte vendre ses chaussures lavables aux distributeurs 40 D hors TVA ; ceux-ci appliquent un taux de marge de 30 % sur ce prix d'achat hors TVA. TVA : 19 %. La marge exigée est d'au moins 20 % du prix de vente hors TVA. La société doit-elle lancer ces chaussures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : l'objectif de marge est atteint mais le marché refuse le prix"
+        },
+        {
+          "id": "b",
+          "text": "Non : le marché accepte le prix mais l'objectif de marge est manqué"
+        },
+        {
+          "id": "c",
+          "text": "Oui : il suffit que le prix de vente dépasse le coût de revient"
+        },
+        {
+          "id": "d",
+          "text": "Oui : le marché accepte le prix et l'objectif de marge est atteint"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le prix consommateur, 61,880 D TTC, est le prix psychologique et reste sous 65 D. Le coût de revient (31 D) donne une marge de 9 D, soit 22,5 % de 40 D. Le lancement est justifié et occupe une partie de la capacité libre.",
+      "difficulty": 3
+    }
+  ]
+}

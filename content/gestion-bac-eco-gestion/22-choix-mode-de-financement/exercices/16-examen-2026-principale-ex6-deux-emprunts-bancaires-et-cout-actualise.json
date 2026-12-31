@@ -1,0 +1,113 @@
+{
+  "title": "🏛️ Bac 2026 · session principale · Dossier n° 4 ⭐⭐⭐ : deux emprunts bancaires, tableau d'amortissement et coût actualisé",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "prompt": "Le tableau d'amortissement de l'emprunt de « YASMINE » à la banque X (11 % l'an, 5 ans, amortissements constants) indique 38 500 D d'intérêts pour la première année. Quel raisonnement montre que l'emprunt est de 350 000 D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les intérêts de la 1ʳᵉ année portent sur un cinquième du capital : 38 500 ÷ 0,11 × 5"
+        },
+        {
+          "id": "b",
+          "text": "Les intérêts de la 1ʳᵉ année portent sur tout le capital emprunté : 38 500 ÷ 0,11"
+        },
+        {
+          "id": "c",
+          "text": "Les intérêts de la 1ʳᵉ année s'ajoutent au capital emprunté : 38 500 × 1,11 × 5"
+        },
+        {
+          "id": "d",
+          "text": "Les intérêts de la 1ʳᵉ année couvrent les cinq années du prêt : 38 500 ÷ (0,11 × 5)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au début de la 1ʳᵉ année, rien n'est encore remboursé : le capital restant dû est le montant V de l'emprunt.\nIntérêts = V × 11 %, donc V = 38 500 ÷ 0,11 = 350 000 D : le montant est vérifié.\nLes autres calculs donnent 1 750 000 D, 213 675 D et 70 000 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » peut emprunter 350 000 D à la banque X, à 11 % l'an, remboursables en 5 ans par amortissements constants ; les intérêts sont payés en fin d'année. Quelle est la valeur de l'amortissement annuel, en D ?",
+      "answerKey": {
+        "value": 70000,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Amortissements constants : le capital est remboursé en 5 parts égales.\nAmortissement = 350 000 ÷ 5 = 70 000 D par an.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » peut emprunter 350 000 D à la banque X, à 11 % l'an, remboursables en 5 ans par amortissements constants ; les intérêts sont payés en fin d'année. Quelle est l'annuité de la première année (première ligne du tableau), en D ?",
+      "answerKey": {
+        "value": 108500,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Annuité = intérêts + amortissement.\nIntérêts : 350 000 × 11 % = 38 500 D ; amortissement : 350 000 ÷ 5 = 70 000 D.\nAnnuité = 108 500 D.\nLigne 1 du tableau : 350 000 | 38 500 | 70 000 | 108 500 | 280 000.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » peut emprunter 350 000 D à la banque X, à 11 % l'an, remboursables en 5 ans par amortissements constants ; les intérêts sont payés en fin d'année. Quelle est l'annuité de la cinquième année (dernière ligne du tableau), en D ?",
+      "answerKey": {
+        "value": 77700,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Capital restant dû au début de l'année 5 : 350 000 − 4 × 70 000 = 70 000 D.\nIntérêts : 70 000 × 11 % = 7 700 D.\nAnnuité = 7 700 + 70 000 = 77 700 D.\nLigne 5 du tableau : 70 000 | 7 700 | 70 000 | 77 700 | 0 : l'emprunt est entièrement remboursé.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Emprunt de « YASMINE » à la banque Y : 10 % l'an, 5 annuités constantes de 92 329,125 D versées en fin d'année. Coefficients d'actualisation à 12 % l'an et économies d'impôt sur les intérêts :\n\n| Années | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| Économie d'impôt (D) | 7 000 | 5 853,417 | 4 592,176 | 3 204,811 | 1 678,718 |\n| Coefficient à 12 % | 0,892857 | 0,797194 | 0,711780 | 0,635518 | 0,567427 |\n\nQuel est le décaissement net de la première année, avant actualisation, en D ?",
+      "answerKey": {
+        "value": 85329.125,
+        "tolerance": 0.01,
+        "unit": "D"
+      },
+      "explanation": "Les intérêts réduisent l'impôt : l'économie d'impôt vient en déduction de l'annuité versée.\nDécaissement net = annuité − économie d'impôt sur les intérêts = 92 329,125 − 7 000 = 85 329,125 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Emprunt de « YASMINE » à la banque Y : 10 % l'an, 5 annuités constantes de 92 329,125 D versées en fin d'année. Coefficients d'actualisation à 12 % l'an et économies d'impôt sur les intérêts :\n\n| Années | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| Économie d'impôt (D) | 7 000 | 5 853,417 | 4 592,176 | 3 204,811 | 1 678,718 |\n| Coefficient à 12 % | 0,892857 | 0,797194 | 0,711780 | 0,635518 | 0,567427 |\n\nQuel est le total des décaissements nets actualisés à 12 %, en D, au dinar près ?",
+      "answerKey": {
+        "value": 315651.622,
+        "tolerance": 2,
+        "unit": "D"
+      },
+      "explanation": "Décaissements nets (annuité − économie d'impôt) : 85 329,125 ; 86 475,708 ; 87 736,949 ; 89 124,314 ; 90 650,407 D.\nActualisés : 76 186,707 + 68 937,916 + 62 449,406 + 56 640,106 + 51 437,488.\nTotal ≈ 315 651,622 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« YASMINE » compare deux emprunts du même montant, remboursés en 5 ans. À la banque X (11 % l'an, amortissements constants), le total des décaissements nets actualisés à 12 % est de 323 955,802 D.\n\nEmprunt de « YASMINE » à la banque Y : 10 % l'an, 5 annuités constantes de 92 329,125 D versées en fin d'année. Coefficients d'actualisation à 12 % l'an et économies d'impôt sur les intérêts :\n\n| Années | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| Économie d'impôt (D) | 7 000 | 5 853,417 | 4 592,176 | 3 204,811 | 1 678,718 |\n| Coefficient à 12 % | 0,892857 | 0,797194 | 0,711780 | 0,635518 | 0,567427 |\n\nAu vu du coût actualisé, quelle banque choisir, et pour quelle raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La banque X, car ses annuités diminuent d'une année à l'autre"
+        },
+        {
+          "id": "b",
+          "text": "La banque X, car son total des décaissements nets actualisés est le plus faible"
+        },
+        {
+          "id": "c",
+          "text": "La banque Y, car ses économies d'impôt sur les intérêts sont les plus fortes"
+        },
+        {
+          "id": "d",
+          "text": "La banque Y, car son total des décaissements nets actualisés est le plus faible"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Banque X : 323 955,802 D. Banque Y : environ 315 651,622 D.\n315 651,622 < 323 955,802 : on choisit la banque Y, qui coûte environ 8 304 D de moins en valeur actuelle.\nAu total des 5 ans, les économies d'impôt de Y (22 329,122 D) sont en fait plus faibles que celles de X (20 % de 115 500 D d'intérêts, soit 23 100 D) : c'est le total net actualisé qui décide.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Dossier 3 ⭐⭐⭐ : capacités de production, rentabilité d'un évier et VAN",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "prompt": "« Sanitaire Plus » veut fabriquer un évier en résine polyester : 20 min à l'atelier moulage et injection et 15 min à l'atelier finition ; capacités mensuelles disponibles : 240 h et 180 h ; arrêt de production au mois d'août. Le sujet demande de vérifier les capacités maximales annuelles des deux ateliers. Quelle justification est correcte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 mois moins août, soit 11 mois : 240 × 11 et 180 × 11"
+        },
+        {
+          "id": "b",
+          "text": "12 mois complets, août compris : 240 × 12 et 180 × 12"
+        },
+        {
+          "id": "c",
+          "text": "10 mois, deux mois d'été fermés : 240 × 10 et 180 × 10"
+        },
+        {
+          "id": "d",
+          "text": "11 mois au moulage, 12 en finition : 240 × 11 et 180 × 12"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'usine travaille 11 mois (août chômé). Moulage et injection : 240 h × 11 = 2 640 h par an ; finition : 180 h × 11 = 1 980 h par an.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "« Sanitaire Plus » veut fabriquer un évier en résine polyester : 20 min à l'atelier moulage et injection et 15 min à l'atelier finition ; capacités mensuelles disponibles : 240 h et 180 h ; arrêt de production au mois d'août. Quelle est la quantité annuelle optimale d'éviers à fabriquer ?",
+      "answerKey": {
+        "value": 7920,
+        "unit": "éviers"
+      },
+      "explanation": "Moulage et injection : 240 × 11 = 2 640 h, soit 2 640 × 60 ÷ 20 = 7 920 éviers. Finition : 180 × 11 = 1 980 h, soit 1 980 × 60 ÷ 15 = 7 920 éviers. Les deux ateliers sont saturés ensemble : la quantité optimale est 7 920 éviers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "« Sanitaire Plus » veut fabriquer un évier en résine polyester : 20 min à l'atelier moulage et injection et 15 min à l'atelier finition ; capacités mensuelles disponibles : 240 h et 180 h ; arrêt de production au mois d'août. Le marché potentiel est de 12 000 éviers par an. L'entreprise peut-elle le satisfaire avec ses deux ateliers actuels ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : la demande dépasse ce que les deux ateliers peuvent produire"
+        },
+        {
+          "id": "b",
+          "text": "Oui : les deux ateliers gardent encore des heures libres après avoir produit ce volume"
+        },
+        {
+          "id": "c",
+          "text": "Non : seul l'atelier finition manque d'heures, l'autre suffit"
+        },
+        {
+          "id": "d",
+          "text": "Oui : il suffit de répartir la production sur les douze mois"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La capacité annuelle permet 7 920 éviers (2 640 h à 20 min, 1 980 h à 15 min), pour un marché de 12 000 : il manque 4 080 éviers, et les deux ateliers sont en cause. Août est chômé, il n'entre pas dans la capacité.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "« Sanitaire Plus » veut fabriquer un évier en résine polyester : 20 min à l'atelier moulage et injection et 15 min à l'atelier finition ; capacités mensuelles disponibles : 240 h et 180 h ; arrêt de production au mois d'août. Le marché potentiel est de 12 000 éviers par an. Quelles solutions permettent à l'entreprise de répondre à cette demande ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Installer une unité de production supplémentaire"
+        },
+        {
+          "id": "b",
+          "text": "Sous-traiter à un autre fabricant la partie manquante"
+        },
+        {
+          "id": "c",
+          "text": "Faire travailler une deuxième équipe dans les deux ateliers"
+        },
+        {
+          "id": "d",
+          "text": "Renforcer uniquement l'atelier finition, sans toucher au moulage"
+        },
+        {
+          "id": "e",
+          "text": "Lancer une campagne publicitaire pour ce nouveau produit"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Il faut accroître la capacité des deux ateliers (nouvelle unité, deuxième équipe qui double les heures disponibles) ou faire fabriquer une partie par un tiers (sous-traitance). Renforcer un seul atelier laisse l'autre bloquer la production, et la publicité ne crée aucune capacité.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût d'un évier : matières premières 256,500 D ; fournitures 25 D ; main-d'œuvre 20 min en moulage et injection et 15 min en finition, à 6 D l'heure ; autres charges variables 15 D. Coût fixe total annuel : 396 000 D. Prix de vente HTVA : 500 D. Quel est le coût variable unitaire d'un évier, en dinars ?",
+      "answerKey": {
+        "value": 300,
+        "tolerance": 0.001,
+        "unit": "D"
+      },
+      "explanation": "Coût variable = 256,500 + 25 + main-d'œuvre (20 ÷ 60 × 6 = 2 D, puis 15 ÷ 60 × 6 = 1,500 D) + 15 = 300 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût d'un évier : matières premières 256,500 D ; fournitures 25 D ; main-d'œuvre 20 min en moulage et injection et 15 min en finition, à 6 D l'heure ; autres charges variables 15 D. Coût fixe total annuel : 396 000 D. Prix de vente HTVA : 500 D. Quelle est la marge sur coût variable unitaire, en dinars ?",
+      "answerKey": {
+        "value": 200,
+        "tolerance": 0.001,
+        "unit": "D"
+      },
+      "explanation": "Coût variable unitaire = 256,500 + 25 + 2 + 1,500 + 15 = 300 D. Marge sur coût variable unitaire = prix de vente HT − coût variable = 500 − 300 = 200 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût d'un évier : matières premières 256,500 D ; fournitures 25 D ; main-d'œuvre 20 min en moulage et injection et 15 min en finition, à 6 D l'heure ; autres charges variables 15 D. Coût fixe total annuel : 396 000 D. Prix de vente HTVA : 500 D. La production vendue est le maximum permis par les deux ateliers : 20 min et 15 min par évier, 240 h et 180 h par mois, août chômé. Dans le tableau de résultat différentiel, quel est le résultat, en dinars ?",
+      "answerKey": {
+        "value": 1188000,
+        "unit": "D"
+      },
+      "explanation": "Quantité = 7 920. Chiffre d'affaires 3 960 000 D − coût variable 2 376 000 D = marge sur coût variable 1 584 000 D ; − coût fixe 396 000 D = résultat 1 188 000 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût d'un évier : matières premières 256,500 D ; fournitures 25 D ; main-d'œuvre 20 min en moulage et injection et 15 min en finition, à 6 D l'heure ; autres charges variables 15 D. Coût fixe total annuel : 396 000 D. Prix de vente HTVA : 500 D. Quel est le seuil de rentabilité en quantité ?",
+      "answerKey": {
+        "value": 1980,
+        "unit": "éviers"
+      },
+      "explanation": "Seuil de rentabilité en quantité = coût fixe total ÷ marge sur coût variable unitaire = 396 000 ÷ (500 − 300) = 1 980 éviers.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Coût d'un évier : matières premières 256,500 D ; fournitures 25 D ; main-d'œuvre 20 min en moulage et injection et 15 min en finition, à 6 D l'heure ; autres charges variables 15 D. Coût fixe total annuel : 396 000 D. Prix de vente HTVA : 500 D. La production vendue est le maximum permis par les deux ateliers : 20 min et 15 min par évier, 240 h et 180 h par mois, août chômé. Quelle est la marge de sécurité en quantité ?",
+      "answerKey": {
+        "value": 5940,
+        "unit": "éviers"
+      },
+      "explanation": "Quantité vendue 7 920 ; seuil = 396 000 ÷ 200 = 1 980. Marge de sécurité = 7 920 − 1 980 = 5 940 éviers.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Coût d'un évier : matières premières 256,500 D ; fournitures 25 D ; main-d'œuvre 20 min en moulage et injection et 15 min en finition, à 6 D l'heure ; autres charges variables 15 D. Coût fixe total annuel : 396 000 D. Prix de vente HTVA : 500 D. La production vendue est le maximum permis par les deux ateliers : 20 min et 15 min par évier, 240 h et 180 h par mois, août chômé. Le gérant exige une marge de sécurité d'au moins 4 000 éviers. L'entreprise doit-elle lancer le produit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : résultat positif et marge de sécurité au-dessus de 4 000"
+        },
+        {
+          "id": "b",
+          "text": "Oui : le prix de vente couvre le coût variable, ce critère suffit"
+        },
+        {
+          "id": "c",
+          "text": "Non : la marge de sécurité reste inférieure aux 4 000 demandés"
+        },
+        {
+          "id": "d",
+          "text": "Non : le coût fixe total n'est pas couvert par les ventes prévues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Résultat = 1 188 000 D et marge de sécurité = 5 940 éviers, au-delà des 4 000 exigés : le lancement est à retenir. Une marge unitaire positive ne suffit pas, il faut couvrir aussi les charges fixes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Nouvelle unité de production : équipements 900 000 D HTVA, amortis linéairement sur 5 ans, valeur résiduelle nulle, délai de récupération 2 ans et 3 mois, taux d'actualisation 12 %, impôt 15 %. Le sujet demande de montrer que la capacité d'autofinancement annuelle constante est de 400 000 D. Quel calcul le justifie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Coût de l'investissement ÷ délai de 2,25 ans"
+        },
+        {
+          "id": "b",
+          "text": "Coût de l'investissement ÷ durée du projet de 5 ans"
+        },
+        {
+          "id": "c",
+          "text": "Coût de l'investissement ÷ délai de 2,3 ans"
+        },
+        {
+          "id": "d",
+          "text": "Coût de l'investissement × 15 % + amortissement annuel"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec des flux constants, délai de récupération = investissement ÷ CAF, donc CAF = investissement ÷ délai = 900 000 ÷ 2,25 = 400 000 D. 2 ans et 3 mois font 2,25 ans (3 ÷ 12 = 0,25), et non 2,3.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Nouvelle unité de production : coût 900 000 D HTVA, durée 5 ans, valeur résiduelle nulle, capacité d'autofinancement annuelle constante 400 000 D. Taux 12 %, n = 5 : [1 − (1 + i)⁻⁵] ÷ i = 3,604776. Quelle est la VAN, en dinars, arrondie au dinar ?",
+      "answerKey": {
+        "value": 541910,
+        "tolerance": 1,
+        "unit": "D"
+      },
+      "explanation": "VAN = CAF × [1 − (1 + i)⁻⁵] ÷ i − coût = 400 000 × 3,604776 − 900 000 = 1 441 910,400 − 900 000 = 541 910 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Nouvelle unité de production : coût 900 000 D HTVA, capacité d'autofinancement annuelle de 400 000 D pendant 5 ans, valeur résiduelle nulle, taux d'actualisation 12 % ([1 − 1,12⁻⁵] ÷ 0,12 = 3,604776). Que conclure sur ce projet ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À adopter : les flux actualisés dépassent le coût, la VAN est positive"
+        },
+        {
+          "id": "b",
+          "text": "À adopter : les flux cumulés, sans aucune actualisation, suffisent à le prouver"
+        },
+        {
+          "id": "c",
+          "text": "À rejeter : les flux actualisés restent inférieurs au coût de l'unité"
+        },
+        {
+          "id": "d",
+          "text": "À rejeter : la valeur résiduelle nulle rend la VAN forcément négative"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Flux actualisés = 400 000 × 3,604776 = 1 441 910,400 D, supérieurs au coût de 900 000 D : la VAN (541 910 D) est positive, le projet est rentable et à adopter. La décision se prend sur des flux actualisés.",
+      "difficulty": 3
+    }
+  ]
+}

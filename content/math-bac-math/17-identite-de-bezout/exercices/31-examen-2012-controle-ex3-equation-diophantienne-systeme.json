@@ -7,7 +7,7 @@
   "displayOrder": 31,
   "questions": [
     {
-      "prompt": "On considère dans ℤ × ℤ l'équation (E) : 7x + 18y = 9. Lequel de ces couples est une solution particulière de (E) ?",
+      "prompt": "On considère dans ℤ × ℤ l'équation (E) : 7x + 18y = 9, dont (9 ; −3) est une solution. Lequel de ces couples est une autre solution de (E) ?",
       "options": [
         {
           "id": "a",
@@ -15,19 +15,19 @@
         },
         {
           "id": "b",
-          "text": "(3 ; −9)"
+          "text": "(23 ; −39)"
         },
         {
           "id": "c",
-          "text": "(9 ; 3)"
+          "text": "(−27 ; −17)"
         },
         {
           "id": "d",
-          "text": "(9 ; −3)"
+          "text": "(−27 ; 11)"
         }
       ],
       "correctOption": "d",
-      "explanation": "7 × 9 + 18 × (−3) = 63 − 54 = 9 ✓. Les autres couples donnent −9, −141 et 117.",
+      "explanation": "7 × (−27) + 18 × 11 = −189 + 198 = 9 ✓. Les autres couples donnent −9, −541 et −495.",
       "difficulty": 1
     },
     {
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "On cherche les entiers n tels que n ≡ 6 (mod 7) et n ≡ 15 (mod 18). En écrivant n = 6 + 7a, on trouve que a = 9 + 18k avec k ∈ ℤ. Quel est l'ensemble des solutions du système ?",
+      "prompt": "On cherche les entiers n tels que n ≡ 6 (mod 7) et n ≡ 15 (mod 18). On rappelle que 7 × 9 + 18 × (−3) = 9. Quel est l'ensemble des solutions du système ?",
       "options": [
         {
           "id": "a",
@@ -99,11 +99,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "n = 6 + 7(9 + 18k) = 69 + 126k, donc n ≡ 69 (mod 126). Contrôle : 69 = 7 × 9 + 6 et 69 = 18 × 3 + 15 ✓. Le module est le produit 7 × 18 = 126, et non la somme.",
+      "explanation": "On écrit n = 6 + 7a = 15 + 18b, d'où 7a − 18b = 9 : le couple (a ; −b) est solution de 7x + 18y = 9, donc a = 9 + 18k avec k ∈ ℤ. Alors n = 6 + 7(9 + 18k) = 69 + 126k, donc n ≡ 69 (mod 126). Contrôle : 69 = 7 × 9 + 6 et 69 = 18 × 3 + 15 ✓. Le module est le produit 7 × 18 = 126, et non la somme.",
       "difficulty": 2
     },
     {
-      "prompt": "Les solutions du système n ≡ 6 (mod 7), n ≡ 15 (mod 18) sont les n ≡ 69 (mod 126). Quel est le plus petit entier naturel à trois chiffres qui le vérifie ?",
+      "prompt": "On cherche les entiers n tels que n ≡ 6 (mod 7) et n ≡ 15 (mod 18). On rappelle que 7 × 9 + 18 × (−3) = 9. Quel est le plus petit entier naturel à trois chiffres qui vérifie ces deux conditions ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Les solutions sont 69 + 126k. Pour k = 0 on a 69, à deux chiffres ; pour k = 1 on a 195. 321 est la solution suivante. Ni 141 ni 132 ne vérifient les deux congruences.",
+      "explanation": "L'égalité donnée fournit une solution : n = 6 + 7 × 9 = 15 + 18 × 3 = 69. Comme 7 ∧ 18 = 1, les solutions sont les 69 + 126k, k ∈ ℤ. Pour k = 0 on a 69, à deux chiffres ; pour k = 1 on a 195. 321 est la solution suivante. Ni 141 ni 132 ne vérifient les deux congruences.",
       "difficulty": 2
     },
     {

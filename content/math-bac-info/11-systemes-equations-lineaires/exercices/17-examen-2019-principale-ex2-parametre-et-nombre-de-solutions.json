@@ -77,6 +77,30 @@
       "correctOption": "d",
       "explanation": "La deuxième équation donne x − y = −1. La première s'écrit −2(x − y) + 2z = 4, d'où z = 1. La troisième donne alors x + y = z − 4 = −3, soit x = −2 et y = −1. Contrôle : 4 − 2 + 2 = 4 ✓.",
       "difficulty": 3
+    },
+    {
+      "prompt": "Soit la matrice A = (−2 2 2 ; 4 −4 0 ; 1 1 −1).\nQuelle est la matrice A⁻¹, inverse de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1/4) × (1 1 2 ; 1 0 2 ; 2 1 0)"
+        },
+        {
+          "id": "b",
+          "text": "(1/4) × (1 1 2 ; 1 0 1 ; 2 2 0)"
+        },
+        {
+          "id": "c",
+          "text": "4 × (1 1 2 ; 1 0 2 ; 2 1 0)"
+        },
+        {
+          "id": "d",
+          "text": "4 × (1 1 2 ; 1 0 1 ; 2 2 0)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On pose B = (1 1 2 ; 1 0 2 ; 2 1 0). La première ligne de A × B est (−2 + 2 + 4 ; −2 + 0 + 2 ; −4 + 4 + 0) = (4 0 0), et les deux autres donnent de même A × B = 4 × I₃. Donc A × ((1/4) × B) = I₃ et A⁻¹ = (1/4) × B ✓. Avec les lignes et les colonnes de B échangées, le produit n'est plus un multiple de I₃.",
+      "difficulty": 3
     }
   ]
 }

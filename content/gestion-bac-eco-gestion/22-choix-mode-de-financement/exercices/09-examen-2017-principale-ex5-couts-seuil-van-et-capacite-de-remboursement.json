@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un projet de 1 000 000 D rapporte une CAF de 600 000 D par an pendant 5 ans, avec une valeur résiduelle nette de 300 000 D en fin de 5e année. Taux d'actualisation 10 % : (1 − (1 + i)⁻ⁿ) ÷ i vaut 3,790787 et (1 + i)⁻ⁿ vaut 0,620921 pour n = 5. Quelle est la VAN ?",
+      "prompt": "Un projet de 1 000 000 D permet de fabriquer et de vendre 10 000 000 de pots de yaourt par an pendant 5 ans, à 0,250 D le pot. Le coût de revient d'un pot est de 0,190 D, dont 0,015 D d'amortissements ; l'impôt sur les bénéfices est de 25 %. La valeur résiduelle nette est de 300 000 D en fin de 5e année. La CAF annuelle est le résultat net d'impôt augmenté des amortissements. Taux d'actualisation 10 % : (1 − (1 + i)⁻ⁿ) ÷ i vaut 3,790787 et (1 + i)⁻ⁿ vaut 0,620921 pour n = 5. Quelle est la VAN ?",
       "options": [
         {
           "id": "a",
@@ -171,11 +171,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Flux actualisés = 600 000 × 3,790787 = 2 274 472,20 D. Valeur résiduelle actualisée = 300 000 × 0,620921 = 186 276,30 D. VAN = 2 274 472,20 + 186 276,30 − 1 000 000 = 1 460 748,50 D ✓. Piège courant : oublier la valeur résiduelle (1 274 472,20 D), oublier l'investissement (2 460 748,50 D) ou ne pas actualiser (2 300 000 D).",
+      "explanation": "CAF annuelle = 10 000 000 × (0,250 − 0,190) × 0,75 + 10 000 000 × 0,015 = 600 000 D. Flux actualisés = 600 000 × 3,790787 = 2 274 472,20 D. Valeur résiduelle actualisée = 300 000 × 0,620921 = 186 276,30 D. VAN = 2 274 472,20 + 186 276,30 − 1 000 000 = 1 460 748,50 D ✓. Piège courant : oublier la valeur résiduelle (1 274 472,20 D), oublier l'investissement (2 460 748,50 D) ou ne pas actualiser (2 300 000 D).",
       "difficulty": 3
     },
     {
-      "prompt": "Pour les yaourts, les charges fixes globales sont de 400 000 D et le coût variable unitaire de 0,150 D. Le prix de vente baisse de 0,250 D à 0,220 D. Quel est le nouveau seuil de rentabilité en quantité ?",
+      "prompt": "Pour les yaourts, les charges fixes unitaires sont de 0,040 D pour une capacité de 10 000 000 de pots par an, et le coût variable unitaire est de 0,150 D. Le prix de vente baisse de 0,250 D à 0,220 D. Quel est le nouveau seuil de rentabilité en quantité ?",
       "options": [
         {
           "id": "a",
@@ -195,15 +195,15 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Nouvelle marge sur coût variable unitaire = 0,220 − 0,150 = 0,070 D. Seuil = 400 000 ÷ 0,070 = 5 714 286 pots ✓. Piège courant : diviser par le prix (1 818 182 pots), utiliser le coût de production de 0,183 D (400 000 ÷ 0,037 = 10 810 811 pots) ou utiliser le coût de revient (0,220 − 0,190 = 0,030 D, soit 13 333 333 pots) à la place du coût variable.",
+      "explanation": "Charges fixes globales = 0,040 × 10 000 000 = 400 000 D. Nouvelle marge sur coût variable unitaire = 0,220 − 0,150 = 0,070 D. Seuil = 400 000 ÷ 0,070 = 5 714 286 pots ✓. Piège courant : diviser par le prix (1 818 182 pots), utiliser le coût de production de 0,183 D (400 000 ÷ 0,037 = 10 810 811 pots) ou utiliser le coût de revient (0,220 − 0,190 = 0,030 D, soit 13 333 333 pots) à la place du coût variable.",
       "difficulty": 3
     },
     {
-      "prompt": "Une société rembourse son emprunt par l'autofinancement généré par son projet. Son projet dégage une CAF annuelle de 600 000 D, dont 275 000 D sont versés aux associés en dividendes. L'emprunt de 800 000 D est remboursé par 4 amortissements constants au taux de 8 % ; la plus forte annuité est la première, de 264 000 D. Quel est l'autofinancement annuel disponible, et la société peut-elle rembourser ?",
+      "prompt": "Une société rembourse son emprunt par l'autofinancement généré par son projet. Chaque année, elle vend 10 000 000 de pots à 0,250 D ; le coût de revient d'un pot est de 0,190 D, dont 0,015 D d'amortissements, et l'impôt sur les bénéfices est de 25 %. La CAF est le résultat net d'impôt augmenté des amortissements ; 275 000 D par an sont versés aux associés en dividendes. L'emprunt de 800 000 D est remboursé par 4 amortissements constants au taux de 8 %. Quel est l'autofinancement annuel disponible, et la société peut-elle rembourser ?",
       "options": [
         {
           "id": "a",
-          "text": "325 000 D : oui, il couvre chaque annuité (la plus forte : 264 000 D)"
+          "text": "325 000 D : oui, il couvre même l'annuité la plus élevée"
         },
         {
           "id": "b",
@@ -211,15 +211,15 @@
         },
         {
           "id": "c",
-          "text": "600 000 D : oui, la CAF couvre à elle seule chaque annuité de l'emprunt"
+          "text": "600 000 D : oui, les dividendes ne réduisent pas les fonds disponibles"
         },
         {
           "id": "d",
-          "text": "875 000 D : oui, la CAF et les dividendes se cumulent pour rembourser"
+          "text": "875 000 D : oui, les dividendes s'ajoutent aux fonds disponibles"
         }
       ],
       "correctOption": "a",
-      "explanation": "Autofinancement disponible = CAF − dividendes = 600 000 − 275 000 = 325 000 D par an. Il faut le comparer à l'annuité de chaque année : 325 000 D dépasse la plus forte (264 000 D), donc la société peut rembourser ✓. Piège courant : ignorer les dividendes (600 000 D), les additionner à la CAF (875 000 D) ou comparer un flux annuel au total des quatre annuités.",
+      "explanation": "CAF = 10 000 000 × 0,060 × 0,75 + 10 000 000 × 0,015 = 600 000 D. Autofinancement disponible = CAF − dividendes = 600 000 − 275 000 = 325 000 D par an. Il se compare à l'annuité de chaque année : la plus forte est la première, 200 000 + 800 000 × 0,08 = 264 000 D, inférieure à 325 000 D, donc la société peut rembourser ✓. Piège courant : ignorer les dividendes (600 000 D), les additionner à la CAF (875 000 D) ou comparer un flux annuel au total des quatre annuités.",
       "difficulty": 3
     }
   ]

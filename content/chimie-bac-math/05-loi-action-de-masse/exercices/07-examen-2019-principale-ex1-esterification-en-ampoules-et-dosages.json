@@ -67,39 +67,38 @@
       "difficulty": 2
     },
     {
-      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. Volumes équivalents : V_BE0 = 19,5 mL à t = 0 ; 14,9 (10 min) ; 10,4 (30 min) ; 8,6 (50 min) ; 8,0 à 60, 70 et 80 min. Que dire du système S pour tᵢ supérieur à 60 min, et que vaut alors l'avancement final x_f ?",
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. Volumes équivalents : V_BE0 = 19,5 mL à t = 0 ; 14,9 (10 min) ; 10,4 (30 min) ; 8,6 (50 min) ; 8,0 à 60, 70 et 80 min. À partir de 60 min, le système S est en équilibre dynamique. Quelle observation le montre, et que vaut l'avancement final x_f ?",
       "options": [
         {
           "id": "a",
-          "text": "Équilibre dynamique ; x_f = 11,5·10⁻³ mol"
+          "text": "V_BEi ne varie plus ; x_f = 11,5·10⁻³ mol"
         },
         {
           "id": "b",
-          "text": "Équilibre dynamique ; x_f = 8,0·10⁻³ mol",
+          "text": "V_BEi ne varie plus ; x_f = 8,0·10⁻³ mol",
           "misconceptionTag": "phys.acar.dosage-acide-restant-pris-pour-ester"
         },
         {
           "id": "c",
-          "text": "Toutes réactions finies ; x_f = 11,5·10⁻³ mol",
-          "misconceptionTag": "phys.eau.equilibre-statique"
+          "text": "V_BEi est inférieur à V_BE0 ; x_f = 11,5·10⁻³ mol"
         },
         {
           "id": "d",
-          "text": "Toutes réactions finies ; x_f = 8,0·10⁻³ mol"
+          "text": "V_BEi est inférieur à V_BE0 ; x_f = 8,0·10⁻³ mol"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le volume équivalent ne varie plus : la composition est constante, le système est en équilibre dynamique. x_f = C_B (V_BE0 − V_BE) = 1 × (19,5 − 8,0)·10⁻³ = 11,5·10⁻³ mol.",
+      "explanation": "À 60, 70 et 80 min, le volume équivalent reste 8,0 mL : la composition ne change plus, le système est en équilibre dynamique. V_BEi est inférieur à V_BE0 dès 10 min, bien avant l'équilibre. x_f = C_B (V_BE0 − V_BE) = 1 × (19,5 − 8,0)·10⁻³ = 11,5·10⁻³ mol.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. Les 2 gouttes d'acide sulfurique sont neutralisées par 2,2 mL de cette soude. Le mélange de départ est équimolaire. Volumes équivalents : 19,5 mL à t = 0 ; 8,0 mL à l'équilibre. Calculer la constante d'équilibre K, à 0,1 près.",
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. Les 2 gouttes d'acide sulfurique sont neutralisées par 2,2 mL de cette soude. Volumes équivalents : 19,5 mL à t = 0 ; 8,0 mL à l'équilibre. Calculer la constante d'équilibre K, arrondie au dixième.",
       "answerKey": {
         "value": 3.9,
         "tolerance": 0.05
       },
-      "explanation": "Acide éthanoïque restant : 8,0 − 2,2 = 5,8 mL de soude, soit 5,8·10⁻³ mol, et autant d'alcool. Ester = eau = 19,5 − 8,0 = 11,5 (en 10⁻³ mol). K = (11,5 / 5,8)² = 3,9, soit K ≈ 4.",
+      "explanation": "Acide éthanoïque restant : 8,0 − 2,2 = 5,8 mL de soude, soit 5,8·10⁻³ mol. Ester = eau = 19,5 − 8,0 = 11,5 (en 10⁻³ mol). Éthanol restant : 17,3 − 11,5 = 5,8 (en 10⁻³ mol). K = (11,5 / 5,8)² = 3,9, soit K ≈ 4.",
       "difficulty": 2
     },
     {
@@ -152,12 +151,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. L'ampoule 9 contenait n₀(eau) mol d'eau avant de recevoir 17,3·10⁻³ mol d'éthanol et autant d'acide éthanoïque. À l'équilibre, V_BE9 = 8,7 mL, alors que V_BE0 = 19,5 mL à t = 0 ; on prend K = 4. Calculer n₀(eau), en 10⁻³ mol, à 0,1 près, sans arrondir avant la fin du calcul.",
+      "prompt": "Des élèves préparent dans la glace a = 17,3·10⁻² mol d'éthanol et b mol d'acide éthanoïque, répartis en 10 ampoules identiques (système S : le dixième). Chacune reçoit 2 gouttes d'acide sulfurique concentré ; les ampoules 1 à 9 sont chauffées à θ constante, puis refroidies dans la glace avant d'être dosées par la soude à C_B = 1 mol·L⁻¹. Les 2 gouttes d'acide sulfurique sont neutralisées par 2,2 mL de cette soude. L'ampoule 9 contenait n₀(eau) mol d'eau avant de recevoir son dixième de mélange. Volumes équivalents : 19,5 mL à t = 0 ; à l'équilibre, 8,0 mL pour les ampoules sèches au départ et 8,7 mL pour l'ampoule 9. Calculer n₀(eau), en 10⁻³ mol, à 0,3 près.",
       "answerKey": {
-        "value": 4.8,
-        "tolerance": 0.06
+        "value": 4.6,
+        "tolerance": 0.3
       },
-      "explanation": "Ester formé : x = 19,5 − 8,7 = 10,8 (en 10⁻³ mol). Acide et alcool restants : 17,3 − 10,8 = 6,5. K = x(n₀ + x) / 6,5² = 4 donne n₀ + 10,8 = 4 × 42,25 / 10,8 = 15,65, d'où n₀ = 4,8 (en 10⁻³ mol).",
+      "explanation": "En 10⁻³ mol. Ampoules sèches : ester = eau = 19,5 − 8,0 = 11,5 ; acide restant 8,0 − 2,2 = 5,8 ; alcool restant 17,3 − 11,5 = 5,8 ; K = (11,5 / 5,8)² ≈ 3,93. Ampoule 9 : ester x = 19,5 − 8,7 = 10,8 ; acide et alcool restants 6,5 chacun. K = x(n₀ + x) / 6,5² donne n₀ + 10,8 = 3,93 × 42,25 / 10,8 ≈ 15,4, d'où n₀ ≈ 4,6. Avec la valeur arrondie K = 4, on trouve 4,8, accepté aussi.",
       "difficulty": 3
     }
   ]

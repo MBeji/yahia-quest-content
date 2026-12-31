@@ -59,7 +59,7 @@
       "options": [
         {
           "id": "a",
-          "text": "(12 − 2x)/(x + 1)"
+          "text": "(5 − x)/(x + 1)"
         },
         {
           "id": "b",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Avec u(x) = (x + 1)/2, on a u′(x) = 1/2 et u′/u = 1/(x + 1). Donc f′(x) = 7/(x + 1) − 2 = (7 − 2x − 2)/(x + 1) = (5 − 2x)/(x + 1). L'erreur classique est d'écrire 1/u pour la dérivée de ln u en oubliant u′, ou de garder le facteur 1/2 en trop au dénominateur.",
+      "explanation": "Avec u(x) = (x + 1)/2, on a u′(x) = 1/2 et u′/u = 1/(x + 1). Donc f′(x) = 7/(x + 1) − 2 = (7 − 2x − 2)/(x + 1) = (5 − 2x)/(x + 1). Le facteur 2 multiplie toute la parenthèse x + 1 : l'oublier devant x donne 5 − x. Une autre erreur est de garder un facteur 1/2 en trop dans la dérivée de ln u.",
       "difficulty": 2
     },
     {
@@ -107,7 +107,7 @@
       "options": [
         {
           "id": "a",
-          "text": "7 ln(7/2) − 1"
+          "text": "7 ln(3) − 6"
         },
         {
           "id": "b",
@@ -119,11 +119,11 @@
         },
         {
           "id": "d",
-          "text": "7 ln(7/2) + 9"
+          "text": "7 ln(3) + 14"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le maximum est atteint en x = 2,5. On calcule (x + 1)/2 = 3,5/2 = 7/4 et 4 − 2 × 2,5 = −1, donc f(2,5) = 7 ln(7/4) − 1. Oublier la division par 2 donne ln(7/2) ; ajouter 2x au lieu de le retrancher donne + 9.",
+      "explanation": "Le maximum est atteint en x = 2,5. On calcule (x + 1)/2 = 3,5/2 = 7/4 et 4 − 2 × 2,5 = −1, donc f(2,5) = 7 ln(7/4) − 1. Prendre x = 5, en oubliant le coefficient 2 de x dans la dérivée, donne ln(3) ; ajouter 2x au lieu de le retrancher donne + 9.",
       "difficulty": 2
     },
     {
@@ -153,7 +153,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le bénéfice d'une entreprise, en milliers de dinars, pour x dizaines d'objets fabriqués et vendus est f(x) = 7 ln((x + 1)/2) + 4 − 2x, avec x > 0. Combien d'objets faut-il fabriquer et vendre pour un bénéfice maximal, et quel est ce bénéfice au dinar près ? On donne ln 1,75 ≈ 0,559616.",
+      "prompt": "Le bénéfice d'une entreprise, en milliers de dinars, pour x dizaines d'objets fabriqués et vendus est f(x) = 7 ln((x + 1)/2) + 4 − 2x, avec x > 0. Combien d'objets faut-il fabriquer et vendre pour un bénéfice maximal, et quel est ce bénéfice au dinar près ? On donne ln 1,75 ≈ 0,559616 et ln 3 ≈ 1,098612.",
       "options": [
         {
           "id": "a",

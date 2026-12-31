@@ -1,0 +1,150 @@
+{
+  "title": "⭐⭐ Fonctions et suites d'intégrales : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Soit k(x) = x + 2 ln x sur ]0 ; +∞[. Remets dans l'ordre la rédaction de : « Montrer que k(x) = 5 admet une unique solution β, puis que 2 < β < 3. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "k étant continue et strictement croissante avec ces limites, k(]0 ; +∞[) = ℝ."
+        },
+        {
+          "id": "b",
+          "text": "k est dérivable sur ]0 ; +∞[ et k′(x) = 1 + 2/x > 0."
+        },
+        {
+          "id": "c",
+          "text": "Enfin k(2) ≈ 3,4 < 5 et k(3) ≈ 5,2 > 5, donc 2 < β < 3."
+        },
+        {
+          "id": "d",
+          "text": "Donc k est continue et strictement croissante ; de plus k(x) → −∞ en 0⁺ et k(x) → +∞ en +∞."
+        },
+        {
+          "id": "e",
+          "text": "Or 5 ∈ ℝ, donc k(x) = 5 admet une unique solution β."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "e", "c"]
+      },
+      "explanation": "La dérivée donne la continuité et la stricte croissance ; avec les limites, on obtient l'image ; 5 appartient à l'image, donc β existe et est unique ; on ne peut encadrer β qu'après l'avoir défini.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une copie étudie f(x) = 1/(eˣ − 1) sur ]0 ; +∞[ :\n(1) « En 0⁺, eˣ − 1 → 0⁺, donc f(x) → +∞ : la droite x = 0 est asymptote. »\n(2) « En +∞, eˣ − 1 → +∞, donc f(x) → 0 : la droite y = 0 est asymptote. »\n(3) « f est dérivable et f′(x) = −eˣ/(eˣ − 1)² < 0 : f est continue et strictement décroissante. »\n(4) « Donc f réalise une bijection de ]0 ; +∞[ sur [0 ; +∞[. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1), sur la limite en 0⁺"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2), sur la limite en +∞"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3), sur les variations"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4), sur l'image"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) tend vers 0 sans jamais valoir 0, puisque f(x) > 0. L'image est ]0 ; +∞[, ouvert en 0. Seule la ligne (4) est à corriger.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Soit Jₙ = ∫₀¹ xⁿ cos(x²) dx. Une copie écrit seulement : « Pour x ∈ [0 ; 1], xⁿ ≥ 0 et cos(x²) ≤ 1, donc xⁿ cos(x²) ≤ xⁿ. Or 1/(n + 1) → 0, donc Jₙ → 0. » Quels éléments indispensables manquent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'intégration de l'inégalité : Jₙ ≤ ∫₀¹ xⁿ dx = 1/(n + 1)"
+        },
+        {
+          "id": "b",
+          "text": "La borne du bas : Jₙ ≥ 0, car xⁿ cos(x²) ≥ 0 sur [0 ; 1]"
+        },
+        {
+          "id": "c",
+          "text": "Le calcul exact des premiers termes J₀ et J₁"
+        },
+        {
+          "id": "d",
+          "text": "Une relation entre Jₙ₊₂ et Jₙ, obtenue par parties"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b"]
+      },
+      "explanation": "Il faut relier la fonction à Jₙ en intégrant, puis donner la borne du bas : 0 ≤ Jₙ ≤ 1/(n + 1), et le théorème des gendarmes conclut. Ni les premiers termes ni une relation de récurrence ne sont nécessaires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On a f′(x) = (ln x − 2)/x² sur ]0 ; +∞[. Quelle justification du signe de f′ est juste et complète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x² > 0, donc f′(x) a le signe de ln x − 2 : f′(x) > 0 ⟺ x > 2e"
+        },
+        {
+          "id": "b",
+          "text": "x² > 0, donc f′(x) a le signe de ln x − 2 : f′(x) > 0 ⟺ x > e²"
+        },
+        {
+          "id": "c",
+          "text": "f′(1) = −2 < 0 et f′(e²) = 0, donc par lecture : f′(x) > 0 ⟺ x > e²"
+        },
+        {
+          "id": "d",
+          "text": "x² > 0, donc f′(x) a le signe de ln x − 2 : f′(x) > 0 ⟺ x > ln 2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le dénominateur est positif, et ln x > 2 équivaut à x > e², car la fonction exponentielle est strictement croissante. Deux valeurs de f′ ne donnent pas son signe sur tout un intervalle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est continue et strictement croissante sur [0 ; 4], avec f(0) = 1 et f(4) = 3. Avec ces seules données, pour quelle équation la copie peut-elle écrire « admet une unique solution dans [0 ; 4] » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = x",
+          "misconceptionTag": "math.ana.existence-confondue-avec-unicite"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = 0"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = 4"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "2 appartient à l'image [1 ; 3], donc f(x) = 2 a une unique solution. Pour f(x) = x, la fonction f(x) − x vaut 1 en 0 et −1 en 4 : il y a au moins une solution, mais rien ne dit qu'elle est unique. 0 et 4 ne sont pas dans l'image.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Soit Pₙ = ∫₀¹ (1 − x)ⁿ e^(2x) dx. Une copie a prouvé que Pₙ → 0 et que 2Pₙ₊₁ = (n + 1)Pₙ − 1. Elle écrit ensuite : « Comme Pₙ → 0, on a aussi (n + 1)Pₙ → 0. » Cette phrase contredit la relation. Quelle est la vraie limite de (n + 1)Pₙ ?",
+      "answerKey": {
+        "value": 1
+      },
+      "explanation": "La relation donne (n + 1)Pₙ = 2Pₙ₊₁ + 1. Comme Pₙ₊₁ → 0, la limite est 1. Le produit de n + 1, qui tend vers +∞, par Pₙ, qui tend vers 0, est une forme indéterminée : on ne conclut qu'en isolant ce terme.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 1 ⭐⭐ : carré d'une matrice, inverse par une relation et ordre des facteurs",
+  "title": "🏛️ Bac 2018 · session de contrôle · Exercice 1 ⭐⭐ : carré d'une matrice, inverse par une relation et système",
   "difficulty": 2,
   "mode": "practice",
   "xpReward": 75,
@@ -77,6 +77,30 @@
       "correctOption": "b",
       "explanation": "On doit multiplier les deux membres du même côté : A⁻¹ × (A × X) = A⁻¹ × K. La ligne 2 multiplie à gauche d'un côté et à droite de l'autre : c'est la première erreur, et la solution correcte est X = A⁻¹ × K ✓. Le produit de matrices n'est pas commutatif.",
       "difficulty": 2
+    },
+    {
+      "prompt": "On considère le système : −x − 2y + z = 3 ; x + y + z = 7 ; 2x − y + z = 1.\nQuelle est sa solution (x ; y ; z) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−13/7 ; 18/7 ; 44/7)"
+        },
+        {
+          "id": "b",
+          "text": "(−8/7 ; 17/7 ; 40/7)"
+        },
+        {
+          "id": "c",
+          "text": "(−10/7 ; 16/7 ; 43/7)"
+        },
+        {
+          "id": "d",
+          "text": "(−11/7 ; 19/7 ; 48/7)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La somme des deux premières équations donne −y + 2z = 10, soit y = 2z − 10. La troisième moins deux fois la deuxième donne −3y − z = −13, d'où 7z = 43. Donc z = 43/7, y = 16/7 et x = 7 − 59/7 = −10/7. Contrôle : 10/7 − 32/7 + 43/7 = 3 ✓. Chacun des autres triplets vérifie deux équations, mais pas la troisième : il faut contrôler les trois.",
+      "difficulty": 3
     }
   ]
 }

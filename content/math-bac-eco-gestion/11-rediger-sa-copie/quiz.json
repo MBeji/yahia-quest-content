@@ -1,0 +1,174 @@
+{
+  "title": "Test de compréhension ⭐ : rédiger sa copie",
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "G est un graphe de sommets A, B, C, D, E et F ; le tableau de ses degrés a été rempli à la question précédente. Associe chaque consigne à la ligne de copie qui y répond.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Justifier que G est connexe"
+        },
+        {
+          "id": "l2",
+          "text": "En déduire que G n'admet pas de cycle eulérien"
+        },
+        {
+          "id": "l3",
+          "text": "Donner un exemple de chaîne de longueur 3"
+        },
+        {
+          "id": "l4",
+          "text": "Vérifier que trois couleurs suffisent"
+        },
+        {
+          "id": "r1",
+          "text": "{A ; D}, {B ; F}, {C ; E} : aucune arête à l'intérieur d'un groupe"
+        },
+        {
+          "id": "r2",
+          "text": "B-E-D-F"
+        },
+        {
+          "id": "r3",
+          "text": "A-C-B-E-D-F passe par tous les sommets"
+        },
+        {
+          "id": "r4",
+          "text": "D'après le tableau, A et F sont de degré 3"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r2"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "« Justifier » la connexité : une chaîne qui passe par tous les sommets. « En déduire » : on part du tableau, et un degré impair exclut le cycle eulérien. « Donner un exemple » : trois arêtes à la suite, B-E-D-F. « Vérifier » : on écrit les groupes de couleurs et l'on contrôle les arêtes.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'épreuve dure 120 minutes et elle est notée sur 20. Un élève garde 20 minutes pour lire et relire, puis partage le reste en proportion des points. Il vient de passer 37 minutes sur un exercice noté 5 points. De combien de minutes a-t-il dépassé le temps prévu pour cet exercice ?",
+      "answerKey": {
+        "value": 12
+      },
+      "explanation": "Il reste 120 − 20 = 100 minutes pour 20 points, soit 5 minutes par point. L'exercice à 5 points avait droit à 25 minutes : 37 − 25 = 12 minutes de dépassement.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une fonction f est définie sur ]3 ; +∞[, de courbe (C). Une copie a prouvé que f(x) → −∞ quand x → 3⁺. Quelle phrase écrit-elle pour interpréter graphiquement cette limite ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La droite d'équation y = 3 est asymptote horizontale à (C)",
+          "misconceptionTag": "math.ana.asymptotes-confondues"
+        },
+        {
+          "id": "b",
+          "text": "La droite d'équation x = 3 est asymptote verticale à (C)"
+        },
+        {
+          "id": "c",
+          "text": "(C) coupe l'axe des abscisses au point d'abscisse 3"
+        },
+        {
+          "id": "d",
+          "text": "(C) a une branche parabolique de direction (O, j⃗)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Une limite infinie en un réel, ici 3, donne une asymptote verticale : la droite d'équation x = 3. Une asymptote horizontale ou une branche parabolique décrit la courbe quand x tend vers l'infini, pas quand x tend vers 3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une copie a établi que dét(A) = −3 et veut conclure : « donc le système A × X = K a une unique solution ». Quelle ligne doit-elle écrire entre les deux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−3 ≠ 1, donc A est inversible"
+        },
+        {
+          "id": "b",
+          "text": "−3 < 0, donc A est inversible"
+        },
+        {
+          "id": "c",
+          "text": "−3 ≠ 0, donc A × K existe"
+        },
+        {
+          "id": "d",
+          "text": "−3 ≠ 0, donc A est inversible"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Une matrice carrée est inversible si et seulement si son déterminant est non nul, ici −3 ≠ 0 : ni le signe de −3 ni sa différence avec 1 ne comptent. A inversible donne alors l'unique solution X = A⁻¹ × K. Le produit A × K existe toujours ici : il ne prouve rien.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "y est une production en milliers de tonnes, relevée de 2015 (rang 1) à 2022 (rang 8). La droite de régression de y en x est y = 2,4x + 30. Quelle phrase conclut correctement l'estimation demandée pour 2024 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En 2024, la production est estimée à 51 600 tonnes.",
+          "misconceptionTag": "math.suite.rang-ou-nombre-de-termes-decale"
+        },
+        {
+          "id": "b",
+          "text": "En 2024, la production est estimée à 51,6 tonnes."
+        },
+        {
+          "id": "c",
+          "text": "En 2024, la production est estimée à 54 000 tonnes."
+        },
+        {
+          "id": "d",
+          "text": "En 2024, la production est estimée à 54 tonnes.",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "2024 a le rang 2024 − 2015 + 1 = 10, donc y = 2,4 × 10 + 30 = 54 milliers de tonnes, soit 54 000 tonnes. Le rang 9, qui oublie le + 1, donne 51,6. Écrire 54 tonnes oublie que y est en milliers.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour tout réel x, g′(x) = (x − 4)e^(−x). Quelle ligne justifie complètement le signe de g′ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(−x) > 0, donc g′(x) a le signe de x − 4 : négatif avant 4, positif après"
+        },
+        {
+          "id": "b",
+          "text": "g′(4) = 0, donc g′ change de signe en 4 : négatif avant 4, positif après",
+          "misconceptionTag": "math.fn.annulation-sans-changement-de-signe"
+        },
+        {
+          "id": "c",
+          "text": "g′(0) = −4 et g′(5) > 0, donc g′ est négative avant 4 et positive après"
+        },
+        {
+          "id": "d",
+          "text": "e^(−x) < 0 et x − 4 < 0 avant 4, donc g′ est positive avant 4, négative après"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une exponentielle est toujours strictement positive : le signe du produit est celui de x − 4. Une dérivée peut s'annuler sans changer de signe, comme 3x² en 0, et deux valeurs calculées ne prouvent pas le signe sur tout un intervalle.",
+      "difficulty": 2
+    }
+  ]
+}

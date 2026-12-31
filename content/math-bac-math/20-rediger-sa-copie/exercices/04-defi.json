@@ -1,0 +1,140 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Pour n ≥ 1, Tₙ = ∫₀¹ e^(−nx)/(1 + x) dx. Remets dans l'ordre la rédaction qui prouve que Tₙ → 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En intégrant de 0 à 1 : Iₙ/2 ≤ Tₙ ≤ Iₙ, où Iₙ désigne ∫₀¹ e^(−nx) dx."
+        },
+        {
+          "id": "b",
+          "text": "Pour tout x ∈ [0 ; 1], 1 ≤ 1 + x ≤ 2, donc 1/2 ≤ 1/(1 + x) ≤ 1."
+        },
+        {
+          "id": "c",
+          "text": "Les deux bornes de l'encadrement de Tₙ tendent donc vers 0 : d'après les gendarmes, Tₙ → 0."
+        },
+        {
+          "id": "d",
+          "text": "On multiplie par e^(−nx) > 0 : e^(−nx)/2 ≤ e^(−nx)/(1 + x) ≤ e^(−nx)."
+        },
+        {
+          "id": "e",
+          "text": "Un calcul direct donne Iₙ = (1 − e^(−n))/n, donc Iₙ → 0."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "e", "c"]
+      },
+      "explanation": "On encadre 1/(1 + x), on multiplie par un facteur positif, on intègre, ce qui fait apparaître Iₙ. On calcule Iₙ, puis on conclut avec les deux bornes.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "f est continue et strictement décroissante sur ℝ. On ne sait rien d'autre. Quelles affirmations sont vraies pour toute fonction f de ce type ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f réalise une bijection de ℝ sur f(ℝ)"
+        },
+        {
+          "id": "b",
+          "text": "L'équation f(x) = x admet une unique solution"
+        },
+        {
+          "id": "c",
+          "text": "La fonction f ∘ f est strictement croissante"
+        },
+        {
+          "id": "d",
+          "text": "L'équation f(x) = 0 admet une unique solution"
+        },
+        {
+          "id": "e",
+          "text": "La réciproque f⁻¹ est strictement croissante"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "f est une bijection de ℝ sur f(ℝ). g(x) = f(x) − x est continue et strictement décroissante, avec g(x) ≥ f(0) − x pour x ≤ 0 et g(x) ≤ f(0) − x pour x ≥ 0 : g(ℝ) = ℝ, donc f(x) = x a une unique solution. f ∘ f change l'ordre deux fois : elle est croissante. Mais f(x) = e^(−x) ne s'annule jamais, et f⁻¹ varie comme f.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie cherche les entiers x tels que x ≡ 3 (mod 7) et x ≡ 5 (mod 11). Elle écrit : « 38 convient, donc les solutions sont les x = 38 + 18k, k ∈ ℤ. » Après correction, quelle est la plus petite solution strictement supérieure à 500 ?",
+      "answerKey": {
+        "value": 577
+      },
+      "explanation": "x − 38 est divisible par 7 et par 11, premiers entre eux, donc par 77, et non par 7 + 11 = 18. Les solutions sont x = 38 + 77k. Pour k = 6, x = 500, qui n'est pas strictement supérieur à 500 ; pour k = 7, x = 577.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ABC est rectangle isocèle en A, avec (AB⃗, AC⃗) ≡ π/2 [2π]. f est la similitude directe de centre B telle que f(A) = C, et E = f(C). Une copie écrit :\n(1) « BC = √2 BA, donc le rapport de f est √2. »\n(2) « (BA⃗, BC⃗) ≡ π/4 [2π], donc l'angle de f est π/4. »\n(3) « BE = √2 BC = 2 BA. »\n(4) « (BA⃗, BE⃗) est le double de l'angle de f, donc ABE est rectangle en B. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1) : le rapport de f est √2/2"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2) : l'angle de f est −π/4"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3) : la longueur BE vaut √2 BA"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4) : les points A, B et E sont alignés"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "ABC est de sens direct, donc (BC⃗, BA⃗) ≡ π/4 [2π], et l'angle de f, (BA⃗, BC⃗), vaut −π/4. Avec les affixes 0, 1 et i pour A, B et C, on trouve (i − 1)/(−1) = 1 − i, d'argument −π/4. Le double, −π/2, donne bien un angle droit en B.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie a appliqué les probabilités totales et trouvé p(F) = 0,48, avec p(F/E) = 0,9 et p(F/Ē) = 0,3. La valeur de p(E) est effacée. Retrouve-la, puis donne la valeur exacte de p(E/F), en écriture décimale.",
+      "answerKey": {
+        "value": 0.5625
+      },
+      "explanation": "Avec p = p(E), 0,9p + 0,3(1 − p) = 0,48 donne 0,6p = 0,18, donc p = 0,3. Alors p(E/F) = (0,3 × 0,9)/0,48 = 0,5625.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ≥ 1, fₙ(x) = xⁿ + x − 1 est continue et strictement croissante sur [0 ; 1], et uₙ est l'unique solution de fₙ(x) = 0 dans [0 ; 1]. On a 0 < uₙ < 1. Quelle ligne justifie le sens de variation de (uₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "fₙ₊₁(uₙ) = uₙⁿ(uₙ − 1) < 0 = fₙ₊₁(uₙ₊₁) et fₙ₊₁ est croissante, donc uₙ > uₙ₊₁"
+        },
+        {
+          "id": "b",
+          "text": "fₙ₊₁(uₙ) = uₙⁿ(uₙ − 1) < 0 = fₙ₊₁(uₙ₊₁) et fₙ₊₁ est croissante, donc uₙ < uₙ₊₁"
+        },
+        {
+          "id": "c",
+          "text": "fₙ est strictement croissante sur [0 ; 1] et fₙ(uₙ) = 0, donc la suite (uₙ) est strictement croissante",
+          "misconceptionTag": "math.suite.fonction-croissante-prise-pour-suite-croissante"
+        },
+        {
+          "id": "d",
+          "text": "u₁ = 0,5, puis u₂ ≈ 0,618 et u₃ ≈ 0,682, donc uₙ < uₙ₊₁ et la suite (uₙ) est strictement croissante",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙⁿ = 1 − uₙ, donc fₙ₊₁(uₙ) = uₙ × uₙⁿ + uₙ − 1 = uₙⁿ(uₙ − 1) < 0. On compare deux images par la même fonction croissante fₙ₊₁ : uₙ < uₙ₊₁. Le sens de fₙ et quelques termes ne prouvent rien pour la suite.",
+      "difficulty": 3
+    }
+  ]
+}

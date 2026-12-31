@@ -79,27 +79,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = x e^(1−x).\nQuel est le maximum de f sur ℝ ?",
+      "prompt": "Soit f la fonction définie sur ℝ par\nf(x) = x e^(1−x).\nQue peut-on dire des variations de f sur ℝ ?",
       "options": [
         {
           "id": "a",
-          "text": "1, atteint en x = 1"
+          "text": "Elle croît sur ]−∞ ; 1], puis décroît sur [1 ; +∞["
         },
         {
           "id": "b",
-          "text": "e, atteint en x = 0"
+          "text": "Elle croît sur ]−∞ ; 2], puis décroît sur [2 ; +∞["
         },
         {
           "id": "c",
-          "text": "2/e, atteint en x = 2"
+          "text": "Elle croît sur ℝ tout entier, sans changer de sens"
         },
         {
           "id": "d",
-          "text": "−e², atteint en x = −1"
+          "text": "Elle décroît sur ]−∞ ; 0], croît sur [0 ; 1], puis décroît sur [1 ; +∞["
         }
       ],
       "correctOption": "a",
-      "explanation": "On étudie le signe de f′ sur ℝ : f croît jusqu'en 1, puis décroît, donc son maximum est f(1) = 1 × e⁰ = 1 ✓. En 0, f vaut 0 et non e ; f(2) = 2/e est plus petit que 1, et f(−1) = −e² est négatif.",
+      "explanation": "f′(x) = (1 − x) e^(1−x) a le signe de 1 − x, car une exponentielle est toujours positive. f′ est positive avant 1, nulle en 1, négative après : f croît sur ]−∞ ; 1], puis décroît sur [1 ; +∞[ ✓. Son maximum est f(1) = 1 × e⁰ = 1. Le signe de x donne celui de f(x), pas celui de f′(x) : il ne se passe rien en 0. Et 2 est la valeur où s'annule la dérivée seconde.",
       "difficulty": 2
     },
     {

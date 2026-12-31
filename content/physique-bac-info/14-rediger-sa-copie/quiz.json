@@ -1,0 +1,163 @@
+{
+  "title": "Test de compréhension ⭐ : rédiger sa copie de physique",
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Quatre copies ont écrit chacune une ligne. Associe chaque consigne à la ligne qui y répond.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Vérifier que i = I₀·e^(−t/τ) est solution de τ di/dt + i = 0"
+        },
+        {
+          "id": "l2",
+          "text": "Justifier que le filtre est actif"
+        },
+        {
+          "id": "l3",
+          "text": "Calculer la fréquence de coupure du filtre"
+        },
+        {
+          "id": "l4",
+          "text": "En déduire la durée T₂ de l'état bas"
+        },
+        {
+          "id": "r1",
+          "text": "N_C = 1/(2πRC) = 1/(2π × 500 × 1,0·10⁻⁶) = 3,2·10² Hz"
+        },
+        {
+          "id": "r2",
+          "text": "Avec la période déjà trouvée, T − T₁ = 5,0 − 2,0 = 3,0 ms"
+        },
+        {
+          "id": "r3",
+          "text": "τ × (−I₀/τ)·e^(−t/τ) + I₀·e^(−t/τ) = 0"
+        },
+        {
+          "id": "r4",
+          "text": "Il contient un amplificateur opérationnel alimenté"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "« Vérifier » : on dérive, on remplace, on trouve le second membre. « Justifier » : on donne la raison, ici le composant actif. « Calculer » : relation, valeurs, unité. « En déduire » : on s'appuie sur un résultat déjà trouvé et on le dit.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une élève dispose de 180 minutes pour l'épreuve de sciences physiques. Elle a utilisé 10 minutes pour lire le sujet, puis 50 minutes pour la chimie. Elle garde 15 minutes pour relire. Combien de minutes lui reste-t-il pour chacun des 15 points de physique ?",
+      "answerKey": {
+        "value": 7
+      },
+      "explanation": "180 − 10 − 50 − 15 = 105 minutes pour 15 points, soit 105/15 = 7 minutes par point. Un exercice à 6 points doit alors tenir en 42 minutes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une tension sinusoïdale s'annule aux dates 2 ms, 10 ms et 18 ms, et pas entre ces dates. Quelle ligne de copie donne correctement sa fréquence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T = 16 ms, donc N = 1/(1,6·10⁻²) = 63 Hz"
+        },
+        {
+          "id": "b",
+          "text": "T = 16 ms, donc N = 1/16 = 0,063 Hz",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        },
+        {
+          "id": "c",
+          "text": "T = 8 ms, donc N = 1/(8,0·10⁻³) = 125 Hz",
+          "misconceptionTag": "phys.elec.demi-periode-prise-pour-periode"
+        },
+        {
+          "id": "d",
+          "text": "T = 18 ms, donc N = 1/(1,8·10⁻²) = 56 Hz"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Entre 2 ms et 10 ms, la tension fait une seule alternance : c'est une demi-période. Elle repasse par zéro dans le même sens à 18 ms, donc T = 18 − 2 = 16 ms = 1,6·10⁻² s et N = 1/T = 63 Hz. Sans la conversion, 1/16 donne des kilohertz et non des hertz.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une copie étudie la fermeture d'un circuit formé d'un générateur idéal E, d'une bobine et d'un résistor R. Elle écrit : « À t = 0, i = 0, donc la tension aux bornes de la bobine est nulle. » Quelle correction est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "i(0) = 0, donc u_R(0) = E, et la loi des mailles donne u_B(0) = 0"
+        },
+        {
+          "id": "b",
+          "text": "i(0) = 0, donc u_R(0) = 0, et la loi des mailles donne u_B(0) = E"
+        },
+        {
+          "id": "c",
+          "text": "i(0) = E/R, donc u_R(0) = E, et la loi des mailles donne u_B(0) = 0"
+        },
+        {
+          "id": "d",
+          "text": "i(0) = E/R, donc u_R(0) = 0, et la loi des mailles donne u_B(0) = E"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'intensité est continue dans une bobine : i(0) = 0, donc u_R(0) = R·i(0) = 0. La loi des mailles donne alors u_B(0) = E. Le terme r·i est nul, mais pas L di/dt : c'est lui que la copie a oublié.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Consigne : « Représenter la tension de sortie u_S(t) du multivibrateur. » Une copie trace à la règle un créneau régulier sur deux axes fléchés. Elle n'écrit rien d'autre. Quels éléments indispensables manquent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le nom et l'unité de la grandeur portée par chaque axe"
+        },
+        {
+          "id": "b",
+          "text": "La formule littérale qui donne la période du créneau"
+        },
+        {
+          "id": "c",
+          "text": "Les valeurs des deux niveaux et des dates de basculement"
+        },
+        {
+          "id": "d",
+          "text": "La valeur efficace de la tension de sortie"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Sans grandeurs, unités ni graduations, on ne peut lire ni les niveaux ni les durées : le tracé ne montre qu'une allure. La formule de la période répond à une autre question, et la valeur efficace ne sert pas à tracer un créneau.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie calcule le taux de modulation d'une tension modulée en amplitude et trouve m = 1,4. Quelle conclusion peut-elle écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m > 1, donc U₀ > U_m : la modulation est bonne"
+        },
+        {
+          "id": "b",
+          "text": "m > 1, donc U₀ < U_m : la modulation est bonne"
+        },
+        {
+          "id": "c",
+          "text": "m > 1, donc U₀ > U_m : c'est une surmodulation"
+        },
+        {
+          "id": "d",
+          "text": "m > 1, donc U₀ < U_m : c'est une surmodulation"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "m = U_m/U₀. Si m > 1, alors U_m > U₀ : l'enveloppe s'annule et ne garde plus la forme du signal modulant, c'est une surmodulation. Pour l'éviter, on augmente U₀ jusqu'à dépasser U_m.",
+      "difficulty": 2
+    }
+  ]
+}

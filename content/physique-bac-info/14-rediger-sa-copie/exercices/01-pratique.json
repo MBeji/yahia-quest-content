@@ -1,0 +1,149 @@
+{
+  "title": "⭐⭐ Circuits et filtres : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un condensateur déchargé se charge à travers un résistor sous une tension E, avec τ = 12 ms. Remets dans l'ordre la rédaction qui trouve la date t₁ où u_C = E/2.",
+      "options": [
+        {
+          "id": "a",
+          "text": "En prenant le logarithme népérien des deux membres : t₁/τ = Log 2."
+        },
+        {
+          "id": "b",
+          "text": "À la date t₁, u_C = E/2, donc cette expression donne 1 − e^(−t₁/τ) = 1/2."
+        },
+        {
+          "id": "c",
+          "text": "Je remplace τ par sa valeur : t₁ = 12 × 0,69 = 8,3 ms."
+        },
+        {
+          "id": "d",
+          "text": "Le condensateur est déchargé à t = 0, donc u_C(t) = E(1 − e^(−t/τ))."
+        },
+        {
+          "id": "e",
+          "text": "J'isole l'exponentielle : e^(−t₁/τ) = 1/2, soit e^(t₁/τ) = 2."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "e",
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "On part de la solution, qui dépend de l'état initial. On écrit la condition à la date t₁, on isole l'exponentielle, puis le logarithme donne t₁/τ. Le calcul vient en dernier.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un filtre est formé d'un condensateur C = 40 nF en série avec l'entrée et d'un résistor R = 2,0 kΩ aux bornes duquel on prend la sortie. Une copie écrit :\nLigne 1 : « Pour N très petite, C se comporte comme un interrupteur ouvert : u_S tend vers 0. »\nLigne 2 : « Pour N très grande, C se comporte comme un fil : u_S tend vers u_E. »\nLigne 3 : « Le filtre atténue les hautes fréquences : c'est un passe-bas. »\nLigne 4 : « N_C = 1/(2πRC) = 2,0·10³ Hz. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur les fréquences très petites"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur les fréquences très grandes"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la nature du filtre"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la fréquence de coupure"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les lignes 1 et 2 sont justes : la sortie s'annule aux basses fréquences et reproduit l'entrée aux hautes fréquences. La conclusion est donc « passe-haut ». Le calcul est juste : 1/(2π × 2,0·10³ × 40·10⁻⁹) = 2,0·10³ Hz.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une copie doit prouver qu'un filtre du premier ordre est actif. Quelles lignes suffisent, chacune à elle seule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son schéma contient un amplificateur opérationnel alimenté"
+        },
+        {
+          "id": "b",
+          "text": "Sa transmittance dépend de la fréquence du signal d'entrée"
+        },
+        {
+          "id": "c",
+          "text": "Son gain maximal, lu sur la courbe, vaut +4 dB"
+        },
+        {
+          "id": "d",
+          "text": "Sa bande passante commence à la fréquence nulle"
+        },
+        {
+          "id": "e",
+          "text": "Sa transmittance maximale, mesurée, vaut 0,90"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Un filtre qui contient un composant actif est actif. Un gain maximal positif signifie U_Sm > U_Em : aucun filtre passif du premier ordre ne le permet. La dépendance en fréquence est vraie de tout filtre, et un passe-bas peut être actif ou passif. Une transmittance de 0,90 ne décide pas : un filtre actif peut aussi atténuer.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le gain maximal d'un filtre passe-bande est atteint à N₀ = 500 Hz ; ses fréquences de coupure sont 480 Hz et 520 Hz. Une copie écrit : « Q = ΔN/N₀ = 40/500 = 0,08 : le filtre est peu sélectif. » Quelle valeur de Q doit-elle trouver ? Trois chiffres significatifs.",
+      "answerKey": {
+        "value": 12.5,
+        "tolerance": 0.05
+      },
+      "explanation": "ΔN = N₀/Q, donc Q = N₀/ΔN = 500/(520 − 480) = 12,5. Le facteur de qualité est grand devant 1 : le filtre est sélectif. La copie a retourné le quotient.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un condensateur C = 2,0 µF, chargé, est relié à une bobine d'inductance L peu résistante. Une copie écrit :\nLigne 1 : « Deux maximums successifs de u_C sont séparés de 4,0 ms : la pseudo-période est T = 4,0 ms. »\nLigne 2 : « L'amortissement est faible, donc T ≈ T₀ = 2π√(LC). »\nLigne 3 : « Donc L = T²/(4π²C). »\nLigne 4 : « L = 4,0·10⁻³/(4π² × 2,0·10⁻⁶) = 51 H. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur la pseudo-période"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur la période propre"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur l'expression de L"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur le calcul de L"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La relation de la ligne 3 est juste, mais la ligne 4 oublie le carré de T : L = (4,0·10⁻³)²/(4π² × 2,0·10⁻⁶) = 0,20 H. L'ordre de grandeur alertait : une inductance de 51 H est énorme.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un filtre reçoit une tension d'amplitude U_Em = 4,0 V. À une certaine fréquence, son gain vaut −6,0 dB. Une copie écrit : « U_Sm = G × U_Em = −24 V. » Quelle amplitude U_Sm, en volts, doit-elle trouver ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 2.0,
+        "tolerance": 0.05
+      },
+      "explanation": "Le gain est un logarithme : G = 20 log(U_Sm/U_Em), donc U_Sm = U_Em × 10^(G/20) = 4,0 × 10^(−0,30) = 2,0 V. Une amplitude n'est jamais négative, et un gain négatif signifie seulement que la sortie est plus petite que l'entrée.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -80,15 +80,15 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Soit S la sphère de centre I(3 ; 0 ; 1) et de rayon √14, et P le plan d'équation 2x − y + z − 1 = 0. La sphère S coupe P suivant un cercle Γ. Quels sont le centre H et le rayon de Γ ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Soit S la sphère d'équation x² + y² + z² − 6x − 2z − 4 = 0. Elle coupe le plan (ABC) suivant un cercle Γ. Quels sont le centre H et le rayon de Γ ?",
       "options": [
         {
           "id": "a",
-          "text": "H(3 ; 0 ; 1) et rayon 2√2"
+          "text": "H(5 ; −1 ; 2) et rayon 2√2"
         },
         {
           "id": "b",
-          "text": "H(1 ; 1 ; 0) et rayon √14 − √6",
+          "text": "H(1 ; 1 ; 0) et rayon 2√5",
           "misconceptionTag": "math.geo.pythagore-sans-carres"
         },
         {
@@ -97,15 +97,15 @@
         },
         {
           "id": "d",
-          "text": "H(3 ; 0 ; 1) et rayon √14 − √6"
+          "text": "H(5 ; −1 ; 2) et rayon 2√5"
         }
       ],
       "correctOption": "c",
-      "explanation": "d(I ; P) = |6 − 0 + 1 − 1| / √6 = √6, d'où un rayon √(14 − 6) = 2√2. H est le projeté de I sur P : H = I − (2 ; −1 ; 1) = (1 ; 1 ; 0). Or H est le milieu de [AB] et AB = 4√2 : comme A et B sont dans P et sur S, [AB] est un diamètre de Γ.",
+      "explanation": "L'équation de S s'écrit (x − 3)² + y² + (z − 1)² = 14 : I(3 ; 0 ; 1) et r = √14. Le plan (ABC) a pour équation 2x − y + z − 1 = 0. d(I ; (ABC)) = |6 − 0 + 1 − 1| / √6 = √6, d'où un rayon √(14 − 6) = 2√2. H est le projeté de I sur (ABC) : H = I − (2 ; −1 ; 1) = (1 ; 1 ; 0), et 2 − 1 + 0 − 1 = 0. Contrôle : H est le milieu de [AB] et AB = 4√2 ; A et B sont dans le plan et sur S, donc [AB] est un diamètre de Γ. Le point (5 ; −1 ; 2) s'obtient en partant de I dans le mauvais sens : il n'est pas dans le plan (ABC). Le rayon 2√5 additionne les carrés au lieu de les soustraire.",
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Dans le plan P = (ABC), le cercle Γ a pour centre H(1 ; 1 ; 0) et pour diamètre [AB]. Quelle justification établit que la droite (AC) est tangente à Γ ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Dans le plan P = (ABC), Γ est le cercle de diamètre [AB], de centre H. Quelle justification établit que la droite (AC) est tangente à Γ ?",
       "options": [
         {
           "id": "a",
@@ -125,35 +125,35 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "HA⃗ = (0 ; 2 ; 2) et AC⃗ = (1 ; 1 ; −1), donc HA⃗ . AC⃗ = 0 + 2 − 2 = 0. Dans P, la droite (AC) est perpendiculaire en A au rayon [HA] : elle est tangente à Γ. Une droite du plan passant par A recoupe en général le cercle en un second point, même si C est extérieur.",
+      "explanation": "H est le milieu de [AB] : H(1 ; 1 ; 0). HA⃗ = (0 ; 2 ; 2) et AC⃗ = (1 ; 1 ; −1), donc HA⃗ . AC⃗ = 0 + 2 − 2 = 0. Dans P, la droite (AC) est perpendiculaire en A au rayon [HA] : elle est tangente à Γ. Une droite du plan passant par A recoupe en général le cercle en un second point, même si C est extérieur.",
       "difficulty": 2
     },
     {
-      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Soit S la sphère de centre I(3 ; 0 ; 1) et de rayon √14, et h l'homothétie de centre C et de rapport 3. Quels sont le centre J et le rayon de S′ = h(S) ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Soit S la sphère d'équation x² + y² + z² − 6x − 2z − 4 = 0, de rayon r, et h l'homothétie de centre C et de rapport 3. Quels sont le centre J et le rayon de S′ = h(S) ?",
       "options": [
         {
           "id": "a",
-          "text": "J(−1 ; 16 ; 1) et rayon 3√14"
+          "text": "J(−1 ; 16 ; 1) et rayon 3r"
         },
         {
           "id": "b",
-          "text": "J(5 ; −8 ; 1) et rayon √14"
+          "text": "J(5 ; −8 ; 1) et rayon r"
         },
         {
           "id": "c",
-          "text": "J(5 ; −8 ; 1) et rayon 3√14"
+          "text": "J(5 ; −8 ; 1) et rayon 3r"
         },
         {
           "id": "d",
-          "text": "J(−1 ; 16 ; 1) et rayon √14"
+          "text": "J(−1 ; 16 ; 1) et rayon r"
         }
       ],
       "correctOption": "c",
-      "explanation": "CJ⃗ = 3 CI⃗ avec CI⃗ = (1 ; −4 ; 0), donc J = (2 + 3 ; 4 − 12 ; 1 + 0) = (5 ; −8 ; 1), et le rayon est 3√14. Le point (−1 ; 16 ; 1) correspond au rapport −3.",
+      "explanation": "L'équation de S s'écrit (x − 3)² + y² + (z − 1)² = 14 : I(3 ; 0 ; 1) et r = √14. CJ⃗ = 3 CI⃗ avec CI⃗ = (1 ; −4 ; 0), donc J = (2 + 3 ; 4 − 12 ; 1 + 0) = (5 ; −8 ; 1), et le rayon est 3r = 3√14. Le point (−1 ; 16 ; 1) correspond au rapport −3.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé de l'espace, soit S′ la sphère de centre J(5 ; −8 ; 1) et de rayon 3√14, et P le plan d'équation 2x − y + z − 1 = 0. S′ coupe P suivant un cercle Γ′. Quel est le rayon de Γ′ ?",
+      "prompt": "L'espace est rapporté à un repère orthonormé direct (O, i⃗, j⃗, k⃗). On considère les points A(1 ; 3 ; 2), B(1 ; −1 ; −2) et C(2 ; 4 ; 1). Soit S la sphère d'équation x² + y² + z² − 6x − 2z − 4 = 0, h l'homothétie de centre C et de rapport 3, et S′ = h(S). S′ coupe le plan (ABC) suivant un cercle Γ′. Quel est le rayon de Γ′ ?",
       "options": [
         {
           "id": "a",
@@ -165,7 +165,7 @@
         },
         {
           "id": "c",
-          "text": "3√14 − 3√6",
+          "text": "18√2",
           "misconceptionTag": "math.geo.pythagore-sans-carres"
         },
         {
@@ -174,7 +174,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "d(J ; P) = |10 + 8 + 1 − 1| / √6 = 18/√6 = 3√6. Comme 3√6 < 3√14, P coupe S′ suivant un cercle de rayon √(126 − 54) = √72 = 6√2.",
+      "explanation": "L'équation de S s'écrit (x − 3)² + y² + (z − 1)² = 14 : I(3 ; 0 ; 1) et r = √14. S′ a pour centre J = C + 3 CI⃗ = (5 ; −8 ; 1) et pour rayon 3√14. Le plan (ABC) a pour équation 2x − y + z − 1 = 0. d(J ; (ABC)) = |10 + 8 + 1 − 1| / √6 = 18/√6 = 3√6. Comme 3√6 < 3√14, le plan coupe S′ suivant un cercle de rayon √(126 − 54) = √72 = 6√2. Contrôle : C est dans (ABC), donc h conserve ce plan et Γ′ est l'image du cercle de rayon 2√2 : 3 × 2√2 = 6√2. Multiplier par 9 donnerait 18√2 : c'est le rapport des aires, pas celui des longueurs.",
       "difficulty": 3
     },
     {

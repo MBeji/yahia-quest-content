@@ -43,7 +43,7 @@
         },
         {
           "id": "c",
-          "text": "f(x) − x = −e^(x − 2) reste négatif sur ℝ"
+          "text": "f(x) − x = −e^(x − 2) ne s'annule jamais sur ℝ"
         },
         {
           "id": "d",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Δ est asymptote en −∞ lorsque l'écart f(x) − x tend vers 0. Cet écart vaut −e^(x − 2), qui tend bien vers 0 car x − 2 tend vers −∞. Une dérivée ou un quotient f(x)/x qui tend vers 1 donne seulement une direction, pas une asymptote ; le signe de l'écart donne la position relative.",
+      "explanation": "Δ est asymptote en −∞ lorsque l'écart f(x) − x tend vers 0. Cet écart vaut −e^(x − 2), qui tend bien vers 0 car x − 2 tend vers −∞. Une dérivée ou un quotient f(x)/x qui tend vers 1 donne seulement une direction, pas une asymptote ; un écart qui ne s'annule pas dit seulement que (C) ne coupe pas Δ.",
       "difficulty": 2
     },
     {
@@ -140,16 +140,15 @@
         },
         {
           "id": "c",
-          "text": "2 000 composantes, pour 1 000 dinars",
-          "misconceptionTag": "math.mes.unites-non-converties"
+          "text": "300 composantes, pour 282 dinars"
         },
         {
           "id": "d",
-          "text": "2 composantes, pour 1 dinar"
+          "text": "300 composantes, pour 3 000 dinars"
         }
       ],
       "correctOption": "b",
-      "explanation": "La dérivée 1 − e^(x − 2) s'annule en x = 2, en passant du positif au négatif : le maximum est f(2) = 1. Comme x compte des centaines de composantes et f(x) des milliers de dinars, il faut produire 200 composantes pour un gain de 1 000 dinars.",
+      "explanation": "La dérivée 1 − e^(x − 2) s'annule en x = 2, en passant du positif au négatif : le maximum est f(2) = 1. Comme x compte des centaines de composantes et f(x) des milliers de dinars, il faut produire 200 composantes pour un gain de 1 000 dinars. Écrire x − 2 = 1 au lieu de x − 2 = 0 mène à tort à 300 composantes.",
       "difficulty": 2
     },
     {
@@ -181,23 +180,23 @@
       "options": [
         {
           "id": "a",
-          "text": "f est continue, strictement monotone avant et après 2, f(2) > 0, limites −∞ : exactement deux zéros"
+          "text": "f est continue ; de chaque côté de son extremum, elle est strictement monotone et change de signe"
         },
         {
           "id": "b",
-          "text": "f est continue sur ℝ et f(2) > 0, donc la courbe traverse nécessairement l'axe exactement deux fois"
+          "text": "f est continue et elle admet un seul extremum, donc sa courbe coupe l'axe des abscisses exactement deux fois"
         },
         {
           "id": "c",
-          "text": "f est continue et ses limites en −∞ et en +∞ sont toutes deux −∞, ce qui impose exactement deux zéros"
+          "text": "f est continue et dérivable, et elle n'est pas monotone sur ℝ, ce qui impose exactement deux zéros"
         },
         {
           "id": "d",
-          "text": "f est continue avec f(0) < 0, f(2) > 0 et f(4) < 0, ce qui donne exactement deux zéros sur ℝ"
+          "text": "f est continue et change deux fois de signe entre 0 et 4, ce qui donne exactement deux zéros sur ℝ"
         }
       ],
       "correctOption": "a",
-      "explanation": "Sur ]−∞ ; 2], f est continue et strictement croissante de −∞ à f(2) > 0 : elle s'annule une fois et une seule. Sur [2 ; +∞[, elle est strictement décroissante de f(2) > 0 à −∞ : une fois et une seule. D'où deux solutions exactement. Des changements de signe ou des limites sans la monotonie garantissent au moins deux zéros, pas leur nombre exact.",
+      "explanation": "Sur ]−∞ ; 2], f est continue et strictement croissante de −∞ à f(2) > 0 : elle s'annule une fois et une seule. Sur [2 ; +∞[, elle est strictement décroissante de f(2) > 0 à −∞ : une fois et une seule. D'où deux solutions exactement. Deux changements de signe sans la monotonie garantissent au moins deux zéros, pas leur nombre exact ; et une fonction qui a un seul extremum, ou qui n'est pas monotone, peut ne jamais s'annuler, comme x² + 1.",
       "difficulty": 3
     }
   ]

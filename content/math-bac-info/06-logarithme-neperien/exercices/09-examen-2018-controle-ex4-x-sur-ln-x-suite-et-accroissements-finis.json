@@ -125,6 +125,54 @@
       "correctOption": "b",
       "explanation": "|f′| ≤ 1/4 sur [e ; +∞[ donne |f(uₙ) − f(e)| ≤ (1/4)|uₙ − e|. Or f(uₙ) = uₙ₊₁ et f(e) = e/ln e = e, d'où |uₙ₊₁ − e| ≤ (1/4)|uₙ − e| ✓. L'inégalité compare les écarts des images aux écarts des antécédents, dans ce sens.",
       "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]1 ; +∞[ par f(x) = x/ln x. Soit (uₙ) la suite définie par u₀ = 3 et uₙ₊₁ = f(uₙ). On admet que f est croissante sur [e ; +∞[, et l'on suppose que uₙ ≥ e pour un entier n.\nQuel raisonnement donne uₙ₊₁ ≥ e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est croissante, donc f(uₙ) ≥ uₙ, et uₙ ≥ e"
+        },
+        {
+          "id": "b",
+          "text": "f est définie en uₙ, car uₙ > 1, donc f(uₙ) ≥ e"
+        },
+        {
+          "id": "c",
+          "text": "u₀ = 3 et u₁ ≈ 2,73 dépassent e, donc uₙ₊₁ aussi"
+        },
+        {
+          "id": "d",
+          "text": "f est croissante, donc f(uₙ) ≥ f(e), et f(e) = e"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f est croissante sur [e ; +∞[ et uₙ ≥ e, donc f(uₙ) ≥ f(e) = e/ln e = e, c'est-à-dire uₙ₊₁ ≥ e ✓ : la propriété passe du rang n au rang n + 1. Une fonction croissante conserve l'ordre de deux nombres ; elle ne rend pas f(x) plus grand que x. Deux termes calculés ne prouvent rien pour les suivants.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit f la fonction définie sur ]1 ; +∞[ par f(x) = x/ln x. Soit (uₙ) la suite définie par u₀ = 3 et uₙ₊₁ = f(uₙ). On admet que uₙ ≥ e pour tout n et que (uₙ) converge vers un réel ℓ ≥ e.\nQuel raisonnement établit que ℓ = e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue en ℓ, donc ℓ = ℓ/ln ℓ, puis ln ℓ = 1"
+        },
+        {
+          "id": "b",
+          "text": "uₙ ≥ e pour tout n, et la limite est égale à ce minorant"
+        },
+        {
+          "id": "c",
+          "text": "f est continue en ℓ, donc ℓ = ln ℓ, ce que vérifie ℓ = e"
+        },
+        {
+          "id": "d",
+          "text": "f(e) = e, donc uₙ est égal à e à partir d'un certain rang"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f est continue en ℓ, donc f(uₙ) tend vers f(ℓ) ; or f(uₙ) = uₙ₊₁ tend vers ℓ. Ainsi ℓ = ℓ/ln ℓ et, comme ℓ ≠ 0, ln ℓ = 1, soit ℓ = e ✓. Un minorant n'est pas forcément la limite (1 minore aussi la suite), et ln e = 1 n'est pas égal à e.",
+      "difficulty": 3
     }
   ]
 }

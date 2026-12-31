@@ -1,0 +1,175 @@
+{
+  "title": "⭐⭐ Révision (type examen) : piles, acides, équilibres",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Associe chaque conclusion à la ligne qui doit être écrite juste avant elle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Donc le système évolue dans le sens inverse"
+        },
+        {
+          "id": "l2",
+          "text": "Donc la pile est usée"
+        },
+        {
+          "id": "l3",
+          "text": "Donc l'acide AH est un acide faible"
+        },
+        {
+          "id": "l4",
+          "text": "Donc la transformation est totale"
+        },
+        {
+          "id": "r1",
+          "text": "x_f = x_max"
+        },
+        {
+          "id": "r2",
+          "text": "La fonction Π est supérieure à K"
+        },
+        {
+          "id": "r3",
+          "text": "La f.é.m. est nulle"
+        },
+        {
+          "id": "r4",
+          "text": "τ_f est inférieur à 1"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r3"],
+          ["l3", "r4"],
+          ["l4", "r1"]
+        ]
+      },
+      "explanation": "Π > K donne le sens inverse. Une pile usée a une f.é.m. nulle, et Π = K. Un acide dont l'ionisation n'est pas totale est faible. Un avancement final égal à l'avancement maximal signe une transformation totale.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une pile de type Daniell échange deux électrons ; à 25 °C, son équation associée a pour constante d'équilibre K = 4,6. Remets dans l'ordre la rédaction qui compare le pouvoir oxydant des deux ions métalliques.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comme K est supérieure à 1, cette expression montre que E° est positive."
+        },
+        {
+          "id": "b",
+          "text": "L'ion métallique du couple de droite est donc l'oxydant le plus fort."
+        },
+        {
+          "id": "c",
+          "text": "Quand la pile est usée, le système est en équilibre : E = 0 et Π = K."
+        },
+        {
+          "id": "d",
+          "text": "Or E° = E°(droite) − E°(gauche) : le couple de droite a le plus grand potentiel standard."
+        },
+        {
+          "id": "e",
+          "text": "Avec ces deux valeurs, la relation E = E° − 0,03·log Π donne E° = 0,03·log K."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "e", "a", "d", "b"]
+      },
+      "explanation": "L'état de la pile usée relie E° à K. Le signe de E° donne l'ordre des potentiels standard, et le plus grand potentiel standard désigne l'oxydant le plus fort.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pile Cd | Cd²⁺ || Fe²⁺ | Fe : la mesure donne E = −0,04 V. Quelle ligne de copie est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La borne positive est à droite, la lame de fer, et les électrons sortent du cadmium",
+          "misconceptionTag": "phys.pile.borne-plus-supposee-a-droite"
+        },
+        {
+          "id": "b",
+          "text": "La borne positive est à gauche, la lame de cadmium, et les électrons sortent du fer"
+        },
+        {
+          "id": "c",
+          "text": "La borne positive est à droite, la lame de fer, car le fer cède des électrons au circuit"
+        },
+        {
+          "id": "d",
+          "text": "Aucune borne n'est positive, car une f.é.m. négative montre que la pile est usée"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E = V_droite − V_gauche < 0 : la lame de gauche, en cadmium, a le potentiel le plus haut, c'est la borne positive. Le fer est la borne négative : il s'oxyde et ses électrons passent dans le fil. Une pile usée a une f.é.m. nulle, pas négative.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, une pile de type Daniell échange deux électrons et a pour f.é.m. standard E° = 0,12 V. Une copie écrit : « log K = E°/0,06 = 2. » Quelle valeur de log K doit-elle trouver ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "Pour deux électrons échangés, E = E° − (0,06/2)·log Π = E° − 0,03·log Π. À l'équilibre, E = 0 et Π = K : log K = 0,12/0,03 = 4. La copie a oublié le nombre d'électrons.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une copie applique pH = ½(pKₐ − log C) à un acide faible dont le taux d'avancement final est 0,30. Quelles remarques sont fondées ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'approximation [AH] ≈ C est fausse ici : 30 % de l'acide est ionisé"
+        },
+        {
+          "id": "b",
+          "text": "Cette relation ne sert que pour les acides forts, avec τ_f = 1"
+        },
+        {
+          "id": "c",
+          "text": "Il faut garder Kₐ = C·τ_f²/(1 − τ_f), sans négliger τ_f devant 1"
+        },
+        {
+          "id": "d",
+          "text": "Un taux de 0,30 est impossible : pour un acide faible, τ_f dépasse 1"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "La relation suppose τ_f négligeable devant 1, ce que 0,30 n'est pas : [AH] vaut 0,70·C. On garde donc l'expression complète de Kₐ. Pour un acide fort, pH = −log C, et un taux d'avancement final est toujours compris entre 0 et 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour une réaction limitée, K = 160 à 500 K et K = 54 à 700 K. La question : « La réaction directe est-elle exothermique ? Justifier. » Quelle réponse est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : K diminue quand T augmente, donc une hausse de T favorise le sens inverse, endothermique"
+        },
+        {
+          "id": "b",
+          "text": "Non : K diminue quand T augmente, donc une hausse de T favorise le sens inverse, exothermique",
+          "misconceptionTag": "phys.eq.endo-exo-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Oui : K est supérieure à 1 aux deux températures, donc la réaction directe libère de l'énergie"
+        },
+        {
+          "id": "d",
+          "text": "Non : K diminue quand T augmente, donc la réaction directe est ralentie et absorbe de l'énergie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une hausse de température favorise toujours le sens endothermique. Ici K diminue, donc c'est le sens inverse qui est favorisé : il est endothermique, et le sens direct exothermique. La valeur de K ne dit rien de l'énergie échangée, et K ne renseigne pas sur la vitesse.",
+      "difficulty": 2
+    }
+  ]
+}

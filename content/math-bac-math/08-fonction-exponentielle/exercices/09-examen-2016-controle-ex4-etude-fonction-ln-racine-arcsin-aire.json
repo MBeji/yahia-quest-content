@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [e^(−√2) ; e^(√2)] par f(x) = √(2 − ln²x) / x. Pour x < e^(√2), on écrit f(x)/(x − e^(√2)) = [−(ln x + √2)/(x√(2 − ln²x))] · [(ln x − √2)/(x − e^(√2))]. Quelle est la limite du premier facteur quand x tend vers e^(√2) par valeurs inférieures ?",
+      "prompt": "Soit f la fonction définie sur [e^(−√2) ; e^(√2)] par f(x) = √(2 − ln²x) / x. Pour x < e^(√2), on écrit f(x)/(x − e^(√2)) = [−(ln x + √2)/(x√(2 − ln²x))] · [(ln x − √2)/(x − e^(√2))]. Quel argument établit que ce produit tend vers −∞ quand x tend vers e^(√2) par valeurs inférieures ?",
       "options": [
         {
           "id": "a",
-          "text": "+∞"
+          "text": "Le premier facteur tend vers −∞ (numérateur vers −2√2, dénominateur vers 0⁺) et le second tend vers 0"
         },
         {
           "id": "b",
-          "text": "0"
+          "text": "Le premier facteur tend vers 0 et le second vers −∞, donc leur produit tend vers −∞ par croissances comparées"
         },
         {
           "id": "c",
-          "text": "−2√2 e^(−√2)"
+          "text": "Le premier facteur tend vers un réel strictement négatif et le second vers +∞, puisque son dénominateur s'annule"
         },
         {
           "id": "d",
-          "text": "−∞"
+          "text": "Le premier facteur tend vers −∞ (numérateur vers −2√2, dénominateur vers 0⁺) et le second vers un réel > 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "Quand x → e^(√2), ln x → √2 : le numérateur −(ln x + √2) tend vers −2√2 < 0, alors que 2 − ln²x tend vers 0 par valeurs positives, donc le dénominateur x√(2 − ln²x) tend vers 0⁺. Un nombre négatif non nul divisé par une quantité qui tend vers 0⁺ tend vers −∞ ✓. Le second facteur tend vers e^(−√2) > 0, donc le produit tend aussi vers −∞. Piège classique : perdre le signe moins du numérateur, ou croire que le dénominateur ne s'annule pas parce que x ≠ 0.",
+      "explanation": "Quand x → e^(√2)⁻, ln x → √2 : le numérateur −(ln x + √2) tend vers −2√2 < 0, alors que 2 − ln²x tend vers 0 par valeurs positives, donc le dénominateur x√(2 − ln²x) tend vers 0⁺ et le premier facteur tend vers −∞. Le second facteur est un taux d'accroissement de ln en e^(√2) : il tend vers 1/e^(√2) > 0. Le produit tend donc vers −∞ ✓. Piège classique : donner la limite 0 au second facteur parce que son numérateur s'annule (−∞ × 0 serait une forme indéterminée), ou croire que le dénominateur du premier ne s'annule pas parce que x ≠ 0.",
       "difficulty": 2
     },
     {
@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [e^(−√2) ; e^(√2)] par f(x) = √(2 − ln²x) / x. Le quotient [f(x) − f(e^(−√2))]/(x − e^(−√2)) tend vers +∞ quand x tend vers e^(−√2) par valeurs supérieures. Quelle conclusion en tire-t-on ?",
+      "prompt": "Soit f la fonction définie sur [e^(−√2) ; e^(√2)] par f(x) = √(2 − ln²x) / x. On a f(e^(−√2)) = 0. En étudiant le quotient [f(x) − f(e^(−√2))]/(x − e^(−√2)) quand x tend vers e^(−√2) par valeurs supérieures, que conclut-on ?",
       "options": [
         {
           "id": "a",
-          "text": "f est dérivable à droite en e^(−√2), avec un nombre dérivé égal à +∞, d'où une demi-tangente verticale"
+          "text": "f est dérivable à droite en e^(−√2), et C_f admet en ce point une demi-tangente verticale"
         },
         {
           "id": "b",
-          "text": "f n'est pas dérivable à droite en e^(−√2) : C_f admet en ce point une demi-tangente verticale"
+          "text": "f n'est pas dérivable à droite en e^(−√2), et C_f admet en ce point une demi-tangente verticale"
         },
         {
           "id": "c",
-          "text": "f est dérivable à droite en e^(−√2) : la tangente est horizontale"
+          "text": "f est dérivable à droite en e^(−√2), et C_f admet en ce point une demi-tangente horizontale"
         },
         {
           "id": "d",
-          "text": "f n'est pas dérivable à droite en e^(−√2) : C_f admet la droite x = e^(−√2) pour asymptote"
+          "text": "f n'est pas dérivable à droite en e^(−√2), et C_f admet en ce point une demi-tangente horizontale"
         }
       ],
       "correctOption": "b",
-      "explanation": "Une fonction est dérivable en un point si le taux d'accroissement admet une limite FINIE. Ici la limite est +∞ : f n'est pas dérivable à droite en e^(−√2), et la courbe admet une demi-tangente verticale en (e^(−√2) ; 0) ✓. Piège classique : parler de « nombre dérivé +∞ », qui n'est pas un réel, ou parler d'asymptote alors que f reste bornée près de ce point.",
+      "explanation": "Le quotient vaut f(x)/(x − e^(−√2)). Quand x → e^(−√2)⁺, f(x) = √((√2 − ln x)(√2 + ln x))/x se comporte comme √(c(x − e^(−√2))) avec c > 0, donc le quotient est de l'ordre de 1/√(x − e^(−√2)) et tend vers +∞. Une fonction est dérivable en un point si le taux d'accroissement admet une limite FINIE : f n'est donc pas dérivable à droite en e^(−√2), et C_f admet une demi-tangente verticale en (e^(−√2) ; 0) ✓. Piège classique : parler de « nombre dérivé +∞ », qui n'est pas un réel, ou annoncer une tangente horizontale parce que f(x) tend vers 0.",
       "difficulty": 2
     },
     {
@@ -175,99 +175,99 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit h la fonction réciproque de g(x) = sin x, de [−π/4 ; π/4] sur [−√2/2 ; √2/2]. Pour x dans ]−√2/2 ; √2/2[, que vaut h′(x) ?",
+      "prompt": "Soit h la fonction réciproque de g(x) = sin x, de [−π/4 ; π/4] sur [−√2/2 ; √2/2]. Quel calcul établit que h′(x) = 1/√(1 − x²) pour tout x de ]−√2/2 ; √2/2[ ?",
       "options": [
         {
           "id": "a",
-          "text": "1/√(1 − x²)"
+          "text": "h′(x) = 1/cos(h(x)), et cos(h(x)) = √(1 − x²) car cos est positif sur [−π/4 ; π/4]"
         },
         {
           "id": "b",
-          "text": "1/√(1 + x²)"
+          "text": "h′(x) = 1/cos(x), et cos(x) = √(1 − x²) car cos est positif sur [−π/4 ; π/4]"
         },
         {
           "id": "c",
-          "text": "1/(1 − x²)"
+          "text": "h′(x) = cos(h(x)), et cos(h(x)) = 1/√(1 − x²) car cos est positif sur [−π/4 ; π/4]"
         },
         {
           "id": "d",
-          "text": "−1/√(1 − x²)"
+          "text": "h′(x) = −cos(x)/sin²(x), dérivée de 1/sin(x), que l'on simplifie avec cos²(x) = 1 − sin²(x)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour une réciproque, h′(x) = 1/g′(h(x)) = 1/cos(h(x)). Or cos(h(x)) ≥ 0 sur [−π/4 ; π/4] et cos² + sin² = 1 avec sin(h(x)) = x : cos(h(x)) = √(1 − x²). Donc h′(x) = 1/√(1 − x²) ✓. Piège classique : écrire cos² = 1 + sin², oublier la racine, ou prendre le signe − (cos est positif sur cet intervalle, h est croissante comme g).",
+      "explanation": "Pour une réciproque, h′(x) = 1/g′(h(x)) = 1/cos(h(x)). Or cos² + sin² = 1 avec sin(h(x)) = x, et cos(h(x)) > 0 car h(x) ∈ [−π/4 ; π/4] : cos(h(x)) = √(1 − x²), qui ne s'annule pas sur ]−√2/2 ; √2/2[. Donc h est dérivable et h′(x) = 1/√(1 − x²) ✓. Piège classique : prendre g′(x) au lieu de g′(h(x)), oublier l'inverse, ou confondre la réciproque h avec l'inverse 1/sin.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit h la fonction réciproque de sin sur [−π/4 ; π/4], avec h′(x) = 1/√(1 − x²), et u la fonction définie sur [e^(−1) ; e] par u(x) = h(ln x/√2). Que vaut u′(x) ?",
+      "prompt": "Soit h la fonction réciproque de sin sur [−π/4 ; π/4], avec h′(x) = 1/√(1 − x²), et u la fonction définie sur [e^(−1) ; e] par u(x) = h(ln x/√2). Quel calcul établit que u′(x) = 1/(x√(2 − ln²x)) ?",
       "options": [
         {
           "id": "a",
-          "text": "1/(x√2 · √(2 − ln²x))"
+          "text": "u′(x) = 1/x × 1/√(1 − (ln²x)/2), avec √(1 − (ln²x)/2) = √(2 − ln²x)"
         },
         {
           "id": "b",
-          "text": "1/√(2 − ln²x)"
+          "text": "u′(x) = 1/(x√2) × 1/√(1 − (ln²x)/2), avec √(1 − (ln²x)/2) = (1/2)√(2 − ln²x)"
         },
         {
           "id": "c",
-          "text": "1/(x√(2 − ln²x))"
+          "text": "u′(x) = 1/(x√2) × 1/√(1 − (ln²x)/2), avec √(1 − (ln²x)/2) = √(2 − ln²x)/√2"
         },
         {
           "id": "d",
-          "text": "1/(x√(1 − ln²x))"
+          "text": "u′(x) = 1/(x√2) × 1/√(1 − ln²x), avec √(1 − ln²x) = √(2 − ln²x)/√2"
         }
       ],
       "correctOption": "c",
-      "explanation": "On dérive la composée : u′(x) = (ln x/√2)′ · h′(ln x/√2) = 1/(x√2) × 1/√(1 − ln²x/2). Or √(1 − ln²x/2) = √((2 − ln²x)/2) = √(2 − ln²x)/√2. Donc u′(x) = 1/(x√2) × √2/√(2 − ln²x) = 1/(x√(2 − ln²x)) ✓. Piège classique : oublier de simplifier le facteur √2, oublier la dérivée 1/x de ln, ou ne pas diviser ln x par √2 avant de l'injecter dans 1 − t².",
+      "explanation": "On dérive la composée : u′(x) = (ln x/√2)′ · h′(ln x/√2) = 1/(x√2) × 1/√(1 − (ln²x)/2). Or √(1 − (ln²x)/2) = √((2 − ln²x)/2) = √(2 − ln²x)/√2. Donc u′(x) = 1/(x√2) × √2/√(2 − ln²x) = 1/(x√(2 − ln²x)) ✓. Piège classique : oublier le facteur 1/√2 de la dérivée intérieure, sortir 2 au lieu de √2 de la racine, ou oublier de mettre √2 au carré en remplaçant x par ln x/√2 dans 1 − x².",
       "difficulty": 3
     },
     {
-      "prompt": "Soit u(x) = h(ln x/√2) définie sur [e^(−1) ; e], où h est la réciproque de sin sur [−π/4 ; π/4] (h(√2/2) = π/4 et h(−√2/2) = −π/4). On a u′(x) = 1/(x√(2 − ln²x)). Que vaut ∫ de e^(−1) à e de dx/(x√(2 − ln²x)) ?",
+      "prompt": "Soit u(x) = h(ln x/√2) définie sur [e^(−1) ; e], où h est la réciproque de sin sur [−π/4 ; π/4]. On a u′(x) = 1/(x√(2 − ln²x)). Quel calcul établit que ∫ de e^(−1) à e de dx/(x√(2 − ln²x)) = π/2 ?",
       "options": [
         {
           "id": "a",
-          "text": "π/4"
+          "text": "u(e) + u(e^(−1)) = π/4 + π/4, car u(e^(−1)) = u(e) = π/4"
         },
         {
           "id": "b",
-          "text": "π/2"
+          "text": "u(e) − u(e^(−1)) = π/4 − (−π/4), car u(e^(−1)) = −u(e) = −π/4"
         },
         {
           "id": "c",
-          "text": "0"
+          "text": "u(e) − u(e^(−1)) = π/2 − 0, car u(e) = h(1) = π/2 et u(e^(−1)) = 0"
         },
         {
           "id": "d",
-          "text": "π"
+          "text": "h(e) − h(e^(−1)) = π/4 − (−π/4), car h est une primitive de l'intégrande"
         }
       ],
       "correctOption": "b",
-      "explanation": "Comme u est une primitive de x ↦ 1/(x√(2 − ln²x)), l'intégrale vaut u(e) − u(e^(−1)). Or u(e) = h(1/√2) = h(√2/2) = π/4 et u(e^(−1)) = h(−√2/2) = −π/4. Donc l'intégrale vaut π/4 − (−π/4) = π/2 ✓. Piège classique : s'arrêter à u(e), ou croire que la borne basse donne la même valeur que la borne haute (on obtiendrait 0) ; h est impaire, la borne basse donne −π/4.",
+      "explanation": "Comme u est une primitive de x ↦ 1/(x√(2 − ln²x)), l'intégrale vaut u(e) − u(e^(−1)). Or u(e) = h(1/√2) = h(√2/2) = π/4 et u(e^(−1)) = h(−√2/2) = −π/4. Donc l'intégrale vaut π/4 − (−π/4) = π/2 ✓. Piège classique : additionner les valeurs aux bornes au lieu de les soustraire, oublier la division par √2 dans u(e) (h n'est pas définie en 1), ou prendre h à la place de u comme primitive.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit 𝒜 l'aire du domaine limité par C_f (f(x) = √(2 − ln²x)/x), l'axe des abscisses et les droites x = e^(−1) et x = e. On intègre par parties ∫ de e^(−1) à e de (1/x)√(2 − ln²x) dx avec v(x) = ln x et w(x) = √(2 − ln²x). Quelle expression de 𝒜 obtient-on ?",
+      "prompt": "Soit 𝒜 l'aire du domaine limité par C_f (f(x) = √(2 − ln²x)/x), l'axe des abscisses et les droites x = e^(−1) et x = e. On intègre par parties ∫ de e^(−1) à e de (1/x)√(2 − ln²x) dx avec v(x) = ln x et w(x) = √(2 − ln²x). Quel calcul établit que 𝒜 = 2 + ∫ de e^(−1) à e de ln²x/(x√(2 − ln²x)) dx ?",
       "options": [
         {
           "id": "a",
-          "text": "𝒜 = 2 − ∫ de e^(−1) à e de ln²x/(x√(2 − ln²x)) dx"
+          "text": "[vw] = 1 × 1 − (−1) × 1 et w′(x) = ln x/(x√(2 − ln²x)), portés dans 𝒜 = [vw] − ∫ v w′"
         },
         {
           "id": "b",
-          "text": "𝒜 = 1 + ∫ de e^(−1) à e de ln²x/(x√(2 − ln²x)) dx"
+          "text": "[vw] = 1 × 1 − 1 × (−1) et w′(x) = −1/(2√(2 − ln²x)), portés dans 𝒜 = [vw] − ∫ v w′"
         },
         {
           "id": "c",
-          "text": "𝒜 = 0 + ∫ de e^(−1) à e de ln²x/(x√(2 − ln²x)) dx"
+          "text": "[vw] = 1 × 1 − (−1) × 1 et w′(x) = −ln x/(x√(2 − ln²x)), portés dans 𝒜 = [vw] + ∫ v w′"
         },
         {
           "id": "d",
-          "text": "𝒜 = 2 + ∫ de e^(−1) à e de ln²x/(x√(2 − ln²x)) dx"
+          "text": "[vw] = 1 × 1 − (−1) × 1 et w′(x) = −ln x/(x√(2 − ln²x)), portés dans 𝒜 = [vw] − ∫ v w′"
         }
       ],
       "correctOption": "d",
-      "explanation": "L'intégration par parties donne ∫ v′w = [vw] − ∫ v w′. Ici w′(x) = −ln x/(x√(2 − ln²x)), donc −∫ v w′ = +∫ ln²x/(x√(2 − ln²x)) dx. Le crochet vaut [ln x · √(2 − ln²x)] entre e^(−1) et e = 1 × 1 − (−1) × 1 = 2, d'où 𝒜 = 2 + ∫ … ✓. Piège classique : perdre le signe de w′ (on obtient 2 − ∫) ou mal évaluer ln(e^(−1)) = −1 dans le crochet (on obtient 0 ou 1).",
+      "explanation": "L'intégration par parties donne 𝒜 = ∫ v′w = [vw] − ∫ v w′. Ici w′(x) = (−2 ln x/x)/(2√(2 − ln²x)) = −ln x/(x√(2 − ln²x)), donc −∫ v w′ = +∫ ln²x/(x√(2 − ln²x)) dx. Le crochet vaut [ln x · √(2 − ln²x)] entre e^(−1) et e = 1 × 1 − (−1) × 1 = 2, d'où 𝒜 = 2 + ∫ de e^(−1) à e de ln²x/(x√(2 − ln²x)) dx ✓. Piège classique : perdre le signe de w′ ou celui de la formule (chacune de ces erreurs donne 2 − ∫), ou dériver la racine en oubliant la dérivée de ln²x.",
       "difficulty": 3
     },
     {
@@ -319,7 +319,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'aire 𝒜 du domaine sous C_f entre x = e^(−1) et x = e vérifie 𝒜 = 2 + ∫ ln²x/(x√(2 − ln²x)) dx, avec ln²x/(x√(2 − ln²x)) = 2/(x√(2 − ln²x)) − f(x) et ∫ 2/(x√(2 − ln²x)) dx = π. Quelle est la valeur de 𝒜 ?",
+      "prompt": "L'aire 𝒜 du domaine limité par C_f (f(x) = √(2 − ln²x)/x), l'axe des abscisses et les droites x = e^(−1) et x = e vérifie 𝒜 = 2 + ∫ de e^(−1) à e de ln²x/(x√(2 − ln²x)) dx. On donne ∫ de e^(−1) à e de dx/(x√(2 − ln²x)) = π/2. Quelle est la valeur de 𝒜 ?",
       "options": [
         {
           "id": "a",
@@ -339,7 +339,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "En remplaçant, 𝒜 = 2 + ∫ [2/(x√(2 − ln²x)) − f(x)] dx = 2 + π − ∫ f(x) dx = 2 + π − 𝒜, car ∫ f(x) dx est justement l'aire 𝒜. Donc 2𝒜 = 2 + π et 𝒜 = 1 + π/2 ✓. Piège classique : oublier que l'intégrale de f est 𝒜 elle-même et s'arrêter à 2 + π ; prendre ∫ 2/(x√(2 − ln²x)) dx = π/2 au lieu de π, ce qui donne 2𝒜 = 2 + π/2 et 1 + π/4 (π/2 pris pour π) ; diviser par 2 le seul terme π après avoir regroupé les deux 𝒜, ce qui donne 2 + π/2 (𝒜 = (2 + π)/2 et non 2 + π/2).",
+      "explanation": "Comme ln²x = 2 − (2 − ln²x), on a ln²x/(x√(2 − ln²x)) = 2/(x√(2 − ln²x)) − f(x). En remplaçant, 𝒜 = 2 + 2 × π/2 − ∫ f(x) dx = 2 + π − 𝒜, car ∫ de e^(−1) à e de f(x) dx est justement l'aire 𝒜. Donc 2𝒜 = 2 + π et 𝒜 = 1 + π/2 ✓. Piège classique : oublier que l'intégrale de f est 𝒜 elle-même et s'arrêter à 2 + π ; oublier le facteur 2 devant l'intégrale donnée, ce qui conduit à 2𝒜 = 2 + π/2 et à 1 + π/4 ; ou ne diviser par 2 que le terme π, ce qui donne 2 + π/2.",
       "difficulty": 3
     }
   ]

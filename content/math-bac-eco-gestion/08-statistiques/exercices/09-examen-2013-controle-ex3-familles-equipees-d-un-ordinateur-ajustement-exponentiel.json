@@ -106,7 +106,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Le pourcentage des familles tunisiennes possédant au moins un ordinateur est relevé de 2005 à 2010 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Pourcentages yᵢ : 7,2 ; 7,9 ; 9,6 ; 11,8 ; 14,4 ; 16,4. On pose z = ln y : zᵢ = 1,97 ; 2,07 ; 2,26 ; 2,47 ; 2,67 ; 2,80. Quelles valeurs de σ(z) et de r(x, z) (σ(z) au centième, r au millième) trouve-t-on, et l'ajustement affine de z en x est-il justifié ?",
+      "prompt": "Le pourcentage des familles tunisiennes possédant au moins un ordinateur est relevé de 2005 à 2010 (source INS). Rangs xᵢ : 1 ; 2 ; 3 ; 4 ; 5 ; 6. Pourcentages yᵢ : 7,2 ; 7,9 ; 9,6 ; 11,8 ; 14,4 ; 16,4. On pose z = ln y, arrondi au centième. Quelles valeurs de σ(z) et de r(x, z) (σ(z) au centième, r au millième) trouve-t-on, et l'ajustement affine de z en x est-il justifié ?",
       "options": [
         {
           "id": "a",
@@ -126,7 +126,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "σ(z) est la racine carrée de V(z) ≈ 0,091, soit environ 0,30. Le coefficient de corrélation est r = cov(x, z)/(σ(x) σ(z)) ≈ 0,996 : il est très proche de 1, ce qui justifie l'ajustement affine de z en x. La valeur 0,09 est la variance de z ; 0,583 s'obtient en divisant par V(x) au lieu de σ(x).",
+      "explanation": "Les valeurs de z sont 1,97 ; 2,07 ; 2,26 ; 2,47 ; 2,67 ; 2,80. σ(z) est la racine carrée de V(z) ≈ 0,091, soit environ 0,30. Le coefficient de corrélation est r = cov(x, z)/(σ(x) σ(z)) ≈ 0,996 : il est très proche de 1, ce qui justifie l'ajustement affine de z en x. La valeur 0,09 est la variance de z ; 0,583 s'obtient en divisant par V(x) au lieu de σ(x).",
       "difficulty": 3
     },
     {

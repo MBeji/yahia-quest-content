@@ -1,0 +1,209 @@
+{
+  "title": "🏛️ Bac 2026 · session principale · Exercice 2 ⭐⭐ : déterminant, matrice inverse, système et cartes de recharge",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 33,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Soit A = (1 1 1 ; 1 5 10 ; 1 2 4). On développe dét(A) par la première colonne. Associer à chaque ligne de cette colonne la valeur de son terme, signe du développement compris : la somme des trois termes, non nulle, prouve que A est inversible.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Terme issu de la ligne 1"
+        },
+        {
+          "id": "l2",
+          "text": "Terme issu de la ligne 2"
+        },
+        {
+          "id": "l3",
+          "text": "Terme issu de la ligne 3"
+        },
+        {
+          "id": "r1",
+          "text": "0"
+        },
+        {
+          "id": "r2",
+          "text": "−2"
+        },
+        {
+          "id": "r3",
+          "text": "5"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Les mineurs sont |5 10 ; 2 4| = 0, |1 1 ; 2 4| = 2 et |1 1 ; 5 10| = 5, avec les signes + − +.\nLes termes valent 0, −2 et 5 ; leur somme dét(A) est non nulle, donc A est inversible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne A = (1 1 1 ; 1 5 10 ; 1 2 4) et B = (1 −2 5 ; 6 4 −9 ; −3 −1 5). Pour calculer A × B, quel calcul donne le coefficient de la ligne 2 et de la colonne 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 × 5 + 5 × (−9) + 10 × 5"
+        },
+        {
+          "id": "b",
+          "text": "6 × 1 + 4 × 5 + (−9) × 10"
+        },
+        {
+          "id": "c",
+          "text": "1 × (−2) + 5 × 4 + 10 × (−1)"
+        },
+        {
+          "id": "d",
+          "text": "1 × 5 + 2 × (−9) + 4 × 5"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le coefficient (2 ; 3) est la ligne 2 de A, (1 5 10), fois la colonne 3 de B, (5 ; −9 ; 5) : 5 − 45 + 50 = 10.\nOn obtient A × B = (4 1 1 ; 1 8 10 ; 1 2 7), puis A × B − A = 3I₃.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne A = (1 1 1 ; 1 5 10 ; 1 2 4) et B = (1 −2 5 ; 6 4 −9 ; −3 −1 5), et l'on a vérifié que\nA × B − A = 3I₃\nQuel raisonnement donne A⁻¹ = (1/3)(B − I₃) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A × B − A = 3I₃ prouve que A × B = 3I₃, donc A⁻¹ = (1/3)B, puis on retranche I₃"
+        },
+        {
+          "id": "b",
+          "text": "A × B − A = (A × B − I₃) × A, puis on divise par 3 et par A"
+        },
+        {
+          "id": "c",
+          "text": "On factorise : A × B − A = A × (B − I₃), donc A × (1/3)(B − I₃) = I₃"
+        },
+        {
+          "id": "d",
+          "text": "dét(A) n'est pas nul, et toute matrice inversible a pour inverse (1/3)(B − I₃)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On factorise A à gauche : A × B − A = A × (B − I₃) = 3I₃.\nDonc A × (1/3)(B − I₃) = I₃, ce qui prouve que A⁻¹ = (1/3)(B − I₃). On ne divise jamais par une matrice.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici un système.\n(S) : x + y + z = 500 ; x + 5y + 10z = 1550 ; x + 2y + 4z = 800\nQuelle en est l'écriture matricielle, avec X = (x ; y ; z) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 1 1 ; 1 5 2 ; 1 10 4) × X = (500 ; 1550 ; 800)"
+        },
+        {
+          "id": "b",
+          "text": "(1 1 1 ; 1 5 10 ; 1 2 4) × X = (500 ; 1550 ; 800)"
+        },
+        {
+          "id": "c",
+          "text": "(1 1 1 ; 1 2 4 ; 1 5 10) × X = (500 ; 1550 ; 800)"
+        },
+        {
+          "id": "d",
+          "text": "(500 ; 1550 ; 800) × X = (1 1 1 ; 1 5 10 ; 1 2 4)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque ligne de la matrice reprend les coefficients d'une équation dans l'ordre x, y, z, et le second membre est la colonne (500 ; 1550 ; 800).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Résoudre le système suivant.\n(S) : x + y + z = 500 ; x + 5y + 10z = 1550 ; x + 2y + 4z = 800\nQuelle est la valeur de y ?",
+      "answerKey": {
+        "value": 150,
+        "tolerance": 0
+      },
+      "explanation": "X = A⁻¹ × (500 ; 1550 ; 800), avec A⁻¹ = (1/3)(B − I₃) et B = (1 −2 5 ; 6 4 −9 ; −3 −1 5).\nLa deuxième ligne de A⁻¹ est (2 1 −3) : y = 2 × 500 + 1550 − 3 × 800 = 150. Les lignes 1 et 3 donnent x et z de la même façon.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un point de vente achète et revend trois cartes de recharge C₁, C₂, C₃ : prix d'achat 1,1 ; 5,5 et 11 dinars, prix de vente 1,2 ; 5,7 et 11,4 dinars. Il achète 500 cartes au prix de 1705 dinars et estime un gain total de 80 dinars. On note a, b, c les nombres de cartes C₁, C₂, C₃. Parmi ces affirmations, lesquelles justifient le système suivant ?\na + b + c = 500 ; 1,1a + 5,5b + 11c = 1705 ; 0,1a + 0,2b + 0,4c = 80",
+      "options": [
+        {
+          "id": "a",
+          "text": "La 1ʳᵉ équation compte les 500 cartes achetées"
+        },
+        {
+          "id": "b",
+          "text": "La 2ᵉ équation additionne les prix d'achat du lot"
+        },
+        {
+          "id": "c",
+          "text": "La 2ᵉ équation additionne les prix de vente du lot"
+        },
+        {
+          "id": "d",
+          "text": "La 3ᵉ équation additionne les gains, différences entre vente et achat"
+        },
+        {
+          "id": "e",
+          "text": "La 3ᵉ équation additionne les prix d'achat divisés par 10"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Le lot compte a + b + c = 500 cartes et coûte 1,1a + 5,5b + 11c = 1705 dinars.\nLe gain par carte est la différence vente moins achat : 0,1 ; 0,2 et 0,4 dinar, d'où 0,1a + 0,2b + 0,4c = 80.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On note a, b, c les nombres de cartes C₁, C₂, C₃. Voici le système des cartes de recharge.\na + b + c = 500 ; 1,1a + 5,5b + 11c = 1705 ; 0,1a + 0,2b + 0,4c = 80\nQuelles opérations le ramènent au système (S) suivant, avec x = a, y = b, z = c ?\n(S) : x + y + z = 500 ; x + 5y + 10z = 1550 ; x + 2y + 4z = 800",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diviser la 2ᵉ équation par 1,1 et multiplier la 3ᵉ par 10"
+        },
+        {
+          "id": "b",
+          "text": "Multiplier la 2ᵉ équation par 1,1 et diviser la 3ᵉ par 10"
+        },
+        {
+          "id": "c",
+          "text": "Diviser la 2ᵉ équation par 1,1 et multiplier la 3ᵉ par 100"
+        },
+        {
+          "id": "d",
+          "text": "Diviser la 2ᵉ équation par 11 et multiplier la 3ᵉ par 10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "1,1a + 5,5b + 11c = 1705 divisée par 1,1 donne a + 5b + 10c = 1550.\n0,1a + 0,2b + 0,4c = 80 multipliée par 10 donne a + 2b + 4c = 800 : on retrouve (S).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un point de vente achète et revend trois cartes de recharge C₁, C₂, C₃ : prix d'achat 1,1 ; 5,5 et 11 dinars, prix de vente 1,2 ; 5,7 et 11,4 dinars. Il achète 500 cartes au prix de 1705 dinars et estime un gain total de 80 dinars. On note a, b, c les nombres de cartes C₁, C₂, C₃. Une fois trouvé le nombre de cartes de chaque type, quel gain, en dinars, le point de vente retire-t-il des seules cartes C₃ ?",
+      "answerKey": {
+        "value": 20,
+        "tolerance": 0
+      },
+      "explanation": "On résout le système des trois équations (nombre de cartes, prix d'achat, gain) : il donne c = 50 cartes C₃.\nChaque carte C₃ rapporte 11,4 − 11 = 0,4 dinar, soit 50 × 0,4 = 20 dinars de gain.",
+      "difficulty": 3
+    }
+  ]
+}

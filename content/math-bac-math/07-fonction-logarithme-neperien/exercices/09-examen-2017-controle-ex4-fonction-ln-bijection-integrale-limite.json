@@ -55,31 +55,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = ln(x²/(x + 1)) sur ]0 ; +∞[. Quelle est l'expression de f′(x) ?",
+      "prompt": "Soit f(x) = ln(x²/(x + 1)) sur ]0 ; +∞[. Quel calcul établit que f′(x) = (x + 2)/(x(x + 1)) ?",
       "options": [
         {
           "id": "a",
-          "text": "(x² + 2x)/(x + 1)²"
+          "text": "f(x) = ln x² − ln(x + 1), donc f′(x) = 1/x² − 1/(x + 1)"
         },
         {
           "id": "b",
-          "text": "(3x + 2)/(x(x + 1))"
+          "text": "f(x) = 2 ln x + ln(x + 1), donc f′(x) = 2/x + 1/(x + 1)"
         },
         {
           "id": "c",
-          "text": "1/x"
+          "text": "f(x) = 2 ln x − ln x − ln 1, donc f′(x) = 2/x − 1/x − 0"
         },
         {
           "id": "d",
-          "text": "(x + 2)/(x(x + 1))"
+          "text": "f(x) = 2 ln x − ln(x + 1), donc f′(x) = 2/x − 1/(x + 1)"
         }
       ],
       "correctOption": "d",
-      "explanation": "On écrit f(x) = 2 ln x − ln(x + 1) pour x > 0. Alors f′(x) = 2/x − 1/(x + 1) = (2(x + 1) − x)/(x(x + 1)) = (x + 2)/(x(x + 1)) ✓. Piège classique : ne dériver que le quotient u = x²/(x + 1) sans diviser par u (u′/u est la bonne dérivée de ln u), se tromper de signe sur ln(x + 1) (on trouve (3x + 2)/(x(x + 1))), ou dériver ln(x + 1) en 1/x.",
+      "explanation": "Pour x > 0, f(x) = ln x² − ln(x + 1) = 2 ln x − ln(x + 1). Alors f′(x) = 2/x − 1/(x + 1) = (2(x + 1) − x)/(x(x + 1)) = (x + 2)/(x(x + 1)) ✓. Piège classique : dériver ln x² en 1/x² (c'est 2x/x² = 2/x), se tromper de signe sur ln(x + 1), ou écrire ln(x + 1) = ln x + ln 1, ce qui est faux.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = ln(x²/(x + 1)) sur ]0 ; +∞[, avec f′(x) = (x + 2)/(x(x + 1)), lim₀⁺ f = −∞ et lim₊∞ f = +∞. Que peut-on affirmer de f ?",
+      "prompt": "Soit f(x) = ln(x²/(x + 1)) sur ]0 ; +∞[, de dérivée f′(x) = (x + 2)/(x(x + 1)). Que peut-on affirmer de f ?",
       "options": [
         {
           "id": "a",
@@ -151,27 +151,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit α la solution positive de x² = x + 1 et f(x) = ln(x²/(x + 1)), avec f′(x) = (x + 2)/(x(x + 1)). Quel est le coefficient directeur de la tangente T à la courbe de f au point A(α ; 0) ?",
+      "prompt": "Soit α la solution positive de x² = x + 1 et f(x) = ln(x²/(x + 1)), avec f′(x) = (x + 2)/(x(x + 1)). La tangente T à la courbe de f au point A(α ; 0) a pour coefficient directeur 1/α + 1/α³. Quelles égalités, tirées de α² = α + 1, l'établissent ?",
       "options": [
         {
           "id": "a",
-          "text": "1/α − 1/α³"
+          "text": "α(α + 1) = α² et α + 2 = α² + 1"
         },
         {
           "id": "b",
-          "text": "1 + 1/α²"
+          "text": "α(α + 1) = α³ et α + 2 = α² − 1"
         },
         {
           "id": "c",
-          "text": "α + 2"
+          "text": "α(α + 1) = α² et α + 2 = α² − 1"
         },
         {
           "id": "d",
-          "text": "1/α + 1/α³"
+          "text": "α(α + 1) = α³ et α + 2 = α² + 1"
         }
       ],
       "correctOption": "d",
-      "explanation": "f′(α) = (α + 2)/(α(α + 1)). Comme α + 1 = α², le dénominateur vaut α × α² = α³. Comme α² = α + 1, on a α² + 1 = α + 2, donc f′(α) = (α² + 1)/α³ = 1/α + 1/α³ ✓. Piège classique : mal simplifier le dénominateur (α(α + 1) = α × α² = α³, pas α² : on trouve 1 + 1/α²), se tromper de signe en séparant (α² + 1)/α³, ou oublier le dénominateur et garder α + 2.",
+      "explanation": "f′(α) = (α + 2)/(α(α + 1)). Comme α + 1 = α², le dénominateur vaut α × α² = α³. Et α + 2 = (α + 1) + 1 = α² + 1, donc f′(α) = (α² + 1)/α³ = 1/α + 1/α³ ✓. Piège classique : oublier un facteur α au dénominateur (on trouverait 1 + 1/α²), ou se tromper de signe en écrivant α + 2 à l'aide de α² (on trouverait 1/α − 1/α³).",
       "difficulty": 3
     },
     {
@@ -207,7 +207,7 @@
         },
         {
           "id": "b",
-          "text": "Ce sont les solutions de x² = x + 1, soit α et −1/α : A a pour abscisse celle du point d'intersection de droite"
+          "text": "Ce sont les solutions de x² = x + 1 : A a pour abscisse celle du point d'intersection situé à droite de l'axe des ordonnées"
         },
         {
           "id": "c",
@@ -223,27 +223,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 1 et x ≥ 1, on pose Gₙ(x) = ∫ de 1 à x de f(tⁿ) dt, avec f(s) = ln(s²/(s + 1)) strictement croissante sur ]0 ; +∞[ et f(1) = ln(1/2). Quel encadrement de Gₙ(x) est valable pour tout x ≥ 1, et pourquoi ?",
+      "prompt": "Pour n ≥ 1 et x ≥ 1, on pose Gₙ(x) = ∫ de 1 à x de f(tⁿ) dt, avec f(s) = ln(s²/(s + 1)) strictement croissante sur ]0 ; +∞[ et f(1) = ln(1/2). Quel argument établit que ln(1/2)(x − 1) ≤ Gₙ(x) ≤ f(xⁿ)(x − 1) ?",
       "options": [
         {
           "id": "a",
-          "text": "f(xⁿ)(x − 1) ≤ Gₙ(x) ≤ ln(1/2)(x − 1), car f est décroissante sur [1 ; +∞["
+          "text": "f(1) ≤ f(tⁿ) ≤ f(x) pour t ∈ [1 ; x], puis on intègre sur [1 ; x], de longueur x − 1"
         },
         {
           "id": "b",
-          "text": "ln(1/2)(x − 1) ≤ Gₙ(x) ≤ f(x)(x − 1), car f(1) ≤ f(tⁿ) ≤ f(x) pour t ∈ [1 ; x]"
+          "text": "f(1) ≤ f(t) ≤ f(xⁿ) pour t ∈ [1 ; x], puis on intègre sur [1 ; x], de longueur x − 1"
         },
         {
           "id": "c",
-          "text": "ln(1/2)(x − 1) ≤ Gₙ(x) ≤ f(xⁿ)(x − 1), car f(1) ≤ f(tⁿ) ≤ f(xⁿ) sur [1 ; x]"
+          "text": "f(1) ≤ f(tⁿ) ≤ f(xⁿ) pour t ∈ [1 ; x], puis on intègre sur [1 ; x], de longueur x − 1"
         },
         {
           "id": "d",
-          "text": "ln(1/2) ≤ Gₙ(x) ≤ f(xⁿ), car f(1) ≤ f(tⁿ) ≤ f(xⁿ) pour t ∈ [1 ; x]"
+          "text": "f(1) ≤ f(tⁿ) ≤ f(xⁿ) pour t ∈ [1 ; x], puis on multiplie par t, qui est compris entre 1 et x"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour t ∈ [1 ; x], on a 1 ≤ tⁿ ≤ xⁿ ; f étant croissante, f(1) ≤ f(tⁿ) ≤ f(xⁿ). On intègre cet encadrement sur [1 ; x], de longueur x − 1 : (x − 1) f(1) ≤ Gₙ(x) ≤ (x − 1) f(xⁿ), avec f(1) = ln(1/2) ✓. Piège classique : renverser les inégalités (f est croissante), majorer par f(x) alors que la variable de f est tⁿ (donc xⁿ), ou oublier la longueur x − 1 de l'intervalle d'intégration.",
+      "explanation": "Pour t ∈ [1 ; x], on a 1 ≤ tⁿ ≤ xⁿ ; f étant croissante, f(1) ≤ f(tⁿ) ≤ f(xⁿ). On intègre cet encadrement sur [1 ; x], de longueur x − 1 : (x − 1) f(1) ≤ Gₙ(x) ≤ (x − 1) f(xⁿ), avec f(1) = ln(1/2) ✓. Piège classique : majorer par f(x) alors que la variable de f est tⁿ (donc xⁿ), encadrer f(t) alors que la fonction intégrée est t ↦ f(tⁿ), ou multiplier au lieu d'intégrer.",
       "difficulty": 3
     },
     {
@@ -271,31 +271,31 @@
       "difficulty": 3
     },
     {
-      "prompt": "On fixe α = (1 + √5)/2, solution positive de x² = x + 1. Quelle est la limite de ⁿ√α quand n tend vers +∞ ?",
+      "prompt": "On fixe α = (1 + √5)/2, solution positive de x² = x + 1. Quel argument établit que ⁿ√α tend vers 1 quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "1, car ln(ⁿ√α) = (ln α)/n tend vers 0"
+          "text": "ln(ⁿ√α) = (ln α)/n tend vers 0 = ln 1, donc ⁿ√α tend vers 1"
         },
         {
           "id": "b",
-          "text": "+∞, car α > 1 et on multiplie α par lui-même de plus en plus"
+          "text": "La suite de terme ⁿ√α est décroissante et minorée par 1, donc sa limite est 1"
         },
         {
           "id": "c",
-          "text": "α, car ⁿ√α est une racine de α"
+          "text": "(ⁿ√α)ⁿ = α pour tout n, donc ⁿ√α se rapproche de α/α, égal à 1"
         },
         {
           "id": "d",
-          "text": "0, car l'exposant 1/n tend vers 0"
+          "text": "α > 1, donc ⁿ√α > 1 pour tout n, et la limite de la suite est 1"
         }
       ],
       "correctOption": "a",
-      "explanation": "On a ln(ⁿ√α) = (1/n) ln α → 0 quand n → +∞, donc ⁿ√α → 1 (ln est une bijection continue de ]0 ; +∞[ sur ℝ qui s'annule seulement en 1) ✓. Piège classique : croire que la racine n-ième d'un nombre plus grand que 1 grossit (elle se rapproche de 1), oublier qu'une racine n-ième tend vers α⁰ = 1 et non vers 0, ou la laisser égale à α.",
+      "explanation": "On a ln(ⁿ√α) = (1/n) ln α → 0 quand n → +∞, donc ⁿ√α → 1 (ln est une bijection continue de ]0 ; +∞[ sur ℝ qui s'annule seulement en 1) ✓. Piège classique : confondre un minorant avec la limite. Une suite décroissante et minorée par 1 converge vers un réel supérieur ou égal à 1, qui n'est pas forcément 1, et l'inégalité ⁿ√α > 1 seule ne donne même pas la convergence.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour x = ⁿ√α, on a xⁿ = α avec f(α) = 0, et Gₙ(x) vérifie ln(1/2)(x − 1) ≤ Gₙ(x) ≤ f(xⁿ)(x − 1). Quelle est la limite de Gₙ(ⁿ√α) quand n tend vers +∞ ?",
+      "prompt": "Soit f(s) = ln(s²/(s + 1)) pour s > 0 et α = (1 + √5)/2, de sorte que f(α) = 0. Pour n ≥ 1 et x ≥ 1, Gₙ(x) = ∫ de 1 à x de f(tⁿ) dt vérifie ln(1/2)(x − 1) ≤ Gₙ(x) ≤ f(xⁿ)(x − 1). Quelle est la limite de Gₙ(ⁿ√α) quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -311,39 +311,39 @@
         },
         {
           "id": "d",
-          "text": "ln α, car ⁿ√α − 1 est équivalent à (ln α)/n, donc Gₙ(ⁿ√α) tend vers ln α"
+          "text": "ln(1/2)(α − 1), car ⁿ√α tend vers α et la minorante donne alors la limite"
         }
       ],
       "correctOption": "b",
-      "explanation": "Avec x = ⁿ√α, xⁿ = α et f(α) = 0 : la majorante f(α)(ⁿ√α − 1) est nulle. La minorante ln(1/2)(ⁿ√α − 1) tend vers 0 car ⁿ√α → 1. Le théorème des gendarmes donne lim Gₙ(ⁿ√α) = 0 ✓. Piège classique : oublier le facteur (x − 1) de l'encadrement (la minorante serait la constante −ln 2), croire que f(xⁿ) varie avec n (xⁿ vaut toujours α ici), ou confondre Gₙ(ⁿ√α) avec une quantité du type n(ⁿ√α − 1).",
+      "explanation": "Avec x = ⁿ√α, xⁿ = α et f(α) = 0 : la majorante f(α)(ⁿ√α − 1) est nulle. La minorante ln(1/2)(ⁿ√α − 1) tend vers 0 car ⁿ√α → 1. Le théorème des gendarmes donne lim Gₙ(ⁿ√α) = 0 ✓. Piège classique : oublier le facteur (x − 1) de l'encadrement (la minorante serait la constante −ln 2), croire que f(xⁿ) varie avec n (xⁿ vaut toujours α ici), ou croire que ⁿ√α tend vers α.",
       "difficulty": 3
     },
     {
-      "prompt": "On fixe α = (1 + √5)/2 et on pose t = ⁿ√α, de sorte que ln t = (ln α)/n et t → 1. Quelle est la limite de (ⁿ√α − 1)/(1/n) = n(ⁿ√α − 1) quand n tend vers +∞ ?",
+      "prompt": "On fixe α = (1 + √5)/2 et on pose t = ⁿ√α, soit tⁿ = α. On admet que t tend vers 1 quand n tend vers +∞. Quel argument établit que (ⁿ√α − 1)/(1/n) = n(t − 1) tend vers ln α ?",
       "options": [
         {
           "id": "a",
-          "text": "1"
+          "text": "n(t − 1) = ln α × ln t/(t − 1), où ln t/(t − 1) tend vers 1"
         },
         {
           "id": "b",
-          "text": "0"
+          "text": "n(t − 1) = ln α × (t − 1), où le facteur t − 1 tend vers 1"
         },
         {
           "id": "c",
-          "text": "ln α"
+          "text": "n(t − 1) = ln α × (t − 1)/ln t, où (t − 1)/ln t tend vers 1"
         },
         {
           "id": "d",
-          "text": "1/ln α"
+          "text": "n(t − 1) = (t − 1)/ln t, où (t − 1)/ln t tend vers ln α"
         }
       ],
       "correctOption": "c",
-      "explanation": "On écrit n(t − 1) = ln α × (t − 1)/ln t, car n = ln α/ln t. Quand t → 1, ln t/(t − 1) → 1 (c'est la dérivée de ln en 1, égale à 1), donc (t − 1)/ln t → 1 et n(ⁿ√α − 1) → ln α ✓. Piège classique : traiter la forme indéterminée n × 0 comme 0 ou comme 1, ou inverser le quotient et trouver 1/ln α.",
+      "explanation": "De tⁿ = α on tire n ln t = ln α, soit n = ln α/ln t. On écrit alors n(t − 1) = ln α × (t − 1)/ln t. Quand t → 1, ln t/(t − 1) → 1 (c'est la dérivée de ln en 1, égale à 1), donc (t − 1)/ln t → 1 et n(ⁿ√α − 1) → ln α ✓. Piège classique : inverser le quotient en remplaçant n, perdre le facteur ln t ou le facteur ln α. Les écritures correspondantes ne sont pas égales à n(t − 1).",
       "difficulty": 3
     },
     {
-      "prompt": "Pour α = (1 + √5)/2 et Jₙ = n ∫ de 1 à ⁿ√α de 1/(1 + tⁿ) dt, la formule d'intégration par parties donne, en x = ⁿ√α et avec f(α) = 0, Jₙ = ln 2 − n(ⁿ√α − 1) − Gₙ(ⁿ√α). On sait que Gₙ(ⁿ√α) tend vers 0. Quelle est la limite de Jₙ quand n tend vers +∞ ?",
+      "prompt": "Pour α = (1 + √5)/2 et Jₙ = n ∫ de 1 à ⁿ√α de 1/(1 + tⁿ) dt, une intégration par parties donne Jₙ = ln 2 − n(ⁿ√α − 1) − Gₙ(ⁿ√α), où Gₙ(x) = ∫ de 1 à x de f(tⁿ) dt et f(s) = ln(s²/(s + 1)). Quelle est la limite de Jₙ quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -363,7 +363,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Dans Jₙ = ln 2 − n(ⁿ√α − 1) − Gₙ(ⁿ√α), le terme n(ⁿ√α − 1) tend vers ln α (dérivée de ln en 1 appliquée à t = ⁿ√α) et Gₙ(ⁿ√α) tend vers 0. Donc Jₙ → ln 2 − ln α = ln(2/α) ✓ (soit ln(√5 − 1) puisque 2/α = √5 − 1). Piège classique : se tromper de signe devant n(ⁿ√α − 1) (on trouve ln 2 + ln α), inverser le quotient, ou oublier de calculer la limite de ce terme et garder ln 2.",
+      "explanation": "Dans Jₙ = ln 2 − n(ⁿ√α − 1) − Gₙ(ⁿ√α), le terme n(ⁿ√α − 1) tend vers ln α (dérivée de ln en 1 appliquée à t = ⁿ√α) et Gₙ(ⁿ√α) tend vers 0, car il est compris entre ln(1/2)(ⁿ√α − 1) et f(α)(ⁿ√α − 1) = 0. Donc Jₙ → ln 2 − ln α = ln(2/α) ✓ (soit ln(√5 − 1) puisque 2/α = √5 − 1). Piège classique : se tromper de signe devant n(ⁿ√α − 1) (on trouve ln 2 + ln α), inverser le quotient, ou oublier de calculer la limite de ce terme et garder ln 2.",
       "difficulty": 3
     }
   ]

@@ -79,51 +79,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit B(2e^(iπ/3)), C(2e^(−iπ/3)), M(2e^(iθ)), N(2e^(i(θ + π/3))) et r la rotation de centre A(2) et d'angle π/3, d'expression z′ = e^(iπ/3) z + 2 − 2e^(iπ/3). Que valent r(B) et r(M) ?",
+      "prompt": "(Γ) est le cercle de centre O et de rayon 2. Soit B(1 + i√3), C(1 − i√3), M(2e^(iθ)) avec θ réel, N le point de (Γ) tel que (OM⃗, ON⃗) ≡ π/3 [2π], et r la rotation de centre A(2) et d'angle π/3. Que valent r(B) et r(M) ?",
       "options": [
         {
           "id": "a",
-          "text": "r(B) = A, centre de la rotation, et r(M) = N"
+          "text": "r(B) = C, et r(M) = N"
         },
         {
           "id": "b",
-          "text": "r(B) = C, et r(M) = N, car r conserve le cercle"
+          "text": "r(B) = C, et r(M) a pour affixe z_N + z_C"
         },
         {
           "id": "c",
-          "text": "r(B) = O, et r(M) = N (comme pour la rotation de centre O)"
+          "text": "r(B) = O, et r(M) = N"
         },
         {
           "id": "d",
-          "text": "r(B) = O et r(M) d'affixe z_N + z_C"
+          "text": "r(B) = O, et r(M) a pour affixe z_N + z_C"
         }
       ],
       "correctOption": "d",
-      "explanation": "r(B) a pour affixe e^(iπ/3) × 2e^(iπ/3) + 2 − 2e^(iπ/3) = 2(e^(i2π/3) − e^(iπ/3)) + 2 = 2 × (−1) + 2 = 0 : r(B) = O. Ensuite r(M) a pour affixe e^(iπ/3) × 2e^(iθ) + 2 − 2e^(iπ/3) = z_N + (2 − 2e^(iπ/3)) = z_N + (1 − i√3) = z_N + z_C ✓. Piège classique : prendre r(M) = N (c'est la rotation de centre O, pas de centre A), ou croire que le centre A est l'image de B.",
+      "explanation": "r a pour expression z′ = e^(iπ/3) z + 2 − 2e^(iπ/3), et B a pour affixe 1 + i√3 = 2e^(iπ/3). r(B) a donc pour affixe e^(iπ/3) × 2e^(iπ/3) + 2 − 2e^(iπ/3) = 2(e^(i2π/3) − e^(iπ/3)) + 2 = 2 × (−1) + 2 = 0 : r(B) = O. Ensuite r(M) a pour affixe e^(iπ/3) × 2e^(iθ) + 2 − 2e^(iπ/3) = z_N + (2 − 2e^(iπ/3)), car z_N = 2e^(i(θ + π/3)), soit z_N + (2 − (1 + i√3)) = z_N + (1 − i√3) = z_N + z_C ✓. Piège classique : prendre r(M) = N (c'est la rotation de centre O, pas de centre A), ou croire que r(B) = C parce que B et C sont symétriques par rapport à l'axe des abscisses (r est une rotation, pas cette symétrie).",
       "difficulty": 3
     },
     {
-      "prompt": "F est le milieu de [BM], K le milieu de [CN], et r est la rotation de centre A et d'angle π/3, avec r(B) = O et r(M) d'affixe z_N + z_C. Comment montre-t-on que r(F) = K ?",
+      "prompt": "(Γ) est le cercle de centre O et de rayon 2. Soit B(1 + i√3), C(1 − i√3), M(2e^(iθ)) avec θ réel, et N le point de (Γ) tel que (OM⃗, ON⃗) ≡ π/3 [2π]. F est le milieu de [BM], K celui de [CN], et r est la rotation de centre A(2) et d'angle π/3. Comment montre-t-on que r(F) = K ?",
       "options": [
         {
           "id": "a",
-          "text": "r conserve les milieux : r(F) est le milieu de [r(B)r(M)], soit (0 + z_N + z_C)/2 = z_K"
+          "text": "r(F) est le milieu de [r(B)r(M)], et ce segment a le même milieu que [CN]"
         },
         {
           "id": "b",
-          "text": "r conserve les milieux : r(F) = F, puisque F est le milieu de [BM]"
+          "text": "r(B) = C et r(M) = N, donc r(F) est le milieu de [CN], c'est-à-dire le point K"
         },
         {
           "id": "c",
-          "text": "r(F) a pour affixe (r(B) − r(M))/2 = −(z_N + z_C)/2, qui est l'affixe de K (milieu par différence)"
+          "text": "r(B) = N et r(M) = C, donc r(F) est le milieu de [NC], c'est-à-dire le point K"
         },
         {
           "id": "d",
-          "text": "r(F) a pour affixe r(B) + r(M) = z_N + z_C, qui est l'affixe de K"
+          "text": "r conserve les distances à A et AF = AK, donc l'image de F par r est K"
         }
       ],
       "correctOption": "a",
-      "explanation": "Une rotation est une isométrie, donc elle conserve les milieux : r(F) est le milieu de [r(B)r(M)]. L'affixe de ce milieu est (z_{r(B)} + z_{r(M)})/2 = (0 + z_N + z_C)/2 = (z_C + z_N)/2, qui est celle du milieu K de [CN] ✓. Piège classique : croire que F reste fixe (seul le centre A est fixe), retrancher au lieu d'additionner pour un milieu, ou oublier de diviser par 2.",
+      "explanation": "Une rotation conserve les milieux : r(F) est le milieu de [r(B)r(M)]. Or r(B) = O et r(M) a pour affixe z_N + z_C : le milieu de [r(B)r(M)] a pour affixe (0 + z_N + z_C)/2 = (z_C + z_N)/2, qui est celle du milieu K de [CN] ✓. Piège classique : croire que r envoie B et M sur C et N, dans un ordre ou dans l'autre (c'est faux, r n'a pas pour centre O), ou se contenter de AF = AK, qui place seulement r(F) et K sur un même cercle de centre A.",
       "difficulty": 3
     },
     {
@@ -151,27 +151,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "B(2e^(iπ/3)) et M(2e^(iθ)) ont pour milieu F, d'affixe e^(iπ/3) + e^(iθ). Quelle est l'expression de AF², avec A(2) ?",
+      "prompt": "B(1 + i√3) et M(2e^(iθ)), avec θ réel, ont pour milieu F, et A est le point d'affixe 2. Quel développement de |z_F − 2|² établit que AF² = 4 − 2√3 cos(θ + π/6) ?",
       "options": [
         {
           "id": "a",
-          "text": "AF² = 4 + 2√3 cos(θ + π/6)"
+          "text": "4 − 3 cos θ − √3 sin θ"
         },
         {
           "id": "b",
-          "text": "AF² = 4 − 2√3 cos(θ − π/6)"
+          "text": "4 + 3 cos θ − √3 sin θ"
         },
         {
           "id": "c",
-          "text": "AF² = 4 − 2√3 cos(θ + π/6)"
+          "text": "4 − 3 cos θ + √3 sin θ"
         },
         {
           "id": "d",
-          "text": "AF² = 4 − 2√3 sin(θ + π/6)"
+          "text": "4 − √3 cos θ + 3 sin θ"
         }
       ],
       "correctOption": "c",
-      "explanation": "z_F − 2 = (cos θ − 3/2) + i(sin θ + √3/2), car cos(π/3) = 1/2 et sin(π/3) = √3/2. Son carré du module vaut (cos θ − 3/2)² + (sin θ + √3/2)² = cos²θ + sin²θ − 3 cos θ + √3 sin θ + 9/4 + 3/4 = 4 − 3 cos θ + √3 sin θ. Or −3 cos θ + √3 sin θ = −2√3(cos θ cos(π/6) − sin θ sin(π/6)) = −2√3 cos(θ + π/6). Donc AF² = 4 − 2√3 cos(θ + π/6) ✓. Piège classique : se tromper de signe devant le cosinus ou de signe dans l'angle (θ − π/6), ou confondre cos(θ + π/6) et sin(θ + π/6).",
+      "explanation": "z_F = (1 + i√3)/2 + e^(iθ), donc z_F − 2 = (cos θ − 3/2) + i(sin θ + √3/2). Le carré de son module vaut (cos θ − 3/2)² + (sin θ + √3/2)² = cos²θ + sin²θ − 3 cos θ + √3 sin θ + 9/4 + 3/4 = 4 − 3 cos θ + √3 sin θ. Or −3 cos θ + √3 sin θ = −2√3(cos θ cos(π/6) − sin θ sin(π/6)) = −2√3 cos(θ + π/6). Donc AF² = 4 − 2√3 cos(θ + π/6) ✓. Piège classique : se tromper sur le signe du terme en sin θ (on trouve cos(θ − π/6)) ou des deux doubles produits (on trouve 4 + 2√3 cos(θ + π/6)), ou échanger les coefficients 3 et √3.",
       "difficulty": 3
     },
     {
@@ -183,7 +183,7 @@
         },
         {
           "id": "b",
-          "text": "θ = π/3 : AF = 2, car AFK est équilatéral de côté 2"
+          "text": "θ = π/3 : cos(θ + π/6) = 0 et AF = √4 = 2, car M est alors en B"
         },
         {
           "id": "c",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "AF² est maximal lorsque cos(θ + π/6) = −1, soit θ + π/6 ≡ π [2π], donc θ = 5π/6 ∈ ]−π ; π]. Alors AF² = 4 + 2√3 = (1 + √3)² et AF = 1 + √3 ✓ ; M a pour affixe 2e^(i5π/6). Piège classique : confondre maximum et minimum (cos = 1 donne le minimum AF = √3 − 1), prendre un angle sans rapport avec l'équation, ou donner AF² au lieu de AF.",
+      "explanation": "AF² est maximal lorsque cos(θ + π/6) = −1, soit θ + π/6 ≡ π [2π], donc θ = 5π/6 ∈ ]−π ; π]. Alors AF² = 4 + 2√3 = (1 + √3)² et AF = 1 + √3 ✓ ; M a pour affixe 2e^(i5π/6). Piège classique : confondre maximum et minimum (cos = 1 donne le minimum AF = √3 − 1), prendre un cas particulier (pour θ = π/3, M et F sont en B et AF = 2 < 1 + √3), ou donner AF² au lieu de AF.",
       "difficulty": 3
     }
   ]

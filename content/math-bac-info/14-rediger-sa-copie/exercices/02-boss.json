@@ -1,0 +1,173 @@
+{
+  "title": "⭐⭐⭐ Boss : complexes, entiers, matrices",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une copie résout z² − (3 + i)z + 4 + 3i = 0 :\n(1) « Δ = (3 + i)² − 4(4 + 3i) = −8 − 6i »\n(2) « (1 − 3i)² = −8 − 6i, donc 1 − 3i est une racine carrée de Δ »\n(3) « z₁ = ((3 + i) + (1 − 3i))/2 = 2 − i »\n(4) « z₂ = ((3 + i) − (1 − 3i))/2 = 1 − i »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1), sur le discriminant"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2), sur la racine carrée"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3), sur la solution z₁"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4), sur la solution z₂"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(3 + i) − (1 − 3i) = 2 + 4i, car retrancher −3i revient à ajouter 3i. Donc z₂ = 1 + 2i. Contrôle par la somme des solutions : (2 − i) + (1 + 2i) = 3 + i, le coefficient attendu.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "A, B et C ont pour affixes 1 + i, 2 + 4i et −2 + 2i. Une copie écrit seulement : « (z_B − z_A) conj(z_C − z_A) = −10i. Donc ABC est rectangle et isocèle en A. » Quelles lignes faut-il ajouter pour que la conclusion soit justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−10i est imaginaire pur, donc AB⃗ et AC⃗ sont orthogonaux"
+        },
+        {
+          "id": "b",
+          "text": "Le module de −10i vaut 10, donc AB × AC = 10"
+        },
+        {
+          "id": "c",
+          "text": "AB = |1 + 3i| = √10 et AC = |−3 + i| = √10"
+        },
+        {
+          "id": "d",
+          "text": "Le milieu de [BC] a pour affixe 3i"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Le produit imaginaire pur donne l'angle droit en A. Il ne dit rien de l'égalité des côtés : AB × AC = 10 serait vrai aussi avec AB = 2 et AC = 5. Il faut donc calculer les deux distances. Le milieu de [BC] ne sert pas ici.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Soit A = (0 1 1 ; 1 0 1 ; 1 1 0), écrite ligne par ligne, et K = (2 ; 4 ; −2), une colonne. Une question précédente donne A² = A + 2I₃. Remets dans l'ordre la rédaction qui donne A⁻¹, puis résout A × X = K.",
+      "options": [
+        {
+          "id": "a",
+          "text": "On divise ce produit par 2 pour obtenir I₃ : A est inversible et A⁻¹ = (1/2)(A − I₃)."
+        },
+        {
+          "id": "b",
+          "text": "On met A en facteur dans A² − A : A × (A − I₃) = 2I₃."
+        },
+        {
+          "id": "c",
+          "text": "On multiplie A × X = K à gauche par A⁻¹ : X = (1/2)(A × K − K)."
+        },
+        {
+          "id": "d",
+          "text": "De A² = A + 2I₃, on tire A² − A = 2I₃."
+        },
+        {
+          "id": "e",
+          "text": "Comme A × K = (2 ; 0 ; 6), on trouve X = (0 ; −2 ; 4)."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "On isole d'abord 2I₃, on factorise, on divise par 2 pour lire l'inverse. L'inverse étant connue, on multiplie à gauche, puis on calcule : (1/2)((2 ; 0 ; 6) − (2 ; 4 ; −2)) = (0 ; −2 ; 4).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quelle ligne de copie justifie correctement le reste de 3²⁰²⁶ dans la division par 7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3⁶ ≡ 1 [7] et 2026 = 6 × 337 + 4, donc 3²⁰²⁶ ≡ 3⁴ ≡ 4 [7] : le reste est 4"
+        },
+        {
+          "id": "b",
+          "text": "2026 ≡ 3 [7], donc 3²⁰²⁶ ≡ 3³ [7], et 27 = 3 × 7 + 6 : le reste est 6"
+        },
+        {
+          "id": "c",
+          "text": "3⁶ ≡ 1 [7] et 2026 = 6 × 337 + 4, donc 3²⁰²⁶ ≡ 3 × 4 ≡ 5 [7] : le reste est 5"
+        },
+        {
+          "id": "d",
+          "text": "3⁶ ≡ 1 [7] et 2026 est un nombre pair, donc 3²⁰²⁶ ≡ 1 [7] : le reste est 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "3³ = 27 ≡ −1 [7], donc 3⁶ ≡ 1 [7]. Alors 3²⁰²⁶ = (3⁶)³³⁷ × 3⁴ ≡ 81 ≡ 4 [7]. L'exposant ne se réduit pas modulo 7, il se décompose avec la période 6, et 3⁴ n'est pas 3 × 4.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour n ∈ ℕ*, on pose a = 5n + 3 et b = 2n − 1, d'où 2a − 5b = 11. Soit d = PGCD(a, b). Quelle conclusion une copie peut-elle justifier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "d divise 11, et 11 est un nombre premier, donc d = 1 pour tout n"
+        },
+        {
+          "id": "b",
+          "text": "2a − 5b = 11, donc, d'après le théorème de Bézout, d = 11 pour tout n"
+        },
+        {
+          "id": "c",
+          "text": "d divise 11, et 11 divise b si n ≡ 6 [11] : d = 11 dans ce cas, sinon d = 1"
+        },
+        {
+          "id": "d",
+          "text": "d divise 11, et 11 divise b si n ≡ 5 [11] : d = 11 dans ce cas, sinon d = 1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "d divise 2a − 5b = 11, donc d = 1 ou d = 11. Si 11 divise b, il divise 2a = 5b + 11, donc a, car 11 ∧ 2 = 1. Or 2n − 1 ≡ 0 [11] équivaut à 2n ≡ 12 [11], donc à n ≡ 6 [11]. Contrôle : n = 6 donne a = 33 et b = 11 ; n = 1 donne a = 8 et b = 1.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "m est un réel. Une copie étudie le système x + my = 2 et mx + 4y = 4 :\n(1) « Le déterminant est 4 − m². »\n(2) « Il est nul pour m = 2 et pour m = −2. »\n(3) « Si m ≠ 2 et m ≠ −2, le système a une solution unique. »\n(4) « Si m = 2 ou m = −2, le déterminant est nul, donc le système n'a aucune solution. »\nQuelle correction faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne (1) : le déterminant du système est 4 + m²"
+        },
+        {
+          "id": "b",
+          "text": "Ligne (4) : pour m = 2, il y a une infinité de solutions"
+        },
+        {
+          "id": "c",
+          "text": "Ligne (2) : seule la valeur m = 2 annule le déterminant"
+        },
+        {
+          "id": "d",
+          "text": "Ligne (4) : pour m = −2, il y a une infinité de solutions"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un déterminant nul oblige à revenir aux équations. Pour m = 2, x + 2y = 2 et 2x + 4y = 4 sont la même équation : une infinité de solutions. Pour m = −2, x − 2y = 2 et −2x + 4y = 4, soit x − 2y = −2 : aucune solution.",
+      "difficulty": 3
+    }
+  ]
+}

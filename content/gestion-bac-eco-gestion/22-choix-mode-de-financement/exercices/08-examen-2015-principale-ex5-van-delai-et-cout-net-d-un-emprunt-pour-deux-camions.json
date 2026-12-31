@@ -199,7 +199,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un gérant retient un projet si la VAN dépasse 30 000 D, si le délai de récupération ne dépasse pas 3 ans et 6 mois et si le coût net de financement est inférieur à 80 000 D en valeur absolue. Pour l'acquisition des deux camions, la VAN est supérieure à 30 000 D et le délai inférieur à 3 ans et 6 mois. Financement : camions de 100 000 D, emprunt de 60 000 D, le reste étant autofinancé, annuité constante de 15 425,55 D ; intérêts 5 400 ; 4 497,70 ; 3 514,19 ; 2 442,17 ; 1 273,68 D ; amortissement de 20 000 D par an ; impôt de 25 %. Coefficients d'actualisation à 10 % pour n = 1 à 5 : 0,909091 ; 0,826446 ; 0,751315 ; 0,683014 ; 0,620921. Que décide-t-il ?",
+      "prompt": "Un gérant retient un projet si la VAN dépasse 30 000 D, si le délai de récupération ne dépasse pas 3 ans et 6 mois et si le coût net de financement est inférieur à 80 000 D en valeur absolue. Deux camions coûtent 100 000 D et rapportent un cash-flow net de 38 750 D par an pendant 5 ans, sans valeur résiduelle. Financement : emprunt de 60 000 D, le reste étant autofinancé, annuité constante de 15 425,55 D ; intérêts 5 400 ; 4 497,70 ; 3 514,19 ; 2 442,17 ; 1 273,68 D ; amortissement de 20 000 D par an ; impôt de 25 %. Coefficients d'actualisation à 10 % pour n = 1 à 5 : 0,909091 ; 0,826446 ; 0,751315 ; 0,683014 ; 0,620921. Que décide-t-il ?",
       "options": [
         {
           "id": "a",
@@ -219,7 +219,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Coût net : époque 0 = −100 000 + 60 000 = −40 000 D ; flux des années 1 à 5 = annuité de 15 425,55 D, plus économies d'impôt sur les intérêts (25 %) et sur l'amortissement (5 000 D). Actualisés, ils donnent un coût net de 76 089,70 D en valeur absolue, inférieur à 80 000 D. VAN et délai respectent aussi leurs seuils : le projet est retenu ✓. Piège courant : oublier les économies d'impôt (coût supérieur à 80 000 D, donc rejet à tort) ou croire que le coût net se limite au total des intérêts (17 127,75 D), alors qu'il comprend aussi l'apport de l'époque 0 et les remboursements, nets des économies d'impôt.",
+      "explanation": "Coût net : époque 0 = −100 000 + 60 000 = −40 000 D ; flux des années 1 à 5 = annuité de 15 425,55 D, plus économies d'impôt sur les intérêts (25 %) et sur l'amortissement (5 000 D). Actualisés, ils donnent un coût net de 76 089,70 D en valeur absolue, inférieur à 80 000 D. VAN = 38 750 × 3,790787 − 100 000 = 46 893 D, supérieure à 30 000 D ; délai = 100 000 ÷ 38 750 = 2,58 ans, inférieur à 3 ans et 6 mois : le projet est retenu ✓. Piège courant : oublier les économies d'impôt (coût supérieur à 80 000 D, donc rejet à tort) ou croire que le coût net se limite au total des intérêts (17 127,75 D), alors qu'il comprend aussi l'apport de l'époque 0 et les remboursements, nets des économies d'impôt.",
       "difficulty": 3
     }
   ]

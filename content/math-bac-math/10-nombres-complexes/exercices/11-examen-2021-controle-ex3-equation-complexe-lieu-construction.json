@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit z₁ = −1/2 + i/(2√3). Quelle est son écriture exponentielle ?",
+      "prompt": "Soit z₁ la solution de partie imaginaire strictement positive de l'équation\nz² + z + 1/3 = 0\nQuelle est l'écriture exponentielle de z₁ ?",
       "options": [
         {
           "id": "a",
@@ -51,79 +51,79 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le module est |z₁| = √(1/4 + 1/12) = √(1/3) = 1/√3. Alors cos θ = (−1/2)/(1/√3) = −√3/2 et sin θ = (1/(2√3))/(1/√3) = 1/2 : θ = 5π/6 (deuxième quadrant). Donc z₁ = (1/√3) e^(i5π/6) ✓. Piège classique : ne pas placer l'argument dans le bon quadrant (π/6 correspond à une partie réelle positive), donner pour module |z₁|² = 1/3, ou confondre tan θ = −1/√3 (θ = 5π/6) avec 2π/3.",
+      "explanation": "Les solutions sont (−1 ± i/√3)/2, donc z₁ = −1/2 + i/(2√3). Le module est |z₁| = √(1/4 + 1/12) = √(1/3) = 1/√3. Alors cos θ = (−1/2)/(1/√3) = −√3/2 et sin θ = (1/(2√3))/(1/√3) = 1/2 : θ = 5π/6 (deuxième quadrant). Donc z₁ = (1/√3) e^(i5π/6) ✓. Piège classique : ne pas placer l'argument dans le bon quadrant (π/6 correspond à une partie réelle positive), donner pour module |z₁|² = 1/3, ou confondre tan θ = −1/√3 (θ = 5π/6) avec 2π/3.",
       "difficulty": 2
     },
     {
-      "prompt": "Dans le plan complexe, A et B sont les points d'affixes 1 et e^(i5π/6), et Δ est la droite d'équation x = −1/2. Comment montre-t-on que Δ coupe la droite (OB) au point C d'affixe z₁ = −1/2 + i/(2√3) ?",
+      "prompt": "Dans le plan complexe, B est le point d'affixe e^(i5π/6) et Δ la droite d'équation x = −1/2. Soit z₁ la solution de partie imaginaire strictement positive de z² + z + 1/3 = 0. Quels résultats établissent que Δ et la droite (OB) se coupent au point C d'affixe z₁ ?",
       "options": [
         {
           "id": "a",
-          "text": "Un point de (OB) d'affixe r e^(i5π/6) a pour partie réelle −r√3/2 ; elle vaut −1/2 pour r = 2/√3, d'où z_C = (2/√3)e^(i5π/6)"
+          "text": "Re(z₁) = −1/2, et z₁/e^(i5π/6) est imaginaire pur"
         },
         {
           "id": "b",
-          "text": "Un point de (OB) d'affixe r e^(i5π/6) a pour partie réelle −r√3/2 = −1/2 pour r = 1/√3, d'où z_C = (1/√3)e^(i5π/6) = z₁"
+          "text": "Re(z₁) = −1/2, et z₁/e^(i5π/6) est réel"
         },
         {
           "id": "c",
-          "text": "Un point de (OB) d'affixe r e^(i5π/6) a pour partie réelle −r/2 ; elle vaut −1/2 pour r = 1, d'où z_C = e^(i5π/6)"
+          "text": "|z₁| = 1/2, et z₁/e^(i5π/6) est imaginaire pur"
         },
         {
           "id": "d",
-          "text": "Un point de (OB) d'affixe r e^(i5π/6) a pour partie réelle −r√3/2 ; elle vaut −1/2 pour r = 1/√3, d'où z_C = (1/√3)e^(iπ/6)"
+          "text": "|z₁| = 1/2, et z₁/e^(i5π/6) est réel"
         }
       ],
       "correctOption": "b",
-      "explanation": "La droite (OB) est l'ensemble des points d'affixe r e^(i5π/6), r réel. Leur partie réelle est r cos(5π/6) = −r√3/2. Elle vaut −1/2 si et seulement si r = 1/√3 : le point d'intersection a pour affixe (1/√3)e^(i5π/6) = z₁ ✓. Piège classique : prendre cos(5π/6) = −1/2 (c'est −√3/2 ; cela donnerait r = 1), mal diviser −1/2 par −√3/2 (r = 2/√3 vient d'une division mal faite), ou changer l'argument en π/6 (on obtient le symétrique de C par rapport à l'axe imaginaire).",
+      "explanation": "Le point d'affixe z₁ est sur Δ si et seulement si Re(z₁) = −1/2, et sur (OB) si et seulement si z₁/z_B est réel (OC⃗ et OB⃗ colinéaires). Or z₁ = −1/2 + i/(2√3) = (1/√3)e^(i5π/6) : sa partie réelle est −1/2 et z₁/e^(i5π/6) = 1/√3 est réel. Le point est donc sur les deux droites, qui ne sont pas parallèles : c'est C ✓. Piège classique : confondre quotient réel (alignement avec O) et quotient imaginaire pur (angle droit en O), ou traduire « être sur Δ » par une condition sur le module, qui donne la distance à O et non la partie réelle.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit z₁ = (1/√3) e^(i5π/6) et z_D = i/(3√3). Comment vérifie-t-on que z_D = z₁³ ?",
+      "prompt": "Soit z₁ la solution de partie imaginaire strictement positive de z² + z + 1/3 = 0, r son module et α un argument de z₁. D est le point d'affixe z_D = i/(3√3). Quelles égalités établissent que z_D = z₁³ ?",
       "options": [
         {
           "id": "a",
-          "text": "z₁³ = (1/√3)³ e^(i5π/2) = (1/(3√3)) e^(i3π/2) = −i/(3√3)"
+          "text": "r³ = 1/(3√3) et 3α ≡ 3π/2 [2π]"
         },
         {
           "id": "b",
-          "text": "z₁³ = (1/√3) e^(i5π/2) = i/√3"
+          "text": "3r = 1/(3√3) et 3α ≡ π/2 [2π]"
         },
         {
           "id": "c",
-          "text": "z₁³ = (1/√3)³ e^(i5π/2) = (1/(3√3)) e^(iπ/2) = i/(3√3)"
+          "text": "r³ = 1/(3√3) et 3α ≡ π/2 [2π]"
         },
         {
           "id": "d",
-          "text": "z₁³ = (1/(3√3)) e^(i5π/18), qui n'est pas imaginaire pur"
+          "text": "3r = 1/(3√3) et 3α ≡ 3π/2 [2π]"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour une puissance, on élève le module à la puissance 3 et on multiplie l'argument par 3 : |z₁³| = (1/√3)³ = 1/(3√3) et arg z₁³ ≡ 3 × 5π/6 = 5π/2 ≡ π/2 [2π]. Donc z₁³ = (1/(3√3)) e^(iπ/2) = i/(3√3) = z_D ✓. Piège classique : réduire 5π/2 en 3π/2 au lieu de π/2, oublier d'élever le module au cube, ou diviser l'argument par 3 au lieu de le multiplier.",
+      "explanation": "Pour une puissance, on élève le module à la puissance 3 et on multiplie l'argument par 3. Ici z₁ = −1/2 + i/(2√3) = (1/√3) e^(i5π/6) : r³ = (1/√3)³ = 1/(3√3) et 3α = 5π/2 ≡ π/2 [2π]. Donc z₁³ = (1/(3√3)) e^(iπ/2) = i/(3√3) = z_D ✓. Piège classique : multiplier le module par 3 au lieu de l'élever au cube (3r = √3), ou réduire 5π/2 en 3π/2 au lieu de π/2 (on trouverait −i/(3√3)).",
       "difficulty": 2
     },
     {
-      "prompt": "Soit z₁ une solution de z² + z + 1/3 = 0 et z_D = z₁³. Quelle valeur obtient-on pour (z_D − 1)/(z₁ − 1) ?",
+      "prompt": "Soit z₁ une solution non réelle de z² + z + 1/3 = 0 et z_D = z₁³. Quelle écriture de z₁³ établit que (z_D − 1)/(z₁ − 1) = 2/3 ?",
       "options": [
         {
           "id": "a",
-          "text": "−2/3"
+          "text": "z₁³ = −(2/3)z₁ − 1/3"
         },
         {
           "id": "b",
-          "text": "3/2"
+          "text": "z₁³ = (2/3)z₁ − 1/3"
         },
         {
           "id": "c",
-          "text": "1/3"
+          "text": "z₁³ = (1/3)z₁ + 2/3"
         },
         {
           "id": "d",
-          "text": "2/3"
+          "text": "z₁³ = (2/3)z₁ + 1/3"
         }
       ],
       "correctOption": "d",
-      "explanation": "De z₁² = −z₁ − 1/3, on tire z₁³ = z₁ × z₁² = −z₁² − z₁/3 = z₁ + 1/3 − z₁/3 = (2/3)z₁ + 1/3. Donc z_D − 1 = (2/3)z₁ − 2/3 = (2/3)(z₁ − 1), et le quotient vaut 2/3 ✓. Il est réel : les points A, C et D sont alignés. Piège classique : se tromper de signe en remplaçant z₁² (z₁³ = −(2/3)z₁ − 1/3 donne −2/3), inverser le quotient (3/2), ou oublier de réduire −z₁/3 avec z₁.",
+      "explanation": "De z₁² = −z₁ − 1/3, on tire z₁³ = z₁ × z₁² = −z₁² − z₁/3 = z₁ + 1/3 − z₁/3 = (2/3)z₁ + 1/3. Donc z_D − 1 = (2/3)z₁ − 2/3 = (2/3)(z₁ − 1), et le quotient vaut 2/3 ✓. Il est réel : les points d'affixes 1, z₁ et z_D sont alignés. Piège classique : se tromper de signe en remplaçant z₁² (on trouve −(2/3)z₁ − 1/3), perdre le signe de la seule constante, ou échanger les coefficients 1/3 et 2/3 (le quotient vaudrait 1/3).",
       "difficulty": 3
     },
     {
@@ -199,51 +199,51 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit P le point de la droite Δ d'équation x = −1/2 d'affixe a, et Q le point d'affixe a³. Que peut-on dire des points A, P et Q ?",
+      "prompt": "Soit A le point d'affixe 1, P un point d'affixe a de la droite Δ d'équation x = −1/2, et Q le point d'affixe a³. Quel argument établit que A, P et Q sont alignés, quel que soit P sur Δ ?",
       "options": [
         {
           "id": "a",
-          "text": "P et Q sont symétriques par rapport à A, car (a³ − 1)/(a − 1) = −1"
+          "text": "a³/a = a² est imaginaire pur, car Re(a) = −1/2"
         },
         {
           "id": "b",
-          "text": "A, P et Q sont alignés, car (a³ − 1)/(a − 1) = a² + a + 1 est imaginaire pur"
+          "text": "(a³ − 1)/(a − 1) = a² + a + 1 est imaginaire pur, car Re(a) = −1/2"
         },
         {
           "id": "c",
-          "text": "O, P et Q sont alignés, car a³/a = a² est réel pour tout a de partie réelle −1/2"
+          "text": "a³/a = a² est réel, car Re(a) = −1/2"
         },
         {
           "id": "d",
-          "text": "A, P et Q sont alignés : (a³ − 1)/(a − 1) = a² + a + 1 est réel si Re(a) = −1/2"
+          "text": "(a³ − 1)/(a − 1) = a² + a + 1 est réel, car Re(a) = −1/2"
         }
       ],
       "correctOption": "d",
-      "explanation": "Comme a = x + iy avec x = −1/2, Im(a² + a) = y(2x + 1) = 0, donc a² + a est réel, et (a³ − 1)/(a − 1) = a² + a + 1 est réel : les vecteurs AP et AQ sont colinéaires, c'est-à-dire A, P, Q alignés ✓. Piège classique : parler de symétrie (le rapport n'est pas −1 en général), confondre réel et imaginaire pur (un quotient réel donne l'alignement, un imaginaire pur l'orthogonalité), ou vérifier l'alignement avec O alors que a² n'est pas réel pour a non réel de partie réelle −1/2.",
+      "explanation": "Avec a = −1/2 + iy, Im(a² + a) = y(2 × (−1/2) + 1) = 0, donc a² + a est réel, et (a³ − 1)/(a − 1) = a² + a + 1 est réel : les vecteurs AP⃗ et AQ⃗ sont colinéaires, c'est-à-dire A, P, Q alignés ✓. Q est donc sur la droite (AP). Piège classique : confondre réel et imaginaire pur (un quotient réel donne l'alignement, un imaginaire pur l'orthogonalité), ou étudier a³/a, qui compare OP⃗ et OQ⃗ et non AP⃗ et AQ⃗ (a² n'est d'ailleurs pas réel si a n'est pas réel).",
       "difficulty": 3
     },
     {
-      "prompt": "Avec a = −1/2 + iy (y réel non nul), P est le point d'affixe a et Q celui d'affixe a³. Quelle relation vectorielle lie AQ et AP ?",
+      "prompt": "Avec a = −1/2 + iy (y réel non nul), A est le point d'affixe 1, P celui d'affixe a et Q celui d'affixe a³. Quelle relation vectorielle lie AQ⃗ et AP⃗ ?",
       "options": [
         {
           "id": "a",
-          "text": "AQ = (3/4 − y²) AP"
+          "text": "AQ⃗ = (3/4 − y²) AP⃗"
         },
         {
           "id": "b",
-          "text": "AQ = (3/4 + y²) AP"
+          "text": "AQ⃗ = (3/4 + y²) AP⃗"
         },
         {
           "id": "c",
-          "text": "AQ = (1/4 − y²) AP"
+          "text": "AQ⃗ = (1/4 − y²) AP⃗"
         },
         {
           "id": "d",
-          "text": "AQ = (3/4 − y) AP"
+          "text": "AQ⃗ = (3/4 − y) AP⃗"
         }
       ],
       "correctOption": "a",
-      "explanation": "On a (a³ − 1)/(a − 1) = a² + a + 1. Pour a = −1/2 + iy, a² + a = a(a + 1) = (−1/2 + iy)(1/2 + iy) = −1/4 − y² (les termes en iy se compensent). Donc a² + a + 1 = 3/4 − y², et AQ = (3/4 − y²) AP ✓. Pour y² = 1/12 (cas de z₁), on retrouve 2/3. Piège classique : mal développer le produit (−1/2)(1/2) ou i²y² (on obtient +y²), oublier le + 1 de a² + a + 1 (on trouve 1/4 − y²), ou écrire y au lieu de y².",
+      "explanation": "On a (a³ − 1)/(a − 1) = a² + a + 1. Pour a = −1/2 + iy, a² + a = a(a + 1) = (−1/2 + iy)(1/2 + iy) = −1/4 − y² (les termes en iy se compensent). Donc a² + a + 1 = 3/4 − y², et AQ⃗ = (3/4 − y²) AP⃗ ✓. Pour y² = 1/12 (cas de z₁), on retrouve 2/3. Piège classique : mal développer le produit (−1/2)(1/2) ou i²y² (on obtient +y²), oublier le + 1 de a² + a + 1 (on trouve 1/4 − y²), ou écrire y au lieu de y².",
       "difficulty": 3
     }
   ]
