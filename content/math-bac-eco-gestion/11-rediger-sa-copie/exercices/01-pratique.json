@@ -32,7 +32,13 @@
         }
       ],
       "answerKey": {
-        "order": ["c", "a", "e", "d", "b"]
+        "order": [
+          "c",
+          "a",
+          "e",
+          "d",
+          "b"
+        ]
       },
       "explanation": "Le signe de h vient d'abord : il permet d'écrire l'aire comme une intégrale. On choisit ensuite une primitive, on calcule H(3) − H(1) = 3 ln 3 − 3 + 1, puis on conclut avec l'unité d'aire : 𝒜 = (3 ln 3 − 2) u.a.",
       "difficulty": 1
@@ -97,7 +103,7 @@
     },
     {
       "type": "multi",
-      "prompt": "On définit w₀ = 20 et wₙ₊₁ = 0,5wₙ + 6. Les cinq lignes suivantes sont vraies. Lesquelles suffisent, chacune à elle seule, à prouver que wₙ → 12 ?",
+      "prompt": "On définit w₀ = 20 et wₙ₊₁ = 0,5wₙ + 6. Les cinq lignes suivantes sont vraies. Lesquelles suffisent, chacune à elle seule et sans réutiliser la relation de récurrence, à prouver que wₙ → 12 ?",
       "options": [
         {
           "id": "a",
@@ -117,13 +123,17 @@
         },
         {
           "id": "e",
-          "text": "(wₙ) converge, et ℓ = 0,5ℓ + 6 a pour seule solution 12"
+          "text": "(wₙ) converge vers un réel ℓ qui vérifie ℓ = 0,5ℓ + 6"
         }
       ],
       "answerKey": {
-        "correct": ["a", "d", "e"]
+        "correct": [
+          "a",
+          "d",
+          "e"
+        ]
       },
-      "explanation": "Avec −1 < 0,5 < 1, 0,5ⁿ → 0 et wₙ → 12. Si |wₙ − 12| ≤ 8/(n + 1), qui tend vers 0, alors wₙ → 12. Décroissante et minorée par 12 prouve la convergence, mais la limite pourrait être plus grande que 12. Résoudre ℓ = 0,5ℓ + 6 ne donne la limite que si l'on sait que la suite converge.",
+      "explanation": "Avec −1 < 0,5 < 1, 0,5ⁿ → 0 et wₙ → 12. Si |wₙ − 12| ≤ 8/(n + 1), qui tend vers 0, alors wₙ → 12. Si wₙ → ℓ avec ℓ = 0,5ℓ + 6, alors 0,5ℓ = 6 et ℓ = 12. « Décroissante et minorée par 12 » prouve la convergence, mais ne donne pas la limite : une telle suite peut tendre vers 15. Résoudre ℓ = 0,5ℓ + 6 ne prouve rien tant que l'on ne sait pas que la suite converge.",
       "difficulty": 2
     },
     {

@@ -20,7 +20,7 @@ Session principale 2021, exercice 4 : f(x) = x − e^(x − 2) sur ℝ, de courb
 
 _Le correcteur cherche : la différence f(x) − x, sa limite 0, puis le voisinage._
 
-2. **Limites en +∞.** eˣ/x → +∞, donc 1 − (eˣ/x) e⁻² → −∞. D'après la question 2.a, f(x) = x (1 − (eˣ/x) e⁻²), donc f(x) → −∞. De plus f(x)/x = 1 − (eˣ/x) e⁻² → −∞. La courbe (C) admet une branche parabolique de direction (O, j⃗) au voisinage de +∞.
+2. **Limites en +∞.** Quand x → +∞, eˣ/x → +∞, donc 1 − (eˣ/x) e⁻² → −∞. D'après la question 2.a, f(x) = x (1 − (eˣ/x) e⁻²), donc f(x) → −∞. De plus f(x)/x = 1 − (eˣ/x) e⁻² → −∞. La courbe (C) admet une branche parabolique de direction (O, j⃗) au voisinage de +∞.
 
 _Le correcteur cherche : la limite de eˣ/x, les deux limites, puis la direction de la branche._
 
@@ -141,7 +141,7 @@ Session principale 2025, exercice 4 : f(x) = 3x e^(2 − x) sur [0 ; +∞[. Vér
 
 ---
 
-F est dérivable sur [0 ; +∞[ et F′(x) = −3 e^(2 − x) − 3(x + 1) × (−e^(2 − x)) = (−3 + 3x + 3) e^(2 − x) = 3x e^(2 − x) = f(x). Donc F est une primitive de f.
+F est dérivable sur [0 ; +∞[ et F′(x) = −3 e^(2 − x) − 3(x + 1) × (−e^(2 − x)) = (−3 + 3x + 3) e^(2 − x) = 3x e^(2 − x) = f(x). Donc F est une primitive de f sur [0 ; +∞[.
 
 ∫₁³ f(t) dt = F(3) − F(1) = −12 e⁻¹ − (−6e) = 6e − 12/e.
 
@@ -166,7 +166,7 @@ Une intégrale devient une réponse quand tu as écrit le signe de f, divisé si
 
 ## 🔁 Suite récurrente : récurrence, convergence, rang d'un seuil
 
-Session principale 2018, exercice 2 : U₁ = 800 et, pour tout n ∈ ℕ*, Uₙ₊₁ = 0,7Uₙ + 300. On demande de montrer par récurrence que Uₙ ≤ 1000, de montrer que la suite est croissante et d'en déduire qu'elle est convergente. La question 2.c établit ensuite que Uₙ = 200(5 − 0,7ⁿ⁻¹). Uₙ est le nombre de clients d'un magasin le n-ième mois après son ouverture : quel est le rang du mois où ce nombre dépassera 990 ? Que faut-il écrire avant chaque « donc » ?
+Session principale 2018, exercice 2 : U₁ = 800 et, pour tout n ∈ ℕ*, Uₙ₊₁ = 0,7Uₙ + 300. On demande de montrer par récurrence que Uₙ ≤ 1000, de montrer que la suite est croissante et d'en déduire qu'elle est convergente. La question 2.c établit ensuite que Uₙ = 200(5 − 0,7ⁿ⁻¹). Uₙ est le nombre de clients d'un magasin lors du n-ième mois d'ouverture : quel est le rang du mois où ce nombre dépassera 990 ? Que faut-il écrire avant chaque « donc » ?
 
 ::: exemple La copie modèle
 
@@ -263,13 +263,13 @@ _Le correcteur cherche : une équation par donnée, la simplification dite, puis
 :::
 
 ::: piege
-**Erreur : lire l'inverse sans regarder le nombre devant I₃.** Pour deux autres matrices A et B, une copie écrit : « Le calcul donne A × B = 9I₃, donc A⁻¹ = B ». Elle tente parce que tous les zéros sont à leur place. Mais A × A⁻¹ doit valoir I₃, pas 9I₃. On divise par 9 : A × (1/9)B = I₃, donc A⁻¹ = (1/9)B. Avec A⁻¹ = B, les solutions du système seraient neuf fois trop grandes, et le contrôle dans une équation le montrerait.
+**Erreur : lire l'inverse sans regarder le nombre devant I₃.** Pour deux autres matrices A et B, une copie écrit : « Le calcul donne A × B = 4I₃, donc A⁻¹ = B ». Elle tente parce que tous les zéros sont à leur place. Mais A × A⁻¹ doit valoir I₃, pas 4I₃. On divise par 4 : A × (1/4)B = I₃, donc A⁻¹ = (1/4)B. Avec A⁻¹ = B, les solutions du système seraient quatre fois trop grandes, et le contrôle dans une équation le montrerait.
 :::
 
 ::: methode
 
 1. Produit : détailler les coefficients et nommer la matrice obtenue.
-2. Inverse : arriver à un produit égal à I₃, puis lire A⁻¹.
+2. Inverse : déterminant non nul pour dire « inversible » ; produit égal à I₃ pour lire A⁻¹.
 3. Système : A × X = K, A inversible, X = A⁻¹ × K dans cet ordre.
 4. Contrôle dans les trois équations, puis ensemble des solutions.
 5. Situation : une équation par donnée, simplifiée s'il le faut, puis une phrase de réponse.
@@ -281,7 +281,7 @@ Session principale 2023, exercice 2 : A = (1 1 0 ; −2 1 1 ; 1 −2 2) et B = (
 
 ---
 
-Je développe suivant la première colonne : det(A) = 1 × |1 1 ; −2 2| − (−2) × |1 0 ; −2 2| + 1 × |1 0 ; 1 1| = (2 + 2) + 2 × 2 + 1 = 9. Comme det(A) ≠ 0, A est inversible.
+Je développe suivant la première colonne : dét(A) = 1 × |1 1 ; −2 2| − (−2) × |1 0 ; −2 2| + 1 × |1 0 ; 1 1| = (2 + 2) + 2 × 2 + 1 = 9. Comme dét(A) ≠ 0, A est inversible.
 
 A × B : première ligne 4 + 5 = 9 ; −2 + 2 = 0 ; 1 − 1 = 0. Deuxième ligne −8 + 5 + 3 = 0 ; 4 + 2 + 3 = 9 ; −2 − 1 + 3 = 0. Troisième ligne 4 − 10 + 6 = 0 ; −2 − 4 + 6 = 0 ; 1 + 2 + 6 = 9. Donc A × B = 9I₃, soit A × (1/9)B = I₃, et A⁻¹ = (1/9)B.
 
@@ -292,7 +292,7 @@ Contrôle : 1 + 1 = 2 ; −2 + 1 − 5 = −6 ; 1 − 2 − 10 = −11. Donc a =
 **Compte tes points** (6 éléments attendus) :
 
 - déterminant détaillé, avec la colonne ou la ligne choisie et les signes + − + ;
-- « det(A) ≠ 0 » écrit avant « inversible » ;
+- « dét(A) ≠ 0 » écrit avant « inversible » ;
 - A × B = 9I₃, avec le détail ;
 - division par 9 pour lire A⁻¹ ;
 - écriture matricielle, puis A⁻¹ × K ;
@@ -301,7 +301,7 @@ Contrôle : 1 + 1 = 2 ; −2 + 1 − 5 = −6 ; 1 − 2 − 10 = −11. Donc a =
 :::
 
 ::: retenir
-On n'écrit A⁻¹ qu'après un produit égal à I₃, et on ne quitte un système qu'après l'avoir contrôlé.
+On n'écrit A⁻¹ qu'après un déterminant non nul ou un produit égal à I₃, et on ne quitte un système qu'après l'avoir contrôlé.
 :::
 
 ## 📊 Statistiques : ajuster, prévoir, choisir un ajustement
@@ -328,11 +328,11 @@ Une fois le nuage tracé, on demande de justifier un ajustement affine, puis de 
 
 _Le correcteur cherche : une phrase sur la forme du nuage, pas seulement « oui »._
 
-2. **Paramètres.** x̄ = 5 et ȳ ≈ 1,662. V(x) = 285/9 − 5² ≈ 6,667 et cov(x ; y) = (1/9)Σxᵢyᵢ − x̄ × ȳ = 0,442. Je garde toutes les décimales dans la calculatrice et j'arrondis à la fin.
+2. **Paramètres.** x̄ = 5 et ȳ ≈ 1,662. V(x) = (1/9)Σxᵢ² − x̄² = 285/9 − 5² ≈ 6,667 et cov(x ; y) = (1/9)Σxᵢyᵢ − x̄ × ȳ = 78,748/9 − 5 × ȳ ≈ 0,442. Je garde toutes les décimales dans la calculatrice et j'arrondis à la fin.
 
 _Le correcteur cherche : le point moyen, la variance et la covariance, avec leurs formules._
 
-3. **Droite D′.** a = cov(x ; y)/V(x) = 0,442/6,667 ≈ 0,066 et b = ȳ − a x̄ ≈ 1,330. Donc D′ : y = 0,066x + 1,330.
+3. **Droite D′.** a = cov(x ; y)/V(x) ≈ 0,0663, soit 0,066 au millième, et b = ȳ − a x̄ ≈ 1,6616 − 0,0663 × 5 ≈ 1,330. Donc D′ : y = 0,066x + 1,330.
 
 _Le correcteur cherche : a et b avec leurs formules, l'arrondi demandé, puis l'équation complète._
 
@@ -421,7 +421,7 @@ _Le correcteur cherche : pour chaque valeur, l'événement écrit avec T et L, p
 
 _Le correcteur cherche : le tableau complet, dont la somme vaut 1._
 
-5. **Espérance.** E(X) = 0 × 0,72 + 50 × 0,08 + 150 × 0,06 + 200 × 0,14 = 4 + 9 + 28 = 41. Sur un grand nombre de clients, la dépense moyenne est de 41 dinars par client.
+5. **Espérance.** E(X) = 0 × 0,72 + 50 × 0,08 + 150 × 0,06 + 200 × 0,14 = 4 + 9 + 28 = 41. Sur un grand nombre de clients, un client dépense en moyenne 41 dinars.
 
 _Le correcteur cherche : la somme des produits, puis une phrase avec « en moyenne » et l'unité._
 
@@ -435,7 +435,7 @@ _Le correcteur cherche : la somme des produits, puis une phrase avec « en moyen
 
 1. Arbre : traduire l'énoncé en lettres, compléter chaque branche par 1 moins l'autre.
 2. Probabilités totales : la partition, la formule en lettres, puis les nombres.
-3. Variable aléatoire : un événement écrit pour chaque valeur.
+3. Variable aléatoire : un événement écrit pour chaque valeur ; pour une loi binomiale, le succès, n et p, puis « au moins un » par le contraire « aucun ».
 4. Loi : un tableau, avec la somme contrôlée.
 5. Espérance : la somme des produits, puis une phrase avec l'unité.
 
@@ -448,7 +448,7 @@ Session de contrôle 2026, exercice 3 : A est « l'appel choisi est effectué av
 
 A et Ā forment une partition, et p(Ā) = 1 − 0,6 = 0,4. Donc p(B) = p(A) × p(B/A) + p(Ā) × p(B/Ā) = 0,6 × 0,84 + 0,4 × 0,24 = 0,504 + 0,096 = 0,6.
 
-On répète 4 fois la même épreuve, dont le succès est « l'appel est professionnel », de probabilité p(B) = 0,6. X suit la loi binomiale de paramètres n = 4 et p = 0,6.
+On répète 4 fois, de façon indépendante, la même épreuve, dont le succès est « l'appel est professionnel », de probabilité p(B) = 0,6. X suit la loi binomiale de paramètres n = 4 et p = 0,6.
 
 « Au moins un appel professionnel » est le contraire de « aucun appel professionnel ». Donc p(X ≥ 1) = 1 − p(X = 0) = 1 − 0,4⁴ = 1 − 0,0256 = 0,9744.
 
