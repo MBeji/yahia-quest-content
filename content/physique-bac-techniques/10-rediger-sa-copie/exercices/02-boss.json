@@ -1,0 +1,155 @@
+{
+  "title": "⭐⭐⭐ Boss : filtres et oscillateurs",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On connaît la courbe T(N) et la résistance totale R + r d'un filtre passe-bande RLC série. Remets dans l'ordre la rédaction qui trouve L, puis C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "À la hauteur T₀/√2, je lis alors les deux fréquences de coupure N_b et N_h."
+        },
+        {
+          "id": "b",
+          "text": "Avec cette inductance, N₀ = 1/(2π√(LC)) donne C = 1/(4π²N₀²L)."
+        },
+        {
+          "id": "c",
+          "text": "Le sommet de la courbe donne la transmittance maximale T₀ et la fréquence N₀."
+        },
+        {
+          "id": "d",
+          "text": "De ce facteur de qualité, qui vaut aussi 2πN₀L/(R + r), je tire L."
+        },
+        {
+          "id": "e",
+          "text": "Leur différence est la largeur ΔN, donc Q = N₀/ΔN."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "a", "e", "d", "b"]
+      },
+      "explanation": "Le sommet donne T₀, qui fixe la hauteur de lecture des coupures. Leur différence donne ΔN, puis Q. Q et R + r donnent L ; L et N₀ donnent C.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un solide de masse m = 0,10 kg oscille sans frottement au bout d'un ressort. Un capteur note trois dates successives où sa vitesse s'annule : 0,20 s ; 0,60 s ; 1,00 s. Quelle ligne de copie donne correctement T₀ et k ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T₀ = 0,40 s, donc k = 4π²m/T₀² = 25 N·m⁻¹",
+          "misconceptionTag": "phys.elec.demi-periode-prise-pour-periode"
+        },
+        {
+          "id": "b",
+          "text": "T₀ = 0,80 s, donc k = 4π²m/T₀² = 6,2 N·m⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "T₀ = 0,80 s, donc k = 2πm/T₀ = 0,79 N·m⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "T₀ = 1,00 s, donc k = 4π²m/T₀² = 3,9 N·m⁻¹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La vitesse s'annule à chaque extrémité du mouvement : deux fois par période. De 0,20 s à 0,60 s, le solide passe d'une extrémité à l'autre, soit T₀/2. Donc T₀ = 1,00 − 0,20 = 0,80 s. De T₀ = 2π√(m/k), on tire k = 4π²m/T₀² = 4π² × 0,10/0,80² = 6,2 N·m⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un filtre passe-bas actif reçoit une tension d'amplitude 0,50 V. À sa fréquence de coupure, la sortie a pour amplitude 2,0 V. Une copie écrit : « G₀ = 20 log(2,0/0,50) = 12 dB. » Quelle valeur du gain maximal G₀, en dB, doit-elle trouver ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 15,
+        "tolerance": 0.1
+      },
+      "explanation": "À la coupure, T = 2,0/0,50 = 4,0, mais cette valeur est T₀/√2, pas T₀. Le gain y vaut 20 log 4,0 = 12 dB, soit G₀ − 3 dB. Donc G₀ = 12 + 3 = 15 dB. La copie a donné le gain à la coupure à la place du gain maximal.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un solide (S), de masse 0,15 kg, oscille sans frottement au bout d'un ressort horizontal de raideur 24 N·m⁻¹. À une certaine date, x = −2,5 cm. Une copie écrit :\nLigne 1 : « x < 0, donc le ressort est comprimé. »\nLigne 2 : « T_x = −k·x = −24 × (−0,025) = +0,60 N. »\nLigne 3 : « T_x > 0, donc (S) se déplace vers les x positifs. »\nLigne 4 : « a_x = T_x/m = 0,60/0,15 = +4,0 m·s⁻². »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur l'état du ressort"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur la tension du ressort"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur le sens du mouvement"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur l'accélération"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La somme des forces donne le sens de l'accélération, pas celui de la vitesse. À x = −2,5 cm, (S) peut aller vers la gauche en ralentissant, ou revenir vers la droite en accélérant : dans les deux cas, T_x = +0,60 N et a_x = +4,0 m·s⁻². Pour connaître le sens du mouvement, il faut une autre information, comme la courbe x(t).",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un pendule élastique, k = 20 N·m⁻¹, subit un frottement visqueux et une force excitatrice F(t) d'amplitude F_m = 0,30 N. À la fréquence propre N₀, l'élongation a pour amplitude X_m = 5,0 cm. Quelles affirmations de copie sont vraies à cette fréquence ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La vitesse de G est en phase avec F"
+        },
+        {
+          "id": "b",
+          "text": "L'élongation est en retard de π/2 sur F"
+        },
+        {
+          "id": "c",
+          "text": "La tension du ressort a pour amplitude 0,30 N"
+        },
+        {
+          "id": "d",
+          "text": "À une fréquence un peu plus basse, X_m serait plus grande"
+        },
+        {
+          "id": "e",
+          "text": "F compense à tout instant la tension du ressort"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "À N₀, m d²x/dt² = −k·x : il reste F = h·v. La force compense donc le frottement, pas la tension. v est en phase avec F, et x est en retard de π/2 sur v, donc sur F. La tension a pour amplitude k·X_m = 20 × 0,050 = 1,0 N, plus de trois fois F_m. Enfin, la résonance d'élongation a lieu un peu avant N₀ : X_m y est plus grande.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La courbe donne la mesure algébrique T_x(t) de la tension du ressort d'un pendule horizontal, sur l'axe où l'on repère x.\n<svg viewBox=\"0 0 340 190\"><title>Mesure algébrique de la tension du ressort en fonction du temps : sinusoïde</title><path d=\"M71.8 154 V24 M99.6 154 V24 M127.4 154 V24 M155.2 154 V24 M183 154 V24 M210.8 154 V24 M238.6 154 V24 M266.4 154 V24 M294.2 154 V24 M322 154 V24 M44 154 H322 M44 121.5 H322 M44 56.5 H322 M44 24 H322\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 154 V18\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 89 H326\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 86 V92 M99.6 86 V92 M155.2 86 V92 M210.8 86 V92 M266.4 86 V92 M322 86 V92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41 24 H47 M41 89 H47 M41 154 H47\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"44,89 46,91.9 48,94.8 50,97.7 51.9,100.6 53.9,103.4 55.9,106.2 57.9,108.9 59.9,111.6 61.9,114.2 63.9,116.7 65.8,119.1 67.8,121.4 69.8,123.7 71.8,125.8 73.8,127.8 75.8,129.7 77.8,131.4 79.7,133 81.7,134.5 83.7,135.9 85.7,137 87.7,138.1 89.7,139 91.7,139.7 93.6,140.3 95.6,140.7 97.6,140.9 99.6,141 101.6,140.9 103.6,140.7 105.6,140.3 107.5,139.7 109.5,139 111.5,138.1 113.5,137 115.5,135.9 117.5,134.5 119.5,133 121.4,131.4 123.4,129.7 125.4,127.8 127.4,125.8 129.4,123.7 131.4,121.4 133.4,119.1 135.3,116.7 137.3,114.2 139.3,111.6 141.3,108.9 143.3,106.2 145.3,103.4 147.3,100.6 149.2,97.7 151.2,94.8 153.2,91.9 155.2,89 157.2,86.1 159.2,83.2 161.2,80.3 163.1,77.4 165.1,74.6 167.1,71.8 169.1,69.1 171.1,66.4 173.1,63.8 175.1,61.3 177,58.9 179,56.6 181,54.3 183,52.2 185,50.2 187,48.3 189,46.6 190.9,45 192.9,43.5 194.9,42.1 196.9,41 198.9,39.9 200.9,39 202.9,38.3 204.8,37.7 206.8,37.3 208.8,37.1 210.8,37 212.8,37.1 214.8,37.3 216.8,37.7 218.7,38.3 220.7,39 222.7,39.9 224.7,41 226.7,42.1 228.7,43.5 230.7,45 232.6,46.6 234.6,48.3 236.6,50.2 238.6,52.2 240.6,54.3 242.6,56.6 244.6,58.9 246.5,61.3 248.5,63.8 250.5,66.4 252.5,69.1 254.5,71.8 256.5,74.6 258.5,77.4 260.4,80.3 262.4,83.2 264.4,86.1 266.4,89 268.4,91.9 270.4,94.8 272.4,97.7 274.3,100.6 276.3,103.4 278.3,106.2 280.3,108.9 282.3,111.6 284.3,114.2 286.3,116.7 288.2,119.1 290.2,121.4 292.2,123.7 294.2,125.8 296.2,127.8 298.2,129.7 300.2,131.4 302.1,133 304.1,134.5 306.1,135.9 308.1,137 310.1,138.1 312.1,139 314.1,139.7 316,140.3 318,140.7 320,140.9 322,141\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"44\" y=\"171\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"99.6\" y=\"171\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0,2</text><text x=\"155.2\" y=\"171\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0,4</text><text x=\"210.8\" y=\"171\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0,6</text><text x=\"266.4\" y=\"171\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0,8</text><text x=\"322\" y=\"171\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">1,0</text><text x=\"37\" y=\"28\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">1</text><text x=\"37\" y=\"93\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"37\" y=\"158\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">−1</text><text x=\"322\" y=\"188\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">t (s)</text><text x=\"4\" y=\"13\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">T<tspan dy=\"3\" font-size=\"9\">x</tspan></text><text x=\"22.7\" y=\"13\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">(N)</text></g></svg>\nOn cherche la phase φ_x de x(t) = X_m sin(2πt/T₀ + φ_x). Quelle ligne est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "T_x = −k·x : x part de 0 en croissant, donc φ_x = 0"
+        },
+        {
+          "id": "b",
+          "text": "T_x = −k·x : x part de 0 en décroissant, donc φ_x = π"
+        },
+        {
+          "id": "c",
+          "text": "T_x = +k·x : x part de 0 en décroissant, donc φ_x = π"
+        },
+        {
+          "id": "d",
+          "text": "T_x = −k·x : x part de son maximum, donc φ_x = π/2"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tension s'oppose à l'élongation : T_x = −k·x, donc x a toujours le signe contraire de T_x. À t = 0, T_x = 0, donc x = 0 et sin φ_x = 0. Juste après, T_x < 0, donc x > 0 : x croît, cos φ_x > 0 et φ_x = 0. Lire φ_x = π, c'est donner à x la phase de T_x.",
+      "difficulty": 3
+    }
+  ]
+}

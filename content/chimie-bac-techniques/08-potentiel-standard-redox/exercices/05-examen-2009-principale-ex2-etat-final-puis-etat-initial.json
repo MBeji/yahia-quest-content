@@ -56,7 +56,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, on étudie la pile (P) d'équation associée Ni + Co²⁺ ⇄ Ni²⁺ + Co, sens direct (1), sens inverse (2). À 25 °C, sa constante d'équilibre pour le sens (1) vaut K₁ = 0,215. Que valent E° et quel est le métal le plus réducteur ?",
+      "prompt": "À 25 °C, on étudie la pile (P) d'équation associée Ni + Co²⁺ ⇄ Ni²⁺ + Co, sens direct (1), sens inverse (2). Elle devient usée quand [Ni²⁺] = 24,3·10⁻³ mol·L⁻¹ et [Co²⁺] = 0,113 mol·L⁻¹. Que valent sa f.é.m. standard E° et quel est le métal le plus réducteur ?",
       "options": [
         {
           "id": "a",
@@ -76,15 +76,15 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "E° = 0,03 log 0,215 ≈ −0,02 V. E° < 0 : K₁ < 1, le cobalt cède plus facilement ses électrons que le nickel.",
+      "explanation": "À l'usure, K₁ = [Ni²⁺] / [Co²⁺] = 24,3·10⁻³ / 0,113 ≈ 0,215, d'où E° = 0,03 log 0,215 ≈ −0,02 V. E° < 0 : le cobalt cède plus facilement ses électrons que le nickel.",
       "difficulty": 3
     },
     {
-      "prompt": "À 25 °C, on étudie la pile (P) d'équation associée Ni + Co²⁺ ⇄ Ni²⁺ + Co, sens direct (1), sens inverse (2). On suppose ici [Ni²⁺] = [Co²⁺] au départ, avec K₁ = 0,215 pour le sens (1). Quelle réaction rend la pile usée ?",
+      "prompt": "À 25 °C, on étudie la pile (P) d'équation associée Ni + Co²⁺ ⇄ Ni²⁺ + Co, sens direct (1), sens inverse (2). Elle devient usée quand [Ni²⁺] = 24,3·10⁻³ mol·L⁻¹ et [Co²⁺] = 0,113 mol·L⁻¹. On note K₁ la constante d'équilibre de la réaction (1) et l'on suppose [Ni²⁺] = [Co²⁺] au départ. Quelle réaction rend la pile usée ?",
       "options": [
         {
           "id": "a",
-          "text": "La réaction (1), car elle est écrite en premier"
+          "text": "La réaction (1), car Π = 1 est inférieure à K₁"
         },
         {
           "id": "b",
@@ -101,36 +101,36 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Π = [Ni²⁺] / [Co²⁺] = 1 > 0,215 : le système évolue dans le sens inverse, (2), jusqu'à Π = K₁.",
+      "explanation": "Au départ Π = [Ni²⁺] / [Co²⁺] = 1. À l'usure Π = K₁ = 24,3·10⁻³ / 0,113 ≈ 0,215. Comme 1 > 0,215, le système évolue dans le sens inverse, (2), jusqu'à Π = K₁.",
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, on étudie la pile (P) d'équation associée Ni + Co²⁺ ⇄ Ni²⁺ + Co, sens direct (1), sens inverse (2). La mesure à vide donne U₀ = V_Co − V_Ni = 0,01 V ; la réaction (1) a pour constante K₁ = 0,215 et les volumes des deux solutions sont égaux. Que peut-on en déduire ?",
+      "prompt": "À 25 °C, on étudie la pile (P) d'équation associée Ni + Co²⁺ ⇄ Ni²⁺ + Co, sens direct (1), sens inverse (2). La mesure à vide donne U₀ = V_Co − V_Ni = 0,01 V ; on note E° sa f.é.m. standard et Π₀ la valeur initiale de Π = [Ni²⁺] / [Co²⁺]. La pile devient usée quand [Ni²⁺] = 24,3·10⁻³ mol·L⁻¹ et [Co²⁺] = 0,113 mol·L⁻¹. Quel raisonnement établit que la réaction (1) est spontanée et que [Ni²⁺]₀ < [Co²⁺]₀ ?",
       "options": [
         {
           "id": "a",
-          "text": "(2) est spontanée et [Ni²⁺]₀ > [Co²⁺]₀"
+          "text": "U₀ ≠ 0, donc la pile débite selon (1) ; Π₀ ≠ K₁, donc [Ni²⁺]₀ < [Co²⁺]₀"
         },
         {
           "id": "b",
-          "text": "(2) est spontanée et [Ni²⁺]₀ < [Co²⁺]₀"
+          "text": "U₀ > 0, donc (1) est spontanée ; log Π₀ = (U₀ − E°)/0,03 est négatif"
         },
         {
           "id": "c",
-          "text": "(1) est spontanée et [Ni²⁺]₀ > [Co²⁺]₀"
+          "text": "U₀ > 0, donc (1) est spontanée ; toute réaction spontanée part de Π₀ < 1"
         },
         {
           "id": "d",
-          "text": "(1) est spontanée et [Ni²⁺]₀ < [Co²⁺]₀"
+          "text": "U₀ > 0, donc (1) est spontanée ; log Π₀ = (E° − U₀)/0,03 est négatif"
         }
       ],
       "correctOption": "d",
-      "explanation": "E = V_Co − V_Ni = +0,01 V > 0 : (1) est spontanée. Alors E° = 0,03 log K₁ ≈ −0,02 V et −0,02 − 0,03 log Π₀ = 0,01, donc log Π₀ = −1 : [Ni²⁺]₀ = [Co²⁺]₀ / 10.",
+      "explanation": "U₀ = E = +0,01 V > 0 : la réaction (1) est spontanée. De E = E° − 0,03 log Π₀ on tire log Π₀ = (E° − U₀)/0,03. L'usure donne E° = 0,03 log(24,3·10⁻³ / 0,113) ≈ −0,02 V, donc log Π₀ = −1 : [Ni²⁺]₀ = [Co²⁺]₀ / 10. Une réaction spontanée part de Π₀ < K₁, et non de Π₀ < 1.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "À 25 °C, on étudie la pile (P) d'équation associée Ni + Co²⁺ ⇄ Ni²⁺ + Co, sens direct (1), sens inverse (2). La mesure à vide donne U₀ = V_Co − V_Ni = 0,01 V ; la réaction (1) a pour constante K₁ = 0,215 et les volumes des deux solutions sont égaux. La réaction (1) se produit. On note y_f l'avancement volumique final et l'on établit [Ni²⁺]_f ≃ 2,06·y_f. Sachant que [Ni²⁺]_f = 24·10⁻³ mol·L⁻¹, calculer [Ni²⁺]₀ en 10⁻³ mol·L⁻¹, au dixième.",
+      "prompt": "À 25 °C, on étudie la pile (P) d'équation associée Ni + Co²⁺ ⇄ Ni²⁺ + Co, sens direct (1), sens inverse (2). La mesure à vide donne U₀ = V_Co − V_Ni = 0,01 V ; les volumes des deux solutions sont égaux. La réaction (1) se produit. On note y_f son avancement volumique final et l'on établit [Ni²⁺]_f ≃ 2,06·y_f. Sachant que [Ni²⁺]_f = 24·10⁻³ mol·L⁻¹, calculer [Ni²⁺]₀ en 10⁻³ mol·L⁻¹, au dixième.",
       "answerKey": {
         "value": 12.35,
         "tolerance": 0.15
@@ -140,12 +140,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Dans la pile nickel-cobalt à volumes égaux, Ni + Co²⁺ ⇄ Ni²⁺ + Co a pour constante 0,215 et s'arrête à [Ni²⁺]_f = 24·10⁻³ mol·L⁻¹, soit 2,06 fois l'avancement volumique final. Quelle était la concentration initiale [Co²⁺]₀, en mol·L⁻¹, au millième ?",
+      "prompt": "Dans la pile nickel-cobalt à volumes égaux, à 25 °C, la réaction Ni + Co²⁺ ⇄ Ni²⁺ + Co s'arrête, lors d'un premier essai, à [Ni²⁺] = 24,3·10⁻³ mol·L⁻¹ et [Co²⁺] = 0,113 mol·L⁻¹. Lors d'un second essai à la même température, elle s'arrête à [Ni²⁺]_f = 24·10⁻³ mol·L⁻¹, soit 2,06 fois son avancement volumique final. Quelle était alors la concentration initiale [Co²⁺]₀, en mol·L⁻¹, au millième ?",
       "answerKey": {
         "value": 0.123,
         "tolerance": 0.002
       },
-      "explanation": "[Co²⁺]_f = [Ni²⁺]_f / 0,215 ≈ 0,112 mol·L⁻¹ et y_f = 24·10⁻³ / 2,06 ≈ 0,0117 : [Co²⁺]₀ = [Co²⁺]_f + y_f ≈ 0,123 mol·L⁻¹.",
+      "explanation": "À température fixée, le rapport à l'arrêt est le même : K = 24,3·10⁻³ / 0,113 ≈ 0,215. Donc [Co²⁺]_f = [Ni²⁺]_f / K ≈ 0,112 mol·L⁻¹. Avec y_f = 24·10⁻³ / 2,06 ≈ 0,0117 mol·L⁻¹, [Co²⁺]₀ = [Co²⁺]_f + y_f ≈ 0,123 mol·L⁻¹.",
       "difficulty": 3
     }
   ]

@@ -1,0 +1,152 @@
+{
+  "title": "⭐⭐ Équilibres : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "4 HCl(g) + O₂(g) ⇄ 2 H₂O(g) + 2 Cl₂(g). Au départ : 1,0 mol de HCl, 0,40 mol de O₂ et 0,10 mol de Cl₂. Voici la dernière colonne du tableau d'une copie.\n\n| espèce | à l'équilibre (mol) |\n|---|---|\n| HCl | 1,0 − 4x_f |\n| O₂ | 0,40 − x_f |\n| H₂O | 2x_f |\n| Cl₂ | 2x_f |\n\nQuelle case est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La case de HCl"
+        },
+        {
+          "id": "b",
+          "text": "La case de O₂"
+        },
+        {
+          "id": "c",
+          "text": "La case de H₂O"
+        },
+        {
+          "id": "d",
+          "text": "La case de Cl₂"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Il y a déjà 0,10 mol de Cl₂ au départ : la réaction en ajoute 2x_f, la case doit porter 0,10 + 2x_f. H₂O est absente au départ, donc 2x_f lui convient. Les coefficients 4 et 1 des réactifs sont bien placés. La colonne « initial » se remplit avant la colonne « équilibre ».",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "On introduit n mol de I₂(g) dans un récipient de volume V : I₂(g) ⇄ 2 I(g). Remets dans l'ordre la rédaction qui exprime K en fonction de n, V et τ_f.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ces deux concentrations entrent dans K = [I]²/[I₂]."
+        },
+        {
+          "id": "b",
+          "text": "I₂ étant le seul réactif, je remplace x_f par n·τ_f dans ces deux expressions."
+        },
+        {
+          "id": "c",
+          "text": "Après simplification, K = 4n·τ_f²/(V(1 − τ_f))."
+        },
+        {
+          "id": "d",
+          "text": "Le tableau donne, à l'équilibre, n(I₂) = n − x_f et n(I) = 2x_f."
+        },
+        {
+          "id": "e",
+          "text": "Les quantités obtenues, n(1 − τ_f) et 2n·τ_f, se divisent par V."
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "b", "e", "a", "c"]
+      },
+      "explanation": "Le tableau d'abord, puis le taux, puis les concentrations, puis la loi d'action de masse. L'exposant 2 vient du coefficient de I : (2n·τ_f/V)² divisé par n(1 − τ_f)/V donne 4n·τ_f²/(V(1 − τ_f)). Le volume reste, car les coefficients diffèrent des deux côtés.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "2 NO₂(g) ⇄ N₂O₄(g) est en équilibre ; NO₂ est brun, N₂O₄ est incolore. On chauffe le mélange à pression constante : il devient plus brun. La question : « La réaction directe est-elle exothermique ou endothermique ? Justifier. » Quelle réponse est juste et bien justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exothermique : la hausse de température favorise le sens inverse, qui est endothermique"
+        },
+        {
+          "id": "b",
+          "text": "Endothermique : la hausse de température favorise le sens inverse, qui est exothermique",
+          "misconceptionTag": "phys.eq.endo-exo-inverse"
+        },
+        {
+          "id": "c",
+          "text": "Endothermique : il a fallu fournir de l'énergie au mélange pour changer sa couleur"
+        },
+        {
+          "id": "d",
+          "text": "Exothermique : le mélange chauffé est plus chaud, donc la réaction a libéré de l'énergie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le mélange brunit : la quantité de NO₂ augmente, le sens inverse est favorisé. Or, à pression constante, une hausse de température favorise le sens endothermique. Le sens inverse est donc endothermique, et la réaction directe exothermique. L'énergie fournie par l'opérateur ne dit rien, à elle seule, du sens direct.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Estérification : on mélange 0,50 mol d'acide et 1,00 mol d'alcool. À l'équilibre, il y a 0,42 mol d'ester. Une copie écrit : « Pour 1,00 mol d'alcool, τ_f = 0,42/1,00 = 0,42. » Quelle valeur de τ_f doit-elle trouver, avec deux chiffres significatifs ?",
+      "answerKey": {
+        "value": 0.84,
+        "tolerance": 0.005
+      },
+      "explanation": "Les coefficients valent 1 : l'acide, en plus petite quantité, est le réactif limitant et x_max = 0,50 mol. Donc τ_f = 0,42/0,50 = 0,84. La copie a divisé par la quantité du réactif en excès : elle devait nommer le réactif limitant avant le quotient.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "2 SO₂(g) + O₂(g) ⇄ 2 SO₃(g) ; la réaction directe est exothermique. À pression constante, on élève la température. La question : « Comparer, en le justifiant, le nouveau taux τ_f2 au taux initial τ_f1. » Une copie écrit : « La température augmente, donc le sens inverse est favorisé et τ_f2 < τ_f1. » Quels éléments manquent à la justification ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le sens inverse est endothermique, puisque le sens direct est exothermique"
+        },
+        {
+          "id": "b",
+          "text": "La valeur de la constante K aux deux températures"
+        },
+        {
+          "id": "c",
+          "text": "La quantité de gaz diminue dans le sens direct"
+        },
+        {
+          "id": "d",
+          "text": "À pression constante, une hausse de température favorise le sens endothermique"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "d"]
+      },
+      "explanation": "La conclusion est juste, mais son « donc » saute deux lignes : la loi de modération avec sa condition, et la nature du sens inverse. K n'est pas nécessaire pour comparer les taux. Le compte des moles de gaz sert pour la pression, qui est constante ici.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Ag⁺ + 2 NH₃ ⇄ Ag(NH₃)₂⁺ est en équilibre en solution. On double le volume avec de l'eau, à température constante. La question : « Préciser, en le justifiant, le sens d'évolution. » Quelle réponse est juste et bien justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Π est divisée par 2, car chaque concentration l'est : Π < K, sens direct"
+        },
+        {
+          "id": "b",
+          "text": "Π ne change pas, car les trois espèces sont diluées autant : aucun sens"
+        },
+        {
+          "id": "c",
+          "text": "Π est multipliée par 4 : Π > K, le système évolue dans le sens inverse"
+        },
+        {
+          "id": "d",
+          "text": "La loi de modération suffit : l'eau ajoutée favorise le sens direct",
+          "misconceptionTag": "phys.eq.dilution-par-moderation"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Π = [Ag(NH₃)₂⁺]/([Ag⁺]·[NH₃]²). Diviser chaque concentration par 2 divise le numérateur par 2 et le dénominateur par 8 : Π est multipliée par 4. Π > K, donc sens inverse. La dilution change plusieurs concentrations à la fois : on compare Π à K au lieu de citer la loi de modération.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -32,7 +32,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, la pile (P) Sn | Sn²⁺ || Pb²⁺ | Pb (équation associée Sn + Pb²⁺ ⇄ Sn²⁺ + Pb, E° = 0,01 V) a une f.é.m. initiale E = 0,01 V. On ferme le circuit. Quelle réaction se produit, et pourquoi ?",
+      "prompt": "À 25 °C, la pile (P) Sn | Sn²⁺ || Pb²⁺ | Pb (équation associée Sn + Pb²⁺ ⇄ Sn²⁺ + Pb) a deux solutions de même concentration initiale ; E°(Pb²⁺/Pb) = −0,13 V et E°(Sn²⁺/Sn) = −0,14 V. On ferme le circuit. Quelle réaction se produit, et pourquoi ?",
       "options": [
         {
           "id": "a",
@@ -40,11 +40,11 @@
         },
         {
           "id": "b",
-          "text": "Sn + Pb²⁺ → Sn²⁺ + Pb, car E > 0"
+          "text": "Sn + Pb²⁺ → Sn²⁺ + Pb, car E°(Pb²⁺/Pb) > E°(Sn²⁺/Sn)"
         },
         {
           "id": "c",
-          "text": "Pb + Sn²⁺ → Pb²⁺ + Sn, car E > 0"
+          "text": "Sn + Pb²⁺ → Sn²⁺ + Pb, car l'étain est placé dans le bécher de gauche"
         },
         {
           "id": "d",
@@ -53,21 +53,21 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "E > 0 : la réaction directe de l'équation associée se produit.",
+      "explanation": "Les concentrations sont égales, donc la f.é.m. initiale est E = E° = E°(Pb²⁺/Pb) − E°(Sn²⁺/Sn) > 0 : la réaction directe de l'équation associée se produit. La place de l'étain, à gauche, fixe l'écriture de l'équation, pas le sens de la réaction.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "À 25 °C, la pile (P) Sn | Sn²⁺ || Pb²⁺ | Pb (équation associée Sn + Pb²⁺ ⇄ Sn²⁺ + Pb, E° = 0,01 V) débite jusqu'à être usée. Calculer le rapport [Sn²⁺]_f / [Pb²⁺]_f, au centième.",
+      "prompt": "À 25 °C, la pile (P) Sn | Sn²⁺ || Pb²⁺ | Pb (équation associée Sn + Pb²⁺ ⇄ Sn²⁺ + Pb) débite jusqu'à être usée. On donne E°(Pb²⁺/Pb) = −0,13 V et E°(Sn²⁺/Sn) = −0,14 V. Calculer le rapport [Sn²⁺]_f / [Pb²⁺]_f, au centième.",
       "answerKey": {
         "value": 2.15,
         "tolerance": 0.03
       },
-      "explanation": "À l'usure ce rapport vaut K = 10^(0,01/0,03) ≈ 2,15.",
+      "explanation": "E° = −0,13 − (−0,14) = 0,01 V. À l'usure E = 0 et ce rapport vaut K = 10^(0,01/0,03) ≈ 2,15.",
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, la pile (P) Sn | Sn²⁺ || Pb²⁺ | Pb (équation associée Sn + Pb²⁺ ⇄ Sn²⁺ + Pb, E° = 0,01 V) est usée (K = 2,15). On dissout un peu de SnSO₄ dans le compartiment de gauche, sans variation de volume. Qu'arrive-t-il à Π et à E ?",
+      "prompt": "À 25 °C, la pile (P) Sn | Sn²⁺ || Pb²⁺ | Pb (équation associée Sn + Pb²⁺ ⇄ Sn²⁺ + Pb) est usée. K est la constante d'équilibre et Π la fonction des concentrations de cette équation. On dissout un peu de SnSO₄ dans le compartiment de gauche, sans variation de volume. Qu'arrive-t-il à Π et à E ?",
       "options": [
         {
           "id": "a",
@@ -88,11 +88,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "[Sn²⁺], au numérateur, augmente : Π > K, donc E = E° − 0,03 log Π < 0.",
+      "explanation": "La pile usée est à l'équilibre : Π = [Sn²⁺]/[Pb²⁺] = K et E = 0. L'ajout augmente [Sn²⁺], au numérateur : Π > K, donc E = E° − 0,03 log Π < 0.",
       "difficulty": 3
     },
     {
-      "prompt": "À 25 °C, la pile (P) Sn | Sn²⁺ || Pb²⁺ | Pb (équation associée Sn + Pb²⁺ ⇄ Sn²⁺ + Pb, E° = 0,01 V) est usée. Après un ajout de SnSO₄ à gauche, sa f.é.m. devient négative. Dans quel sens circule le courant dans la résistance R du circuit extérieur ?",
+      "prompt": "À 25 °C, la pile (P) Sn | Sn²⁺ || Pb²⁺ | Pb (équation associée Sn + Pb²⁺ ⇄ Sn²⁺ + Pb) est usée. On dissout un peu de SnSO₄ dans le compartiment de gauche, sans variation de volume, le circuit extérieur (résistance R) restant fermé. Comment le courant circule-t-il alors dans R ?",
       "options": [
         {
           "id": "a",
@@ -113,7 +113,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "E < 0 : la borne + est l'étain, à gauche. Le courant sort par elle, traverse R et rejoint le plomb ; la réaction est Sn²⁺ + Pb → Sn + Pb²⁺.",
+      "explanation": "[Sn²⁺] augmente : Π = [Sn²⁺]/[Pb²⁺] dépasse K, donc E < 0 et la borne + est l'étain, à gauche. Le courant sort par elle, traverse R et rejoint le plomb ; la réaction est Sn²⁺ + Pb → Sn + Pb²⁺.",
       "difficulty": 3
     }
   ]

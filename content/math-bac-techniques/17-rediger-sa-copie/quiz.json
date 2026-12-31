@@ -158,28 +158,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "S est la sphère de centre I et de rayon 3, P un plan tel que d(I, P) = √5, et H le projeté orthogonal de I sur P. Quelle phrase de conclusion est juste et complète ?",
+      "prompt": "S est la sphère de centre I et de rayon 3. Un plan P coupe S suivant un cercle de rayon 2, et H est le projeté orthogonal de I sur P. Quelle phrase la copie peut-elle écrire ?",
       "options": [
         {
           "id": "a",
-          "text": "P coupe S suivant le cercle de centre I et de rayon 2"
+          "text": "Le cercle a pour centre I et d(I, P) = √5"
         },
         {
           "id": "b",
-          "text": "P coupe S suivant le cercle de centre H et de rayon 3 − √5",
+          "text": "Le cercle a pour centre H et d(I, P) = 1",
           "misconceptionTag": "math.esp.rayon-de-section-sans-pythagore"
         },
         {
           "id": "c",
-          "text": "P coupe S suivant le cercle de centre H et de rayon 2"
+          "text": "Le cercle a pour centre H et d(I, P) = √5"
         },
         {
           "id": "d",
-          "text": "P coupe S suivant le cercle de centre H et de rayon √14"
+          "text": "Le cercle a pour centre I et d(I, P) = 1"
         }
       ],
       "correctOption": "c",
-      "explanation": "√5 < 3, donc l'intersection est un cercle. Son centre est H, car I n'est pas dans P. Le triangle formé par I, H et un point du cercle est rectangle en H : r² = 9 − 5 = 4, donc r = 2. On ne soustrait pas les longueurs, et on n'additionne pas les carrés.",
+      "explanation": "Si P passait par I, le cercle aurait le rayon 3 de la sphère. Son rayon est 2, donc I n'est pas dans P et le centre du cercle est H. Le triangle formé par I, H et un point du cercle est rectangle en H : IH² = 3² − 2² = 5, donc d(I, P) = √5. On soustrait les carrés, pas les longueurs.",
       "difficulty": 2
     }
   ]

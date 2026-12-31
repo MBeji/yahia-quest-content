@@ -98,6 +98,41 @@
       },
       "explanation": "G₀ = 6,0 dB et G = G₀ − 3 = 3,0 dB à 900 Hz : c'est N_C. Comme N_C = 1/(2πR₁C), C = 1/(2π × 150 × 900) ≈ 1,18·10⁻⁶ F, soit 1,18 µF. La coupure dépend de R₁, résistance en parallèle avec C, et non de R₂.",
       "difficulty": 3
+    },
+    {
+      "prompt": "Un filtre est formé d'un A.O. idéal, d'un résistor R₂ entre l'entrée et l'entrée inverseuse, et d'un résistor R₁ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son amplitude de sortie est U_Sm = (R₁/R₂)·U_Em/√(1 + (2πNR₁C)²). D'après ses composants et l'expression de U_Sm, comment classer ce filtre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Passe-haut passif"
+        },
+        {
+          "id": "b",
+          "text": "Passe-bas passif"
+        },
+        {
+          "id": "c",
+          "text": "Passe-haut actif"
+        },
+        {
+          "id": "d",
+          "text": "Passe-bas actif"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand N augmente, le dénominateur √(1 + (2πNR₁C)²) augmente et U_Sm diminue vers 0 : les basses fréquences passent, les hautes sont arrêtées, c'est un passe-bas. Il contient un A.O., composant actif : le filtre est actif.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un filtre est formé d'un A.O. idéal, d'un résistor R₂ entre l'entrée et l'entrée inverseuse, et d'un résistor R₁ en parallèle avec un condensateur C entre l'entrée inverseuse et la sortie. Son amplitude de sortie est U_Sm = (R₁/R₂)·U_Em/√(1 + (2πNR₁C)²). On donne R₁ = 150 Ω. Des mesures donnent : N = 20 Hz : G = 6,0 dB ; N = 200 Hz : G = 5,8 dB ; N = 400 Hz : G = 5,2 dB ; N = 700 Hz : G = 4,0 dB ; N = 900 Hz : G = 3,0 dB ; N = 1000 Hz : G = 2,5 dB ; N = 3000 Hz : G = −5,0 dB. Calculer la résistance R₂, en ohms (arrondir à l'unité).",
+      "answerKey": {
+        "value": 75,
+        "tolerance": 2,
+        "unit": "Ω"
+      },
+      "explanation": "Quand N tend vers 0, U_Sm tend vers (R₁/R₂)·U_Em : le gain maximal est 20 log(R₁/R₂), et le tableau donne 6,0 dB. Donc R₁/R₂ = 10^(6,0/20) ≈ 2,0 et R₂ = 150/2,0 ≈ 75 Ω. Le filtre amplifie aux basses fréquences, ce qui impose R₂ < R₁.",
+      "difficulty": 3
     }
   ]
 }

@@ -127,7 +127,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x(1 − ln x)² + 1 pour x > 0 et f(0) = 1, de courbe ζ dans un repère orthonormé (O, i⃗, j⃗). Γ est la courbe de f′. Pour 0 < λ < 1/e, on note 𝒜_λ l'aire, en unités d'aire, de la partie du plan limitée par Γ, l'axe des abscisses et les droites d'équations x = λ et x = 1/e ; Γ coupe l'axe des abscisses aux seuls points d'abscisses 1/e et e, et f′(x) tend vers +∞ quand x tend vers 0⁺.\nQuel calcul établit que 𝒜_λ = 1 + 4/e − f(λ) ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x(1 − ln x)² + 1 pour x > 0 et f(0) = 1, de courbe ζ dans un repère orthonormé (O, i⃗, j⃗). Γ est la courbe de f′. Pour 0 < λ < 1/e, on note 𝒜_λ l'aire, en unités d'aire, de la partie du plan limitée par Γ, l'axe des abscisses et les droites d'équations x = λ et x = 1/e ; Γ coupe l'axe des abscisses aux seuls points d'abscisses 1/e et e, et elle passe par le point de coordonnées (1/e² ; 3).\nQuel calcul établit que 𝒜_λ = 1 + 4/e − f(λ) ?",
       "options": [
         {
           "id": "a",
@@ -147,11 +147,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "f′ est continue sur ]0 ; 1/e], ne s'annule qu'en 1/e et tend vers +∞ en 0⁺ : elle est positive sur [λ ; 1/e], et Γ y est au-dessus de l'axe des abscisses. Donc 𝒜_λ = ∫ de λ à 1/e de f′(x) dx = f(1/e) − f(λ), car f est une primitive de f′. Or ln(1/e) = −1, donc f(1/e) = (1/e)(1 + 1)² + 1 = 1 + 4/e, et 𝒜_λ = 1 + 4/e − f(λ) ✓. Prendre ln(1/e) = 1 donne (1/e)(1 − 1)² + 1 = 1, et non 1 + 4/e. La courbe Γ est celle de f′ : intégrer f donnerait l'aire sous ζ. Et le signe moins ne s'écrit que si Γ est au-dessous de l'axe ; −∫ de λ à 1/e de f′(x) dx vaut d'ailleurs f(λ) − f(1/e).",
+      "explanation": "f′ est continue sur ]0 ; 1/e], elle ne s'annule qu'en 1/e, et f′(1/e²) = 3 > 0 avec 0 < 1/e² < 1/e : elle garde donc un signe positif sur ]0 ; 1/e[, et Γ y est au-dessus de l'axe des abscisses. Donc 𝒜_λ = ∫ de λ à 1/e de f′(x) dx = f(1/e) − f(λ), car f est une primitive de f′. Or ln(1/e) = −1, donc f(1/e) = (1/e)(1 + 1)² + 1 = 1 + 4/e, et 𝒜_λ = 1 + 4/e − f(λ) ✓. Prendre ln(1/e) = 1 donne (1/e)(1 − 1)² + 1 = 1, et non 1 + 4/e. La courbe Γ est celle de f′ : intégrer f donnerait l'aire sous ζ. Et le signe moins ne s'écrit que si Γ est au-dessous de l'axe ; −∫ de λ à 1/e de f′(x) dx vaut d'ailleurs f(λ) − f(1/e).",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x(1 − ln x)² + 1 pour x > 0 et f(0) = 1, de courbe ζ dans un repère orthonormé (O, i⃗, j⃗). f est continue à droite en 0. Γ est la courbe de f′. Pour 0 < λ < 1/e, on note 𝒜_λ l'aire, en unités d'aire, de la partie du plan limitée par Γ, l'axe des abscisses et les droites d'équations x = λ et x = 1/e ; Γ coupe l'axe des abscisses aux seuls points d'abscisses 1/e et e, et f′(x) tend vers +∞ quand x tend vers 0⁺.\nVers quelle limite tend 𝒜_λ quand λ tend vers 0⁺ ?",
+      "prompt": "Soit f la fonction définie sur [0 ; +∞[ par f(x) = x(1 − ln x)² + 1 pour x > 0 et f(0) = 1, de courbe ζ dans un repère orthonormé (O, i⃗, j⃗). f est continue à droite en 0. Γ est la courbe de f′. Pour 0 < λ < 1/e, on note 𝒜_λ l'aire, en unités d'aire, de la partie du plan limitée par Γ, l'axe des abscisses et les droites d'équations x = λ et x = 1/e ; Γ coupe l'axe des abscisses aux seuls points d'abscisses 1/e et e, et elle passe par le point de coordonnées (1/e² ; 3).\nVers quelle limite tend 𝒜_λ quand λ tend vers 0⁺ ?",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "f′ ne s'annule pas sur ]0 ; 1/e[ et tend vers +∞ en 0⁺ : elle y est positive, donc 𝒜_λ = ∫ de λ à 1/e de f′(x) dx = f(1/e) − f(λ) = 1 + 4/e − f(λ). f est continue à droite en 0, donc f(λ) → f(0) = 1 et 𝒜_λ → 4/e ✓ (environ 1,47). Le piège courant est de penser que l'aire devient infinie parce que Γ monte vers +∞ le long de l'axe des ordonnées : la limite reste finie. Prendre f(λ) → 0 donne 1 + 4/e ; et oublier d'élever 1 − ln(1/e) = 2 au carré donne f(1/e) = 1 + 2/e, d'où la limite 2/e.",
+      "explanation": "f′ est continue et ne s'annule pas sur ]0 ; 1/e[, et f′(1/e²) = 3 > 0 : elle y est positive, donc 𝒜_λ = ∫ de λ à 1/e de f′(x) dx = f(1/e) − f(λ) = 1 + 4/e − f(λ). f est continue à droite en 0, donc f(λ) → f(0) = 1 et 𝒜_λ → 4/e ✓ (environ 1,47). Le piège courant est de penser que l'aire devient infinie parce que Γ monte vers +∞ le long de l'axe des ordonnées : la limite reste finie. Prendre f(λ) → 0 donne 1 + 4/e ; et oublier d'élever 1 − ln(1/e) = 2 au carré donne f(1/e) = 1 + 2/e, d'où la limite 2/e.",
       "difficulty": 3
     }
   ]

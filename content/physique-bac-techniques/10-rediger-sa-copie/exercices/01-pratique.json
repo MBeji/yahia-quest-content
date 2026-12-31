@@ -1,0 +1,140 @@
+{
+  "title": "⭐⭐ Circuits électriques : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un générateur idéal E, un résistor R et une bobine (L, r) sont en série. En régime permanent, la tension aux bornes de R vaut U₀. Remets dans l'ordre la rédaction qui montre que r = R·(E/U₀ − 1).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans cette somme E = R·I₀ + r·I₀, je remplace I₀ par U₀/R, car U₀ = R·I₀."
+        },
+        {
+          "id": "b",
+          "text": "La loi des mailles s'écrit à toute date : E = R·i + r·i + L di/dt."
+        },
+        {
+          "id": "c",
+          "text": "J'isole r dans ce dernier rapport : r = R·(E/U₀ − 1)."
+        },
+        {
+          "id": "d",
+          "text": "En régime permanent, i est constante : di/dt = 0, donc cette loi devient E = R·I₀ + r·I₀."
+        },
+        {
+          "id": "e",
+          "text": "J'obtiens E = U₀ + r·U₀/R, puis je divise par U₀ : E/U₀ = 1 + r/R."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "e", "c"]
+      },
+      "explanation": "On écrit la loi générale, on la simplifie en régime permanent, on élimine I₀ grâce à la loi d'Ohm, puis on isole r. Chaque ligne utilise le résultat de la précédente.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un condensateur déchargé reçoit un courant constant I = 50 µA. Au bout de 8,0 s, u_C = 4,0 V. Une copie écrit :\nLigne 1 : « q = I·t = 50·10⁻⁶ × 8,0 = 4,0·10⁻⁴ C. »\nLigne 2 : « C = q/u_C = 4,0·10⁻⁴/4,0 = 1,0·10⁻⁴ F. »\nLigne 3 : « Donc C = 0,10 µF. »\nLigne 4 : « E_C = ½C·u_C² = ½ × 1,0·10⁻⁴ × 4,0² = 8,0·10⁻⁴ J. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur la charge q"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur le calcul de C en farads"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la conversion d'unité"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur l'énergie du condensateur"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1 µF = 10⁻⁶ F, donc 1,0·10⁻⁴ F = 100·10⁻⁶ F = 100 µF, et non 0,10 µF. La charge, la capacité en farads et l'énergie sont justes : la ligne 4 utilise la valeur en farads, pas la conversion fausse.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un condensateur C = 1,0 µF, chargé, se décharge dans une bobine résistante. À t = 0, u_C passe par un maximum de 5,0 V ; le maximum suivant vaut 4,0 V. On note E₀ et E₁ les énergies du circuit à ces deux dates. Quelles lignes de copie sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Au second maximum, i = 0, donc E₁ = ½C × 4,0²"
+        },
+        {
+          "id": "b",
+          "text": "E₁/E₀ = 4,0/5,0 = 0,80"
+        },
+        {
+          "id": "c",
+          "text": "E₁/E₀ = (4,0/5,0)² = 0,64"
+        },
+        {
+          "id": "d",
+          "text": "L'énergie perdue entre les deux dates vaut 4,5 µJ"
+        },
+        {
+          "id": "e",
+          "text": "L'énergie perdue est passée dans la bobine"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "À un maximum de u_C, du_C/dt = 0, donc i = 0 : toute l'énergie est dans le condensateur. E₀ = ½ × 1,0·10⁻⁶ × 25 = 12,5 µJ et E₁ = ½ × 1,0·10⁻⁶ × 16 = 8,0 µJ : le rapport vaut 0,64 et la perte 4,5 µJ. Cette énergie n'est pas dans la bobine, puisque i = 0 : elle a été dissipée par effet Joule.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un circuit RLC forcé à N = 250 Hz, la tension u_R(t) atteint chaque maximum 0,50 ms avant la tension u(t) du générateur. Une copie écrit : « |Δφ| = 2π × 0,50 = 3,1 rad. » Quelle valeur de |Δφ|, en radians, doit-elle trouver ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 0.79,
+        "tolerance": 0.01
+      },
+      "explanation": "Le décalage se compare à la période : T = 1/N = 4,0 ms, donc |Δφ| = 2π·Δt/T = 2π × 0,50/4,0 = 0,79 rad, soit π/4. La copie a oublié de diviser par T. Avec 3,1 rad, les deux tensions seraient presque en opposition.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un circuit RLC série est alimenté à la fréquence N. À cette fréquence, 2πNL = 120 Ω et 1/(2πNC) = 180 Ω. On veut mettre u et i en phase en changeant seulement N. Quelle phrase de copie donne la bonne réponse et sa raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il faut diminuer N : 1/(2πNC) diminue et 2πNL augmente"
+        },
+        {
+          "id": "b",
+          "text": "Il faut diminuer N : 1/(2πNC) augmente et 2πNL diminue"
+        },
+        {
+          "id": "c",
+          "text": "Il faut augmenter N : 1/(2πNC) augmente et 2πNL diminue"
+        },
+        {
+          "id": "d",
+          "text": "Il faut augmenter N : 1/(2πNC) diminue et 2πNL augmente"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "u et i sont en phase quand 2πNL = 1/(2πNC). Ici 120 Ω < 180 Ω : le circuit est capacitif. Si N augmente, 2πNL augmente et 1/(2πNC) diminue : l'écart se réduit jusqu'à s'annuler. Diminuer N augmente 1/(2πNC) et diminue 2πNL, ce qui creuse l'écart.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un générateur idéal E = 6,0 V alimente en série un résistor et une bobine ; on ferme le circuit à t = 0. La tangente à l'origine de la courbe i(t) passe par le point (0,50 ms ; 30 mA). Une copie écrit : « Les résistances sont inconnues, donc on ne peut pas trouver L. » Quelle valeur de L, en henrys, peut-elle pourtant écrire ? Deux chiffres significatifs.",
+      "answerKey": {
+        "value": 0.1,
+        "tolerance": 0.002
+      },
+      "explanation": "À t = 0, i = 0 : les termes R·i et r·i sont nuls, et la loi des mailles se réduit à E = L di/dt. La pente à l'origine vaut 30·10⁻³/(0,50·10⁻³) = 60 A·s⁻¹, donc L = 6,0/60 = 0,10 H. Les résistances n'interviennent pas à cette date.",
+      "difficulty": 2
+    }
+  ]
+}

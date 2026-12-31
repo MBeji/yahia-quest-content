@@ -42,27 +42,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un générateur idéal de tension (E = 6 V), un résistor R₁ = 90 Ω, une bobine et un interrupteur K sont en série ; on ferme K à t = 0. On remplace B₁ par une bobine B₂ : l'intensité tend toujours vers 60 mA, mais sa tangente à l'origine atteint ce palier deux fois plus tôt. Que peut-on dire de la résistance r₂ de B₂ par rapport à r₁ ?",
+      "prompt": "Un générateur idéal de tension (E = 6 V), un résistor R₁ = 90 Ω, une bobine et un interrupteur K sont en série ; on ferme K à t = 0. On remplace B₁ par une bobine B₂ : l'intensité tend toujours vers 60 mA, mais sa tangente à l'origine atteint ce palier deux fois plus tôt. Quel argument établit que la résistance r₂ de B₂ est égale à r₁ ?",
       "options": [
         {
           "id": "a",
-          "text": "r₂ = r₁/2 : la montée est deux fois plus rapide"
+          "text": "Le générateur et le résistor R₁ sont les mêmes dans les deux circuits"
         },
         {
           "id": "b",
-          "text": "r₂ = 2·r₁ : la constante de temps est divisée par deux"
+          "text": "Le palier est atteint plus tôt : la durée de montée ne dépend que de L"
         },
         {
           "id": "c",
-          "text": "r₂ = r₁ : le courant permanent E/(R₁ + r) est le même"
+          "text": "Le courant permanent, égal à E/(R₁ + r), est le même dans les deux cas"
         },
         {
           "id": "d",
-          "text": "r₂ = r₁ : les deux courbes partent du même point"
+          "text": "Les deux courbes i(t) partent du même point quand on ferme K, à t = 0"
         }
       ],
       "correctOption": "c",
-      "explanation": "En régime permanent, I = E/(R₁ + r), qui ne dépend pas de L. E, R₁ et I étant inchangés, r₂ = r₁. La durée de montée dépend aussi de L, on ne peut donc pas en déduire r.",
+      "explanation": "En régime permanent, I = E/(R₁ + r), qui ne dépend pas de L. E, R₁ et I étant inchangés, r₂ = r₁. Le même générateur, le même R₁ et le même départ à i = 0 se retrouvent avec une bobine de résistance quelconque : ces faits ne prouvent rien. La durée de montée dépend de L et aussi de la résistance.",
       "difficulty": 2
     },
     {
@@ -135,6 +135,54 @@
       ],
       "correctOption": "b",
       "explanation": "À t = 0, i = 0, donc di/dt = E/L : L divisée par 2, la pente double. Le courant permanent E/(R₁ + r) ne change pas, donc E_L = ½·L·I² est divisée par 2.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un générateur idéal de tension (E = 6 V), un résistor R₁ = 90 Ω, une bobine et un interrupteur K sont en série ; on ferme K à t = 0. Avec la bobine B₁, de résistance r₁, le courant met du temps à s'établir. On la remplace par un simple résistor de même résistance r₁. Que fait le courant à la fermeture de K, et que montre cet essai ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il augmente encore peu à peu : le retard venait du générateur idéal"
+        },
+        {
+          "id": "b",
+          "text": "Il augmente encore peu à peu : le retard venait du résistor R₁"
+        },
+        {
+          "id": "c",
+          "text": "Il s'établit aussitôt : le retard venait de la résistance r₁ de la bobine"
+        },
+        {
+          "id": "d",
+          "text": "Il s'établit aussitôt : le retard venait de l'auto-induction de la bobine"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Quand le courant varie, la bobine est le siège d'une f.é.m. d'auto-induction e = −L·di/dt qui s'oppose à cette variation : le courant s'établit avec retard. Un résistor n'a pas cet effet : i prend aussitôt la valeur E/(R₁ + r₁). La résistance totale étant la même, seule l'inductance de B₁ explique le retard.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un générateur idéal de tension (E = 6 V), un résistor R₁ = 90 Ω, une bobine et un interrupteur K sont en série ; on ferme K à t = 0. On remplace la bobine B₁ (L₁) par une bobine B₂ (L₂) de même résistance r : la tangente à l'origine de i(t) atteint le palier deux fois plus tôt. Quel raisonnement établit que L₂ = L₁/2 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "τ est divisée par 2, et τ = L/(R₁ + r) avec R₁ + r inchangée"
+        },
+        {
+          "id": "b",
+          "text": "τ est divisée par 2, et τ = L·(R₁ + r) avec R₁ + r inchangée"
+        },
+        {
+          "id": "c",
+          "text": "I est divisée par 2, et I = E/(L + R₁ + r) avec E inchangée"
+        },
+        {
+          "id": "d",
+          "text": "τ est multipliée par 2, et τ = (R₁ + r)/L avec R₁ + r inchangée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tangente à l'origine atteint le palier à l'instant τ : τ₂ = τ₁/2. Or τ = L/(R₁ + r) et R₁ + r n'a pas changé : L est proportionnelle à τ, donc L₂ = L₁/2.",
       "difficulty": 3
     }
   ]

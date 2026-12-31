@@ -1,0 +1,176 @@
+{
+  "title": "⭐⭐ Révision (type examen) : piles et électrolyse",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Dans une pile qui débite, une lame de fer s'oxyde : il disparaît 2,0·10⁻³ mol de fer, avec M(Fe) = 55,8 g·mol⁻¹. La question : « Déterminer la variation de masse de cette lame, en précisant s'il s'agit d'une diminution ou d'une augmentation. » Quelle phrase de conclusion est juste et complète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La masse de la lame de fer diminue de 0,112 g"
+        },
+        {
+          "id": "b",
+          "text": "La masse de la lame de fer varie de 0,112 g"
+        },
+        {
+          "id": "c",
+          "text": "La masse de la lame de fer augmente de 0,112 g"
+        },
+        {
+          "id": "d",
+          "text": "La masse de la lame de fer diminue de 2,0·10⁻³ mol"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "m = 2,0·10⁻³ × 55,8 = 0,112 g. Le fer s'oxyde, Fe → Fe²⁺ + 2 e⁻ : il passe en solution et la lame maigrit. La phrase doit donner le sens de la variation, demandé par l'énoncé, et une masse en grammes, pas une quantité en moles.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque conclusion à la ligne qui doit être écrite juste avant elle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Donc la lame de droite est la borne positive de la pile"
+        },
+        {
+          "id": "l2",
+          "text": "Donc cette électrode est l'anode"
+        },
+        {
+          "id": "l3",
+          "text": "Donc la transformation est imposée"
+        },
+        {
+          "id": "l4",
+          "text": "Donc la réaction est pratiquement totale"
+        },
+        {
+          "id": "r1",
+          "text": "Elle n'a lieu que si un générateur fournit de l'énergie"
+        },
+        {
+          "id": "r2",
+          "text": "La constante K est supérieure à 10⁴"
+        },
+        {
+          "id": "r3",
+          "text": "V_droite − V_gauche est positive"
+        },
+        {
+          "id": "r4",
+          "text": "Une oxydation s'y produit"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "La polarité vient du signe de E, différence des potentiels de droite et de gauche. L'anode est par définition le siège d'une oxydation. « Imposée » se justifie par le générateur. « Pratiquement totale » se justifie par une constante K très grande.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "À 25 °C, une pile Co | Co²⁺ || Ni²⁺ | Ni débite ; K = 4,64 pour son équation associée. À la date t₁, [Co²⁺] = [Ni²⁺] = 0,10 mol·L⁻¹. La question : « La pile est-elle usée à cette date ? Justifier. » Quelle réponse est juste et bien justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : les deux concentrations sont devenues égales",
+          "misconceptionTag": "phys.pile.usee-fem-standard"
+        },
+        {
+          "id": "b",
+          "text": "Non : il reste des ions Ni²⁺, qui peuvent encore réagir"
+        },
+        {
+          "id": "c",
+          "text": "Non : Π = 1 est différente de K, donc E n'est pas nulle"
+        },
+        {
+          "id": "d",
+          "text": "Oui : K est inférieure à 10⁴, la réaction est donc limitée"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une pile est usée quand E = 0, c'est-à-dire Π = K. Ici Π = [Co²⁺]/[Ni²⁺] = 1, différente de 4,64 : la pile débite encore. Des concentrations égales donnent E = E°, pas E = 0. « Il reste des ions Ni²⁺ » est vrai aussi pour une pile usée : cette raison ne prouve rien.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "On produit l'aluminium par électrolyse d'un bain fondu qui contient des ions Al³⁺ et O²⁻. Remets dans l'ordre la rédaction qui donne le bilan de l'électrolyse.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ces deux nombres d'électrons, 3 et 4, ont 12 pour multiple commun."
+        },
+        {
+          "id": "b",
+          "text": "J'additionne, les 12 électrons s'éliminent : 4 Al³⁺ + 6 O²⁻ → 4 Al + 3 O₂."
+        },
+        {
+          "id": "c",
+          "text": "À la cathode : Al³⁺ + 3 e⁻ → Al. À l'anode : 2 O²⁻ → O₂ + 4 e⁻."
+        },
+        {
+          "id": "d",
+          "text": "Je contrôle ce bilan : la charge totale est nulle de chaque côté."
+        },
+        {
+          "id": "e",
+          "text": "Je multiplie donc la première demi-équation par 4 et la seconde par 3."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "a", "e", "b", "d"]
+      },
+      "explanation": "On écrit les demi-équations, on cherche le même nombre d'électrons, on multiplie, on additionne, puis on contrôle : 4 × 3 = 12 charges positives et 6 × 2 = 12 charges négatives à gauche, aucune à droite.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Pour recouvrir une cuillère d'argent, un élève propose ce montage : solution de nitrate d'argent (Ag⁺ + NO₃⁻) et lame d'argent. Quelles corrections faut-il apporter à son schéma ?\n<svg viewBox=\"0 0 340 232\"><title>Montage d'argenture proposé par un élève</title><rect x=\"41\" y=\"122\" width=\"258\" height=\"84\" rx=\"0\" fill=\"#e2e8f0\"/><path d=\"M40 96 L40 207 L300 207 L300 96\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 122 L300 122\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"72\" y=\"86\" width=\"16\" height=\"96\" rx=\"0\" fill=\"#d97706\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"252\" y=\"86\" width=\"16\" height=\"96\" rx=\"0\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M80 86 L80 32 L130 32\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M190 32 L260 32 L260 86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"130\" y=\"16\" width=\"60\" height=\"32\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M140 150 L192 150\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"200,150 192,145.5 192,154.5\" fill=\"#0f6e56\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"160\" y=\"37\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\">G</text><text x=\"120\" y=\"25\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">+</text><text x=\"200\" y=\"25\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">−</text><text x=\"170\" y=\"168\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f172a\">Ag⁺ + NO₃⁻</text><text x=\"80\" y=\"225\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">cuillère</text><text x=\"260\" y=\"225\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">lame d'argent</text><text x=\"170\" y=\"141\" text-anchor=\"middle\" font-size=\"13\" fill=\"#0f6e56\">e⁻</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter un pont salin entre la cuillère et la lame"
+        },
+        {
+          "id": "b",
+          "text": "Inverser les branchements au générateur"
+        },
+        {
+          "id": "c",
+          "text": "Supprimer la flèche e⁻ dessinée dans la solution"
+        },
+        {
+          "id": "d",
+          "text": "Remplacer la lame d'argent par une lame de cuivre"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "c"]
+      },
+      "explanation": "La cuillère doit recevoir l'argent : Ag⁺ + e⁻ → Ag est une réduction, la cuillère est donc la cathode, reliée au pôle négatif. Les électrons ne circulent que dans les fils ; dans la solution, ce sont les ions. Une seule solution : pas de pont salin. La lame d'argent, anode soluble, renouvelle les ions Ag⁺.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On dépose du nickel (Ni²⁺ + 2 e⁻ → Ni) sous 0,50 A pendant 1 158 s ; F = 96 500 C·mol⁻¹ et M(Ni) = 58,7 g·mol⁻¹. Une copie écrit : « Q = 579 C, n(e⁻) = 6,00·10⁻³ mol, donc n(Ni) = 6,00·10⁻³ mol et m = 0,352 g. » Quelle masse de nickel doit-elle trouver, en g, avec trois chiffres significatifs ?",
+      "answerKey": {
+        "value": 0.176,
+        "tolerance": 0.001,
+        "unit": "g"
+      },
+      "explanation": "Q et n(e⁻) sont justes. Mais chaque ion Ni²⁺ capte 2 électrons : n(Ni) = n(e⁻)/2 = 3,00·10⁻³ mol et m = 3,00·10⁻³ × 58,7 = 0,176 g. La copie devait écrire la relation tirée de la demi-équation avant de passer à la masse.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -52,7 +52,7 @@ _Le correcteur cherche : « continue », « strictement croissante », puis l'im
 ::: methode
 
 1. Limite : dire vers quoi tend chaque terme ; si la forme est indéterminée, transformer l'écriture.
-2. Droite : x = a si la limite est infinie en a ; y = ax + b si f(x) − (ax + b) → 0. Sinon, limite de f(x)/x et direction de la branche.
+2. Droite : x = x₀ si la limite est infinie en x₀ ; y = ax + b si f(x) − (ax + b) → 0. Sinon, limite de f(x)/x et direction de la branche.
 3. Position : signe de f(x) − (ax + b), intervalle par intervalle, puis point commun.
 4. Tableau : f′ calculée, signe justifié, flèches, limites aux bouts.
 5. Bijection ou solution unique : continue, strictement monotone, image par les limites, puis la conclusion.
@@ -77,7 +77,7 @@ Variation : d'après le tableau donné, le minimum de f′ est 0, atteint seulem
 | f′(x) |     | +   | 0   | +   |     |
 | f(x)  | −∞  | ↗   | −1  | ↗   | +∞  |
 
-f est continue et strictement croissante sur ℝ, et f(ℝ) = ℝ, qui contient 0. Donc f(x) = 0 admet une unique solution α. De plus f(0,8) ≈ −0,19 < 0 et f(0,9) ≈ 0,30 > 0, donc 0,8 < α < 0,9.
+f est dérivable, donc continue, et strictement croissante sur ℝ. Avec les deux limites, f(ℝ) = ]−∞ ; +∞[ = ℝ, qui contient 0. Donc f(x) = 0 admet une unique solution α. De plus f(0,8) ≈ −0,19 < 0 et f(0,9) ≈ 0,30 > 0, donc 0,8 < α < 0,9.
 
 **Compte tes points** (6 éléments attendus) :
 
@@ -233,11 +233,11 @@ uₙ₊₁ − uₙ = (2uₙ − 1 − uₙ²)/uₙ = −(uₙ − 1)²/uₙ. Co
 
 (uₙ) est décroissante et minorée par 1, donc elle converge vers un réel ℓ, avec ℓ ≥ 1. La fonction x ↦ (2x − 1)/x est continue sur [1 ; +∞[, donc ℓ = (2ℓ − 1)/ℓ. Ainsi ℓ² − 2ℓ + 1 = 0, soit (ℓ − 1)² = 0 : la limite est 1.
 
-vₙ₊₁ = 1/(uₙ₊₁ − 1) = uₙ/(uₙ − 1) = 1 + 1/(uₙ − 1) = vₙ + 1. (vₙ) est arithmétique de raison 1 et de premier terme v₀ = 1, donc vₙ = n + 1. De vₙ(uₙ − 1) = 1, on tire uₙ = 1 + 1/(n + 1) = (n + 2)/(n + 1).
+Comme uₙ − 1 > 0, vₙ existe pour tout n. De plus vₙ₊₁ = 1/(uₙ₊₁ − 1) = uₙ/(uₙ − 1) = 1 + 1/(uₙ − 1) = vₙ + 1. (vₙ) est arithmétique de raison 1 et de premier terme v₀ = 1, donc vₙ = n + 1. De vₙ(uₙ − 1) = 1, on tire uₙ = 1 + 1/(n + 1) = (n + 2)/(n + 1).
 
 Pour tout entier k, ln(uₖ) = ln(k + 2) − ln(k + 1). En additionnant de k = 0 à k = n, les termes intermédiaires se simplifient : Sₙ = ln(n + 2) − ln 1 = ln(n + 2).
 
-Sₙ > 10 ⟺ n + 2 > e¹⁰ ⟺ n > e¹⁰ − 2 ≈ 22 024,5. Le plus petit entier est n = 22 025.
+Sₙ > 10 ⟺ n + 2 > e¹⁰ ⟺ n > e¹⁰ − 2 ≈ 22 024,5. Le plus petit entier est n = 22 025.
 
 **Compte tes points** (6 éléments attendus) :
 
@@ -251,7 +251,7 @@ Sₙ > 10 ⟺ n + 2 > e¹⁰ ⟺ n > e¹⁰ − 2 ≈ 22 024,5. Le plus petit en
 :::
 
 ::: retenir
-« Monotone et bornée du bon côté » donne l'existence de la limite ; seule l'équation en ℓ donne sa valeur.
+« Monotone et bornée du bon côté » donne l'existence de la limite ; sa valeur demande un autre argument, comme l'équation en ℓ.
 :::
 
 ## 🧭 Complexes : équation, forme exponentielle, quadrilatère
@@ -540,7 +540,7 @@ _Le correcteur cherche : la somme des produits écrite, puis la valeur._
 :::
 
 ::: verifie Rédige sur ta feuille
-Session de contrôle 2018, exercice 3 : un lot contient 50 % de bougies d'origine, dont 2 % sont défectueuses ; les autres sont adaptables, dont 20 % sont défectueuses. On prélève une bougie : montrer que la probabilité qu'elle soit non défectueuse est 0,89. On en prélève quatre, ce qu'on assimile à un tirage avec remise : quelle est la probabilité qu'elles soient toutes non défectueuses ? La durée de vie X, en kilomètres, d'une bougie non défectueuse suit une loi exponentielle de paramètre λ, de moyenne 40 000. Montrer que λ = 2,5 × 10⁻⁵. Calculer la probabilité qu'elle dure entre 20 000 et 40 000 km, puis, sachant qu'elle a duré 40 000 km, celle qu'elle dure 5 000 km de plus. Résultats arrondis au centième.
+Session de contrôle 2018, exercice 3 : un lot contient 50 % de bougies d'origine, dont 2 % sont défectueuses ; les autres sont adaptables, dont 20 % sont défectueuses. On prélève une bougie : montrer que la probabilité qu'elle soit non défectueuse est 0,89. On en prélève quatre, ce qu'on assimile à un tirage avec remise : quelle est la probabilité qu'elles soient toutes non défectueuses ? La durée de vie X, en kilomètres, d'une bougie non défectueuse suit une loi exponentielle de paramètre λ, de moyenne 40 000. Montrer que λ = 2,5 × 10⁻⁵. Calculer la probabilité qu'elle dure entre 20 000 et 40 000 km, puis, sachant qu'elle a duré 40 000 km, celle qu'elle dure 5 000 km de plus. Résultats arrondis au centième.
 
 ---
 
@@ -550,11 +550,11 @@ Soit O « la bougie est d'origine » et D « elle est défectueuse ». p(O) = p(
 
 Les quatre prélèvements sont identiques et indépendants, à deux issues. Le nombre N de bougies non défectueuses suit donc la loi binomiale de paramètres 4 et 0,89, et p(N = 4) = 0,89⁴ ≈ 0,63.
 
-La moyenne d'une loi exponentielle est 1/λ. Donc 1/λ = 40 000, et λ = 1/40 000 = 2,5 × 10⁻⁵.
+La moyenne d'une loi exponentielle est 1/λ. Donc 1/λ = 40 000, et λ = 1/40 000 = 2,5 × 10⁻⁵.
 
-p(20 000 ≤ X ≤ 40 000) = e^(−20 000λ) − e^(−40 000λ) = e^(−0,5) − e^(−1) ≈ 0,24.
+p(20 000 ≤ X ≤ 40 000) = e^(−20 000λ) − e^(−40 000λ) = e^(−0,5) − e^(−1) ≈ 0,24.
 
-p(X ≥ 45 000 / X ≥ 40 000) = p(X ≥ 45 000)/p(X ≥ 40 000) = e^(−1,125)/e^(−1) = e^(−0,125) ≈ 0,88.
+p(X ≥ 45 000 / X ≥ 40 000) = p(X ≥ 45 000)/p(X ≥ 40 000) = e^(−1,125)/e^(−1) = e^(−0,125) ≈ 0,88.
 
 **Compte tes points** (6 éléments attendus) :
 
