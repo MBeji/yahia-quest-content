@@ -29,7 +29,7 @@ function readPaper(file) {
   const papers = [];
   for (const line of readFileSync(file, "utf8").split("\n")) {
     if (/^## Corrigé/.test(line)) break;
-    const m = /^## (?:(Chimie|Physique) — )?Exercice (\d+)\b(.*)$/.exec(line);
+    const m = /^## (?:(Chimie|Physique)(?: \([^)]*\))? — )?Exercice (?:N° ?)?(\d+)\b(.*)$/.exec(line);
     if (!m) continue;
     const pts = /(\d+(?:[.,]\d+)?)\s*points?\b/.exec(m[3]);
     if (!pts) throw new Error(`${file} : barème illisible — ${line}`);
