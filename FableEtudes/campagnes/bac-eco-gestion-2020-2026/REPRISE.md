@@ -21,3 +21,4 @@ Un agent doit pouvoir continuer avec ce seul fichier. Avant chaque livraison, re
 - 2026-12-31, 10 h 20 UTC : maths prêtes, livraison. Gestion ensuite.
 - 2026-12-31, 10 h UTC : la livraison des maths est poussée (`duet/bac-eco-gestion-mathematiques`), mais GitHub ne démarre plus aucun job du dépôt (message de facturation). Relancer « Auto PR » par une poussée quand les jobs repartent, puis suivre `content-ci`, la fusion, `apply-content` et l'alerte.
 - 2026-12-31, 10 h 28 UTC : dépôt de nouveau public, livraison des maths relancée (PR 1608). Gestion prête, à livrer ensuite.
+- 2026-12-31, 10 h 35 UTC : maths en ligne et vérifiées (PR 1608, `apply-content` vert, alerte 1609 fermée). Gestion livrée par la PR 1610.
