@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, une pile étain-plomb a deux solutions de même volume, à [Sn²⁺]₀ = [Pb²⁺]₀ = 0,5 mol·L⁻¹. Sa f.é.m. standard vaut E° = 0,01 V. Quelle est la constante d'équilibre K de l'équation Sn + Pb²⁺ ⇄ Sn²⁺ + Pb ?",
+      "prompt": "À 25 °C, une pile étain-plomb a deux solutions de même volume, à [Sn²⁺]₀ = [Pb²⁺]₀ = 0,5 mol·L⁻¹. À vide, on mesure E_i = V_Pb − V_Sn = 0,01 V. Quelle est la constante d'équilibre K de l'équation Sn + Pb²⁺ ⇄ Sn²⁺ + Pb ?",
       "options": [
         {
           "id": "a",
@@ -76,7 +76,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "log K = 0,01 / 0,03 = 1/3, donc K ≈ 2,15.",
+      "explanation": "Les concentrations initiales sont égales : Π = 1 et E° = E_i = 0,01 V. log K = 0,01 / 0,03 = 1/3, donc K ≈ 2,15.",
       "difficulty": 2
     },
     {
@@ -130,7 +130,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, une pile étain-plomb a deux solutions de même volume, à [Sn²⁺]₀ = [Pb²⁺]₀ = 0,5 mol·L⁻¹. Sa constante d'équilibre vaut K = 2,15. À la date t₁, [Pb²⁺] a varié de 0,1 mol·L⁻¹ sous l'effet de la réaction Sn + Pb²⁺ → Sn²⁺ + Pb. La pile est-elle usée ?",
+      "prompt": "À 25 °C, une pile étain-plomb a deux solutions de même volume, à [Sn²⁺]₀ = [Pb²⁺]₀ = 0,5 mol·L⁻¹. À vide, on mesure E_i = V_Pb − V_Sn = 0,01 V. On ferme le circuit : à la date t₁, [Pb²⁺] a varié de 0,1 mol·L⁻¹. On note K la constante d'équilibre et Π la fonction des concentrations de l'équation Sn + Pb²⁺ ⇄ Sn²⁺ + Pb. La pile est-elle usée ?",
       "options": [
         {
           "id": "a",
@@ -138,7 +138,8 @@
         },
         {
           "id": "b",
-          "text": "Oui : Π = 2,15 a atteint la valeur de K"
+          "text": "Oui : Π = 1,5 a dépassé la valeur de K",
+          "misconceptionTag": "phys.pile.k-sans-n"
         },
         {
           "id": "c",
@@ -147,11 +148,11 @@
         },
         {
           "id": "d",
-          "text": "Oui : les concentrations ont changé depuis le départ"
+          "text": "Oui : Π = 0,67 a dépassé la valeur de K"
         }
       ],
       "correctOption": "a",
-      "explanation": "[Pb²⁺] = 0,4 et [Sn²⁺] = 0,6 mol·L⁻¹ : Π = 1,5 < 2,15, donc E > 0 et la pile débite encore.",
+      "explanation": "E_i > 0 : l'étain est oxydé et Pb²⁺ consommé. À t₁, [Pb²⁺] = 0,4 et [Sn²⁺] = 0,6 mol·L⁻¹, donc Π = 0,6 / 0,4 = 1,5. Comme E° = E_i = 0,01 V, K = 10^(0,01/0,03) ≈ 2,15. Π < K, donc E > 0 et la pile débite encore.",
       "difficulty": 3
     }
   ]

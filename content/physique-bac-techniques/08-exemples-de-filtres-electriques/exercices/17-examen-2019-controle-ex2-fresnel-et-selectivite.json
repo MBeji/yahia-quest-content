@@ -31,27 +31,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. Pour R = 188 Ω et N₁ = 712 Hz, l'intensité efficace vaut 20 mA et le circuit est inductif. Une construction de Fresnel incomplète, à l'échelle 1 V ↔ 1 cm, est donnée ci-dessous. Que valent la résistance r et l'inductance L de la bobine ?\n<svg viewBox=\"0 0 330 260\"><title>Construction de Fresnel incomplète : un vecteur horizontal de 4,0 cm, puis un vecteur vertical vers le haut de 9,0 cm</title><line x1=\"70.0\" y1=\"230.0\" x2=\"151.0\" y2=\"230.0\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"158,230 149,226 149,234\" fill=\"#2563eb\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"39.0\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polygon points=\"158,32 154,41 162,41\" fill=\"#dc2626\"/><text x=\"62.0\" y=\"234.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"114.0\" y=\"248.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">(R₁ + r)I₁ : 4,0 cm</text><text x=\"168.0\" y=\"131.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">2πN₁LI₁ : 9,0 cm</text><text x=\"250.0\" y=\"235.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1 V ↔ 1 cm</text></svg>",
+      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. Pour R = 188 Ω et N₁ = 712 Hz, l'intensité efficace vaut 20 mA et le circuit est inductif. Une construction de Fresnel incomplète, à l'échelle 1 V ↔ 1 cm, est donnée ci-dessous. Quels calculs donnent la résistance r, en ohms, et l'inductance L, en henrys, de la bobine ?\n<svg viewBox=\"0 0 330 260\"><title>Construction de Fresnel incomplète : un vecteur horizontal de 4,0 cm, puis un vecteur vertical vers le haut de 9,0 cm</title><line x1=\"70.0\" y1=\"230.0\" x2=\"151.0\" y2=\"230.0\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"158,230 149,226 149,234\" fill=\"#2563eb\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"39.0\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polygon points=\"158,32 154,41 162,41\" fill=\"#dc2626\"/><text x=\"62.0\" y=\"234.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"114.0\" y=\"248.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">(R₁ + r)I₁ : 4,0 cm</text><text x=\"168.0\" y=\"131.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">2πN₁LI₁ : 9,0 cm</text><text x=\"250.0\" y=\"235.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1 V ↔ 1 cm</text></svg>",
       "options": [
         {
           "id": "a",
-          "text": "r = 200 Ω et L ≈ 0,10 H"
+          "text": "r = 4,0/0,020 et L = 9,0/(2π × 712 × 0,020)"
         },
         {
           "id": "b",
-          "text": "r = 12 Ω et L ≈ 0,10 H"
+          "text": "r = 4,0/0,020 − 188 et L = 9,0/(2π × 712 × 0,020)"
         },
         {
           "id": "c",
-          "text": "r = 12 Ω et L ≈ 0,63 H"
+          "text": "r = 4,0/0,020 − 188 et L = 9,0 × 0,020/(2π × 712)"
         },
         {
           "id": "d",
-          "text": "r = 200 Ω et L ≈ 0,63 H"
+          "text": "r = 4,0/0,020 et L = 9,0 × 0,020/(2π × 712)"
         }
       ],
       "correctOption": "b",
-      "explanation": "(R₁ + r)I₁ = 4,0 V donne R₁ + r = 4,0/0,020 = 200 Ω, donc r = 12 Ω. 2πN₁LI₁ = 9,0 V donne L = 9,0/(2π × 712 × 0,020) ≈ 0,10 H.",
+      "explanation": "(R₁ + r)I₁ = 4,0 V donne R₁ + r = 4,0/0,020 = 200 Ω, donc r = 200 − 188 = 12 Ω. 2πN₁LI₁ = 9,0 V donne L = 9,0/(2π × 712 × 0,020) ≈ 0,10 H. Une impédance est le quotient U/I, pas le produit U·I.",
       "difficulty": 2
     },
     {
@@ -80,13 +80,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. Pour R = 188 Ω et N₁ = 712 Hz, l'intensité efficace vaut 20 mA et le circuit est inductif. Une construction de Fresnel incomplète, à l'échelle 1 V ↔ 1 cm, est donnée ci-dessous. En complétant la construction, calculer la capacité C du condensateur, en microfarads.\n<svg viewBox=\"0 0 330 260\"><title>Construction de Fresnel incomplète : un vecteur horizontal de 4,0 cm, puis un vecteur vertical vers le haut de 9,0 cm</title><line x1=\"70.0\" y1=\"230.0\" x2=\"151.0\" y2=\"230.0\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"158,230 149,226 149,234\" fill=\"#2563eb\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"39.0\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polygon points=\"158,32 154,41 162,41\" fill=\"#dc2626\"/><text x=\"62.0\" y=\"234.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"114.0\" y=\"248.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">(R₁ + r)I₁ : 4,0 cm</text><text x=\"168.0\" y=\"131.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">2πN₁LI₁ : 9,0 cm</text><text x=\"250.0\" y=\"235.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1 V ↔ 1 cm</text></svg>",
+      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. Pour R = 188 Ω et N₁ = 712 Hz, l'intensité efficace vaut 20 mA et le circuit est inductif. Une construction de Fresnel incomplète, à l'échelle 1 V ↔ 1 cm, est donnée ci-dessous. En complétant la construction, calculer la tension efficace U_C aux bornes du condensateur, en volts (arrondir au dixième).\n<svg viewBox=\"0 0 330 260\"><title>Construction de Fresnel incomplète : un vecteur horizontal de 4,0 cm, puis un vecteur vertical vers le haut de 9,0 cm</title><line x1=\"70.0\" y1=\"230.0\" x2=\"151.0\" y2=\"230.0\" stroke=\"#2563eb\" stroke-width=\"2.6\"/><polygon points=\"158,230 149,226 149,234\" fill=\"#2563eb\"/><line x1=\"158.0\" y1=\"230.0\" x2=\"158.0\" y2=\"39.0\" stroke=\"#dc2626\" stroke-width=\"2.6\"/><polygon points=\"158,32 154,41 162,41\" fill=\"#dc2626\"/><text x=\"62.0\" y=\"234.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">O</text><text x=\"114.0\" y=\"248.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#2563eb\">(R₁ + r)I₁ : 4,0 cm</text><text x=\"168.0\" y=\"131.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#dc2626\">2πN₁LI₁ : 9,0 cm</text><text x=\"250.0\" y=\"235.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">1 V ↔ 1 cm</text></svg>",
       "answerKey": {
-        "value": 2.16,
+        "value": 2.1,
         "tolerance": 0.1,
-        "unit": "µF"
+        "unit": "V"
       },
-      "explanation": "u a pour valeur efficace 8,0 V et sa composante active vaut 4,0 V : la composante en quadrature est √(8,0² − 4,0²) ≈ 6,9 V. Le circuit étant inductif, U_C = 9,0 − 6,9 = 2,1 V. Comme U_C = I/(2πN₁C), C = 0,020/(2π × 712 × 2,07) ≈ 2,16 µF, soit environ 2,2 µF.",
+      "explanation": "u a pour valeur efficace 8,0 V et sa composante selon i vaut 4,0 V : la composante en quadrature est √(8,0² − 4,0²) ≈ 6,9 V. Le circuit étant inductif, U_C = 9,0 − 6,9 ≈ 2,1 V. On en tire C = I₁/(2πN₁U_C) = 0,020/(2π × 712 × 2,07) ≈ 2,2·10⁻⁶ F, soit 2,2 µF.",
       "difficulty": 3
     },
     {
@@ -114,7 +114,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. On prend L = 0,10 H, r = 12 Ω, C = 2,2 µF (fréquence propre 339 Hz) et R = 188 Ω. La sortie étant prise aux bornes de R, la bande passante a pour largeur ΔN = (R + r)/(2πL). Ce filtre est-il sélectif ?",
+      "prompt": "Un circuit série comprend un GBF, une bobine (L ; r), un condensateur C et un résistor R réglable de 10 Ω à 300 Ω. La tension du GBF est u(t) = U√2 sin(2πNt), de valeur efficace U = 8,0 V. On prend L = 0,10 H, r = 12 Ω, C = 2,2 µF et R = 188 Ω. La sortie étant prise aux bornes de R, la bande passante a pour largeur ΔN = (R + r)/(2πL). En comparant ΔN à la fréquence propre N₀ du circuit, ce filtre est-il sélectif ?",
       "options": [
         {
           "id": "a",
@@ -134,7 +134,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "ΔN = 200/(2π × 0,10) ≈ 318 Hz, proche de N₀ = 339 Hz : Q = N₀/ΔN ≈ 1,1. Un filtre sélectif a ΔN très petite devant N₀ : ici il l'est peu.",
+      "explanation": "ΔN = 200/(2π × 0,10) ≈ 318 Hz et N₀ = 1/(2π√(LC)) ≈ 339 Hz : Q = N₀/ΔN ≈ 1,1. Un filtre sélectif a ΔN très petite devant N₀ : ici il l'est peu.",
       "difficulty": 3
     },
     {
