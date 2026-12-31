@@ -1,0 +1,173 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "f(x) = eˣ − x − 1 sur ℝ. Remets dans l'ordre la rédaction qui prouve que e^(−x) ≥ 1 − x pour tout réel x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce minimum est nul, donc f(x) ≥ 0, soit eˣ ≥ x + 1 pour tout réel x."
+        },
+        {
+          "id": "b",
+          "text": "f est donc décroissante sur ]−∞ ; 0] et croissante sur [0 ; +∞[."
+        },
+        {
+          "id": "c",
+          "text": "f est dérivable sur ℝ et f′(x) = eˣ − 1, du signe de x."
+        },
+        {
+          "id": "d",
+          "text": "Dans cette dernière inégalité, je remplace x par −x : e^(−x) ≥ 1 − x."
+        },
+        {
+          "id": "e",
+          "text": "D'après ces variations, f admet un minimum en 0, et f(0) = 0."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "b",
+          "e",
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "La dérivée donne les variations, les variations donnent le minimum f(0) = 0, et ce minimum donne eˣ ≥ x + 1 pour tout réel. Comme l'inégalité vaut pour tout réel, on peut l'écrire pour −x.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "f est continue sur [0 ; 4] et sa valeur moyenne sur [0 ; 4] est 3. On ne sait rien d'autre. Quelles conclusions une copie peut-elle écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'intégrale de f entre 0 et 4 est égale à 12"
+        },
+        {
+          "id": "b",
+          "text": "f(x) ≥ 0 pour tout x ∈ [0 ; 4]"
+        },
+        {
+          "id": "c",
+          "text": "L'aire entre la courbe et l'axe, sur [0 ; 4], est 12 u.a."
+        },
+        {
+          "id": "d",
+          "text": "f prend la valeur 3 en au moins un point de [0 ; 4]"
+        },
+        {
+          "id": "e",
+          "text": "f(0) + f(4) = 6"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d"
+        ]
+      },
+      "explanation": "L'intégrale vaut 3 × (4 − 0) = 12, et une fonction continue atteint sa valeur moyenne au moins une fois. Rien ne dit que f reste positive : f(x) = 6x − 9 a pour moyenne 3, elle est négative avant 1,5, et l'aire dépasse alors 12 u.a. Pour f(x) = (9/16)x², de moyenne 3, f(0) + f(4) = 9.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au 1ᵉʳ janvier 2024, on place 5000 dinars à intérêts composés, au taux annuel de 6 %. Le capital au 1ᵉʳ janvier de l'année 2024 + n est Cₙ = 5000 × 1,06ⁿ. Une copie écrit : « Cₙ > 8000 ⟺ n > (ln 1,6)/(ln 1,06) ≈ 8,07, donc n = 8 : c'est en 2032. » En quelle année le capital relevé au 1ᵉʳ janvier dépasse-t-il 8000 dinars pour la première fois ?",
+      "answerKey": {
+        "value": 2033
+      },
+      "explanation": "n est un entier strictement supérieur à 8,07 : le premier est 9, et 2024 + 9 = 2033. Contrôle : C₈ ≈ 7969 dinars, encore sous 8000, et C₉ ≈ 8447 dinars. Ici on n'arrondit pas au plus proche, on prend l'entier qui vérifie l'inégalité.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un article est acheté 3 dinars l'unité. Vendu x dinars, il s'en vend y = −20x + 180 par jour (ajustement affine, 3 ≤ x ≤ 9). Une copie cherche le prix qui rend le bénéfice maximal :\n(1) « La recette est R(x) = x(−20x + 180). »\n(2) « Le bénéfice est B(x) = R(x) − 3. »\n(3) « B′(x) = −40x + 180, positive avant 4,5 et négative après. »\n(4) « Le bénéfice est maximal pour un prix de 4,5 dinars. »\nQuelle correction faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne (1) : la recette est R(x) = −20x + 180"
+        },
+        {
+          "id": "b",
+          "text": "Ligne (2) : le bénéfice est B(x) = 3 × R(x)"
+        },
+        {
+          "id": "c",
+          "text": "Ligne (2) : le bénéfice est B(x) = (x − 3)(−20x + 180)"
+        },
+        {
+          "id": "d",
+          "text": "Ligne (3) : B′ est négative avant 4,5 et positive après"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque article vendu coûte 3 dinars : le coût total est 3y, pas 3. Le bénéfice est (x − 3)y = −20x² + 240x − 540, de dérivée −40x + 240, positive avant 6 et négative après. Le bon prix est 6 dinars, pour un bénéfice de 180 dinars par jour. À 4,5 dinars, le bénéfice n'est que de 135 dinars.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "G est un graphe connexe à sept sommets, de degrés 4, 4, 4, 3, 3, 2 et 2. Trois de ses sommets sont deux à deux adjacents. On ne sait rien d'autre. Quelles conclusions une copie peut-elle justifier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "G possède 11 arêtes"
+        },
+        {
+          "id": "b",
+          "text": "G admet une chaîne eulérienne, mais pas de cycle eulérien"
+        },
+        {
+          "id": "c",
+          "text": "Son nombre chromatique est 3, le minimum possible"
+        },
+        {
+          "id": "d",
+          "text": "Son nombre chromatique est compris entre 3 et 5"
+        },
+        {
+          "id": "e",
+          "text": "Son nombre chromatique est 5, car le plus grand degré est 4"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "La somme des degrés, 22, est le double du nombre d'arêtes : 11. Exactement deux sommets sont de degré impair : une chaîne eulérienne, pas de cycle. Le sous-graphe complet d'ordre 3 et le plus grand degré, 4, donnent 3 ≤ γ ≤ 5. Pour écrire une valeur exacte, il faudrait une coloration, donc le dessin.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un graphe probabiliste a pour états A et B. La probabilité d'être en A à l'étape n est aₙ = 0,6 + 0,4 × 0,5ⁿ. Une copie écrit :\n(1) « −1 < 0,5 < 1, donc 0,5ⁿ → 0 et aₙ → 0,6. »\n(2) « L'état stable est (0,6 0,4). »\n(3) « aₙ₊₁ − aₙ = −0,2 × 0,5ⁿ < 0 : la suite (aₙ) est décroissante. »\n(4) « Donc, à partir d'un certain rang, aₙ = 0,6. »\nQuelle correction faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne (4) : aₙ reste strictement supérieur à 0,6 pour tout n"
+        },
+        {
+          "id": "b",
+          "text": "Ligne (2) : l'état stable est (0,4 0,6), car B l'emporte à la fin"
+        },
+        {
+          "id": "c",
+          "text": "Ligne (3) : la suite (aₙ) est croissante, car sa limite est positive"
+        },
+        {
+          "id": "d",
+          "text": "Ligne (1) : aₙ tend vers 1, car c'est la valeur de a₀"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "0,4 × 0,5ⁿ > 0 pour tout n, donc aₙ > 0,6 : la suite s'approche de sa limite sans jamais l'atteindre. Les lignes (1) à (3) sont justes : aₙ → 0,6, la probabilité d'être en B tend vers 0,4, et 0,4 × (0,5ⁿ⁺¹ − 0,5ⁿ) = −0,2 × 0,5ⁿ.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit F la fonction définie sur ℝ par F(x) = −(x + 1) e^(1 − x). Quelle est l'expression de F′(x) ?",
+      "prompt": "Soit F la fonction définie sur ℝ par F(x) = −(x + 1) e^(1 − x). En dérivant ce produit, quelle expression de F′(x) obtient-on avant de réduire ?",
       "options": [
         {
           "id": "a",
-          "text": "−x e^(1 − x)"
+          "text": "−e^(1 − x) − (x + 1) e^(1 − x)"
         },
         {
           "id": "b",
-          "text": "x e^(1 − x)"
+          "text": "−e^(1 − x) + (x + 1) e^(1 − x)"
         },
         {
           "id": "c",
-          "text": "−(x + 2) e^(1 − x)"
+          "text": "(−1) × (−e^(1 − x))"
         },
         {
           "id": "d",
-          "text": "e^(1 − x)"
+          "text": "e^(1 − x) + (x + 1) e^(1 − x)"
         }
       ],
       "correctOption": "b",
-      "explanation": "On dérive le produit −(x + 1) × e^(1 − x) : F′(x) = −e^(1 − x) + (x + 1) e^(1 − x) = x e^(1 − x). La dérivée de e^(1 − x) est −e^(1 − x) : oublier ce signe donne −(x + 2) e^(1 − x) ; multiplier les deux dérivées, (−1) × (−e^(1 − x)), donne e^(1 − x).",
+      "explanation": "On dérive le produit −(x + 1) × e^(1 − x). La dérivée de −(x + 1) est −1 et celle de e^(1 − x) est −e^(1 − x), donc F′(x) = −e^(1 − x) + (x + 1) e^(1 − x), qui se réduit à x e^(1 − x) ✓. Oublier le signe moins de la dérivée de e^(1 − x) donne −(x + 2) e^(1 − x) ; multiplier les deux dérivées donne e^(1 − x) ; perdre le signe de −1 donne (x + 2) e^(1 − x).",
       "difficulty": 2
     },
     {

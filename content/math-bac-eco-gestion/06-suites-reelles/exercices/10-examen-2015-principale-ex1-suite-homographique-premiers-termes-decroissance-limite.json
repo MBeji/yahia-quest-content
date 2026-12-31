@@ -47,11 +47,11 @@
         },
         {
           "id": "d",
-          "text": "La vérification que la suite converge vers 0"
+          "text": "La vérification que la suite est décroissante"
         }
       ],
       "correctOption": "b",
-      "explanation": "La rédaction donne l'hérédité ; une récurrence exige aussi l'initialisation u₀ = 1 > 0 ✓. Sans elle, la propriété pourrait être héréditaire sans être vraie au départ. La positivité de 1 + 2uₙ est déjà dans la rédaction, et la limite ne sert pas ici.",
+      "explanation": "La rédaction donne l'hérédité ; une récurrence exige aussi l'initialisation u₀ = 1 > 0 ✓. Sans elle, la propriété pourrait être héréditaire sans être vraie au départ. La positivité de 1 + 2uₙ est déjà dans la rédaction, et le sens de variation ne sert pas ici.",
       "difficulty": 2
     },
     {
@@ -80,27 +80,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = uₙ/(1 + 2uₙ), pour tout entier naturel n.\nOn admet qu'elle est décroissante et que uₙ > 0. Un élève écrit : « Elle est minorée par 0, donc sa limite ℓ vaut 0. » Que penser de cet argument ?",
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 1 et uₙ₊₁ = uₙ/(1 + 2uₙ), pour tout entier naturel n.\nOn admet qu'elle est décroissante et que uₙ > 0. Que peut-on en conclure, sans autre calcul ?",
       "options": [
         {
           "id": "a",
-          "text": "Il est insuffisant : la suite converge, mais uₙ > 0 assure seulement ℓ ≥ 0"
+          "text": "Elle converge, car elle est décroissante et minorée"
         },
         {
           "id": "b",
-          "text": "Il est juste : toute suite décroissante et minorée par m a pour limite m"
+          "text": "Elle converge, car elle est décroissante et majorée par u₀"
         },
         {
           "id": "c",
-          "text": "Il est faux : une suite décroissante n'a jamais de limite finie"
+          "text": "Elle tend vers −∞, car elle est décroissante"
         },
         {
           "id": "d",
-          "text": "Il est faux : si uₙ > 0 pour tout n, la limite est strictement positive elle aussi"
+          "text": "Rien : il faut d'abord calculer sa limite pour savoir si elle converge"
         }
       ],
       "correctOption": "a",
-      "explanation": "Une suite décroissante et minorée converge ✓. En passant à la limite dans uₙ > 0, on obtient ℓ ≥ 0, sans plus : un minorant n'est pas forcément la limite, et l'inégalité stricte devient large. Il faut un autre calcul pour trouver ℓ.",
+      "explanation": "Une suite décroissante et minorée converge : ici uₙ > 0, donc 0 est un minorant ✓. Le majorant u₀ ne suffit pas : toute suite décroissante est majorée par son premier terme, même celle qui tend vers −∞. Ce théorème donne l'existence de la limite, pas sa valeur : un minorant n'est pas forcément la limite.",
       "difficulty": 2
     },
     {

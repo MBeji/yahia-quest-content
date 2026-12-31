@@ -1,0 +1,239 @@
+{
+  "title": "🏛️ Bac 2025 · session principale · Exercice 4 ⭐⭐⭐ : étude de 3x e^(2 − x), équation, primitive et bénéfice d'une pâtisserie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 28,
+  "questions": [
+    {
+      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). Quel argument justifie que f(x) tend vers 0 en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = 3e² × x/eˣ, et x/eˣ tend vers 0"
+        },
+        {
+          "id": "b",
+          "text": "3x tend vers +∞ et e^(2 − x) vers 0, donc le produit vaut 0",
+          "misconceptionTag": "math.lim.forme-indeterminee-concluse"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = 3e² × x × eˣ, et x × eˣ tend vers 0"
+        },
+        {
+          "id": "d",
+          "text": "e^(2 − x) tend vers 0, et cela suffit pour le produit"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On écrit e^(2 − x) = e²/eˣ, donc f(x) = 3e² × x/eˣ.\nOr eˣ/x tend vers +∞, donc x/eˣ tend vers 0.\nConclusion : lim f(x) = 0 en +∞. La forme « ∞ × 0 » seule ne permet pas de conclure.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). On veut établir que f′(x) = 3(1 − x) e^(2 − x). Quel calcul le fait ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f′(x) = 3 × (−e^(2 − x))",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "b",
+          "text": "f′(x) = 3e^(2 − x) − 3x e^(2 − x)"
+        },
+        {
+          "id": "c",
+          "text": "f′(x) = 3e^(2 − x) + 3x e^(2 − x)"
+        },
+        {
+          "id": "d",
+          "text": "f′(x) = 3e^(2 − x) − 3x e^(1 − x)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f = u × v avec u(x) = 3x et v(x) = e^(2 − x), de dérivée −e^(2 − x).\nf′(x) = 3e^(2 − x) − 3x e^(2 − x).\nEn factorisant : f′(x) = 3(1 − x) e^(2 − x).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). On a f′(x) = 3(1 − x) e^(2 − x). Quel est le tableau de variations de f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Croissante sur [0 ; 1], décroissante ensuite ; maximum 3e en 1"
+        },
+        {
+          "id": "b",
+          "text": "Décroissante sur [0 ; 1], croissante ensuite ; minimum 3e en 1",
+          "misconceptionTag": "math.ana.variations-lues-hors-signe-derivee"
+        },
+        {
+          "id": "c",
+          "text": "Croissante sur [0 ; 2], décroissante ensuite ; maximum 3 en 2"
+        },
+        {
+          "id": "d",
+          "text": "Croissante sur [0 ; 1], décroissante ensuite ; maximum 3 en 1"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "e^(2 − x) > 0, donc f′(x) a le signe de 1 − x.\nf croît sur [0 ; 1] de f(0) = 0 à f(1) = 3e, puis décroît sur [1 ; +∞[ vers 0.\nLe maximum de f est 3e, atteint en 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). Calculer f(2).",
+      "answerKey": {
+        "value": 6,
+        "tolerance": 0
+      },
+      "explanation": "f(2) = 3 × 2 × e^(2 − 2) = 6 × e⁰.\nComme e⁰ = 1, f(2) = 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). On a f′(x) = 3(1 − x) e^(2 − x). Quel argument montre que l'équation f(x) = 6 a une unique solution α dans [0 ; 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est continue sur [0 ; 1] et 6 est compris entre f(0) et f(1)",
+          "misconceptionTag": "math.ana.existence-confondue-avec-unicite"
+        },
+        {
+          "id": "b",
+          "text": "f est continue, strictement croissante sur [0 ; 1], et 6 est entre f(0) et f(1)"
+        },
+        {
+          "id": "c",
+          "text": "f est strictement croissante sur [0 ; 1] et le produit f(0) × f(1) est négatif"
+        },
+        {
+          "id": "d",
+          "text": "f est continue, strictement décroissante sur [0 ; 1], et 6 est entre f(0) et f(1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sur [0 ; 1], f est continue et strictement croissante.\nf(0) = 0 et f(1) = 3e ≈ 8,15, donc 6 ∈ [f(0) ; f(1)].\nL'équation f(x) = 6 admet une unique solution α dans [0 ; 1].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). On a f′(x) = 3(1 − x) e^(2 − x), et α est l'unique solution de f(x) = 6 dans [0 ; 1]. Quel est l'ensemble des solutions de f(x) > 6 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]α ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "[0 ; α[ ∪ ]2 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]α ; 2["
+        },
+        {
+          "id": "d",
+          "text": "]α ; 1]"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sur [0 ; 1], f(x) > 6 équivaut à x > α.\nSur [1 ; +∞[, f décroît et f(2) = 6, donc f(x) > 6 équivaut à x < 2.\nL'ensemble des solutions est ]α ; 2[.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). Soit F(x) = −3(x + 1) e^(2 − x). Quel calcul prouve que F est une primitive de f sur [0 ; +∞[ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F′(x) = −3e^(2 − x) − 3(x + 1) e^(2 − x)"
+        },
+        {
+          "id": "b",
+          "text": "F′(x) = −3 × (−e^(2 − x))",
+          "misconceptionTag": "math.ana.derivee-produit-terme-a-terme"
+        },
+        {
+          "id": "c",
+          "text": "F′(x) = −3e^(2 − x) + 3(x + 1) e^(2 − x)"
+        },
+        {
+          "id": "d",
+          "text": "F′(x) = −3e^(2 − x) + 3x e^(2 − x)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "F′(x) = −3e^(2 − x) + (−3)(x + 1) × (−e^(2 − x))\n= −3e^(2 − x) + 3(x + 1) e^(2 − x)\n= 3x e^(2 − x) = f(x). Donc F est une primitive de f.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est définie sur [0 ; +∞[ par f(x) = 3x e^(2 − x). F(x) = −3(x + 1) e^(2 − x) est une primitive de f. Quelle ligne justifie que l'intégrale de f entre 1 et 3 vaut 6e − 12/e ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F(1) − F(3), avec F(1) = 6e et F(3) = 12/e"
+        },
+        {
+          "id": "b",
+          "text": "F(3) − F(1), avec F(3) = −12/e et F(1) = −6e"
+        },
+        {
+          "id": "c",
+          "text": "F(3) + F(1), avec F(3) = −12/e et F(1) = 6e"
+        },
+        {
+          "id": "d",
+          "text": "F(1) − F(3), avec F(1) = −6e et F(3) = −12/e"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "∫₁³ f(t)dt = F(3) − F(1).\nF(3) = −12 e^(−1) et F(1) = −6 e.\nDonc ∫₁³ f(t)dt = −12/e + 6e = 6e − 12/e.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une pâtisserie vend chaque mois x centaines de pièces de gâteaux, avec x ∈ [0 ; 6]. Son bénéfice, en milliers de dinars, est f(x) = 3x e^(2 − x). On donne e ≈ 2,71828. Quel est le bénéfice mensuel maximal, en dinars, arrondi au dinar par excès ?",
+      "answerKey": {
+        "value": 8155,
+        "tolerance": 0,
+        "unit": "dinars"
+      },
+      "explanation": "f′(x) = 3(1 − x) e^(2 − x) : le maximum est f(1) = 3e milliers de dinars.\n3e ≈ 8,15484 milliers, soit 8 154,84 dinars.\nLe bénéfice maximal est d'environ 8 155 dinars (par excès).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le bénéfice mensuel d'une pâtisserie, en milliers de dinars, est f(x) = 3x e^(2 − x), x en centaines de pièces. On admet que l'intégrale de f entre 1 et 3 vaut 6e − 12/e. On donne e ≈ 2,71828 et 1/e ≈ 0,36788. Quel est le bénéfice moyen, en dinars arrondis au dinar par excès, pour 100 à 300 pièces ?",
+      "answerKey": {
+        "value": 5948,
+        "tolerance": 0,
+        "unit": "dinars"
+      },
+      "explanation": "De 100 à 300 pièces, x varie de 1 à 3.\nBénéfice moyen = (1/(3 − 1)) × ∫₁³ f(x)dx = 3e − 6/e.\n≈ 8,15484 − 2,20728 = 5,94756 milliers, soit environ 5 948 dinars (par excès).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le bénéfice mensuel d'une pâtisserie, en milliers de dinars, est f(x) = 3x e^(2 − x), x en centaines de pièces, x ∈ [0 ; 6]. On a f′(x) = 3(1 − x) e^(2 − x). L'équation f(x) = 6 a dans [0 ; 1] une solution α ≈ 0,4. Quel est l'ensemble des productions dont le bénéfice dépasse 6 000 dinars ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Plus de 40 pièces"
+        },
+        {
+          "id": "b",
+          "text": "Entre 40 et 200 pièces"
+        },
+        {
+          "id": "c",
+          "text": "Moins de 40 ou plus de 200 pièces"
+        },
+        {
+          "id": "d",
+          "text": "Entre 40 et 100 pièces"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) > 6 équivaut à α < x < 2, car f(2) = 6.\nAvec α ≈ 0,4 : 0,4 < x < 2, x en centaines.\nLa pâtisserie doit produire entre 40 et 200 pièces.",
+      "difficulty": 3
+    }
+  ]
+}

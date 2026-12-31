@@ -79,15 +79,15 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les lignes 1 et 3 d'une matrice A d'ordre 3 sont (1 1 1) et (3 2 1), et B = (−5 −1 4 ; 4 2 −2 ; 7 −1 −2). On admet que la ligne 2 de A × B suit le même modèle que les deux autres. Que sont les lignes 1 et 3 de A × B, et que vaut A⁻¹ ?",
+      "prompt": "Les lignes 1 et 3 d'une matrice A d'ordre 3 sont (1 1 1) et (3 2 1), et B = (−5 −1 4 ; 4 2 −2 ; 7 −1 −2). On admet que la ligne 2 de A × B suit le même modèle que les deux autres. Que sont les lignes 1 et 3 de A × B, et que vaut A⁻¹ ? (k désigne un réel différent de 0 et de 1.)",
       "options": [
         {
           "id": "a",
-          "text": "(6 0 0) et (0 0 6), donc A⁻¹ = (1/6) × B"
+          "text": "(k 0 0) et (0 0 k), donc A⁻¹ = (1/k) × B"
         },
         {
           "id": "b",
-          "text": "(6 0 0) et (0 0 6), donc A⁻¹ = 6 × B"
+          "text": "(k 0 0) et (0 0 k), donc A⁻¹ = k × B"
         },
         {
           "id": "c",
@@ -95,11 +95,11 @@
         },
         {
           "id": "d",
-          "text": "(−6 0 0) et (0 0 −6), donc A⁻¹ = −(1/6) × B"
+          "text": "(k 0 0) et (0 0 k), donc A⁻¹ = (1/k) × A"
         }
       ],
       "correctOption": "a",
-      "explanation": "Ligne 1 par les colonnes de B : −5 + 4 + 7 = 6, puis 0 et 0. Ligne 3 : −15 + 8 + 7 = 0, puis 0 et 12 − 4 − 2 = 6. Ainsi A × B = 6 I₃ et A⁻¹ = (1/6) × B. Le signe négatif du déterminant ne change pas le produit calculé.",
+      "explanation": "Ligne 1 par les colonnes de B : −5 + 4 + 7 = 6, puis 0 et 0. Ligne 3 : −15 + 8 + 7 = 0, puis 0 et 12 − 4 − 2 = 6. Ainsi k = 6 : A × B = 6 I₃ et A⁻¹ = (1/6) × B. Multiplier B par 6 au lieu de diviser donnerait un produit égal à 36 I₃.",
       "difficulty": 2
     },
     {

@@ -55,79 +55,79 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. Quel argument prouve que l'équation f(x) = 0 a exactement deux solutions dans ]0 ; +∞[ ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. On note m le réel où f admet un extremum. Quel argument prouve que l'équation f(x) = 0 a exactement deux solutions dans ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "f(2) < 0, f continue et strictement monotone sur ]0 ; 2] et sur [2 ; +∞[, limites +∞"
+          "text": "f est continue et strictement monotone sur ]0 ; m] et sur [m ; +∞[, et change de signe sur chacun d'eux"
         },
         {
           "id": "b",
-          "text": "f(2) < 0, f continue et dérivable sur ]0 ; 2] et sur [2 ; +∞[, minimum atteint en 2"
+          "text": "f est continue et dérivable sur ]0 ; m] et sur [m ; +∞[, et elle atteint en m son seul extremum"
         },
         {
           "id": "c",
-          "text": "f′(2) = 0, f continue et dérivable sur ]0 ; 2] et sur [2 ; +∞[, limites +∞"
+          "text": "f est continue et strictement monotone sur ]0 ; m] et sur [m ; +∞[, et sa dérivée s'annule en m"
         },
         {
           "id": "d",
-          "text": "f(2) > 0, f continue et strictement monotone sur ]0 ; 2] et sur [2 ; +∞[, limites +∞"
+          "text": "f est continue et dérivable sur chacun des intervalles ]0 ; m] et [m ; +∞[, et elle change de signe sur chacun d'eux"
         }
       ],
       "correctOption": "a",
-      "explanation": "f(2) = −2 ln 2 < 0. Sur ]0 ; 2], f est continue, strictement décroissante, de +∞ à f(2) : elle prend la valeur 0 une seule fois. Sur [2 ; +∞[, strictement croissante de f(2) à +∞ : encore une seule fois. Un changement de sens ne suffit pas : il faut que 0 soit entre les valeurs atteintes sur chaque intervalle.",
+      "explanation": "Ici m = 2 et f(2) = −2 ln 2 < 0. Sur ]0 ; 2], f est continue, strictement décroissante, de +∞ à f(2) : elle prend la valeur 0 une seule fois. Sur [2 ; +∞[, strictement croissante de f(2) à +∞ : encore une seule fois. Un extremum ou un changement de sens ne suffit pas : il faut que 0 soit entre les valeurs atteintes sur chaque intervalle. Sans la stricte monotonie, le changement de signe donne au moins deux solutions, pas exactement deux.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. On donne ln 0,5 ≈ −0,693 ; ln 0,7 ≈ −0,357 ; ln 3,7 ≈ 1,308 et ln 3,9 ≈ 1,361. L'équation f(x) = 0 a deux solutions α < β. Quels encadrements ces valeurs permettent-elles de justifier ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. L'équation f(x) = 0 a deux solutions α et β, avec α < 1 < β. On donne ln 0,5 ≈ −0,693 ; ln 0,6 ≈ −0,511 et ln 0,7 ≈ −0,357. Quel calcul établit que 0,5 < α < 0,7 ?",
       "options": [
         {
           "id": "a",
-          "text": "0,5 < α < 0,7 et 0,7 < β < 3,7"
+          "text": "f(0,5) ≈ −0,24 et f(0,7) ≈ −0,52 : les deux images sont négatives"
         },
         {
           "id": "b",
-          "text": "0,7 < α < 3,7 et 3,7 < β < 3,9"
+          "text": "f(0,6) ≈ 0,11 : l'image du milieu de l'intervalle est proche de 0"
         },
         {
           "id": "c",
-          "text": "0,5 < α < 0,7 et 3,7 < β < 3,9"
+          "text": "f(0,5) ≈ 0,45 et f(0,7) ≈ −0,16 : les deux images sont de signes contraires"
         },
         {
           "id": "d",
-          "text": "0,7 < α < 3,7 et 3,9 < β < 5,0"
+          "text": "f(0,5) ≈ 0,45 et f(0,6) ≈ 0,11 : les deux images se rapprochent peu à peu de 0"
         }
       ],
       "correctOption": "c",
-      "explanation": "f(0,5) ≈ 0,0625 − 1 + 1,386 ≈ 0,45 > 0 et f(0,7) ≈ 0,1225 − 1 + 0,714 ≈ −0,16 < 0 : changement de signe entre 0,5 et 0,7. f(3,7) ≈ 3,4225 − 1 − 2,616 ≈ −0,19 < 0 et f(3,9) ≈ 3,8025 − 1 − 2,722 ≈ 0,08 > 0 : changement de signe entre 3,7 et 3,9. Comme f est strictement monotone autour de chaque solution, les deux encadrements sont établis.",
+      "explanation": "f(0,5) ≈ 0,0625 − 1 + 1,386 ≈ 0,45 > 0 et f(0,7) ≈ 0,1225 − 1 + 0,714 ≈ −0,16 < 0. Comme f est continue, elle s'annule entre 0,5 et 0,7 ; cette solution est inférieure à 1, c'est donc α ✓. Deux images de même signe ou une image proche de 0 ne prouvent rien : il faut un changement de signe. Les valeurs −0,24 et −0,52 oublient le facteur 2 devant ln x. On encadre β de la même façon, avec f(3,7) < 0 < f(3,9).",
       "difficulty": 2
     },
     {
-      "prompt": "Soit F la fonction définie sur ]0 ; +∞[ par F(x) = x³/12 + x − 2x ln x. Quelle expression de F′(x) obtient-on en dérivant terme à terme, avant de réduire ?",
+      "prompt": "Sur ]0 ; +∞[, soit f(x) = x²/4 − 1 − 2 ln x et F(x) = x³/12 + x − 2x ln x. Pour démontrer que F est une primitive de f, on dérive F terme à terme, puis on réduit. Quelle ligne de calcul est correcte avant réduction ?",
       "options": [
         {
           "id": "a",
-          "text": "x²/4 + 1 − 2 ln x − 2"
+          "text": "F′(x) = x²/4 + 1 − (2 ln x + 2x × 1/x)"
         },
         {
           "id": "b",
-          "text": "x²/4 + 1 − 2 ln x"
+          "text": "F′(x) = x²/4 + 1 − (2 ln x − 2x × 1/x)"
         },
         {
           "id": "c",
-          "text": "x²/4 + 1 − 2/x"
+          "text": "F′(x) = x²/4 + 1 − 2 × 1/x"
         },
         {
           "id": "d",
-          "text": "x²/36 + 1 − 2 ln x − 2"
+          "text": "F′(x) = x²/36 + 1 − (2 ln x + 2x × 1/x)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le produit 2x ln x se dérive en 2 ln x + 2x × (1/x) = 2 ln x + 2. Donc F′(x) = x²/4 + 1 − 2 ln x − 2 = x²/4 − 1 − 2 ln x ✓ : F est une primitive de cette dernière fonction. Oublier le second terme de la dérivée du produit laisse + 1 au lieu de − 1 ; dériver x ln x en 1/x ne respecte pas la règle du produit.",
+      "explanation": "Le produit 2x ln x se dérive en 2 ln x + 2x × (1/x) = 2 ln x + 2. Donc F′(x) = x²/4 + 1 − (2 ln x + 2) = x²/4 − 1 − 2 ln x = f(x) ✓ : F est une primitive de f. Mettre un signe − entre les deux termes confond la dérivée d'un produit avec celle d'un quotient ; dériver x ln x en 1/x multiplie les dérivées ; x³/12 se dérive en 3x²/12 = x²/4.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. F(x) = x³/12 + x − 2x ln x est une primitive de f, et f est négative entre les deux points où (C) coupe l'axe des abscisses, d'abscisses α ≈ 0,6 et β ≈ 3,8. On donne ln 0,6 ≈ −0,511 et ln 3,8 ≈ 1,335. Quelle est, en cm², l'aire comprise entre (C), l'axe des abscisses et les droites x = α et x = β, en prenant ces valeurs approchées ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x²/4 − 1 − 2 ln x, de courbe (C) dans un repère orthonormé d'unité 1 cm. F(x) = x³/12 + x − 2x ln x est une primitive de f. (C) coupe l'axe des abscisses en deux points, d'abscisses α ≈ 0,6 et β ≈ 3,8. On donne ln 0,6 ≈ −0,511 et ln 3,8 ≈ 1,335. Quelle est, en cm², l'aire comprise entre (C), l'axe des abscisses et les droites x = α et x = β, en prenant ces valeurs approchées ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "f est négative sur l'intervalle, donc l'aire vaut F(α) − F(β). F(0,6) ≈ 0,018 + 0,6 + 0,613 ≈ 1,23 et F(3,8) ≈ 4,57 + 3,8 − 10,15 ≈ −1,77. L'aire vaut environ 1,23 − (−1,77) = 3,00 u.a., soit 3,00 cm² avec une unité de 1 cm ✓. S'arrêter à F(β) en valeur absolue donne 1,77 ; additionner les deux valeurs avec leurs signes donne −0,54, et oublier le terme en x ln x de la primitive donne environ 7,75.",
+      "explanation": "Entre α et β, f est négative : par exemple f(1) = −0,75. Donc l'aire vaut F(α) − F(β). F(0,6) ≈ 0,018 + 0,6 + 0,613 ≈ 1,23 et F(3,8) ≈ 4,57 + 3,8 − 10,15 ≈ −1,77. L'aire vaut environ 1,23 − (−1,77) = 3,00 u.a., soit 3,00 cm² avec une unité de 1 cm ✓. S'arrêter à F(β) en valeur absolue donne 1,77 ; additionner les deux valeurs avec leurs signes donne −0,54, et oublier le terme en x ln x de la primitive donne environ 7,75.",
       "difficulty": 3
     }
   ]

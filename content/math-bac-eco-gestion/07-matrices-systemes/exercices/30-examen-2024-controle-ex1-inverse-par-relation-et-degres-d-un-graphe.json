@@ -1,0 +1,151 @@
+{
+  "title": "🏛️ Bac 2024 · session de contrôle · Exercice 1 ⭐⭐ : matrice inverse par un produit, système et degrés d'un graphe",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 30,
+  "questions": [
+    {
+      "prompt": "Soit A = (1 1 1 ; 1 −1 0 ; 4 3 2). Quel développement de dét(A) par la première colonne est correct, avec la bonne conclusion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 × (−2) + 1 × (−1) + 4 × 1, non nul : A est inversible",
+          "misconceptionTag": "math.alg.determinant-signe-ou-ordre"
+        },
+        {
+          "id": "b",
+          "text": "1 × (−2) − 1 × (−1) + 4 × 1, non nul : A est inversible"
+        },
+        {
+          "id": "c",
+          "text": "1 × (−2) + 1 × (−1) + 4 × (−1), non nul : A est inversible"
+        },
+        {
+          "id": "d",
+          "text": "1 × (−2) − 1 × (−1) + 4 × (−1), non nul : A est inversible"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les mineurs de la première colonne valent −2, −1 et 1, avec les signes + − + : dét(A) = 1 × (−2) − 1 × (−1) + 4 × 1 = 3.\nComme dét(A) ≠ 0, la matrice A est inversible.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On donne A = (1 1 1 ; 1 −1 0 ; 4 3 2) et B = (0 1 1 ; −2 0 1 ; 7 1 0). Quelle est la matrice A × B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(5 2 2 ; 2 1 0 ; 8 6 7)"
+        },
+        {
+          "id": "b",
+          "text": "(0 1 1 ; −2 0 0 ; 28 3 0)"
+        },
+        {
+          "id": "c",
+          "text": "(5 2 2 ; 2 1 0 ; 8 6 −7)"
+        },
+        {
+          "id": "d",
+          "text": "(5 2 8 ; 2 1 6 ; 2 0 7)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque coefficient est une ligne de A fois une colonne de B ; la ligne 1 de A donne (5 2 2), la ligne 2 (2 1 0) et la ligne 3 (8 6 7).\nAinsi A × B = (5 2 2 ; 2 1 0 ; 8 6 7).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne A = (1 1 1 ; 1 −1 0 ; 4 3 2), B = (0 1 1 ; −2 0 1 ; 7 1 0) et I₃ la matrice unité d'ordre 3. Quel raisonnement établit que\nA⁻¹ = (1/3)(B − 2I₃) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "dét(A) n'est pas nul, et toute matrice inversible a pour inverse (1/3)(B − 2I₃)"
+        },
+        {
+          "id": "b",
+          "text": "A × B − 2A = 3I₃, donc A × (B − 2A) = 3I₃ puis A⁻¹ = (1/3)(B − 2I₃)"
+        },
+        {
+          "id": "c",
+          "text": "A × (B − 2I₃) = A × B − 2A = 3I₃, donc A × (1/3)(B − 2I₃) = I₃"
+        },
+        {
+          "id": "d",
+          "text": "A × B = 3I₃, donc A⁻¹ = (1/3)B, et l'on retranche ensuite 2I₃ à B"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On factorise : A × B − 2A = A × (B − 2I₃). Le calcul donne A × B − 2A = 3I₃.\nDonc A × (1/3)(B − 2I₃) = I₃ : A est inversible et A⁻¹ = (1/3)(B − 2I₃).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un graphe non orienté (G) d'ordre 9 a 12 arêtes. (L'ordre est le nombre de sommets ; le degré d'un sommet est le nombre d'arêtes qui en partent.) Chacun de ses sommets est de degré 2, 3 ou 4, et il a autant de sommets de degré 4 que de sommets de degré 3. On note x, y, z les nombres de sommets de degré 4, 3 et 2. Quel argument donne l'équation 4x + 3y + 2z = 24 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La somme des degrés est égale au nombre total de sommets et d'arêtes"
+        },
+        {
+          "id": "b",
+          "text": "La somme des degrés est égale au double du nombre d'arêtes"
+        },
+        {
+          "id": "c",
+          "text": "La somme des degrés est égale au double du nombre de sommets"
+        },
+        {
+          "id": "d",
+          "text": "Le nombre de sommets multiplié par les degrés égale le nombre d'arêtes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque arête a deux extrémités, elle compte donc deux fois : la somme des degrés vaut 2 × 12 = 24.\nLes degrés 4, 3 et 2 donnent 4x + 3y + 2z = 24 ; x + y + z = 9 compte les sommets et x − y = 0 traduit l'égalité des effectifs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici le système à résoudre.\n(S) : x + y + z = 9 ; x − y = 0 ; 4x + 3y + 2z = 24\nQuelle en est l'écriture matricielle, avec X = (x ; y ; z) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 1 1 ; 1 −1 0 ; 4 3 2) × X = (9 ; 0 ; 24)"
+        },
+        {
+          "id": "b",
+          "text": "(1 1 4 ; 1 −1 3 ; 1 0 2) × X = (9 ; 0 ; 24)"
+        },
+        {
+          "id": "c",
+          "text": "(1 1 1 ; 1 −1 1 ; 4 3 2) × X = (9 ; 0 ; 24)"
+        },
+        {
+          "id": "d",
+          "text": "(1 1 1 ; 1 −1 0 ; 4 3 2) × X = (9 ; 24 ; 0)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Chaque ligne de la matrice reprend les coefficients d'une équation dans l'ordre x, y, z ; z manque dans la deuxième, son coefficient est 0.\nLe second membre suit l'ordre des équations : (9 ; 0 ; 24).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un graphe non orienté (G) d'ordre 9 a 12 arêtes. (L'ordre est le nombre de sommets ; le degré d'un sommet est le nombre d'arêtes qui en partent.) Chacun de ses sommets est de degré 2, 3 ou 4, et il a autant de sommets de degré 4 que de sommets de degré 3. On note x, y, z les nombres de sommets de degré 4, 3 et 2. Résoudre le système\n(S) : x + y + z = 9 ; x − y = 0 ; 4x + 3y + 2z = 24\nCombien de sommets de degré 2 le graphe (G) a-t-il ?",
+      "answerKey": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "La matrice de (S) a pour inverse (1/3)(B − 2I₃), avec B = (0 1 1 ; −2 0 1 ; 7 1 0). Sa troisième ligne donne z = (7 × 9 + 1 × 0 − 2 × 24)/3 = 15/3 = 5.\nLe graphe a 5 sommets de degré 2.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un graphe non orienté (G) d'ordre 9 a 12 arêtes. (L'ordre est le nombre de sommets ; le degré d'un sommet est le nombre d'arêtes qui en partent.) Chacun de ses sommets est de degré 2, 3 ou 4, et il a autant de sommets de degré 4 que de sommets de degré 3. On note x, y, z les nombres de sommets de degré 4, 3 et 2. Combien de sommets de degré 4 le graphe (G) a-t-il ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "x − y = 0 donne y = x, puis z = 9 − 2x et 4x + 3x + 2(9 − 2x) = 24, soit 3x = 6 et x = 2.\nLe graphe a 2 sommets de degré 4 (et autant de degré 3).",
+      "difficulty": 2
+    }
+  ]
+}
