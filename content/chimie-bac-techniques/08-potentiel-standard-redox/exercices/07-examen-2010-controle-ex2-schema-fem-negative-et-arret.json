@@ -1,5 +1,5 @@
 {
-  "title": "🏛️ Bac 2010 controle · Exercice 2 ⭐⭐⭐ : compléter la pile puis la suivre jusqu'à l'arrêt",
+  "title": "🏛️ Bac 2010 contrôle · Exercice 2 ⭐⭐⭐ : compléter la pile puis la suivre jusqu'à l'arrêt",
   "difficulty": 3,
   "mode": "boss",
   "xpReward": 120,
@@ -37,18 +37,9 @@
       ],
       "answerKey": {
         "pairs": [
-          [
-            "l1",
-            "r1"
-          ],
-          [
-            "l2",
-            "r2"
-          ],
-          [
-            "l3",
-            "r3"
-          ]
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"]
         ]
       },
       "explanation": "Le symbole se lit de gauche à droite : plomb et ions Pb²⁺ à gauche, ions Sn²⁺ et étain à droite, jonction au milieu.",
@@ -81,7 +72,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn. Sa f.é.m. standard vaut −0,01 V. Quelle est la constante d'équilibre K de l'équation associée Pb + Sn²⁺ ⇄ Pb²⁺ + Sn ?",
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn. On donne E°(Pb²⁺/Pb) = −0,13 V et E°(Sn²⁺/Sn) = −0,14 V. Quelle est la constante d'équilibre K de l'équation associée Pb + Sn²⁺ ⇄ Pb²⁺ + Sn ?",
       "options": [
         {
           "id": "a",
@@ -102,7 +93,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "log K = −0,01 / 0,03 = −1/3, soit K ≈ 0,46.",
+      "explanation": "E° = −0,14 − (−0,13) = −0,01 V. log K = −0,01 / 0,03 = −1/3, soit K ≈ 0,46.",
       "difficulty": 2
     },
     {
@@ -116,7 +107,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn. Ici C₁ = 1,0 mol·L⁻¹ et C₂ = 0,1 mol·L⁻¹. La f.é.m. initiale vaut −0,04 V. Que se passe-t-il aux électrodes, circuit fermé ?",
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn. On donne E°(Pb²⁺/Pb) = −0,13 V et E°(Sn²⁺/Sn) = −0,14 V. Ici C₁ = 1,0 mol·L⁻¹ et C₂ = 0,1 mol·L⁻¹. Que se passe-t-il aux électrodes, circuit fermé ?",
       "options": [
         {
           "id": "a",
@@ -138,21 +129,21 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "E < 0 : la borne + est le plomb, à gauche, où a lieu la réduction. L'étain s'oxyde à droite ; bilan : Sn + Pb²⁺ → Sn²⁺ + Pb.",
+      "explanation": "E = −0,01 − 0,03 log(1,0 / 0,1) = −0,04 V < 0 : la borne + est le plomb, à gauche, où a lieu la réduction. L'étain s'oxyde à droite ; bilan : Sn + Pb²⁺ → Sn²⁺ + Pb.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn. Ici C₁ = 1,0 mol·L⁻¹ et C₂ = 0,1 mol·L⁻¹. La pile débite selon Sn + Pb²⁺ → Sn²⁺ + Pb jusqu'à ce que E s'annule ; alors C₁' / C₂' = 0,46. Les volumes des deux solutions sont égaux et constants. Calculer l'avancement volumique final y_f, en mol·L⁻¹, au centième.",
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn. On donne E°(Pb²⁺/Pb) = −0,13 V et E°(Sn²⁺/Sn) = −0,14 V. Ici C₁ = 1,0 mol·L⁻¹ et C₂ = 0,1 mol·L⁻¹. La pile débite jusqu'à ce que E s'annule. Les volumes des deux solutions sont égaux et constants. Calculer l'avancement volumique final y_f de la réaction qui s'est produite, en mol·L⁻¹, au centième.",
       "answerKey": {
         "value": 0.65,
         "tolerance": 0.01
       },
-      "explanation": "(1,0 − y) / (0,1 + y) = 0,46 donne y ≈ 0,65 mol·L⁻¹.",
+      "explanation": "E = −0,01 − 0,03 log(1,0 / 0,1) = −0,04 V < 0 : la réaction inverse se produit, Sn + Pb²⁺ → Sn²⁺ + Pb. À l'arrêt log([Pb²⁺] / [Sn²⁺]) = −0,01/0,03, soit un rapport de 0,46. (1,0 − y) / (0,1 + y) = 0,46 donne y ≈ 0,65 mol·L⁻¹.",
       "difficulty": 3
     },
     {
-      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn. Ici C₁ = 1,0 mol·L⁻¹ et C₂ = 0,1 mol·L⁻¹. La pile débite selon Sn + Pb²⁺ → Sn²⁺ + Pb jusqu'à l'usure, où C₁' / C₂' = 0,46 ; les volumes sont égaux et constants. Quelles sont les concentrations finales C₁' (Pb²⁺) et C₂' (Sn²⁺), en mol·L⁻¹ ?",
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn. On donne E°(Pb²⁺/Pb) = −0,13 V et E°(Sn²⁺/Sn) = −0,14 V. Ici C₁ = 1,0 mol·L⁻¹ et C₂ = 0,1 mol·L⁻¹. La pile débite jusqu'à l'usure ; les volumes sont égaux et constants. Quelles sont les concentrations finales C₁' (Pb²⁺) et C₂' (Sn²⁺), en mol·L⁻¹ ?",
       "options": [
         {
           "id": "a",
@@ -172,7 +163,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "La somme se conserve, C₁' + C₂' = 1,1, et C₁' = 0,46 C₂' : C₂' ≈ 0,75 et C₁' ≈ 0,35 mol·L⁻¹.",
+      "explanation": "À l'usure E = 0 : log(C₁' / C₂') = −0,01/0,03, donc C₁' = 0,46 C₂'. Les volumes étant égaux, la somme se conserve : C₁' + C₂' = 1,1. D'où C₂' ≈ 0,75 et C₁' ≈ 0,35 mol·L⁻¹.",
       "difficulty": 3
     }
   ]

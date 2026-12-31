@@ -1,0 +1,157 @@
+{
+  "title": "⭐⭐⭐ Boss : acides, bases et dosages",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un vinaigre est dilué 20 fois. On dose 20,0 mL de la solution obtenue par de la soude à 0,10 mol·L⁻¹ : V_BE = 13,0 mL. Remets dans l'ordre la rédaction qui donne la masse d'acide éthanoïque (M = 60 g·mol⁻¹) dans un litre de vinaigre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'isole l'inconnue : C₁ = 0,10 × 13,0/20,0 = 6,5·10⁻² mol·L⁻¹."
+        },
+        {
+          "id": "b",
+          "text": "Un litre de vinaigre contient donc 1,30 × 60 = 78 g d'acide."
+        },
+        {
+          "id": "c",
+          "text": "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O : une mole d'acide réagit avec une mole de base."
+        },
+        {
+          "id": "d",
+          "text": "Cette valeur est celle de la solution dosée ; le vinaigre est 20 fois plus concentré : C₀ = 1,30 mol·L⁻¹."
+        },
+        {
+          "id": "e",
+          "text": "D'après cette équation, à l'équivalence, C₁·V₁ = C_B·V_BE."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "e", "a", "d", "b"]
+      },
+      "explanation": "L'équation donne la relation à l'équivalence ; on isole C₁, on remonte à la solution de départ par le facteur 20, puis on passe à la masse. Oublier la dilution donnerait 3,9 g : le dosage ne décrit que la solution dosée.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La question : « Définir l'équivalence acido-basique et en déduire la concentration C_A. » On dose 20 mL d'un monoacide par de la soude à 0,10 mol·L⁻¹ ; V_BE = 14 mL. Une copie écrit seulement : « L'équivalence est le moment où le pH varie brusquement. C_A = 0,070. » Quels éléments indispensables manquent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La relation C_A·V_A = C_B·V_BE"
+        },
+        {
+          "id": "b",
+          "text": "Le nom de l'indicateur coloré utilisé"
+        },
+        {
+          "id": "c",
+          "text": "L'unité de la concentration C_A"
+        },
+        {
+          "id": "d",
+          "text": "Le pH lu au point d'équivalence"
+        },
+        {
+          "id": "e",
+          "text": "Les proportions stœchiométriques de l'acide et de la base"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "Le saut de pH repère l'équivalence, il ne la définit pas : l'acide et la base y sont en proportions stœchiométriques. De là vient la relation C_A·V_A = C_B·V_BE, puis C_A = 0,10 × 14/20 = 0,070 mol·L⁻¹, avec l'unité. Ni l'indicateur ni pH_E n'interviennent dans ce calcul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "À 25 °C, une solution d'une base B a pour concentration C = 5,0·10⁻² mol·L⁻¹ et pour pH 12,0 ; on néglige les ions de l'eau. La question : « Justifier la nature, forte ou faible, de B. » Quelle réponse est juste et bien justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Forte, car un pH de 12,0 est très supérieur à 7",
+          "misconceptionTag": "phys.ff.ph-seul-pour-nature"
+        },
+        {
+          "id": "b",
+          "text": "Faible, car [H₃O⁺] = 1,0·10⁻¹² mol·L⁻¹ est inférieure à C",
+          "misconceptionTag": "phys.ff.base-jugee-par-h3o"
+        },
+        {
+          "id": "c",
+          "text": "Forte, car [OH⁻] est très supérieure à [H₃O⁺]"
+        },
+        {
+          "id": "d",
+          "text": "Faible, car [OH⁻] = 1,0·10⁻² mol·L⁻¹ est inférieure à C"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour une base, l'ionisation se mesure par les ions OH⁻ : [OH⁻] = 10^(12,0 − 14) = 1,0·10⁻² mol·L⁻¹, inférieure à C = 5,0·10⁻² mol·L⁻¹. L'ionisation est partielle, τ_f = 0,20 : B est faible. Un pH élevé vient aussi de la concentration, et comparer [H₃O⁺] à C rendrait faible toute base, même la soude.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On dose une base faible B par un acide fort, à 25 °C ; E est le point d'équivalence. La question : « Déterminer, en le justifiant, le pKₐ du couple BH⁺/B. » Quelle réponse est juste et bien justifiée ?\n<svg viewBox=\"0 0 340 240\"><title>Courbe du dosage de la base B par un acide fort</title><path d=\"M86.8 200 L86.8 39.2\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M133.6 200 L133.6 39.2\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180.4 200 L180.4 39.2\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M227.2 200 L227.2 39.2\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M274 200 L274 39.2\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M320.8 200 L320.8 39.2\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 186.6 L320.8 186.6\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 173.2 L320.8 173.2\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 159.8 L320.8 159.8\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 146.4 L320.8 146.4\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 133 L320.8 133\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 119.6 L320.8 119.6\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 106.2 L320.8 106.2\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 92.8 L320.8 92.8\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 79.4 L320.8 79.4\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 66 L320.8 66\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 52.6 L320.8 52.6\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 39.2 L320.8 39.2\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M40 200 L334.8 200\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"334.8,200 327.8,197 327.8,203\" fill=\"#0f172a\"/><path d=\"M40 200 L40 29.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polygon points=\"40,29.2 37,36.2 43,36.2\" fill=\"#0f172a\"/><polyline points=\"40,56.2 43.9,59.4 47.8,62.1 51.7,64.1 55.6,65.7 59.5,67.1 63.4,68.2 67.3,69.2 71.2,70.1 75.1,70.9 79,71.7 82.9,72.4 86.8,73 90.7,73.7 94.6,74.3 98.5,74.8 102.4,75.4 106.3,75.9 110.2,76.4 114.1,77 118,77.5 121.9,78 125.8,78.4 129.7,78.9 133.6,79.4 137.5,79.9 141.4,80.4 145.3,80.9 149.2,81.4 153.1,81.9 157,82.4 160.9,82.9 164.8,83.4 168.7,84 172.6,84.6 176.5,85.2 180.4,85.8 184.3,86.5 188.2,87.2 192.1,87.9 196,88.8 199.9,89.7 203.8,90.7 207.7,91.9 211.6,93.4 217.8,96.5 221,99 224.1,103.1 225.6,107.2 226.4,111.3 227.2,128.1 228,145 228.8,149 230.3,153 233.4,157 236.6,159.3 238.9,160.6 242.8,162.2 246.7,163.5 250.6,164.5 254.5,165.3 258.4,166.1 262.3,166.7 266.2,167.3 270.1,167.8 274,168.3 277.9,168.7 281.8,169.1 285.7,169.4 289.6,169.8 293.5,170.1 297.4,170.4 301.3,170.7 305.2,170.9 309.1,171.2 313,171.4 316.9,171.6 320.8,171.8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"227.2\" cy=\"128.1\" r=\"3.6\" fill=\"#0f6e56\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"86.8\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">3</text><text x=\"133.6\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">6</text><text x=\"180.4\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">9</text><text x=\"227.2\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">12</text><text x=\"274\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">15</text><text x=\"320.8\" y=\"215\" text-anchor=\"middle\" font-size=\"11\" fill=\"#0f172a\">18</text><text x=\"34\" y=\"190.6\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">1</text><text x=\"34\" y=\"177.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">2</text><text x=\"34\" y=\"163.8\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">3</text><text x=\"34\" y=\"150.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">4</text><text x=\"34\" y=\"137\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">5</text><text x=\"34\" y=\"123.6\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">6</text><text x=\"34\" y=\"110.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">7</text><text x=\"34\" y=\"96.8\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">8</text><text x=\"34\" y=\"83.4\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">9</text><text x=\"34\" y=\"70\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">10</text><text x=\"34\" y=\"56.6\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">11</text><text x=\"34\" y=\"43.2\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">12</text><text x=\"34\" y=\"213\" text-anchor=\"end\" font-size=\"11\" fill=\"#0f172a\">0</text><text x=\"334.8\" y=\"231\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">V(acide) (mL)</text><text x=\"48\" y=\"33.2\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">pH</text><text x=\"235.2\" y=\"130.1\" text-anchor=\"start\" font-size=\"14\" fill=\"#0f6e56\">E</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "pKₐ ≈ 5,4 : en E, l'acide et la base sont en proportions stœchiométriques",
+          "misconceptionTag": "phys.ab.pka-lu-equivalence"
+        },
+        {
+          "id": "b",
+          "text": "pKₐ ≈ 9,0 : à 6 mL, B et BH⁺ ont la même concentration"
+        },
+        {
+          "id": "c",
+          "text": "pKₐ ≈ 10,7 : au départ, la solution ne contient que la base B"
+        },
+        {
+          "id": "d",
+          "text": "pKₐ ≈ 5,0 : à 6 mL, le pH vaut 9,0, et 14 − 9,0 = 5,0"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E est à 12 mL : la demi-équivalence est à 6 mL. La moitié de la base a réagi, [B] = [BH⁺], donc pH = pKₐ : on lit 9,0. En E, la base a pratiquement disparu : ce pH n'est pas un pKₐ. La valeur 14 − pKₐ est le pK_b de B, pas le pKₐ du couple.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un sujet demande d'écrire l'équation du dosage d'un acide AH par la soude, puis de montrer que la réaction est totale. À 25 °C, Kₑ = 10⁻¹⁴ et pKₐ(AH/A⁻) = 3,8. Une copie écrit : « AH + OH⁻ → A⁻ + H₂O. K = Kₐ = 10^(−3,8), très petite : la réaction est limitée. » Quelle valeur de log K doit-elle trouver, avec une décimale ?",
+      "answerKey": {
+        "value": 10.2,
+        "tolerance": 0.05
+      },
+      "explanation": "K = [A⁻]/([AH]·[OH⁻]). En multipliant le numérateur et le dénominateur par [H₃O⁺], K = Kₐ/Kₑ = 10^(14 − 3,8) = 10^(10,2) : log K = 10,2. K > 10⁴, la réaction est pratiquement totale. Kₐ est la constante de AH avec l'eau, pas avec OH⁻.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À 25 °C, on étudie de l'ammoniac à C = 4,0·10⁻² mol·L⁻¹ ; pKₐ(NH₄⁺/NH₃) = 9,2. Une copie écrit :\nLigne 1 : « pH = ½(14 + 9,2 + log C) = 10,9. »\nLigne 2 : « [OH⁻] = 10^(10,9 − 14) = 7,9·10⁻⁴ mol·L⁻¹. »\nLigne 3 : « τ_f = [OH⁻]/C = 0,020, inférieur à 0,05 : la relation de la ligne 1 est valable. »\nLigne 4 : « Diluée 1 000 fois, la solution a pour pH ½(14 + 9,2 + log(C/1 000)) = 9,4. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur le pH de départ"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur la concentration en OH⁻"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la validité de la relation"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la solution diluée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La relation suppose NH₃ faiblement ionisée. À 4,0·10⁻⁵ mol·L⁻¹, ce n'est plus le cas : un pH de 9,4 donnerait [OH⁻] = 2,5·10⁻⁵ mol·L⁻¹, soit un taux de 0,63, très supérieur à 0,05. La ligne 3 vérifie la validité au départ ; il fallait la vérifier de nouveau après la dilution.",
+      "difficulty": 3
+    }
+  ]
+}

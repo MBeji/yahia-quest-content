@@ -1,0 +1,139 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Une source S, de fréquence N réglable entre 20 Hz et 60 Hz, vibre au bout d'une corde très longue. Un point M, déjà atteint par l'onde, est à la distance d de S ; la célérité v ne dépend pas de N. Remets dans l'ordre la rédaction qui trouve les fréquences pour lesquelles M vibre en opposition de phase avec S.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dans cette condition, je remplace λ par v/N, puis j'isole N : N = (2k + 1)·v/(2d)."
+        },
+        {
+          "id": "b",
+          "text": "M reproduit le mouvement de S avec le retard d/v, donc φ_M − φ_S = −2πd/λ."
+        },
+        {
+          "id": "c",
+          "text": "De cet encadrement, je tire les entiers k permis, puis je calcule chaque fréquence."
+        },
+        {
+          "id": "d",
+          "text": "M est en opposition de phase avec S si ce déphasage est un multiple impair de π : 2πd/λ = (2k + 1)π, k étant un entier positif ou nul."
+        },
+        {
+          "id": "e",
+          "text": "Ces fréquences ne sont pas toutes réglables : il faut 20 Hz ≤ (2k + 1)·v/(2d) ≤ 60 Hz."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "a", "e", "c"]
+      },
+      "explanation": "Le retard donne le déphasage ; la condition d'opposition porte sur λ ; λ = v/N la transforme en condition sur N, d'où une famille de fréquences ; l'intervalle de réglage choisit les entiers k. Oublier cet intervalle donne des fréquences que la source ne peut pas produire.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un circuit RLC libre, chaque maximum de u_C vaut 0,90 fois le précédent ; à t = 0, u_C est maximale. Une copie cherche au bout de combien de pseudo-périodes l'énergie du circuit devient, pour la première fois à un maximum de u_C, inférieure à la moitié de sa valeur initiale. Elle écrit : « 0,90⁷ = 0,48 < 0,5 : 7 pseudo-périodes. » Quel nombre entier doit-elle trouver ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "À un maximum de u_C, i = 0 et E = ½C·u_C² : l'énergie est proportionnelle au carré de la tension. À chaque pseudo-période, elle est multipliée par 0,90² = 0,81. Or 0,81³ = 0,53 et 0,81⁴ = 0,43 : il faut 4 pseudo-périodes. La copie a cherché quand la tension, et non l'énergie, est divisée par deux.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un filtre passe-bande RLC série, avec R = 40 Ω, a pour transmittance maximale T₀ = R/(R + r) = 0,80, pour fréquence propre N₀ = 500 Hz et pour largeur de bande ΔN = (R + r)/(2πL) = 100 Hz. On remplace R par un résistor de 90 Ω, sans changer la bobine ni le condensateur. Quelles lignes de copie sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La bobine a pour résistance r = 10 Ω"
+        },
+        {
+          "id": "b",
+          "text": "La transmittance maximale devient 0,90"
+        },
+        {
+          "id": "c",
+          "text": "La fréquence propre devient 1000 Hz"
+        },
+        {
+          "id": "d",
+          "text": "La largeur de bande devient 200 Hz"
+        },
+        {
+          "id": "e",
+          "text": "Le filtre devient plus sélectif"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "40/(40 + r) = 0,80 donne 40 + r = 50 Ω, donc r = 10 Ω. Avec R = 90 Ω, R + r = 100 Ω : T₀ = 90/100 = 0,90 et ΔN, proportionnelle à R + r, double : 200 Hz. N₀ = 1/(2π√(LC)) ne dépend pas de R. Le facteur de qualité N₀/ΔN passe de 5 à 2,5 : le filtre est moins sélectif.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un générateur idéal E = 10 V alimente à partir de t = 0 un dipôle RL : L = 0,10 H, résistance totale 50 Ω. On recommence après avoir ajouté en série un résistor de 50 Ω. Une copie compare les deux courbes i(t) :\nLigne 1 : « L'intensité finale passe de 0,20 A à 0,10 A. »\nLigne 2 : « La constante de temps passe de 2,0 ms à 1,0 ms. »\nLigne 3 : « La pente à l'origine, E/L, ne change pas. »\nLigne 4 : « τ est plus petite, donc à t = 1,0 ms l'intensité est plus grande qu'avant. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur l'intensité finale"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur la constante de temps"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la pente à l'origine"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur les deux intensités"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Avant : i = 0,20 × (1 − e^(−1,0/2,0)) = 0,079 A à 1,0 ms. Après : i = 0,10 × (1 − e^(−1)) = 0,063 A. L'intensité est plus petite. Une constante de temps plus petite signifie que la courbe rejoint plus vite SA valeur finale, ici deux fois plus basse. Les deux courbes partent avec la même pente, 100 A·s⁻¹, puis la seconde reste toujours au-dessous.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une source S, au bout d'une corde, vibre à partir de t = 0 selon y_S(t) = a·sin(50πt), avec a > 0. La célérité est 5,0 m·s⁻¹ et le point M est à 35 cm de S. Une copie cherche la première date où l'élongation de M vaut −a et écrit : « sin(50πt) = −1 pour t = 3T/4 = 30 ms. » Quelle date, en millisecondes, doit-elle trouver ?",
+      "answerKey": {
+        "value": 100,
+        "tolerance": 1
+      },
+      "explanation": "La période est T = 1/25 = 40 ms et S atteint −a à 3T/4 = 30 ms. M reproduit ce mouvement avec le retard θ = SM/v = 0,35/5,0 = 0,070 s = 70 ms. M atteint donc −a à 70 + 30 = 100 ms. À 30 ms, l'onde n'est qu'à 15 cm de S : M est encore au repos.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un même pendule élastique est entraîné par une force d'amplitude F_m fixée, d'abord dans l'air, puis avec une palette qui plonge dans un liquide. Les courbes (A) et (B) donnent l'amplitude X_m de l'élongation dans ces deux cas, dans un ordre inconnu.\n<svg viewBox=\"0 0 340 206\"><title>Deux courbes de résonance, (A) et (B) : amplitude des oscillations en fonction de la fréquence de l'excitateur</title><path d=\"M83.7 168 V26 M123.4 168 V26 M163.1 168 V26 M202.9 168 V26 M242.6 168 V26 M282.3 168 V26 M322 168 V26 M44 132.5 H322 M44 97 H322 M44 61.5 H322 M44 26 H322\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 168 V20\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 168 H326\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 165 V171 M83.7 165 V171 M123.4 165 V171 M163.1 165 V171 M202.9 165 V171 M242.6 165 V171 M282.3 165 V171\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41 132.5 H47 M41 97 H47 M41 61.5 H47 M41 26 H47\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"44,132.5 46,132.5 48,132.5 50,132.5 51.9,132.4 53.9,132.4 55.9,132.3 57.9,132.2 59.9,132.2 61.9,132.1 63.9,132 65.8,131.9 67.8,131.7 69.8,131.6 71.8,131.5 73.8,131.3 75.8,131.1 77.8,130.9 79.7,130.7 81.7,130.5 83.7,130.3 85.7,130.1 87.7,129.8 89.7,129.5 91.7,129.2 93.6,128.9 95.6,128.6 97.6,128.3 99.6,127.9 101.6,127.6 103.6,127.2 105.6,126.7 107.5,126.3 109.5,125.8 111.5,125.4 113.5,124.8 115.5,124.3 117.5,123.7 119.5,123.1 121.4,122.5 123.4,121.9 125.4,121.2 127.4,120.4 129.4,119.7 131.4,118.9 133.4,118 135.3,117.1 137.3,116.2 139.3,115.1 141.3,114.1 143.3,113 145.3,111.8 147.3,110.5 149.2,109.2 151.2,107.8 153.2,106.3 155.2,104.8 157.2,103.1 159.2,101.3 161.2,99.5 163.1,97.5 165.1,95.4 167.1,93.2 169.1,90.8 171.1,88.4 173.1,85.8 175.1,83.1 177,80.3 179,77.4 181,74.5 183,71.5 185,68.5 187,65.6 189,62.8 190.9,60.3 192.9,58.1 194.9,56.3 196.9,55 198.9,54.4 200.9,54.4 202.9,55.1 204.8,56.5 206.8,58.5 208.8,61 210.8,64 212.8,67.4 214.8,71 216.8,74.7 218.7,78.4 220.7,82.2 222.7,85.9 224.7,89.5 226.7,92.9 228.7,96.2 230.7,99.4 232.6,102.4 234.6,105.2 236.6,107.9 238.6,110.4 240.6,112.7 242.6,115 244.6,117.1 246.5,119 248.5,120.9 250.5,122.7 252.5,124.3 254.5,125.9 256.5,127.4 258.5,128.7 260.4,130.1 262.4,131.3 264.4,132.5 266.4,133.6 268.4,134.7 270.4,135.7 272.4,136.7 274.3,137.6 276.3,138.5 278.3,139.3 280.3,140.1 282.3,140.9 284.3,141.6 286.3,142.3 288.2,143 290.2,143.6 292.2,144.2 294.2,144.8 296.2,145.4 298.2,145.9 300.2,146.4 302.1,146.9 304.1,147.4 306.1,147.9 308.1,148.3 310.1,148.8 312.1,149.2 314.1,149.6 316,150 318,150.3 320,150.7 322,151.1\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"44,132.5 46,132.5 48,132.5 50,132.5 51.9,132.4 53.9,132.4 55.9,132.3 57.9,132.3 59.9,132.2 61.9,132.1 63.9,132.1 65.8,132 67.8,131.9 69.8,131.7 71.8,131.6 73.8,131.5 75.8,131.4 77.8,131.2 79.7,131 81.7,130.9 83.7,130.7 85.7,130.5 87.7,130.3 89.7,130.1 91.7,129.8 93.6,129.6 95.6,129.4 97.6,129.1 99.6,128.8 101.6,128.5 103.6,128.2 105.6,127.9 107.5,127.6 109.5,127.3 111.5,126.9 113.5,126.5 115.5,126.2 117.5,125.8 119.5,125.4 121.4,124.9 123.4,124.5 125.4,124 127.4,123.6 129.4,123.1 131.4,122.6 133.4,122.1 135.3,121.6 137.3,121 139.3,120.5 141.3,119.9 143.3,119.3 145.3,118.7 147.3,118.1 149.2,117.5 151.2,116.9 153.2,116.3 155.2,115.7 157.2,115 159.2,114.4 161.2,113.8 163.1,113.2 165.1,112.6 167.1,112.1 169.1,111.5 171.1,111 173.1,110.6 175.1,110.1 177,109.8 179,109.4 181,109.2 183,109 185,108.9 187,108.8 189,108.9 190.9,109 192.9,109.2 194.9,109.5 196.9,109.9 198.9,110.3 200.9,110.9 202.9,111.5 204.8,112.2 206.8,113 208.8,113.8 210.8,114.7 212.8,115.6 214.8,116.5 216.8,117.5 218.7,118.6 220.7,119.6 222.7,120.6 224.7,121.7 226.7,122.7 228.7,123.8 230.7,124.8 232.6,125.9 234.6,126.9 236.6,127.9 238.6,128.9 240.6,129.9 242.6,130.8 244.6,131.7 246.5,132.6 248.5,133.5 250.5,134.4 252.5,135.2 254.5,136 256.5,136.8 258.5,137.5 260.4,138.3 262.4,139 264.4,139.7 266.4,140.3 268.4,141 270.4,141.6 272.4,142.2 274.3,142.8 276.3,143.4 278.3,143.9 280.3,144.5 282.3,145 284.3,145.5 286.3,146 288.2,146.4 290.2,146.9 292.2,147.3 294.2,147.8 296.2,148.2 298.2,148.6 300.2,149 302.1,149.3 304.1,149.7 306.1,150.1 308.1,150.4 310.1,150.8 312.1,151.1 314.1,151.4 316,151.7 318,152 320,152.3 322,152.6\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"44\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"83.7\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0,5</text><text x=\"123.4\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">1,0</text><text x=\"163.1\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">1,5</text><text x=\"202.9\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">2,0</text><text x=\"242.6\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">2,5</text><text x=\"282.3\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">3,0</text><text x=\"37\" y=\"136.5\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">1</text><text x=\"37\" y=\"101\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">2</text><text x=\"37\" y=\"65.5\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">3</text><text x=\"37\" y=\"30\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">4</text><text x=\"322\" y=\"202\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">N (Hz)</text><text x=\"4\" y=\"13\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">X<tspan dy=\"3\" font-size=\"9\">m</tspan></text><text x=\"22.7\" y=\"13\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">(cm)</text><text x=\"238.6\" y=\"75.7\" text-anchor=\"middle\" font-size=\"12\" fill=\"#1d4ed8\">(A)</text><text x=\"143.3\" y=\"91.7\" text-anchor=\"end\" font-size=\"12\" fill=\"#b45309\">(B)</text></g></svg>\nQuelle phrase de copie est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(B) est la courbe du plus grand h ; la vitesse est maximale à la même fréquence dans les deux cas"
+        },
+        {
+          "id": "b",
+          "text": "(B) est la courbe du plus grand h ; la vitesse est maximale à une fréquence plus basse pour (B) que pour (A)"
+        },
+        {
+          "id": "c",
+          "text": "(A) est la courbe du plus grand h ; la vitesse est maximale à la même fréquence dans les deux cas"
+        },
+        {
+          "id": "d",
+          "text": "(A) est la courbe du plus grand h ; la vitesse est maximale à une fréquence plus basse pour (B) que pour (A)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Plus le frottement est grand, plus le maximum de X_m est bas, large et décalé vers les basses fréquences : (B) correspond au plus grand h. Ce décalage ne concerne que l'élongation. La résonance de vitesse a lieu à la fréquence propre N₀ = (1/(2π))·√(k/m), qui dépend de k et de m, pas de h : elle est la même pour les deux courbes.",
+      "difficulty": 3
+    }
+  ]
+}

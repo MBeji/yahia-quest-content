@@ -18,28 +18,28 @@
       "difficulty": 1
     },
     {
-      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), on dispose de deux solutions de même concentration C = 10⁻² mol·L⁻¹ : (S₁), soude NaOH, de pH 12,0, et (S₂), ammoniac NH₃, de pH 10,6. En comparant [OH⁻] à C dans chaque solution, que conclure ?",
+      "prompt": "À 25 °C (Kₑ = 10⁻¹⁴), on dispose de deux solutions de même concentration C = 10⁻² mol·L⁻¹ : (S₁), soude NaOH, de pH 12,0, et (S₂), ammoniac NH₃, de pH 10,6. La soude est une base forte et l'ammoniac une base faible. Quelle comparaison l'établit ?",
       "options": [
         {
           "id": "a",
-          "text": "NH₃ est forte, car [H₃O⁺] ≈ 2,5·10⁻¹¹ mol·L⁻¹ y reste très inférieur à C",
+          "text": "dans (S₁) comme dans (S₂), [H₃O⁺] est très inférieur à C",
           "misconceptionTag": "phys.ff.base-jugee-par-h3o"
         },
         {
           "id": "b",
-          "text": "NaOH est forte car [OH⁻] = C ; NH₃ est faible car [OH⁻] < C"
+          "text": "dans (S₁), [OH⁻] est égal à C ; dans (S₂), [OH⁻] est inférieur à C"
         },
         {
           "id": "c",
-          "text": "NaOH est faible car son pH est grand ; NH₃ est forte car son pH est petit"
+          "text": "dans (S₁), [OH⁻] est supérieur à C ; dans (S₂), [OH⁻] est égal à C"
         },
         {
           "id": "d",
-          "text": "les deux sont fortes, puisque les deux solutions ont un pH supérieur à 7"
+          "text": "dans (S₁) comme dans (S₂), [OH⁻] est très supérieur à 10⁻⁷ mol·L⁻¹"
         }
       ],
       "correctOption": "b",
-      "explanation": "Une base forte s'ionise totalement : [OH⁻] = C. C'est le cas de la soude. Dans (S₂), [OH⁻] est très inférieur à C : l'ammoniac est une base faible.",
+      "explanation": "Une base forte s'ionise totalement : [OH⁻] = C. Dans (S₁), [OH⁻] = 10⁻¹⁴ / 10⁻¹² = 10⁻² mol·L⁻¹ = C : la soude est forte. Dans (S₂), [OH⁻] est très inférieur à C : l'ammoniac est une base faible. Une faible valeur de [H₃O⁺], ou [OH⁻] supérieur à 10⁻⁷ mol·L⁻¹, montre seulement que les deux solutions sont basiques.",
       "difficulty": 2
     },
     {
@@ -68,7 +68,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une solution d'ammoniac NH₃ de concentration C = 10⁻² mol·L⁻¹ a un pH de 10,6 à 25 °C (Kₑ = 10⁻¹⁴). La constante d'acidité du couple NH₄⁺/NH₃ vérifie Kₐ = Kₑ(C − [OH⁻])/[OH⁻]². Calculer pKₐ, à 0,05 près.",
+      "prompt": "Une solution d'ammoniac NH₃ de concentration C = 10⁻² mol·L⁻¹ a un pH de 10,6 à 25 °C (Kₑ = 10⁻¹⁴). La constante d'acidité du couple dont NH₃ est la base vérifie Kₐ = Kₑ(C − [OH⁻])/[OH⁻]². Calculer pKₐ, à 0,05 près.",
       "answerKey": {
         "value": 9.22,
         "tolerance": 0.06
@@ -82,7 +82,7 @@
       "options": [
         {
           "id": "a",
-          "text": "le pKₐ du couple NH₄⁺/NH₃ garde la même valeur"
+          "text": "le pKₐ du couple dont NH₃ est la base garde la même valeur"
         },
         {
           "id": "b",
@@ -104,10 +104,7 @@
       "explanation": "Le pKₐ ne dépend que du couple et de la température. Diluer diminue [OH⁻] : le pH d'une solution basique baisse vers 7. La force de la base, propriété du couple, ne change pas avec la concentration.",
       "difficulty": 3,
       "answerKey": {
-        "correct": [
-          "a",
-          "c"
-        ]
+        "correct": ["a", "c"]
       }
     },
     {

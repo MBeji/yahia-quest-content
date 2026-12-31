@@ -1,0 +1,174 @@
+{
+  "title": "⭐⭐ Révision (type examen) : justifier, puis conclure",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Des copies étudient des circuits RLC série. Associe chaque conclusion à la ligne qui doit être écrite juste avant elle.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Donc le circuit est inductif"
+        },
+        {
+          "id": "l2",
+          "text": "Donc le circuit est capacitif"
+        },
+        {
+          "id": "l3",
+          "text": "Donc c'est la résonance d'intensité"
+        },
+        {
+          "id": "l4",
+          "text": "Donc les oscillations sont libres et amorties"
+        },
+        {
+          "id": "r1",
+          "text": "Z est égale à la résistance totale du circuit"
+        },
+        {
+          "id": "r2",
+          "text": "u(t) atteint son maximum T/6 avant i(t)"
+        },
+        {
+          "id": "r3",
+          "text": "Aucun GBF n'est branché et l'amplitude de u_C diminue"
+        },
+        {
+          "id": "r4",
+          "text": "2πNL = 40 Ω et 1/(2πNC) = 70 Ω"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r3"]
+        ]
+      },
+      "explanation": "u en avance sur i : la bobine l'emporte, le circuit est inductif. 1/(2πNC) > 2πNL : le condensateur l'emporte, il est capacitif. Z = R + r n'est possible que si ces deux termes sont égaux, donc à N₀. Sans excitateur, les oscillations sont libres ; l'amplitude qui diminue les dit amorties.",
+      "difficulty": 1
+    },
+    {
+      "type": "ordering",
+      "prompt": "Deux bobines (1) et (2) ont le même axe. La bobine (1), parcourue par un courant constant, présente sa face nord à la bobine (2), fermée sur un galvanomètre. On ouvre le circuit de la bobine (1). Remets dans l'ordre la rédaction qui trouve le sens du courant induit dans la bobine (2).",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce champ induit b⃗ a donc le même sens que B⃗."
+        },
+        {
+          "id": "b",
+          "text": "D'après la loi de Lenz, le courant induit crée un champ b⃗ qui s'oppose à cette diminution."
+        },
+        {
+          "id": "c",
+          "text": "Comme b⃗, de même sens que B⃗, entre dans (2) par la face tournée vers (1), cette face est une face sud."
+        },
+        {
+          "id": "d",
+          "text": "Le courant s'annule dans (1) : le champ B⃗ que (1) crée dans (2) diminue."
+        },
+        {
+          "id": "e",
+          "text": "Vu de la bobine (1), le courant tourne donc dans cette face sud dans le sens des aiguilles d'une montre."
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "b", "a", "c", "e"]
+      },
+      "explanation": "On décrit d'abord la variation du champ inducteur : (1) est l'inducteur, (2) l'induit. La loi de Lenz donne le rôle du champ induit, donc son sens. Le sens de b⃗ donne la face, et la face donne le sens du courant. Le galvanomètre dévie seulement pendant l'ouverture : ensuite, plus rien ne varie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un son de fréquence 500 Hz passe de l'air (v = 340 m·s⁻¹) dans l'eau (v = 1500 m·s⁻¹). Une copie écrit :\nLigne 1 : « Dans l'air, λ = v/N = 340/500 = 0,68 m. »\nLigne 2 : « En passant dans l'eau, l'onde garde sa longueur d'onde. »\nLigne 3 : « Dans l'eau, N = v/λ = 1500/0,68 = 2,2·10³ Hz. »\nLigne 4 : « La célérité dépend du milieu de propagation. »\nQuelle ligne contient la première erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur la longueur d'onde dans l'air"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur ce qui se conserve"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la fréquence dans l'eau"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la célérité"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La source impose la fréquence : elle reste égale à 500 Hz dans tous les milieux. C'est la longueur d'onde qui change : dans l'eau, λ = 1500/500 = 3,0 m. La ligne 3 est fausse elle aussi, mais elle ne fait qu'appliquer l'erreur de la ligne 2.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un générateur idéal charge un condensateur à travers R = 2,0 kΩ. Une copie écrit : « La courbe u_C(t) rejoint pratiquement son asymptote à 40 ms, donc τ = 40 ms = 4,0·10⁻² s et C = τ/R = 4,0·10⁻²/2000 = 2,0·10⁻⁵ F. » Quels reproches sont fondés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 ms vaut environ 5τ, donc τ est proche de 8 ms"
+        },
+        {
+          "id": "b",
+          "text": "La relation est fausse : il fallait écrire C = τ·R"
+        },
+        {
+          "id": "c",
+          "text": "La capacité trouvée est environ cinq fois trop grande"
+        },
+        {
+          "id": "d",
+          "text": "Il fallait garder R en kilohms dans le calcul"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "La charge est pratiquement terminée au bout de 5τ environ : 40 ms donne τ ≈ 8 ms. La relation C = τ/R et les conversions sont justes, mais l'erreur sur τ se retrouve dans C : la bonne valeur est voisine de 8·10⁻³/2000 = 4·10⁻⁶ F, cinq fois plus petite. τ se lit par la tangente à l'origine ou par 63 % de la valeur finale.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un générateur idéal E = 6 V, un résistor R et une bobine (L, r) sont en série ; on ferme le circuit à t = 0. La courbe donne une des deux tensions, u_B aux bornes de la bobine ou u_R aux bornes du résistor.\n<svg viewBox=\"0 0 340 200\"><title>Une tension du circuit en fonction du temps : courbe décroissante avec un palier</title><path d=\"M71.8 162 V26 M99.6 162 V26 M127.4 162 V26 M155.2 162 V26 M183 162 V26 M210.8 162 V26 M238.6 162 V26 M266.4 162 V26 M294.2 162 V26 M322 162 V26 M44 139.3 H322 M44 116.7 H322 M44 94 H322 M44 71.3 H322 M44 48.7 H322 M44 26 H322\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 162 V20\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 162 H326\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M44 159 V165 M99.6 159 V165 M155.2 159 V165 M210.8 159 V165 M266.4 159 V165 M322 159 V165\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M41 162 H47 M41 139.3 H47 M41 116.7 H47 M41 94 H47 M41 71.3 H47 M41 48.7 H47 M41 26 H47\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"44,26 46,30.9 48,35.7 50,40.2 51.9,44.5 53.9,48.7 55.9,52.6 57.9,56.4 59.9,60 61.9,63.5 63.9,66.8 65.8,70 67.8,73 69.8,75.9 71.8,78.7 73.8,81.3 75.8,83.9 77.8,86.3 79.7,88.6 81.7,90.8 83.7,92.9 85.7,95 87.7,96.9 89.7,98.7 91.7,100.5 93.6,102.2 95.6,103.8 97.6,105.4 99.6,106.9 101.6,108.3 103.6,109.6 105.6,110.9 107.5,112.2 109.5,113.4 111.5,114.5 113.5,115.6 115.5,116.6 117.5,117.6 119.5,118.6 121.4,119.5 123.4,120.3 125.4,121.2 127.4,122 129.4,122.7 131.4,123.4 133.4,124.1 135.3,124.8 137.3,125.4 139.3,126 141.3,126.6 143.3,127.2 145.3,127.7 147.3,128.2 149.2,128.7 151.2,129.2 153.2,129.6 155.2,130 157.2,130.4 159.2,130.8 161.2,131.2 163.1,131.6 165.1,131.9 167.1,132.2 169.1,132.5 171.1,132.8 173.1,133.1 175.1,133.4 177,133.6 179,133.9 181,134.1 183,134.4 185,134.6 187,134.8 189,135 190.9,135.2 192.9,135.3 194.9,135.5 196.9,135.7 198.9,135.8 200.9,136 202.9,136.1 204.8,136.3 206.8,136.4 208.8,136.5 210.8,136.7 212.8,136.8 214.8,136.9 216.8,137 218.7,137.1 220.7,137.2 222.7,137.3 224.7,137.4 226.7,137.5 228.7,137.5 230.7,137.6 232.6,137.7 234.6,137.8 236.6,137.8 238.6,137.9 240.6,138 242.6,138 244.6,138.1 246.5,138.1 248.5,138.2 250.5,138.2 252.5,138.3 254.5,138.3 256.5,138.4 258.5,138.4 260.4,138.5 262.4,138.5 264.4,138.5 266.4,138.6 268.4,138.6 270.4,138.6 272.4,138.7 274.3,138.7 276.3,138.7 278.3,138.7 280.3,138.8 282.3,138.8 284.3,138.8 286.3,138.8 288.2,138.9 290.2,138.9 292.2,138.9 294.2,138.9 296.2,138.9 298.2,139 300.2,139 302.1,139 304.1,139 306.1,139 308.1,139 310.1,139 312.1,139.1 314.1,139.1 316,139.1 318,139.1 320,139.1 322,139.1\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"><text x=\"44\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"99.6\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">2</text><text x=\"155.2\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">4</text><text x=\"210.8\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">6</text><text x=\"266.4\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">8</text><text x=\"322\" y=\"179\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">10</text><text x=\"37\" y=\"166\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"37\" y=\"143.3\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">1</text><text x=\"37\" y=\"120.7\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">2</text><text x=\"37\" y=\"98\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">3</text><text x=\"37\" y=\"75.3\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">4</text><text x=\"37\" y=\"52.7\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">5</text><text x=\"37\" y=\"30\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">6</text><text x=\"322\" y=\"196\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">t (ms)</text><text x=\"4\" y=\"13\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">tension (V)</text></g></svg>\nQuelle ligne justifie que c'est u_B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "À t = 0, di/dt = 0, donc u_B = E = 6 V ; à la fin, i = 0, donc u_B = r·I₀ = 1 V"
+        },
+        {
+          "id": "b",
+          "text": "À t = 0, i = I₀, donc u_B = E = 6 V ; à la fin, di/dt = 0, donc u_B = r·I₀ = 1 V"
+        },
+        {
+          "id": "c",
+          "text": "À t = 0, i = I₀, donc u_B = E = 6 V ; à la fin, di/dt = 0, donc u_B = R·I₀ = 1 V"
+        },
+        {
+          "id": "d",
+          "text": "À t = 0, i = 0, donc u_B = E = 6 V ; à la fin, di/dt = 0, donc u_B = r·I₀ = 1 V"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'intensité est continue dans la bobine : i(0) = 0, donc u_R(0) = 0 et la loi des mailles donne u_B(0) = E = 6 V. En régime permanent, i = I₀ est constante : L di/dt = 0 et il reste u_B = r·I₀ = 1 V. La tension u_R, elle, partirait de 0 et croîtrait vers 5 V.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un mobile de masse m, attaché à un ressort, oscille sans frottement avec la période T₀ = 0,50 s. On fixe sur lui une masse m′ = 55 g : la période devient 0,60 s. Une copie écrit : « 55 g ajoutent 0,10 s, donc 0,50 s correspondent à m = 5 × 55 = 275 g. » Quelle masse m, en grammes, doit-elle trouver ? Trois chiffres significatifs.",
+      "answerKey": {
+        "value": 125,
+        "tolerance": 1
+      },
+      "explanation": "T₀ = 2π√(m/k) : la période n'est pas proportionnelle à la masse, c'est son carré qui l'est. (0,60/0,50)² = (m + m′)/m, donc 1,44 = 1 + m′/m et m = m′/0,44 = 55/0,44 = 125 g. La règle de trois de la copie suppose une proportionnalité qui n'existe pas.",
+      "difficulty": 2
+    }
+  ]
+}

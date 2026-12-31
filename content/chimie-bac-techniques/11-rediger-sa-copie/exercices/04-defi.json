@@ -1,0 +1,142 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un texte (illustration) décrit une estérification partie de quantités égales d'acide et d'alcool : « À température ambiante, il a fallu huit mois pour que le mélange ne varie plus ; il restait alors un tiers de l'acide. À 100 °C, la même composition finale a été atteinte en quelques jours. » La question : « Montrer, en citant le texte, que la réaction est athermique. » Quelle réponse est juste et bien justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "« un tiers de l'acide » : il en reste encore à la fin, donc la réaction est athermique"
+        },
+        {
+          "id": "b",
+          "text": "« en quelques jours » : elle est bien plus rapide à chaud, donc la réaction est athermique"
+        },
+        {
+          "id": "c",
+          "text": "« le mélange ne varie plus » : l'équilibre est atteint, donc elle est athermique"
+        },
+        {
+          "id": "d",
+          "text": "« la même composition finale » : l'équilibre n'est pas déplacé, donc elle est athermique"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Athermique : une variation de température ne déplace pas l'équilibre, ce que montre la composition finale identique à deux températures. L'acide restant montre que la réaction est limitée ; la durée plus courte à chaud concerne la vitesse ; un mélange qui ne varie plus est simplement à l'équilibre.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "HF + HCOO⁻ ⇄ F⁻ + HCOOH a pour constante K = 3,8 à 25 °C. Remets dans l'ordre la rédaction qui compare la force des acides HF et HCOOH.",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'acide dont la constante est la plus grande est le plus fort : c'est HF."
+        },
+        {
+          "id": "b",
+          "text": "À l'équilibre, K = [F⁻]·[HCOOH]/([HF]·[HCOO⁻])."
+        },
+        {
+          "id": "c",
+          "text": "Ce rapport de constantes vaut 3,8 ; il est supérieur à 1, donc Kₐ(HF) > Kₐ(HCOOH)."
+        },
+        {
+          "id": "d",
+          "text": "Il apparaît alors K = Kₐ(HF)/Kₐ(HCOOH)."
+        },
+        {
+          "id": "e",
+          "text": "Je multiplie par [H₃O⁺] le numérateur et le dénominateur de ce quotient."
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "e", "d", "c", "a"]
+      },
+      "explanation": "On part de la loi d'action de masse, on fait apparaître les constantes d'acidité, puis on compare le rapport à 1. K > 1 veut dire que l'acide écrit à gauche est plus fort que l'acide formé.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "À 25 °C, on ajoute un volume V_e d'eau à 20,0 mL d'une solution de soude de pH 12,1 ; le pH varie de 0,60. Une copie écrit : « La dilution fait baisser le pH, donc C est divisée par 10^(0,60) = 4,0. Le volume est multiplié par 4,0 : V_e = 80 mL. » Quel volume V_e doit-elle trouver, en mL, à 1 mL près ?",
+      "answerKey": {
+        "value": 60,
+        "tolerance": 1,
+        "unit": "mL"
+      },
+      "explanation": "NaOH est une base forte : pH = pKₑ + log C. Si le pH baisse de 0,60, C est divisée par 4,0 et le volume total devient 4,0 × 20,0 = 80 mL. L'eau ajoutée est la différence : V_e = 80 − 20 = 60 mL. La copie s'est arrêtée au volume final.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "La pile Co | Co²⁺ || Ni²⁺ | Ni est usée. La question : « Citer des opérations qui la font débiter de nouveau, dans le sens direct de son équation associée. » La température ne change pas. Quelles propositions sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter de l'eau dans le compartiment du cobalt"
+        },
+        {
+          "id": "b",
+          "text": "Dissoudre du sulfate de nickel dans le compartiment du nickel"
+        },
+        {
+          "id": "c",
+          "text": "Remplacer la lame de nickel par une lame plus épaisse"
+        },
+        {
+          "id": "d",
+          "text": "Faire précipiter une partie des ions Co²⁺"
+        },
+        {
+          "id": "e",
+          "text": "Doubler, avec de l'eau, le volume des deux solutions"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "Pile usée : Π = K, avec Π = [Co²⁺]/[Ni²⁺]. Le sens direct demande Π < K : il faut diminuer [Co²⁺], en diluant ou en précipitant, ou augmenter [Ni²⁺]. Diluer autant les deux solutions laisse Π inchangée. Les métaux solides ne figurent pas dans Π : l'épaisseur de la lame n'y change rien.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pile à 25 °C : Co | Co²⁺ (0,50 mol·L⁻¹) || Ni²⁺ (0,050 mol·L⁻¹) | Ni ; K = 4,64 pour l'équation associée, volumes égaux et constants. Une copie cherche l'état final, y étant l'avancement volumique :\nLigne 1 : « Π = 10 et E° = 0,03 log 4,64 = 0,02 V, donc E = 0,02 − 0,03 = −0,01 V. »\nLigne 2 : « E < 0 : la réaction spontanée est Ni + Co²⁺ → Ni²⁺ + Co. »\nLigne 3 : « Quand la pile est usée, (0,050 + y)/(0,50 − y) = 4,64. »\nLigne 4 : « À cet instant, E = 0 et la pile ne débite plus. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur la f.é.m. de départ E"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur la réaction spontanée"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur la relation d'équilibre"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur l'état de la pile à la fin"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "K = 4,64 est la constante de l'équation associée, Co + Ni²⁺ ⇄ Co²⁺ + Ni : à l'équilibre, [Co²⁺]/[Ni²⁺] = (0,50 − y)/(0,050 + y) = 4,64. On trouve y ≈ 0,048 mol·L⁻¹. La copie a pris le rapport de la réaction spontanée, dont la constante est 1/4,64.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Des tubes contiennent chacun n₀ mol d'acide éthanoïque et n₀ mol d'éthanol ; K = 4 pour l'estérification. On dose l'acide éthanoïque d'un tube à l'équilibre : il faut 16,0 mL de soude à 1,5 mol·L⁻¹, la part du catalyseur étant déjà retranchée. Une copie écrit : « n₀ = 1,5 × 16,0·10⁻³ = 0,024 mol. » Quelle valeur de n₀ doit-elle trouver, en mol, avec deux chiffres significatifs ?",
+      "answerKey": {
+        "value": 0.072,
+        "tolerance": 0.0006,
+        "unit": "mol"
+      },
+      "explanation": "0,024 mol est l'acide qui reste à l'équilibre, pas l'acide de départ. Mélange équimolaire : K = (τ_f/(1 − τ_f))² = 4 donne τ_f = 2/3. Il reste donc un tiers de l'acide : n₀/3 = 0,024 mol, soit n₀ = 0,072 mol.",
+      "difficulty": 3
+    }
+  ]
+}

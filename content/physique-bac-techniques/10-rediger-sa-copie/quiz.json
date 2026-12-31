@@ -1,0 +1,166 @@
+{
+  "title": "Test de compréhension ⭐ : rédiger sa copie de physique",
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Quatre consignes portent sur le même filtre RC, avec R = 1,0 kΩ et C = 0,10 µF. Associe chaque consigne à la ligne de copie qui y répond.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Définir la fréquence de coupure N_C"
+        },
+        {
+          "id": "l2",
+          "text": "Exprimer N_C en fonction de R et C"
+        },
+        {
+          "id": "l3",
+          "text": "Calculer N_C"
+        },
+        {
+          "id": "l4",
+          "text": "Justifier que N_C diminue quand R augmente"
+        },
+        {
+          "id": "r1",
+          "text": "N_C = 1/(2πRC)"
+        },
+        {
+          "id": "r2",
+          "text": "C ne change pas et R est au dénominateur de N_C"
+        },
+        {
+          "id": "r3",
+          "text": "C'est la fréquence pour laquelle T = T₀/√2"
+        },
+        {
+          "id": "r4",
+          "text": "1/(2π × 1,0·10³ × 1,0·10⁻⁷) = 1,6·10³ Hz"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r1"],
+          ["l3", "r4"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "« Définir » : dire ce que c'est, sans formule de composants. « Exprimer » : une relation littérale, sans nombres. « Calculer » : les valeurs converties, puis le résultat avec son unité. « Justifier » : la raison du sens de variation. Le sujet est le même, c'est le verbe qui décide de la ligne.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un sujet demande : « Montrer que L = 0,10 H. », puis : « Calculer l'énergie emmagasinée par la bobine pour I = 0,40 A. » Une élève ne trouve pas la démonstration. Que peut-elle écrire à la deuxième question ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'admets L = 0,10 H : E_L = ½ × 0,10 × 0,40² = 8,0·10⁻³ J"
+        },
+        {
+          "id": "b",
+          "text": "Je suppose L = 1,0 H : E_L = ½ × 1,0 × 0,40² = 8,0·10⁻² J"
+        },
+        {
+          "id": "c",
+          "text": "J'admets L = 0,10 H : E_L = ½ × 0,10 × 0,40 = 2,0·10⁻² J"
+        },
+        {
+          "id": "d",
+          "text": "L n'est pas démontrée : E_L ne peut donc pas être calculée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le résultat d'un « montrer que » est imprimé : on peut l'admettre, le dire, et continuer. Puis E_L = ½L·I² = ½ × 0,10 × 0,40² = 8,0·10⁻³ J, avec l'intensité au carré. Inventer une autre valeur de L ou laisser la question vide fait perdre des points sans raison.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La transmittance maximale d'un filtre vaut T₀ = 0,80. À 500 Hz, on mesure T = 0,60. Quelle ligne dit correctement si le filtre est passant à 500 Hz ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,60 < 0,80 = T₀, donc le filtre est non passant"
+        },
+        {
+          "id": "b",
+          "text": "0,60 < 0,71 = 1/√2, donc le filtre est non passant"
+        },
+        {
+          "id": "c",
+          "text": "0,60 > 0,57 = T₀/√2, donc le filtre est passant"
+        },
+        {
+          "id": "d",
+          "text": "0,60 > 0,40 = T₀/2, donc le filtre est passant"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le filtre est passant si T ≥ T₀/√2, avec la valeur T₀ de ce filtre-là : 0,80/√2 = 0,57. Comme 0,60 > 0,57, il est passant à 500 Hz. Le seuil 1/√2 ne vaut que si T₀ = 1, et la moitié de T₀ n'est pas un seuil : la conclusion serait juste, mais pas sa raison.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Document : « Au feu rouge, le moteur de l'autobus tourne au ralenti, à 480 tours par minute. Le grand rétroviseur, fixé au bout de sa tige souple, tremble si fort qu'on n'y voit plus rien. » L'effort périodique du moteur a la fréquence de sa rotation. Quelle ligne nomme l'excitateur, le résonateur et la fréquence des vibrations ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Excitateur : le rétroviseur ; résonateur : le moteur ; N = 8 Hz"
+        },
+        {
+          "id": "b",
+          "text": "Excitateur : le moteur ; résonateur : le rétroviseur ; N = 8 Hz"
+        },
+        {
+          "id": "c",
+          "text": "Excitateur : le rétroviseur ; résonateur : le moteur ; N = 480 Hz"
+        },
+        {
+          "id": "d",
+          "text": "Excitateur : le moteur ; résonateur : le rétroviseur ; N = 480 Hz",
+          "misconceptionTag": "phys.mes.unite-non-convertie"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'excitateur apporte l'énergie et impose sa fréquence : c'est le moteur. Le résonateur répond : c'est le rétroviseur au bout de sa tige souple. 480 tours par minute font 480/60 = 8 tours par seconde, donc N = 8 Hz.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un circuit RLC série est alimenté par un GBF. La fréquence propre du circuit est 80 Hz ; à l'oscilloscope, i(t) a pour fréquence 50 Hz. Une copie doit justifier que les oscillations sont forcées. Quelles lignes suffisent, chacune à elle seule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le GBF impose sa fréquence au circuit"
+        },
+        {
+          "id": "b",
+          "text": "Le circuit contient une bobine et un condensateur"
+        },
+        {
+          "id": "c",
+          "text": "La fréquence de i(t) n'est pas la fréquence propre"
+        },
+        {
+          "id": "d",
+          "text": "L'intensité change de sens au cours du temps"
+        },
+        {
+          "id": "e",
+          "text": "La fréquence propre du circuit vaut 80 Hz"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Des oscillations sont forcées quand un excitateur impose sa fréquence. Le dire suffit ; constater que la fréquence observée, 50 Hz, n'est pas la fréquence propre, 80 Hz, le prouve aussi. Une bobine, un condensateur, un courant alternatif ou une fréquence propre se trouvent également en oscillations libres : ces lignes ne tranchent pas.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Sur une construction de Fresnel, l'échelle imprimée est 2 V ↔ 1 cm et les longueurs représentent des tensions efficaces. Le vecteur de (R + r)·I mesure 3,5 cm ; l'ampèremètre indique I = 0,050 A. Une copie écrit : « R + r = 3,5/0,050 = 70 Ω. » Quelle valeur, en ohms, doit-elle trouver ?",
+      "answerKey": {
+        "value": 140
+      },
+      "explanation": "Une longueur se convertit d'abord avec l'échelle : 3,5 cm représentent 3,5 × 2 = 7,0 V. Donc R + r = 7,0/0,050 = 140 Ω. La copie a divisé des centimètres par des ampères.",
+      "difficulty": 2
+    }
+  ]
+}

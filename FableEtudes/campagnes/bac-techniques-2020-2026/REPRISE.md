@@ -7,12 +7,13 @@ Un agent doit pouvoir continuer avec ce seul fichier.
 
 - **Méthode** : `BRIEF-FUITES.md` (correcteurs), `BRIEF-AUTEUR-REDACTION.md` (chapitre « rédiger »), `BRIEF-AUDITEUR.md` (relecture à l'aveugle), puis
   `node scripts/mock-exams-bac.mjs scripts/mock-exams-bac.techniques.json --write`. Outils : `voir.py`, `modifiees.py`, `appliquer.py`, `fuites.py`.
-- **Maths** : 28 sujets 2009-2023, 112 missions relues, chapitre 17 « rédiger sa copie », 28 examens blancs. Livraison par `duet/bac-techniques-mathematiques`. Rapport : `audits/maths-2026-12-31.md`.
+- **Maths** : 28 sujets 2009-2023, 112 missions relues, chapitre 17 « rédiger sa copie », 28 examens blancs. En ligne et vérifiées le 2026-12-31 (PR 1612). Rapport : `audits/maths-2026-12-31.md`.
   Sujets à transcrire quand une source s'ouvre (`sources.json` ; examens.tn et orientini.com refusés par le réseau d'ici, Drive sans ces sujets) : maths 2015 et 2021 principales, 2024 à 2026 ; physique-chimie et technologie 2020 à 2026.
-- **Sciences physiques** : 22 sujets 2009-2019, 99 missions ; 18 examens blancs possibles (2009 et 2010 ont des exercices hors programme, sans mission). À faire.
+- **Sciences physiques** : 22 sujets 2009-2019, 99 missions relues, physique ch.10 et chimie ch.11 « rédiger sa copie », 18 examens blancs 2011-2019 (2009 et 2010 ont des exercices hors programme, sans mission). Livraison par `duet/bac-techniques-sciences-physiques`. Rapport : `audits/sciences-physiques-2026-12-31.md`.
 - **Technologie** : 22 sujets 2009-2019, 113 missions sur des questions choisies. À faire.
 - **PILOTAGE.md** : ne pas y passer Prettier.
 
 ## Journal
 
 - 2026-12-31, 13 h 45 UTC : section réservée, `main` fusionné, consignes écrites.
+- 2026-12-31, 14 h 15 UTC : maths en ligne (PR 1612). Sciences physiques prêtes, livraison ; technologie corrigée, à relire.

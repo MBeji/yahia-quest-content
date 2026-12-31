@@ -79,21 +79,21 @@
     },
     {
       "type": "numeric",
-      "prompt": "Pour l'estérification d'un acide A par l'éthanol : n₁ = 12·10⁻³ mol d'acide, x_f = 10·10⁻³ mol, K = 4. Calculer n₂, quantité initiale d'éthanol, en 10⁻³ mol.",
+      "prompt": "On mélange n₁ mol d'acide A et n₂ mol d'éthanol et l'on suit la quantité d'acide restant n_ac.<br><table><tr><th>t (min)</th><td>0</td><td>20</td><td>40</td><td>60</td><td>80</td><td>100</td></tr><tr><th>n_ac (10⁻³ mol)</th><td>12</td><td>6,8</td><td>3,9</td><td>2,7</td><td>2</td><td>2</td></tr></table>La constante d'équilibre de cette estérification est K = 4. Calculer n₂, quantité initiale d'éthanol, en 10⁻³ mol.",
       "answerKey": {
         "value": 22.5,
         "tolerance": 0.2,
         "unit": "10⁻³ mol"
       },
-      "explanation": "K = x_f²/((n₁ − x_f)(n₂ − x_f)), soit 4 = 100/(2 × (n₂ − 10)) en 10⁻³ mol, d'où n₂ − 10 = 12,5 et n₂ = 22,5·10⁻³ mol.",
+      "explanation": "Le tableau donne n₁ = 12·10⁻³ mol et, à la fin, 2·10⁻³ mol d'acide : x_f = 10·10⁻³ mol. K = x_f²/((n₁ − x_f)(n₂ − x_f)), soit 4 = 100/(2 × (n₂ − 10)) en 10⁻³ mol, d'où n₂ − 10 = 12,5 et n₂ = 22,5·10⁻³ mol.",
       "difficulty": 3
     },
     {
-      "prompt": "On mélange n₁ mol d'acide A et n₂ mol d'éthanol et l'on suit la quantité d'acide restant n_ac.<br><table><tr><th>t (min)</th><td>0</td><td>20</td><td>40</td><td>60</td><td>80</td><td>100</td></tr><tr><th>n_ac (10⁻³ mol)</th><td>12</td><td>6,8</td><td>3,9</td><td>2,7</td><td>2</td><td>2</td></tr></table>Sachant que n₂ = 22,5·10⁻³ mol, que valent τ_f et quelle propriété en déduire ?",
+      "prompt": "On mélange n₁ mol d'acide A et n₂ mol d'éthanol et l'on suit la quantité d'acide restant n_ac.<br><table><tr><th>t (min)</th><td>0</td><td>20</td><td>40</td><td>60</td><td>80</td><td>100</td></tr><tr><th>n_ac (10⁻³ mol)</th><td>12</td><td>6,8</td><td>3,9</td><td>2,7</td><td>2</td><td>2</td></tr></table>Sachant que n₂ est supérieure à n₁, que valent τ_f et quelle propriété en déduire ?",
       "options": [
         {
           "id": "a",
-          "text": "τ_f = 0,44 et la réaction est limitée : l'éthanol fixe x_max"
+          "text": "τ_f = 0,17 et la réaction est limitée : il reste de l'acide"
         },
         {
           "id": "b",
@@ -109,7 +109,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "L'acide est le réactif limitant (n₁ < n₂) : x_max = 12·10⁻³ mol et τ_f = x_f/x_max = 10/12 ≈ 0,83 < 1 : la réaction est limitée.",
+      "explanation": "L'acide est le réactif limitant (n₁ < n₂) : x_max = n₁ = 12·10⁻³ mol. x_f = 12·10⁻³ − 2·10⁻³ = 10·10⁻³ mol, donc τ_f = x_f/x_max = 10/12 ≈ 0,83 < 1 : la réaction est limitée. Le quotient 2/12 ≈ 0,17 est la part d'acide restant, pas celle qui a réagi.",
       "difficulty": 3
     }
   ]

@@ -58,16 +58,16 @@
     },
     {
       "type": "numeric",
-      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. La constante d'équilibre de l'équation Pb + Sn²⁺ ⇄ Pb²⁺ + Sn vaut K = 0,46. Calculer la f.é.m. standard E° de (P), en volts, au centième.",
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. La pile est usée quand [Sn²⁺] = 0,76 mol·L⁻¹ et [Pb²⁺] = 0,35 mol·L⁻¹. Calculer la f.é.m. standard E° de (P), en volts, au centième.",
       "answerKey": {
         "value": -0.01,
         "tolerance": 0.002
       },
-      "explanation": "E° = 0,03 log 0,46 ≈ −0,01 V.",
+      "explanation": "Équation associée : Pb + Sn²⁺ ⇄ Pb²⁺ + Sn. À l'usure E = 0, donc E° = 0,03 log K avec K = [Pb²⁺] / [Sn²⁺] = 0,35 / 0,76 ≈ 0,46 : E° = 0,03 log 0,46 ≈ −0,01 V.",
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. Sa f.é.m. standard vaut E° = −0,01 V et E°(Sn²⁺/Sn) = −0,14 V. Que vaut E°(Pb²⁺/Pb) ?",
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. La pile est usée quand [Sn²⁺] = 0,76 mol·L⁻¹ et [Pb²⁺] = 0,35 mol·L⁻¹. On donne E°(Sn²⁺/Sn) = −0,14 V. Que vaut E°(Pb²⁺/Pb) ?",
       "options": [
         {
           "id": "a",
@@ -76,7 +76,7 @@
         },
         {
           "id": "b",
-          "text": "+0,13 V"
+          "text": "−0,18 V"
         },
         {
           "id": "c",
@@ -84,11 +84,11 @@
         },
         {
           "id": "d",
-          "text": "+0,15 V"
+          "text": "−0,10 V"
         }
       ],
       "correctOption": "c",
-      "explanation": "E° = E°(Sn) − E°(Pb), donc E°(Pb²⁺/Pb) = −0,14 + 0,01 = −0,13 V.",
+      "explanation": "À l'usure E = 0 : E° = 0,03 log(0,35 / 0,76) ≈ −0,01 V. Or E° = E°(Sn²⁺/Sn) − E°(Pb²⁺/Pb), donc E°(Pb²⁺/Pb) = −0,14 + 0,01 = −0,13 V. Prendre E_i = −0,04 V à la place de E° donnerait −0,10 V.",
       "difficulty": 2
     },
     {
@@ -117,12 +117,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. La pile est usée quand [Sn²⁺] = 0,76 mol·L⁻¹ et [Pb²⁺] = 0,35 mol·L⁻¹. E° = −0,01 V, les volumes sont égaux et la somme C₁ + C₂ vaut 1,11 mol·L⁻¹. Calculer C₁, concentration initiale en Pb²⁺, en mol·L⁻¹, au centième.",
+      "prompt": "À 25 °C, on réalise la pile (P) Pb | Pb²⁺ (C₁) || Sn²⁺ (C₂) | Sn, de f.é.m. initiale E_i = −0,04 V. La pile est usée quand [Sn²⁺] = 0,76 mol·L⁻¹ et [Pb²⁺] = 0,35 mol·L⁻¹. Les volumes des deux solutions sont égaux et constants, et la somme C₁ + C₂ vaut 1,11 mol·L⁻¹. Calculer C₁, concentration initiale en Pb²⁺, en mol·L⁻¹, au centième.",
       "answerKey": {
         "value": 1.01,
         "tolerance": 0.015
       },
-      "explanation": "−0,04 = −0,01 − 0,03 log(C₁ / C₂) donne C₁ = 10 C₂. Avec C₁ + C₂ = 1,11 : C₁ ≈ 1,01 mol·L⁻¹.",
+      "explanation": "À l'usure E = 0 : E° = 0,03 log(0,35 / 0,76) ≈ −0,01 V. Au départ, −0,04 = −0,01 − 0,03 log(C₁ / C₂) donne C₁ = 10 C₂. Avec C₁ + C₂ = 1,11 : C₁ ≈ 1,01 mol·L⁻¹.",
       "difficulty": 3
     }
   ]

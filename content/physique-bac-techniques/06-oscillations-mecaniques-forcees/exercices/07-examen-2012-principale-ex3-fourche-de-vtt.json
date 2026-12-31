@@ -19,11 +19,11 @@
         },
         {
           "id": "c",
-          "text": "La suspension supprime les chocs du sol, l'amortisseur entretient les oscillations"
+          "text": "La suspension supprime tous les chocs, l'amortisseur entretient les oscillations"
         },
         {
           "id": "d",
-          "text": "La suspension entretient les oscillations, l'amortisseur supprime les chocs du sol"
+          "text": "La suspension entretient les oscillations, l'amortisseur supprime tous les chocs"
         }
       ],
       "correctOption": "b",
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un VTT à suspension roule sur un sol à bosses. Il devient difficile à contrôler quand la fréquence des excitations du sol est proche de la fréquence propre du système {vélo + cycliste}. Comment le justifier ?",
+      "prompt": "Un VTT à suspension devient difficile à contrôler quand la fréquence de l'excitateur est proche de la fréquence propre du système {vélo + cycliste}. Comment le justifier ?",
       "options": [
         {
           "id": "a",
@@ -95,7 +95,7 @@
         },
         {
           "id": "d",
-          "text": "Il y a régime libre : le sol cesse d'agir sur le système"
+          "text": "Il y a régime libre : l'excitateur cesse d'agir sur le système"
         }
       ],
       "correctOption": "c",
@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un VTT à suspension hydraulique aborde des bosses au rythme de sa fréquence propre, là où la résonance se produit. Quel effet a l'amortisseur à huile sur cette résonance ?",
+      "prompt": "Un VTT à suspension hydraulique est soumis à une excitation périodique, de fréquence égale à la fréquence propre du système {vélo + cycliste}. On remplace l'huile de l'amortisseur par une huile plus visqueuse, sans changer l'excitation. Que deviennent les oscillations forcées du système ?",
       "options": [
         {
           "id": "a",
-          "text": "Il rend la résonance aiguë : l'amplitude maximale est plus grande"
+          "text": "Leur amplitude augmente et leur fréquence reste la même"
         },
         {
           "id": "b",
-          "text": "Il rend la résonance floue : l'amplitude maximale est plus faible"
+          "text": "Leur amplitude diminue et leur fréquence reste la même"
         },
         {
           "id": "c",
-          "text": "Il supprime l'excitation : le sol n'agit plus sur le système"
+          "text": "Leur amplitude reste la même et leur fréquence diminue"
         },
         {
           "id": "d",
-          "text": "Il déplace l'excitation : la fréquence des bosses devient plus faible"
+          "text": "Leur amplitude diminue et leur fréquence diminue aussi"
         }
       ],
       "correctOption": "b",
-      "explanation": "L'amortisseur augmente le frottement : la courbe de résonance s'aplatit et son maximum s'abaisse. La résonance est dite floue ; l'excitation imposée par le sol reste la même.",
+      "explanation": "En régime forcé, la fréquence des oscillations est celle de l'excitateur : elle ne change pas. Une huile plus visqueuse augmente le frottement : à la fréquence propre, l'amplitude est plus faible. La résonance devient plus floue et le vélo reste contrôlable.",
       "difficulty": 2
     }
   ]

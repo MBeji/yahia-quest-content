@@ -32,7 +32,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, la pile (P) est symbolisée par Co | Co²⁺ (10⁻³ mol·L⁻¹) || Ni²⁺ (10⁻² mol·L⁻¹) | Ni ; sa f.é.m. initiale mesurée vaut E = 0,05 V. On en tire E° = 0,02 V, et E°(Co²⁺/Co) = −0,28 V. Que vaut E°(Ni²⁺/Ni) ?",
+      "prompt": "À 25 °C, la pile (P) est symbolisée par Co | Co²⁺ (10⁻³ mol·L⁻¹) || Ni²⁺ (10⁻² mol·L⁻¹) | Ni ; sa f.é.m. initiale mesurée vaut E = 0,05 V. On donne E°(Co²⁺/Co) = −0,28 V. Que vaut E°(Ni²⁺/Ni) ?",
       "options": [
         {
           "id": "a",
@@ -53,7 +53,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "E° = E°(Ni) − E°(Co), donc E°(Ni²⁺/Ni) = 0,02 − 0,28 = −0,26 V.",
+      "explanation": "La f.é.m. standard de la pile vaut E + 0,03 log(10⁻³ / 10⁻²) = 0,05 − 0,03 = 0,02 V. Elle est égale à E°(Ni²⁺/Ni) − E°(Co²⁺/Co), donc E°(Ni²⁺/Ni) = 0,02 − 0,28 = −0,26 V.",
       "difficulty": 2
     },
     {
@@ -83,16 +83,16 @@
     },
     {
       "type": "numeric",
-      "prompt": "À 25 °C, la pile (P) est symbolisée par Co | Co²⁺ (10⁻³ mol·L⁻¹) || Ni²⁺ (10⁻² mol·L⁻¹) | Ni ; sa f.é.m. initiale mesurée vaut E = 0,05 V. La f.é.m. standard de (P) est E° = 0,02 V. Calculer la constante d'équilibre K de la réaction spontanée, au centième.",
+      "prompt": "À 25 °C, la pile (P) est symbolisée par Co | Co²⁺ (10⁻³ mol·L⁻¹) || Ni²⁺ (10⁻² mol·L⁻¹) | Ni ; sa f.é.m. initiale mesurée vaut E = 0,05 V. Calculer la constante d'équilibre K de la réaction spontanée, au centième.",
       "answerKey": {
         "value": 4.64,
-        "tolerance": 0.03
+        "tolerance": 0.04
       },
-      "explanation": "E = 0 et Π = K : K = 10^(0,02/0,03) ≈ 4,64.",
+      "explanation": "E° = 0,05 + 0,03 log(10⁻³ / 10⁻²) = 0,02 V. À l'équilibre E = 0 et Π = K, donc log K = E°/0,03 = 0,02/0,03 et K ≈ 4,64.",
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, la pile (P) est symbolisée par Co | Co²⁺ (10⁻³ mol·L⁻¹) || Ni²⁺ (10⁻² mol·L⁻¹) | Ni ; sa f.é.m. initiale mesurée vaut E = 0,05 V. Les deux solutions ont le même volume, qui reste inchangé, et aucune électrode ne disparaît. Quand la pile cesse de débiter (K = 4,64), quelles sont les concentrations en mol·L⁻¹ ?",
+      "prompt": "À 25 °C, la pile (P) est symbolisée par Co | Co²⁺ (10⁻³ mol·L⁻¹) || Ni²⁺ (10⁻² mol·L⁻¹) | Ni ; sa f.é.m. initiale mesurée vaut E = 0,05 V. Les deux solutions ont le même volume, qui reste inchangé, et aucune électrode ne disparaît. Quand la pile cesse de débiter, quelles sont les concentrations en mol·L⁻¹ ?",
       "options": [
         {
           "id": "a",
@@ -104,7 +104,7 @@
         },
         {
           "id": "c",
-          "text": "[Co²⁺] = 4,64·10⁻² et [Ni²⁺] = 10⁻²"
+          "text": "[Co²⁺] = 1,10·10⁻² et [Ni²⁺] = 0"
         },
         {
           "id": "d",
@@ -112,17 +112,17 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "(10⁻³ + y) / (10⁻² − y) = 4,64 donne y ≈ 8,05·10⁻³ : [Co²⁺] ≈ 9,05·10⁻³ et [Ni²⁺] ≈ 1,95·10⁻³.",
+      "explanation": "E° = 0,05 − 0,03 = 0,02 V, d'où K = 10^(0,02/0,03) ≈ 4,64. Alors (10⁻³ + y) / (10⁻² − y) = 4,64 donne y ≈ 8,05·10⁻³ : [Co²⁺] ≈ 9,05·10⁻³ et [Ni²⁺] ≈ 1,95·10⁻³.",
       "difficulty": 3
     },
     {
       "type": "numeric",
-      "prompt": "Pile Co | Co²⁺ || Ni²⁺ | Ni à l'équilibre à 25 °C : [Co²⁺] = 9,05·10⁻³ mol·L⁻¹, [Ni²⁺] = 1,95·10⁻³ mol·L⁻¹ et E° = 0,02 V. On double avec de l'eau distillée le volume de la solution de Ni²⁺. Calculer la f.é.m. juste après, en volts, au millième.",
+      "prompt": "La pile Co | Co²⁺ || Ni²⁺ | Ni a débité à 25 °C jusqu'à l'équilibre chimique. On double alors, avec de l'eau distillée, le volume de la solution de Ni²⁺. Calculer la f.é.m. de la pile juste après, en volts, au millième.",
       "answerKey": {
         "value": -0.009,
         "tolerance": 0.0006
       },
-      "explanation": "[Ni²⁺] devient 9,75·10⁻⁴ mol·L⁻¹ : Π ≈ 9,28 et E = 0,02 − 0,03 log 9,28 ≈ −0,009 V.",
+      "explanation": "À l'équilibre E = 0 : E° = 0,03 log K. La dilution divise [Ni²⁺] par 2, donc Π = [Co²⁺] / [Ni²⁺] passe de K à 2K. Alors E = E° − 0,03 log(2K) = −0,03 log 2 ≈ −0,009 V.",
       "difficulty": 3
     },
     {

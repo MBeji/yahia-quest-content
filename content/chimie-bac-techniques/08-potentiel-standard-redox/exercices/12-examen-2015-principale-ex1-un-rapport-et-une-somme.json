@@ -57,13 +57,27 @@
       "difficulty": 2
     },
     {
-      "type": "numeric",
-      "prompt": "À 25 °C, la pile (P) Co | Co²⁺ || Ni²⁺ | Ni a pour équation associée Co + Ni²⁺ ⇄ Co²⁺ + Ni, de constante K₁ = 4,64. Sa f.é.m. est E = E° − 0,03 log([Co²⁺] / [Ni²⁺]). Interrupteur ouvert, on mesure E_i = −0,01 V. Avec E° = 0,02 V, calculer le rapport [Co²⁺]₀ / [Ni²⁺]₀ des concentrations initiales.",
-      "answerKey": {
-        "value": 10,
-        "tolerance": 0.1
-      },
-      "explanation": "−0,01 = 0,02 − 0,03 log r, donc log r = 1 et r = 10.",
+      "prompt": "À 25 °C, la pile (P) Co | Co²⁺ || Ni²⁺ | Ni a pour équation associée Co + Ni²⁺ ⇄ Co²⁺ + Ni, de constante K₁ = 4,64. Sa f.é.m. est E = E° − 0,03 log([Co²⁺] / [Ni²⁺]). Interrupteur ouvert, on mesure E_i = −0,01 V. Le sujet annonce que le rapport des concentrations initiales, r = [Co²⁺]₀ / [Ni²⁺]₀, vaut 10. Quel calcul l'établit ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "log r = (E_i − E°)/0,03"
+        },
+        {
+          "id": "b",
+          "text": "log r = (E° − E_i)/0,03"
+        },
+        {
+          "id": "c",
+          "text": "log r = (E° + E_i)/0,03"
+        },
+        {
+          "id": "d",
+          "text": "log r = E°/0,03"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "E_i = E° − 0,03 log r donne log r = (E° − E_i)/0,03. Avec E° = 0,03 log K₁ ≈ 0,02 V, log r = (0,02 + 0,01)/0,03 = 1 et r = 10. Oublier E_i redonne la constante K₁ = 4,64, valeur du rapport à la fin et non au début.",
       "difficulty": 2
     },
     {
@@ -92,28 +106,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "À 25 °C, la pile (P) Co | Co²⁺ || Ni²⁺ | Ni a pour équation associée Co + Ni²⁺ ⇄ Co²⁺ + Ni, de constante K₁ = 4,64. Sa f.é.m. est E = E° − 0,03 log([Co²⁺] / [Ni²⁺]). Les deux volumes sont constants et égaux. Elle débite selon Co²⁺ + Ni → Co + Ni²⁺ et s'arrête quand [Co²⁺] = 90,5·10⁻² mol·L⁻¹. Que vaut [Co²⁺]₀ + [Ni²⁺]₀ ?",
+      "prompt": "À 25 °C, la pile (P) Co | Co²⁺ || Ni²⁺ | Ni a pour équation associée Co + Ni²⁺ ⇄ Co²⁺ + Ni, de constante K₁ = 4,64. Sa f.é.m. est E = E° − 0,03 log([Co²⁺] / [Ni²⁺]). Les deux volumes sont constants et égaux. Elle débite, puis s'arrête quand [Co²⁺] = 90,5·10⁻² mol·L⁻¹. Le sujet annonce que [Co²⁺]₀ + [Ni²⁺]₀ = 1,10 mol·L⁻¹. Quel raisonnement l'établit ?",
       "options": [
         {
           "id": "a",
-          "text": "0,71 mol·L⁻¹"
+          "text": "[Ni²⁺] finale = 0,905/4,64 ; la différence [Co²⁺] − [Ni²⁺] est constante"
         },
         {
           "id": "b",
-          "text": "0,91 mol·L⁻¹"
+          "text": "[Ni²⁺] finale = 0,905/10 ; la différence [Co²⁺] − [Ni²⁺] est constante"
         },
         {
           "id": "c",
-          "text": "1,10 mol·L⁻¹"
+          "text": "[Ni²⁺] finale = 0,905/4,64 ; la somme [Co²⁺] + [Ni²⁺] est constante"
         },
         {
           "id": "d",
-          "text": "5,10 mol·L⁻¹",
+          "text": "[Ni²⁺] finale = 0,905 × 4,64 ; la somme [Co²⁺] + [Ni²⁺] est constante",
           "misconceptionTag": "phys.eq.pi-inverse"
         }
       ],
       "correctOption": "c",
-      "explanation": "[Ni²⁺]_f = 0,905 / 4,64 ≈ 0,195 ; la somme des deux ions se conserve : 0,905 + 0,195 = 1,10 mol·L⁻¹.",
+      "explanation": "À l'arrêt, E = 0 et [Co²⁺]/[Ni²⁺] = K₁ : [Ni²⁺] = 0,905 / 4,64 ≈ 0,195 mol·L⁻¹. Quand un ion Co²⁺ disparaît, un ion Ni²⁺ se forme, et les volumes sont égaux : la somme des deux concentrations se conserve, 0,905 + 0,195 = 1,10 mol·L⁻¹.",
       "difficulty": 3
     },
     {
