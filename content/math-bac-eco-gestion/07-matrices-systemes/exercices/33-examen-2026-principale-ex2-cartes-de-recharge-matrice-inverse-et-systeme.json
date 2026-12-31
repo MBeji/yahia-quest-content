@@ -87,11 +87,11 @@
         },
         {
           "id": "b",
-          "text": "A × B − A = (A × B − I₃) × A, puis on divise les deux membres par 3 et par A"
+          "text": "A × B − A = (A × B − I₃) × A, puis on divise par 3 et par A"
         },
         {
           "id": "c",
-          "text": "A × B − A = A × (B − I₃), donc A × (1/3)(B − I₃) = I₃"
+          "text": "On factorise : A × B − A = A × (B − I₃), donc A × (1/3)(B − I₃) = I₃"
         },
         {
           "id": "d",
@@ -127,51 +127,13 @@
       "difficulty": 2
     },
     {
-      "type": "matching",
-      "prompt": "Résoudre le système suivant.\n(S) : x + y + z = 500 ; x + 5y + 10z = 1550 ; x + 2y + 4z = 800\nAssocier à chaque inconnue sa valeur.",
-      "options": [
-        {
-          "id": "l1",
-          "text": "x"
-        },
-        {
-          "id": "l2",
-          "text": "y"
-        },
-        {
-          "id": "l3",
-          "text": "z"
-        },
-        {
-          "id": "r1",
-          "text": "300"
-        },
-        {
-          "id": "r2",
-          "text": "150"
-        },
-        {
-          "id": "r3",
-          "text": "50"
-        }
-      ],
+      "type": "numeric",
+      "prompt": "Résoudre le système suivant.\n(S) : x + y + z = 500 ; x + 5y + 10z = 1550 ; x + 2y + 4z = 800\nQuelle est la valeur de y ?",
       "answerKey": {
-        "pairs": [
-          [
-            "l1",
-            "r1"
-          ],
-          [
-            "l2",
-            "r2"
-          ],
-          [
-            "l3",
-            "r3"
-          ]
-        ]
+        "value": 150,
+        "tolerance": 0
       },
-      "explanation": "X = A⁻¹ × (500 ; 1550 ; 800) avec A⁻¹ = (1/3)(B − I₃) et B = (1 −2 5 ; 6 4 −9 ; −3 −1 5).\nOn trouve (x ; y ; z) = (300 ; 150 ; 50), et l'on contrôle : 300 + 150 + 50 = 500.",
+      "explanation": "X = A⁻¹ × (500 ; 1550 ; 800), avec A⁻¹ = (1/3)(B − I₃) et B = (1 −2 5 ; 6 4 −9 ; −3 −1 5).\nLa deuxième ligne de A⁻¹ est (2 1 −3) : y = 2 × 500 + 1550 − 3 × 800 = 150. Les lignes 1 et 3 donnent x et z de la même façon.",
       "difficulty": 2
     },
     {

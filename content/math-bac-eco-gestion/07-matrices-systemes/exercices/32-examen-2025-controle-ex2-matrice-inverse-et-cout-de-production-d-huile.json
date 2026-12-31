@@ -15,7 +15,7 @@
         },
         {
           "id": "b",
-          "text": "Le produit A × B est égal à la matrice unité I₃"
+          "text": "Le produit A × B des deux matrices est égal à la matrice unité I₃"
         },
         {
           "id": "c",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le système s'écrit A × X = V avec V = (10 ; 29 ; 58), donc X = A⁻¹ × V = B × V.\nLigne 1 : 5 − 29 + 29 = 5 ; ligne 2 : −25 + 116 − 87 = 4 ; ligne 3 : 30 − 87 + 58 = 1, soit (a ; b ; c) = (5 ; 4 ; 1).",
+      "explanation": "Le système s'écrit A × X = V avec V = (10 ; 29 ; 58), donc X = A⁻¹ × V = B × V.\nOn trouve (a ; b ; c) = (5 ; 4 ; 1), que l'on contrôle dans la première équation : 5 + 4 + 1 = 10.",
       "difficulty": 2
     },
     {
@@ -110,11 +110,11 @@
           "d"
         ]
       },
-      "explanation": "On remplace x par 1, 2 puis 3 : a + b + c + 100 = 110, 8a + 4b + 2c + 100 = 158 et 27a + 9b + 3c + 100 = 274.\nAprès avoir retranché 100, on divise la deuxième par 2 et la troisième par 3.",
+      "explanation": "On remplace x par 1, 2 puis 3 : a + b + c + 100 = 110, 8a + 4b + 2c + 100 = 158 et 27a + 9b + 3c + 100 = 274.\nOn retranche ensuite 100 à chaque membre, puis on simplifie pour reconnaître (S).",
       "difficulty": 2
     },
     {
-      "prompt": "Un office met en bouteilles d'un litre de l'huile d'olive. Le coût total de production, en millions de dinars, est C(x) = ax³ + bx² + cx + 100, où x est le nombre de bouteilles en dizaines de millions (x dans [0 ; 5]). On a C(1) = 110, C(2) = 158 et C(3) = 274. En retranchant 100, on obtient a + b + c = 10, 8a + 4b + 2c = 58 et 27a + 9b + 3c = 174. Comment retrouve-t-on le système (S) suivant ?\n(S) : a + b + c = 10 ; 4a + 2b + c = 29 ; 9a + 3b + c = 58",
+      "prompt": "Un office met en bouteilles d'un litre de l'huile d'olive. Le coût total de production, en millions de dinars, est C(x) = ax³ + bx² + cx + 100, où x est le nombre de bouteilles en dizaines de millions (x dans [0 ; 5]). On a C(1) = 110, C(2) = 158 et C(3) = 274. On écrit ces trois égalités, dans cet ordre, avec a, b et c, puis on retranche 100 à chaque membre. Comment retrouve-t-on ensuite le système (S) suivant ?\n(S) : a + b + c = 10 ; 4a + 2b + c = 29 ; 9a + 3b + c = 58",
       "options": [
         {
           "id": "a",
@@ -142,7 +142,7 @@
       "options": [
         {
           "id": "a",
-          "text": "b = −1 × 10 + 4 × 29 + (−3) × 58"
+          "text": "b = −1 × 10 + 4 × 29 − 3 × 58"
         },
         {
           "id": "b",
@@ -150,7 +150,7 @@
         },
         {
           "id": "c",
-          "text": "b = 3 × 10 + (−3) × 29 + 1 × 58"
+          "text": "b = 3 × 10 − 3 × 29 + 1 × 58"
         },
         {
           "id": "d",

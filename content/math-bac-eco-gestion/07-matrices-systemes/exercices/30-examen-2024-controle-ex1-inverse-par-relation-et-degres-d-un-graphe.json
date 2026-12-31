@@ -20,7 +20,7 @@
         },
         {
           "id": "c",
-          "text": "1 × (−2) − 1 × 5 + 4 × 1, non nul : A est inversible"
+          "text": "1 × (−2) + 1 × (−1) + 4 × (−1), non nul : A est inversible"
         },
         {
           "id": "d",
@@ -80,11 +80,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un graphe non orienté (G) d'ordre 9 a 12 arêtes. Chacun de ses sommets est de degré 2, 3 ou 4, et il a autant de sommets de degré 4 que de sommets de degré 3. On note x, y, z les nombres de sommets de degré 4, 3 et 2. Quel argument donne l'équation 4x + 3y + 2z = 24 ?",
+      "prompt": "Un graphe non orienté (G) d'ordre 9 a 12 arêtes. (L'ordre est le nombre de sommets ; le degré d'un sommet est le nombre d'arêtes qui en partent.) Chacun de ses sommets est de degré 2, 3 ou 4, et il a autant de sommets de degré 4 que de sommets de degré 3. On note x, y, z les nombres de sommets de degré 4, 3 et 2. Quel argument donne l'équation 4x + 3y + 2z = 24 ?",
       "options": [
         {
           "id": "a",
-          "text": "La somme des degrés est égale au nombre d'arêtes, qui vaut ici 24"
+          "text": "La somme des degrés est égale au nombre total de sommets et d'arêtes"
         },
         {
           "id": "b",
@@ -129,17 +129,17 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un graphe non orienté (G) d'ordre 9 a 12 arêtes. Chacun de ses sommets est de degré 2, 3 ou 4, et il a autant de sommets de degré 4 que de sommets de degré 3. On note x, y, z les nombres de sommets de degré 4, 3 et 2. Résoudre le système\n(S) : x + y + z = 9 ; x − y = 0 ; 4x + 3y + 2z = 24\nCombien de sommets de degré 2 le graphe (G) a-t-il ?",
+      "prompt": "Un graphe non orienté (G) d'ordre 9 a 12 arêtes. (L'ordre est le nombre de sommets ; le degré d'un sommet est le nombre d'arêtes qui en partent.) Chacun de ses sommets est de degré 2, 3 ou 4, et il a autant de sommets de degré 4 que de sommets de degré 3. On note x, y, z les nombres de sommets de degré 4, 3 et 2. Résoudre le système\n(S) : x + y + z = 9 ; x − y = 0 ; 4x + 3y + 2z = 24\nCombien de sommets de degré 2 le graphe (G) a-t-il ?",
       "answerKey": {
         "value": 5,
         "tolerance": 0
       },
-      "explanation": "La matrice de (S) a pour inverse (1/3)(B − 2I₃), avec B = (0 1 1 ; −2 0 1 ; 7 1 0). X = A⁻¹ × (9 ; 0 ; 24) donne (2 ; 2 ; 5).\nLe graphe a z = 5 sommets de degré 2.",
+      "explanation": "La matrice de (S) a pour inverse (1/3)(B − 2I₃), avec B = (0 1 1 ; −2 0 1 ; 7 1 0). Sa troisième ligne donne z = (7 × 9 + 1 × 0 − 2 × 24)/3 = 15/3 = 5.\nLe graphe a 5 sommets de degré 2.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Un graphe non orienté (G) d'ordre 9 a 12 arêtes. Chacun de ses sommets est de degré 2, 3 ou 4, et il a autant de sommets de degré 4 que de sommets de degré 3. On note x, y, z les nombres de sommets de degré 4, 3 et 2. Combien de sommets de degré 4 le graphe (G) a-t-il ?",
+      "prompt": "Un graphe non orienté (G) d'ordre 9 a 12 arêtes. (L'ordre est le nombre de sommets ; le degré d'un sommet est le nombre d'arêtes qui en partent.) Chacun de ses sommets est de degré 2, 3 ou 4, et il a autant de sommets de degré 4 que de sommets de degré 3. On note x, y, z les nombres de sommets de degré 4, 3 et 2. Combien de sommets de degré 4 le graphe (G) a-t-il ?",
       "answerKey": {
         "value": 2,
         "tolerance": 0

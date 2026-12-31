@@ -79,7 +79,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La dépense annuelle moyenne par personne, en dinars, est relevée par périodes de cinq ans de 1970 à 2005 (source INS). Rangs x des périodes : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Dépense y : 147 ; 248 ; 471 ; 716 ; 966 ; 1329 ; 1820. On pose z = ln y. On modélise par y = α e^(βx), tiré de la droite de régression de z = ln y en x : β est son coefficient directeur arrondi au centième, et α = e^b, où son ordonnée à l'origine b, calculée avant tout arrondi de β, est arrondie au centième. Quelle dépense par personne estime-t-on pour la période [2010, 2015[ ?",
+      "prompt": "La dépense annuelle moyenne par personne, en dinars, est relevée par périodes de cinq ans de 1970 à 2005 (source INS). Rangs x des périodes : 1 ; 2 ; 3 ; 4 ; 5 ; 6 ; 7. Dépense y : 147 ; 248 ; 471 ; 716 ; 966 ; 1329 ; 1820. On pose z = ln y. La droite de régression de z en x a pour équation z = ax + b, avec a et b arrondis au centième, b étant calculé avant tout arrondi de a. On en tire un modèle de la forme y = α e^(βx). Quelle dépense par personne estime-t-on pour la période [2010, 2015[ ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "La période [2010, 2015[ a le rang 9, puisque [1970, 1975[ a le rang 1 et que les périodes durent cinq ans. On détermine β et b par la régression de z en x avec les arrondis demandés, puis on calcule α e^(9β), soit environ 5 014 dinars. Le rang 8 est celui de [2005, 2010[ et le rang 10 celui de la période suivante ; 8,52 est la valeur de z, qu'il faut encore passer à l'exponentielle.",
+      "explanation": "La période [2010, 2015[ a le rang 9, puisque [1970, 1975[ a le rang 1 et que les périodes durent cinq ans. On détermine a et b par la régression de z en x avec les arrondis demandés ; la dépense estimée est e^(9a + b), soit environ 5 014 dinars. Le rang 8 est celui de [2005, 2010[ et le rang 10 celui de la période suivante ; 8,52 est la valeur de z, qu'il faut encore passer à l'exponentielle.",
       "difficulty": 3
     }
   ]

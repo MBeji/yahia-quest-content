@@ -83,7 +83,7 @@
       "options": [
         {
           "id": "a",
-          "text": "croissante puis décroissante, maximum f(1) = 7"
+          "text": "croissante puis décroissante, maximum f(e) = 1 + 6/e"
         },
         {
           "id": "b",
@@ -95,11 +95,11 @@
         },
         {
           "id": "d",
-          "text": "décroissante puis croissante, minimum f(1) = 7"
+          "text": "décroissante puis croissante, minimum f(e) = 1 + 6/e"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le signe de f′(x) est celui de −ln x : positif pour 0 < x < 1, négatif pour x > 1. La fonction f croît donc jusqu'à 1 puis décroît : f(1) est un maximum. Comme ln 1 = 0, f(1) = (1 + 3 + 0)/1 = 4. Trouver 7 revient à écrire ln 1 = 1.",
+      "explanation": "Le signe de f′(x) est celui de −ln x : positif pour 0 < x < 1, négatif pour x > 1. La fonction f croît donc jusqu'à 1 puis décroît : f(1) est un maximum. Comme ln 1 = 0, f(1) = (1 + 3 + 0)/1 = 4. Placer l'extremum en e revient à résoudre ln x = 1 au lieu de ln x = 0.",
       "difficulty": 2
     },
     {
@@ -128,27 +128,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x + 3 + 3 ln x)/x, de courbe (C) dans un repère orthonormé. On veut montrer que l'équation f(x) = 0 a une unique solution α dans ]0 ; +∞[, avec 0,32 < α < 0,34. On donne f(0,32) ≈ −0,31 et f(0,34) ≈ 0,30. Quel argument est complet ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (x + 3 + 3 ln x)/x, de courbe (C) dans un repère orthonormé. On veut montrer que l'équation f(x) = 0 a une unique solution α dans ]0 ; +∞[, avec 0,32 < α < 0,34. On note m le réel où f admet un extremum ; on sait que m > 0,34, et le calcul montre que f(0,32) et f(0,34) sont de signes contraires. Quel argument est complet ?",
       "options": [
         {
           "id": "a",
-          "text": "f est continue sur ]0 ; +∞[ et les deux valeurs données sont de signes contraires, donc l'équation n'a qu'une seule solution"
+          "text": "f est continue sur ]0 ; +∞[ et elle change de signe entre 0,32 et 0,34, donc l'équation n'a qu'une seule solution"
         },
         {
           "id": "b",
-          "text": "f tend vers −∞ à droite en 0 et vers 1 en +∞, et elle est continue, donc elle coupe l'axe des abscisses une seule fois"
+          "text": "f est continue sur ]0 ; +∞[ et ne change de sens de variation qu'en m, donc l'équation n'a qu'une seule solution"
         },
         {
           "id": "c",
-          "text": "f est continue et strictement monotone sur ]0 ; 1], f(0,32) < 0 < f(0,34), et f > 1 sur tout [1 ; +∞[, donc α est unique"
+          "text": "f est continue et strictement monotone sur ]0 ; m], où elle change de signe, et ne s'annule pas sur [m ; +∞["
         },
         {
           "id": "d",
-          "text": "f est continue et strictement monotone sur [1 ; +∞[, où elle reste supérieure à 1, donc la solution trouvée avant 1 est unique"
+          "text": "f est continue et strictement monotone sur [m ; +∞[, où elle ne s'annule pas, donc α est l'unique solution"
         }
       ],
       "correctOption": "c",
-      "explanation": "Sur ]0 ; 1], f est continue et strictement croissante : le changement de signe entre 0,32 et 0,34 donne une solution α et une seule sur cet intervalle. Sur [1 ; +∞[, f reste supérieure à 1, donc ne s'annule pas. Un changement de signe avec la seule continuité prouve l'existence, pas l'unicité ; des limites de signes contraires aussi ; et une étude limitée à [1 ; +∞[ ne dit rien du nombre de solutions avant 1.",
+      "explanation": "Sur ]0 ; m], f est continue et strictement monotone : le changement de signe entre 0,32 et 0,34 donne une solution α et une seule sur cet intervalle. Sur [m ; +∞[, f ne s'annule pas : α est donc la seule solution. Un changement de signe avec la seule continuité prouve l'existence, pas l'unicité ; un seul changement de sens de variation permet encore deux solutions, une de chaque côté de m ; et une étude limitée à [m ; +∞[ ne dit rien du nombre de solutions avant m.",
       "difficulty": 3
     },
     {
@@ -165,15 +165,15 @@
         },
         {
           "id": "c",
-          "text": "6 000 objets, pour 2 396 dinars"
+          "text": "2 718 objets, pour 3 207 dinars"
         },
         {
           "id": "d",
-          "text": "6 000 objets, pour 2,4 dinars"
+          "text": "6 000 objets, pour 14 375 dinars"
         }
       ],
       "correctOption": "b",
-      "explanation": "B(x) = f(t) avec t = x/1000, et t parcourt [0,1 ; 6]. La dérivée de f est positive avant t = 1 et négative après : le maximum est atteint en t = 1, soit x = 1 000 objets. Il vaut f(1) = 4 milliers de dinars, soit 4 000 dinars. Fabriquer le plus possible ne maximise pas le bénéfice : f(6) ≈ 2,396, soit moins que 4.",
+      "explanation": "B(x) = f(t) avec t = x/1000, et t parcourt [0,1 ; 6]. La dérivée de f est positive avant t = 1 et négative après : le maximum est atteint en t = 1, soit x = 1 000 objets. Il vaut f(1) = 4 milliers de dinars, soit 4 000 dinars. Fabriquer le plus possible ne maximise pas le bénéfice : f(6) ≈ 2,396, soit moins que 4 ; la valeur 14 375 oublie de diviser par 6. Placer le maximum à 2 718 objets revient à résoudre ln t = 1 au lieu de ln t = 0.",
       "difficulty": 3
     }
   ]
