@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile puis triangle, commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. GRAFCET : 0 —Sb→ 1 —kmy→ 2 —t/2/2s→ 3 —Sh→ 0. Quelle condition et quelles affectations font passer de l'étape 1 à l'étape 2 ?",
+      "prompt": "Le démarrage étoile-triangle du moteur MA de la vis d'alimentation est commandé par un PIC 16F84A : Sb (niveau bas atteint) → RA0, Sh (niveau haut) → RA1, kmy → RA2 ; KMY → RB0, KML → RB1, KMD → RB2. À l'étape 1 du GRAFCET, KMY est excité ; on passe à l'étape 2 dès que son contact auxiliaire kmy est fermé. Quelle condition et quelles affectations font passer de l'étape 1 à l'étape 2 ?",
       "options": [
         {
           "id": "a",
@@ -80,64 +80,56 @@
     },
     {
       "type": "multi",
-      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile (contacteur KMY, tension réduite) puis en triangle (KMD, tension nominale), commandé par un PIC 16F84A ; KML est le contacteur de ligne, kmy le contact auxiliaire de KMY, Sh le niveau haut. KMY → RB0, KML → RB1, KMD → RB2. Le GRAFCET a quatre étapes : 0 repos, 1 fermeture de KMY seul (hors tension), 2 démarrage en étoile de 2 s, 3 marche en triangle. À quelles étapes la broche RB1 (KML) doit-elle être à 1 ? Coche toutes les bonnes réponses.",
+      "prompt": "Un PIC 16F84A commande le moteur MA de la vis d'alimentation par trois contacteurs : KMY (couplage étoile) sur RB0, KML (ligne d'alimentation) sur RB1, KMD (couplage triangle) sur RB2. Dans quelles phases la broche RB1 doit-elle être à 1 ? Coche toutes les bonnes réponses.",
       "options": [
         {
           "id": "a",
-          "text": "Étape 0"
+          "text": "Attente, la chambre étant pleine"
         },
         {
           "id": "b",
-          "text": "Étape 1"
+          "text": "Fermeture de KMY, moteur encore arrêté"
         },
         {
           "id": "c",
-          "text": "Étape 2"
+          "text": "Démarrage, avec le couplage étoile"
         },
         {
           "id": "d",
-          "text": "Étape 3"
+          "text": "Marche, avec le couplage triangle"
         }
       ],
       "answerKey": {
-        "correct": [
-          "c",
-          "d"
-        ]
+        "correct": ["c", "d"]
       },
-      "explanation": "Le moteur n'est alimenté que si la ligne est fermée, donc aux étapes 2 (étoile) et 3 (triangle) : if ((X2=1) or (X3=1)) then portb.1:=1 else portb.1:=0. L'étape 1 ne commande que KMY et l'étape 0 rien.",
+      "explanation": "Le moteur n'est alimenté que si la ligne est fermée, donc au démarrage (étape X2 du GRAFCET) et en marche (étape X3) : if ((X2=1) or (X3=1)) then portb.1:=1 else portb.1:=0. Avant le démarrage, seul KMY est excité ; en attente, aucun contacteur ne l'est.",
       "difficulty": 2
     },
     {
       "type": "ordering",
-      "prompt": "Le moteur MA de la vis d'alimentation démarre en étoile (contacteur KMY, tension réduite) puis en triangle (KMD, tension nominale), commandé par un PIC 16F84A ; KML est le contacteur de ligne, kmy le contact auxiliaire de KMY, Sh le niveau haut. KMY → RB0, KML → RB1, KMD → RB2. Remets dans l'ordre ce qui se passe quand le produit manque.",
+      "prompt": "Un PIC 16F84A commande le moteur MA de la vis d'alimentation par trois contacteurs : KMY (couplage étoile), KML (ligne d'alimentation), KMD (couplage triangle). kmy est un contact auxiliaire de KMY ; Sh détecte le niveau haut du produit. Le produit manque dans la chambre : remets dans l'ordre ce qui se passe.",
       "options": [
         {
           "id": "c",
-          "text": "KML et KMD : le moteur tourne en triangle"
+          "text": "Deux secondes après, KMD a remplacé KMY"
         },
         {
           "id": "a",
-          "text": "Manque de produit : KMY s'excite seul"
+          "text": "La bobine de KMY est excitée"
         },
         {
           "id": "d",
-          "text": "Le produit atteint Sh : le moteur s'arrête"
+          "text": "Sh détecte le produit : le moteur s'arrête"
         },
         {
           "id": "b",
-          "text": "KMY et KML pendant 2 s : démarrage en étoile"
+          "text": "kmy se ferme : le moteur commence à tourner"
         }
       ],
       "answerKey": {
-        "order": [
-          "a",
-          "b",
-          "c",
-          "d"
-        ]
+        "order": ["a", "b", "c", "d"]
       },
-      "explanation": "KMY se ferme d'abord hors tension ; kmy autorise KML, et le moteur démarre en étoile 2 s ; puis KMD le couple en triangle jusqu'au niveau haut Sh.",
+      "explanation": "KMY se ferme d'abord, le moteur étant hors tension. Son contact kmy autorise KML : le moteur démarre en étoile, sous tension réduite. Après 2 s, KMD remplace KMY : le moteur tourne en triangle jusqu'au niveau haut Sh.",
       "difficulty": 3
     }
   ]

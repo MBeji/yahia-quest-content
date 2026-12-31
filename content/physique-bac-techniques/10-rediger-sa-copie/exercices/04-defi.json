@@ -8,33 +8,33 @@
   "questions": [
     {
       "type": "ordering",
-      "prompt": "Une source S vibre à partir de t = 0 au bout d'une corde très longue. Remets dans l'ordre la rédaction qui trouve, à une date t₁, les abscisses des points qui vibrent en opposition de phase avec S.",
+      "prompt": "Une source S, de fréquence N réglable entre 20 Hz et 60 Hz, vibre au bout d'une corde très longue. Un point M, déjà atteint par l'onde, est à la distance d de S ; la célérité v ne dépend pas de N. Remets dans l'ordre la rédaction qui trouve les fréquences pour lesquelles M vibre en opposition de phase avec S.",
       "options": [
         {
           "id": "a",
-          "text": "Avec cette condition, x ne peut valoir que (2k + 1)·λ/2, k étant un entier positif ou nul."
+          "text": "Dans cette condition, je remplace λ par v/N, puis j'isole N : N = (2k + 1)·v/(2d)."
         },
         {
           "id": "b",
-          "text": "Un point M d'abscisse x reproduit S avec le retard x/v, donc φ_M − φ_S = −2πx/λ."
+          "text": "M reproduit le mouvement de S avec le retard d/v, donc φ_M − φ_S = −2πd/λ."
         },
         {
           "id": "c",
-          "text": "J'écris donc (2k + 1)·λ/2 ≤ v·t₁, j'en tire les valeurs de k, puis les abscisses."
+          "text": "De cet encadrement, je tire les entiers k permis, puis je calcule chaque fréquence."
         },
         {
           "id": "d",
-          "text": "M est en opposition de phase avec S si ce déphasage est un multiple impair de π : 2πx/λ = (2k + 1)π."
+          "text": "M est en opposition de phase avec S si ce déphasage est un multiple impair de π : 2πd/λ = (2k + 1)π, k étant un entier positif ou nul."
         },
         {
           "id": "e",
-          "text": "Toutes ces abscisses ne conviennent pas : à t₁, seuls vibrent les points atteints par l'onde, x ≤ v·t₁."
+          "text": "Ces fréquences ne sont pas toutes réglables : il faut 20 Hz ≤ (2k + 1)·v/(2d) ≤ 60 Hz."
         }
       ],
       "answerKey": {
         "order": ["b", "d", "a", "e", "c"]
       },
-      "explanation": "Le retard donne le déphasage ; la condition d'opposition donne une famille d'abscisses ; le front de l'onde en élimine une partie ; il reste à trouver les entiers k permis. Oublier le front donne des points encore au repos.",
+      "explanation": "Le retard donne le déphasage ; la condition d'opposition porte sur λ ; λ = v/N la transforme en condition sur N, d'où une famille de fréquences ; l'intervalle de réglage choisit les entiers k. Oublier cet intervalle donne des fréquences que la source ne peut pas produire.",
       "difficulty": 2
     },
     {

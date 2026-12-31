@@ -41,11 +41,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. SW1 donne les unités de FDF sur RB0 à RB3 (RB0 poids faible) et SW2 les dizaines sur RB4 à RB7 (RB4 poids faible). RB3 à RB0 valent 0111 et RB7 à RB4 valent 0100. Le programme calcule NFDF := UFDF + 10*DFDF. Quelle valeur prend NFDF ?",
+      "prompt": "Unité de fabrication de fûts (bac 2019, principale). Un PIC16F876A compte les fûts neufs (FNF) sur TMR0, avec OPTION_REG := $E8, lit sur les « switchs » le nombre de fûts déjà fabriqués (FDF) et affiche sur un LCD FNF, FDF et FTF = FDF + FNF. SW1 donne les unités de FDF sur RB0 à RB3 (RB0 poids faible) et SW2 les dizaines sur RB4 à RB7 (RB4 poids faible). Pour une série, RB3 à RB0 valent 0110 et RB7 à RB4 valent 0101. Le programme calcule NFDF := UFDF + 10*DFDF. Quelle valeur prend NFDF ?",
       "answerKey": {
-        "value": 47
+        "value": 56
       },
-      "explanation": "UFDF = 0111 = 7 et DFDF = 0100 = 4, donc NFDF = 7 + 10 × 4 = 47.",
+      "explanation": "UFDF = 0110 = 6 et DFDF = 0101 = 5, donc NFDF = 6 + 10 × 5 = 56.",
       "difficulty": 2
     },
     {
@@ -87,22 +87,10 @@
       ],
       "answerKey": {
         "pairs": [
-          [
-            "l1",
-            "r3"
-          ],
-          [
-            "l2",
-            "r1"
-          ],
-          [
-            "l3",
-            "r4"
-          ],
-          [
-            "l4",
-            "r2"
-          ]
+          ["l1", "r3"],
+          ["l2", "r1"],
+          ["l3", "r4"],
+          ["l4", "r2"]
         ]
       },
       "explanation": "Chaque instruction donne la ligne puis la colonne puis le texte : FNF en (1,1), sa valeur en (1,5), la valeur de FDF en (1,17) et celle de FTF en (2,12).",

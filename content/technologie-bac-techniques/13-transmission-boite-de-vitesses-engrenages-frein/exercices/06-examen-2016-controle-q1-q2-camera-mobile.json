@@ -32,13 +32,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Caméra mobile sur rails, mécanisme de déplacement. Le pignon arbré (49), sur le moteur, engrène avec la roue (11) ; (11) et le pignon (16) sont clavetés sur l'arbre (18) ; (16) engrène avec le pignon (25), qui engrène avec la roue (42). Un baladeur, porté par l'arbre (29), crabote soit avec (42), soit avec (49). En vitesse rapide, il crabote (49). L'arbre (29) entraîne la poulie (35), de diamètre 250 mm, par deux pignons coniques identiques (26) ; le câble-courroie ne glisse pas : V = ω × D / 2. La caméra se déplace à 20 m/s. À quelle vitesse tourne le moteur, en tr/min, arrondie à l'unité ?",
+      "prompt": "Caméra mobile sur rails, mécanisme de déplacement. Le pignon arbré (49), sur le moteur, engrène avec la roue (11) ; (11) et le pignon (16) sont clavetés sur l'arbre (18) ; (16) engrène avec le pignon (25), qui engrène avec la roue (42). Un baladeur, porté par l'arbre (29), crabote soit avec (42), soit avec (49). En vitesse lente, il crabote (42). L'arbre (29) entraîne la poulie (35), de diamètre 250 mm, par deux pignons coniques identiques (26) ; le câble-courroie ne glisse pas : V = ω × D / 2. La caméra se déplace alors à 10 m/s. À quelle vitesse tourne la poulie (35), en tr/min, arrondie à l'unité ?",
       "answerKey": {
-        "value": 1528,
+        "value": 764,
         "tolerance": 2,
         "unit": "tr/min"
       },
-      "explanation": "La poulie tourne à ω = V / R = 20 / 0,125 = 160 rad/s. En prise directe avec (49) et avec des coniques identiques, le moteur tourne à la même vitesse : N = 160 × 60 / (2π) ≈ 1 528 tr/min.",
+      "explanation": "Le câble avance à la vitesse du bord de la poulie : ω = V / R = 10 / 0,125 = 80 rad/s. Donc N = 80 × 60 / (2π) ≈ 764 tr/min. La position du baladeur règle le rapport avec le moteur, pas la relation entre la poulie et le câble.",
       "difficulty": 2
     },
     {

@@ -1,0 +1,155 @@
+{
+  "title": "⭐⭐ Relations, unités, contrôles : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un tapis roulant avance à V = 0,50 m/s ; son tambour a un diamètre D = 200 mm et il est relié au moteur par un réducteur de rapport rg = 1/30. On demande si un moteur tournant à 1 430 tr/min convient. Remets dans l'ordre la rédaction.",
+      "options": [
+        {
+          "id": "a",
+          "text": "J'isole la vitesse angulaire du tambour : ω = V/(D/2) = 0,50/0,10 = 5,0 rad/s."
+        },
+        {
+          "id": "b",
+          "text": "Je remonte au moteur avec ce résultat : Nm = N/rg = 47,7 × 30 = 1 431 tr/min."
+        },
+        {
+          "id": "c",
+          "text": "Le tapis a la vitesse d'un point du tambour : V = ω × D/2."
+        },
+        {
+          "id": "d",
+          "text": "Cette valeur est à 1 tr/min de la vitesse proposée : le moteur convient."
+        },
+        {
+          "id": "e",
+          "text": "Je convertis cette vitesse angulaire : N = (60 × ω)/(2π) = 47,7 tr/min."
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "a", "e", "b", "d"]
+      },
+      "explanation": "On part de la relation entre la vitesse du tapis et celle du tambour, on isole ω, on la convertit en tr/min, on passe au moteur en divisant par rg, puis on compare à la vitesse proposée et on conclut.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Un PIC a son port B câblé ainsi : RB0 et RB1 reçoivent deux boutons, RB4 commande un relais, RB5 une LED ; les autres broches ne sont pas connectées et l'énoncé les considère comme des entrées. Quelles instructions configurent correctement le port B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "trisb := %11001111;"
+        },
+        {
+          "id": "b",
+          "text": "trisb := $30;"
+        },
+        {
+          "id": "c",
+          "text": "trisb := $CF;"
+        },
+        {
+          "id": "d",
+          "text": "trisb := $03;"
+        },
+        {
+          "id": "e",
+          "text": "trisb := %11110011;"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "Seules RB4 et RB5 sont des sorties, donc à 0. De RB7 à RB0 : 1100 1111, soit $CF. $30 inverse les 0 et les 1 ; $03 met les broches libres en sortie ; %11110011 place les deux zéros en RB2 et RB3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un jeu axial J vérifie J = a1 − (a2 + a3), avec a1 = 50 ± 0,1 ; a2 = 30 ± 0,05 ; a3 = 19,5 (0 ; −0,1), en mm. Une copie écrit :\nLigne 1 : « J maxi = 50,1 − (29,95 + 19,4) = 0,75 mm. »\nLigne 2 : « J mini = 49,9 − (30,05 + 19,4) = 0,45 mm. »\nLigne 3 : « Somme des IT : 0,2 + 0,1 + 0,1 = 0,4 mm. »\nQuelle correction faut-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne 1 : prendre a2 = 30,05, donc J maxi = 0,65 mm"
+        },
+        {
+          "id": "b",
+          "text": "Ligne 1 : prendre a3 = 19,5, donc J maxi = 0,65 mm"
+        },
+        {
+          "id": "c",
+          "text": "Ligne 2 : prendre a3 = 19,5, donc J mini = 0,35 mm"
+        },
+        {
+          "id": "d",
+          "text": "Ligne 2 : prendre a2 = 29,95, donc J mini = 0,55 mm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour J mini, les cotes retranchées sont au maxi : a2 = 30,05 et a3 = 19,5, d'où J mini = 49,9 − 49,55 = 0,35 mm. Le contrôle le confirme : 0,75 − 0,35 = 0,4 mm, la somme des IT, alors que 0,75 − 0,45 = 0,30 mm.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur asynchrone absorbe Pa = 2 000 W ; les pertes du stator valent 150 W en tout, et le glissement est g = 5 %. Une copie écrit : « pjr = g × Pa = 0,05 × 2 000 = 100 W ». Quelle valeur, en watts, devait-elle trouver pour les pertes Joule du rotor ? Un chiffre après la virgule.",
+      "answerKey": {
+        "value": 92.5,
+        "tolerance": 0.05,
+        "unit": "W"
+      },
+      "explanation": "Le glissement multiplie la puissance transmise au rotor : Ptr = 2 000 − 150 = 1 850 W, donc pjr = 0,05 × 1 850 = 92,5 W. La copie a oublié ce que le stator garde pour lui.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie étudie ce montage, dont l'A.L.I. est supposé parfait, et écrit : « A.L.I. parfait, donc V(e+) = V(e−). » Que fallait-il écrire ?\n<svg viewBox=\"0 0 300 120\"><title>A.L.I. alimenté entre +12 V et 0 V : e+ à 2 V, e− à 3 V, sortie Vs, aucune liaison entre la sortie et les entrées</title><polygon points=\"120,24 120,96 190,60\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><path d=\"M80 42 L120 42\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M80 78 L120 78\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M190 60 L240 60\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M140 34.3 L140 14\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M140 85.7 L140 106\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"130\" y=\"47\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">+</text><text x=\"130\" y=\"82\" text-anchor=\"middle\" font-size=\"14\" fill=\"#0f172a\">−</text><text x=\"74\" y=\"46\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">2 V</text><text x=\"74\" y=\"82\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">3 V</text><text x=\"246\" y=\"64\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">Vs</text><text x=\"148\" y=\"14\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">+12 V</text><text x=\"148\" y=\"112\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">0 V</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "La sortie n'est pas reliée à e−, et Vd = −1 V : Vs = −12 V"
+        },
+        {
+          "id": "b",
+          "text": "La sortie n'est pas reliée à e−, et Vd = −1 V : Vs = 0 V"
+        },
+        {
+          "id": "c",
+          "text": "La sortie n'est pas reliée à e−, et Vd = +1 V : Vs = +12 V"
+        },
+        {
+          "id": "d",
+          "text": "La sortie est reliée à e−, et Vd = 0 V : Vs = 2 V"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Sans liaison de la sortie vers e−, l'A.L.I. fonctionne en comparateur. Vd = V(e+) − V(e−) = 2 − 3 = −1 V est négative : la sortie prend la limite basse de l'alimentation, ici 0 V. La valeur −12 V demanderait une alimentation symétrique.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un arbre en acier a une limite élastique Re = 250 N/mm² ; on adopte un coefficient de sécurité s = 2,5. Le calcul de flexion donne σmax = 95 N/mm². Quelle ligne applique la condition de résistance ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "95 ≤ 250 : l'arbre résiste en toute sécurité"
+        },
+        {
+          "id": "b",
+          "text": "95 × 2,5 ≤ 625 : l'arbre résiste en toute sécurité"
+        },
+        {
+          "id": "c",
+          "text": "95 > 250/6,25 : l'arbre ne résiste pas en sécurité"
+        },
+        {
+          "id": "d",
+          "text": "95 ≤ 250/2,5 : l'arbre résiste en toute sécurité"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On compare σmax à la résistance pratique Rpe = Re/s = 250/2,5 = 100 N/mm² : 95 ≤ 100, l'arbre résiste en toute sécurité. Comparer à 250 oublie la sécurité ; 625 la multiplie au lieu de la diviser ; 6,25 l'applique deux fois.",
+      "difficulty": 2
+    }
+  ]
+}

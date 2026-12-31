@@ -139,7 +139,7 @@ _Le correcteur cherche : les deux quotients, puis le taux sans unité._
 
 _Le correcteur cherche : la comparaison des taux, la loi avec sa condition, puis la conclusion sur la synthèse._
 
-5. **Effet de la pression.** Dans le sens direct, 4 mol de gaz donnent 2 mol de gaz : la quantité de gaz diminue. Loi de modération : à température constante, une augmentation de la pression favorise le sens qui diminue la quantité de gaz. Il faut donc augmenter la pression.
+5. **Effet de la pression.** La température reste égale à Θ₁. Dans le sens direct, 4 mol de gaz donnent 2 mol de gaz : la quantité de gaz diminue. Loi de modération : à température constante, une augmentation de la pression favorise le sens qui diminue la quantité de gaz. Il faut donc augmenter la pression.
 
 _Le correcteur cherche : le compte des moles de gaz, la loi, puis le verbe demandé._
 

@@ -45,22 +45,10 @@
       ],
       "answerKey": {
         "pairs": [
-          [
-            "l1",
-            "r4"
-          ],
-          [
-            "l2",
-            "r3"
-          ],
-          [
-            "l3",
-            "r1"
-          ],
-          [
-            "l4",
-            "r2"
-          ]
+          ["l1", "r4"],
+          ["l2", "r3"],
+          ["l3", "r1"],
+          ["l4", "r2"]
         ]
       },
       "explanation": "Le moteur fournit la rotation. La roue (03) est sur le pignon arbré (05). Celui-ci mène la couronne (07), fixée à la jante (08) clavetée sur (13). Les roues coniques renvoient le mouvement vers (21).",
@@ -92,7 +80,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Installation de stockage de blé, motorisation de l'élévateur à godets.\nLa roue (03) est clavetée sur le pignon arbré (05). (05) mène la couronne (07), fixée à la jante (08), clavetée sur l'arbre (13). Le rapport (02)-(03) vaut r1 = 0,2 et celui des roues coniques (15)-(18) vaut r3 = 1.\nProlongement du sujet : quelles affirmations sont justes ?",
+      "prompt": "Installation de stockage de blé, motorisation de l'élévateur à godets.\nDeux assemblages sont des encastrements : (03) avec (05), et (07) avec (13). Engrenages : pignon (02) et roue (03), de rapport r1 = 0,2 ; pignon (05) dans la couronne (07) ; roues coniques (15) et (18), de rapport r3 = 1.\nProlongement du sujet : quelles affirmations sont justes ?",
       "options": [
         {
           "id": "a",
@@ -112,17 +100,13 @@
         },
         {
           "id": "e",
-          "text": "Les arbres (13) et (21) tournent à la même vitesse"
+          "text": "Les roues coniques (15) et (18) tournent à la même vitesse"
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "c",
-          "e"
-        ]
+        "correct": ["a", "c", "e"]
       },
-      "explanation": "Deux pièces clavetées ou taillées ensemble tournent à la même vitesse : (03) avec (05), (07) avec (13). Un rapport 1 conserve la vitesse entre (13) et (21). La couronne a plus de dents que son pignon, elle tourne moins vite ; r1 inférieur à 1 signifie que (02) tourne cinq fois plus vite que (03).",
+      "explanation": "Deux pièces encastrées tournent à la même vitesse : (03) avec (05), (07) avec (13). Un rapport 1 conserve la vitesse entre (15) et (18). La couronne a plus de dents que son pignon, elle tourne moins vite ; r1 inférieur à 1 signifie que (02) tourne cinq fois plus vite que (03).",
       "difficulty": 2
     },
     {

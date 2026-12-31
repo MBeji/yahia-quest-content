@@ -32,37 +32,33 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "b",
-          "c"
-        ]
+        "correct": ["a", "b", "c"]
       },
       "explanation": "Cpi incrémente les unités, X41 valide les deux circuits et PE barré reste à 1 (pas de prépositionnement). Les dizaines ne reçoivent pas Cpi : en cascade asynchrone, leur horloge vient des unités. MR barré maintenu à 0 garderait les compteurs à zéro.",
       "difficulty": 2
     },
     {
-      "prompt": "Station de peinture de cabines (bac 2018, principale). Deux compteurs décimaux 40160 en cascade asynchrone (unités et dizaines) comptent les pas d'avance du convoyeur, détectés par le capteur Cpi. Table du 40160 : comptage si CEP = CET = PE barré = MR barré = 1 ; MR barré = 0 : remise à zéro ; PE barré = 0 : prépositionnement. Les entrées MR barré des deux circuits sont reliées à la sortie d'une porte NON-OU dont les entrées sont X40 et X42. Quand les compteurs sont-ils remis à zéro ?",
+      "prompt": "Station de peinture de cabines (bac 2018, principale). Deux compteurs décimaux 40160 en cascade asynchrone (unités et dizaines) comptent les pas d'avance du convoyeur, détectés par le capteur Cpi. Table du 40160 : comptage si CEP = CET = PE barré = MR barré = 1 ; MR barré = 0 : remise à zéro ; PE barré = 0 : prépositionnement. Les compteurs doivent être remis à zéro pendant l'étape 40 et pendant l'étape 42, et pouvoir compter pendant l'étape 41. Quelle porte logique, d'entrées X40 et X42, faut-il relier aux entrées MR barré des deux circuits ?",
       "options": [
         {
           "id": "a",
-          "text": "Quand X40 = 0 et X42 = 0"
+          "text": "Une porte OU"
         },
         {
           "id": "b",
-          "text": "Quand X40 = 1 et X42 = 1"
+          "text": "Une porte ET"
         },
         {
           "id": "c",
-          "text": "Quand X40 = 1 ou X42 = 1"
+          "text": "Une porte NON-OU"
         },
         {
           "id": "d",
-          "text": "Seulement quand X41 = 1"
+          "text": "Une porte NON-ET"
         }
       ],
       "correctOption": "c",
-      "explanation": "La NON-OU donne 0 dès qu'une de ses entrées vaut 1, et MR barré = 0 remet à zéro : la remise à zéro a lieu en étape 40 ou en étape 42.",
+      "explanation": "MR barré doit valoir 0 dès que X40 = 1 ou X42 = 1, et 1 quand X40 = X42 = 0 (étape 41) : c'est la table de la NON-OU. Une OU donnerait les niveaux inverses et bloquerait le comptage à zéro ; une NON-ET resterait à 1, car X40 et X42 ne valent jamais 1 ensemble.",
       "difficulty": 2
     },
     {
@@ -161,22 +157,10 @@
       ],
       "answerKey": {
         "pairs": [
-          [
-            "l1",
-            "r3"
-          ],
-          [
-            "l2",
-            "r4"
-          ],
-          [
-            "l3",
-            "r1"
-          ],
-          [
-            "l4",
-            "r2"
-          ]
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
         ]
       },
       "explanation": "Une étape s'active depuis la précédente avec sa réceptivité et se maintient tant que la suivante n'est pas active : X40 vient de 42 par X4, X41 de 40 par X3, X42 de 41 par N. MR est l'action des étapes 40 et 42.",
