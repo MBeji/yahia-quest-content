@@ -39,23 +39,23 @@
     },
     {
       "type": "ordering",
-      "prompt": "Dans un amplificateur différentiel à quatre résistances R égales, Ve1 attaque e− à travers une résistance, Ve2 attaque e+ à travers une autre ; l'A.L.I. est parfait. Remets dans l'ordre la rédaction qui montre que Vs = Ve2 − Ve1.",
+      "prompt": "Un A.L.I. parfait, non saturé, reçoit Ve sur e+ ; une résistance R relie e− à la masse, et une charge de résistance Rc relie la sortie à e−. Remets dans l'ordre la rédaction qui montre que le courant I dans la charge ne dépend pas de Rc.",
       "options": [
         {
           "id": "a",
-          "text": "La loi des nœuds en e− s'écrit avec cette valeur : (Ve1 − Ve2/2)/R = (Ve2/2 − Vs)/R."
+          "text": "Comme i− = 0, la charge est traversée par ce même courant : I = Ve/R."
         },
         {
           "id": "b",
-          "text": "Comme i+ = 0, les deux résistances côté e+ forment un diviseur : V(e+) = Ve2/2."
+          "text": "Ce régime impose l'égalité des potentiels d'entrée : V(e−) = V(e+) = Ve."
         },
         {
           "id": "c",
-          "text": "J'isole la sortie dans cette égalité : Vs = Ve2 − Ve1."
+          "text": "Cette expression ne contient pas Rc : changer la charge ne change pas I."
         },
         {
           "id": "d",
-          "text": "Le régime est linéaire, donc V(e−) prend la même valeur : V(e−) = Ve2/2."
+          "text": "La résistance R est soumise à cette tension : son courant vaut i = Ve/R."
         },
         {
           "id": "e",
@@ -65,7 +65,7 @@
       "answerKey": {
         "order": ["e", "b", "d", "a", "c"]
       },
-      "explanation": "Les hypothèses d'abord. Le potentiel de e+ se calcule seul, par le diviseur ; le régime linéaire le transmet à e− ; on peut alors écrire la loi des nœuds en e− sans inconnue de trop, puis isoler Vs.",
+      "explanation": "Les hypothèses d'abord : elles autorisent V(e−) = V(e+). Cette tension est aux bornes de R, ce qui donne son courant ; i− = 0 le transmet à la charge ; on conclut sur la lettre absente du résultat, Rc.",
       "difficulty": 2
     },
     {

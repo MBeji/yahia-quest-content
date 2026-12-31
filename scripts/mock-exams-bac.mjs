@@ -13,6 +13,11 @@
  * Gestion (`"parties": [5, 15]` dans la config) : le sujet n'imprime les points que par PARTIE — les exercices 1 et 2,
  * puis les dossiers. Le poids d'une partie est officiel ; sa répartition entre ses exercices ne l'est pas, elle suit le
  * nombre de questions de chaque mission. Le titre `##` d'un exercice qui porte un barème à lui l'emporte.
+ *
+ * Technologie (`"choisies"` dans la config) : le sujet n'a pas d'exercices numérotés, et ses missions `…-examen-<session>-q<N>-…`
+ * n'en reprennent que des questions choisies. Chaque partie garde son poids officiel (`points`), réparti selon le nombre de
+ * questions ; `depuisChapitre` range une mission dans sa partie. Le titre dit « questions choisies », et la durée, qui n'est pas
+ * celle de l'épreuve, suit le nombre de questions (`minutesParQuestion`, au quart d'heure, sans dépasser `minutes`).
  */
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -47,7 +52,10 @@ function readPaper(file, parties) {
         throw new Error(`${file} : numérotation rompue — ${line}`);
       continue;
     }
-    const m = /^## (?:(Chimie|Physique)(?: \([^)]*\))? — )?Exercice (?:N° ?)?(\d+)\b(.*)$/.exec(line);
+    const m =
+      /^## (?:(Chimie|Physique)(?: \([^)]*\))? — )?Exercice (?:N° ?)?(\d+)\b(.*)$/.exec(
+        line,
+      );
     if (!m) continue;
     const pts = /(\d+(?:[.,]\d+)?)\s*points?\b/.exec(m[3]);
     if (!pts) throw new Error(`${file} : barème illisible — ${line}`);
@@ -113,6 +121,79 @@ const next = Object.fromEntries(
     ([k]) => !config.epreuves.some((e) => k.startsWith(`${e.prefix}-`)),
   ),
 );
+/** Une session de technologie, à partir de ses missions de questions choisies. Rend le problème, ou rien. */
+function composeChosen(e, session, displayOrder) {
+  const subject = e.sujets["*"];
+  const parts = e.choisies.parties;
+  const papers = [];
+  for (const chapter of readdirSync(join("content", subject))) {
+    const dir = join("content", subject, chapter, "exercices");
+    if (!existsSync(dir)) continue;
+    for (const f of readdirSync(dir)) {
+      const m = new RegExp(`-examen-${session}-q[a-z]?(\\d+)-.*\\.json$`).exec(
+        f,
+      );
+      if (!m) continue;
+      const ch = Number.parseInt(chapter, 10);
+      papers.push({
+        ref: `${subject}/${chapter}/${f.slice(0, -5)}`,
+        partie: parts.findLastIndex((p) => ch >= p.depuisChapitre),
+        q: Number(m[1]),
+        ch,
+      });
+    }
+  }
+  papers.sort((a, b) => a.partie - b.partie || a.q - b.q || a.ch - b.ch);
+  if (parts.some((_, k) => !papers.some((p) => p.partie === k)))
+    return "une partie sans mission";
+  const bad = papers.find((p) => /[A-Z]/.test(p.ref));
+  if (bad) return `majuscule dans ${bad.ref}`;
+  spread(
+    papers,
+    parts.map((p) => p.points),
+    papers.map((p) => p.ref),
+  );
+  const questions = papers.reduce(
+    (s, p) =>
+      s +
+      JSON.parse(
+        readFileSync(
+          `${join("content", ...p.ref.split("/").toSpliced(2, 0, "exercices"))}.json`,
+          "utf8",
+        ),
+      ).questions.length,
+    0,
+  );
+  const [year, type] = session.split("-");
+  const rank = parts.map(() => 0);
+  next[`${e.prefix}-${session}`] = {
+    parcours: config.parcours,
+    subject,
+    title: {
+      fr: `${e.nom.fr} · Bac ${year}, ${SESSION[type][0]} (questions choisies)`,
+      en: `${e.nom.en} · Bac ${year}, ${SESSION[type][1]} (selected questions)`,
+      ar: `${e.nom.ar} · باكالوريا ${year}، ${SESSION[type][2]} (أسئلة مختارة)`,
+    },
+    durationMinutes: Math.min(
+      e.minutes,
+      Math.ceil((questions * e.choisies.minutesParQuestion) / 15) * 15,
+    ),
+    displayOrder,
+    papers: papers.map((p) => {
+      rank[p.partie] += 1;
+      const nom = parts[p.partie].nom;
+      return {
+        exercise: p.ref,
+        label: {
+          fr: `${nom.fr} · ${rank[p.partie]}`,
+          en: `${nom.en} · ${rank[p.partie]}`,
+          ar: `${nom.ar} · ${rank[p.partie]}`,
+        },
+        points: Math.round(p.points * 10),
+      };
+    }),
+  };
+}
 let ko = 0;
 for (const e of config.epreuves) {
   const dir = join(config.transcriptions, e.dossier);
@@ -125,6 +206,16 @@ for (const e of config.epreuves) {
         b.slice(0, 4) - a.slice(0, 4) || (a.endsWith("principale") ? -1 : 1),
     );
   sessions.forEach((session, i) => {
+    if (e.choisies) {
+      const problem = composeChosen(e, session, e.ordre + i);
+      if (problem) ko += 1;
+      console.log(
+        problem
+          ? `✗ ${e.prefix}-${session} : ${problem}`
+          : `✓ ${e.prefix}-${session} : ${next[`${e.prefix}-${session}`].papers.length} missions, ${next[`${e.prefix}-${session}`].durationMinutes} min`,
+      );
+      return;
+    }
     const papers = readPaper(join(dir, `${session}.md`), e.parties);
     if (e.parties) {
       const refs = papers.map((p) => findMissions(e.sujets["*"], session, p.n));
