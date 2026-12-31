@@ -6,7 +6,7 @@ Un agent doit pouvoir continuer avec ce seul fichier. Avant chaque livraison, re
 ## État
 
 - **Transcriptions** : complètes, 36 sujets par matière, 2009 à 2026, deux sessions par an.
-- **Maths** : 144 missions relues, chapitre 11 « rédiger sa copie », 36 examens blancs 2009-2026. Livraison par `duet/bac-eco-gestion-mathematiques`.
+- **Maths** : 144 missions relues, chapitre 11 « rédiger sa copie », 36 examens blancs 2009-2026. Fusionnées le 2026-12-31 (PR 1608).
   Rapport : `audits/maths-2026-12-31.md`.
 - **Gestion** : 192 missions relues, chapitre 30 « rédiger sa copie », 36 examens blancs 2009-2026. Livraison par `duet/bac-eco-gestion-gestion`.
   Rapport : `audits/gestion-2026-12-31.md`.
