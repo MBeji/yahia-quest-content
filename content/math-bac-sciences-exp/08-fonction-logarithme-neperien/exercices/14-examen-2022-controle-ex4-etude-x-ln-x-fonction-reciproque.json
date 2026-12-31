@@ -31,27 +31,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x ln x − (1/2) ln²x, de courbe (ζ) dans un repère orthonormé.\nQuelle est la limite de f en +∞ ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x ln x − (1/2) ln²x, de courbe (ζ) dans un repère orthonormé.\nQuel raisonnement établit que f(x) tend vers +∞ quand x tend vers +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "+∞"
+          "text": "f(x) = x ln x (1 − (ln x)/(2x)), où (ln x)/x → 0"
         },
         {
           "id": "b",
-          "text": "−∞"
+          "text": "f(x) = x ln x (1 − (ln x)/(2x)), où (ln x)/x → +∞"
         },
         {
           "id": "c",
-          "text": "0"
+          "text": "x ln x → +∞ et −(1/2) ln²x → −∞ : la somme tend vers +∞"
         },
         {
           "id": "d",
-          "text": "1/2"
+          "text": "x ln x → +∞ et −(1/2) ln²x → 0 : la somme tend vers +∞"
         }
       ],
       "correctOption": "a",
-      "explanation": "On factorise par ln x : f(x) = ln x (x − (1/2) ln x). Or x − (1/2) ln x = x(1 − (ln x)/(2x)) → +∞ car (ln x)/x → 0, et ln x → +∞ : le produit tend vers +∞ ✓. Le piège est de croire que −(1/2) ln²x l'emporte sur x ln x : le facteur x domine tout logarithme.",
+      "explanation": "On factorise par x ln x : f(x) = x ln x (1 − (ln x)/(2x)). Par croissances comparées (ln x)/x → 0, donc la parenthèse tend vers 1, et x ln x → +∞ : le produit tend vers +∞ ✓. Si (ln x)/x tendait vers +∞, la parenthèse tendrait vers −∞ et f aussi ; +∞ − ∞ est une forme indéterminée, qui ne se conclut pas directement ; et ln²x tend vers +∞, non vers 0.",
       "difficulty": 2
     },
     {
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x ln x − (1/2) ln²x, de courbe (ζ) dans un repère orthonormé.\nQuelle est l'expression de f′(x) pour tout x > 0 ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x ln x − (1/2) ln²x, de courbe (ζ) dans un repère orthonormé.\nQuelle expression de f′(x), avant factorisation, conduit à f′(x) = 1 + ((x − 1) ln x)/x pour tout x > 0 ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "(x ln x)′ = ln x + 1 et ((1/2) ln²x)′ = (1/2) × 2 ln x × (1/x) = (ln x)/x, donc f′(x) = ln x + 1 − (ln x)/x ✓. Dériver ln²x comme ln x donne (ln x)/2 ; remplacer (ln x)/x par 1/(2x) oublie le facteur ln x ; mettre x² au dénominateur double le facteur 1/x.",
+      "explanation": "(x ln x)′ = ln x + 1 et ((1/2) ln²x)′ = (1/2) × 2 ln x × (1/x) = (ln x)/x, donc f′(x) = ln x + 1 − (ln x)/x = 1 + (x ln x − ln x)/x = 1 + ((x − 1) ln x)/x ✓. Dériver ln²x comme ln x donne (ln x)/2 ; remplacer (ln x)/x par 1/(2x) oublie le facteur ln x ; mettre x² au dénominateur double le facteur 1/x.",
       "difficulty": 2
     },
     {
@@ -127,27 +127,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x ln x − (1/2) ln²x, de courbe (ζ) dans un repère orthonormé.\nQuelle est l'équation de la tangente (T) à (ζ) au point d'abscisse 1 ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = x ln x − (1/2) ln²x, de courbe (ζ) dans un repère orthonormé.\nQuel calcul établit que la tangente (T) à (ζ) au point d'abscisse 1 a pour équation y = x − 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "y = x"
+          "text": "f(1) = 1 et f′(1) = 1, donc y = 1 × (x − 1) + 1"
         },
         {
           "id": "b",
-          "text": "y = 2x − 2"
+          "text": "f(1) = 0 et f′(1) = 2, donc y = 2(x − 1) + 0"
         },
         {
           "id": "c",
-          "text": "y = x + 1"
+          "text": "f(1) = 0, donc (T) passe par le point (1 ; 0)"
         },
         {
           "id": "d",
-          "text": "y = x − 1"
+          "text": "f(1) = 0 et f′(1) = 1, donc y = 1 × (x − 1) + 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "f(1) = 1 × ln 1 − (1/2) ln²1 = 0 et f′(1) = ln 1 + 1 − (ln 1)/1 = 1. La tangente est y = f′(1)(x − 1) + f(1) = x − 1 ✓. Prendre ln 1 = 1 fausserait f(1) ; une pente 2 vient d'une dérivée mal calculée ; et la tangente passe par le point (1 ; 0), donc y = x + 1, qui y vaut 2, ne convient pas.",
+      "explanation": "f(1) = 1 × ln 1 − (1/2) ln²1 = 0 et f′(1) = ln 1 + 1 − (ln 1)/1 = 1. La tangente est y = f′(1)(x − 1) + f(1) = x − 1 ✓. f(1) = 1 donnerait y = x ; une pente 2 vient d'une dérivée mal calculée et donnerait y = 2x − 2 ; et passer par le point (1 ; 0) ne suffit pas : il faut aussi la pente f′(1).",
       "difficulty": 2
     },
     {
@@ -287,35 +287,35 @@
         },
         {
           "id": "d",
-          "text": "f est strictement croissante : la courbe change de concavité en A"
+          "text": "f(1) = 0 : la courbe (ζ) coupe l'axe des abscisses au point A"
         }
       ],
       "correctOption": "b",
-      "explanation": "f(x) − (x − 1) = g(x). Comme g est strictement croissante et g(1) = 0, g est négative avant 1 et positive après : (ζ) est au-dessous de (T) puis au-dessus, donc elle traverse sa tangente en A, qui est un point d'inflexion ✓. Appartenir à la tangente est vrai pour tout point de tangence ; la pente ne dit rien de la concavité ; et la croissance n'implique aucun changement de concavité.",
+      "explanation": "f(x) − (x − 1) = g(x). Comme g est strictement croissante et g(1) = 0, g est négative avant 1 et positive après : (ζ) est au-dessous de (T) puis au-dessus, donc elle traverse sa tangente en A, qui est un point d'inflexion ✓. Appartenir à la tangente est vrai pour tout point de tangence ; la pente ne dit rien de la concavité ; et couper l'axe des abscisses n'implique aucun changement de concavité.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit g(x) = f(x) − x + 1, avec f(x) = x ln x − (1/2) ln²x, sur ]0 ; +∞[. La fonction g est strictement croissante, de limite −∞ en 0⁺ et +∞ en +∞.\nOn donne g(3,3) ≈ 0,93 et g(3,4) ≈ 1,01. Que peut-on dire de la solution α de l'équation g(x) = 1 ?",
+      "prompt": "Soit g(x) = f(x) − x + 1, avec f(x) = x ln x − (1/2) ln²x, sur ]0 ; +∞[. La fonction g est strictement croissante, de limite −∞ en 0⁺ et +∞ en +∞.\nOn a vérifié par le calcul que 1 est compris entre g(3,3) et g(3,4). Quelle propriété de g permet d'en déduire que l'unique solution α de l'équation g(x) = 1 vérifie 3,3 < α < 3,4 ?",
       "options": [
         {
           "id": "a",
-          "text": "α > 3,4, car g(3,4) > 1 et g est strictement croissante sur ]0 ; +∞["
+          "text": "g s'annule en 1 et change de signe en 1"
         },
         {
           "id": "b",
-          "text": "3,3 < α < 3,4, car g(3,3) < 1 < g(3,4) et g est croissante"
+          "text": "g est strictement croissante sur ]0 ; +∞["
         },
         {
           "id": "c",
-          "text": "α < 3,3, car g(3,3) < 1 et g est strictement croissante sur ]0 ; +∞["
+          "text": "g(3,3) et g(3,4) sont des nombres proches de 1"
         },
         {
           "id": "d",
-          "text": "3,3 < α < 3,4, car g(3,3) et g(3,4) sont proches de 0"
+          "text": "g est positive sur l'intervalle [3,3 ; 3,4]"
         }
       ],
       "correctOption": "b",
-      "explanation": "g est strictement croissante et g(α) = 1, avec g(3,3) < 1 < g(3,4) : on traduit l'encadrement des valeurs en celui des antécédents, 3,3 < α < 3,4 ✓, et l'unicité vient de la stricte monotonie. Comme g(3,4) > g(α), α est avant 3,4 ; comme g(3,3) < g(α), α est après 3,3. Les valeurs de g sont proches de 1, pas de 0.",
+      "explanation": "g est strictement croissante et g(α) = 1, avec g(3,3) ≈ 0,93 < 1 < g(3,4) ≈ 1,01 : on traduit l'encadrement des valeurs en celui des antécédents, 3,3 < α < 3,4 ✓, et l'unicité vient de la stricte monotonie. Le zéro de g en 1 concerne l'équation g(x) = 0 ; la proximité des valeurs avec 1 ne place pas α ; et le signe de g ne permet pas de comparer des antécédents.",
       "difficulty": 3
     },
     {
@@ -391,7 +391,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "On sait que ∫₁^e x ln x dx = (e² + 1)/4 et qu'une primitive de ln²x est x ln²x − 2x ln x + 2x. Quelle est la valeur de ∫₁^e (x ln x − (1/2) ln²x) dx ?",
+      "prompt": "Quelle est la valeur de ∫₁^e (x ln x − (1/2) ln²x) dx ?",
       "options": [
         {
           "id": "a",
@@ -411,7 +411,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "∫₁^e ln²x dx = [x ln²x − 2x ln x + 2x]₁^e = (e − 2e + 2e) − 2 = e − 2. Alors l'intégrale vaut (e² + 1)/4 − (1/2)(e − 2) = (e² + 1 − 2e + 4)/4 = (e² − 2e + 5)/4 ✓. Oublier le facteur 1/2 donne (e² − 4e + 9)/4 ; un signe faux sur ce terme donne (e² + 2e − 3)/4 ; oublier la borne 1 dans le crochet donne (e² − 2e + 1)/4.",
+      "explanation": "Par parties, ∫₁^e x ln x dx = [(x²/2) ln x − x²/4]₁^e = (e² + 1)/4. Une primitive de ln²x est x ln²x − 2x ln x + 2x, donc ∫₁^e ln²x dx = [x ln²x − 2x ln x + 2x]₁^e = (e − 2e + 2e) − 2 = e − 2. Alors l'intégrale vaut (e² + 1)/4 − (1/2)(e − 2) = (e² + 1 − 2e + 4)/4 = (e² − 2e + 5)/4 ✓. Oublier le facteur 1/2 donne (e² − 4e + 9)/4 ; un signe faux sur ce terme donne (e² + 2e − 3)/4 ; oublier la borne 1 dans le crochet donne (e² − 2e + 1)/4.",
       "difficulty": 3
     }
   ]

@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un générateur idéal de f.e.m. E, un ampèremètre, une bobine d'inductance L et de résistance r, un interrupteur K et un résistor R sont montés en série. À t = 0, on ferme K ; un système d'acquisition enregistre la tension u_R(t) du résistor et la tension u_B(t) de la bobine. En régime permanent, l'ampèremètre indique I_P et u_R = R I_P ; la tension u_R vérifie du_R/dt + u_R/τ = RE/L, avec τ = L/(R + r). Quelle expression donne I_P ?",
+      "prompt": "Un générateur idéal de f.e.m. E, un ampèremètre, une bobine d'inductance L et de résistance r, un interrupteur K et un résistor R sont montés en série. À t = 0, on ferme K ; un système d'acquisition enregistre la tension u_R(t) du résistor et la tension u_B(t) de la bobine. En régime permanent, l'ampèremètre indique I_P. On note τ = L/(R + r) la constante de temps du circuit. Quelle expression donne I_P ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "En régime permanent, u_R est constante : du_R/dt = 0, donc u_R/τ = RE/L et u_R = REτ/L. Comme u_R = R I_P, I_P = Eτ/L ✓, qui redonne E/(R + r) puisque τ/L = 1/(R + r). Le piège courant : oublier de diviser par R, ce qui donne la tension REτ/L au lieu d'une intensité, ou diviser par τ au lieu de multiplier.",
+      "explanation": "En régime permanent, l'intensité est constante : di/dt = 0, et la loi des mailles se réduit à E = (R + r) I_P, d'où I_P = E/(R + r). Comme τ = L/(R + r), on a 1/(R + r) = τ/L, donc I_P = Eτ/L ✓. Le piège courant : donner la tension du résistor, R I_P = REτ/L, au lieu d'une intensité, ou diviser par τ au lieu de multiplier.",
       "difficulty": 2
     },
     {

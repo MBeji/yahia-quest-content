@@ -1,0 +1,161 @@
+{
+  "title": "⭐⭐⭐ Boss : hérédité et immunité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Couple sain I1 × I2 ; leur fille II1 est atteinte. Remets dans l'ordre la rédaction qui rejette l'hypothèse « allèle récessif porté par X ».",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un de ces deux Xᵐ viendrait donc de son père I1."
+        },
+        {
+          "id": "b",
+          "text": "Or I1 est sain : l'hypothèse est rejetée."
+        },
+        {
+          "id": "c",
+          "text": "Dans ce cas, la fille atteinte II1 serait Xᵐ//Xᵐ."
+        },
+        {
+          "id": "d",
+          "text": "Supposons l'allèle de la maladie récessif et porté par X ; notons-le Xᵐ."
+        },
+        {
+          "id": "e",
+          "text": "Le père I1, qui n'a qu'un X, serait alors Xᵐ//Y, donc atteint."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "c",
+          "a",
+          "e",
+          "b"
+        ]
+      },
+      "explanation": "Supposer, écrire le génotype de l'enfant, remonter au père, en tirer son phénotype, confronter à l'arbre.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Une copie écrit : « Des lymphocytes B d'une souris sont cultivés avec un antigène et des LT4 : des plasmocytes apparaissent. Donc les LT4 agissent sur les LB par une substance soluble. » Coche les résultats indispensables qui manquent pour justifier cette conclusion.",
+      "options": [
+        {
+          "id": "a",
+          "text": "LB et LT4 cultivés ensemble sans antigène : pas de plasmocytes"
+        },
+        {
+          "id": "b",
+          "text": "LB et antigène, avec le seul liquide de culture de LT4 activés : des plasmocytes"
+        },
+        {
+          "id": "c",
+          "text": "LT4 et antigène, sans LB : le nombre de LT4 reste constant"
+        },
+        {
+          "id": "d",
+          "text": "LB et antigène, sans LT4 ni leur liquide de culture : pas de plasmocytes"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d"
+        ]
+      },
+      "explanation": "Il faut le témoin sans LT4, puis la preuve que le liquide, sans les cellules, suffit : c'est lui qui contient la substance soluble.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Culture 1 : LTc d'une souris immunisée + cellules infectées : lyse. Culture 2 : même mélange sans Ca²⁺ : pas de lyse. Culture 3 : mêmes LTc + cellules saines : pas de lyse. Quelle conclusion complète est justifiée par ces trois cultures ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La lyse exige le Ca²⁺ et le contact des cellules"
+        },
+        {
+          "id": "b",
+          "text": "La lyse exige le même CMH et des cellules infectées"
+        },
+        {
+          "id": "c",
+          "text": "La lyse exige le Ca²⁺ et des cellules infectées"
+        },
+        {
+          "id": "d",
+          "text": "La lyse exige des anticorps et des cellules infectées"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "1 et 2 diffèrent par le Ca²⁺ ; 1 et 3 par l'infection des cibles. Ni le contact ni le CMH n'ont été changés : la copie ne peut pas les conclure de ces cultures.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Chez une drosophile femelle [A B] double hétérozygote (A domine a, B domine b), le test-cross donne 70 [A B], 70 [a b], 430 [A b] et 430 [a B]. Quelle conclusion la copie doit-elle écrire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Gènes liés ; femelle Ab//aB ; distance 7 cM",
+          "misconceptionTag": "bio.brassage.recombinaison-une-seule-classe"
+        },
+        {
+          "id": "b",
+          "text": "Gènes liés ; femelle AB//ab ; distance 86 cM",
+          "misconceptionTag": "bio.brassage.phase-des-alleles"
+        },
+        {
+          "id": "c",
+          "text": "Gènes liés ; femelle Ab//aB ; distance 14 cM"
+        },
+        {
+          "id": "d",
+          "text": "Gènes liés ; femelle AB//ab ; distance 14 cM"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux classes majoritaires viennent des gamètes parentaux, Ab et aB : la femelle est Ab//aB. Les recombinés sont AB et ab : (70 + 70)/1000 = 14 %, soit 14 cM. Écrire AB//ab d'après le phénotype [A B] prend les recombinés pour les parentaux.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Maladie autosomale récessive. Une femme saine, dont le frère est atteint et les parents sains, a un mari hétérozygote connu. Une copie annonce un risque de 1/8 pour leur enfant. Quel est le bon risque, sous forme décimale arrondie au millième ?",
+      "answerKey": {
+        "value": 0.167,
+        "tolerance": 0.001
+      },
+      "explanation": "La femme est saine et née de parents hétérozygotes : elle est N//m avec la probabilité 2/3 (et non 1/2). Risque : 2/3 × 1 × 1/4 = 1/6 ≈ 0,167.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Fait : II3 (femme atteinte) est la fille de deux parents sains I1 et I2. Quelle rédaction discute et rejette complètement l'hypothèse « allèle dominant » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dominant : II3 porte deux allèles M, un venu de chaque parent hétérozygote et sain : rejetée"
+        },
+        {
+          "id": "b",
+          "text": "Dominant : I1 et I2 sont sains, donc II3 doit être saine elle aussi, sans autre examen"
+        },
+        {
+          "id": "c",
+          "text": "Dominant : II3 est atteinte alors que I1 et I2 sont sains, ce qui paraît peu probable : rejetée"
+        },
+        {
+          "id": "d",
+          "text": "Dominant : II3 porte M, reçu de I1 ou I2, qui serait alors atteint ; or ils sont sains : rejetée"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La copie complète suppose, suit le trajet de l'allèle jusqu'à un parent, puis confronte au phénotype observé. « Peu probable » ne rejette rien, et un parent hétérozygote pour un allèle dominant ne serait pas sain.",
+      "difficulty": 3
+    }
+  ]
+}

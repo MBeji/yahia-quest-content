@@ -31,7 +31,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "Les émissions mondiales de CO₂ (en milliards de tonnes) sont données pour les années 2000, 2002, …, 2018, de rangs xᵢ = 0, 2, …, 18 (le rang est le nombre d'années écoulées depuis 2000) : yᵢ = 24,7 ; 25,6 ; 28,4 ; 30,6 ; 32,2 ; 31,9 ; 35,5 ; 36,1 ; 36,4 ; 37,1. On note (X, Y) la série double.\nPour cette série : X̄ = 9, Ȳ = 31,85, V(X) = 33, V(Y) ≈ 18,34, cov(X, Y) ≈ 24,01, σ_X ≈ 5,74 et σ_Y ≈ 4,28. Quel est le coefficient de corrélation linéaire ρ_XY, arrondi au centième ?",
+      "prompt": "Les émissions mondiales de CO₂ (en milliards de tonnes) sont données pour les années 2000, 2002, …, 2018, de rangs xᵢ = 0, 2, …, 18 (le rang est le nombre d'années écoulées depuis 2000) : yᵢ = 24,7 ; 25,6 ; 28,4 ; 30,6 ; 32,2 ; 31,9 ; 35,5 ; 36,1 ; 36,4 ; 37,1. On note (X, Y) la série double.\nPour cette série : V(X) = 33, V(Y) ≈ 18,34, cov(X, Y) ≈ 24,01, σ_X ≈ 5,74 et σ_Y ≈ 4,28. Quel est le coefficient de corrélation linéaire ρ_XY, arrondi au centième ?",
       "options": [
         {
           "id": "a",
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les émissions mondiales de CO₂ (en milliards de tonnes) sont données pour les années 2000, 2002, …, 2018, de rangs xᵢ = 0, 2, …, 18 (le rang est le nombre d'années écoulées depuis 2000) : yᵢ = 24,7 ; 25,6 ; 28,4 ; 30,6 ; 32,2 ; 31,9 ; 35,5 ; 36,1 ; 36,4 ; 37,1. On note (X, Y) la série double.\nPour cette série : X̄ = 9, Ȳ = 31,85, V(X) = 33, V(Y) ≈ 18,34, cov(X, Y) ≈ 24,01, σ_X ≈ 5,74 et σ_Y ≈ 4,28. Quelle est l'équation de la droite de régression de Y en X, coefficients arrondis au centième ?",
+      "prompt": "Les émissions mondiales de CO₂ (en milliards de tonnes) sont données pour les années 2000, 2002, …, 2018, de rangs xᵢ = 0, 2, …, 18 (le rang est le nombre d'années écoulées depuis 2000) : yᵢ = 24,7 ; 25,6 ; 28,4 ; 30,6 ; 32,2 ; 31,9 ; 35,5 ; 36,1 ; 36,4 ; 37,1. On note (X, Y) la série double.\nPour cette série : V(X) = 33, V(Y) ≈ 18,34, cov(X, Y) ≈ 24,01, σ_X ≈ 5,74 et σ_Y ≈ 4,28. Quelle est l'équation de la droite de régression de Y en X, coefficients arrondis au centième ?",
       "options": [
         {
           "id": "a",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "La pente est a = cov(X, Y)/V(X) ≈ 24,01/33 ≈ 0,73 et l'ordonnée à l'origine b = Ȳ − a X̄ avec a ≈ 0,7276, soit b ≈ 31,85 − 6,55 ≈ 25,30 ✓. Diviser par V(Y) donne la pente de la droite de X en Y (1,31) ; prendre b = Ȳ oublie le terme a X̄ ; écrire b = Ȳ + a X̄ avec la pente 1,31 de la droite de X en Y ajoute au lieu de retrancher et donne 43,64.",
+      "explanation": "La pente est a = cov(X, Y)/V(X) ≈ 24,01/33 ≈ 0,73 et l'ordonnée à l'origine b = Ȳ − a X̄ avec X̄ = 9, Ȳ = 31,85 et a ≈ 0,7276, soit b ≈ 31,85 − 6,55 ≈ 25,30 ✓. Diviser par V(Y) donne la pente de la droite de X en Y (1,31) ; prendre b = Ȳ oublie le terme a X̄ ; écrire b = Ȳ + a X̄ avec la pente 1,31 de la droite de X en Y ajoute au lieu de retrancher et donne 43,64.",
       "difficulty": 2
     },
     {
-      "prompt": "Les émissions mondiales de CO₂ (en milliards de tonnes) sont données pour les années 2000, 2002, …, 2018, de rangs xᵢ = 0, 2, …, 18 (le rang est le nombre d'années écoulées depuis 2000) : yᵢ = 24,7 ; 25,6 ; 28,4 ; 30,6 ; 32,2 ; 31,9 ; 35,5 ; 36,1 ; 36,4 ; 37,1. On note (X, Y) la série double.\nLa droite de régression de Y en X est y = 0,73x + 25,30. Quelle quantité d'émissions prévoit-elle pour 2022, en milliards de tonnes ?",
+      "prompt": "Les émissions mondiales de CO₂ (en milliards de tonnes) sont données pour les années 2000, 2002, …, 2018, de rangs xᵢ = 0, 2, …, 18 (le rang est le nombre d'années écoulées depuis 2000) : yᵢ = 24,7 ; 25,6 ; 28,4 ; 30,6 ; 32,2 ; 31,9 ; 35,5 ; 36,1 ; 36,4 ; 37,1. On note (X, Y) la série double.\nPour cette série : V(X) = 33 et cov(X, Y) ≈ 24,01. Quelle quantité d'émissions la droite de régression de Y en X, de coefficients arrondis au centième, prévoit-elle pour 2022, en milliards de tonnes ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour 2022, x = 22 : y = 0,73 × 22 + 25,30 = 16,06 + 25,30 = 41,36 ✓. Prendre x = 11 (rang divisé par 2) donne 33,33 ; x = 18 donne la valeur du dernier rang observé, 38,44 ; x = 23 donne 42,09.",
+      "explanation": "La droite a pour pente 24,01/33 ≈ 0,73 et pour ordonnée à l'origine Ȳ − a X̄ ≈ 25,30 : y = 0,73x + 25,30. Pour 2022, x = 22 : y = 0,73 × 22 + 25,30 = 16,06 + 25,30 = 41,36 ✓. Prendre x = 11 (rang divisé par 2) donne 33,33 ; x = 18 donne la valeur du dernier rang observé, 38,44 ; x = 23 donne 42,09.",
       "difficulty": 2
     },
     {

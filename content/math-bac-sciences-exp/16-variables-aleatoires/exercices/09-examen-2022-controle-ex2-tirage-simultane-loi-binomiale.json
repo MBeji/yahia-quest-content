@@ -83,23 +83,23 @@
       "options": [
         {
           "id": "a",
-          "text": "X suit la loi binomiale ℬ(n ; 1/6), avec p(X = k) = C(n ; k)(1/6)ᵏ(5/6)ⁿ⁻ᵏ"
+          "text": "X suit la loi binomiale ℬ(n ; 3/5)"
         },
         {
           "id": "b",
-          "text": "X suit la loi binomiale ℬ(n ; 2/5), avec p(X = k) = C(n ; k)(2/5)ᵏ(3/5)ⁿ⁻ᵏ"
+          "text": "X suit la loi binomiale ℬ(n ; 2/5)"
         },
         {
           "id": "c",
-          "text": "X suit la loi binomiale ℬ(n ; 1/2), avec p(X = k) = C(n ; k)/2ⁿ"
+          "text": "X suit la loi binomiale ℬ(n ; P(A))"
         },
         {
           "id": "d",
-          "text": "X suit la loi binomiale ℬ(3 ; 1/2), avec p(X = k) = C(3 ; k)/2³"
+          "text": "X suit la loi binomiale ℬ(3 ; P(A))"
         }
       ],
       "correctOption": "c",
-      "explanation": "Les n épreuves sont identiques et indépendantes (les boules sont remises), et chacune a deux issues : succès A, de probabilité 1/2. Donc X suit ℬ(n ; 1/2), avec p(X = k) = C(n ; k)(1/2)ᵏ(1/2)ⁿ⁻ᵏ = C(n ; k)/2ⁿ ✓. 1/6 est P(B), non P(A) ; 2/5 est la proportion de rouges ; et le premier paramètre est le nombre n de répétitions de l'épreuve, non le nombre 3 de boules tirées à chaque fois.",
+      "explanation": "Les n épreuves sont identiques et indépendantes (les boules sont remises), et chacune a deux issues : succès A, de probabilité P(A) = 1/2. Donc X suit ℬ(n ; P(A)) ✓, soit p(X = k) = C(n ; k)(1/2)ᵏ(1/2)ⁿ⁻ᵏ = C(n ; k)/2ⁿ. 2/5 est la proportion de boules rouges et 3/5 celle de boules noires, non la probabilité du succès A ; et le premier paramètre est le nombre n de répétitions de l'épreuve, non le nombre 3 de boules tirées à chaque fois.",
       "difficulty": 2
     },
     {
@@ -107,23 +107,23 @@
       "options": [
         {
           "id": "a",
-          "text": "(1/2)ⁿ"
+          "text": "(P(A))ⁿ"
         },
         {
           "id": "b",
-          "text": "1 − 1/(2n)"
+          "text": "1 − (1 − P(A))/n"
         },
         {
           "id": "c",
-          "text": "1 − (1/2)ⁿ"
+          "text": "1 − (1 − P(A))ⁿ"
         },
         {
           "id": "d",
-          "text": "n/2"
+          "text": "n × P(A)"
         }
       ],
       "correctOption": "c",
-      "explanation": "« Au moins une fois » est le contraire de « jamais » : p(X ≥ 1) = 1 − p(X = 0) = 1 − C(n ; 0)(1/2)ⁿ, soit 1 − (1/2)ⁿ : c'est la clé ✓. (1/2)ⁿ est p(X = 0) ; 1 − 1/(2n) confond l'exposant n avec un facteur ; et n/2 peut dépasser 1, ce n'est pas une probabilité.",
+      "explanation": "« Au moins une fois » est le contraire de « jamais » : p(X ≥ 1) = 1 − p(X = 0) = 1 − (1 − P(A))ⁿ ✓, soit 1 − (1/2)ⁿ puisque P(A) = 1/2. (P(A))ⁿ est la probabilité d'obtenir A à toutes les épreuves ; 1 − (1 − P(A))/n confond l'exposant n avec un diviseur ; et n × P(A) peut dépasser 1, ce n'est pas une probabilité.",
       "difficulty": 2
     },
     {
@@ -131,23 +131,23 @@
       "options": [
         {
           "id": "a",
-          "text": "E(X) = n/2 et V(X) = n/4"
+          "text": "E(X) = n P(A) et V(X) = n P(A)(1 − P(A))"
         },
         {
           "id": "b",
-          "text": "E(X) = n/2 et V(X) = n/2"
+          "text": "E(X) = n P(A) et V(X) = n P(A)"
         },
         {
           "id": "c",
-          "text": "E(X) = n/4 et V(X) = n/2"
+          "text": "E(X) = n P(A)(1 − P(A)) et V(X) = n P(A)"
         },
         {
           "id": "d",
-          "text": "E(X) = n/4 et V(X) = n/4"
+          "text": "E(X) = n P(A)(1 − P(A)) et V(X) = n P(A)(1 − P(A))"
         }
       ],
       "correctOption": "a",
-      "explanation": "Pour ℬ(n ; p) : E(X) = np = n/2 et V(X) = np(1 − p) = n × 1/2 × 1/2 = n/4 ✓. V(X) = np oublie le facteur (1 − p) = 1/2 ; échanger les deux résultats confond espérance et variance ; et E(X) = n/4 prend p = 1/4 au lieu de p(A) = 4 × 15/120 = 1/2, puis V(X) = n/4 reprend np sans le facteur (1 − p).",
+      "explanation": "X suit la loi binomiale ℬ(n ; p) avec p = P(A) = 1/2 : E(X) = np = n/2 et V(X) = np(1 − p) = n × 1/2 × 1/2 = n/4, c'est-à-dire E(X) = n P(A) et V(X) = n P(A)(1 − P(A)) ✓. Écrire V(X) = n P(A) oublie le facteur 1 − P(A) ; échanger les deux résultats confond espérance et variance ; et E(X) ne contient pas le facteur 1 − P(A).",
       "difficulty": 3
     }
   ]

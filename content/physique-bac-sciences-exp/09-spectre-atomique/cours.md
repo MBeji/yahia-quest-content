@@ -233,7 +233,7 @@ Un prisme étale la lumière d'une lampe à incandescence en un arc-en-ciel cont
 Que racontent ces trois spectres sur les atomes qui les produisent ?
 
 ::: definition
-**Spectres** — Un spectroscope disperse la lumière avec un **réseau** ou un prisme. Le **spectre continu** de la lumière blanche contient toutes les couleurs. Le **spectre d'émission** d'une vapeur d'atomes est un spectre de raies : quelques raies colorées fines sur un fond sombre. Le **spectre d'absorption** s'obtient en faisant traverser la vapeur par de la lumière blanche : c'est le spectre continu auquel manquent des raies, qui apparaissent noires (cannelures).
+**Spectres** — Un spectroscope disperse la lumière avec un **réseau** ou un prisme. Le **spectre continu** de la lumière blanche contient toutes les couleurs. Le **spectre d'émission** d'une vapeur d'atomes est un spectre de raies : quelques raies colorées fines sur un fond sombre. Le **spectre d'absorption** s'obtient en faisant traverser la vapeur par de la lumière blanche : c'est le spectre continu auquel manquent des raies, qui apparaissent noires (cannelures). Comme il y manque des radiations, ce spectre est dit **discontinu**, tout comme un spectre de raies.
 :::
 
 ::: figure Hydrogène, même échelle de longueurs d'onde : en émission, quatre raies colorées brillantes sur fond noir ; en absorption, quatre raies noires exactement aux mêmes positions sur le spectre continu

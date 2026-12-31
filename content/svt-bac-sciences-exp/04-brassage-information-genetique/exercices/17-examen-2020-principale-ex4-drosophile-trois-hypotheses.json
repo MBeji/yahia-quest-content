@@ -1,0 +1,147 @@
+{
+  "title": "🏛️ Bac 2020 principale · Exercice 4 ⭐⭐⭐ : Trois hypothèses pour deux gènes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 17,
+  "questions": [
+    {
+      "prompt": "Chez la drosophile, deux couples d'allèles (A₁, A₂) et (B₁, B₂) contrôlent les caractères C₁ et C₂. Des femelles [A₁B₁] de souche pure sont croisées avec des mâles [A₂B₂] de souche pure : on obtient la F₁. Les F₁, croisées entre elles, donnent la F₂ :\n\n| Phénotype de F₂ | [A₁B₂] | [A₁B₁] | [A₂B₂] |\n|---|---|---|---|\n| Effectif | 1000 | 500 | 500 |\n\nQuelle relation de dominance en déduire, et par quelle exploitation des résultats ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A₁ et B₁ dominent : les phénotypes des deux souches pures reparaissent à égalité en F₂"
+        },
+        {
+          "id": "b",
+          "text": "A₁ et B₂ dominent : 1500 [A₁] pour 500 [A₂] et 1500 [B₂] pour 500 [B₁], soit 3/4 et 1/4"
+        },
+        {
+          "id": "c",
+          "text": "A₂ et B₁ dominent : aucune [A₂B₁] parmi 2000, un phénotype absent réunit deux dominants"
+        },
+        {
+          "id": "d",
+          "text": "A₁ et B₂ dominent : [A₁B₂] est absent des souches pures, un phénotype nouveau est dominant"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Chaque couple s'étudie séparément en F₂.\n• C₁ : [A₁] = 1000 + 500 = 1500, [A₂] = 500, soit 3/4 et 1/4 : A₁ domine A₂.\n• C₂ : [B₂] = 1000 + 500 = 1500, [B₁] = 500, soit 3/4 et 1/4 : B₂ domine B₁.\nUn phénotype nouveau en F₂ ne suffit pas : il peut aussi être récessif.\nLes souches étant pures, la F₁ est hétérozygote pour les deux couples et de phénotype [A₁B₂].",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chez la drosophile, deux couples d'allèles (A₁, A₂) et (B₁, B₂) contrôlent les caractères C₁ et C₂. Des femelles [A₁B₁] de souche pure sont croisées avec des mâles [A₂B₂] de souche pure : on obtient la F₁. Les F₁, croisées entre elles, donnent la F₂ :\n\n| Phénotype de F₂ | [A₁B₂] | [A₁B₁] | [A₂B₂] |\n|---|---|---|---|\n| Effectif | 1000 | 500 | 500 |\n\nL'hypothèse 1 suppose les deux gènes indépendants. Pourquoi les résultats de la F₂ conduisent-ils à la rejeter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On attendrait quatre phénotypes à 1/4 chacun, or on en observe trois, en 1/2, 1/4 et 1/4"
+        },
+        {
+          "id": "b",
+          "text": "On attendrait deux phénotypes en 3/4 et 1/4, or on en observe trois, en 1/2, 1/4 et 1/4"
+        },
+        {
+          "id": "c",
+          "text": "On attendrait quatre phénotypes en 9/16, 3/16, 3/16 et 1/16, or on en observe trois, en 1/2, 1/4 et 1/4"
+        },
+        {
+          "id": "d",
+          "text": "On attendrait quatre phénotypes en 3/8, 3/8, 1/8 et 1/8, or on n'en observe que trois, en 1/2, 1/4 et 1/4"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Deux gènes indépendants, avec une dominance dans chaque couple, donnent en F₂ quatre phénotypes en (3/4 + 1/4) × (3/4 + 1/4), soit 9/16, 3/16, 3/16, 1/16.\nSur 2000 mouches : environ 1125, 375, 375 et 125. On n'obtient que 1000, 500 et 500 : l'hypothèse 1 est rejetée.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Chez la drosophile, deux couples d'allèles (A₁, A₂) et (B₁, B₂) contrôlent les caractères C₁ et C₂. Des femelles [A₁B₁] de souche pure sont croisées avec des mâles [A₂B₂] de souche pure : on obtient la F₁. Les F₁, croisées entre elles, donnent la F₂ :\n\n| Phénotype de F₂ | [A₁B₂] | [A₁B₁] | [A₂B₂] |\n|---|---|---|---|\n| Effectif | 1000 | 500 | 500 |\n\nL'hypothèse 2 suppose les deux gènes totalement liés (liaison absolue). Quel est alors le génotype des F₁, et que conclure de la F₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "F₁ = A₁B₁//A₂B₂ : on attend trois phénotypes en 1/4, 1/2 et 1/4 ; l'hypothèse est compatible"
+        },
+        {
+          "id": "b",
+          "text": "F₁ = A₁B₂//A₂B₁ : on attend trois phénotypes en 1/4, 1/2 et 1/4 ; l'hypothèse est compatible"
+        },
+        {
+          "id": "c",
+          "text": "F₁ = A₁B₁//A₂B₂ : on attend deux phénotypes en 3/4 et 1/4 ; l'hypothèse est à rejeter"
+        },
+        {
+          "id": "d",
+          "text": "F₁ = A₁B₂//A₂B₁ : on attend deux phénotypes en 3/4 et 1/4 ; l'hypothèse est à rejeter",
+          "misconceptionTag": "bio.brassage.phase-des-alleles"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La femelle pure transmet A₁B₁ et le mâle pur A₂B₂ : F₁ = A₁B₁//A₂B₂. En liaison absolue, elle ne forme que A₁B₁ et A₂B₂, à 1/2 chacun.\nÉchiquier : 1/4 A₁B₁//A₁B₁ [A₁B₁], 1/2 A₁B₁//A₂B₂ [A₁B₂], 1/4 A₂B₂//A₂B₂ [A₂B₂].\nCe sont les proportions observées : l'hypothèse 2 est compatible.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Chez la drosophile, deux couples d'allèles (A₁, A₂) et (B₁, B₂) contrôlent les caractères C₁ et C₂. Des femelles [A₁B₁] de souche pure sont croisées avec des mâles [A₂B₂] de souche pure : on obtient la F₁. Les F₁, croisées entre elles, donnent la F₂ :\n\n| Phénotype de F₂ | [A₁B₂] | [A₁B₁] | [A₂B₂] |\n|---|---|---|---|\n| Effectif | 1000 | 500 | 500 |\n\nChez le mâle de la drosophile, il ne se produit pas de crossing-over.\nSous l'hypothèse 3 (liaison partielle), quelles affirmations sur le croisement F₁ × F₁ sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La femelle F₁ forme quatre types de gamètes, dont deux recombinés minoritaires"
+        },
+        {
+          "id": "b",
+          "text": "Le mâle F₁ ne forme que des gamètes de type parental"
+        },
+        {
+          "id": "c",
+          "text": "Aucune mouche [A₂B₁] n'est attendue en F₂"
+        },
+        {
+          "id": "d",
+          "text": "La F₂ doit comporter des mouches [A₂B₁], en faible proportion"
+        },
+        {
+          "id": "e",
+          "text": "La proportion des [A₁B₂] en F₂ change avec la fréquence des crossing-over"
+        },
+        {
+          "id": "f",
+          "text": "L'hypothèse 3 est à écarter : des gamètes recombinés imposent une quatrième classe"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Femelle F₁ : A₁B₁ et A₂B₂ à (1 − p)/2, A₁B₂ et A₂B₁ à p/2. Mâle F₁ : A₁B₁ et A₂B₂ à 1/2 (pas de crossing-over).\nComme chaque spermatozoïde apporte A₁ ou B₂ dominant, aucun [A₂B₁] n'apparaît, et la F₂ reste en 1/4 [A₁B₁], 1/2 [A₁B₂], 1/4 [A₂B₂], quel que soit p.\nL'hypothèse 3 est compatible elle aussi : la F₂ ne suffit pas à trancher.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Chez la drosophile, deux couples d'allèles (A₁, A₂) et (B₁, B₂) contrôlent les caractères C₁ et C₂. Des femelles [A₁B₁] de souche pure sont croisées avec des mâles [A₂B₂] de souche pure : on obtient la F₁. Les F₁, croisées entre elles, donnent la F₂ :\n\n| Phénotype de F₂ | [A₁B₂] | [A₁B₁] | [A₂B₂] |\n|---|---|---|---|\n| Effectif | 1000 | 500 | 500 |\n\nChez le mâle de la drosophile, il ne se produit pas de crossing-over.\nOn croise ensuite deux mouches de la F₂ : une femelle D₁ [A₁B₁] et un mâle D₂ [A₂B₂]. Leur descendance comporte des mouches [A₂B₁]. Quelle hypothèse retenir, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La liaison absolue : [A₂B₁] naît de la rencontre au hasard des chromosomes parentaux de D₁ et de D₂"
+        },
+        {
+          "id": "b",
+          "text": "La liaison partielle : le crossing-over qui crée l'association nouvelle a eu lieu chez le mâle D₂",
+          "misconceptionTag": "bio.brassage.crossing-over-male-drosophile"
+        },
+        {
+          "id": "c",
+          "text": "L'indépendance des gènes : un phénotype absent de la F₂ prouve que les couples se répartissent séparément"
+        },
+        {
+          "id": "d",
+          "text": "La liaison partielle : D₁ et D₂ ont reçu d'une femelle F₁ un chromosome issu d'un crossing-over"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A₁ et B₂ étant dominants, une mouche [A₂B₁] est A₂B₁//A₂B₁ : D₁ et D₂ portent chacun un chromosome A₂B₁, donc D₁ = A₁B₁//A₂B₁ et D₂ = A₂B₂//A₂B₁.\nCe chromosome n'est ni A₁B₁ ni A₂B₂ : il vient d'un crossing-over chez une femelle F₁ (le mâle n'en fait pas).\nOn retient la liaison partielle.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -223,31 +223,31 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ]−1 ; +∞[ par f(x) = x² ln(x + 1), de courbe 𝒞 dans un repère orthonormé.\nQuelle est l'expression factorisée de f′(x), avec g(x) = (x + 1) ln(x + 1) + x/2 ?",
+      "prompt": "Soit f la fonction définie sur ]−1 ; +∞[ par f(x) = x² ln(x + 1), de courbe 𝒞 dans un repère orthonormé.\nOn pose g(x) = (x + 1) ln(x + 1) + x/2. Quelle expression de f′(x), avant factorisation, conduit à f′(x) = (2x/(x + 1)) × g(x) pour tout x > −1 ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = (2x/(x + 1)) × g(x)"
+          "text": "f′(x) = 2x ln(x + 1) + x²/(x + 1)"
         },
         {
           "id": "b",
-          "text": "f′(x) = (2x/(x + 1)) × ((x + 1) ln(x + 1) + x)"
+          "text": "f′(x) = 2x ln(x + 1) − x²/(x + 1)"
         },
         {
           "id": "c",
-          "text": "f′(x) = (x/(x + 1)) × g(x)"
+          "text": "f′(x) = 2x × 1/(x + 1)"
         },
         {
           "id": "d",
-          "text": "f′(x) = (x/(x + 1)) × ((x + 1) ln(x + 1) + x)"
+          "text": "f′(x) = 2x ln(x + 1) + x² ln(x + 1)"
         }
       ],
       "correctOption": "a",
-      "explanation": "f′(x) = 2x ln(x + 1) + x²/(x + 1) = (2x/(x + 1)) × [(x + 1) ln(x + 1) + x/2] = (2x/(x + 1)) × g(x) ✓. En factorisant 2x/(x + 1), le second terme x²/(x + 1) devient (2x/(x + 1)) × x/2 : mettre x au lieu de x/2 oublie ce facteur 1/2, perdre le facteur 2 du préfacteur donne (x/(x + 1)) × g(x), et cumuler les deux erreurs donne (x/(x + 1)) × ((x + 1) ln(x + 1) + x).",
+      "explanation": "On dérive le produit de x² par ln(x + 1) : f′(x) = 2x ln(x + 1) + x² × 1/(x + 1). On factorise par 2x/(x + 1) : f′(x) = (2x/(x + 1)) × [(x + 1) ln(x + 1) + x/2] = (2x/(x + 1)) × g(x) ✓. Mettre un signe − confond avec la dérivée d'un quotient ; multiplier les deux dérivées, 2x × 1/(x + 1), n'est pas la règle du produit ; et garder ln(x + 1) dans le second terme oublie de le dériver.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ]−1 ; +∞[ par f(x) = x² ln(x + 1), de courbe 𝒞 dans un repère orthonormé.\nOn sait que f′(x) = (2x/(x + 1)) g(x), où g(x) < 0 sur ]−1 ; 0[ et g(x) > 0 sur ]0 ; +∞[. Quel est le sens de variation de f ?",
+      "prompt": "Soit f la fonction définie sur ]−1 ; +∞[ par f(x) = x² ln(x + 1), de courbe 𝒞 dans un repère orthonormé.\nOn sait que f′(x) = (2x/(x + 1)) g(x), où g(x) = (x + 1) ln(x + 1) + x/2. Quel est le sens de variation de f ?",
       "options": [
         {
           "id": "a",
@@ -255,19 +255,19 @@
         },
         {
           "id": "b",
-          "text": "f est strictement décroissante sur ]−1 ; +∞[, car g est négative près de −1"
+          "text": "f est strictement décroissante sur ]−1 ; +∞[, car ln(x + 1) est négatif près de −1"
         },
         {
           "id": "c",
-          "text": "f est croissante sur ]−1 ; 0], puis décroissante sur [0 ; +∞[, car f′(0) = 0"
+          "text": "f est croissante sur ]−1 ; 0], puis décroissante sur [0 ; +∞[, car x change de signe en 0"
         },
         {
           "id": "d",
-          "text": "f est strictement croissante sur ]−1 ; +∞[, car f′ ≥ 0 et ne s'annule qu'en 0"
+          "text": "f est strictement croissante sur ]−1 ; +∞[, car f′(x) > 0 pour tout x ≠ 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "Sur ]−1 ; 0[, x < 0 et g < 0 : le produit 2x g(x)/(x + 1) est positif. Sur ]0 ; +∞[, x > 0 et g > 0 : il est positif aussi. Ainsi f′ ≥ 0, nulle seulement en 0 : f est strictement croissante sur ]−1 ; +∞[ ✓. L'erreur classique est de lire le signe de x seul en oubliant celui de g : deux signes négatifs se compensent.",
+      "explanation": "Sur ]−1 ; 0[, x < 0 et g < 0, car ln(x + 1) < 0 et x/2 < 0 : le produit 2x g(x)/(x + 1) est positif. Sur ]0 ; +∞[, x > 0 et g > 0, somme de deux termes positifs : il est positif aussi. Ainsi f′ ≥ 0, nulle seulement en 0 : f est strictement croissante sur ]−1 ; +∞[ ✓. L'erreur classique est de lire le signe de x seul en oubliant celui de g : deux signes négatifs se compensent.",
       "difficulty": 3
     },
     {
@@ -295,27 +295,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 1, Iₙ = ∫₀¹ xⁿ ln(x + 1) dx. Calculer I₁ = ∫₀¹ x ln(x + 1) dx à l'aide d'une intégration par parties. On rappelle que x²/(1 + x) = x − 1 + 1/(1 + x).",
+      "prompt": "Pour n ≥ 1, Iₙ = ∫₀¹ xⁿ ln(x + 1) dx. Quelle intégration par parties établit que I₁ = ∫₀¹ x ln(x + 1) dx = 1/4 ?",
       "options": [
         {
           "id": "a",
-          "text": "ln 2 − 1/4"
+          "text": "I₁ = [(x²/2) ln(x + 1)]₀¹ + (1/2) ∫₀¹ x²/(1 + x) dx"
         },
         {
           "id": "b",
-          "text": "1/4"
+          "text": "I₁ = [(x²/2) ln(x + 1)]₀¹ − (1/2) ∫₀¹ x²/(1 + x) dx"
         },
         {
           "id": "c",
-          "text": "(ln 2)/2"
+          "text": "I₁ = [(x²/2) ln(x + 1)]₀¹ − ∫₀¹ x²/(1 + x) dx"
         },
         {
           "id": "d",
-          "text": "1/2 − (ln 2)/2"
+          "text": "I₁ = [(x²/2) ln(x + 1)]₀¹ − (1/2) ∫₀¹ x/(1 + x) dx"
         }
       ],
       "correctOption": "b",
-      "explanation": "On pose u = ln(x + 1) et v′ = x : I₁ = [x²/2 × ln(x + 1)]₀¹ − ∫₀¹ x²/(2(x + 1)) dx = (ln 2)/2 − (1/2)(ln 2 − 1/2) = 1/4 ✓. Ne garder que le crochet donne (ln 2)/2 ; oublier le facteur 1/2 devant l'intégrale donne 1/2 − (ln 2)/2 ; se tromper de signe devant l'intégrale donne ln 2 − 1/4.",
+      "explanation": "On pose u = ln(x + 1) et v′ = x, donc u′ = 1/(x + 1) et v = x²/2 : I₁ = [(x²/2) ln(x + 1)]₀¹ − ∫₀¹ x²/(2(x + 1)) dx = (ln 2)/2 − (1/2)(ln 2 − 1/2) = 1/4 ✓. Un signe + devant l'intégrale donne ln 2 − 1/4 ; oublier le facteur 1/2 donne 1/2 − (ln 2)/2 ; et remplacer x² par x dans l'intégrale oublie que v = x²/2 : on trouverait ln 2 − 1/2.",
       "difficulty": 3
     },
     {

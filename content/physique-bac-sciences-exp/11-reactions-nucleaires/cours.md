@@ -446,6 +446,24 @@ et l'énergie libérée est E = |Δm|·c². Avec |Δm| en u, E (MeV) = |Δm| × 
 **Ce qui reste vrai** — L'énergie est libérée parce que les noyaux formés sont plus liés : l'énergie de liaison par nucléon, sur la courbe d'Aston, est d'environ 7,6 MeV pour l'uranium et d'environ 8,5 MeV pour les noyaux de la fission (A voisin de 100), et passe de 1,1 MeV pour ²H à environ 7 MeV pour ⁴He dans la fusion. Un noyau plus lié a une masse plus petite : d'où |Δm| > 0. Cas limite : si |Δm| = 0, la réaction ne libère aucune énergie.
 :::
 
+::: propriete
+**Le même bilan avec les énergies de liaison** — Imagine la réaction en deux temps : on sépare d'abord les réactifs en nucléons isolés, ce qui coûte leurs énergies de liaison ; ces nucléons forment ensuite les produits, ce qui libère les leurs. Si les protons et les neutrons sont les mêmes avant et après (fission, fusion D–T), l'énergie libérée est :
+
+$$ W = ΣE_ℓ(produits) − ΣE_ℓ(réactifs) $$
+
+Un neutron ou un proton libre compte pour 0 : il n'est lié à aucun autre nucléon. Attention à l'ordre : pour les masses, on écrit réactifs moins produits ; pour les énergies de liaison, produits moins réactifs.
+:::
+
+::: exemple La fusion D–T recalculée avec les énergies de liaison
+
+1. E_ℓ(²H) = (1,00728 + 1,00867 − 2,01355) × 931,5 = 0,00240 × 931,5 = 2,24 MeV.
+2. E_ℓ(³H) = (1,00728 + 2 × 1,00867 − 3,01550) × 931,5 = 0,00912 × 931,5 = 8,50 MeV.
+3. E_ℓ(⁴He) = (2 × 1,00728 + 2 × 1,00867 − 4,00150) × 931,5 = 0,03040 × 931,5 = 28,32 MeV.
+4. Bilan, le neutron libre comptant pour 0 : W = E_ℓ(⁴He) − [E_ℓ(²H) + E_ℓ(³H)] = 28,32 − (2,24 + 8,50) = 17,58 MeV ≈ 17,6 MeV. C'est la valeur trouvée avec les masses.
+5. La même relation donne une énergie de liaison inconnue quand W est connue : E_ℓ(⁴He) = W + E_ℓ(²H) + E_ℓ(³H).
+
+:::
+
 ::: verifie À toi : le deutérium et l'hélium 3
 Calculer l'énergie libérée par ²₁H + ³₂He → ⁴₂He + ¹₁p, avec m(²H) = 2,01355 u ; m(³He) = 3,01493 u ; m(⁴He) = 4,00150 u ; m(p) = 1,00728 u.
 
@@ -455,7 +473,7 @@ Réactifs : 2,01355 + 3,01493 = 5,02848 u. Produits : 4,00150 + 1,00728 = 5,0087
 :::
 
 ::: retenir
-E = |Δm|·c² avec |Δm| = Σm(réactifs) − Σm(produits), et E (MeV) = |Δm| (u) × 931,5 ; on compare fission et fusion par nucléon, où la fusion l'emporte.
+E = |Δm|·c² avec |Δm| = Σm(réactifs) − Σm(produits), et E (MeV) = |Δm| (u) × 931,5 ; ou bien W = ΣE_ℓ(produits) − ΣE_ℓ(réactifs) ; on compare fission et fusion par nucléon, où la fusion l'emporte.
 :::
 
 > 🏆 Quête franchie, héros ! Tu sais reconnaître les rayonnements α, β⁻, β⁺ et γ, écrire les équations de désintégration avec les lois de Soddy, appliquer la loi de décroissance et la période, dater un échantillon par le carbone 14, équilibrer une fission ou une fusion, et calculer l'énergie libérée par la perte de masse. Les noyaux n'ont plus de secret !

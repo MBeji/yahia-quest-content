@@ -79,11 +79,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]−2 ; +∞[ par f(x) = x − ln(x + 2), de courbe (C_f) dans un repère orthonormé ; Δ désigne la droite d'équation y = x.\nOn sait que f(x)/x → 1 en +∞. Quelle branche infinie (C_f) admet-elle au voisinage de +∞ ?",
+      "prompt": "Soit f la fonction définie sur ]−2 ; +∞[ par f(x) = x − ln(x + 2), de courbe (C_f) dans un repère orthonormé ; Δ désigne la droite d'équation y = x.\nQuelle branche infinie (C_f) admet-elle au voisinage de +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "asymptote oblique d'équation y = x en +∞, car f(x)/x → 1 et f(x) − x → 0"
+          "text": "asymptote oblique d'équation y = x au voisinage de +∞, car f(x) − x → 0"
         },
         {
           "id": "b",
@@ -91,7 +91,7 @@
         },
         {
           "id": "c",
-          "text": "branche parabolique de direction (O, j) en +∞, car f(x) → +∞ et f(x)/x → +∞"
+          "text": "branche parabolique de direction (O, j) en +∞, car f(x)/x → +∞"
         },
         {
           "id": "d",
@@ -175,23 +175,23 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]−2 ; +∞[ par f(x) = x − ln(x + 2), de courbe (C_f) dans un repère orthonormé ; Δ désigne la droite d'équation y = x.\nOn sait que f est décroissante sur ]−2 ; −1], croissante sur [−1 ; +∞[, avec f(−1) = −1 et des limites +∞ aux deux bornes. Combien de solutions l'équation f(x) = 0 admet-elle dans ]−2 ; +∞[, et où se situent-elles ?",
+      "prompt": "Soit f la fonction définie sur ]−2 ; +∞[ par f(x) = x − ln(x + 2), de courbe (C_f) dans un repère orthonormé ; Δ désigne la droite d'équation y = x.\nCombien de solutions l'équation f(x) = 0 admet-elle dans ]−2 ; +∞[, et où se situent-elles par rapport à −1 ?",
       "options": [
         {
           "id": "a",
-          "text": "Aucune solution : f(−1) = −1 n'est pas nul, donc f ne s'annule nulle part"
+          "text": "aucune solution"
         },
         {
           "id": "b",
-          "text": "Une seule solution β > −1 : f croît de −1 à +∞ sur [−1 ; +∞[ et ne s'annule pas avant −1"
+          "text": "une seule solution β, avec β > −1"
         },
         {
           "id": "c",
-          "text": "Deux solutions α < −1 < β : f décroît de +∞ à −1 < 0, puis croît de −1 à +∞, et s'annule une fois de chaque côté"
+          "text": "deux solutions α et β, avec α < −1 < β"
         },
         {
           "id": "d",
-          "text": "Deux solutions, toutes deux supérieures à −1 : f(−1) < 0 et f tend vers +∞, donc f s'annule deux fois à droite"
+          "text": "deux solutions, toutes deux supérieures à −1"
         }
       ],
       "correctOption": "c",
@@ -247,7 +247,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit (uₙ) la suite définie par u₀ = 0 et uₙ₊₁ = f(uₙ), où f(x) = x − ln(x + 2) sur ]−2 ; +∞[.\nOn sait que f(x) ≥ −1 pour tout x > −2, avec égalité seulement en x = −1. Pourquoi uₙ ≥ −1 pour tout n ?",
+      "prompt": "Soit (uₙ) la suite définie par u₀ = 0 et uₙ₊₁ = f(uₙ), où f(x) = x − ln(x + 2) sur ]−2 ; +∞[.\nQuel raisonnement établit que uₙ ≥ −1 pour tout n ?",
       "options": [
         {
           "id": "a",
@@ -263,11 +263,11 @@
         },
         {
           "id": "d",
-          "text": "u₀ ≥ −1, et uₙ ≥ −1 ⟹ f(uₙ) ≥ −1, car −1 est le minimum de f"
+          "text": "u₀ ≥ −1, et uₙ ≥ −1 ⟹ uₙ₊₁ ≥ −1, d'après les variations de f"
         }
       ],
       "correctOption": "d",
-      "explanation": "Récurrence : u₀ = 0 ≥ −1. Si uₙ ≥ −1, alors uₙ₊₁ = f(uₙ) ≥ min f = f(−1) = −1 ✓. Le minimum −1 de f minore toute image, quel que soit uₙ. Vérifier deux termes ne prouve rien pour les suivants ; f n'est pas décroissante partout ; et f(x) ≥ x seulement pour x ≤ −1, non sur tout ]−2 ; +∞[.",
+      "explanation": "Récurrence : u₀ = 0 ≥ −1. f décroît sur ]−2 ; −1] puis croît : son minimum est f(−1) = −1. Si uₙ ≥ −1, alors uₙ₊₁ = f(uₙ) ≥ min f = f(−1) = −1 ✓. Le minimum −1 de f minore toute image, quel que soit uₙ. Vérifier deux termes ne prouve rien pour les suivants ; f n'est pas décroissante partout ; et f(x) ≥ x seulement pour x ≤ −1, non sur tout ]−2 ; +∞[.",
       "difficulty": 3
     },
     {
@@ -275,23 +275,23 @@
       "options": [
         {
           "id": "a",
-          "text": "uₙ₊₁ − uₙ = ln(uₙ + 2) ≥ 0, car uₙ + 2 ≥ 1"
+          "text": "uₙ₊₁ − uₙ = f(uₙ) − uₙ, qui est positif ou nul car uₙ ≥ −1"
         },
         {
           "id": "b",
-          "text": "uₙ₊₁ − uₙ = −ln(uₙ + 2) ≤ 0, car uₙ + 2 ≥ 1"
+          "text": "uₙ₊₁ − uₙ = f(uₙ) − uₙ, qui est négatif ou nul car uₙ ≥ −1"
         },
         {
           "id": "c",
-          "text": "f est croissante sur [−1 ; +∞[, donc (uₙ) est croissante"
+          "text": "uₙ ≥ −1 pour tout n, et toute suite minorée est décroissante"
         },
         {
           "id": "d",
-          "text": "uₙ₊₁ − uₙ = −ln(uₙ + 2) ≤ 0, car uₙ + 2 ≤ 1"
+          "text": "uₙ₊₁ − uₙ = f(uₙ) − uₙ, qui est négatif ou nul car uₙ ≤ −1"
         }
       ],
       "correctOption": "b",
-      "explanation": "uₙ₊₁ − uₙ = f(uₙ) − uₙ = −ln(uₙ + 2). Comme uₙ ≥ −1, uₙ + 2 ≥ 1, donc ln(uₙ + 2) ≥ 0 et uₙ₊₁ − uₙ ≤ 0 : (uₙ) est décroissante ✓. Que f soit croissante sur [−1 ; +∞[ garantit seulement que (uₙ) est monotone ; le sens se lit en comparant u₁ = −ln 2 à u₀ = 0. Et ln(uₙ + 2) ≥ 0 exige uₙ + 2 ≥ 1, non ≤ 1.",
+      "explanation": "uₙ₊₁ − uₙ = f(uₙ) − uₙ = −ln(uₙ + 2). Comme uₙ ≥ −1, uₙ + 2 ≥ 1, donc ln(uₙ + 2) ≥ 0 et uₙ₊₁ − uₙ ≤ 0 : (uₙ) est décroissante ✓. Le signe se contrôle sur les deux premiers termes : u₁ = −ln 2 < u₀ = 0. L'hypothèse utile est uₙ ≥ −1 ; pour uₙ ≤ −1, la différence serait positive ou nulle. Et une suite minorée n'est pas toujours décroissante : la suite de terme général n est minorée par 0 et croissante.",
       "difficulty": 3
     },
     {
@@ -319,7 +319,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit (uₙ) la suite définie par u₀ = 0 et uₙ₊₁ = f(uₙ), où f(x) = x − ln(x + 2) sur ]−2 ; +∞[.\nOn pose vₙ = (2 + u₀)(2 + u₁)…(2 + uₙ), avec ln(2 + uₖ) = uₖ − uₖ₊₁, et l'on sait que uₙ → −1. Que vaut ln(vₙ), et quelle est la limite de vₙ ?",
+      "prompt": "Soit (uₙ) la suite définie par u₀ = 0 et uₙ₊₁ = f(uₙ), où f(x) = x − ln(x + 2) sur ]−2 ; +∞[.\nOn pose vₙ = (2 + u₀)(2 + u₁)…(2 + uₙ). Que vaut ln(vₙ), et quelle est la limite de vₙ ?",
       "options": [
         {
           "id": "a",
@@ -339,7 +339,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "ln(vₙ) = Σ ln(2 + uₖ) = Σ (uₖ − uₖ₊₁) = u₀ − uₙ₊₁ = −uₙ₊₁ (la somme télescope et u₀ = 0). Comme uₙ₊₁ → −1, ln(vₙ) → 1, donc vₙ → e¹ = e ✓. Le signe moins compte : ln(vₙ) → 1, non −1 ; et ln(vₙ) → 1 ne signifie pas vₙ → 1.",
+      "explanation": "Comme uₖ₊₁ = uₖ − ln(2 + uₖ), on a ln(2 + uₖ) = uₖ − uₖ₊₁, donc ln(vₙ) = Σ ln(2 + uₖ) = Σ (uₖ − uₖ₊₁) = u₀ − uₙ₊₁ = −uₙ₊₁ (la somme télescope et u₀ = 0). Comme uₙ₊₁ → −1 (la limite de la suite est la solution de f(ℓ) = ℓ), ln(vₙ) → 1, donc vₙ → e¹ = e ✓. Le signe moins compte : ln(vₙ) → 1, non −1 ; et ln(vₙ) → 1 ne signifie pas vₙ → 1.",
       "difficulty": 3
     }
   ]

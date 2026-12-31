@@ -591,6 +591,8 @@ D'où vient l'ATP reformé ?
 Deux voies **rapides** : ADP + PC → ATP + créatine (C) + chaleur, et ADP + ADP → ATP + AMP (**myokinase**).
 Voies plus **lentes** : la **glycolyse** transforme le glucose~P, issu du glycogène, en 2 acides pyruviques avec 2 ATP. Avec assez de O₂, la **respiration** (mitochondries) oxyde l'acide pyruvique : beaucoup d'ATP, CO₂, eau, chaleur retardée. Quand O₂ est insuffisant, la **fermentation lactique** réduit l'acide pyruvique en acide lactique et s'ajoute à la respiration.
 
+**Sans dioxygène**, un muscle isolé placé dans l'azote se contracte encore quand on l'excite. Il utilise son ATP et le reforme par la phosphocréatine, la myokinase et la glycolyse suivie de la fermentation. La respiration est arrêtée : la chaleur retardée, qui en vient surtout, fait défaut.
+
 ::: figure Les voies qui reforment l'ATP
 <svg viewBox="0 0 340 230">
 <title>Les voies de régénération de l'ATP dans la fibre musculaire</title>

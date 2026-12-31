@@ -7,27 +7,27 @@
   "displayOrder": 12,
   "questions": [
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x, y, z) tels que :\nx² + y² + z² − 2x + 4y + 4z + 5 = 0\nS est une sphère. Quel est son centre Ω ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x, y, z) tels que :\nx² + y² + z² − 2x + 4y + 4z + 5 = 0\nS est une sphère. Quel calcul établit que son centre est Ω(1 ; −2 ; −2) et que son rayon vaut 2 ?",
       "options": [
         {
           "id": "a",
-          "text": "Ω(−1 ; 2 ; 2)"
+          "text": "(x + 1)² + (y − 2)² + (z − 2)² = 1 + 4 + 4 − 5 = 4"
         },
         {
           "id": "b",
-          "text": "Ω(2 ; −4 ; −4)"
+          "text": "(x − 2)² + (y + 4)² + (z + 4)² = 1 + 4 + 4 − 5 = 4"
         },
         {
           "id": "c",
-          "text": "Ω(1 ; 2 ; 2)"
+          "text": "(x − 1)² + (y + 2)² + (z + 2)² = 1 + 2 + 2 − 5 = 0"
         },
         {
           "id": "d",
-          "text": "Ω(1 ; −2 ; −2)"
+          "text": "(x − 1)² + (y + 2)² + (z + 2)² = 1 + 4 + 4 − 5 = 4"
         }
       ],
       "correctOption": "d",
-      "explanation": "On regroupe : (x − 1)² + (y + 2)² + (z + 2)² = 1 + 4 + 4 − 5 = 4. Le centre est donc Ω(1 ; −2 ; −2) (et le rayon 2) ✓. Prendre les coefficients tels quels avec leur signe donne (−1 ; 2 ; 2) ; ne pas les diviser par 2 donne (2 ; −4 ; −4) ; ne changer que le signe de x oublie que (y + 2)² a pour centre −2.",
+      "explanation": "On regroupe : x² − 2x = (x − 1)² − 1, y² + 4y = (y + 2)² − 4 et z² + 4z = (z + 2)² − 4, donc (x − 1)² + (y + 2)² + (z + 2)² = 1 + 4 + 4 − 5 = 4. Le centre est Ω(1 ; −2 ; −2) et le rayon √4 = 2 ✓. Prendre les coefficients avec leur signe donne le centre (−1 ; 2 ; 2) ; ne pas les diviser par 2 donne (2 ; −4 ; −4) ; et ajouter 2 au lieu de 2² = 4 fait disparaître le rayon.",
       "difficulty": 2
     },
     {
@@ -103,51 +103,51 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x, y, z) tels que x² + y² + z² − 2x + 4y + 4z + 5 = 0 et I(α, β, γ) un point de S. Quelle est une équation du plan Q tangent à S en I ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit S l'ensemble des points M(x, y, z) tels que x² + y² + z² − 2x + 4y + 4z + 5 = 0 et I(α, β, γ) un point de S. S est la sphère de centre Ω(1 ; −2 ; −2). Quelle condition, développée avec les coordonnées de I et de M(x, y, z), donne l'équation (α − 1)x + (β + 2)y + (γ + 2)z − α + 2β + 2γ + 5 = 0 du plan Q tangent à S en I ?",
       "options": [
         {
           "id": "a",
-          "text": "(α − 1)x + (β + 2)y + (γ + 2)z − α + 2β + 2γ + 5 = 0"
+          "text": "ΩI⃗ · IM⃗ = 0"
         },
         {
           "id": "b",
-          "text": "αx + βy + γz − 2α + 4β + 4γ + 5 = 0"
+          "text": "ΩI⃗ · ΩM⃗ = 0"
         },
         {
           "id": "c",
-          "text": "(α + 1)x + (β − 2)y + (γ − 2)z − 3α + 6β + 6γ + 5 = 0"
+          "text": "ΩI⃗ ∧ IM⃗ = 0⃗"
         },
         {
           "id": "d",
-          "text": "(α − 1)x + (β + 2)y + (γ + 2)z − α + 2β + 2γ − 5 = 0"
+          "text": "ΩM⃗ · IM⃗ = 0"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le plan tangent en I est orthogonal à ΩI⃗(α − 1 ; β + 2 ; γ + 2). Il s'écrit (α − 1)(x − α) + (β + 2)(y − β) + (γ + 2)(z − γ) = 0. En développant et en utilisant α² + β² + γ² − 2α + 4β + 4γ + 5 = 0 (I est sur S), la constante devient −α + 2β + 2γ + 5 ✓. L'équation αx + βy + γz − 2α + 4β + 4γ + 5 = 0 prend OI⃗ pour normale (le plan est tangent à une sphère centrée en O) ; l'équation de coefficients (α + 1 ; β − 2 ; γ − 2) inverse les signes de Ω ; la constante −α + 2β + 2γ − 5 se trompe de signe.",
+      "explanation": "Le plan tangent en I est orthogonal à ΩI⃗(α − 1 ; β + 2 ; γ + 2). Il s'écrit (α − 1)(x − α) + (β + 2)(y − β) + (γ + 2)(z − γ) = 0. En développant et en utilisant α² + β² + γ² − 2α + 4β + 4γ + 5 = 0 (I est sur S), la constante devient −α + 2β + 2γ + 5 ✓. ΩI⃗ · ΩM⃗ = 0 décrit le plan parallèle à Q qui passe par le centre Ω ; ΩI⃗ ∧ IM⃗ = 0⃗ décrit la droite (ΩI) ; et ΩM⃗ · IM⃗ = 0 décrit la sphère de diamètre [ΩI].",
       "difficulty": 3
     },
     {
-      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit K(7/9 ; −14/9 ; −22/9) et Ω(1 ; −2 ; −2). Lequel de ces points appartient à la droite (KΩ) ?",
+      "prompt": "L'espace est muni d'un repère orthonormé direct (O, i⃗, j⃗, k⃗). Soit K(7/9 ; −14/9 ; −22/9) et Ω(1 ; −2 ; −2). Quelle relation établit que le point N(−1 ; 2 ; −6) appartient à la droite (KΩ) ?",
       "options": [
         {
           "id": "a",
-          "text": "N(−1 ; 2 ; 2)"
+          "text": "ΩN⃗ = −9 ΩK⃗"
         },
         {
           "id": "b",
-          "text": "N(−1 ; −6 ; −6)"
+          "text": "ΩN⃗ = 2 ΩK⃗"
         },
         {
           "id": "c",
-          "text": "N(−1 ; 2 ; −6)"
+          "text": "ΩN⃗ = 9 ΩK⃗"
         },
         {
           "id": "d",
-          "text": "N(−1 ; −6 ; 2)"
+          "text": "ΩN⃗ · ΩK⃗ = 0"
         }
       ],
       "correctOption": "c",
-      "explanation": "La droite (KΩ) est dirigée par u⃗(1 ; −2 ; 2) et passe par Ω : ses points sont (1 + t ; −2 − 2t ; −2 + 2t). Pour x = −1, on a t = −2 et le point (−1 ; 2 ; −6) ✓. Les autres points d'abscisse −1 s'obtiennent avec un vecteur directeur au signe faux : (1 ; −2 ; −2) donne N(−1 ; 2 ; 2), (1 ; 2 ; 2) donne N(−1 ; −6 ; −6), (1 ; 2 ; −2) donne N(−1 ; −6 ; 2).",
+      "explanation": "ΩK⃗ a pour coordonnées (7/9 − 1 ; −14/9 + 2 ; −22/9 + 2) = (−2/9 ; 4/9 ; −4/9) et ΩN⃗ a pour coordonnées (−2 ; 4 ; −4). Donc ΩN⃗ = 9 ΩK⃗ : les vecteurs sont colinéaires et N est sur la droite (KΩ) ✓. Le coefficient −9 inverse le sens : les coordonnées des deux vecteurs ont les mêmes signes ; 2 n'est pas le rapport des coordonnées (la première donne −2 divisé par −2/9, soit 9) ; et un produit scalaire nul prouverait des vecteurs orthogonaux, non des points alignés (il vaut ici 4).",
       "difficulty": 3
     },
     {

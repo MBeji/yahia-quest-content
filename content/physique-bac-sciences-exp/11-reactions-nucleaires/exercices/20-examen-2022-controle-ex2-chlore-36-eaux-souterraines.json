@@ -1,0 +1,104 @@
+{
+  "title": "🏛️ Bac 2022 contrôle · Physique, exercice 2 ⭐⭐ : le chlore 36 et l'âge des eaux souterraines",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "prompt": "Le chlore 36 est radioactif ; il se désintègre en argon 36 :\n³⁶₁₇Cl → ³⁶₁₈Ar + ᴬ_Z X\nEn utilisant les lois de conservation, quelles sont les valeurs de A et de Z de la particule X ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A = 0 et Z = +1"
+        },
+        {
+          "id": "b",
+          "text": "A = 0 et Z = −1"
+        },
+        {
+          "id": "c",
+          "text": "A = 1 et Z = 0"
+        },
+        {
+          "id": "d",
+          "text": "A = 1 et Z = −1"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Conservation du nombre de masse : 36 = 36 + A, donc A = 0.\nConservation du nombre de charge : 17 = 18 + Z, donc Z = −1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le chlore 36 se désintègre en argon 36 :\n³⁶₁₇Cl → ³⁶₁₈Ar + ᴬ_Z X\nComment nommer la particule X émise et expliquer son origine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un positon, créé quand un proton du noyau devient un neutron"
+        },
+        {
+          "id": "b",
+          "text": "Un électron arraché au cortège électronique de l'atome de chlore"
+        },
+        {
+          "id": "c",
+          "text": "Un noyau d'hélium, expulsé en bloc par le noyau de chlore"
+        },
+        {
+          "id": "d",
+          "text": "Un électron, créé quand un neutron du noyau devient un proton"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La particule est un électron ⁰₋₁e (radioactivité β⁻). Il ne préexiste pas dans le noyau : un neutron se transforme en proton, ¹₀n → ¹₁p + ⁰₋₁e, et l'électron créé est émis.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un échantillon d'eau souterraine, le chlore 36 n'est plus renouvelé. N₀ est le nombre de noyaux présents dans le même volume d'eau de surface et λ la constante radioactive. Quelle expression donne le nombre N(t) de noyaux restants à l'instant t ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "N(t) = N₀·e^(−λt)"
+        },
+        {
+          "id": "b",
+          "text": "N(t) = N₀·(1 − e^(−λt))"
+        },
+        {
+          "id": "c",
+          "text": "N(t) = N₀·e^(λt)"
+        },
+        {
+          "id": "d",
+          "text": "N(t) = N₀·(1 − λ·t)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Loi de décroissance radioactive : N(t) = N₀·e^(−λt). Elle vérifie N(0) = N₀ et N décroît ; 1 − e^(−λt) compte au contraire les noyaux désintégrés.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le chlore 36 a pour période T = 3·10⁵ ans. Déterminer sa constante radioactive λ, en 10⁻⁶ an⁻¹, à 0,02 près.",
+      "answerKey": {
+        "value": 2.31,
+        "tolerance": 0.02,
+        "unit": "10⁻⁶ an⁻¹"
+      },
+      "explanation": "λ = ln 2 / T = 0,693 / (3·10⁵) = 2,31·10⁻⁶ an⁻¹.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le chlore 36 a pour période T = 3·10⁵ ans. Une eau souterraine profonde ne compte plus que 40 % de la quantité de chlore 36 mesurée dans les eaux de surface (dans un même volume ; N₀ n'a pas changé). Déterminer le temps tₑ écoulé depuis la naissance de cette eau, en 10⁵ ans, à 0,02 près.",
+      "answerKey": {
+        "value": 3.97,
+        "tolerance": 0.02,
+        "unit": "10⁵ ans"
+      },
+      "explanation": "N(tₑ) = 0,40·N₀ = N₀·e^(−λtₑ), donc tₑ = ln(1/0,40)/λ = T × ln 2,5 / ln 2.\ntₑ = 3·10⁵ × 0,916 / 0,693 ≈ 3,97·10⁵ ans.",
+      "difficulty": 2
+    }
+  ]
+}

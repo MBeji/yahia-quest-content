@@ -55,7 +55,7 @@
       "difficulty": 1
     },
     {
-      "prompt": "On considère la fonction f définie sur ]0 ; +∞[ par f(x) = ln((x + √(x² + 4x))/2), strictement croissante, de courbe (ζ) dans un repère orthonormé (O, i, j).\nOn sait que f(x) → −∞ quand x → 0⁺ et f(x) → +∞ quand x → +∞. Sur quel intervalle f réalise-t-elle une bijection à partir de ]0 ; +∞[ ?",
+      "prompt": "On considère la fonction f définie sur ]0 ; +∞[ par f(x) = ln((x + √(x² + 4x))/2), strictement croissante, de courbe (ζ) dans un repère orthonormé (O, i, j).\nLa fonction f réalise une bijection de ]0 ; +∞[ sur un intervalle J. Quel est J ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "f est continue et strictement croissante sur ]0 ; +∞[ : elle réalise une bijection de ]0 ; +∞[ sur l'intervalle ]lim₀⁺ f ; lim₊∞ f[ = ]−∞ ; +∞[ = ℝ ✓. Prendre ]0 ; +∞[ suppose que f reste positive (or f(x) < 0 pour x < 1/2) ; ]−∞ ; ln 5] et ]0 ; ln 5[ s'arrêtent à ln 5 = f(25/6), alors que f est strictement croissante et dépasse ln 5 ensuite.",
+      "explanation": "Quand x → 0⁺, (x + √(x² + 4x))/2 → 0⁺, donc f(x) → −∞ ; quand x → +∞, f(x) → +∞. f est continue et strictement croissante sur ]0 ; +∞[ : elle réalise une bijection de ]0 ; +∞[ sur l'intervalle ]lim₀⁺ f ; lim₊∞ f[ = ]−∞ ; +∞[ = ℝ ✓. Prendre ]0 ; +∞[ suppose que f reste positive (or f(x) < 0 pour x < 1/2) ; ]−∞ ; ln 5] et ]0 ; ln 5[ s'arrêtent à ln 5 = f(25/6), alors que f est strictement croissante et dépasse ln 5 ensuite.",
       "difficulty": 2
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "f est strictement croissante sur ]0 ; +∞[, f(1/2) = 0, et sa tangente au point A(1/2 ; 0) a pour pente 4/3. (ζ′) est la courbe de f⁻¹. Quelle est l'équation de la tangente T′ à (ζ′) au point d'abscisse 0 ?",
+      "prompt": "f est strictement croissante sur ]0 ; +∞[, f(1/2) = 0, et sa tangente au point A(1/2 ; 0) a pour équation y = (4/3)x − 2/3. (ζ′) est la courbe de f⁻¹. Quelle est l'équation de la tangente T′ à (ζ′) au point d'abscisse 0 ?",
       "options": [
         {
           "id": "a",
@@ -199,7 +199,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f⁻¹(x) = eˣ − eˣ/(1 + eˣ) et 𝒜 = ∫ de 0 à ln 5 de (25/6 − f⁻¹(x)) dx. Quelle est la valeur de 𝒜 ?",
+      "prompt": "Soit 𝒜 = ∫ de 0 à ln 5 de (25/6 − eˣ + eˣ/(1 + eˣ)) dx. Quelle est la valeur de 𝒜 ?",
       "options": [
         {
           "id": "a",
@@ -219,7 +219,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "𝒜 = (25/6) × (ln 5 − 0) − ∫ de 0 à ln 5 de f⁻¹(x) dx. Une primitive de f⁻¹ est eˣ − ln(1 + eˣ), donc ∫ f⁻¹ = (5 − ln 6) − (1 − ln 2) = 4 − ln 3. D'où 𝒜 = (25/6) ln 5 − 4 + ln 3 ≈ 3,80 ✓. Donner 4 − ln 3 oublie le terme (25/6) ln 5 ; ln 3 de signe contraire vient d'une primitive eˣ + ln(1 + eˣ) ; et ln 6 oublie la valeur en 0 de ln(1 + eˣ).",
+      "explanation": "𝒜 = (25/6) × (ln 5 − 0) − ∫ de 0 à ln 5 de (eˣ − eˣ/(1 + eˣ)) dx. Une primitive de eˣ − eˣ/(1 + eˣ) est eˣ − ln(1 + eˣ), donc cette intégrale vaut (5 − ln 6) − (1 − ln 2) = 4 − ln 3. D'où 𝒜 = (25/6) ln 5 − 4 + ln 3 ≈ 3,80 ✓. Donner 4 − ln 3 oublie le terme (25/6) ln 5 ; ln 3 de signe contraire vient d'une primitive eˣ + ln(1 + eˣ) ; et ln 6 oublie la valeur en 0 de ln(1 + eˣ).",
       "difficulty": 3
     }
   ]

@@ -207,11 +207,11 @@
         },
         {
           "id": "b",
-          "text": "f est strictement décroissante sur ]0 ; 1], strictement croissante sur [1 ; +∞[, de minimum f(1) = e"
+          "text": "f est strictement croissante sur ]0 ; +∞[, donc elle n'a ni maximum ni minimum sur cet intervalle"
         },
         {
           "id": "c",
-          "text": "f est strictement décroissante sur ]0 ; 1], strictement croissante sur [1 ; +∞[, de minimum f(1) = 0"
+          "text": "f est strictement décroissante sur ]0 ; 2], strictement croissante sur [2 ; +∞[, de minimum f(2) = 2e² + √e"
         },
         {
           "id": "d",
@@ -219,7 +219,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "f′(x) = g(x) − g(1/x) avec g(x) = x²eˣ strictement croissante : f′ < 0 sur ]0 ; 1[ (car x < 1/x) et f′ > 0 sur ]1 ; +∞[ (car x > 1/x), avec f′(1) = 0. Donc f décroît sur ]0 ; 1], croît sur [1 ; +∞[, et son minimum est f(1) = (1 − 2 + 2)e + e¹ = e + e = 2e ✓, entre les limites +∞ en 0⁺ et +∞ en +∞. Les valeurs e et 0 viennent d'un oubli du terme e^(1/x) ou d'une confusion entre f′(1) = 0 et f(1) = 0 ; le sens croissant puis décroissant lit le signe de f′ à l'envers.",
+      "explanation": "f′(x) = g(x) − g(1/x) avec g(x) = x²eˣ strictement croissante : f′ < 0 sur ]0 ; 1[ (car x < 1/x) et f′ > 0 sur ]1 ; +∞[ (car x > 1/x), avec f′(1) = 0. Donc f décroît sur ]0 ; 1], croît sur [1 ; +∞[, et son minimum est f(1) = (1 − 2 + 2)e + e¹ = e + e = 2e ✓, entre les limites +∞ en 0⁺ et +∞ en +∞. f′ s'annule en 1 et non en 2 : f(2) = 2e² + √e n'est pas un minimum ; f′ change de signe en 1, donc f n'est pas monotone ; le sens croissant puis décroissant lit le signe de f′ à l'envers.",
       "difficulty": 3
     },
     {
@@ -247,27 +247,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Laquelle de ces fonctions est une primitive sur ℝ de la fonction t ↦ (t² − 2t + 2)eᵗ ?",
+      "prompt": "Quel calcul établit que t ↦ (t² − 4t + 6)eᵗ est une primitive sur ℝ de la fonction t ↦ (t² − 2t + 2)eᵗ ?",
       "options": [
         {
           "id": "a",
-          "text": "t ↦ (t² − 2t + 2)eᵗ"
+          "text": "sa dérivée est (2t − 4)eᵗ − (t² − 4t + 6)eᵗ = (t² − 2t + 2)eᵗ"
         },
         {
           "id": "b",
-          "text": "t ↦ (t² − 4t + 2)eᵗ"
+          "text": "sa dérivée est (2t − 4)eᵗ × (t² − 4t + 6)eᵗ = (t² − 2t + 2)eᵗ"
         },
         {
           "id": "c",
-          "text": "t ↦ (t² − 4t + 6)eᵗ"
+          "text": "sa dérivée est (2t − 4)eᵗ + (t² − 4t + 6)eᵗ = (t² − 2t + 2)eᵗ"
         },
         {
           "id": "d",
-          "text": "t ↦ (t³/3 − t² + 2t)eᵗ"
+          "text": "la dérivée de t² − 4t + 6 est 2t − 4, et celle de eᵗ est eᵗ"
         }
       ],
       "correctOption": "c",
-      "explanation": "On dérive (t² − 4t + 6)eᵗ : (2t − 4)eᵗ + (t² − 4t + 6)eᵗ = (t² − 2t + 2)eᵗ ✓. La fonction elle-même a pour dérivée t²eᵗ ; (t² − 4t + 2)eᵗ a pour dérivée (t² − 2t − 2)eᵗ ; et primitiver le polynôme en laissant eᵗ n'est pas une primitive du produit : (t³/3 − t² + 2t)eᵗ a pour dérivée (t³/3 + 2)eᵗ.",
+      "explanation": "On dérive un produit : (uv)′ = u′v + uv′ avec u = t² − 4t + 6 et v = eᵗ, soit (2t − 4)eᵗ + (t² − 4t + 6)eᵗ = (t² − 2t + 2)eᵗ ✓. Avec un signe moins on trouve (−t² + 6t − 10)eᵗ ; multiplier les deux termes donne un facteur e²ᵗ ; et donner seulement les deux dérivées ne dit pas comment les combiner : le produit (2t − 4)eᵗ n'est pas la fonction cherchée.",
       "difficulty": 3
     },
     {
@@ -295,7 +295,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour α ∈ ]0 ; 1], l'aire A_α de la partie du plan comprise entre (C_f) et (C_h) et les droites x = α et x = 1 vaut A_α = 3e − (α² − 4α + 6)eᵅ. Quelle est la limite de A_α quand α tend vers 0 par valeurs supérieures ?",
+      "prompt": "Pour α ∈ ]0 ; 1], A_α est l'aire de la partie du plan comprise entre (C_f) et (C_h) et les droites x = α et x = 1. On sait que f(t) − h(t) = (t² − 2t + 2)eᵗ, de primitive (t² − 4t + 6)eᵗ. Quelle est la limite de A_α quand α tend vers 0 par valeurs supérieures ?",
       "options": [
         {
           "id": "a",
@@ -315,7 +315,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Quand α → 0⁺, α² − 4α + 6 → 6 et eᵅ → 1, donc (α² − 4α + 6)eᵅ → 6 et A_α → 3e − 6 ≈ 2,15 ✓. Ce n'est pas +∞ : f et h tendent toutes deux vers +∞ en 0⁺, mais leur différence f − h = (x² − 2x + 2)eˣ reste bornée et son intégrale reste finie. Oublier le 6 donne 3e, et soustraire de travers donne 3e + 6.",
+      "explanation": "A_α = 3e − (α² − 4α + 6)eᵅ. Quand α → 0⁺, α² − 4α + 6 → 6 et eᵅ → 1, donc (α² − 4α + 6)eᵅ → 6 et A_α → 3e − 6 ≈ 2,15 ✓. Ce n'est pas +∞ : f et h tendent toutes deux vers +∞ en 0⁺, mais leur différence f − h = (x² − 2x + 2)eˣ reste bornée et son intégrale reste finie. Oublier le 6 donne 3e, et soustraire de travers donne 3e + 6.",
       "difficulty": 3
     }
   ]

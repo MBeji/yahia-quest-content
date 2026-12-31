@@ -104,6 +104,18 @@ complet centré language + fonctions.
 - Énoncés du professeur sans aucune faute ; distracteurs = **well-formed sentences wrong on the
   tested point only** — jamais du charabia.
 
+## Leçons des audits (sujets du Bac 2020-2026)
+
+- **Blanc à remplir** : lis la phrase avec chaque distracteur, seule. S'il est grammatical (« a youth protest »,
+  « after starting », « has been cancelled »), il est défendable : change-le, ou affiche la suite de la phrase.
+- **Verbe à conjuguer** : le repère de temps (« these days », « her previous career ») est dans l'énoncé affiché.
+- **La phrase de situation ne contient jamais la clé**, ni le mot de sa famille (« obesity » souffle « obese »).
+- **Une option qui cite le texte cite le passage affiché** ; une option officielle reste mot à mot.
+- **Notes d'une production** : recopiées brutes, avec leurs barres. Une note rédigée est la réponse.
+- **Copie d'élève à juger** : donne la consigne et assez de détails pour trancher ; ne dis jamais que « le reste est correct ».
+- **Explication** : elle réfute chaque distracteur présent, par sa règle, et aucun mot absent des options.
+- **Titre d'un article** : en cas de doute, cherche le titre d'origine ; une clé d'examen a été établie ainsi.
+
 ## Workflow
 
 1. Confirmer **année/section + chapitre** → **auditer le ladder existant**

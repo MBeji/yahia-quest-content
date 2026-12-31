@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un repère orthonormé direct, B et D sont les points d'affixes 3e^(iπ/3) et i√3. Quelle est l'affixe du vecteur BD⃗ ?",
+      "prompt": "Dans un repère orthonormé direct, A, B et C ont pour affixes e^(iπ/3), 3e^(iπ/3) et e^(i2π/3), et D est le point tel que OD⃗ = OA⃗ + OC⃗. Quelle est l'affixe du vecteur BD⃗ ?",
       "options": [
         {
           "id": "a",
@@ -75,31 +75,31 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On a 3e^(iπ/3) = 3/2 + 3i√3/2. L'affixe de BD⃗ est z_D − z_B = i√3 − 3/2 − 3i√3/2 = −3/2 − i√3/2 ✓. Le piège courant : soustraire dans l'ordre inverse (z_B − z_D) donne l'opposé ; échanger cosinus et sinus de π/3 pour calculer 3e^(iπ/3) donne −3√3/2 + i(√3 − 3/2) ; oublier le facteur 3 de 3e^(iπ/3) revient à calculer avec le point A d'affixe e^(iπ/3) et donne −1/2 + i√3/2.",
+      "explanation": "On a z_D = e^(iπ/3) + e^(i2π/3) = i√3 et 3e^(iπ/3) = 3/2 + 3i√3/2. L'affixe de BD⃗ est z_D − z_B = i√3 − 3/2 − 3i√3/2 = −3/2 − i√3/2 ✓. Le piège courant : soustraire dans l'ordre inverse (z_B − z_D) donne l'opposé ; échanger cosinus et sinus de π/3 pour calculer 3e^(iπ/3) donne −3√3/2 + i(√3 − 3/2) ; oublier le facteur 3 de 3e^(iπ/3) revient à calculer avec le point A d'affixe e^(iπ/3) et donne −1/2 + i√3/2.",
       "difficulty": 2
     },
     {
-      "prompt": "Pour tout complexe z, on pose P(z) = 3z⁴ − 7i√3 z³ − 18z² + 7i√3 z + 3. Quelle que soit la valeur de z non nulle, que vaut P(−1/z) ?",
+      "prompt": "Pour tout complexe z, on pose P(z) = 3z⁴ − 7i√3 z³ − 18z² + 7i√3 z + 3. Quel développement de P(−1/z) établit que P(−1/z) = P(z)/z⁴ pour tout z non nul ?",
       "options": [
         {
           "id": "a",
-          "text": "z⁴ P(z)"
+          "text": "3/z⁴ − 7i√3/z³ − 18/z² + 7i√3/z + 3"
         },
         {
           "id": "b",
-          "text": "−P(z)/z⁴"
+          "text": "−3/z⁴ + 7i√3/z³ + 18/z² − 7i√3/z + 3"
         },
         {
           "id": "c",
-          "text": "P(z)/z²"
+          "text": "3/z⁴ + 7i√3/z³ + 18/z² − 7i√3/z + 3"
         },
         {
           "id": "d",
-          "text": "P(z)/z⁴"
+          "text": "3/z⁴ + 7i√3/z³ − 18/z² − 7i√3/z + 3"
         }
       ],
       "correctOption": "d",
-      "explanation": "On remplace z par −1/z : P(−1/z) = 3/z⁴ + 7i√3/z³ − 18/z² − 7i√3/z + 3, car (−1/z)³ = −1/z³ et (−1/z)⁴ = 1/z⁴. En mettant au même dénominateur z⁴ : P(−1/z) = (3 + 7i√3 z − 18z² − 7i√3 z³ + 3z⁴)/z⁴ = P(z)/z⁴ ✓ : les coefficients de P se lisent à l'envers, au signe près. Le piège courant : multiplier par z⁴ au lieu de diviser ; oublier que (−1/z)⁴ est positif donne le signe moins ; confondre le degré et écrire z² au dénominateur.",
+      "explanation": "On remplace z par −1/z : (−1/z)⁴ = 1/z⁴, (−1/z)³ = −1/z³ et (−1/z)² = 1/z², donc P(−1/z) = 3/z⁴ + 7i√3/z³ − 18/z² − 7i√3/z + 3. En mettant au même dénominateur z⁴ : P(−1/z) = (3 + 7i√3 z − 18z² − 7i√3 z³ + 3z⁴)/z⁴ = P(z)/z⁴ ✓. Le piège courant : oublier que les puissances impaires de −1/z changent de signe laisse −7i√3/z³ et +7i√3/z ; changer le signe des puissances paires donne −3/z⁴ ou +18/z².",
       "difficulty": 3
     },
     {
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Dans un repère orthonormé direct, A, B et D sont les points d'affixes e^(iπ/3), 3e^(iπ/3) et i√3. La parallèle à la droite (BD) passant par A coupe la droite (OD) au point E. Quelle est l'affixe de E ?",
+      "prompt": "Dans un repère orthonormé direct, A, B et C sont les points d'affixes e^(iπ/3), 3e^(iπ/3) et e^(i2π/3), et D est le point tel que OD⃗ = OA⃗ + OC⃗. La parallèle à la droite (BD) passant par A coupe la droite (OD) au point E. Quelle est l'affixe de E ?",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "La droite (OD) est l'axe des ordonnées. La droite (BD) a pour vecteur directeur BD⃗ d'affixe −3/2 − i√3/2, proportionnel à (3 ; √3). La parallèle passant par A (1/2 ; √3/2) a pour points (1/2 + 3t ; √3/2 + √3 t) ; elle coupe l'axe des ordonnées pour t = −1/6, d'où l'ordonnée √3/2 − √3/6 = √3/3 : E = i√3/3 ✓. Contrôle par le théorème de Thalès dans le triangle OBD : A est sur [OB] avec OA/OB = 1/3 et (AE) ∥ (BD), donc OE/OD = 1/3, soit E = D/3 = i√3/3 ✓. Le piège courant : prendre le milieu de [OD] (i√3/2) ; confondre le rapport 1/3 et le rapport 2/3 (2i√3/3) ; appliquer le rapport 1/3 au milieu de [OD] au lieu de D (i√3/6).",
+      "explanation": "On a z_D = e^(iπ/3) + e^(i2π/3) = i√3. La droite (OD) est l'axe des ordonnées. La droite (BD) a pour vecteur directeur BD⃗ d'affixe −3/2 − i√3/2, proportionnel à (3 ; √3). La parallèle passant par A (1/2 ; √3/2) a pour points (1/2 + 3t ; √3/2 + √3 t) ; elle coupe l'axe des ordonnées pour t = −1/6, d'où l'ordonnée √3/2 − √3/6 = √3/3 : E = i√3/3 ✓. Contrôle par le théorème de Thalès dans le triangle OBD : A est sur [OB] avec OA/OB = 1/3 et (AE) ∥ (BD), donc OE/OD = 1/3, soit E = D/3 = i√3/3 ✓. Le piège courant : prendre le milieu de [OD] (i√3/2) ; confondre le rapport 1/3 et le rapport 2/3 (2i√3/3) ; appliquer le rapport 1/3 au milieu de [OD] au lieu de D (i√3/6).",
       "difficulty": 3
     }
   ]

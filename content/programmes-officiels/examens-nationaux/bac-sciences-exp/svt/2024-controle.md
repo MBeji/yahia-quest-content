@@ -145,7 +145,7 @@ Le document 5 représente les résultats obtenus.
 [Document 5 : la « Perturbation P » dure de la minute 1 à la minute 2 (axe : 1, 2, 3 min).
 - Fréquence cardiaque (battements/mn ; repères 35, 70, 105) : 70 avant P, ≈ 105 pendant P, retour à 70.
 - Diamètre d'une artériole (schémas de coupes) : 120 µm avant P ; 80 µm pendant P ; 120 µm après.
-- Pression artérielle de l'organisme (cm Hg ; repères 12, 16, 20) : ≈ 12 avant P, monte à ≈ 19 pendant P, retour à ≈ 12.]
+- Pression artérielle de l'organisme (cm Hg ; repères 12, 16, 20) : ≈ 12 avant P, monte à ≈ 20 pendant P, retour à ≈ 12.]
 
 **1)** Analysez les résultats de l'expérience 1 et utilisez vos connaissances en vue de :
 a- mettre en relation la variation des trois paramètres étudiés.

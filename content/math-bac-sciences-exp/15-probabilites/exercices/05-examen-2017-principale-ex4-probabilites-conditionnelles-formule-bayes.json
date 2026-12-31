@@ -59,27 +59,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Dans une ville, 5 % des femmes enceintes ont une grossesse multiple ; parmi ces dernières, 55 % accouchent dans le délai prévu, et parmi les femmes ayant une grossesse unique, 92 % accouchent dans le délai prévu. Un service de maternité prévoit que, en juillet, n femmes (n ≥ 2) de cette population accoucheront dans le délai prévu, leurs grossesses étant indépendantes les unes des autres. Soit pₙ la probabilité qu'au moins une de ces n femmes ait une grossesse multiple. Quelle est l'expression de pₙ ?",
+      "prompt": "Dans une ville, 5 % des femmes enceintes ont une grossesse multiple ; parmi ces dernières, 55 % accouchent dans le délai prévu, et parmi les femmes ayant une grossesse unique, 92 % accouchent dans le délai prévu. On note U : « la femme a une grossesse unique » et D : « la femme accouche dans le délai prévu ». Un service de maternité prévoit que, en juillet, n femmes (n ≥ 2) de cette population accoucheront dans le délai prévu, leurs grossesses étant indépendantes les unes des autres. Soit pₙ la probabilité qu'au moins une de ces n femmes ait une grossesse multiple. Quelle est l'expression de pₙ ?",
       "options": [
         {
           "id": "a",
-          "text": "pₙ = 1 − (0,95 × 0,92)ⁿ"
+          "text": "pₙ = 1 − (p(U ∩ D))ⁿ"
         },
         {
           "id": "b",
-          "text": "pₙ = 1 − (0,874/0,9015)ⁿ"
+          "text": "pₙ = 1 − (p(U/D))ⁿ"
         },
         {
           "id": "c",
-          "text": "pₙ = 1 − (0,874/0,95)ⁿ"
+          "text": "pₙ = 1 − (p(D/U))ⁿ"
         },
         {
           "id": "d",
-          "text": "pₙ = 1 − (0,0275/0,9015)ⁿ"
+          "text": "pₙ = 1 − (p(U̅/D))ⁿ"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le contraire de « au moins une grossesse multiple » est « toutes les grossesses sont uniques ». Pour une femme ayant accouché dans le délai, la probabilité d'une grossesse unique est p(U/D) = 0,874/0,9015. Pour n femmes indépendantes, la probabilité que toutes soient uniques est (0,874/0,9015)ⁿ, donc pₙ = 1 − (0,874/0,9015)ⁿ ✓. L'erreur classique est de prendre p(U ∩ D) = 0,874 (soit 0,95 × 0,92) ou p(D/U) = 0,874/0,95 = 0,92 au lieu de p(U/D) ; écrire 1 − (0,0275/0,9015)ⁿ emploie p(M/D) = 0,0275/0,9015, la probabilité d'une grossesse multiple, à la place de celle d'une grossesse unique.",
+      "explanation": "Le contraire de « au moins une grossesse multiple » est « toutes les grossesses sont uniques ». Pour une femme ayant accouché dans le délai, la probabilité d'une grossesse unique est p(U/D). Pour n femmes indépendantes, la probabilité que toutes soient uniques est (p(U/D))ⁿ, donc pₙ = 1 − (p(U/D))ⁿ ✓, avec p(U/D) = 0,874/0,9015. L'erreur classique est de prendre p(U ∩ D) = 0,95 × 0,92 = 0,874 ou p(D/U) = 0,92 au lieu de p(U/D) ; écrire 1 − (p(U̅/D))ⁿ emploie la probabilité d'une grossesse multiple, 0,0275/0,9015, à la place de celle d'une grossesse unique.",
       "difficulty": 3
     },
     {

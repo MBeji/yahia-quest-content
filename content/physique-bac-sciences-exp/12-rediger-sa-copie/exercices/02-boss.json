@@ -1,0 +1,142 @@
+{
+  "title": "⭐⭐⭐ Boss : la copie au crible",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un condensateur chargé se décharge à travers une bobine (L, r) et un résistor R, en série ; toutes les tensions sont prises avec la convention récepteur. Remets en ordre la rédaction qui établit l'équation différentielle en u_C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La loi des mailles donne u_C + u_b + u_R = 0."
+        },
+        {
+          "id": "b",
+          "text": "Dans cette loi, on remplace u_b par L di/dt + r·i et u_R par R·i."
+        },
+        {
+          "id": "c",
+          "text": "La relation obtenue contient i ; or i = C du_C/dt, donc di/dt = C d²u_C/dt²."
+        },
+        {
+          "id": "d",
+          "text": "En reportant ces deux expressions : LC d²u_C/dt² + (R + r)C du_C/dt + u_C = 0."
+        },
+        {
+          "id": "e",
+          "text": "On divise par LC : d²u_C/dt² + ((R + r)/L) du_C/dt + u_C/(LC) = 0."
+        }
+      ],
+      "answerKey": {
+        "order": ["a", "b", "c", "d", "e"]
+      },
+      "explanation": "Loi des mailles, lois des dipôles, passage de i à u_C, report, puis forme normalisée. Aucun générateur : le second membre est nul.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un pendule élastique amorti a une raideur k = 50 N·m⁻¹. La copie doit calculer l'énergie mécanique perdue entre deux maximums de l'élongation : x = 4,0 cm puis, une pseudo-période plus tard, x = 3,0 cm. Quelle valeur, en millijoules, doit-elle écrire ?",
+      "answerKey": {
+        "value": 17.5,
+        "tolerance": 0.2,
+        "unit": "mJ"
+      },
+      "explanation": "Aux maximums, v = 0 : E = ½k·x². E₀ = ½ × 50 × 0,040² = 0,040 J et E₁ = ½ × 50 × 0,030² = 0,0225 J. Perte : 0,0175 J = 17,5 mJ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La question : « Comparer, en le justifiant, la stabilité des noyaux ¹²C et ²³⁸U. » Données : E_ℓ(¹²C) = 92,2 MeV ; E_ℓ(²³⁸U) = 1801,7 MeV. Quelle réponse est correcte et complète ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "E_ℓ/A vaut 7,68 MeV pour C et 7,57 MeV pour U : C est le plus stable"
+        },
+        {
+          "id": "b",
+          "text": "E_ℓ vaut 92,2 MeV pour C et 1801,7 MeV pour U : U est le plus stable"
+        },
+        {
+          "id": "c",
+          "text": "E_ℓ/A vaut 7,68 MeV pour C et 7,57 MeV pour U : U est le plus stable"
+        },
+        {
+          "id": "d",
+          "text": "A vaut 12 pour le carbone et 238 pour l'uranium : C est donc le plus stable"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La stabilité se compare par l'énergie de liaison par nucléon : 92,2/12 ≈ 7,68 et 1801,7/238 ≈ 7,57 MeV. La plus grande désigne le noyau le plus stable.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un circuit RLC série avec R = 30 Ω est alimenté sous une tension de valeur efficace U = 5,0 V ; le voltmètre aux bornes du résistor indique U_R = 3,0 V. À l'oscilloscope, u atteint son maximum T/10 après u_R. La question : « Déterminer Δφ = φ_u − φ_i en le justifiant, en déduire la nature du circuit, puis calculer r. » Une copie écrit : « I = U_R/R = 0,10 A et Z = U/I = 50 Ω. Le circuit est capacitif. Donc r = Z·cos Δφ − R ≈ 10 Ω. » Quels éléments indispensables manquent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dire que u_R = R·i a la même phase que i"
+        },
+        {
+          "id": "b",
+          "text": "Calculer Δφ = −2π/10 = −π/5 rad à partir du décalage"
+        },
+        {
+          "id": "c",
+          "text": "Justifier « capacitif » par le retard de u sur i"
+        },
+        {
+          "id": "d",
+          "text": "Calculer l'inductance L de la bobine du circuit"
+        },
+        {
+          "id": "e",
+          "text": "Donner la fréquence du générateur en hertz"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "Sans u_R en phase avec i, le décalage lu ne concerne pas i. Sans la valeur de Δφ, cos Δφ ne sort de rien. Sans le retard de u, la nature est affirmée. L et N ne sont pas demandées.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une source S débute à t = 0 : y_S(t) = a sin(2πNt). L'onde, de longueur d'onde λ = 4,0 cm, se propage le long d'une corde ; à l'instant t₁ son front est à 11 cm de S. On demande les abscisses des points qui vibrent en opposition de phase avec S à t₁. Une copie répond : « x = (2k + 1)λ/2, soit x = 2 cm, 6 cm, 10 cm et 14 cm. » Quelle correction faut-il apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Retirer 14 cm, au-delà du front : ce point est au repos"
+        },
+        {
+          "id": "b",
+          "text": "Remplacer la condition par x = kλ, soit 4 cm et 8 cm"
+        },
+        {
+          "id": "c",
+          "text": "Retirer 2 cm, trop proche de la source pour être en opposition"
+        },
+        {
+          "id": "d",
+          "text": "Ajouter 12 cm, qui est le premier point après le front"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La condition x = (2k + 1)λ/2 est juste, mais seuls les points atteints vibrent : x ≤ 11 cm, donc 2 cm, 6 cm et 10 cm.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La question : « Déterminer la longueur d'onde du photon émis lorsque l'atome d'hydrogène passe de n = 5 à n = 2. » (E_n = −13,6/n² en eV ; h = 6,62·10⁻³⁴ J·s ; c = 3,00·10⁸ m·s⁻¹ ; 1 eV = 1,6·10⁻¹⁹ J.) Une copie pose λ = h·c/(E₅ − E₂) en laissant l'écart en eV, et trouve 7·10⁻²⁶ m. Quelle valeur de λ, en nanomètres, doit-elle écrire ?",
+      "answerKey": {
+        "value": 434.6,
+        "tolerance": 1.5,
+        "unit": "nm"
+      },
+      "explanation": "E₅ − E₂ = −0,544 − (−3,40) = 2,856 eV = 4,57·10⁻¹⁹ J. λ = 6,62·10⁻³⁴ × 3,00·10⁸/(4,57·10⁻¹⁹) ≈ 4,346·10⁻⁷ m, soit 434,6 nm.",
+      "difficulty": 3
+    }
+  ]
+}

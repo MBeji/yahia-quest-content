@@ -31,27 +31,27 @@
       "difficulty": 1
     },
     {
-      "prompt": "Soit (uₙ) la suite géométrique de premier terme u₀ = 1/3 et de raison 1/3. On pose Sₙ = u₀ + u₁ + … + uₙ et vₙ = (1 + u₀)(1 + u₁) × … × (1 + uₙ).\nQuelle est l'expression de Sₙ pour tout entier naturel n ?",
+      "prompt": "Soit (uₙ) la suite géométrique de premier terme u₀ = 1/3 et de raison 1/3. On pose Sₙ = u₀ + u₁ + … + uₙ et vₙ = (1 + u₀)(1 + u₁) × … × (1 + uₙ).\nQuel calcul établit que Sₙ = (1/2)(1 − 1/3ⁿ⁺¹) pour tout entier naturel n ?",
       "options": [
         {
           "id": "a",
-          "text": "Sₙ = (1/2)(1 − 1/3ⁿ)"
+          "text": "Sₙ = (1/3) × (1 − (1/3)ⁿ)/(1 − 1/3), somme de n termes"
         },
         {
           "id": "b",
-          "text": "Sₙ = (3/2)(1 − 1/3ⁿ⁺¹)"
+          "text": "Sₙ = 1 × (1 − (1/3)ⁿ⁺¹)/(1 − 1/3), somme de n + 1 termes"
         },
         {
           "id": "c",
-          "text": "Sₙ = (3/2)(1 − 1/3ⁿ)"
+          "text": "Sₙ = (1/3) × (1 − (1/3)ⁿ⁺¹)/(1 + 1/3), somme de n + 1 termes"
         },
         {
           "id": "d",
-          "text": "Sₙ = (1/2)(1 − 1/3ⁿ⁺¹)"
+          "text": "Sₙ = (1/3) × (1 − (1/3)ⁿ⁺¹)/(1 − 1/3), somme de n + 1 termes"
         }
       ],
       "correctOption": "d",
-      "explanation": "Sₙ est la somme des n + 1 premiers termes d'une suite géométrique : Sₙ = u₀ × (1 − qⁿ⁺¹)/(1 − q) = (1/3) × (1 − (1/3)ⁿ⁺¹)/(2/3) = (1/2)(1 − 1/3ⁿ⁺¹) ✓. Il y a n + 1 termes de u₀ à uₙ, donc l'exposant est n + 1 et non n. Le facteur est u₀/(1 − q) = (1/3)/(2/3) = 1/2 : écrire 1/(1 − q) = 3/2 oublie le facteur u₀.",
+      "explanation": "Sₙ est la somme des n + 1 premiers termes d'une suite géométrique : Sₙ = u₀ × (1 − qⁿ⁺¹)/(1 − q) = (1/3) × (1 − (1/3)ⁿ⁺¹)/(2/3) = (1/2)(1 − 1/3ⁿ⁺¹) ✓. Il y a n + 1 termes de u₀ à uₙ, donc l'exposant est n + 1 et non n. Prendre 1 au lieu de u₀ = 1/3 donne le facteur 3/2 ; prendre 1 + q au dénominateur donne le facteur 1/4.",
       "difficulty": 2
     },
     {
@@ -163,7 +163,7 @@
         },
         {
           "id": "c",
-          "text": "(uₙ) converge vers 0, donc (vₙ) converge elle aussi, vers 0"
+          "text": "(uₙ) est convergente, donc (vₙ), construite avec (uₙ), converge elle aussi"
         },
         {
           "id": "d",
@@ -171,11 +171,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Pour tout n, 1/3ⁿ⁺¹ > 0 donc Sₙ < 1/2 et vₙ ≤ e^(Sₙ) < e^(1/2) : la suite est majorée par la constante e^(1/2). Une suite croissante et majorée converge ✓. Croissante seule ne suffit pas (la suite des entiers croît sans converger). e^(Sₙ) dépend de n : ce n'est pas un majorant constant. Enfin vₙ ≥ v₀ = 4/3 : la limite de (vₙ) ne peut pas être 0, même si uₙ → 0.",
+      "explanation": "Pour tout n, 1/3ⁿ⁺¹ > 0 donc Sₙ < 1/2 et vₙ ≤ e^(Sₙ) < e^(1/2) : la suite est majorée par la constante e^(1/2). Une suite croissante et majorée converge ✓. Croissante seule ne suffit pas (la suite des entiers croît sans converger). e^(Sₙ) dépend de n : ce n'est pas un majorant constant. Enfin la convergence de (uₙ) ne dit rien de celle d'un produit de n + 1 facteurs : elle ne suffit pas.",
       "difficulty": 3
     },
     {
-      "prompt": "Avec les notations uₖ = (1/3)ᵏ⁺¹, Sₙ = u₀ + … + uₙ et vₙ = (1 + u₀) × … × (1 + uₙ), on admet que (vₙ) converge, qu'elle est croissante avec v₀ = 4/3, et que vₙ ≤ e^(Sₙ) avec Sₙ → 1/2. On note ℓ sa limite. Quelle justification établit que 1 < ℓ ≤ √e ?",
+      "prompt": "Avec les notations uₖ = (1/3)ᵏ⁺¹, Sₙ = u₀ + … + uₙ et vₙ = (1 + u₀) × … × (1 + uₙ), on admet que (vₙ) converge, qu'elle est croissante avec v₀ > 1, et que vₙ ≤ e^(Sₙ) avec Sₙ → 1/2. On note ℓ sa limite. Quelle justification établit que 1 < ℓ ≤ √e ?",
       "options": [
         {
           "id": "a",
@@ -183,19 +183,19 @@
         },
         {
           "id": "b",
-          "text": "vₙ ≥ v₀ = 4/3 donne ℓ ≥ 4/3 > 1 ; e^(Sₙ) → √e donne ℓ ≤ √e à la limite"
+          "text": "vₙ ≥ v₀ donne ℓ ≥ v₀ > 1 ; e^(Sₙ) → √e donne ℓ ≤ √e à la limite"
         },
         {
           "id": "c",
-          "text": "vₙ ≥ v₁ = 40/27 > 1 et e^(Sₙ) ≤ e, donc 1 < ℓ ≤ √e"
+          "text": "vₙ ≥ v₁ > 1 donne ℓ ≥ v₁ > 1 ; vₙ ≤ e^(Sₙ) ≤ e donne ℓ ≤ √e"
         },
         {
           "id": "d",
-          "text": "vₙ ≥ v₀ = 4/3 > 1 et vₙ ≤ e^(Sₙ) ≤ e^(S₀) = e^(1/3) < √e, d'où 1 < ℓ ≤ √e"
+          "text": "vₙ ≥ v₀ > 1 et vₙ ≤ e^(Sₙ) ≤ e^(S₀) = e^(1/3) < √e, d'où 1 < ℓ ≤ √e"
         }
       ],
       "correctOption": "b",
-      "explanation": "(vₙ) est croissante : pour tout n, vₙ ≥ v₀ = 4/3, et le passage à la limite donne ℓ ≥ 4/3 > 1. D'autre part vₙ ≤ e^(Sₙ) et e^(Sₙ) → e^(1/2) = √e par continuité de exp, donc ℓ ≤ √e ✓. Le passage à la limite ne conserve pas les inégalités strictes : vₙ > 1 donne seulement ℓ ≥ 1, d'où l'intérêt du minorant 4/3 > 1. Majorer e^(Sₙ) par e donne seulement ℓ ≤ e, non ℓ ≤ √e : la bonne majoration est e^(Sₙ) ≤ e^(1/2) = √e. Enfin (Sₙ) est croissante : e^(Sₙ) ≥ e^(S₀) = e^(1/3), et non e^(Sₙ) ≤ e^(S₀).",
+      "explanation": "(vₙ) est croissante : pour tout n, vₙ ≥ v₀, et le passage à la limite donne ℓ ≥ v₀ > 1. D'autre part vₙ ≤ e^(Sₙ) et e^(Sₙ) → e^(1/2) = √e par continuité de exp, donc ℓ ≤ √e ✓. Le passage à la limite ne conserve pas les inégalités strictes : vₙ > 1 donne seulement ℓ ≥ 1, d'où l'intérêt du minorant fixe v₀ > 1. Majorer e^(Sₙ) par e donne seulement ℓ ≤ e, non ℓ ≤ √e. Enfin (Sₙ) est croissante : e^(Sₙ) ≥ e^(S₀) = e^(1/3), et non e^(Sₙ) ≤ e^(S₀).",
       "difficulty": 3
     }
   ]

@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (ln x)/(ln(x + 1)), de courbe 𝒞 dans un repère orthonormé.\nQuelle est l'expression de f′(x) pour tout x > 0 ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (ln x)/(ln(x + 1)), de courbe 𝒞 dans un repère orthonormé.\nQuelle expression de f′(x), avant réduction au même dénominateur, conduit à f′(x) = (x(ln(x + 1) − ln x) + ln(x + 1))/(x(x + 1) ln²(x + 1)) pour tout x > 0 ?",
       "options": [
         {
           "id": "a",
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "On admet que f(x) = (ln x)/(ln(x + 1)) est continue et strictement croissante sur ]0 ; +∞[, de limite −∞ en 0⁺ et de limite 1 en +∞. Quel est l'ensemble f(]0 ; +∞[) sur lequel f⁻¹ est définie ?",
+      "prompt": "On admet que f(x) = (ln x)/(ln(x + 1)) est continue et strictement croissante sur ]0 ; +∞[. Quel est l'ensemble f(]0 ; +∞[) sur lequel f⁻¹ est définie ?",
       "options": [
         {
           "id": "a",
@@ -159,7 +159,7 @@
         },
         {
           "id": "b",
-          "text": "]−∞ ; 1]"
+          "text": "]0 ; 1["
         },
         {
           "id": "c",
@@ -167,15 +167,15 @@
         },
         {
           "id": "d",
-          "text": "]0 ; 1["
+          "text": "]0 ; +∞["
         }
       ],
       "correctOption": "a",
-      "explanation": "Une fonction continue strictement croissante envoie l'intervalle ]0 ; +∞[ sur l'intervalle ouvert dont les bornes sont ses limites : ]−∞ ; 1[ ✓. La borne 1 est une limite, jamais atteinte, donc exclue ; ℝ exigerait une limite +∞ ; et f prend des valeurs négatives, donc ]0 ; 1[ est trop petit.",
+      "explanation": "Une fonction continue strictement croissante envoie l'intervalle ]0 ; +∞[ sur l'intervalle ouvert dont les bornes sont ses limites. En 0⁺, ln x → −∞ et ln(x + 1) → 0⁺, donc f → −∞ ; en +∞, ln(x + 1) = ln x + ln(1 + 1/x), donc f → 1. L'ensemble est ]−∞ ; 1[ ✓. ℝ et ]0 ; +∞[ exigeraient une limite +∞ en +∞ ; et f prend des valeurs négatives sur ]0 ; 1[, donc ]0 ; 1[ est trop petit.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = (ln x)/(ln(x + 1)), strictement croissante sur ]0 ; +∞[, avec f(1) = 0 et f⁻¹ continue sur ]−∞ ; 1[. Pour n ≥ 2, on pose aₙ = f⁻¹(1/n). Quelle est la limite de aₙ ?",
+      "prompt": "Soit f(x) = (ln x)/(ln(x + 1)), strictement croissante sur ]0 ; +∞[, de fonction réciproque f⁻¹ continue en 0. Pour n ≥ 2, on pose aₙ = f⁻¹(1/n). Quelle est la limite de aₙ ?",
       "options": [
         {
           "id": "a",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Quand n → +∞, 1/n → 0, et f⁻¹ est continue en 0, donc aₙ = f⁻¹(1/n) → f⁻¹(0). Or f(1) = 0, donc f⁻¹(0) = 1 : la limite est 1 ✓. L'erreur classique est de répondre 0 parce que 1/n tend vers 0 : on compose avec f⁻¹, qui ne fixe pas 0.",
+      "explanation": "Quand n → +∞, 1/n → 0, et f⁻¹ est continue en 0, donc aₙ = f⁻¹(1/n) → f⁻¹(0). Or f(1) = (ln 1)/(ln 2) = 0, donc f⁻¹(0) = 1 : la limite est 1 ✓. L'erreur classique est de répondre 0 parce que 1/n tend vers 0 : on compose avec f⁻¹, qui ne fixe pas 0.",
       "difficulty": 3
     },
     {
@@ -223,7 +223,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 2, aₙ est solution de l'équation xⁿ = x + 1, et la suite (aₙ) tend vers 1. Que vaut la limite de (aₙ)ⁿ ?",
+      "prompt": "Soit f(x) = (ln x)/(ln(x + 1)), continue et strictement croissante sur ]0 ; +∞[, de fonction réciproque f⁻¹ continue. Pour n ≥ 2, on pose aₙ = f⁻¹(1/n), c'est-à-dire f(aₙ) = 1/n. Que vaut la limite de (aₙ)ⁿ ?",
       "options": [
         {
           "id": "a",
@@ -243,7 +243,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Puisque aₙⁿ = aₙ + 1 et aₙ → 1, on a (aₙ)ⁿ → 1 + 1 = 2 ✓. L'erreur classique est d'écrire que 1ⁿ = 1 : mais aₙ n'est pas égal à 1, il tend vers 1 en restant strictement supérieur, et la forme 1^∞ est indéterminée ; ici l'équation vérifiée lève l'indétermination.",
+      "explanation": "L'égalité f(aₙ) = 1/n donne n ln(aₙ) = ln(aₙ + 1), donc (aₙ)ⁿ = aₙ + 1. De plus aₙ = f⁻¹(1/n) → f⁻¹(0) = 1. On a donc (aₙ)ⁿ → 1 + 1 = 2 ✓. L'erreur classique est d'écrire que 1ⁿ = 1 : mais aₙ n'est pas égal à 1, il tend vers 1 en restant strictement supérieur, et la forme 1^∞ est indéterminée ; ici l'équation vérifiée lève l'indétermination.",
       "difficulty": 3
     }
   ]
