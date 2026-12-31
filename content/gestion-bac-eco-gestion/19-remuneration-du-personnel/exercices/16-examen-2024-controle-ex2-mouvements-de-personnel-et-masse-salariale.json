@@ -1,0 +1,185 @@
+{
+  "title": "🏛️ Bac 2024 · session de contrôle · Exercice n° 2 ⭐⭐⭐ : mouvements de personnel, salaires bruts et masse salariale",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 16,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Entreprise « MOUNIRA », effectif de fin 2023 et mouvements du début de 2024 :\n| Élément | Cadres | TAM | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|\n| Effectif fin 2023 | 5 | 10 | 12 | 50 |\n| Départs à la retraite | 2 | 3 | 2 | 5 |\n| Recrutements externes | 2 | 4 | 5 | 15 |\nPromotions : 6 ouvriers spécialisés deviennent ouvriers qualifiés, 3 ouvriers qualifiés deviennent TAM (techniciens et agents de maîtrise), 2 TAM deviennent cadres. Quel est l'effectif prévisionnel des ouvriers qualifiés au 31/12/2024 ?",
+      "answerKey": {
+        "value": 18,
+        "tolerance": 0,
+        "unit": "personnes"
+      },
+      "explanation": "Effectif prévisionnel = effectif initial − retraites + recrutements + promus reçus − promus partis.\nOuvriers qualifiés : 12 − 2 + 5 + 6 − 3 = 18.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Entreprise « MOUNIRA », effectif de fin 2023 et mouvements du début de 2024 :\n| Élément | Cadres | TAM | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|\n| Effectif fin 2023 | 5 | 10 | 12 | 50 |\n| Départs à la retraite | 2 | 3 | 2 | 5 |\n| Recrutements externes | 2 | 4 | 5 | 15 |\nPromotions : 6 ouvriers spécialisés deviennent ouvriers qualifiés, 3 ouvriers qualifiés deviennent TAM (techniciens et agents de maîtrise), 2 TAM deviennent cadres. Un stagiaire a rempli l'annexe « Effectifs prévisionnels au 31/12/2024 ». Quelles cases sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cadres, effectif au 31/12/2024 : 7"
+        },
+        {
+          "id": "b",
+          "text": "TAM, promotion vers la catégorie supérieure : 3"
+        },
+        {
+          "id": "c",
+          "text": "TAM, effectif au 31/12/2024 : 12"
+        },
+        {
+          "id": "d",
+          "text": "Ouvriers spécialisés, promotion de la catégorie inférieure : 6"
+        },
+        {
+          "id": "e",
+          "text": "Ouvriers spécialisés, effectif au 31/12/2024 : 60"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c"
+        ]
+      },
+      "explanation": "Cadres : 5 − 2 + 2 + 2 promus = 7. TAM : 10 − 3 + 4 + 3 promus reçus − 2 promus cadres = 12.\nCe sont 2 TAM, et non 3, qui montent dans la catégorie supérieure.\nLes 6 ouvriers spécialisés promus quittent leur catégorie : la case « vers la catégorie supérieure » reçoit 6, et l'effectif est 50 − 5 + 15 − 6 = 54.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Entreprise « MOUNIRA », effectif de fin 2023 et mouvements du début de 2024 :\n| Élément | Cadres | TAM | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|\n| Effectif fin 2023 | 5 | 10 | 12 | 50 |\n| Départs à la retraite | 2 | 3 | 2 | 5 |\n| Recrutements externes | 2 | 4 | 5 | 15 |\n| Salaire brut annuel moyen 2023 | 26 400 D | 20 400 D | 13 200 D | 10 560 D |\nPromotions : 6 ouvriers spécialisés deviennent ouvriers qualifiés, 3 ouvriers qualifiés deviennent TAM (techniciens et agents de maîtrise), 2 TAM deviennent cadres. Aucune augmentation de salaire en 2024 ; un nouveau recruté touche 80 % du salaire brut annuel moyen de 2023 de sa catégorie. Associe chaque groupe à son salaire brut annuel global de 2024 (« en place » : après départs et promotions, hors recrutés).",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Cadres en place"
+        },
+        {
+          "id": "l2",
+          "text": "TAM nouvellement recrutés"
+        },
+        {
+          "id": "l3",
+          "text": "Ouvriers qualifiés en place"
+        },
+        {
+          "id": "l4",
+          "text": "Ouvriers spécialisés nouvellement recrutés"
+        },
+        {
+          "id": "r1",
+          "text": "171 600 D"
+        },
+        {
+          "id": "r2",
+          "text": "126 720 D"
+        },
+        {
+          "id": "r3",
+          "text": "132 000 D"
+        },
+        {
+          "id": "r4",
+          "text": "65 280 D"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r3"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Salaire global = effectif du groupe × salaire individuel.\nCadres en place : (5 − 2 + 2) × 26 400 = 132 000 D ; ouvriers qualifiés en place : (12 − 2 + 6 − 3) × 13 200 = 171 600 D.\nTAM recrutés : 4 × 20 400 × 80 % = 65 280 D ; ouvriers spécialisés recrutés : 15 × 10 560 × 80 % = 126 720 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Entreprise « MOUNIRA », effectif de fin 2023 et mouvements du début de 2024 :\n| Élément | Cadres | TAM | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|\n| Effectif fin 2023 | 5 | 10 | 12 | 50 |\n| Départs à la retraite | 2 | 3 | 2 | 5 |\n| Recrutements externes | 2 | 4 | 5 | 15 |\n| Salaire brut annuel moyen 2023 | 26 400 D | 20 400 D | 13 200 D | 10 560 D |\nPromotions : 6 ouvriers spécialisés deviennent ouvriers qualifiés, 3 ouvriers qualifiés deviennent TAM (techniciens et agents de maîtrise), 2 TAM deviennent cadres. Aucune augmentation de salaire en 2024 ; un nouveau recruté touche 80 % du salaire brut annuel moyen de 2023 de sa catégorie. L'annexe n° 2 imprime un total des salaires bruts de 1 165 680 D pour 2024. Quel calcul conduit à ce total ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tous les présents de fin 2024, recrutés compris, aux salaires moyens de 2023"
+        },
+        {
+          "id": "b",
+          "text": "Les anciens encore présents, reclassés, aux salaires moyens de 2023, les recrutés à 80 %"
+        },
+        {
+          "id": "c",
+          "text": "Tous les salariés de fin 2023, sans reclassement, aux salaires moyens de 2023, les recrutés à 80 %"
+        },
+        {
+          "id": "d",
+          "text": "Tous les présents de fin 2024, recrutés compris, à 80 % des salaires moyens de 2023"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Anciens dans leur catégorie de 2024 : 5 × 26 400 + 8 × 20 400 + 13 × 13 200 + 39 × 10 560 = 878 640 D.\nRecrutés : 80 % × (2 × 26 400 + 4 × 20 400 + 5 × 13 200 + 15 × 10 560) = 287 040 D.\nTotal = 878 640 + 287 040 = 1 165 680 D ✓. Partir de l'effectif de fin 2023 paierait encore les retraités et ignorerait les promotions.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Entreprise « MOUNIRA » : le total des salaires bruts de 2024 est de 1 165 680 D (annexe n° 2). Les charges connexes se calculent sur le salaire brut : CNSS 16,57 %, TFP 1 % et FOPROLOS 1 %. Quelle est la masse salariale globale de 2024, charges connexes comprises, en D ?",
+      "answerKey": {
+        "value": 1382146.776,
+        "tolerance": 1,
+        "unit": "D"
+      },
+      "explanation": "Taux des charges connexes : 16,57 % + 1 % + 1 % = 18,57 %.\nMasse salariale globale = salaires bruts + charges connexes = 1 165 680 × 1,1857 = 1 382 146,776 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Entreprise « MOUNIRA » : le total des salaires bruts de 2024 est de 1 165 680 D (annexe n° 2). Les charges connexes se calculent sur le salaire brut : CNSS 16,57 %, TFP 1 % et FOPROLOS 1 %. La masse salariale globale de 2023, charges comprises, est de 1 212 259,680 D. Quel est le taux d'évolution de la masse salariale globale de 2023 à 2024, en % arrondi au centième ?",
+      "answerKey": {
+        "value": 14.01,
+        "tolerance": 0.02,
+        "unit": "%"
+      },
+      "explanation": "Masse salariale 2024 = 1 165 680 × 1,1857 = 1 382 146,776 D.\nTaux = (1 382 146,776 − 1 212 259,680) ÷ 1 212 259,680 × 100 = 14,01 %.\nOn compare deux montants de même nature, charges comprises.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Entreprise « MOUNIRA », effectif de fin 2023 et mouvements du début de 2024 :\n| Élément | Cadres | TAM | Ouvriers qualifiés | Ouvriers spécialisés |\n|---|---|---|---|---|\n| Effectif fin 2023 | 5 | 10 | 12 | 50 |\n| Départs à la retraite | 2 | 3 | 2 | 5 |\n| Recrutements externes | 2 | 4 | 5 | 15 |\n| Salaire brut annuel moyen 2023 | 26 400 D | 20 400 D | 13 200 D | 10 560 D |\nPromotions : 6 ouvriers spécialisés deviennent ouvriers qualifiés, 3 ouvriers qualifiés deviennent TAM (techniciens et agents de maîtrise), 2 TAM deviennent cadres. Aucune augmentation de salaire en 2024 ; un nouveau recruté touche 80 % du salaire brut annuel moyen de 2023 de sa catégorie. Masse salariale globale de 2023, charges connexes comprises : 1 212 259,680 D ; total des salaires bruts de 2024 : 1 165 680 D. Les charges connexes se calculent sur le salaire brut : CNSS 16,57 %, TFP 1 % et FOPROLOS 1 %. Comment commenter l'évolution de la masse salariale face à celle de l'effectif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle progresse au même rythme que l'effectif, car aucun salaire n'augmente"
+        },
+        {
+          "id": "b",
+          "text": "Elle progresse plus vite que l'effectif, car les promus sont mieux payés"
+        },
+        {
+          "id": "c",
+          "text": "Elle recule malgré un effectif en hausse, car des salariés sont partis à la retraite"
+        },
+        {
+          "id": "d",
+          "text": "Elle progresse moins vite que l'effectif, car les recrutés sont moins payés"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Effectif : 77 − 12 retraites + 26 recrutements = 91, soit +18,18 %. Masse salariale : +14,01 %.\nLes 26 recrutés coûtent 80 % du salaire moyen de leur catégorie, ce qui freine la hausse ; payés à 100 %, ils auraient porté la masse à +21,03 %, malgré les promotions.\nLa hausse vient donc de l'effectif et des promotions, non d'une augmentation des salaires.",
+      "difficulty": 3
+    }
+  ]
+}

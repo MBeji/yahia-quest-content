@@ -1,0 +1,143 @@
+{
+  "title": "🏛️ Bac 2026 · session principale · Dossier n° 2 ⭐⭐⭐ : approvisionnement en cacao, modèle de Wilson et offres du fournisseur",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » prévoit pour 2026 une consommation régulière de 135 000 kg de cacao. Coût d'achat : 3,600 D le kg ; coût de passation : 90 D par commande ; coût de possession : 12 % par an de la valeur du stock moyen. Selon le modèle de Wilson, quel nombre annuel de commandes rend minimal le coût de gestion des stocks ?",
+      "answerKey": {
+        "value": 18,
+        "tolerance": 0
+      },
+      "explanation": "Valeur de la consommation : C = 135 000 × 3,600 = 486 000 D.\nN* = √(C × i ÷ (2 × p)) = √(486 000 × 0,12 ÷ (2 × 90)) = √324 = 18 commandes par an.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » prévoit pour 2026 une consommation régulière de 135 000 kg de cacao. Coût d'achat : 3,600 D le kg ; coût de passation : 90 D par commande ; coût de possession : 12 % par an de la valeur du stock moyen. Selon le modèle de Wilson, quelle quantité faut-il commander à chaque fois, en kg, pour que le coût de gestion des stocks soit le plus faible ?",
+      "answerKey": {
+        "value": 7500,
+        "tolerance": 0,
+        "unit": "kg"
+      },
+      "explanation": "N* = √(135 000 × 3,600 × 0,12 ÷ (2 × 90)) = √324 = 18 commandes.\nq* = Q ÷ N* = 135 000 ÷ 18 = 7 500 kg par commande, soit une commande tous les 360 ÷ 18 = 20 jours.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » prévoit pour 2026 une consommation régulière de 135 000 kg de cacao. Coût d'achat : 3,600 D le kg ; coût de passation : 90 D par commande ; coût de possession : 12 % par an de la valeur du stock moyen. L'entreprise suit le modèle de Wilson. Quel est le coût global annuel d'approvisionnement (achat + passation + possession), en D ?",
+      "answerKey": {
+        "value": 489240,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Achat : 135 000 × 3,600 = 486 000 D.\nPassation : 18 × 90 = 1 620 D. Possession : (7 500 ÷ 2) × 3,600 × 12 % = 1 620 D : les deux coûts sont égaux à l'optimum.\nCoût global = 486 000 + 1 620 + 1 620 = 489 240 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » prévoit pour 2026 une consommation régulière de 135 000 kg de cacao. Coût d'achat : 3,600 D le kg ; coût de passation : 90 D par commande ; coût de possession : 12 % par an de la valeur du stock moyen. Le fournisseur accorde une remise de 5 % sur le prix d'achat pour toute commande d'au moins 9 000 kg ; l'entreprise commanderait 9 000 kg à chaque fois. Combien de commandes passerait-elle dans l'année ?",
+      "answerKey": {
+        "value": 15,
+        "tolerance": 0
+      },
+      "explanation": "Nombre de commandes = consommation annuelle ÷ quantité par commande = 135 000 ÷ 9 000 = 15 commandes par an.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » prévoit pour 2026 une consommation régulière de 135 000 kg de cacao. Coût d'achat : 3,600 D le kg ; coût de passation : 90 D par commande ; coût de possession : 12 % par an de la valeur du stock moyen. Le fournisseur accorde une remise de 5 % sur le prix d'achat pour toute commande d'au moins 9 000 kg ; l'entreprise commanderait 9 000 kg à chaque fois. Le stock est évalué au prix d'achat remisé. Quel serait le coût global annuel d'approvisionnement (achat + passation + possession), en D ?",
+      "answerKey": {
+        "value": 464896.8,
+        "tolerance": 0.01,
+        "unit": "D"
+      },
+      "explanation": "Prix remisé : 3,600 × 95 % = 3,420 D le kg. Achat : 135 000 × 3,420 = 461 700 D.\nPassation : 15 × 90 = 1 350 D.\nPossession : (9 000 ÷ 2) × 3,420 × 12 % = 1 846,800 D.\nCoût global = 461 700 + 1 350 + 1 846,800 = 464 896,800 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » prévoit pour 2026 une consommation régulière de 135 000 kg de cacao. Coût d'achat : 3,600 D le kg ; coût de passation : 90 D par commande ; coût de possession : 12 % par an de la valeur du stock moyen. Le fournisseur livre gratuitement 20 % de la quantité commandée, en plus de celle-ci, pour toute commande d'au moins 11 250 kg ; l'entreprise commanderait 11 250 kg à chaque fois et ses besoins de l'année resteraient de 135 000 kg, kg gratuits compris. Combien de commandes passerait-elle dans l'année ?",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Quantité reçue par commande : 11 250 × 1,20 = 13 500 kg.\nNombre de commandes = 135 000 ÷ 13 500 = 10 commandes par an.\nPiège courant : diviser par la seule quantité commandée (135 000 ÷ 11 250 = 12).",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« YASMINE » prévoit pour 2026 une consommation régulière de 135 000 kg de cacao. Coût d'achat : 3,600 D le kg ; coût de passation : 90 D par commande ; coût de possession : 12 % par an de la valeur du stock moyen. Le fournisseur livre gratuitement 20 % de la quantité commandée, en plus de celle-ci, pour toute commande d'au moins 11 250 kg ; l'entreprise commanderait 11 250 kg à chaque fois et ses besoins de l'année resteraient de 135 000 kg, kg gratuits compris. Le sujet indique que l'achat d'une commande coûte 40 500 D. Quel calcul le vérifie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le prix de 3,600 D appliqué aux kg commandés, augmentés de 20 %"
+        },
+        {
+          "id": "b",
+          "text": "Le prix de 3,600 D, baissé de 20 %, appliqué aux kg commandés"
+        },
+        {
+          "id": "c",
+          "text": "Le prix de 3,600 D appliqué aux kg commandés, seuls facturés"
+        },
+        {
+          "id": "d",
+          "text": "Le prix de 3,600 D, baissé de 20 %, appliqué aux kg reçus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les kg gratuits ne sont pas facturés : on paie seulement les 11 250 kg commandés.\nCoût d'achat d'une commande = 11 250 × 3,600 = 40 500 D : la valeur est vérifiée.\nPiège courant : facturer aussi les kg gratuits (48 600 D), ou traiter les 20 % gratuits comme une remise de 20 % sur le prix (32 400 D).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » prévoit pour 2026 une consommation régulière de 135 000 kg de cacao. Coût d'achat : 3,600 D le kg ; coût de passation : 90 D par commande ; coût de possession : 12 % par an de la valeur du stock moyen. Le fournisseur livre gratuitement 20 % de la quantité commandée, en plus de celle-ci, pour toute commande d'au moins 11 250 kg ; l'entreprise commanderait 11 250 kg à chaque fois et ses besoins de l'année resteraient de 135 000 kg, kg gratuits compris. Quel serait le coût d'achat moyen d'un kg de cacao reçu, en D ?",
+      "answerKey": {
+        "value": 3,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Coût d'achat d'une commande : 11 250 × 3,600 = 40 500 D, pour 11 250 × 1,20 = 13 500 kg reçus.\nCoût moyen = 40 500 ÷ 13 500 = 3 D le kg, au lieu de 3,600 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« YASMINE » prévoit pour 2026 une consommation régulière de 135 000 kg de cacao. Coût d'achat : 3,600 D le kg ; coût de passation : 90 D par commande ; coût de possession : 12 % par an de la valeur du stock moyen. Le fournisseur livre gratuitement 20 % de la quantité commandée, en plus de celle-ci, pour toute commande d'au moins 11 250 kg ; l'entreprise commanderait 11 250 kg à chaque fois et ses besoins de l'année resteraient de 135 000 kg, kg gratuits compris. Le stock est évalué au coût d'achat moyen du kg reçu. Quel serait le coût global annuel d'approvisionnement (achat + passation + possession), en D ?",
+      "answerKey": {
+        "value": 408330,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Kg reçus par commande : 13 500 ; commandes : 135 000 ÷ 13 500 = 10 ; coût moyen : 40 500 ÷ 13 500 = 3 D.\nAchat : 135 000 × 3 = 405 000 D. Passation : 10 × 90 = 900 D.\nPossession : (13 500 ÷ 2) × 3 × 12 % = 2 430 D.\nCoût global = 405 000 + 900 + 2 430 = 408 330 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« YASMINE » prévoit pour 2026 une consommation régulière de 135 000 kg de cacao. Coût d'achat : 3,600 D le kg ; coût de passation : 90 D par commande ; coût de possession : 12 % par an de la valeur du stock moyen.\n\nOffre 1 : remise de 5 % sur le prix pour une commande d'au moins 9 000 kg.\nOffre 2 : 20 % de kg gratuits en plus pour une commande d'au moins 11 250 kg, les besoins de l'année restant de 135 000 kg, kg gratuits compris.\n\nL'entreprise commanderait la quantité minimale de l'offre choisie ; sans offre, elle suit le modèle de Wilson. D'après le coût global annuel d'approvisionnement (achat + passation + possession), que doit-elle décider ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Accepter l'offre 1, dont le coût global annuel est le plus faible des trois"
+        },
+        {
+          "id": "b",
+          "text": "Accepter l'offre 2, dont le coût global annuel est le plus faible des trois"
+        },
+        {
+          "id": "c",
+          "text": "Refuser les deux offres, car le surcoût de possession dépasse l'économie d'achat"
+        },
+        {
+          "id": "d",
+          "text": "Refuser les deux offres, car s'écarter du modèle de Wilson augmente le coût global"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Coûts globaux annuels : Wilson 489 240 D ; offre 1 : 464 896,800 D ; offre 2 : 408 330 D.\nLes deux offres sont meilleures que Wilson au prix de base, mais l'offre 2 fait économiser 489 240 − 408 330 = 80 910 D par an : on l'accepte.\nPiège courant : le modèle de Wilson minimise le coût de gestion à prix constant ; quand le prix d'achat baisse avec la quantité, on compare les coûts globaux.",
+      "difficulty": 3
+    }
+  ]
+}

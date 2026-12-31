@@ -36,7 +36,13 @@ function readPaper(file, parties) {
     if (/^## Corrigé/.test(line)) break;
     if (parties && /^## Exercice \d/.test(line)) {
       if (/^## Exercice \d+ \(.*Deuxième partie/i.test(line)) partie = 1;
-      papers.push({ part: null, n: papers.length + 1, partie });
+      const own = /^## Exercice \d+ \((\d+(?:,\d+)?) points?\)/.exec(line);
+      papers.push({
+        part: null,
+        n: papers.length + 1,
+        partie,
+        points: own ? Number(own[1].replace(",", ".")) : undefined,
+      });
       if (!line.startsWith(`## Exercice ${papers.length} `))
         throw new Error(`${file} : numérotation rompue — ${line}`);
       continue;
@@ -80,7 +86,11 @@ function spread(papers, parties, refs) {
       ),
     ).questions.length;
   parties.forEach((points, partie) => {
-    const mine = papers.filter((p) => p.partie === partie);
+    const all = papers.filter((p) => p.partie === partie);
+    // Un barème imprimé pour l'exercice lui-même se garde ; le reste de la partie se répartit.
+    const mine = all.filter((p) => p.points === undefined);
+    points -= all.reduce((s, p) => s + (p.points ?? 0), 0);
+    if (!mine.length) return;
     const sizes = mine.map((p) => size(refs[papers.indexOf(p)]));
     const sum = sizes.reduce((a, b) => a + b, 0);
     const raw = sizes.map((s) => (points * 10 * s) / sum);
@@ -117,9 +127,7 @@ for (const e of config.epreuves) {
   sessions.forEach((session, i) => {
     const papers = readPaper(join(dir, `${session}.md`), e.parties);
     if (e.parties) {
-      const refs = papers.map((p) =>
-        findMissions(e.sujets["*"], session, p.n),
-      );
+      const refs = papers.map((p) => findMissions(e.sujets["*"], session, p.n));
       const bad = refs.flatMap((r, k) =>
         r.length === 1 ? [] : [`ex${k + 1} : ${r.length} mission`],
       );

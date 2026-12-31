@@ -1,0 +1,110 @@
+{
+  "title": "🏛️ Bac 2025 · session de contrôle · Exercice n° 1 ⭐⭐⭐ : approvisionner un tissu selon Wilson, avec ou sans stock de sécurité",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 14,
+  "questions": [
+    {
+      "prompt": "« TISSULUX » revend un tissu au prix de 20 D le mètre HTVA ; le taux de marque est de 20 %. Quel calcul vérifie que le coût d'achat d'un mètre est de 16 D ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 − 20 × 20 % : la marque porte sur le prix de vente"
+        },
+        {
+          "id": "b",
+          "text": "20 ÷ 1,20 : la marque s'ajoute au coût d'achat du mètre de tissu",
+          "misconceptionTag": "gestion.prix.base-du-taux-confondue"
+        },
+        {
+          "id": "c",
+          "text": "20 × 1,19 × 80 % : la marque porte sur le prix TTC"
+        },
+        {
+          "id": "d",
+          "text": "20 − 20 × 19 % : la TVA se retire du prix de vente"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Taux de marque = marge ÷ prix de vente HT. Marge = 20 × 20 % = 4 D.\nCoût d'achat = 20 − 4 = 16 D ✓.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TISSULUX », année 2025 (modèle de Wilson) : achats réguliers de 43 750 m de tissu au coût d'achat de 16 D le mètre ; coût de possession de 20 % de la valeur du stock moyen ; coût de passation de 700 D par commande. Quel est le nombre optimal de commandes par an ?",
+      "answerKey": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "explanation": "Coût total = 700 × N + 20 % × 16 × 43 750 ÷ (2 × N).\nN* = √(43 750 × 16 × 0,20 ÷ (2 × 700)) = √100 = 10 commandes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TISSULUX », année 2025 (modèle de Wilson) : achats réguliers de 43 750 m de tissu au coût d'achat de 16 D le mètre ; coût de possession de 20 % de la valeur du stock moyen ; coût de passation de 700 D par commande. Quel est, au rythme optimal, le coût total d'approvisionnement (coût de gestion des stocks), en D ?",
+      "answerKey": {
+        "value": 14000,
+        "tolerance": 0
+      },
+      "explanation": "N* = 10 ; lot = 43 750 ÷ 10 = 4 375 m.\nPassation : 10 × 700 = 7 000 D ; possession : (4 375 ÷ 2) × 16 × 20 % = 7 000 D.\nTotal = 14 000 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TISSULUX », année 2025 (modèle de Wilson) : achats réguliers de 43 750 m de tissu au coût d'achat de 16 D le mètre ; coût de possession de 20 % de la valeur du stock moyen ; coût de passation de 700 D par commande. L'entreprise envisage un stock de sécurité de 2 000 m. De combien le coût de possession annuel varie-t-il, en D ? Une hausse se note positive, une baisse négative.",
+      "answerKey": {
+        "value": 6400,
+        "tolerance": 0
+      },
+      "explanation": "Le stock de sécurité est détenu toute l'année : 2 000 × 16 × 20 % = 6 400 D. Le coût de possession augmente de ce montant.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TISSULUX », année 2025 (modèle de Wilson) : achats réguliers de 43 750 m de tissu au coût d'achat de 16 D le mètre ; coût de possession de 20 % de la valeur du stock moyen ; coût de passation de 700 D par commande. Avec un stock de sécurité de 2 000 m, quel devient le coût total d'approvisionnement, en D ?",
+      "answerKey": {
+        "value": 20400,
+        "tolerance": 0
+      },
+      "explanation": "Sans sécurité : 7 000 (passation) + 7 000 (possession) = 14 000 D.\nSécurité : 2 000 × 16 × 20 % = 6 400 D.\nTotal = 20 400 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "« TISSULUX », année 2025 (modèle de Wilson) : achats réguliers de 43 750 m de tissu au coût d'achat de 16 D le mètre ; coût de possession de 20 % de la valeur du stock moyen ; coût de passation de 700 D par commande. Quelles sont les conséquences de la mise en place d'un stock de sécurité de 2 000 m ? Cochez toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le stock moyen augmente de 2 000 m"
+        },
+        {
+          "id": "b",
+          "text": "Le stock moyen augmente de 1 000 m"
+        },
+        {
+          "id": "c",
+          "text": "Le nombre optimal de commandes reste le même"
+        },
+        {
+          "id": "d",
+          "text": "Le coût de passation annuel augmente"
+        },
+        {
+          "id": "e",
+          "text": "Le coût de possession annuel augmente"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "La réserve n'est pas consommée : elle s'ajoute en entier au stock moyen et alourdit la possession. Elle ne change ni les quantités à acheter par an ni le nombre optimal de commandes, donc pas le coût de passation.",
+      "difficulty": 3
+    }
+  ]
+}

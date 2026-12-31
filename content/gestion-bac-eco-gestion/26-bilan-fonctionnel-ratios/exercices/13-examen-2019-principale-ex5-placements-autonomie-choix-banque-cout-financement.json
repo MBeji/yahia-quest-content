@@ -47,11 +47,11 @@
         },
         {
           "id": "d",
-          "text": "41 812,50 D"
+          "text": "15 750 D"
         }
       ],
       "correctOption": "b",
-      "explanation": "Avec des amortissements constants, chaque année rembourse la même fraction du capital : 150 000 ÷ 5 = 30 000 D ✓, quel que soit le taux. Les intérêts, eux, diminuent avec le capital restant dû. Piège courant : diviser par 4 (37 500 D), donner l'annuité de la première année, amortissement plus intérêts (45 750 D), ou le décaissement net de cette année (41 812,50 D).",
+      "explanation": "Avec des amortissements constants, chaque année rembourse la même fraction du capital : 150 000 ÷ 5 = 30 000 D ✓, quel que soit le taux. Les intérêts, eux, diminuent avec le capital restant dû. Piège courant : diviser par 4 (37 500 D), donner l'annuité de la première année, amortissement plus intérêts (45 750 D), ou ses seuls intérêts (15 750 D).",
       "difficulty": 2
     },
     {
@@ -127,27 +127,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "L'entreprise emprunte 150 000 D à 10 % l'an, sur 5 ans, par annuités constantes (banque B) calculées avec le facteur 0,263 797 5. Le taux d'impôt est de 25 %. Quel est le décaissement net de la première année (annuité − économie d'impôt sur les intérêts) ?",
+      "prompt": "L'entreprise emprunte 150 000 D à 10 % l'an, sur 5 ans, par annuités constantes (banque B). On donne i ÷ (1 − (1 + i)⁻ⁿ) au taux de 10 % : 0,263 797 5 pour n = 5 et 0,315 470 8 pour n = 4. Le taux d'impôt est de 25 %. Quel est le décaissement net de la première année (annuité − économie d'impôt sur les intérêts), arrondi au dinar ?",
       "options": [
         {
           "id": "a",
-          "text": "43 319,63 D"
+          "text": "43 320 D"
         },
         {
           "id": "b",
-          "text": "29 677,22 D"
+          "text": "29 677 D"
         },
         {
           "id": "c",
-          "text": "20 819,63 D"
+          "text": "20 820 D"
         },
         {
           "id": "d",
-          "text": "35 819,63 D"
+          "text": "35 820 D"
         }
       ],
       "correctOption": "d",
-      "explanation": "Intérêts de la 1re année = 150 000 × 10 % = 15 000 D. Économie d'impôt = 15 000 × 25 % = 3 750 D. Décaissement net = annuité − économie = 39 569,625 − 3 750 = 35 819,63 D ✓ : seule la part intérêts est déductible, pas le capital. Piège courant : ajouter l'économie au lieu de la retrancher (43 319,63 D), l'appliquer à toute l'annuité (29 677,22 D) ou la retrancher de la seule part de capital (20 819,63 D).",
+      "explanation": "Intérêts de la 1re année = 150 000 × 10 % = 15 000 D. Économie d'impôt = 15 000 × 25 % = 3 750 D. Décaissement net = annuité − économie = 39 569,625 − 3 750 = 35 819,63 D, soit 35 820 D ✓ : seule la part intérêts est déductible, pas le capital. Piège courant : ajouter l'économie au lieu de la retrancher (43 320 D), l'appliquer à toute l'annuité (29 677 D) ou la retrancher de la seule part de capital (20 820 D).",
       "difficulty": 3
     },
     {
@@ -199,7 +199,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "ALUMATLAS finance un investissement de 250 000 D (amorti linéairement sur 20 ans, revendu après 5 ans pour sa valeur comptable nette) par 100 000 D de fonds propres et un emprunt de 150 000 D à 10 % sur 5 ans en annuités constantes (facteur 0,263 797 5). Intérêts annuels : 15 000 ; 12 543,038 ; 9 840,379 ; 6 867,454 ; 3 597,254 D. Impôt à 25 %, actualisation à 12 % (coefficients : 0,892 857 ; 0,797 194 ; 0,711 780 ; 0,635 518 ; 0,567 427). Quel est le coût net de financement (flux actualisés, année 0 comprise) ?",
+      "prompt": "ALUMATLAS finance un investissement de 250 000 D (amorti linéairement sur 20 ans, revendu après 5 ans pour sa valeur comptable nette) par 100 000 D de fonds propres et un emprunt de 150 000 D à 10 % sur 5 ans en annuités constantes. On donne i ÷ (1 − (1 + i)⁻ⁿ) au taux de 10 % : 0,263 797 5 pour n = 5 et 0,315 470 8 pour n = 4. Intérêts annuels : 15 000 ; 12 543,038 ; 9 840,379 ; 6 867,454 ; 3 597,254 D. Impôt à 25 %, actualisation à 12 % (coefficients : 0,892 857 ; 0,797 194 ; 0,711 780 ; 0,635 518 ; 0,567 427). Quel est le coût net de financement (flux actualisés, année 0 comprise) ?",
       "options": [
         {
           "id": "a",
@@ -219,7 +219,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Année 0 : −250 000 + 150 000 = −100 000 D. Années 1 à 5 : −annuité + économie d'impôt sur l'amortissement (12 500 × 25 %) + économie sur les intérêts (intérêts × 25 %), et à l'année 5, en plus, valeur résiduelle = VCN = 250 000 − 5 × 12 500. L'actualisation des flux donne ≈ −115 782 D ✓ : le coût est inférieur au seuil de 120 000 D exigé. Piège courant : oublier l'économie sur l'amortissement (−127 047 D), oublier la valeur résiduelle (−222 174 D) ou la prendre égale au prix d'achat (−80 317 D).",
+      "explanation": "Année 0 : −250 000 + 150 000 = −100 000 D. Annuité = 150 000 × 0,263 797 5 = 39 569,625 D. Années 1 à 5 : −annuité + économie d'impôt sur l'amortissement (12 500 × 25 %) + économie sur les intérêts (intérêts × 25 %), et à l'année 5, en plus, valeur résiduelle = VCN = 250 000 − 5 × 12 500. L'actualisation des flux donne ≈ −115 782 D ✓ : le coût est inférieur au seuil de 120 000 D exigé. Piège courant : oublier l'économie sur l'amortissement (−127 047 D), oublier la valeur résiduelle (−222 174 D) ou la prendre égale au prix d'achat (−80 317 D).",
       "difficulty": 3
     }
   ]
