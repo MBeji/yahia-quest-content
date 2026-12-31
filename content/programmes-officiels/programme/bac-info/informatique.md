@@ -2337,17 +2337,22 @@ ex.9 et 13-16 → 5b, ex.1 mixte : a → 5a, b-d → 5b ; ch.7 ex.1-2 → 7a, ex
 | 8 | `06-algorithmes-approximation` | Les algorithmes d'approximation (ch.6) | 187-212 |
 | 9 | `07a-tri-rapide-hanoi` | Tri rapide, Hanoï, tri comptage (ch.7) | 213-226 |
 | 10 | `07b-voyageur-huit-dames` | Voyageur de commerce, huit dames, retour sur trace (ch.7) | 226-245 |
+| 11 | `08-interface-graphique` | Qt Designer et PyQt5, épreuve pratique (Aides pédagogiques 2022, voir § 0) | — |
+
+Les chapitres 9 et 10 sont facultatifs (`optional` au manifeste) : hors programme actuel (§ 0.4), sauf le tri
+comptage. Ils s'annoncent comme un approfondissement.
 
 > `[?]` Les chapitres 2 et 3 portent chacun 8 notions : gardés entiers ; le ch.3 a un découpage possible
 > (« insertion & Shell » / « fusion, classement & autres tris »). Choix éditorial à confirmer par Mohamed.
 
 ## 6. Sources croisées et incertitudes
 
-- **Source unique** : `4sci_AP.pdf` (voir l'en-tête). Aucun guide enseignant, aucun programme officiel ministériel
-  au corpus (R-3) : le manuel prime. Bibliographie/webographie p.246-247 : résumées en fin de section ch.7.
+- **Sources** : le manuel `4sci_AP.pdf` (voir l'en-tête) et, depuis le 2026-12-30, les documents du Ministère du
+  § 0.1, qui priment sur lui. Bibliographie/webographie p.246-247 : résumées en fin de section ch.7.
 - **Lecture** : p.7-247 lues en couche texte ; sondage image — ch.1 40/66 p. (2 écarts) ; ch.2-3 18/50 (5) ;
   ch.4-5 64/64 (20 pages touchées) ; ch.6-7 38/61 (10). Les écarts portent sur des formules, exposants, symboles
   ou figures ; **aucun sur le code Pascal ni sur les algorithmes**. Détail dans la « Fiche de lecture » de
   chaque section.
 - **À valider** : (1) ~~relecture R-7~~ faite le 2026-11-07 (2 auditeurs opus indépendants, 0 BLOCKER, 16 constats corrigés puis revérifiés) ; (2) code CNP du manuel ; (3) niveaux de
-  difficulté par exercice ; (4) sujets d'examen du Bac informatique (non au Drive à ce jour).
+  difficulté par exercice ; (4) ~~sujets d'examen~~ : 22 sujets d'algorithmique 2009-2019 et
+  10 de 2020-2026 transcrits ; manquent 2020 principale, 2022 (deux sessions) et 2024 principale.
