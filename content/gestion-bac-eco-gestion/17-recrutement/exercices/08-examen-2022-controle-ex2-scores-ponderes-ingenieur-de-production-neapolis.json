@@ -1,0 +1,99 @@
+{
+  "title": "🏛️ Bac 2022 · session de contrôle · Exercice 2 ⭐⭐ : grille de sélection pondérée et choix d'un ingénieur de production",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 8,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Recrutement d'un ingénieur de production par la société « Neapolis ». Coefficients : formation 4, expérience professionnelle 2, attitudes 3, disponibilité 2, âge 2. Notes sur 5 (formation ; expérience ; attitudes ; disponibilité ; âge). Avant de remplir le tableau des scores, cochez les affirmations exactes sur la pondération.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La formation est le critère qui pèse le plus dans le choix"
+        },
+        {
+          "id": "b",
+          "text": "La disponibilité et l'âge pèsent chacun autant que l'expérience"
+        },
+        {
+          "id": "c",
+          "text": "La somme des coefficients des cinq critères est égale à 13"
+        },
+        {
+          "id": "d",
+          "text": "Les attitudes pèsent autant que la formation dans le score"
+        },
+        {
+          "id": "e",
+          "text": "Une note de 5 sur l'âge rapporte 5 points au score"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      "explanation": "Le coefficient mesure l'importance du critère : formation 4 (la plus forte), attitudes 3, puis 2 pour l'expérience, la disponibilité et l'âge ; somme 13. Une note de 5 en âge rapporte 5 × 2 = 10 points.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Recrutement d'un ingénieur de production par la société « Neapolis ». Coefficients : formation 4, expérience professionnelle 2, attitudes 3, disponibilité 2, âge 2. Notes sur 5 (formation ; expérience ; attitudes ; disponibilité ; âge). Candidat 1 : 3,75 ; 3,75 ; 4,00 ; 3,50 ; 3,75. Quel est le score pondéré du candidat 1 ?",
+      "answerKey": {
+        "value": 49,
+        "tolerance": 0.001
+      },
+      "explanation": "Score = somme des notes × coefficients = 3,75 × 4 + 3,75 × 2 + 4,00 × 3 + 3,50 × 2 + 3,75 × 2 = 15 + 7,5 + 12 + 7 + 7,5 = 49.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Recrutement d'un ingénieur de production par la société « Neapolis ». Coefficients : formation 4, expérience professionnelle 2, attitudes 3, disponibilité 2, âge 2. Notes sur 5 (formation ; expérience ; attitudes ; disponibilité ; âge). Candidat 2 : 4,00 ; 3,25 ; 3,50 ; 4,00 ; 3,50. Quel est le score pondéré du candidat 2 ?",
+      "answerKey": {
+        "value": 48,
+        "tolerance": 0.001
+      },
+      "explanation": "Score = 4,00 × 4 + 3,25 × 2 + 3,50 × 3 + 4,00 × 2 + 3,50 × 2 = 16 + 6,5 + 10,5 + 8 + 7 = 48.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Recrutement d'un ingénieur de production par la société « Neapolis ». Coefficients : formation 4, expérience professionnelle 2, attitudes 3, disponibilité 2, âge 2. Notes sur 5 (formation ; expérience ; attitudes ; disponibilité ; âge). Candidat 3 : 3,50 ; 4,00 ; 3,00 ; 3,00 ; 4,00. Quel est le score pondéré du candidat 3 ?",
+      "answerKey": {
+        "value": 45,
+        "tolerance": 0.001
+      },
+      "explanation": "Score = 3,50 × 4 + 4,00 × 2 + 3,00 × 3 + 3,00 × 2 + 4,00 × 2 = 14 + 8 + 9 + 6 + 8 = 45.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Recrutement d'un ingénieur de production par la société « Neapolis ». Coefficients : formation 4, expérience professionnelle 2, attitudes 3, disponibilité 2, âge 2. Notes sur 5 (formation ; expérience ; attitudes ; disponibilité ; âge). Candidat 1 : 3,75 ; 3,75 ; 4,00 ; 3,50 ; 3,75. Candidat 2 : 4,00 ; 3,25 ; 3,50 ; 4,00 ; 3,50. Candidat 3 : 3,50 ; 4,00 ; 3,00 ; 3,00 ; 4,00. Quel candidat sera convoqué à un entretien avec le gérant, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le candidat 1 : son score pondéré est le plus élevé des trois"
+        },
+        {
+          "id": "b",
+          "text": "Le candidat 2 : sa note de formation est la plus élevée des trois"
+        },
+        {
+          "id": "c",
+          "text": "Le candidat 3 : ses notes d'expérience et d'âge sont les meilleures"
+        },
+        {
+          "id": "d",
+          "text": "Le candidat 2 : sa note de disponibilité est la plus élevée des trois"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Scores pondérés : 49 pour le candidat 1, 48 pour le candidat 2, 45 pour le candidat 3. La méthode des scores retient le total le plus élevé : le candidat 1 est convoqué. Juger sur un seul critère, même le plus pondéré, ignore les quatre autres.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "🏛️ Bac 2022 · session principale · Exercice 2 ⭐⭐⭐ : niveaux de stock, première commande et modèle de Wilson",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Quelle est la consommation journalière, en mètres ?",
+      "answerKey": {
+        "value": 271,
+        "unit": "mètres"
+      },
+      "explanation": "Consommation journalière = consommation annuelle ÷ 360 = 97 560 ÷ 360 = 271 mètres par jour.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Délai de livraison : 7 jours ; stock de sécurité : 9 jours de consommation. Quel est le stock de sécurité, en mètres ?",
+      "answerKey": {
+        "value": 2439,
+        "unit": "mètres"
+      },
+      "explanation": "Consommation journalière = 97 560 ÷ 360 = 271 m. Stock de sécurité = 9 jours × 271 = 2 439 mètres.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Délai de livraison : 7 jours ; stock de sécurité : 9 jours de consommation. Quel est le stock minimum, en mètres ?",
+      "answerKey": {
+        "value": 1897,
+        "unit": "mètres"
+      },
+      "explanation": "Stock minimum = consommation pendant le délai de livraison = 7 jours × (97 560 ÷ 360) = 7 × 271 = 1 897 mètres.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Délai de livraison : 7 jours ; stock de sécurité : 9 jours de consommation. Quel est le stock d'alerte, en mètres ?",
+      "answerKey": {
+        "value": 4336,
+        "unit": "mètres"
+      },
+      "explanation": "Stock d'alerte = stock minimum + stock de sécurité = 7 × 271 + 9 × 271 = 1 897 + 2 439 = 4 336 mètres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Délai de livraison : 7 jours ; stock de sécurité : 9 jours de consommation. Le stock au 01/01/2022 est de 10 840 mètres et la société consomme tous les jours. À quelle date passe-t-elle sa première commande ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le 25 janvier 2022"
+        },
+        {
+          "id": "b",
+          "text": "Le 1er février 2022",
+          "misconceptionTag": "gestion.stock.niveaux-confondus"
+        },
+        {
+          "id": "c",
+          "text": "Le 3 février 2022",
+          "misconceptionTag": "gestion.stock.niveaux-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Le 9 février 2022"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La commande part quand le stock atteint le stock d'alerte, 4 336 m. Consommation possible avant cela : 10 840 − 4 336 = 6 504 m, soit 6 504 ÷ 271 = 24 jours à partir du 01/01 : la commande est passée le 25/01/2022. Viser le stock minimum donne le 3 février, le stock de sécurité le 1er février, la rupture le 10 février.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Coût de passation et de réception d'une commande : 1 355 D ; coût de possession : 1 D par mètre et par an. La gestion suit le modèle de Wilson. Quelle est la cadence optimale d'approvisionnement N* (nombre de commandes par an) ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "commandes"
+      },
+      "explanation": "Le coût de possession est donné par mètre : N* = √(Q × coût de possession unitaire ÷ (2 × coût de passation)) = √(97 560 × 1 ÷ (2 × 1 355)) = √36 = 6 commandes par an, soit une tous les 2 mois.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Coût de passation et de réception d'une commande : 1 355 D ; coût de possession : 1 D par mètre et par an. La gestion suit le modèle de Wilson. Quelle est la quantité optimale q* par commande, en mètres ?",
+      "answerKey": {
+        "value": 16260,
+        "unit": "mètres"
+      },
+      "explanation": "N* = √(97 560 ÷ (2 × 1 355)) = 6 commandes. Quantité par commande q* = Q ÷ N* = 97 560 ÷ 6 = 16 260 mètres.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Coût de passation et de réception d'une commande : 1 355 D ; coût de possession : 1 D par mètre et par an. Le modèle de Wilson est appliqué, mais le fournisseur ne vend que par multiples de 100 mètres et toute rupture est interdite. Quelle politique retenir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Commander 16 300 m, sans changer le rythme des commandes"
+        },
+        {
+          "id": "b",
+          "text": "Commander 16 200 m, sans changer le rythme des commandes"
+        },
+        {
+          "id": "c",
+          "text": "Commander 16 300 m, avec une commande de moins dans l'année"
+        },
+        {
+          "id": "d",
+          "text": "Commander 16 200 m, avec une demi-commande de plus par an"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La quantité optimale, 97 560 ÷ 6 = 16 260 m, n'est pas un multiple de 100. Avec 16 200 m, six commandes ne livrent que 97 200 m : rupture. On retient 16 300 m ; six commandes livrent 97 800 m, et une de moins ne suffirait pas (81 500 m) : le rythme reste d'une commande tous les 2 mois.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Nouvelle de confection » consomme régulièrement 97 560 mètres de tissu en toile par an (360 jours). Coût de passation et de réception d'une commande : 1 355 D ; coût de possession : 1 D par mètre et par an. La gestion suit le modèle de Wilson, avec des commandes par multiples de 100 mètres et aucune rupture. Calculez le coût global annuel : passation plus possession du stock moyen q ÷ 2 (stock de sécurité non compris), en dinars.",
+      "answerKey": {
+        "value": 16280,
+        "unit": "D"
+      },
+      "explanation": "N = 6 commandes de 16 300 m. Coût de passation = 6 × 1 355 = 8 130 D. Coût de possession = (16 300 ÷ 2) × 1 = 8 150 D. Coût global = 8 130 + 8 150 = 16 280 D.",
+      "difficulty": 3
+    }
+  ]
+}

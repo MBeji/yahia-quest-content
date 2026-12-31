@@ -1,0 +1,166 @@
+{
+  "title": "🏛️ Bac 2021 · session de contrôle · Exercice n° 1 ⭐⭐⭐ : niveaux de stock, rotation et BFR d'une fromagerie",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 10,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "L'entreprise « FROMAGERIE » prévoit pour son fromage mozzarella, au 1er trimestre 2021, les ventes et achats suivants (un mois compte 25 jours d'activité) :\n\n| En kg | Janvier | Février | Mars |\n|---|---|---|---|\n| Ventes | 250 | 450 | 375 |\n| Achats | 90 | 540 | 355 |\n\nAssocier à chaque mois la quantité vendue par jour d'activité.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Janvier"
+        },
+        {
+          "id": "l2",
+          "text": "Février"
+        },
+        {
+          "id": "l3",
+          "text": "Mars"
+        },
+        {
+          "id": "r1",
+          "text": "10 kg"
+        },
+        {
+          "id": "r2",
+          "text": "15 kg"
+        },
+        {
+          "id": "r3",
+          "text": "18 kg"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r2"
+          ]
+        ]
+      },
+      "explanation": "Vente par jour = ventes du mois ÷ 25 : janvier 250 ÷ 25 = 10 kg ; février 450 ÷ 25 = 18 kg ; mars 375 ÷ 25 = 15 kg.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « FROMAGERIE » prévoit pour son fromage mozzarella, au 1er trimestre 2021, les ventes et achats suivants (un mois compte 25 jours d'activité) :\n\n| En kg | Janvier | Février | Mars |\n|---|---|---|---|\n| Ventes | 250 | 450 | 375 |\n| Achats | 90 | 540 | 355 |\n\nDélai de livraison : 4 jours d'activité ; stock de sécurité : 28 kg. Quelle quantité est vendue pendant le délai de livraison en février, en kg ?",
+      "answerKey": {
+        "value": 72,
+        "tolerance": 0
+      },
+      "explanation": "Ventes pendant le délai = vente par jour × 4 = (450 ÷ 25) × 4 = 18 × 4 = 72 kg. C'est le stock minimum du mois.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « FROMAGERIE » prévoit pour son fromage mozzarella, au 1er trimestre 2021, les ventes et achats suivants (un mois compte 25 jours d'activité) :\n\n| En kg | Janvier | Février | Mars |\n|---|---|---|---|\n| Ventes | 250 | 450 | 375 |\n| Achats | 90 | 540 | 355 |\n\nDélai de livraison : 4 jours d'activité ; stock de sécurité : 28 kg. Quel est le stock d'alerte de février, en kg ?",
+      "answerKey": {
+        "value": 100,
+        "tolerance": 0
+      },
+      "explanation": "Stock d'alerte = ventes pendant le délai + stock de sécurité = 18 × 4 + 28 = 72 + 28 = 100 kg.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'entreprise « FROMAGERIE » prévoit pour son fromage mozzarella, au 1er trimestre 2021, les ventes et achats suivants (un mois compte 25 jours d'activité) :\n\n| En kg | Janvier | Février | Mars |\n|---|---|---|---|\n| Ventes | 250 | 450 | 375 |\n| Achats | 90 | 540 | 355 |\n\nDélai de livraison : 4 jours d'activité ; stock de sécurité : 28 kg. Le sujet imprime un stock d'alerte de 88 kg pour mars. Quel calcul le justifie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ventes d'un jour de mars × 25 jours, divisées par le stock de sécurité"
+        },
+        {
+          "id": "b",
+          "text": "Ventes d'un jour de mars × 4 jours, moins le stock de sécurité"
+        },
+        {
+          "id": "c",
+          "text": "Ventes d'un jour de février × 4 jours, plus le stock de sécurité"
+        },
+        {
+          "id": "d",
+          "text": "Ventes d'un jour de mars × 4 jours, plus le stock de sécurité"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Mars : 375 ÷ 25 = 15 kg par jour, soit 15 × 4 = 60 kg pendant le délai ; 60 + 28 = 88 kg. Le stock de sécurité, 28 kg, est le même chaque mois.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « FROMAGERIE » prévoit pour son fromage mozzarella, au 1er trimestre 2021, les ventes et achats suivants (un mois compte 25 jours d'activité) :\n\n| En kg | Janvier | Février | Mars |\n|---|---|---|---|\n| Ventes | 250 | 450 | 375 |\n| Achats | 90 | 540 | 355 |\n\nLe stock initial de janvier est de 205 kg. Quel est le stock final prévu à la fin de janvier, en kg ?",
+      "answerKey": {
+        "value": 45,
+        "tolerance": 0
+      },
+      "explanation": "Stock final = stock initial + achats − ventes = 205 + 90 − 250 = 45 kg. C'est aussi le stock initial de février.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « FROMAGERIE » prévoit pour son fromage mozzarella, au 1er trimestre 2021, les ventes et achats suivants (un mois compte 25 jours d'activité) :\n\n| En kg | Janvier | Février | Mars |\n|---|---|---|---|\n| Ventes | 250 | 450 | 375 |\n| Achats | 90 | 540 | 355 |\n\nLe stock initial de janvier est de 205 kg. Quel est le stock final prévu à la fin de mars, en kg ?",
+      "answerKey": {
+        "value": 115,
+        "tolerance": 0
+      },
+      "explanation": "Janvier : 205 + 90 − 250 = 45 kg ; février : 45 + 540 − 450 = 135 kg ; mars : 135 + 355 − 375 = 115 kg.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « FROMAGERIE » prévoit pour son fromage mozzarella, au 1er trimestre 2021, les ventes et achats suivants (un mois compte 25 jours d'activité) :\n\n| En kg | Janvier | Février | Mars |\n|---|---|---|---|\n| Ventes | 250 | 450 | 375 |\n| Achats | 90 | 540 | 355 |\n\nLe stock initial de janvier est de 205 kg. Quel est le coefficient de rotation des stocks de janvier (nombre de fois) ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "Stock final = 205 + 90 − 250 = 45 kg ; stock moyen = (205 + 45) ÷ 2 = 125 kg. Rotation = ventes ÷ stock moyen = 250 ÷ 125 = 2 fois.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'entreprise « FROMAGERIE » prévoit pour son fromage mozzarella, au 1er trimestre 2021, les ventes et achats suivants (un mois compte 25 jours d'activité) :\n\n| En kg | Janvier | Février | Mars |\n|---|---|---|---|\n| Ventes | 250 | 450 | 375 |\n| Achats | 90 | 540 | 355 |\n\nEn février, le stock moyen prévu est de 90 kg. Quel est le coefficient de rotation des stocks de février (nombre de fois) ?",
+      "answerKey": {
+        "value": 5,
+        "tolerance": 0
+      },
+      "explanation": "Rotation = ventes du mois ÷ stock moyen = 450 ÷ 90 = 5 fois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'entreprise « FROMAGERIE » prévoit pour son fromage mozzarella, au 1er trimestre 2021, les ventes et achats suivants (un mois compte 25 jours d'activité) :\n\n| En kg | Janvier | Février | Mars |\n|---|---|---|---|\n| Ventes | 250 | 450 | 375 |\n| Achats | 90 | 540 | 355 |\n\nLe stock initial de janvier est de 205 kg. Le coefficient de rotation du secteur est de 3 fois en janvier. Que peut-on dire de la gestion du stock de janvier ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il tourne moins vite que le secteur : il séjourne moins longtemps et allège le BFR"
+        },
+        {
+          "id": "b",
+          "text": "Il tourne plus vite que le secteur : il séjourne plus longtemps et alourdit le BFR"
+        },
+        {
+          "id": "c",
+          "text": "Il tourne moins vite que le secteur : il reste plus longtemps et alourdit le BFR"
+        },
+        {
+          "id": "d",
+          "text": "Il tourne plus vite que le secteur : il séjourne moins longtemps et allège le BFR"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Rotation de janvier = 250 ÷ 125 = 2 fois, contre 3 pour le secteur. Durée de stockage = 25 ÷ 2 = 12,5 jours contre environ 8,3 jours : les fonds restent immobilisés plus longtemps, ce qui augmente le besoin en fonds de roulement.",
+      "difficulty": 3
+    }
+  ]
+}
