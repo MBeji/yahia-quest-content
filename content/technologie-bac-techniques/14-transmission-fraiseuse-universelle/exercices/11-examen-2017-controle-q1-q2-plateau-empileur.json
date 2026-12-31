@@ -78,13 +78,13 @@
     },
     {
       "type": "numeric",
-      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. En montée, la rotation du moteur arrive à la vis (19) par l'engrenage (29, 8), le plateau d'embrayage (35) puis l'engrenage (36, 5).\nZ29 = 25 dents, Z8 = 50 dents ; rapport de l'engrenage (36, 5) : r = N5 / N36 = 11/18. La roue (29) est sur l'arbre moteur, (8) et (36) tournent avec l'arbre intermédiaire, (5) entraîne la vis (19).\nPour remonter le lot complet, le moteur effectue 131 tours.\nCombien de tours la vis (19) effectue-t-elle, arrondi à l'unité ?",
+      "prompt": "Encaisseuse de coffrets d'extincteurs, mécanisme du plateau empileur. En montée, la rotation du moteur arrive à la vis (19) par l'engrenage (29, 8), le plateau d'embrayage (35) puis l'engrenage (36, 5).\nZ29 = 25 dents, Z8 = 50 dents ; rapport de l'engrenage (36, 5) : r = N5 / N36 = 11/18. La roue (29) est sur l'arbre moteur, (8) et (36) tournent avec l'arbre intermédiaire, (5) entraîne la vis (19).\nLe plateau est descendu d'une hauteur de couche (80 mm) de N0 à N1, puis d'une autre de N1 à N2. Le moteur fait 65,5 tours par hauteur de couche.\nCombien de tours la vis (19) effectue-t-elle quand le plateau remonte de N2 à N0, arrondi à l'unité ?",
       "answerKey": {
         "value": 40,
         "tolerance": 0.2,
         "unit": "tours"
       },
-      "explanation": "nv = 131 × (25 / 50) × (11 / 18) ≈ 40 tours. La vis tourne moins que le moteur, dans le rapport global du réducteur.",
+      "explanation": "De N2 à N0, le plateau franchit deux hauteurs de couche : le moteur fait nm = 2 × 65,5 = 131 tours. La vis en fait nv = 131 × (25 / 50) × (11 / 18) ≈ 40. Elle tourne moins que le moteur, dans le rapport global du réducteur.",
       "difficulty": 2
     },
     {

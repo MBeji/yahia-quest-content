@@ -1,0 +1,142 @@
+{
+  "title": "⭐⭐⭐⭐ Défi élite : la copie sans faille",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "Un arbre plein de diamètre 20 mm, avec Rpg = 50 N/mm², doit transmettre la puissance d'un moteur de 10 kW à 1 450 tr/min, sans réducteur. Remets dans l'ordre la rédaction qui vérifie que l'arbre convient en cherchant sa puissance limite.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cette limite dépasse les 10 kW du moteur : l'arbre convient."
+        },
+        {
+          "id": "b",
+          "text": "J'isole le couple : C ≤ (π × 20³ × 50)/16 = 78 540 N·mm."
+        },
+        {
+          "id": "c",
+          "text": "Je multiplie ce couple par ω = 152 rad/s : P ≤ 78,5 × 152 = 11 900 W."
+        },
+        {
+          "id": "d",
+          "text": "Condition de résistance à la torsion : (16 × C)/(π × d³) ≤ Rpg."
+        },
+        {
+          "id": "e",
+          "text": "Pour obtenir des watts, je convertis ce couple limite : 78,5 N·m."
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "b", "e", "c", "a"]
+      },
+      "explanation": "La condition porte sur la contrainte, donc sur le couple. On isole le couple limite en N·mm, on le convertit en N·m, on passe à la puissance avec la vitesse angulaire, puis on compare à la puissance du moteur.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un GRAFCET, l'étape 12 suit l'étape 11 par la réceptivité a. Après 12, on va à 13 si c·d, à 14 si c·/d. De l'étape 15, on revient à 12 si b·/N, on va à 16 si b·N. « / » se lit barre. Une copie écrit :\nLigne 1 : « A(X12) = X11 · a + X15 · b · /N »\nLigne 2 : « D(X12) = X13 · X14 »\nLigne 3 : « A(X13) = X12 · c · d »\nLigne 4 : « D(X15) = X12 + X16 »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur les deux arrivées à l'étape 12"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur les deux sorties de l'étape 12"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur l'arrivée à l'étape 13"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur les deux sorties de l'étape 15"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Après l'étape 12, c'est un choix : une seule des étapes 13 et 14 s'active, et elle suffit à désactiver 12. Il faut D(X12) = X13 + X14. Avec le produit, 12 ne se désactiverait jamais. Le produit conviendrait à une divergence en ET.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un amplificateur différentiel à A.L.I. parfait, alimenté sous ±12 V, donne en régime linéaire Vs = 10 × (Vc − 0,30), en volts. Quelles lignes de copie sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour Vc = 0,35 V, Vs = 0,5 V"
+        },
+        {
+          "id": "b",
+          "text": "Pour Vc = 0,20 V, Vs = −1 V"
+        },
+        {
+          "id": "c",
+          "text": "Pour Vc = 1,60 V, Vs = 13 V"
+        },
+        {
+          "id": "d",
+          "text": "Pour Vc = 1,60 V, l'A.L.I. est saturé à +12 V"
+        },
+        {
+          "id": "e",
+          "text": "Pour Vc = 0, Vs = 0"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "d"]
+      },
+      "explanation": "10 × 0,05 = 0,5 V et 10 × (−0,10) = −1 V restent entre −12 V et +12 V. Pour 1,60 V, la formule donnerait 13 V, au-delà de l'alimentation : la sortie se bloque à +12 V. Pour Vc = 0, Vs = 10 × (−0,30) = −3 V.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un jeu A dépend du nombre n de cales : A = a1 − a2 − n × e, avec a1 = 60 ± 0,1 ; a2 = 58 ± 0,1 ; e = 0,5 (0 ; −0,02), en mm. Le fonctionnement exige 0,2 ≤ A ≤ 0,8 pour toutes les pièces fabriquées. Quelle conclusion de copie est juste et justifiée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A va de 0,30 à 0,76 mm avec n = 3 : 3 cales conviennent"
+        },
+        {
+          "id": "b",
+          "text": "A vaut 0,50 mm avec n = 3, au milieu : 3 cales conviennent"
+        },
+        {
+          "id": "c",
+          "text": "A va de 0,36 à 0,70 mm avec n = 3 : 3 cales conviennent"
+        },
+        {
+          "id": "d",
+          "text": "A va de −0,20 à 0,28 mm avec n = 4 : 4 cales conviennent"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avec n = 3 : A maxi = 60,1 − 57,9 − 3 × 0,48 = 0,76 mm et A mini = 59,9 − 58,1 − 3 × 0,5 = 0,30 mm, tous deux dans l'intervalle. La valeur nominale 0,50 ne prouve rien pour les autres pièces ; 0,36 et 0,70 croisent mal les épaisseurs de cales ; avec 4 cales, A peut être négatif.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur asynchrone fournit Pu = 3 000 W. Ses pertes mécaniques valent 120 W, son glissement 4 %, et les pertes du stator 210 W en tout. Une copie écrit : « Pa = 3 000 + 120 + 0,04 × 3 000 + 210 = 3 450 W, donc η = 87,0 % ». Quel rendement, en %, devait-elle trouver ? Un chiffre après la virgule.",
+      "answerKey": {
+        "value": 86.7,
+        "tolerance": 0.05,
+        "unit": "%"
+      },
+      "explanation": "Le glissement s'applique à Ptr, pas à Pu. P′ = 3 000 + 120 = 3 120 W, donc Ptr = (3 120)/0,96 = 3 250 W. Pa = 3 250 + 210 = 3 460 W et η = (3 000)/(3 460) = 0,867, soit 86,7 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un moteur fournit 1,5 kW à 1 440 tr/min à un réducteur de rapport 1/12 et de rendement 0,90. L'arbre de sortie, plein, travaille en torsion simple avec Rpg = 60 N/mm². Une copie multiplie le couple du moteur par 12 et trouve dmini = 21,7 mm. Quel diamètre minimal, en mm, devait-elle écrire ? Arrondis au dixième par excès.",
+      "answerKey": {
+        "value": 20.9,
+        "tolerance": 0.04,
+        "unit": "mm"
+      },
+      "explanation": "La copie oublie le rendement. Puissance de sortie : 1 500 × 0,90 = 1 350 W ; vitesse : (1 440)/12 = 120 tr/min, soit 12,57 rad/s ; couple : (1 350)/12,57 = 107,4 N·m = 107 400 N·mm. Alors d³ ≥ (16 × 107 400)/(π × 60) = 9 116 mm³, d ≥ 20,89 mm, soit 20,9 mm.",
+      "difficulty": 3
+    }
+  ]
+}

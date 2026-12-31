@@ -22,11 +22,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Environ 84 N/mm² : non, car τmax dépasse Rpg"
+          "text": "Environ 59 N/mm² : oui, car τmax reste sous Rpg"
         },
         {
           "id": "b",
-          "text": "Environ 168 N/mm² : oui, car τmax reste sous Rpg"
+          "text": "Environ 120 N/mm² : non, car τmax dépasse Rpg"
         },
         {
           "id": "c",
@@ -38,7 +38,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "C21 = 0,7 × 2 200 / (2π × 33 / 60) N·m, à écrire en N·mm. τmax = 16 × C21 / (π × 30³) ≈ 84 N/mm², inférieure à 90 N/mm² : la condition est vérifiée, avec peu de marge. La valeur double vient de I₀/R pris égal à π d³ / 32.",
+      "explanation": "C21 = 0,7 × 2 200 / (2π × 33 / 60) N·m, à écrire en N·mm. τmax = 16 × C21 / (π × 30³) ≈ 84 N/mm², inférieure à 90 N/mm² : la condition est vérifiée, avec peu de marge. La valeur 168 vient de I₀/R pris égal à π × d³ / 32 ; 120, du rendement oublié ; 59, du rendement compté deux fois.",
       "difficulty": 3
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "type": "multi",
-      "prompt": "Installation de stockage de blé : le moteur de l'élévateur développe Pm = 2,2 kW et le réducteur a un rendement η = 0,7. L'arbre de sortie (21), poutre pleine de diamètre d = 30 mm, travaille en torsion simple ; sa résistance pratique au glissement est Rpg = 90 N/mm².\nSituation de départ : arbre à 33 tr/min. On change UNE seule donnée à la fois par rapport à cette situation. Prolongement du sujet : dans quels cas la contrainte dépasse-t-elle Rpg ?",
+      "prompt": "Installation de stockage de blé : le moteur de l'élévateur développe Pm = 2,2 kW et le réducteur a un rendement η = 0,7. L'arbre de sortie (21), poutre pleine de diamètre d = 30 mm, travaille en torsion simple ; sa résistance pratique au glissement est Rpg = 90 N/mm².\nSituation de départ : arbre à 33 tr/min. On change UNE seule donnée à la fois par rapport à cette situation. Prolongement du sujet : dans quels cas la contrainte tangentielle maximale augmente-t-elle ?",
       "options": [
         {
           "id": "a",
@@ -78,13 +78,9 @@
         }
       ],
       "answerKey": {
-        "correct": [
-          "a",
-          "c",
-          "d"
-        ]
+        "correct": ["a", "c", "d"]
       },
-      "explanation": "C = η × Pm / ω et τmax = 16 × C / (π × d³). Une vitesse plus basse ou un meilleur rendement augmentent le couple en sortie ; un diamètre plus petit augmente fortement la contrainte. Tourner plus vite ou monter un moteur moins puissant diminue le couple.",
+      "explanation": "C = η × Pm / ω et τmax = 16 × C / (π × d³). Une vitesse plus basse ou un meilleur rendement augmentent le couple en sortie ; un diamètre plus petit augmente fortement la contrainte. Tourner plus vite ou monter un moteur moins puissant diminue le couple, donc la contrainte.",
       "difficulty": 3
     }
   ]

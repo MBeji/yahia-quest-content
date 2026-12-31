@@ -1,0 +1,162 @@
+{
+  "title": "⭐⭐⭐ Boss : tracés, tâches et puissances",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "multi",
+      "prompt": "Une poutre posée sur deux appuis, en A et en C, porte une seule charge concentrée en B : AB = 40 mm, BC = 80 mm. Les réactions valent RA = 600 N et RC = 300 N. Voici le diagramme des moments fléchissants tracé par une copie. Quelles critiques sont justifiées ?\n<svg viewBox=\"0 0 340 160\"><title>Tracé d'une copie : 0 en A, droite jusqu'à 24 N·m en B, arc jusqu'à 8 N·m en C</title><path d=\"M56 94.4 L296 94.4\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M56 68.8 L296 68.8\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M56 43.2 L296 43.2\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M136 120 L136 36.8\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M296 120 L296 36.8\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><path d=\"M56 120 L56 31\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"56,24 58.9,31 53.1,31\" fill=\"#0f172a\"/><path d=\"M56 120 L313 120\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><polygon points=\"320,120 313,122.9 313,117.1\" fill=\"#0f172a\"/><path d=\"M56 120 L136 43.2\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M136 43.2 Q266 43.2 296 94.4\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M56 43.2 L136 43.2\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><path d=\"M56 94.4 L296 94.4\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/><g font-weight=\"700\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\"><text x=\"50\" y=\"47.2\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">24</text><text x=\"50\" y=\"98.4\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">8</text><text x=\"50\" y=\"124\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">0</text><text x=\"56\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">A</text><text x=\"136\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">B</text><text x=\"296\" y=\"138\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">C</text><text x=\"8\" y=\"18\" text-anchor=\"start\" font-size=\"12\" fill=\"#0f172a\">Mf (N·m)</text><text x=\"320\" y=\"154\" text-anchor=\"end\" font-size=\"12\" fill=\"#0f172a\">x (mm)</text></g></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entre A et B, il faut un arc et non une droite"
+        },
+        {
+          "id": "b",
+          "text": "Entre B et C, il faut une droite et non un arc"
+        },
+        {
+          "id": "c",
+          "text": "En C, le moment doit être nul et non égal à 8 N·m"
+        },
+        {
+          "id": "d",
+          "text": "En B, le moment doit valoir 12 N·m et non 24 N·m"
+        },
+        {
+          "id": "e",
+          "text": "Le maximum doit se trouver au milieu de AC, pas en B"
+        }
+      ],
+      "answerKey": {
+        "correct": ["b", "c"]
+      },
+      "explanation": "Entre deux forces concentrées, le moment varie en ligne droite : l'arc ne convient qu'à une charge répartie. En C, extrémité de la poutre, le moment est nul. Le reste est juste : en B, 600 × 40 = 24 000 N·mm = 24 N·m, retrouvé par 300 × 80, et c'est le maximum.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un A.L.I. parfait, non saturé, reçoit Ve sur e+ ; une résistance R relie e− à la masse, et une charge de résistance Rc relie la sortie à e−. Remets dans l'ordre la rédaction qui montre que le courant I dans la charge ne dépend pas de Rc.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Comme i− = 0, la charge est traversée par ce même courant : I = Ve/R."
+        },
+        {
+          "id": "b",
+          "text": "Ce régime impose l'égalité des potentiels d'entrée : V(e−) = V(e+) = Ve."
+        },
+        {
+          "id": "c",
+          "text": "Cette expression ne contient pas Rc : changer la charge ne change pas I."
+        },
+        {
+          "id": "d",
+          "text": "La résistance R est soumise à cette tension : son courant vaut i = Ve/R."
+        },
+        {
+          "id": "e",
+          "text": "A.L.I. parfait : i+ = i− = 0 ; la sortie est reliée à e− : régime linéaire."
+        }
+      ],
+      "answerKey": {
+        "order": ["e", "b", "d", "a", "c"]
+      },
+      "explanation": "Les hypothèses d'abord : elles autorisent V(e−) = V(e+). Cette tension est aux bornes de R, ce qui donne son courant ; i− = 0 le transmet à la charge ; on conclut sur la lettre absente du résultat, Rc.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une tâche de GRAFCET, d'étapes 20 à 23, est lancée par l'étape 2 de la coordination. Le contacteur KM1 entraîne un convoyeur jusqu'au capteur s, puis pendant 6 s encore. L'étape 23 est l'étape d'attente. Une copie écrit :\nLigne 1 : « De 20 à 21 : X2. »\nLigne 2 : « Étape 21 : KM1 ; étape 22 : KM1, T3. »\nLigne 3 : « De 21 à 22 : s ; de 22 à 23 : t3/21/6s. »\nLigne 4 : « La coordination quitte l'étape 2 par X23. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne 1, sur l'appel de la tâche"
+        },
+        {
+          "id": "b",
+          "text": "La ligne 2, sur les actions des étapes"
+        },
+        {
+          "id": "c",
+          "text": "La ligne 3, sur les réceptivités de la tâche"
+        },
+        {
+          "id": "d",
+          "text": "La ligne 4, sur la réponse à la coordination"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le temporisateur T3 est lancé par l'étape 22, celle qui porte l'action T3 : la réceptivité est t3/22/6s. Les autres lignes sont justes : appel par X2, KM1 répété tant que le convoyeur tourne, réponse par l'étape d'attente X23.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un arbre plein de diamètre d = 16 mm travaille en torsion simple ; Rpg = 60 N/mm². On cherche le plus grand couple qu'il peut transmettre. Une copie écrit : « C = (π × d³ × Rpg)/32 = 24 127 N·mm = 24,1 N·m ». Quelle valeur, en N·m, devait-elle trouver ? Un chiffre après la virgule.",
+      "answerKey": {
+        "value": 48.3,
+        "tolerance": 0.05,
+        "unit": "N·m"
+      },
+      "explanation": "En torsion, le module d'une section pleine est (π × d³)/16 ; 32 est le coefficient de la flexion. C = (π × 16³ × 60)/16 = 48 255 N·mm, soit 48,3 N·m.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une machine demande un couple de 12 N·m à 100 tr/min. Le réducteur a un rendement η = 0,8. Une copie écrit :\nLigne 1 : « ω = (2π × 100)/60 = 10,5 rad/s. »\nLigne 2 : « Puissance à la sortie : 12 × 10,5 = 126 W. »\nLigne 3 : « Puissance du moteur : 126 × 0,8 = 101 W. »\nLigne 4 : « Dans la liste 120, 180 et 250 W, je choisis 120 W. »\nQuelle correction est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ligne 1 : ω = 100/(2π) = 15,9 rad/s, donc moteur de 180 W"
+        },
+        {
+          "id": "b",
+          "text": "Ligne 2 : 12 × 100 = 1 200 W, donc aucun moteur ne convient"
+        },
+        {
+          "id": "c",
+          "text": "Ligne 3 : 126 × 1,2 = 151 W, donc moteur de 180 W"
+        },
+        {
+          "id": "d",
+          "text": "Ligne 3 : 126/0,8 = 158 W, donc moteur de 180 W"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le moteur fournit la puissance utile plus les pertes du réducteur : on divise par le rendement, 126/0,8 = 157,5 W, soit 158 W. Il faut un moteur de 180 W. Ajouter 20 % à la sortie donne 151 W : les pertes se comptent sur la puissance d'entrée, pas sur celle de sortie.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un capteur donne une température de −50 °C pour N = 0 et de 100 °C pour N = 1023, où N est le mot du convertisseur. Une copie complète le programme par : T := (N*150)/1023 - 50; Quelles lignes de justification sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour N = 0, l'instruction donne −50 °C"
+        },
+        {
+          "id": "b",
+          "text": "Le coefficient de N vaut 150/1023, car 100 − (−50) = 150"
+        },
+        {
+          "id": "c",
+          "text": "Pour N = 1023, l'instruction donne 150 °C"
+        },
+        {
+          "id": "d",
+          "text": "Le terme −50 est la valeur de T pour N = 1023"
+        },
+        {
+          "id": "e",
+          "text": "Pour N = 341, l'instruction donne 0 °C"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "e"]
+      },
+      "explanation": "T = a·N + b : b = −50 est la valeur pour N = 0, et a = (100 + 50)/1023 = 150/1023. Pour N = 1023, on trouve 150 − 50 = 100 °C, la valeur attendue. Pour N = 341, 341 × 150/1023 = 50, donc T = 0 °C.",
+      "difficulty": 3
+    }
+  ]
+}
