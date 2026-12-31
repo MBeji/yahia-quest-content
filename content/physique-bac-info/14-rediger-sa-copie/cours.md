@@ -62,7 +62,7 @@ _Le correcteur cherche : la relation littérale avant les nombres, et l'unité._
 2. Loi des mailles, nommée, loi de chaque dipôle, puis forme imprimée et τ identifiée.
 3. Vérifier une solution : dériver, remplacer dans le premier membre, trouver le second, contrôler t = 0.
 4. Régime permanent : dérivée nulle, puis l'expression.
-5. Lecture de τ : tangente à l'origine et asymptote de la même courbe ; convertir en secondes, puis relation littérale, calcul, unité.
+5. Lecture de τ : tangente à l'origine et asymptote de la même courbe, ou 63 % de la valeur finale en charge ; convertir en secondes, puis relation littérale, calcul, unité.
 
 :::
 
@@ -116,7 +116,7 @@ Session principale 2017, exercice 2. Un filtre à amplificateur opérationnel id
 
 ::: exemple La copie modèle
 
-1. **Courants.** L'A.O. est idéal : i⁻ = 0 et ε = 0. L'entrée inverseuse est donc au potentiel de la masse. Loi des nœuds : i = i₁ + i₂. Loi d'Ohm : i = u_E/R₁ et i₂ = −u_S/R₂. La tension aux bornes de C vaut −u_S, donc i₁ = −C du_S/dt.
+1. **Courants.** L'A.O. est idéal et en régime linéaire : i⁻ = 0 et ε = 0. L'entrée inverseuse est donc au potentiel de la masse. Loi des nœuds : i = i₁ + i₂. Loi d'Ohm : i = u_E/R₁ et i₂ = −u_S/R₂. La tension aux bornes de C vaut −u_S, donc i₁ = −C du_S/dt.
 
 _Le correcteur cherche : les deux propriétés de l'A.O. idéal, puis les signes moins._
 
@@ -158,7 +158,7 @@ _Le correcteur cherche : la capacité en farads, puis le logarithme décimal inv
 
 ::: methode
 
-1. A.O. idéal : i⁻ = 0 et ε = 0 ; loi des nœuds, puis chaque courant en fonction de u_E ou de u_S.
+1. A.O. idéal en régime linéaire : i⁻ = 0 et ε = 0 ; loi des nœuds, puis chaque courant en fonction de u_E ou de u_S.
 2. Fresnel : un vecteur par terme de l'équation, avec sa longueur et sa phase ; Pythagore donne T.
 3. Nature : limites de T pour N très petite et N très grande.
 4. Coupure : T = T₀/√2, ou G = G₀ − 3 dB ; écrire G₀ avant de lire N_C.
@@ -214,7 +214,7 @@ Session de contrôle 2016, exercice 2. Un C.N.A. à 4 bits à résistances pond�
 
 _Le correcteur cherche : la puissance de 2, avec le nombre de bits._
 
-2. **Intensité I₀.** L'A.O. est idéal et en régime linéaire : ε = 0. J'oriente I₀ vers l'entrée inverseuse. Si a₀ = 1, K₀ est fermé et la loi des mailles donne E_ref + 8R·I₀ = 0, donc I₀ = −E_ref/(8R). Si a₀ = 0, K₀ est ouvert et I₀ = 0. Dans les deux cas : I₀ = −a₀·E_ref/(8R).
+2. **Intensité I₀.** L'A.O. est idéal et en régime linéaire : ε = 0 et i⁻ = 0. J'oriente I₀ vers l'entrée inverseuse. Si a₀ = 1, K₀ est fermé et la loi des mailles donne E_ref + 8R·I₀ = 0, donc I₀ = −E_ref/(8R). Si a₀ = 0, K₀ est ouvert et I₀ = 0. Dans les deux cas : I₀ = −a₀·E_ref/(8R).
 
 _Le correcteur cherche : la loi des mailles avec ε = 0, puis les deux cas du bit._
 
@@ -302,7 +302,7 @@ Session principale 2018, exercice 1. Un A.O. idéal fonctionne en régime satur�
 
 ::: exemple La copie modèle
 
-1. **Tension u₁.** i⁺ = 0, donc le même courant i traverse R₁ et R₂ : u₁ = R₁·i et u_S = (R₁ + R₂)·i. D'où u₁ = (R₁/(R₁ + R₂))·u_S.
+1. **Tension u₁.** i⁺ = 0, donc le même courant i, orienté de S vers M, traverse R₂ puis R₁ : u₁ = R₁·i et u_S = (R₁ + R₂)·i. D'où u₁ = (R₁/(R₁ + R₂))·u_S.
 
 _Le correcteur cherche : le courant d'entrée nul, qui permet d'écrire le même courant._
 
@@ -474,7 +474,7 @@ Un point fait la même chose que la source, plus tard : le retard θ = x/v donne
 
 ## 📡 Modulation d'amplitude : expression, oscillogramme, spectre
 
-Session principale 2019, exercice 2. À la sortie d'un multiplieur, u_S(t) = k[U₀ + u(t)]·u_P(t), avec u(t) = U_m cos(2πNt) et u_P(t) = U_Pm cos(2πN_P t). On demande de montrer que u_S(t) = U_Sm(t)·cos(2πN_P t) avec U_Sm(t) = kU₀U_Pm[1 + m cos(2πNt)], de dire si la tension est modulée en amplitude ou en fréquence, d'exprimer (U_Sm)_max et (U_Sm)_min, et d'en déduire m = ((U_Sm)_max − (U_Sm)_min)/((U_Sm)_max + (U_Sm)_min). L'oscillogramme, avec U_m = 2 V et k = 0,25 V⁻¹, puis le spectre donnent ensuite les valeurs. Que lire sur chaque document ?
+Session principale 2019, exercice 2. À la sortie d'un multiplieur, u_S(t) = k[U₀ + u(t)]·u_P(t), avec u(t) = U_m cos(2πNt) et u_P(t) = U_Pm cos(2πN_P t). On demande de montrer que u_S(t) = U_Sm(t)·cos(2πN_P t) avec U_Sm(t) = kU₀U_Pm[1 + m cos(2πNt)], de dire si la tension est modulée en amplitude ou en fréquence, d'exprimer (U_Sm)_max et (U_Sm)_min, et d'en déduire m = ((U_Sm)_max − (U_Sm)_min)/((U_Sm)_max + (U_Sm)_min). L'oscillogramme, avec U_m = 2 V et k = 0,25 V⁻¹, puis le spectre donnent ensuite les valeurs. Pour le spectre, le sujet donne la somme u_S(t) = (m·A/2)·cos(2πN₁t) + A·cos(2πN_P t) + (m·A/2)·cos(2πN₃t), avec A = kU₀U_Pm, N₁ = N_P − N et N₃ = N_P + N. Que lire sur chaque document ?
 
 ::: figure Tension u_S sur l'écran, enveloppe en tirets : 2 V et 0,5 ms par division
 <svg viewBox="0 0 340 200"><title>Oscillogramme de la tension modulée : enveloppe de période 5 divisions, d amplitude maximale 3 divisions et minimale 1 division</title><path d="M10 8 V176 M63.3 8 V176 M116.7 8 V176 M170 8 V176 M223.3 8 V176 M276.7 8 V176 M330 8 V176 M10 20 H330 M10 44 H330 M10 68 H330 M10 116 H330 M10 140 H330 M10 164 H330" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 92 H330" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polyline points="10,20 10.8,41.1 11.7,92 12.5,142.9 13.3,163.9 14.2,142.8 15,92 15.8,41.2 16.7,20.3 17.5,41.4 18.3,92 19.2,142.5 20,163.3 20.8,142.4 21.7,92 22.5,41.8 23.3,21.2 24.2,42 25,92 25.8,141.7 26.7,162.2 27.5,141.5 28.3,92 29.2,42.8 30,22.6 30.8,43.1 31.7,92 32.5,140.6 33.3,160.5 34.2,140.2 35,92 35.8,44.1 36.7,24.6 37.5,44.5 38.3,92 39.2,139.1 40,158.2 40.8,138.6 41.7,92 42.5,45.8 43.3,27 44.2,46.3 45,92 45.8,137.2 46.7,155.6 47.5,136.7 48.3,92 49.2,47.8 50,29.9 50.8,48.4 51.7,92 52.5,135.1 53.3,152.5 54.2,134.5 55,92 55.8,50.1 56.7,33.1 57.5,50.7 58.3,92 59.2,132.7 60,149.2 60.8,132.1 61.7,92 62.5,52.5 63.3,36.6 64.2,53.1 65,92 65.8,130.2 66.7,145.6 67.5,129.6 68.3,92 69.2,55.1 70,40.2 70.8,55.7 71.7,92 72.5,127.6 73.3,141.9 74.2,126.9 75,92 75.8,57.7 76.7,44 77.5,58.4 78.3,92 79.2,124.9 80,138.1 80.8,124.3 81.7,92 82.5,60.4 83.3,47.8 84.2,61 85,92 85.8,122.3 86.7,134.4 87.5,121.7 88.3,92 89.2,63 90,51.4 90.8,63.6 91.7,92 92.5,119.8 93.3,130.8 94.2,119.1 95,92 95.8,65.5 96.7,54.9 97.5,66.1 98.3,92 99.2,117.4 100,127.5 100.8,116.8 101.7,92 102.5,67.8 103.3,58.1 104.2,68.3 105,92 105.8,115.2 106.7,124.4 107.5,114.7 108.3,92 109.2,69.8 110,61 110.8,70.3 111.7,92 112.5,113.3 113.3,121.8 114.2,112.8 115,92 115.8,71.6 116.7,63.4 117.5,72 118.3,92 119.2,111.6 120,119.5 120.8,111.3 121.7,92 122.5,73 123.3,65.4 124.2,73.3 125,92 125.8,110.4 126.7,117.8 127.5,110.1 128.3,92 129.2,74.1 130,66.8 130.8,74.3 131.7,92 132.5,109.5 133.3,116.7 134.2,109.4 135,92 135.8,74.8 136.7,67.7 137.5,74.9 138.3,92 139.2,109.1 140,116.1 140.8,109 141.7,92 142.5,75 143.3,68 144.2,75 145,92 145.8,109 146.7,116.1 147.5,109.1 148.3,92 149.2,74.9 150,67.7 150.8,74.8 151.7,92 152.5,109.4 153.3,116.7 154.2,109.5 155,92 155.8,74.3 156.7,66.8 157.5,74.1 158.3,92 159.2,110.1 160,117.8 160.8,110.4 161.7,92 162.5,73.3 163.3,65.4 164.2,73 165,92 165.8,111.3 166.7,119.5 167.5,111.6 168.3,92 169.2,72 170,63.4 170.8,71.6 171.7,92 172.5,112.8 173.3,121.8 174.2,113.3 175,92 175.8,70.3 176.7,61 177.5,69.8 178.3,92 179.2,114.7 180,124.4 180.8,115.2 181.7,92 182.5,68.3 183.3,58.1 184.2,67.8 185,92 185.8,116.8 186.7,127.5 187.5,117.4 188.3,92 189.2,66.1 190,54.9 190.8,65.5 191.7,92 192.5,119.1 193.3,130.8 194.2,119.8 195,92 195.8,63.6 196.7,51.4 197.5,63 198.3,92 199.2,121.7 200,134.4 200.8,122.3 201.7,92 202.5,61 203.3,47.8 204.2,60.4 205,92 205.8,124.3 206.7,138.1 207.5,124.9 208.3,92 209.2,58.4 210,44 210.8,57.7 211.7,92 212.5,126.9 213.3,141.9 214.2,127.6 215,92 215.8,55.7 216.7,40.2 217.5,55.1 218.3,92 219.2,129.6 220,145.6 220.8,130.2 221.7,92 222.5,53.1 223.3,36.6 224.2,52.5 225,92 225.8,132.1 226.7,149.2 227.5,132.7 228.3,92 229.2,50.7 230,33.1 230.8,50.1 231.7,92 232.5,134.5 233.3,152.5 234.2,135.1 235,92 235.8,48.4 236.7,29.9 237.5,47.8 238.3,92 239.2,136.7 240,155.6 240.8,137.2 241.7,92 242.5,46.3 243.3,27 244.2,45.8 245,92 245.8,138.6 246.7,158.2 247.5,139.1 248.3,92 249.2,44.5 250,24.6 250.8,44.1 251.7,92 252.5,140.2 253.3,160.5 254.2,140.6 255,92 255.8,43.1 256.7,22.6 257.5,42.8 258.3,92 259.2,141.5 260,162.2 260.8,141.7 261.7,92 262.5,42 263.3,21.2 264.2,41.8 265,92 265.8,142.4 266.7,163.3 267.5,142.5 268.3,92 269.2,41.4 270,20.3 270.8,41.2 271.7,92 272.5,142.8 273.3,163.9 274.2,142.9 275,92 275.8,41.1 276.7,20 277.5,41.1 278.3,92 279.2,142.9 280,163.9 280.8,142.8 281.7,92 282.5,41.2 283.3,20.3 284.2,41.4 285,92 285.8,142.5 286.7,163.3 287.5,142.4 288.3,92 289.2,41.8 290,21.2 290.8,42 291.7,92 292.5,141.7 293.3,162.2 294.2,141.5 295,92 295.8,42.8 296.7,22.6 297.5,43.1 298.3,92 299.2,140.6 300,160.5 300.8,140.2 301.7,92 302.5,44.1 303.3,24.6 304.2,44.5 305,92 305.8,139.1 306.7,158.2 307.5,138.6 308.3,92 309.2,45.8 310,27 310.8,46.3 311.7,92 312.5,137.2 313.3,155.6 314.2,136.7 315,92 315.8,47.8 316.7,29.9 317.5,48.4 318.3,92 319.2,135.1 320,152.5 320.8,134.5 321.7,92 322.5,50.1 323.3,33.1 324.2,50.7 325,92 325.8,132.7 326.7,149.2 327.5,132.1 328.3,92 329.2,52.5 330,36.6" fill="none" stroke="#0f6e56" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/><polyline points="10,20 16.4,20.3 22.8,21.1 29.2,22.4 35.6,24.2 42,26.5 48.4,29.2 54.8,32.2 61.2,35.4 67.6,38.9 74,42.5 80.4,46.1 86.8,49.7 93.2,53.1 99.6,56.3 106,59.3 112.4,61.9 118.8,64.1 125.2,65.8 131.6,67.1 138,67.8 144.4,68 150.8,67.6 157.2,66.7 163.6,65.3 170,63.4 176.4,61.1 182.8,58.3 189.2,55.3 195.6,52 202,48.5 208.4,44.9 214.8,41.3 221.2,37.7 227.6,34.3 234,31.1 240.4,28.2 246.8,25.7 253.2,23.6 259.6,21.9 266,20.8 272.4,20.1 278.8,20 285.2,20.5 291.6,21.5 298,23 304.4,24.9 310.8,27.4 317.2,30.1 323.6,33.2 330,36.6" fill="none" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3"/><polyline points="10,164 16.4,163.7 22.8,162.9 29.2,161.6 35.6,159.8 42,157.5 48.4,154.8 54.8,151.8 61.2,148.6 67.6,145.1 74,141.5 80.4,137.9 86.8,134.3 93.2,130.9 99.6,127.7 106,124.7 112.4,122.1 118.8,119.9 125.2,118.2 131.6,116.9 138,116.2 144.4,116 150.8,116.4 157.2,117.3 163.6,118.7 170,120.6 176.4,122.9 182.8,125.7 189.2,128.7 195.6,132 202,135.5 208.4,139.1 214.8,142.7 221.2,146.3 227.6,149.7 234,152.9 240.4,155.8 246.8,158.3 253.2,160.4 259.6,162.1 266,163.2 272.4,163.9 278.8,164 285.2,163.5 291.6,162.5 298,161 304.4,159.1 310.8,156.6 317.2,153.9 323.6,150.8 330,147.4" fill="none" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 3"/><g font-weight="700" paint-order="stroke" stroke="#ffffff" stroke-width="3.5" stroke-linejoin="round"><text x="170" y="193" text-anchor="middle" font-size="12" fill="#0f172a">2 V/div ; 0,5 ms/div</text></g></svg>
@@ -566,7 +566,7 @@ L'enveloppe donne le son, les oscillations rapides donnent la porteuse, et m se 
 
 ## 📰 Document scientifique : citer, justifier, calculer
 
-Session de contrôle 2019, exercice 3, « Le radar de recul des véhicules ». Extraits du document : « Le radar de recul est un système utilisé dans l'industrie automobile pour faciliter le stationnement même lorsque la visibilité arrière est nulle. » « Alors qu'un radar classique utilise des ondes électromagnétiques, le radar de recul se caractérise par l'utilisation d'ondes sonores (ultrasons). La différence est qu'une onde sonore a besoin d'un support matériel (eau, air...). On devrait donc l'appeler sonar et non radar. » « Les émetteurs envoient des ondes ultrasons dans l'air. Celles-ci sont réfléchies lorsqu'elles rencontrent un obstacle et reviennent en partie vers les capteurs. »
+Session de contrôle 2019, exercice 3, « Le radar de recul des véhicules ». Extraits du document : « Le radar de recul est un système utilisé dans l'industrie automobile pour faciliter le stationnement même lorsque la visibilité arrière est nulle. » « Alors qu'un radar classique utilise des ondes électromagnétiques, le radar de recul se caractérise par l'utilisation d'ondes sonores (ultrasons). La différence est qu'une onde sonore a besoin d'un support matériel (eau, air...). On devrait donc l'appeler sonar et non radar. » « Le sonar de recul se compose d'émetteurs et de capteurs placés côte à côte. » « Les émetteurs envoient des ondes ultrasons dans l'air. Celles-ci sont réfléchies lorsqu'elles rencontrent un obstacle et reviennent en partie vers les capteurs. »
 
 Questions : relever l'intérêt de ces radars ; justifier l'appellation « sonar de recul » ; repérer deux caractéristiques de l'onde sonore ; écrire la relation entre la distance D à l'obstacle, la durée Δt entre l'émission et la réception et la célérité v ; calculer D pour Δt = 1,76 ms et v = 340 m·s⁻¹. Quand faut-il recopier, et quand faut-il raisonner ?
 
@@ -576,15 +576,15 @@ Questions : relever l'intérêt de ces radars ; justifier l'appellation « sonar
 
 _Le correcteur cherche : le passage exact, entre guillemets, dans une phrase qui répond._
 
-2. **« Justifier ».** Un radar utilise des ondes électromagnétiques. Ce système utilise des ondes sonores, des ultrasons. C'est donc un sonar, pas un radar.
+2. **« Justifier ».** Un radar utilise des ondes électromagnétiques, un sonar des ondes sonores. Or ce système utilise des ondes sonores, des ultrasons. C'est donc un sonar, pas un radar.
 
-_Le correcteur cherche : le fait du texte, la comparaison, puis le « donc »._
+_Le correcteur cherche : la règle (quelle onde pour quel appareil), le fait du texte, puis le « donc »._
 
 3. **« Repérer ».** Première caractéristique : l'onde sonore « a besoin d'un support matériel (eau, air...) ». Deuxième caractéristique : elle est réfléchie en partie par un obstacle.
 
 _Le correcteur cherche : deux éléments distincts, pas deux fois le même._
 
-4. **Relation.** Émetteurs et capteurs sont au même endroit, sur le véhicule. Pendant Δt, l'onde fait l'aller et le retour : elle parcourt 2D. Donc 2D = v·Δt et D = v·Δt/2.
+4. **Relation.** Émetteurs et capteurs sont placés côte à côte, sur le véhicule. Pendant Δt, l'onde fait l'aller et le retour : elle parcourt 2D. Donc 2D = v·Δt et D = v·Δt/2.
 
 _Le correcteur cherche : le trajet décrit avant la formule._
 
@@ -602,8 +602,8 @@ _Le correcteur cherche : la conversion, l'unité et une valeur vraisemblable._
 
 1. Lire les questions avant le texte, puis souligner la phrase utile à chacune.
 2. « Relever » : citer entre guillemets, sans recopier tout le paragraphe.
-3. « Justifier » : un fait du texte, une règle du cours, puis « donc ».
-4. Donner le nombre d'éléments demandé, un par ligne.
+3. « Justifier » : un fait du texte, une règle (du texte ou du cours), puis « donc ».
+4. Donner le nombre d'éléments demandé, bien séparés.
 5. Calcul : relation expliquée, conversion, unité, ordre de grandeur.
 
 :::
