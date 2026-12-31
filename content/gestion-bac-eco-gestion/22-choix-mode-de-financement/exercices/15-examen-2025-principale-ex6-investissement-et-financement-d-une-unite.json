@@ -1,0 +1,158 @@
+{
+  "title": "🏛️ Bac 2025 · session principale · Dossier n° 4 ⭐⭐⭐ : rentabilité d'un investissement et montage de son financement",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 15,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Nouvelle unité de production de « AZIZ » : coût 300 000 D, durée de vie et du projet 5 ans, amortissement linéaire, valeur résiduelle nulle, résultat net d'impôt de 90 000 D par an. Quelle est la dotation annuelle aux amortissements, en D ?",
+      "answerKey": {
+        "value": 60000,
+        "tolerance": 0
+      },
+      "explanation": "Dotation = 300 000 ÷ 5 = 60 000 D (linéaire, sans valeur résiduelle).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Nouvelle unité de production de « AZIZ » : coût 300 000 D, durée de vie et du projet 5 ans, amortissement linéaire, valeur résiduelle nulle, résultat net d'impôt de 90 000 D par an. Quelle est la capacité d'autofinancement (CAF) annuelle, en D ?",
+      "answerKey": {
+        "value": 150000,
+        "tolerance": 0
+      },
+      "explanation": "CAF = résultat net + dotation = 90 000 + 300 000 ÷ 5 = 150 000 D.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Nouvelle unité de production de « AZIZ » : coût 300 000 D, durée de vie et du projet 5 ans, amortissement linéaire, valeur résiduelle nulle, résultat net d'impôt de 90 000 D par an. Quel est le délai de récupération du capital investi, calculé comme dans le cours sans actualisation, en années ?",
+      "answerKey": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "explanation": "CAF = 90 000 + 60 000 = 150 000 D par an.\nDRCI = 300 000 ÷ 150 000 = 2 ans.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Nouvelle unité de production de « AZIZ » : coût 300 000 D, durée de vie et du projet 5 ans, amortissement linéaire, valeur résiduelle nulle, résultat net d'impôt de 90 000 D par an. Au taux de 12 % l'an, on donne (1 − 1,12⁻⁵) ÷ 0,12 = 3,604776. Quelle est la valeur actuelle nette (VAN) du projet, en D ?",
+      "answerKey": {
+        "value": 240716.4,
+        "tolerance": 1
+      },
+      "explanation": "CAF = 150 000 D par an.\nVAN = 150 000 × 3,604776 − 300 000 = 540 716,400 − 300 000 = 240 716,400 D.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Nouvelle unité de production de « AZIZ » : coût 300 000 D, durée de vie et du projet 5 ans, amortissement linéaire, valeur résiduelle nulle, résultat net d'impôt de 90 000 D par an. Le projet n'est retenu que si la VAN dépasse 200 000 D et si le délai de récupération ne dépasse pas 2 ans et 6 mois. Au taux de 12 %, (1 − 1,12⁻⁵) ÷ 0,12 = 3,604776. Faut-il le retenir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : la VAN et le délai de récupération respectent les deux conditions"
+        },
+        {
+          "id": "b",
+          "text": "Non : la VAN est suffisante, mais le délai de récupération du capital est trop long"
+        },
+        {
+          "id": "c",
+          "text": "Non : le délai convient, mais la VAN est insuffisante"
+        },
+        {
+          "id": "d",
+          "text": "Non : ni la VAN ni le délai de récupération ne conviennent"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "CAF 150 000 D ; DRCI 2 ans (et environ 2 ans 5 mois si l'on actualise), au plus 2 ans et 6 mois ; VAN ≈ 240 716 D, au-dessus de 200 000 D. Les deux conditions sont remplies : le projet est retenu.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« AZIZ » finance l'unité (300 000 D) par des fonds propres (apport en numéraire) et, pour le reste, par un emprunt bancaire. Au 31/12/2024 : ressources propres 2 500 000 D, dettes financières 980 000 D. Après l'opération, le ratio d'endettement (dettes financières ÷ ressources propres) doit être de 40 %. Quel est le montant de l'emprunt, en D ?",
+      "answerKey": {
+        "value": 100000,
+        "tolerance": 0
+      },
+      "explanation": "Soit E l'emprunt ; les fonds propres valent 300 000 − E.\n(980 000 + E) ÷ (2 500 000 + 300 000 − E) = 0,4, d'où 980 000 + E = 1 120 000 − 0,4E, donc E = 100 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« AZIZ » finance l'unité (300 000 D) par des fonds propres (apport en numéraire) et, pour le reste, par un emprunt bancaire. Au 31/12/2024 : ressources propres 2 500 000 D, dettes financières 980 000 D. Après l'opération, le ratio d'endettement (dettes financières ÷ ressources propres) doit être de 40 %. Quel est le montant des fonds propres à apporter, en D ?",
+      "answerKey": {
+        "value": 200000,
+        "tolerance": 0
+      },
+      "explanation": "Emprunt : (980 000 + E) = 0,4 × (2 800 000 − E), d'où E = 100 000 D.\nFonds propres = 300 000 − 100 000 = 200 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« AZIZ » finance l'unité (300 000 D) par des fonds propres (apport en numéraire) et, pour le reste, par un emprunt bancaire. Au 31/12/2024 : ressources propres 2 500 000 D, dettes financières 980 000 D. Après l'opération, le ratio d'endettement (dettes financières ÷ ressources propres) doit être de 40 %. Quelle est la nouvelle valeur des ressources propres au début de 2025, en D ?",
+      "answerKey": {
+        "value": 2700000,
+        "tolerance": 0
+      },
+      "explanation": "L'emprunt E vérifie (980 000 + E) = 0,4 × (2 800 000 − E), soit E = 100 000 D ; l'apport est de 200 000 D.\nRessources propres = 2 500 000 + 200 000 = 2 700 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« AZIZ » finance l'unité (300 000 D) par des fonds propres (apport en numéraire) et, pour le reste, par un emprunt bancaire. Au 31/12/2024 : ressources propres 2 500 000 D, dettes financières 980 000 D. Après l'opération, le ratio d'endettement (dettes financières ÷ ressources propres) doit être de 40 %. Quelle est la nouvelle valeur des dettes financières au début de 2025, en D ?",
+      "answerKey": {
+        "value": 1080000,
+        "tolerance": 0
+      },
+      "explanation": "L'emprunt E vérifie (980 000 + E) = 0,4 × (2 800 000 − E), soit E = 100 000 D.\nDettes financières = 980 000 + 100 000 = 1 080 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« AZIZ » finance l'unité (300 000 D) par des fonds propres (apport en numéraire) et, pour le reste, par un emprunt bancaire. Au 31/12/2024 : ressources propres 2 500 000 D, dettes financières 980 000 D. Après l'opération, le ratio d'endettement (dettes financières ÷ ressources propres) doit être de 40 %. Quelle est la nouvelle valeur des ressources stables au début de 2025, en D ?",
+      "answerKey": {
+        "value": 3780000,
+        "tolerance": 0
+      },
+      "explanation": "Avant l'opération : 2 500 000 + 980 000 = 3 480 000 D. Les 300 000 D (apport et emprunt) sont des ressources stables.\nRessources stables = 3 780 000 D.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« AZIZ » finance l'unité (300 000 D) par des fonds propres (apport en numéraire) et, pour le reste, par un emprunt bancaire. Au 31/12/2024 : ressources propres 2 500 000 D, dettes financières 980 000 D. Après l'opération, le ratio d'endettement (dettes financières ÷ ressources propres) doit être de 40 %. Quel est le ratio d'autonomie financière après l'opération (ressources propres ÷ ressources stables), en % à deux décimales près ?",
+      "answerKey": {
+        "value": 71.43,
+        "tolerance": 0.01
+      },
+      "explanation": "Emprunt 100 000 D et fonds propres 200 000 D.\nRatio = 2 700 000 ÷ (2 700 000 + 1 080 000) = 71,43 %.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "« AZIZ » finance l'unité (300 000 D) par des fonds propres (apport en numéraire) et, pour le reste, par un emprunt bancaire. Au 31/12/2024 : ressources propres 2 500 000 D, dettes financières 980 000 D. Après l'opération, le ratio d'endettement (dettes financières ÷ ressources propres) doit être de 40 %. Le ratio d'autonomie financière (ressources propres ÷ ressources stables) moyen du secteur est de 60 %. Après l'opération, comment commenter celui d'« AZIZ » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Supérieur à celui du secteur : l'entreprise dépend peu de ses prêteurs et peut encore emprunter"
+        },
+        {
+          "id": "b",
+          "text": "Inférieur à celui du secteur : l'entreprise dépend davantage de ses prêteurs que ses concurrentes"
+        },
+        {
+          "id": "c",
+          "text": "Supérieur à celui du secteur : l'entreprise dépend davantage de ses prêteurs que ses concurrentes"
+        },
+        {
+          "id": "d",
+          "text": "Inférieur à 50 % : la capacité d'emprunt de l'entreprise est considérée comme saturée"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Ratio = 2 700 000 ÷ 3 780 000 ≈ 71 %, au-dessus des 60 % du secteur et du seuil de 50 % : l'entreprise est autonome et garde une capacité d'endettement.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "title": "🏛️ Bac 2023 · session principale · Exercice 1 ⭐⭐⭐ : cadence d'approvisionnement en huile et capacité de stockage",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "La société « Mychips » fabrique des chips. Elle consomme 60 000 litres d'huile végétale par an, achetés 5 D le litre. Passer une commande coûte 500 D ; conserver un litre pendant un an coûte 0,600 D. Aujourd'hui, chaque commande porte sur 5 000 litres, soit la capacité de la cuve. Au rythme actuel, associe chaque grandeur annuelle à sa valeur.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Nombre de commandes"
+        },
+        {
+          "id": "l2",
+          "text": "Coût total de passation"
+        },
+        {
+          "id": "l3",
+          "text": "Coût total de possession"
+        },
+        {
+          "id": "l4",
+          "text": "Coût total d'approvisionnement"
+        },
+        {
+          "id": "r1",
+          "text": "1 500 D"
+        },
+        {
+          "id": "r2",
+          "text": "12"
+        },
+        {
+          "id": "r3",
+          "text": "7 500 D"
+        },
+        {
+          "id": "r4",
+          "text": "6 000 D"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r1"
+          ],
+          [
+            "l4",
+            "r3"
+          ]
+        ]
+      },
+      "explanation": "Nombre de commandes = consommation ÷ quantité par commande = 60 000 ÷ 5 000 = 12.\nPassation = 12 × 500 = 6 000 D.\nStock moyen = 5 000 ÷ 2 = 2 500 litres ; possession = 2 500 × 0,600 = 1 500 D.\nTotal = 6 000 + 1 500 = 7 500 D ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société « Mychips » fabrique des chips. Elle consomme 60 000 litres d'huile végétale par an, achetés 5 D le litre. Passer une commande coûte 500 D ; conserver un litre pendant un an coûte 0,600 D. Aujourd'hui, chaque commande porte sur 5 000 litres, soit la capacité de la cuve. Indépendamment de la taille de la cuve, ce rythme rend-il le coût d'approvisionnement le plus faible possible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non : la possession pèse bien plus que la passation, des commandes plus petites et nettement plus nombreuses coûteraient moins"
+        },
+        {
+          "id": "b",
+          "text": "Oui : le coût de possession reste inférieur au coût de passation, ce qui montre que le stock est maîtrisé"
+        },
+        {
+          "id": "c",
+          "text": "Non : la passation pèse bien plus que la possession, des commandes plus grosses et moins nombreuses coûteraient moins"
+        },
+        {
+          "id": "d",
+          "text": "Oui : les commandes couvrent exactement la consommation de l'année, sans rupture ni stock inutile"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le coût total est minimal quand le coût de passation est égal au coût de possession.\nIci la passation est très supérieure à la possession : le rythme ne minimise pas le coût. Il faut commander moins souvent, en plus grande quantité ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société « Mychips » fabrique des chips. Elle consomme 60 000 litres d'huile végétale par an, achetés 5 D le litre. Passer une commande coûte 500 D ; conserver un litre pendant un an coûte 0,600 D. Sans tenir compte de la capacité de la cuve, quels sont le nombre optimal de commandes par an et la quantité par commande (en litres) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 commandes de 5 000 litres"
+        },
+        {
+          "id": "b",
+          "text": "6 commandes de 10 000 litres"
+        },
+        {
+          "id": "c",
+          "text": "8,49 commandes de 7 071 litres"
+        },
+        {
+          "id": "d",
+          "text": "4,24 commandes de 14 142 litres"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour N commandes : passation = 500 N ; possession = (60 000 ÷ 2N) × 0,600 = 18 000 ÷ N.\nOptimum : 500 N = 18 000 ÷ N, donc N² = 36 et N* = 6.\nQuantité par commande : q* = 60 000 ÷ 6 = 10 000 litres ✓.\nOublier le 2 du stock moyen conduit à 8,49 commandes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Mychips » fabrique des chips. Elle consomme 60 000 litres d'huile végétale par an, achetés 5 D le litre. Passer une commande coûte 500 D ; conserver un litre pendant un an coûte 0,600 D. La société commande à la cadence optimale, sans contrainte de capacité. Quel est alors le coût total annuel d'approvisionnement, en D ?",
+      "answerKey": {
+        "value": 6000,
+        "unit": "D"
+      },
+      "explanation": "N* = √(60 000 × 0,600 ÷ (2 × 500)) = 6 commandes de 10 000 litres.\nPassation = 6 × 500 = 3 000 D ; possession = (10 000 ÷ 2) × 0,600 = 3 000 D.\nCoût total = 6 000 D ✓.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société « Mychips » fabrique des chips. Elle consomme 60 000 litres d'huile végétale par an, achetés 5 D le litre. Passer une commande coûte 500 D ; conserver un litre pendant un an coûte 0,600 D. Aujourd'hui, chaque commande porte sur 5 000 litres, soit la capacité de la cuve. La quantité optimale par commande est-elle compatible avec la cuve actuelle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : la quantité optimale est inférieure à la capacité de la cuve, qui resterait en partie vide"
+        },
+        {
+          "id": "b",
+          "text": "Oui : il suffit que le stock moyen, égal à la moitié de la quantité commandée à chaque fois, tienne dans la cuve"
+        },
+        {
+          "id": "c",
+          "text": "Oui : la consommation annuelle répartie sur l'année ne remplit jamais la cuve"
+        },
+        {
+          "id": "d",
+          "text": "Non : la quantité optimale dépasse la capacité de la cuve, qui ne peut pas recevoir une telle livraison"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "q* = 10 000 litres, alors que la cuve contient 5 000 litres : la quantité optimale n'est pas compatible.\nÀ la livraison, toute la commande doit entrer dans la cuve ; il ne suffit pas que le stock moyen y tienne ✓.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Mychips » fabrique des chips. Elle consomme 60 000 litres d'huile végétale par an, achetés 5 D le litre. Passer une commande coûte 500 D ; conserver un litre pendant un an coûte 0,600 D. Aujourd'hui, chaque commande porte sur 5 000 litres, soit la capacité de la cuve. Une nouvelle cuve doublerait la capacité de stockage, pour un coût supplémentaire de 1 000 D par an. En commandant au mieux avec cette cuve, de combien le coût annuel total (approvisionnement et cuve) diminue-t-il par rapport à aujourd'hui, en D ?",
+      "answerKey": {
+        "value": 500,
+        "unit": "D"
+      },
+      "explanation": "Coût actuel : 12 × 500 + 2 500 × 0,600 = 7 500 D.\nAvec la cuve : 6 × 500 + 5 000 × 0,600 + 1 000 = 7 000 D.\nÉconomie = 7 500 − 7 000 = 500 D par an : l'investissement est opportun ✓.",
+      "difficulty": 3
+    }
+  ]
+}

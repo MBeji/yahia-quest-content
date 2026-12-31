@@ -86,7 +86,7 @@ Extrait du tableau de répartition des charges indirectes (sommes en dinars)
 | Nombre des unités d'œuvre | | | 5 000 | … | 500 | … |
 | Coût de l'unité d'œuvre | | | … | 5,400 | … | 4,560 |
 
-## Exercice 3 (dossier n° 1)
+## Exercice 3 (dossier n° 1, barème non imprimé séparément — deuxième partie : 15 points au total)
 
 Intitulé imprimé : Dossier n° 1 : Ventes, coûts et politique de prix
 

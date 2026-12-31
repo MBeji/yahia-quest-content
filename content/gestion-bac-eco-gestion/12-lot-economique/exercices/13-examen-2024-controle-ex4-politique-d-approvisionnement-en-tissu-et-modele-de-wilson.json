@@ -1,0 +1,110 @@
+{
+  "title": "🏛️ Bac 2024 · session de contrôle · Dossier n° 2 ⭐⭐⭐ : approvisionnement en tissu, politique actuelle et modèle de Wilson",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 13,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » passe deux commandes de tissu par trimestre, régulièrement sur les 12 mois. Quel est le nombre annuel de commandes ?",
+      "answerKey": {
+        "value": 8,
+        "tolerance": 0,
+        "unit": "commandes"
+      },
+      "explanation": "Une année compte 4 trimestres.\nNombre annuel de commandes = 2 × 4 = 8 commandes.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » achète pour 5 184 000 D de tissu par an et passe deux commandes par trimestre. Coût de passation : 1 800 D par commande ; taux de possession annuel : 10 % de la valeur du stock moyen ; activité régulière sur les 12 mois. Quel est le coût total annuel de passation des commandes, en D ?",
+      "answerKey": {
+        "value": 14400,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Coût total de passation = nombre de commandes × coût d'une commande.\n2 × 4 = 8 commandes ; 8 × 1 800 = 14 400 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » achète pour 5 184 000 D de tissu par an et passe deux commandes par trimestre. Coût de passation : 1 800 D par commande ; taux de possession annuel : 10 % de la valeur du stock moyen ; activité régulière sur les 12 mois. Quel est le coût total annuel de possession du stock, en D ?",
+      "answerKey": {
+        "value": 32400,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Valeur d'une commande = 5 184 000 ÷ 8 = 648 000 D ; stock moyen = 648 000 ÷ 2 = 324 000 D.\nCoût total de possession = 324 000 × 10 % = 32 400 D.\nOublier la division par 2 doublerait ce coût.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "« TAHAR & Cie » achète pour 5 184 000 D de tissu par an et passe deux commandes par trimestre. Coût de passation : 1 800 D par commande ; taux de possession annuel : 10 % de la valeur du stock moyen ; activité régulière sur les 12 mois. Quels constats la comparaison des deux coûts actuels, passation et possession, permet-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le coût de possession dépasse le coût de passation"
+        },
+        {
+          "id": "b",
+          "text": "Passer une commande de plus ferait monter les deux coûts"
+        },
+        {
+          "id": "c",
+          "text": "Le coût de passation dépasse le coût de possession"
+        },
+        {
+          "id": "d",
+          "text": "Passer moins de commandes rapprocherait les deux coûts"
+        },
+        {
+          "id": "e",
+          "text": "Le coût de gestion du stock n'est pas à son minimum"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "e"
+        ]
+      },
+      "explanation": "Passation : 8 × 1 800 = 14 400 D ; possession : (5 184 000 ÷ 16) × 10 % = 32 400 D.\nLe coût de gestion est minimal quand les deux coûts sont égaux : ce n'est pas le cas ici.\nUne commande de plus augmente la passation mais réduit la possession ; une commande de moins creuse encore l'écart.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » achète pour 5 184 000 D de tissu par an. Coût de passation : 1 800 D par commande ; taux de possession annuel : 10 % de la valeur du stock moyen ; activité régulière sur les 12 mois. La société adopte le modèle de Wilson. Quel est le nombre optimal de commandes par an ?",
+      "answerKey": {
+        "value": 12,
+        "tolerance": 0,
+        "unit": "commandes"
+      },
+      "explanation": "N* = √(achats annuels × taux de possession ÷ (2 × coût de passation)).\nN* = √(5 184 000 × 0,10 ÷ (2 × 1 800)) = √(518 400 ÷ 3 600) = √144 = 12 commandes, soit une par mois.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » achète pour 5 184 000 D de tissu par an. Coût de passation : 1 800 D par commande ; taux de possession annuel : 10 % de la valeur du stock moyen ; activité régulière sur les 12 mois. La société adopte le modèle de Wilson. Quel est alors le coût total d'approvisionnement (coût de gestion des stocks : passation et possession), en D ?",
+      "answerKey": {
+        "value": 43200,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "N* = √144 = 12 commandes.\nPassation : 12 × 1 800 = 21 600 D ; possession : 5 184 000 ÷ (2 × 12) × 10 % = 21 600 D.\nCoût total = 21 600 + 21 600 = 43 200 D ; les deux coûts sont égaux, ce qui contrôle le calcul.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "« TAHAR & Cie » achète pour 5 184 000 D de tissu par an et passe deux commandes par trimestre. Coût de passation : 1 800 D par commande ; taux de possession annuel : 10 % de la valeur du stock moyen ; activité régulière sur les 12 mois. En passant au nombre de commandes donné par le modèle de Wilson, quelle économie annuelle réalise-t-elle sur le coût de gestion des stocks (passation et possession), en D ?",
+      "answerKey": {
+        "value": 3600,
+        "tolerance": 0,
+        "unit": "D"
+      },
+      "explanation": "Coût actuel (8 commandes) : 14 400 + 32 400 = 46 800 D.\nCoût optimal (12 commandes) : 21 600 + 21 600 = 43 200 D.\nÉconomie = 46 800 − 43 200 = 3 600 D par an.",
+      "difficulty": 3
+    }
+  ]
+}

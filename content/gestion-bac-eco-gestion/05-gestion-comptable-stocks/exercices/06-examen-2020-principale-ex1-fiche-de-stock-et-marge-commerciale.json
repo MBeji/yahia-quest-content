@@ -1,0 +1,118 @@
+{
+  "title": "🏛️ Bac 2020 · session principale · Exercice 1 ⭐⭐⭐ : fiche de stock et marge commerciale selon le procédé de valorisation",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 6,
+  "questions": [
+    {
+      "prompt": "ELECTROPLUS tient en stock le climatiseur « CF 1 200 BTU » (décembre 2019) : stock initial de 10 unités à 940 D ; le 05/12, entrée de 40 unités à 1 050 D. Le 15/12, la fiche de stock enregistre une sortie de 8 unités valorisée à 940 D l'unité, et les existants sont alors de 2 unités à 940 D et 40 unités à 1 050 D. Quel procédé de valorisation des sorties et des stocks l'entreprise a-t-elle adopté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "CMUP calculé après chaque entrée"
+        },
+        {
+          "id": "b",
+          "text": "Premier entré, premier sorti (PEPS)"
+        },
+        {
+          "id": "c",
+          "text": "Dernier entré, premier sorti (DEPS)"
+        },
+        {
+          "id": "d",
+          "text": "CMUP calculé en fin de période"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La sortie du 15/12 est valorisée au coût du lot le plus ancien (940 D) et les deux lots restent distincts dans les existants.\nC'est le procédé PEPS (premier entré, premier sorti). Au DEPS la sortie serait à 1 050 D ; au CMUP il n'y aurait qu'un seul coût unitaire.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "ELECTROPLUS tient en stock le climatiseur « CF 1 200 BTU » (décembre 2019) : stock initial de 10 unités à 940 D ; le 05/12, entrée de 40 unités à 1 050 D. Le 15/12, sortie de 8 unités à 940 D (existants : 2 à 940 D et 40 à 1 050 D). Au 23/12, après le bon de livraison n° 122, il reste 18 climatiseurs. Selon le même procédé, quel est le montant de la sortie du 23/12, en dinars ?",
+      "answerKey": {
+        "value": 24980,
+        "unit": "D"
+      },
+      "explanation": "Quantité sortie : 2 + 40 − 18 = 24 unités.\nPEPS : on épuise d'abord les 2 unités à 940 D, puis on prend 22 unités à 1 050 D.\nMontant = 2 × 940 + 22 × 1 050 = 1 880 + 23 100 = 24 980 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Fiche de stock du climatiseur « CF 1 200 BTU » d'ELECTROPLUS (décembre 2019) : le total des entrées du mois est de 80 unités pour 86 000 D. Il y a eu deux bons de réception : le n° 81 (40 unités à 1 050 D) et le n° 82. Quel est le coût unitaire des climatiseurs reçus par le bon n° 82, en dinars ?",
+      "answerKey": {
+        "value": 1100,
+        "unit": "D"
+      },
+      "explanation": "Quantité du bon n° 82 : 80 − 40 = 40 unités.\nMontant : 86 000 − 40 × 1 050 = 86 000 − 42 000 = 44 000 D.\nCoût unitaire = 44 000 ÷ 40 = 1 100 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "ELECTROPLUS tient en stock le climatiseur « CF 1 200 BTU » (décembre 2019) : stock initial de 10 unités à 940 D ; entrées du mois : 80 unités pour 86 000 D, dont 40 unités à 1 050 D le 05/12 et le reste le 27/12. Le 15/12, sortie de 8 unités à 940 D (existants : 2 à 940 D et 40 à 1 050 D). Le 23/12, une seconde et dernière sortie laisse 18 unités en stock. Selon le procédé que suit cette fiche, quelle est la valeur du stock final, en dinars ?",
+      "answerKey": {
+        "value": 62900,
+        "unit": "D"
+      },
+      "explanation": "Au PEPS, les 18 unités restantes au 23/12 viennent du lot à 1 050 D.\nEntrée du 27/12 : 80 − 40 = 40 unités pour 86 000 − 42 000 = 44 000 D.\nStock final = 18 × 1 050 + 44 000 = 18 900 + 44 000 = 62 900 D (58 unités).",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "ELECTROPLUS envisage de valoriser le climatiseur « CF 1 200 BTU » au coût moyen unitaire pondéré de fin de période. Décembre 2019 : stock initial de 10 unités à 940 D ; entrées du mois : 80 unités pour 86 000 D. Quel est ce CMUP, en dinars ?",
+      "answerKey": {
+        "value": 1060,
+        "unit": "D"
+      },
+      "explanation": "CMUP = (valeur du stock initial + valeur des entrées) ÷ (quantité initiale + quantités entrées).\nCMUP = (10 × 940 + 86 000) ÷ (10 + 80) = 95 400 ÷ 90 = 1 060 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Climatiseur « CF 1 200 BTU » d'ELECTROPLUS, décembre 2019 : stock initial de 10 unités à 940 D, entrées de 80 unités pour 86 000 D, sorties du mois de 32 unités. Au CMUP de fin de période, quelle est la valeur des sorties du mois, en dinars ?",
+      "answerKey": {
+        "value": 33920,
+        "unit": "D"
+      },
+      "explanation": "CMUP = (9 400 + 86 000) ÷ 90 = 1 060 D.\nValeur des sorties = 32 × 1 060 = 33 920 D.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "ELECTROPLUS tient en stock le climatiseur « CF 1 200 BTU » (décembre 2019) : stock initial de 10 unités à 940 D ; entrées du mois : 80 unités pour 86 000 D, dont 40 unités à 1 050 D le 05/12 et le reste le 27/12. Le 15/12, sortie de 8 unités à 940 D (existants : 2 à 940 D et 40 à 1 050 D). Le 23/12, une seconde et dernière sortie laisse 18 unités en stock. Chaque climatiseur est vendu 1 400 D. Selon le procédé que suit cette fiche, quelle est la marge commerciale globale du mois, en dinars ?",
+      "answerKey": {
+        "value": 12300,
+        "unit": "D"
+      },
+      "explanation": "Quantité vendue : 8 + (42 − 18) = 8 + 24 = 32 unités ; chiffre d'affaires = 32 × 1 400 = 44 800 D.\nCoût d'achat des climatiseurs vendus (PEPS) = 10 × 940 + 22 × 1 050 = 32 500 D.\nMarge commerciale = 44 800 − 32 500 = 12 300 D.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "ELECTROPLUS tient en stock le climatiseur « CF 1 200 BTU » (décembre 2019) : stock initial de 10 unités à 940 D ; entrées du mois : 80 unités pour 86 000 D, dont 40 unités à 1 050 D le 05/12 et le reste le 27/12. Le 15/12, sortie de 8 unités à 940 D (existants : 2 à 940 D et 40 à 1 050 D). Le 23/12, une seconde et dernière sortie laisse 18 unités en stock. Les climatiseurs sont vendus 1 400 D l'unité. Pour améliorer sa marge commerciale, l'entreprise a-t-elle intérêt à remplacer le procédé que suit cette fiche par le CMUP de fin de période ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : le CMUP lisse les prix, ce qui augmente toujours la marge commerciale"
+        },
+        {
+          "id": "b",
+          "text": "Oui : au CMUP, le coût des unités vendues est plus faible qu'aujourd'hui"
+        },
+        {
+          "id": "c",
+          "text": "Non : au CMUP, le coût des unités vendues monte et la marge baisse"
+        },
+        {
+          "id": "d",
+          "text": "Non : le CMUP diminue le chiffre d'affaires réalisé sur ces unités vendues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Au CMUP : coût des ventes = 33 920 D, marge = 10 880 D. Au PEPS : coût 32 500 D, marge 12 300 D.\nLes prix d'achat montent : le CMUP intègre les achats les plus chers et réduit la marge de 1 420 D. L'entreprise garde le PEPS ; le chiffre d'affaires, lui, ne dépend pas du procédé.",
+      "difficulty": 3
+    }
+  ]
+}

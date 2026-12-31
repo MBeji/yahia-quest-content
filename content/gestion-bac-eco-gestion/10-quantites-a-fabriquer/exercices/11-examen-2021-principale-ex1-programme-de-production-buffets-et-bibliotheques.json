@@ -1,0 +1,144 @@
+{
+  "title": "🏛️ Bac 2021 · session principale · Exercice n° 1 ⭐⭐⭐ : programme de production sous deux contraintes d'ateliers",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 11,
+  "questions": [
+    {
+      "prompt": "La société « Kortoba » fabrique des buffets et des bibliothèques dans deux ateliers. Un buffet demande 45 minutes de sciage et 10 heures d'assemblage-finition ; une bibliothèque demande 1 heure de sciage et 15 heures d'assemblage-finition. Capacités mensuelles : 275 heures au sciage, 4 000 heures à l'assemblage-finition. x désigne le nombre de buffets et y le nombre de bibliothèques d'avril 2021. Quel système traduit le plein emploi des deux ateliers ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "45x + y = 275 et 10x + 15y = 4 000"
+        },
+        {
+          "id": "b",
+          "text": "0,75x + 10y = 275 et x + 15y = 4 000"
+        },
+        {
+          "id": "c",
+          "text": "0,75x + y = 275 et 10x + 15y = 4 000"
+        },
+        {
+          "id": "d",
+          "text": "x + 0,75y = 275 et 15x + 10y = 4 000"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Sciage : 45 minutes = 0,75 heure, donc 0,75x + y = 275. Assemblage-finition : 10x + 15y = 4 000. Les deux unités sont des heures et, au plein emploi, chaque capacité est entièrement utilisée (signe =).",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Kortoba » fabrique des buffets et des bibliothèques dans deux ateliers. Un buffet demande 45 minutes de sciage et 10 heures d'assemblage-finition ; une bibliothèque demande 1 heure de sciage et 15 heures d'assemblage-finition. Capacités mensuelles : 275 heures au sciage, 4 000 heures à l'assemblage-finition. Quel est le nombre de buffets à fabriquer en avril 2021 pour assurer le plein emploi des deux ateliers ?",
+      "answerKey": {
+        "value": 100,
+        "tolerance": 0
+      },
+      "explanation": "Du sciage : y = 275 − 0,75x. Dans l'assemblage : 10x + 15 × (275 − 0,75x) = 4 000, soit 4 125 − 1,25x = 4 000, d'où x = 100 buffets.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Kortoba » fabrique des buffets et des bibliothèques dans deux ateliers. Un buffet demande 45 minutes de sciage et 10 heures d'assemblage-finition ; une bibliothèque demande 1 heure de sciage et 15 heures d'assemblage-finition. Capacités mensuelles : 275 heures au sciage, 4 000 heures à l'assemblage-finition. Quel est le nombre de bibliothèques à fabriquer en avril 2021 pour assurer le plein emploi des deux ateliers ?",
+      "answerKey": {
+        "value": 200,
+        "tolerance": 0
+      },
+      "explanation": "La résolution du système 0,75x + y = 275 et 10x + 15y = 4 000 donne x = 100, puis y = 275 − 0,75 × 100 = 200 bibliothèques. Contrôle : 10 × 100 + 15 × 200 = 4 000 heures.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société « Kortoba » fabrique des buffets et des bibliothèques dans deux ateliers. Un buffet demande 45 minutes de sciage et 10 heures d'assemblage-finition ; une bibliothèque demande 1 heure de sciage et 15 heures d'assemblage-finition. Capacités mensuelles : 275 heures au sciage, 4 000 heures à l'assemblage-finition. Marge sur coût variable unitaire : 750 D par buffet, 1 250 D par bibliothèque. Le marché peut absorber chaque mois 214 bibliothèques et 250 buffets. Quel produit fabriquer en premier lieu, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La bibliothèque : elle rapporte plus par heure dans chacun des deux ateliers"
+        },
+        {
+          "id": "b",
+          "text": "Le buffet : le marché peut en absorber un plus grand nombre chaque mois"
+        },
+        {
+          "id": "c",
+          "text": "La bibliothèque : elle occupe moins longtemps les deux ateliers que le buffet"
+        },
+        {
+          "id": "d",
+          "text": "Le buffet : il rapporte plus par heure dans chacun des deux ateliers"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Marge par heure de sciage : 1 250 ÷ 1 = 1 250 D (bibliothèque) contre 750 ÷ 0,75 = 1 000 D (buffet). Par heure d'assemblage : 1 250 ÷ 15 ≈ 83,333 D contre 750 ÷ 10 = 75 D. La bibliothèque, qui a aussi la plus forte marge unitaire, est produite en priorité.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "La société « Kortoba » fabrique des buffets et des bibliothèques dans deux ateliers. Un buffet demande 45 minutes de sciage et 10 heures d'assemblage-finition ; une bibliothèque demande 1 heure de sciage et 15 heures d'assemblage-finition. Capacités mensuelles : 275 heures au sciage, 4 000 heures à l'assemblage-finition. On fixe la production à 214 bibliothèques (la demande de buffets est de 250). Ordonner les étapes qui montrent que la quantité maximale de buffets est de 79.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diviser les heures restantes de chaque atelier par le temps d'un buffet"
+        },
+        {
+          "id": "b",
+          "text": "Retrancher des deux capacités les heures prises par les 214 bibliothèques"
+        },
+        {
+          "id": "c",
+          "text": "Vérifier que cette limite ne dépasse pas la demande de buffets"
+        },
+        {
+          "id": "d",
+          "text": "Retenir la plus petite des deux limites, en nombre entier"
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "b",
+          "a",
+          "d",
+          "c"
+        ]
+      },
+      "explanation": "Sciage : 275 − 214 = 61 h, soit 61 ÷ 0,75 ≈ 81,3 buffets. Assemblage : 4 000 − 214 × 15 = 790 h, soit 790 ÷ 10 = 79 buffets. La contrainte la plus serrée impose 79, inférieur à la demande de 250.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "La société « Kortoba » fabrique des buffets et des bibliothèques dans deux ateliers. Un buffet demande 45 minutes de sciage et 10 heures d'assemblage-finition ; une bibliothèque demande 1 heure de sciage et 15 heures d'assemblage-finition. Capacités mensuelles : 275 heures au sciage, 4 000 heures à l'assemblage-finition. Marge sur coût variable unitaire : 750 D par buffet, 1 250 D par bibliothèque. Coûts fixes globaux : 200 000 D par mois. Programme envisagé pour avril 2021 : 214 bibliothèques et 79 buffets. Quel est le résultat global, en D ?",
+      "answerKey": {
+        "value": 126750,
+        "tolerance": 0
+      },
+      "explanation": "Marge sur coût variable = 214 × 1 250 + 79 × 750 = 267 500 + 59 250 = 326 750 D. Résultat = 326 750 − 200 000 = 126 750 D (bénéfice).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La société « Kortoba » fabrique des buffets et des bibliothèques dans deux ateliers. Un buffet demande 45 minutes de sciage et 10 heures d'assemblage-finition ; une bibliothèque demande 1 heure de sciage et 15 heures d'assemblage-finition. Capacités mensuelles : 275 heures au sciage, 4 000 heures à l'assemblage-finition. Marge sur coût variable unitaire : 750 D par buffet, 1 250 D par bibliothèque. Coûts fixes globaux : 200 000 D par mois. En situation de plein emploi des deux ateliers, le résultat global serait de 125 000 D. La demande mensuelle est de 214 bibliothèques et 250 buffets. Quel programme adopter en avril 2021 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le programme de plein emploi : il donne un résultat supérieur à l'autre"
+        },
+        {
+          "id": "b",
+          "text": "Le programme de plein emploi : aucune heure de machine n'y reste inutilisée"
+        },
+        {
+          "id": "c",
+          "text": "214 bibliothèques et 79 buffets : le résultat dépasse celui du plein emploi"
+        },
+        {
+          "id": "d",
+          "text": "214 bibliothèques et 250 buffets : toute la demande du marché est satisfaite"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Résultat avec 214 bibliothèques et 79 buffets : 326 750 − 200 000 = 126 750 D, soit 1 750 D de plus que les 125 000 D du plein emploi. On adopte ce programme même si le sciage n'est pas saturé. Produire 214 et 250 dépasse les capacités.",
+      "difficulty": 3
+    }
+  ]
+}

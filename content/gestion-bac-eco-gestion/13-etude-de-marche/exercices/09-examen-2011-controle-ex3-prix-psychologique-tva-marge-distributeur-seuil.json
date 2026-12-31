@@ -31,43 +31,43 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le prix public d'une boisson, payé par le consommateur, est de 4,720 D TVA comprise au taux de 18 %. Quel est ce prix hors TVA, en D ?",
+      "prompt": "Une enquête donne le prix psychologique d'une boisson, noté P : c'est un prix payé par le consommateur, TVA comprise au taux de 18 %. Quel calcul donne ce prix hors TVA ?",
       "options": [
         {
           "id": "a",
-          "text": "5,570"
+          "text": "P × 1,18"
         },
         {
           "id": "b",
-          "text": "3,870"
+          "text": "P × 0,82"
         },
         {
           "id": "c",
-          "text": "4,000"
+          "text": "P ÷ 1,18"
         },
         {
           "id": "d",
-          "text": "4,540"
+          "text": "P − 0,18"
         }
       ],
       "correctOption": "c",
-      "explanation": "Prix TTC = prix HT × 1,18, donc prix HT = 4,72 ÷ 1,18 = 4 D ✓. Piège courant : ajouter la TVA au lieu de l'enlever (4,72 × 1,18 ≈ 5,570 D), retirer 18 % du prix TTC (4,72 × 0,82 ≈ 3,870 D) ou soustraire 0,18 D (4,540 D).",
+      "explanation": "Prix TTC = prix HT × 1,18, donc prix HT = P ÷ 1,18 ✓. Exemple : un prix de 5,900 D TVA comprise correspond à 5,9 ÷ 1,18 = 5 D hors TVA ; contrôle : 5 + 18 % de 5 = 5,900 D. Piège courant : ajouter la TVA au lieu de l'enlever (P × 1,18), retirer 18 % du prix TTC (P × 0,82), alors que les 18 % se calculent sur le prix hors TVA, ou soustraire 0,18 D comme si le taux était un montant.",
       "difficulty": 2
     },
     {
-      "prompt": "Le prix public d'une boisson, payé par le consommateur, est de 4,720 D TVA comprise au taux de 18 %. L'entreprise vend cette boisson aux distributeurs 3 D hors TVA. Quelle est la marge du distributeur par boisson, sur la base du prix public hors TVA, et son taux de marque ?",
+      "prompt": "Une société teste le prix d'une boisson concentrée auprès de 400 consommateurs potentiels. Prix proposés en D, TVA comprise, avec le nombre de personnes qui jugent ce prix « trop cher » puis « de mauvaise qualité » (400 personnes interrogées pour chaque question) : 3,776 : 0 et 90 ; 4,012 : 0 et 70 ; 4,248 : 20 et 60 ; 4,484 : 36 et 46 ; 4,720 : 42 et 34 ; 4,956 : 44 et 30 ; 5,192 : 62 et 36 ; 5,428 : 68 et 24 ; 5,664 : 52 et 10 ; 5,900 : 76 et 0. La TVA est de 18 %. La société vend cette boisson aux distributeurs 3 D hors TVA ; ceux-ci la revendent au prix psychologique. Quelle est la marge du distributeur par boisson, sur la base du prix psychologique hors TVA, et quel est son taux de marque ?",
       "options": [
         {
           "id": "a",
-          "text": "1,000 D et 33,33 %"
+          "text": "2,000 D et 66,67 %"
         },
         {
           "id": "b",
-          "text": "1,720 D et 36,44 %"
+          "text": "2,000 D et 40 %"
         },
         {
           "id": "c",
-          "text": "1,720 D et 57,33 %"
+          "text": "1,000 D et 33,33 %"
         },
         {
           "id": "d",
@@ -75,7 +75,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Prix public hors TVA = 4,72 ÷ 1,18 = 4 D. Marge du distributeur = 4 − 3 = 1 D. Taux de marque = marge ÷ prix de vente hors TVA = 1 ÷ 4 = 25 % ✓. Piège courant : calculer la marge sur le prix TTC (4,72 − 3 = 1,72 D, soit 36,44 % du prix TTC), diviser la marge par le coût d'achat de 3 D, ce qui donne un taux de marge de 33,33 %, ou cumuler les deux erreurs (1,72 ÷ 3 ≈ 57,33 %).",
+      "explanation": "Prix psychologique : à 4,720 D, les refus (98 « trop cher » et 134 « mauvaise qualité ») sont au minimum, donc les acheteurs au maximum (168). Hors TVA : 4,72 ÷ 1,18 = 4 D. Marge du distributeur = 4 − 3 = 1 D. Taux de marque = marge ÷ prix de vente hors TVA = 1 ÷ 4 = 25 % ✓. Piège courant : diviser la marge par le coût d'achat de 3 D, ce qui donne un taux de marge (33,33 %), ou prendre le prix que personne ne juge de mauvaise qualité (5,900 D, soit 5 D hors TVA) : la marge serait alors de 2 D, soit 40 % du prix de vente ou 66,67 % du coût d'achat.",
       "difficulty": 3
     },
     {

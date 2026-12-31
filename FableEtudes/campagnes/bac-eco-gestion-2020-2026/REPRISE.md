@@ -6,9 +6,11 @@ Un agent doit pouvoir continuer avec ce seul fichier. Avant chaque livraison, re
 ## État
 
 - **Transcriptions** : complètes, 36 sujets par matière, 2009 à 2026, deux sessions par an.
-- **Maths** : 144 missions relues, chapitre 11 « rédiger sa copie », 36 examens blancs 2009-2026. Livraison par `duet/bac-eco-gestion-mathematiques`.
+- **Maths** : 144 missions relues, chapitre 11 « rédiger sa copie », 36 examens blancs 2009-2026. Fusionnées le 2026-12-31 (PR 1608).
   Rapport : `audits/maths-2026-12-31.md`.
-- **Gestion** : missions 2009-2023 et 2025 écrites. À faire : missions 2024 et 2026, audit de 2020-2026, fuites 2009-2014, chapitre 30 « rédiger sa copie », examens blancs.
+- **Gestion** : 192 missions relues, chapitre 30 « rédiger sa copie », 36 examens blancs 2009-2026. Livraison par `duet/bac-eco-gestion-gestion`.
+  Rapport : `audits/gestion-2026-12-31.md`.
+- **Reste** : trois données à revérifier sur l'image des sujets (rapport de gestion) ; rendu à l'écran.
 - **Économie** : hors de ce lot, voir `ECONOMIE-SOURCES.md` (manuel du nouveau programme à fournir).
 - **Outils** : `voir.py`, `modifiees.py`, `appliquer.py`, `fuites.py`. Consignes : `BRIEF-*.md`.
 - **PILOTAGE.md** : ne pas y passer Prettier.
@@ -17,3 +19,5 @@ Un agent doit pouvoir continuer avec ce seul fichier. Avant chaque livraison, re
 
 - 2026-12-31, 9 h 45 UTC : reprise, `main` fusionné.
 - 2026-12-31, 10 h 20 UTC : maths prêtes, livraison. Gestion ensuite.
+- 2026-12-31, 10 h UTC : la livraison des maths est poussée (`duet/bac-eco-gestion-mathematiques`), mais GitHub ne démarre plus aucun job du dépôt (message de facturation). Relancer « Auto PR » par une poussée quand les jobs repartent, puis suivre `content-ci`, la fusion, `apply-content` et l'alerte.
+- 2026-12-31, 10 h 28 UTC : dépôt de nouveau public, livraison des maths relancée (PR 1608). Gestion prête, à livrer ensuite.
