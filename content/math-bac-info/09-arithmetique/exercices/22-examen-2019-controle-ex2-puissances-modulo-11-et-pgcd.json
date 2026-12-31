@@ -47,11 +47,11 @@
         },
         {
           "id": "d",
-          "text": "N − 10"
+          "text": "N"
         }
       ],
       "correctOption": "a",
-      "explanation": "16 ≡ 5 [11], donc 16²⁰¹⁹ ≡ 5²⁰¹⁹ ≡ 9 (car 5⁵ ≡ 1 et 2019 = 5 × 403 + 4). Alors N ≡ 3 × 9 + 1 = 28 ≡ 6 [11], donc 11 divise N − 6 ✓.",
+      "explanation": "16 ≡ 5 [11], donc 16²⁰¹⁹ ≡ 5²⁰¹⁹ ≡ 9 (car 5⁵ ≡ 1 et 2019 = 5 × 403 + 4). Alors N ≡ 3 × 9 + 1 = 28 ≡ 6 [11], donc 11 divise N − 6 ✓. En particulier, 11 ne divise pas N.",
       "difficulty": 3
     },
     {
@@ -100,6 +100,30 @@
       ],
       "correctOption": "d",
       "explanation": "5a − 3b = 5 + 6 = 11 : le PGCD vaut 1 ou 11. Or a ≡ 3 × 9 + 1 = 28 ≡ 6 [11], car 16 ≡ 5 et 5⁵ ≡ 1 : 11 ne divise pas a. Le PGCD vaut donc 1 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Quel est l'ensemble de TOUS les couples d'entiers relatifs (x ; y) solutions de l'équation suivante ?\n5x − 3y = 11",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(1 + 5k ; −2 + 3k), k ∈ ℤ}"
+        },
+        {
+          "id": "b",
+          "text": "{(1 + 3k ; −2 + 5k), k ∈ ℤ}"
+        },
+        {
+          "id": "c",
+          "text": "{(1 + 6k ; −2 + 10k), k ∈ ℤ}"
+        },
+        {
+          "id": "d",
+          "text": "{(1 + 3k ; −2 − 5k), k ∈ ℤ}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le couple (1 ; −2) convient : 5 + 6 = 11. Par différence, 5(x − 1) = 3(y + 2). Donc 3 divise 5(x − 1) et, comme 3 ∧ 5 = 1, 3 divise x − 1 (Gauss) : x = 1 + 3k, puis y = −2 + 5k. Réciproquement, 5(1 + 3k) − 3(−2 + 5k) = 11 ✓. Avancer de 6 en 6 oublie par exemple la solution (4 ; 3).",
       "difficulty": 3
     }
   ]

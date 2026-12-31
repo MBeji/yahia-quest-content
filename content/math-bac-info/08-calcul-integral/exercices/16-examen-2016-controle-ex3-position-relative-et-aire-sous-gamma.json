@@ -77,6 +77,54 @@
       "correctOption": "c",
       "explanation": "eˣ/(eˣ + 1) a la forme u′/u, de primitive ln(eˣ + 1). L'aire est [eˣ − ln(eˣ + 1)]₀¹ = (e − 1) − (ln(e + 1) − ln 2) ✓. La borne 0 donne ln 2 et non 0.",
       "difficulty": 3
+    },
+    {
+      "prompt": "g(x) = eˣ − 1 + 1/(eˣ + 1) est définie sur ℝ. On veut démontrer que g′(x) = e^(2x)(eˣ + 2)/(eˣ + 1)².\nQuelle expression de g′(x) obtient-on d'abord, en dérivant terme à terme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "eˣ − eˣ/(eˣ + 1)²"
+        },
+        {
+          "id": "b",
+          "text": "eˣ + eˣ/(eˣ + 1)²"
+        },
+        {
+          "id": "c",
+          "text": "eˣ − 1/(eˣ + 1)²"
+        },
+        {
+          "id": "d",
+          "text": "eˣ + 1/eˣ"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "(1/u)′ = −u′/u² avec u = eˣ + 1 et u′ = eˣ : g′(x) = eˣ − eˣ/(eˣ + 1)². On factorise : eˣ[(eˣ + 1)² − 1]/(eˣ + 1)² = eˣ × eˣ(eˣ + 2)/(eˣ + 1)² ✓. Écrire −1/u² oublie le facteur u′.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "g(x) = eˣ − 1 + 1/(eˣ + 1) est définie sur ℝ.\nComment sa courbe se comporte-t-elle en −∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Asymptote horizontale d'équation y = −1"
+        },
+        {
+          "id": "b",
+          "text": "Asymptote horizontale d'équation y = 0"
+        },
+        {
+          "id": "c",
+          "text": "Asymptote horizontale d'équation y = 1"
+        },
+        {
+          "id": "d",
+          "text": "Branche parabolique de direction (Oy)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En −∞, eˣ → 0, donc 1/(eˣ + 1) → 1 et g(x) → 0 − 1 + 1 = 0 : la droite y = 0 est asymptote ✓. Trouver −1 revient à faire tendre la fraction vers 0.",
+      "difficulty": 3
     }
   ]
 }

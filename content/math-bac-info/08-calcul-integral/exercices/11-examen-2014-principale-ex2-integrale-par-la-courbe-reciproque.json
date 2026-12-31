@@ -55,7 +55,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "g(x) = (1 − ln x)² sur ]0 ; e] a pour réciproque g⁻¹(x) = e^(1−√x) ; on a g⁻¹(0) = e et g⁻¹(1) = 1. Une primitive de g est F(x) = x(5 + ln² x − 4 ln x).\nQue vaut I = ∫₀¹ e^(−√x) dx ?",
+      "prompt": "g(x) = (1 − ln x)², définie sur ]0 ; e], est une bijection de réciproque g⁻¹(x) = e^(1−√x). Une primitive de g est F(x) = x(5 + ln² x − 4 ln x).\nQue vaut I = ∫₀¹ e^(−√x) dx ?",
       "options": [
         {
           "id": "a",
@@ -75,7 +75,55 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "L'aire sous la courbe de g entre 1 et e vaut F(e) − F(1) = 2e − 5. Par symétrie par rapport à y = x, c'est l'aire comprise entre la courbe de g⁻¹ et la droite y = 1 sur [0 ; 1] : ∫₀¹ g⁻¹ = 2e − 5 + 1 = 2e − 4. Comme g⁻¹(x) = e·e^(−√x), I = (2e − 4)/e ✓.",
+      "explanation": "L'aire sous la courbe de g entre 1 et e vaut F(e) − F(1) = 2e − 5. Par symétrie par rapport à y = x, avec g⁻¹(0) = e et g⁻¹(1) = 1, c'est l'aire comprise entre la courbe de g⁻¹ et la droite y = 1 sur [0 ; 1] : ∫₀¹ g⁻¹ = 2e − 5 + 1 = 2e − 4. Comme g⁻¹(x) = e·e^(−√x), I = (2e − 4)/e ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (1 − ln x)² est définie sur ]0 ; +∞[.\nQuelle branche infinie sa courbe admet-elle en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Branche parabolique de direction (Oy)"
+        },
+        {
+          "id": "b",
+          "text": "Asymptote horizontale d'équation y = 0"
+        },
+        {
+          "id": "c",
+          "text": "Asymptote horizontale d'équation y = 1"
+        },
+        {
+          "id": "d",
+          "text": "Branche parabolique de direction (Ox)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) → +∞, et f(x)/x = 1/x − 2(ln x)/x + (ln x)²/x, où (ln x)²/x = ((ln x)/√x)² → 0. Donc f(x)/x → 0 : branche parabolique de direction l'axe des abscisses ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour x de ]0 ; e], on pose y = (1 − ln x)². Pour exprimer x en fonction de y, on écrit √y = 1 − ln x.\nQuel fait justifie cette égalité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "ln x ≤ 1 pour tout x de ]0 ; e]"
+        },
+        {
+          "id": "b",
+          "text": "ln x ≥ 0 pour tout x de ]0 ; e]"
+        },
+        {
+          "id": "c",
+          "text": "y ≥ 0 pour tout x de ]0 ; e]"
+        },
+        {
+          "id": "d",
+          "text": "ln x existe pour tout x de ]0 ; e]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "√y = |1 − ln x|. Sur ]0 ; e], ln x ≤ 1, donc 1 − ln x ≥ 0 et √y = 1 − ln x ✓. On en tire ln x = 1 − √y, puis x = e^(1−√y). Savoir que y ≥ 0 permet d'écrire √y, mais ne choisit pas entre 1 − ln x et ln x − 1.",
       "difficulty": 3
     }
   ]

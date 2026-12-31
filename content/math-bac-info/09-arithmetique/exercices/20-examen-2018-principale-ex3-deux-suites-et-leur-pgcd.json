@@ -55,7 +55,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "On pose xₙ = 4 × 3ⁿ + 1 et yₙ = 5 × 3ⁿ − 4, qui vérifient 5xₙ − 4yₙ = 21. Quelles sont exactement les valeurs prises par xₙ ∧ yₙ quand n décrit ℕ ?",
+      "prompt": "Deux suites d'entiers vérifient, pour tout n ∈ ℕ, xₙ = 4 × 3ⁿ + 1 et 5xₙ − 4yₙ = 21. Quelles sont exactement les valeurs prises par xₙ ∧ yₙ quand n décrit ℕ ?",
       "options": [
         {
           "id": "a",
@@ -75,11 +75,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le PGCD divise 21. Or 3 ne divise pas xₙ (x₀ = 5, et xₙ ≡ 1 [3] pour n ≥ 1), ce qui écarte 3 et 21. Les deux valeurs restantes sont atteintes : n = 0 donne 5 ∧ 1 = 1, et n = 5 donne 973 ∧ 1211 = 7 ✓.",
+      "explanation": "Le PGCD divise 5xₙ − 4yₙ = 21. Or 3 ne divise pas xₙ (x₀ = 5, et xₙ ≡ 1 [3] pour n ≥ 1), ce qui écarte 3 et 21. Les deux valeurs restantes sont atteintes : n = 0 donne 5 ∧ 1 = 1, et n = 5 donne 973 ∧ 1211 = 7 ✓.",
       "difficulty": 3
     },
     {
-      "prompt": "On pose xₙ = 4 × 3ⁿ + 1 et yₙ = 5 × 3ⁿ − 4. Quel est le reste de 3²⁰¹⁸ par 7, et que vaut alors x₂₀₁₈ ∧ y₂₀₁₈ ?",
+      "prompt": "Deux suites d'entiers vérifient, pour tout n ∈ ℕ, xₙ = 4 × 3ⁿ + 1 et 5xₙ − 4yₙ = 21. Quel est le reste de 3²⁰¹⁸ par 7, et que vaut alors x₂₀₁₈ ∧ y₂₀₁₈ ?",
       "options": [
         {
           "id": "a",
@@ -87,7 +87,7 @@
         },
         {
           "id": "b",
-          "text": "reste 2, PGCD 7"
+          "text": "reste 2, PGCD 21"
         },
         {
           "id": "c",
@@ -95,11 +95,59 @@
         },
         {
           "id": "d",
-          "text": "reste 5, PGCD 1"
+          "text": "reste 5, PGCD 21"
         }
       ],
       "correctOption": "c",
       "explanation": "Le PGCD divise 5xₙ − 4yₙ = 21 et 3 ne divise pas xₙ : il vaut 1 ou 7. Les puissances de 3 modulo 7 ont la période 6 et 2018 = 6 × 336 + 2, donc 3²⁰¹⁸ ≡ 2 et x₂₀₁₈ ≡ 9 ≡ 2 [7] : 7 ne divise pas x₂₀₁₈, le PGCD vaut 1 ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Soit (xₙ) la suite définie par x₀ = 5 et xₙ₊₁ = 3xₙ − 2. On pose uₙ = xₙ − 1 pour tout n ∈ ℕ. Quel calcul prouve que (uₙ) est une suite géométrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ = 3xₙ − 3 = 3uₙ − 3"
+        },
+        {
+          "id": "b",
+          "text": "u₂/u₁ = u₁/u₀ = 12/4 = 3"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ = 3xₙ − 3 = 3uₙ"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ = xₙ₊₁ − xₙ = 2uₙ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour tout n, uₙ₊₁ = xₙ₊₁ − 1 = 3xₙ − 2 − 1 = 3xₙ − 3 = 3(xₙ − 1) = 3uₙ : la suite est géométrique, de raison 3 et de premier terme u₀ = 4 ✓. On en tire uₙ = 4 × 3ⁿ, puis xₙ = uₙ + 1. Comparer u₀, u₁ et u₂ ne prouve rien pour les rangs suivants, et la différence xₙ₊₁ − xₙ n'est pas uₙ₊₁.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux suites vérifient, pour tout n ∈ ℕ, xₙ₊₁ = 3xₙ − 2 et yₙ₊₁ = 3yₙ + 8. Pour l'hérédité d'une récurrence, on exprime 5xₙ₊₁ − 4yₙ₊₁ à l'aide de 5xₙ − 4yₙ. Quelle expression obtient-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3(5xₙ − 4yₙ) − 42"
+        },
+        {
+          "id": "b",
+          "text": "3(5xₙ − 4yₙ) + 22"
+        },
+        {
+          "id": "c",
+          "text": "3(5xₙ − 4yₙ) − 10"
+        },
+        {
+          "id": "d",
+          "text": "3(5xₙ − 4yₙ) + 6"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "5xₙ₊₁ − 4yₙ₊₁ = 5(3xₙ − 2) − 4(3yₙ + 8) = 15xₙ − 10 − 12yₙ − 32 = 3(5xₙ − 4yₙ) − 42 ✓. Si 5xₙ − 4yₙ = 21, on trouve 3 × 21 − 42 = 21 : l'égalité passe du rang n au rang n + 1. Le signe moins porte sur tout le terme 4(3yₙ + 8), d'où −32 ; et les constantes −2 et 8 sont, elles aussi, multipliées par 5 et par 4.",
       "difficulty": 3
     }
   ]

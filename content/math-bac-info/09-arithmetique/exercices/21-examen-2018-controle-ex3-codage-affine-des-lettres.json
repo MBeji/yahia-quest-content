@@ -77,6 +77,30 @@
       "correctOption": "a",
       "explanation": "Pour décoder, on utilise n ≡ 21m + 10 [26]. U = 20 donne 430 ≡ 14, soit O ; A = 0 donne 10, soit K : le mot est OK ✓. YC recode UA au lieu de le décoder, et EA oublie d'ajouter 10.",
       "difficulty": 3
+    },
+    {
+      "prompt": "Le couple (−5 ; −1) est une solution de l'équation suivante. Quel est l'ensemble de TOUTES ses solutions dans ℤ × ℤ, k décrivant ℤ ?\n5x − 26y = 1",
+      "options": [
+        {
+          "id": "a",
+          "text": "{(5k − 5 ; 26k − 1)}"
+        },
+        {
+          "id": "b",
+          "text": "{(26k − 5 ; 5k − 1)}"
+        },
+        {
+          "id": "c",
+          "text": "{(26k − 5 ; −5k − 1)}"
+        },
+        {
+          "id": "d",
+          "text": "{(26k + 5 ; 5k + 1)}"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On soustrait 5 × (−5) − 26 × (−1) = 1 de l'équation : 5(x + 5) = 26(y + 1). Donc 26 divise 5(x + 5) et, comme 26 ∧ 5 = 1, le lemme de Gauss donne x + 5 = 26k, puis y + 1 = 5k. Réciproquement, 5(26k − 5) − 26(5k − 1) = −25 + 26 = 1 pour tout k ✓. Les deux termes en k ont le même signe, car l'équation comporte une différence.",
+      "difficulty": 3
     }
   ]
 }

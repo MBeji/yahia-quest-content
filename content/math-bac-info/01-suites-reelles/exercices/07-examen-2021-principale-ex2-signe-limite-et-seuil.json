@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 0 et uₙ₊₁ = (3 + 5uₙ)/(5 + 3uₙ). La suite est croissante, avec 0 ≤ uₙ < 1 : elle converge vers un réel ℓ.\nQuelle est la valeur de ℓ ?",
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 0 et uₙ₊₁ = (3 + 5uₙ)/(5 + 3uₙ). La suite est croissante, avec 0 ≤ uₙ < 1 : elle converge vers un réel ℓ.\nQuelle équation le passage à la limite donne-t-il, et quelle valeur en tire-t-on pour ℓ ?",
       "options": [
         {
           "id": "a",
-          "text": "ℓ = 1"
+          "text": "3 + 5ℓ = 5ℓ + 3ℓ², donc ℓ = 1"
         },
         {
           "id": "b",
-          "text": "ℓ = −1"
+          "text": "3 + 5ℓ = 5ℓ + 3ℓ², donc ℓ = −1"
         },
         {
           "id": "c",
-          "text": "ℓ = 3/5"
+          "text": "3 + 5ℓ = 5 + 3ℓ, donc ℓ = 1"
         },
         {
           "id": "d",
-          "text": "ℓ = 5/3"
+          "text": "3 + 5ℓ = 5ℓ + 3ℓ, donc ℓ = 1"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le passage à la limite donne ℓ = (3 + 5ℓ)/(5 + 3ℓ), soit 5ℓ + 3ℓ² = 3 + 5ℓ, donc ℓ² = 1. L'équation a deux solutions, −1 et 1 ; l'encadrement 0 ≤ ℓ ≤ 1 écarte −1 : ℓ = 1 ✓. 3/5 n'est que le terme u₁, et 5/3 le quotient des coefficients de uₙ, qui ne donne pas la limite ici.",
+      "explanation": "Le passage à la limite donne ℓ = (3 + 5ℓ)/(5 + 3ℓ), soit ℓ(5 + 3ℓ) = 3 + 5ℓ, c'est-à-dire 5ℓ + 3ℓ² = 3 + 5ℓ, donc ℓ² = 1. L'équation a deux solutions, −1 et 1 ; l'encadrement 0 ≤ ℓ ≤ 1 écarte −1 : ℓ = 1 ✓. Écrire 3 + 5ℓ = 5 + 3ℓ revient à remplacer le quotient par 1 au lieu de ℓ, et ℓ × 3ℓ donne 3ℓ², pas 3ℓ.",
       "difficulty": 3
     },
     {

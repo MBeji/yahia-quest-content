@@ -101,6 +101,54 @@
       "correctOption": "d",
       "explanation": "F(x) = x(ln x − 1)² donne ∫ f = F(e) − F(1/e) = 0 − 4/e. On divise par la longueur e − 1/e : −4/(e² − 1) ✓. La moyenne est négative, comme f entre 1/e et e.",
       "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (ln x)² − 1 est définie sur ]0 ; +∞[. On remarque que (ln x)²/x = ((ln x)/√x)².\nQuelle branche infinie la courbe admet-elle en +∞ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Branche parabolique de direction (Oy)"
+        },
+        {
+          "id": "b",
+          "text": "Branche parabolique de direction (Ox)"
+        },
+        {
+          "id": "c",
+          "text": "Asymptote horizontale d'équation y = −1"
+        },
+        {
+          "id": "d",
+          "text": "Asymptote oblique d'équation y = x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "En +∞, (ln x)² → +∞, donc f(x) → +∞. Comme (ln x)/√x → 0, f(x)/x = ((ln x)/√x)² − 1/x → 0 : branche parabolique de direction l'axe des abscisses ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = (ln x)² − 1 est définie sur ]0 ; +∞[.\nQuel est son minimum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, atteint en e"
+        },
+        {
+          "id": "b",
+          "text": "0, atteint en 1/e"
+        },
+        {
+          "id": "c",
+          "text": "−1, atteint en 1"
+        },
+        {
+          "id": "d",
+          "text": "−1, atteint en e"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "f′(x) = 2(ln x)/x a le signe de ln x : f décroît sur ]0 ; 1] puis croît, et son minimum est f(1) = 0 − 1 = −1 ✓. En 1/e et en e, f s'annule : ce sont les points de rencontre avec l'axe des abscisses.",
+      "difficulty": 3
     }
   ]
 }

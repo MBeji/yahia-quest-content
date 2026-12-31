@@ -103,27 +103,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = 1/x + x/2, et ℓ un réel strictement positif tel que f(ℓ) = ℓ.\nQuelle est la valeur de ℓ ?",
+      "prompt": "Soit (uₙ) la suite définie sur ℕ par u₀ = 2 et uₙ₊₁ = 1/uₙ + uₙ/2. On a uₙ ≥ √2 pour tout n, et (uₙ) converge vers un réel ℓ > 0 tel que 1/ℓ + ℓ/2 = ℓ.\nQuel raisonnement établit que ℓ = √2 ?",
       "options": [
         {
           "id": "a",
-          "text": "2"
+          "text": "uₙ ≥ √2 pour tout n, et la limite est toujours égale à ce minorant"
         },
         {
           "id": "b",
-          "text": "√2"
+          "text": "1/ℓ + ℓ/2 = ℓ donne 1/ℓ = ℓ/2, d'où ℓ² = 2, avec ℓ > 0"
         },
         {
           "id": "c",
-          "text": "1"
+          "text": "1/ℓ + ℓ/2 = ℓ donne 2 + ℓ² = ℓ, d'où ℓ² = 2, avec ℓ > 0"
         },
         {
           "id": "d",
-          "text": "√2/2"
+          "text": "Les premiers termes calculés sont proches de √2, donc ℓ vaut √2"
         }
       ],
       "correctOption": "b",
-      "explanation": "f(ℓ) = ℓ ⟺ 1/ℓ = ℓ/2 ⟺ ℓ² = 2. Comme ℓ > 0, ℓ = √2 ✓. On obtient ainsi la limite d'une suite qui permet d'approcher √2 par des fractions.",
+      "explanation": "1/ℓ + ℓ/2 = ℓ ⟺ 1/ℓ = ℓ/2 ⟺ ℓ² = 2. Comme ℓ > 0, ℓ = √2 ✓. En multipliant par 2ℓ, on obtiendrait 2 + ℓ² = 2ℓ², et non 2 + ℓ² = ℓ. Un minorant n'est pas forcément la limite (1 minore aussi la suite), et des termes proches de √2 ne prouvent rien.",
       "difficulty": 3
     }
   ]

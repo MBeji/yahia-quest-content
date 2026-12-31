@@ -79,11 +79,11 @@
       "difficulty": 3
     },
     {
-      "prompt": "La suite uₙ = ∫₀ⁿ √t·e^(−t) dt est croissante, √t ≤ (t + 2)/(2√2) pour t ≥ 0, et ∫₀ⁿ (t + 2)e^(−t) dt ≤ 3 pour tout entier n.\nQue peut-on en déduire ?",
+      "prompt": "La suite uₙ = ∫₀ⁿ √t·e^(−t) dt est croissante, et √t ≤ (t + 2)/(2√2) pour tout t ≥ 0. On majore uₙ en intégrant par parties.\nQue peut-on en déduire ?",
       "options": [
         {
           "id": "a",
-          "text": "(uₙ) converge et sa limite vaut exactement 3/(2√2)"
+          "text": "(uₙ) converge et sa limite vaut 1,07 à 0,01 près"
         },
         {
           "id": "b",
@@ -91,15 +91,63 @@
         },
         {
           "id": "c",
-          "text": "(uₙ) converge et sa limite est au plus 3/(2√2)"
+          "text": "(uₙ) converge et sa limite est inférieure à 1,07"
         },
         {
           "id": "d",
-          "text": "(uₙ) converge vers 0, car f(t) tend vers 0"
+          "text": "(uₙ) converge vers 0, car √t·e^(−t) tend vers 0"
         }
       ],
       "correctOption": "c",
-      "explanation": "En multipliant la majoration de √t par e^(−t) puis en intégrant, uₙ ≤ 3/(2√2). Croissante et majorée, (uₙ) converge vers une limite ℓ ≤ 3/(2√2) ✓. Un majorant n'est pas forcément la limite.",
+      "explanation": "En multipliant la majoration de √t par e^(−t) puis en intégrant, uₙ ≤ (1/(2√2))∫₀ⁿ (t + 2)e^(−t) dt = (3 − (n + 3)e^(−n))/(2√2) ≤ 3/(2√2) ≈ 1,061. Croissante et majorée, (uₙ) converge vers une limite ℓ ≤ 3/(2√2) < 1,07 ✓. Un majorant n'est pas forcément la limite.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = √x·e^(−x) est définie sur [0 ; +∞[, avec f(0) = 0.\nQuelle est la limite de f(x)/x en 0⁺, et que traduit-elle au point O ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0, une demi-tangente horizontale"
+        },
+        {
+          "id": "b",
+          "text": "+∞, une demi-tangente verticale"
+        },
+        {
+          "id": "c",
+          "text": "1, une demi-tangente de pente 1"
+        },
+        {
+          "id": "d",
+          "text": "+∞, une asymptote verticale"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x)/x = e^(−x)/√x, où e^(−x) → 1 et 1/√x → +∞ : la limite est +∞. f n'est pas dérivable à droite en 0 et la courbe admet en O une demi-tangente verticale ✓. Il n'y a pas d'asymptote, car f(x) tend vers f(0) = 0.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = √x·e^(−x) est définie sur [0 ; +∞[.\nQuel est son maximum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/e, atteint en 1"
+        },
+        {
+          "id": "b",
+          "text": "√2·e^(−2), atteint en 2"
+        },
+        {
+          "id": "c",
+          "text": "√(e/2), atteint en 1/2"
+        },
+        {
+          "id": "d",
+          "text": "1/√(2e), atteint en 1/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour x > 0, f′(x) = (1/(2√x) − √x)e^(−x) = ((1 − 2x)/(2√x))e^(−x), qui passe de positive à négative en 1/2. Le maximum est f(1/2) = (1/√2) × (1/√e) = 1/√(2e) ✓. Écrire √(e/2) oublie le signe moins de l'exposant.",
       "difficulty": 3
     }
   ]

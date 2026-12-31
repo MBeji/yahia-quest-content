@@ -1,0 +1,163 @@
+{
+  "title": "⭐⭐ Fonctions et suites : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "On définit u₀ = 5 et uₙ₊₁ = (2uₙ + 3)/(uₙ + 4). Remets dans l'ordre la rédaction de : « Montrer par récurrence que uₙ > 1 pour tout n. »",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour cet entier n, on calcule la différence : uₙ₊₁ − 1 = (uₙ − 1)/(uₙ + 4)."
+        },
+        {
+          "id": "b",
+          "text": "Le rang 0 est vérifié ; soit maintenant n ∈ ℕ tel que uₙ > 1."
+        },
+        {
+          "id": "c",
+          "text": "Ainsi uₙ₊₁ > 1 : par récurrence, uₙ > 1 pour tout n ∈ ℕ."
+        },
+        {
+          "id": "d",
+          "text": "Pour n = 0 : u₀ = 5 et 5 > 1, la propriété est vraie."
+        },
+        {
+          "id": "e",
+          "text": "D'après l'hypothèse, les deux termes de ce quotient sont strictement positifs."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "d",
+          "b",
+          "a",
+          "e",
+          "c"
+        ]
+      },
+      "explanation": "On vérifie d'abord le rang 0, puis on choisit un entier n et l'on fait l'hypothèse. On calcule uₙ₊₁ − 1, on utilise l'hypothèse pour donner son signe, et l'on conclut pour tout n.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "h est continue sur [1 ; 3], avec h(1) = −2 et h(3) = 5. Une copie écrit : « donc h(x) = 0 admet une unique solution dans ]1 ; 3[ ». Quelle ligne faut-il ajouter avant ce « donc » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De plus h(1) × h(3) < 0",
+          "misconceptionTag": "math.ana.existence-confondue-avec-unicite"
+        },
+        {
+          "id": "b",
+          "text": "De plus h est dérivable sur [1 ; 3]"
+        },
+        {
+          "id": "c",
+          "text": "De plus h est strictement croissante sur [1 ; 3]"
+        },
+        {
+          "id": "d",
+          "text": "De plus h(2) = 1, qui est strictement positif aussi"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La continuité et le changement de signe donnent au moins une solution. Seule la stricte monotonie assure qu'il n'y en a pas d'autre. Le signe du produit h(1) × h(3) est déjà connu, et une fonction dérivable peut s'annuler trois fois.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "(uₙ) est une suite à termes strictement positifs. Quelles lignes suffisent, chacune à elle seule, à prouver qu'elle est décroissante ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour tout n, uₙ₊₁/uₙ = 1 − 1/(n + 2)"
+        },
+        {
+          "id": "b",
+          "text": "Pour tout n, uₙ₊₁ − uₙ = −(uₙ)²"
+        },
+        {
+          "id": "c",
+          "text": "On a u₀ > u₁ > u₂ > u₃ > u₄"
+        },
+        {
+          "id": "d",
+          "text": "Pour tout n, uₙ ≤ u₀"
+        },
+        {
+          "id": "e",
+          "text": "Pour tout n, uₙ₊₁ = f(uₙ), avec f décroissante"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "Les termes étant strictement positifs, un quotient inférieur à 1 pour tout n convient ; une différence négative pour tout n aussi. Quelques termes ne prouvent rien pour les suivants. Être majorée par u₀ ne donne pas le sens. Avec f(x) = 1/x et u₀ = 2, la suite vaut 2, 1/2, 2, 1/2… : elle n'est pas décroissante.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie étudie f(x) = 2x − 1 + x e^(−x) sur ℝ :\n(1) « En −∞, 2x − 1 → −∞ et x e^(−x) → −∞, donc f(x) → −∞. »\n(2) « En −∞, f(x)/x = 2 − 1/x + e^(−x) → +∞ : la courbe admet une branche parabolique de direction (O, j⃗). »\n(3) « En +∞, x e^(−x) → 0 : la droite y = 2x − 1 est une asymptote à la courbe. »\n(4) « Comme e^(−x) > 0 pour tout réel x, la courbe est au-dessus de cette asymptote sur ℝ. »\nQuelle ligne contient une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1), sur la limite en −∞"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2), sur la branche en −∞"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3), sur l'asymptote en +∞"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4), sur la position"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "f(x) − (2x − 1) = x e^(−x) a le signe de x : la courbe est sous la droite sur ]−∞ ; 0[, elle la coupe en x = 0 et passe au-dessus sur ]0 ; +∞[. Le facteur e^(−x) est positif, mais il ne décide pas seul du signe. La ligne (4) est la seule à corriger.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie calcule I = ∫₁ᵉ (ln x)/x² dx :\n(1) « u(x) = ln x et v′(x) = 1/x², donc u′(x) = 1/x et v(x) = −1/x, à dérivées continues. »\n(2) « I = [−(ln x)/x]₁ᵉ − ∫₁ᵉ 1/x² dx »\n(3) « I = −1/e − [−1/x]₁ᵉ »\n(4) « I = −1/e + 1/e − 1 = −1 »\nLe résultat est négatif, alors que (ln x)/x² ≥ 0 sur [1 ; e]. Quelle ligne contient la première erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1), sur les fonctions"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2), sur la formule"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3), sur la primitive"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4), sur les bornes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La formule retranche ∫ u′v, et u′(x)v(x) = −1/x² : les deux signes moins donnent + ∫₁ᵉ 1/x² dx. La suite correcte est I = −1/e + [−1/x]₁ᵉ = −1/e − 1/e + 1 = 1 − 2/e, un nombre positif. Les lignes (3) et (4) calculent bien ce que la ligne (2) écrit.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Pour tout n ∈ ℕ, uₙ ≠ 2 et l'on pose vₙ = 1/(uₙ − 2). Une copie prouve que (vₙ) est arithmétique, de premier terme v₀ = 1 et de raison 3, puis écrit : « vₙ = 1 + 3n, donc vₙ → +∞ et uₙ → +∞ ». La dernière limite est fausse. Quelle est la limite de uₙ ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "uₙ − 2 = 1/vₙ, donc uₙ = 2 + 1/(1 + 3n). Quand n tend vers +∞, 1/(1 + 3n) → 0, donc uₙ → 2. La limite de la suite auxiliaire n'est pas celle de (uₙ) : il faut revenir à uₙ avant de conclure.",
+      "difficulty": 2
+    }
+  ]
+}

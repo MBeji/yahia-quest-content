@@ -1,0 +1,175 @@
+{
+  "title": "Test de compréhension ⭐ : rédiger sa copie",
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "A, B, X et K sont des matrices : A et B sont carrées d'ordre 3, X et K sont des colonnes. Associe chaque consigne à la ligne de copie qui y répond.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Vérifier que A × B = 6I₃"
+        },
+        {
+          "id": "l2",
+          "text": "En déduire que A est inversible"
+        },
+        {
+          "id": "l3",
+          "text": "Justifier que A × X = K est un système de Cramer"
+        },
+        {
+          "id": "l4",
+          "text": "Résoudre le système A × X = K"
+        },
+        {
+          "id": "r1",
+          "text": "L'ensemble cherché est {(1 ; −2 ; 0)}"
+        },
+        {
+          "id": "r2",
+          "text": "Je calcule les neuf coefficients : 6 sur la diagonale, 0 ailleurs"
+        },
+        {
+          "id": "r3",
+          "text": "D'après l'égalité déjà obtenue, A × (1/6)B = I₃"
+        },
+        {
+          "id": "r4",
+          "text": "On a det(A) = 12, et 12 ≠ 0"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r3"
+          ],
+          [
+            "l3",
+            "r4"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "« Vérifier » : on calcule et l'on constate. « En déduire » : on part du résultat précédent, ici A × B = 6I₃. « Justifier » : on donne la raison, un déterminant non nul. « Résoudre » : on écrit l'ensemble des solutions.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'épreuve dure 180 minutes et elle est notée sur 20. Une élève garde 20 minutes pour lire et relire, puis partage le reste en proportion des points. Combien de minutes doit-elle réserver à un exercice noté 5,5 points ?",
+      "answerKey": {
+        "value": 44
+      },
+      "explanation": "Il reste 180 − 20 = 160 minutes pour 20 points, soit 8 minutes par point. Pour 5,5 points : 5,5 × 8 = 44 minutes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une copie a établi que la suite (wₙ) est décroissante. Quelle ligne, ajoutée à celle-ci, permet d'écrire « donc (wₙ) converge » ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour tout n ∈ ℕ, wₙ ≤ 5"
+        },
+        {
+          "id": "b",
+          "text": "On a w₀ = 5 et w₁ = 2"
+        },
+        {
+          "id": "c",
+          "text": "Pour tout n ∈ ℕ, wₙ ≥ −3"
+        },
+        {
+          "id": "d",
+          "text": "Aucune : décroissante suffit",
+          "misconceptionTag": "math.suite.convergence-mal-comprise"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Une suite décroissante et minorée converge : il faut une borne en dessous, ici −3. La suite wₙ = 5 − 3n est décroissante, majorée par 5, avec w₁ = 2, et pourtant elle tend vers −∞.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois points A, B et C vérifient z_B − z_A = 1 + 2i et z_C − z_A = 4 − 2i. Quelle ligne de copie justifie correctement la nature du triangle ABC ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1 + 2i)(4 − 2i) = 8 + 6i n'est pas imaginaire pur : l'angle en A n'est pas droit",
+          "misconceptionTag": "math.cplx.conjugue-oublie"
+        },
+        {
+          "id": "b",
+          "text": "(1 + 2i)(4 + 2i) = 10i est imaginaire pur : l'angle en A est droit"
+        },
+        {
+          "id": "c",
+          "text": "(1 + 2i)(4 + 2i) = 10i est imaginaire pur : les points A, B et C sont alignés",
+          "misconceptionTag": "math.cplx.reel-et-imaginaire-pur-confondus"
+        },
+        {
+          "id": "d",
+          "text": "(1 + 2i)(4 + 2i) = 10i est de module 10 : le triangle est isocèle en A"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "On conjugue l'un des deux facteurs : (1 + 2i)(4 + 2i) = 4 + 2i + 8i − 4 = 10i. Ce nombre est imaginaire pur, donc AB⃗ et AC⃗ sont orthogonaux. Le triangle n'est pas isocèle en A : AB = √5 et AC = √20.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une matrice M d'ordre 3 vérifie M² − 3M = 4I₃. Quelle ligne de copie donne son inverse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "M × (M − 3I₃) = 4I₃, donc M⁻¹ = 4(M − 3I₃)"
+        },
+        {
+          "id": "b",
+          "text": "M × (M − 3) = 4I₃, donc M⁻¹ = (1/4)(M − 3)"
+        },
+        {
+          "id": "c",
+          "text": "M × (3I₃ − M) = 4I₃, donc M⁻¹ = (1/4)(3I₃ − M)"
+        },
+        {
+          "id": "d",
+          "text": "M × (M − 3I₃) = 4I₃, donc M⁻¹ = (1/4)(M − 3I₃)"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On met M en facteur : M × (M − 3I₃) = 4I₃, puis on divise par 4 pour obtenir I₃ : M × (1/4)(M − 3I₃) = I₃. On n'écrit jamais M − 3, car on ne retranche pas un nombre à une matrice.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie conclut : « La courbe admet une branche parabolique de direction (O, i⃗) au voisinage de +∞. » Pour laquelle de ces fonctions cette phrase est-elle vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ 2 + ln x"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ x² + 3",
+          "misconceptionTag": "math.ana.branche-parabolique-direction-inversee"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ x + ln x"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ 5 + 1/x",
+          "misconceptionTag": "math.ana.asymptotes-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il faut f(x) → +∞ ou −∞, et f(x)/x → 0. C'est le cas de 2 + ln x, car (ln x)/x → 0. Pour x² + 3, f(x)/x → +∞ : la direction est (O, j⃗). Pour x + ln x, f(x)/x → 1. Pour 5 + 1/x, la limite est 5 : la droite y = 5 est une asymptote.",
+      "difficulty": 2
+    }
+  ]
+}

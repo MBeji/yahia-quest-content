@@ -1,0 +1,181 @@
+{
+  "title": "⭐⭐ Révision (type examen) : probabilités et statistiques",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Une usine fabrique des cartes mémoire, certaines de type T. D est l'événement « la carte est défectueuse ». Associe chaque phrase à sa traduction.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "8 % des cartes de type T sont défectueuses"
+        },
+        {
+          "id": "l2",
+          "text": "8 % des cartes défectueuses sont de type T"
+        },
+        {
+          "id": "l3",
+          "text": "8 % des cartes sont de type T et défectueuses"
+        },
+        {
+          "id": "l4",
+          "text": "8 % des cartes sont défectueuses"
+        },
+        {
+          "id": "r1",
+          "text": "p(D) = 0,08"
+        },
+        {
+          "id": "r2",
+          "text": "p(D/T) = 0,08"
+        },
+        {
+          "id": "r3",
+          "text": "p(T ∩ D) = 0,08"
+        },
+        {
+          "id": "r4",
+          "text": "p(T/D) = 0,08"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r2"
+          ],
+          [
+            "l2",
+            "r4"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r1"
+          ]
+        ]
+      },
+      "explanation": "« Des cartes de type T » fixe la condition T : p(D/T). « Des cartes défectueuses » fixe la condition D : p(T/D). « De type T et défectueuses », parmi toutes les cartes, est une intersection. La dernière phrase porte sur toutes les cartes, sans autre condition : p(D).",
+      "difficulty": 1
+    },
+    {
+      "prompt": "La durée de vie X d'une batterie, en années, suit la loi exponentielle de paramètre 0,25. Quelle ligne donne la probabilité que la batterie tombe en panne entre 2 et 4 ans ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(2 ≤ X ≤ 4) = 0,25 × (4 − 2) = 0,5"
+        },
+        {
+          "id": "b",
+          "text": "p(2 ≤ X ≤ 4) = 1 − e^(−0,25 × 2) ≈ 0,39"
+        },
+        {
+          "id": "c",
+          "text": "p(2 ≤ X ≤ 4) = e^(−0,5) − e^(−1) ≈ 0,24"
+        },
+        {
+          "id": "d",
+          "text": "p(2 ≤ X ≤ 4) = e^(−0,25 × 2) ≈ 0,61"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p(a ≤ X ≤ b) = e^(−λa) − e^(−λb), avec λ = 0,25, a = 2 et b = 4 : e^(−0,5) − e^(−1) ≈ 0,61 − 0,37 ≈ 0,24. La valeur 0,39 est p(X ≤ 2), 0,61 est p(X ≥ 2), et 0,25 × 2 traite la densité comme si elle était constante.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie applique la formule des probabilités totales à la partition {A, Ā} et trouve p(B) = 0,52. Sur son arbre, on lit p(A) = 0,4 et p(B/A) = 0,7, mais p(B/Ā) est effacée. Quelle valeur, en écriture décimale, était écrite sur cette branche ?",
+      "answerKey": {
+        "value": 0.4
+      },
+      "explanation": "p(B) = p(A) × p(B/A) + p(Ā) × p(B/Ā) donne 0,52 = 0,28 + 0,6 × p(B/Ā). Donc 0,6 × p(B/Ā) = 0,24, et p(B/Ā) = 0,24/0,6 = 0,4.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "x est le prix d'un jeu et y le nombre d'exemplaires vendus. La série (x, y) a pour coefficient de corrélation linéaire r ≈ −0,93. Quelles phrases une copie peut-elle écrire à partir de cette seule valeur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un ajustement affine de la série (x, y) est justifié"
+        },
+        {
+          "id": "b",
+          "text": "La droite de régression de y en x a une pente négative"
+        },
+        {
+          "id": "c",
+          "text": "La corrélation linéaire est faible, car r est négatif"
+        },
+        {
+          "id": "d",
+          "text": "93 % des points du nuage sont sur la droite de régression"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "b"
+        ]
+      },
+      "explanation": "On compare |r| à 0,75 : 0,93 dépasse 0,75, la corrélation est forte et l'ajustement affine est justifié. La pente cov(x ; y)/V(x) a le signe de r, donc elle est négative. Le signe de r donne un sens, pas une force, et r n'est pas un pourcentage de points.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une grandeur y est relevée tous les 2 ans, de 2008 (rang 1) à 2018 (rang 6). La droite de régression de y en x est y = 4,5x + 20. En quelle année, si la situation se poursuit, prévoit-elle y = 74 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2019"
+        },
+        {
+          "id": "b",
+          "text": "2020"
+        },
+        {
+          "id": "c",
+          "text": "2030"
+        },
+        {
+          "id": "d",
+          "text": "2032"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "4,5x + 20 = 74 donne x = 12. Du rang 1 au rang 12, on avance de 11 rangs, donc de 22 ans : 2008 + 22 = 2030. Répondre 2019 compte un an par rang, et 2032 compte 12 pas au lieu de 11.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On a posé z = ln y, et la droite de régression de z en x est z = −0,3x + 2. Quelle ligne de copie donne correctement y en fonction de x ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = e^(−0,3x + 2) = e^(−0,3x) + e² ≈ e^(−0,3x) + 7,39"
+        },
+        {
+          "id": "b",
+          "text": "y = e^(−0,3x + 2) = e² × e^(−0,3x) ≈ 7,39 e^(−0,3x)"
+        },
+        {
+          "id": "c",
+          "text": "y = ln(−0,3x + 2), car y et z sont liés par ln"
+        },
+        {
+          "id": "d",
+          "text": "y = e^(−0,3x) + 2, car on revient de z à y par exp"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "z = ln y équivaut à y = e^z. L'exponentielle porte sur toute la somme et la transforme en produit : e^(−0,3x + 2) = e² × e^(−0,3x), avec e² ≈ 7,39. Contrôle en x = 0 : z = 2, donc y = e² ≈ 7,39.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -41,7 +41,7 @@ JSON brut en entier (les figures pèsent lourd). Le sujet : `content/programmes-
 ## Valider, depuis `/home/claude/engine` (`export PATH=/opt/node24/bin:$PATH`)
 
 `npm run -s content:check` puis `npm run -s content:qa:strict 2>&1 | grep -A3 '<tes fichiers>'`, et
-`node FableEtudes/36-gisement-examens-devoirs/outils/lot-lint.mjs <tes fichiers>` depuis le corpus. D'autres agents écrivent en même temps : un rouge
+`ENGINE=/home/claude/engine node FableEtudes/36-gisement-examens-devoirs/outils/lot-lint.mjs <tes fichiers>` (ses alertes « ligne-formule » visent l’arabe) depuis le corpus. D'autres agents écrivent en même temps : un rouge
 qui ne nomme pas tes fichiers n'est pas le tien. Pas de commit, pas de push, pas de sous-agent, aucun outil `mcp__`.
 
 ## Rapport (court, texte)

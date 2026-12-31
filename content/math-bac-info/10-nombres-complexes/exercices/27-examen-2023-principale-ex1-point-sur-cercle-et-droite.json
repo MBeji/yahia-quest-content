@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "D a pour affixe 1 + 3i. B est sur la droite (OD), avec Re(zB) > 0, et zB × conj(zD) est un réel de valeur absolue 10√2.\nQuelle est l'affixe de B ?",
+      "prompt": "D a pour affixe 1 + 3i. B est le point de la droite (OD) situé sur le cercle de centre O et de rayon 2√5, avec Re(zB) > 0.\nQuelle est l'affixe de B ?",
       "options": [
         {
           "id": "a",
@@ -99,7 +99,31 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Comme B est sur (OD), zB = k(1 + 3i) avec k réel, et k > 0 puisque Re(zB) > 0. Alors zB × conj(zD) = 10k = 10√2, donc k = √2 ✓.",
+      "explanation": "Comme B est sur (OD), zB = k(1 + 3i) avec k réel, et k > 0 puisque Re(zB) > 0. Alors OB = k|1 + 3i| = k√10. Or OB = 2√5, donc k = 2√5/√10 = √2 et zB = √2 + 3√2 i ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rappelle que (3 − i)² = 8 − 6i. On note z₁ et z₂ les deux solutions de l'équation z² − (5 + 5i)z − 2 + 14i = 0, avec Re(z₁) > Re(z₂).\nQue vaut le quotient z₁/z₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 + i"
+        },
+        {
+          "id": "b",
+          "text": "1 − i"
+        },
+        {
+          "id": "c",
+          "text": "(1 + i)/2"
+        },
+        {
+          "id": "d",
+          "text": "(−1 + 7i)/5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Δ = (5 + 5i)² − 4(−2 + 14i) = 50i + 8 − 56i = 8 − 6i = (3 − i)², donc z = (5 + 5i ± (3 − i))/2 : z₁ = 4 + 2i et z₂ = 1 + 3i. Alors z₁/z₂ = (4 + 2i)(1 − 3i)/10 = (10 − 10i)/10 = 1 − i ✓. Le nombre (1 + i)/2 est le quotient inverse z₂/z₁.",
       "difficulty": 3
     }
   ]

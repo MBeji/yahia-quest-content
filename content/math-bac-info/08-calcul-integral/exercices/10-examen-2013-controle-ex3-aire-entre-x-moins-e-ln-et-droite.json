@@ -19,7 +19,7 @@
         },
         {
           "id": "c",
-          "text": "ln x ≥ x/e"
+          "text": "x ≤ e + ln x"
         },
         {
           "id": "d",
@@ -55,7 +55,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Sur ]0 ; +∞[, f(x) = x − e·ln x, et F(x) = x·ln x − x est une primitive de ln. La droite Δ : y = x est au-dessus de la courbe de f pour x > 1.\nQuelle est, en u.a, l'aire comprise entre Δ et la courbe de f, entre les droites x = 1 et x = e ?",
+      "prompt": "Sur ]0 ; +∞[, f(x) = x − e·ln x, et F(x) = x·ln x − x est une primitive de ln. Δ est la droite d'équation y = x.\nQuelle est, en u.a, l'aire comprise entre Δ et la courbe de f, entre les droites x = 1 et x = e ?",
       "options": [
         {
           "id": "a",
@@ -76,6 +76,30 @@
       ],
       "correctOption": "a",
       "explanation": "L'écart est x − f(x) = e·ln x ≥ 0 sur [1 ; e], donc l'aire vaut e∫₁ᵉ ln x dx = e[F(x)]₁ᵉ = e·(0 − (−1)) = e ✓. La valeur 1 oublie le facteur e, et (e² − 1)/2 est l'aire sous Δ seule.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "f(x) = x − e·ln x est définie sur ]0 ; +∞[ et Δ a pour équation y = x.\nQuelle est la position de la courbe de f par rapport à Δ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "au-dessous de Δ avant 1, au-dessus après 1"
+        },
+        {
+          "id": "b",
+          "text": "au-dessus de Δ avant 1, au-dessous après 1"
+        },
+        {
+          "id": "c",
+          "text": "au-dessus de Δ avant e, au-dessous après e"
+        },
+        {
+          "id": "d",
+          "text": "au-dessus de Δ sur ]0 ; +∞[, contact en e"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "f(x) − x = −e·ln x a le signe contraire de ln x : positif sur ]0 ; 1[, nul en 1, négatif sur ]1 ; +∞[ ✓. Le réel e est l'abscisse du minimum de f, pas celle d'un point commun avec Δ : f(e) = 0 et non e.",
       "difficulty": 3
     }
   ]

@@ -13,3 +13,4 @@ Branche de réservation : `wip/duet-info`. Consigne de Mohamed du 2026-12-31. Un
 ## Journal
 
 - 2026-12-31, 8 h 30 UTC : section réservée, consignes écrites, contrôles verts au départ.
+- 2026-12-31 : maths, correcteurs de fuites passés sur les 121 missions, chapitre 14 écrit ; relecture à l'aveugle en cours.

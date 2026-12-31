@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Les points A, M et N ont pour affixes 2 + 3i, x et iy, où x et y sont des entiers et y est non nul. On a (zM − zA) × conj(zN − zA) = (−2x − 3y + 13) + i(−xy + 3x + 2y). Ce produit n'est jamais nul.\nÀ quelle condition le triangle AMN est-il rectangle en A ?",
+      "prompt": "Les points A, M et N ont pour affixes 2 + 3i, x et iy, où x et y sont des entiers et y est non nul. On a (zM − zA) × conj(zN − zA) = (−2x − 3y + 13) + i(−xy + 3x + 2y). Ce produit n'est jamais nul.\nQuel critère établit que AMN est rectangle en A si et seulement si 2x + 3y = 13 ?",
       "options": [
         {
           "id": "a",
-          "text": "−xy + 3x + 2y = 0"
+          "text": "(AM) ⟂ (AN) si et seulement si ce produit est réel"
         },
         {
           "id": "b",
-          "text": "3x + 2y = 13"
+          "text": "AM = AN si et seulement si ce produit est réel"
         },
         {
           "id": "c",
-          "text": "2x + 3y = 13"
+          "text": "(AM) ⟂ (AN) si et seulement si ce produit est imaginaire pur"
         },
         {
           "id": "d",
-          "text": "2x − 3y = 13"
+          "text": "(AM) ∥ (AN) si et seulement si ce produit est imaginaire pur"
         }
       ],
       "correctOption": "c",
-      "explanation": "(AM) ⟂ (AN) si et seulement si le produit, non nul, est imaginaire pur, donc si sa partie réelle est nulle : −2x − 3y + 13 = 0 ✓. Une partie imaginaire nulle traduirait l'alignement.",
+      "explanation": "Les vecteurs AM⃗ et AN⃗ ne sont pas nuls, puisque le produit n'est jamais nul. Ils sont orthogonaux si et seulement si le produit est imaginaire pur, donc si sa partie réelle est nulle : −2x − 3y + 13 = 0, c'est-à-dire 2x + 3y = 13 ✓. Un produit réel traduirait l'alignement de A, M et N.",
       "difficulty": 2
     },
     {
@@ -100,6 +100,30 @@
       ],
       "correctOption": "b",
       "explanation": "x = −1 + 3k et y = 5 − 2k. La condition −4 ≤ x ≤ 4 donne −1 ≤ k ≤ 5/3, soit k = −1, 0 ou 1. On obtient trois triangles, et y n'est jamais nul ✓.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On rappelle que (2 − 2i)² = −8i. Les points A et C ont pour affixes les deux solutions de l'équation z² − (2 + 8i)z − 15 + 10i = 0, C étant celui qui est sur l'axe imaginaire. B a pour affixe −1.\nQue vaut (zB − zA) × conj(zC − zA) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "12i"
+        },
+        {
+          "id": "c",
+          "text": "−12i"
+        },
+        {
+          "id": "d",
+          "text": "12 + 12i"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Δ = (2 + 8i)² − 4(−15 + 10i) = −60 + 32i + 60 − 40i = −8i = (2 − 2i)², donc z = (2 + 8i ± (2 − 2i))/2 : zA = 2 + 3i et zC = 5i. Alors (−3 − 3i) × conj(−2 + 2i) = (−3 − 3i)(−2 − 2i) = 6 + 6i + 6i − 6 = 12i ✓. Ce résultat imaginaire pur montre que ABC est rectangle en A. Sans le conjugué, on trouverait 12.",
       "difficulty": 3
     }
   ]
