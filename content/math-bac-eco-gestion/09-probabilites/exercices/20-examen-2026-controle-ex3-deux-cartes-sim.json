@@ -1,0 +1,174 @@
+{
+  "title": "🏛️ Bac 2026 · session de contrôle · Exercice 3 ⭐⭐⭐ : deux cartes SIM, probabilités totales et loi binomiale",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 20,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Un chef d'entreprise a un téléphone à deux cartes SIM. Sur un an, 60 % de ses appels passent par la SIM1 ; 84 % des appels de la SIM1 et 24 % de ceux de la SIM2 sont professionnels. A désigne « l'appel choisi passe par la SIM1 » et B « l'appel choisi est professionnel ». On choisit un appel au hasard. Associer à chaque probabilité sa valeur, pour compléter l'arbre.\n<svg viewBox=\"0 0 320 240\"><title>Arbre pondéré à compléter</title><line x1=\"20\" y1=\"120\" x2=\"135\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"120\" x2=\"135\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"165\" y1=\"57\" x2=\"270\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"165\" y1=\"57\" x2=\"270\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"165\" y1=\"183\" x2=\"270\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"165\" y1=\"183\" x2=\"270\" y2=\"210\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"150\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">A</text><text x=\"150\" y=\"185\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">Ā</text><text x=\"285\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><text x=\"285\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B̄</text><text x=\"285\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B</text><text x=\"285\" y=\"215\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">B̄</text><text x=\"65\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text><text x=\"65\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">0,4</text><text x=\"215\" y=\"32\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text><text x=\"215\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text><text x=\"215\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text><text x=\"215\" y=\"214\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text></svg>",
+      "options": [
+        {
+          "id": "l1",
+          "text": "p(A)"
+        },
+        {
+          "id": "l2",
+          "text": "p(Ā)"
+        },
+        {
+          "id": "l3",
+          "text": "p(B/A)"
+        },
+        {
+          "id": "l4",
+          "text": "p(B̄/A)"
+        },
+        {
+          "id": "l5",
+          "text": "p(B/Ā)"
+        },
+        {
+          "id": "l6",
+          "text": "p(B̄/Ā)"
+        },
+        {
+          "id": "r1",
+          "text": "0,6"
+        },
+        {
+          "id": "r2",
+          "text": "0,4"
+        },
+        {
+          "id": "r3",
+          "text": "0,84"
+        },
+        {
+          "id": "r4",
+          "text": "0,16"
+        },
+        {
+          "id": "r5",
+          "text": "0,24"
+        },
+        {
+          "id": "r6",
+          "text": "0,76"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ],
+          [
+            "l5",
+            "r5"
+          ],
+          [
+            "l6",
+            "r6"
+          ]
+        ]
+      },
+      "explanation": "Ā est le contraire de A (l'appel passe par la SIM2) : p(Ā) = 1 − 0,6 = 0,4. L'énoncé donne p(B/A) = 0,84 et p(B/Ā) = 0,24 ; les branches contraires complètent à 1 : 0,16 et 0,76.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chef d'entreprise a un téléphone à deux cartes SIM. Sur un an, 60 % de ses appels passent par la SIM1 ; 84 % des appels de la SIM1 et 24 % de ceux de la SIM2 sont professionnels. A désigne « l'appel choisi passe par la SIM1 » et B « l'appel choisi est professionnel ». On choisit un appel au hasard.\nCalculer la probabilité qu'il soit professionnel et passé avec la SIM1. Donner un nombre décimal.",
+      "answerKey": {
+        "value": 0.504,
+        "tolerance": 0.0005
+      },
+      "explanation": "p(A ∩ B) = p(A) × p(B/A) = 0,6 × 0,84 = 0,504.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un chef d'entreprise a un téléphone à deux cartes SIM. Sur un an, 60 % de ses appels passent par la SIM1 ; 84 % des appels de la SIM1 et 24 % de ceux de la SIM2 sont professionnels. A désigne « l'appel choisi passe par la SIM1 » et B « l'appel choisi est professionnel ». On choisit un appel au hasard.\nQuelles écritures permettent de justifier la valeur de p(B) ? Cocher toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(B) = p(B ∩ A) + p(B ∩ Ā)"
+        },
+        {
+          "id": "b",
+          "text": "p(B) = p(B/A) + p(B/Ā)"
+        },
+        {
+          "id": "c",
+          "text": "p(B) = p(A) × p(B/A) + p(Ā) × p(B/Ā)"
+        },
+        {
+          "id": "d",
+          "text": "p(B) = p(B/A) × p(B/Ā)"
+        },
+        {
+          "id": "e",
+          "text": "p(B) = 1 − p(A ∩ B̄) − p(Ā ∩ B̄)"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      "explanation": "A et Ā forment une partition : p(B) = p(B ∩ A) + p(B ∩ Ā) = 0,6 × 0,84 + 0,4 × 0,24 = 0,504 + 0,096 = 0,6. Le contraire donne la même valeur : p(B̄) = p(A ∩ B̄) + p(Ā ∩ B̄). Les probabilités conditionnelles seules ne s'ajoutent pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un chef d'entreprise a un téléphone à deux cartes SIM. Sur un an, 60 % de ses appels passent par la SIM1 ; 84 % des appels de la SIM1 et 24 % de ceux de la SIM2 sont professionnels. A désigne « l'appel choisi passe par la SIM1 » et B « l'appel choisi est professionnel ». On choisit au hasard 4 appels de l'année, assez nombreux pour que le nombre X d'appels professionnels parmi ces 4 suive une loi binomiale.\nQuels sont ses paramètres n et p ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 4 et p = 0,24"
+        },
+        {
+          "id": "b",
+          "text": "n = 4 et p = 0,54",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "c",
+          "text": "n = 4 et p = 0,6"
+        },
+        {
+          "id": "d",
+          "text": "n = 4 et p = 0,84"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chaque appel est une épreuve de Bernoulli de succès « professionnel », répétée 4 fois : n = 4 et p = p(B) = 0,6 × 0,84 + 0,4 × 0,24 = 0,6. La moyenne (0,84 + 0,24)/2 = 0,54 oublie le poids de chaque SIM.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un chef d'entreprise a un téléphone à deux cartes SIM. Sur un an, 60 % de ses appels passent par la SIM1 ; 84 % des appels de la SIM1 et 24 % de ceux de la SIM2 sont professionnels. A désigne « l'appel choisi passe par la SIM1 » et B « l'appel choisi est professionnel ». On choisit au hasard 4 appels de l'année ; le nombre X d'appels professionnels parmi eux suit une loi binomiale.\nCalculer la probabilité qu'au moins un des 4 appels soit professionnel, avec quatre chiffres après la virgule.",
+      "answerKey": {
+        "value": 0.9744,
+        "tolerance": 5e-05
+      },
+      "explanation": "D'abord p(B) = 0,6 × 0,84 + 0,4 × 0,24 = 0,6. Le contraire de « au moins un » est « aucun » : p(X ≥ 1) = 1 − p(X = 0) = 1 − 0,4⁴ = 1 − 0,0256 = 0,9744.",
+      "difficulty": 3
+    }
+  ]
+}

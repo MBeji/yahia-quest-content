@@ -1,0 +1,164 @@
+{
+  "title": "⭐⭐ Fonctions, intégrales et suites : la copie au crible",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "ordering",
+      "prompt": "h(x) = 3/x − 1 sur [1 ; 3], de courbe (C). Remets dans l'ordre la rédaction qui donne l'aire 𝒜 comprise entre (C), l'axe des abscisses et les droites d'équations x = 1 et x = 3.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cette aire est donc l'intégrale de h entre 1 et 3."
+        },
+        {
+          "id": "b",
+          "text": "Finalement 𝒜 = (3 ln 3 − 2) u.a., soit environ 1,30 u.a."
+        },
+        {
+          "id": "c",
+          "text": "Pour x ∈ [1 ; 3], 3/x ≥ 1, donc h(x) ≥ 0."
+        },
+        {
+          "id": "d",
+          "text": "On obtient 𝒜 = H(3) − H(1) = (3 ln 3 − 3) − (−1)."
+        },
+        {
+          "id": "e",
+          "text": "Pour calculer cette intégrale, on prend la primitive H(x) = 3 ln x − x."
+        }
+      ],
+      "answerKey": {
+        "order": [
+          "c",
+          "a",
+          "e",
+          "d",
+          "b"
+        ]
+      },
+      "explanation": "Le signe de h vient d'abord : il permet d'écrire l'aire comme une intégrale. On choisit ensuite une primitive, on calcule H(3) − H(1) = 3 ln 3 − 3 + 1, puis on conclut avec l'unité d'aire : 𝒜 = (3 ln 3 − 2) u.a.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une copie a trouvé que la valeur moyenne d'une fonction f sur [2 ; 6] est 3,5. La ligne où elle calculait l'intégrale de f entre 2 et 6 est effacée. Quelle valeur y avait-elle trouvée ?",
+      "answerKey": {
+        "value": 14
+      },
+      "explanation": "La valeur moyenne est l'intégrale divisée par la longueur de l'intervalle, 6 − 2 = 4. L'intégrale vaut donc 3,5 × 4 = 14.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le coût moyen d'un objet, en dinars, est m(x) = x + 9/x pour x centaines d'objets fabriqués, avec 1 ≤ x ≤ 6. Une copie écrit :\n(1) « m′(x) = 1 − 9/x² = (x² − 9)/x² »\n(2) « m′ est négative sur [1 ; 3[ et positive sur ]3 ; 6] »\n(3) « m admet donc un minimum en 3, et m(3) = 6 »\n(4) « Le coût moyen minimal est de 3 dinars, pour 6 objets. »\nQuelle phrase doit remplacer la ligne (4) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le coût moyen minimal est de 6 dinars, pour 3 objets.",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "b",
+          "text": "Le coût moyen minimal est de 6 dinars, pour 300 objets."
+        },
+        {
+          "id": "c",
+          "text": "Le coût moyen minimal est de 600 dinars, pour 3 objets."
+        },
+        {
+          "id": "d",
+          "text": "Le coût moyen minimal est de 3 dinars, pour 600 objets."
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le minimum est atteint pour x = 3, en centaines d'objets : 300 objets. Sa valeur est m(3) = 3 + 3 = 6, en dinars. La copie échange le nombre d'objets et le coût, et elle oublie que x compte des centaines.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une copie calcule I, l'intégrale de f(x) = eˣ/(eˣ + 1) entre 0 et ln 3 :\n(1) « u(x) = eˣ + 1 > 0 et u′(x) = eˣ, donc f = u′/u »\n(2) « F(x) = ln(eˣ + 1) est une primitive de f »\n(3) « F(ln 3) = ln 4 et F(0) = ln(0 + 1) = 0 »\n(4) « I = F(ln 3) − F(0) = ln 4 »\nQuelle ligne contient la première erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La ligne (1), sur la forme de f"
+        },
+        {
+          "id": "b",
+          "text": "La ligne (2), sur la primitive"
+        },
+        {
+          "id": "c",
+          "text": "La ligne (3), sur une image"
+        },
+        {
+          "id": "d",
+          "text": "La ligne (4), sur la différence"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "e⁰ = 1 et non 0, donc F(0) = ln(1 + 1) = ln 2. Le calcul correct est I = ln 4 − ln 2 = ln 2. La ligne (4) applique bien la formule aux valeurs écrites à la ligne (3).",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "On définit w₀ = 20 et wₙ₊₁ = 0,5wₙ + 6. Les cinq lignes suivantes sont vraies. Lesquelles suffisent, chacune à elle seule et sans réutiliser la relation de récurrence, à prouver que wₙ → 12 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour tout n, wₙ = 12 + 8 × 0,5ⁿ, et −1 < 0,5 < 1"
+        },
+        {
+          "id": "b",
+          "text": "La suite (wₙ) est décroissante et minorée par 12"
+        },
+        {
+          "id": "c",
+          "text": "L'équation ℓ = 0,5ℓ + 6 a pour seule solution 12"
+        },
+        {
+          "id": "d",
+          "text": "Pour tout n, |wₙ − 12| ≤ 8/(n + 1)"
+        },
+        {
+          "id": "e",
+          "text": "(wₙ) converge vers un réel ℓ qui vérifie ℓ = 0,5ℓ + 6"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "a",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Avec −1 < 0,5 < 1, 0,5ⁿ → 0 et wₙ → 12. Si |wₙ − 12| ≤ 8/(n + 1), qui tend vers 0, alors wₙ → 12. Si wₙ → ℓ avec ℓ = 0,5ℓ + 6, alors 0,5ℓ = 6 et ℓ = 12. « Décroissante et minorée par 12 » prouve la convergence, mais ne donne pas la limite : une telle suite peut tendre vers 15. Résoudre ℓ = 0,5ℓ + 6 ne prouve rien tant que l'on ne sait pas que la suite converge.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est continue sur [0 ; +∞[. Voici son tableau de variation.\n\n| x | 0 | | 2 | | +∞ |\n|---|---|---|---|---|---|\n| f(x) | 1 | ↗ | 4 | ↘ | 0 |\n\nf est strictement monotone sur chaque intervalle du tableau. Une copie écrit : « f croît puis décroît, donc l'équation f(x) = 1/2 admet deux solutions ». Quelle phrase doit la remplacer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle n'admet aucune solution, car 1/2 est inférieur à f(0)"
+        },
+        {
+          "id": "b",
+          "text": "Elle admet une unique solution, qui appartient à ]0 ; 2["
+        },
+        {
+          "id": "c",
+          "text": "Elle admet deux solutions, toutes deux dans ]2 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "Elle admet une unique solution, qui appartient à ]2 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sur [0 ; 2], f prend les valeurs de [1 ; 4], qui ne contient pas 1/2 : aucune solution. Sur [2 ; +∞[, f est continue, strictement décroissante, et prend les valeurs de ]0 ; 4], qui contient 1/2 : une unique solution. On étudie un intervalle à la fois.",
+      "difficulty": 2
+    }
+  ]
+}

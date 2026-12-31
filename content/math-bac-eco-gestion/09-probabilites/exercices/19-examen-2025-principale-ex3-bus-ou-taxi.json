@@ -1,0 +1,175 @@
+{
+  "title": "🏛️ Bac 2025 · session principale · Exercice 3 ⭐⭐⭐ : bus ou taxi, arbre pondéré, variable aléatoire et budget moyen",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 19,
+  "questions": [
+    {
+      "type": "matching",
+      "prompt": "Dans un foyer universitaire, chaque étudiant fait un aller et un retour par jour, en bus ou en taxi (seuls moyens utilisés). 90 % prennent le bus à l'aller ; 95 % de ceux-là le reprennent au retour ; 60 % de ceux qui ont pris le taxi à l'aller prennent le bus au retour. On interroge un étudiant au hasard. E : « bus à l'aller » ; F : « taxi au retour ». Compléter l'arbre : associer à chaque branche son poids.\n<svg viewBox=\"0 0 320 240\"><title>Arbre de probabilité à compléter</title><line x1=\"20\" y1=\"120\" x2=\"135\" y2=\"62\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"20\" y1=\"120\" x2=\"135\" y2=\"178\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"165\" y1=\"57\" x2=\"270\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"165\" y1=\"57\" x2=\"270\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"165\" y1=\"183\" x2=\"270\" y2=\"150\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"165\" y1=\"183\" x2=\"270\" y2=\"210\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><text x=\"150\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">E</text><text x=\"150\" y=\"185\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">Ē</text><text x=\"285\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text><text x=\"285\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F̄</text><text x=\"285\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F</text><text x=\"285\" y=\"215\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\" font-weight=\"bold\">F̄</text><text x=\"65\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">0,9</text><text x=\"65\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text><text x=\"215\" y=\"32\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text><text x=\"215\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">0,95</text><text x=\"215\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text><text x=\"215\" y=\"214\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f172a\">…</text></svg>",
+      "options": [
+        {
+          "id": "l1",
+          "text": "p(Ē)"
+        },
+        {
+          "id": "l2",
+          "text": "p(F/E)"
+        },
+        {
+          "id": "l3",
+          "text": "p(F/Ē)"
+        },
+        {
+          "id": "l4",
+          "text": "p(F̄/Ē)"
+        },
+        {
+          "id": "r1",
+          "text": "0,1"
+        },
+        {
+          "id": "r2",
+          "text": "0,05"
+        },
+        {
+          "id": "r3",
+          "text": "0,4"
+        },
+        {
+          "id": "r4",
+          "text": "0,6"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          [
+            "l1",
+            "r1"
+          ],
+          [
+            "l2",
+            "r2"
+          ],
+          [
+            "l3",
+            "r3"
+          ],
+          [
+            "l4",
+            "r4"
+          ]
+        ]
+      },
+      "explanation": "p(Ē) = 1 − 0,9 = 0,1 ; p(F/E) = 1 − 0,95 = 0,05 ; 60 % des allers en taxi reviennent en bus, donc p(F̄/Ē) = 0,6 et p(F/Ē) = 0,4. Les branches issues d'un même nœud ont une somme égale à 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un foyer universitaire, chaque étudiant fait un aller et un retour par jour, en bus ou en taxi (seuls moyens utilisés). 90 % prennent le bus à l'aller ; 95 % de ceux-là le reprennent au retour ; 60 % de ceux qui ont pris le taxi à l'aller prennent le bus au retour. On interroge un étudiant au hasard. E : « bus à l'aller » ; F : « taxi au retour ». \nCalculer la probabilité que l'étudiant prenne le taxi à l'aller et au retour. Donner un nombre décimal.",
+      "answerKey": {
+        "value": 0.04,
+        "tolerance": 0.0005
+      },
+      "explanation": "p(Ē ∩ F) = p(Ē) × p(F/Ē) = 0,1 × 0,4 = 0,04.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans un foyer universitaire, chaque étudiant fait un aller et un retour par jour, en bus ou en taxi (seuls moyens utilisés). 90 % prennent le bus à l'aller ; 95 % de ceux-là le reprennent au retour ; 60 % de ceux qui ont pris le taxi à l'aller prennent le bus au retour. On interroge un étudiant au hasard. E : « bus à l'aller » ; F : « taxi au retour ». \nQuelle expression donne la probabilité que l'étudiant change de moyen de transport au retour ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(E ∩ F̄) + p(Ē ∩ F)"
+        },
+        {
+          "id": "b",
+          "text": "p(E ∩ F) × p(Ē ∩ F̄)",
+          "misconceptionTag": "math.prob.somme-et-produit-inverses"
+        },
+        {
+          "id": "c",
+          "text": "p(E ∩ F) + p(Ē ∩ F̄)"
+        },
+        {
+          "id": "d",
+          "text": "p(E ∩ F̄) × p(Ē ∩ F)"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Changer, c'est « bus puis taxi » (E ∩ F) ou « taxi puis bus » (Ē ∩ F̄), deux événements incompatibles : on additionne. p = 0,9 × 0,05 + 0,1 × 0,6 = 0,045 + 0,06 = 0,105.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Dans un foyer universitaire, chaque étudiant fait un aller et un retour par jour, en bus ou en taxi (seuls moyens utilisés). 90 % prennent le bus à l'aller ; 95 % de ceux-là le reprennent au retour ; 60 % de ceux qui ont pris le taxi à l'aller prennent le bus au retour. On interroge un étudiant au hasard. Un aller ou un retour coûte 0,5 dinar en bus et 3 dinars en taxi ; X est le coût, en dinars, de la journée (aller et retour). \nQuelles sont les valeurs que peut prendre X ? Cocher toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,5"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "3,5"
+        },
+        {
+          "id": "e",
+          "text": "6"
+        },
+        {
+          "id": "f",
+          "text": "6,5"
+        }
+      ],
+      "answerKey": {
+        "correct": [
+          "b",
+          "d",
+          "e"
+        ]
+      },
+      "explanation": "Deux trajets sont payés : bus et bus, 0,5 + 0,5 = 1 ; un bus et un taxi, 0,5 + 3 = 3,5 ; taxi et taxi, 3 + 3 = 6. X prend les valeurs 1 ; 3,5 ; 6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un foyer universitaire, chaque étudiant fait un aller et un retour par jour, en bus ou en taxi (seuls moyens utilisés). 90 % prennent le bus à l'aller ; 95 % de ceux-là le reprennent au retour ; 60 % de ceux qui ont pris le taxi à l'aller prennent le bus au retour. On interroge un étudiant au hasard. Un aller ou un retour coûte 0,5 dinar en bus et 3 dinars en taxi ; X est le coût, en dinars, de la journée (aller et retour). \nDans la loi de X, quelle est la probabilité de la valeur la plus petite ? Donner un nombre décimal.",
+      "answerKey": {
+        "value": 0.855,
+        "tolerance": 0.0005
+      },
+      "explanation": "La journée la moins chère est « bus à l'aller et au retour » : p = 0,9 × 0,95 = 0,855. La loi est : p(X = 1) = 0,855 ; p(X = 3,5) = 0,105 ; p(X = 6) = 0,04, de somme 1.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un foyer universitaire, chaque étudiant fait un aller et un retour par jour, en bus ou en taxi (seuls moyens utilisés). 90 % prennent le bus à l'aller ; 95 % de ceux-là le reprennent au retour ; 60 % de ceux qui ont pris le taxi à l'aller prennent le bus au retour. On interroge un étudiant au hasard. Un aller ou un retour coûte 0,5 dinar en bus et 3 dinars en taxi ; X est le coût, en dinars, de la journée (aller et retour). \nCalculer l'espérance E(X), en dinars, avec quatre chiffres après la virgule.",
+      "answerKey": {
+        "value": 1.4625,
+        "tolerance": 5e-05
+      },
+      "explanation": "E(X) = 1 × 0,855 + 3,5 × 0,105 + 6 × 0,04 = 0,855 + 0,3675 + 0,24 = 1,4625 dinar.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans un foyer universitaire, chaque étudiant fait un aller et un retour par jour, en bus ou en taxi (seuls moyens utilisés). 90 % prennent le bus à l'aller ; 95 % de ceux-là le reprennent au retour ; 60 % de ceux qui ont pris le taxi à l'aller prennent le bus au retour. On interroge un étudiant au hasard. Un aller ou un retour coûte 0,5 dinar en bus et 3 dinars en taxi ; X est le coût, en dinars, de la journée (aller et retour). \nUne association veut rembourser à 100 étudiants leurs frais de déplacement pendant 100 jours. Quel montant moyen, en dinars, doit-elle prévoir ?",
+      "answerKey": {
+        "value": 14625,
+        "tolerance": 0.5,
+        "unit": "DT"
+      },
+      "explanation": "Le coût moyen d'un étudiant pour un jour est E(X) = 1,4625 dinar. Pour 100 étudiants pendant 100 jours : 1,4625 × 100 × 100 = 14 625 dinars.",
+      "difficulty": 3
+    }
+  ]
+}

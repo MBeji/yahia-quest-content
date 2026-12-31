@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 40 et uₙ₊₁ = 0,75uₙ + 30, pour tout entier naturel n.\nOn admet que uₙ ≤ 120 pour tout n. Quelle égalité justifie le sens de variation, et quelle est la limite de (uₙ) ?",
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 40 et uₙ₊₁ = 0,75uₙ + 30, pour tout entier naturel n.\nOn admet que uₙ ≤ 120 pour tout n. Quel raisonnement établit que (uₙ) converge ?",
       "options": [
         {
           "id": "a",
-          "text": "uₙ₊₁ − uₙ = 0,25 × (120 + uₙ) ≥ 0, et la limite est 120"
+          "text": "uₙ₊₁ − uₙ = 0,25 × (120 + uₙ) ≥ 0 : croissante et majorée, elle converge"
         },
         {
           "id": "b",
-          "text": "uₙ₊₁ − uₙ = 0,25 × (120 − uₙ) ≥ 0, et la limite est 40"
+          "text": "uₙ₊₁ − uₙ = 0,25 × (120 − uₙ) ≥ 0 : croissante et positive, elle converge"
         },
         {
           "id": "c",
-          "text": "uₙ₊₁ − uₙ = 0,25 × (120 − uₙ) ≥ 0, et la limite est 120"
+          "text": "uₙ₊₁ − uₙ = 0,25 × (120 − uₙ) ≥ 0 : croissante et majorée, elle converge"
         },
         {
           "id": "d",
-          "text": "uₙ₊₁ − uₙ = 0,25 × (120 + uₙ) ≥ 0, et la limite est 40"
+          "text": "uₙ₊₁ − uₙ = 0,25 × (120 + uₙ) ≥ 0 : croissante et positive, elle converge"
         }
       ],
       "correctOption": "c",
-      "explanation": "uₙ₊₁ − uₙ = 30 − 0,25uₙ = 0,25 × (120 − uₙ), positif ou nul puisque uₙ ≤ 120 : la suite est croissante. Croissante et majorée, elle converge vers ℓ tel que ℓ = 0,75ℓ + 30, soit 0,25ℓ = 30 et ℓ = 120 ✓. La valeur 40 est le premier terme, qu'une suite croissante dépasse dès le rang 1.",
+      "explanation": "uₙ₊₁ − uₙ = 30 − 0,25uₙ = 0,25 × (120 − uₙ), positif ou nul puisque uₙ ≤ 120 : la suite est croissante. Croissante et majorée par 120, elle converge vers un réel ℓ ✓. Ce réel vérifie ℓ = 0,75ℓ + 30, soit 0,25ℓ = 30 et ℓ = 120. Être croissante et positive ne suffit pas : la suite de terme général n l'est aussi, et elle tend vers +∞.",
       "difficulty": 2
     },
     {

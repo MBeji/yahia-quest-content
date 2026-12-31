@@ -1,0 +1,114 @@
+{
+  "title": "🏛️ Bac 2024 · session de contrôle · Exercice 3 ⭐⭐ : tirage simultané dans une urne et probabilité conditionnelle",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 18,
+  "questions": [
+    {
+      "prompt": "Une urne contient 2 boules noires, 3 rouges et 4 vertes, indiscernables au toucher. On tire simultanément et au hasard 3 boules. A désigne « les trois boules sont de couleurs différentes ».\nQuel calcul justifie que p(A) = 2/7 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(2 × 3 × 4)/C(9 ; 3)"
+        },
+        {
+          "id": "b",
+          "text": "(2 × 3 × 4)/(9 × 8 × 7)",
+          "misconceptionTag": "math.prob.un-seul-ordre-compte"
+        },
+        {
+          "id": "c",
+          "text": "(2 + 3 + 4)/C(9 ; 3)",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "d",
+          "text": "(2 + 3 + 4)/(9 × 8 × 7)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le tirage est simultané : il y a C(9 ; 3) = 84 tirages équiprobables. A demande une noire, une rouge et une verte : 2 × 3 × 4 = 24 tirages. p(A) = 24/84 = 2/7.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une urne contient 2 boules noires, 3 rouges et 4 vertes, indiscernables au toucher. On tire simultanément et au hasard 3 boules. C désigne « les trois boules tirées sont de la même couleur ».\nCalculer p(C), arrondie au millième.",
+      "answerKey": {
+        "value": 0.06,
+        "tolerance": 0.001
+      },
+      "explanation": "Trois boules d'une même couleur : trois rouges, C(3 ; 3) = 1 tirage, ou trois vertes, C(4 ; 3) = 4 tirages (il n'y a que 2 noires). p(C) = (1 + 4)/C(9 ; 3) = 5/84 ≈ 0,060.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne contient 2 boules noires, 3 rouges et 4 vertes, indiscernables au toucher. On tire simultanément et au hasard 3 boules. A : « les trois boules sont de couleurs différentes » ; B : « il y a exactement deux couleurs » ; C : « les trois boules sont de la même couleur ». \nOn connaît p(A) et p(C). Quelle justification permet d'en déduire p(B) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B est l'événement contraire de l'événement A, donc p(B) = 1 − p(A)"
+        },
+        {
+          "id": "b",
+          "text": "A, B et C forment une partition, donc p(B) = 1 − p(A) − p(C)"
+        },
+        {
+          "id": "c",
+          "text": "B contient A et C, donc p(B) = p(A) + p(C)"
+        },
+        {
+          "id": "d",
+          "text": "B est le contraire de C, donc p(B) = 1 − p(C)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Trois boules ont une, deux ou trois couleurs : C, B et A sont incompatibles deux à deux et leur réunion est certaine. Donc p(B) = 1 − p(A) − p(C) = 1 − 24/84 − 5/84 = 55/84.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une urne contient 2 boules noires, 3 rouges et 4 vertes, indiscernables au toucher. On tire simultanément et au hasard 3 boules. D désigne « obtenir une seule boule noire ».\nCalculer p(D). Donner un nombre décimal.",
+      "answerKey": {
+        "value": 0.5,
+        "tolerance": 0.001
+      },
+      "explanation": "Une noire parmi les 2 et deux boules parmi les 7 autres : C(2 ; 1) × C(7 ; 2) = 2 × 21 = 42 tirages. p(D) = 42/84 = 1/2 = 0,5.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une urne contient 2 boules noires, 3 rouges et 4 vertes, indiscernables au toucher. On tire simultanément et au hasard 3 boules. B désigne « il y a exactement deux couleurs » et D « obtenir une seule boule noire ».\nCalculer p(B ∩ D), arrondie au millième.",
+      "answerKey": {
+        "value": 0.214,
+        "tolerance": 0.0006
+      },
+      "explanation": "Une noire, et deux boules d'une même couleur non noire : C(2 ; 1) × (C(3 ; 2) + C(4 ; 2)) = 2 × (3 + 6) = 18 tirages. p(B ∩ D) = 18/84 = 3/14 ≈ 0,214.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une urne contient 2 boules noires, 3 rouges et 4 vertes, indiscernables au toucher. On tire simultanément et au hasard 3 boules. B désigne « il y a exactement deux couleurs » et D « obtenir une seule boule noire ».\nDe p(D) et p(B ∩ D) on déduit p(B/D). Quelle relation écrit-on, et que mesure le résultat ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "p(B ∩ D)/p(B) : la part des tirages à une seule noire parmi ceux à deux couleurs"
+        },
+        {
+          "id": "b",
+          "text": "p(B ∩ D)/p(B) : la part des tirages à deux couleurs parmi ceux à une seule noire"
+        },
+        {
+          "id": "c",
+          "text": "p(B ∩ D)/p(D) : la part des tirages à deux couleurs parmi ceux à une seule noire"
+        },
+        {
+          "id": "d",
+          "text": "p(B ∩ D)/p(D) : la part des tirages à une seule noire parmi ceux à deux couleurs"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "p(B/D) = p(B ∩ D)/p(D) : l'univers est réduit aux tirages où D est réalisé, et l'on y compte ceux qui réalisent B. Ici p(B/D) = (3/14)/(1/2) = 3/7.",
+      "difficulty": 2
+    }
+  ]
+}

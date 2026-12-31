@@ -9,6 +9,10 @@
  * Sans `--write`, dit seulement ce qui serait composé. Avec, met à jour `content/mock-exams.json` :
  * seules les clés des préfixes de la config changent, tout le reste du registre est gardé tel quel.
  * Une session à qui il manque un exercice, ou dont le barème ne fait pas 20, n'est jamais composée.
+ *
+ * Gestion (`"parties": [5, 15]` dans la config) : le sujet n'imprime les points que par PARTIE — les exercices 1 et 2,
+ * puis les dossiers. Le poids d'une partie est officiel ; sa répartition entre ses exercices ne l'est pas, elle suit le
+ * nombre de questions de chaque mission. Le titre `##` d'un exercice qui porte un barème à lui l'emporte.
  */
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -25,10 +29,18 @@ const SESSION = {
 };
 
 /** Les exercices du sujet, dans l'ordre imprimé : partie (Chimie/Physique), numéro, points sur 20. */
-function readPaper(file) {
+function readPaper(file, parties) {
   const papers = [];
+  let partie = 0;
   for (const line of readFileSync(file, "utf8").split("\n")) {
     if (/^## Corrigé/.test(line)) break;
+    if (parties && /^## Exercice \d/.test(line)) {
+      if (/^## Exercice \d+ \(.*Deuxième partie/i.test(line)) partie = 1;
+      papers.push({ part: null, n: papers.length + 1, partie });
+      if (!line.startsWith(`## Exercice ${papers.length} `))
+        throw new Error(`${file} : numérotation rompue — ${line}`);
+      continue;
+    }
     const m = /^## (?:(Chimie|Physique) — )?Exercice (\d+)\b(.*)$/.exec(line);
     if (!m) continue;
     const pts = /(\d+(?:[.,]\d+)?)\s*points?\b/.exec(m[3]);
@@ -57,6 +69,31 @@ function findMissions(subject, session, n) {
   return found;
 }
 
+/** Répartit les points d'une partie (en dixièmes, au plus fort reste) selon le nombre de questions. */
+function spread(papers, parties, refs) {
+  const size = (ref) =>
+    JSON.parse(
+      readFileSync(
+        join("content", ...ref.split("/").toSpliced(2, 0, "exercices")) +
+          ".json",
+        "utf8",
+      ),
+    ).questions.length;
+  parties.forEach((points, partie) => {
+    const mine = papers.filter((p) => p.partie === partie);
+    const sizes = mine.map((p) => size(refs[papers.indexOf(p)]));
+    const sum = sizes.reduce((a, b) => a + b, 0);
+    const raw = sizes.map((s) => (points * 10 * s) / sum);
+    mine.forEach((p, i) => (p.points = Math.floor(raw[i])));
+    let left = points * 10 - mine.reduce((s, p) => s + p.points, 0);
+    for (const i of raw
+      .map((_, i) => i)
+      .sort((a, b) => (raw[b] % 1) - (raw[a] % 1)))
+      if (left-- > 0) mine[i].points += 1;
+    for (const p of mine) p.points /= 10;
+  });
+}
+
 const PART = {
   Chimie: ["Chimie", "Chemistry", "الكيمياء"],
   Physique: ["Physique", "Physics", "الفيزياء"],
@@ -78,7 +115,23 @@ for (const e of config.epreuves) {
         b.slice(0, 4) - a.slice(0, 4) || (a.endsWith("principale") ? -1 : 1),
     );
   sessions.forEach((session, i) => {
-    const papers = readPaper(join(dir, `${session}.md`));
+    const papers = readPaper(join(dir, `${session}.md`), e.parties);
+    if (e.parties) {
+      const refs = papers.map((p) =>
+        findMissions(e.sujets["*"], session, p.n),
+      );
+      const bad = refs.flatMap((r, k) =>
+        r.length === 1 ? [] : [`ex${k + 1} : ${r.length} mission`],
+      );
+      if (bad.length || new Set(papers.map((p) => p.partie)).size !== 2) {
+        ko += 1;
+        console.log(
+          `✗ ${e.prefix}-${session} : ${bad.join(" ; ") || "parties illisibles"}`,
+        );
+        return;
+      }
+      spread(papers, e.parties, refs.flat());
+    }
     const total = papers.reduce((s, p) => s + p.points, 0);
     const problems = Math.abs(total - 20) > 1e-9 ? [`barème ${total}/20`] : [];
     // `points` est un entier et ne sert que de poids : ×10, ou ×20 quand le barème descend au quart de point.

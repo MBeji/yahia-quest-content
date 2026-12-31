@@ -32,24 +32,24 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (6 − uₙ)/(4 − uₙ), pour tout entier naturel n.\nOn admet que uₙ < 2 pour tout n. Quelle expression de uₙ₊₁ − uₙ, avec quelle conclusion, est correcte ?",
+      "prompt": "Soit (uₙ) la suite définie par\nu₀ = 0 et uₙ₊₁ = (6 − uₙ)/(4 − uₙ), pour tout entier naturel n.\nOn admet que uₙ < 2 pour tout n. Quelle égalité, avec quel argument, établit que (uₙ) est croissante ?",
       "options": [
         {
           "id": "a",
-          "text": "uₙ₊₁ − uₙ = (uₙ − 2)(uₙ − 3)/(4 − uₙ) > 0 : (uₙ) est croissante"
+          "text": "uₙ₊₁ − uₙ = (uₙ − 2)(uₙ − 3)/(4 − uₙ) : numérateur et dénominateur positifs"
         },
         {
           "id": "b",
-          "text": "uₙ₊₁ − uₙ = (uₙ − 2)(uₙ − 3)/(4 − uₙ) < 0 : (uₙ) est décroissante"
+          "text": "uₙ₊₁ − uₙ = (uₙ − 2)(uₙ − 3)/(4 − uₙ) : numérateur et dénominateur négatifs"
         },
         {
           "id": "c",
-          "text": "uₙ₊₁ − uₙ = (−uₙ² − 5uₙ + 6)/(4 − uₙ) > 0 : (uₙ) est croissante",
+          "text": "uₙ₊₁ − uₙ = (−uₙ² − 5uₙ + 6)/(4 − uₙ) : numérateur et dénominateur positifs",
           "misconceptionTag": "math.alg.moins-devant-parenthese"
         },
         {
           "id": "d",
-          "text": "uₙ₊₁ − uₙ = (−uₙ² − 5uₙ + 6)/(4 − uₙ) < 0 : (uₙ) est décroissante"
+          "text": "uₙ₊₁ − uₙ = (−uₙ² − 5uₙ + 6)/(4 − uₙ) : numérateur et dénominateur négatifs"
         }
       ],
       "correctOption": "a",
@@ -81,27 +81,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "On considère la suite définie, pour tout entier naturel n, par\nuₙ = 6(1 − (1/2)ⁿ)/(3 − 2 × (1/2)ⁿ).\nQuelle est sa limite ?",
+      "prompt": "On considère la suite définie, pour tout entier naturel n, par\nuₙ = 6(1 − (1/2)ⁿ)/(3 − 2 × (1/2)ⁿ).\nQuel raisonnement donne sa limite ?",
       "options": [
         {
           "id": "a",
-          "text": "3"
+          "text": "(1/2)ⁿ → 1 : le numérateur tend vers 0 et le dénominateur vers 1"
         },
         {
           "id": "b",
-          "text": "0"
+          "text": "(1/2)ⁿ → 0 : le numérateur tend vers 0 et le dénominateur vers 3"
         },
         {
           "id": "c",
-          "text": "2"
+          "text": "(1/2)ⁿ → 0 : le numérateur tend vers 6 et le dénominateur vers 3"
         },
         {
           "id": "d",
-          "text": "6"
+          "text": "(1/2)ⁿ → 1/2 : le numérateur tend vers 3 et le dénominateur vers 2"
         }
       ],
       "correctOption": "c",
-      "explanation": "Comme −1 < 1/2 < 1, (1/2)ⁿ tend vers 0. Le numérateur tend vers 6 × 1 = 6 et le dénominateur vers 3 − 0 = 3, donc uₙ tend vers 6/3 = 2 ✓. La valeur 0 traite (1/2)ⁿ comme s'il entraînait toute la fraction ; 6 oublie le dénominateur ; 3 est la limite du dénominateur.",
+      "explanation": "Comme −1 < 1/2 < 1, (1/2)ⁿ tend vers 0. Le numérateur tend vers 6 × 1 = 6 et le dénominateur vers 3 − 0 = 3, donc uₙ tend vers 6/3 = 2 ✓. Seul (1/2)ⁿ tend vers 0 : dans le numérateur, la parenthèse 1 − (1/2)ⁿ tend vers 1, pas vers 0. Et (1/2)ⁿ ne reste pas égal à 1/2, sa valeur pour n = 1, ni à 1, sa valeur pour n = 0.",
       "difficulty": 2
     },
     {

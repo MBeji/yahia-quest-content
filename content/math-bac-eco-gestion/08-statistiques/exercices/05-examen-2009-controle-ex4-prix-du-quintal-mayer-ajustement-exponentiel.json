@@ -32,27 +32,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le prix d'un quintal d'un produit agricole, en dinars, a été relevé de 2003 à 2008. Rangs xᵢ des années : 0 ; 1 ; 2 ; 3 ; 4 ; 5. Prix yᵢ : 52,1 ; 58,5 ; 66,4 ; 74,7 ; 84,6 ; 96. La droite de Mayer de ce nuage est construite avec les trois premiers points, puis les trois derniers. Quels sont les deux points moyens G₁ et G₂ qui la définissent ?",
+      "prompt": "Le prix d'un quintal d'un produit agricole, en dinars, a été relevé de 2003 à 2008. Rangs xᵢ des années : 0 ; 1 ; 2 ; 3 ; 4 ; 5. Prix yᵢ : 52,1 ; 58,5 ; 66,4 ; 74,7 ; 84,6 ; 96. On partage le nuage en deux groupes : les trois premiers points, puis les trois derniers. On veut vérifier que la droite de Mayer a pour équation y = 8,7x + 50,3. Quelle vérification est correcte ?",
       "options": [
         {
           "id": "a",
-          "text": "G₁(1 ; 59) et G₂(4 ; 85,1)"
+          "text": "La droite passe par (1 ; 59) et (4 ; 85,1), points moyens des deux groupes"
         },
         {
           "id": "b",
-          "text": "G₁(1 ; 59) et G₂(4 ; 84,6)"
+          "text": "La droite passe par (0 ; 52,1) et (5 ; 96), premier et dernier points du nuage"
         },
         {
           "id": "c",
-          "text": "G₁(1,5 ; 59) et G₂(4 ; 84,6)"
+          "text": "La droite passe par le point moyen des six points, ce qui suffit à la définir"
         },
         {
           "id": "d",
-          "text": "G₁(1,5 ; 59) et G₂(4 ; 85,1)"
+          "text": "La droite passe par (1 ; 58,5) et (4 ; 84,6), points centraux des deux groupes"
         }
       ],
       "correctOption": "a",
-      "explanation": "Premier groupe : x = (0 + 1 + 2)/3 = 1 et y = (52,1 + 58,5 + 66,4)/3 = 59. Second groupe : x = (3 + 4 + 5)/3 = 4 et y = (74,7 + 84,6 + 96)/3 = 85,1. La droite (G₁G₂) a pour coefficient directeur (85,1 − 59)/3 = 8,7 et pour ordonnée à l'origine 59 − 8,7 = 50,3 ✓. L'abscisse 1,5 oublie de compter le rang 0, et 84,6 est le prix central du second groupe, pas sa moyenne.",
+      "explanation": "Premier groupe : x = (0 + 1 + 2)/3 = 1 et y = (52,1 + 58,5 + 66,4)/3 = 59. Second groupe : x = (3 + 4 + 5)/3 = 4 et y = (74,7 + 84,6 + 96)/3 = 85,1. La droite de Mayer joint ces deux points moyens, et l'équation les vérifie : 8,7 × 1 + 50,3 = 59 et 8,7 × 4 + 50,3 = 85,1 ✓. En x = 0 elle donne 50,3 et non 52,1 ; elle ne passe pas non plus par les points centraux des groupes. Et par le seul point moyen des six points passent une infinité de droites.",
       "difficulty": 2
     },
     {
@@ -80,7 +80,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le prix d'un quintal d'un produit agricole, en dinars, a été relevé de 2003 à 2008. Rangs xᵢ des années : 0 ; 1 ; 2 ; 3 ; 4 ; 5. Prix yᵢ : 52,1 ; 58,5 ; 66,4 ; 74,7 ; 84,6 ; 96. On retient l'ajustement f(x) = 52,1 e^(0,12x), où x est le rang de l'année. Quel prix du quintal prévoit-il pour 2010, au dixième de dinar ?",
+      "prompt": "Le prix d'un quintal d'un produit agricole, en dinars, a été relevé de 2003 à 2008. Rangs xᵢ des années : 0 ; 1 ; 2 ; 3 ; 4 ; 5. Prix yᵢ : 52,1 ; 58,5 ; 66,4 ; 74,7 ; 84,6 ; 96. On considère l'ajustement f(x) = 52,1 e^(0,12x), où x est le rang de l'année. Quel prix du quintal prévoit-il pour 2010, au dixième de dinar ?",
       "options": [
         {
           "id": "a",
