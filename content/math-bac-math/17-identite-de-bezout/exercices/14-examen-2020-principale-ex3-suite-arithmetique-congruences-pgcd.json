@@ -15,11 +15,11 @@
         },
         {
           "id": "b",
-          "text": "5ⁿ est impair et 7 est impair, donc leur somme 5ⁿ + 7 est paire, d'où aₙ pair"
+          "text": "5ⁿ est impair et 7 est impair, donc leur somme est impaire, et aₙ aussi"
         },
         {
           "id": "c",
-          "text": "aₙ est impair seulement lorsque n est pair, car 5ⁿ est alors impair"
+          "text": "a₀ = 9, a₁ = 17 et a₂ = 57 sont impairs, donc tous les termes le sont"
         },
         {
           "id": "d",
@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le nombre 2 × 5ⁿ est un multiple de 2, donc pair, quel que soit n. Le nombre 7 est impair. La somme d'un pair et d'un impair est impaire, donc aₙ est impair pour tout n ✓. Contrôle : a₀ = 9, a₁ = 17, a₂ = 57, tous impairs. Les autres justifications sont fausses : le facteur 2 rend le terme 2 × 5ⁿ pair (et non impair), la parité de aₙ ne dépend pas de celle de n, et le fait que 5ⁿ soit impair ne suffit pas à conclure (c'est le facteur 2 qui décide).",
+      "explanation": "Le nombre 2 × 5ⁿ est un multiple de 2, donc pair, quel que soit n. Le nombre 7 est impair. La somme d'un pair et d'un impair est impaire, donc aₙ est impair pour tout n ✓. Contrôle : a₀ = 9, a₁ = 17, a₂ = 57, tous impairs. Les autres justifications ne conviennent pas : la somme de deux impairs est paire ; trois exemples ne prouvent rien pour tous les entiers n ; et le fait que 5ⁿ soit impair ne suffit pas à conclure (c'est le facteur 2 qui rend 2 × 5ⁿ pair).",
       "difficulty": 2
     },
     {
@@ -55,51 +55,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit n un entier naturel. Que vaut 5a₂ₙ − a₂ₙ₊₁, où aₖ = 2 × 5ᵏ + 7 ?",
+      "prompt": "Soit n un entier naturel et aₖ = 2 × 5ᵏ + 7. Quel argument établit que 5a₂ₙ − a₂ₙ₊₁ = 28 ?",
       "options": [
         {
           "id": "a",
-          "text": "0"
+          "text": "Pour n = 0, 5a₀ − a₁ = 45 − 17 = 28, et la formule est la même pour tout n"
         },
         {
           "id": "b",
-          "text": "35"
+          "text": "(aₙ) est géométrique de raison 5, donc 5a₂ₙ − a₂ₙ₊₁ = 5 × 7 − 7 = 28"
         },
         {
           "id": "c",
-          "text": "28"
+          "text": "5a₂ₙ = 10 × 5^(2n) + 35 et a₂ₙ₊₁ = 10 × 5^(2n) + 7, et 35 − 7 = 28"
         },
         {
           "id": "d",
-          "text": "42"
+          "text": "5a₂ₙ = 2 × 25^(2n) + 35 et a₂ₙ₊₁ = 2 × 25^(2n) + 7, et 35 − 7 = 28"
         }
       ],
       "correctOption": "c",
-      "explanation": "On développe : 5a₂ₙ = 10 × 5^(2n) + 35, et a₂ₙ₊₁ = 2 × 5^(2n+1) + 7 = 10 × 5^(2n) + 7. La différence est 35 − 7 = 28, et les termes en 5^(2n) s'annulent ✓. Contrôle pour n = 0 : 5a₀ − a₁ = 5 × 9 − 17 = 45 − 17 = 28 ✓. Les erreurs : oublier de multiplier la constante 7 par 5 (on trouve 7 − 7 = 0), additionner au lieu de soustraire (35 + 7 = 42), ou oublier de retrancher le 7 de a₂ₙ₊₁ (35).",
+      "explanation": "On développe : 5a₂ₙ = 10 × 5^(2n) + 35, et a₂ₙ₊₁ = 2 × 5^(2n+1) + 7 = 10 × 5^(2n) + 7. La différence est 35 − 7 = 28, et les termes en 5^(2n) s'annulent ✓. Contrôle pour n = 0 : 5a₀ − a₁ = 5 × 9 − 17 = 45 − 17 = 28 ✓. Les autres arguments ne conviennent pas : le cas n = 0 est un contrôle, pas une preuve pour tout n ; (aₙ) n'est pas géométrique (a₁/a₀ = 17/9), et si elle l'était avec la raison 5, la différence serait nulle ; et 5 × 5^(2n) vaut 5^(2n+1), pas 25^(2n).",
       "difficulty": 2
     },
     {
-      "prompt": "Soit x un entier tel que x ≡ 1 (mod 8) et x ≡ 7 (mod 125). Quelle est la valeur de x modulo 1000 ?",
+      "prompt": "Soit x un entier tel que x ≡ 1 (mod 8) et x ≡ 7 (mod 125). Quel argument établit que x ≡ 257 (mod 1000) ?",
       "options": [
         {
           "id": "a",
-          "text": "x ≡ 751 (mod 1000)"
+          "text": "257 vérifie les deux congruences, et cet exemple suffit pour conclure sur x"
         },
         {
           "id": "b",
-          "text": "x ≡ 7 (mod 1000)"
+          "text": "257 est le seul entier relatif qui vérifie les deux congruences, donc x = 257"
         },
         {
           "id": "c",
-          "text": "x ≡ 1 (mod 1000)"
+          "text": "En multipliant les deux congruences, x² ≡ 7 (mod 1000), et 257² ≡ 7 (mod 1000)"
         },
         {
           "id": "d",
-          "text": "x ≡ 257 (mod 1000)"
+          "text": "8 et 125, premiers entre eux, divisent x − 257, donc 1000 divise x − 257"
         }
       ],
       "correctOption": "d",
-      "explanation": "Comme 8 ∧ 125 = 1, un entier congru à 1 modulo 8 et à 7 modulo 125 est unique modulo 8 × 125 = 1000. On vérifie 257 : 257 = 32 × 8 + 1 ≡ 1 (mod 8) ✓ et 257 = 2 × 125 + 7 ≡ 7 (mod 125) ✓. Donc x ≡ 257 (mod 1000). L'erreur d'échange des restes donne 751 (751 ≡ 7 mod 8, 751 ≡ 1 mod 125) ; garder le reste 7 d'une seule équation (7 ≢ 1 modulo 8) ne vérifie pas la première, et garder le seul reste 1 de la première congruence ne vérifie pas la seconde (1 ≢ 7 modulo 125) ; et le module est le produit 1000 : une congruence modulo 8 seule ne détermine pas x modulo 1000.",
+      "explanation": "On vérifie d'abord 257 : 257 = 32 × 8 + 1 ≡ 1 (mod 8) ✓ et 257 = 2 × 125 + 7 ≡ 7 (mod 125) ✓. Donc x ≡ 257 (mod 8) et x ≡ 257 (mod 125) : 8 et 125 divisent x − 257. Comme 8 ∧ 125 = 1, leur produit 1000 divise x − 257, c'est-à-dire x ≡ 257 (mod 1000) ✓. Les autres arguments ne conviennent pas : vérifier que 257 convient ne dit rien des autres solutions x ; 257 n'est pas la seule solution dans ℤ (1257 convient aussi) ; et on ne multiplie pas deux congruences de modules différents (257² = 66049 ≡ 49 modulo 1000, pas 7).",
       "difficulty": 2
     },
     {

@@ -55,23 +55,23 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = e^(√x)/√x sur ]0 ; +∞[, de dérivée f′(x) = (√x − 1) e^(√x) / (2x√x). Quel est son tableau de variation, sachant que f(x) tend vers +∞ en 0⁺ et en +∞ ?",
+      "prompt": "Soit f(x) = e^(√x)/√x sur ]0 ; +∞[, de dérivée f′(x) = (√x − 1) e^(√x) / (2x√x). Quel est le sens de variation de f, et quel est son extremum éventuel ?",
       "options": [
         {
           "id": "a",
-          "text": "f décroît sur ]0 ; 1] de +∞ à f(1) = 1, puis croît sur [1 ; +∞[ de 1 à +∞"
+          "text": "f décroît sur ]0 ; 1] puis croît sur [1 ; +∞[, avec pour minimum f(1) = 1"
         },
         {
           "id": "b",
-          "text": "f croît sur ]0 ; 1] jusqu'à un maximum f(1) = e, puis décroît sur [1 ; +∞["
+          "text": "f croît sur ]0 ; 1] puis décroît sur [1 ; +∞[, avec pour maximum f(1) = e"
         },
         {
           "id": "c",
-          "text": "f décroît sur ]0 ; 1] de +∞ à f(1) = e, puis croît sur [1 ; +∞[ de e à +∞"
+          "text": "f décroît sur ]0 ; 1] puis croît sur [1 ; +∞[, avec pour minimum f(1) = e"
         },
         {
           "id": "d",
-          "text": "f décroît sur ]0 ; +∞[, de +∞ à e"
+          "text": "f décroît sur ]0 ; +∞[ tout entier : elle n'a ni minimum, ni maximum"
         }
       ],
       "correctOption": "c",
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "L'aire S_λ du domaine limité par C_f (f(x) = e^(√x)/√x), l'axe des abscisses et les droites x = λ et x = 1 vaut S_λ = 2e − 2e^(√λ) pour λ ∈ ]0 ; 1[. Quelle est la limite de S_λ quand λ tend vers 0⁺ ?",
+      "prompt": "Soit f(x) = e^(√x)/√x sur ]0 ; +∞[ et, pour λ ∈ ]0 ; 1[, S_λ l'aire du domaine limité par C_f, l'axe des abscisses et les droites x = λ et x = 1. Quelle est la limite de S_λ quand λ tend vers 0⁺ ? (On rappelle que x ↦ e^(√x) a pour dérivée e^(√x)/(2√x).)",
       "options": [
         {
           "id": "a",
@@ -123,11 +123,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Quand λ → 0⁺, √λ → 0 et e^(√λ) → e^0 = 1, donc S_λ → 2e − 2 ✓. L'aire reste finie bien que f tende vers +∞ en 0 : la divergence de f en 0 est trop lente pour rendre l'aire infinie. Piège classique : oublier de retrancher 2e^0 = 2 (on obtient 2e), oublier le facteur 2, ou inverser les bornes (2 − 2e est négatif alors qu'une aire est positive).",
+      "explanation": "Une primitive de f est x ↦ 2e^(√x), donc S_λ = 2e − 2e^(√λ). Quand λ → 0⁺, √λ → 0 et e^(√λ) → e^0 = 1, donc S_λ → 2e − 2 ✓. L'aire reste finie bien que f tende vers +∞ en 0 : la divergence de f en 0 est trop lente pour rendre l'aire infinie. Piège classique : oublier de retrancher 2e^0 = 2 (on obtient 2e), oublier le facteur 2, ou inverser les bornes (2 − 2e est négatif alors qu'une aire est positive).",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = e^(√x)/√x, décroissante sur ]0 ; 1] de +∞ à f(1) = e, puis croissante sur [1 ; +∞[ de e à +∞. Soit g₁ et g₂ les restrictions de f à ]0 ; 1] et à [1 ; +∞[. Quel est l'intervalle I tel que g₁ et g₂ réalisent chacune une bijection sur I ?",
+      "prompt": "Soit f(x) = e^(√x)/√x sur ]0 ; +∞[, de dérivée f′(x) = (√x − 1) e^(√x) / (2x√x). On note g₁ et g₂ les restrictions de f à ]0 ; 1] et à [1 ; +∞[. Quel est l'intervalle I tel que g₁ et g₂ réalisent chacune une bijection sur I ?",
       "options": [
         {
           "id": "a",
@@ -147,35 +147,35 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "g₁ est continue et strictement décroissante sur ]0 ; 1] : elle réalise une bijection sur [g₁(1) ; lim_{0⁺} f[ = [e ; +∞[. g₂ est continue et strictement croissante sur [1 ; +∞[ : elle réalise une bijection sur [g₂(1) ; lim_{+∞} f[ = [e ; +∞[ ✓. La borne e est atteinte (f(1) = e), donc le crochet est fermé. Piège classique : ouvrir la borne atteinte, ou prendre pour bornes des valeurs de x (1) au lieu des valeurs de f.",
+      "explanation": "f′(x) a le signe de √x − 1 : g₁ est continue et strictement décroissante sur ]0 ; 1], elle réalise donc une bijection sur [g₁(1) ; lim_{0⁺} f[ = [e ; +∞[. g₂ est continue et strictement croissante sur [1 ; +∞[ : elle réalise une bijection sur [g₂(1) ; lim_{+∞} f[ = [e ; +∞[ ✓. La borne e est atteinte (f(1) = e^1/1 = e), donc le crochet est fermé. Piège classique : ouvrir la borne atteinte, ou prendre pour bornes des valeurs de x (1) au lieu des valeurs de f.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = e^(√x)/√x, avec g₁ (restriction à ]0 ; 1]) et g₂ (restriction à [1 ; +∞[) qui réalisent chacune une bijection sur I = [e ; +∞[. Soit n un entier non nul. Que peut-on dire des solutions de f(x) = e + 1/n ?",
+      "prompt": "Soit f(x) = e^(√x)/√x, dont les restrictions g₁ à ]0 ; 1] et g₂ à [1 ; +∞[ réalisent chacune une bijection sur un même intervalle I. Soit n un entier naturel non nul ; on admet que e + 1/n ∈ I. Quel argument établit que l'équation f(x) = e + 1/n a exactement deux solutions αₙ et βₙ, avec 0 < αₙ < 1 < βₙ ?",
       "options": [
         {
           "id": "a",
-          "text": "Elles sont exactement deux, αₙ et βₙ, avec 0 < αₙ < 1 < βₙ : e + 1/n ∈ I a un unique antécédent par chaque bijection, et aucun n'est 1 car f(1) = e"
+          "text": "e + 1/n a un unique antécédent par g₁ et un unique antécédent par g₂, et aucun des deux n'est 1 car f(1) ≠ e + 1/n"
         },
         {
           "id": "b",
-          "text": "Il n'y en a qu'une, car f est continue et le théorème des valeurs intermédiaires donne une solution unique sur ]0 ; +∞[, puisque e + 1/n est une valeur atteinte par f"
+          "text": "f est continue sur ]0 ; +∞[ et e + 1/n est une valeur atteinte par f : le théorème des valeurs intermédiaires donne deux solutions"
         },
         {
           "id": "c",
-          "text": "Elles sont exactement deux, αₙ et βₙ, avec αₙ = 1 pour n assez grand, car e + 1/n se rapproche de f(1) = e quand n augmente"
+          "text": "f n'est pas monotone sur ]0 ; +∞[, donc chacune des valeurs qu'elle prend est atteinte exactement deux fois, de part et d'autre de 1"
         },
         {
           "id": "d",
-          "text": "Il y en a deux, car e + 1/n est atteinte une fois par chaque branche, mais l'une d'elles peut être égale à 1 selon la valeur de n choisie"
+          "text": "e + 1/n a un unique antécédent par g₁ et un unique antécédent par g₂, et l'un des deux est égal à 1 lorsque n est assez grand"
         }
       ],
       "correctOption": "a",
-      "explanation": "Comme e + 1/n > e, ce réel appartient à I = [e ; +∞[ : g₁ lui donne un unique antécédent αₙ ∈ ]0 ; 1], g₂ un unique antécédent βₙ ∈ [1 ; +∞[. Aucun ne vaut 1 puisque f(1) = e ≠ e + 1/n, d'où 0 < αₙ < 1 < βₙ ✓. Piège classique : appliquer le théorème des valeurs intermédiaires sur ]0 ; +∞[ tout entier : il donne l'existence, jamais l'unicité, et f n'est pas monotone.",
+      "explanation": "Le réel e + 1/n appartient à I : g₁ lui donne un unique antécédent αₙ ∈ ]0 ; 1], g₂ un unique antécédent βₙ ∈ [1 ; +∞[. Aucun ne vaut 1 puisque f(1) = e ≠ e + 1/n, d'où 0 < αₙ < 1 < βₙ, et il n'y a pas d'autre solution ✓. Piège classique : appliquer le théorème des valeurs intermédiaires sur ]0 ; +∞[ tout entier : il donne l'existence, jamais le nombre de solutions. Une fonction non monotone ne prend pas toutes ses valeurs deux fois : f(1) n'est atteinte qu'en 1.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit f(x) = e^(√x)/√x, avec f(1) = e. Pour tout entier n ≥ 1, f(x) = e + 1/n a deux solutions αₙ ∈ ]0 ; 1[ et βₙ ∈ ]1 ; +∞[. Que dire de la convergence des suites (αₙ) et (βₙ) ?",
+      "prompt": "Soit f(x) = e^(√x)/√x. Pour tout entier n ≥ 1, f(x) = e + 1/n a deux solutions αₙ ∈ ]0 ; 1[ et βₙ ∈ ]1 ; +∞[. Que dire de la convergence des suites (αₙ) et (βₙ) ?",
       "options": [
         {
           "id": "a",
@@ -207,7 +207,7 @@
         },
         {
           "id": "b",
-          "text": "h(x) tend vers +∞ car f(x) tend vers +∞ : h n'est pas continue en 0"
+          "text": "h(x) est le produit de √x, continue en 0, par une fonction continue sur ]0 ; +∞[, donc h est continue en 0"
         },
         {
           "id": "c",
@@ -219,11 +219,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "En développant, √x · f(x) = e^(√x), donc h(x) = e^(√x) − (e + 1/n)√x pour x > 0. Quand x → 0⁺, e^(√x) → 1 et (e + 1/n)√x → 0, d'où h(x) → 1 = h(0) : h est continue à droite en 0 ✓. Piège classique : traiter √x × f(x) comme « 0 × ∞ » et conclure 0, ou oublier que le terme −(e + 1/n)√x contient lui aussi le facteur qui tend vers 0.",
+      "explanation": "En développant, √x · f(x) = e^(√x), donc h(x) = e^(√x) − (e + 1/n)√x pour x > 0. Quand x → 0⁺, e^(√x) → 1 et (e + 1/n)√x → 0, d'où h(x) → 1 = h(0) : h est continue à droite en 0 ✓. Piège classique : traiter √x × f(x) comme « 0 × ∞ » et conclure 0, invoquer un produit de fonctions continues alors que f n'est pas définie en 0, ou oublier que le terme −(e + 1/n)√x contient lui aussi le facteur qui tend vers 0.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit h(x) = √x (f(x) − (e + 1/n)) pour x > 0, avec f(x) = e^(√x)/√x décroissante sur ]0 ; 1] puis croissante sur [1 ; +∞[, et f(αₙ) = f(βₙ) = e + 1/n avec αₙ < 1 < βₙ. Quel est le signe de h(x) pour x > 0 ?",
+      "prompt": "Soit h(x) = √x (f(x) − (e + 1/n)) pour x > 0, avec f(x) = e^(√x)/√x, de dérivée f′(x) = (√x − 1) e^(√x) / (2x√x), et n un entier non nul. On note αₙ et βₙ, avec αₙ < 1 < βₙ, les deux solutions de f(x) = e + 1/n. Quel est le signe de h(x) pour x > 0 ?",
       "options": [
         {
           "id": "a",
@@ -235,15 +235,15 @@
         },
         {
           "id": "c",
-          "text": "h(x) > 0 sur ]0 ; 1[ et h(x) < 0 sur ]1 ; +∞[, car f change de variation en 1, et h s'annule en 1"
+          "text": "h(x) > 0 sur ]0 ; 1[ et h(x) < 0 sur ]1 ; +∞[, et h s'annule en 1 seulement"
         },
         {
           "id": "d",
-          "text": "h(x) > 0 sur ]0 ; +∞[ tout entier, car f(x) ≥ e pour tout x > 0 et h s'annule seulement en 1"
+          "text": "h(x) > 0 sur ]0 ; +∞[ tout entier, sauf en αₙ et βₙ où h s'annule"
         }
       ],
       "correctOption": "b",
-      "explanation": "Comme √x > 0, h(x) a le signe de f(x) − (e + 1/n). Or f décroît de +∞ à e sur ]0 ; 1] : elle dépasse e + 1/n avant αₙ et reste en dessous après. Elle croît de e à +∞ sur [1 ; +∞[ : elle reste sous e + 1/n jusqu'à βₙ puis le dépasse. Donc h > 0 sur ]0 ; αₙ[ et ]βₙ ; +∞[, h < 0 sur ]αₙ ; βₙ[ ✓. Piège classique : couper le signe en 1, le point où f change de sens de variation, au lieu des deux solutions αₙ et βₙ, ou oublier que f ≥ e n'implique pas f ≥ e + 1/n.",
+      "explanation": "Comme √x > 0, h(x) a le signe de f(x) − (e + 1/n). Or f′(x) a le signe de √x − 1, donc f décroît de +∞ à e sur ]0 ; 1] : elle dépasse e + 1/n avant αₙ et reste en dessous après. Elle croît de e à +∞ sur [1 ; +∞[ : elle reste sous e + 1/n jusqu'à βₙ puis le dépasse. Donc h > 0 sur ]0 ; αₙ[ et ]βₙ ; +∞[, h < 0 sur ]αₙ ; βₙ[ ✓. Piège classique : couper le signe en 1, le point où f change de sens de variation, au lieu des deux solutions αₙ et βₙ, ou oublier que f ≥ e n'implique pas f ≥ e + 1/n.",
       "difficulty": 3
     },
     {
@@ -295,7 +295,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit h(x) = √x (f(x) − (e + 1/n)), positive sur [0 ; αₙ], négative sur [αₙ ; βₙ], et H sa primitive nulle en 0. Soit 𝒜ₙ l'aire du domaine limité par C_h, l'axe des abscisses et les droites x = 0 et x = βₙ. Que vaut 𝒜ₙ en fonction de H ?",
+      "prompt": "Soit h(x) = √x (f(x) − (e + 1/n)) pour x > 0 et h(0) = 1, avec f(x) = e^(√x)/√x et n un entier non nul, et H la primitive de h nulle en 0. On note αₙ et βₙ, avec αₙ < 1 < βₙ, les deux solutions de f(x) = e + 1/n. Soit 𝒜ₙ l'aire du domaine limité par C_h, l'axe des abscisses et les droites x = 0 et x = βₙ. Que vaut 𝒜ₙ en fonction de H ?",
       "options": [
         {
           "id": "a",
@@ -315,11 +315,11 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "L'aire compte positivement la partie où h ≥ 0 et, changée de signe, la partie où h ≤ 0 : 𝒜ₙ = ∫ de 0 à αₙ de h − ∫ de αₙ à βₙ de h = H(αₙ) − (H(βₙ) − H(αₙ)) = 2H(αₙ) − H(βₙ) ✓. Piège classique : calculer H(βₙ) (l'intégrale algébrique), où la partie négative vient en déduction de la partie positive au lieu de s'y ajouter, ou inverser le rôle des deux bornes.",
+      "explanation": "Comme √x > 0, h(x) a le signe de f(x) − (e + 1/n) : f décroît sur ]0 ; 1] puis croît sur [1 ; +∞[, donc h ≥ 0 sur [0 ; αₙ] et h ≤ 0 sur [αₙ ; βₙ]. L'aire compte positivement la partie où h ≥ 0 et, changée de signe, la partie où h ≤ 0 : 𝒜ₙ = ∫ de 0 à αₙ de h − ∫ de αₙ à βₙ de h = H(αₙ) − (H(βₙ) − H(αₙ)) = 2H(αₙ) − H(βₙ) ✓. Piège classique : calculer H(βₙ) (l'intégrale algébrique), où la partie négative vient en déduction de la partie positive au lieu de s'y ajouter, ou inverser le rôle des deux bornes.",
       "difficulty": 3
     },
     {
-      "prompt": "Avec H(x) = 2 + 2(√x − 1)e^(√x) − (2/3)(e + 1/n) x√x, et 𝒜ₙ = 2H(αₙ) − H(βₙ), où αₙ et βₙ tendent vers 1 quand n tend vers +∞, quelle est la limite de 𝒜ₙ ?",
+      "prompt": "Soit f(x) = e^(√x)/√x et, pour n entier non nul, αₙ et βₙ, avec αₙ < 1 < βₙ, les deux solutions de f(x) = e + 1/n. Soit h(x) = √x (f(x) − (e + 1/n)) pour x > 0 et h(0) = 1, et 𝒜ₙ l'aire du domaine limité par C_h, l'axe des abscisses et les droites x = 0 et x = βₙ. On rappelle que ∫ de 0 à x de e^(√t) dt = 2 + 2(√x − 1)e^(√x). Quelle est la limite de 𝒜ₙ quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -339,7 +339,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Quand n → +∞, e + 1/n → e et αₙ, βₙ → 1. Par continuité, H(αₙ) et H(βₙ) tendent vers H(1) = 2 + 0 − (2/3)e = 2 − (2/3)e. Donc 𝒜ₙ → 2H(1) − H(1) = H(1) = 2 − (2/3)e ✓. Piège classique : croire que l'aire tend vers 0 parce que l'intervalle [αₙ ; βₙ] se réduit au point 1, en oubliant la partie [0 ; αₙ] qui garde une aire finie ; ou ne garder que 2H(1).",
+      "explanation": "Soit H la primitive de h nulle en 0 : comme h(x) = e^(√x) − (e + 1/n)√x, H(x) = 2 + 2(√x − 1)e^(√x) − (2/3)(e + 1/n)x√x. De plus h ≥ 0 sur [0 ; αₙ] et h ≤ 0 sur [αₙ ; βₙ], donc 𝒜ₙ = 2H(αₙ) − H(βₙ). Quand n → +∞, e + 1/n → e = f(1), donc αₙ et βₙ tendent vers 1 : H(αₙ) et H(βₙ) tendent tous deux vers 2 + 0 − (2/3)e. D'où 𝒜ₙ → 2(2 − (2/3)e) − (2 − (2/3)e) = 2 − (2/3)e ✓. Piège classique : croire que l'aire tend vers 0 parce que l'intervalle [αₙ ; βₙ] se réduit au point 1, en oubliant la partie [0 ; αₙ] qui garde une aire finie ; ne garder que le terme 2H(αₙ) ; ou oublier le facteur 2/3 de la primitive de √x.",
       "difficulty": 3
     }
   ]

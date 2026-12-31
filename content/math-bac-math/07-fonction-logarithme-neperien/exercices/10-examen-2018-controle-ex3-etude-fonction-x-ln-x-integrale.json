@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "La fonction g(x) = 1 − x + x ln x définie sur ]0 ; +∞[ admet un minimum égal à 0, atteint en x = 1. Quelle conclusion en tire-t-on pour 1 + x ln x et x ?",
+      "prompt": "Quel fait, tiré de l'étude de g(x) = 1 − x + x ln x sur ]0 ; +∞[, établit que 1 + x ln x ≥ x pour tout x > 0 ?",
       "options": [
         {
           "id": "a",
-          "text": "g(x) ≥ 0 seulement pour x ≥ 1, donc 1 + x ln x ≥ x sur [1 ; +∞[ uniquement"
+          "text": "La dérivée de g s'annule une seule fois sur ]0 ; +∞["
         },
         {
           "id": "b",
-          "text": "g(x) ≤ 0 pour tout x > 0, donc 1 + x ln x ≤ x"
+          "text": "La limite de g en +∞ est +∞ et sa limite en 0⁺ est 1"
         },
         {
           "id": "c",
-          "text": "g(1) = 0 donc g s'annule : 1 + x ln x = x pour tout x > 0"
+          "text": "La plus grande valeur prise par g est négative ou nulle"
         },
         {
           "id": "d",
-          "text": "g(x) ≥ 0 pour tout x > 0, donc 1 + x ln x ≥ x pour tout x > 0"
+          "text": "La plus petite valeur prise par g est positive ou nulle"
         }
       ],
       "correctOption": "d",
-      "explanation": "Un minimum de g égal à 0 signifie g(x) ≥ g(1) = 0 pour TOUT x > 0 (sur les deux côtés de 1). Or g(x) ≥ 0 s'écrit 1 − x + x ln x ≥ 0, soit 1 + x ln x ≥ x ✓. L'égalité n'a lieu qu'en x = 1. Piège classique : limiter l'inégalité à la branche croissante, confondre minimum et maximum (g ≤ 0), ou prendre la valeur du minimum pour une identité vraie partout.",
+      "explanation": "1 + x ln x ≥ x s'écrit 1 − x + x ln x ≥ 0, soit g(x) ≥ 0. Or le minimum de g sur ]0 ; +∞[ est g(1) = 0, donc g(x) ≥ 0 pour TOUT x > 0 ✓. L'égalité n'a lieu qu'en x = 1. Piège classique : confondre minimum et maximum, ou se contenter des limites aux bornes ou de l'unique zéro de la dérivée : ces faits, vrais ici, ne disent pas le signe de g entre les bornes.",
       "difficulty": 2
     },
     {
@@ -151,11 +151,11 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = 1/(1 + x ln x) pour x > 0, f(0) = 1, avec f′(x) = −(1 + ln x)/(1 + x ln x)² et lim₊∞ f = 0. Quel est le tableau de variation de f sur [0 ; +∞[ ?",
+      "prompt": "Soit f(x) = 1/(1 + x ln x) pour x > 0 et f(0) = 1. Quel est le tableau de variation de f sur [0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
-          "text": "f croît de f(0) = 1 jusqu'au maximum f(1/e) = e/(e − 1), puis décroît vers 0"
+          "text": "f croît de f(0) = 1 jusqu'au maximum f(1/e) = e/(e − 1), puis décroît"
         },
         {
           "id": "b",
@@ -163,15 +163,15 @@
         },
         {
           "id": "c",
-          "text": "f croît de f(0) = 1 jusqu'au maximum f(1/e) = e/(e + 1), puis décroît vers 0"
+          "text": "f croît de f(0) = 1 jusqu'au maximum f(1/e) = e/(e + 1), puis décroît"
         },
         {
           "id": "d",
-          "text": "f croît de f(0) = 1 jusqu'au maximum f(1) = 1, puis décroît vers 0"
+          "text": "f croît sur [0 ; 1] jusqu'au maximum f(1) = 1, puis elle décroît"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le dénominateur de f′ est strictement positif (1 + x ln x ≥ x > 0), donc f′ est du signe de −(1 + ln x) : positive si ln x < −1, c'est-à-dire x < 1/e, négative ensuite. Le maximum est f(1/e) = 1/(1 + (1/e) × (−1)) = 1/(1 − 1/e) = e/(e − 1) ✓. Piège classique : lire le signe de f′ sans le moins (croissance et décroissance échangées), prendre ln(1/e) = 1 au lieu de −1 (valeur e/(e + 1)), ou placer le maximum en 1 où ln s'annule.",
+      "explanation": "On a f′(x) = −(1 + ln x)/(1 + x ln x)², dont le dénominateur est strictement positif (1 + x ln x ≥ x > 0), donc f′ est du signe de −(1 + ln x) : positive si ln x < −1, c'est-à-dire x < 1/e, négative ensuite. Le maximum est f(1/e) = 1/(1 + (1/e) × (−1)) = 1/(1 − 1/e) = e/(e − 1) ✓. Piège classique : lire le signe de f′ sans le moins (croissance et décroissance échangées), prendre ln(1/e) = 1 au lieu de −1 (valeur e/(e + 1)), ou placer le maximum en 1 où ln s'annule.",
       "difficulty": 2
     },
     {
@@ -199,27 +199,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = 1/(1 + x ln x) pour x > 0 et C₂ la courbe de x ↦ 1/x. On sait que 1 + x ln x ≥ x pour tout x > 0, avec égalité si et seulement si x = 1. Quelle est la position relative de la courbe de f et de C₂ ?",
+      "prompt": "Soit f(x) = 1/(1 + x ln x) pour x > 0 et C₂ la courbe de x ↦ 1/x. Quel argument établit que la courbe de f est au-dessous de C₂, et en quel point les deux courbes se rencontrent-elles ?",
       "options": [
         {
           "id": "a",
-          "text": "f(x) ≥ 1/x : la courbe de f est au-dessus de C₂, avec un seul point commun, en x = 1, comme pour une tangente"
+          "text": "1 + x ln x ≥ x et l'inverse est décroissante sur ]0 ; +∞[ ; point commun d'abscisse 1/e"
         },
         {
           "id": "b",
-          "text": "f(x) ≤ 1/x : la courbe de f est au-dessous de C₂, sans point commun"
+          "text": "1 + x ln x ≥ x et l'inverse est croissante sur ]0 ; +∞[ ; point commun d'abscisse 1/e"
         },
         {
           "id": "c",
-          "text": "f(x) ≤ 1/x : la courbe de f est au-dessous de C₂, avec un unique point commun en x = 1"
+          "text": "1 + x ln x ≥ x et l'inverse est décroissante sur ]0 ; +∞[ ; point commun d'abscisse 1"
         },
         {
           "id": "d",
-          "text": "f(x) ≤ 1/x pour x ≤ 1/e et f(x) ≥ 1/x ensuite : les courbes se croisent en 1/e"
+          "text": "1 + x ln x ≥ x et l'inverse est croissante sur ]0 ; +∞[ ; point commun d'abscisse 1"
         }
       ],
       "correctOption": "c",
-      "explanation": "Comme 1 + x ln x ≥ x > 0, la fonction inverse (décroissante sur ]0 ; +∞[) renverse l'inégalité : 1/(1 + x ln x) ≤ 1/x, soit f(x) ≤ 1/x ✓. L'égalité n'a lieu qu'en x = 1 (où ln 1 = 0 et 1 + 0 = 1), point commun unique : les courbes se touchent en (1 ; 1). Piège classique : conserver le sens de l'inégalité en passant aux inverses, oublier le cas d'égalité en x = 1, ou confondre le croisement avec le point 1/e où f change de sens de variation.",
+      "explanation": "Comme 1 + x ln x ≥ x > 0, la fonction inverse (décroissante sur ]0 ; +∞[) renverse l'inégalité : 1/(1 + x ln x) ≤ 1/x, soit f(x) ≤ 1/x ✓. L'égalité n'a lieu que si 1 + x ln x = x, c'est-à-dire en x = 1 : les courbes se touchent au seul point (1 ; 1). Piège classique : croire que l'inverse conserve l'ordre, ou confondre le point commun avec le point d'abscisse 1/e, où f change de sens de variation.",
       "difficulty": 3
     },
     {
@@ -259,7 +259,7 @@
         },
         {
           "id": "c",
-          "text": "−1/(1 + ln x)² ≤ F(x) ≤ ln x"
+          "text": "1/(1 + ln x) ≤ F(x) ≤ ln x"
         },
         {
           "id": "d",
@@ -267,15 +267,15 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "La fonction t ↦ 1/(t(1 + ln t)) est de la forme u′/u avec u(t) = 1 + ln t, de dérivée 1/t : sa primitive est ln(1 + ln t), qui vaut 0 en 1. La fonction t ↦ 1/t a pour primitive ln t. En intégrant l'encadrement de 1 à x (borne supérieure x ≥ 1) : ln(1 + ln x) ≤ F(x) ≤ ln x ✓. Piège classique : inverser les deux membres, se tromper de primitive pour u′/u (on ne trouve pas −1/u²), ou majorer par la longueur x − 1 de l'intervalle sans exploiter f(t) ≤ 1/t.",
+      "explanation": "La fonction t ↦ 1/(t(1 + ln t)) est de la forme u′/u avec u(t) = 1 + ln t, de dérivée 1/t : sa primitive est ln(1 + ln t), qui vaut 0 en 1. La fonction t ↦ 1/t a pour primitive ln t. En intégrant l'encadrement de 1 à x (borne supérieure x ≥ 1) : ln(1 + ln x) ≤ F(x) ≤ ln x ✓. Piège classique : inverser les deux membres, se tromper de primitive pour u′/u (ce n'est pas 1/u, et 1/(1 + ln x) ≤ F(x) est faux en x = 1, où F(1) = 0), ou majorer par la longueur x − 1 de l'intervalle sans exploiter f(t) ≤ 1/t.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit F(x) = ∫ de 1 à x de f(t) dt avec ln(1 + ln x) ≤ F(x) ≤ ln x pour tout x ≥ 1. Que valent les limites de F(x) et de F(x)/x quand x tend vers +∞ ?",
+      "prompt": "Soit F(x) = ∫ de 1 à x de f(t) dt, où f vérifie 1/(t + t ln t) ≤ f(t) ≤ 1/t pour tout t ≥ 1. Que valent les limites de F(x) et de F(x)/x quand x tend vers +∞ ?",
       "options": [
         {
           "id": "a",
-          "text": "F(x) → 0 et F(x)/x → 0, car f(t) → 0"
+          "text": "F(x) → 0 et F(x)/x → 0"
         },
         {
           "id": "b",
@@ -291,11 +291,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Comme ln(1 + ln x) → +∞, la minoration donne F(x) → +∞. Pour le quotient, on divise l'encadrement par x > 0 : ln(1 + ln x)/x ≤ F(x)/x ≤ (ln x)/x. Les deux bornes tendent vers 0 (croissances comparées), donc F(x)/x → 0 ✓. Piège classique : croire que F tend vers 0 parce que f tend vers 0 (l'intégrale cumule), croire que F(x)/x → +∞ parce que F(x) → +∞ sans comparer la vitesse à celle de x, ou penser que F(x)/x → 1.",
+      "explanation": "En intégrant l'encadrement de f de 1 à x : ln(1 + ln x) ≤ F(x) ≤ ln x. Comme ln(1 + ln x) → +∞, la minoration donne F(x) → +∞. Pour le quotient, on divise l'encadrement par x > 0 : ln(1 + ln x)/x ≤ F(x)/x ≤ (ln x)/x. Les deux bornes tendent vers 0 (croissances comparées), donc F(x)/x → 0 ✓. Piège classique : croire que F tend vers 0 parce que f tend vers 0 (l'intégrale cumule), croire que F(x)/x → +∞ parce que F(x) → +∞ sans comparer la vitesse à celle de x, ou penser que F(x)/x → 1.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit F(x) = ∫ de 1 à x de f(t) dt, avec f(t) = 1/(1 + t ln t), et h(x) = x − F(x) sur [1 ; +∞[. On a F(x) ≤ ln x. Quelle justification établit que h réalise une bijection de [1 ; +∞[ sur [1 ; +∞[ ?",
+      "prompt": "Soit F(x) = ∫ de 1 à x de f(t) dt, avec f(t) = 1/(1 + t ln t), et h(x) = x − F(x) sur [1 ; +∞[. On admet que h(x) tend vers +∞ quand x tend vers +∞. Quelle justification établit que h réalise une bijection de [1 ; +∞[ sur [1 ; +∞[ ?",
       "options": [
         {
           "id": "a",
@@ -303,43 +303,43 @@
         },
         {
           "id": "b",
-          "text": "h(x) ≥ x − ln x ≥ 1 : h est minorée par 1, donc bijective sur [1 ; +∞["
+          "text": "h(x) ≥ 1 pour tout x ≥ 1 et h tend vers +∞ : h est donc bijective sur [1 ; +∞["
         },
         {
           "id": "c",
-          "text": "h′(x) = 1 − f(x) ≥ 0, nulle seulement en 1 ; h(1) = 1 et h(x) ≥ x − ln x → +∞"
+          "text": "h′(x) = 1 − f(x) ≥ 0, nulle seulement en 1 ; h(1) = 1 et h tend vers +∞"
         },
         {
           "id": "d",
-          "text": "h est continue et h(1) = 1 ; elle est donc bijective sur [1 ; +∞["
+          "text": "h est continue, h(1) = 1 et h tend vers +∞ : elle est donc bijective sur [1 ; +∞["
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour x ≥ 1, h′(x) = 1 − F′(x) = 1 − f(x), et f(x) ≤ 1 (car x ln x ≥ 0), avec égalité seulement en 1 : h est continue et strictement croissante. Elle part de h(1) = 1 − 0 = 1 et h(x) ≥ x − ln x → +∞, donc elle prend toutes les valeurs de [1 ; +∞[ une seule fois ✓. Piège classique : dériver −F en +f (signe), invoquer une minoration ou la continuité seules (il manque la stricte monotonie pour l'unicité et les limites pour la surjectivité).",
+      "explanation": "Pour x ≥ 1, h′(x) = 1 − F′(x) = 1 − f(x), et f(x) ≤ 1 (car x ln x ≥ 0), avec égalité seulement en 1 : h est continue et strictement croissante. Elle part de h(1) = 1 − 0 = 1 et h(x) tend vers +∞ (car F(x) ≤ ln x donne h(x) ≥ x − ln x), donc elle prend toutes les valeurs de [1 ; +∞[ une seule fois ✓. Piège classique : dériver −F en +f (signe), ou invoquer une minoration ou la continuité seules : sans la stricte monotonie, une même valeur pourrait être prise plusieurs fois.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 1, α_n est la solution de h(x) = n, soit α_n − F(α_n) = n, avec α_n → +∞ et F(x)/x → 0 quand x → +∞. Que vaut la limite de α_n/n ?",
+      "prompt": "Pour n ≥ 1, α_n est la solution dans [1 ; +∞[ de l'équation x − F(x) = n, où F(x) = ∫ de 1 à x de dt/(1 + t ln t). On admet que α_n tend vers +∞. Quelle est la limite de α_n/n ?",
       "options": [
         {
           "id": "a",
-          "text": "+∞, car α_n et n tendent tous deux vers +∞, donc le quotient diverge"
+          "text": "+∞"
         },
         {
           "id": "b",
-          "text": "0, car F(α_n)/α_n tend vers 0 et α_n/n a la même limite"
+          "text": "0"
         },
         {
           "id": "c",
-          "text": "e/(e − 1), valeur maximale de f"
+          "text": "1/2"
         },
         {
           "id": "d",
-          "text": "1, car α_n/n = 1/(1 − F(α_n)/α_n) et F(α_n)/α_n tend vers 0"
+          "text": "1"
         }
       ],
       "correctOption": "d",
-      "explanation": "On divise α_n − F(α_n) = n par α_n : 1 − F(α_n)/α_n = n/α_n, d'où α_n/n = 1/(1 − F(α_n)/α_n). Comme α_n → +∞ et F(x)/x → 0, F(α_n)/α_n → 0, donc α_n/n → 1/(1 − 0) = 1 ✓. Piège classique : conclure à +∞ sur la seule vue de deux quantités infinies (forme indéterminée ∞/∞), transférer la limite 0 du terme F(α_n)/α_n au quotient entier, ou confondre avec le maximum de f.",
+      "explanation": "On divise α_n − F(α_n) = n par α_n : 1 − F(α_n)/α_n = n/α_n, d'où α_n/n = 1/(1 − F(α_n)/α_n). Pour x ≥ 1, 0 ≤ F(x) ≤ ln x, donc F(x)/x → 0 quand x → +∞. Comme α_n → +∞, F(α_n)/α_n → 0 et α_n/n → 1/(1 − 0) = 1 ✓. Piège classique : conclure à +∞ sur la seule vue de deux quantités infinies (forme indéterminée ∞/∞), transférer la limite 0 du terme F(α_n)/α_n au quotient entier, ou supposer que n et F(α_n) pèsent autant l'un que l'autre dans α_n = n + F(α_n).",
       "difficulty": 3
     }
   ]

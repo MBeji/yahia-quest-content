@@ -31,51 +31,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit n un entier naturel avec n ≡ −1 (mod 7), et Pₙ(x) = x² + 2(n + 1)³x + 1. Que peut-on dire des solutions de Pₙ(x) ≡ 0 (mod 7), sachant que les restes possibles de x² modulo 7 sont 0, 1, 2 et 4 ?",
+      "prompt": "Soit n un entier naturel avec n ≡ −1 (mod 7), et Pₙ(x) = x² + 2(n + 1)³x + 1. Que peut-on dire des solutions de Pₙ(x) ≡ 0 (mod 7) ?",
       "options": [
         {
           "id": "a",
-          "text": "Pₙ(x) ≡ x² + 1, et x² ≡ 6 (mod 7) est impossible, car 6 n'est pas un reste de carré"
+          "text": "Pₙ(x) ≡ x² + 1, donc x² ≡ 6 (mod 7), impossible : 6 n'est pas un reste de carré"
         },
         {
           "id": "b",
-          "text": "Pₙ(x) ≡ x² + 1, et x² ≡ 6 (mod 7) a pour solutions x ≡ 3 et x ≡ 4"
+          "text": "Pₙ(x) ≡ x² + 1, donc x² ≡ 6 (mod 7), qui a pour solutions x ≡ 3 et x ≡ 4 (mod 7)"
         },
         {
           "id": "c",
-          "text": "Pₙ(x) ≡ x² + 1, et x² ≡ 1 (mod 7) a pour solutions x ≡ 1 et x ≡ 6, en lisant x² + 1 comme x² − 1"
+          "text": "Pₙ(x) ≡ x² + 1, donc x² ≡ 1 (mod 7), qui a pour solutions x ≡ 1 et x ≡ 6 (mod 7)"
         },
         {
           "id": "d",
-          "text": "Pₙ(x) ≡ x² + 1, et Pₙ(x) ≡ x² + 2x + 1, donc x ≡ −1 ≡ 6 (mod 7)"
+          "text": "Pₙ(x) ≡ x² + 2x + 1, donc (x + 1)² ≡ 0 (mod 7), qui a pour solution x ≡ 6 (mod 7)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Comme n ≡ −1 (mod 7), n + 1 ≡ 0 et 2(n + 1)³x ≡ 0 : Pₙ(x) ≡ x² + 1 (mod 7). L'équation x² + 1 ≡ 0 équivaut à x² ≡ −1 ≡ 6 (mod 7). Or les restes possibles d'un carré sont 0, 1, 2, 4 : 6 n'y est pas, donc l'équation n'a aucune solution dans ℤ ✓. Piège classique : lire x² ≡ +1 au lieu de x² ≡ −1 (le signe se perd), lire le tableau des carrés à l'envers (3² et 4² valent 2, pas 6), ou conserver à tort le terme 2(n + 1)³x (il est ≡ 0 car n + 1 ≡ 0).",
+      "explanation": "Comme n ≡ −1 (mod 7), n + 1 ≡ 0 et 2(n + 1)³x ≡ 0 : Pₙ(x) ≡ x² + 1 (mod 7). L'équation x² + 1 ≡ 0 équivaut à x² ≡ −1 ≡ 6 (mod 7). Or le tableau des carrés modulo 7 ne contient que les restes 0, 1, 2 et 4 : 6 n'y est pas, donc l'équation n'a aucune solution dans ℤ ✓. Piège classique : lire x² ≡ +1 au lieu de x² ≡ −1 (le signe se perd), lire le tableau des carrés à l'envers (3² et 4² valent 2, pas 6), ou conserver à tort le terme 2(n + 1)³x (il est ≡ 0 car n + 1 ≡ 0).",
       "difficulty": 2
     },
     {
-      "prompt": "Soit n un entier naturel tel que 7 ne divise pas n + 1. Quel résultat et quel théorème donnent la valeur de (n + 1)⁶ modulo 7 ?",
+      "prompt": "Soit n un entier naturel tel que 7 ne divise pas n + 1. Quel argument établit que (n + 1)⁶ ≡ 1 (mod 7) ?",
       "options": [
         {
           "id": "a",
-          "text": "(n + 1)⁷ ≡ 1 (mod 7), par le théorème de Fermat : l'exposant est le nombre premier 7"
+          "text": "7 est premier ; par Fermat, a⁶ ≡ 1 (mod 7) pour tout entier a, donc pour a = n + 1"
         },
         {
           "id": "b",
-          "text": "(n + 1)⁶ ≡ 1 (mod 7) pour tout entier n, sans condition sur 7 et n + 1"
+          "text": "6 et 7 sont premiers entre eux ; par Fermat, a⁶ ≡ 1 (mod 7) pour a = n + 1"
         },
         {
           "id": "c",
-          "text": "(n + 1)⁶ ≡ 1 (mod 7), par Fermat : 7 est premier et ne divise pas n + 1"
+          "text": "7 est premier et ne divise pas n + 1 ; par Fermat, a⁶ ≡ 1 (mod 7) pour a = n + 1"
         },
         {
           "id": "d",
-          "text": "(n + 1)⁶ ≡ n + 1 (mod 7), car aᵖ ≡ a pour p premier"
+          "text": "7 est premier et ne divise pas n + 1 ; par Fermat, a⁷ ≡ 1 (mod 7) pour a = n + 1"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le théorème de Fermat affirme que si p est premier et ne divise pas a, alors a^(p−1) ≡ 1 (mod p). Ici p = 7 et a = n + 1, que 7 ne divise pas : (n + 1)⁶ ≡ 1 (mod 7) ✓. Piège classique : prendre l'exposant p au lieu de p − 1, oublier l'hypothèse « p ne divise pas a » (si 7 divise n + 1, (n + 1)⁶ ≡ 0), ou écrire aᵖ ≡ a, une variante vraie mais qui ne donne pas la valeur 1.",
+      "explanation": "Le théorème de Fermat affirme que si p est premier et ne divise pas a, alors a^(p−1) ≡ 1 (mod p). Ici p = 7 et a = n + 1, que 7 ne divise pas : (n + 1)⁶ ≡ 1 (mod 7) ✓. L'hypothèse « 7 ne divise pas a » est indispensable : pour a = 7, a⁶ ≡ 0. L'exposant est p − 1 et non p : par exemple 2⁷ = 128 ≡ 2 (mod 7), pas 1. Enfin, c'est le nombre 7 qui doit être premier : que 6 et 7 n'aient pas de diviseur commun ne sert à rien.",
       "difficulty": 3
     },
     {
@@ -103,27 +103,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit z un entier. Pour quels restes r de z modulo 7 a-t-on z² ≡ 0 (mod 7) ?",
+      "prompt": "Soit z un entier. Quel argument établit que z² ≡ 0 (mod 7) entraîne z ≡ 0 (mod 7) ?",
       "options": [
         {
           "id": "a",
-          "text": "r ∈ {0, 1, 6}"
+          "text": "Cette implication est vraie quel que soit le module choisi"
         },
         {
           "id": "b",
-          "text": "r ∈ {0, 2, 5}"
+          "text": "7 est impair : s'il divise un carré z², il divise aussi z"
         },
         {
           "id": "c",
-          "text": "r ∈ {0, 3, 4}"
+          "text": "Si 7 divise z, alors 7 divise z² : l'implication en résulte"
         },
         {
           "id": "d",
-          "text": "r ∈ {0}"
+          "text": "7 est premier : s'il divise le produit z × z, il divise z"
         }
       ],
       "correctOption": "d",
-      "explanation": "Les carrés modulo 7 des restes r = 0, 1, 2, 3, 4, 5, 6 valent 0, 1, 4, 9 ≡ 2, 16 ≡ 2, 25 ≡ 4, 36 ≡ 1. Le carré n'est congru à 0 que pour r = 0 : donc z² ≡ 0 (mod 7) équivaut à z ≡ 0 (mod 7) ✓. Piège classique : retenir aussi les restes dont le carré n'est pas 0 (on cherche les r dont le carré est 0, pas ceux dont le carré est non nul), ou raisonner comme dans ℝ sans passer par les restes.",
+      "explanation": "7 est premier : s'il divise un produit, il divise l'un des facteurs. Il divise z × z, donc il divise z : z ≡ 0 (mod 7) ✓. On le voit aussi dans le tableau des carrés modulo 7 : les restes 1, 2, 3, 4, 5, 6 ont pour carrés 1, 4, 2, 2, 4, 1, jamais 0. L'implication est fausse pour d'autres modules : 2² ≡ 0 (mod 4), alors que 2 n'est pas multiple de 4 ; et 9, qui est impair, divise 3² sans diviser 3. Enfin, « 7 divise z entraîne 7 divise z² » est la réciproque, qui ne prouve pas l'implication demandée.",
       "difficulty": 2
     },
     {
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Résoudre dans ℤ l'équation P₂₀₂₃(x) ≡ 0 (mod 7), où Pₙ(x) = x² + 2(n + 1)³x + 1, sachant que si 7 ne divise pas n + 1, les solutions de Pₙ(x) ≡ 0 sont les x ≡ −(n + 1)³ (mod 7).",
+      "prompt": "Soit Pₙ(x) = x² + 2(n + 1)³x + 1, où n est un entier naturel. Quelles sont les solutions dans ℤ de P₂₀₂₃(x) ≡ 0 (mod 7) ?",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Ici n = 2023 = 7 × 289, donc n ≡ 0 et n + 1 = 2024 ≡ 1 (mod 7) : 7 ne divise pas n + 1, on est dans le cas de la question précédente. Alors (n + 1)³ ≡ 1 et x ≡ −1 ≡ 6 (mod 7). Contrôle : P₂₀₂₃(x) ≡ x² + 2x + 1 = (x + 1)², qui s'annule pour x ≡ −1 ✓. Piège classique : confondre n et n + 1 (2023 est multiple de 7, mais ce n'est pas la condition du cas sans solution : c'est 2024 qui compte, et il n'est pas multiple de 7), oublier le signe moins (x ≡ 1), ou utiliser le coefficient 2 (x ≡ −2 ≡ 5).",
+      "explanation": "Ici n = 2023 = 7 × 289, donc n + 1 = 2024 ≡ 1 (mod 7) et (n + 1)³ ≡ 1. Alors P₂₀₂₃(x) ≡ x² + 2x + 1 = (x + 1)² (mod 7). Comme 7 est premier, (x + 1)² ≡ 0 équivaut à x + 1 ≡ 0, soit x ≡ −1 ≡ 6 (mod 7) ✓. Contrôle pour x = 6 : 36 + 12 + 1 = 49 = 7 × 7. Piège classique : confondre n et n + 1 (2023 est multiple de 7, mais c'est 2024 qui compte, et il ne l'est pas), oublier le signe moins (x ≡ 1), ou prendre l'opposé du coefficient 2 (x ≡ −2 ≡ 5).",
       "difficulty": 3
     }
   ]

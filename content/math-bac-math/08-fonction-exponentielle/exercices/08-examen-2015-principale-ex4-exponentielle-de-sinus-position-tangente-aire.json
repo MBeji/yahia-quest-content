@@ -55,55 +55,55 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = e^(sin x) sur [0 ; π], de courbe C_f. Quelle est l'équation de la tangente (T) à C_f au point d'abscisse 0 ?",
+      "prompt": "Soit f(x) = e^(sin x) sur [0 ; π], de courbe C_f. Quel calcul établit que la tangente (T) à C_f au point d'abscisse 0 a pour équation y = x + 1 ?",
       "options": [
         {
           "id": "a",
-          "text": "y = x + 1"
+          "text": "f(0) = 1 et f′(0) = 1, portés dans y = f′(0)(x − 0) + f(0)"
         },
         {
           "id": "b",
-          "text": "y = x"
+          "text": "f′ = f, donc f′(0) = f(0) = 1, portés dans y = f′(0)(x − 0) + f(0)"
         },
         {
           "id": "c",
-          "text": "y = 1"
+          "text": "f(0) = 1 : le point (0 ; 1) vérifie y = x + 1, ce qui suffit à identifier (T)"
         },
         {
           "id": "d",
-          "text": "y = −x + 1"
+          "text": "f(0) = 1 et f(π/2) = e : (T) est la droite qui joint ces deux points de C_f"
         }
       ],
       "correctOption": "a",
-      "explanation": "L'équation est y = f′(0)(x − 0) + f(0). On a f(0) = e^(sin 0) = e^0 = 1 et f′(0) = cos 0 · e^(sin 0) = 1 × 1 = 1, donc y = x + 1 ✓. Piège classique : oublier l'ordonnée f(0) et écrire y = f′(0)x, ce qui donne une droite passant par l'origine, ou confondre avec la tangente horizontale du sommet en π/2, où f′ s'annule.",
+      "explanation": "L'équation de la tangente au point d'abscisse 0 est y = f′(0)(x − 0) + f(0). On a f(0) = e^(sin 0) = e^0 = 1 et f′(0) = cos 0 · e^(sin 0) = 1 × 1 = 1, donc y = 1 × x + 1 = x + 1 ✓. Piège classique : écrire f′ = f en oubliant le facteur cos x (la valeur f′(0) = 1 ne tombe alors juste que parce que cos 0 = 1), se contenter d'un point (une infinité de droites passent par (0 ; 1), il faut aussi la pente), ou prendre une sécante pour une tangente.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit g(x) = e^x √(1 − x²) − 1 sur [0 ; 1]. Son tableau de variation montre que g croît de g(0) = 0 jusqu'à g(x₀) > 0, avec x₀ = (√5 − 1)/2, puis décroît jusqu'à g(1) = −1. Que peut-on affirmer sur le nombre de solutions de g(x) = 0 dans ]0 ; 1[ ?",
+      "prompt": "Soit g(x) = e^x √(1 − x²) − 1 sur [0 ; 1]. Son tableau de variation montre que g croît de g(0) = 0 jusqu'à g(x₀) > 0, avec x₀ = (√5 − 1)/2, puis décroît jusqu'à g(1) = −1. Quel argument justifie que l'équation g(x) = 0 a une solution unique dans ]0 ; 1[ ?",
       "options": [
         {
           "id": "a",
-          "text": "Deux, α₁ ∈ ]0 ; x₀[ et α₂ ∈ ]x₀ ; 1[ : chaque branche de monotonie contient un zéro, car g(0) = 0 et g(1) = −1 encadrent la valeur 0"
+          "text": "g est continue, et g(0) = 0 et g(1) = −1 encadrent la valeur 0 : le théorème des valeurs intermédiaires donne une solution, et elle est unique"
         },
         {
           "id": "b",
-          "text": "Une seule, car g est continue et strictement monotone sur [0 ; 1], et passe de la valeur 0 à la valeur −1"
+          "text": "g est continue et strictement monotone sur [0 ; 1], et passe de la valeur 0 à la valeur −1 : elle s'annule donc une seule fois dans ]0 ; 1["
         },
         {
           "id": "c",
-          "text": "Une seule, α ∈ ]x₀ ; 1[ : g reste strictement positive sur ]0 ; x₀], puis décroît strictement de g(x₀) > 0 à −1 sur [x₀ ; 1]"
+          "text": "g reste strictement positive sur ]0 ; x₀], puis décroît strictement de g(x₀) > 0 à −1 sur [x₀ ; 1], où elle s'annule une seule fois"
         },
         {
           "id": "d",
-          "text": "Une seule, α ∈ ]0 ; x₀[ : g croît de 0 à g(x₀) > 0 sur cette branche, et s'annule donc une fois avant le maximum"
+          "text": "g croît de 0 à g(x₀) > 0 sur [0 ; x₀] et s'annule une seule fois avant ce maximum, puis elle reste strictement négative sur ]x₀ ; 1]"
         }
       ],
       "correctOption": "c",
-      "explanation": "Sur ]0 ; x₀], g est strictement croissante à partir de g(0) = 0 : elle y est strictement positive, donc ne s'annule pas (le zéro en 0 est exclu de l'intervalle ouvert). Sur [x₀ ; 1], g est continue et strictement décroissante, de g(x₀) > 0 à g(1) = −1 < 0 ; comme 0 ∈ ]−1 ; g(x₀)[, le théorème de la bijection donne une solution unique α, avec α ∈ ]x₀ ; 1[ ✓. Piège classique : compter le zéro de g(0) = 0 ou croire qu'une branche de monotonie contient forcément un zéro ; g n'est pas monotone sur [0 ; 1] puisqu'elle monte puis descend.",
+      "explanation": "Sur ]0 ; x₀], g est strictement croissante à partir de g(0) = 0 : elle y est strictement positive, donc ne s'annule pas (le zéro en 0 est exclu de l'intervalle ouvert). Sur [x₀ ; 1], g est continue et strictement décroissante, de g(x₀) > 0 à g(1) = −1 < 0 ; comme 0 ∈ ]−1 ; g(x₀)[, le théorème de la bijection donne une solution unique α, avec α ∈ ]x₀ ; 1[ ✓. Piège classique : invoquer le théorème des valeurs intermédiaires, qui ne donne jamais l'unicité (et ici g(0) = 0 fournit déjà la valeur 0), ou croire g monotone sur [0 ; 1] alors qu'elle monte puis descend.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit g(x) = e^x √(1 − x²) − 1 sur [0 ; 1], qui croît de g(0) = 0 jusqu'à son maximum g(x₀) > 0 puis décroît jusqu'à g(1) = −1. On note α l'unique solution de g(x) = 0 dans ]0 ; 1[, et α > x₀. Quel est le signe de g(x) sur [0 ; 1] ?",
+      "prompt": "Soit g(x) = e^x √(1 − x²) − 1 sur [0 ; 1], qui croît de g(0) = 0 jusqu'à son maximum g(x₀) > 0, atteint en x₀ ∈ ]0 ; 1[, puis décroît jusqu'à g(1) = −1. On note α l'unique solution de g(x) = 0 dans ]0 ; 1[. Quel est le signe de g(x) sur [0 ; 1] ?",
       "options": [
         {
           "id": "a",
@@ -123,31 +123,31 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Sur [0 ; x₀], g croît à partir de g(0) = 0, donc g ≥ 0. Sur [x₀ ; α], g décroît mais reste supérieure à g(α) = 0, donc g ≥ 0. Au-delà de α, g continue de décroître jusqu'à −1 : g ≤ 0. Ainsi g ≥ 0 sur [0 ; α] et g ≤ 0 sur [α ; 1], avec égalité en 0 et en α ✓. Piège classique : prendre le changement de sens de variation (en x₀) pour le changement de signe, alors que le signe change à la racine α. Lire le signe à l'envers est l'autre erreur courante.",
+      "explanation": "Sur ]0 ; x₀], g croît à partir de g(0) = 0, donc g > 0 : la racine α est après x₀. Sur [x₀ ; α], g décroît mais reste supérieure à g(α) = 0, donc g ≥ 0. Au-delà de α, g continue de décroître jusqu'à −1 : g ≤ 0. Ainsi g ≥ 0 sur [0 ; α] et g ≤ 0 sur [α ; 1], avec égalité en 0 et en α ✓. Piège classique : prendre le changement de sens de variation (en x₀) pour le changement de signe, alors que le signe change à la racine α. Lire le signe à l'envers est l'autre erreur courante.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit h(x) = e^(sin x) − (x + 1) sur [0 ; π/2] et g(x) = e^x √(1 − x²) − 1 sur [0 ; 1]. Quelle expression est égale à h′(x) pour tout x de [0 ; π/2] ?",
+      "prompt": "Soit h(x) = e^(sin x) − (x + 1) sur [0 ; π/2] et g(x) = e^x √(1 − x²) − 1 sur [0 ; 1]. Une fois h′(x) calculée, quel argument établit que h′(x) = g(sin x) pour tout x de [0 ; π/2] ?",
       "options": [
         {
           "id": "a",
-          "text": "g(sin x)"
+          "text": "cos²x = 1 − sin²x et cos x ≥ 0 sur [0 ; π/2], donc cos x = √(1 − sin²x) dans h′(x)"
         },
         {
           "id": "b",
-          "text": "g(cos x)"
+          "text": "cos²x = 1 − sin²x, donc cos x = √(1 − sin²x) pour tout réel x, quel que soit son signe"
         },
         {
           "id": "c",
-          "text": "cos x · g(sin x)"
+          "text": "h′(0) = 0 et g(sin 0) = 0 : les deux expressions coïncident en 0, donc sur tout [0 ; π/2]"
         },
         {
           "id": "d",
-          "text": "g(x) · cos x"
+          "text": "sin(π/2 − x) = cos x, donc on peut écrire sin x à la place de cos x dans l'expression de h′(x)"
         }
       ],
       "correctOption": "a",
-      "explanation": "On a h′(x) = cos x · e^(sin x) − 1. Or sur [0 ; π/2], cos x ≥ 0, donc cos x = √(1 − sin²x). Ainsi h′(x) = e^(sin x) √(1 − sin²x) − 1, qui est g(t) avec t = sin x : h′(x) = g(sin x) ✓. Les autres expressions ne redonnent pas cos x · e^(sin x) − 1 : g(cos x) = e^(cos x) sin x − 1, et cos x · g(sin x) = cos x · (cos x · e^(sin x) − 1). Piège classique : écrire √(1 − sin²x) = sin x ou oublier que cos x ≥ 0 est ce qui autorise la simplification.",
+      "explanation": "On a h′(x) = cos x · e^(sin x) − 1. Or cos²x = 1 − sin²x, et cos x ≥ 0 sur [0 ; π/2], donc cos x = √(1 − sin²x). Ainsi h′(x) = e^(sin x) √(1 − sin²x) − 1, qui est g(t) avec t = sin x : h′(x) = g(sin x) ✓. Piège classique : oublier la condition de signe : √(1 − sin²x) = |cos x|, qui vaut −cos x sur ]π/2 ; π]. L'égalité en un seul point ne prouve rien ailleurs, et sin(π/2 − x) n'est pas sin x.",
       "difficulty": 2
     },
     {
@@ -199,7 +199,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit h(x) = e^(sin x) − (x + 1) sur [0 ; π/2], avec h′(x) = g(sin x). On sait que g > 0 sur [0 ; α[ et g < 0 sur ]α ; 1], et que sin β = α pour un β de ]0 ; π/2[. On a h(0) = 0 et h(π/2) = e − 1 − π/2. Quel est le tableau de variation de h ?",
+      "prompt": "Soit h(x) = e^(sin x) − (x + 1) sur [0 ; π/2], de dérivée h′(x) = g(sin x). Pour un certain réel x₀ de ]0 ; 1[, la fonction g croît à partir de g(0) = 0 sur [0 ; x₀], décroît jusqu'à g(1) = −1 sur [x₀ ; 1], et s'annule en un seul réel α de ]0 ; 1[. On note β le réel de ]0 ; π/2[ tel que sin β = α. Quel est le tableau de variation de h ?",
       "options": [
         {
           "id": "a",
@@ -219,31 +219,31 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Sur [0 ; β], sin x ∈ [0 ; α[ donc h′(x) = g(sin x) > 0 : h croît de h(0) = 0 à h(β). Sur ]β ; π/2], sin x ∈ ]α ; 1] donc h′(x) < 0 : h décroît de h(β) à h(π/2) = e^1 − (π/2 + 1) = e − 1 − π/2 ✓. Piège classique : oublier le « + 1 » en calculant h(π/2) (on retranche π/2 + 1, pas π/2), ou croire que h reste croissante parce que g est positive au début.",
+      "explanation": "Sur ]0 ; α[, g > 0, et sur ]α ; 1], g < 0. Comme sin est strictement croissante sur [0 ; π/2] : pour x ∈ ]0 ; β[, sin x ∈ ]0 ; α[, donc h′(x) = g(sin x) > 0 et h croît de h(0) = e^0 − 1 = 0 à h(β). Pour x ∈ ]β ; π/2], sin x ∈ ]α ; 1], donc h′(x) < 0 et h décroît de h(β) à h(π/2) = e^1 − (π/2 + 1) = e − 1 − π/2 ✓. Piège classique : oublier le « + 1 » en calculant h(π/2) (on retranche π/2 + 1, pas π/2), ou croire que h reste croissante parce que g est positive au début.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit h(x) = e^(sin x) − (x + 1) sur [0 ; π/2] : h croît de h(0) = 0 jusqu'à h(β), puis décroît jusqu'à h(π/2) = e − 1 − π/2, qui est strictement positif. Quelle conclusion tire-t-on pour la position de C_f (courbe de f(x) = e^(sin x)) par rapport à sa tangente (T) : y = x + 1 sur [0 ; π/2] ?",
+      "prompt": "Soit f(x) = e^(sin x), de courbe C_f, et (T) sa tangente d'équation y = x + 1. Sur [0 ; π/2], la fonction h(x) = f(x) − (x + 1) a pour dérivée g(sin x), où, pour un certain réel x₀ de ]0 ; 1[, g croît à partir de g(0) = 0 sur [0 ; x₀], puis décroît jusqu'à g(1) = −1 sur [x₀ ; 1]. Quelle est la position de C_f par rapport à (T) sur [0 ; π/2] ?",
       "options": [
         {
           "id": "a",
-          "text": "h ≤ h(β) sur [0 ; π/2] : C_f est en dessous de (T)"
+          "text": "C_f est en dessous de (T), avec un contact au point d'abscisse 0"
         },
         {
           "id": "b",
-          "text": "h ≥ 0 sur [0 ; π/2] : C_f est au-dessus de (T), avec contact en x = 0"
+          "text": "C_f est au-dessus de (T), avec un contact au point d'abscisse 0"
         },
         {
           "id": "c",
-          "text": "h ≥ 0 sur [0 ; β] seulement : C_f passe sous (T) après β"
+          "text": "C_f est au-dessus de (T) près de 0, puis passe en dessous avant π/2"
         },
         {
           "id": "d",
-          "text": "h > 0 sur ]0 ; π/2] : C_f est au-dessus de (T), sans contact avec elle"
+          "text": "C_f est au-dessus de (T), sans aucun contact sur [0 ; π/2]"
         }
       ],
       "correctOption": "b",
-      "explanation": "Sur [0 ; β], h est croissante à partir de h(0) = 0, donc h ≥ 0. Sur [β ; π/2], h est décroissante, donc h(x) ≥ h(π/2) > 0. Par conséquent h(x) ≥ 0 sur [0 ; π/2], c'est-à-dire f(x) ≥ x + 1 : C_f est au-dessus de (T), et le contact a lieu en x = 0 puisque h(0) = 0 ✓. Piège classique : oublier de comparer à la valeur finale h(π/2) sur la branche décroissante, ou affirmer qu'il n'y a pas de contact alors que h(0) = 0.",
+      "explanation": "La fonction g est positive, puis négative à partir de son zéro α ; comme sin croît de 0 à 1 sur [0 ; π/2], h′(x) = g(sin x) est positive, puis négative à partir du réel β tel que sin β = α. Donc h croît à partir de h(0) = 0, puis décroît jusqu'à h(π/2) = e − 1 − π/2 ≈ 0,15 > 0. Sur [0 ; β], h(x) ≥ h(0) = 0 ; sur [β ; π/2], h(x) ≥ h(π/2) > 0. Par conséquent h(x) ≥ 0 sur [0 ; π/2], c'est-à-dire f(x) ≥ x + 1 : C_f est au-dessus de (T), et le contact a lieu en x = 0 puisque h(0) = 0 ✓. Piège classique : conclure à un croisement dès que h décroît, sans calculer la valeur finale h(π/2), ou oublier le contact en 0.",
       "difficulty": 3
     },
     {
@@ -295,7 +295,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour tout x de [1 ; π/2], on a f(x) ≤ e, où f(x) = e^(sin x) atteint son maximum e en π/2. En intégrant cette majoration sur [1 ; π/2], on majore ∫₁^(π/2) f(x) dx par J = ∫₁^(π/2) e dx. Quelle est la valeur de J ?",
+      "prompt": "Pour tout x de [1 ; π/2], sin x ≤ 1, donc f(x) = e^(sin x) ≤ e. En intégrant cette majoration sur [1 ; π/2], on majore ∫₁^(π/2) f(x) dx par J = ∫₁^(π/2) e dx. Quelle est la valeur de J ?",
       "options": [
         {
           "id": "a",
@@ -319,7 +319,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit A l'aire du domaine limité par C_f (f(x) = e^(sin x)), l'axe des abscisses et les droites x = 0 et x = π. La symétrie par rapport à x = π/2 donne A = 2∫₀^(π/2) f(x) dx. On dispose de f(x) ≥ x + 1 sur [0 ; π/2], de ∫₀¹ f ≤ e − 1 et de ∫₁^(π/2) f ≤ e(π/2 − 1). Quel encadrement de A en déduit-on ?",
+      "prompt": "Soit A l'aire du domaine limité par C_f (f(x) = e^(sin x)), l'axe des abscisses et les droites x = 0 et x = π. La symétrie par rapport à x = π/2 donne A = 2∫₀^(π/2) f(x) dx. On compare f(x) à x + 1 sur [0 ; π/2], à e^x sur [0 ; 1] et à e sur [1 ; π/2]. Quel est l'encadrement de A le plus précis que donnent ces trois comparaisons ?",
       "options": [
         {
           "id": "a",
@@ -339,7 +339,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Minorant : ∫₀^(π/2) (x + 1) dx = [x²/2 + x] entre 0 et π/2 = π²/8 + π/2, donc A ≥ 2(π²/8 + π/2) = π²/4 + π. Majorant : ∫₀^(π/2) f ≤ (e − 1) + e(π/2 − 1) = eπ/2 − 1 (la relation de Chasles recolle [0 ; 1] et [1 ; π/2]), donc A ≤ 2(eπ/2 − 1) = eπ − 2 ✓. Piège classique : oublier le facteur 2 de la symétrie, qui fait perdre la moitié du domaine, et ne doubler qu'une des deux bornes.",
+      "explanation": "Minorant : f(x) ≥ x + 1 sur [0 ; π/2], et ∫₀^(π/2) (x + 1) dx = [x²/2 + x] entre 0 et π/2 = π²/8 + π/2, donc A ≥ 2(π²/8 + π/2) = π²/4 + π. Majorant : f(x) ≤ e^x donne ∫₀¹ f ≤ e − 1, et f(x) ≤ e donne ∫₁^(π/2) f ≤ e(π/2 − 1) ; par la relation de Chasles, ∫₀^(π/2) f ≤ (e − 1) + e(π/2 − 1) = eπ/2 − 1, donc A ≤ 2(eπ/2 − 1) = eπ − 2 ✓. Piège classique : oublier le facteur 2 de la symétrie, qui fait perdre la moitié du domaine, et ne doubler qu'une des deux bornes.",
       "difficulty": 3
     }
   ]

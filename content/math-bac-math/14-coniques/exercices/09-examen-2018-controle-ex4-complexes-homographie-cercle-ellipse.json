@@ -31,27 +31,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit z un nombre complexe distinct de i, et M, M' les points d'affixes z et z' = (z + i)/(z − i). On suppose de plus que z n'est ni z₁ = (1 + √3)(1 + i)/2 ni z₂ = (1 − √3)(1 + i)/2. Pourquoi M et M' sont-ils distincts ?",
+      "prompt": "Dans ℂ, soit (E) l'équation z² − (1 + i)z − i = 0, de solutions z₁ et z₂. Soit z un nombre complexe distinct de 1, i, z₁ et z₂, et M, M' les points d'affixes z et z' = (z + i)/(z − i). Quel argument établit que M et M' sont distincts ?",
       "options": [
         {
           "id": "a",
-          "text": "Parce que z' = z équivaut à z² − (1 + i)z + i = 0, que z ne vérifie pas"
+          "text": "z' = 1 équivaut à i = −i, ce qui est impossible"
         },
         {
           "id": "b",
-          "text": "Parce que z' = z équivaut à z² − (1 − i)z − i = 0, que z ne vérifie pas"
+          "text": "z ≠ i, donc z' est défini et ne peut pas être égal à z"
         },
         {
           "id": "c",
-          "text": "Parce que z' = z équivaut à z² − (1 + i)z − i = 0, que z ne vérifie pas"
+          "text": "z' = z équivaut à l'équation (E), que z ne vérifie pas"
         },
         {
           "id": "d",
-          "text": "Parce que z ≠ i garantit que z' est défini, donc différent de z"
+          "text": "Le discriminant de (E) n'est pas nul, donc z' ≠ z pour tout z ≠ i"
         }
       ],
       "correctOption": "c",
-      "explanation": "Pour z ≠ i, l'égalité z' = z s'écrit (z + i)/(z − i) = z. On multiplie par z − i ≠ 0 : z + i = z(z − i) = z² − iz, soit z² − iz − z − i = 0, c'est-à-dire z² − (1 + i)z − i = 0 ✓. Son discriminant vaut 6i et ses seules solutions sont z₁ et z₂, que l'énoncé exclut. Donc z' ≠ z : M et M' sont distincts. Un signe faux dans le développement de z(z − i) − (z + i) donne z² − (1 + i)z + i = 0 ou z² − (1 − i)z − i = 0, deux autres équations dont les solutions ne sont pas z₁ et z₂ : l'hypothèse ne permet alors pas de conclure. Quant à z ≠ i, c'est la condition d'existence de z', pas la preuve que z' diffère de z.",
+      "explanation": "Pour z ≠ i, l'égalité z' = z s'écrit (z + i)/(z − i) = z. On multiplie par z − i ≠ 0 : z + i = z(z − i) = z² − iz, c'est-à-dire z² − (1 + i)z − i = 0. C'est l'équation (E), dont les seules solutions sont z₁ et z₂. Comme z en est distinct, z' ≠ z : M et M' sont distincts ✓. L'impossibilité de z' = 1 est vraie, mais elle compare M' au point d'affixe 1, pas à M. La condition z ≠ i assure seulement que z' existe : pour z = z₁, z' est défini et égal à z₁. Un discriminant non nul dit que (E) a deux solutions, donc que l'égalité z' = z est possible pour deux valeurs de z.",
       "difficulty": 2
     },
     {
@@ -103,27 +103,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Pour θ réel, soit z = i + 2e^(iθ). Quelle est la forme de z' = (z + i)/(z − i) ?",
+      "prompt": "Pour θ réel, soit z = i + 2e^(iθ) et z' = (z + i)/(z − i). Quel calcul établit que z' = 1 + i e^(−iθ) ?",
       "options": [
         {
           "id": "a",
-          "text": "z' = 1 + i e^(iθ)"
+          "text": "z' = 1 + 2i/(z + i), avec z + i = 2e^(iθ)"
         },
         {
           "id": "b",
-          "text": "z' = 1 + i e^(−iθ)"
+          "text": "z' = 1 + 2i/(z − i), avec z − i = 2e^(iθ)"
         },
         {
           "id": "c",
-          "text": "z' = 1 + (i/2) e^(−iθ)"
+          "text": "z' = 1 + 2i/(z − i), avec z − i = 2e^(−iθ)"
         },
         {
           "id": "d",
-          "text": "z' = 1 + 2i e^(−iθ)"
+          "text": "z' = 1 + i/(z − i), avec z − i = 2e^(iθ)"
         }
       ],
       "correctOption": "b",
-      "explanation": "On calcule séparément : z − i = 2e^(iθ) et z + i = 2i + 2e^(iθ). Donc z' = (2i + 2e^(iθ))/(2e^(iθ)) = 2i/(2e^(iθ)) + 2e^(iθ)/(2e^(iθ)) = i e^(−iθ) + 1 ✓, puisque 1/e^(iθ) = e^(−iθ). Contrôle en θ = 0 : z = 2 + i et z' = (2 + 2i)/2 = 1 + i ; la formule donne 1 + i·1 = 1 + i ✓. Les autres écritures confondent 1/e^(iθ) avec e^(iθ) (inverse mal pris), oublient que z contient déjà i en écrivant z + i = 2e^(iθ) + i (ce qui produit i/2), ou ne divisent pas le numérateur 2i par le 2 du dénominateur.",
+      "explanation": "Comme z + i = (z − i) + 2i, on a z' = 1 + 2i/(z − i). Or z − i = 2e^(iθ), donc z' = 1 + 2i/(2e^(iθ)) = 1 + i e^(−iθ) ✓, puisque 1/e^(iθ) = e^(−iθ). Contrôle en θ = 0 : z = 2 + i et z' = (2 + 2i)/2 = 1 + i ; la formule donne aussi 1 + i. Les autres calculs se trompent dès le départ : z + i vaut 2i + 2e^(iθ), pas 2e^(iθ) ; z − i vaut 2e^(iθ), pas 2e^(−iθ) ; l'écart entre z + i et z − i est 2i, pas i, et l'oublier donnerait 1 + (i/2)e^(−iθ).",
       "difficulty": 3
     },
     {
@@ -135,7 +135,7 @@
         },
         {
           "id": "b",
-          "text": "AM' = 1 et (u, AM') ≡ θ − π/2 [2π]"
+          "text": "AM' = 2 et (u, AM') ≡ π/2 − θ [2π]"
         },
         {
           "id": "c",
@@ -143,15 +143,15 @@
         },
         {
           "id": "d",
-          "text": "AM' = |z'|, qui dépend de θ, et (u, AM') ≡ −θ [2π]"
+          "text": "AM' = 2 et (u, AM') ≡ π/2 + θ [2π]"
         }
       ],
       "correctOption": "c",
-      "explanation": "Le vecteur AM' a pour affixe z' − 1 = i e^(−iθ). Comme i = e^(iπ/2), z' − 1 = e^(iπ/2)e^(−iθ) = e^(i(π/2 − θ)). Donc AM' = |z' − 1| = 1 et (u, AM') ≡ arg(z' − 1) ≡ π/2 − θ [2π] ✓. Contrôle en θ = π/2 : z' = 1 + i·e^(−iπ/2) = 1 + i(−i) = 2, donc AM' = 1 et le vecteur AM' est horizontal, d'angle 0 = π/2 − π/2 ✓. Le signe de θ est l'erreur typique : e^(−iθ) a pour argument −θ, pas +θ (le choix π/2 + θ), et θ − π/2 est l'opposé de l'angle cherché (avec θ = π/2 il vaudrait aussi 0, mais en θ = 0 il donne −π/2 alors que z' − 1 = i est d'angle +π/2). Enfin AM' mesure |z' − 1|, pas |z'| qui est la distance OM'.",
+      "explanation": "Le vecteur AM' a pour affixe z' − 1 = i e^(−iθ). Comme i = e^(iπ/2), z' − 1 = e^(iπ/2)e^(−iθ) = e^(i(π/2 − θ)). Donc AM' = |z' − 1| = 1 et (u, AM') ≡ arg(z' − 1) ≡ π/2 − θ [2π] ✓. Contrôle en θ = π/2 : z' = 1 + i·e^(−iπ/2) = 1 + i(−i) = 2, donc AM' = 1 et le vecteur AM' est horizontal, d'angle 0 = π/2 − π/2 ✓. Le signe de θ est l'erreur typique : e^(−iθ) a pour argument −θ, pas +θ (le choix π/2 + θ). La valeur AM' = 2 confond avec le module de 2e^(iθ) : ici |i e^(−iθ)| = |i| × |e^(−iθ)| = 1.",
       "difficulty": 3
     },
     {
-      "prompt": "Le plan est rapporté à un repère orthonormé direct. Pour un réel θ, les points A(1) et M' sont tels que z_M' − 1 = e^(i(π/2 − θ)). Quel est l'ensemble décrit par M' quand θ décrit ℝ ?",
+      "prompt": "Le plan complexe est rapporté à un repère orthonormé direct. Pour un réel θ, M' est le point d'affixe z' = 1 + i e^(−iθ), et A le point d'affixe 1. Quel est l'ensemble décrit par M' quand θ décrit ℝ ?",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "L'égalité z_M' − 1 = e^(i(π/2 − θ)) signifie que AM' = |e^(i(π/2 − θ))| = 1 : M' est à la distance 1 du point A d'affixe 1. Quand θ décrit ℝ, l'angle π/2 − θ décrit ℝ, donc e^(i(π/2 − θ)) décrit tout le cercle trigonométrique, et M' décrit le cercle de centre A et de rayon 1 ✓. Contrôle : θ = π/2 donne z_M' = 2, θ = 0 donne z_M' = 1 + i, à la distance 1 de A dans les deux cas ; ni O(0) ni B(i) n'est à la distance 1 de ces deux points à la fois (OA = 1 mais la distance de O à 2 est 2). Le cercle centré en O oublie la translation de 1 qui sépare z_M' de e^(i(π/2 − θ)).",
+      "explanation": "On a z' − 1 = i e^(−iθ) = e^(i(π/2 − θ)), donc AM' = |z' − 1| = 1 : M' est à la distance 1 du point A d'affixe 1. Quand θ décrit ℝ, l'angle π/2 − θ décrit ℝ, donc e^(i(π/2 − θ)) décrit tout le cercle trigonométrique, et M' décrit le cercle de centre A et de rayon 1 ✓. Contrôle : θ = π/2 donne z' = 2 et θ = 0 donne z' = 1 + i, à la distance 1 de A dans les deux cas. Le cercle centré en O oublie le terme 1 de z' ; le point d'affixe 2 est à la distance 2 de O et √5 de B. Le rayon 2 est celui du cercle décrit par i + 2e^(iθ), pas celui de M'.",
       "difficulty": 3
     },
     {
@@ -199,7 +199,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Avec φ = θ + π/4, on a z_Q = (i√2 + 2e^(iφ) − e^(−iφ))/2. Quelles sont la partie réelle et la partie imaginaire de z_Q ?",
+      "prompt": "Pour θ réel, on pose φ = θ + π/4 et z_P = (1 + i + 2e^(iθ) + i e^(−iθ))/2. Soit Q le point d'affixe z_Q = e^(iπ/4) z_P. Quelles sont la partie réelle et la partie imaginaire de z_Q ?",
       "options": [
         {
           "id": "a",
@@ -219,11 +219,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "On développe avec la formule d'Euler : e^(iφ) = cos φ + i sin φ et e^(−iφ) = cos φ − i sin φ. Alors 2e^(iφ) − e^(−iφ) = 2cos φ + 2i sin φ − cos φ + i sin φ = cos φ + 3i sin φ. Donc z_Q = (i√2 + cos φ + 3i sin φ)/2 = (1/2)cos φ + i(√2/2 + (3/2)sin φ) ✓. Contrôle en φ = π/2 : z_Q = (i√2 + 2i + i)/2 = i(√2 + 3)/2, et la formule donne Re = 0, Im = √2/2 + 3/2 ✓. Les erreurs portent sur e^(−iφ) : l'écrire cos φ + i sin φ (au lieu de cos φ − i sin φ) donne Im = √2/2 + (1/2)sin φ ; additionner au lieu de soustraire (2e^(iφ) + e^(−iφ) = 3cos φ + i sin φ) donne Re = (3/2)cos φ et Im = √2/2 + (1/2)sin φ ; et prendre e^(−iφ) pour −e^(iφ) fait de la différence 3e^(iφ), d'où (3/2)cos φ et (3/2)sin φ.",
+      "explanation": "On multiplie d'abord par e^(iπ/4) : e^(iπ/4)(1 + i) = i√2, e^(iπ/4) × 2e^(iθ) = 2e^(iφ) et e^(iπ/4) × i e^(−iθ) = e^(i(π − φ)) = −e^(−iφ). Donc z_Q = (i√2 + 2e^(iφ) − e^(−iφ))/2. On développe ensuite : e^(iφ) = cos φ + i sin φ et e^(−iφ) = cos φ − i sin φ. Alors 2e^(iφ) − e^(−iφ) = 2cos φ + 2i sin φ − cos φ + i sin φ = cos φ + 3i sin φ. Donc z_Q = (i√2 + cos φ + 3i sin φ)/2 = (1/2)cos φ + i(√2/2 + (3/2)sin φ) ✓. Contrôle en φ = π/2 : z_Q = (i√2 + 2i + i)/2 = i(√2 + 3)/2, et la formule donne Re = 0, Im = √2/2 + 3/2 ✓. Les erreurs portent sur e^(−iφ) : l'écrire cos φ + i sin φ (au lieu de cos φ − i sin φ) donne Im = √2/2 + (1/2)sin φ ; additionner au lieu de soustraire (2e^(iφ) + e^(−iφ) = 3cos φ + i sin φ) donne Re = (3/2)cos φ et Im = √2/2 + (1/2)sin φ ; et prendre e^(−iφ) pour −e^(iφ) fait de la différence 3e^(iφ), d'où (3/2)cos φ et (3/2)sin φ.",
       "difficulty": 3
     },
     {
-      "prompt": "Avec φ = θ + π/4, le point Q a pour coordonnées x = (1/2)cos φ et y = √2/2 + (3/2)sin φ. Quand θ décrit ℝ, Q décrit quelle courbe ?",
+      "prompt": "Pour θ réel, on pose φ = θ + π/4 et z_P = (1 + i + 2e^(iθ) + i e^(−iθ))/2. Soit Q le point d'affixe z_Q = e^(iπ/4) z_P. Quand θ décrit ℝ, Q décrit quelle courbe ?",
       "options": [
         {
           "id": "a",
@@ -239,11 +239,11 @@
         },
         {
           "id": "d",
-          "text": "L'hyperbole d'équation 4x² − (4/9)(y − √2/2)² = 1"
+          "text": "La courbe d'équation (4/9)x² + 4(y − √2/2)² = 1"
         }
       ],
       "correctOption": "b",
-      "explanation": "On isole cos φ = 2x et sin φ = (2/3)(y − √2/2). La relation cos²φ + sin²φ = 1 donne 4x² + (4/9)(y − √2/2)² = 1 ✓. C'est l'équation d'une ellipse de centre (0 ; √2/2), de demi-axes 1/2 (horizontal) et 3/2 (vertical). Contrôle en φ = 0 : x = 1/2, y = √2/2 et 4·(1/4) + 0 = 1 ✓. L'erreur classique est d'oublier la translation de √2/2 sur y (centre en O) ; une autre est de renverser les coefficients (cos φ = x/2), ce qui change les demi-axes ; enfin, une différence au lieu d'une somme de carrés donnerait une hyperbole, alors que cos²φ + sin²φ = 1 est une somme.",
+      "explanation": "On multiplie par e^(iπ/4) : z_Q = (i√2 + 2e^(iφ) − e^(−iφ))/2, d'où x = (1/2)cos φ et y = √2/2 + (3/2)sin φ. On isole cos φ = 2x et sin φ = (2/3)(y − √2/2). La relation cos²φ + sin²φ = 1 donne 4x² + (4/9)(y − √2/2)² = 1 ✓. C'est l'équation d'une ellipse de centre (0 ; √2/2), de demi-axes 1/2 (horizontal) et 3/2 (vertical). Contrôle en φ = 0 : x = 1/2, y = √2/2 et 4·(1/4) + 0 = 1 ✓. L'erreur classique est d'oublier la translation de √2/2 sur y (centre en O) ; une autre est de renverser les coefficients (cos φ = x/2), ce qui change les demi-axes ; enfin, oublier le signe − devant e^(−iφ) donne x = (3/2)cos φ et y = √2/2 + (1/2)sin φ, ce qui échange les demi-axes 1/2 et 3/2.",
       "difficulty": 3
     }
   ]

@@ -55,51 +55,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur ]−π/4 ; π/2[ par f(x) = ln(1 + tan x), de courbe (C). Pour tout x de l'ensemble de définition, on rappelle que tan(π/4 − x) = (1 − tan x)/(1 + tan x). Que vaut f(π/4 − x) ?",
+      "prompt": "Soit f la fonction définie sur ]−π/4 ; π/2[ par f(x) = ln(1 + tan x), de courbe (C). On rappelle que tan(π/4 − x) = (1 − tan x)/(1 + tan x). Quelle égalité, dont on prend ensuite le logarithme, établit que f(π/4 − x) = ln 2 − f(x) ?",
       "options": [
         {
           "id": "a",
-          "text": "ln 2 − f(x)"
+          "text": "1 + tan(π/4 − x) = 2/(1 + tan x)"
         },
         {
           "id": "b",
-          "text": "f(x) − ln 2"
+          "text": "1 + tan(π/4 − x) = 2 − (1 + tan x)"
         },
         {
           "id": "c",
-          "text": "ln 2 + f(x)"
+          "text": "1 + tan(π/4 − x) = 2(1 + tan x)"
         },
         {
           "id": "d",
-          "text": "−f(x)"
+          "text": "1 + tan(π/4 − x) = (1 − tan x)/(1 + tan x)"
         }
       ],
       "correctOption": "a",
-      "explanation": "1 + tan(π/4 − x) = [(1 + tan x) + (1 − tan x)]/(1 + tan x) = 2/(1 + tan x). Donc f(π/4 − x) = ln 2 − ln(1 + tan x) = ln 2 − f(x).\nL'erreur classique : oublier d'ajouter 1 avant de prendre le logarithme.",
+      "explanation": "1 + tan(π/4 − x) = [(1 + tan x) + (1 − tan x)]/(1 + tan x) = 2/(1 + tan x). Donc f(π/4 − x) = ln 2 − ln(1 + tan x) = ln 2 − f(x).\nL'erreur classique : oublier d'ajouter 1 avant de prendre le logarithme, ou croire que le logarithme d'une différence est la différence des logarithmes.",
       "difficulty": 2
     },
     {
-      "prompt": "La courbe (C) d'une fonction f vérifie f(π/4 − x) = ln 2 − f(x) pour tout x de son ensemble de définition. Quel est son centre de symétrie ?",
+      "prompt": "La courbe (C) de f(x) = ln(1 + tan x), définie sur ]−π/4 ; π/2[, passe par O et A(π/4 ; ln 2), et f(π/4 − x) = ln 2 − f(x) pour tout x de l'ensemble de définition. Quel argument établit que I(π/8 ; (ln 2)/2) est un centre de symétrie de (C) ?",
       "options": [
         {
           "id": "a",
-          "text": "Le point J(π/4 ; (ln 2)/2)"
+          "text": "Pour tout x, les points de (C) d'abscisses x et π/4 − x ont la même ordonnée que I"
         },
         {
           "id": "b",
-          "text": "Le point I(π/8 ; (ln 2)/2)"
+          "text": "Pour tout x, les points de (C) d'abscisses x et π/4 − x ont pour milieu le point I"
         },
         {
           "id": "c",
-          "text": "Le point K(π/8 ; ln 2)"
+          "text": "Le point I est sur (C), et c'est le milieu des deux points O et A de cette courbe"
         },
         {
           "id": "d",
-          "text": "Le point L(π/4 ; ln 2)"
+          "text": "Pour tout x, les points de (C) d'abscisses x et π/4 + x ont pour milieu le point I"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le point I(a ; b) est centre de symétrie si f(2a − x) = 2b − f(x). Ici 2a = π/4 et 2b = ln 2, donc a = π/8 et b = (ln 2)/2.\nL'erreur classique : oublier de diviser par 2 l'une des deux constantes.",
+      "explanation": "Le milieu des points M(x ; f(x)) et M′(π/4 − x ; f(π/4 − x)) a pour abscisse (π/4)/2 = π/8 et pour ordonnée [f(x) + ln 2 − f(x)]/2 = (ln 2)/2 : c'est I. Comme π/4 − x reste dans l'ensemble de définition, I est centre de symétrie de (C).\nL'erreur classique : vérifier un seul couple de points, comme O et A : cela ne prouve rien pour les autres points de la courbe.",
       "difficulty": 2
     },
     {
@@ -200,27 +200,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit f⁻¹ la réciproque de f(x) = ln(1 + tan x), définie sur ]−π/4 ; π/2[. Quelle est l'expression de (f⁻¹)′(x) pour tout réel x ?",
+      "prompt": "Soit f⁻¹ la réciproque de f(x) = ln(1 + tan x), définie sur ]−π/4 ; π/2[. Pour x dans l'ensemble de définition de f⁻¹, on pose y = f⁻¹(x). Quel calcul établit que (f⁻¹)′(x) = e^x/(1 + (e^x − 1)²) ?",
       "options": [
         {
           "id": "a",
-          "text": "e^x/(1 + (e^x + 1)²)"
+          "text": "(f⁻¹)′(x) = f′(y), avec tan y = e^x + 1"
         },
         {
           "id": "b",
-          "text": "e^x/(1 + (e^x − 1)²)"
+          "text": "(f⁻¹)′(x) = 1/f′(y), avec tan y = e^x − 1"
         },
         {
           "id": "c",
-          "text": "1/(1 + (e^x − 1)²)"
+          "text": "(f⁻¹)′(x) = 1/f′(y), avec tan y = e^x + 1"
         },
         {
           "id": "d",
-          "text": "(1 + (e^x − 1)²)/e^x"
+          "text": "(f⁻¹)′(x) = f′(y), avec tan y = e^x − 1"
         }
       ],
       "correctOption": "b",
-      "explanation": "Si y = f⁻¹(x), alors tan y = e^x − 1. La formule donne (f⁻¹)′(x) = 1/f′(y) = (1 + tan y)/(1 + tan²y) = e^x/(1 + (e^x − 1)²).\nL'erreur classique : oublier de passer à l'inverse, ou perdre le facteur 1 + tan y = e^x.",
+      "explanation": "Si y = f⁻¹(x), alors x = ln(1 + tan y), donc tan y = e^x − 1. La formule donne (f⁻¹)′(x) = 1/f′(y) = (1 + tan y)/(1 + tan²y) = e^x/(1 + (e^x − 1)²).\nL'erreur classique : oublier de passer à l'inverse, ou se tromper de signe en isolant tan y.",
       "difficulty": 3
     },
     {

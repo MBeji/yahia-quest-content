@@ -7,31 +7,31 @@
   "displayOrder": 26,
   "questions": [
     {
-      "prompt": "Soit f la fonction définie sur [0 ; 1[ par f(x) = ln(1 − √x), de courbe C. Quelle est la limite de f(x)/x quand x tend vers 0⁺ ?",
+      "prompt": "Soit f la fonction définie sur [0 ; 1[ par f(x) = ln(1 − √x), de courbe C. Quelle écriture de f(x)/x, valable pour 0 < x < 1, établit que f(x)/x tend vers −∞ quand x tend vers 0⁺ ?",
       "options": [
         {
           "id": "a",
-          "text": "−1"
+          "text": "[ln(1 − √x)/√x] × (1/√x), où le premier facteur tend vers 1"
         },
         {
           "id": "b",
-          "text": "−∞"
+          "text": "[ln(1 − √x)/(−√x)] × (−1/√x), où le premier facteur tend vers 1"
         },
         {
           "id": "c",
-          "text": "0"
+          "text": "[ln(1 − √x)/(−x)] × (−1), où le premier facteur tend vers 1"
         },
         {
           "id": "d",
-          "text": "+∞"
+          "text": "[ln(1 − √x)/(−√x)] × (−1/√x), où le premier facteur tend vers 0"
         }
       ],
       "correctOption": "b",
-      "explanation": "On écrit, pour 0 < x < 1 :\nf(x)/x = [ln(1 − √x)/(−√x)] × (−1/√x).\nAvec X = −√x → 0, ln(1 + X)/X → 1, tandis que −1/√x → −∞. Le produit tend donc vers −∞.\nL'erreur classique : remplacer ln(1 − √x) par −x au voisinage de 0 et conclure −1.",
+      "explanation": "Avec X = −√x → 0, ln(1 + X)/X → 1 : le facteur ln(1 − √x)/(−√x) tend donc vers 1. L'autre facteur, −1/√x, tend vers −∞. Le produit f(x)/x tend vers −∞.\nL'erreur classique : remplacer ln(1 − √x) par −x au voisinage de 0, ou oublier le signe : ln(1 − √x)/√x tend vers −1, pas vers 1.",
       "difficulty": 2
     },
     {
-      "prompt": "Soit f la fonction définie sur [0 ; 1[ par f(x) = ln(1 − √x), de courbe C. On a f(0) = 0 et f(x)/x tend vers −∞ quand x tend vers 0⁺. Que présente la courbe C au point O ?",
+      "prompt": "Soit f la fonction définie sur [0 ; 1[ par f(x) = ln(1 − √x), de courbe C. On a montré que f(x)/x tend vers −∞ quand x tend vers 0⁺. Que présente la courbe C au point O ?",
       "options": [
         {
           "id": "a",
@@ -79,7 +79,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "La fonction f(x) = ln(1 − √x) réalise une bijection de [0 ; 1[ sur ]−∞ ; 0] ; on note f⁻¹ sa réciproque et Γ la courbe de f⁻¹ dans un repère orthonormé. La courbe C de f admet en O une demi-tangente verticale dirigée vers le bas. Quelle est la demi-tangente à Γ en O ?",
+      "prompt": "La fonction f(x) = ln(1 − √x) réalise une bijection de [0 ; 1[ sur ]−∞ ; 0] ; on note f⁻¹ sa réciproque et Γ la courbe de f⁻¹ dans un repère orthonormé. On sait que f(x)/x tend vers −∞ quand x tend vers 0⁺. Quelle est la demi-tangente à Γ en O ?",
       "options": [
         {
           "id": "a",
@@ -99,32 +99,32 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Γ est symétrique de C par rapport à la droite y = x. Cette symétrie échange les deux coordonnées : le vecteur (0 ; −1), directeur de la demi-tangente à C, devient (−1 ; 0). Γ admet donc en O une demi-tangente horizontale dirigée vers les x négatifs, ce qui concorde avec son ensemble de définition ]−∞ ; 0].\nL'erreur classique : garder le sens « positif » en oubliant que f⁻¹ n'est définie que pour x ≤ 0.",
+      "explanation": "f(x)/x tend vers −∞ : la courbe C de f admet en O une demi-tangente verticale dirigée vers le bas. Γ est symétrique de C par rapport à la droite y = x. Cette symétrie échange les deux coordonnées : le vecteur (0 ; −1), directeur de la demi-tangente à C, devient (−1 ; 0). Γ admet donc en O une demi-tangente horizontale dirigée vers les x négatifs, ce qui concorde avec son ensemble de définition ]−∞ ; 0].\nL'erreur classique : garder le sens « positif » en oubliant que f⁻¹ n'est définie que pour x ≤ 0.",
       "difficulty": 2
     },
     {
-      "prompt": "La fonction f(x) = ln(1 − √x) réalise une bijection de [0 ; 1[ sur ]−∞ ; 0] ; on note f⁻¹ sa réciproque et Γ la courbe de f⁻¹ dans un repère orthonormé. Quelle est l'expression de f⁻¹(x) pour x dans ]−∞ ; 0] ?",
+      "prompt": "La fonction f(x) = ln(1 − √x) réalise une bijection de [0 ; 1[ sur ]−∞ ; 0] ; on note f⁻¹ sa réciproque. Pour x ≤ 0 et y = f⁻¹(x), on part de x = ln(1 − √y). Quelle égalité en résulte et établit que f⁻¹(x) = (e^x − 1)² ?",
       "options": [
         {
           "id": "a",
-          "text": "e^(2x) − 1"
+          "text": "√y = e^x − 1, un nombre positif parce que x ≤ 0"
         },
         {
           "id": "b",
-          "text": "1 − e^(2x)",
+          "text": "y = 1 − e^(2x), un nombre positif parce que x ≤ 0",
           "misconceptionTag": "math.alg.carre-difference-ecrit-difference-carres"
         },
         {
           "id": "c",
-          "text": "(e^x + 1)²"
+          "text": "√y = 1 + e^x, un nombre positif pour tout réel x"
         },
         {
           "id": "d",
-          "text": "(e^x − 1)²"
+          "text": "√y = 1 − e^x, un nombre positif parce que x ≤ 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "Pour x ≤ 0 et y dans [0 ; 1[ : x = ln(1 − √y) ⟺ 1 − √y = e^x ⟺ √y = 1 − e^x. Comme 1 − e^x ≥ 0, on peut élever au carré : y = (1 − e^x)² = (e^x − 1)².\nContrôle : en x = 0, on trouve 0 = f⁻¹(0).\nL'erreur classique : élever au carré terme à terme et écrire 1 − e^(2x) ou e^(2x) − 1.",
+      "explanation": "Pour x ≤ 0 et y dans [0 ; 1[ : x = ln(1 − √y) ⟺ 1 − √y = e^x ⟺ √y = 1 − e^x. Comme x ≤ 0, 1 − e^x ≥ 0 et on peut élever au carré : y = (1 − e^x)² = (e^x − 1)².\nContrôle : en x = 0, on trouve 0 = f⁻¹(0).\nL'erreur classique : élever au carré terme à terme et écrire 1 − e^(2x), ou se tromper de signe en isolant √y : e^x − 1 est négatif pour x < 0.",
       "difficulty": 2
     },
     {
@@ -152,7 +152,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "La fonction f(x) = ln(1 − √x) réalise une bijection de [0 ; 1[ sur ]−∞ ; 0] ; on note f⁻¹ sa réciproque et Γ la courbe de f⁻¹ dans un repère orthonormé. On a f(1/4) = −ln 2. Sachant que l'aire entre Γ, l'axe des abscisses et les droites x = −ln 2 et x = 0 vaut A = ln 2 − 5/8, quelle relation donne I = ∫ de 0 à 1/4 de ln(1 − √x) dx ?",
+      "prompt": "La fonction f(x) = ln(1 − √x) réalise une bijection de [0 ; 1[ sur ]−∞ ; 0] ; on note f⁻¹ sa réciproque et Γ la courbe de f⁻¹ dans un repère orthonormé. On a f(1/4) = −ln 2. On note A l'aire du domaine limité par Γ, l'axe des abscisses et les droites x = −ln 2 et x = 0. Quelle relation donne I = ∫ de 0 à 1/4 de ln(1 − √x) dx ?",
       "options": [
         {
           "id": "a",
@@ -176,7 +176,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "On a ∫ de 0 à 1/4 de ln(1 − √x) dx = A − (ln 2)/4, avec A = ln 2 − 5/8. Quelle est la valeur de cette intégrale ?",
+      "prompt": "Soit f la fonction définie sur [0 ; 1[ par f(x) = ln(1 − √x). Sa réciproque est définie sur ]−∞ ; 0] par f⁻¹(x) = (e^x − 1)², et f(1/4) = −ln 2. Quelle est la valeur de ∫ de 0 à 1/4 de ln(1 − √x) dx ?",
       "options": [
         {
           "id": "a",
@@ -184,7 +184,7 @@
         },
         {
           "id": "b",
-          "text": "(5 ln 2)/4 − 5/8"
+          "text": "1/2 − ln 2"
         },
         {
           "id": "c",
@@ -192,11 +192,11 @@
         },
         {
           "id": "d",
-          "text": "(ln 2)/4 − 5/8"
+          "text": "1/4 − (3 ln 2)/4"
         }
       ],
       "correctOption": "a",
-      "explanation": "A − (ln 2)/4 = ln 2 − (ln 2)/4 − 5/8 = (3 ln 2)/4 − 5/8 ≈ −0,105. Le signe est bien négatif, comme l'intégrande sur ]0 ; 1/4].\nL'erreur classique : ajouter (ln 2)/4 au lieu de le retrancher, ou changer le signe du résultat.",
+      "explanation": "L'aire comprise entre la courbe de f⁻¹, (Ox) et les droites x = −ln 2 et x = 0 est A = ∫ de −ln 2 à 0 de (e^x − 1)² dx = ln 2 − 5/8. Par symétrie d'axe y = x dans le rectangle de côtés 1/4 et ln 2, l'intégrale cherchée vaut\nA − (ln 2)/4 = (3 ln 2)/4 − 5/8 ≈ −0,105.\nLe signe est bien négatif, comme l'intégrande sur ]0 ; 1/4].\nL'erreur classique : prendre l'opposé de A sans tenir compte du rectangle, ou changer le signe du résultat.",
       "difficulty": 3
     }
   ]

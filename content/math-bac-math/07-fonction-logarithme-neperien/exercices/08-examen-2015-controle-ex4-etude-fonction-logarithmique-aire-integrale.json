@@ -31,7 +31,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit u(t) = 3 ln(1 + t) − t/(1 + t) sur ]0 ; +∞[. On a u(0) = 0 (valeur en 0 de l'expression) et u′(t) = (3t + 2)/(1 + t)². Que peut-on dire du signe de u sur ]0 ; +∞[ ?",
+      "prompt": "Soit u(t) = 3 ln(1 + t) − t/(1 + t) pour t ≥ 0. Que peut-on dire du signe de u sur ]0 ; +∞[ ?",
       "options": [
         {
           "id": "a",
@@ -51,7 +51,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Le numérateur 3t + 2 et le dénominateur (1 + t)² sont strictement positifs pour t > 0, donc u est strictement croissante sur [0 ; +∞[. Comme u(0) = 3 ln 1 − 0 = 0, on a u(t) > u(0) = 0 pour tout t > 0 ✓. Piège classique : lire une dérivée positive comme une fonction positive (le signe de u′ donne le SENS de variation de u, pas son signe : sans la valeur de départ u(0) = 0, une fonction croissante peut très bien rester négative), ou lire la croissance à l'envers.",
+      "explanation": "On a u′(t) = 3/(1 + t) − 1/(1 + t)² = (3t + 2)/(1 + t)². Le numérateur 3t + 2 et le dénominateur (1 + t)² sont strictement positifs pour t > 0, donc u est strictement croissante sur [0 ; +∞[. Comme u(0) = 3 ln 1 − 0 = 0, on a u(t) > u(0) = 0 pour tout t > 0 ✓. Piège classique : lire une dérivée positive comme une fonction positive (le signe de u′ donne le SENS de variation de u, pas son signe : sans la valeur de départ u(0) = 0, une fonction croissante peut très bien rester négative), ou lire la croissance à l'envers.",
       "difficulty": 2
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = x³[ln(1 + x) − ln x] sur ]0 ; 1], f(0) = 0, avec f′(x) = x² u(1/x) où u est strictement positive sur ]0 ; +∞[. Quel est le tableau de variation de f sur [0 ; 1] ?",
+      "prompt": "Soit f(x) = x³[ln(1 + x) − ln x] sur ]0 ; 1] et f(0) = 0. On pourra poser t = 1/x et étudier le signe de u(t) = 3 ln(1 + t) − t/(1 + t) pour t > 0. Quel est le tableau de variation de f sur [0 ; 1] ?",
       "options": [
         {
           "id": "a",
@@ -123,31 +123,31 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour x ∈ ]0 ; 1], 1/x > 0 donc u(1/x) > 0 et x² > 0 : f′(x) > 0, et f est strictement croissante sur ]0 ; 1], donc sur [0 ; 1] puisqu'elle est continue en 0. Les valeurs aux bornes : f(0) = 0 et f(1) = 1³[ln 2 − ln 1] = ln 2 ✓. Piège classique : chercher un changement de signe en 1/e (point où ln s'annule pour la fonction h, pas pour f), ou mal calculer f(1) (ln 1 = 0 laisse ln 2, ni 2 ln 2 ni ln 3).",
+      "explanation": "On a f(x) = x³ ln(1 + 1/x), d'où f′(x) = 3x² ln(1 + 1/x) − x²/(x + 1) = x² u(1/x). Or u′(t) = (3t + 2)/(1 + t)² > 0 et l'expression de u vaut 0 en t = 0, donc u(t) > 0 pour t > 0. Pour x ∈ ]0 ; 1], 1/x > 0 donc u(1/x) > 0 et x² > 0 : f′(x) > 0, et f est strictement croissante sur ]0 ; 1], donc sur [0 ; 1] puisqu'elle est continue en 0. Les valeurs aux bornes : f(0) = 0 et f(1) = 1³[ln 2 − ln 1] = ln 2 ✓. Piège classique : chercher un changement de signe en 1/e, ou mal calculer f(1) (ln 1 = 0 laisse ln 2, ni 2 ln 2 ni ln 3).",
       "difficulty": 2
     },
     {
-      "prompt": "Soit h la fonction définie sur ]0 ; 1] par h(x) = x³ ln x. En quelle abscisse la courbe de h admet-elle une tangente horizontale ?",
+      "prompt": "Soit h la fonction définie sur ]0 ; 1] par h(x) = x³ ln x. Quel calcul établit que la courbe de h admet une tangente horizontale au point d'abscisse e^(−1/3) ?",
       "options": [
         {
           "id": "a",
-          "text": "x = e^(1/3)"
+          "text": "h′(x) = 3x² ln x + x³ ln x = x²(3 ln x + 1), nul pour ln x = −1/3"
         },
         {
           "id": "b",
-          "text": "x = e^(−3), soit 1/e³"
+          "text": "h′(x) = 3x² ln x × (1/x) = x²(3 ln x + 1), nul pour ln x = −1/3"
         },
         {
           "id": "c",
-          "text": "x = e^(−1/3)"
+          "text": "h′(x) = 3x² ln x + x³ × (1/x) = x²(3 ln x + 1), nul pour ln x = −1/3"
         },
         {
           "id": "d",
-          "text": "x = 1"
+          "text": "h′(x) = 3x² × (1/x) + x³ ln x = x²(3 ln x + 1), nul pour ln x = −1/3"
         }
       ],
       "correctOption": "c",
-      "explanation": "h′(x) = 3x² ln x + x³ × (1/x) = x²(3 ln x + 1). Sur ]0 ; 1], x² > 0, donc h′(x) = 0 ⟺ 3 ln x + 1 = 0 ⟺ ln x = −1/3 ⟺ x = e^(−1/3) ✓ (et e^(−1/3) ∈ ]0 ; 1[). Piège classique : se tromper de signe en isolant ln x (e^(1/3) n'est pas dans ]0 ; 1]), isoler ln x = −3 au lieu de −1/3, ou croire que ln 1 = 0 suffit à annuler h′ (h′(1) = 1 ≠ 0).",
+      "explanation": "On dérive le produit : h′(x) = (x³)′ ln x + x³ (ln x)′ = 3x² ln x + x³ × (1/x) = x²(3 ln x + 1). Sur ]0 ; 1], x² > 0, donc h′(x) = 0 ⟺ 3 ln x + 1 = 0 ⟺ ln x = −1/3 ⟺ x = e^(−1/3) ✓ (et e^(−1/3) ∈ ]0 ; 1[). Piège classique : multiplier les deux dérivées, oublier de dériver ln x dans le second terme, ou dériver le mauvais facteur dans chaque terme : ces écritures ne se réduisent pas à x²(3 ln x + 1).",
       "difficulty": 2
     },
     {
@@ -191,11 +191,11 @@
         },
         {
           "id": "d",
-          "text": "f − g = −h est positive sur [0 ; 1], donc les courbes sont « parallèles »"
+          "text": "f − g est dérivable en a : les deux tangentes y ont donc la même direction"
         }
       ],
       "correctOption": "a",
-      "explanation": "Des tangentes sont parallèles si et seulement si leurs coefficients directeurs sont égaux. La dérivée est linéaire : f′ = g′ − h′, donc f′(a) = g′(a) − h′(a) = g′(a) − 0 = g′(a) ✓. Elles ne sont pas confondues, car f(a) − g(a) = −h(a) = a³/3 ≠ 0. Piège classique : confondre « tangentes parallèles » et « tangentes confondues », utiliser une règle du produit pour une différence, ou raisonner sur la position des courbes plutôt que sur les pentes.",
+      "explanation": "Des tangentes sont parallèles si et seulement si leurs coefficients directeurs sont égaux. La dérivée est linéaire : f′ = g′ − h′, donc f′(a) = g′(a) − h′(a) = g′(a) − 0 = g′(a) ✓. Elles ne sont pas confondues, car f(a) − g(a) = −h(a) = a³/3 ≠ 0. Piège classique : confondre « tangentes parallèles » et « tangentes confondues », utiliser une règle du produit pour une différence, ou croire que la dérivabilité de f − g en a suffit (il faut que sa dérivée y soit nulle).",
       "difficulty": 3
     },
     {
@@ -295,7 +295,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit H la primitive de h(x) = x³ ln x sur [0 ; 1] qui s'annule en 1. On a H(α) = −A_α = 1/16 + (α⁴/4) ln α − α⁴/16 pour tout α ∈ ]0 ; 1]. Quelle est la valeur de H(0) ?",
+      "prompt": "Soit h la fonction définie sur [0 ; 1] par h(x) = x³ ln x pour x > 0 et h(0) = 0, et soit H la primitive de h sur [0 ; 1] qui s'annule en 1. Quelle est la valeur de H(0) ?",
       "options": [
         {
           "id": "a",
@@ -315,11 +315,11 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "H est continue en 0 (elle est dérivable sur [0 ; 1] puisque h est continue), donc H(0) = lim de H(α) quand α → 0⁺. Or α⁴ ln α → 0 (croissances comparées) et α⁴ → 0, donc H(α) → 1/16 : H(0) = 1/16 ✓. Piège classique : conclure H(0) = 0 parce que H(1) = 0, se tromper de signe en passant de A_α à H(α), ou oublier que α⁴ ln α tend vers 0 et non vers −∞.",
+      "explanation": "Pour α ∈ ]0 ; 1], H(α) = −∫ de α à 1 de x³ ln x dx = 1/16 + (α⁴/4) ln α − α⁴/16, par une intégration par parties. H est continue en 0 (elle est dérivable sur [0 ; 1] puisque h est continue), donc H(0) = lim de H(α) quand α → 0⁺. Or α⁴ ln α → 0 (croissances comparées) et α⁴ → 0, donc H(α) → 1/16 : H(0) = 1/16 ✓. Piège classique : conclure H(0) = 0 parce que H(1) = 0, se tromper de signe en passant de l'intégrale à H(α), ou oublier que α⁴ ln α tend vers 0 et non vers −∞.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit (C_f) et (C_g) les courbes de f(x) = x³[ln(1 + x) − ln x] et g(x) = x³ ln(1 + x) sur [0 ; 1], avec f ≥ g, et H la primitive de h(x) = x³ ln x sur [0 ; 1] qui s'annule en 1 (H(0) = 1/16). Quelle est l'aire, en unités d'aire, du domaine limité par (C_f), (C_g) et les droites x = 0 et x = 1 ?",
+      "prompt": "Soit (C_f) et (C_g) les courbes de f(x) = x³[ln(1 + x) − ln x] et g(x) = x³ ln(1 + x) sur ]0 ; 1], prolongées par f(0) = g(0) = 0. Quelle est l'aire, en unités d'aire, du domaine limité par (C_f), (C_g) et les droites x = 0 et x = 1 ?",
       "options": [
         {
           "id": "a",
@@ -339,7 +339,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La courbe de f est au-dessus de celle de g, donc l'aire est ∫ de 0 à 1 de (f(x) − g(x)) dx = ∫ de 0 à 1 de −h(x) dx = −[H(1) − H(0)] = H(0) − H(1) = 1/16 − 0 = 1/16 ✓. Piège classique : un signe moins oublié donne une aire négative (−1/16), ce qui est impossible ; primitiver x³/4 en x⁴/8 au lieu de x⁴/16 donne 1/8 ; la valeur f(1) = ln 2 est une ordonnée, pas une aire.",
+      "explanation": "Pour x ∈ ]0 ; 1], f(x) − g(x) = −x³ ln x ≥ 0 : (C_f) est au-dessus de (C_g). On note H la primitive de h(x) = x³ ln x (h(0) = 0) qui s'annule en 1 ; une intégration par parties puis un passage à la limite donnent H(0) = 1/16. L'aire est ∫ de 0 à 1 de (f(x) − g(x)) dx = ∫ de 0 à 1 de −h(x) dx = −[H(1) − H(0)] = H(0) − H(1) = 1/16 − 0 = 1/16 ✓. Piège classique : un signe moins oublié donne une aire négative (−1/16), ce qui est impossible ; primitiver x³/4 en x⁴/8 au lieu de x⁴/16 donne 1/8 ; la valeur f(1) = ln 2 est une ordonnée, pas une aire.",
       "difficulty": 3
     }
   ]

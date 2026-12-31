@@ -7,27 +7,27 @@
   "displayOrder": 13,
   "questions": [
     {
-      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. On note A l'événement « le produit des nombres obtenus est positif ». Quelle est sa probabilité ?",
+      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. On note A l'événement « le produit des nombres obtenus est positif ». Quel calcul établit que p(A) = 5/9 ?",
       "options": [
         {
           "id": "a",
-          "text": "5/9"
+          "text": "(2/3)² + (1/3)² : deux fois 1, ou deux fois −2"
         },
         {
           "id": "b",
-          "text": "4/9"
+          "text": "2 × (2/3) × (1/3) : un 1 et un −2, dans les deux ordres"
         },
         {
           "id": "c",
-          "text": "2/3"
+          "text": "(2/3)² : deux fois 1, seul cas de produit positif"
         },
         {
           "id": "d",
-          "text": "1/3"
+          "text": "1 − (1/3)² : tous les cas, sauf deux fois −2"
         }
       ],
       "correctOption": "a",
-      "explanation": "Le dé porte deux faces −2 (probabilité 1/3) et quatre faces 1 (probabilité 2/3). Le produit est positif si les deux nombres sont de même signe : deux fois 1, de probabilité (2/3)² = 4/9, ou deux fois −2, de probabilité (1/3)² = 1/9. Ces cas sont incompatibles : p(A) = 4/9 + 1/9 = 5/9 ✓. Contrôle par le contraire : produit négatif (−2 puis 1, ou 1 puis −2) : 2 × (1/3)(2/3) = 4/9, et 5/9 + 4/9 = 1 ✓. Les erreurs : 4/9 est la probabilité du produit négatif, ou du seul cas (1 ; 1) si l'on oublie (−2 ; −2) ; 2/3 est la probabilité d'un seul lancer qui donne 1 ; 1/3 celle de −2.",
+      "explanation": "Le dé porte deux faces −2 (probabilité 1/3) et quatre faces 1 (probabilité 2/3). Le produit est positif si les deux nombres sont de même signe : deux fois 1, de probabilité (2/3)² = 4/9, ou deux fois −2, de probabilité (1/3)² = 1/9. Ces cas sont incompatibles : p(A) = 4/9 + 1/9 = 5/9 ✓. Contrôle par le contraire : produit négatif (−2 puis 1, ou 1 puis −2) : 2 × (1/3)(2/3) = 4/9, et 5/9 + 4/9 = 1 ✓. Les erreurs : 2 × (2/3) × (1/3) = 4/9 est la probabilité du produit négatif ; (2/3)² = 4/9 oublie que (−2) × (−2) est positif ; et 1 − (1/3)² = 8/9 retire justement un cas de produit positif et garde les produits négatifs.",
       "difficulty": 2
     },
     {
@@ -79,31 +79,31 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. Sachant que p(A) = 5/9, p(B/A) = 3/10 et p(B/Ā) = 1/10, quelle est la probabilité de B « avoir deux cartes vertes » ?",
+      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. On note A « le produit est positif » et B « avoir deux cartes vertes ». Quelle égalité établit que p(B) = 19/90 ?",
       "options": [
         {
           "id": "a",
-          "text": "18/90"
+          "text": "p(B) = [p(B/A) + p(B/Ā)] × 1/2"
         },
         {
           "id": "b",
-          "text": "36/90"
+          "text": "p(B) = p(B/A) + p(B/Ā)"
         },
         {
           "id": "c",
-          "text": "27/90"
+          "text": "p(B) = p(A) × p(B/Ā) + p(Ā) × p(B/A)"
         },
         {
           "id": "d",
-          "text": "19/90"
+          "text": "p(B) = p(A) × p(B/A) + p(Ā) × p(B/Ā)"
         }
       ],
       "correctOption": "d",
-      "explanation": "A et Ā forment une partition : p(B) = p(A) × p(B/A) + p(Ā) × p(B/Ā). Avec p(Ā) = 1 − 5/9 = 4/9 : p(B) = (5/9)(3/10) + (4/9)(1/10) = 15/90 + 4/90 = 19/90 ✓. Contrôle : 19/90 ≈ 0,211 se situe entre 1/10 et 3/10, plus près de 3/10 puisque A est plus probable. Les erreurs : la moyenne simple (3/10 + 1/10)/2 = 1/5 = 18/90 oublie de pondérer ; la somme 3/10 + 1/10 = 2/5 = 36/90 additionne des conditionnelles ; et 3/10 = 27/90 ne garde que la branche A.",
+      "explanation": "A et Ā forment une partition : p(B) = p(A) × p(B/A) + p(Ā) × p(B/Ā). Sachant A, 3 des 10 tirages de trois cartes contiennent les deux vertes : p(B/A) = 3/10. Sachant Ā, 1 tirage de deux cartes sur 10 : p(B/Ā) = 1/10. Avec p(A) = 5/9 et p(Ā) = 4/9 : p(B) = (5/9)(3/10) + (4/9)(1/10) = 15/90 + 4/90 = 19/90 ✓. Contrôle : 19/90 ≈ 0,211 se situe entre 1/10 et 3/10. Les erreurs : la moyenne simple donne 1/5 = 18/90 et oublie de pondérer ; la somme 3/10 + 1/10 = 36/90 additionne des conditionnelles ; et croiser les branches donne (5/9)(1/10) + (4/9)(3/10) = 17/90.",
       "difficulty": 3
     },
     {
-      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. On sait que p(A) = 5/9, p(B/A) = 3/10 et p(B) = 19/90. On a obtenu deux cartes vertes. Quelle est la probabilité qu'on ait obtenu un produit positif, c'est-à-dire p(A/B) ?",
+      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. On note A « le produit est positif » et B « avoir deux cartes vertes » ; on sait que p(A) = 5/9 et p(B) = 19/90. On a obtenu deux cartes vertes. Quelle est la probabilité qu'on ait obtenu un produit positif, c'est-à-dire p(A/B) ?",
       "options": [
         {
           "id": "a",
@@ -123,59 +123,59 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "p(A/B) = p(A ∩ B)/p(B). On a p(A ∩ B) = p(A) × p(B/A) = (5/9)(3/10) = 15/90 = 1/6 et p(B) = 19/90. Donc p(A/B) = (15/90)/(19/90) = 15/19 ✓. Contrôle : p(Ā/B) = p(Ā ∩ B)/p(B) = (4/90)/(19/90) = 4/19 et 15/19 + 4/19 = 1 ✓. Les erreurs : 4/19 est la probabilité de l'autre cause (produit négatif), 15/90 est p(A ∩ B) qu'on oublie de diviser par p(B), et 5/9 est p(A) sans tenir compte de B (on oublie de conditionner).",
+      "explanation": "p(A/B) = p(A ∩ B)/p(B). Sachant A, 3 des 10 tirages de trois cartes contiennent les deux vertes : p(B/A) = 3/10. On a p(A ∩ B) = p(A) × p(B/A) = (5/9)(3/10) = 15/90 = 1/6 et p(B) = 19/90. Donc p(A/B) = (15/90)/(19/90) = 15/19 ✓. Contrôle : p(Ā/B) = p(Ā ∩ B)/p(B) = (4/90)/(19/90) = 4/19 et 15/19 + 4/19 = 1 ✓. Les erreurs : 4/19 est la probabilité de l'autre cause (produit négatif), 15/90 est p(A ∩ B) qu'on oublie de diviser par p(B), et 5/9 est p(A) sans tenir compte de B (on oublie de conditionner).",
       "difficulty": 3
     },
     {
-      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. Quelle est la probabilité qu'aucune carte verte ne soit tirée, c'est-à-dire p(X = 0) ?",
+      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. On note A « le produit est positif », avec p(A) = 5/9. Quel calcul établit que la probabilité de ne tirer aucune carte verte est égale à 17/90 ?",
       "options": [
         {
           "id": "a",
-          "text": "27/90"
+          "text": "p(A) × C_3^2/C_5^2 + p(Ā) × C_3^3/C_5^3"
         },
         {
           "id": "b",
-          "text": "17/90"
+          "text": "p(A) × C_3^3/C_5^3 + p(Ā) × C_3^2/C_5^2"
         },
         {
           "id": "c",
-          "text": "5/90"
+          "text": "[p(A) + p(Ā)] × C_3^3/C_5^3"
         },
         {
           "id": "d",
-          "text": "36/90"
+          "text": "C_3^3/C_5^3 + C_3^2/C_5^2"
         }
       ],
       "correctOption": "b",
-      "explanation": "Aucune verte signifie que toutes les cartes tirées sont rouges. Si le produit est positif (probabilité 5/9), on tire 3 cartes parmi 5 : il n'y a qu'un tirage composé des trois rouges, donc la probabilité est 1/10. Si le produit est négatif (probabilité 4/9), on tire 2 cartes : C₃² = 3 tirages sur 10, donc 3/10. Par probabilités totales : p(X = 0) = (5/9)(1/10) + (4/9)(3/10) = 5/90 + 12/90 = 17/90 ✓. Les erreurs : 3/10 = 27/90 ne garde que le cas du produit négatif, 5/90 = (5/9)(1/10) ne garde que le cas du produit positif, et 36/90 = 1/10 + 3/10 additionne les deux conditionnelles sans les pondérer par 5/9 et 4/9.",
+      "explanation": "Aucune verte signifie que toutes les cartes tirées sont rouges. Si le produit est positif (probabilité 5/9), on tire 3 cartes parmi 5 : il n'y a qu'un tirage composé des trois rouges, donc la probabilité est 1/10. Si le produit est négatif (probabilité 4/9), on tire 2 cartes : C₃² = 3 tirages sur 10, donc 3/10. Par probabilités totales, la probabilité cherchée est (5/9)(1/10) + (4/9)(3/10) = 5/90 + 12/90 = 17/90 ✓. Les erreurs : échanger les deux tirages donne 19/90, trois cartes étant tirées quand le produit est positif ; tirer trois cartes dans les deux cas donne 1/10 = 9/90 ; et additionner les deux conditionnelles 1/10 et 3/10 sans les pondérer par 5/9 et 4/9 donne 36/90.",
       "difficulty": 3
     },
     {
-      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. Quelle est la loi de probabilité de la variable aléatoire X égale à la réduction totale en dinars (20 dinars par carte verte tirée) ?",
+      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. X est la réduction totale obtenue, en dinars : 20 dinars par carte verte tirée, rien pour une rouge. Quelle est la probabilité p(X = 20) ?",
       "options": [
         {
           "id": "a",
-          "text": "0 : 17/90 ; 20 : 19/90 ; 40 : 3/5"
+          "text": "1/3"
         },
         {
           "id": "b",
-          "text": "0 : 3/5 ; 20 : 17/90 ; 40 : 19/90"
+          "text": "4/15"
         },
         {
           "id": "c",
-          "text": "0 : 17/90 ; 20 : 3/5 ; 40 : 19/90"
+          "text": "3/5"
         },
         {
           "id": "d",
-          "text": "0 : 19/90 ; 20 : 3/5 ; 40 : 17/90"
+          "text": "3/10"
         }
       ],
       "correctOption": "c",
-      "explanation": "X = 0 : aucune carte verte, probabilité 17/90 (voir le calcul des tirages de rouges). X = 40 : les deux vertes sont tirées, c'est l'événement « avoir deux cartes vertes » de probabilité 19/90. X = 20 : exactement une verte, probabilité 1 − 17/90 − 19/90 = 54/90 = 3/5 ✓. Vérification directe de p(X = 20) : sachant A, une verte et deux rouges : 2 × 3 = 6 tirages sur 10 ; sachant Ā, une verte et une rouge : 2 × 3 = 6 sur 10 ; donc (5/9)(6/10) + (4/9)(6/10) = 30/90 + 24/90 = 54/90 ✓. Les erreurs : échanger les valeurs, décaler les valeurs (3/5 attribué à X = 0 et 17/90 à X = 20), ou échanger p(X = 0) et p(X = 40).",
+      "explanation": "X = 20 signifie qu'exactement une carte verte est tirée. Sachant un produit positif (probabilité 5/9), une verte et deux rouges : 2 × 3 = 6 tirages sur 10. Sachant un produit négatif (probabilité 4/9), une verte et une rouge : 2 × 3 = 6 tirages sur 10. Donc p(X = 20) = (5/9)(6/10) + (4/9)(6/10) = 30/90 + 24/90 = 54/90 = 3/5 ✓. La loi de X est alors complète : p(X = 0) = 17/90, p(X = 20) = 54/90 et p(X = 40) = 19/90, de somme 1 ✓. Les erreurs : 1/3 = 30/90 ne garde que le produit positif, 4/15 = 24/90 ne garde que le produit négatif, et 3/10 oublie que la carte verte peut être choisie de deux façons.",
       "difficulty": 3
     },
     {
-      "prompt": "Une variable aléatoire X prend les valeurs 0, 20 et 40 avec les probabilités 17/90, 3/5 et 19/90. Quelle est son espérance mathématique ?",
+      "prompt": "Un jeu consiste à lancer deux fois de suite un dé cubique équilibré dont les faces sont marquées −2 ; −2 ; 1 ; 1 ; 1 ; 1, et à considérer le produit des deux nombres obtenus. Une boîte contient deux cartes vertes et trois cartes rouges, indiscernables au toucher. Si le produit est positif, on tire simultanément trois cartes de la boîte ; s'il est négatif, on tire simultanément deux cartes. X est la réduction totale obtenue, en dinars : 20 dinars par carte verte tirée, rien pour une rouge. Quelle est l'espérance mathématique de X ?",
       "options": [
         {
           "id": "a",
@@ -183,7 +183,7 @@
         },
         {
           "id": "b",
-          "text": "20 dinars, la moyenne des trois valeurs"
+          "text": "180/9, soit exactement 20 dinars"
         },
         {
           "id": "c",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "E(X) = 0 × 17/90 + 20 × 3/5 + 40 × 19/90 = 12 + 760/90 = 12 + 76/9 = 108/9 + 76/9 = 184/9 ≈ 20,4 dinars ✓. Contrôle : 184/9 est compris entre 20 et 40 et proche de 20, comme la valeur centrale 20 est la plus probable. Les erreurs : la moyenne simple (0 + 20 + 40)/3 = 20 suppose les trois valeurs équiprobables ; 76/9 oublie le terme 20 × 3/5 = 12 ; 254/9 échange les probabilités de 20 et de 40.",
+      "explanation": "La loi de X est p(X = 0) = 17/90, p(X = 20) = 3/5 et p(X = 40) = 19/90. E(X) = 0 × 17/90 + 20 × 3/5 + 40 × 19/90 = 12 + 760/90 = 12 + 76/9 = 108/9 + 76/9 = 184/9 ≈ 20,4 dinars ✓. Contrôle : 184/9 est compris entre 20 et 40 et proche de 20, comme la valeur centrale 20 est la plus probable. Les erreurs : la moyenne simple (0 + 20 + 40)/3 = 20 suppose les trois valeurs équiprobables ; 76/9 oublie le terme 20 × 3/5 = 12 ; 254/9 échange les probabilités de 20 et de 40.",
       "difficulty": 3
     }
   ]

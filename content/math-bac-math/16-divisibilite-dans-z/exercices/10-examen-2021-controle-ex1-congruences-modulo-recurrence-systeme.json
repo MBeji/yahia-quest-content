@@ -47,7 +47,7 @@
         },
         {
           "id": "d",
-          "text": "Les restes de a² sont 0, 1, 3, 4 ; comme a³ = a × a², il suffit de vérifier a = 0 et a = 1"
+          "text": "a³ ≡ a (mod 6) est vrai pour a = 0 et pour a = 1, et ces deux cas suffisent pour tous les restes de a modulo 6"
         }
       ],
       "correctOption": "a",
@@ -103,7 +103,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit (x ; y) ∈ ℤ² vérifiant x⁷ − y⁸ ≡ 0 (mod 6) et x³y² ≡ 1 (mod 6), avec a^(2n+1) ≡ a (mod 6) pour tout n, et a^(2n) ≡ a² (mod 6) pour n ≥ 1. Quel système équivalent obtient-on pour x et y ?",
+      "prompt": "Soit (x ; y) ∈ ℤ² vérifiant x⁷ − y⁸ ≡ 0 (mod 6) et x³y² ≡ 1 (mod 6), avec, pour tout entier relatif a, a^(2n+1) ≡ a (mod 6) pour tout n, et a^(2n) ≡ a² (mod 6) pour n ≥ 1. Quel système équivalent obtient-on pour x et y ?",
       "options": [
         {
           "id": "a",
@@ -115,19 +115,19 @@
         },
         {
           "id": "c",
-          "text": "x ≡ y² (mod 6) et x³ ≡ 1 (mod 6)"
+          "text": "x ≡ y² (mod 6) et x² y ≡ 1 (mod 6)"
         },
         {
           "id": "d",
-          "text": "x ≡ y⁴ (mod 6) et x y² ≡ 1 (mod 6)"
+          "text": "x ≡ y (mod 6) et x y ≡ 1 (mod 6)"
         }
       ],
       "correctOption": "a",
-      "explanation": "Par la propriété des exposants impairs, x⁷ = x^(2×3+1) ≡ x (mod 6), et x³ ≡ x. Par celle des exposants pairs, y⁸ = y^(2×4) ≡ y² (mod 6). La première équation devient x − y² ≡ 0, soit x ≡ y², et la seconde x³y² ≡ x y² ≡ 1 ✓. Piège classique : remplacer y⁸ par y (c'est y² qu'on obtient pour un exposant pair), supprimer y² dans la seconde équation, ou garder y⁴ en réduisant mal l'exposant.",
+      "explanation": "Par la propriété des exposants impairs, x⁷ = x^(2×3+1) ≡ x (mod 6), et x³ ≡ x. Par celle des exposants pairs, y⁸ = y^(2×4) ≡ y² (mod 6). La première équation devient x − y² ≡ 0, soit x ≡ y², et la seconde x³y² ≡ x y² ≡ 1 ✓. Piège classique : remplacer y⁸ par y (c'est y² qu'on obtient pour un exposant pair), ou réduire y² à y, dans une équation ou dans l'autre (a² ≡ a est faux en général : 5² ≡ 1). Le couple (1 ; 5) le montre : il vérifie le système de départ, car 1 − 5⁸ ≡ 0 et 1 × 5² ≡ 1, mais ni x ≡ y, ni x y ≡ 1, ni x² y ≡ 1.",
       "difficulty": 3
     },
     {
-      "prompt": "Soit (x ; y) ∈ ℤ² vérifiant x ≡ y² (mod 6) et x y² ≡ 1 (mod 6), avec a^(2n) ≡ a² (mod 6) pour n ≥ 1. Quelles sont les solutions, en termes de restes modulo 6 ?",
+      "prompt": "Soit (x ; y) ∈ ℤ² vérifiant x⁷ − y⁸ ≡ 0 (mod 6) et x³y² ≡ 1 (mod 6). On rappelle que, pour tout entier relatif a, a^(2n+1) ≡ a (mod 6) pour tout n, et a^(2n) ≡ a² (mod 6) pour n ≥ 1. Quelles sont les solutions, en termes de restes modulo 6 ?",
       "options": [
         {
           "id": "a",
@@ -135,7 +135,7 @@
         },
         {
           "id": "b",
-          "text": "x ≡ 0, 1, 3 ou 4 (mod 6), c'est-à-dire x ≡ y² (mod 6)"
+          "text": "x ≡ 1 ou x ≡ 5 (mod 6) et y ≡ 1 (mod 6)"
         },
         {
           "id": "c",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "En remplaçant x par y² dans x y² ≡ 1, on obtient y⁴ ≡ 1 ; or y⁴ = y^(2×2) ≡ y² (mod 6), donc y² ≡ 1 (mod 6). Parmi les restes de y, seuls 1 (1² = 1) et 5 (5² = 25 ≡ 1) donnent y² ≡ 1 ; alors x ≡ y² ≡ 1. Les solutions sont les couples (x ; y) avec x = 6k + 1 et y = 6k′ + 1 ou y = 6k′ + 5 (k, k′ ∈ ℤ) ✓. Piège classique : oublier le reste 5 (y ≡ −1 convient aussi), ne vérifier que la première équation (on garde x ≡ y² sans la seconde), ou confondre 1 avec −1 pour x.",
+      "explanation": "Les rappels donnent x⁷ ≡ x, y⁸ ≡ y² et x³ ≡ x : le système équivaut à x ≡ y² et x y² ≡ 1 (mod 6). En remplaçant x par y² dans x y² ≡ 1, on obtient y⁴ ≡ 1 ; or y⁴ = y^(2×2) ≡ y² (mod 6), donc y² ≡ 1 (mod 6). Parmi les restes de y, seuls 1 (1² = 1) et 5 (5² = 25 ≡ 1) donnent y² ≡ 1 ; alors x ≡ y² ≡ 1. Les solutions sont les couples (x ; y) avec x = 6k + 1 et y = 6k′ + 1 ou y = 6k′ + 5 (k, k′ ∈ ℤ) ✓. Piège classique : oublier le reste 5 (y ≡ −1 convient aussi), ou donner le choix 1 ou 5 à x au lieu de y : pour x ≡ 5 et y ≡ 1, x⁷ − y⁸ ≡ 5 − 1 = 4, qui n'est pas nul modulo 6.",
       "difficulty": 3
     }
   ]

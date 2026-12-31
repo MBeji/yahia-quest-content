@@ -35,19 +35,19 @@
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = 1/(x ln²x) > 0 : f est strictement croissante de 0 à +∞"
+          "text": "f′(x) = 1/(x ln²x) > 0 : f est strictement croissante"
         },
         {
           "id": "b",
-          "text": "f′(x) = −1/ln²x < 0 : f est strictement décroissante de +∞ à 0"
+          "text": "f′(x) = −1/ln²x < 0 : f est strictement décroissante"
         },
         {
           "id": "c",
-          "text": "f′(x) = −1/(x ln²x) < 0 : f est strictement décroissante de +∞ à 0"
+          "text": "f′(x) = −1/(x ln²x) < 0 : f est strictement décroissante"
         },
         {
           "id": "d",
-          "text": "f′(x) = −1/(x ln x) < 0 : f est strictement décroissante de +∞ à 0"
+          "text": "f′(x) = −1/(x ln x) < 0 : f est strictement décroissante"
         }
       ],
       "correctOption": "c",
@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Soit f(x) = 1/ln x sur ]1 ; +∞[, strictement décroissante de +∞ à 0. Quelle justification établit que l'équation f(x) = x a une unique solution α sur ]1 ; +∞[, avec α < e ?",
+      "prompt": "Soit f(x) = 1/ln x sur ]1 ; +∞[ et g(x) = f(x) − x. Quelle justification établit que l'équation f(x) = x a une unique solution α sur ]1 ; +∞[, avec α < e ?",
       "options": [
         {
           "id": "a",
-          "text": "g(x) = f(x) − x est continue et strictement décroissante de +∞ à −∞ : un seul zéro α ; g(e) = 1 − e > 0 donc α > e"
+          "text": "g est continue sur l'intervalle ]1 ; +∞[ ; g(√e) = 2 − √e > 0 et g(e) = 1 − e < 0"
         },
         {
           "id": "b",
-          "text": "f est décroissante et x ↦ x est croissante, donc f(x) = x a au plus une solution ; comme f(e) = 1 < e, α < e"
+          "text": "g est strictement décroissante sur ]1 ; +∞[ ; g(e) = 1 − e < 0, ce qui place α avant e"
         },
         {
           "id": "c",
-          "text": "g(x) = f(x) − x tend vers +∞ en 1⁺ et vers 0 en +∞, donc s'annule une seule fois ; g(e) = 1 − e < 0 donc α < e"
+          "text": "g est continue et strictement croissante ; g(√e) = 2 − √e > 0 et g(e) = 1 − e < 0"
         },
         {
           "id": "d",
-          "text": "g(x) = f(x) − x est continue et strictement décroissante de +∞ à −∞ : un seul zéro α ; g(e) = 1 − e < 0 donc α < e"
+          "text": "g est continue et strictement décroissante ; g(√e) = 2 − √e > 0 et g(e) = 1 − e < 0"
         }
       ],
       "correctOption": "d",
-      "explanation": "Posons g(x) = 1/ln x − x. Elle est continue, strictement décroissante comme somme de deux fonctions strictement décroissantes, de limite +∞ en 1⁺ et −∞ en +∞ : elle s'annule exactement une fois, en α. Comme g(e) = 1/ln e − e = 1 − e < 0 = g(α) et que g décroît, α < e ✓. Piège classique : se tromper de signe sur g(e) (1 − e est négatif), oublier de prouver l'existence (la monotonie donne seulement l'unicité), ou prendre 0 pour limite de g en +∞ (le terme −x tend vers −∞).",
+      "explanation": "g(x) = 1/ln x − x est continue et strictement décroissante sur ]1 ; +∞[, comme somme de deux fonctions strictement décroissantes : elle s'annule au plus une fois. Comme ln √e = 1/2, g(√e) = 2 − √e ≈ 0,35 > 0, et g(e) = 1/ln e − e = 1 − e < 0 : g s'annule entre √e et e. Il y a donc une unique solution α, et α < e ✓. Piège classique : oublier l'existence (la monotonie donne seulement l'unicité), oublier l'unicité (la continuité et le changement de signe donnent seulement l'existence), ou se tromper sur le sens de variation de g.",
       "difficulty": 3
     },
     {
@@ -103,7 +103,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 1 et x > 1, soit Fₙ(x) = ∫ de α à x de f(t)ⁿ dt et Hₙ(x) = ∫ de ln α à ln x de eᵗ/tⁿ dt. On sait que H′ₙ(x) = f(x)ⁿ = F′ₙ(x). (eᵗ désigne la fonction exponentielle t ↦ eᵗ, strictement positive, strictement croissante, égale à sa propre dérivée, avec e⁰ = 1 et e¹ = e) Comment conclut-on que Hₙ = Fₙ sur ]1 ; +∞[ ?",
+      "prompt": "Soit f(t) = 1/ln t pour t > 1, et α un réel fixé, α > 1. Pour n ≥ 1 et x > 1, soit Fₙ(x) = ∫ de α à x de f(t)ⁿ dt et Hₙ(x) = ∫ de ln α à ln x de eᵗ/tⁿ dt. (eᵗ désigne la fonction exponentielle t ↦ eᵗ, strictement positive, strictement croissante, égale à sa propre dérivée, avec e⁰ = 1 et e¹ = e) Comment conclut-on que Hₙ = Fₙ sur ]1 ; +∞[ ?",
       "options": [
         {
           "id": "a",
@@ -123,7 +123,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Deux fonctions de même dérivée sur un intervalle diffèrent d'une constante. Ici Fₙ(α) = ∫ de α à α = 0 et Hₙ(α) = ∫ de ln α à ln α = 0 : la constante est nulle, donc Hₙ = Fₙ ✓. Piège classique : oublier la constante d'intégration (même dérivée ne suffit pas), comparer les intégrandes qui ne sont pas égaux (le changement de variable les transforme), ou confondre une valeur nulle en un point avec la fonction nulle.",
+      "explanation": "On calcule H′ₙ(x) = (1/x) × x/(ln x)ⁿ = 1/(ln x)ⁿ = F′ₙ(x). Deux fonctions de même dérivée sur un intervalle diffèrent d'une constante. Ici Fₙ(α) = ∫ de α à α = 0 et Hₙ(α) = ∫ de ln α à ln α = 0 : la constante est nulle, donc Hₙ = Fₙ ✓. Piège classique : oublier la constante d'intégration (même dérivée ne suffit pas), comparer les intégrandes qui ne sont pas égaux (le changement de variable les transforme), ou confondre une valeur nulle en un point avec la fonction nulle.",
       "difficulty": 3
     },
     {
@@ -151,7 +151,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 2, Uₙ = ∫ de α à e de f(t)ⁿ dt = ∫ de ln α à 1 de eᵗ/tⁿ dt, avec ln α = 1/α. Quel encadrement de Uₙ obtient-on, en encadrant eᵗ sur [ln α ; 1] ? (eᵗ désigne la fonction exponentielle t ↦ eᵗ, strictement positive, strictement croissante, égale à sa propre dérivée, avec e⁰ = 1 et e¹ = e, et e^(ln x) = x pour tout x > 0)",
+      "prompt": "Pour n ≥ 2, Uₙ = ∫ de α à e de (1/ln t)ⁿ dt = ∫ de ln α à 1 de eᵗ/tⁿ dt, où α > 1 est la solution de 1/ln x = x. Quel encadrement de Uₙ obtient-on, en encadrant eᵗ sur [ln α ; 1] ? (eᵗ désigne la fonction exponentielle t ↦ eᵗ, strictement positive, strictement croissante, égale à sa propre dérivée, avec e⁰ = 1 et e¹ = e, et e^(ln x) = x pour tout x > 0)",
       "options": [
         {
           "id": "a",
@@ -171,11 +171,11 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "Sur [ln α ; 1], eᵗ est croissante : e^(ln α) = α ≤ eᵗ ≤ e. Il reste ∫ de ln α à 1 de t⁻ⁿ dt = [t¹⁻ⁿ/(1 − n)] = ((ln α)¹⁻ⁿ − 1)/(n − 1) = (αⁿ⁻¹ − 1)/(n − 1), car (ln α)⁻¹ = α. D'où α(αⁿ⁻¹ − 1)/(n − 1) ≤ Uₙ ≤ e(αⁿ⁻¹ − 1)/(n − 1), soit (αⁿ − α)/(n − 1) ≤ Uₙ ≤ (e/(n − 1))(αⁿ⁻¹ − 1) ✓. Piège classique : échanger minorant et majorant (eᵗ croît de α à e), se tromper de signe en primitivant t⁻ⁿ (la primitive est t¹⁻ⁿ/(1 − n)), ou oublier la division par n − 1.",
+      "explanation": "Sur [ln α ; 1], eᵗ est croissante : e^(ln α) = α ≤ eᵗ ≤ e. De plus 1/ln α = α. Il reste ∫ de ln α à 1 de t⁻ⁿ dt = [t¹⁻ⁿ/(1 − n)] = ((ln α)¹⁻ⁿ − 1)/(n − 1) = (αⁿ⁻¹ − 1)/(n − 1), car (ln α)⁻¹ = α. D'où α(αⁿ⁻¹ − 1)/(n − 1) ≤ Uₙ ≤ e(αⁿ⁻¹ − 1)/(n − 1), soit (αⁿ − α)/(n − 1) ≤ Uₙ ≤ (e/(n − 1))(αⁿ⁻¹ − 1) ✓. Piège classique : échanger minorant et majorant (eᵗ croît de α à e), se tromper de signe en primitivant t⁻ⁿ (la primitive est t¹⁻ⁿ/(1 − n)), ou oublier la division par n − 1.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 2, α > 1 et (αⁿ − α)/(n − 1) ≤ Uₙ, avec Uₙ = ∫ de α à e de f(t)ⁿ dt. Quelle est la limite de Uₙ quand n tend vers +∞ ?",
+      "prompt": "Pour n ≥ 2, Uₙ = ∫ de α à e de (1/ln t)ⁿ dt = ∫ de ln α à 1 de eᵗ/tⁿ dt, où α > 1 est la solution de 1/ln x = x. Quelle est la limite de Uₙ quand n tend vers +∞ ? (eᵗ désigne la fonction exponentielle t ↦ eᵗ, strictement positive, strictement croissante, égale à sa propre dérivée, avec e⁰ = 1 et e¹ = e)",
       "options": [
         {
           "id": "a",
@@ -191,39 +191,39 @@
         },
         {
           "id": "d",
-          "text": "1, car f(t)ⁿ = (1/ln t)ⁿ vaut 1 en t = e"
+          "text": "1, car (1/ln t)ⁿ vaut 1 en t = e"
         }
       ],
       "correctOption": "a",
-      "explanation": "Comme α > 1, αⁿ/n → +∞ par croissances comparées, donc (αⁿ − α)/(n − 1) → +∞ et Uₙ → +∞ ✓. Cela est cohérent avec l'intégrande : pour t ∈ ]α ; e[, ln t ∈ ]1/α ; 1[ est inférieur à 1, donc 1/ln t > 1 et (1/ln t)ⁿ tend vers +∞. Piège classique : croire que 1/ln t < 1 (c'est le contraire), prendre la longueur de l'intervalle pour la limite, ou se fier à la valeur isolée en t = e.",
+      "explanation": "Sur [ln α ; 1], eᵗ ≥ α et 1/ln α = α, d'où Uₙ ≥ α ∫ de ln α à 1 de t⁻ⁿ dt = (αⁿ − α)/(n − 1). Comme α > 1, αⁿ/n → +∞ par croissances comparées, donc (αⁿ − α)/(n − 1) → +∞ et Uₙ → +∞ ✓. Cela est cohérent avec l'intégrande : pour t ∈ ]α ; e[, ln t ∈ ]1/α ; 1[ est inférieur à 1, donc 1/ln t > 1 et (1/ln t)ⁿ tend vers +∞. Piège classique : croire que 1/ln t < 1 (c'est le contraire), prendre la longueur de l'intervalle pour la limite, ou se fier à la valeur isolée en t = e.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 2, (αⁿ − α)/(n − 1) ≤ Uₙ ≤ (e/(n − 1))(αⁿ⁻¹ − 1) avec α > 1. Quelle est la limite de Uₙ/αⁿ quand n tend vers +∞ ?",
+      "prompt": "Pour n ≥ 2, Uₙ = ∫ de α à e de (1/ln t)ⁿ dt = ∫ de ln α à 1 de eᵗ/tⁿ dt, où α > 1 est la solution de 1/ln x = x. Quelle est la limite de Uₙ/αⁿ quand n tend vers +∞ ? (eᵗ désigne la fonction exponentielle t ↦ eᵗ, strictement positive, strictement croissante, égale à sa propre dérivée, avec e⁰ = 1 et e¹ = e)",
       "options": [
         {
           "id": "a",
-          "text": "+∞, car Uₙ tend vers +∞"
+          "text": "+∞"
         },
         {
           "id": "b",
-          "text": "0, car les deux bornes divisées par αⁿ tendent vers 0"
+          "text": "0"
         },
         {
           "id": "c",
-          "text": "1, car Uₙ est équivalent à αⁿ"
+          "text": "1"
         },
         {
           "id": "d",
-          "text": "e/α, car la borne supérieure divisée par αⁿ vaut bien e/α"
+          "text": "e/α"
         }
       ],
       "correctOption": "b",
-      "explanation": "On divise l'encadrement par αⁿ > 0 : (1 − α¹⁻ⁿ)/(n − 1) ≤ Uₙ/αⁿ ≤ (e/α)(1 − α¹⁻ⁿ)/(n − 1). Comme α > 1, α¹⁻ⁿ → 0 et 1/(n − 1) → 0 : les deux bornes tendent vers 0, donc Uₙ/αⁿ → 0 ✓. Piège classique : conclure +∞ parce que Uₙ → +∞ (αⁿ croît bien plus vite : forme ∞/∞), oublier le facteur 1/(n − 1) qui fait tendre la borne vers 0, ou supposer Uₙ équivalent à αⁿ sans preuve.",
+      "explanation": "Sur [ln α ; 1], α ≤ eᵗ ≤ e, d'où (αⁿ − α)/(n − 1) ≤ Uₙ ≤ (e/(n − 1))(αⁿ⁻¹ − 1). On divise cet encadrement par αⁿ > 0 : (1 − α¹⁻ⁿ)/(n − 1) ≤ Uₙ/αⁿ ≤ (e/α)(1 − α¹⁻ⁿ)/(n − 1). Comme α > 1, α¹⁻ⁿ → 0 et 1/(n − 1) → 0 : les deux bornes tendent vers 0, donc Uₙ/αⁿ → 0 ✓. Piège classique : conclure +∞ parce que Uₙ → +∞ (αⁿ croît bien plus vite : forme ∞/∞), oublier le facteur 1/(n − 1) qui fait tendre la borne vers 0, ou supposer Uₙ équivalent à αⁿ sans preuve.",
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 1, Uₙ = ∫ de α à e de (1/ln t)ⁿ dt, avec ln α = 1/α et ln e = 1. Une intégration par parties avec les fonctions t ↦ t et t ↦ (ln t)⁻ⁿ relie Uₙ à Uₙ₊₁. Quel est le résultat ?",
+      "prompt": "Pour n ≥ 1, Uₙ = ∫ de α à e de (1/ln t)ⁿ dt, où α > 1 est la solution de 1/ln x = x. Une intégration par parties avec les fonctions t ↦ t et t ↦ (ln t)⁻ⁿ relie Uₙ à Uₙ₊₁. Quel est le résultat ?",
       "options": [
         {
           "id": "a",
@@ -243,27 +243,27 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "On pose a(t) = (ln t)⁻ⁿ, de dérivée a′(t) = −n(ln t)⁻ⁿ⁻¹ × (1/t), et b′(t) = 1, b(t) = t. Alors Uₙ = [t(ln t)⁻ⁿ] de α à e − ∫ de α à e de t × (−n)(ln t)⁻ⁿ⁻¹/t dt = e × 1 − α(ln α)⁻ⁿ + n Uₙ₊₁. Comme (ln α)⁻¹ = α, α(ln α)⁻ⁿ = αⁿ⁺¹ : Uₙ = e − αⁿ⁺¹ + n Uₙ₊₁ ✓. Piège classique : perdre le signe de la dérivée de (ln t)⁻ⁿ (le moins disparaît et le terme change de signe), oublier le facteur α dans le crochet (αⁿ au lieu de αⁿ⁺¹), ou diviser par n au lieu de multiplier.",
+      "explanation": "On pose a(t) = (ln t)⁻ⁿ, de dérivée a′(t) = −n(ln t)⁻ⁿ⁻¹ × (1/t), et b′(t) = 1, b(t) = t. Alors Uₙ = [t(ln t)⁻ⁿ] de α à e − ∫ de α à e de t × (−n)(ln t)⁻ⁿ⁻¹/t dt = e × 1 − α(ln α)⁻ⁿ + n Uₙ₊₁. Comme 1/ln α = α et ln e = 1, α(ln α)⁻ⁿ = αⁿ⁺¹ : Uₙ = e − αⁿ⁺¹ + n Uₙ₊₁ ✓. Piège classique : perdre le signe de la dérivée de (ln t)⁻ⁿ (le moins disparaît et le terme change de signe), oublier le facteur α dans le crochet (αⁿ au lieu de αⁿ⁺¹), ou diviser par n au lieu de multiplier.",
       "difficulty": 3
     },
     {
-      "prompt": "On pose Sₙ = Σ de k = 1 à n de (k − 2)Uₖ, et on veut montrer par récurrence que Sₙ = (αⁿ⁺¹ − α²)/(α − 1) + (1 − n)e − Uₙ. Que vérifie-t-on dans l'hérédité, après avoir contrôlé S₁ = −U₁ ?",
+      "prompt": "Pour n ≥ 1, Uₙ = ∫ de α à e de (1/ln t)ⁿ dt, où α > 1 est la solution de 1/ln x = x. On pose Sₙ = Σ de k = 1 à n de (k − 2)Uₖ, et on veut montrer par récurrence que Sₙ = (αⁿ⁺¹ − α²)/(α − 1) + (1 − n)e − Uₙ. Que vérifie-t-on dans l'hérédité, après avoir contrôlé S₁ = −U₁ ? (Une intégration par parties exprime Uₙ en fonction de Uₙ₊₁.)",
       "options": [
         {
           "id": "a",
-          "text": "Sₙ₊₁ = Sₙ + (n + 1)Uₙ₊₁ ; on remplace Sₙ par la formule puis Uₙ par e − αⁿ⁺¹ + nUₙ₊₁"
+          "text": "Sₙ₊₁ = Sₙ + (n + 1)Uₙ₊₁ ; on remplace Sₙ par la formule, puis Uₙ en fonction de Uₙ₊₁"
         },
         {
           "id": "b",
-          "text": "Sₙ₊₁ = Sₙ + (n − 2)Uₙ₊₁ ; on remplace Sₙ par la formule puis Uₙ par e − αⁿ⁺¹ + nUₙ₊₁"
+          "text": "Sₙ₊₁ = Sₙ + (n − 2)Uₙ₊₁ ; on remplace Sₙ par la formule, puis Uₙ en fonction de Uₙ₊₁"
         },
         {
           "id": "c",
-          "text": "Sₙ₊₁ = Sₙ + (n − 1)Uₙ ; on remplace Sₙ par la formule puis Uₙ par e − αⁿ⁺¹ + nUₙ₊₁"
+          "text": "Sₙ₊₁ = Sₙ + (n − 1)Uₙ ; on remplace Sₙ par la formule, puis Uₙ en fonction de Uₙ₊₁"
         },
         {
           "id": "d",
-          "text": "Sₙ₊₁ = Sₙ + (n − 1)Uₙ₊₁ ; on remplace Sₙ par la formule puis Uₙ par e − αⁿ⁺¹ + nUₙ₊₁"
+          "text": "Sₙ₊₁ = Sₙ + (n − 1)Uₙ₊₁ ; on remplace Sₙ par la formule, puis Uₙ en fonction de Uₙ₊₁"
         }
       ],
       "correctOption": "d",
@@ -271,7 +271,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour n ≥ 1, Sₙ = (αⁿ⁺¹ − α²)/(α − 1) + (1 − n)e − Uₙ, avec α > 1 et Uₙ/αⁿ → 0. Quelle est la limite de Sₙ/αⁿ quand n tend vers +∞ ?",
+      "prompt": "Pour n ≥ 1, Sₙ = (αⁿ⁺¹ − α²)/(α − 1) + (1 − n)e − Uₙ, avec Uₙ = ∫ de α à e de (1/ln t)ⁿ dt, où α > 1 est la solution de 1/ln x = x. Quelle est la limite de Sₙ/αⁿ quand n tend vers +∞ ?",
       "options": [
         {
           "id": "a",
@@ -291,7 +291,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "On divise chaque terme par αⁿ : (αⁿ⁺¹ − α²)/((α − 1)αⁿ) = (α − α²⁻ⁿ)/(α − 1) → α/(α − 1) ; (1 − n)e/αⁿ → 0 (croissances comparées, α > 1) ; Uₙ/αⁿ → 0. Donc Sₙ/αⁿ → α/(α − 1) ✓. Piège classique : simplifier αⁿ⁺¹/αⁿ en 1 ou en α² au lieu de α, ou conclure −∞ à cause du terme (1 − n)e sans le comparer à αⁿ, qui l'emporte.",
+      "explanation": "On divise chaque terme par αⁿ : (αⁿ⁺¹ − α²)/((α − 1)αⁿ) = (α − α²⁻ⁿ)/(α − 1) → α/(α − 1) ; (1 − n)e/αⁿ → 0 (croissances comparées, α > 1) ; Uₙ/αⁿ → 0, car 0 ≤ Uₙ ≤ (e/(n − 1))αⁿ⁻¹ pour n ≥ 2. Donc Sₙ/αⁿ → α/(α − 1) ✓. Piège classique : simplifier αⁿ⁺¹/αⁿ en 1 ou en α² au lieu de α, ou conclure −∞ à cause du terme (1 − n)e sans le comparer à αⁿ, qui l'emporte.",
       "difficulty": 3
     }
   ]

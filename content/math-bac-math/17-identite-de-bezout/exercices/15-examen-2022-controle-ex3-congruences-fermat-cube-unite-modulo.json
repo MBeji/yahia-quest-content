@@ -39,7 +39,7 @@
         },
         {
           "id": "b",
-          "text": "x³ − 1 = (x − 1)(x² + x + 1), et 43 premier divise un produit s'il divise un facteur"
+          "text": "x³ − 1 = (x − 1)(x² + x + 1), et 43, premier, ne divise un produit que s'il divise un facteur"
         },
         {
           "id": "c",
@@ -55,27 +55,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Quel est le reste de 30² dans la division euclidienne par 43 ?",
+      "prompt": "Quel calcul établit que 30² ≡ −3 (mod 43) ?",
       "options": [
         {
           "id": "a",
-          "text": "3, soit +3 modulo 43"
+          "text": "30² = 900 = 43 × 20 − 3, donc 30² ≡ −3 (mod 43)"
         },
         {
           "id": "b",
-          "text": "4, soit −39 modulo 43"
+          "text": "30² = 900 = 43 × 21 + 3, donc 30² ≡ −3 (mod 43)"
         },
         {
           "id": "c",
-          "text": "40, soit −3 modulo 43"
+          "text": "30² = 900 = 43 × 21 − 3, donc 30² ≡ −3 (mod 43)"
         },
         {
           "id": "d",
-          "text": "17, soit −26 modulo 43"
+          "text": "30 ≡ −13 (mod 43), donc 30² ≡ −169 ≡ −3 (mod 43)"
         }
       ],
       "correctOption": "c",
-      "explanation": "On calcule 30² = 900. Comme 43 × 20 = 860 et 900 − 860 = 40, le reste est 40. Or 40 = 43 − 3, donc 30² ≡ −3 (mod 43) ✓ ; on vérifie aussi 43 × 21 = 903 = 900 + 3, donc 900 = 903 − 3. Les erreurs : perdre le signe (3 au lieu de −3), ou des réductions fausses : prendre 30² pour 90 = 2 × 43 + 4 donne le reste 4 (soit −39 modulo 43), et prendre 30² pour 2 × 30 = 60 = 43 + 17 donne 17 (soit −26 modulo 43) ; or 43 × 20 + 4 = 864 et 43 × 20 + 17 = 877 ne valent pas 900, donc 4 et 17 ne sont pas des restes de 900.",
+      "explanation": "On calcule 30² = 900 et 43 × 21 = 903, donc 900 = 43 × 21 − 3 et 30² ≡ −3 (mod 43) ✓. Le reste de la division euclidienne est donc 43 − 3 = 40 : 900 = 43 × 20 + 40. Les autres calculs sont faux : 43 × 20 − 3 = 857 et 43 × 21 + 3 = 906 ne valent pas 900 ; et si 30 ≡ −13 est exact, le carré de −13 est +169, pas −169 (169 = 43 × 4 − 3 ≡ −3, alors que −169 ≡ 3).",
       "difficulty": 2
     },
     {
@@ -127,27 +127,27 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit x un entier tel que (2x + 1)² ≡ −3 (mod 43). On sait que 30² ≡ −3 (mod 43). Quelle conclusion obtient-on ?",
+      "prompt": "Soit x un entier tel que (2x + 1)² ≡ −3 (mod 43). On sait que 30² ≡ −3 (mod 43). Quel argument établit que 43 divise 2x − 29 ou 2x + 31 ?",
       "options": [
         {
           "id": "a",
-          "text": "(2x + 1)² ≡ 30² donne 2x + 1 ≡ 30, donc 43 divise 2x − 29 uniquement"
+          "text": "(2x + 1)² ≡ 30² donne toujours 2x + 1 ≡ 30, donc 43 divise 2x − 29 : cela suffit"
         },
         {
           "id": "b",
-          "text": "(2x + 1)² − 30² = (2x − 29)(2x + 31) ≡ 0, donc 43 divise 2x − 29 ou 2x + 31"
+          "text": "43 est premier et divise (2x + 1)² − 30², qui est égal à (2x − 29)(2x + 31)"
         },
         {
           "id": "c",
-          "text": "(2x + 1)² − 30² = (2x − 29)² ≡ 0, donc 43 divise 2x − 29"
+          "text": "43 divise (2x − 29)(2x + 31), et tout diviseur d'un produit divise un des facteurs"
         },
         {
           "id": "d",
-          "text": "(2x + 1)² − 30² = (2x − 29)(2x + 31), mais on ne peut rien conclure car 43 est impair"
+          "text": "43 divise la somme (2x − 29) + (2x + 31) = 4x + 2, donc l'un des deux termes"
         }
       ],
       "correctOption": "b",
-      "explanation": "On soustrait : (2x + 1)² − 30² ≡ −3 − (−3) = 0 (mod 43). L'identité a² − b² = (a − b)(a + b) donne (2x + 1 − 30)(2x + 1 + 30) = (2x − 29)(2x + 31) ≡ 0 (mod 43). Comme 43 est premier, 43 divise l'un des facteurs : 2x − 29 ≡ 0 ou 2x + 31 ≡ 0 ✓. Les erreurs : prendre une seule racine carrée (on perd 2x + 1 ≡ −30), écrire a² − b² = (a − b)² (identité fausse), ou refuser de conclure alors que 43 est premier (c'est la primalité qui permet la conclusion).",
+      "explanation": "On soustrait : (2x + 1)² − 30² ≡ −3 − (−3) = 0 (mod 43). L'identité a² − b² = (a − b)(a + b) donne (2x + 1 − 30)(2x + 1 + 30) = (2x − 29)(2x + 31) ≡ 0 (mod 43). Comme 43 est premier, 43 divise l'un des facteurs : 2x − 29 ≡ 0 ou 2x + 31 ≡ 0 ✓. Les autres arguments sont faux : (2x + 1)² ≡ 30² laisse aussi la possibilité 2x + 1 ≡ −30 ; un diviseur d'un produit ne divise pas toujours un facteur (6 divise 2 × 3), c'est la primalité de 43 qui le permet ; et diviser une somme n'oblige pas à diviser un de ses termes (rien ne dit d'ailleurs que 43 divise 4x + 2).",
       "difficulty": 3
     },
     {
@@ -183,7 +183,7 @@
         },
         {
           "id": "b",
-          "text": "x ≡ 1, x ≡ 29 ou x ≡ −31 (mod 43)"
+          "text": "x ≡ 1, x ≡ 36 ou x ≡ 37 (mod 43)"
         },
         {
           "id": "c",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "Il y a trois cas. x ≡ 1 convient. Si 2x ≡ 29, x ≡ 29 × 22 = 638 ≡ 36 (mod 43). Si 2x ≡ −31, x ≡ −31 × 22 = −682 ≡ 6 (mod 43) (car −682 + 688 = 6). Donc x ≡ 1, 36 ou 6 (mod 43) ✓. Vérification : 6³ = 216 = 5 × 43 + 1 ✓ et 36³ = (−7)³ = −343 = −8 × 43 + 1 ✓. Les erreurs : se limiter à x ≡ 1 (en oubliant l'équation x² + x + 1 ≡ 0), oublier de diviser par 2 (29 et −31 ne sont pas solutions : 29³ ≡ 8 (mod 43)), ou utiliser 21 comme inverse de 2 (7³ = 343 ≡ −1, non 1).",
+      "explanation": "Il y a trois cas. x ≡ 1 convient. Si 2x ≡ 29, x ≡ 29 × 22 = 638 ≡ 36 (mod 43). Si 2x ≡ −31, x ≡ −31 × 22 = −682 ≡ 6 (mod 43) (car −682 + 688 = 6). Donc x ≡ 1, 36 ou 6 (mod 43) ✓. Vérification : 6³ = 216 = 5 × 43 + 1 ✓ et 36³ = (−7)³ = −343 = −8 × 43 + 1 ✓. Les erreurs : se limiter à x ≡ 1 (en oubliant l'équation x² + x + 1 ≡ 0), perdre le signe de −31 (31 × 22 = 682 ≡ 37, et 37³ ≡ −1 (mod 43)), ou utiliser 21 comme inverse de 2 (7³ = 343 ≡ −1, non 1).",
       "difficulty": 3
     }
   ]

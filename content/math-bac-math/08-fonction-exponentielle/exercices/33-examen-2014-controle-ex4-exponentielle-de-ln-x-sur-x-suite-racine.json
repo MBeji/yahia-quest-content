@@ -7,27 +7,27 @@
   "displayOrder": 33,
   "questions": [
     {
-      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (ln x)/x. Quelle est sa dérivée, et quel est son sens de variation ?",
+      "prompt": "Soit f la fonction définie sur ]0 ; +∞[ par f(x) = (ln x)/x. Quelle est l'expression de sa dérivée, dont le signe donne les variations de f ?",
       "options": [
         {
           "id": "a",
-          "text": "f′(x) = (ln x − 1)/x² : décroissante sur ]0 ; e], croissante ensuite"
+          "text": "f′(x) = (ln x − 1)/x²"
         },
         {
           "id": "b",
-          "text": "f′(x) = (1 − ln x)/x² : croissante sur ]0 ; e], décroissante ensuite"
+          "text": "f′(x) = (1 − ln x)/x²"
         },
         {
           "id": "c",
-          "text": "f′(x) = (1 − ln x)/x² : croissante sur ]0 ; 1], décroissante ensuite"
+          "text": "f′(x) = (1 − ln x)/x"
         },
         {
           "id": "d",
-          "text": "f′(x) = 1/x : croissante sur ]0 ; +∞["
+          "text": "f′(x) = (ln x − 1)/x"
         }
       ],
       "correctOption": "b",
-      "explanation": "f′(x) = [(1/x) × x − ln x]/x² = (1 − ln x)/x², du signe de 1 − ln x, positif si x < e. Le maximum est f(e) = 1/e.\nL'erreur classique : dériver numérateur et dénominateur séparément, ou annuler f′ en 1.",
+      "explanation": "f′(x) = [(1/x) × x − ln x]/x² = (1 − ln x)/x², du signe de 1 − ln x, positif si x < e : f croît sur ]0 ; e], puis décroît. Le maximum est f(e) = 1/e.\nL'erreur classique : inverser les deux termes du numérateur, ou oublier d'élever le dénominateur au carré.",
       "difficulty": 2
     },
     {
@@ -87,7 +87,7 @@
         },
         {
           "id": "b",
-          "text": "Croît de 0 à 1/e sur [0 ; e], puis décroît vers 0"
+          "text": "Croît de 0 à 1 sur [0 ; 1], puis décroît vers 0"
         },
         {
           "id": "c",
@@ -95,11 +95,11 @@
         },
         {
           "id": "d",
-          "text": "Décroît de 1 à e^(1/e) sur [0 ; e], puis croît vers +∞"
+          "text": "Croît de 0 à 1 sur [0 ; 1], puis croît vers +∞"
         }
       ],
       "correctOption": "c",
-      "explanation": "g′(x) = f′(x) g(x) avec f(x) = (ln x)/x : g a les variations de f. g(e) = e^(1/e) et, en +∞, (ln x)/x → 0 donc g(x) → e⁰ = 1.\nL'erreur classique : donner pour g les valeurs et la limite de f, sans appliquer l'exponentielle.",
+      "explanation": "g′(x) = f′(x) g(x) avec f(x) = (ln x)/x et f′(x) = (1 − ln x)/x² : g a les variations de f, croissante jusqu'à e, puis décroissante. g(e) = e^(1/e) et, en +∞, (ln x)/x → 0 donc g(x) → e⁰ = 1.\nL'erreur classique : donner pour g la limite 0 de f, sans appliquer l'exponentielle, ou placer le maximum en 1, où c'est f qui s'annule et non f′.",
       "difficulty": 2
     },
     {
@@ -127,7 +127,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = e^((ln x)/x) si x > 0 et g(0) = 0, de courbe C_g. On a g′(x) = g(x)(1 − ln x)/x². Quelle est la tangente à C_g au point d'abscisse 1 ?",
+      "prompt": "Soit g la fonction définie sur [0 ; +∞[ par g(x) = e^((ln x)/x) si x > 0 et g(0) = 0, de courbe C_g. Quelle est la tangente à C_g au point d'abscisse 1 ?",
       "options": [
         {
           "id": "a",
@@ -147,7 +147,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "g(1) = e⁰ = 1 et g′(1) = 1 × 1/1 = 1. La tangente a pour équation y = 1 × (x − 1) + 1 = x.\nL'erreur classique : prendre g(1) = 0, qui est la valeur de f(1).",
+      "explanation": "g′(x) = g(x)(1 − ln x)/x². g(1) = e⁰ = 1 et g′(1) = 1 × 1/1 = 1. La tangente a pour équation y = 1 × (x − 1) + 1 = x.\nL'erreur classique : prendre g(1) = 0, qui est la valeur de f(1).",
       "difficulty": 3
     },
     {
@@ -175,7 +175,7 @@
       "difficulty": 3
     },
     {
-      "prompt": "Pour x > 0, soit g(x) = e^((ln x)/x), croissante sur ]0 ; e] et décroissante sur [e ; +∞[. Pour quel entier n non nul la racine n-ième de n est-elle maximale ?",
+      "prompt": "La racine n-ième d'un entier n ≥ 1 s'écrit e^((ln n)/n). Pour quel entier n est-elle maximale ?",
       "options": [
         {
           "id": "a",
@@ -195,7 +195,7 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "La racine n-ième de n est e^((ln n)/n) = g(n). Sur les entiers, le maximum est atteint en 2 ou en 3, qui encadrent e. On compare √2 et la racine cubique de 3 en élevant à la puissance 6 : 2³ = 8 < 3² = 9. Le maximum est atteint pour n = 3.\nL'erreur classique : choisir 2 sans comparer à 3.",
+      "explanation": "La racine n-ième de n est e^((ln n)/n) = g(n), où g(x) = e^((ln x)/x) croît sur ]0 ; e] et décroît sur [e ; +∞[. Sur les entiers, le maximum est atteint en 2 ou en 3, qui encadrent e. On compare √2 et la racine cubique de 3 en élevant à la puissance 6 : 2³ = 8 < 3² = 9. Le maximum est atteint pour n = 3.\nL'erreur classique : choisir 2 sans comparer à 3.",
       "difficulty": 3
     }
   ]
