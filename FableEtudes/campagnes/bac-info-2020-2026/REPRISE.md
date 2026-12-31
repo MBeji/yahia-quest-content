@@ -14,3 +14,4 @@ Branche de réservation : `wip/duet-info`. Consigne de Mohamed du 2026-12-31. Un
 
 - 2026-12-31, 8 h 30 UTC : section réservée, consignes écrites, contrôles verts au départ.
 - 2026-12-31 : maths, correcteurs de fuites passés sur les 121 missions, chapitre 14 écrit ; relecture à l'aveugle en cours.
+- 2026-12-31, 9 h UTC : maths relues, 28 examens blancs composés, livraison par `duet/bac-info-mathematiques`. Sciences physiques à faire ensuite (examens blancs ordre 401, config déjà écrite).

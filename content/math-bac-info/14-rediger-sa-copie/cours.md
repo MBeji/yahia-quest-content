@@ -24,7 +24,7 @@ _Le correcteur cherche : la limite de chaque terme, puis la phrase avec la direc
 
 _Le correcteur cherche : la forme indéterminée nommée, la factorisation, puis la limite de f(x)/x._
 
-3. **Dérivée et tableau.** f est dérivable sur ℝ et f′(x) = (1/2) × 2e^(2x) − 2x = e^(2x) − 2x = g(x). D'après la question 1, g(x) > 0 pour tout réel x, donc f est strictement croissante sur ℝ.
+3. **Dérivée et tableau.** f est dérivable sur ℝ, comme somme de fonctions dérivables, et f′(x) = (1/2) × 2e^(2x) − 2x = e^(2x) − 2x = g(x). D'après la question 1, g(x) > 0 pour tout réel x, donc f est strictement croissante sur ℝ.
 
 | x     | −∞  |     | +∞  |
 | ----- | --- | --- | --- |
@@ -479,7 +479,7 @@ Session de contrôle 2015, exercice 4 : la population y de l'Afrique, en million
 
 ::: exemple La copie modèle
 
-1. **Coefficient r.** x̄ = 4, z̄ ≈ 6,1757, cov(x ; z) ≈ 1,0229, σ(x) = 2 et σ(z) ≈ 0,5116. Donc r = cov(x ; z)/(σ(x) σ(z)) ≈ 0,9996.
+1. **Coefficient r.** x̄ = 4, z̄ ≈ 6,1757, cov(x ; z) ≈ 1,0229, σ(x) = 2 et σ(z) ≈ 0,5116. Donc r = cov(x ; z)/(σ(x) σ(z)) ≈ 0,9996, calculé avec les valeurs non arrondies.
 
 _Le correcteur cherche : la formule de r, puis l'arrondi demandé, ici quatre décimales._
 
