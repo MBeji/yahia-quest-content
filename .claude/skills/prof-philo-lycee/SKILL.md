@@ -99,6 +99,13 @@ Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes s
 - **Relire chaque distracteur en avocat** : en philosophie, il se défend souvent. S'il tient, l'énoncé précise
   l'auteur, le texte ou le sens retenu.
 - **Bons distracteurs** : contresens sur le texte, hors-sujet, généralisation abusive, thèse d'un autre auteur.
+- **« Quel est le défaut de cette réponse ? »** : chaque leurre décrit un défaut possible de CETTE réponse ; un leurre qui
+  dit qu'elle est bonne, ou qui se trompe sur la consigne affichée, tombe à vue.
+- **Transition et problématique** : toutes les options sont des questions, sinon la forme désigne la clé.
+- **Étude de texte** : le passage cité suffit pour trancher, et la clé ne reprend pas ses mots.
+- **ضمنيّة** : c'est une condition sans laquelle la phrase tombe ; « certains hommes pourraient croire… » n'en est pas une.
+- **Conclusion à trous** : varie la tâche (juger, compléter, corriger) ; « quelle conclusion ? » finit par se répondre
+  toute seule, car la clé est la seule option nuancée.
 
 ## Workflow
 
