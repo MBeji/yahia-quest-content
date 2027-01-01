@@ -123,7 +123,7 @@ Quelle formule donne son salaire, et combien doit-il vendre pour toucher 900 DT 
 | Situation                                                 | Modèle                  | À remarquer          |
 | --------------------------------------------------------- | ----------------------- | -------------------- |
 | prix TTC d'un article de prix HT x, TVA 19 %              | T(x) = 1,19x            | b = 0                |
-| machine de 12 000 DT, nulle au bout de 8 ans              | V(t) = −1 500t + 12 000 | a < 0, t ∈ [0 ; 8]   |
+| machine de 12 000 DT, valeur nulle au bout de 8 ans       | V(t) = −1 500t + 12 000 | a < 0, t ∈ [0 ; 8]   |
 | x sacs : 420 DT de coût fixe (frais fixes), 11 DT par sac | C(x) = 11x + 420        | coût fixe + variable |
 
 Dans la deuxième ligne, la valeur baisse du même montant chaque année : 12 000/8 = 1 500 DT. Dans la première, le taux se relit sur le coefficient : 1,19 − 1 = 19 %.

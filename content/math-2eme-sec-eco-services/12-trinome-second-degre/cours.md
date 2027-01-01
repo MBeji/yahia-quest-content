@@ -28,7 +28,7 @@ Cette écriture s'appelle la **forme canonique** du trinôme. La variable x n'y 
 :::
 
 ::: piege Perdre le signe de a dans b/(2a)
-**Erreur : « b/(2a) = 16/4 = 4, donc B(x) = −2[(x + 4)² − 9] ».** Cela tente car on calcule 2 × 2 = 4 sans regarder le signe. Ici 2a = −4, donc b/(2a) = −4. Un essai suffit : pour x = 0, l'écriture fausse donne −2 × 7 = −14, mais pour x = 1 elle donne −32, alors que B(1) = 0.
+**Erreur : « b/(2a) = 16/4 = 4, donc B(x) = −2[(x + 4)² − 9] ».** Cela tente car on calcule 2 × 2 = 4 sans regarder le signe. Ici 2a = −4, donc b/(2a) = −4. Un essai avec x = 1 le montre : l'écriture fausse donne −2 × 16 = −32, alors que B(1) = 0. L'essai avec x = 0 ne montre rien, car les deux écritures donnent −14.
 :::
 
 ::: methode Écrire une forme canonique

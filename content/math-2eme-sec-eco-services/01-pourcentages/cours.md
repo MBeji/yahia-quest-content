@@ -352,7 +352,7 @@ Une formule commence par = et cite des cellules, comme B2 (colonne B, ligne 2). 
 ::: exemple Deux colonnes, deux formules
 
 1. En C2, on écrit `=B2/$B$2*100` : on divise par B2, la valeur de la base, et le signe * veut dire « multiplié par ».
-2. On tire la croix noire de C2 jusqu'à C5. En C4, la formule est `=B4/$B$2*100` et affiche 140 : la base est restée bloquée.
+2. On recopie la formule : en C2, une petite croix noire apparaît dans le coin en bas à droite de la cellule ; on la tire jusqu'à C5. En C4, la formule est `=B4/$B$2*100` et affiche 140 : la base est restée bloquée.
 3. En D3, pour l'évolution d'une année à la suivante, on écrit `=B3/B2*100-100`. Ici aucun $, car l'année de départ doit avancer aussi : en D5, on obtient `=B5/B4*100-100`, qui affiche −25.
 
 :::

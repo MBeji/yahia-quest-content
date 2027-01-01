@@ -30,7 +30,7 @@ Sur le dessin, le segment CD se lit : « C et D, jamais le même jour ».
 :::
 
 ::: methode
-« Au plus un parmi A, B et C » se traduit par les trois segments AB, AC et BC. Pour prouver un minimum de jours, on cherche des points tous reliés deux à deux, puis on montre une répartition qui convient. Cas limite : cinq points reliés en boucle n'ont aucun triangle, et pourtant deux jours ne suffisent pas.
+« Au plus un parmi A, B et C » se traduit par les trois segments AB, AC et BC. Pour prouver un minimum de jours, on cherche des points tous reliés deux à deux, puis on montre une répartition qui convient. Cas limite : dans une boucle de cinq points, on ne trouve pas trois points reliés deux à deux, et pourtant deux jours ne suffisent pas.
 :::
 
 ::: verifie À toi : cinq livraisons

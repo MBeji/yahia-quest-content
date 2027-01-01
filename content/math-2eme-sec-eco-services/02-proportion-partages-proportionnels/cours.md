@@ -206,7 +206,7 @@ L'**échelle** d'un plan est le rapport de la longueur dessinée à la longueur 
 :::
 
 ::: piege Oublier de changer d'unité
-**Erreur : « 18 m pour 7,2 cm, donc l'échelle est 7,2/18 = 1/2,5 ».** Cela tente, car les deux nombres sont dans l'énoncé. Mais un plan au 1/2,5 serait presque en vraie grandeur : on a divisé des centimètres par des mètres.
+**Erreur : « 18 m pour 7,2 cm, donc l'échelle est 7,2/18 = 1/2,5 ».** Cela tente, car les deux nombres sont dans l'énoncé. Mais au 1/2,5, ces 18 m seraient dessinés par 7,20 m, pas par 7,2 cm : on a divisé des centimètres par des mètres.
 :::
 
 ::: figure Modes de paiement d'une boutique (valeurs d'illustration) : 45 % en espèces, 35 % par carte, 20 % par chèque

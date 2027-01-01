@@ -88,7 +88,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Trois tickets, toujours aux mêmes prix :\n• 2 cafés et 1 gâteau : 5,500 DT ;\n• 1 jus et 3 cafés : 7 DT ;\n• 2 jus : 5 DT.\nRange ces prix dans l'ordre où l'on peut les trouver, chacun à l'aide des précédents.",
+      "prompt": "Quatre tickets, toujours aux mêmes prix :\n• 2 cafés et 1 gâteau : 5,500 DT ;\n• 1 thé et 2 gâteaux : 6,800 DT ;\n• 1 jus et 3 cafés : 7 DT ;\n• 2 jus : 5 DT.\nOn cherche les prix un par un, avec un seul ticket à chaque étape. Range-les dans l'ordre où on les trouve.",
       "options": [
         {
           "id": "a",
@@ -100,7 +100,7 @@
         },
         {
           "id": "c",
-          "text": "Le prix du menu « un jus, un café et un gâteau »"
+          "text": "Le prix d'un thé"
         },
         {
           "id": "d",
@@ -110,7 +110,7 @@
       "answerKey": {
         "order": ["d", "b", "a", "c"]
       },
-      "explanation": "Seul le ticket « 2 jus » n'a qu'une inconnue : un jus coûte 2,500 DT. On porte ce prix dans « 1 jus et 3 cafés » : 3 cafés coûtent 4,500 DT, donc un café 1,500 DT. Alors « 2 cafés et 1 gâteau » donne le gâteau : 5,500 − 3 = 2,500 DT. Le menu demande les trois prix : 2,500 + 1,500 + 2,500 = 6,500 DT. C'est ainsi que l'on remonte à la fin d'un pivot de Gauss.",
+      "explanation": "Seul le ticket « 2 jus » n'a qu'une inconnue : un jus coûte 2,500 DT. On porte ce prix dans « 1 jus et 3 cafés » : 3 cafés coûtent 4,500 DT, donc un café 1,500 DT. Alors « 2 cafés et 1 gâteau » donne le gâteau : 5,500 − 3 = 2,500 DT. Enfin « 1 thé et 2 gâteaux » donne le thé : 6,800 − 5 = 1,800 DT. C'est ainsi que l'on remonte à la fin d'un pivot de Gauss.",
       "difficulty": 1
     },
     {
