@@ -22,4 +22,5 @@ Un agent doit pouvoir continuer avec ce seul fichier.
 - 2026-12-31, 14 h 15 UTC : maths en ligne (PR 1612). Sciences physiques prêtes, livraison ; technologie corrigée, à relire.
 - 2026-12-31, 14 h 40 UTC : sciences physiques en ligne (PR 1614). Technologie relue, 22 examens blancs, livraison.
 - 2026-12-31, 14 h 42 UTC : technologie en ligne (PR 1616, alerte content-drift 1617 fermée). Section livrée ; restent les points de la ligne « Reste ».
-- 2026-12-31 : principale 2012 de sciences physiques composée sur `wip/duet-techniques-pc-2012`. À livrer seulement après la fusion, au moteur, de la correction `wip/examen-blanc-majuscule` (sinon `content:check` est rouge).
+- 2026-12-31 : principale 2012 de sciences physiques composée ; elle attendait que le moteur accepte une majuscule dans un nom de mission.
+- 2027-01-01 : correction du moteur en ligne (arena PR 1543), examen blanc 2012 livré.
