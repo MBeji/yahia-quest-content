@@ -1,0 +1,131 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : L'araignée des coûts",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une maroquinerie fabrique et vend n sacs par jour, où n est un entier de 1 à 8. Son coût total, en DT, est :\nC(n) = n³ + 130\nChaque sac se vend 75 DT. Quel est, en DT, le plus grand bénéfice qu'elle peut faire en un jour ?",
+      "answerKey": {
+        "value": 120,
+        "unit": "DT"
+      },
+      "explanation": "Le bénéfice est 75n − (n³ + 130). Pour n = 3 : 225 − 157 = 68 ; n = 4 : 300 − 194 = 106 ; n = 5 : 375 − 255 = 120 ; n = 6 : 450 − 346 = 104 ; n = 7 : 525 − 473 = 52. Pour n = 1, 2 et 8, le résultat est négatif ou plus petit (−56, 12 et −42). Le plus grand bénéfice est 120 DT, pour 5 sacs. Produire au maximum n'est pas le bon choix : le cube finit par monter plus vite que la recette.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux magasins vendent au même prix des barils identiques de lessive. Le magasin B offre 60 % de produit gratuit en plus. Le magasin A veut une remise qui donne exactement le même prix au kilo.\nQuelle remise doit-il faire sur le baril ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "62,5 %",
+          "misconceptionTag": "math.percent.of-confused-with-off"
+        },
+        {
+          "id": "b",
+          "text": "60 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "c",
+          "text": "40 %"
+        },
+        {
+          "id": "d",
+          "text": "37,5 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Chez B, le prix du kilo est divisé par 1,6, donc multiplié par 1/1,6 = 0,625. Le client de A doit payer 62,5 % du prix : la remise est 100 − 62,5 = 37,5 %. « 62,5 % » est ce qui reste à payer, pas ce qu'on retire. « 60 % » applique au prix un taux qui porte sur la quantité. « 40 % » retranche 60 de 100.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour une serre de x m², avec x > 0, le loueur A demande 12√x DT par mois et le loueur B demande 3x DT par mois.\nPour quelles surfaces le loueur A est-il strictement moins cher ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x > 4",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "0 < x < 4"
+        },
+        {
+          "id": "c",
+          "text": "x > 16"
+        },
+        {
+          "id": "d",
+          "text": "0 < x < 16"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux prix sont positifs : on compare leurs carrés, 144x et 9x². 144x < 9x² équivaut à 9x(x − 16) > 0, donc x > 16. Contrôle pour 25 m² : 60 DT chez A, 75 DT chez B. « 0 < x < 16 » donne les surfaces où B est le moins cher. « x > 4 » s'arrête à √x > 4 : il reste à revenir à x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un promoteur découpe des lots rectangulaires de 960 m². Il veut que chacune des deux dimensions mesure au moins 20 m.\nDans quel ensemble peut-il choisir une dimension x, en mètres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[20 ; 48]"
+        },
+        {
+          "id": "b",
+          "text": "[20 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]0 ; 48]"
+        },
+        {
+          "id": "d",
+          "text": "[48 ; +∞[",
+          "misconceptionTag": "math.num.inverse-conserve-l-ordre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'autre dimension est 960/x. Il faut x ≥ 20 et 960/x ≥ 20 ; comme x > 0, la seconde condition donne x ≤ 960/20 = 48. Ensemble : [20 ; 48]. « [20 ; +∞[ » oublie l'autre dimension : un lot de 60 m n'aurait que 16 m de large. « ]0 ; 48] » oublie x elle-même. « [48 ; +∞[ » garde le sens de l'inégalité en isolant x.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le coût moyen d'un tee-shirt imprimé, pour x tee-shirts, est c(x) = a/x + k, en DT, où a et k sont deux réels. Il vaut 14 DT pour 10 tee-shirts et 6 DT pour 30 tee-shirts.\nCalcule, en DT, le coût moyen pour 60 tee-shirts.",
+      "answerKey": {
+        "value": 4,
+        "unit": "DT"
+      },
+      "explanation": "a/10 + k = 14 et a/30 + k = 6. En retranchant : a/10 − a/30 = 8, soit 2a/30 = 8, donc a = 120. Puis k = 14 − 12 = 2. Le coût moyen pour 60 est 120/60 + 2 = 4 DT. Diviser 6 DT par 2, parce que la quantité double, donnerait 3 DT : seule la partie a/x est divisée par 2, pas k.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Nadia place une somme qui lui rapporte 900 DT d'intérêt par an. Si le taux annuel était plus élevé de 1,5 point (par exemple 4,5 % au lieu de 3 %), il lui suffirait de placer 3000 DT de moins pour le même intérêt.\nÀ quel taux son argent est-il placé aujourd'hui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,5 %"
+        },
+        {
+          "id": "b",
+          "text": "6 %"
+        },
+        {
+          "id": "c",
+          "text": "7,5 %",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "9 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À t %, la somme est S = 90 000/t. À 6 % : 15 000 DT ; à 6 + 1,5 = 7,5 % : 12 000 DT. L'écart est bien 3000 DT. 7,5 % est le taux plus élevé, pas le taux actuel. À 4,5 %, l'écart serait 20 000 − 15 000 = 5000 DT ; à 9 %, 10 000 − 90 000/10,5 ≈ 1429 DT.",
+      "difficulty": 3
+    }
+  ]
+}

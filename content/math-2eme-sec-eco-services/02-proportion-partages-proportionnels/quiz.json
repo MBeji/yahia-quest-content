@@ -122,33 +122,34 @@
         }
       ],
       "correctOption": "c",
-      "explanation": "La deuxième part vaut 6k = 90, donc k = 15. La somme est (5 + 6 + 9) × 15 = 20 × 15 = 300 DT. 210 DT divise par 6 la somme des deux autres nombres, 5 + 9 = 14, au lieu du total 20. 270 DT suppose trois parts égales à 90. 1 800 DT prend k = 90 sans diviser par 6.",
+      "explanation": "La deuxième part vaut 6k = 90, donc k = 15. La somme est (5 + 6 + 9) × 15 = 20 × 15 = 300 DT. 210 DT suppose que la deuxième reçoit 6/14 du total : 14 = 5 + 9 est la somme des deux autres nombres, pas celle des trois. 270 DT suppose trois parts égales à 90. 1 800 DT prend k = 90 sans diviser par 6.",
       "difficulty": 2
     },
     {
-      "prompt": "Un éleveur a une réserve de foin qui nourrit 12 vaches pendant 35 jours. Toutes les vaches mangent la même quantité chaque jour.\nCombien de temps durera la même réserve avec 20 vaches ?",
+      "prompt": "Un éleveur a une réserve de foin qui nourrit 12 vaches pendant 30 jours. Toutes les vaches mangent la même quantité chaque jour.\nIl veut que la réserve dure 40 jours. Que doit-il faire dès le premier jour ?",
       "options": [
         {
           "id": "a",
-          "text": "14 jours"
+          "text": "Ajouter 4 vaches",
+          "misconceptionTag": "math.num.grandeurs-inversement-proportionnelles"
         },
         {
           "id": "b",
-          "text": "21 jours"
+          "text": "Retirer 3 vaches"
         },
         {
           "id": "c",
-          "text": "27 jours",
-          "misconceptionTag": "math.prop.additive-au-lieu-de-multiplicative"
+          "text": "Retirer 9 vaches",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
           "id": "d",
-          "text": "58 jours",
-          "misconceptionTag": "math.num.grandeurs-inversement-proportionnelles"
+          "text": "Retirer 10 vaches",
+          "misconceptionTag": "math.prop.additive-au-lieu-de-multiplicative"
         }
       ],
       "correctOption": "b",
-      "explanation": "La réserve ne change pas : 12 × 35 = 420 rations d'une vache pour un jour. Avec 20 vaches : 420/20 = 21 jours. 27 jours retire 8 jours parce qu'il y a 8 vaches de plus. Environ 58 jours vient de la règle de trois, qui ferait durer le foin plus longtemps avec plus de vaches. 14 jours est la durée perdue, 35 − 21.",
+      "explanation": "La réserve ne change pas : 12 × 30 = 360 rations d'une vache pour un jour. Pour tenir 40 jours : 360/40 = 9 vaches, donc il en retire 12 − 9 = 3. Ajouter 4 vaches vient de la règle de trois, 12 × 40/30 = 16 : plus de vaches videraient la réserve plus vite. En retirer 10 parce qu'il y a 10 jours de plus mélange des jours et des vaches. 9 est le nombre de vaches qui restent.",
       "difficulty": 2
     }
   ]

@@ -38,3 +38,5 @@ Rapport (≤ 15 lignes) : nombre de questions par type, taux de clé la plus lon
 - Lance python avec `PYTHONDONTWRITEBYTECODE=1` (pas de `__pycache__` dans le dépôt).
 - Clés réparties dès l'écriture : 23 QCM = 5 à 7 par lettre.
 - Modèle de forme désormais : `content/math-2eme-sec-eco-services/01-pourcentages/`.
+- **Rejeux trouvés à l'audit** : une question qui reprend un exemple, un `::: verifie` ou un cas limite EN SENS INVERSE est aussi un rejeu. Comparer chaque question à ces blocs dans les deux sens.
+- Prettier se lance sur le chemin réel du corpus (`/home/claude/yahia-quest-content/content/…`), jamais par le lien `engine/content` (il y annonce « conforme » sans rien lire).

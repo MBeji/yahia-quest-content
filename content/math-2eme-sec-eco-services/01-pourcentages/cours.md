@@ -79,7 +79,7 @@ Le disque entier est y, chaque secteur est un x : si un taux manque, on le trouv
 ::: methode Trois questions, une seule formule
 
 - Calculer t % de y : on multiplie, x = (t/100) × y.
-- Exprimer x en pourcentage de y : on divise par la base, t = (x/y) × 100.
+- Exprimer x en pourcentage de y : on divise par la base, t = (x/y) × 100. Ainsi, le **taux de scolarisation** compare la population scolarisée à la population totale.
 - Retrouver la base y : y = x/(t/100).
 
 Cas limite : un pourcentage dépasse 100 quand x est plus grand que sa base. 90 DT représentent 150 % de 60 DT.
@@ -141,6 +141,7 @@ Baisser de t %, c'est multiplier par 1 − t/100 ; pour remonter au prix de dép
 ## 🧾 Augmenter de t % : le coefficient 1 + t/100 et la TVA
 
 Une imprimante est affichée 450 DT **hors taxe (HT)**. À la caisse, on ajoute la **TVA** (taxe sur la valeur ajoutée), ici de 18 % : on paie le prix **toutes taxes comprises (TTC)**.
+18 % est le taux de nos exercices ; en réalité, il dépend du produit et il peut changer.
 Combien paie-t-on, et comment retrouver le prix HT quand on ne connaît que le prix TTC ?
 
 ::: definition

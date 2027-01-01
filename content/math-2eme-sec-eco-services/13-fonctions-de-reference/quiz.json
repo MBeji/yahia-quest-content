@@ -1,0 +1,156 @@
+{
+  "title": "Test de compréhension ⭐ : Les fonctions de référence",
+  "questions": [
+    {
+      "prompt": "Le tableau donne trois images d'une fonction f.\n| x | −2 | −1 | 2 |\n| --- | --- | --- | --- |\n| f(x) | 4 | 0,5 | −4 |\nLaquelle de ces expressions donne les trois images ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = −0,5x³"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = 0,5x³",
+          "misconceptionTag": "math.num.puissance-signe-parite-exposant"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = −2x"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = −0,5/x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "−0,5 × (−2)³ = −0,5 × (−8) = 4, −0,5 × (−1)³ = 0,5 et −0,5 × 2³ = −4 : les trois images sont bonnes. 0,5x³ donne −4 pour x = −2 : croire que (−2)³ vaut 8 fait choisir cette écriture. −2x convient pour −2 et pour 2, mais donne 2 pour x = −1. −0,5/x convient pour −1 seulement.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est l'ensemble de définition de la fonction suivante ?\nx ↦ √x − 4",
+      "options": [
+        {
+          "id": "a",
+          "text": "[16 ; +∞["
+        },
+        {
+          "id": "b",
+          "text": "[4 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "[0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "]0 ; +∞[",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La racine porte seulement sur x : il faut x ≥ 0, et 0 convient car √0 − 4 = −4. [4 ; +∞[ serait la réponse pour √(x − 4), où tout est sous la racine. [16 ; +∞[ exige un résultat positif, ce que rien ne demande. ]0 ; +∞[ exclut 0, qui a pourtant une racine.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "M est un point de la courbe d'équation y = 1/x. Son abscisse est strictement positive et inférieure à 0,01. Que peut-on dire de son ordonnée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle est comprise entre 0 et 0,01",
+          "misconceptionTag": "math.num.inverse-conserve-l-ordre"
+        },
+        {
+          "id": "b",
+          "text": "Elle est comprise entre 0,01 et 1"
+        },
+        {
+          "id": "c",
+          "text": "Elle est comprise entre 1 et 100"
+        },
+        {
+          "id": "d",
+          "text": "Elle est supérieure à 100"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "0 < x < 0,01 et l'ordre s'inverse : 1/x > 1/0,01 = 100. Le point est très près de l'axe des ordonnées, donc très haut. « Entre 0 et 0,01 » suppose qu'un petit nombre a un petit inverse. « Entre 1 et 100 » correspond à une abscisse comprise entre 0,01 et 1.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On déplace l'hyperbole d'équation y = −4/x par la translation de vecteur 3OJ⃗. De quelle fonction obtient-on la courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x ↦ −1/x"
+        },
+        {
+          "id": "b",
+          "text": "x ↦ (3x − 4)/x"
+        },
+        {
+          "id": "c",
+          "text": "x ↦ −12/x"
+        },
+        {
+          "id": "d",
+          "text": "x ↦ (3 − 4x)/x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La courbe monte de 3 : on obtient −4/x + 3 = −4/x + 3x/x = (3x − 4)/x. −1/x ajoute 3 au numérateur sans le même dénominateur. −12/x multiplie les ordonnées par 3 au lieu de leur ajouter 3. (3 − 4x)/x = 3/x − 4 échange les rôles de 3 et de −4.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "x est un réel strictement positif tel que x² < x.\nQuelle inégalité est certainement vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/x < 1",
+          "misconceptionTag": "math.num.inverse-conserve-l-ordre"
+        },
+        {
+          "id": "b",
+          "text": "x³ > x²"
+        },
+        {
+          "id": "c",
+          "text": "√x < x²",
+          "misconceptionTag": "math.num.carre-et-racine-entre-zero-et-un"
+        },
+        {
+          "id": "d",
+          "text": "√x > x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x² − x = x(x − 1) est négatif avec x > 0 : donc 0 < x < 1. La racine est alors plus grande que le nombre : √x > x (par exemple √0,25 = 0,5). √x < x² suppose que la racine diminue toujours et que le carré agrandit toujours. 1/x < 1 garde l'ordre au lieu de l'inverser. x³ > x² est vrai seulement si x > 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sami veut toucher chaque année le même intérêt, en DT. Le taux annuel de son placement passe de 4 % à 5 %. Comment change la somme qu'il doit placer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle baisse de 1 %"
+        },
+        {
+          "id": "b",
+          "text": "Elle baisse de 20 %"
+        },
+        {
+          "id": "c",
+          "text": "Elle baisse de 25 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "d",
+          "text": "Elle augmente de 25 %",
+          "misconceptionTag": "math.num.grandeurs-inversement-proportionnelles"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour un intérêt I, la somme est 100I/t : 25I à 4 %, puis 20I à 5 %. Elle perd 5I sur 25I, soit 5/25 = 20 %. « Baisse de 25 % » divise par la nouvelle somme, 20I. « Augmente de 25 % » fait varier la somme comme le taux, alors que leur produit est constant. « Baisse de 1 % » retranche les deux taux.",
+      "difficulty": 2
+    }
+  ]
+}

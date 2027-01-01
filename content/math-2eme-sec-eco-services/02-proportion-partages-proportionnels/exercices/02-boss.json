@@ -32,30 +32,30 @@
       "difficulty": 2
     },
     {
-      "prompt": "Sur un plan à l'échelle 1/500, un terrain a une aire de 6 cm². Il est vendu 120 DT le m².\nQuel est son prix ?",
+      "prompt": "Un terrain est vendu 18 000 DT, au prix de 120 DT le m². Sur le plan du quartier, il occupe une aire de 6 cm².\nQuelle est l'échelle de ce plan ?",
       "options": [
         {
           "id": "a",
-          "text": "3 600 DT",
-          "misconceptionTag": "math.mes.echelle-aire-rapport-non-carre"
+          "text": "1/50",
+          "misconceptionTag": "math.mes.conversion-aire-facteur-errone"
         },
         {
           "id": "b",
-          "text": "18 000 DT"
+          "text": "1/500"
         },
         {
           "id": "c",
-          "text": "108 000 DT"
+          "text": "1/5 000"
         },
         {
           "id": "d",
-          "text": "1 800 000 DT",
-          "misconceptionTag": "math.mes.conversion-aire-facteur-errone"
+          "text": "1/250 000",
+          "misconceptionTag": "math.mes.echelle-aire-rapport-non-carre"
         }
       ],
       "correctOption": "b",
-      "explanation": "Chaque longueur est multipliée par 500, donc l'aire par 500² = 250 000 : 6 × 250 000 = 1 500 000 cm². Comme 1 m² = 10 000 cm², l'aire réelle est 150 m² et le prix 150 × 120 = 18 000 DT. 3 600 DT compte 1 cm = 5 m, puis 6 × 5 = 30 m². 1 800 000 DT convertit par 100 au lieu de 10 000. 108 000 DT prend un carré de 6 cm de côté.",
-      "difficulty": 2
+      "explanation": "L'aire réelle est 18 000/120 = 150 m², soit 150 × 10 000 = 1 500 000 cm². Du plan à la réalité, l'aire est multipliée par 1 500 000/6 = 250 000. À l'échelle 1/k, ce nombre est k², donc k = √250 000 = 500 : l'échelle est 1/500. 1/250 000 oublie la racine carrée et prend le rapport des aires pour celui des longueurs. 1/50 convertit les m² en cm² par 100 au lieu de 10 000 ; 1/5 000 les convertit par 1 000 000.",
+      "difficulty": 3
     },
     {
       "type": "numeric",
