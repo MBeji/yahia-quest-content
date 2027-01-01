@@ -17,8 +17,8 @@
 <svg viewBox="0 0 340 300">
 <g stroke="#0f172a" stroke-width="1.5"><rect x="130" y="25" width="190" height="65" fill="#e2e8f0"/><rect x="130" y="90" width="190" height="55" fill="#bbf7d0"/><rect x="130" y="145" width="190" height="31" fill="#86efac"/><rect x="130" y="176" width="190" height="94" fill="#bbf7d0"/></g>
 <g stroke="#0f172a" stroke-width="2"><path d="M118 25 H130"/><path d="M118 90 H130"/><path d="M118 145 H130"/><path d="M118 176 H130"/><path d="M118 270 H130"/></g>
-<g font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="225" y="63">عهد الولاة</text><text x="225" y="123">الدولة الأغلبيّة</text><text x="225" y="166">الخلافة الفاطميّة</text><text x="225" y="228">الدولة الزيريّة</text></g>
-<g font-size="14" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="66" y="30">سنة 670 م</text><text x="66" y="95">سنة 800 م</text><text x="66" y="150">سنة 909 م</text><text x="66" y="181">سنة 972 م</text><text x="66" y="275">سنة 1160 م</text></g>
+<g font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="225" y="63">عهد الولاة</text><text x="225" y="123">الدولة الأغلبيّة</text><text x="225" y="166">الخلافة الفاطميّة</text><text x="225" y="228">الدولة الزيريّة</text></g>
+<g font-size="14" fill="#0f172a" text-anchor="middle"><text x="66" y="30">سنة 670 م</text><text x="66" y="95">سنة 800 م</text><text x="66" y="150">سنة 909 م</text><text x="66" y="181">سنة 972 م</text><text x="66" y="275">سنة 1160 م</text></g>
 </svg>
 :::
 
@@ -108,8 +108,8 @@
 <svg viewBox="0 0 340 250">
 <g stroke="#0f172a" stroke-width="1.5"><rect x="180" y="12" width="150" height="62" rx="8" fill="#ffffff"/><rect x="10" y="12" width="150" height="62" rx="8" fill="#ffffff"/><rect x="85" y="108" width="170" height="44" rx="8" fill="#fde68a"/><rect x="50" y="188" width="240" height="52" rx="8" fill="#bbf7d0"/></g>
 <g stroke="#0f6e56" stroke-width="2.5" fill="none"><path d="M235 76 L206 102"/><path d="M208 92 L205 103 L217 102"/><path d="M105 76 L134 102"/><path d="M123 102 L135 103 L132 92"/><path d="M170 154 V182"/><path d="M164 175 L170 183 L176 175"/></g>
-<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="255" y="37">كتب نفيسة</text><text x="85" y="37">مترجمون</text><text x="170" y="135">بيت الحكمة</text><text x="170" y="210">مؤلّفات بالعربيّة</text></g>
-<g font-size="13" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="255" y="60">العراق والشام ومصر</text><text x="85" y="60">قسّيسون من صقليّة</text><text x="170" y="230">فلسفة وتاريخ وجغرافيا وطبّ ونبات</text></g>
+<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="255" y="37">كتب نفيسة</text><text x="85" y="37">مترجمون</text><text x="170" y="135">بيت الحكمة</text><text x="170" y="210">مؤلّفات بالعربيّة</text></g>
+<g font-size="13" fill="#0f172a" text-anchor="middle"><text x="255" y="60">العراق والشام ومصر</text><text x="85" y="60">قسّيسون من صقليّة</text><text x="170" y="230">فلسفة وتاريخ وجغرافيا وطبّ ونبات</text></g>
 </svg>
 :::
 
@@ -287,7 +287,7 @@
 <svg viewBox="0 0 340 240">
 <g stroke="#0f172a" stroke-width="1.5"><rect x="90" y="10" width="160" height="38" rx="8" fill="#ffffff"/><rect x="90" y="72" width="160" height="38" rx="8" fill="#bfdbfe"/><rect x="90" y="134" width="160" height="38" rx="8" fill="#bfdbfe"/><rect x="90" y="196" width="160" height="38" rx="8" fill="#fde68a"/></g>
 <g stroke="#0f6e56" stroke-width="2.5" fill="none"><path d="M170 194 V177"/><path d="M164 184 L170 176 L176 184"/><path d="M170 132 V115"/><path d="M164 122 L170 114 L176 122"/><path d="M170 70 V53"/><path d="M164 60 L170 52 L176 60"/></g>
-<g font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="170" y="34">أوروبا</text><text x="170" y="96">جنوب إيطاليا</text><text x="170" y="158">صقليّة</text><text x="170" y="220">القيروان</text></g>
+<g font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="170" y="34">أوروبا</text><text x="170" y="96">جنوب إيطاليا</text><text x="170" y="158">صقليّة</text><text x="170" y="220">القيروان</text></g>
 </svg>
 :::
 

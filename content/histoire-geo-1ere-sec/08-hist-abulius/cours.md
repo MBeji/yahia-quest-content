@@ -58,8 +58,8 @@
 <svg viewBox="0 0 340 230">
 <path d="M232 26 V200" fill="none" stroke="#0f172a" stroke-width="2"/>
 <g fill="#0f6e56"><circle cx="232" cy="26" r="5"/><circle cx="232" cy="84" r="5"/><circle cx="232" cy="142" r="5"/><circle cx="232" cy="200" r="5"/></g>
-<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="288" y="31">مادوروس</text><text x="288" y="89">قرطاج</text><text x="288" y="147">أثينا وروما</text><text x="288" y="205">قرطاج</text></g>
-<g font-size="14" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="114" y="31">الولادة والدراسة الأولى</text><text x="114" y="89">الدراسة بالجامعة</text><text x="114" y="147">الفلسفة بأثينا، وزيارة روما</text><text x="114" y="205">الاستقرار غالبا والعمل</text></g>
+<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="288" y="31">مادوروس</text><text x="288" y="89">قرطاج</text><text x="288" y="147">أثينا وروما</text><text x="288" y="205">قرطاج</text></g>
+<g font-size="14" fill="#0f172a" text-anchor="middle"><text x="114" y="31">الولادة والدراسة الأولى</text><text x="114" y="89">الدراسة بالجامعة</text><text x="114" y="147">الفلسفة بأثينا، وزيارة روما</text><text x="114" y="205">الاستقرار غالبا والعمل</text></g>
 </svg>
 :::
 
@@ -192,8 +192,8 @@
 <svg viewBox="0 0 340 130">
 <g fill="#ffffff" stroke="#0f172a" stroke-width="1.5"><rect x="248" y="40" width="82" height="44" rx="8"/><rect x="110" y="40" width="100" height="44" rx="8" fill="#fde68a"/><rect x="10" y="40" width="62" height="44" rx="8"/></g>
 <g stroke="#0f6e56" stroke-width="2.5" fill="none"><path d="M244 62 H218"/><path d="M225 56 L217 62 L225 68"/><path d="M106 62 H80"/><path d="M87 56 L79 62 L87 68"/></g>
-<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="289" y="67">إنسان</text><text x="160" y="67">حمار</text><text x="41" y="67">إنسان</text></g>
-<g font-size="13" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="234" y="26">المسخ</text><text x="93" y="26">الخلاص</text><text x="160" y="108">ألوان من العذاب</text></g>
+<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="289" y="67">إنسان</text><text x="160" y="67">حمار</text><text x="41" y="67">إنسان</text></g>
+<g font-size="13" fill="#0f172a" text-anchor="middle"><text x="234" y="26">المسخ</text><text x="93" y="26">الخلاص</text><text x="160" y="108">ألوان من العذاب</text></g>
 </svg>
 :::
 

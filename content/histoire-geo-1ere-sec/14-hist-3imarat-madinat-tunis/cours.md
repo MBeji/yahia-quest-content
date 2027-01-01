@@ -62,9 +62,9 @@
 <rect x="130" y="32" width="80" height="44" rx="4" fill="#fca5a5" stroke="#0f172a" stroke-width="2"/>
 <rect x="112" y="118" width="116" height="56" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
 <circle cx="170" cy="230" r="5" fill="#0f172a"/>
-<g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="170" y="59">القصبة</text><text x="170" y="141">الأسواق</text><text x="170" y="162">جامع الزيتونة</text><text x="170" y="251">باب البحر</text><text x="170" y="294">بحيرة تونس</text></g>
-<g font-size="12" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="268" y="66">ربض</text><text x="268" y="82">الأقواس</text><text x="294" y="142">ربض</text><text x="294" y="158">باب سويقة</text><text x="74" y="66">ربض</text><text x="74" y="82">السلطان</text><text x="46" y="142">ربض</text><text x="46" y="158">باب الجزيرة</text></g>
-<g font-size="13" font-weight="700" fill="#64748b" text-anchor="middle" direction="rtl"><text x="170" y="20">الغرب</text><text x="170" y="324">الشرق</text></g>
+<g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="170" y="59">القصبة</text><text x="170" y="141">الأسواق</text><text x="170" y="162">جامع الزيتونة</text><text x="170" y="251">باب البحر</text><text x="170" y="294">بحيرة تونس</text></g>
+<g font-size="12" fill="#0f172a" text-anchor="middle"><text x="268" y="66">ربض</text><text x="268" y="82">الأقواس</text><text x="294" y="142">ربض</text><text x="294" y="158">باب سويقة</text><text x="74" y="66">ربض</text><text x="74" y="82">السلطان</text><text x="46" y="142">ربض</text><text x="46" y="158">باب الجزيرة</text></g>
+<g font-size="13" font-weight="700" fill="#64748b" text-anchor="middle"><text x="170" y="20">الغرب</text><text x="170" y="324">الشرق</text></g>
 </svg>
 :::
 
@@ -163,7 +163,7 @@
 <g fill="#0f172a"><path d="M152 112 V96 A7 7 0 0 1 166 96 V112 Z"/><path d="M174 112 V96 A7 7 0 0 1 188 96 V112 Z"/></g>
 <path d="M100 280 H240" stroke="#0f172a" stroke-width="2"/>
 <g stroke="#0f6e56" stroke-width="1.5"><path d="M190 50 H232"/><path d="M108 70 H122"/><path d="M194 102 H232"/><path d="M108 200 H126"/></g>
-<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="278" y="55">جوسق صغير</text><text x="76" y="75">شرفات</text><text x="284" y="107">نوافذ مزدوجة</text><text x="62" y="205">معيّنات</text></g>
+<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="278" y="55">جوسق صغير</text><text x="76" y="75">شرفات</text><text x="284" y="107">نوافذ مزدوجة</text><text x="62" y="205">معيّنات</text></g>
 </svg>
 :::
 
@@ -296,7 +296,7 @@
 <g fill="#fdba74" stroke="#0f172a" stroke-width="1.5"><path d="M165 133.0 V154.3 L175 143.2 V133.0 Z"/><path d="M143 133.4 V178.8 L153 167.7 V133.4 Z"/><path d="M121 133.8 V203.3 L131 192.2 V133.8 Z"/><path d="M99 134.2 V192.8 L109 203.5 V134.2 Z"/><path d="M77 134.6 V169.0 L87 179.8 V134.6 Z"/><path d="M55 135.0 V145.3 L65 156.1 V135.0 Z"/><path d="M165 143.2 A6.0 6.0 0 0 0 153 143.2 V133.2 H165 Z"/><path d="M143 143.6 A6.0 6.0 0 0 0 131 143.6 V133.6 H143 Z"/><path d="M121 144.0 A6.0 6.0 0 0 0 109 144.0 V134.0 H121 Z"/><path d="M99 144.4 A6.0 6.0 0 0 0 87 144.4 V134.4 H99 Z"/><path d="M77 144.8 A6.0 6.0 0 0 0 65 144.8 V134.8 H77 Z"/></g>
 <path d="M336 126.0 L4 132.0" stroke="#1d4ed8" stroke-width="6"/>
 <path d="M30 112 H8 M15 105 L7 112 L15 119" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
-<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="262" y="98">جبل</text><text x="115" y="228">واد</text><text x="262" y="156">نفق للماء</text><text x="112" y="116">قناطر</text><text x="40" y="98">نحو تونس</text></g>
+<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="262" y="98">جبل</text><text x="115" y="228">واد</text><text x="262" y="156">نفق للماء</text><text x="112" y="116">قناطر</text><text x="40" y="98">نحو تونس</text></g>
 </svg>
 :::
 

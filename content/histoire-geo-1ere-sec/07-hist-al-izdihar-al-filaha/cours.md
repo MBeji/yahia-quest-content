@@ -8,14 +8,14 @@
 <svg viewBox="0 0 340 250">
 <path d="M210 26 V224" fill="none" stroke="#0f172a" stroke-width="2"/>
 <g fill="#0f6e56"><circle cx="210" cy="26" r="5"/><circle cx="210" cy="75" r="5"/><circle cx="210" cy="125" r="5"/><circle cx="210" cy="175" r="5"/><circle cx="210" cy="224" r="5"/></g>
-<g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl">
+<g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">
 <text x="276" y="31">نهاية القرن I م</text>
 <text x="276" y="80">بداية القرن II م</text>
 <text x="276" y="180">180-192 م</text>
 <text x="276" y="130">117-138 م</text>
 <text x="276" y="229">نهاية القرن III م</text>
 </g>
-<g font-size="14" fill="#0f172a" text-anchor="middle" direction="rtl">
+<g font-size="14" fill="#0f172a" text-anchor="middle">
 <text x="102" y="31">تغيّر السياسة الرومانيّة</text>
 <text x="102" y="80">صدور قانون منسيانا</text>
 <text x="102" y="130">حكم هادريانوس</text>
@@ -141,7 +141,7 @@
 <path d="M220 130 V80 A50 36 0 0 1 320 80 V130 Z" fill="#e7d3a8" stroke="#0f172a" stroke-width="1.5"/>
 <path d="M232 122 V94 H308 V122 Z" fill="#38bdf8" stroke="#0f172a" stroke-width="1.5"/>
 <path d="M212 130 H328" stroke="#0f172a" stroke-width="2"/>
-<g font-size="14" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="95" y="34">قناة الماء</text><text x="95" y="154">حنايا</text><text x="270" y="154">صهريج</text></g>
+<g font-size="14" fill="#0f172a" text-anchor="middle"><text x="95" y="34">قناة الماء</text><text x="95" y="154">حنايا</text><text x="270" y="154">صهريج</text></g>
 </svg>
 :::
 
@@ -238,10 +238,10 @@
 
 ::: figure من يوفّر الحاجيات الغذائيّة لروما ؟
 <svg viewBox="0 0 340 170">
-<g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="170" y="22">في مرحلة أولى : ولايتان</text><text x="170" y="102">مع نهاية القرن III م : ولاية واحدة</text></g>
+<g font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="170" y="22">في مرحلة أولى : ولايتان</text><text x="170" y="102">مع نهاية القرن III م : ولاية واحدة</text></g>
 <rect x="20" y="32" width="200" height="34" fill="#0f6e56" stroke="#0f172a"/><rect x="220" y="32" width="100" height="34" fill="#f59e0b" stroke="#0f172a"/>
 <rect x="20" y="112" width="300" height="34" fill="#0f6e56" stroke="#0f172a"/>
-<g font-size="14" font-weight="700" text-anchor="middle" direction="rtl"><text x="120" y="54" fill="#ffffff">إفريقيا : الثلثان</text><text x="270" y="54" fill="#0f172a">مصر : الثلث</text><text x="170" y="134" fill="#ffffff">إفريقيا : الكلّ</text></g>
+<g font-size="14" font-weight="700" text-anchor="middle"><text x="120" y="54" fill="#ffffff">إفريقيا : الثلثان</text><text x="270" y="54" fill="#0f172a">مصر : الثلث</text><text x="170" y="134" fill="#ffffff">إفريقيا : الكلّ</text></g>
 </svg>
 :::
 

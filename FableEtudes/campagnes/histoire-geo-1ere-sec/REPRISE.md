@@ -1,8 +1,15 @@
 # Reprise — histoire-géographie de 1ère secondaire (`histoire-geo-1ere-sec`)
 
-Branche `wip/histoire-geo-1ere-sec` (réservation). Commencée le 2027-01-01.
-- **Histoire (18 leçons)** : R-7 faite le 2027-01-01 (`r7-journal.md`), sections à jour dans `parts/LNN.md` et dans la fiche (`fiche.py remettre`).
-- **Géographie (16 leçons)** : bloquée, manuel 206103P00 (11,9 Mo) hors de portée du connecteur ; téléchargement par lien refusé par
-  le réseau de la session. Il faut le manuel en morceaux de moins de 10 Mo au Drive.
-- **Étape en cours** : chapitres 01 à 16 écrits ; 17 et 18 à écrire ; audits par groupes de 3 chapitres (un rapport dans `audits/` = chapitre audité),
-- **Publication** : seulement sur le oui de Mohamed (fusion vers main = mise en ligne). Rester sur `wip/` ou en brouillon + `no-automerge` d'ici là.
+Branche `wip/histoire-geo-1ere-sec`, PR en brouillon avec le label `no-automerge`. État au 2027-01-01.
+
+- **Histoire, chapitres 01 à 18 : finis.** R-7 intégrale (`r7-journal.md`), écriture (`brief-auteur.md`), audit de chaque chapitre
+  (`audits/<slug>.md`, 540 questions re-résolues à l'aveugle, 0 clé fausse), 112 questions retouchées re-résolues par un autre relecteur
+  (`audits/relecture-finale-*.md`), contrôles du moteur verts.
+- **Publication : attend le oui de Mohamed** (fusion vers main = mise en ligne). Sur son oui : `git fetch`, rejouer la branche sur `origin/main`
+  s'il a avancé, `content:catalogue` et `content:gates -- --tranche`, retirer le label, passer la PR en prête, fusionner au vert (une branche `wip/` n'est
+  jamais fusionnée toute seule), puis suivre `apply-content.yml` et vérifier en base (18 chapitres, 540 questions).
+- **Géographie, chapitres 19 à 34 : bloquée.** Manuel 206103P00 (11,9 Mo) hors de portée du connecteur ; relais par lien refusé par le
+  réseau de la session. Il faut le manuel au Drive en PDF de moins de 10 Mo. Ensuite : transcription par vision (§ 4 de la fiche pour les pages),
+  R-7, écriture avec le même brief (`domain` « الجغرافيا »), audit ; ajouter `206103P00` aux `manuels` de `subject.json` et la géographie à sa description.
+- **Outils** : `fiche.py` (découper / remettre les leçons), `controle.py`, `relire.py`, `addtag.py`.
+- **Non vu** : le rendu dans l'application (Chromium absent ; les 50 figures ont été rendues avec sharp et regardées).

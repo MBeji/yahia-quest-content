@@ -5,8 +5,8 @@
 > - **Manuel élève — التاريخ (Histoire)** : `207103P00.pdf` (`cnp-officiel/manuels/secondaire/c1/eleve/`) — 224 p. **Pages lues** : p.2–5 (© + مقدمة), **p.11–220 (leçons 1–18 = HISTOIRE COMPLÈTE à profondeur de génération, §2bis)**, p.221–224 (فهرس). Provenance des leçons 7–18 : voir ci-dessous.
 > - **Manuel élève — الجغرافيا (Géographie)** : `206103P00.pdf` (`…/eleve/`) — 120 p. **Pas de فهرس** ; le **chapitrage est établi et codifié** (16 leçons / 3 modules — §2, §4, manifest) par **reconnaissance vision (workflow, 2026-07-19)**. ⚠️ **Contenu des 16 leçons NON transcrit** : la recon a survolé les pages pour en tirer la structure — **les pages géo restent à lire à profondeur de génération** (`pagesLues` géo volontairement non gonflées).
 >
-> **Transcrit le** : 2026-07-18/19. **Statut** : `partielle` · profondeur `mixte` → **⛔ GÉNÉRATION INTERDITE** tant que la matière n'est pas complète (R-5).
-> **Provenance des transcriptions (histoire = complète 18/18)** : leçons **1–6** en vision directe (orchestrateur) ; leçons **7–18** par **sous-agents vision (workflows parallèles, 2026-07-19 — lots de 4)** — fidèles (sources citées verbatim, chiffres occidentaux, figures décrites d'après légende, أطالع/تقويم résumés R-2), **R-7 indépendante à faire** sur les leçons **7–18** avant promotion. **Reste pour la matière : la GÉOGRAPHIE entière** (3 modules, `first-pass` — chapitrage à établir, pas de فهرس).
+> **Transcrit le** : 2026-07-18/19 ; **relecture R-7 intégrale de l'histoire le 2027-01-01**. **Statut** : `partielle` (géographie à lire) → **génération ouverte sur les 18 chapitres d'histoire seulement** (`chapitresGeneration` du registre, R-5 lu au chapitre) ; ⛔ géographie interdite tant qu'elle n'est pas transcrite.
+> **Provenance (histoire, 18/18)** : transcription en vision, puis relecture indépendante de toutes les pages (p.11–220) à l'image par quatre relecteurs en contexte vierge ; journal : `FableEtudes/campagnes/histoire-geo-1ere-sec/r7-journal.md`. Chaque leçon finit par une « Synthèse » et des « Anomalies » (à ne jamais interroger). **Reste : la GÉOGRAPHIE entière** (16 leçons), manuel `206103P00` de 11,9 Mo hors de portée du connecteur Drive.
 > **Langue d'enseignement** : `ar` (constatée : manuels intégralement en arabe ; conforme à `docs/lycee-architecture.md` §4 — matière `ar`, pas de bascule fr). **gradeSlug** : `1ere-sec`. **subject id** attendu : `histoire-geo-1ere-sec` (sujet combiné histoire+géographie — cf. overlay `prof-histoire-geo-lycee`).
 > **Provenance / droits** : corpus officiel CNP (المركز الوطني البيداغوجي, © p.2 des deux manuels) — R-2 OK. Manuels « مطابق للبرنامج الرّسمي في صيغته الجديدة » (préface, 2003) → font référence (aucun guide enseignant au corpus).
 
@@ -87,7 +87,7 @@ _Le manuel géo **ne comporte pas de فهرس** ; le chapitrage ci-dessous (16 l
 
 ## 2bis. Contenu détaillé des leçons transcrites (profondeur de génération)
 
-> Transcription **fidèle** des leçons déjà lues intégralement en vision. Chaque activité/document décrit individuellement, encadrés (`تعريف بمفهوم` / `معطيات مكمّلة` / `أدعّم مكتسباتي`) restitués verbatim, sources citées. **État** : **histoire COMPLÈTE (18/18)** à profondeur de génération (leçons 1–6 vision directe ; 7–18 sous-agents workflow — R-7 à faire sur 7–18). En `first-pass` : **géo entière** (3 modules, chapitrage à établir). Chiffres occidentaux (source, respectée).
+> Transcription **fidèle** des leçons déjà lues intégralement en vision. Chaque activité/document décrit individuellement, encadrés (`تعريف بمفهوم` / `معطيات مكمّلة` / `أدعّم مكتسباتي`) restitués verbatim, sources citées. **État** : **histoire COMPLÈTE (18/18)**, relue R-7 en entier le 2027-01-01. **Géographie** : chapitrage établi, contenu à transcrire. Chiffres occidentaux (source, respectée).
 
 ### الوحدة الأولى — المحور الأول : قرطاج البونيّة وإشعاعها في المتوسّط
 
@@ -1736,12 +1736,6 @@ _إضاءات حول تاريخ تونس في العصر الحديث._
 
 ## 6. Incertitudes / à revérifier
 
-- **Palier 1 = STRUCTURE (first-pass)** : cette fiche établit l'**ossature** (histoire : 18 leçons/3 unités, vérifiées au فهرس + crédits ; géo : 3 modules). Le **contenu de génération** (activités décrites une à une, `تعريف بمفهوم` verbatim, intitulés de وثائق, exercices/consignes, vocabulaire officiel — R-5) reste **entièrement à transcrire** → **⛔ génération interdite** (statut `partielle`/`first-pass`).
-- **Histoire — pages de fin** : dérivées des pages de départ du فهرس (fin de leçon = départ suivant − 1) ; la leçon 18 (p.195–220) englobe d'éventuels نصوص للمطالعة de fin d'ouvrage — à confirmer en lecture.
-- **Géographie — pas de فهرس** : bornes de modules approximatives (sondage p.5/25/45/116) ; le découpage fin en leçons et les **intitulés officiels** doivent être relevés sur les ouvreurs/titres du manuel `206103` (aucune invention — R-5).
-- **Couche-texte cassée** (mojibake) sur les deux manuels : transcription **par vision** obligatoire ; cartes/figures à décrire (pdftotext ne les rend pas).
-- **Reprise (R-4)** : **histoire terminée (18/18 à profondeur)**. **Reste = la GÉOGRAPHIE** (`206103`, 120 p.) : (1) établir le chapitrage des 3 modules (pas de فهرس — relever les titres de leçons sur les pages internes de chaque module : M1 ~p.5–44, M2 ~p.45–112, M3 ~p.113–117) → compléter §2/§4 + manifest ; (2) transcrire les leçons à profondeur (par tranches ou workflow lotti ~4 agents). Rendu : `pdftoppm -png -r 150 -f <p1> -l <p2> 206103P00.pdf`.
-- **R-7 (histoire)** : re-vérification indépendante des leçons **7–18** (transcrites par agents) contre le PDF `207103` avant promotion — protocole sondage dirigé A5.2 (100 % du critique : encadrés verbatim, chiffres, sources ; ≥15 % du reste). Peut se faire par workflow (un agent-vérificateur par lot de leçons, contexte vierge, contre la source).
-- **⚙️ Workflow parallèle (2026-07-19)** : la campagne peut relancer les leçons manquantes via un workflow multi-agents (une leçon = un agent vision, PNG pré-rendus) — **efficace mais gourmand** : 12 agents ont consommé ~770 k tokens et heurté la **limite d'usage de session** (4/12 abouties). Relancer par **lots de ~4 agents** après reset (9:50am Africa/Tunis) pour rester sous la limite.
-- **R-7 à faire** sur les leçons transcrites par agents (7, 8, 11, 13) avant toute promotion : re-vérification indépendante contre les PDF sources (sondage dirigé, A5.2).
-- **Cartes/figures histoire non levées** : les وثائق-images (ex. leçon 2 : بعل حمّون, تانيت, معبد التوفاة, نقيشة, رسم كركوان) sont **décrites** d'après leur légende, non redessinées — à illustrer (SVG/description) au LOT B si la mission les mobilise (axe 5).
+- **Histoire** : les incertitudes sont dans la rubrique « Anomalies » de chaque leçon (§ 2bis) ; aucune ne sert de question.
+- **Géographie (`206103`, 120 p.)** : 16 leçons à transcrire **par vision** (couche texte brouillée, cartes et graphiques à décrire), bornes de pages au § 4. Préalable : le manuel au Drive en fichiers de moins de 10 Mo.
+- Les figures d'histoire sont décrites d'après l'image, non redessinées.

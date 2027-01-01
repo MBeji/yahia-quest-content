@@ -22,8 +22,8 @@
 ::: figure أين قضّى ابن خلدون حياته ؟ الشريط يجمع السنوات في كلّ مكان، ولا يرتّبها في الزمن
 <svg viewBox="0 0 340 122">
 <g stroke="#0f172a" stroke-width="2"><rect x="222" y="34" width="96" height="40" fill="#99d3c3"/><rect x="118" y="34" width="104" height="40" fill="#f3d9a4"/><rect x="22" y="34" width="96" height="40" fill="#c9d6ea"/></g>
-<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="270" y="59">24 سنة</text><text x="170" y="59">26 سنة</text><text x="70" y="59">24 سنة</text></g>
-<g font-size="13" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="270" y="96">تونس</text><text x="170" y="96">المغرب والأندلس</text><text x="70" y="96">مصر</text><text x="170" y="22" font-weight="700">74 سنة بين الولادة والوفاة</text></g>
+<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="270" y="59">24 سنة</text><text x="170" y="59">26 سنة</text><text x="70" y="59">24 سنة</text></g>
+<g font-size="13" fill="#0f172a" text-anchor="middle"><text x="270" y="96">تونس</text><text x="170" y="96">المغرب والأندلس</text><text x="70" y="96">مصر</text><text x="170" y="22" font-weight="700">74 سنة بين الولادة والوفاة</text></g>
 </svg>
 :::
 
@@ -72,8 +72,8 @@
 <svg viewBox="0 0 340 236">
 <rect x="14" y="76" width="312" height="44" rx="8" fill="#0f6e56" opacity="0.16"/>
 <g fill="none" stroke="#0f172a" stroke-width="2"><rect x="14" y="22" width="312" height="44" rx="8"/><rect x="14" y="76" width="312" height="44" rx="8" stroke="#0f6e56" stroke-width="3"/><rect x="14" y="130" width="312" height="44" rx="8"/><rect x="14" y="184" width="312" height="44" rx="8"/></g>
-<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="272" y="49">مقدّمة</text><text x="272" y="103">الكتاب الأوّل</text><text x="272" y="157">الكتاب الثاني</text><text x="272" y="211">الكتاب الثالث</text></g>
-<g font-size="13" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="118" y="41">فضل علم التاريخ</text><text x="118" y="58">وأغلاط المؤرّخين</text><text x="118" y="95">العمران : الملك والكسب</text><text x="118" y="112">والصنائع والعلوم</text><text x="118" y="149">أخبار العرب</text><text x="118" y="166">وأجيالهم ودولهم</text><text x="118" y="203">أخبار البربر ودولهم</text><text x="118" y="220">بديار المغرب</text></g>
+<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="272" y="49">مقدّمة</text><text x="272" y="103">الكتاب الأوّل</text><text x="272" y="157">الكتاب الثاني</text><text x="272" y="211">الكتاب الثالث</text></g>
+<g font-size="13" fill="#0f172a" text-anchor="middle"><text x="118" y="41">فضل علم التاريخ</text><text x="118" y="58">وأغلاط المؤرّخين</text><text x="118" y="95">العمران : الملك والكسب</text><text x="118" y="112">والصنائع والعلوم</text><text x="118" y="149">أخبار العرب</text><text x="118" y="166">وأجيالهم ودولهم</text><text x="118" y="203">أخبار البربر ودولهم</text><text x="118" y="220">بديار المغرب</text></g>
 </svg>
 :::
 
@@ -257,9 +257,9 @@
 <g fill="none" stroke="#0f172a" stroke-width="2"><rect x="186" y="12" width="140" height="40" rx="8"/><rect x="14" y="12" width="140" height="40" rx="8"/></g>
 <g fill="none" stroke="#0f6e56" stroke-width="2"><path d="M318 52 V178"/><path d="M318 82 H306 M318 114 H306 M318 146 H306 M318 178 H306"/><path d="M146 52 V126"/><path d="M146 82 H136 M146 126 H136"/><path d="M246 194 V210"/></g>
 <rect x="166" y="210" width="160" height="80" rx="8" fill="none" stroke="#0f6e56" stroke-width="2"/>
-<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="256" y="37">علوم عقليّة</text><text x="84" y="37">علوم نقليّة</text></g>
-<g font-size="13" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="246" y="87">المنطق</text><text x="246" y="119">العلم الطبيعي</text><text x="246" y="151">العلم الالهي</text><text x="246" y="183">الناظر في المقادير</text><text x="74" y="80">علوم الشريعة</text><text x="74" y="97">القرآن، الكلام</text><text x="74" y="124">علوم اللسان العربي</text><text x="74" y="141">النحو، اللغة</text></g>
-<g font-size="13" fill="#0f172a" text-anchor="middle" direction="rtl"><text x="246" y="230">الهندسة</text><text x="246" y="247">الارتماطيقي</text><text x="246" y="264">الموسيقى</text><text x="246" y="281">الهيئة</text></g>
+<g font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle"><text x="256" y="37">علوم عقليّة</text><text x="84" y="37">علوم نقليّة</text></g>
+<g font-size="13" fill="#0f172a" text-anchor="middle"><text x="246" y="87">المنطق</text><text x="246" y="119">العلم الطبيعي</text><text x="246" y="151">العلم الالهي</text><text x="246" y="183">الناظر في المقادير</text><text x="74" y="80">علوم الشريعة</text><text x="74" y="97">القرآن، الكلام</text><text x="74" y="124">علوم اللسان العربي</text><text x="74" y="141">النحو، اللغة</text></g>
+<g font-size="13" fill="#0f172a" text-anchor="middle"><text x="246" y="230">الهندسة</text><text x="246" y="247">الارتماطيقي</text><text x="246" y="264">الموسيقى</text><text x="246" y="281">الهيئة</text></g>
 </svg>
 :::
 

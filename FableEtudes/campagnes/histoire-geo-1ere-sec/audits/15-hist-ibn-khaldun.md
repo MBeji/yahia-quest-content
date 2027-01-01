@@ -28,3 +28,5 @@ la clé de `04-defi` Q4. L'étape parle maintenant de l'élève devenu enseignan
 - « 752 هـ » (03-revision Q4, explication) : calcul annoncé comme tel.
 
 QUESTIONS MODIFIÉES : 01-pratique Q3, 02-boss Q4, 02-boss Q5, 03-revision Q2, 04-defi Q4
+
+> Après audit : `direction="rtl"` retiré des trois figures ; le moteur pose déjà `unicode-bidi: plaintext` (« 24 سنة » s'y lit dans le bon sens), et `course-figures.md` interdit de copier cet attribut.
