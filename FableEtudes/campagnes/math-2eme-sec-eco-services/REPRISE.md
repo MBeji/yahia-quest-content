@@ -11,6 +11,7 @@
 - [x] Cohérence des 13 cours (`audits/COHERENCE.md`), appliquée
 - [x] Passe finale à l'aveugle par d'autres relecteurs : 442 clés justes ; 1 BLOCKER corrigé (ch. 09, remise en ordre à deux ordres valables)
 - [x] Contrôles locaux `content:gates -- --tranche` verts
+- [x] PR 1620 en brouillon, label `no-automerge`, Content CI verte (dispatchée sur la branche `wip/`)
 - [ ] Accord de Mohamed, puis livraison : pousser le même contenu sur une branche sans préfixe `wip/` (Auto PR ouvre la PR, automerge fusionne au vert), suivre `apply-content`, vérifier en base, fermer la branche `wip/`
 
 ## Non vérifié
