@@ -96,7 +96,7 @@ Lecture des colonnes :
 
 | Matière (`sujet`) | Fiche | Chapitres | Anciens examens | Reste à faire |
 | --- | --- | --- | --- | --- |
-| arabe (`arabic-4eme`) | ⚠️ partielle 3 % | 8/8 | — pas d'examen national | compléter la fiche |
+| arabe (`arabic-4eme`) | ⚠️ partielle 3 % | 12/12 | — pas d'examen national | sonder 5 pages de `101411` (ص 50–94) à l'image, compléter la fiche |
 | islamique (`education-islamique-4eme`) | ⚠️ partielle 27 % | 15 | — pas d'examen national | compléter la fiche |
 | eveil (`eveil-scientifique-4eme`) | ⚠️ partielle 9 % | 8/8 | — pas d'examen national | compléter la fiche |
 | francais (`french-4eme`) | ⚠️ partielle 20 % | 6/6 | — pas d'examen national | compléter la fiche |
