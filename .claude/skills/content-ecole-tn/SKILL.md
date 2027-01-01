@@ -207,7 +207,10 @@ La **notation reste standard** (chiffres 0–9, etc. — règle ci-dessus) ; cet
    **and the manuel élève** — lessons, examples, exercises, depth; one source ⇒ reference, several ⇒
    combined); **(b)** the **Taybah school file** (`programmes-officiels/<école>/<gradeSlug>.md`) as **verification +
    trimester sequencing** complement; **(c)** web only to fill genuine gaps (`tunisiecollege.net`,
-   `tadris.tn`, edunet/CNP). Establish the exact notions the chapter must cover — faithful to the CNP.
+   `tadris.tn`, edunet/CNP, and **Scribd for the Ministry's official programme only** — « البرامج الرسمية »,
+   owner decision 2027-01-01; how to read it and where it ranks: `content/programmes-officiels/README.md`,
+   § « Le programme officiel sur Scribd »). Establish the exact notions the chapter must cover — faithful to the
+   CNP.
    ⛔ **Don't render→vision the CNP scans here** — that's the persistence session's job (consume its
    transcription). If `programme/<gradeSlug>/<matière>.md` is missing, stop: the unit is blocked on the
    persistence layer (`programme/_INDEX.md`). Heed the Taybah files' `[?]`/`[sic]` markers.

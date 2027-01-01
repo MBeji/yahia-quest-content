@@ -46,6 +46,9 @@ d'écriture (`content-ecole-tn`, `content-cours`, `content-interactif`, `prof-*`
   les ré-héberge, tu ne prends que le document du Ministère, tel quel ; le corrigé rédigé par le site ou
   par un enseignant, ses commentaires, comme le devoir d'un établissement, restent une source web.
   Origine d'un corrigé douteuse ⇒ il est tiers.
+  **Le programme officiel du Ministère** (« البرامج الرسمية ») se lit sur **Scribd** (décision du 2027-01-01),
+  pour ce document seul : mode d'emploi et rang dans `content/programmes-officiels/README.md`, § « Le
+  programme officiel sur Scribd ». Tout le reste de Scribd reste écarté.
   **Source du WEB** (site de devoirs, blog d'enseignant, portail d'annales) : profil `source-web` de la
   méthode — déclare le **tier** avant le premier token. T0 (veille), T1 (lien sortant) et T2′ (génération
   inspirée) ne demandent aucune autorisation ; seule la **transcription (T2)** en exige une, écrite. Tu

@@ -28,9 +28,13 @@ Pour un couple **(niveau, matière)** :
    à lire et combiner** : le **guide enseignant** (guide méthodologique / الدليل المرجعي) = le **programme**
    (compétences, progression, bornes) ; le **manuel élève** = contenu/exemples/exercices/profondeur.
    Render→vision **les deux**. Toute transcription reste **revérifiable ici**.
-2. **Fichiers école (Taybah) = vérification + séquençage par trimestre + complément de détail.** Signaler
+2. **Programme officiel du Ministère (« البرامج الرسمية »), lu sur Scribd** = complément du corpus CNP : il
+   dit, objectif par objectif, ce qui relève de chaque année, et sert à **contrôler qu'aucune notion ne
+   manque** à la fiche. Il ne remplace ni le guide ni le manuel. Mode d'emploi : § « Le programme officiel
+   sur Scribd ».
+3. **Fichiers école (Taybah) = vérification + séquençage par trimestre + complément de détail.** Signaler
    les divergences ; ne jamais sortir du scope CNP pour suivre l'école.
-3. **Web** (tadris.tn, tunisiecollege.net) seulement pour combler un manque ponctuel.
+4. **Web** (tadris.tn, tunisiecollege.net) seulement pour combler un manque ponctuel.
 
 ## 📚 Le corpus CNP (téléchargé)
 
@@ -58,6 +62,34 @@ Pour un couple **(niveau, matière)** :
 - **Compléter le corpus** : verser le PDF manquant dans le Drive (même nommage `<code><tome>.pdf`) et
   mettre à jour `index.csv` ; `_dl-manuels.sh` (téléchargement depuis le CNP) ne marche que depuis un poste
   local.
+
+## 📜 Le programme officiel sur Scribd
+
+Décision de Mohamed (2027-01-01) : **`scribd.com` est une référence pour le programme officiel**, et pour
+lui seul. Edunet, qui publie les « البرامج الرسمية », refuse l'accès automatisé. Les devoirs, séries,
+exercices et corrigés qu'on trouve sur Scribd restent écartés
+([étude 27, annexe A.2](../../FableEtudes/27-sources-web-tierces/ETUDE.md)).
+
+- **Quand** : à l'étape 3 de [`campagne`](../../.claude/skills/campagne/SKILL.md), en écrivant ou en
+  complétant une fiche. La génération, elle, ne lit que la fiche.
+- **Lire** : ouvrir la page dans un **navigateur** et lire les pages **à l'image**. Une lecture simple
+  (fetch) ne rend que le titre, et la couche texte arabe est brouillée. La lecture se fait sans compte ;
+  le téléchargement en demande un : ne pas en créer.
+- **Reconnaître** : la copie est déposée par un **particulier**, pas par le Ministère. Vérifier sur les pages
+  elles-mêmes le titre « البرامج الرسمية », le degré, les années et la matière ; un doute ⇒ elle sort.
+- **Colonnes par année** : un même document couvre tout un degré. Ne retenir que ce qui est coché pour
+  l'année de la fiche.
+- **Rang** : le **corpus CNP garde l'autorité**. Une notion du programme absente de la fiche se cherche
+  d'abord dans le guide et le manuel. Un écart entre les documents se note dans la fiche, page contre page,
+  et ne se tranche jamais en silence (exemple : [arabe 4ème](programme/4eme-base/arabe.md), § 2 quinquies).
+- **Citer** : adresse, pages et date de lecture, dans les sources de la fiche. Une copie sans date se dit
+  « non datée ». Le registre `suivi/` ne compte que les PDF du CNP : Scribd n'y entre pas.
+
+| Document | Couvre | Constaté |
+| --- | --- | --- |
+| [البرامج الرسمية للدرجة الثانية من التعليم الأساسي — arabe](https://fr.scribd.com/document/826173914/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9) | arabe, **3ème et 4ème** de base, une colonne par année | 22 pages, non daté, lu en entier le 2027-01-01 |
+
+Tout autre programme officiel lu sur Scribd ajoute sa ligne ici.
 
 ## 📇 Suivi de transcription : le registre machine-vérifiable (`suivi/`)
 
@@ -164,7 +196,7 @@ Règles transverses :
 
 - **Programmes officiels « standalone »** : Edunet (`البرامج الرسمية`) **bloque l'accès automatisé** (403,
   WAF). Les **guides enseignant** du corpus CNP couvrent le programme ; pour les booklets formels →
-  navigateur (Chrome MCP) ou fourniture manuelle.
+  **Scribd** (§ « Le programme officiel sur Scribd »), sinon navigateur (Chrome MCP) ou fourniture manuelle.
 - **Taybah** : 5ème T2 manquant ; niveaux 4ème/6ème non fournis.
 - Corpus CNP = **scans** (lisibilité par page-range/OCR).
 
@@ -173,6 +205,7 @@ Règles transverses :
 1. **CNP** : `bash cnp-officiel/_dl-manuels.sh` (résumable) → puis régénérer `cnp-officiel/CATALOGUE.md`.
 2. **École** : `programmes-officiels/<école>/<gradeSlug>.md` (transcription fidèle : terminologie d'origine,
    chiffres latins 0-9 même en arabe, `[sic]`/`[?]`, fichiers source en bas) + ligne dans la table ci-dessus.
+3. **Programme officiel sur Scribd** : une ligne dans la table du § « Le programme officiel sur Scribd ».
 
 ## 🧭 Manifeste de programme & audit de conformité (`content:audit`)
 
