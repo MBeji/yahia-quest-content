@@ -1,0 +1,126 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître des barèmes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une salle des fêtes facture un montant fixe, plus un montant par invité. Pour 80 invités, on paie 1480 DT ; pour 120 invités, 1920 DT.\nCombien d'invités peut-on recevoir avec exactement 2470 DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "133"
+        },
+        {
+          "id": "b",
+          "text": "154"
+        },
+        {
+          "id": "c",
+          "text": "170"
+        },
+        {
+          "id": "d",
+          "text": "224"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Par invité : (1920 − 1480)/(120 − 80) = 11 DT. Fixe : 1480 − 11 × 80 = 600 DT. 11x + 600 = 2470 donne x = 1870/11 = 170. 133 suppose un prix proportionnel de 18,5 DT, tiré de la première facture ; 154 fait de même avec la seconde, à 16 DT. 224 oublie le montant fixe.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un commercial touche 2 % sur la partie de ses ventes qui ne dépasse pas 10 000 DT, et 5 % sur la partie au-delà de 10 000 DT. Ce mois-ci, sa commission est 650 DT.\nQuel est le montant de ses ventes, en DT ?",
+      "answerKey": {
+        "value": 19000,
+        "unit": "DT"
+      },
+      "explanation": "Les 10 000 premiers dinars rapportent 200 DT. 650 dépasse 200, donc les ventes dépassent 10 000 DT, et il reste 650 − 200 = 450 DT à 5 %. 450/0,05 = 9000, donc 10 000 + 9000 = 19 000 DT. On écrit 19000. Diviser 650 par 0,05 donnerait 13 000 : ce serait appliquer 5 % à toutes les ventes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un coursier fait payer une course de x km, en DT :\n• 0,9x + 3 si x ∈ ]0 ; 10]\n• 0,5x + k si x > 10\nIl règle k pour que les deux morceaux de la courbe se rejoignent.\nQuelle valeur de k choisit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À 10 km, le premier morceau donne 0,9 × 10 + 3 = 12. On veut 0,5 × 10 + k = 12, donc k = 7. 3 garde l'ancienne partie fixe, et le prix tomberait à 8 DT juste après 10 km. 12 est le prix à 10 km. 17 ajoute 5 au lieu de le retrancher.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une boulangerie suit son stock de farine, en sacs, jusqu'au jour 10. Après le jour 10, elle continue au même rythme que du jour 8 au jour 10, sans livraison.\n<svg viewBox=\"0 0 330 230\"><title>Nombre de sacs de farine en stock, du jour 0 au jour 10</title><line x1=\"28\" y1=\"202\" x2=\"302\" y2=\"202\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"202\" x2=\"28\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"302,202 295,198.5 295,205.5\" fill=\"#0f172a\"/><polygon points=\"28,28 24.5,35 31.5,35\" fill=\"#0f172a\"/><line x1=\"104.1\" y1=\"199\" x2=\"104.1\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"104.1\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"149.8\" y1=\"199\" x2=\"149.8\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"149.8\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"180.2\" y1=\"199\" x2=\"180.2\" y2=\"205\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"180.2\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"25\" y1=\"147.5\" x2=\"31\" y2=\"147.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"151.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">36</text><line x1=\"25\" y1=\"111.2\" x2=\"31\" y2=\"111.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"115.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><line x1=\"25\" y1=\"50.7\" x2=\"31\" y2=\"50.7\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"54.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">100</text><text x=\"298\" y=\"195\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">jour</text><text x=\"36\" y=\"36\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">sacs</text><line x1=\"104.1\" y1=\"202\" x2=\"104.1\" y2=\"111.2\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"28\" y1=\"111.2\" x2=\"104.1\" y2=\"111.2\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"149.8\" y1=\"202\" x2=\"149.8\" y2=\"111.2\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"180.2\" y1=\"202\" x2=\"180.2\" y2=\"147.5\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"28\" y1=\"147.5\" x2=\"180.2\" y2=\"147.5\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"28\" y1=\"50.7\" x2=\"104.1\" y2=\"111.2\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><line x1=\"104.1\" y1=\"111.2\" x2=\"149.8\" y2=\"111.2\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><line x1=\"149.8\" y1=\"111.2\" x2=\"180.2\" y2=\"147.5\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><circle cx=\"28\" cy=\"50.7\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"104.1\" cy=\"111.2\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"149.8\" cy=\"111.2\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"180.2\" cy=\"147.5\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>\nAu bout de combien de jours, comptés depuis le jour 0, le stock sera-t-il nul ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12,5"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "15,5"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Du jour 8 au jour 10, la pente est (36 − 60)/(10 − 8) = −12 sacs par jour. Il reste 36 sacs au jour 10, soit 36/12 = 3 jours : stock nul au jour 13. 12,5 prolonge le premier rythme, −8, comme si le palier n'existait pas. 15,5 garde ce rythme de 8 sacs après le jour 8. 15 part du jour 10 avec les 60 sacs du jour 8.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On donne une fonction f par intervalles :\n• f(x) = −2x + 5 si x ∈ [−1 ; 2]\n• f(x) = 1 si x ∈ ]2 ; 4]\n• f(x) = 3x − 11 si x ∈ ]4 ; 7]\nQuelle affirmation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f est strictement décroissante sur [−1 ; 4]"
+        },
+        {
+          "id": "b",
+          "text": "f est strictement croissante sur [2 ; 7]"
+        },
+        {
+          "id": "c",
+          "text": "f est croissante sur [−1 ; 7]"
+        },
+        {
+          "id": "d",
+          "text": "f est décroissante sur [−1 ; 4]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les morceaux se rejoignent : f(2) = 1 et 3 × 4 − 11 = 1. Sur [−1 ; 4], f descend puis reste à 1 : elle est décroissante, mais pas strictement à cause du palier. Ce même palier interdit « strictement croissante » sur [2 ; 7]. f(−1) = 7 et f(7) = 10 ne suffisent pas pour dire f croissante sur [−1 ; 7] : entre les deux elle descend à 1.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le coût total de fabrication d'un article est une fonction affine du nombre d'unités. 20 unités coûtent 1300 DT en tout. Pour 50 unités, le coût moyen est 41 DT par unité.\nCalcule, en DT, le coût total de 80 unités.",
+      "answerKey": {
+        "value": 2800,
+        "unit": "DT"
+      },
+      "explanation": "Le coût total de 50 unités est 50 × 41 = 2050 DT. Coût d'une unité de plus : (2050 − 1300)/(50 − 20) = 25 DT. Coût fixe : 1300 − 25 × 20 = 800 DT. Pour 80 unités : 25 × 80 + 800 = 2800 DT. Le coût moyen baisse quand la quantité augmente, donc 80 × 41 = 3280 est trop grand.",
+      "difficulty": 3
+    }
+  ]
+}

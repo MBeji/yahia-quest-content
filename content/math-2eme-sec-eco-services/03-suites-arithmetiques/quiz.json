@@ -1,0 +1,158 @@
+{
+  "title": "Test de compréhension ⭐ : Les suites arithmétiques",
+  "questions": [
+    {
+      "prompt": "Une boulangerie note uₙ le nombre de pains vendus le n-ième jour de juin, pour n de 1 à 30.\nQue représente la différence uₙ₊₁ − uₙ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un pain de plus, quel que soit le jour n",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        },
+        {
+          "id": "b",
+          "text": "Le total des ventes des jours n et n + 1"
+        },
+        {
+          "id": "c",
+          "text": "L'évolution entre les jours n et n + 1"
+        },
+        {
+          "id": "d",
+          "text": "Les ventes du premier jour de juin",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ₊₁ est la vente du jour n + 1 et uₙ celle du jour n : leur différence mesure l'évolution d'un jour au suivant. Répondre « un pain » ou « le premier jour », c'est soustraire les indices (n + 1 − n = 1) au lieu des valeurs. Le total des deux jours serait uₙ + uₙ₊₁.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quatre grandeurs sont relevées à intervalles réguliers. Laquelle forme une suite arithmétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un prix qui monte de 3 % chaque année",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "b",
+          "text": "Une cuve qui perd 15 litres chaque heure"
+        },
+        {
+          "id": "c",
+          "text": "Un stock divisé par 2 chaque semaine",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "d",
+          "text": "L'aire d'un carré dont le côté gagne 1 m par jour"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La cuve perd toujours la même quantité : uₙ₊₁ − uₙ = −15, donc la suite est arithmétique de raison −15. Une hausse de 3 % et une division par 2 multiplient par un même nombre, elles n'ajoutent pas une somme fixe. Pour le carré, les aires 1, 4, 9 ont pour différences 3 et 5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un capital de 1 500 DT est placé à intérêt simple au taux annuel de 6 %.\nQuelle liste donne, en DT, les sommes disponibles au bout de 1, 2 et 3 ans ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 590 ; 1 685,400 ; 1 786,524",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "b",
+          "text": "1 506 ; 1 512 ; 1 518"
+        },
+        {
+          "id": "c",
+          "text": "90 ; 180 ; 270"
+        },
+        {
+          "id": "d",
+          "text": "1 590 ; 1 680 ; 1 770"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'intérêt annuel est 6 % de 1 500, soit 90 DT, et il reste le même : 1 590 ; 1 680 ; 1 770. La liste 1 590 ; 1 685,400 ; 1 786,524 recalcule 6 % sur le nouveau capital. 1 506 ; 1 512 ; 1 518 ajoute le taux comme si c'étaient des DT. 90 ; 180 ; 270 oublie le capital de départ.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le prix d'un cahier de dessin, en DT, au 1er janvier de l'année 2026 + n est donné par :\nuₙ = 14 + 0,6n\nQuelle phrase traduit cette formule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "14 DT en 2026, puis 600 millimes de plus par an"
+        },
+        {
+          "id": "b",
+          "text": "14 DT en 2026, puis 60 millimes de plus par an",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        },
+        {
+          "id": "c",
+          "text": "14 DT en 2026, puis une hausse de 0,6 % par an",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "d",
+          "text": "14,600 DT en 2026, puis 600 millimes de plus par an"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "u₀ = 14 : c'est le prix en 2026. La raison est 0,6 DT, soit 0,6 × 1000 = 600 millimes, et non 60. Une hausse de 0,6 % par an multiplierait le prix au lieu d'ajouter une somme fixe. 14,600 DT est u₁, le prix de 2027.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un comptable a placé les points Aₙ(n ; uₙ) d'une suite arithmétique, mais il s'est trompé pour un seul point.\n<svg viewBox=\"0 0 300 230\"><title>Six points A₀ à A₅</title><line x1=\"26\" y1=\"204\" x2=\"274\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"26\" y1=\"204\" x2=\"26\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"274,204 267,200.5 267,207.5\" fill=\"#0f172a\"/><polygon points=\"26,26 22.5,33 29.5,33\" fill=\"#0f172a\"/><line x1=\"67.3\" y1=\"201\" x2=\"67.3\" y2=\"207\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"67.3\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"108.7\" y1=\"201\" x2=\"108.7\" y2=\"207\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"108.7\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"150\" y1=\"201\" x2=\"150\" y2=\"207\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"150\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"191.3\" y1=\"201\" x2=\"191.3\" y2=\"207\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"191.3\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"232.7\" y1=\"201\" x2=\"232.7\" y2=\"207\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"232.7\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"23\" y1=\"186.2\" x2=\"29\" y2=\"186.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"20\" y=\"190.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"23\" y1=\"168.4\" x2=\"29\" y2=\"168.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"20\" y=\"172.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"23\" y1=\"150.6\" x2=\"29\" y2=\"150.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"20\" y=\"154.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"23\" y1=\"132.8\" x2=\"29\" y2=\"132.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"20\" y=\"136.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"23\" y1=\"115\" x2=\"29\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"20\" y=\"119\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"23\" y1=\"97.2\" x2=\"29\" y2=\"97.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"20\" y=\"101.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"23\" y1=\"79.4\" x2=\"29\" y2=\"79.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"20\" y=\"83.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">7</text><line x1=\"23\" y1=\"61.6\" x2=\"29\" y2=\"61.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"20\" y=\"65.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"23\" y1=\"43.8\" x2=\"29\" y2=\"43.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"20\" y=\"47.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9</text><text x=\"270\" y=\"197\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">n</text><text x=\"34\" y=\"34\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">uₙ</text><line x1=\"26\" y1=\"204\" x2=\"26\" y2=\"186.2\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"26\" cy=\"186.2\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"36\" y=\"183.2\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A₀</text><line x1=\"67.3\" y1=\"204\" x2=\"67.3\" y2=\"159.5\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"67.3\" cy=\"159.5\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"59.3\" y=\"151.5\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A₁</text><line x1=\"108.7\" y1=\"204\" x2=\"108.7\" y2=\"132.8\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"108.7\" cy=\"132.8\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"100.7\" y=\"124.8\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A₂</text><line x1=\"150\" y1=\"204\" x2=\"150\" y2=\"88.3\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"150\" cy=\"88.3\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"142\" y=\"80.3\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A₃</text><line x1=\"191.3\" y1=\"204\" x2=\"191.3\" y2=\"79.4\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"191.3\" cy=\"79.4\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"183.3\" y=\"71.4\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A₄</text><line x1=\"232.7\" y1=\"204\" x2=\"232.7\" y2=\"52.7\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"232.7\" cy=\"52.7\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"224.7\" y=\"44.7\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A₅</text></svg>\nQuel point est mal placé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le point A₁"
+        },
+        {
+          "id": "b",
+          "text": "Le point A₂"
+        },
+        {
+          "id": "c",
+          "text": "Le point A₃"
+        },
+        {
+          "id": "d",
+          "text": "Le point A₄"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les points d'une suite arithmétique sont alignés. A₀, A₁, A₂ montent de 1,5 à chaque pas : 1 ; 2,5 ; 4. En continuant, on attend 5,5 ; 7 ; 8,5. A₄ et A₅ conviennent, mais A₃ est à 6,5 au lieu de 5,5. Le petit écart entre A₃ et A₄ vient de A₃, pas de A₄.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Du 5 mai au 16 mai inclus, les recettes journalières d'un stand forment une suite arithmétique : 130 DT le 5 mai et 350 DT le 16 mai.\nQuelle est la recette totale de cette période ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 400 DT",
+          "misconceptionTag": "math.suite.nombre-de-termes-faux"
+        },
+        {
+          "id": "b",
+          "text": "2 640 DT",
+          "misconceptionTag": "math.suite.nombre-de-termes-faux"
+        },
+        {
+          "id": "c",
+          "text": "2 880 DT"
+        },
+        {
+          "id": "d",
+          "text": "5 760 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Du 5 au 16 inclus, il y a 16 − 5 + 1 = 12 jours. Total : 12 × (130 + 350)/2 = 2 880 DT. 2 640 compte 11 jours (16 − 5) et 2 400 en compte 10, sans les deux bouts. 5 760 oublie de diviser par 2.",
+      "difficulty": 2
+    }
+  ]
+}

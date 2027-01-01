@@ -1,0 +1,131 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le gardien de l'escalier",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un dépôt a 730 cartons et en sort 45 par semaine. Un élève cherche la première semaine où le stock passe sous 100 cartons.\n① uₙ = 730 − 45n\n② 730 − 45n < 100\n③ −45n < −630\n④ n < 14\n⑤ Il répond : la 13e semaine.\nÀ quelle étape se trouve la première erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Étape ①, le terme général"
+        },
+        {
+          "id": "b",
+          "text": "Étape ②, la traduction"
+        },
+        {
+          "id": "c",
+          "text": "Étape ③, la soustraction"
+        },
+        {
+          "id": "d",
+          "text": "Étape ④, la division"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On divise par −45, un nombre négatif : le sens change, n > 14. Comme u₁₄ = 730 − 630 = 100, le stock n'est pas encore sous 100 ; c'est u₁₅ = 55 qui convient, donc la 15e semaine. ① et ② traduisent bien l'énoncé et ③ retranche 730 des deux côtés.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un capital est placé à intérêt simple. La somme disponible est de 2 760 DT au bout de 3 ans et de 3 240 DT au bout de 7 ans.\nQuel est le taux annuel, en % ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "%"
+      },
+      "explanation": "De c₃ à c₇, il y a 4 pas : 3 240 − 2 760 = 480, donc r = 480/4 = 120 DT par an. Capital de départ : 2 760 − 3 × 120 = 2 400 DT. Taux : 100 × 120/2 400 = 5 %. Le piège courant est de diviser 120 par 2 760 : l'intérêt simple se calcule sur le capital de départ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une photocopieuse est payée 5 400 DT par facilité en 3 ans : 170 DT par mois la 1re année, puis la mensualité baisse chaque année d'une même somme d.\nQue vaut d ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 DT"
+        },
+        {
+          "id": "b",
+          "text": "30 DT"
+        },
+        {
+          "id": "c",
+          "text": "60 DT"
+        },
+        {
+          "id": "d",
+          "text": "240 DT",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Montants annuels : 12 × 170 = 2 040, puis 2 040 − 12d, puis 2 040 − 24d. Leur somme est 6 120 − 36d = 5 400, donc 36d = 720 et d = 20 DT. 240 est la baisse annuelle, pas celle d'une mensualité. 30 ne compte que la baisse de la 3e année (720/24) et 60 que celle de la 2e (720/12).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine fabrique 28 800 pièces en 2026. Chaque année suivante, elle en fabrique 3 600 de moins que l'année d'avant, jusqu'à l'arrêt complet de la production.\nCombien de pièces fabrique-t-elle en tout, année 2026 comprise ?",
+      "answerKey": {
+        "value": 129600,
+        "unit": "pièces"
+      },
+      "explanation": "uₙ = 28 800 − 3 600n est nul pour n = 8. De u₀ à u₈, il y a 9 termes : S = 9 × (28 800 + 0)/2 = 129 600 pièces. On trouve la même chose sans l'année nulle : u₇ = 3 600 et 8 × (28 800 + 3 600)/2 = 129 600. Le piège courant est de garder u₈ = 0 en comptant seulement 8 termes.",
+      "difficulty": 3
+    },
+    {
+      "type": "ordering",
+      "prompt": "Une entreprise prend un abonnement pour exactement 12 mois. Range les quatre offres de la moins chère à la plus chère, d'après le total payé sur 12 mois.",
+      "options": [
+        {
+          "id": "d",
+          "text": "Offre Dune : 500 DT en un seul paiement"
+        },
+        {
+          "id": "o",
+          "text": "Offre Olive : 45 DT chaque mois"
+        },
+        {
+          "id": "j",
+          "text": "Offre Jasmin : 30 DT le 1er mois, puis 2 DT de plus chaque mois"
+        },
+        {
+          "id": "c",
+          "text": "Offre Corail : 60 DT le 1er mois, puis 3 DT de moins chaque mois"
+        }
+      ],
+      "answerKey": {
+        "order": ["j", "d", "c", "o"]
+      },
+      "explanation": "Jasmin : le 12e mois coûte 30 + 11 × 2 = 52 DT, total 12 × (30 + 52)/2 = 492 DT. Dune : 500 DT. Corail : le 12e mois coûte 60 − 33 = 27 DT, total 12 × (60 + 27)/2 = 522 DT. Olive : 12 × 45 = 540 DT. Le prix du premier mois ne suffit pas pour comparer.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un magasinier livre une caisse par étagère à 6 étagères alignées. La première est à 5 m du dépôt, puis l'écart entre deux étagères voisines est toujours le même. Il porte une seule caisse à la fois et revient au dépôt après chacune. Il parcourt 240 m en tout.\nQuel est l'écart entre deux étagères voisines ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 m",
+          "misconceptionTag": "math.suite.decalage-du-rang"
+        },
+        {
+          "id": "b",
+          "text": "6 m"
+        },
+        {
+          "id": "c",
+          "text": "12 m"
+        },
+        {
+          "id": "d",
+          "text": "14 m"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le 1er aller-retour mesure 10 m. Avec un écart e, chaque aller-retour ajoute 2e : le 6e mesure 10 + 5 × 2e = 10 + 10e. Somme : 6 × (20 + 10e)/2 = 60 + 30e = 240, donc e = 6 m. 12 est la raison 2e, pas l'écart. 14 ne compte que les allers. 5 fait 6 pas au lieu de 5 entre le 1er et le 6e trajet.",
+      "difficulty": 3
+    }
+  ]
+}

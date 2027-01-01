@@ -1,0 +1,154 @@
+{
+  "title": "Test de compréhension ⭐ : Les fonctions affines",
+  "questions": [
+    {
+      "prompt": "Laquelle de ces fonctions est affine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = x² − 3"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = 4/x + 7"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = (x − 7)/4"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = x(x + 4)/7"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(x − 7)/4 = (1/4)x − 7/4 : c'est ax + b avec a = 1/4 et b = −7/4. x² − 3 garde un carré. 4/x + 7 divise par x. x(x + 4)/7 semble sans carré, mais développer donne x²/7 + 4x/7.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quelle est la pente de la droite (AB) ?\n<svg viewBox=\"0 0 320 270\"><title>Droite passant par A(−2 ; 4) et B(2 ; −2)</title><line x1=\"16\" y1=\"254\" x2=\"16\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"52\" y1=\"254\" x2=\"52\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"88\" y1=\"254\" x2=\"88\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"124\" y1=\"254\" x2=\"124\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"160\" y1=\"254\" x2=\"160\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"196\" y1=\"254\" x2=\"196\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"232\" y1=\"254\" x2=\"232\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"268\" y1=\"254\" x2=\"268\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"304\" y1=\"254\" x2=\"304\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"254\" x2=\"304\" y2=\"254\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"230.2\" x2=\"304\" y2=\"230.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"206.4\" x2=\"304\" y2=\"206.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"182.6\" x2=\"304\" y2=\"182.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"158.8\" x2=\"304\" y2=\"158.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"135\" x2=\"304\" y2=\"135\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"111.2\" x2=\"304\" y2=\"111.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"87.4\" x2=\"304\" y2=\"87.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"63.6\" x2=\"304\" y2=\"63.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"39.8\" x2=\"304\" y2=\"39.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"16\" x2=\"304\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"158.8\" x2=\"304\" y2=\"158.8\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"254\" x2=\"160\" y2=\"16\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"304,158.8 297,155.3 297,162.3\" fill=\"#0f172a\"/><polygon points=\"160,16 156.5,23 163.5,23\" fill=\"#0f172a\"/><line x1=\"52\" y1=\"155.8\" x2=\"52\" y2=\"161.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"52\" y=\"172.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−3</text><line x1=\"88\" y1=\"155.8\" x2=\"88\" y2=\"161.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"88\" y=\"172.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"124\" y1=\"155.8\" x2=\"124\" y2=\"161.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"124\" y=\"172.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"232\" y1=\"155.8\" x2=\"232\" y2=\"161.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"232\" y=\"172.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"268\" y1=\"155.8\" x2=\"268\" y2=\"161.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"268\" y=\"172.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"157\" y1=\"230.2\" x2=\"163\" y2=\"230.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"234.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−3</text><line x1=\"157\" y1=\"206.4\" x2=\"163\" y2=\"206.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"210.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"157\" y1=\"182.6\" x2=\"163\" y2=\"182.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"186.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"157\" y1=\"111.2\" x2=\"163\" y2=\"111.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"115.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"157\" y1=\"87.4\" x2=\"163\" y2=\"87.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"91.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"157\" y1=\"63.6\" x2=\"163\" y2=\"63.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"67.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"157\" y1=\"39.8\" x2=\"163\" y2=\"39.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"43.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><text x=\"300\" y=\"151.8\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"168\" y=\"24\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><line x1=\"44.8\" y1=\"20.8\" x2=\"275.2\" y2=\"249.2\" stroke=\"#0f6e56\" stroke-width=\"2.6\"/><circle cx=\"88\" cy=\"63.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"97\" y=\"59.6\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><circle cx=\"232\" cy=\"206.4\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"241\" y=\"202.4\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "3/2"
+        },
+        {
+          "id": "b",
+          "text": "1",
+          "misconceptionTag": "math.fn.pente-ordonnee-origine-confondues"
+        },
+        {
+          "id": "c",
+          "text": "−2/3",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        },
+        {
+          "id": "d",
+          "text": "−3/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A(−2 ; 4) et B(2 ; −2) donnent (−2 − 4)/(2 − (−2)) = −6/4 = −3/2. −2/3 met les abscisses au numérateur. 1 est l'ordonnée du point de la droite d'abscisse 0. 3/2 oublie que la droite descend.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour fabriquer x tables, un menuisier dépense C(x) = 35x + 900, en DT. Il a déjà fabriqué 50 tables.\nCombien lui coûte en plus la fabrication de la 51e table ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "35 DT"
+        },
+        {
+          "id": "b",
+          "text": "900 DT",
+          "misconceptionTag": "math.fn.pente-ordonnee-origine-confondues"
+        },
+        {
+          "id": "c",
+          "text": "935 DT"
+        },
+        {
+          "id": "d",
+          "text": "2685 DT"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "C(51) − C(50) = 2685 − 2650 = 35 DT : c'est la pente. 900 DT est la partie fixe, déjà payée avant la première table. 935 DT est le coût d'une seule table fabriquée, partie fixe comprise. 2685 DT est le coût total des 51 tables.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une fonction f est donnée par intervalles :\n• f(x) = −2x si x ∈ [−6 ; −1[\n• f(x) = 3x + 5 si x ∈ [−1 ; 3[\n• f(x) = 4x + 2 si x ∈ ]3 ; 8]\nLequel de ces réels n'a PAS d'image par f ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−6",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "b",
+          "text": "−1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "3 est exclu des deux intervalles qui l'encadrent, [−1 ; 3[ et ]3 ; 8] : il n'a pas d'image. −6 et 8 sont des bornes à crochet fermé. −1 est exclu de [−6 ; −1[ mais il appartient à [−1 ; 3[.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fonction f est strictement croissante sur [0 ; 6]. Quelles valeurs peut-elle prendre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(0) = −10 ; f(3) = −5 ; f(6) = −5"
+        },
+        {
+          "id": "b",
+          "text": "f(0) = −7 ; f(3) = −4 ; f(6) = −1"
+        },
+        {
+          "id": "c",
+          "text": "f(0) = −1 ; f(3) = −4 ; f(6) = −7"
+        },
+        {
+          "id": "d",
+          "text": "f(0) = −2 ; f(3) = 12 ; f(6) = 11"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "−7 < −4 < −1 : l'ordre des réels 0, 3 et 6 est gardé, et une fonction croissante peut avoir des images négatives. Dans −10 ; −5 ; −5, deux images sont égales, ce qui exclut « strictement ». −1 ; −4 ; −7 renverse l'ordre : −7 est plus petit que −1. −2 ; 12 ; 11 monte puis redescend.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces fonctions est strictement décroissante sur ℝ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = −5 + 2x",
+          "misconceptionTag": "math.fn.sens-variation-et-signe-de-a"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = −3(1 − x)"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = 7 − x/4"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = 0,5x − 9"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "7 − x/4 = −(1/4)x + 7 : le coefficient est −1/4, négatif. −5 + 2x a pour coefficient 2, le −5 ne compte pas. −3(1 − x) = 3x − 3 a pour coefficient 3. 0,5x − 9 a pour coefficient 0,5.",
+      "difficulty": 2
+    }
+  ]
+}

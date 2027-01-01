@@ -1,0 +1,219 @@
+{
+  "title": "📚 Révision ⭐⭐ : Le rapport du gérant",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Un magasin enregistre quatre informations sur chaque client fidèle.\nLaquelle est un caractère quantitatif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le numéro de sa carte de fidélité"
+        },
+        {
+          "id": "b",
+          "text": "Le code postal de son domicile"
+        },
+        {
+          "id": "c",
+          "text": "Le numéro de sa caisse habituelle"
+        },
+        {
+          "id": "d",
+          "text": "Le montant de son dernier achat"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Un caractère est quantitatif s'il est mesurable : un montant se mesure en dinars, et une moyenne de montants a un sens. Un numéro de carte, un code postal ou un numéro de caisse s'écrivent avec des chiffres, mais ce sont des étiquettes : leur moyenne ne voudrait rien dire. Ils sont qualitatifs.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Les salaires de 40 employés sont saisis en B2:B41, un par cellule. Associe chaque formule à ce qu'apporte son résultat.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "=MOYENNE(B2:B41)"
+        },
+        {
+          "id": "l2",
+          "text": "=ECARTYPEP(B2:B41)"
+        },
+        {
+          "id": "l3",
+          "text": "=QUARTILE(B2:B41 ; 2)"
+        },
+        {
+          "id": "l4",
+          "text": "=QUARTILE(B2:B41 ; 3)"
+        },
+        {
+          "id": "r1",
+          "text": "Le salaire de chacun si le total des salaires était partagé également"
+        },
+        {
+          "id": "r2",
+          "text": "Une mesure de la dispersion des salaires"
+        },
+        {
+          "id": "r3",
+          "text": "Un salaire qui sépare les 20 moins payés des 20 mieux payés"
+        },
+        {
+          "id": "r4",
+          "text": "Un salaire qui sépare les 10 mieux payés des 30 autres"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "=MOYENNE divise le total des salaires par 40 : c'est le partage égal. =ECARTYPEP donne σ, qui mesure la dispersion autour de la moyenne. =QUARTILE(… ; 2) donne le deuxième quartile, c'est-à-dire la médiane, qui coupe les 40 salaires rangés en deux groupes de 20. =QUARTILE(… ; 3) donne le troisième quartile : trois quarts des employés, soit 30, sont au-dessous, et 10 au-dessus.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un restaurant a encaissé en moyenne 450 DT par jour pendant les 24 premiers jours du mois. Le gérant vise une moyenne de 500 DT sur les 30 jours.\nQuelle doit être la recette moyenne, en DT, des 6 derniers jours ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "550",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "b",
+          "text": "650"
+        },
+        {
+          "id": "c",
+          "text": "700"
+        },
+        {
+          "id": "d",
+          "text": "750"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Objectif : 30 × 500 = 15 000 DT. Déjà encaissé : 24 × 450 = 10 800 DT. Il manque 4 200 DT en 6 jours, soit 700 DT par jour. 550 fait comme si les deux périodes avaient le même nombre de jours, car (450 + 550)/2 = 500 ; 650 ajoute les 200 DT de rattrapage quotidien à 450 au lieu de 500 ; 750 compte un retard de 50 DT sur 30 jours au lieu de 24.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une équipe compte 11 vendeurs payés 800 DT et un directeur payé 7 400 DT. Une annonce dit : « La moitié de l'équipe gagne au moins 1 350 DT. »\nDe quelle erreur vient le nombre 1 350 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "On a pris la moyenne des salaires pour leur médiane"
+        },
+        {
+          "id": "b",
+          "text": "On a partagé en deux l'écart entre les deux salaires"
+        },
+        {
+          "id": "c",
+          "text": "On a pris le salaire le plus fréquent pour la médiane"
+        },
+        {
+          "id": "d",
+          "text": "On a fait la moyenne des deux salaires, sans effectifs"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La moyenne est (11 × 800 + 7 400)/12 = 16 200/12 = 1 350 DT, mais « la moitié de l'équipe » décrit la médiane, qui vaut 800 DT : onze personnes sur douze gagnent moins de 1 350 DT. Sans les effectifs, la moyenne des deux salaires serait 4 100 DT ; la moitié de leur écart, 3 300 DT ; le salaire le plus fréquent est 800 DT.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le tableau donne les fréquences cumulées croissantes des durées d'appel d'un standard.\n\n| Durée inférieure à (min) | 5 | 10 | 20 | 30 |\n| --- | --- | --- | --- | --- |\n| Fréquence cumulée (%) | 20 | 55 | 85 | 100 |\n\nLes durées sont réparties régulièrement dans chaque classe. Quel pourcentage des appels durent entre 8 et 16 minutes ?",
+      "answerKey": {
+        "value": 32,
+        "unit": "%"
+      },
+      "explanation": "À 8 minutes : 20 + (3/5) × 35 = 41 %. À 16 minutes : 55 + (6/10) × 30 = 73 %. La part cherchée est la différence : 73 − 41 = 32 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Un hôtel compte les nuits réservées par 20 clients.\n\n| Nuits | 3 | 4 | 5 | 8 | 9 |\n| --- | --- | --- | --- | --- | --- |\n| Clients | 3 | 4 | 4 | 2 | 7 |\n\nCalcule ces quatre nombres, puis range-les du plus petit au plus grand.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La moyenne"
+        },
+        {
+          "id": "b",
+          "text": "Le mode"
+        },
+        {
+          "id": "c",
+          "text": "L'étendue"
+        },
+        {
+          "id": "d",
+          "text": "La médiane"
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "c", "a", "b"]
+      },
+      "explanation": "Médiane : les rangs 10 et 11 tombent sur 5 nuits (cumuls 3, 7, 11), donc 5. Étendue : 9 − 3 = 6. Moyenne : (9 + 16 + 20 + 16 + 63)/20 = 124/20 = 6,2. Mode : 9 nuits, d'effectif 7. D'où 5 < 6 < 6,2 < 9. Sans les effectifs, la moyenne serait 5,8 et passerait à tort avant l'étendue.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une machine remplit des sachets de semoule. Elle est bien réglée si la masse moyenne est d'au moins 500 g et si l'écart type est inférieur à 2 g. On pèse 50 sachets.\n\n| Masse (g) | 497 | 499 | 501 | 503 | 505 |\n| --- | --- | --- | --- | --- | --- |\n| Sachets | 1 | 19 | 15 | 14 | 1 |\n\nLa machine est-elle bien réglée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui : les deux conditions sont remplies"
+        },
+        {
+          "id": "b",
+          "text": "Non : seule la moyenne convient"
+        },
+        {
+          "id": "c",
+          "text": "Non : seul l'écart type convient"
+        },
+        {
+          "id": "d",
+          "text": "Non : aucune des deux conditions n'est remplie"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "X̄ = 25 040/50 = 500,8 g, qui est bien d'au moins 500 g. σ² = [1 × (−3,8)² + 19 × (−1,8)² + 15 × 0,2² + 14 × 2,2² + 1 × 4,2²]/50 = 162/50 = 3,24, donc σ = 1,8 g, inférieur à 2 g. Les deux conditions sont remplies. Comparer 3,24 à 2 ferait refuser la machine : il faut prendre la racine carrée.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "L'histogramme donne les délais de paiement des factures d'un grossiste ; un carreau représente 4 factures.\n<svg viewBox=\"0 0 230 210\"><title>Histogramme des délais de paiement</title><line x1=\"14\" y1=\"174\" x2=\"14\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"34\" y1=\"174\" x2=\"34\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"54\" y1=\"174\" x2=\"54\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"74\" y1=\"174\" x2=\"74\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"94\" y1=\"174\" x2=\"94\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"114\" y1=\"174\" x2=\"114\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"134\" y1=\"174\" x2=\"134\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"154\" y1=\"174\" x2=\"154\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"174\" y1=\"174\" x2=\"174\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"194\" y1=\"174\" x2=\"194\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"214\" y1=\"174\" x2=\"214\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"174\" x2=\"214\" y2=\"174\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"154\" x2=\"214\" y2=\"154\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"134\" x2=\"214\" y2=\"134\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"114\" x2=\"214\" y2=\"114\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"94\" x2=\"214\" y2=\"94\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"74\" x2=\"214\" y2=\"74\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"54\" x2=\"214\" y2=\"54\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"34\" x2=\"214\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><rect x=\"14\" y=\"154\" width=\"60\" height=\"20\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"74\" y=\"94\" width=\"40\" height=\"80\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"114\" y=\"54\" width=\"20\" height=\"120\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"134\" y=\"154\" width=\"60\" height=\"20\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"174\" x2=\"214\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"14\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"74\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30</text><text x=\"114\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">50</text><text x=\"134\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><text x=\"194\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">90</text><text x=\"115\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">délai (jours)</text><rect x=\"14\" y=\"6\" width=\"16\" height=\"16\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"37\" y=\"18\" text-anchor=\"start\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">1 carreau = 4 factures</text></svg>\nCoche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La classe [30 ; 50[ a le plus grand effectif"
+        },
+        {
+          "id": "b",
+          "text": "La classe [50 ; 60[ contient 6 factures"
+        },
+        {
+          "id": "c",
+          "text": "La classe [0 ; 30[ contient deux fois moins de factures que [50 ; 60["
+        },
+        {
+          "id": "d",
+          "text": "Moins de la moitié des factures ont un délai inférieur à 50 jours"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c"]
+      },
+      "explanation": "On compte les carreaux : [0 ; 30[ en a 3 × 1 = 3 (12 factures), [30 ; 50[ en a 2 × 4 = 8 (32 factures), [50 ; 60[ en a 6 (24 factures), [60 ; 90[ en a 3 (12 factures). Le plus grand effectif est celui de [30 ; 50[, bien que son rectangle ne soit pas le plus haut, et 12 est la moitié de 24. La classe [50 ; 60[ contient 24 factures : 6 est sa hauteur. Sous 50 jours, il y a 11 carreaux sur 20, soit 55 % des factures : plus de la moitié.",
+      "difficulty": 2
+    }
+  ]
+}

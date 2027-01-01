@@ -1,0 +1,212 @@
+{
+  "title": "⚔️ Pratique ⭐ : Le comptoir des remises",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Le budget d'une autoroute est de 0,0725 milliard de DT.\nQuelle est la notation scientifique de ce budget, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "72,5 × 10⁶",
+          "misconceptionTag": "math.num.notation-scientifique-exposant-decale"
+        },
+        {
+          "id": "b",
+          "text": "7,25 × 10⁷"
+        },
+        {
+          "id": "c",
+          "text": "7,25 × 10⁸",
+          "misconceptionTag": "math.num.notation-scientifique-exposant-decale"
+        },
+        {
+          "id": "d",
+          "text": "0,0725 × 10⁹"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Un milliard vaut 10⁹ : 0,0725 × 10⁹ = 72 500 000 DT. La virgule se place après le 7, soit 7 rangs : 7,25 × 10⁷. 72,5 × 10⁶ et 0,0725 × 10⁹ sont égaux à ce nombre, mais n'ont pas un seul chiffre non nul avant la virgule. 7,25 × 10⁸ se trompe d'un rang.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Un grossiste met à jour son catalogue. Associe chaque changement au nombre par lequel il multiplie le prix.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Le prix baisse de 4 %"
+        },
+        {
+          "id": "l2",
+          "text": "Le prix perd un quart de sa valeur"
+        },
+        {
+          "id": "l3",
+          "text": "Le prix augmente de 0,4 %"
+        },
+        {
+          "id": "l4",
+          "text": "Le prix augmente d'un quart"
+        },
+        {
+          "id": "l5",
+          "text": "Le prix augmente de 40 %"
+        },
+        {
+          "id": "r1",
+          "text": "1,25"
+        },
+        {
+          "id": "r2",
+          "text": "0,96"
+        },
+        {
+          "id": "r3",
+          "text": "1,4"
+        },
+        {
+          "id": "r4",
+          "text": "0,75"
+        },
+        {
+          "id": "r5",
+          "text": "1,004"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r4"],
+          ["l3", "r5"],
+          ["l4", "r1"],
+          ["l5", "r3"]
+        ]
+      },
+      "explanation": "Baisse de 4 % : 1 − 0,04 = 0,96. Un quart, c'est 25 % : en moins, 0,75 ; en plus, 1,25. Hausse de 0,4 % : 1 + 0,004 = 1,004, à ne pas confondre avec 40 %, qui donne 1 + 0,4 = 1,4.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le salaire de Rim passe de 850 DT à 901 DT, celui d'Anis de 1 200 DT à 1 260 DT.\nQui a la plus forte hausse en pourcentage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anis : 6 % contre 5 %"
+        },
+        {
+          "id": "b",
+          "text": "Anis : 60 % contre 51 %"
+        },
+        {
+          "id": "c",
+          "text": "Rim : 5,7 % contre 4,8 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "d",
+          "text": "Rim : 6 % contre 5 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Rim : 51/850 = 0,06, soit 6 %. Anis : 60/1 200 = 0,05, soit 5 %. Anis gagne plus de dinars, mais son salaire de départ est plus élevé. 5,7 % et 4,8 % divisent par les nouveaux salaires ; une hausse se rapporte au salaire de départ. 60 et 51 sont des dinars, pas des taux.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un magasin accorde 10 % de remise sur le total de tout achat d'au moins 80 DT. Salma a choisi pour 74 DT d'articles et Yassine pour 85 DT.\nCombien économisent-ils en tout, en DT, s'ils paient ensemble plutôt que séparément ?",
+      "answerKey": {
+        "value": 7.4,
+        "unit": "DT"
+      },
+      "explanation": "Séparément : Salma paie 74 DT (moins de 80 DT, pas de remise) et Yassine 85 × 0,9 = 76,500 DT, soit 150,500 DT. Ensemble : 159 × 0,9 = 143,100 DT. Ils économisent 150,500 − 143,100 = 7,400 DT (7,4), c'est-à-dire la remise de 10 % sur les achats de Salma.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un salon reçoit 1 250 visiteurs : 36 % sont des professionnels, les autres forment le grand public. Dans le grand public, 150 visiteurs viennent de l'étranger.\nQuel pourcentage du grand public représentent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "33,33 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "b",
+          "text": "18,75 %"
+        },
+        {
+          "id": "c",
+          "text": "12 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "d",
+          "text": "7,68 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le grand public représente 100 − 36 = 64 % des visiteurs : 0,64 × 1 250 = 800. La part cherchée est 150/800 = 0,1875, soit 18,75 %. 12 % divise par les 1 250 visiteurs, 33,33 % par les 450 professionnels. 7,68 % prend 64 % de 12 % : c'est une division qu'il faut ici.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur un ticket de caisse, la ligne « dont TVA 18 % » indique 45 DT. La TVA se calcule sur le prix hors taxe (HT).\nQuel est le prix toutes taxes comprises (TTC), en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "295"
+        },
+        {
+          "id": "b",
+          "text": "250",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "205"
+        },
+        {
+          "id": "d",
+          "text": "53,100"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "45 DT représentent 18 % du prix HT : HT = 45/0,18 = 250 DT. Le prix TTC est 250 + 45 = 295 DT. 250 DT est le prix HT ; 205 DT retire la taxe au lieu de l'ajouter ; 53,100 DT applique 1,18 à la taxe elle-même.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une feuille de calcul, les salaires sont en B2, B3, B4… et la cellule E1 contient 5, le taux de hausse en %. La cellule E2 est vide : elle compte pour 0. On écrit en C2 la formule suivante, puis on la recopie vers le bas.\n=B2*(1+E1/100)\nQu'affiche la cellule C3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le salaire de B2, augmenté de 5 %"
+        },
+        {
+          "id": "b",
+          "text": "Le salaire de B3, augmenté de 5 %"
+        },
+        {
+          "id": "c",
+          "text": "Le salaire de B3, sans aucune hausse"
+        },
+        {
+          "id": "d",
+          "text": "Le salaire de B2, sans aucune hausse"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "En descendant d'une ligne, B2 devient B3, mais E1 devient aussi E2 : C3 contient =B3*(1+E2/100). E2 compte pour 0, donc C3 affiche B3 × 1, le salaire sans hausse. « B3, augmenté de 5 % » est le résultat voulu : il fallait pour cela bloquer E1 par une référence absolue, car le taux est commun à toutes les lignes. « B2 » oublie que la formule avance à la recopie.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Arrondi à 10³ près, le nombre de clients d'une banque est 48 000.\nQuel est le plus petit nombre de clients possible ?",
+      "answerKey": {
+        "value": 47500
+      },
+      "explanation": "Pour arrondir à 10³ près, on regarde le chiffre des centaines. 47 499 a pour centaines 4 : il donne 47 000. 47 500 a pour centaines 5 : on ajoute 1 au chiffre des mille, ce qui donne 48 000. Le plus petit nombre possible est donc 47 500.",
+      "difficulty": 2
+    }
+  ]
+}

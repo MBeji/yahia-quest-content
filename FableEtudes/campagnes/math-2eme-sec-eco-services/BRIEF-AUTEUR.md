@@ -30,3 +30,11 @@ Mathématiques, 2ème année secondaire, section Économie et services (élèves
 1. Le tableau-plan de `lecons-des-audits.md` § 1, puis la relecture cours ouvert. 2. Re-résous tout à l'aveugle. 3. `python3 -I /home/claude/scratch/mesure.py content/math-2eme-sec-eco-services/<slug>`. 4. Depuis le moteur : `npm run -s content:check 2>&1 | tail -5` ; `npm run -s content:qa:strict -- --subject math-2eme-sec-eco-services 2>&1 | grep -A3 "<slug>"` ; `npm run -s content:figures:check 2>&1 | tail -5` ; `npm run -s content:tranche -- --subject math-2eme-sec-eco-services --chapters <NN> --fresh --strict-lessons 2>&1 | tail -40`. 5. `npx prettier --write` sur tes `.json`, `--check` sur tes `.md` (corrige à la main). Un rouge dans le chapitre d'un autre ne te concerne pas.
 
 Rapport (≤ 15 lignes) : nombre de questions par type, taux de clé la plus longue, résultat des contrôles, écarts à la fiche, doutes.
+
+## Leçons des premiers chapitres
+- `domain` : « Activités numériques et algébriques » (01, 02, 08, 09, 10, 12), « Suites » repris du ch. 03 (03, 04), « Statistiques et dénombrement » (05, 06), « Fonctions » repris du ch. 07 (07, 11, 13). Reprendre le libellé EXACT du chapitre frère déjà écrit.
+- `content:check` et `content:tranche` plantent tant qu'un autre auteur n'a pas encore écrit son `quiz.json` : attends une minute et relance, ou contrôle dans un miroir du moteur sous ton scratch (liens vers le moteur, `content/` copié par liens avec ton seul chapitre pour cette matière).
+- `content:qa` prend deux `$` sur une ligne (`$B$2`) pour du LaTeX : dans une question, l'éviter.
+- Lance python avec `PYTHONDONTWRITEBYTECODE=1` (pas de `__pycache__` dans le dépôt).
+- Clés réparties dès l'écriture : 23 QCM = 5 à 7 par lettre.
+- Modèle de forme désormais : `content/math-2eme-sec-eco-services/01-pourcentages/`.

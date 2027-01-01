@@ -1,0 +1,126 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : Les comptes du long terme",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une application a 200 abonnés au départ. Elle en gagne 35 par mois pendant 12 mois, puis en perd 20 par mois.\nAu bout de combien de mois après le départ repasse-t-elle pour la première fois sous 300 abonnés, après son pic ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "17 mois"
+        },
+        {
+          "id": "b",
+          "text": "27 mois",
+          "misconceptionTag": "math.suite.decalage-du-rang"
+        },
+        {
+          "id": "c",
+          "text": "28 mois"
+        },
+        {
+          "id": "d",
+          "text": "29 mois"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Au bout de 12 mois : 200 + 12 × 35 = 620 abonnés. Ensuite, 620 − 20k < 300 donne −20k < −320, donc k > 16 : il faut k = 17, soit 12 + 17 = 29 mois. L'erreur classique est de répondre 17 et d'oublier la montée. À 28 mois, il y a exactement 300 abonnés. 27 part de 585 abonnés, avec 11 hausses au lieu de 12.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Salma partage 10 000 DT entre deux placements à intérêt simple : l'un au taux annuel de 4 %, l'autre à 6 %. Au bout de 5 ans, les deux placements réunis valent 12 600 DT.\nQuelle somme, en DT, a-t-elle placée à 6 % ?",
+      "answerKey": {
+        "value": 6000,
+        "unit": "DT"
+      },
+      "explanation": "Les intérêts de 5 ans font 2 600 DT, soit 2600/5 = 520 DT par an. Si x DT sont placés à 6 %, alors 0,06x + 0,04(10 000 − x) = 520, donc 400 + 0,02x = 520 et x = 6000. Contrôle : 360 + 160 = 520 DT par an. L'erreur classique est d'oublier de diviser les 2 600 DT par 5 ans.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "m est un réel fixé. On pose, pour tout entier naturel n :\nuₙ = (m − 3)n² + (2m + 1)n − 4\nPour quelle valeur de m cette suite est-elle arithmétique, et de quelle raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m = 3, de raison 3"
+        },
+        {
+          "id": "b",
+          "text": "m = 3, de raison 7"
+        },
+        {
+          "id": "c",
+          "text": "m = 3, de raison −4"
+        },
+        {
+          "id": "d",
+          "text": "m = −1/2, de raison −7/2"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "uₙ₊₁ − uₙ = (m − 3)(2n + 1) + 2m + 1 ne dépend pas de n seulement si m − 3 = 0, donc m = 3. Alors uₙ = 7n − 4 : la raison est 2 × 3 + 1 = 7. L'erreur classique est d'annuler 2m + 1 (m = −1/2) : il reste −(7/2)n² − 4, avec n². Répondre 3 donne m au lieu de la raison ; −4 est le premier terme.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un loueur de scooters encaisse 1 200 DT le 1er mois, puis 75 DT de plus chaque mois.\nÀ la fin de quel mois (numéro du mois) son encaissement total depuis le début dépasse-t-il pour la première fois 10 000 DT ?",
+      "answerKey": {
+        "value": 8
+      },
+      "explanation": "Le n-ième mois rapporte 1 200 + 75(n − 1). À la fin du 7e mois : 1 650 DT ce mois-là et 7 × (1 200 + 1 650)/2 = 9 975 DT en tout, c'est encore trop peu. Au 8e : 1 725 DT et 8 × (1 200 + 1 725)/2 = 11 700 DT. L'erreur classique est de chercher le mois dont la recette seule dépasse 10 000 DT : on demande un total, donc une somme.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "bₙ est le bénéfice, en DT, d'un artisan qui fabrique et vend n articles (bₙ < 0 : il perd de l'argent). La suite (bₙ) est arithmétique et le repère en montre deux points.\n<svg viewBox=\"0 0 310 230\"><title>Deux points de la représentation de (bₙ)</title><line x1=\"34\" y1=\"88\" x2=\"276\" y2=\"88\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"34\" y1=\"196\" x2=\"34\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"276,88 269,84.5 269,91.5\" fill=\"#0f172a\"/><polygon points=\"34,34 30.5,41 37.5,41\" fill=\"#0f172a\"/><line x1=\"58.2\" y1=\"85\" x2=\"58.2\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"58.2\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"82.4\" y1=\"85\" x2=\"82.4\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"82.4\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"106.6\" y1=\"85\" x2=\"106.6\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"106.6\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"></text><line x1=\"130.8\" y1=\"85\" x2=\"130.8\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"130.8\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><line x1=\"155\" y1=\"85\" x2=\"155\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"155\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"></text><line x1=\"179.2\" y1=\"85\" x2=\"179.2\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"179.2\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><line x1=\"203.4\" y1=\"85\" x2=\"203.4\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"203.4\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">70</text><line x1=\"227.6\" y1=\"85\" x2=\"227.6\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"227.6\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">80</text><line x1=\"251.8\" y1=\"85\" x2=\"251.8\" y2=\"91\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"251.8\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">90</text><line x1=\"31\" y1=\"185.2\" x2=\"37\" y2=\"185.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"28\" y=\"189.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−180</text><line x1=\"31\" y1=\"152.8\" x2=\"37\" y2=\"152.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"28\" y=\"156.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−120</text><line x1=\"31\" y1=\"120.4\" x2=\"37\" y2=\"120.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"28\" y=\"124.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−60</text><line x1=\"31\" y1=\"55.6\" x2=\"37\" y2=\"55.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"28\" y=\"59.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><text x=\"272\" y=\"81\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">n</text><text x=\"42\" y=\"42\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">bₙ</text><line x1=\"34\" y1=\"185.2\" x2=\"251.8\" y2=\"39.4\" stroke=\"#94a3b8\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"106.6\" y1=\"88\" x2=\"106.6\" y2=\"136.6\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"227.6\" y1=\"88\" x2=\"227.6\" y2=\"55.6\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"106.6\" cy=\"136.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"115.6\" y=\"150.6\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A(30 ; −90)</text><circle cx=\"227.6\" cy=\"55.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"218.6\" y=\"49.6\" text-anchor=\"end\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B(80 ; 60)</text></svg>\nFabriquer un article coûte 4,500 DT, et il y a en plus des frais fixes. À quel prix l'artisan vend-il un article ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,500 DT"
+        },
+        {
+          "id": "b",
+          "text": "3,000 DT"
+        },
+        {
+          "id": "c",
+          "text": "6,375 DT"
+        },
+        {
+          "id": "d",
+          "text": "7,500 DT"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "De n = 30 à n = 80, il y a 50 pas et le bénéfice monte de 60 − (−90) = 150 DT : la raison est 150/50 = 3 DT par article. Or un article de plus rapporte son prix de vente moins 4,500 DT, donc le prix est 3 + 4,5 = 7,500 DT. L'erreur classique est de donner 3,000, le gain par article. 1,500 soustrait au lieu d'ajouter ; 6,375 divise 150 par l'indice 80 au lieu de 50 pas.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Chaque 1er janvier de 2027 à 2036, un commerçant verse 500 DT sur un compte à intérêt simple, au taux annuel de 4 %. Chaque versement rapporte des intérêts jusqu'au 31 décembre 2036.\nDe quelle somme dispose-t-il en tout le 31 décembre 2036 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 200 DT"
+        },
+        {
+          "id": "b",
+          "text": "5 900 DT"
+        },
+        {
+          "id": "c",
+          "text": "6 100 DT"
+        },
+        {
+          "id": "d",
+          "text": "7 000 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il y a 10 versements, soit 5 000 DT. Chacun rapporte 20 DT par an : le premier reste 10 ans, le deuxième 9 ans, …, le dernier 1 an. Intérêts : 20 × (1 + 2 + … + 10) = 20 × 55 = 1 100 DT, total 6 100 DT. L'erreur classique est de compter 10 ans pour chaque versement : 7 000. 5 900 enlève un an à chacun ; 5 200 ne compte qu'un an pour chacun.",
+      "difficulty": 3
+    }
+  ]
+}

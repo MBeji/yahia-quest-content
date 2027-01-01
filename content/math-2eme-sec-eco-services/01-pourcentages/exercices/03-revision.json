@@ -1,0 +1,207 @@
+{
+  "title": "📚 Révision ⭐⭐ : L'atelier des indices",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Dans un entrepôt, 30 % des colis sont fragiles et 45 % des colis fragiles sont assurés. Il y a 54 colis fragiles et assurés.\nCombien l'entrepôt contient-il de colis en tout ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "400"
+        },
+        {
+          "id": "b",
+          "text": "180"
+        },
+        {
+          "id": "c",
+          "text": "120",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "72"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les colis fragiles et assurés représentent 0,45 × 0,30 = 0,135 du total, soit 13,5 %. Le total est 54/0,135 = 400. 120 = 54/0,45 est le nombre de colis fragiles ; 180 = 54/0,30 oublie les 45 % ; 72 = 54/0,75 additionne les deux taux.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Un commerçant note cinq affirmations dans son cahier. Coche toutes celles qui sont vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diviser un prix par 4, c'est le baisser de 75 %"
+        },
+        {
+          "id": "b",
+          "text": "Un prix multiplié par 0,08 a baissé de 8 %"
+        },
+        {
+          "id": "c",
+          "text": "Deux baisses successives de 50 % ramènent un prix à 0"
+        },
+        {
+          "id": "d",
+          "text": "Une hausse de 900 % multiplie un prix par 10"
+        },
+        {
+          "id": "e",
+          "text": "Deux hausses successives de 2 % font plus de 4 % de hausse"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "d", "e"]
+      },
+      "explanation": "Diviser par 4, c'est multiplier par 0,25 : il reste 25 %, donc − 75 %. + 900 % donne 1 + 9 = 10. 1,02 × 1,02 = 1,0404, soit + 4,04 %. En revanche, multiplier par 0,08 laisse 8 % du prix : c'est une baisse de 92 %. Et deux baisses de 50 % donnent 0,5 × 0,5 = 0,25 : il reste un quart du prix.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le diagramme montre le budget annuel d'une association, 24 000 DT. Le secteur « Publicité » correspond à 2 880 DT.\n<svg viewBox=\"0 0 300 216\"><title>Diagramme circulaire du budget : Salaires 45 %, Loyer 22 %, Transport 14 %, Publicité et Autres sans pourcentage</title><path d=\"M150 108 L150.0 24.0 A84 84 0 0 1 176.0 187.9 Z\" fill=\"#a7f3d0\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M150 108 L176.0 187.9 A84 84 0 0 1 76.4 148.5 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M150 108 L76.4 148.5 A84 84 0 0 1 71.9 77.1 Z\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M150 108 L71.9 77.1 A84 84 0 0 1 114.2 32.0 Z\" fill=\"#fecaca\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M150 108 L114.2 32.0 A84 84 0 0 1 150.0 24.0 Z\" fill=\"#e9d5ff\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"199.4\" y=\"97.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Salaires</text><text x=\"199.4\" y=\"111.2\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">45 %</text><text x=\"130.9\" y=\"153.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Loyer</text><text x=\"130.9\" y=\"167.3\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">22 %</text><text x=\"58.2\" y=\"110.8\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Transport</text><text x=\"58.2\" y=\"124.8\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">14 %</text><text x=\"82.9\" y=\"49.0\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Publicité</text><text x=\"129.9\" y=\"22.2\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Autres</text></svg>\nQuel est le montant du secteur « Autres », en DT ?",
+      "answerKey": {
+        "value": 1680,
+        "unit": "DT"
+      },
+      "explanation": "Publicité : 2 880/24 000 = 0,12, soit 12 %. Le tout fait 100 %, donc Autres représente 100 − 45 − 22 − 14 − 12 = 7 %. Son montant est 0,07 × 24 000 = 1 680 DT.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Après une hausse de 60 % en pleine saison, un hôtel veut ramener ses prix à leur niveau de départ.\nDe quel pourcentage doit-il les baisser ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "62,5 %",
+          "misconceptionTag": "math.percent.of-confused-with-off"
+        },
+        {
+          "id": "b",
+          "text": "60 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "c",
+          "text": "40 %"
+        },
+        {
+          "id": "d",
+          "text": "37,5 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On cherche k tel que 1,6 × k = 1 : k = 1/1,6 = 0,625. La baisse est de 1 − 0,625 = 0,375, soit 37,5 %. 62,5 % est la part du prix qui reste. Baisser de 60 % donnerait 1,6 × 0,4 = 0,64 du prix de départ. 40 % complète 60 à 100, sans lien avec le calcul.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "La production d'un moulin a l'indice 90 en 2022 et l'indice 140 en 2024, base 100 en 2019. En 2024, il a produit 63 tonnes.\nQuelle était sa production en 2022, en tonnes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "40,5"
+        },
+        {
+          "id": "c",
+          "text": "45",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "56,7",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'indice 140 donne la production de 2019 : 63/1,4 = 45 tonnes. Celle de 2022 vaut 45 × 0,9 = 40,5 tonnes. 45 est la production de 2019. 56,7 = 63 × 0,9 prend 2024 comme année de base. 13 = 63 − 50 retire l'écart des indices comme si c'étaient des tonnes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un capital de 7 600 DT placé pendant un an devient 7 904 DT.\nQue devient, au même taux, un capital de 12 500 DT placé pendant un an ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "500 DT",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "12 804 DT",
+          "misconceptionTag": "math.prop.additive-au-lieu-de-multiplicative"
+        },
+        {
+          "id": "c",
+          "text": "13 000 DT"
+        },
+        {
+          "id": "d",
+          "text": "17 500 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le coefficient est 7 904/7 600 = 1,04 : le taux est de 4 %. Alors 12 500 × 1,04 = 13 000 DT. 500 DT est seulement l'intérêt gagné. 12 804 DT ajoute les 304 DT gagnés par l'autre capital : c'est le taux qui se conserve, pas le gain. 17 500 DT multiplie par 1,4, soit + 40 %.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "Quatre boutiques vendent la même chaise au même prix affiché. Leïla en achète deux. Range les offres de la moins chère à la plus chère pour elle.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remise de 15 % sur le total, puis 15 % sur le reste"
+        },
+        {
+          "id": "b",
+          "text": "Remise de 28 % sur le total"
+        },
+        {
+          "id": "c",
+          "text": "Remise de 35 % sur le total, puis 10 % de frais sur le prix remisé"
+        },
+        {
+          "id": "d",
+          "text": "La deuxième chaise à moitié prix"
+        }
+      ],
+      "answerKey": {
+        "order": ["c", "b", "a", "d"]
+      },
+      "explanation": "On calcule le coefficient appliqué au total affiché. Remise de 35 % puis 10 % de frais : 0,65 × 1,1 = 0,715. Remise de 28 % : 0,72. Deux remises de 15 % : 0,85 × 0,85 = 0,7225. Deuxième chaise à moitié prix : 1,5 chaise payée sur 2, soit 0,75. Additionner les taux aurait placé les deux remises de 15 % (30 %) avant celle de 28 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le graphique donne les indices du nombre de clients d'un hôtel et d'un restaurant, base 100 en 2019.\n<svg viewBox=\"0 0 330 236\"><title>Indices base 100 en 2019, de 2019 à 2023 : hôtel 100, 110, 120, 140, 180 ; restaurant 100, 80, 50, 70, 80</title><line x1=\"38.0\" y1=\"210.0\" x2=\"316.0\" y2=\"210.0\" stroke=\"#94a3b8\" stroke-width=\"0.9\"/><text x=\"33.0\" y=\"214.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><line x1=\"38.0\" y1=\"197.3\" x2=\"316.0\" y2=\"197.3\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"38.0\" y1=\"184.7\" x2=\"316.0\" y2=\"184.7\" stroke=\"#94a3b8\" stroke-width=\"0.9\"/><text x=\"33.0\" y=\"188.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><line x1=\"38.0\" y1=\"172.0\" x2=\"316.0\" y2=\"172.0\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"38.0\" y1=\"159.3\" x2=\"316.0\" y2=\"159.3\" stroke=\"#94a3b8\" stroke-width=\"0.9\"/><text x=\"33.0\" y=\"163.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">80</text><line x1=\"38.0\" y1=\"146.7\" x2=\"316.0\" y2=\"146.7\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"38.0\" y1=\"134.0\" x2=\"316.0\" y2=\"134.0\" stroke=\"#94a3b8\" stroke-width=\"0.9\"/><text x=\"33.0\" y=\"138.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">100</text><line x1=\"38.0\" y1=\"121.3\" x2=\"316.0\" y2=\"121.3\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"38.0\" y1=\"108.7\" x2=\"316.0\" y2=\"108.7\" stroke=\"#94a3b8\" stroke-width=\"0.9\"/><text x=\"33.0\" y=\"112.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">120</text><line x1=\"38.0\" y1=\"96.0\" x2=\"316.0\" y2=\"96.0\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"38.0\" y1=\"83.3\" x2=\"316.0\" y2=\"83.3\" stroke=\"#94a3b8\" stroke-width=\"0.9\"/><text x=\"33.0\" y=\"87.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">140</text><line x1=\"38.0\" y1=\"70.7\" x2=\"316.0\" y2=\"70.7\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"38.0\" y1=\"58.0\" x2=\"316.0\" y2=\"58.0\" stroke=\"#94a3b8\" stroke-width=\"0.9\"/><text x=\"33.0\" y=\"62.0\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">160</text><line x1=\"38.0\" y1=\"45.3\" x2=\"316.0\" y2=\"45.3\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"38.0\" y1=\"32.7\" x2=\"316.0\" y2=\"32.7\" stroke=\"#94a3b8\" stroke-width=\"0.9\"/><text x=\"33.0\" y=\"36.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">180</text><line x1=\"38.0\" y1=\"20.0\" x2=\"316.0\" y2=\"20.0\" stroke=\"#e2e8f0\" stroke-width=\"0.9\"/><line x1=\"38.0\" y1=\"210.0\" x2=\"316.0\" y2=\"210.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><line x1=\"38.0\" y1=\"210.0\" x2=\"38.0\" y2=\"12.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"8.0\" y=\"11.0\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Indice</text><line x1=\"50.0\" y1=\"207.0\" x2=\"50.0\" y2=\"213.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"50.0\" y=\"227.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2019</text><line x1=\"113.5\" y1=\"207.0\" x2=\"113.5\" y2=\"213.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"113.5\" y=\"227.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2020</text><line x1=\"177.0\" y1=\"207.0\" x2=\"177.0\" y2=\"213.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"177.0\" y=\"227.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2021</text><line x1=\"240.5\" y1=\"207.0\" x2=\"240.5\" y2=\"213.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"240.5\" y=\"227.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2022</text><line x1=\"304.0\" y1=\"207.0\" x2=\"304.0\" y2=\"213.0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"304.0\" y=\"227.0\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2023</text><polyline points=\"50.0,134.0 113.5,121.3 177.0,108.7 240.5,83.3 304.0,32.7\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"50.0\" cy=\"134.0\" r=\"3.8\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"113.5\" cy=\"121.3\" r=\"3.8\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"177.0\" cy=\"108.7\" r=\"3.8\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"240.5\" cy=\"83.3\" r=\"3.8\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"304.0\" cy=\"32.7\" r=\"3.8\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><polyline points=\"50.0,134.0 113.5,159.3 177.0,197.3 240.5,172.0 304.0,159.3\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"50.0\" cy=\"134.0\" r=\"3.8\" fill=\"#b45309\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"113.5\" cy=\"159.3\" r=\"3.8\" fill=\"#b45309\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"177.0\" cy=\"197.3\" r=\"3.8\" fill=\"#b45309\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"240.5\" cy=\"172.0\" r=\"3.8\" fill=\"#b45309\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"304.0\" cy=\"159.3\" r=\"3.8\" fill=\"#b45309\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"240.5\" y=\"68.1\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Hôtel</text><text x=\"240.5\" y=\"192.3\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Restaurant</text></svg>\nDe 2021 à 2023, lequel a eu la plus forte hausse en pourcentage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "L'hôtel : 80 % contre −20 %"
+        },
+        {
+          "id": "b",
+          "text": "L'hôtel : 60 % contre 30 %",
+          "misconceptionTag": "math.stat.ecart-d-indices-pris-pour-taux"
+        },
+        {
+          "id": "c",
+          "text": "Le restaurant : 60 % contre 50 %"
+        },
+        {
+          "id": "d",
+          "text": "Le restaurant : 37,5 % contre 33,3 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On divise les indices lus en 2021 et en 2023. Restaurant : 80/50 = 1,6, soit + 60 %. Hôtel : 180/120 = 1,5, soit + 50 %. 60 et 30 sont les écarts d'indices 180 − 120 et 80 − 50, comptés par rapport à 2019. 80 % et −20 % sont les variations depuis 2019. 37,5 % et 33,3 % divisent ces écarts par les indices de 2023.",
+      "difficulty": 3
+    }
+  ]
+}
