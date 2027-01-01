@@ -1,0 +1,130 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître de la machine",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une nouvelle machine fait économiser 12 000 DT à un atelier la 1re année, et 21 600 DT sur les deux premières années réunies. Les économies annuelles successives forment une suite géométrique.\nQuelle est, en DT, l'économie de la 4e année ?",
+      "answerKey": {
+        "value": 6144,
+        "unit": "DT"
+      },
+      "explanation": "L'économie de la 2e année est 21 600 − 12 000 = 9 600 DT. La raison est 9 600/12 000 = 0,8. De la 1re à la 4e année, il y a 3 pas : 12 000 × 0,8³ = 12 000 × 0,512 = 6 144 DT. Le piège courant est de diviser 21 600 par 12 000 : 21 600 est un total, pas un terme.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une salle de sport A compte 500 abonnés et en gagne 20 par an. Une salle B en compte 480 et ce nombre augmente de 5 % par an.\nOn donne 1,05² = 1,1025, 1,05³ ≈ 1,1576, 1,05⁴ ≈ 1,2155 et 1,05⁵ ≈ 1,2763.\nAu bout de combien d'années entières la salle B dépasse-t-elle la salle A pour la première fois ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "ans"
+      },
+      "explanation": "Au bout de n années, A compte 500 + 20n abonnés et B en compte 480 × 1,05ⁿ. Au bout de 1 an : 520 et 504. De 2 ans : 540 et 529. De 3 ans : 560 contre 556 environ. De 4 ans : 580 contre 583 environ. Il faut donc 4 ans. Le piège courant est de comparer 20 à 5 % de 480, soit 24, et d'oublier que B part 20 abonnés plus bas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise loue un local pour 5 ans. Le contrat A demande 10 000 DT la 1re année, puis 1 400 DT de plus chaque année. Le contrat B demande 10 000 DT la 1re année, puis 12 % de plus chaque année. On donne 1,12⁴ ≈ 1,57352 et 1,12⁵ ≈ 1,76234.\nSur les 5 ans, quel contrat coûte le moins cher, et de combien environ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le contrat A, de 135 DT"
+        },
+        {
+          "id": "b",
+          "text": "Le contrat A, de 472 DT"
+        },
+        {
+          "id": "c",
+          "text": "Le contrat B, de 135 DT"
+        },
+        {
+          "id": "d",
+          "text": "Le contrat B, de 472 DT"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On compare des totaux. A : le 5e loyer est 15 600 DT, total 5 × (10 000 + 15 600)/2 = 64 000 DT. B : 10 000 × (1,76234 − 1)/0,12 ≈ 63 528 DT. B coûte environ 472 DT de moins. Le piège courant est de comparer les derniers loyers, 15 600 et 15 735 DT : A paraît alors moins cher, de 135 DT. Mais les loyers B des années 2, 3 et 4 sont plus bas que ceux de A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un capital placé à intérêts composés vaut, en DT, au bout de n années :\ncₙ = 3000 × 1,04ⁿ\nOn note iₙ = cₙ₊₁ − cₙ l'intérêt de l'année qui suit. Quelle est la nature de la suite (iₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Géométrique de raison 1,04"
+        },
+        {
+          "id": "b",
+          "text": "Géométrique de raison 0,04",
+          "misconceptionTag": "math.suite.taux-pris-pour-raison"
+        },
+        {
+          "id": "c",
+          "text": "Arithmétique de raison 120",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Constante et égale à 120"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "iₙ = 1,04 × cₙ − cₙ = 0,04 × cₙ = 120 × 1,04ⁿ : c'est la forme b × aⁿ, géométrique de raison 1,04 et de premier terme 120. L'intérêt grandit donc comme le capital. 0,04 relie iₙ à cₙ, pas iₙ à iₙ₊₁. Le piège courant est de croire l'intérêt constant : i₀ = 120, mais i₁ = 124,800 DT.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une camionnette est cotée chaque année (valeurs d'illustration) :\n| âge (ans) | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| valeur (milliers de DT) | 24 | 19,2 | 15,4 | 12,3 | 9,8 |\nOn prolonge ces données par la suite, arithmétique ou géométrique, qui les approche le mieux.\nQuelle valeur prévoit-on à l'âge de 6 ans, à la centaine de DT près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 700 DT",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "b",
+          "text": "4 800 DT"
+        },
+        {
+          "id": "c",
+          "text": "6 300 DT"
+        },
+        {
+          "id": "d",
+          "text": "7 900 DT",
+          "misconceptionTag": "math.suite.decalage-du-rang"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les baisses 4,8 ; 3,8 ; 3,1 ; 2,5 changent nettement. Les quotients, eux, valent tous environ 0,8 : le modèle est 24 × 0,8ⁿ. À 6 ans : 24 × 0,8⁶ ≈ 6,29, soit environ 6 300 DT. 7 900 DT est la valeur à 5 ans. 2 700 DT prend une suite arithmétique qui va de 24 à 9,8 en 4 ans. 4 800 DT répète deux fois la dernière baisse de 2,5.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour une collecte, Meriem verse 5 DT le 1er jour, puis chaque jour le double du jour précédent. On donne 2¹¹ = 2048.\nLe 12e jour, de combien son versement dépasse-t-il le total de ses 11 versements précédents ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 DT"
+        },
+        {
+          "id": "b",
+          "text": "5 DT"
+        },
+        {
+          "id": "c",
+          "text": "5 120 DT"
+        },
+        {
+          "id": "d",
+          "text": "10 240 DT"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le 12e versement est 5 × 2¹¹ = 10 240 DT. Les 11 premiers font 5 × (2¹¹ − 1)/(2 − 1) = 5 × 2047 = 10 235 DT. La différence est 5 DT, le premier versement. Répondre 0, c'est oublier le « − 1 » de la somme. 5 120 DT est l'écart avec le seul versement de la veille. 10 240 DT est le versement lui-même.",
+      "difficulty": 3
+    }
+  ]
+}

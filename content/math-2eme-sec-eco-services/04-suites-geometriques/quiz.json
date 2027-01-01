@@ -1,0 +1,159 @@
+{
+  "title": "Test de compréhension ⭐ : Les suites géométriques",
+  "questions": [
+    {
+      "prompt": "Une suite commence par u₀ = 3. Quelle relation, vraie pour tout entier naturel n, en fait une suite géométrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "uₙ₊₁ = uₙ − 4",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "b",
+          "text": "uₙ₊₁ = (n + 1) × uₙ"
+        },
+        {
+          "id": "c",
+          "text": "uₙ₊₁ = uₙ/4"
+        },
+        {
+          "id": "d",
+          "text": "uₙ₊₁ = uₙ × uₙ"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "uₙ₊₁ = uₙ/4 s'écrit uₙ₊₁ = (1/4) × uₙ : on multiplie toujours par le même nombre, 1/4. uₙ − 4 ajoute toujours −4, c'est une suite arithmétique. Avec (n + 1) × uₙ, on multiplie par 1, puis par 2, puis par 3. Avec uₙ × uₙ, on multiplie par 3, puis par 9 : le facteur change.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "vₙ est la valeur d'une voiture n années après son achat. Pour tout entier naturel n :\nvₙ₊₁ = 0,88 × vₙ\nQue peut-on dire de cette voiture ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle perd 12 % de sa valeur chaque année"
+        },
+        {
+          "id": "b",
+          "text": "Elle perd 88 % de sa valeur chaque année",
+          "misconceptionTag": "math.percent.of-confused-with-off"
+        },
+        {
+          "id": "c",
+          "text": "Elle perd 0,12 % de sa valeur chaque année"
+        },
+        {
+          "id": "d",
+          "text": "Elle perd 12 % de son prix d'achat chaque année",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "0,88 = 1 − 12/100 : la voiture garde 88 % de sa valeur et en perd 12 %. Répondre 88 %, c'est confondre ce qui reste et ce qui part. 0,12 est le taux écrit en décimal, pas en %. Perdre 12 % du prix d'achat retirerait la même somme chaque année : la suite serait arithmétique.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On pose, pour tout entier naturel n :\nuₙ = 2 × (−3)ⁿ\nQue vaut u₂ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−18",
+          "misconceptionTag": "math.num.puissance-signe-parite-exposant"
+        },
+        {
+          "id": "b",
+          "text": "−12",
+          "misconceptionTag": "math.num.puissance-confondue-avec-produit"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "36",
+          "misconceptionTag": "math.num.exposant-porte-sur-le-coefficient"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On calcule d'abord la puissance : (−3)² = 9, puis u₂ = 2 × 9 = 18. −18 oublie que le carré d'un nombre négatif est positif. −12 remplace (−3)² par (−3) × 2. 36 est le carré de 2 × (−3) : l'exposant ne porte pas sur le 2.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un abonnement professionnel coûte 300 DT la 1re année, puis 10 % de plus chaque année.\nQuelle expression donne le total payé en 8 ans, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "300 × (1,1⁷ − 1)/0,1",
+          "misconceptionTag": "math.suite.nombre-de-termes-faux"
+        },
+        {
+          "id": "b",
+          "text": "300 × (1,1⁸ − 1)/0,1"
+        },
+        {
+          "id": "c",
+          "text": "300 × 1,1⁸"
+        },
+        {
+          "id": "d",
+          "text": "300 × (0,1⁸ − 1)/(0,1 − 1)",
+          "misconceptionTag": "math.suite.taux-pris-pour-raison"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La raison est 1,1 et il y a 8 termes, le premier étant 300 : S = 300 × (1,1⁸ − 1)/(1,1 − 1). L'exposant 7 ne compte que 7 années. 300 × 1,1⁸ est un seul terme, le prix de la 9e année, pas un total. La raison n'est pas 0,1 : une hausse de 10 % multiplie par 1,1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le repère montre la valeur vₙ d'une machine, en milliers de DT, n années après son achat. La baisse continue de la même façon.\n<svg viewBox=\"0 0 300 230\"><title>Valeur d&#x27;une machine après n années, pour n de 0 à 3</title><line x1=\"30\" y1=\"200\" x2=\"270\" y2=\"200\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"200\" x2=\"30\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"270,200 263,196.5 263,203.5\" fill=\"#0f172a\"/><polygon points=\"30,30 26.5,37 33.5,37\" fill=\"#0f172a\"/><line x1=\"80\" y1=\"197\" x2=\"80\" y2=\"203\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"80\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"130\" y1=\"197\" x2=\"130\" y2=\"203\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"130\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"180\" y1=\"197\" x2=\"180\" y2=\"203\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"180\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"230\" y1=\"197\" x2=\"230\" y2=\"203\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"230\" y=\"214\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"27\" y1=\"173.2\" x2=\"33\" y2=\"173.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"177.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"27\" y1=\"146.3\" x2=\"33\" y2=\"146.3\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"150.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"27\" y1=\"119.5\" x2=\"33\" y2=\"119.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"123.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9</text><line x1=\"27\" y1=\"92.6\" x2=\"33\" y2=\"92.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"96.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><line x1=\"27\" y1=\"56.8\" x2=\"33\" y2=\"56.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"60.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">16</text><text x=\"266\" y=\"193\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">n</text><text x=\"38\" y=\"38\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">vₙ</text><circle cx=\"30\" cy=\"56.8\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"30\" y1=\"92.6\" x2=\"80\" y2=\"92.6\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"80\" cy=\"92.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><line x1=\"30\" y1=\"119.5\" x2=\"130\" y2=\"119.5\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><circle cx=\"130\" cy=\"119.5\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"180\" cy=\"139.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>\nQuelle phrase décrit cette baisse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La machine perd 4 000 DT chaque année",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "b",
+          "text": "La machine perd 4 % de sa valeur chaque année"
+        },
+        {
+          "id": "c",
+          "text": "La machine perd 75 % de sa valeur chaque année",
+          "misconceptionTag": "math.percent.of-confused-with-off"
+        },
+        {
+          "id": "d",
+          "text": "La machine perd 25 % de sa valeur chaque année"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les points donnent v₀ = 16, v₁ = 12 et v₂ = 9. Les quotients 12/16 et 9/12 valent 0,75 : la machine garde 75 % de sa valeur et en perd 25 %. Elle perd 4 000 DT la première année, mais seulement 3 000 la deuxième. 75 % est la part qui reste, et 4 est un nombre de milliers de DT, pas un taux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux amis placent la même somme, au même taux annuel positif : l'un à intérêt simple, l'autre à intérêts composés.\nQue peut-on dire de leurs capitaux ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le composé est devant dès la fin de la première année"
+        },
+        {
+          "id": "b",
+          "text": "Ils sont égaux au bout d'un an, puis le composé est devant"
+        },
+        {
+          "id": "c",
+          "text": "Le simple est devant au bout d'un an, puis le composé le dépasse"
+        },
+        {
+          "id": "d",
+          "text": "Ils restent égaux chaque année, car le taux est le même"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La première année, les deux intérêts se calculent sur la même somme : les capitaux sont égaux. Dès la deuxième, l'intérêt composé se compte aussi sur le premier intérêt, l'autre non. Exemple avec 1 000 DT à 10 % : 1 100 et 1 100, puis 1 200 et 1 210. Un même taux ne suffit pas : c'est la somme sur laquelle il porte qui change.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "title": "📚 Révision ⭐⭐ : Le bureau des prévisions",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Dans un tableur, B2 contient 2000. Une formule écrite en B3, puis recopiée vers le bas, affiche 2120 en B3, 2240 en B4 et 2360 en B5.\nQuelle formule est écrite en B3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "=B2+120"
+        },
+        {
+          "id": "b",
+          "text": "=B2*1,06",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "c",
+          "text": "=B2*0,06"
+        },
+        {
+          "id": "d",
+          "text": "=B2+6"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "D'une ligne à la suivante, la feuille ajoute toujours 120 : la formule est =B2+120, et la suite est arithmétique. =B2*1,06 affiche bien 2120 en B3, mais 2247,2 en B4. =B2*0,06 affiche 120, l'intérêt seul. =B2+6 affiche 2006 : elle ajoute le taux comme si c'étaient des DT.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "La valeur d'un ordinateur portable, en DT, au bout de n mois est :\npₙ = 2400 × 0,95ⁿ\nQuelles affirmations sont vraies ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il perd 5 % de sa valeur chaque mois"
+        },
+        {
+          "id": "b",
+          "text": "Il perd 120 DT chaque mois"
+        },
+        {
+          "id": "c",
+          "text": "Au bout de 2 mois, il vaut 2 166 DT"
+        },
+        {
+          "id": "d",
+          "text": "Au bout de 20 mois, il ne vaut plus rien"
+        },
+        {
+          "id": "e",
+          "text": "Il perd moins de DT le 2e mois que le 1er"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "0,95 = 1 − 5/100 : la baisse est de 5 % par mois, et p₂ = 2400 × 0,9025 = 2 166 DT. Il perd 120 DT le 1er mois, puis 2280 − 2166 = 114 DT le 2e : la baisse en DT diminue. Au bout de 20 mois, il reste 2400 × 0,95²⁰, soit environ 860 DT : 20 × 5 % = 100 % additionne les taux à tort.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Deux agences ouvrent avec 10 clients chacune (le point commun à n = 0). L'une gagne chaque mois le même nombre de clients, l'autre le même pourcentage.\n<svg viewBox=\"0 0 310 250\"><title>Deux séries de points pour n de 0 à 6</title><line x1=\"30\" y1=\"220\" x2=\"280\" y2=\"220\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"220\" x2=\"30\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"280,220 273,216.5 273,223.5\" fill=\"#0f172a\"/><polygon points=\"30,30 26.5,37 33.5,37\" fill=\"#0f172a\"/><line x1=\"67.3\" y1=\"217\" x2=\"67.3\" y2=\"223\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"67.3\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"104.6\" y1=\"217\" x2=\"104.6\" y2=\"223\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"104.6\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"141.9\" y1=\"217\" x2=\"141.9\" y2=\"223\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"141.9\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"179.3\" y1=\"217\" x2=\"179.3\" y2=\"223\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"179.3\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"216.6\" y1=\"217\" x2=\"216.6\" y2=\"223\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"216.6\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"253.9\" y1=\"217\" x2=\"253.9\" y2=\"223\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"253.9\" y=\"234\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"27\" y1=\"196.8\" x2=\"33\" y2=\"196.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"200.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"27\" y1=\"173.7\" x2=\"33\" y2=\"173.7\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"177.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"27\" y1=\"150.5\" x2=\"33\" y2=\"150.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"154.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30</text><line x1=\"27\" y1=\"127.3\" x2=\"33\" y2=\"127.3\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"131.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><line x1=\"27\" y1=\"104.1\" x2=\"33\" y2=\"104.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"108.1\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">50</text><line x1=\"27\" y1=\"81\" x2=\"33\" y2=\"81\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"85\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><line x1=\"27\" y1=\"57.8\" x2=\"33\" y2=\"57.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"24\" y=\"61.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">70</text><text x=\"276\" y=\"213\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">n</text><text x=\"38\" y=\"38\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\"></text><line x1=\"30\" y1=\"196.8\" x2=\"268.8\" y2=\"196.8\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"173.7\" x2=\"268.8\" y2=\"173.7\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"150.5\" x2=\"268.8\" y2=\"150.5\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"127.3\" x2=\"268.8\" y2=\"127.3\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"104.1\" x2=\"268.8\" y2=\"104.1\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"81\" x2=\"268.8\" y2=\"81\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><line x1=\"30\" y1=\"57.8\" x2=\"268.8\" y2=\"57.8\" stroke=\"#e2e8f0\" stroke-width=\"1\"/><circle cx=\"30\" cy=\"196.8\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"67.3\" cy=\"187.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"67.3\" cy=\"178.3\" r=\"4\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"2.3\"/><circle cx=\"104.6\" cy=\"174.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"104.6\" cy=\"159.8\" r=\"4\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"2.3\"/><circle cx=\"141.9\" cy=\"156.4\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"141.9\" cy=\"141.2\" r=\"4\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"2.3\"/><circle cx=\"179.3\" cy=\"131\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"179.3\" cy=\"122.7\" r=\"4\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"2.3\"/><circle cx=\"216.6\" cy=\"95.4\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"216.6\" cy=\"104.1\" r=\"4\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"2.3\"/><circle cx=\"253.9\" cy=\"45.5\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"253.9\" cy=\"85.6\" r=\"4\" fill=\"#ffffff\" stroke=\"#b45309\" stroke-width=\"2.3\"/></svg>\nQuels points montrent la hausse en pourcentage, et à partir de quel mois n cette agence est-elle devant ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Les points vides, à partir de n = 4"
+        },
+        {
+          "id": "b",
+          "text": "Les points vides, à partir de n = 5",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "c",
+          "text": "Les points pleins, à partir de n = 4"
+        },
+        {
+          "id": "d",
+          "text": "Les points pleins, à partir de n = 5"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les points vides sont alignés : on ajoute toujours 8, c'est l'agence au gain fixe. Les points pleins montent de plus en plus vite : c'est la hausse en pourcentage. Pour n = 4, le point plein est encore sous le point vide (environ 38 contre 42). Pour n = 5, il est au-dessus (environ 54 contre 50).",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une suite géométrique (uₙ), dont on ne connaît pas le signe de la raison, vérifie :\nu₂ = 45 et u₄ = 5\nUn seul de ces quatre termes a une valeur certaine. Lequel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u₁"
+        },
+        {
+          "id": "b",
+          "text": "u₃"
+        },
+        {
+          "id": "c",
+          "text": "u₅"
+        },
+        {
+          "id": "d",
+          "text": "u₆"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "De u₂ à u₄, il y a 2 pas : q² = 5/45 = 1/9, donc q = 1/3 ou q = −1/3. De u₄ à u₆, il y a encore 2 pas : u₆ = 5 × q² = 5/9 dans les deux cas. Les trois autres sont à un nombre impair de pas de u₂ et de u₄, donc leur signe dépend de q : u₁ vaut 135 ou −135, u₃ vaut 15 ou −15, u₅ vaut 5/3 ou −5/3.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un puisatier demande 40 DT pour le 1er mètre creusé, puis chaque mètre coûte 20 % de plus que le précédent.\nCombien coûte un puits de 5 mètres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "297,664 DT"
+        },
+        {
+          "id": "b",
+          "text": "280 DT",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "c",
+          "text": "214,720 DT",
+          "misconceptionTag": "math.suite.nombre-de-termes-faux"
+        },
+        {
+          "id": "d",
+          "text": "82,944 DT"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On additionne 5 prix : P = 40, q = 1,2 et N = 5. S = 40 × (1,2⁵ − 1)/0,2 = 40 × 1,48832/0,2 = 297,664 DT. 82,944 DT est le prix du 5e mètre seul. 214,720 DT ne compte que 4 mètres. 280 DT ajoute toujours 8 DT, soit 20 % du premier prix.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une feuille de calcul, B2 contient 100.\nEn B3 : =B2*3\nEn C2 : =B2\nEn C3 : =C2+B3\nOn recopie B3 et C3 vers le bas. Quel est le numéro de la première ligne où la colonne C affiche plus de 10 000 ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "La colonne B affiche 100 ; 300 ; 900 ; 2 700 ; 8 100 sur les lignes 2 à 6. La colonne C fait le total depuis le début : 100 ; 400 ; 1 300 ; 4 000 ; 12 100. Elle dépasse 10 000 sur la ligne 6. La colonne B, elle, ne dépasse 10 000 que sur la ligne 7, et la ligne 6 correspond au 5e terme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un capital placé à intérêts composés vaut 4 410 DT au bout de 2 ans et 4 630,500 DT au bout de 3 ans.\nQuel était ce capital au départ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 969 DT",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "b",
+          "text": "3 980,025 DT",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "c",
+          "text": "4 000 DT"
+        },
+        {
+          "id": "d",
+          "text": "4 200 DT",
+          "misconceptionTag": "math.suite.decalage-du-rang"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La raison est 4 630,5/4 410 = 1,05, soit un taux de 5 %. On recule de 2 ans : 4 410/1,05² = 4 410/1,1025 = 4 000 DT. 3 969 DT retire deux fois l'intérêt de la 3e année, 220,500 DT, comme à intérêt simple. 3 980,025 DT retire 5 % deux fois au lieu de diviser par 1,05. 4 200 DT ne recule que d'un an.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au 1er janvier 2026, la ville A compte 40 000 habitants et la ville B en compte 25 000. Chaque année, A perd 5 % de ses habitants et B en gagne 5 %. Utilise la calculatrice.\nAu 1er janvier de quelle année B aura-t-elle, pour la première fois, plus d'habitants que A ?",
+      "answerKey": {
+        "value": 2031
+      },
+      "explanation": "Au bout de n années, A compte 40 000 × 0,95ⁿ habitants et B en compte 25 000 × 1,05ⁿ. Pour n = 4 : environ 32 580 pour A et 30 388 pour B. Pour n = 5 : environ 30 951 pour A et 31 907 pour B. Donc n = 5, le 1er janvier 2026 + 5 = 2031. Il manque 15 000 habitants à B au départ, mais l'écart ne se réduit pas du même nombre chaque année.",
+      "difficulty": 3
+    }
+  ]
+}

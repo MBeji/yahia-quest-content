@@ -1,0 +1,129 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le gardien des codes secrets",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un hôtel a interrogé 250 clients : 120 ont utilisé le spa, 140 le restaurant et 90 la piscine. 60 ont utilisé le spa et le restaurant, 45 le spa et la piscine, 40 le restaurant et la piscine ; ces trois nombres comprennent les 20 clients qui ont utilisé les trois services.\nQuel pourcentage des clients a utilisé un seul de ces services ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24 %",
+          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+        },
+        {
+          "id": "b",
+          "text": "48 %"
+        },
+        {
+          "id": "c",
+          "text": "58 %"
+        },
+        {
+          "id": "d",
+          "text": "90 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Zones à deux services exactement : 40, 25 et 20. Spa seul : 120 − (40 + 25 + 20) = 35. Restaurant seul : 140 − (40 + 20 + 20) = 60. Piscine seule : 90 − (25 + 20 + 20) = 25. Total : 120 clients, soit 120/250 = 48 %. 24 % vient de 120 − 60 − 45, qui retire deux fois les 20 clients du centre ; 90 % est la part de « au moins un service » ; 58 % est celle de « au plus un », car elle ajoute les 25 clients sans service.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un atelier marque ses produits par trois lettres prises parmi 8 ; la répétition est permise et l'ordre compte.\nCombien de ces marques contiennent exactement deux lettres identiques, comme ABA ou CCD ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "168"
+        },
+        {
+          "id": "b",
+          "text": "176"
+        },
+        {
+          "id": "c",
+          "text": "336"
+        },
+        {
+          "id": "d",
+          "text": "504",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Il y a 8³ = 512 marques en tout. On retire les 8 × 7 × 6 = 336 marques aux lettres toutes distinctes et les 8 marques aux trois lettres identiques, comme AAA : 512 − 336 − 8 = 168. Autre voie : 3 places pour la lettre isolée, 8 × 7 choix de lettres, soit 168. L'erreur classique est 176 : elle garde AAA, qui a trois lettres identiques. 504 = 512 − 8 garde aussi les marques aux trois lettres différentes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un tournoi interentreprises comprend deux groupes qui ont le même nombre d'équipes. Dans chaque groupe, chaque équipe rencontre une fois chacune des autres. Quatre matchs de phase finale s'y ajoutent. L'arbitrage coûte 25 DT par match et 1 500 DT en tout.\nCombien d'équipes participent à ce tournoi ?",
+      "answerKey": {
+        "value": 16
+      },
+      "explanation": "Nombre de matchs : 1 500/25 = 60. Sans la phase finale, il en reste 56, soit 28 par groupe. Dans un groupe de n équipes, n(n − 1)/2 = 28, donc n(n − 1) = 56 = 8 × 7 et n = 8. Les deux groupes comptent 16 équipes. L'erreur classique est de répondre 8, l'effectif d'un seul groupe.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Six épreuves de recrutement durent chacune une journée : comptabilité C, paie P, droit D, anglais A, tableur T, économie E. Un segment relie deux épreuves qui ne peuvent pas avoir lieu le même jour.\n<svg viewBox=\"0 0 240 210\"><title>Six épreuves et leurs incompatibilités</title><circle cx=\"120\" cy=\"105\" r=\"78\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><line x1=\"120\" y1=\"27\" x2=\"187.5\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"120\" y1=\"27\" x2=\"187.5\" y2=\"144\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"187.5\" y1=\"66\" x2=\"187.5\" y2=\"144\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"52.5\" y1=\"144\" x2=\"120\" y2=\"27\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"52.5\" y1=\"144\" x2=\"120\" y2=\"183\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"120\" y1=\"183\" x2=\"187.5\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"52.5\" y1=\"66\" x2=\"120\" y2=\"27\" stroke=\"#b45309\" stroke-width=\"2.2\"/><circle cx=\"120\" cy=\"27\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"120\" y=\"16.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><circle cx=\"187.5\" cy=\"66\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"200.5\" y=\"63\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">P</text><circle cx=\"187.5\" cy=\"144\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"200.5\" y=\"156\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><circle cx=\"120\" cy=\"183\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"120\" y=\"202.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><circle cx=\"52.5\" cy=\"144\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"39.5\" y=\"156\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">T</text><circle cx=\"52.5\" cy=\"66\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"39.5\" y=\"63\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text></svg>\nOn dispose de trois jours. C est fixée lundi, P mardi et D mercredi.\nDe combien de façons peut-on placer A, T et E ?",
+      "answerKey": {
+        "value": 6
+      },
+      "explanation": "T est reliée à C : T a lieu mardi ou mercredi. A est reliée à P et à T. Si T est mardi, A peut être lundi ou mercredi : 2 façons. Si T est mercredi, A ne peut être que lundi : 1 façon. Cela fait 3 façons pour T et A. E n'est reliée qu'à C : 2 choix, mardi ou mercredi, quels que soient les autres. Total : 3 × 2 = 6. L'erreur classique est 2 × 2 × 2 = 8, qui oublie le segment TA.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "À un stand, on lance ensemble un dé rouge et un dé bleu, non truqués. On gagne si l'on obtient au moins un 6.\nSur 720 parties, combien de parties gagnées peut-on attendre, environ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "120",
+          "misconceptionTag": "math.prob.denombrement-cas-oublie"
+        },
+        {
+          "id": "b",
+          "text": "200"
+        },
+        {
+          "id": "c",
+          "text": "220"
+        },
+        {
+          "id": "d",
+          "text": "240",
+          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il y a 6 × 6 = 36 résultats, qui ont autant de chances. Aucun 6 : 5 × 5 = 25 résultats. Au moins un 6 : 36 − 25 = 11. On attend donc 720 × 11/36 = 220 parties gagnées. L'erreur classique est 240 : elle ajoute 6 résultats pour chaque dé et compte deux fois le double 6. 200 oublie ce double 6, et 120 ne regarde qu'un seul dé.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un restaurateur teste une roue en trois séries. Il note la fréquence cumulée du secteur « dessert offert » depuis le début.\n\n| Tours en tout | 100 | 300 | 400 |\n| --- | --- | --- | --- |\n| Fréquence cumulée | 0,30 | 0,24 | 0,26 |\n\nQuelle est la fréquence de ce secteur dans la troisième série seule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,02"
+        },
+        {
+          "id": "b",
+          "text": "0,26"
+        },
+        {
+          "id": "c",
+          "text": "0,28",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "d",
+          "text": "0,32"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On revient aux nombres de sorties. Après 300 tours : 0,24 × 300 = 72. Après 400 tours : 0,26 × 400 = 104. La troisième série compte 100 tours et 104 − 72 = 32 sorties : fréquence 0,32. L'erreur classique est 0,28 : elle suppose que 0,26 est la moyenne simple de 0,24 et de la fréquence cherchée, alors que 300 tours pèsent plus que 100. 0,02 est l'écart entre deux fréquences cumulées, et 0,26 réunit les trois séries.",
+      "difficulty": 3
+    }
+  ]
+}

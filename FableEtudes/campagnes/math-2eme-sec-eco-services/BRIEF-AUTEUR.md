@@ -32,7 +32,7 @@ Mathématiques, 2ème année secondaire, section Économie et services (élèves
 Rapport (≤ 15 lignes) : nombre de questions par type, taux de clé la plus longue, résultat des contrôles, écarts à la fiche, doutes.
 
 ## Leçons des premiers chapitres
-- `domain` : « Activités numériques et algébriques » (01, 02, 08, 09, 10, 12), « Suites » repris du ch. 03 (03, 04), « Statistiques et dénombrement » (05, 06), « Fonctions » repris du ch. 07 (07, 11, 13). Reprendre le libellé EXACT du chapitre frère déjà écrit.
+- `domain` : « Activités numériques et algébriques » (01, 02, 08, 09, 10, 12), « Analyse » (03, 04), « Statistiques et dénombrement » (05, 06), « Fonctions » (07, 11, 13). Reprendre le libellé EXACT du chapitre frère déjà écrit.
 - `content:check` et `content:tranche` plantent tant qu'un autre auteur n'a pas encore écrit son `quiz.json` : attends une minute et relance, ou contrôle dans un miroir du moteur sous ton scratch (liens vers le moteur, `content/` copié par liens avec ton seul chapitre pour cette matière).
 - `content:qa` prend deux `$` sur une ligne (`$B$2`) pour du LaTeX : dans une question, l'éviter.
 - Lance python avec `PYTHONDONTWRITEBYTECODE=1` (pas de `__pycache__` dans le dépôt).

@@ -1,0 +1,179 @@
+{
+  "title": "📚 Révision ⭐⭐ : Le carnet du bazar",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Sur la figure, un segment relie deux ateliers qui ne peuvent pas avoir lieu le même jour. Deux jours suffisent pour les cinq ateliers.\n<svg viewBox=\"0 0 240 210\"><title>Cinq ateliers et leurs incompatibilités</title><circle cx=\"120\" cy=\"105\" r=\"78\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><line x1=\"120\" y1=\"27\" x2=\"194.2\" y2=\"80.9\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"194.2\" y1=\"80.9\" x2=\"165.8\" y2=\"168.1\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"165.8\" y1=\"168.1\" x2=\"74.2\" y2=\"168.1\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"74.2\" y1=\"168.1\" x2=\"120\" y2=\"27\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"45.8\" y1=\"80.9\" x2=\"120\" y2=\"27\" stroke=\"#b45309\" stroke-width=\"2.2\"/><circle cx=\"120\" cy=\"27\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"120\" y=\"16.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><circle cx=\"194.2\" cy=\"80.9\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"208.4\" y=\"80.8\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><circle cx=\"165.8\" cy=\"168.1\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"174.7\" y=\"184.7\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><circle cx=\"74.2\" cy=\"168.1\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"65.3\" y=\"184.7\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><circle cx=\"45.8\" cy=\"80.9\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"31.6\" y=\"80.8\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text></svg>\nQuelle nouvelle incompatibilité peut-on ajouter sans avoir besoin d'un troisième jour ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A et C"
+        },
+        {
+          "id": "b",
+          "text": "B et D"
+        },
+        {
+          "id": "c",
+          "text": "B et E"
+        },
+        {
+          "id": "d",
+          "text": "C et E"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "En deux jours, la seule répartition est {A, C} et {B, D, E}, car B, D et E sont reliés à A, et C est relié à B. Relier C et E ne gêne pas : ils sont déjà à des jours différents. A et C, B et D, ou B et E sont le même jour : les relier crée trois points reliés deux à deux (A, B et C, par exemple), et il faudrait trois jours.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un code est formé de trois chiffres distincts pris parmi 1, 2, 3, 4 et 5 ; le dernier doit être pair. Une copie écrit : « 5 choix, puis 4, puis 2 pour le dernier : 5 × 4 × 2 = 40 codes ».\nQuelle erreur cette copie commet-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle devait garder 5 choix pour les deux premiers chiffres"
+        },
+        {
+          "id": "b",
+          "text": "Elle devait additionner les trois nombres de choix"
+        },
+        {
+          "id": "c",
+          "text": "Elle devait diviser par 2, car l'ordre ne compte pas"
+        },
+        {
+          "id": "d",
+          "text": "Elle devait choisir le dernier chiffre en premier"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le dernier chiffre est 2 ou 4, mais si l'un des deux est déjà placé au début, il ne reste plus 2 choix. On commence par la place soumise à la condition : 2 choix pour le dernier, puis 4, puis 3, soit 24 codes. Garder 5 choix permettrait des répétitions ; l'ordre compte dans un code ; et des choix qui se suivent se multiplient.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trois vendeuses et trois vendeurs posent côte à côte pour une photo, en alternant une femme et un homme. Les six personnes sont distinctes et l'ordre de gauche à droite compte.\nCombien de photos différentes peut-on faire ?",
+      "answerKey": {
+        "value": 72
+      },
+      "explanation": "La première place peut revenir à n'importe laquelle des 6 personnes. Ensuite l'alternance impose : 3 choix pour l'autre groupe, puis 2, 2, 1 et 1. Total : 6 × 3 × 2 × 2 × 1 × 1 = 72. Ne compter que les photos qui commencent par une femme donnerait 3 × 3 × 2 × 2 × 1 × 1 = 36, la moitié.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sur chaque pièce d'un jeu de dominos sont inscrits deux nombres, pris de 0 à 9 et parfois égaux. La pièce « 2 et 5 » est la même que la pièce « 5 et 2 ». Une boîte contient chaque pièce une seule fois, et fabriquer une pièce coûte 120 millimes.\nCombien coûte la fabrication d'une boîte, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,4",
+          "misconceptionTag": "math.prob.denombrement-cas-oublie"
+        },
+        {
+          "id": "b",
+          "text": "6,6"
+        },
+        {
+          "id": "c",
+          "text": "10,8",
+          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il y a 10 nombres, de 0 à 9. Paires de nombres différents : 10 × 9/2 = 45. Doubles : 10. Total : 55 pièces, et 55 × 0,120 = 6,6 DT. 5,4 oublie les doubles ; 10,8 compte deux fois chaque pièce et oublie les doubles ; 12 compte 10 × 10 pièces, comme si « 2 et 5 » et « 5 et 2 » étaient différentes.",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "On lance ensemble un dé rouge et un dé bleu, non truqués. Range ces situations, de celle qui a le moins de chances de se produire à celle qui en a le plus.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Obtenir un double, comme 3 et 3"
+        },
+        {
+          "id": "b",
+          "text": "Obtenir la somme 12"
+        },
+        {
+          "id": "c",
+          "text": "Obtenir la somme 6"
+        },
+        {
+          "id": "d",
+          "text": "Obtenir un 1 et un 2"
+        }
+      ],
+      "answerKey": {
+        "order": ["b", "d", "c", "a"]
+      },
+      "explanation": "Les 36 résultats (rouge ; bleu) ont autant de chances. Somme 12 : un seul, (6 ; 6). Un 1 et un 2 : deux, (1 ; 2) et (2 ; 1). Somme 6 : cinq, (1 ; 5), (2 ; 4), (3 ; 3), (4 ; 2) et (5 ; 1). Un double : six, de (1 ; 1) à (6 ; 6). D'où l'ordre 1 < 2 < 5 < 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un site a expédié 300 colis : 180 à domicile, les autres en point relais. 15 % des colis expédiés à domicile sont arrivés en retard. En tout, 51 colis sont arrivés en retard.\nQuel pourcentage des colis expédiés en point relais est arrivé en retard ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "b",
+          "text": "17 %"
+        },
+        {
+          "id": "c",
+          "text": "20 %"
+        },
+        {
+          "id": "d",
+          "text": "47 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "À domicile : 0,15 × 180 = 27 retards. En point relais : 51 − 27 = 24 retards, pour 300 − 180 = 120 colis, soit 24/120 = 20 %. 8 % divise 24 par les 300 colis ; 47 %, à l'unité près, divise 24 par les 51 retards ; 17 % est le taux de retard de l'ensemble, 51/300.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre stands ont une roue à 5 secteurs de même taille, dont un seul est rouge.\n\n| Stand | Tours | Sorties du rouge |\n| --- | --- | --- |\n| Acacia | 2 000 | 560 |\n| Corail | 10 | 4 |\n| Jasmin | 2 000 | 410 |\n| Palmier | 10 | 0 |\n\nQuel stand donne la raison la plus solide de penser que sa roue est truquée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Acacia"
+        },
+        {
+          "id": "b",
+          "text": "Corail"
+        },
+        {
+          "id": "c",
+          "text": "Jasmin"
+        },
+        {
+          "id": "d",
+          "text": "Palmier"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On attend la fréquence 1/5 = 0,2. Acacia : 560/2 000 = 0,28 après 2 000 tours, un écart net sur une longue série : sa roue est douteuse. Jasmin : 410/2 000 = 0,205, tout près de 0,2. Corail (0,4) et Palmier (0) sont plus loin de 0,2, mais 10 tours ne permettent pas de conclure.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un carton contient 12 tee-shirts de taille S, 9 de taille M et 5 de taille L, mélangés. On en prend sans regarder et sans remettre.\nCombien faut-il en prendre, au minimum, pour être certain d'avoir au moins un tee-shirt de chaque taille ?",
+      "answerKey": {
+        "value": 22
+      },
+      "explanation": "On imagine le pire cas : la taille qui manque est la plus rare. On peut prendre les 12 tee-shirts S et les 9 M, soit 21, sans aucun L. Le suivant est forcément un L : 21 + 1 = 22. Avec 22 tee-shirts, aucune taille ne peut manquer, car les deux autres en comptent au plus 21.",
+      "difficulty": 2
+    }
+  ]
+}
