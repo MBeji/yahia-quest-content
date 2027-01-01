@@ -46,32 +46,32 @@
         }
       ],
       "correctOption": "a",
-      "explanation": "Le triple du nombre de tapis est 3x, et y vaut 8 de plus : y = 3x + 8. Avec 2 tapis, il y a 14 coussins. y + 8 = 3x ajoute 8 au plus petit des deux. x = 3y + 8 échange les deux articles. y = 3(x + 8) ajoute 8 avant de tripler.",
+      "explanation": "Le triple du nombre de tapis est 3x, et y vaut 8 de plus : y = 3x + 8. Avec 2 tapis, il y a 14 coussins. y + 8 = 3x ajoute 8 au nombre de coussins, déjà plus grand que 3x. x = 3y + 8 échange les deux articles. y = 3(x + 8) ajoute 8 avant de tripler.",
       "difficulty": 1
     },
     {
-      "prompt": "On veut éliminer x par combinaison linéaire.\n6x + 5y = 8\n4x − 3y = 12\nPar quels nombres peut-on multiplier la première et la seconde équation, avant de les additionner ?",
+      "prompt": "On veut éliminer x par combinaison linéaire.\n6x + 5y = 8\n−9x + 2y = 11\nPar quels nombres peut-on multiplier la première et la seconde équation, avant de les additionner ?",
       "options": [
         {
           "id": "a",
-          "text": "2 et −3"
+          "text": "3 et 2"
         },
         {
           "id": "b",
-          "text": "2 et 3"
+          "text": "3 et −2"
         },
         {
           "id": "c",
-          "text": "3 et 5",
-          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+          "text": "2 et 3"
         },
         {
           "id": "d",
-          "text": "3 et −2"
+          "text": "2 et −5",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         }
       ],
       "correctOption": "a",
-      "explanation": "Avec 2 et −3, les coefficients de x deviennent 12 et −12 : ils sont opposés, x disparaît. 2 et 3 donnent 12 et 12, dont la somme est 24x. 3 et 5 donnent 15y et −15y : c'est y qui disparaît. 3 et −2 donnent 18x − 8x = 10x.",
+      "explanation": "Les coefficients 6 et −9 sont déjà de signes contraires : avec 3 et 2, ils deviennent 18 et −18, et x disparaît. 3 et −2 donnent 18x + 18x = 36x : le signe moins est de trop. 2 et 3 donnent 12x − 27x = −15x. 2 et −5 donnent 10y − 10y : c'est y qui disparaît.",
       "difficulty": 1
     },
     {
@@ -83,8 +83,7 @@
         },
         {
           "id": "b",
-          "text": "Tout couple de réels est solution",
-          "misconceptionTag": "math.alg.systeme-impossible-et-indetermine-confondus"
+          "text": "Tout couple de réels est solution"
         },
         {
           "id": "c",
@@ -125,29 +124,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Dans un système à trois inconnues, on a isolé z = 10 − x − y. On remplace z dans l'équation :\n2x + y − z = 4\nQuelle équation obtient-on après réduction ?",
+      "prompt": "Dans un système à trois inconnues, on a isolé z = 10 + x − 3y. On remplace z dans l'équation :\n2x + y − z = 4\nQuelle équation obtient-on après réduction ?",
       "options": [
         {
           "id": "a",
-          "text": "x = 14",
+          "text": "3x − 2y = 14",
           "misconceptionTag": "math.alg.moins-devant-parenthese"
         },
         {
           "id": "b",
-          "text": "3x + 2y = 14"
+          "text": "x + 4y = 14"
         },
         {
           "id": "c",
-          "text": "3x + 2y = −6",
+          "text": "x + 4y = −6",
           "misconceptionTag": "math.alg.transposition-sans-changer-signe"
         },
         {
           "id": "d",
-          "text": "3x + 2y = 4"
+          "text": "3x − 2y = −6"
         }
       ],
       "correctOption": "b",
-      "explanation": "2x + y − (10 − x − y) = 4 donne 2x + y − 10 + x + y = 4, soit 3x + 2y = 14. x = 14 vient d'un signe moins appliqué au seul 10. 3x + 2y = −6 garde le signe de −10 en changeant de membre. 3x + 2y = 4 perd le 10.",
+      "explanation": "2x + y − (10 + x − 3y) = 4 donne 2x + y − 10 − x + 3y = 4, soit x + 4y = 14. 3x − 2y = 14 vient d'un signe moins appliqué au seul 10. x + 4y = −6 change −10 de membre sans changer son signe. 3x − 2y = −6 réunit ces deux erreurs.",
       "difficulty": 2
     }
   ]

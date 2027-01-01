@@ -8,7 +8,7 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Un commerçant achète 80 lampes à 30 DT pièce et loue un stand 150 DT. Il vend chaque lampe avec un bénéfice de 40 % du prix d'achat. Les lampes invendues sont perdues.\nCombien de lampes doit-il vendre au minimum pour que son bénéfice total soit d'au moins 300 DT ?",
+      "prompt": "Un commerçant achète 80 lampes à 30 DT pièce et paie 150 DT de transport. Il vend chaque lampe avec un bénéfice de 40 % du prix d'achat. Les lampes invendues sont perdues.\nCombien de lampes doit-il vendre au minimum pour que son bénéfice total soit d'au moins 300 DT ?",
       "answerKey": {
         "value": 68
       },
@@ -25,27 +25,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un représentant choisit entre deux contrats mensuels.\n• Contrat 1 : 700 DT, plus 4 % de toutes ses ventes.\n• Contrat 2 : 640 DT, plus 12 % de la seule partie des ventes au-delà de 3000 DT.\nPour quel montant de ventes les deux contrats donnent-ils le même salaire ?",
+      "prompt": "Un représentant compare deux contrats mensuels.\n• Contrat 1 : 720 DT, plus 4 % de toutes ses ventes.\n• Contrat 2 : 12 % de toutes ses ventes, mais jamais moins de 900 DT.\nQuel est le plus grand montant de ventes pour lequel les deux contrats donnent le même salaire ?",
       "options": [
         {
           "id": "a",
-          "text": "750 DT"
+          "text": "4500 DT"
         },
         {
           "id": "b",
-          "text": "3750 DT"
+          "text": "6000 DT"
         },
         {
           "id": "c",
-          "text": "5250 DT"
+          "text": "9000 DT"
         },
         {
           "id": "d",
-          "text": "13 250 DT"
+          "text": "11 250 DT"
         }
       ],
       "correctOption": "c",
-      "explanation": "Jusqu'à 3000 DT de ventes, le contrat 2 donne 640 DT, moins que 700. Au-delà : 640 + 0,12(x − 3000) = 0,12x + 280. L'égalité 0,12x + 280 = 0,04x + 700 donne 0,08x = 420, donc x = 5250 DT. 750 DT vient d'un taux de 12 % appliqué à toutes les ventes. 3750 DT compte aussi les 4 % au-delà de 3000 seulement. 13 250 DT oublie les 640 DT fixes.",
+      "explanation": "Le contrat 2 donne 900 DT tant que 0,12x ≤ 900, donc jusqu'à x = 7500, puis 0,12x. Si x ≤ 7500 : 0,04x + 720 = 900 donne x = 4500. Si x > 7500 : 0,04x + 720 = 0,12x donne 0,08x = 720, donc x = 9000. Il y a deux égalités, et la plus grande est 9000 DT. 4500 DT s'arrête à la première. 6000 DT, 720/0,12, oublie les 4 %. 11 250 DT, 900/0,08, met le minimum de 900 DT à la place du fixe.",
       "difficulty": 3
     },
     {

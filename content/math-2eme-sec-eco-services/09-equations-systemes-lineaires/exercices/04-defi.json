@@ -44,54 +44,54 @@
       "difficulty": 2
     },
     {
-      "prompt": "m est un réel. On considère le système :\n3x − 2y = 4\n6x + my = 8\nQuelle affirmation est vraie ?",
+      "prompt": "m et p sont deux réels. On considère le système :\n3x − 2y = 4\n6x + my = p\nCe système a au moins une solution dans un cas précis, et seulement dans ce cas. Lequel ?",
       "options": [
         {
           "id": "a",
-          "text": "Il a au moins une solution pour tout réel m"
+          "text": "m ≠ −4 ou p = 8"
         },
         {
           "id": "b",
-          "text": "Il a exactement une solution pour tout réel m"
-        },
-        {
-          "id": "c",
-          "text": "Il n'a aucune solution lorsque m est égal à −4",
+          "text": "m ≠ −4",
           "misconceptionTag": "math.alg.systeme-impossible-et-indetermine-confondus"
         },
         {
+          "id": "c",
+          "text": "m = −4 et p = 8"
+        },
+        {
           "id": "d",
-          "text": "Il n'a aucune solution lorsque m est égal à 4"
+          "text": "m ≠ −4 et p = 8"
         }
       ],
       "correctOption": "a",
-      "explanation": "ab′ = a′b s'écrit 3m = −12, donc m = −4. Si m ≠ −4, la solution est unique. Si m = −4, la seconde équation est 6x − 4y = 8, le double de la première : tous les points de la droite conviennent, et la solution n'est pas unique. Dans tous les cas, (4/3 ; 0) est une solution. L'erreur classique conclut « aucune solution » dès que ab′ = a′b. Pour m = 4, 3 × 4 ≠ 6 × (−2) : la solution est unique.",
+      "explanation": "ab′ = a′b s'écrit 3m = −12, donc m = −4. Si m ≠ −4, les droites sont sécantes : une solution, quel que soit p. Si m = −4, la seconde équation est 6x − 4y = p, et le double de la première est 6x − 4y = 8 : si p = 8, tous les points de la droite conviennent ; sinon, il n'y a aucune solution. L'erreur classique, m ≠ −4, oublie les droites confondues. « m = −4 et p = 8 » oublie les droites sécantes.",
       "difficulty": 3
     },
     {
-      "prompt": "Un torréfacteur mélange du café à 25 DT le kilo et du café à 15 DT le kilo pour obtenir 100 kg. Il vend le mélange 21 DT le kilo, ce qui lui laisse un bénéfice de 20 % du coût.\nCombien de kilos de café à 25 DT le kilo utilise-t-il ?",
+      "prompt": "Une table et 4 chaises coûtent 520 DT. Pendant les soldes, le prix de la table baisse de 10 % et celui de la chaise de 25 % : une table et 6 chaises coûtent alors 540 DT.\nQuel est le prix de la table pendant les soldes, en DT ?",
       "options": [
         {
           "id": "a",
-          "text": "18",
-          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+          "text": "60",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
           "id": "b",
-          "text": "25"
+          "text": "180"
         },
         {
           "id": "c",
-          "text": "60"
+          "text": "200",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
         },
         {
           "id": "d",
-          "text": "75",
-          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+          "text": "202,500"
         }
       ],
       "correctOption": "b",
-      "explanation": "Le prix de vente est 1,2 fois le coût : un kilo de mélange coûte 21/1,2 = 17,500 DT, et 100 kg coûtent 1 750 DT. Le système x + y = 100 et 25x + 15y = 1 750 donne 10x = 250, donc x = 25 et y = 75. L'erreur classique, 18, retire 20 % à 21 DT, alors que le bénéfice se calcule sur le coût. 60 prend 21 DT pour le coût. 75 est la masse de l'autre café.",
+      "explanation": "Soit x et y les prix de la table et d'une chaise avant les soldes : x + 4y = 520 et 0,9x + 6 × 0,75y = 540. On remplace x par 520 − 4y : 468 − 3,6y + 4,5y = 540, donc 0,9y = 72, y = 80 et x = 200. Pendant les soldes, la table coûte 0,9 × 200 = 180 DT. Contrôle : 180 + 6 × 60 = 540. L'erreur classique répond 200, le prix avant les soldes. 60 est le prix soldé d'une chaise. 202,500 échange les deux taux de réduction.",
       "difficulty": 3
     },
     {

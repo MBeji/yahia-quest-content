@@ -31,29 +31,28 @@
       "difficulty": 1
     },
     {
-      "prompt": "Quel trinôme a pour forme canonique cette expression ?\n−2[(x − 3)² − 5]",
+      "prompt": "La forme canonique d'un trinôme est :\n−3[(x − 1)² + 2]\nQue vaut son discriminant Δ ?",
       "options": [
         {
           "id": "a",
-          "text": "−2x² − 12x − 8"
+          "text": "72"
         },
         {
           "id": "b",
-          "text": "−2x² + 12x − 28"
+          "text": "−8"
         },
         {
           "id": "c",
-          "text": "−2x² + 12x − 23",
-          "misconceptionTag": "math.alg.distribution-partielle"
+          "text": "−72"
         },
         {
           "id": "d",
-          "text": "−2x² + 12x − 8"
+          "text": "−288"
         }
       ],
-      "correctOption": "d",
-      "explanation": "−2[x² − 6x + 9 − 5] = −2[x² − 6x + 4] = −2x² + 12x − 8. −23 vient de −18 − 5 : le facteur −2 multiplie aussi −5. −28 vient de 9 + 5 au lieu de 9 − 5. Le terme −12x oublie que −2 × (−6x) = +12x.",
-      "difficulty": 1
+      "correctOption": "c",
+      "explanation": "On compare avec a[(x + b/(2a))² − Δ/(4a²)] : a = −3, donc 4a² = 4 × 9 = 36, et −Δ/36 = 2 donne Δ = −72. Contrôle : −3x² + 6x − 9 a pour discriminant 36 − 108 = −72. 72 oublie le signe moins placé devant Δ. −8 oublie a² : il calcule −4 × 2. −288 met aussi le 4 au carré : (4a)² = 144.",
+      "difficulty": 2
     },
     {
       "prompt": "Le coût de q objets est, en DT :\nC(q) = 0,2q² − 8q + 130\nIl est minimal pour 20 objets. Chaque objet se vend 4 DT. Combien d'objets faut-il fabriquer et vendre pour que le bénéfice soit maximal ?",

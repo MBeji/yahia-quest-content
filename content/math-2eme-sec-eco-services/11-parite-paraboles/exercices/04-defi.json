@@ -76,12 +76,11 @@
     },
     {
       "type": "numeric",
-      "prompt": "Le coût total d'un atelier, en DT, pour n pièces fabriquées est de la forme C(n) = an² + b. Il vaut 450 DT pour 10 pièces et 1200 DT pour 20 pièces.\nLe coût moyen est le coût total divisé par le nombre de pièces. Calcule, en DT, le coût moyen d'une pièce quand l'atelier en fabrique 40.",
+      "prompt": "g est une fonction impaire définie sur ℝ. On pose, pour tout réel x :\nf(x) = g(x) + 2x²\nOn sait que f(3) = 30. Calcule f(−3).",
       "answerKey": {
-        "value": 105,
-        "unit": "DT"
+        "value": 6
       },
-      "explanation": "100a + b = 450 et 400a + b = 1200. En retranchant : 300a = 750, donc a = 2,5 et b = 450 − 250 = 200. Alors C(40) = 2,5 × 1600 + 200 = 4200 DT, et le coût moyen est 4200/40 = 105 DT. L'erreur classique : prolonger comme une droite, avec 750 DT de plus toutes les 10 pièces, ce qui donnerait 2700 DT au total.",
+      "explanation": "f(3) = g(3) + 18 = 30, donc g(3) = 12. Comme g est impaire, g(−3) = −12. Comme x ↦ 2x² est paire, elle vaut encore 18 en −3. Donc f(−3) = −12 + 18 = 6. L'erreur classique : répondre −30, comme si f était impaire, ou 30, comme si elle était paire. f n'est ni l'une ni l'autre : on traite chaque morceau avec sa parité.",
       "difficulty": 3
     },
     {

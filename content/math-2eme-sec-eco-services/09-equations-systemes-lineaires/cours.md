@@ -330,7 +330,7 @@ L₁ : 2x + 3y − z = −2 ; L₂ : 3x − 2y + 2z = 14 ; L₃ : 4x + y + 3z = 
 2. Éliminer une deuxième inconnue entre les deux équations obtenues.
 3. Trouver la dernière inconnue, puis remonter vers les autres.
 
-Cas limite : si une combinaison donne une égalité fausse, comme 0 = 5, le système n'a aucune solution.
+Cas limites : si une combinaison donne une égalité fausse, comme 0 = 5, le système n'a aucune solution. Si elle donne 0 = 0, l'une des équations n'apprend rien de plus que les autres : le système n'a pas une solution unique.
 :::
 
 ::: exemple Un système impossible

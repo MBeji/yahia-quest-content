@@ -8,12 +8,12 @@
   "questions": [
     {
       "type": "numeric",
-      "prompt": "Une entreprise vend n robots par mois. En centaines de DT, sa recette est R(n) = an² et son coût C(n) = 3n + 9. Pour 6 robots, le bénéfice est nul.\nCalcule, en DT, son bénéfice pour 10 robots.",
+      "prompt": "Un site de petites annonces a n milliers d'abonnés. En centaines de DT par mois, sa recette est R(n) = an² et sa dépense D(n) = 2n + 24. Avec 8 milliers d'abonnés, son bénéfice est nul.\nCalcule, en DT, son bénéfice mensuel avec 12 milliers d'abonnés.",
       "answerKey": {
-        "value": 3600,
+        "value": 4200,
         "unit": "DT"
       },
-      "explanation": "Bénéfice nul pour 6 robots : 36a = 3 × 6 + 9 = 27, donc a = 27/36 = 0,75. Pour 10 robots : R(10) = 75 et C(10) = 39. Le bénéfice est 75 − 39 = 36 centaines de DT, soit 3600 DT. Répondre 36 oublie l'unité.",
+      "explanation": "Bénéfice nul pour n = 8 : 64a = 2 × 8 + 24 = 40, donc a = 40/64 = 0,625. Pour n = 12 : R(12) = 0,625 × 144 = 90 et D(12) = 48. Le bénéfice est 90 − 48 = 42 centaines de DT, soit 4200 DT. Répondre 42 oublie l'unité.",
       "difficulty": 2
     },
     {
@@ -42,27 +42,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Le manque à gagner d'un restaurant, en DT par jour, dépend du prix x du menu, en DT :\nM(x) = a(x + b)²\nIl est nul pour un menu à 6 DT et vaut 54 DT pour un menu à 9 DT.\nCombien vaut-il pour un menu à 11 DT ?",
+      "prompt": "Pour un billet à p DT, la recette d'un musée, en DT par jour, est :\nr(p) = −50(p − 9)² + 4050\nAujourd'hui, le billet coûte 12 DT. Le directeur note x le changement de prix, en DT : p = 12 + x, avec x < 0 pour une baisse. Il trace la recette en fonction de x.\nQuel est le sommet de sa parabole ?",
       "options": [
         {
           "id": "a",
-          "text": "66 DT"
+          "text": "(−3 ; 4050)"
         },
         {
           "id": "b",
-          "text": "90 DT"
+          "text": "(3 ; 4050)",
+          "misconceptionTag": "math.fn.translation-sens-inverse"
         },
         {
           "id": "c",
-          "text": "150 DT"
+          "text": "(9 ; 4050)"
         },
         {
           "id": "d",
-          "text": "726 DT"
+          "text": "(21 ; 4050)"
         }
       ],
-      "correctOption": "c",
-      "explanation": "M(6) = 0 donne b = −6. M(9) = 54 donne a × 3² = 54, donc a = 6. Alors M(11) = 6 × 5² = 150 DT. 66 DT vient de 54 × 11/9, une proportionnalité avec le prix. 90 DT compte 18 DT par dinar d'écart, comme sur une droite. 726 DT calcule 6 × 11² sans retrancher 6.",
+      "correctOption": "a",
+      "explanation": "On remplace p par 12 + x : p − 9 = x + 3, donc la recette est −50(x + 3)² + 4050. La parenthèse s'annule pour x = −3 : le sommet est (−3 ; 4050). Contrôle : une baisse de 3 DT donne un billet à 9 DT, le prix de la plus grande recette. (3 ; 4050) lit le signe écrit dans x + 3. (9 ; 4050) donne le prix p, et non le changement x. (21 ; 4050) ajoute 12 à 9 au lieu de le retrancher.",
       "difficulty": 3
     },
     {

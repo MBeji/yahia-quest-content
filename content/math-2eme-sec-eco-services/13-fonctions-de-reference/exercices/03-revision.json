@@ -41,27 +41,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Sur ]0 ; +∞[, la courbe d'une fonction f est tout entière au-dessous de la droite d'équation y = 2. Elle s'en approche autant qu'on veut quand x tend vers +∞.\nQuelle peut être cette fonction ?",
+      "prompt": "a est un réel et f est la fonction x ↦ ax³ + 7. On sait que f(4) = −9. Combien vaut f(−4) ?",
       "options": [
         {
           "id": "a",
-          "text": "x ↦ (2x − 5)/x"
+          "text": "−9"
         },
         {
           "id": "b",
-          "text": "x ↦ (2x + 5)/x"
+          "text": "9"
         },
         {
           "id": "c",
-          "text": "x ↦ (5 − 2x)/x"
+          "text": "16"
         },
         {
           "id": "d",
-          "text": "x ↦ 2 − √x"
+          "text": "23"
         }
       ],
-      "correctOption": "a",
-      "explanation": "(2x − 5)/x = 2 − 5/x : 5/x est positif et tend vers 0, donc f(x) reste inférieur à 2 et tend vers 2. (2x + 5)/x = 2 + 5/x tend aussi vers 2, mais par-dessus. (5 − 2x)/x = 5/x − 2 tend vers −2. 2 − √x est bien au-dessous de 2, mais s'en éloigne de plus en plus.",
+      "correctOption": "d",
+      "explanation": "f(4) = −9 donne a × 4³ = −9 − 7 = −16. x ↦ ax³ est impaire, donc a × (−4)³ = 16, puis f(−4) = 16 + 7 = 23. Inutile de calculer a. « 9 » applique l'imparité à f, mais f n'est pas impaire, car f(0) = 7. « 16 » oublie de rajouter 7. « −9 » traite f comme une fonction paire.",
       "difficulty": 2
     },
     {
@@ -91,33 +91,33 @@
       "difficulty": 2
     },
     {
-      "prompt": "La prime annuelle d'un vendeur, en DT, est √(100x), où x est le montant de ses ventes en DT. Cette année, ses ventes ont augmenté de 44 %.\nDe quel pourcentage sa prime a-t-elle augmenté ?",
+      "prompt": "La prime annuelle d'un vendeur, en DT, est √(100x), où x est le montant de ses ventes en DT. Cette année, ses ventes ont baissé de 36 %.\nDe quel pourcentage sa prime a-t-elle baissé ?",
       "options": [
         {
           "id": "a",
-          "text": "12 %"
+          "text": "6 %"
         },
         {
           "id": "b",
-          "text": "20 %"
-        },
-        {
-          "id": "c",
-          "text": "22 %",
+          "text": "18 %",
           "misconceptionTag": "math.num.racine-confondue-avec-moitie"
         },
         {
+          "id": "c",
+          "text": "20 %"
+        },
+        {
           "id": "d",
-          "text": "44 %"
+          "text": "36 %"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Les ventes sont multipliées par 1,44. Or √(100 × 1,44x) = √1,44 × √(100x) = 1,2 × √(100x) : la prime est multipliée par 1,2, soit 20 % de plus. « 44 % » suppose la prime proportionnelle aux ventes. « 22 % » prend la moitié du taux. « 12 % » prend la racine de 144 : la racine porte sur le coefficient 1,44, pas sur le taux.",
+      "correctOption": "c",
+      "explanation": "Les ventes sont multipliées par 1 − 0,36 = 0,64. Or √(100 × 0,64x) = √0,64 × √(100x) = 0,8 × √(100x) : la prime est multipliée par 0,8, soit 20 % de moins. « 36 % » suppose la prime proportionnelle aux ventes. « 18 % » prend la moitié du taux. « 6 % » prend la racine de 36 : la racine porte sur le coefficient 0,64, pas sur le taux.",
       "difficulty": 2
     },
     {
       "type": "matching",
-      "prompt": "On donne 1 hectare = 10 000 m² et 1 m³ = 1000 L. Associe chaque grandeur à son expression en fonction de x, avec x > 0.",
+      "prompt": "On donne 1 hectare = 10 000 m² et 1 m³ = 1 000 L. Associe chaque grandeur à son expression en fonction de x, avec x > 0.",
       "options": [
         {
           "id": "l1",
@@ -125,7 +125,7 @@
         },
         {
           "id": "l2",
-          "text": "L'intérêt annuel, en DT, de 5000 DT placés à x %"
+          "text": "L'intérêt annuel, en DT, de 5 000 DT placés à x %"
         },
         {
           "id": "l3",
@@ -145,11 +145,11 @@
         },
         {
           "id": "r3",
-          "text": "1000x³"
+          "text": "1 000x³"
         },
         {
           "id": "r4",
-          "text": "5000/x"
+          "text": "5 000/x"
         }
       ],
       "answerKey": {
@@ -160,32 +160,32 @@
           ["l4", "r3"]
         ]
       },
-      "explanation": "S × x/100 = 50 donne S = 5000/x. L'intérêt de 5000 DT à x % est 5000 × x/100 = 50x. Un terrain de x hectares a pour aire 10 000x m², donc pour côté √(10 000x) = 100√x m. La cuve contient x³ m³, soit 1000x³ L. Les deux premières grandeurs varient en sens contraires : plus le taux est élevé, moins il faut placer.",
+      "explanation": "S × x/100 = 50 donne S = 5 000/x. L'intérêt de 5 000 DT à x % est 5 000 × x/100 = 50x. Un terrain de x hectares a pour aire 10 000x m², donc pour côté √(10 000x) = 100√x m. La cuve contient x³ m³, soit 1 000x³ L. Les deux premières grandeurs varient en sens contraires : plus le taux est élevé, moins il faut placer.",
       "difficulty": 2
     },
     {
-      "prompt": "Le bénéfice moyen par article d'un atelier, en DT, pour x articles vendus (x entier, x ≥ 1), est :\n(5x − 80)/x\nQuelle phrase le décrit ?",
+      "prompt": "Un atelier dépense en moyenne (3x + 240)/x DT par cahier quand il en fabrique x. Il vend chaque cahier p DT, et il peut en fabriquer et en vendre autant qu'il veut.\nPour quels prix p peut-il faire un bénéfice strictement positif, s'il fabrique assez de cahiers ?",
       "options": [
         {
           "id": "a",
-          "text": "Il atteint exactement 5 DT quand x est assez grand"
+          "text": "p ≥ 3"
         },
         {
           "id": "b",
-          "text": "Il double chaque fois que le nombre x double"
+          "text": "p > 3"
         },
         {
           "id": "c",
-          "text": "Il diminue quand x augmente et s'approche de 5 DT"
+          "text": "p > 6"
         },
         {
           "id": "d",
-          "text": "Il augmente avec x et reste inférieur à 5 DT"
+          "text": "p > 243"
         }
       ],
-      "correctOption": "d",
-      "explanation": "(5x − 80)/x = 5 − 80/x. Quand x augmente, 80/x diminue, donc le bénéfice moyen augmente ; comme 80/x n'est jamais nul, il reste strictement inférieur à 5 DT. « Atteint exactement 5 DT » confond « tend vers » et « vaut ». « Il double » est faux : il vaut 1 DT pour 20 articles et 3 DT pour 40. « Il diminue » serait vrai pour 5 + 80/x.",
-      "difficulty": 2
+      "correctOption": "b",
+      "explanation": "(3x + 240)/x = 3 + 240/x. Ce coût moyen tend vers 3 DT, mais reste toujours au-dessus. Tout prix supérieur à 3 DT finit donc par suffire : à 3,100 DT, il faut 240/x < 0,1, soit plus de 2 400 cahiers. « p ≥ 3 » croit que le coût moyen finit par valoir 3 : à 3 DT, l'atelier perd toujours 240 DT. « p > 243 » ne regarde que le premier cahier, et « p > 6 » le cas où les deux parts sont égales (80 cahiers).",
+      "difficulty": 3
     },
     {
       "prompt": "Quel est l'ensemble des solutions de cette inéquation dans ℝ ?\nx³ > 9x",

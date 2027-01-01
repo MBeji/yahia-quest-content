@@ -17,29 +17,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Deux magasins vendent au même prix des barils identiques de lessive. Le magasin B offre 60 % de produit gratuit en plus. Le magasin A veut une remise qui donne exactement le même prix au kilo.\nQuelle remise doit-il faire sur le baril ?",
+      "prompt": "Pour un baril de lessive, un magasin fait deux gestes à la fois : 12 % de remise sur le prix et 10 % de produit gratuit en plus.\nQuelle remise, sans produit gratuit, donnerait exactement le même prix au kilo ?",
       "options": [
         {
           "id": "a",
-          "text": "62,5 %",
-          "misconceptionTag": "math.percent.of-confused-with-off"
+          "text": "3,2 %"
         },
         {
           "id": "b",
-          "text": "60 %",
-          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+          "text": "20 %"
         },
         {
           "id": "c",
-          "text": "40 %"
+          "text": "20,8 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
         },
         {
           "id": "d",
-          "text": "37,5 %"
+          "text": "22 %"
         }
       ],
-      "correctOption": "d",
-      "explanation": "Chez B, le prix du kilo est divisé par 1,6, donc multiplié par 1/1,6 = 0,625. Le client de A doit payer 62,5 % du prix : la remise est 100 − 62,5 = 37,5 %. « 62,5 % » est ce qui reste à payer, pas ce qu'on retire. « 60 % » applique au prix un taux qui porte sur la quantité. « 40 % » retranche 60 de 100.",
+      "correctOption": "b",
+      "explanation": "Le prix est multiplié par 0,88 et la masse par 1,1. Le prix du kilo est donc multiplié par 0,88/1,1 = 0,8 : il baisse de 20 %. « 20,8 % » compte le produit gratuit comme une seconde remise : 0,88 × 0,9 = 0,792. Or ce taux porte sur la masse, pas sur le prix. « 22 % » ajoute les deux taux. « 3,2 % » multiplie par 1,1 au lieu de diviser : 0,88 × 1,1 = 0,968.",
       "difficulty": 3
     },
     {
@@ -94,16 +93,16 @@
     },
     {
       "type": "numeric",
-      "prompt": "Le coût moyen d'un tee-shirt imprimé, pour x tee-shirts, est c(x) = a/x + k, en DT, où a et k sont deux réels. Il vaut 14 DT pour 10 tee-shirts et 6 DT pour 30 tee-shirts.\nCalcule, en DT, le coût moyen pour 60 tee-shirts.",
+      "prompt": "Un artisan fond trois cubes de cire pleins, d'arêtes 3 cm, 4 cm et 5 cm. Avec toute cette cire, il moule un seul cube, sans perte. Il couvre de papier les 6 faces de chaque cube, sans superposition.\nCombien de cm² de papier faut-il en moins pour le grand cube que pour les trois petits ensemble ?",
       "answerKey": {
-        "value": 4,
-        "unit": "DT"
+        "value": 84,
+        "unit": "cm²"
       },
-      "explanation": "a/10 + k = 14 et a/30 + k = 6. En retranchant : a/10 − a/30 = 8, soit 2a/30 = 8, donc a = 120. Puis k = 14 − 12 = 2. Le coût moyen pour 60 est 120/60 + 2 = 4 DT. Diviser 6 DT par 2, parce que la quantité double, donnerait 3 DT : seule la partie a/x est divisée par 2, pas k.",
+      "explanation": "La cire se conserve : 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 cm³. Le grand cube a une arête x telle que x³ = 216 = 6³, donc x = 6 cm. Papier des petits cubes : 6 × (9 + 16 + 25) = 300 cm². Papier du grand : 6 × 36 = 216 cm². Il en faut 300 − 216 = 84 cm² en moins. L'erreur courante est d'ajouter les arêtes : un cube d'arête 12 cm contiendrait 1 728 cm³, 8 fois trop.",
       "difficulty": 3
     },
     {
-      "prompt": "Nadia place une somme qui lui rapporte 900 DT d'intérêt par an. Si le taux annuel était plus élevé de 1,5 point (par exemple 4,5 % au lieu de 3 %), il lui suffirait de placer 3000 DT de moins pour le même intérêt.\nÀ quel taux son argent est-il placé aujourd'hui ?",
+      "prompt": "Nadia place une somme qui lui rapporte 900 DT d'intérêt par an. Si le taux annuel était plus élevé de 1,5 point (par exemple 4,5 % au lieu de 3 %), il lui suffirait de placer 3 000 DT de moins pour le même intérêt.\nÀ quel taux son argent est-il placé aujourd'hui ?",
       "options": [
         {
           "id": "a",
@@ -124,7 +123,7 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "À t %, la somme est S = 90 000/t. À 6 % : 15 000 DT ; à 6 + 1,5 = 7,5 % : 12 000 DT. L'écart est bien 3000 DT. 7,5 % est le taux plus élevé, pas le taux actuel. À 4,5 %, l'écart serait 20 000 − 15 000 = 5000 DT ; à 9 %, 10 000 − 90 000/10,5 ≈ 1429 DT.",
+      "explanation": "À t %, la somme est S = 90 000/t. On veut 90 000/t − 90 000/(t + 1,5) = 3 000, soit 45/(t(t + 1,5)) = 1, donc t(t + 1,5) = 45. Comme t > 0, t = 6 est la seule solution, car t(t + 1,5) augmente avec t. Contrôle : 15 000 DT à 6 %, 12 000 DT à 7,5 %. « 7,5 % » est le taux plus élevé, pas le taux actuel. À 4,5 %, l'écart serait 20 000 − 15 000 = 5 000 DT ; à 9 %, environ 1 429 DT.",
       "difficulty": 3
     }
   ]

@@ -11,8 +11,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Oui, les stocks suffisent",
-          "misconceptionTag": "math.alg.systeme-verification-partielle"
+          "text": "Oui, les stocks suffisent"
         },
         {
           "id": "b",
@@ -151,30 +150,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un menuisier a 46 h et 23 panneaux. Un bureau demande 5 h et 1 panneau et rapporte 40 DT. Une chaise demande 2 h et 2 panneaux et rapporte 30 DT. Un client exige que le nombre de bureaux soit strictement inférieur à 6.\nQuel est le bénéfice maximal, en nombres entiers ?",
+      "prompt": "Un imprimeur dispose de 60 h et de 36 rames de papier. Un lot de catalogues demande 5 h et 1 rame et rapporte 60 DT. Un lot d'affiches demande 3 h et 4 rames et rapporte 50 DT. Il veut strictement moins de lots de catalogues que de lots d'affiches.\nQuel est le bénéfice maximal, en nombres entiers de lots ?",
       "options": [
         {
           "id": "a",
-          "text": "440 DT",
+          "text": "640 DT",
           "misconceptionTag": "math.num.extremum-demande-ignore"
         },
         {
           "id": "b",
-          "text": "470 DT"
+          "text": "710 DT"
         },
         {
           "id": "c",
-          "text": "480 DT",
+          "text": "770 DT",
           "misconceptionTag": "math.stat.seuil-strict-borne-incluse"
         },
         {
           "id": "d",
-          "text": "500 DT",
-          "misconceptionTag": "math.alg.systeme-verification-partielle"
+          "text": "790 DT"
         }
       ],
       "correctOption": "b",
-      "explanation": "Contraintes : 5x + 2y ≤ 46, x + 2y ≤ 23 et x ≤ 5, car x est un entier strictement inférieur à 6. Pour x = 5 : 2y ≤ 21 et 2y ≤ 18, donc y = 9 : 200 + 270 = 470 DT. Pour x = 4, y = 9 aussi : 430 DT, et moins de bureaux rapporte encore moins. « 480 DT » vient de (6 ; 8), exclu par « strictement inférieur ». « 500 DT » vient de (5 ; 10), qui demande 25 panneaux. « 440 DT » vient de (5 ; 8), réalisable mais pas maximal.",
+      "explanation": "Avec x lots de catalogues et y lots d'affiches : 5x + 3y ≤ 60, x + 4y ≤ 36 et x < y. Pour y = 7 : x < 7, donc x = 6, avec 51 h et 34 rames : 360 + 350 = 710 DT. Pour y = 8 : x ≤ 4, soit 640 DT. Pour y = 9 : x = 0, soit 450 DT. Pour y = 6 : x = 5, soit 600 DT, et moins encore si y diminue. « 770 DT » vient de (7 ; 7), exclu par « strictement moins ». « 790 DT » vient de (9 ; 5), le meilleur choix sans la règle x < y. « 640 DT » est réalisable, mais pas maximal.",
       "difficulty": 3
     }
   ]

@@ -174,35 +174,28 @@
       "difficulty": 2
     },
     {
-      "type": "ordering",
-      "prompt": "Remets dans l'ordre la preuve que la fonction f : x ↦ x² est strictement décroissante sur ]−∞ ; 0].",
+      "prompt": "Un élève veut prouver que la fonction x ↦ x² est strictement croissante sur ℝ. Il prend deux réels u et v tels que u < v et écrit :\nv² − u² = (v − u)(v + u)\nIl affirme que ce produit est toujours positif, donc que u² < v². Quel choix de u et v montre que son affirmation est fausse ?",
       "options": [
         {
           "id": "a",
-          "text": "Ce produit est donc négatif : v² − u² < 0"
+          "text": "u = −1 et v = 3"
         },
         {
           "id": "b",
-          "text": "On prend u et v dans ]−∞ ; 0] tels que u < v"
+          "text": "u = 3 et v = −2"
         },
         {
           "id": "c",
-          "text": "Ainsi f(u) > f(v) : f est strictement décroissante sur ]−∞ ; 0]"
+          "text": "u = −4 et v = 5"
         },
         {
           "id": "d",
-          "text": "Dans ce produit, v − u > 0 car u < v, et v + u < 0 car u < v ≤ 0"
-        },
-        {
-          "id": "e",
-          "text": "On factorise la différence des images de ces deux réels : v² − u² = (v − u)(v + u)"
+          "text": "u = −3 et v = 1"
         }
       ],
-      "answerKey": {
-        "order": ["b", "e", "d", "a", "c"]
-      },
-      "explanation": "On fixe d'abord deux réels quelconques u < v de l'intervalle. On factorise la différence de leurs images, puis on donne le signe de chaque facteur du produit obtenu. Un facteur positif et un facteur négatif donnent un produit négatif. On traduit enfin v² − u² < 0 par f(u) > f(v), ce qui est la définition.",
-      "difficulty": 3
+      "correctOption": "d",
+      "explanation": "Pour u = −3 et v = 1, on a bien u < v, mais (v − u)(v + u) = 4 × (−2) = −8 : u² = 9 dépasse v² = 1. Avec −1 et 3, puis −4 et 5, la somme v + u est positive et l'ordre est gardé : 1 < 9 et 16 < 25. Avec u = 3 et v = −2, la condition u < v n'est pas respectée. L'affirmation n'est vraie que sur [0 ; +∞[, où v + u > 0.",
+      "difficulty": 2
     }
   ]
 }

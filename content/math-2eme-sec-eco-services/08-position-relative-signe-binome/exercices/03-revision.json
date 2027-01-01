@@ -62,52 +62,51 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une vendeuse achète 50 articles à 20 DT pièce et les vend tous. Son stand lui coûte 120 DT. Elle veut un bénéfice total d'au moins 280 DT.\nQuel bénéfice minimal par article doit-elle prendre, en pourcentage du prix d'achat ?",
+      "prompt": "Salma a eu 11, 14 et 9 à trois devoirs de coefficient 1. Le devoir de synthèse a le coefficient 2. Toutes les notes sont sur 20.\nQuelle note minimale doit-elle avoir au devoir de synthèse pour que sa moyenne soit d'au moins 12 ?",
       "options": [
         {
           "id": "a",
-          "text": "40 %"
+          "text": "7"
         },
         {
           "id": "b",
-          "text": "28,6 %",
-          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+          "text": "12"
         },
         {
           "id": "c",
-          "text": "28 %"
+          "text": "13"
         },
         {
           "id": "d",
-          "text": "16 %"
-        }
-      ],
-      "correctOption": "a",
-      "explanation": "Si g est le bénéfice par article : 50g − 120 ≥ 280, donc g ≥ 400/50 = 8 DT, et 8/20 = 40 % du prix d'achat. 28,6 % est la part de 8 DT dans le prix de vente, 8/28 : mauvaise base. 28 % oublie le stand : 280/50 = 5,6 DT. 16 % retranche le stand au lieu de l'ajouter : 160/50 = 3,2 DT.",
-      "difficulty": 2
-    },
-    {
-      "prompt": "Une route de 340 km relie deux villes. Un camion part à 7 h et roule à 60 km/h. Une voiture part du même endroit à 8 h 30 et roule à 90 km/h sur la même route.\nÀ quelle heure la voiture rattrape-t-elle le camion ?",
-      "options": [
-        {
-          "id": "a",
-          "text": "9 h 30"
-        },
-        {
-          "id": "b",
-          "text": "10 h 00"
-        },
-        {
-          "id": "c",
-          "text": "11 h 30"
-        },
-        {
-          "id": "d",
-          "text": "13 h 00"
+          "text": "14"
         }
       ],
       "correctOption": "c",
-      "explanation": "À 8 h 30, le camion a 1,5 × 60 = 90 km d'avance. Après t heures, 90t = 60t + 90 donne t = 3 : 8 h 30 + 3 h = 11 h 30, à 270 km du départ. 10 h ajoute les 3 heures à 7 h. 9 h 30 ferait comme si le camion s'arrêtait. 13 h compte depuis 8 h 30 les 4 h 30 de route du camion.",
+      "explanation": "Si x est la note cherchée, la moyenne est (11 + 14 + 9 + 2x)/5 = (34 + 2x)/5. On résout (34 + 2x)/5 ≥ 12 : 34 + 2x ≥ 60, donc 2x ≥ 26 et x ≥ 13. 14 oublie le coefficient 2 : (34 + x)/4 ≥ 12. 7 compte 2x mais divise par 4 au lieu de 5. 12 donnerait une moyenne de 58/5 = 11,6, trop faible.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une route de 500 km relie deux villes. Un camion part à 7 h et roule à 60 km/h. Une voiture part du même endroit à 8 h 30 et roule à 90 km/h sur la même route.\nÀ quelle heure la voiture a-t-elle 60 km d'avance sur le camion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 h 30"
+        },
+        {
+          "id": "b",
+          "text": "11 h 30"
+        },
+        {
+          "id": "c",
+          "text": "12 h 00"
+        },
+        {
+          "id": "d",
+          "text": "13 h 30"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "À 8 h 30, le camion a 1,5 × 60 = 90 km d'avance. Après t heures, 90t − (60t + 90) = 60 donne 30t = 150, donc t = 5 : 8 h 30 + 5 h = 13 h 30. La voiture est à 450 km, le camion à 390 km. 11 h 30 est l'heure où elle le rattrape. 10 h 30 oublie les 90 km d'avance du camion : 60/30 = 2 h. 12 h 00 ajoute les 5 heures à 7 h.",
       "difficulty": 2
     },
     {

@@ -88,33 +88,29 @@
     },
     {
       "type": "ordering",
-      "prompt": "On résout ce système par combinaison linéaire, en éliminant d'abord y :\n5x + 2y = 16\n3x − 4y = 20\nRange les étapes dans l'ordre.",
+      "prompt": "Trois tickets, toujours aux mêmes prix :\n• 2 cafés et 1 gâteau : 5,500 DT ;\n• 1 jus et 3 cafés : 7 DT ;\n• 2 jus : 5 DT.\nRange ces prix dans l'ordre où l'on peut les trouver, chacun à l'aide des précédents.",
       "options": [
         {
           "id": "a",
-          "text": "On remplace x par 4 dans 5x + 2y = 16"
+          "text": "Le prix d'un gâteau"
         },
         {
           "id": "b",
-          "text": "On obtient 10x + 4y = 32"
+          "text": "Le prix d'un café"
         },
         {
           "id": "c",
-          "text": "On trouve y = −2"
+          "text": "Le prix du menu « un jus, un café et un gâteau »"
         },
         {
           "id": "d",
-          "text": "On additionne : 13x = 52"
-        },
-        {
-          "id": "e",
-          "text": "On divise par 13 : x = 4"
+          "text": "Le prix d'un jus"
         }
       ],
       "answerKey": {
-        "order": ["b", "d", "e", "a", "c"]
+        "order": ["d", "b", "a", "c"]
       },
-      "explanation": "On double la première équation, 10x + 4y = 32, pour que 4y et −4y soient opposés. L'addition avec 3x − 4y = 20 élimine y : 13x = 52, donc x = 4. On porte cette valeur dans 5x + 2y = 16 : 20 + 2y = 16, d'où y = −2. Contrôle : 12 + 8 = 20.",
+      "explanation": "Seul le ticket « 2 jus » n'a qu'une inconnue : un jus coûte 2,500 DT. On porte ce prix dans « 1 jus et 3 cafés » : 3 cafés coûtent 4,500 DT, donc un café 1,500 DT. Alors « 2 cafés et 1 gâteau » donne le gâteau : 5,500 − 3 = 2,500 DT. Le menu demande les trois prix : 2,500 + 1,500 + 2,500 = 6,500 DT. C'est ainsi que l'on remonte à la fin d'un pivot de Gauss.",
       "difficulty": 1
     },
     {

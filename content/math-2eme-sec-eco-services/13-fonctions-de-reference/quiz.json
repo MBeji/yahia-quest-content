@@ -27,77 +27,75 @@
       "difficulty": 1
     },
     {
-      "prompt": "Quel est l'ensemble de définition de la fonction suivante ?\nx ↦ √x − 4",
+      "prompt": "Quel est l'ensemble de définition de la fonction suivante ?\nx ↦ √x − 4/x",
       "options": [
         {
           "id": "a",
-          "text": "[16 ; +∞["
+          "text": "ℝ*"
         },
         {
           "id": "b",
-          "text": "[4 ; +∞["
-        },
-        {
-          "id": "c",
           "text": "[0 ; +∞["
         },
         {
+          "id": "c",
+          "text": "]0 ; +∞["
+        },
+        {
           "id": "d",
-          "text": "]0 ; +∞[",
-          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+          "text": "[4 ; +∞["
         }
       ],
       "correctOption": "c",
-      "explanation": "La racine porte seulement sur x : il faut x ≥ 0, et 0 convient car √0 − 4 = −4. [4 ; +∞[ serait la réponse pour √(x − 4), où tout est sous la racine. [16 ; +∞[ exige un résultat positif, ce que rien ne demande. ]0 ; +∞[ exclut 0, qui a pourtant une racine.",
+      "explanation": "√x demande x ≥ 0 et 4/x demande x ≠ 0. Il faut les deux conditions à la fois : x > 0, soit ]0 ; +∞[. [0 ; +∞[ oublie que 0 n'a pas d'inverse. ℝ* oublie qu'un nombre négatif n'a pas de racine carrée. [4 ; +∞[ met le 4 sous la racine, alors que la barre ne couvre que x.",
       "difficulty": 1
     },
     {
-      "prompt": "M est un point de la courbe d'équation y = 1/x. Son abscisse est strictement positive et inférieure à 0,01. Que peut-on dire de son ordonnée ?",
+      "prompt": "Laquelle de ces courbes a l'axe des abscisses pour asymptote ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle est comprise entre 0 et 0,01",
-          "misconceptionTag": "math.num.inverse-conserve-l-ordre"
+          "text": "y = √x"
         },
         {
           "id": "b",
-          "text": "Elle est comprise entre 0,01 et 1"
+          "text": "y = x³/100"
         },
         {
           "id": "c",
-          "text": "Elle est comprise entre 1 et 100"
+          "text": "y = 5/x + 2"
         },
         {
           "id": "d",
-          "text": "Elle est supérieure à 100"
+          "text": "y = −5/x"
         }
       ],
       "correctOption": "d",
-      "explanation": "0 < x < 0,01 et l'ordre s'inverse : 1/x > 1/0,01 = 100. Le point est très près de l'axe des ordonnées, donc très haut. « Entre 0 et 0,01 » suppose qu'un petit nombre a un petit inverse. « Entre 1 et 100 » correspond à une abscisse comprise entre 0,01 et 1.",
+      "explanation": "y = −5/x est l'équation d'une hyperbole : ses asymptotes sont les deux axes. Quand x tend vers +∞, −5/x tend vers 0 sans jamais valoir 0. 5/x + 2 tend vers 2, pas vers 0 : sa courbe est montée de 2. y = √x monte de moins en moins vite, mais s'éloigne de l'axe. y = x³/100 touche l'axe en O, puis s'en éloigne.",
       "difficulty": 1
     },
     {
-      "prompt": "On déplace l'hyperbole d'équation y = −4/x par la translation de vecteur 3OJ⃗. De quelle fonction obtient-on la courbe ?",
+      "prompt": "On déplace la courbe d'équation y = (2x + 6)/x par la translation de vecteur −5OJ⃗. Quelle est l'équation de la nouvelle courbe ?",
       "options": [
         {
           "id": "a",
-          "text": "x ↦ −1/x"
+          "text": "y = (−5x + 6)/x"
         },
         {
           "id": "b",
-          "text": "x ↦ (3x − 4)/x"
+          "text": "y = (−3x + 6)/x"
         },
         {
           "id": "c",
-          "text": "x ↦ −12/x"
+          "text": "y = (2x + 1)/x"
         },
         {
           "id": "d",
-          "text": "x ↦ (3 − 4x)/x"
+          "text": "y = (7x + 6)/x"
         }
       ],
       "correctOption": "b",
-      "explanation": "La courbe monte de 3 : on obtient −4/x + 3 = −4/x + 3x/x = (3x − 4)/x. −1/x ajoute 3 au numérateur sans le même dénominateur. −12/x multiplie les ordonnées par 3 au lieu de leur ajouter 3. (3 − 4x)/x = 3/x − 4 échange les rôles de 3 et de −4.",
+      "explanation": "(2x + 6)/x = 2 + 6/x. La courbe descend de 5 : y = 6/x + 2 − 5 = 6/x − 3 = (−3x + 6)/x. (2x + 1)/x retranche 5 au numérateur, alors que 5 = 5x/x. (7x + 6)/x fait monter la courbe de 5. (−5x + 6)/x = 6/x − 5 oublie le 2 de départ.",
       "difficulty": 2
     },
     {

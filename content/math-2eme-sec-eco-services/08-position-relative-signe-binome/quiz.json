@@ -76,29 +76,28 @@
       "difficulty": 1
     },
     {
-      "prompt": "Le tableau donne le signe d'un quotient Q(x). La double barre ‖ marque une valeur pour laquelle Q(x) n'existe pas.\n| x | −∞ |  | −2 |  | 5 |  | +∞ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Q(x) |  | + | ‖ | − | 0 | + |  |\nQuel est l'ensemble des solutions de Q(x) ≥ 0 ?",
+      "prompt": "A(x) et B(x) sont les prix, en DT, de x affiches chez deux imprimeurs A et B. Le tableau donne le signe de leur différence.\n| x | 0 |  | 20 |  | 80 |  | +∞ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| A(x) − B(x) |  | + | 0 | − | 0 | + |  |\nPour quelles valeurs de x l'imprimeur A est-il strictement moins cher que B ?",
       "options": [
         {
           "id": "a",
-          "text": "]−∞ ; −2[ ∪ [5 ; +∞["
+          "text": "]20 ; 80["
         },
         {
           "id": "b",
-          "text": "]−∞ ; −2] ∪ [5 ; +∞[",
-          "misconceptionTag": "math.ana.condition-de-definition-oubliee"
-        },
-        {
-          "id": "c",
-          "text": "]−∞ ; −2[ ∪ ]5 ; +∞[",
+          "text": "[20 ; 80]",
           "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
         },
         {
+          "id": "c",
+          "text": "[0 ; 20[ ∪ ]80 ; +∞["
+        },
+        {
           "id": "d",
-          "text": "]−2 ; 5]"
+          "text": "]80 ; +∞["
         }
       ],
       "correctOption": "a",
-      "explanation": "On garde les colonnes « + » et la valeur où Q(x) = 0 : ]−∞ ; −2[ ∪ [5 ; +∞[. Fermer le crochet en −2 garde une valeur où Q n'existe pas. Ouvrir le crochet en 5 oublie que ≥ accepte 0. ]−2 ; 5] donne les solutions de Q(x) ≤ 0.",
+      "explanation": "A est moins cher quand A(x) < B(x), donc quand A(x) − B(x) est négatif : c'est la colonne « − », entre 20 et 80. En 20 et en 80 la différence est nulle, les deux prix sont égaux : on exclut ces valeurs. [0 ; 20[ ∪ ]80 ; +∞[ réunit les colonnes « + », où A est le plus cher. ]80 ; +∞[ n'en garde qu'une.",
       "difficulty": 2
     },
     {

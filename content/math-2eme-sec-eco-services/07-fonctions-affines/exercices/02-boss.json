@@ -32,12 +32,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Un commercial touche 2 % sur la partie de ses ventes qui ne dépasse pas 10 000 DT, et 5 % sur la partie au-delà de 10 000 DT. Ce mois-ci, sa commission est 650 DT.\nQuel est le montant de ses ventes, en DT ?",
+      "prompt": "Un entrepôt contient 85 tonnes de blé. Pendant 5 jours, il reçoit la même quantité q chaque jour. Pendant les 8 jours suivants, il expédie cette même quantité q chaque jour, sans rien recevoir. À la fin, il reste 10 tonnes.\nQuel a été le stock le plus élevé, en tonnes ?",
       "answerKey": {
-        "value": 19000,
-        "unit": "DT"
+        "value": 210,
+        "unit": "tonnes"
       },
-      "explanation": "Les 10 000 premiers dinars rapportent 200 DT. 650 dépasse 200, donc les ventes dépassent 10 000 DT, et il reste 650 − 200 = 450 DT à 5 %. 450/0,05 = 9000, donc 10 000 + 9000 = 19 000 DT. On écrit 19000. Diviser 650 par 0,05 donnerait 13 000 : ce serait appliquer 5 % à toutes les ventes.",
+      "explanation": "Le stock est affine par intervalles : pente q pendant 5 jours, puis pente −q pendant 8 jours. Au plus haut, il vaut 85 + 5q. À la fin : 85 + 5q − 8q = 10, donc 3q = 75 et q = 25 tonnes par jour. Le stock le plus élevé est 85 + 5 × 25 = 210 tonnes. Contrôle : 210 − 8 × 25 = 10. Répondre 25 donne la quantité d'un jour, pas le stock.",
       "difficulty": 2
     },
     {
