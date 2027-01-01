@@ -18,12 +18,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Une salle de sport A compte 500 abonnés et en gagne 20 par an. Une salle B en compte 480 et ce nombre augmente de 5 % par an.\nOn donne 1,05² = 1,1025, 1,05³ ≈ 1,1576, 1,05⁴ ≈ 1,2155 et 1,05⁵ ≈ 1,2763.\nAu bout de combien d'années entières la salle B dépasse-t-elle la salle A pour la première fois ?",
+      "prompt": "Une imprimerie réduit sa consommation de papier de 15 % par an, par rapport à l'année d'avant. Son objectif est une consommation inférieure d'au moins 60 % à celle du départ.\nOn donne 0,85³ ≈ 0,614 ; 0,85⁴ ≈ 0,522 ; 0,85⁵ ≈ 0,444 ; 0,85⁶ ≈ 0,377 et 0,85⁷ ≈ 0,321.\nAu bout de combien d'années entières l'objectif est-il atteint ?",
       "answerKey": {
-        "value": 4,
+        "value": 6,
         "unit": "ans"
       },
-      "explanation": "Au bout de n années, A compte 500 + 20n abonnés et B en compte 480 × 1,05ⁿ. Au bout de 1 an : 520 et 504. De 2 ans : 540 et 529. De 3 ans : 560 contre 556 environ. De 4 ans : 580 contre 583 environ. Il faut donc 4 ans. Le piège courant est de comparer 20 à 5 % de 480, soit 24, et d'oublier que B part 20 abonnés plus bas.",
+      "explanation": "Chaque année, la consommation est multipliée par 1 − 15/100 = 0,85. Une baisse d'au moins 60 % laisse au plus 40 % du départ : on cherche le premier n tel que 0,85ⁿ ≤ 0,4. Or 0,85⁵ ≈ 0,444 est encore trop grand et 0,85⁶ ≈ 0,377 convient : il faut 6 ans. Le piège courant est d'additionner les taux, 4 × 15 % = 60 %, et de répondre 4 : au bout de 4 ans, la baisse n'est que d'environ 48 %.",
       "difficulty": 2
     },
     {
@@ -77,29 +77,29 @@
       "difficulty": 3
     },
     {
-      "prompt": "Une camionnette est cotée chaque année (valeurs d'illustration) :\n| âge (ans) | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| valeur (milliers de DT) | 24 | 19,2 | 15,4 | 12,3 | 9,8 |\nOn prolonge ces données par la suite, arithmétique ou géométrique, qui les approche le mieux.\nQuelle valeur prévoit-on à l'âge de 6 ans, à la centaine de DT près ?",
+      "prompt": "Une camionnette est cotée tous les deux ans (valeurs d'illustration) :\n| âge (ans) | 0 | 2 | 4 | 6 |\n|---|---|---|---|---|\n| valeur (milliers de DT) | 24 | 15,4 | 9,8 | 6,3 |\nOn approche sa valeur à l'âge n, pour tout entier n, par le terme uₙ de la suite, arithmétique ou géométrique, la mieux adaptée à ces données.\nQuelle valeur prévoit-on à l'âge de 7 ans, à la centaine de DT près ?",
       "options": [
         {
           "id": "a",
-          "text": "2 700 DT",
+          "text": "3 400 DT",
           "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
         },
         {
           "id": "b",
-          "text": "4 800 DT"
+          "text": "4 000 DT",
+          "misconceptionTag": "math.suite.decalage-du-rang"
         },
         {
           "id": "c",
-          "text": "6 300 DT"
+          "text": "5 000 DT"
         },
         {
           "id": "d",
-          "text": "7 900 DT",
-          "misconceptionTag": "math.suite.decalage-du-rang"
+          "text": "5 200 DT"
         }
       ],
       "correctOption": "c",
-      "explanation": "Les baisses 4,8 ; 3,8 ; 3,1 ; 2,5 changent nettement. Les quotients, eux, valent tous environ 0,8 : le modèle est 24 × 0,8ⁿ. À 6 ans : 24 × 0,8⁶ ≈ 6,29, soit environ 6 300 DT. 7 900 DT est la valeur à 5 ans. 2 700 DT prend une suite arithmétique qui va de 24 à 9,8 en 4 ans. 4 800 DT répète deux fois la dernière baisse de 2,5.",
+      "explanation": "Les baisses 8,6 ; 5,6 ; 3,5 changent nettement. Les quotients sur 2 ans, eux, valent tous environ 0,64 : le modèle est géométrique, avec q² = 0,64 et q positif, donc q = 0,8. À 7 ans : 24 × 0,8⁷ ≈ 5,03, soit environ 5 000 DT. 4 000 DT multiplie encore par 0,64 : c'est la valeur à 8 ans. 5 200 DT partage la baisse de 36 % en deux fois 18 %. 3 400 DT prend une suite arithmétique qui va de 24 à 6,3 en 6 ans.",
       "difficulty": 3
     },
     {

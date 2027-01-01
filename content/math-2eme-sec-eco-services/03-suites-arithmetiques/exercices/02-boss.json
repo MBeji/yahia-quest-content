@@ -7,7 +7,7 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Un dépôt a 730 cartons et en sort 45 par semaine. Un élève cherche la première semaine où le stock passe sous 100 cartons.\n① uₙ = 730 − 45n\n② 730 − 45n < 100\n③ −45n < −630\n④ n < 14\n⑤ Il répond : la 13e semaine.\nÀ quelle étape se trouve la première erreur ?",
+      "prompt": "Un forfait contient 730 minutes d'appel, et un client en utilise 45 par jour. Un élève cherche au bout de combien de jours il reste pour la première fois moins de 100 minutes.\n① uₙ = 730 − 45n\n② 730 − 45n < 100\n③ −45n < −630\n④ n < 14\n⑤ Il répond : au bout de 13 jours.\nÀ quelle étape se trouve la première erreur ?",
       "options": [
         {
           "id": "a",
@@ -27,7 +27,7 @@
         }
       ],
       "correctOption": "d",
-      "explanation": "On divise par −45, un nombre négatif : le sens change, n > 14. Comme u₁₄ = 730 − 630 = 100, le stock n'est pas encore sous 100 ; c'est u₁₅ = 55 qui convient, donc la 15e semaine. ① et ② traduisent bien l'énoncé et ③ retranche 730 des deux côtés.",
+      "explanation": "On divise par −45, un nombre négatif : le sens change, n > 14. Comme u₁₄ = 730 − 630 = 100, il reste encore 100 minutes, pas moins ; c'est u₁₅ = 55 qui convient, donc au bout de 15 jours. ① et ② traduisent bien l'énoncé et ③ retranche 730 des deux côtés.",
       "difficulty": 2
     },
     {
@@ -41,28 +41,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une photocopieuse est payée 5 400 DT par facilité en 3 ans : 170 DT par mois la 1re année, puis la mensualité baisse chaque année d'une même somme d.\nQue vaut d ?",
+      "prompt": "Deux boutiques en ligne commencent à vendre le même article la même semaine. La boutique A en vend 55 chaque semaine. La boutique B en vend 40 la 1re semaine, puis 5 de plus chaque semaine.\nAu bout de combien de semaines ont-elles vendu le même total depuis le début ?",
       "options": [
         {
           "id": "a",
-          "text": "20 DT"
+          "text": "3 semaines"
         },
         {
           "id": "b",
-          "text": "30 DT"
+          "text": "4 semaines"
         },
         {
           "id": "c",
-          "text": "60 DT"
+          "text": "6 semaines",
+          "misconceptionTag": "math.suite.decalage-du-rang"
         },
         {
           "id": "d",
-          "text": "240 DT",
-          "misconceptionTag": "math.mes.unites-non-converties"
+          "text": "7 semaines"
         }
       ],
-      "correctOption": "a",
-      "explanation": "Montants annuels : 12 × 170 = 2 040, puis 2 040 − 12d, puis 2 040 − 24d. Leur somme est 6 120 − 36d = 5 400, donc 36d = 720 et d = 20 DT. 240 est la baisse annuelle, pas celle d'une mensualité. 30 ne compte que la baisse de la 3e année (720/24) et 60 que celle de la 2e (720/12).",
+      "correctOption": "d",
+      "explanation": "Au bout de n semaines, A a vendu 55n articles. La n-ième semaine, B en vend 40 + 5(n − 1), donc son total est n × (80 + 5(n − 1))/2. L'égalité des totaux donne 80 + 5(n − 1) = 110, donc n − 1 = 6 et n = 7 semaines. Contrôle : 7 × 55 = 385 et 7 × (40 + 70)/2 = 385. La 4e semaine, elles vendent autant l'une que l'autre (55), mais B a encore du retard sur le total. 3 est le nombre de pas jusqu'à cette 4e semaine, et 6 le nombre de pas n − 1.",
       "difficulty": 3
     },
     {

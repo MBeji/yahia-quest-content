@@ -7,28 +7,28 @@
   "displayOrder": 2,
   "questions": [
     {
-      "prompt": "Un hôtel a interrogé 250 clients : 120 ont utilisé le spa, 140 le restaurant et 90 la piscine. 60 ont utilisé le spa et le restaurant, 45 le spa et la piscine, 40 le restaurant et la piscine ; ces trois nombres comprennent les 20 clients qui ont utilisé les trois services.\nQuel pourcentage des clients a utilisé un seul de ces services ?",
+      "prompt": "Un hôtel propose trois services : spa, restaurant et piscine. Sur 250 clients, 30 n'en ont utilisé aucun, 75 en ont utilisé exactement deux et 20 les ont utilisés tous les trois ; les autres en ont utilisé un seul. Chaque service coûte 30 DT, et un client paie une fois chaque service qu'il utilise.\nQuelle est la recette totale, en DT ?",
       "options": [
         {
           "id": "a",
-          "text": "24 %",
-          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+          "text": "6 600"
         },
         {
           "id": "b",
-          "text": "48 %"
+          "text": "9 450",
+          "misconceptionTag": "math.prob.au-moins-et-exactement-confondus"
         },
         {
           "id": "c",
-          "text": "58 %"
+          "text": "10 050"
         },
         {
           "id": "d",
-          "text": "90 %"
+          "text": "10 950"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Zones à deux services exactement : 40, 25 et 20. Spa seul : 120 − (40 + 25 + 20) = 35. Restaurant seul : 140 − (40 + 20 + 20) = 60. Piscine seule : 90 − (25 + 20 + 20) = 25. Total : 120 clients, soit 120/250 = 48 %. 24 % vient de 120 − 60 − 45, qui retire deux fois les 20 clients du centre ; 90 % est la part de « au moins un service » ; 58 % est celle de « au plus un », car elle ajoute les 25 clients sans service.",
+      "correctOption": "c",
+      "explanation": "Un seul service : 250 − 30 − 75 − 20 = 125 clients. Services payés : 125 × 1 + 75 × 2 + 20 × 3 = 335, soit 335 × 30 = 10 050 DT. 6 600 compte un seul service pour chacun des 220 clients concernés ; 9 450 place les 20 clients des trois services parmi les 75, alors que « exactement deux » les exclut ; 10 950 oublie de retirer les 30 clients sans service.",
       "difficulty": 2
     },
     {

@@ -32,7 +32,7 @@
       "difficulty": 2
     },
     {
-      "prompt": "Une référence est formée d'une lettre, prise parmi les n premières lettres de l'alphabet, suivie de deux chiffres distincts, de 0 à 9. L'ordre des chiffres compte.\nQuelle est la plus petite valeur de n qui permet de numéroter au moins 700 articles différents ?",
+      "prompt": "Une référence est formée d'une couleur, prise parmi n couleurs, suivie de deux chiffres distincts, de 0 à 9. L'ordre des chiffres compte.\nQuelle est la plus petite valeur de n qui permet de numéroter au moins 700 articles différents ?",
       "options": [
         {
           "id": "a",
@@ -55,16 +55,16 @@
         }
       ],
       "correctOption": "b",
-      "explanation": "Pour chaque lettre, il y a 10 × 9 = 90 suites de deux chiffres distincts. Il faut 90n ≥ 700 : 90 × 7 = 630 ne suffit pas et 90 × 8 = 720 suffit, donc n = 8. L'erreur classique est 7, avec 10 × 10 = 100 suites par lettre. 16 divise à tort 90 par 2, comme si 25 et 52 étaient la même suite ; 37 compte 10 + 9 = 19 suites par lettre.",
+      "explanation": "Pour chaque couleur, il y a 10 × 9 = 90 suites de deux chiffres distincts. Il faut 90n ≥ 700 : 90 × 7 = 630 ne suffit pas et 90 × 8 = 720 suffit, donc n = 8. L'erreur classique est 7, avec 10 × 10 = 100 suites par couleur. 16 divise à tort 90 par 2, comme si 25 et 52 étaient la même suite ; 37 compte 10 + 9 = 19 suites par couleur.",
       "difficulty": 2
     },
     {
       "type": "numeric",
-      "prompt": "Un magasin interroge 200 clients sur trois cartes de fidélité A, B et C. 90 ont la carte A, 80 la carte B et 70 la carte C. 35 ont A et B, 30 ont A et C, 25 ont B et C ; ces trois nombres comprennent les clients qui ont les trois cartes, dont on a perdu le nombre. 30 clients n'ont aucune carte.\nCombien de clients ont exactement deux cartes ?",
+      "prompt": "Un loueur de voitures propose trois options : GPS, siège enfant, assurance. Parmi ses contrats :\n• 25 n'ont aucune option ;\n• 10 ont les trois options ;\n• aucun n'a l'assurance comme seule option ;\n• 90 ont au moins deux options ;\n• 120 ont le GPS et 110 le siège enfant ;\n• 45 ont GPS et siège, 30 ont GPS et assurance, ceux qui ont les trois options compris.\nCombien y a-t-il de contrats en tout ?",
       "answerKey": {
-        "value": 30
+        "value": 210
       },
-      "explanation": "Soit x le nombre de clients qui ont les trois cartes. Exactement deux cartes : 35 − x, 30 − x et 25 − x. Une seule : A, 90 − 35 − 30 + x = 25 + x ; B, 20 + x ; C, 15 + x. La somme des sept zones est 150 + x, et elle vaut 200 − 30 = 170, donc x = 20. Exactement deux cartes : 15 + 10 + 5 = 30. L'erreur classique est de répondre 35 + 30 + 25 = 90, où les 20 clients du centre comptent trois fois.",
+      "explanation": "On part du centre, 10. GPS et siège seulement : 45 − 10 = 35. GPS et assurance seulement : 30 − 10 = 20. « Au moins deux » réunit quatre zones, donc siège et assurance seulement : 90 − 10 − 35 − 20 = 25. GPS seul : 120 − (10 + 35 + 20) = 55. Siège seul : 110 − (10 + 35 + 25) = 40. Assurance seule : 0. Total : 90 + 55 + 40 + 0 + 25 = 210 contrats. L'erreur classique est d'oublier les 25 contrats sans option, ce qui donne 185.",
       "difficulty": 3
     },
     {
@@ -77,7 +77,7 @@
         {
           "id": "b",
           "text": "0 DT",
-          "misconceptionTag": "math.prob.reunion-intersection-non-retranchee"
+          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
         },
         {
           "id": "c",

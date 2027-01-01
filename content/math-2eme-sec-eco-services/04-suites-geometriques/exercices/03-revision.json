@@ -112,29 +112,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un puisatier demande 40 DT pour le 1er mètre creusé, puis chaque mètre coûte 20 % de plus que le précédent.\nCombien coûte un puits de 5 mètres ?",
+      "prompt": "Un puisatier demande 100 DT pour le 1er mètre creusé, puis chaque mètre coûte 20 % de plus que le précédent. Un puits creusé à ce tarif fait déjà 3 mètres ; on continue, au même tarif, jusqu'à 6 mètres. On donne 1,2³ = 1,728 et 1,2⁶ = 2,985984.\nCombien coûtent les mètres ajoutés ?",
       "options": [
         {
           "id": "a",
-          "text": "297,664 DT"
+          "text": "364 DT"
         },
         {
           "id": "b",
-          "text": "280 DT",
-          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+          "text": "524,160 DT",
+          "misconceptionTag": "math.suite.decalage-du-rang"
         },
         {
           "id": "c",
-          "text": "214,720 DT",
-          "misconceptionTag": "math.suite.nombre-de-termes-faux"
+          "text": "628,992 DT"
         },
         {
           "id": "d",
-          "text": "82,944 DT"
+          "text": "992,992 DT"
         }
       ],
-      "correctOption": "a",
-      "explanation": "On additionne 5 prix : P = 40, q = 1,2 et N = 5. S = 40 × (1,2⁵ − 1)/0,2 = 40 × 1,48832/0,2 = 297,664 DT. 82,944 DT est le prix du 5e mètre seul. 214,720 DT ne compte que 4 mètres. 280 DT ajoute toujours 8 DT, soit 20 % du premier prix.",
+      "correctOption": "c",
+      "explanation": "On additionne les prix des mètres 4, 5 et 6. Le 4e mètre coûte 100 × 1,2³ = 172,800 DT : P = 172,8, q = 1,2 et N = 3. S = 172,8 × (1,2³ − 1)/0,2 = 172,8 × 3,64 = 628,992 DT. 992,992 DT est le prix des 6 mètres. 364 DT est celui des 3 premiers. 524,160 DT commence au 3e mètre, qui coûte 144 DT.",
       "difficulty": 2
     },
     {
@@ -147,30 +146,28 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un capital placé à intérêts composés vaut 4 410 DT au bout de 2 ans et 4 630,500 DT au bout de 3 ans.\nQuel était ce capital au départ ?",
+      "prompt": "Un capital placé à intérêts composés vaut 4 410 DT au bout de 2 ans et 4 630,500 DT au bout de 3 ans.\nCombien vaudrait-il au bout de 3 ans s'il avait été placé, au même taux, à intérêt simple ?",
       "options": [
         {
           "id": "a",
-          "text": "3 969 DT",
-          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+          "text": "4 400 DT"
         },
         {
           "id": "b",
-          "text": "3 980,025 DT",
-          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+          "text": "4 600 DT"
         },
         {
           "id": "c",
-          "text": "4 000 DT"
+          "text": "4 661,500 DT"
         },
         {
           "id": "d",
-          "text": "4 200 DT",
+          "text": "4 830 DT",
           "misconceptionTag": "math.suite.decalage-du-rang"
         }
       ],
-      "correctOption": "c",
-      "explanation": "La raison est 4 630,5/4 410 = 1,05, soit un taux de 5 %. On recule de 2 ans : 4 410/1,05² = 4 410/1,1025 = 4 000 DT. 3 969 DT retire deux fois l'intérêt de la 3e année, 220,500 DT, comme à intérêt simple. 3 980,025 DT retire 5 % deux fois au lieu de diviser par 1,05. 4 200 DT ne recule que d'un an.",
+      "correctOption": "b",
+      "explanation": "La raison est 4 630,5/4 410 = 1,05, soit un taux de 5 %. On recule de 2 ans : le capital de départ est 4 410/1,05² = 4 000 DT. À intérêt simple, il rapporte 5 % de 4 000, soit 200 DT par an : 4 000 + 3 × 200 = 4 600 DT. 4 400 DT ne compte que 2 ans. 4 661,500 DT ajoute 3 fois 220,500 DT, l'intérêt de la 3e année. 4 830 DT ne recule que d'un an et part de 4 200 DT.",
       "difficulty": 3
     },
     {

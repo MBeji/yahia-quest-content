@@ -10,7 +10,7 @@ Comment présenter ces 40 nombres pour que l'on voie d'un coup d'œil ce que dem
 ::: definition
 Une **série statistique** est la donnée d'une **population** (l'ensemble étudié), d'un ou de plusieurs **caractères** (ce que l'on observe sur chaque individu) et de l'**effectif** ou de la fréquence de chaque valeur ou classe du caractère.
 
-Un caractère **quantitatif** est mesurable (une durée, un prix). Un caractère **qualitatif** ne l'est pas (une couleur, un moyen de paiement).
+Un caractère **quantitatif** est mesurable (une durée, un prix). Un caractère **qualitatif** ne l'est pas (une couleur, un moyen de transport).
 
 La **fréquence** d'une valeur est le quotient de son effectif par l'effectif total N.
 :::
@@ -316,7 +316,7 @@ X̄ = (70 + 160 + 120 + 50)/20 = 20. Les carrés des écarts sont 100, 0, 100, 9
 ## 🧱 Classes d'amplitudes inégales : c'est l'aire qui compte
 
 Un transporteur classe 180 livraisons selon la distance, en km : 30 dans [0 ; 10[, 50 dans [10 ; 20[, 60 dans [20 ; 40[ et 40 dans [40 ; 80[.
-Un rectangle de hauteur 60 au-dessus de [20 ; 40[ serait énorme, parce que la classe est deux fois plus large. Comment dessiner un histogramme honnête ?
+Un rectangle de hauteur 60 au-dessus de [20 ; 40[ serait énorme, parce que la classe est deux fois plus large. Comment dessiner un **histogramme** (un rectangle par classe) qui ne trompe pas ?
 
 ::: propriete
 Quand les classes n'ont pas toutes la même amplitude, l'effectif de chaque classe est proportionnel à l'**aire** de son rectangle. On choisit donc une unité d'aire, et non une unité de longueur sur l'axe des effectifs.

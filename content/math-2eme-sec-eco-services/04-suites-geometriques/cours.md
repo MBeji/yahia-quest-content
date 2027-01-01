@@ -151,8 +151,8 @@ uₙ = u₀ × qⁿ : le départ, multiplié n fois par la raison.
 
 ## 🔗 Passer d'un terme à un autre
 
-Une jeune entreprise compte 1 800 clients la 2e année et 6 075 la 5e année. Ce nombre est multiplié chaque année par le même coefficient.
-Quel est ce coefficient, et combien avait-elle de clients au départ (année 0) ?
+Une jeune entreprise compte 1 800 clients au bout de 2 ans et 6 075 au bout de 5 ans. Ce nombre est multiplié chaque année par le même coefficient.
+Quel est ce coefficient, et combien avait-elle de clients au départ ?
 
 ::: propriete
 Si uₙ et uₘ sont deux termes d'une suite géométrique de raison q non nulle, alors :

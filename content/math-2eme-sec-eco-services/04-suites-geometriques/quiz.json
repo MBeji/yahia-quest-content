@@ -27,29 +27,28 @@
       "difficulty": 1
     },
     {
-      "prompt": "vₙ est la valeur d'une voiture n années après son achat. Pour tout entier naturel n :\nvₙ₊₁ = 0,88 × vₙ\nQue peut-on dire de cette voiture ?",
+      "prompt": "vₙ est le loyer annuel d'un local, n années après la signature du bail. Pour tout entier naturel n :\nvₙ₊₁ = 1,03 × vₙ\nQue peut-on dire de ce loyer ?",
       "options": [
         {
           "id": "a",
-          "text": "Elle perd 12 % de sa valeur chaque année"
+          "text": "Il augmente de 3 % chaque année"
         },
         {
           "id": "b",
-          "text": "Elle perd 88 % de sa valeur chaque année",
-          "misconceptionTag": "math.percent.of-confused-with-off"
+          "text": "Il augmente de 30 % chaque année"
         },
         {
           "id": "c",
-          "text": "Elle perd 0,12 % de sa valeur chaque année"
+          "text": "Il augmente de 103 % chaque année"
         },
         {
           "id": "d",
-          "text": "Elle perd 12 % de son prix d'achat chaque année",
+          "text": "Il augmente chaque année de 3 % du loyer de départ",
           "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
         }
       ],
       "correctOption": "a",
-      "explanation": "0,88 = 1 − 12/100 : la voiture garde 88 % de sa valeur et en perd 12 %. Répondre 88 %, c'est confondre ce qui reste et ce qui part. 0,12 est le taux écrit en décimal, pas en %. Perdre 12 % du prix d'achat retirerait la même somme chaque année : la suite serait arithmétique.",
+      "explanation": "1,03 = 1 + 3/100 : chaque loyer est celui de l'année d'avant, augmenté de 3 %. Une hausse de 30 % donnerait 1,3. Dire 103 %, c'est oublier que le loyer d'avant, soit 100 %, est compris dans 1,03. Ajouter 3 % du loyer de départ ajouterait la même somme chaque année : la suite serait arithmétique.",
       "difficulty": 1
     },
     {

@@ -1,0 +1,126 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : Le trésor du donjon",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un article coûte 200 DT. Son prix augmente de t %, puis ce nouveau prix augmente de (t + 10) %. L'article coûte alors 264 DT.\nCalcule t, avec t > 0.",
+      "answerKey": {
+        "value": 10
+      },
+      "explanation": "On pose x = t/100. Les coefficients sont 1 + x et 1,1 + x : 200(1 + x)(1,1 + x) = 264, donc (1 + x)(1,1 + x) = 1,32, soit x² + 2,1x − 0,22 = 0. Δ = 4,41 + 0,88 = 5,29 = 2,3². La racine positive est (−2,1 + 2,3)/2 = 0,1, donc t = 10. Contrôle : 200 × 1,1 × 1,2 = 264. Additionner les taux donnerait 2t + 10 = 32 et t = 11, ce qui est faux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans le trinôme ax² + bx + c, on sait seulement que a > 0 et c < 0. Quelle affirmation est certainement vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il a deux racines strictement positives"
+        },
+        {
+          "id": "b",
+          "text": "Il est strictement négatif pour tout réel x"
+        },
+        {
+          "id": "c",
+          "text": "Il a deux racines de signes contraires"
+        },
+        {
+          "id": "d",
+          "text": "Il n'a pas de racine, ou bien une seule"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "a et c sont de signes contraires : −4ac > 0, donc Δ = b² − 4ac > 0, et il y a deux racines. Leur produit c/a est négatif : elles sont de signes contraires, quel que soit b. Elles ne peuvent pas être toutes les deux positives. Le trinôme est négatif entre ses racines seulement : loin d'elles, il a le signe de a, positif.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le coût de n montres est, en DT :\nC(n) = 2n² + 14n + 120\nChaque montre se vend 60 DT, mais le client n'achète que par boîtes pleines de 5 montres. Combien de montres faut-il fabriquer et vendre pour que le bénéfice soit maximal ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 montres"
+        },
+        {
+          "id": "b",
+          "text": "11 montres"
+        },
+        {
+          "id": "c",
+          "text": "12 montres"
+        },
+        {
+          "id": "d",
+          "text": "15 montres"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B(n) = 60n − C(n) = −2n² + 46n − 120. Le sommet est en 46/4 = 11,5, mais n doit être un multiple de 5. B est croissante avant 11,5 et décroissante après : on compare 10 et 15. B(10) = −200 + 460 − 120 = 140 et B(15) = −450 + 690 − 120 = 120. Il faut 10 montres. 11 et 12 donneraient 144 DT, mais ne remplissent pas des boîtes de 5. 10 est plus près de 11,5 que 15.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le coût de q objets est, en DT :\nC(q) = 0,25q² + 6q + 100\nChaque objet se vend 26 DT. L'État crée une taxe de 4 DT par objet vendu, que l'entreprise paie sans changer son prix de vente. Elle choisit toujours la quantité qui rend son bénéfice maximal.\nDe combien de DT son bénéfice maximal baisse-t-il ?",
+      "answerKey": {
+        "value": 144,
+        "unit": "DT"
+      },
+      "explanation": "Avant : B(q) = −0,25q² + 20q − 100, sommet en 20/0,5 = 40, et B(40) = −400 + 800 − 100 = 300. Après : on retranche encore 4q, soit −0,25q² + 16q − 100, sommet en 32, de valeur −256 + 512 − 100 = 156. La baisse est 300 − 156 = 144 DT. Le piège : 4 × 40 = 160 DT garde l'ancienne quantité, alors que l'entreprise produit maintenant 32 objets.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On clôture un terrain rectangulaire. Le côté qui donne sur la rue coûte 15 DT le mètre ; les trois autres coûtent 5 DT le mètre. On dépense exactement 600 DT.\nQuelles dimensions (côté sur rue × profondeur) donnent la plus grande aire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "25 m × 10 m"
+        },
+        {
+          "id": "b",
+          "text": "20 m × 20 m"
+        },
+        {
+          "id": "c",
+          "text": "15 m × 30 m"
+        },
+        {
+          "id": "d",
+          "text": "10 m × 40 m"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Soit x le côté sur rue et y la profondeur : 15x + 5x + 5y + 5y = 600, soit 20x + 10y = 600 et y = 60 − 2x. L'aire est x(60 − 2x) = −2x² + 60x, maximale pour x = −60/(−4) = 15. Alors y = 30 et l'aire est 450 m². Le carré de 20 m coûte aussi 600 DT, mais n'a que 400 m² : le carré est le meilleur choix seulement si tous les côtés coûtent le même prix.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Au prix de p DT, l'offre d'une lampe est de p²/2 unités et la demande de k − 4p unités, où k est un réel. Le prix d'équilibre est 8 DT. Après une publicité, la demande augmente de 26 unités à chaque prix ; l'offre ne change pas.\nQuel est le nouveau prix d'équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 DT"
+        },
+        {
+          "id": "b",
+          "text": "11,250 DT"
+        },
+        {
+          "id": "c",
+          "text": "14,500 DT"
+        },
+        {
+          "id": "d",
+          "text": "50 DT",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Avant : 8²/2 = k − 32, donc k = 64. Après : p²/2 = 64 + 26 − 4p, soit p²/2 + 4p − 90 = 0. Δ = 16 + 180 = 196 = 14², racines −18 et 10. Le prix est 10 DT. 50 est le nombre de lampes à ce prix. 14,500 DT ajoute 26/4 = 6,5 à 8 DT : on oublie que l'offre augmente aussi. 11,250 DT multiplie 8 DT par 90/64, mais le prix n'est pas proportionnel à la demande.",
+      "difficulty": 3
+    }
+  ]
+}

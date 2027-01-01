@@ -1,0 +1,127 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le gardien Δ",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Nour épargne 50 DT le premier mois, puis chaque mois 10 DT de plus que le mois précédent. Après n versements, elle a épargné 1100 DT en tout.\nCalcule n.",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "Les versements forment une suite arithmétique de raison 10. Le n-ième est 50 + 10(n − 1) = 10n + 40. La somme est n(50 + 10n + 40)/2 = 5n² + 45n. On résout 5n² + 45n = 1100, soit n² + 9n − 220 = 0. Δ = 81 + 880 = 961 = 31². Les racines sont −20 et 11 : n = 11. Contrôle : le 11e versement est 150 DT et 11 × 200/2 = 1100.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le coût de q paires de sandales est, en DT :\nC(q) = 0,2q² + 8q + 180\nToutes les paires se vendent au même prix, qu'on ne connaît pas. 20 paires est un point mort. Quel est l'autre point mort, en nombre de paires ?",
+      "answerKey": {
+        "value": 45
+      },
+      "explanation": "Si le prix est p, le bénéfice est B(q) = pq − C(q) = −0,2q² + (p − 8)q − 180. Le produit de ses racines est c/a = (−180)/(−0,2) = 900 : il ne dépend pas de p. L'autre racine est 900/20 = 45. Contrôle : C(20) = 420, donc p = 21 ; et C(45) = 945 = 45 × 21.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le coût total de q kg de miel, avec q > 0, est en DT :\nC(q) = 0,5q² + 3q + 36\nLe coût moyen d'un kilo est C(q)/q. Pour quelles quantités q ne dépasse-t-il pas 12 DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]0 ; 12]"
+        },
+        {
+          "id": "b",
+          "text": "[6 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "[6 ; 12]"
+        },
+        {
+          "id": "d",
+          "text": "]0 ; 6] ∪ [12 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "q est strictement positif : on peut multiplier par q sans changer le sens. 0,5q² + 3q + 36 ≤ 12q donne 0,5q² − 9q + 36 ≤ 0. Δ = 81 − 72 = 9, racines (9 − 3)/1 = 6 et (9 + 3)/1 = 12. a > 0 : le trinôme est négatif entre les racines, donc S = [6 ; 12]. La réunion de deux intervalles donne les quantités où le coût moyen est au moins 12 DT. Après 12 kg, il remonte : [6 ; +∞[ est faux.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un atelier fabrique et vend q objets par jour, 35 DT pièce. Le coût est, en DT :\nC(q) = 0,5q² + 5q + 250\nIl ne peut pas dépasser 35 objets par jour. Pour quelles quantités son bénéfice est-il d'au moins 150 DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De 10 à 35 objets"
+        },
+        {
+          "id": "b",
+          "text": "De 20 à 35 objets"
+        },
+        {
+          "id": "c",
+          "text": "De 20 à 40 objets",
+          "misconceptionTag": "math.alg.solution-hors-contrainte-gardee"
+        },
+        {
+          "id": "d",
+          "text": "De 30 à 35 objets"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "B(q) = 35q − C(q) = −0,5q² + 30q − 250. On veut B(q) ≥ 150, soit −0,5q² + 30q − 400 ≥ 0. Δ = 900 − 800 = 100, racines 20 et 40. a < 0 : l'inégalité est vraie de 20 à 40. L'atelier s'arrête à 35 : il reste 20 à 35. Partir de 10, c'est utiliser le point mort : B(10) = 0. Partir de 30, c'est partir du sommet, alors que B(20) vaut déjà 150.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une usine a besoin de q kg de peinture, avec q > 0. Si elle la fabrique, le coût est, en DT :\nC(q) = 0,1q² + 4q + 140\nUn fournisseur la vend 13 DT le kilo. Pour quelles quantités est-il strictement moins cher d'acheter au fournisseur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]20 ; 70["
+        },
+        {
+          "id": "b",
+          "text": "]70 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]0 ; 20] ∪ [70 ; +∞[",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "d",
+          "text": "]0 ; 20[ ∪ ]70 ; +∞["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On veut 13q < C(q), soit 0,1q² − 9q + 140 > 0. Δ = 81 − 56 = 25, racines (9 − 5)/0,2 = 20 et (9 + 5)/0,2 = 70. a > 0 : le trinôme est positif à l'extérieur des racines. Pour 20 kg et 70 kg, les deux prix sont égaux, donc ces valeurs sont exclues. Entre 20 et 70, c'est fabriquer qui coûte le moins. Ne garder que ]70 ; +∞[ oublie les petites quantités.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le coût de q objets est, en DT :\nC(q) = 0,5q² + 12q + F\nF désigne les frais fixes. Chaque objet se vend 28 DT. À partir de quelle valeur de F aucune quantité ne donne un bénéfice strictement positif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "128 DT"
+        },
+        {
+          "id": "b",
+          "text": "192 DT",
+          "misconceptionTag": "math.num.exposant-porte-sur-le-coefficient"
+        },
+        {
+          "id": "c",
+          "text": "256 DT"
+        },
+        {
+          "id": "d",
+          "text": "384 DT"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "B(q) = 28q − C(q) = −0,5q² + 16q − F. Le sommet est en q = −16/(−1) = 16, et B(16) = −0,5 × 256 + 256 − F = 128 − F. Ce plus grand bénéfice est strictement positif seulement si F < 128. 256 oublie le terme −0,5q². 384 l'ajoute au lieu de le retrancher. 192 met aussi 0,5 au carré : (0,5 × 16)² = 64.",
+      "difficulty": 3
+    }
+  ]
+}

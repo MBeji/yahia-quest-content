@@ -32,7 +32,7 @@
     },
     {
       "type": "matching",
-      "prompt": "Les salaires de 40 employés sont saisis en B2:B41, un par cellule. Associe chaque formule à ce qu'apporte son résultat.",
+      "prompt": "Les salaires de 40 employés sont saisis en B2:B41, un par cellule ; ils sont tous différents. Associe chaque formule à la propriété de son résultat.",
       "options": [
         {
           "id": "l1",
@@ -52,19 +52,19 @@
         },
         {
           "id": "r1",
-          "text": "Le salaire de chacun si le total des salaires était partagé également"
+          "text": "Multiplié par 40, il donne le total des salaires"
         },
         {
           "id": "r2",
-          "text": "Une mesure de la dispersion des salaires"
+          "text": "Il serait nul si tous les salaires étaient égaux"
         },
         {
           "id": "r3",
-          "text": "Un salaire qui sépare les 20 moins payés des 20 mieux payés"
+          "text": "20 employés gagnent cette somme ou moins, et 20 cette somme ou plus"
         },
         {
           "id": "r4",
-          "text": "Un salaire qui sépare les 10 mieux payés des 30 autres"
+          "text": "30 employés gagnent cette somme ou moins, et 10 cette somme ou plus"
         }
       ],
       "answerKey": {
@@ -75,32 +75,32 @@
           ["l4", "r4"]
         ]
       },
-      "explanation": "=MOYENNE divise le total des salaires par 40 : c'est le partage égal. =ECARTYPEP donne σ, qui mesure la dispersion autour de la moyenne. =QUARTILE(… ; 2) donne le deuxième quartile, c'est-à-dire la médiane, qui coupe les 40 salaires rangés en deux groupes de 20. =QUARTILE(… ; 3) donne le troisième quartile : trois quarts des employés, soit 30, sont au-dessous, et 10 au-dessus.",
-      "difficulty": 1
+      "explanation": "La moyenne est le total divisé par 40 : en la multipliant par 40, on retrouve le total. L'écart type, affiché par =ECARTYPEP, mesure les écarts à la moyenne : il est nul quand tous les salaires sont égaux. =QUARTILE(… ; 2) est la médiane : elle sépare les 40 salaires rangés en deux groupes de 20. =QUARTILE(… ; 3) est le troisième quartile : les trois quarts des employés, soit 30, sont au-dessous, et 10 au-dessus.",
+      "difficulty": 2
     },
     {
-      "prompt": "Un restaurant a encaissé en moyenne 450 DT par jour pendant les 24 premiers jours du mois. Le gérant vise une moyenne de 500 DT sur les 30 jours.\nQuelle doit être la recette moyenne, en DT, des 6 derniers jours ?",
+      "prompt": "Un restaurant reçoit 20 clients par jour pendant les 5 jours de semaine, et chacun dépense en moyenne 18 DT. Le week-end, il reçoit 100 clients par jour pendant 2 jours, et chacun dépense en moyenne 60 DT.\nQuelle est la dépense moyenne par client sur les 7 jours, en DT ?",
       "options": [
         {
           "id": "a",
-          "text": "550",
-          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+          "text": "30"
         },
         {
           "id": "b",
-          "text": "650"
+          "text": "39",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
         },
         {
           "id": "c",
-          "text": "700"
+          "text": "46"
         },
         {
           "id": "d",
-          "text": "750"
+          "text": "53"
         }
       ],
       "correctOption": "c",
-      "explanation": "Objectif : 30 × 500 = 15 000 DT. Déjà encaissé : 24 × 450 = 10 800 DT. Il manque 4 200 DT en 6 jours, soit 700 DT par jour. 550 fait comme si les deux périodes avaient le même nombre de jours, car (450 + 550)/2 = 500 ; 650 ajoute les 200 DT de rattrapage quotidien à 450 au lieu de 500 ; 750 compte un retard de 50 DT sur 30 jours au lieu de 24.",
+      "explanation": "La population est l'ensemble des clients : 5 × 20 = 100 en semaine et 2 × 100 = 200 le week-end. Dépense totale : 100 × 18 + 200 × 60 = 13 800 DT, donc X̄ = 13 800/300 = 46 DT. 39 est la moyenne simple de 18 et 60 ; 30 compte les jours au lieu des clients, (5 × 18 + 2 × 60)/7 ; 53 prend 20 et 100 clients, sans compter les jours.",
       "difficulty": 2
     },
     {

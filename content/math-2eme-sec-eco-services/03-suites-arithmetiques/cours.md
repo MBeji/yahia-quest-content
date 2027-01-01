@@ -246,8 +246,8 @@ uₙ = an + b : raison a, premier terme b, points alignés.
 
 ## 🔗 Passer d'un terme à un autre
 
-Une employée gagne 1 040 DT par mois la 3e année et 1 220 DT par mois la 8e année. Son salaire mensuel augmente de la même somme chaque année.
-Quelle est cette augmentation, et quel était son salaire d'embauche (année 0) ?
+Une employée gagne 1 040 DT par mois 3 ans après son embauche et 1 220 DT par mois 8 ans après. Son salaire mensuel augmente de la même somme chaque année.
+Quelle est cette augmentation, et quel était son salaire d'embauche ?
 
 ::: propriete
 Si uₙ et uₘ sont deux termes d'une suite arithmétique de raison r, alors :

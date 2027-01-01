@@ -64,29 +64,29 @@
       "difficulty": 2
     },
     {
-      "prompt": "Sur chaque pièce d'un jeu de dominos sont inscrits deux nombres, pris de 0 à 9 et parfois égaux. La pièce « 2 et 5 » est la même que la pièce « 5 et 2 ». Une boîte contient chaque pièce une seule fois, et fabriquer une pièce coûte 120 millimes.\nCombien coûte la fabrication d'une boîte, en DT ?",
+      "prompt": "Un petit jeu de dominos utilise les nombres de 0 à 4. Chaque pièce porte deux nombres, parfois égaux ; la pièce « 1 et 3 » est la même que la pièce « 3 et 1 ». La boîte contient chaque pièce possible une seule fois.\nQuelle est la somme de tous les nombres inscrits sur les pièces de la boîte ?",
       "options": [
         {
           "id": "a",
-          "text": "5,4",
+          "text": "40",
           "misconceptionTag": "math.prob.denombrement-cas-oublie"
         },
         {
           "id": "b",
-          "text": "6,6"
+          "text": "50"
         },
         {
           "id": "c",
-          "text": "10,8",
-          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+          "text": "60"
         },
         {
           "id": "d",
-          "text": "12"
+          "text": "100",
+          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
         }
       ],
-      "correctOption": "b",
-      "explanation": "Il y a 10 nombres, de 0 à 9. Paires de nombres différents : 10 × 9/2 = 45. Doubles : 10. Total : 55 pièces, et 55 × 0,120 = 6,6 DT. 5,4 oublie les doubles ; 10,8 compte deux fois chaque pièce et oublie les doubles ; 12 compte 10 × 10 pièces, comme si « 2 et 5 » et « 5 et 2 » étaient différentes.",
+      "correctOption": "c",
+      "explanation": "Chaque nombre est associé une fois à chacun des 4 autres, et il est inscrit deux fois sur son double : il apparaît 4 + 2 = 6 fois. Comme 0 + 1 + 2 + 3 + 4 = 10, la somme est 6 × 10 = 60. 40 oublie les doubles ; 50 compte une seule fois le nombre inscrit sur un double ; 100 considère 5 × 5 = 25 pièces, comme si « 1 et 3 » et « 3 et 1 » étaient différentes.",
       "difficulty": 2
     },
     {
@@ -117,29 +117,27 @@
       "difficulty": 2
     },
     {
-      "prompt": "Un site a expédié 300 colis : 180 à domicile, les autres en point relais. 15 % des colis expédiés à domicile sont arrivés en retard. En tout, 51 colis sont arrivés en retard.\nQuel pourcentage des colis expédiés en point relais est arrivé en retard ?",
+      "prompt": "Une entreprise compte 80 employés : 65 ont le permis de conduire et 50 parlent anglais. On ne sait pas combien ont les deux.\nQuel est le plus petit nombre possible d'employés qui ont le permis et parlent anglais ?",
       "options": [
         {
           "id": "a",
-          "text": "8 %",
-          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+          "text": "0"
         },
         {
           "id": "b",
-          "text": "17 %"
+          "text": "15"
         },
         {
           "id": "c",
-          "text": "20 %"
+          "text": "35"
         },
         {
           "id": "d",
-          "text": "47 %",
-          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+          "text": "50"
         }
       ],
       "correctOption": "c",
-      "explanation": "À domicile : 0,15 × 180 = 27 retards. En point relais : 51 − 27 = 24 retards, pour 300 − 180 = 120 colis, soit 24/120 = 20 %. 8 % divise 24 par les 300 colis ; 47 %, à l'unité près, divise 24 par les 51 retards ; 17 % est le taux de retard de l'ensemble, 51/300.",
+      "explanation": "Au moins un des deux caractères : 65 + 50 − commun, et ce nombre ne peut pas dépasser 80. Il faut donc un effectif commun d'au moins 115 − 80 = 35. Avec 35, c'est possible : chaque employé a alors au moins un des deux caractères. Avec 0, il faudrait 115 employés. 50 est le plus grand nombre possible, pas le plus petit ; 15 = 65 − 50 est l'écart entre les deux effectifs.",
       "difficulty": 2
     },
     {

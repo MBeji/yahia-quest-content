@@ -7,29 +7,27 @@
   "displayOrder": 1,
   "questions": [
     {
-      "prompt": "Les cellules B2 à B8 d'un tableur contiennent, dans cet ordre, sept factures en DT : 65, 30, 125, 40, 95, 85, 120.\nQu'affiche la formule suivante ?\n=QUARTILE(B2:B8 ; 2)",
+      "prompt": "Les cellules B2 à B8 contiennent sept factures en DT : 65, 30, 125, 40, 95, 85, 120. Par erreur, on tape 1 250 à la place de 125.\nOn compare la moyenne, la médiane et l'écart type affichés avant et après l'erreur. Lesquels changent ?",
       "options": [
         {
           "id": "a",
-          "text": "30"
+          "text": "La moyenne seulement"
         },
         {
           "id": "b",
-          "text": "40",
-          "misconceptionTag": "math.stat.mediane-lue-sans-ranger"
+          "text": "La moyenne et la médiane"
         },
         {
           "id": "c",
-          "text": "80",
-          "misconceptionTag": "math.stat.moyenne-et-mediane-confondues"
+          "text": "La moyenne, la médiane et l'écart type"
         },
         {
           "id": "d",
-          "text": "85"
+          "text": "La moyenne et l'écart type"
         }
       ],
       "correctOption": "d",
-      "explanation": "Le deuxième quartile est la médiane, et le tableur range lui-même les valeurs : 30, 40, 65, 85, 95, 120, 125. Avec N = 7, la médiane est la 4ᵉ valeur, 85. 40 est au milieu de la liste non rangée ; 80 est la moyenne (560/7) ; 30 est la deuxième cellule.",
+      "explanation": "125 était déjà la plus grande valeur : avec 1 250, l'ordre ne change pas et la médiane reste la 4ᵉ valeur, 85 DT. Le total augmente, donc la moyenne aussi : elle passe de 80 à environ 241 DT. La valeur 1 250 est très loin des autres, donc les écarts à la moyenne grandissent et l'écart type aussi. La médiane, elle, ne dépend pas de la taille des valeurs extrêmes.",
       "difficulty": 1
     },
     {
@@ -60,12 +58,12 @@
     },
     {
       "type": "numeric",
-      "prompt": "Dans un café, 40 % des additions valent 5 DT, 35 % valent 8 DT et 25 % valent 12 DT.\nQuelle est l'addition moyenne, en DT ?",
+      "prompt": "Les commandes d'une journée ont été saisies : la plus petite vaut 12 DT et l'étendue de la série est 45 DT. Il manquait une commande de 70 DT, que l'on ajoute.\nQuelle est la nouvelle étendue, en DT ?",
       "answerKey": {
-        "value": 7.8,
+        "value": 58,
         "unit": "DT"
       },
-      "explanation": "Avec les fréquences, X̄ = 0,40 × 5 + 0,35 × 8 + 0,25 × 12 = 2 + 2,8 + 3 = 7,8 DT. La moyenne simple de 5, 8 et 12 oublierait que les additions à 5 DT sont les plus nombreuses.",
+      "explanation": "L'étendue est l'écart entre la plus grande et la plus petite valeur : la plus grande valait donc 12 + 45 = 57 DT. La commande de 70 DT la dépasse et devient la plus grande. La nouvelle étendue est 70 − 12 = 58 DT. L'erreur classique est de retrancher 45, qui est un écart et non une commande.",
       "difficulty": 1
     },
     {
