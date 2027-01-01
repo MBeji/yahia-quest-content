@@ -149,6 +149,8 @@ Règles de boucle (non négociables) :
   devoir d'un établissement (même de collège pilote) et la série d'un enseignant restent des
   sources tierces (§ Profils → `source-web`) ; un corrigé d'origine douteuse est tiers. R-3 tient : un sujet ancien qui porte une
   notion sortie du programme en vigueur la signale, il ne la fait pas enseigner.
+  Le **programme officiel du Ministère** (« البرامج الرسمية ») se lit sur Scribd (décision du propriétaire du
+  2027-01-01), pour ce document seul (`content/programmes-officiels/README.md`).
   Tout autre document porte auteur / origine / autorisation, sinon **refus**. Doute ⇒
   STOP. Pas de verbatim d'œuvres périphériques sous droits (chansons, textes littéraires
   longs) : résumer + citer la référence. **Une source du web se qualifie en plus par son

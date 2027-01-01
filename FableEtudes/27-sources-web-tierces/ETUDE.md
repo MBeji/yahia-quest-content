@@ -606,6 +606,10 @@ pilote le lit tout de même sans reprise.
   (`espacemathematique.blogspot.com`, `encysco.blogspot.com`, `tunisie-devoirs.blogspot.com`) ;
 - **écartés d'office** : `scribd.com` (copies téléversées par des particuliers, sans lien
   vérifiable avec l'auteur, et derrière un compte) et les vidéos Facebook de corrigés.
+  **Exception depuis le 2027-01-01** (décision de Mohamed) : Scribd est une référence pour le
+  **programme officiel** du Ministère, et pour lui seul
+  ([mode d'emploi](../../content/programmes-officiels/README.md), § « Le programme officiel sur Scribd »).
+  Les devoirs, séries, exercices et corrigés de Scribd restent écartés.
 
 ## Annexe B — Gabarit d'en-tête de fiche `source-web` (8 champs, tous obligatoires)
 
