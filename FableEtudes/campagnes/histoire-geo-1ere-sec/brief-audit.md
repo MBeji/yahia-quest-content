@@ -21,3 +21,7 @@ chapitre et note « avant → après » dans le rapport. Relis chaque texte neuf
 Puis prettier sur les JSON et les quatre contrôles du brief auteur : 0 erreur sur le chapitre ; `controle.py` : clé la plus longue ≤ 15 %.
 
 Rends en 12 lignes : questions re-résolues, clés fausses trouvées, constats par niveau, ce qui reste, verdict « peut partir » / « ne part pas ».
+
+Compléments : Chromium est absent, rends les figures avec sharp (`/home/claude/engine/node_modules/sharp`) ou LibreOffice. Une anomalie du manuel qui manque
+dans `parts/LNN.md` s'ajoute à sa rubrique « Anomalies ». Si un chapitre voisin incomplet bloque `content:check`, valide sur une copie de `content/` dans /tmp.
+Une inférence de l'auteur absente du manuel : soit elle porte « (استنتاج منّا) » dans le cours ET l'énoncé la rend démontrable, soit la question change.
