@@ -141,7 +141,7 @@ Baisser de t %, c'est multiplier par 1 − t/100 ; pour remonter au prix de dép
 ## 🧾 Augmenter de t % : le coefficient 1 + t/100 et la TVA
 
 Une imprimante est affichée 450 DT **hors taxe (HT)**. À la caisse, on ajoute la **TVA** (taxe sur la valeur ajoutée), ici de 18 % : on paie le prix **toutes taxes comprises (TTC)**.
-18 % est le taux de nos exercices ; en réalité, il dépend du produit et il peut changer.
+18 % est le taux de ce chapitre ; il dépend du produit et il peut changer : l'énoncé le donne toujours.
 Combien paie-t-on, et comment retrouver le prix HT quand on ne connaît que le prix TTC ?
 
 ::: definition
@@ -217,7 +217,7 @@ Cas limite : l'ordre des variations ne change pas le résultat, puisque l'ordre 
 :::
 
 ::: verifie À toi : hausse puis baisse
-Le chiffre d'affaires d'une boutique augmente de 25 % une année, puis baisse de 12 % l'année suivante. Quelle est la variation sur les deux ans ?
+Le chiffre d'affaires (le total des ventes) d'une boutique augmente de 25 % une année, puis baisse de 12 % l'année suivante. Quelle est la variation sur les deux ans ?
 
 ---
 

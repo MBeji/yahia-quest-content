@@ -190,11 +190,11 @@ La courbe représentative de la fonction x ↦ x², dans un repère orthogonal (
 :::
 
 ::: propriete
-Si x est plus grand qu'un très grand réel positif A, alors x² > A² : x² est aussi très grand. On dit que p a pour limite (+∞) lorsque x tend vers (+∞).
+Si x est plus grand qu'un très grand réel positif A, alors x² > A² : x² est aussi très grand. On dit que p a pour limite +∞ lorsque x tend vers +∞.
 
-Si x est négatif et très grand en valeur absolue, x² est encore très grand et positif : p a aussi pour limite (+∞) lorsque x tend vers (−∞).
+Si x est négatif et très grand en valeur absolue, x² est encore très grand et positif : p a aussi pour limite +∞ lorsque x tend vers −∞.
 
-Exemple : x² > 10 000 dès que x > 100, et aussi dès que x < −100.
+Exemple : x² > 10 000 dès que x > 100, et aussi dès que x < −100.
 :::
 
 ::: verifie À toi : un intervalle qui contient 0
@@ -235,8 +235,8 @@ Ce que les dessins montrent, selon le signe de a :
 
 | signe de a | parabole tournée | sur ]−∞ ; 0]             | sur [0 ; +∞[             | limite des deux côtés |
 | ---------- | ---------------- | ------------------------ | ------------------------ | --------------------- |
-| a > 0      | vers le haut     | strictement décroissante | strictement croissante   | (+∞)                  |
-| a < 0      | vers le bas      | strictement croissante   | strictement décroissante | (−∞)                  |
+| a > 0      | vers le haut     | strictement décroissante | strictement croissante   | +∞                    |
+| a < 0      | vers le bas      | strictement croissante   | strictement décroissante | −∞                    |
 
 Plus a est loin de 0, plus la parabole est étroite. Si x est multiplié par k, l'image est multipliée par k².
 
@@ -390,7 +390,7 @@ Une entreprise vend n machines par mois. Sa recette est R(n) = 0,5n² et son co�
 
 1. Les deux courbes se coupent au point (8 ; 32) : pour 8 machines, recette = coût = 32, le bénéfice est nul.
 2. Avant 8, la parabole est au-dessous de la droite : R(n) < C(n), c'est une perte. Après 8, elle est au-dessus : c'est un bénéfice.
-3. n est un entier, donc il faut au moins **9 machines**. Contrôle : R(9) − C(9) = 40,5 − 35 = 5,5, soit 550 DT.
+3. n est un entier, donc il faut au moins **9 machines** : la production est alors **rentable** (bénéfice strictement positif). Contrôle : R(9) − C(9) = 40,5 − 35 = 5,5, soit 550 DT.
 4. Par le calcul, R(n) − C(n) = 0,5(n − 8)(n + 2). Pour n ≥ 0, n + 2 est positif : le signe est celui de n − 8.
 
 :::

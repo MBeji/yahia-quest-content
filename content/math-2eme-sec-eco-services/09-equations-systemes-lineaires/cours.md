@@ -355,15 +355,15 @@ Pivot : même inconnue éliminée deux fois, puis une deuxième, puis on remonte
 
 ## 🧾 Du problème au système
 
-Une entreprise partage une prime de 5 000 DT entre 6 ouvriers et 2 chefs d'équipe. Chaque chef reçoit 300 DT de plus qu'un ouvrier.
+Une entreprise partage une prime de 5 000 DT entre 6 ouvriers et 2 chefs d'équipe. Chaque chef reçoit 300 DT de plus qu'un ouvrier.
 Combien reçoit chacun ?
 
 ::: exemple La prime
 
 1. On nomme les inconnues, avec leur unité : x est la part d'un ouvrier et y celle d'un chef, en DT.
-2. « Partage de 5 000 DT » : 6x + 2y = 5 000. « 300 DT de plus » : y = x + 300.
-3. Substitution : 6x + 2(x + 300) = 5 000, donc 8x = 4 400 et x = 550, puis y = 850.
-4. Contrôle dans le texte : 6 × 550 + 2 × 850 = 3 300 + 1 700 = 5 000 et 850 − 550 = 300.
+2. « Partage de 5 000 DT » : 6x + 2y = 5 000. « 300 DT de plus » : y = x + 300.
+3. Substitution : 6x + 2(x + 300) = 5 000, donc 8x = 4 400 et x = 550, puis y = 850.
+4. Contrôle dans le texte : 6 × 550 + 2 × 850 = 3 300 + 1 700 = 5 000 et 850 − 550 = 300.
 
 :::
 
@@ -381,12 +381,12 @@ Cas limite : si l'inconnue compte des personnes ou des objets, la solution doit 
 :::
 
 ::: exemple Un placement en trois parts
-50 000 DT sont placés pour un an en trois parts a, b et c, à 4 %, 5 % et 8 %. La troisième part est la somme des deux autres. L'intérêt total est 3 100 DT (valeurs d'illustration).
+50 000 DT sont placés pour un an en trois parts a, b et c, à 4 %, 5 % et 8 %. La troisième part est la somme des deux autres. L'intérêt total est 3 100 DT (valeurs d'illustration).
 
-1. Le système : a + b + c = 50 000 ; c = a + b ; 0,04a + 0,05b + 0,08c = 3 100.
-2. On remplace a + b par c dans la première : 2c = 50 000, donc c = 25 000 et a + b = 25 000.
-3. La troisième devient 0,04a + 0,05b = 3 100 − 2 000 = 1 100. Avec b = 25 000 − a : −0,01a + 1 250 = 1 100, donc a = 15 000.
-4. Les parts sont 15 000 DT, 10 000 DT et 25 000 DT. Contrôle des intérêts : 600 + 500 + 2 000 = 3 100.
+1. Le système : a + b + c = 50 000 ; c = a + b ; 0,04a + 0,05b + 0,08c = 3 100.
+2. On remplace a + b par c dans la première : 2c = 50 000, donc c = 25 000 et a + b = 25 000.
+3. La troisième devient 0,04a + 0,05b = 3 100 − 2 000 = 1 100. Avec b = 25 000 − a : −0,01a + 1 250 = 1 100, donc a = 15 000.
+4. Les parts sont 15 000 DT, 10 000 DT et 25 000 DT. Contrôle des intérêts : 600 + 500 + 2 000 = 3 100.
 
 :::
 

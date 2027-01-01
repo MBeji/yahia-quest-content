@@ -116,17 +116,17 @@ Quelle formule donne son salaire, et combien doit-il vendre pour toucher 900 DT 
 1. La variable est x, le montant des ventes du mois en DT, avec x ≥ 0.
 2. La partie fixe donne b = 600 : c'est le salaire pour x = 0.
 3. Chaque dinar vendu rapporte 3 % de 1 DT, donc a = 0,03 et S(x) = 0,03x + 600.
-4. S(x) = 900 donne 0,03x = 300, donc x = 300/0,03 = 10 000 DT de ventes.
+4. S(x) = 900 donne 0,03x = 300, donc x = 300/0,03 = 10 000 DT de ventes.
 
 :::
 
-| Situation                                    | Modèle                 | À remarquer          |
-| -------------------------------------------- | ---------------------- | -------------------- |
-| prix TTC d'un article de prix HT x, TVA 19 % | T(x) = 1,19x           | b = 0                |
-| machine de 12 000 DT, nulle au bout de 8 ans | V(t) = −1500t + 12 000 | a < 0, t ∈ [0 ; 8]   |
-| x sacs : 420 DT de coût fixe, 11 DT par sac  | C(x) = 11x + 420       | coût fixe + variable |
+| Situation                                                 | Modèle                  | À remarquer          |
+| --------------------------------------------------------- | ----------------------- | -------------------- |
+| prix TTC d'un article de prix HT x, TVA 19 %              | T(x) = 1,19x            | b = 0                |
+| machine de 12 000 DT, nulle au bout de 8 ans              | V(t) = −1 500t + 12 000 | a < 0, t ∈ [0 ; 8]   |
+| x sacs : 420 DT de coût fixe (frais fixes), 11 DT par sac | C(x) = 11x + 420        | coût fixe + variable |
 
-Dans la deuxième ligne, la valeur baisse du même montant chaque année : 12 000/8 = 1500 DT. Dans la première, le taux se relit sur le coefficient : 1,19 − 1 = 19 %.
+Dans la deuxième ligne, la valeur baisse du même montant chaque année : 12 000/8 = 1 500 DT. Dans la première, le taux se relit sur le coefficient : 1,19 − 1 = 19 %.
 
 ::: piege Mélanger les unités
 **Erreur : 3 DT de prise en charge et 250 millimes par kilomètre, donc p(x) = 250x + 3.** Cela tente car on recopie les nombres de l'énoncé. En dinars, 250 millimes font 0,25 DT : p(x) = 0,25x + 3.
@@ -141,7 +141,7 @@ Dans la deuxième ligne, la valeur baisse du même montant chaque année : 12 00
 
 :::
 
-Trois mots utiles : **bénéfice** = recette − coût total (négatif, c'est une perte) ; **coût moyen** = coût total ÷ nombre d'unités.
+Quatre mots utiles : **recette** = argent reçu des ventes ; **bénéfice** = recette − coût total (négatif, c'est une perte) ; **coût moyen** = coût total ÷ nombre d'unités.
 
 ::: verifie À toi : le bénéfice des sacs
 Chaque sac se vend 25 DT, et x sacs coûtent C(x) = 11x + 420 DT. Exprime le bénéfice B(x), puis calcule B(20) et le coût moyen pour 20 sacs.
@@ -250,11 +250,11 @@ Pour un impôt par tranches, chaque taux s'applique seulement à la partie du re
 :::
 
 ::: verifie À toi : une commission
-Un vendeur ne touche rien sur les 1000 premiers dinars de ventes, puis 6 % de la partie des ventes au-delà de 1000 DT. Exprime sa commission pour x > 1000.
+Un vendeur ne touche rien sur les 1 000 premiers dinars de ventes, puis 6 % de la partie des ventes au-delà de 1 000 DT. Exprime sa commission pour x > 1 000.
 
 ---
 
-La première tranche rapporte 0. Le taux porte sur x − 1000 : 0,06(x − 1000) = 0,06x − 60. Contrôle : pour x = 1000 on trouve 0.
+La première tranche rapporte 0. Le taux porte sur x − 1 000 : 0,06(x − 1 000) = 0,06x − 60. Contrôle : pour x = 1 000 on trouve 0.
 :::
 
 ::: retenir

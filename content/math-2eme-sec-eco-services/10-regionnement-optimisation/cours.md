@@ -288,7 +288,7 @@ Le quatrième mode, chaises à Sud et tables à Nord, coûte 35x + 80y + 140 : t
 :::
 
 ::: piege Acheter chaque produit là où il est le moins cher
-**Erreur : « chaises à Nord, tables à Sud, c'est toujours le mieux ».** Cela tente car chaque prix est le plus bas. Mais pour 20 chaises et 5 tables, d₃ = 1 090 DT et d₁ = 1 050 DT : le second transport coûte plus que les 50 DT gagnés sur les tables.
+**Erreur : « chaises à Nord, tables à Sud, c'est toujours le mieux ».** Cela tente car chaque prix est le plus bas. Mais pour 20 chaises et 5 tables, d₃ = 1 090 DT et d₁ = 1 050 DT : le second transport coûte plus que les 50 DT gagnés sur les tables.
 :::
 
 ::: methode Comparer des modes d'achat
@@ -305,7 +305,7 @@ La salle achète 16 chaises. Quel mode choisir suivant le nombre y de tables ?
 
 ---
 
-16 ≥ 10, donc tout à Sud n'est pas le meilleur mode. Si y ≤ 9, tout acheter à Nord : 16 − 2y ≥ −8 est alors vrai. Si y ≥ 9, chaises à Nord et tables à Sud. Pour y = 9, les deux coûtent 1 250 DT.
+16 ≥ 10, donc tout à Sud n'est pas le meilleur mode. Si y ≤ 9, tout acheter à Nord : 16 − 2y ≥ −8 est alors vrai. Si y ≥ 9, chaises à Nord et tables à Sud. Pour y = 9, les deux coûtent 1 250 DT.
 :::
 
 ::: retenir

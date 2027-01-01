@@ -216,7 +216,7 @@ On rappelle que 1 + 2 + 3 + … + n = n(n + 1)/2. Pour quel entier n cette somme
 
 ---
 
-n(n + 1)/2 = 300 donne n² + n − 600 = 0. Δ = 1 + 2400 = 2401 = 49². Les racines sont (−1 − 49)/2 = −25 et (−1 + 49)/2 = 24. n est un entier naturel, donc n = 24.
+n(n + 1)/2 = 300 donne n² + n − 600 = 0. Δ = 1 + 2 400 = 2 401 = 49². Les racines sont (−1 − 49)/2 = −25 et (−1 + 49)/2 = 24. n est un entier naturel, donc n = 24.
 :::
 
 ::: retenir
@@ -341,7 +341,7 @@ Combien de lampes doit-il fabriquer pour gagner le plus possible ?
 
 ::: exemple Les lampes : un bénéfice maximal
 
-1. Montant reçu : V(n) = 28n. Bénéfice : B(n) = V(n) − C(n) = 28n − (0,5n² + 4n + 30) = −0,5n² + 24n − 30. Les parenthèses changent le signe de tous les termes du coût.
+1. Recette : R(n) = 28n. Bénéfice : B(n) = R(n) − C(n) = 28n − (0,5n² + 4n + 30) = −0,5n² + 24n − 30. Les parenthèses changent le signe de tous les termes du coût.
 2. a = −0,5 est négatif : la parabole est tournée vers le bas, son sommet est le point le plus haut.
 3. −b/(2a) = −24/(−1) = 24, et B(24) = −288 + 576 − 30 = 258.
 4. L'artisan doit vendre **24 lampes** ; son bénéfice maximal est **258 DT**.
@@ -396,7 +396,7 @@ L'**offre** est le nombre d'unités que les fabricants mettent sur le marché à
 
 Il y a **équilibre du marché** quand l'offre et la demande sont égales.
 
-Les **points morts** d'une production sont les quantités pour lesquelles le bénéfice est nul.
+Les **points morts** (ou seuils de rentabilité) d'une production sont les quantités pour lesquelles le bénéfice est nul.
 :::
 
 ::: figure L'offre monte, la demande descend : elles sont égales au point (20 ; 100)
@@ -406,7 +406,7 @@ Les **points morts** d'une production sont les quantités pour lesquelles le bé
 ::: exemple Le prix d'équilibre des casques
 
 1. Offre = demande : p²/4 = 160 − 3p. On multiplie par 4 : p² + 12p − 640 = 0.
-2. Δ = 144 + 2560 = 2704 = 52². Les racines sont (−12 − 52)/2 = −32 et (−12 + 52)/2 = 20.
+2. Δ = 144 + 2 560 = 2 704 = 52². Les racines sont (−12 − 52)/2 = −32 et (−12 + 52)/2 = 20.
 3. Un prix n'est pas négatif : le prix d'équilibre est **20 DT**. La quantité est 160 − 60 = **100 casques** ; l'offre donne bien 400/4 = 100.
 
 :::

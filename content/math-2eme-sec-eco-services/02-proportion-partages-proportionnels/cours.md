@@ -174,11 +174,11 @@ Cas limite : un montant fixe casse la proportionnalité, même si le reste est p
 :::
 
 ::: verifie À toi : l'abonnement
-Une salle de sport fait payer 12 DT d'inscription, puis 3 DT par séance. Le prix total varie-t-il proportionnellement au nombre de séances ?
+Une salle de sport fait payer 20 DT d'inscription, puis 5 DT par séance. Le prix total varie-t-il proportionnellement au nombre de séances ?
 
 ---
 
-Pour 4 séances : 12 + 12 = 24 DT, soit 6 DT par séance. Pour 8 séances : 12 + 24 = 36 DT, soit 4,500 DT par séance. Le rapport n'est pas constant, donc non : l'inscription fixe en est la cause.
+Pour 4 séances : 20 + 20 = 40 DT, soit 10 DT par séance. Pour 8 séances : 20 + 40 = 60 DT, soit 7,500 DT par séance. Le rapport n'est pas constant, donc non : l'inscription fixe en est la cause.
 :::
 
 ::: retenir
@@ -292,7 +292,7 @@ Partage proportionnel : k = somme à partager/somme des nombres, puis chaque par
 
 ## 🏦 Partager un bénéfice ou un capital
 
-Trois associés ont apporté 24 000, 36 000 et 60 000 DT pour créer une société. La première année rapporte 15 000 DT de bénéfice, partagés proportionnellement aux **apports** (les sommes que chacun a versées au départ).
+Trois associés ont apporté 24 000, 36 000 et 60 000 DT pour créer une société. La première année rapporte 15 000 DT de bénéfice (ce qui reste quand tous les coûts sont payés), partagés proportionnellement aux **apports** (les sommes que chacun a versées au départ).
 Et si, au lieu des apports, on connaissait seulement les revenus de chacun ?
 
 ::: exemple Le bénéfice des associés

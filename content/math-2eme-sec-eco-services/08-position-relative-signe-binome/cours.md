@@ -4,7 +4,7 @@
 
 ## 🔎 Lire une inéquation sur un graphique
 
-Un kiosque à jus loue sa place 30 DT la journée et gagne 1,5 DT par verre vendu. Son résultat du jour, en DT, est B(x) = 1,5x − 30 : un **bénéfice** s'il est positif, une **perte** s'il est négatif.
+Un kiosque à jus loue sa place 30 DT la journée et gagne 1,5 DT par verre vendu. Son bénéfice du jour, en DT, est B(x) = 1,5x − 30 ; s'il est négatif, c'est une **perte**.
 Sans calcul, combien de verres faut-il pour gagner au moins 15 DT ?
 
 ::: definition
@@ -24,7 +24,7 @@ k est un réel et C_f est la courbe de f.
 1. Ici x ≥ 0, car x compte des verres.
 2. B(x) = 15 : le point d'ordonnée 15 a pour abscisse 30. L'antécédent de 15 est donc 30.
 3. « Au moins 15 » s'écrit B(x) ≥ 15 : les points placés au niveau de la droite en tirets, ou plus haut, ont une abscisse x ≥ 30. Il faut au moins 30 verres.
-4. Le kiosque est en perte quand B(x) < 0, donc pour x ∈ [0 ; 20[. En 20, le résultat est nul : on exclut 20.
+4. Le kiosque est en perte quand B(x) < 0, donc pour x ∈ [0 ; 20[. En 20, le bénéfice est nul : on exclut 20.
 
 :::
 
@@ -209,11 +209,11 @@ Quand une voiture part à 90 km/h, un camion a déjà 50 km d'avance sur la mêm
 :::
 
 ::: verifie À toi : deux contrats
-Contrat 1 : 600 DT par mois. Contrat 2 : 450 DT par mois, plus 10 % de la partie des ventes au-delà de 3000 DT. Pour des ventes de x DT, quand le contrat 2 rapporte-t-il plus ?
+Contrat 1 : 600 DT par mois. Contrat 2 : 450 DT par mois, plus 10 % de la partie des ventes au-delà de 3 000 DT. Pour des ventes de x DT, quand le contrat 2 rapporte-t-il plus ?
 
 ---
 
-Si x ≤ 3000, le contrat 2 donne 450 DT, moins que 600. Si x > 3000, il donne 450 + 0,1(x − 3000) = 0,1x + 150. On résout 0,1x + 150 > 600 : x > 4500. Le contrat 2 rapporte plus dès que les ventes dépassent 4500 DT.
+Si x ≤ 3 000, le contrat 2 donne 450 DT, moins que 600. Si x > 3 000, il donne 450 + 0,1(x − 3 000) = 0,1x + 150. On résout 0,1x + 150 > 600 : x > 4 500. Le contrat 2 rapporte plus dès que les ventes dépassent 4 500 DT.
 :::
 
 ::: retenir
