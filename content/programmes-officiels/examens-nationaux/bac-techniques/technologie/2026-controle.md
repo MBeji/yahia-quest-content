@@ -23,7 +23,7 @@ corrige: aucun
 ## Dossier technique
 
 ### I. Présentation
-[Figure 1 : photo. « Tube PVC » avancé entre trois « Galets » (l'un porté par le « Moteur M1 + réducteur ») ; « Pupitre » ; « Scie » circulaire et « Moteur M2 » sur une tête suspendue au « Vérin C1 » vertical ; « Vérin C2 » (serrage) ; « Moteur M3 » sous le convoyeur qui porte le « Tronçon » découpé.]
+[Figure 1 : photo. « Tube PVC » avancé entre des « Galets » (deux visibles sur les trois ; l'un est porté par le « Moteur M1 + réducteur ») ; « Pupitre » ; « Scie » circulaire et « Moteur M2 » sur une tête suspendue au « Vérin C1 » vertical ; « Vérin C2 » (serrage) ; « Moteur M3 » sous le convoyeur qui porte le « Tronçon » découpé.]
 
 Cette unité (Figure 1) est destinée à transférer et découper des tubes PVC en tronçons de longueurs prédéfinies.
 Elle comporte essentiellement :
@@ -144,7 +144,7 @@ On propose une analyse du mécanisme d'entrainement du tube à découper et part
 **4.4. Ressources**
 
 **a. Dessin de définition du pignon arbré (27).**
-[Figure : axe horizontal. À gauche bout fileté avec rainure de clavette (coupe locale), denture vers le milieu-droit, puis une portée Ø24 et, à droite, le bout Ø20 avec chanfrein 1x45°. Cotes depuis le bout gauche : 80 jusqu'à la face droite de la denture ; 102 jusqu'à l'épaulement entre Ø24 et Ø20 ; longueur totale 135. Vues 3D : « Pièce brute » (cylindre), « Pièce usinée après la phase 20 », « Pièce finie ».]
+[Figure : axe horizontal. À gauche bout fileté (entaillé pour la rondelle frein), gorge, puis corps lisse avec rainure de clavette fermée (coupe locale) ; denture vers le milieu-droit ; puis une portée Ø24 (le corps à gauche de la denture est dessiné au même diamètre) et, à droite, le bout Ø20 avec chanfrein 1x45°. Cotes depuis le bout gauche : 80 jusqu'à la face droite de la denture ; 102 jusqu'à l'épaulement entre Ø24 et Ø20 ; longueur totale 135. Vues 3D : « Pièce brute » (cylindre), « Pièce usinée après la phase 20 », « Pièce finie ».]
 
 **b. Eléments standards.** [Dessins de la rondelle frein (d1, S, E, G, angle 25°) et de l'écrou à encoches (d, D, B, S, t=S/2, 30°).]
 
@@ -212,7 +212,7 @@ Les tronçons de mêmes dimensions sont regroupés en lots dont le nombre de tro
 La mise en forme du signal délivré par le capteur optique incrémental Ci est réalisé par une carte électronique conformément au schéma de principe (Fig. 4).
 On donne ci-dessous (Fig. 5) les caractéristiques de transfert des amplificateurs A.L.I.1 et A.L.I. 2.
 
-[Figure 4 : alimentation 12 V. Une résistance puis une LED vers la masse (émetteur optique) ; « Roue coudeuse » [sic] entre la LED et un phototransistor ; collecteur du phototransistor au 12 V, émetteur → R1 → masse, V1 = tension aux bornes de R1 ; V1 → bloc A.L.I.1 → V2 ; pont R3 (du 12 V) – R2 (à la masse) dont le point milieu donne Vréf ; V2 et Vréf → bloc A.L.I.2 → V3.]
+[Figure 4 : alimentation 12 V. Une résistance puis une LED vers la masse (émetteur optique) ; « Roue coudeuse » [sic] entre la LED et un phototransistor ; collecteur du phototransistor au 12 V, émetteur → R1 → masse, V1 = tension aux bornes de R1 ; V1 → bloc A.L.I.1 → V2 ; pont R3 (du 12 V) – R2 (à la masse) dont le point milieu donne Vréf ; V2 et Vréf → bloc A.L.I.2 → V3 (le fil de V2 croise la branche R3–R2 sans point de jonction : il n'y est pas relié).]
 [Figure 5 : V2 = f(V1) (« A.L.I.1 ») : V1 de 0 à 5 V, V2 de 0 à 12 V ; droite de (0 ; 0) à (4 V ; 8 V), tirets aux coordonnées du dernier point. V3 = f(V2) (« A.L.I.2 ») : V2 de 0 à 10 V ; V3 = 0 jusqu'à V2 = 4 V, puis échelon vertical à 12 V, palier à 12 V jusqu'à V2 = 8 V.]
 
 ### VII. Contrôle de l'avance du tube
@@ -231,23 +231,23 @@ L'activation de l'étape X10 remet le compteur à zéro (LT= 0 cm).
 Le moteur M1 utilisé est du type à courant continu à aimant permanent alimenté sous la tension U=36V. La résistance de l'induit, mesurée à chaud, est R = 0,5 Ω.
 
 [Figure 7.
-- Caractéristiques mécaniques T=f(n) : Tr, Tu (N.m) de 0 à 3 (carreau 0,1) ; n (tr/min), axe interrompu après 0, gradué 1000 à 1500 (carreau 20). Tr, croissante : ≈ 1,15 au bord gauche (≈ 900 tr/min), ≈ 1,6 à 1200, ≈ 2,05 à 1400, se redresse jusqu'à ≈ 2,7 vers 1530. Tu : droite décroissante de (≈ 1420 ; 3) à (≈ 1560 ; 0). Intersection lue ≈ (1455 tr/min ; 2,2 N.m).
+- Caractéristiques mécaniques T=f(n) : Tr, Tu (N.m) de 0 à 3 (carreau 0,1) ; n (tr/min), axe interrompu après 0, gradué 1000 à 1500 (carreau 20). Tr, croissante : ≈ 1,15 au bord gauche (≈ 900 tr/min), ≈ 1,6 à 1200, ≈ 2,05 à 1400, se redresse jusqu'à ≈ 2,7 vers 1530. Tu : droite décroissante de (≈ 1420 ; 3) à (≈ 1560 ; 0). Intersection lue (1460 tr/min ; 2,2 N.m), sur un nœud du quadrillage ; elle redonne I = 12 A sur l'autre courbe et la puissance PM = 336 W de la page 3/7.
 - Caractéristique électromécanique n=f(I) : I (A), axe interrompu après 0, gradué 11, 12, 13 (carreau 0,2 A) ; n de 1300 à 1500 et au-delà, axe interrompu (carreau 10 tr/min). Droite de (≈ 10,5 A ; 1485) à (≈ 13,5 A ; 1437), passant par ≈ (12 A ; 1460) et (12,6 A ; 1450).]
 
 ### Dessin d'ensemble (page 7/7) — Mécanisme d'entraînement du tube à découper, échelle 1:2 ; détail E échelle 1:1
 
-[Deux coupes (A-A et B-B), un détail E, des vues 3D (galet 39-40 et porte-satellites 41 ; train et vis ; accouplement 2-3). « Ajustement serré » est écrit entre le galet (40) et le porte-satellites (41). (lecture : les dimensions dessinées ne sont pas toutes proportionnelles aux cotes annoncées.)
+[Deux coupes (A-A et B-B), un détail E, des vues 3D (galet 39-40 et porte-satellites 41 ; train et vis ; accouplement 2-3). « Ajustement serré » est écrit entre le galet (40) et le porte-satellites (41). (lecture : page A3 réduite à l'A4 dans le scan, vérifié sur le galet Ø270, qui mesure ≈ 95 mm de papier, et sur les roulements ; 1 mm de papier du scan vaut 2,83 mm en coupe A-A ou B-B et 1,41 mm au détail E. Deux dessins ne respectent pas les cotes annoncées : les dentures sont tracées pour m ≈ 1,5 au lieu de 2, et (27) mesure ≈ 28,5 et ≈ 24 mm là où la page 4/7 cote Ø24 et Ø20.)
 **Coupe A-A, de gauche à droite.**
 - Galet (40) avec sa gaine (39), emmanché serré sur le bout gauche du porte-satellites (41).
-- Porte-satellites (41), arbre de sortie : collet, portée du joint à lèvre (42) logé dans le couvercle (43), anneau élastique (non repéré) qui arrête à gauche la bague intérieure du roulement à deux rangées (36) ; épaulement de (41) à droite de cette bague. La bague extérieure de (36) est serrée entre le couvercle (43) et un épaulement du demi-carter gauche (37). Cales (44) entre (43) et (37). Les vis (38) traversent (43) et (37) et se vissent dans la couronne (31), qui est donc fixe.
+- Porte-satellites (41), arbre de sortie : collet, portée du joint à lèvre (42) logé dans le couvercle (43), anneau élastique (non repéré) qui arrête à gauche la bague intérieure du roulement à deux rangées (36) ; épaulement de (41) à droite de cette bague. La bague extérieure de (36) est logée dans l'alésage du demi-carter gauche (37) et serrée entre le couvercle (43), à gauche, et la couronne (31) centrée dans (37), à droite. Cales (44) entre (43) et (37). Les vis (38) traversent (43) et (37) et se vissent dans la couronne (31), qui est donc fixe.
 - (41) porte les trois axes (45) (bout strié emmanché dans (41)) et, dans son alésage central, le roulement à aiguilles (35), arrêté à droite par l'anneau élastique (34).
 - Satellites (22) montés sur les axes (45) par les roulements à aiguilles (25) ; ils engrènent avec la couronne (31) et avec la denture du pignon arbré (27).
-- **Pignon arbré (27), de gauche à droite** : bout lisse portant la bague intérieure du roulement à aiguilles (35) ; portée lisse ; denture Z27 (planétaire) ; portée portant le moyeu de la jante (21), arrêtée à gauche contre la denture, liée en rotation par la clavette (26) ; bout fileté avec rondelle frein (29) et écrou à encoches (28), qui serrent, par la bague spéciale (24), la bague intérieure du roulement (23) et la jante (21).
-- Jante (21) : porte à sa périphérie la roue creuse (20), fixée par les vis (32) avec les cales (33) ; son moyeu reçoit la bague intérieure du roulement (23), dont la bague extérieure est logée dans le demi-carter droit (30), fermé par un couvercle (non repéré) vissé avec des cales.
+- **Pignon arbré (27), de gauche à droite** : bout lisse (Ø20) portant la bague intérieure du roulement à aiguilles (35), en appui à droite contre l'épaulement de (27) ; portée lisse ; denture Z27 (planétaire) ; portée portant le moyeu de la jante (21), arrêtée à gauche contre la denture, liée en rotation par la clavette (26) ; bout fileté avec rondelle frein (29) et écrou à encoches (28), qui serrent, par la bague spéciale (24), la bague intérieure du roulement (23) et la jante (21).
+- Jante (21) : porte à sa périphérie la roue creuse (20), fixée par les vis (32) avec les cales (33) ; son moyeu reçoit la bague intérieure du roulement (23), en appui à gauche contre un épaulement de (21) et à droite contre la bague (24) ; la bague extérieure est logée dans le demi-carter droit (30), entre un épaulement de (30) à gauche et un couvercle (non repéré) à droite, vissé avec des cales.
 - La vis sans fin (16), vue en section au-dessus, engrène avec (20). Bouchons (14) et joints (15).
 **Coupe B-B.**
-- Vis sans fin (16), horizontale, de gauche à droite : bout gauche avec anneau élastique, guidé par un roulement à une rangée de billes (non repéré) sous le couvercle (19) (vis (18), joint plat (17)) ; filet ; portée lisse ; roulement à deux rangées de billes (13), dont le couvercle à joint à lèvre (couvercle et joint non repérés) est fixé par les vis (10) ; bague (12) ; cannelures portant le plateau (48) ; rondelle spéciale (49), rondelle frein (50) et écrou à encoches (51) ; bout claveté recevant un moyeu de l'accouplement.
-- Frein : le corps porte-électro-aimant (9), avec l'électro-aimant (8), est fixé au carter ; le disque mobile (7), guidé en translation par les axes (46), est poussé vers la droite par les ressorts (11) contre la garniture (47), portée par le plateau (48). Une seule garniture, une seule face de frottement. Cache de protection (6).
+- Vis sans fin (16), horizontale, de gauche à droite : bout gauche guidé par un roulement à une rangée de billes (non repéré), bague intérieure entre un anneau élastique à gauche et un épaulement de (16) à droite, bague extérieure libre axialement, sous le couvercle (19) (vis (18), joint plat (17)) ; filet ; portée lisse ; roulement à deux rangées de billes (13), bague intérieure entre un épaulement de (16) à gauche et la bague (12) à droite, bague extérieure entre un épaulement du carter à gauche et un couvercle à joint à lèvre à droite (couvercle, joint et vis non repérés ; la lèvre frotte sur (12)) ; bague (12) ; cannelures portant le plateau (48) ; rondelle spéciale (49), rondelle frein (50) et écrou à encoches (51) ; bout claveté recevant un moyeu de l'accouplement.
+- Frein : le corps porte-électro-aimant (9), avec l'électro-aimant (8), est fixé au carter par les vis (10) ; le disque mobile (7), guidé en translation par les axes (46), est poussé vers la droite par les ressorts (11) contre la garniture (47), placée entre (7) et le plateau (48). Une seule garniture, une seule face de frottement. **État dessiné : frein serré**, électro-aimant non alimenté, jeu entre (9) et (7). Cache de protection (6).
 - Accouplement entre le moteur M1 et la vis : deux moyeux expansibles (2), l'un sur l'arbre moteur (1), l'autre sur le bout de (16), chacun avec une clavette (5) et une vis sans tête (4) ; élément élastique (3) en étoile entre eux.
 - Au centre, vus de face : couronne (31), roue creuse (20), trois satellites (22) à 120° et le planétaire (27).
 **Détail E** : roulement (13), joint à lèvre, bague (12), ressorts (11), électro-aimant (8), disque (7), garniture (47), plateau (48) cannelé, rondelle frein (50) et écrou (51).]
@@ -292,7 +292,7 @@ En se référant au dossier technique, compléter le diagramme FAST partiel suiv
 - A partir du dessin d'ensemble page 7/7, déterminer : r = …… ; R = …… ; n = ……
 - Calculer l'effort (FR) d'un seul ressort (11). FR = ……
 
-(lecture : garniture (47) mesurée sur le détail E et la coupe B-B, la page scannée A4 étant supposée réduite d'un A3 : R lu ≈ 48 mm, r lu ≈ 30 mm, n = 1 surface. Sur le scan A4 lui-même, coupe B-B : R ≈ 17 mm, r ≈ 10,6 mm de papier.)
+(lecture : garniture (47) mesurée sur le détail E et la coupe B-B, la page scannée A4 étant réduite d'un A3 (échelle étalonnée, voir le dessin d'ensemble) : R lu ≈ 48 mm, r lu ≈ 30 mm, n = 1 surface. Sur le scan A4 lui-même, coupe B-B : R ≈ 17 mm, r ≈ 10,6 mm de papier.)
 
 **2.4.** On donne : FR = k×ΔL. Calculer la raideur (k) du ressort (11) sachant que son raccourcissement est ΔL = 2 mm. Choisir le(s) ressort(s) convenable(s) en cochant la (les) bonne(s) réponse(s). k = ……
 
@@ -307,7 +307,7 @@ En se référant au dossier technique, compléter le diagramme FAST partiel suiv
 
 **3.2.** Ecrire les équations AMaxi et Amini.
 
-[Figure : demi-coupe inférieure autour du roulement (23) : pignon arbré (27), écrou (28), rondelle frein (29), bague spéciale (24), roulement (23), pièce (52) (cale entre le couvercle et le carter, repère absent de la nomenclature), demi-carter (30), jante (21), vis (32), cales (33), roue creuse (20). La condition A est cotée en haut, entre la face droite du moyeu de (21) et la face intérieure du fond de la bague (24) en vis-à-vis (lu sur le dessin). Aucune valeur imprimée.]
+[Figure : demi-coupe inférieure autour du roulement (23) : pignon arbré (27), écrou (28), rondelle frein (29), bague spéciale (24), roulement (23), pièce (52) (cale entre le couvercle et le carter, repère absent de la nomenclature), demi-carter (30), jante (21), vis (32), cales (33), roue creuse (20). La condition A est cotée en haut, entre la face droite du moyeu de (21) et la face intérieure du fond de la bague (24) en vis-à-vis (flèche vers la droite). Contacts dessinés entre ces deux faces : épaulement de (21) sur la face gauche de la bague intérieure de (23), face droite de cette bague sur le bord gauche de (24). Aucune valeur imprimée.]
 
 **4. Étude du train épicycloïdal.** Se référer au dessin d'ensemble page 7/7.
 
@@ -363,7 +363,7 @@ Le pignon arbré (27) est assimilé à une poutre cylindrique de section pleine,
 
 **6.2.** Pour des raisons de stabilité de la roue (40), le concepteur a proposé de modifier la solution de la liaison encastrement par un écrou à encoches et une clavette parallèle. Compléter à l'échelle du dessin ci-contre la solution proposée.
 
-[Figure à compléter, axe horizontal : moyeu du galet (40) en coupe (hachures en haut et en bas, alésage vide) ; à droite le porte-satellites (41) avec son collet contre le moyeu et le joint à lèvre dans le couvercle ; à gauche, dans l'alésage, un trait en crochet « [ » sur l'axe (amorce d'un bout). La portée dans le moyeu, la clavette, l'écrou et sa rondelle restent à dessiner.]
+[Figure à compléter, axe horizontal : moyeu du galet (40) en coupe (hachures en haut et en bas, alésage vide) ; à droite le porte-satellites (41) avec son collet contre le moyeu et le joint à lèvre dans le couvercle ; à gauche, hors du moyeu, un trait en crochet « [ » centré sur l'axe : bout chanfreiné de (41), qui dépasse du moyeu d'un quart de sa longueur environ (≈ 11 mm de papier pour un moyeu de ≈ 44 mm ; diamètre du bout ≈ 20 mm de papier). La portée dans le moyeu, la clavette, l'écrou et sa rondelle restent à dessiner.]
 
 ### 3. Réalisation et production (A.3)
 
@@ -406,7 +406,7 @@ Se référer, dans cette partie, aux pages 4/7 et 5/7 du dossier technique.
 
 **2.2.** Compléter les chronogrammes des sorties QA, QB, QC et QD ainsi que l'équivalent décimal de chaque combinaison sachant que A=B=C=D= 0 et D/Ū=0.
 
-[Chronogramme : CLK, dix impulsions (front montant actif), départ à 0. Tracés : CTEN̄ à 0 pendant les trois premiers fronts montants, à 1 pendant les 4e et 5e, puis à 0 jusqu'à la fin ; LOAD̄ à 1, sauf une impulsion à 0 autour du 6e front, puis à 1. QA, QB, QC, QD : seul le niveau bas initial est tracé. Ligne « équivalent décimal » : « 0 » au départ imprimé, puis des cases à remplir, dont deux valeurs pré-imprimées « 3 » (juste avant l'impulsion LOAD̄) et « 0 » (pendant elle), puis des cases à remplir.]
+[Chronogramme : CLK, dix impulsions (front montant actif), départ à 0. Tracés : CTEN̄ à 0 pendant les trois premiers fronts montants, passe à 1 entre le 3e et le 4e, couvre les 4e et 5e, puis retombe à 0 juste après le 5e jusqu'à la fin ; LOAD̄ à 1, sauf une impulsion à 0 qui commence avant le 6e front montant et finit au front descendant de la 6e impulsion. QA, QB, QC, QD : seul le niveau bas initial est tracé. Ligne « équivalent décimal » : « 0 » imprimé au départ, six cases à remplir, « 3 » imprimé (entre la retombée de CTEN̄ et le début de l'impulsion LOAD̄), « 0 » imprimé (du début de cette impulsion au 6e front montant), puis six cases à remplir (les deux premières avant le 7e front, puis une après chacun des fronts 7 à 10).]
 
 **2.3.** En se référant à l'extrait de la table de fonctionnement du C.I 74HC181, page 5/7 du dossier technique, compléter le tableau ci-dessous.
 
@@ -440,7 +440,7 @@ Se référer, dans cette partie, à la page 5/7 du dossier technique.
 
 - **3.2.6.** Tracer le chronogramme de Vréf et celui de V3 sur le repère ci-dessous.
 
-[Repère « V3, Vréf (V) » en fonction de t, quadrillé ; graduations 0 et 2 (un carreau = 2 V) ; déjà tracé : V2(t), deux cloches identiques, de 0 à un maximum de 8 V puis retour à 0, sur les périodes [0 ; T] (sommet à T/2) et [T ; 2T] (sommet à 3T/2). Vréf et V3 sont à tracer.]
+[Repère « V3, Vréf (V) » en fonction de t, quadrillé ; graduations 0 et 2 (un carreau = 2 V) ; déjà tracé : V2(t), deux cloches identiques, de 0 à un maximum de 8 V puis retour à 0, sur les périodes [0 ; T] (sommet à T/2) et [T ; 2T] (sommet à 3T/2) ; T = 6 carreaux ; V2 passe par 4 V à ≈ T/3 et ≈ 2T/3, puis ≈ 4T/3 et ≈ 5T/3. Le quadrillage monte jusqu'à 12 V. Vréf et V3 sont à tracer.]
 
 ### 4. Etude du moteur M1 d'entraînement du Galet
 
@@ -536,4 +536,4 @@ while (1) {
 - B.2 Compteur 74HC190 et U.A.L 74HC181 → technologie-bac-techniques/31-compteurs-integres-synchrones (30-multiplexeur-demultiplexeur-ual). Hors programme : non.
 - B.3 A.L.I. amplificateur non inverseur et comparateur → technologie-bac-techniques/35-ali-comparateurs-astable (34-ali-regime-lineaire). Hors programme : non.
 - B.4 Moteur à courant continu : point de fonctionnement, puissances, rendement → technologie-bac-techniques/40-moteur-courant-continu. Hors programme : non.
-- B.5 Programme mikroC : interruption RB0, LCD, équations des étapes → technologie-bac-techniques/32-compteurs-programmes-timer0 (26-interruptions-microcontroleur, 33-grafcet-synchronise). Hors programme : non.
+- B.5 Programme mikroC : interruption RB0, LCD, équations des étapes → technologie-bac-techniques/33-grafcet-synchronise (32-compteurs-programmes-timer0, 28-convertisseur-analogique-numerique pour l'afficheur LCD, 26-interruptions-microcontroleur). Hors programme : non.

@@ -64,7 +64,9 @@ Relevé par les lecteurs, à lire avant d'écrire la mission. Une valeur « lu �
   le même contacteur : retenir KA. 2.4.e : la section la plus sollicitée n'est pas désignée (47, 48 ou 51 mm) ; la donner.
 - **Contrôle 2025** : les définitions de Va et Vb sont interverties et la chimie du pH est inversée dans tout le sujet (soude « pH- ») ; ne pas faire conclure sur l'effet chimique.
   KM1 : le câblage et le programme ne disent pas la même chose, traiter chaque question avec son document. Il manque une accolade dans le programme. Tournage A.3 : X est un rayon.
-@@SUITE@@
+- **Principale 2026** : embrayage, une seule surface frotte à la fois (n = 1) ; donner R, r et n. G-code : pas de ligne N80, et N40 annonce une avance sans mot F.
+  Vs1 : ne pas interroger sur l'instant initial, illisible.
+- **Contrôle 2026** : arbre (27), le dessin d'ensemble (≈ 24 mm) contredit la cote imprimée Ø20 ; retenir Ø20. Donner R, r et n. Figure 6.2 : échelle non imprimée.
 
 ## Journal
 
