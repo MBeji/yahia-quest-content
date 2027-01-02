@@ -397,3 +397,23 @@ Chaque « avant » est une sous-chaîne présente une seule fois dans le champ i
 | 08/10   | b · l1r3 l2r4 l3r2 l4r1 · a · c · d · ace |
 | 08/11   | c · a · bdac · b · d · c                  |
 | 08/12   | b · a · c · d · ace · b · d               |
+
+## Seconde lecture
+
+Chaque question réécrite a été relue en entier (énoncé, options, clé, explication) dans son état actuel. Citations comparées par script aux sujets : aucune ne s'écarte de la transcription.
+
+**Confirmés sans changement** : tous les points corrigés sauf les trois ci-dessous, dont 07/19 Q5, 08/12 Q1 et Q2, 05/10 Q6, et les trois questions neuves (05/12 Q5, 07/17 Q4, 08/10 Q5), sans doublon relevé dans leur chapitre.
+
+**Repris** :
+
+- 06/16 Q6, option b (clé) : le critère « participer et réviser » ne réglait pas le premier cas, une minorité lésée ayant pu voter.
+  - avant : قانونا يشارك فيه المواطن ويراجعه، ويقع حين تفرض ما لا سبيل إلى مساءلته
+  - après : قانونا يشارك فيه المواطن ويصون حقّ كلّ فرد، ويقع حين يغيب أحد الأمرين
+  - explication, avant : أهو ممّا يشارك فيه المواطن ويسائله أم لا
+  - explication, après : أهو قانون يشارك فيه المواطن ويصون حقّ كلّ فرد أم لا
+- 07/16 Q6, énoncé : avec « تعترض » seul, l'option d (le bonheur par la possession) s'oppose aussi à la nécessité de l'illusion ; seule son attribution à l'auteur est fausse.
+  - avant : أيّ الحجج تعترض على ضرورة الوهم؟
+  - après : أيّ الحجج تعترض على ضرورة الوهم دون تحريف النصّ؟
+- 06/18 Q5, explication : elle gardait la thèse que M4 retirait à Fichte.
+  - avant : وبذلك يظهر حدّ لا تتخطّاه السيادة وحدها.
+  - après : وبذلك يظهر من الفرد ما لا تستوعبه السيادة.
