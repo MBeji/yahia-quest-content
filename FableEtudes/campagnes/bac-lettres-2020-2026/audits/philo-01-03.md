@@ -8,7 +8,7 @@ Périmètre : `01-aniyya-ghayriyya` 11 à 19, `02-tawasul-anzima-ramziyya` 14 à
 | ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | Questions auditées                          | 120                                                                                                                                            |
 | Réponse à l'aveugle = clé                   | 119                                                                                                                                            |
-| Sans réponse à l'aveugle                    | 1 : 01/11 Q6, insoluble sans le texte (M-2) ; la clé est juste une fois le texte lu                                                            |
+| Sans réponse à l'aveugle                    | 1 : 01/11 Q6, insoluble sans le texte (M-1) ; la clé est juste une fois le texte lu                                                            |
 | Clés fausses                                | 0                                                                                                                                              |
 | Constats avec correctif                     | 1 BLOCKER, 10 MAJOR, 16 MINOR                                                                                                                  |
 | Citations des sujets                        | énoncés et options : toutes présentes dans les transcriptions (comparaison par script) ; une citation inexacte dans une explication (01/13 Q3) |
@@ -57,14 +57,6 @@ Deux clés défendables : dévoiler les écarts (a) « لا يكفي وحده »
 - option `d`
   - avant : `أن تتكاثر قنوات الاتصال بين الطبقات مع بقاء تفاوتها على حاله`
   - après : `أن تتكاثر قنوات الاتصال بين الطبقات فتبلغ الرسائل كلّ فرد`
-
-### m-1 · MINOR · `01-aniyya-ghayriyya/exercices/14-examen-2021-principale-m3-sartre-al-wai-fi-al-kharij.json` · Q5
-
-Explication fausse : le texte imprime « وسوف نبحث عبثا (...)، كطفلٍ يُقبِّل كتفه » ; « عبثا » précède l'image, il ne la suit pas.
-
-- explication
-  - avant : `وقبل القول إنّ البحث عنها عبث.`
-  - après : `وفي الجملة نفسها التي تصف هذا البحث بأنّه عبث.`
 
 ### M-1 · MAJOR · `01-aniyya-ghayriyya/exercices/11-examen-2018-controle-m3-merleau-cogito-al-ghayr.json` · Q6
 
@@ -232,6 +224,14 @@ Les 14 « multi » du lot ont tous trois bonnes réponses sur cinq : l'élève c
   - avant : `قياس الكرامة بالشراء، وحرمان كلّ أجير من الحماية، وربط العلاج بالثمن تمسّ ما يُفترض أنّه حقّ لكلّ إنسان. أمّا اندثار اللباس وتراجع اللهجة فخسارة`
   - après : `قياس الكرامة بالشراء وربط العلاج بالثمن يمسّان ما يُفترض أنّه حقّ لكلّ إنسان. أمّا اندثار اللباس وتراجع اللهجة وهجر الحرفة فخسارة`
 
+### m-1 · MINOR · `01-aniyya-ghayriyya/exercices/14-examen-2021-principale-m3-sartre-al-wai-fi-al-kharij.json` · Q5
+
+Explication fausse : le texte imprime « وسوف نبحث عبثا (...)، كطفلٍ يُقبِّل كتفه » ; « عبثا » précède l'image, il ne la suit pas.
+
+- explication
+  - avant : `وقبل القول إنّ البحث عنها عبث.`
+  - après : `وفي الجملة نفسها التي تصف هذا البحث بأنّه عبث.`
+
 ### m-2 · MINOR · `01-aniyya-ghayriyya/exercices/13-examen-2020-controle-m3-baudrillard-ibadat-al-akhar.json` · Q5
 
 La fin de la chaîne est annoncée par l'énoncé (« إلى أنّنا نلغي أنفسنا » = b) ; accord fautif « تصير الأفراد وأنظمتها ».
@@ -386,3 +386,11 @@ Le titre résume le sujet en perdant « هيمنة », mot que l'énoncé fait a
 - **02/14** écrit « بورديو » seul, comme le demande la consigne de routage ; 01/17 n'emploie pas la question imprimée au mot changé.
 - **03/17 Q4** : l'énoncé (« لا يستغني عن الكونيّ ») oriente un peu vers la clé de Q6 ; **01/19 Q1** et **03/16 Q1** sont confirmées par les énoncés suivants. Indices faibles, laissés en l'état.
 - Aucune option ne porte de `misconceptionTag` dans ces 19 missions ; c'est aussi le cas des autres exercices des trois chapitres.
+
+## Seconde lecture
+
+Les 27 corrections sont posées ; chaque question réécrite a été relue avec ses options, sa clé et son explication, et les citations comparées aux transcriptions.
+
+- **Confirmés** : 25 points sur 27, dont 01/11 Q6 (ordre b d a c, seul possible), 02/17 Q1 (un seul appariement complet tient) et 02/17 Q5 (a et e seulement). Aucune clé changée.
+- **Repris, 01/13 Q5 (m-2), explication** : elle parlait encore des « أنظمة », retirées de l'option a. Avant : `من أنظمة لا ترجع إلاّ إلى ذاتها` ; après : `من أفراد لا يرجعون إلاّ إلى أنفسهم`.
+- **Repris, 03/15 Q3 (m-12), r4** : « امرئ » (l4) ↔ « المرء » (r4) laissait un indice de surface. Avant : `انتزاع حقّ المرء في أن يقول بنفسه من هو` ; après : `انتزاع الحقّ في أن تقول الذات بنفسها من هي`.
