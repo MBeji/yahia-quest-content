@@ -88,6 +88,28 @@ exercices et corrigés qu'on trouve sur Scribd restent écartés
 | Document | Couvre | Constaté |
 | --- | --- | --- |
 | [البرامج الرسمية للدرجة الثانية من التعليم الأساسي — arabe](https://fr.scribd.com/document/826173914/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9) | arabe, **3ème et 4ème** de base, une colonne par année | 22 pages, non daté, lu en entier le 2027-01-01 |
+| [البرامج الرسمية، الدرجة الأولى — livre complet](https://www.scribd.com/document/808183156/%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D8%AF%D8%B1%D8%AC%D8%A9-1) | **1ère et 2ème** de base : arabe (p. 30), maths (p. 50), éveil scientifique (p. 64), technologie (p. 83), éducation islamique (p. 95), musique (p. 107), arts plastiques (p. 114) | 119 pages, non daté, identifié le 2027-01-02 |
+| [Curriculum de français, 2ème année](https://www.scribd.com/document/824347253/curriculum-Francais-2e) | français, **2ème** de base | 20 pages, janvier 2019, identifié le 2027-01-02 |
+| [Curriculum de français, 3ème année](https://www.scribd.com/document/644906442/curriculum-version-f-5) | français, **3ème** de base | 45 pages, non daté (cite le curriculum de 2ème de 2019), identifié le 2027-01-02. Le nom du fichier évoque une version de travail : à recouper avec le guide |
+| [البرامج الرسمية، الدرجة الثانية — maths](https://www.scribd.com/document/812559164/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B1%D9%91%D9%8A%D8%A7%D8%B6%D9%8A%D9%91%D8%A7%D8%AA-%D9%84%D9%84%D8%AF%D9%91%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%AB%D9%91%D8%A7%D9%86%D9%8A%D8%A9) | maths, **3ème et 4ème** de base | 18 pages, non daté, identifié le 2027-01-02 |
+| [البرامج الرسمية، الدرجة الثانية — éducation islamique](https://www.scribd.com/document/627959943/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9) | éducation islamique, **3ème et 4ème** de base | 15 pages, non daté, identifié le 2027-01-02 |
+| [البرامج الرسمية، الدرجة الثالثة — maths](https://www.scribd.com/document/529744733/3-math3) | maths, **5ème et 6ème** de base | 18 pages, non daté, identifié le 2027-01-02 |
+| [البرامج الرسمية، الدرجة الثالثة — éveil scientifique](https://www.scribd.com/document/651035981/4-scie3) | éveil scientifique, **5ème et 6ème** de base | 21 pages, non daté, identifié le 2027-01-02 |
+| [البرامج الرسمية، الدرجة الثالثة — éducation islamique](https://www.scribd.com/document/627960097/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9) | éducation islamique, **5ème et 6ème** de base | 15 pages, non daté, identifié le 2027-01-02 |
+| [البرامج الرسمية، الدرجة الثالثة — histoire et géographie](https://www.scribd.com/document/651034732/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D9%91%D8%A7%D8%B1%D9%8A%D8%AE) | histoire et géographie, **5ème et 6ème** de base (sans éducation civique) | 24 pages, non daté, identifié le 2027-01-02 |
+| [Programmes officiels, 3ème degré — français](https://www.scribd.com/document/772218909/2-fran3-Programmes-officiels) | français, **5ème et 6ème** de base | 39 pages, non daté, identifié le 2027-01-02 |
+| [Programmes de français, cycle préparatoire](https://www.scribd.com/document/355038104/Francais-Cycle-Preparatoire) | français, **7ème, 8ème et 9ème** de base | 46 pages, septembre 2006, identifié le 2027-01-02 |
+| [Programmes de français, enseignement secondaire](https://www.scribd.com/document/802138291/Programme-de-francais-Secondaire) | français, **1ère à 4ème** secondaire | 90 pages, septembre 2008, identifié le 2027-01-02. Postérieur à celui de septembre 2005, encore en ligne sur Scribd |
+| [Curriculum d'informatique, 1ère année](https://www.scribd.com/document/477685910/Curriculum-d-Informatique-1ere-annee) | informatique, **1ère** secondaire | 8 pages, 2018-2019, identifié le 2027-01-02 (dernière page non vue) |
+| [Curricula d'informatique, 3ème année](https://www.scribd.com/document/707442969/curricula-3eme-toutes-les-sections) | informatique, **3ème** secondaire, toutes sections | 35 pages, septembre 2020, identifié le 2027-01-02 |
+| [Programme d'économie](https://www.scribd.com/document/722855090/programme-economie-1-2) | économie, **2ème** Économie et services, **3ème et 4ème** Économie et gestion | 20 pages, septembre 2020, identifié le 2027-01-02 |
+
+« Identifié » : couverture, table des matières et dernières pages vues à l'image, titre, niveau et matière
+contrôlés. Le contenu reste à lire quand on écrit ou complète la fiche.
+
+⚠️ Scribd porte aussi des **répartitions annuelles** et des **allègements** (gestion 2022-2023, maths du
+secondaire 2024-2025, sciences physiques 2021-2022, informatique, éveil 6ème…). Ils émanent du Ministère,
+mais ne valent que pour leur année scolaire : ce n'est **pas le programme**, ils n'entrent pas dans la table.
 
 Tout autre programme officiel lu sur Scribd ajoute sa ligne ici.
 
