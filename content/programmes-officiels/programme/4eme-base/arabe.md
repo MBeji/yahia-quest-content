@@ -86,7 +86,7 @@ Trois grands savoir-faire (كفايات) implicites du niveau, lus du guide :
   - **بالدّراءة** (جار ومجرور) / مبدل منه + بدل (« العمّ سعيد »…).
 - **Borne** : ✅ reconnaître le المفعول به, le distinguer du الفاعل, sa fonction (متمّم المعنى) et ses réalisations simples (اسم ظاهر / ضمير متّصل). ⛔ إعراب complet et toutes les nuances de نصب.
 
-### **المفعول فيه** (ظرف الزمان والمكان) **+ الحال** — p.31–32 ⟵ _cadre maître (réf.), au-delà du noyau élève_
+### **المفعول فيه** (ظرف الزمان والمكان) **+ الحال** — p.31–32 ⟵ _théorisé ici pour le maître ; objectif élève : voir §2 quinquies_
 
 > Tableaux p.31 : **الزمان** (مفعول فيه : ساءَ/سبت + إضافيّ) et **المكان**, avec exemples. Puis **الحال**.
 
@@ -97,7 +97,7 @@ Trois grands savoir-faire (كفايات) implicites du niveau, lus du guide :
   3. **بيان حالة ظاهرة** : « تلقى الرجل الخبر **دامع العين** » ؛
   4. **بيان زمن وقوع الفعل** : « أسرع الفلاح إلى الحقل وقد عزم على إنهاء البذر **عصرا** » ؛
   5. **بيان سبب وقوع الفعل** : « رفع الفلاح يديه يطلب من اللّه غيثا **نافعا** ».
-- **Borne** : المفعول فيه et الحال sont **cadrés pour le maître** (référence du fait de langue) ; en contenu élève 4ème ils restent **secondaires / introductifs** (le noyau publié ne crée pas de chapitre dédié, cf. §4 et §6).
+- **Borne** : ~~cadre maître, secondaire en contenu élève~~ — **corrigé le 2027-01-01** : le programme officiel coche المفعول فيه et الحال pour la 4ème et le manuel leur donne les leçons 43–48 (§2 quinquies). Chapitre servi : `12-maf3ul-fihi-wal-hal`.
 
 ### Activité : **استعمال قواعد اللغة** (les faits de langue, par l'usage) — معايير p.35
 
@@ -686,7 +686,7 @@ textes de lecture**.
 Le §3 de cette fiche s'arrêtait à p.44. Les sept pages suivantes portent quatre bornes de scope
 **opposables** :
 
-1. **🔴 `علامات الإعراب` ne sont PAS évaluées en 4ème.** p.47, texte : « **لا تؤخذ علامات الإعراب
+1. **🔴 `علامات الإعراب` ne sont PAS évaluées en 4ème** — _selon le guide ; le programme officiel dit l'inverse pour la ضمّة et la فتحة, voir §2 quinquies._ p.47, texte : « **لا تؤخذ علامات الإعراب
    بعين الاعتبار في مستوى الدرجتين الأولى والثانية**، أمّا بالنسبة إلى الدرجة الثالثة من التعليم
    الأساسي فإنّه يقع الاقتصار على الحركات والحروف المتّصلة بالحالات المدروسة دون غيرها ». Le tableau
    de la même page le confirme case par case (lu à l'image) : **التطابق** ✓ niveaux 3-4-5-6 ·
@@ -716,6 +716,35 @@ pour **les unités 2 à 8** leurs seules **épreuves** (**تقييم الوحد�
 p.213–234, قواعد اللغة p.235–250 — تقييم-2…8, الإنتاج الكتابي p.251–267 — تقييم-2…8). Les unités
 2 à 8 **n'ont pas de déroulé pédagogique** dans le guide : c'est la **خارطة** (p.63–79) qui en tient
 lieu, et le manuel `101411` qui en porte les exercices.
+
+## 2 quinquies. 🆕 `101411P00` leçons **25–48** (ص **50–94**) — les unités 5 à 8 lues au grain de génération (2027-01-01)
+
+> **Comment ces pages ont été lues** : par la **couche texte décodée** (§7-2), pas à l'image. Le PDF dépasse
+> ce que le canal Drive sait télécharger et le site du CNP est refusé par la politique réseau de la session :
+> **aucun sondage image n'a pu être fait**, donc ces pages **ne comptent pas comme lues** au registre (il en faut 5). Les notions, l'ordre et la méthode sont sûrs (ils recoupent le
+> فهرس ص 143–144 et la خارطة p.73–79, tous deux lus à l'image) ; une citation vocalisée de ces pages reste
+> à confirmer à l'image avant d'être reprise. Les chapitres 9 à 12 n'en reprennent **aucune**.
+
+Méthode constante d'une leçon : **أستعمل** (un texte court) → **ألاحظ وأستنتج** (tableau à compléter) → **أوظّف**.
+
+| leçons (ص) | ce que le livre enseigne | borne pour le contenu |
+| --- | --- | --- |
+| **25–30** (50–60) | كان · أصبح · صار · مازال · ليس, puis **إنّ**. D'abord « العنصر الزائد », ensuite « **الناسخ · اسم الناسخ · خبر الناسخ** ». « كان » avec لم (لم يكن), لا (لا تكن), لن et أن ; ليس sert à **corriger une phrase fausse**, إنّ à **affirmer** | pas de باقي الأخوات (أنّ، لكنّ، لعلّ، أمسى، ظلّ : 5ème) |
+| **31–36** (61–72) | **أفعل** (خرج/أخرج) et **فعّل** (فهم/فهّم) : un nouveau فاعل ; **انفعل** (سكب/انسكب) : **المفعول به يصير فاعلا** ; puis تصريف الصحيح السالم مجرّدا ومزيدا au ماضي, مضارع مرفوع, أمر | trois أوزان seulement ; pas de ميزان صرفي général ni d'autres أوزان (5ème) |
+| **37–42** (73–83) | **لم** (ما دخل ⟶ لم يدخل), **لا الناهية**, **لن**, **لام التعليل** (réponse à « لماذا ؟ »), **أن**, séance de synthèse ; formes avec chute du nūn (تتخلّفين ⟶ لا تتخلّفي) | verbe **sain** seulement ; pas de حذف حرف العلّة |
+| **43–48** (84–94) | **المفعول فيه** للزمان (« متى ؟ »), للمكان (« أين ؟ ») ; **الحال** (« كيف ؟ ») de la فاعل ou de la مفعول به : **مفردة**, **تركيبا إسناديّا** (يجري / وهو يجري), **مركّب جرّ** (بسرعة، في هدوء) | un مركّب جرّ (في المساء، بسرعة) **est** un مفعول فيه / une حال : jamais un distracteur « faux » |
+
+**Recoupement avec le programme officiel** (« البرامج الرسمية للدرجة الثانية », ص 15–16 du document, lu à l'image le
+2027-01-01) : la colonne **4ème** coche المجرّد/المزيد (أفعل – فعّل – انفعل), المضارع المنصوب بلن et بلام التعليل,
+المجزوم بلم, صيغة النهي, **المفعول فيه** (مفردة · مركّب جرّ · مركّب إضافي), **الحال** (مفردة · مركّب جرّ · إسنادي ·
+حرفي بواو الحال), محلّ الناسخ (إنّ · كان · مازال · أصبح · ليس) et de son اسم et خبر, et — **4ème seulement** —
+« يعيّن العلامة الإعرابية المناسبة للمحلّ » : **الرفع بالضمّة** (الفاعل · المبتدأ · الخبر), **النصب بالفتحة**
+(المفعول به · خبر كان وأخواتها · اسم إنّ).
+
+⚠️ **Ce que cela corrige dans cette fiche.** (1) المفعول فيه et الحال sont des **objectifs élève de 4ème**, pas un
+« cadre maître » (§2, §3.5, §7). (2) Le guide p.47 dit les علامات الإعراب « non prises en compte » en 4ème, le
+programme officiel les **coche** pour la 4ème : les deux documents divergent, et **le programme prime sur le
+guide**. Le contenu enseigne donc la ضمّة et la فتحة des cas cochés, et rien de plus.
 
 ## 3. Notes pédagogiques / méthode
 
@@ -758,7 +787,7 @@ Chiffres **latins 0–9** partout (les tableaux écrivent **3, 4, 6, 100, 150…
 ### 3.5 Borne générale 4ème (vs 3ème en amont, 5ème+ en aval)
 
 - ✅ **ENTRE / se structure en 4ème** : الجملة المفيدة (اسميّة/فعليّة) + ركناها ; **المفعول به** (متمّم المعنى) — _nouveauté forte du niveau_ ; **النعت والتطابق** dans les quatre faces ; **حروف الجرّ + أدوات العطف/الربط** ; **أزمنة الفعل** (الماضي/المضارع/الأمر) avec تصريف ; **الإملاء** : الهمزة في أوّل الكلمة (قطع/وصل) + التنوين + التاء المربوطة/المفتوحة ; lecture-compréhension de textes **plus longs** (jusqu'à >150 mots) avec **classement/ordonnancement des événements** et **avis justifié**.
-- ⛔ **RESTE 5ème+** : cohésion textuelle fine (connecteurs/الإحالة/concordance des temps comme exigence — p.41) ; إعراب formel exhaustif ; المفعول فيه et الحال comme **objectifs élève complets** (ici cadre maître) ; rédaction longue autonome ; جموع/أزمنة et اسم العدد dans toute leur complexité.
+- ⛔ **RESTE 5ème+** : cohésion textuelle fine (connecteurs/الإحالة/concordance des temps comme exigence — p.41) ; إعراب formel exhaustif ; أنواع المفعول الأخرى (المطلق، لأجله) ; rédaction longue autonome ; جموع/أزمنة et اسم العدد dans toute leur complexité.
 
 ## 4. Chapitrage retenu (→ alimente `manifest/4eme-base.json`)
 
@@ -774,6 +803,10 @@ Chiffres **latins 0–9** partout (les tableaux écrivent **3, 4, 6, 100, 150…
 | 6   | `06-azminat-fi3l`              | أزمنة الفعل : الماضي / المضارع / الأمر — علاماتها وتصريفها (الصرف)                                                              | p.35 (الصيغة الصرفيّة) · p.27 (المركّب الفعليّ : خرج → خرج/يخرج/اخرج) | `101411` — série A 34–36 (ص 67–71) |
 | 7   | `07-imla-hamza-tanwin`         | الإملاء : الهمزة في أوّل الكلمة (همزة القطع أَ/إِ/أُ ↔ همزة الوصل التي تسقط وصلا) + التنوين (ـً ـٌ ـٍ، خاصّة تنوين الفتح ـًا)   | p.36 (الكلمات سليمة الرسم) · **p.46 : رمز الهمزة coché niveaux 4-5-6** | **`501405` ص 237–246 « رَسم همزة الوصل »** (et ص 211–236 pour وسط/آخر الكلمة, non servis) · ⛔ **التنوين : hors programme 4ème — voir §5 E11** |
 | 8   | `08-imla-ta-marbuta-maftuha`   | الإملاء : التاء المربوطة (ة/ـة، تُنطق هاءً وقفا، آخر الأسماء المؤنّثة) ↔ التاء المفتوحة (ت/ـت، تبقى تاءً، الأفعال وبعض الأسماء) | p.36 (الكلمات سليمة الرسم)                                            | ✅ **`501405` ص 185–197 « رسم التّاء مفتوحة في الفعل الماضي » + ص 198–210 « … في آخر الاسم »** (التاء المربوطة en colonne de contraste, ص 198) |
+| 9   | `09-jumla-ismiyya-nawasikh`    | الجملة الاسميّة والنواسخ : كان · أصبح · صار · ما زال · ليس · إنّ — الناسخ واسمه وخبره ; ضمّة/فتحة                                  | p.73 (وحدة 5)                                                         | `101411` — série A 25–30 (ص 50–60) |
+| 10  | `10-mujarrad-wa-mazid`         | الفعل المجرّد والمزيد : أفعل · فعّل · انفعل — المعنى والتصريف                                                                        | p.75 (وحدة 6)                                                         | `101411` — série A 31–36 (ص 61–72) |
+| 11  | `11-mudari3-mansub-majzum`     | المضارع المجزوم (لم · لا الناهية) والمنصوب (لن · لام التعليل · أن)                                                                 | p.77 (وحدة 7)                                                         | `101411` — série A 37–42 (ص 73–83) |
+| 12  | `12-maf3ul-fihi-wal-hal`       | المفعول فيه للزمان وللمكان · الحال (مفردة · إسنادي · مركّب جرّ)                                                                     | p.79 (وحدة 8) · p.31–32                                               | `101411` — série A 43–48 (ص 84–94) |
 
 > **Manuel élève** : colonne renseignée le **2026-09-21** depuis les فهارس des deux manuels
 > (`101410P00` ص 167–168, `101411P00` ص 143–144) — voir **§2 bis** — puis **refaite le 2026-09-22
@@ -786,6 +819,9 @@ Chiffres **latins 0–9** partout (les tableaux écrivent **3, 4, 6, 100, 150…
 > programme, avec **neuf** أهداف مميّزة sur **113 pages** de la مدوّنة `501405` (ص 172–284). Les
 > deux chapitres servis sont donc **au programme**. Seule la moitié **التنوين** du chapitre 7 ne
 > l'est pas — elle relève de la **3ème** (§5, E11).
+>
+> 🆕 **2027-01-01** : les chapitres **9 à 12** couvrent les unités **5 à 8** (E1–E4 du §5). Restent sans chapitre
+> les unités 3 et 4 au grain du programme. Le constat ci-dessous date d'avant.
 >
 > Ce qui manque à cette colonne, ce ne sont plus deux chapitres : ce sont **les unités 3, 4, 5, 7
 > et 8 du plan annuel, qui n'ont aucun chapitre servi** (§5, synthèse).
@@ -817,6 +853,9 @@ complémentaire** (« رسم التّاء **مفتوحة** », §2 ter). Cherche
 dans l'autre, se trompe.
 
 ### Sens 1 — **programme → contenu** : ce que le programme nomme et que le servi ne porte pas
+
+> 🆕 **2027-01-01 — E1, E2, E3 et E4 sont couverts** par les chapitres 9, 10, 11 et 12 (§2 quinquies, §4). Le tableau
+> garde l'état mesuré le 2026-09-22.
 
 | # | notion (programme) | où, au programme | occurrences servies (graphies testées) |
 | --- | --- | --- | --- |
@@ -862,6 +901,9 @@ un tel emprunt (`النواسخ`, `المفعول المطلق`, `الحال`, `
 antérieur ou prises à la 8ᵉ — **n'a pas d'équivalent ici**.
 
 ### Une borne de profondeur, pas un écart de périmètre
+
+> ⚠️ **Révisé le 2027-01-01** : le programme officiel coche pour la 4ème « النصب بالفتحة : المفعول به » (§2 quinquies).
+> La barre du chapitre 3 n'est donc **pas** trop haute au regard du programme, seulement au regard du guide p.47.
 
 🔴 **`03-maf3ul-bihi` enseigne la marque casuelle comme un attendu ; le programme ne l'évalue pas à
 ce niveau.** Le chapitre insiste sur « المفعول به **المنصوب بالفتحة** » (`المنصوب` : 10 occurrences,
@@ -928,7 +970,7 @@ ne décide pas, et **aucun fichier de `content/arabic-4eme/` n'a été touché.*
 
 - **Titre du guide vs consigne** : la consigne annonçait « **الدليل المرجعي في تدريس اللغة العربية** » ; le titre **réel imprimé** (page de garde, PDF 1) est « **دليل المعلّم في اللغة العربية للسنة الرابعة من التعليم الأساسي** » (auteurs عز الدين الرّزقي · حمّادي الحبيبي · محمود بن السّويسي, الرمز 501 404). C'est un **دليل المعلّم** (guide du maître), pas un « دليل مرجعي ». Les `chapter.json` publiés nomment d'ailleurs la source « دليل المعلّم … السنة الرابعة » (cohérent). ✅ titre réel rétabli ici.
 - **Structure ≠ محاور thématiques** : le guide est **piloté par compétences** et organisé en **نظام الوحدات** (4 composantes : قراءة / استعمال قواعد لغة / إنتاج كتابي / تواصل شفوي, tableau p.9), pas en مجال→محور. Le mapping §4 est donc une **projection fidèle** (chaque slug → notion/page du guide), pas une recopie de محاور. Les 8 slugs publiés sont **cohérents** avec le scope ; on **conserve les slugs publiés** (déjà en prod).
-- **المفعول فيه et الحال** : présents et détaillés dans le guide (p.31–32) comme **cadre maître** du fait de langue, **mais sans chapitre élève dédié** dans le contenu publié (qui s'arrête au المفعول به + النعت). C'est cohérent avec la borne « cadre maître, pas objectif élève complet en 4ème » lue dans les grilles. Si l'on veut élargir le scope élève à المفعول فيه/الحال, ce serait un **ajout** à valider (signalé, non bloquant).
+- **المفعول فيه et الحال** : présents et détaillés dans le guide (p.31–32) comme **cadre maître** du fait de langue, **mais sans chapitre élève dédié** dans le contenu publié (qui s'arrête au المفعول به + النعت). C'est cohérent avec la borne « cadre maître, pas objectif élève complet en 4ème » lue dans les grilles. **CLOS le 2027-01-01** : le programme officiel les coche pour la 4ème ; chapitre 12 écrit (§2 quinquies).
 - **`06-azminat-fi3l` (صرف)** : le guide n'a **pas** de page-titre « أزمنة الفعل » dédiée ; les temps sont cadrés via **الصيغة الصرفيّة في الجملة** (معايير p.35), le **المركّب الفعليّ** (خرج → لم يخرج/قد خرج/لا تخرج, p.27) et le **النظام الزمنيّ du récit** (استباق/استرجاع, p.25–26). La page §4 pointe donc vers ce cadre méthodologique, faute d'une section dédiée par temps dans le guide enseignant.
 - **Faits de langue dispersés (3/4/5/7/8)** : comme en 3ème, le guide ne consacre pas une page par notion (نعت, حروف الجرّ, إملاء…) ; elles sont traitées **fonctionnellement** (القرائن/المطابقة, p.28) et **par l'usage** (استعمال قواعد اللغة), réalisées dans les unités. Les pages §4 pour ch.4/5/7/8 pointent vers le **cadre** (المطابقة p.28 ; معايير الرسم p.36).
 - ✅ **CLOS le 2026-09-21 — le programme en vigueur est établi.** Ce point disait : « le programme
@@ -1055,6 +1097,6 @@ consonantique**, jamais la vocalisation.
 12. 🆕 **L'إملاء EST au programme de la 4ème, sous le nom الرّسم** : l'intercalaire **ص 171 / ص 184** porte « **الرّسم** — الكفاية النّهائيّة : يوظّف الأبنية اللّغويّة **ومهارات الكتابة** في التّواصل ; الكفاية الفرعيّة : **يوظّف مهارات الرّسم لسلامة الكتابة من الأخطاء في التّواصل** », et les bandeaux de **ص 172–284** portent **neuf** أهداف : الضمائر المتّصلة بالفعل الماضي · التّاء مفتوحة (في الفعل الماضي, ص 185 📷 ; في آخر الاسم, ص 198 📷) · الهمزة (في آخر الكلمة ص 211 📷 ; في وسط الكلمة ص 224 📷) · همزة الوصل (ص 237 📷) · أسماء الإشارة في الجمع (ص 247 📷) · الكتابة الصّحيحة لما يملى (ص 261 📷) · **رسم الشّدّة** (ص 272 📷). _(Clôt le 🔴 « au programme d'aucun des deux manuels ».)_
 13. 🆕 **Les six أهداف مميّزة de قواعد اللغة, en toutes lettres** — intercalaire **ص 285 (PDF 285)**, lu à l'image : التّصرّف في الجملة الفعليّة بتصريف فعلها · **التّصرّف في الجملة الاسميّة بتصريف النّاسخ** · توظيف الأبنية النحويّة الأساسيّة · تحديد الألفاظ المكوّنة لكلّ عنصر من عناصر **الجملة الفعليّة** وتجميعها في محلّها · idem **الجملة الاسميّة** · **إغناء الجملة الفعليّة ببعض المتمّمات**. ⚠️ Le **n° 2 (الناسخ) n'est porté par aucune مذكّرة** des 492 pages.
 14. 🆕 **Le plan annuel existe : خارطة الوحدات, `501404P00` p.63–79** — 8 unités × 5 activités, colonne **المدار**. Ancre vérifiée à l'image : **p.73** (وحدة 5) porte « **النواسخ الفعليّة : كان / أصبح / مازال / ليس** · تصريف الناسخ «كان» في المضارع **المجزوم** · … في المضارع **المنصوب** · **الجملة الاسميّة المؤكّدة بـ«إنّ»** », كفاية « **يتصرّف في الجملة الاسميّة المسبوقة بناسخ** », سند الإدماج « في ضيافة بخيل ». _(Corrige le « le guide n'a pas de plan annuel » que la fiche portait depuis 2026-06-28.)_
-15. 🆕 **علامات الإعراب ne sont PAS évaluées en 4ème** — `501404P00` **p.47 (PDF 47)**, texte : « **لا تؤخذ علامات الإعراب بعين الاعتبار في مستوى الدرجتين الأولى والثانية** … » et tableau lu à l'image : **التطابق** ✓ 3-4-5-6 · **الرتبة** ✓ 3-4-5-6 · **علامات الإعراب** ✓ **5 et 6 seulement**. Et **p.46 (PDF 46)** : **رمز الهمزة** ✓ **4-5-6** (la همزة entre au niveau 4) · **رسم الشدّة** ✓ **1→6** · **جمع المذكّر السالم … في حالة الإضافة** ✓ **5-6**.
+15. 🆕 **علامات الإعراب ne sont PAS évaluées en 4ème selon le guide** (le programme officiel les coche, §2 quinquies) — `501404P00` **p.47 (PDF 47)**, texte : « **لا تؤخذ علامات الإعراب بعين الاعتبار في مستوى الدرجتين الأولى والثانية** … » et tableau lu à l'image : **التطابق** ✓ 3-4-5-6 · **الرتبة** ✓ 3-4-5-6 · **علامات الإعراب** ✓ **5 et 6 seulement**. Et **p.46 (PDF 46)** : **رمز الهمزة** ✓ **4-5-6** (la همزة entre au niveau 4) · **رسم الشدّة** ✓ **1→6** · **جمع المذكّر السالم … في حالة الإضافة** ✓ **5-6**.
 16. 🆕 **التنوين est absent des quatre documents officiels du niveau** : **0** occurrence dans les **492 pages** de `501405P00`, **0** dans `501404P00` p.45–269, absent des **neuf** أهداف du الرّسم, absent du tableau **صعوبات الرسم** (p.46) qui nomme pourtant الشدّة et رمز الهمزة, aucune entrée dans les deux فهارس. Il est au programme de la **3ème** (« رسم علامات التنوين ») et de la **2ème**. _(Seul écart « contenu → programme » du niveau — §5, E11.)_
 17. 🆕 **Le guide ne développe QUE la وحدة الأولى** : p.80–211 (قراءة p.81 · قواعد لغة p.136, الدروس 1→6 sur le **الفاعل**, تقييم-1 p.187 · إنتاج كتابي p.189, الدروس 1→3 · إدماج p.206), puis **تقييم الوحدات** p.212–267 pour les unités **2 à 8** (تقييم-2 « ضع **المفعول به** بين قوسين » p.236 · تقييم-3 **المبتدأ** p.238 · تقييم-4 **الخبر** p.240 · تقييم-5 **«كان»** p.242 · تقييم-8 « متى غادر الأب المنزل ؟ » ⟶ **المفعول فيه للزمان** p.248). **فهرست p.268–269.**

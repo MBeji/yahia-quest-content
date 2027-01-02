@@ -43,7 +43,7 @@ Pour un couple (niveau, matière), l'ordre de lecture du scope devient :
 3. **Manifeste** `manifest/<niveau>.json` — index des chapitres (couverture machine-vérifiable).
 4. **Taybah** — vérification / séquençage par trimestre.
 
-> Une transcription est **autoritaire en tant que transcription des scans** : si elle diverge d'un scan, le scan gagne et on corrige la transcription (signaler la page + la source). Ne jamais « enrichir » au-delà des sources officielles (guide enseignant + manuel élève).
+> Une transcription est **autoritaire en tant que transcription des scans** : si elle diverge d'un scan, le scan gagne et on corrige la transcription (signaler la page + la source). Ne jamais « enrichir » au-delà des sources officielles (guide enseignant + manuel élève). Le programme officiel du Ministère, lu sur Scribd, sert à contrôler qu'aucune notion ne manque : [mode d'emploi](../README.md), § « Le programme officiel sur Scribd ».
 
 ## Comment produire une transcription
 

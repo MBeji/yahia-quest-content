@@ -135,6 +135,11 @@ une fiche qui n'existe pas encore — sur une fiche exploitée, il coupe la gén
 un fichier : `search_files` avec `title = '<code><tome>.pdf'`. Le site du CNP n'est plus la source
 (injoignable en cloud). Absent du Drive ⇒ le demander à Mohamed.
 
+**Le programme officiel du Ministère (« البرامج الرسمية ») se lit sur Scribd** (décision de Mohamed du
+2027-01-01) : quand un document couvre le couple, le confronter à la fiche, objectif par objectif. Il se
+lit au navigateur, à l'image, et le corpus CNP garde l'autorité. Documents connus et mode
+d'emploi : `content/programmes-officiels/README.md`, § « Le programme officiel sur Scribd ».
+
 **Récupérer le PDF une fois** (mesuré le 2026-11-04 sur `222451P00`, 4,8 Mo, 392 p. ; remesuré le
 2026-12-24) : `download_file_content` sur le PDF écrit le binaire dans un fichier local et en donne
 le chemin ; le copier dans `~/.cache/yqa-manuels/<code><tome>.pdf` (dossier privé 0700, **jamais
@@ -358,7 +363,8 @@ passe à un auteur opus ; un texte inexploitable passe au barreau de vision.
 
 - aucun couple choisi ⇒ demander lequel (la seule question de la procédure) ;
 - l'état des lieux n'a pas pu être établi (moteur non branché, manifeste invalide) ⇒ réparer d'abord ;
-- doute sur les droits d'une source hors corpus officiel ⇒ elle sort ;
+- doute sur les droits d'une source hors corpus officiel ⇒ elle sort (Scribd ne sert que pour le programme
+  officiel, étape 3) ;
 - source absente du Drive, page illisible, divergence fiche ↔ programme ⇒ ne pas deviner : mettre la
   partie de côté, continuer le reste, le dire au rapport ;
 - génération demandée sur une fiche sous la barre (statut `partielle` sans chapitre générable) ⇒
