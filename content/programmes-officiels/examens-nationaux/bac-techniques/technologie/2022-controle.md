@@ -20,7 +20,7 @@ corrige: aucun
 >
 > Système : **CONDITIONNEMENT DE CANETTES DE BOISSON**.
 
-**⚠ TRANSCRIPTION INCOMPLÈTE — source défectueuse.** Dans le fichier téléchargé (15 pages, sha256 de l'en-tête), seules les pages 1 à 6 (dossier technique 1/7 à 6/7) sont celles de la session de contrôle. Les pages 7 à 15 sont celles de la **session principale 2022** (« Système de production de cartouche de gel » : dessin d'ensemble du vérin électromécanique et dossier réponses), images identiques octet pour octet à `tech-2022-principale-07` … `-15`. **Manquent : le dessin d'ensemble (dossier technique 7/7) et tout le dossier réponses (1/8 à 8/8), donc toutes les questions des parties A et B.** Aucune mission ne peut être tirée de ce fichier tant qu'un autre exemplaire n'a pas été lu.
+**⚠ TRANSCRIPTION INCOMPLÈTE — source défectueuse.** Dans le fichier téléchargé (15 pages, sha256 de l'en-tête), seules les pages 1 à 6 (dossier technique 1/7 à 6/7) sont celles de la session de contrôle. Les pages 7 à 15 sont celles de la **session principale 2022** (« Système de production de cartouche de gel » : dessin d'ensemble du vérin électromécanique et dossier réponses), images identiques à celles du sujet de la session principale. **Manquent : le dessin d'ensemble (dossier technique 7/7) et tout le dossier réponses (1/8 à 8/8), donc toutes les questions des parties A et B.** Aucune mission ne peut être tirée de ce fichier tant qu'un autre exemplaire n'a pas été lu. Recherche du 2027-01-02 : orientini.com et mo3dli.tn publient le même fichier (même empreinte), devoir.tn s'arrête à 2019, reviserbac.tn refuse l'accès automatique (non contourné), et bacweb.tn ne répond pas depuis le cloud.
 
 ## Dossier technique
 
