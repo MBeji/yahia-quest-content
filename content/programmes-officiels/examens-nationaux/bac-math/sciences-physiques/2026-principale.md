@@ -119,7 +119,7 @@ Valeurs lues ≈.]
 
 Dans un référentiel galiléen, on considère un oscillateur mécanique constitué d'un solide creux (**C**) de masse **m**, attaché à l'une des extrémités d'un ressort (**R**) à spires non jointives, de masse négligeable devant **m**, de raideur **k** et enfilé sur une tige horizontale (**T**). L'autre extrémité du ressort est fixe. Le solide (**C**) peut coulisser le long de la tige (**T**). À l'équilibre, le centre d'inertie **G** du solide (**C**) est confondu avec l'origine d'un repère (**O, i⃗**) porté par un axe horizontal **x′x**, comme l'indique la **figure 5**.
 
-[Figure 5 : support fixe à gauche, ressort (R) horizontal, solide (C) de centre G enfilé sur la tige (T) ; en dessous, axe x′x orienté vers la droite, origine O à l'aplomb de G, vecteur i⃗, élongation x(t).]
+[Figure 5 : support fixe à gauche, ressort (R) horizontal, solide (C) de centre G enfilé sur la tige (T) ; en dessous, axe x′x orienté vers la droite, portant l'origine O et le vecteur i⃗. Le solide est dessiné écarté vers la droite : G est à droite de O, et son aplomb (petit trait vertical en tirets) marque l'abscisse x(t) > 0 sur l'axe ; O est sous les dernières spires du ressort.]
 
 Au cours de son mouvement, **G** est caractérisé par son élongation **x(t)** dans le repère (**O, i⃗**) et par sa vitesse **v(t)**. On désigne par **X_m** et **V_m** leurs valeurs maximales respectives.
 
@@ -135,7 +135,7 @@ On écarte le solide (**C**) à partir de sa position d'équilibre jusqu'à un p
   **c-** déduire les valeurs de **k** et **m** et vérifier que **N₀ ≈ 2 Hz** ;
   **d-** relever les valeurs de **x₀** et **v₀** et déduire celle de **φ₀**. On donne à l'instant **t = 0**, l'énergie cinétique du solide (**C**) : **E_C₀ = 2,5.10⁻³ J**.
 
-[Page 5/5, figure 6 : E_C (10⁻³ J) en ordonnée, axe central ; abscisse commune « v (10⁻¹ m.s⁻¹) » et « x (10⁻² m) », chiffrée −4, −2, 0, 2, 4 ; quadrillage de −5 à 5 (une ligne principale par unité). Seul « 5,0 » est chiffré en ordonnée, deux lignes principales au-dessus de 0 (soit 2,5.10⁻³ J par ligne principale).
+[Page 5/5, figure 6 : E_C (10⁻³ J) en ordonnée, axe central ; abscisse commune « v (10⁻¹ m.s⁻¹) » et « x (10⁻² m) », chiffrée −4, −2, 0, 2, 4 ; quadrillage de −5 à 5 (une ligne principale par unité, une ligne fine à la demi-unité). Seul « 5,0 » est chiffré en ordonnée, deux lignes principales au-dessus de 0 (soit 2,5.10⁻³ J par ligne principale, 1,25.10⁻³ J par ligne fine ; quadrillage jusqu'à 12,5).
 - (I) : arc de parabole tournée vers le bas, sommet (0 ; 10,0), nul en −4 et +4, passe par (±2 ; 7,5) ;
 - (II) : parabole tournée vers le haut, sommet (0 ; 0), atteignant 10,0 en −5 et +5.
 Les deux courbes se coupent vers l'abscisse ±3,1. Valeurs lues ≈.]

@@ -121,7 +121,7 @@ On désigne par (C_f) la courbe représentative de f dans un repère orthonormé
 
 Épreuve : Mathématiques - Section : Sciences Techniques - Session de contrôle (2026)
 
-[figure 1 : repère orthonormé direct (O, vec(u), vec(v)) ; abscisses de −4 à 6, ordonnées de −4 à 6 ; cercle Γ de centre O et de rayon 3 ; droite horizontale D : y = 3, tangente à Γ en A (0, 3), point A marqué. À compléter : B, E.]
+[figure 1 : repère orthonormé direct (O, vec(u), vec(v)) ; abscisses de −4 à 6, ordonnées de −4 à 6 (un point sans nom est marqué sur l'axe des abscisses en 6) ; cercle Γ de centre O et de rayon 3 ; droite horizontale D : y = 3, tangente à Γ en A (0, 3), point A marqué. À compléter : B, E.]
 
 [figure 2 : repère orthonormé (O, vec(i), vec(j)) ; abscisses de −5 à 3, ordonnées de −5 à 3 ; point B marqué en (−1 ; ≈ −0,63). À compléter : D, T et (C_f).]
 
