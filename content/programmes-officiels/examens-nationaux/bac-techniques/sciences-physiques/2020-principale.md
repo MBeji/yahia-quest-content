@@ -32,7 +32,7 @@ On dispose d'une solution aqueuse **(S₁)** d'acide méthanoïque **HCOOH** de 
 À l'aide d'un pH-mètre, on suit l'évolution du **pH** du milieu réactionnel en fonction du volume **V_B** de la solution d'hydroxyde de sodium ajoutée.
 Les mesures effectuées ont permis de tracer la courbe de la **figure-1**.
 
-[Figure-1 : pH en fonction de V_B (mL). Ordonnées marquées 0 ; 2 ; 3.9 ; 6 ; 8.3 ; 10 ; 12, quadrillage en tirets tous les 2 (2, 4, 6, 8, 10, 12) ; abscisses marquées 0 ; 5 ; 10 ; 15, quadrillage tous les 2,5 mL, jusqu'à 17,5 mL. Courbe croissante partant de (0 ; lu ≈ 2,7), passant par le point marqué (5 ; 3,9), remontant vers (10 ; lu ≈ 6), saut vertical à V_B = 10 mL avec le point **E** marqué (10 ; 8,3), puis palier passant par (10,5 ; lu ≈ 11,4) et (15 ; lu ≈ 12,1), fin à lu ≈ 12,2.]
+[Figure-1 : pH en fonction de V_B (mL). Ordonnées marquées 0 ; 2 ; 3.9 ; 6 ; 8.3 ; 10 ; 12, quadrillage en tirets tous les 2 (2, 4, 6, 8, 10, 12) ; abscisses marquées 0 ; 5 ; 10 ; 15, quadrillage tous les 2,5 mL, jusqu'à 17,5 mL. Courbe croissante partant de (0 ; lu ≈ 2,7), passant par le point marqué (5 ; 3,9), remontant vers (10 ; lu ≈ 6), saut vertical à V_B = 10 mL avec le point **E** marqué (10 ; 8,3), puis palier passant par (10,5 ; lu ≈ 11,2) et (15 ; lu ≈ 12,1), fin à lu ≈ 12,2.]
 
 **a-** En exploitant cette courbe :
 - justifier que l'acide lactique est un acide faible,
@@ -113,7 +113,7 @@ Ces mesures ont permis de tracer les deux courbes **(𝒞e)** et **(𝒞f)** de 
 **1)** Définir un filtre électrique.
 **2)** Identifier, parmi les courbes **(𝒞e)** et **(𝒞f)**, celle qui correspond à l'évolution de la transmittance **T₂** du filtre **(F₂)**. Justifier.
 
-[Figure-8 : T en fonction de N (Hz). Ordonnées marquées 0,2 ; 0,4 ; 0,6 ; 0,8 ; 1 ; 1,2 ; 1,4, quadrillage tous les 0,05 ; abscisses marquées 0 ; 200 ; 400 ; … ; 1400, graduations tous les 100 Hz. Deux courbes décroissantes à tangente horizontale en N = 0, tracées jusqu'à N ≈ 1500 Hz. (𝒞e), au-dessus : (0 ; 1,35), (200 ; 1,2), (400 ; lu ≈ 0,97), (600 ; lu ≈ 0,75), (800 ; 0,6), (1000 ; 0,5), (1200 ; lu ≈ 0,42), (1500 ; lu ≈ 0,35). (𝒞f), au-dessous : (0 ; 1), (200 ; lu ≈ 0,9), (400 ; lu ≈ 0,72), (600 ; lu ≈ 0,56), (800 ; lu ≈ 0,45), (1000 ; lu ≈ 0,37), (1200 ; lu ≈ 0,31), (1500 ; lu ≈ 0,26).]
+[Figure-8 : T en fonction de N (Hz). Ordonnées marquées 0,2 ; 0,4 ; 0,6 ; 0,8 ; 1 ; 1,2 ; 1,4, quadrillage tous les 0,05 ; abscisses marquées 0 ; 200 ; 400 ; … ; 1400, graduations tous les 100 Hz, traits verticaux tous les 200 Hz. Deux courbes décroissantes à tangente horizontale en N = 0, tracées jusqu'à N ≈ 1500 Hz. (𝒞e), au-dessus : (0 ; 1,35), (200 ; 1,2), (400 ; lu ≈ 0,95, soit 1,35/√2), (600 ; lu ≈ 0,75), (800 ; 0,6), (1000 ; 0,5), (1200 ; lu ≈ 0,42), (1500 ; lu ≈ 0,35). (𝒞f), au-dessous : (0 ; 1), (200 ; lu ≈ 0,9), (400 ; lu ≈ 0,71, soit 1/√2), (600 ; lu ≈ 0,56), (800 ; lu ≈ 0,45), (1000 ; lu ≈ 0,37), (1200 ; lu ≈ 0,31), (1500 ; lu ≈ 0,26).]
 
 **3)** Déterminer graphiquement les valeurs :
 **a-** des transmittances maximales **T₀₁** et **T₀₂** respectivement des filtres **(F₁)** et **(F₂)**.
@@ -148,4 +148,4 @@ Dans les microphones électrodynamiques, les vibrations sonores provoquent la tr
 - Chimie — Exercice 2 : pile, fem et fem standard, constante d'équilibre, réaction spontanée, potentiel standard d'électrode → chimie-bac-techniques/08-potentiel-standard-redox (07-pile-daniell, 02-loi-action-masse). Hors programme : non.
 - Physique — Exercice 1 : pendule élastique, équation différentielle, énergie mécanique, amortissement (régimes pseudo-périodique et apériodique) → physique-bac-techniques/05-oscillations-libres-pendule-elastique. Hors programme : non.
 - Physique — Exercice 2 : filtres passe-bas passif RC et actif, transmittance, fréquence de coupure → physique-bac-techniques/08-exemples-de-filtres-electriques (07-filtres-electriques). Hors programme : non.
-- Physique — Exercice 3 : induction électromagnétique, fem induite, inducteur et induit → physique-bac-techniques/02-bobine-dipole-rl. Hors programme : non.
+- Physique — Exercice 3 : induction électromagnétique, fem induite, inducteur et induit → physique-bac-techniques/02-bobine-dipole-rl. Hors programme : non (le texte cite la loi de Lenz-Faraday, exclue par la fiche, chapitre 2 ; aucune question ne demande de l'appliquer).

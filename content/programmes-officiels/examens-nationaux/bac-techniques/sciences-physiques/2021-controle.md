@@ -28,7 +28,7 @@ Dans le cas contraire, on dit qu'il y a équilibre : les produits d'arrivée et 
 Un équilibre implique donc que, si A et B sont susceptibles de réagir de façon limitée, il en soit de même de L et de M, ce qu'on écrit : **a A + b B ⇌ ℓ L + m M**
 Il semble que ce soit Claude Berthollet qui ait considéré, dès 1803, que les réactions inverses que représente une équation chimique sont limitées l'une par l'autre, de sorte que le système de départ évolue vers ce qu'il appelle déjà un « état d'équilibre » où tous les participants sont présents en quantités déterminées.
 Cependant, ce n'est que soixante ans plus tard que les expériences de Marcelin Berthelot et Péan de Saint-Gilles (estérification, 1862) permirent d'étudier systématiquement l'équilibre chimique...
-La première relation quantitative entre les proportions des corps en présence à l'équilibre est la loi d'action de masse, due à C. Guldberg et P. Waage (1867), qui n'était fondée que sur des considérations empiriques, mais qui s'est révélée exacte par la suite (Hortsmann, 1873).
+La première relation quantitative entre les proportions des corps en présence à l'équilibre est la loi d'action de masse, due à C. Guldberg et P. Waage (1867), qui n'était fondée que sur des considérations empiriques, mais qui s'est révélée exacte par la suite (Hortsmann [sic], 1873).
 
 *D'après un article écrit par : Pierre SOUCHAY universalis.fr/encyclopédie*
 

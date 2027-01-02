@@ -23,7 +23,7 @@ corrige: aucun
 Afin d'étudier la réaction d'estérification, on réalise un mélange formé de **n₁ mol** d'acide éthanoïque **CH₃COOH** et de **n₂ mol** d'éthanol **C₂H₅OH** en phase liquide et à une température constante, auquel on ajoute quelques gouttes d'acide sulfurique concentré pris comme catalyseur. L'équation qui symbolise cette réaction chimique est : **CH₃COOH + C₂H₅OH ⇌ CH₃CO₂C₂H₅ + H₂O**.
 L'étude expérimentale de cette réaction a permis de tracer la courbe **(𝒞)** de la **figure 1** traduisant l'évolution de la quantité de matière d'ester **n_E** formée au cours du temps.
 
-[Figure 1 : n_E (10⁻³ mol) en fonction de t (min). Ordonnées marquées 0 ; 3 ; 6 ; 9 ; 12 ; 18 (graduations tous les 1), asymptote horizontale en tirets repérée « 15,7 » ; abscisses marquées 0 ; 20 ; 40 ; 60 ; 80 ; 100 (graduations tous les 10 min). Courbe croissante partant de 0, passant par lu ≈ (15 ; 9), (30 ; 12,4), (40 ; 14), (60 ; 15,1), puis se confondant avec l'asymptote 15,7 vers t = 100 min.]
+[Figure 1 : n_E (10⁻³ mol) en fonction de t (min). Ordonnées marquées 0 ; 3 ; 6 ; 9 ; 12 ; 18 (graduations tous les 1), asymptote horizontale en tirets repérée « 15,7 » ; abscisses marquées 0 ; 20 ; 40 ; 60 ; 80 ; 100 (graduations tous les 10 min). Courbe croissante partant de 0, passant par lu ≈ (15 ; 9), (20 ; 10,5), (30 ; 12,7), (40 ; 14), (60 ; 15,1), puis se confondant avec l'asymptote 15,7 vers t = 100 min.]
 
 **1)** Dresser le tableau descriptif en avancement **x** relatif à la réaction d'estérification.
 **2)** Déterminer graphiquement l'avancement final **x_f**.
@@ -135,4 +135,4 @@ L'observation d'arrivées d'ondes sismiques anormalement tardives à de très gr
 - Chimie — Exercice 2 : potentiel standard d'électrode, pouvoir oxydant, pile, constante d'équilibre, concentrations à l'équilibre → chimie-bac-techniques/08-potentiel-standard-redox (07-pile-daniell, 02-loi-action-masse). Hors programme : non.
 - Physique — Exercice 1 : charge à courant constant, dipôle RC avec deux résistors, équation différentielle en i(t), constante de temps → physique-bac-techniques/01-condensateur-dipole-rc. Hors programme : non.
 - Physique — Exercice 2 : circuit RLC série forcé, déphasage, résonance d'intensité, surtension → physique-bac-techniques/04-oscillations-electriques-forcees. Hors programme : non.
-- Physique — Exercice 3 : ondes sismiques, onde mécanique progressive, transversale et longitudinale → physique-bac-techniques/09-ondes-mecaniques-progressives. Hors programme : non.
+- Physique — Exercice 3 : ondes sismiques, onde mécanique progressive, transversale et longitudinale → physique-bac-techniques/09-ondes-mecaniques-progressives. Hors programme : les ondes sismiques P et S comme notion de cours (exclues par la fiche, chapitre 9) ; le texte les définit et les cinq questions ne mobilisent que des notions au programme (onde mécanique, progressive, transversale, longitudinale).

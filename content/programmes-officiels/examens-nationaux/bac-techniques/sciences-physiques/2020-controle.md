@@ -54,7 +54,7 @@ La mesure du pH de la solution **(S)** obtenue après dilution donne **pH'_a = 2
 On dose séparément un échantillon de volume **V = 10 mL** de la solution du flacon **F₂** puis un autre échantillon de même volume de la solution du flacon **F₃** par la solution de chlorure d'hydrogène de concentration molaire **C_a**.
 On obtient les courbes **(𝒞α)** et **(𝒞β)** de la **figure-1** correspondants [sic] **respectivement** aux dosages des échantillons prélevés des flacons **F₂** et **F₃**.
 
-[Figure-1 : pH en fonction de V_A (mL). Ordonnées marquées 2 ; 4 ; 6 ; 8 ; 10 ; 12 ; abscisses marquées 0 ; 2 ; 4 ; … ; 16 (quadrillage tous les 2, axe jusqu'à lu ≈ 18 mL). Courbe (𝒞β) : part de (0 ; 12), lente décroissance, (8 ; lu ≈ 11), saut vertical à V_A = 10 mL (de lu ≈ 10 à ≈ 4), point **E** marqué sur le saut à V_A = 10 mL et pH lu ≈ 7 (trait mixte horizontal jusqu'à l'axe, sans valeur écrite), puis lu ≈ 2,7 à 18 mL. Courbe (𝒞α) : part de (0 ; lu ≈ 10,7), passe par (2 ; 10) et (8 ; lu ≈ 8,9), saut vertical à V_A = 12 mL (de lu ≈ 7,5 à ≈ 4), puis lu ≈ 2,8 à 18 mL.]
+[Figure-1 : pH en fonction de V_A (mL). Ordonnées marquées 2 ; 4 ; 6 ; 8 ; 10 ; 12 ; abscisses marquées 0 ; 2 ; 4 ; … ; 16 (quadrillage tous les 2, axe jusqu'à lu ≈ 18 mL). Courbe (𝒞β) : part de (0 ; 12), lente décroissance, (8 ; lu ≈ 11), saut vertical à V_A = 10 mL (de lu ≈ 10 à ≈ 4), point **E** marqué sur le saut à V_A = 10 mL et pH lu ≈ 7 (trait mixte horizontal jusqu'à l'axe, sans valeur écrite), puis lu ≈ 2,7 à 18 mL. Courbe (𝒞α) : part de (0 ; lu ≈ 10,6), passe par (2 ; 10), (6 ; lu ≈ 9,2) et (8 ; lu ≈ 8,9), saut vertical à V_A = 12 mL (de lu ≈ 7,5 à ≈ 4), puis lu ≈ 2,8 à 18 mL.]
 
 **1)** Définir l'équivalence acido-basique.
 **2)** En exploitant les courbes **(𝒞α)** et **(𝒞β)** de la **figure-1** :
@@ -72,14 +72,14 @@ On réalise le circuit de la **figure-2**. Le condensateur est initialement déc
 
 [Figure-2 : circuit série : générateur de fem E (flèche E vers le haut), interrupteur K, résistor réglable R, condensateur C. Voie Y₁ sur le nœud entre K et R ; voie Y₂ sur le nœud entre R et C ; masse sur le fil du bas.]
 
-[Figure-3 : tensions (V) en fonction de t (ms). Ordonnées marquées 3 ; 6 (graduations tous les 1 V) ; abscisses marquées 9 ; 18 (graduations tous les 3 ms, axe jusqu'à lu ≈ 25 ms). (𝒞₂) : droite horizontale à 6 V. (𝒞₁) : croissance exponentielle depuis 0, lu ≈ (1,9 ; 2,3), (3 ; 3,1), (6 ; 4,7), (9 ; 5,3), (15 ; 5,8), rejoint pratiquement 6 V au-delà de 18 ms.]
+[Figure-3 : tensions (V) en fonction de t (ms). Ordonnées marquées 3 ; 6 (graduations tous les 1 V) ; abscisses marquées 9 ; 18 (graduations tous les 3 ms, axe jusqu'à lu ≈ 25 ms). (𝒞₂) : droite horizontale à 6 V. (𝒞₁) : croissance exponentielle depuis 0, lu ≈ (1,9 ; 2,3), (3 ; 3,1), (6 ; 4,6), (9 ; 5,3), (15 ; 5,8), rejoint pratiquement 6 V au-delà de 18 ms.]
 
 **1) a-** Justifier que la courbe **(𝒞₁)** correspond à la tension **u_c(t)**.
 **b-** Montrer que l'équation différentielle régissant l'évolution, au cours du temps, de la tension **u_c(t)** aux bornes du condensateur s'écrit sous la forme : **τ du_c(t)/dt + u_c(t) = E** ; où **τ** est la constante de temps que l'on exprimera en fonction de **R** et **C**.
 **2)** On fait varier maintenant la résistance **R** du conducteur ohmique du circuit précédent. Pour différentes valeurs de **R**, on observe une série d'oscillogrammes correspondants aux tensions précédemment visualisées. Ces oscillogrammes ont permis de mesurer, pour chaque valeur de **R**, la durée de charge **Δt** pour que la tension aux bornes du condensateur initialement déchargé atteigne la valeur **u_c = 0,99 E**.
 Les résultats de mesures ont permis d'obtenir la courbe de la **figure-4** traduisant l'évolution de la durée de charge **Δt** en fonction de **R**.
 
-[Figure-4 : Δt (ms) en fonction de R (kΩ). Ordonnées marquées 50 ; 100 ; 150 ; abscisses marquées 0 ; 2 ; 4 ; 6. Segment de droite partant de l'origine, passant par lu ≈ (2 ; 50) et s'arrêtant à R = 6 kΩ, Δt lu ≈ 145 à 150 ms.]
+[Figure-4 : Δt (ms) en fonction de R (kΩ). Ordonnées marquées 50 ; 100 ; 150 ; abscisses marquées 0 ; 2 ; 4 ; 6. Segment de droite partant de l'origine, passant par (2 ; 50) et (4 ; 100) et s'arrêtant à R = 6 kΩ, Δt = 150 ms (lecture : l'extrémité est dessinée à peine sous le repère 150, mais la droite passe exactement par les deux autres points).]
 
 **a-** Déterminer, en exploitant la courbe de la **figure-4**, l'expression de **Δt** en fonction de **R**.
 **b-** On suppose que **Δt = 5 τ**. Déduire la valeur de **C**.
@@ -109,7 +109,7 @@ On suppose que l'amortissement est négligeable au cours de la propagation de l'
 **1)** On éclaire la surface de l'eau à l'aide d'une lumière stroboscopique de fréquence **Ne** réglable. Décrire alors l'aspect de cette surface pour une fréquence **Ne = 50 Hz**.
 **2)** La **figure-6** représente l'aspect de la surface libre de l'eau à un instant **t₁** où les cercles tracés en traits continus représentent les crêtes et ceux tracés en traits discontinus représentent les creux.
 
-[Figure-6 : point O au centre, entouré de six cercles concentriques régulièrement espacés, alternativement en trait continu et en pointillés, du plus petit au plus grand : continu (très petit, autour de O), pointillé, continu (portant le point A), pointillé, continu, pointillé (portant le point B). A et B sont sur la même demi-droite issue de O, à droite.]
+[Figure-6 : point O au centre, entouré de six cercles concentriques régulièrement espacés, alternativement en trait continu et en pointillés, du plus petit au plus grand : continu (très petit, autour de O), pointillé, continu (portant le point A), pointillé, continu, pointillé (portant le point B). Deux cercles voisins sont distants de λ/2 et le rayon du plus petit vaut la moitié de cet intervalle : rayons mesurés dans les rapports 0,5 ; 1,4 ; 2,3 ; 3,2 ; 4,2 ; 5,2 (lecture : soit λ/4, 3λ/4, 5λ/4, 7λ/4, 9λ/4 et 11λ/4). A et B sont sur la même demi-droite issue de O, à droite.]
 
 **a-** Définir la longueur d'onde **λ**.
 **b-** Les deux points **A** et **B** de la surface de l'eau, représentés sur la **figure-6**, sont distants de **d_AB = 12 mm**. En déduire la valeur de **λ**.
