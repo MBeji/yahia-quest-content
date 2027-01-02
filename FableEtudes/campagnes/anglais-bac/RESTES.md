@@ -14,6 +14,7 @@ une par sujet et par volet (lecture, écriture, langue), auditées puis revérif
 - Commune, 2014 contrôle : sujet ressaisi, sans en-tête du Ministère (`entete_ministere: false` dans la
   transcription) ; contenu jugé plausible par l'auditeur, authenticité non établie.
 - Lettres, 2014 contrôle : le PDF servi est en réalité la principale — session absente.
+- Lettres, 2020-2026 : 14 sujets et 42 missions ajoutés le 2027-01-02 (`campagnes/bac-lettres-2020-2026/`) ; le contrôle 2014 reste introuvable sur les sites publics.
 - Techniques, 2010 contrôle : la copie est l'épreuve commune (ligne d'index douteuse) ; non transcrite
   comme sujet Techniques.
 - Des corrigés hébergés par des tiers accompagnent certains sujets ; leur origine n'est pas établie. Ils n'ont
