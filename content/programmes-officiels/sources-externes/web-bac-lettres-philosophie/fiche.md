@@ -12,13 +12,13 @@ regime: corpus officiel — reprise fidèle et citée
 
 ## Échantillon
 
-Les 18 sujets présents au Drive : session principale de 2009 à 2019, contrôle de 2009, 2010 et 2012 à
-2016. Tous portent l'en-tête du Ministère et tiennent en une page, lue à l'image. Absents de la source :
-le contrôle de 2011 (seul un corrigé est ré-hébergé), de 2017, de 2018 et de 2019, et toutes les sessions
-à partir de 2020.
+35 sujets. Les 18 du Drive : session principale de 2009 à 2019, contrôle de 2009, 2010 et 2012 à 2016. Les 17 autres,
+récoltés le 2026-12-31 sur des sites publics (lien et empreinte dans chaque transcription) : contrôle de 2017 à 2019,
+principale et contrôle de 2020 à 2026. Tous portent l'en-tête du Ministère et tiennent en une page, lue à l'image. Seul
+le contrôle de 2011 reste introuvable (seul un corrigé est ré-hébergé).
 
 Chaque sujet propose trois مواضيع au choix : deux sujets courts (question ou affirmation à discuter)
-et un texte à analyser, avec des questions-guides. Une mission par موضوع, soit 54, placée au
+et un texte à analyser, avec des questions-guides. Une mission par موضوع, soit 105, placée au
 chapitre du محور qu'il mobilise. Aucun sujet n'est hors programme en vigueur. Registre : `gisement.json`.
 
 ## Ce que les missions testent, et ce qu'elles laissent de côté
