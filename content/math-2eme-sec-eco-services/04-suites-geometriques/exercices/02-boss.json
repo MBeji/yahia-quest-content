@@ -1,0 +1,130 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître de la machine",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une nouvelle machine fait économiser 12 000 DT à un atelier la 1re année, et 21 600 DT sur les deux premières années réunies. Les économies annuelles successives forment une suite géométrique.\nQuelle est, en DT, l'économie de la 4e année ?",
+      "answerKey": {
+        "value": 6144,
+        "unit": "DT"
+      },
+      "explanation": "L'économie de la 2e année est 21 600 − 12 000 = 9 600 DT. La raison est 9 600/12 000 = 0,8. De la 1re à la 4e année, il y a 3 pas : 12 000 × 0,8³ = 12 000 × 0,512 = 6 144 DT. Le piège courant est de diviser 21 600 par 12 000 : 21 600 est un total, pas un terme.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une imprimerie réduit sa consommation de papier de 15 % par an, par rapport à l'année d'avant. Son objectif est une consommation inférieure d'au moins 60 % à celle du départ.\nOn donne 0,85³ ≈ 0,614 ; 0,85⁴ ≈ 0,522 ; 0,85⁵ ≈ 0,444 ; 0,85⁶ ≈ 0,377 et 0,85⁷ ≈ 0,321.\nAu bout de combien d'années entières l'objectif est-il atteint ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "ans"
+      },
+      "explanation": "Chaque année, la consommation est multipliée par 1 − 15/100 = 0,85. Une baisse d'au moins 60 % laisse au plus 40 % du départ : on cherche le premier n tel que 0,85ⁿ ≤ 0,4. Or 0,85⁵ ≈ 0,444 est encore trop grand et 0,85⁶ ≈ 0,377 convient : il faut 6 ans. Le piège courant est d'additionner les taux, 4 × 15 % = 60 %, et de répondre 4 : au bout de 4 ans, la baisse n'est que d'environ 48 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise loue un local pour 5 ans. Le contrat A demande 10 000 DT la 1re année, puis 1 400 DT de plus chaque année. Le contrat B demande 10 000 DT la 1re année, puis 12 % de plus chaque année. On donne 1,12⁴ ≈ 1,57352 et 1,12⁵ ≈ 1,76234.\nSur les 5 ans, quel contrat coûte le moins cher, et de combien environ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le contrat A, de 135 DT"
+        },
+        {
+          "id": "b",
+          "text": "Le contrat A, de 472 DT"
+        },
+        {
+          "id": "c",
+          "text": "Le contrat B, de 135 DT"
+        },
+        {
+          "id": "d",
+          "text": "Le contrat B, de 472 DT"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On compare des totaux. A : le 5e loyer est 15 600 DT, total 5 × (10 000 + 15 600)/2 = 64 000 DT. B : 10 000 × (1,76234 − 1)/0,12 ≈ 63 528 DT. B coûte environ 472 DT de moins. Le piège courant est de comparer les derniers loyers, 15 600 et 15 735 DT : A paraît alors moins cher, de 135 DT. Mais les loyers B des années 2, 3 et 4 sont plus bas que ceux de A.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un capital placé à intérêts composés vaut, en DT, au bout de n années :\ncₙ = 3000 × 1,04ⁿ\nOn note iₙ = cₙ₊₁ − cₙ l'intérêt de l'année qui suit. Quelle est la nature de la suite (iₙ) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Géométrique de raison 1,04"
+        },
+        {
+          "id": "b",
+          "text": "Géométrique de raison 0,04",
+          "misconceptionTag": "math.suite.taux-pris-pour-raison"
+        },
+        {
+          "id": "c",
+          "text": "Arithmétique de raison 120",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Constante et égale à 120"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "iₙ = 1,04 × cₙ − cₙ = 0,04 × cₙ = 120 × 1,04ⁿ : c'est la forme b × aⁿ, géométrique de raison 1,04 et de premier terme 120. L'intérêt grandit donc comme le capital. 0,04 relie iₙ à cₙ, pas iₙ à iₙ₊₁. Le piège courant est de croire l'intérêt constant : i₀ = 120, mais i₁ = 124,800 DT.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une camionnette est cotée tous les deux ans (valeurs d'illustration) :\n| âge (ans) | 0 | 2 | 4 | 6 |\n|---|---|---|---|---|\n| valeur (milliers de DT) | 24 | 15,4 | 9,8 | 6,3 |\nOn approche sa valeur à l'âge n, pour tout entier n, par le terme uₙ de la suite, arithmétique ou géométrique, la mieux adaptée à ces données.\nQuelle valeur prévoit-on à l'âge de 7 ans, à la centaine de DT près ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 400 DT",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "b",
+          "text": "4 000 DT",
+          "misconceptionTag": "math.suite.decalage-du-rang"
+        },
+        {
+          "id": "c",
+          "text": "5 000 DT"
+        },
+        {
+          "id": "d",
+          "text": "5 200 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les baisses 8,6 ; 5,6 ; 3,5 changent nettement. Les quotients sur 2 ans, eux, valent tous environ 0,64 : le modèle est géométrique, avec q² = 0,64 et q positif, donc q = 0,8. À 7 ans : 24 × 0,8⁷ ≈ 5,03, soit environ 5 000 DT. 4 000 DT multiplie encore par 0,64 : c'est la valeur à 8 ans. 5 200 DT partage la baisse de 36 % en deux fois 18 %. 3 400 DT prend une suite arithmétique qui va de 24 à 6,3 en 6 ans.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour une collecte, Meriem verse 5 DT le 1er jour, puis chaque jour le double du jour précédent. On donne 2¹¹ = 2048.\nLe 12e jour, de combien son versement dépasse-t-il le total de ses 11 versements précédents ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0 DT"
+        },
+        {
+          "id": "b",
+          "text": "5 DT"
+        },
+        {
+          "id": "c",
+          "text": "5 120 DT"
+        },
+        {
+          "id": "d",
+          "text": "10 240 DT"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le 12e versement est 5 × 2¹¹ = 10 240 DT. Les 11 premiers font 5 × (2¹¹ − 1)/(2 − 1) = 5 × 2047 = 10 235 DT. La différence est 5 DT, le premier versement. Répondre 0, c'est oublier le « − 1 » de la somme. 5 120 DT est l'écart avec le seul versement de la veille. 10 240 DT est le versement lui-même.",
+      "difficulty": 3
+    }
+  ]
+}

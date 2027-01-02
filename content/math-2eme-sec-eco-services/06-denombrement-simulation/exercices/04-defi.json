@@ -1,0 +1,158 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : Le grand livre du hasard",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Une galerie compte 8 boutiques. Chacune est incompatible avec exactement 3 autres ; deux boutiques incompatibles ne font jamais de promotion la même semaine.\nCombien de paires de boutiques peuvent faire une promotion la même semaine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4",
+          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il y a 8 × 7/2 = 28 paires en tout. Chaque boutique touche 3 segments et chaque segment a deux bouts : 8 × 3/2 = 12 paires incompatibles. Il reste 28 − 12 = 16 paires. L'erreur classique est 4 = 28 − 24, qui compte deux fois chaque segment. 12 est le nombre de paires incompatibles ; 20 = 8 × 5/2 donne à chaque boutique 5 partenaires au lieu de 4, en la comptant avec elle-même.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une référence est formée d'une couleur, prise parmi n couleurs, suivie de deux chiffres distincts, de 0 à 9. L'ordre des chiffres compte.\nQuelle est la plus petite valeur de n qui permet de numéroter au moins 700 articles différents ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "7",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "16",
+          "misconceptionTag": "math.prob.denombrement-ordre-ignore"
+        },
+        {
+          "id": "d",
+          "text": "37",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour chaque couleur, il y a 10 × 9 = 90 suites de deux chiffres distincts. Il faut 90n ≥ 700 : 90 × 7 = 630 ne suffit pas et 90 × 8 = 720 suffit, donc n = 8. L'erreur classique est 7, avec 10 × 10 = 100 suites par couleur. 16 divise à tort 90 par 2, comme si 25 et 52 étaient la même suite ; 37 compte 10 + 9 = 19 suites par couleur.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un loueur de voitures propose trois options : GPS, siège enfant, assurance. Parmi ses contrats :\n• 25 n'ont aucune option ;\n• 10 ont les trois options ;\n• aucun n'a l'assurance comme seule option ;\n• 90 ont au moins deux options ;\n• 120 ont le GPS et 110 le siège enfant ;\n• 45 ont GPS et siège, 30 ont GPS et assurance, ceux qui ont les trois options compris.\nCombien y a-t-il de contrats en tout ?",
+      "answerKey": {
+        "value": 210
+      },
+      "explanation": "On part du centre, 10. GPS et siège seulement : 45 − 10 = 35. GPS et assurance seulement : 30 − 10 = 20. « Au moins deux » réunit quatre zones, donc siège et assurance seulement : 90 − 10 − 35 − 20 = 25. GPS seul : 120 − (10 + 35 + 20) = 55. Siège seul : 110 − (10 + 35 + 25) = 40. Assurance seule : 0. Total : 90 + 55 + 40 + 0 + 25 = 210 contrats. L'erreur classique est d'oublier les 25 contrats sans option, ce qui donne 185.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un sac contient 6 jetons semblables au toucher, dont 2 gagnants. Une partie coûte 2 DT : le joueur tire deux jetons à la fois, et il reçoit un seul lot, d'une valeur de 3 DT, s'il a au moins un jeton gagnant.\nSur 600 parties, quel bénéfice le stand peut-il attendre, environ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−600 DT"
+        },
+        {
+          "id": "b",
+          "text": "0 DT",
+          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+        },
+        {
+          "id": "c",
+          "text": "120 DT"
+        },
+        {
+          "id": "d",
+          "text": "240 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Il y a 6 × 5/2 = 15 paires de jetons, qui ont autant de chances. Sans jeton gagnant : 4 × 3/2 = 6 paires. Au moins un gagnant : 15 − 6 = 9. On attend 600 × 9/15 = 360 lots, soit 1 080 DT, pour 1 200 DT de recette : bénéfice 120 DT. L'erreur classique est d'ajouter les 5 paires qui contiennent chaque jeton gagnant : 10 au lieu de 9, donc 400 lots et 0 DT. 240 DT oublie la paire des deux gagnants ; −600 DT ne fait payer que les perdants.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Un fabricant teste un dé en quatre séries successives.\n\n| Série | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- |\n| Lancers | 60 | 240 | 300 | 600 |\n| Sorties du 6 | 17 | 44 | 59 | 100 |\n\nOn cumule les séries dans cet ordre. Coche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "La fréquence cumulée du 6 baisse à chaque nouvelle série"
+        },
+        {
+          "id": "b",
+          "text": "D'une série à la suivante, la fréquence du 6 dans la série baisse toujours"
+        },
+        {
+          "id": "c",
+          "text": "Sur l'ensemble des lancers, le 6 sort 20 fois de plus que le nombre attendu"
+        },
+        {
+          "id": "d",
+          "text": "Dans la série 4 seule, le 6 sort plus souvent que le nombre attendu"
+        },
+        {
+          "id": "e",
+          "text": "Ces résultats prouvent que le dé est truqué"
+        },
+        {
+          "id": "f",
+          "text": "Si 600 lancers de plus donnent 100 fois le 6, la fréquence cumulée baisse encore"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "f"]
+      },
+      "explanation": "Cumuls : 17/60 ≈ 0,283 ; 61/300 ≈ 0,203 ; 120/600 = 0,2 ; 220/1 200 ≈ 0,183 : la fréquence cumulée baisse toujours. Par série : 0,283 ; 0,183 ; 0,197 ; 0,167 : elle remonte à la série 3. Nombre attendu sur 1 200 lancers : 200, et 220 − 200 = 20. Série 4 : 600/6 = 100, exactement le nombre attendu. Avec 600 lancers de plus : 320/1 800 ≈ 0,178, encore en baisse. L'erreur classique est de croire que des fréquences prouvent une hypothèse : elles la rendent plausible ou douteuse.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une société a 5 vendeurs et 4 techniciens, dont le vendeur Ali et le technicien Mourad, qui refusent de travailler ensemble. Un binôme est formé de deux personnes, dont au moins un technicien.\nOn choisit un binôme pour lundi, puis un autre binôme, différent, pour mardi ; une même personne peut travailler les deux jours. Combien de plannings sont possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "300",
+          "misconceptionTag": "math.prob.denombrement-ordre-ignore"
+        },
+        {
+          "id": "b",
+          "text": "600"
+        },
+        {
+          "id": "c",
+          "text": "625",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        },
+        {
+          "id": "d",
+          "text": "650",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Paires en tout : 9 × 8/2 = 36. Sans technicien : 5 × 4/2 = 10. Avec au moins un technicien : 26. On retire la paire Ali et Mourad : 25 binômes. Lundi et mardi se distinguent, donc l'ordre compte : 25 × 24 = 600 plannings. L'erreur classique est 625 = 25 × 25, qui reprend le même binôme mardi. 300 oublie l'ordre des deux jours ; 650 = 26 × 25 garde le binôme Ali et Mourad.",
+      "difficulty": 3
+    }
+  ]
+}

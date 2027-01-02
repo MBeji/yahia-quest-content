@@ -1,0 +1,135 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : Les trois inconnues",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Dans une usine, toutes les machines A ont la même vitesse, et toutes les machines B aussi.\n• 3 machines A et 2 machines B fabriquent 1 300 pièces en 5 h.\n• 2 machines A et 5 machines B fabriquent 1 720 pièces en 4 h.\nEn combien d'heures 4 machines A et 1 machine B fabriquent-elles 1 840 pièces ?",
+      "answerKey": {
+        "value": 8,
+        "unit": "h"
+      },
+      "explanation": "On ramène à 1 h : 3a + 2b = 1 300/5 = 260 et 2a + 5b = 1 720/4 = 430. On multiplie par 5 et par −2, puis on additionne : 11a = 1 300 − 860 = 440, donc a = 40 et b = 70. Ensemble, 4a + b = 230 pièces en 1 h, et 1 840/230 = 8 h. L'erreur classique oublie les durées et écrit 3a + 2b = 1 300.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Trois associés se partagent un bénéfice de 90 000 DT. La part d'Amine dépasse de 50 % celle de Basma. Chaker reçoit 6 000 DT de moins qu'Amine.\nQuelle est la part de Chaker, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24 000",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "30 000"
+        },
+        {
+          "id": "c",
+          "text": "32 400",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "d",
+          "text": "36 000",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Soit a, b, c les parts : a + b + c = 90 000, a = 1,5b et c = a − 6 000. On remplace : 1,5b + b + 1,5b − 6 000 = 90 000, donc 4b = 96 000 et b = 24 000. Alors a = 36 000 et c = 30 000. L'erreur classique, 32 400, écrit b = 0,5a : les 50 % seraient pris sur la part d'Amine, alors qu'ils se comptent sur celle de Basma. 24 000 et 36 000 sont les deux autres parts.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "m et p sont deux réels. On considère le système :\n3x − 2y = 4\n6x + my = p\nCe système a au moins une solution dans un cas précis, et seulement dans ce cas. Lequel ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "m ≠ −4 ou p = 8"
+        },
+        {
+          "id": "b",
+          "text": "m ≠ −4",
+          "misconceptionTag": "math.alg.systeme-impossible-et-indetermine-confondus"
+        },
+        {
+          "id": "c",
+          "text": "m = −4 et p = 8"
+        },
+        {
+          "id": "d",
+          "text": "m ≠ −4 et p = 8"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "ab′ = a′b s'écrit 3m = −12, donc m = −4. Si m ≠ −4, les droites sont sécantes : une solution, quel que soit p. Si m = −4, la seconde équation est 6x − 4y = p, et le double de la première est 6x − 4y = 8 : si p = 8, tous les points de la droite conviennent ; sinon, il n'y a aucune solution. L'erreur classique, m ≠ −4, oublie les droites confondues. « m = −4 et p = 8 » oublie les droites sécantes.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une table et 4 chaises coûtent 520 DT. Pendant les soldes, le prix de la table baisse de 10 % et celui de la chaise de 25 % : une table et 6 chaises coûtent alors 540 DT.\nQuel est le prix de la table pendant les soldes, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "60",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "180"
+        },
+        {
+          "id": "c",
+          "text": "200",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "202,500"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Soit x et y les prix de la table et d'une chaise avant les soldes : x + 4y = 520 et 0,9x + 6 × 0,75y = 540. On remplace x par 520 − 4y : 468 − 3,6y + 4,5y = 540, donc 0,9y = 72, y = 80 et x = 200. Pendant les soldes, la table coûte 0,9 × 200 = 180 DT. Contrôle : 180 + 6 × 60 = 540. L'erreur classique répond 200, le prix avant les soldes. 60 est le prix soldé d'une chaise. 202,500 échange les deux taux de réduction.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Leïla a placé deux sommes pendant un an : x DT au taux de 5 % et y DT au taux de 8 %. Elle a reçu 1 020 DT d'intérêts. Si elle avait échangé les deux taux, elle aurait reçu 930 DT.\nQuelle somme a-t-elle placée à 5 %, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 000",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "6 000"
+        },
+        {
+          "id": "c",
+          "text": "9 000",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "15 000",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "0,05x + 0,08y = 1 020 et 0,08x + 0,05y = 930. En additionnant : 0,13(x + y) = 1 950, donc x + y = 15 000. En soustrayant la seconde de la première : 0,03(y − x) = 90, donc y − x = 3 000. D'où 2x = 12 000 et x = 6 000. Contrôle : 300 + 720 = 1 020. L'erreur classique s'arrête trop tôt : 15 000 est la somme des deux placements et 3 000 leur différence. 9 000 est placé à 8 %.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une librairie, 3 cahiers, 5 stylos et 7 gommes coûtent 16,200 DT. Aux mêmes prix, 4 cahiers, 7 stylos et 10 gommes coûtent 22,300 DT.\nCombien coûtent ensemble un cahier, un stylo et une gomme, en DT ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "DT"
+      },
+      "explanation": "Soit c, s et g les trois prix, avec L₁ : 3c + 5s + 7g = 16,200 et L₂ : 4c + 7s + 10g = 22,300. On cherche une combinaison linéaire où les trois coefficients valent 1. 3L₁ − 2L₂ convient : 9 − 8 = 1, 15 − 14 = 1 et 21 − 20 = 1. Le second membre est 48,600 − 44,600 = 4,000 : ensemble, ils coûtent 4 DT. L'erreur classique est de chercher chaque prix : deux équations ne suffisent pas pour cela, mais elles suffisent pour la somme.",
+      "difficulty": 3
+    }
+  ]
+}

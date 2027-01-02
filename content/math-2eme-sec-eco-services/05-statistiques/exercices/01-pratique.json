@@ -1,0 +1,165 @@
+{
+  "title": "⚔️ Pratique ⭐ : Les chiffres du comptoir",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Les cellules B2 à B8 contiennent sept factures en DT : 65, 30, 125, 40, 95, 85, 120. Par erreur, on tape 1 250 à la place de 125.\nOn compare la moyenne, la médiane et l'écart type affichés avant et après l'erreur. Lesquels changent ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La moyenne seulement"
+        },
+        {
+          "id": "b",
+          "text": "La moyenne et la médiane"
+        },
+        {
+          "id": "c",
+          "text": "La moyenne, la médiane et l'écart type"
+        },
+        {
+          "id": "d",
+          "text": "La moyenne et l'écart type"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "125 était déjà la plus grande valeur : avec 1 250, l'ordre ne change pas et la médiane reste la 4ᵉ valeur de la liste rangée, 85 DT. Le total augmente, donc la moyenne aussi : elle passe de 80 à environ 241 DT. La valeur 1 250 est très loin des autres, donc les écarts à la moyenne grandissent et l'écart type aussi. La médiane, elle, ne dépend pas de la taille des valeurs extrêmes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une entreprise répartit ses 200 employés selon leur salaire mensuel, en DT.\n\n| Catégorie | [500 ; 900[ | [900 ; 1300[ | [1300 ; 1700[ |\n| --- | --- | --- | --- |\n| Ouvriers | 90 | 54 | 6 |\n| Cadres | 10 | 24 | 16 |\n\nParmi les cadres, quelle est la fréquence des salaires de [900 ; 1300[, arrondie à l'unité ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "b",
+          "text": "25 %"
+        },
+        {
+          "id": "c",
+          "text": "31 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "d",
+          "text": "48 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "La population est ici l'ensemble des cadres : 10 + 24 + 16 = 50. La fréquence est 24/50 = 48 %. 12 % divise par les 200 employés, 31 % par les 78 salaires de cette classe, et 25 % est la part des cadres dans l'entreprise.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les commandes d'une journée ont été saisies : la plus petite vaut 12 DT et l'étendue de la série est 45 DT. Il manquait une commande de 70 DT, que l'on ajoute.\nQuelle est la nouvelle étendue, en DT ?",
+      "answerKey": {
+        "value": 58,
+        "unit": "DT"
+      },
+      "explanation": "L'étendue est l'écart entre la plus grande et la plus petite valeur : la plus grande valait donc 12 + 45 = 57 DT. La commande de 70 DT la dépasse et devient la plus grande. La nouvelle étendue est 70 − 12 = 58 DT. L'erreur classique est de retrancher 45, qui est un écart et non une commande.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Six abonnements sont rangés par prix croissant, en DT : 12, 15, 18, x, 27, 30. Leur prix médian est 20 DT.\nQuelle est la valeur de x ?",
+      "answerKey": {
+        "value": 22,
+        "unit": "DT"
+      },
+      "explanation": "N = 6 est pair : la médiane est la moyenne des 3ᵉ et 4ᵉ valeurs. (18 + x)/2 = 20, donc 18 + x = 40 et x = 22. Cette valeur est bien entre 18 et 27.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un grossiste compte les commandes passées dans l'année par ses 30 clients.\n\n| Commandes | 1 | 2 | 3 | 4 | 6 | 9 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Clients | 4 | 6 | 9 | 3 | 5 | 3 |\n\nLe troisième quartile Q₃ est la plus petite valeur telle qu'au moins les trois quarts des clients lui sont inférieurs ou égaux. Que vaut Q₃ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "23",
+          "misconceptionTag": "math.stat.quartile-lu-comme-rang"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "3 × 30/4 = 22,5 : Q₃ est la valeur de rang 23. Les effectifs cumulés sont 4, 10, 19, 22, 27, 30, donc le 23ᵉ client a passé 6 commandes. À 4 commandes, on n'a que 22 clients sur 30, un peu moins des trois quarts. 23 est un rang, pas un nombre de commandes.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une banque a relevé le temps d'attente de 110 clients. Le graphique donne les effectifs cumulés croissants.\n<svg viewBox=\"0 0 320 220\"><title>Effectifs cumulés croissants de 110 clients selon le temps d&#x27;attente</title><line x1=\"38\" y1=\"170.3\" x2=\"306\" y2=\"170.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"156.7\" x2=\"306\" y2=\"156.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"143\" x2=\"306\" y2=\"143\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"129.3\" x2=\"306\" y2=\"129.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"115.7\" x2=\"306\" y2=\"115.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"102\" x2=\"306\" y2=\"102\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"88.3\" x2=\"306\" y2=\"88.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"74.7\" x2=\"306\" y2=\"74.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"61\" x2=\"306\" y2=\"61\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"47.3\" x2=\"306\" y2=\"47.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"33.7\" x2=\"306\" y2=\"33.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"20\" x2=\"306\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"184\" x2=\"306\" y2=\"184\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"184\" x2=\"38\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"181\" x2=\"38\" y2=\"187\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"38\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"91.6\" y1=\"181\" x2=\"91.6\" y2=\"187\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"91.6\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"145.2\" y1=\"181\" x2=\"145.2\" y2=\"187\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"145.2\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"198.8\" y1=\"181\" x2=\"198.8\" y2=\"187\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"198.8\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">15</text><line x1=\"252.4\" y1=\"181\" x2=\"252.4\" y2=\"187\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"252.4\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"306\" y1=\"181\" x2=\"306\" y2=\"187\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"306\" y=\"199\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">25</text><text x=\"32\" y=\"188\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"32\" y=\"174.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><text x=\"32\" y=\"160.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><text x=\"32\" y=\"147\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30</text><text x=\"32\" y=\"133.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><text x=\"32\" y=\"119.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">50</text><text x=\"32\" y=\"106\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><text x=\"32\" y=\"92.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">70</text><text x=\"32\" y=\"78.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">80</text><text x=\"32\" y=\"65\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">90</text><text x=\"32\" y=\"51.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">100</text><text x=\"32\" y=\"37.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">110</text><text x=\"32\" y=\"24\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">120</text><text x=\"172\" y=\"216\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">temps d'attente (min)</text><text x=\"8\" y=\"10\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">clients</text><rect x=\"38\" y=\"156.7\" width=\"53.6\" height=\"27.3\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"91.6\" y=\"115.7\" width=\"53.6\" height=\"68.3\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"145.2\" y=\"74.7\" width=\"53.6\" height=\"109.3\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"198.8\" y=\"47.3\" width=\"53.6\" height=\"136.7\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"252.4\" y=\"33.7\" width=\"53.6\" height=\"150.3\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/></svg>\nCombien de clients ont attendu entre 10 et 15 minutes (classe [10 ; 15[) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "30"
+        },
+        {
+          "id": "c",
+          "text": "50"
+        },
+        {
+          "id": "d",
+          "text": "80",
+          "misconceptionTag": "math.stat.effectif-cumule-non-cumule"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La barre de [10 ; 15[ compte tous ceux qui ont attendu moins de 15 minutes : 80. On retire ceux qui ont attendu moins de 10 minutes : 80 − 50 = 30 clients. 80 est l'effectif cumulé, 50 celui de la classe précédente, et 20 est l'effectif de [15 ; 20[.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un vendeur a vendu 20 téléphones par jour pendant 3 jours, puis 40 téléphones un seul jour. On étudie cette série de 4 jours.\nQuel calcul donne le carré σ² de son écart type ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[(20 − 25)² + (40 − 25)²]/2"
+        },
+        {
+          "id": "b",
+          "text": "[3(20 − 25) + (40 − 25)]/4"
+        },
+        {
+          "id": "c",
+          "text": "[3(20 − 25)² + (40 − 25)²]/4"
+        },
+        {
+          "id": "d",
+          "text": "[3(20 − 30)² + (40 − 30)²]/4",
+          "misconceptionTag": "math.stat.moyenne-sans-ponderation"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "X̄ = (3 × 20 + 40)/4 = 25. Chaque carré d'écart compte avec son effectif : σ² = [3 × 25 + 225]/4 = 75. Diviser par 2 oublie que l'écart de 20 se répète 3 jours ; sans les carrés, les écarts se compensent et donnent 0 ; 30 est la moyenne de 20 et 40 sans les effectifs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "L'histogramme donne les montants d'achat des clients d'une parfumerie ; un carreau représente 2 clients.\n<svg viewBox=\"0 0 234 210\"><title>Histogramme des montants d&#x27;achat</title><line x1=\"14\" y1=\"174\" x2=\"14\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"37.3\" y1=\"174\" x2=\"37.3\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"60.7\" y1=\"174\" x2=\"60.7\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"174\" x2=\"84\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"107.3\" y1=\"174\" x2=\"107.3\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"130.7\" y1=\"174\" x2=\"130.7\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"154\" y1=\"174\" x2=\"154\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"177.3\" y1=\"174\" x2=\"177.3\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"200.7\" y1=\"174\" x2=\"200.7\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"224\" y1=\"174\" x2=\"224\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"174\" x2=\"224\" y2=\"174\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"150.7\" x2=\"224\" y2=\"150.7\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"127.3\" x2=\"224\" y2=\"127.3\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"104\" x2=\"224\" y2=\"104\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"80.7\" x2=\"224\" y2=\"80.7\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"57.3\" x2=\"224\" y2=\"57.3\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"34\" x2=\"224\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><rect x=\"14\" y=\"127.3\" width=\"46.7\" height=\"46.7\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"60.7\" y=\"57.3\" width=\"23.3\" height=\"116.7\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"84\" y=\"104\" width=\"70\" height=\"70\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"154\" y=\"150.7\" width=\"46.7\" height=\"23.3\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"174\" x2=\"224\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"14\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"60.7\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><text x=\"84\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><text x=\"154\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">120</text><text x=\"200.7\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">160</text><text x=\"117\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">montant (DT)</text><rect x=\"14\" y=\"6\" width=\"16\" height=\"16\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.4\"/><text x=\"37\" y=\"18\" text-anchor=\"start\" font-size=\"11.5\" font-weight=\"700\" fill=\"#0f172a\">1 carreau = 2 clients</text></svg>\nQuel pourcentage des clients ont dépensé 60 DT ou plus ?",
+      "answerKey": {
+        "value": 55,
+        "unit": "%"
+      },
+      "explanation": "On compte les carreaux, car l'effectif est proportionnel à l'aire : 2 × 2 = 4, puis 5, puis 3 × 3 = 9, puis 2 × 1 = 2, soit 20 carreaux (40 clients). À partir de 60 DT, il y a 9 + 2 = 11 carreaux, et 11/20 = 55 %. Comparer les hauteurs 3 + 1 au total 11 des hauteurs oublierait la largeur des classes.",
+      "difficulty": 2
+    }
+  ]
+}

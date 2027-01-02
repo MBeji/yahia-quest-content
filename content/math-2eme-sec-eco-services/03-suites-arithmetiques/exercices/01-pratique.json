@@ -1,0 +1,224 @@
+{
+  "title": "⚔️ Pratique ⭐ : Les premières marches",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Une suite est définie à partir de l'indice 3 :\nuₙ = 60/(n − 2), pour n ≥ 3\nQue vaut son cinquième terme ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "20",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La suite commence à u₃ : ses termes sont u₃, u₄, u₅, u₆, u₇. Le cinquième est u₇ = 60/5 = 12. 20 est u₅ : il confond « cinquième terme » et « indice 5 ». 15 est u₆ et 10 est u₈ : ils s'arrêtent un terme trop tôt ou trop tard.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On pose, pour tout entier naturel n :\nuₙ = 4(n + 3) − 6n\nQuels sont la raison r et le premier terme u₀ de cette suite arithmétique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "r = 4 et u₀ = 12"
+        },
+        {
+          "id": "b",
+          "text": "r = 12 et u₀ = −2"
+        },
+        {
+          "id": "c",
+          "text": "r = −2 et u₀ = 3",
+          "misconceptionTag": "math.alg.distribution-partielle"
+        },
+        {
+          "id": "d",
+          "text": "r = −2 et u₀ = 12"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On développe et on réduit : 4n + 12 − 6n = −2n + 12. C'est la forme an + b : r = −2 et u₀ = 12. Trouver u₀ = 3, c'est ne multiplier que n par 4. r = 4 oublie le terme −6n. r = 12 échange les rôles de a et de b.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Associe chaque situation à l'expression de uₙ, où n compte les années, les jours ou les kilomètres. Les montants sont en DT.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Un loyer de 500 DT augmente de 20 DT par an"
+        },
+        {
+          "id": "l2",
+          "text": "Un stock de 500 cartons en perd 20 par jour"
+        },
+        {
+          "id": "l3",
+          "text": "Un taxi coûte 20 DT, plus 500 millimes par km"
+        },
+        {
+          "id": "l4",
+          "text": "500 DT sont placés à intérêt simple, à 2 % par an"
+        },
+        {
+          "id": "r1",
+          "text": "500 + 20n"
+        },
+        {
+          "id": "r2",
+          "text": "500 − 20n"
+        },
+        {
+          "id": "r3",
+          "text": "20 + 0,5n"
+        },
+        {
+          "id": "r4",
+          "text": "500 + 10n"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Loyer : départ 500, raison 20. Stock : raison −20. Taxi : départ 20 et 500 millimes = 0,5 DT par km. Placement : l'intérêt annuel est 2 % de 500, soit 10 DT, donc la raison est 10.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un loyer reste fixé à 450 DT par mois. On note uₙ le loyer du n-ième mois et vₙ le total payé depuis le début, à la fin du n-ième mois.\nQuelles sont les raisons de ces deux suites arithmétiques ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "450 pour (uₙ) et 450 pour (vₙ)"
+        },
+        {
+          "id": "b",
+          "text": "0 pour (uₙ) et 450 pour (vₙ)"
+        },
+        {
+          "id": "c",
+          "text": "450 pour (uₙ) et 900 pour (vₙ)"
+        },
+        {
+          "id": "d",
+          "text": "0 pour (uₙ) et 0 pour (vₙ)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le loyer ne change pas : uₙ₊₁ − uₙ = 0, la suite (uₙ) est constante, de raison 0. Le total augmente d'un loyer chaque mois : vₙ₊₁ − vₙ = 450. Donner 450 comme raison de (uₙ), c'est prendre la valeur du terme pour la raison. 900 est v₂, pas une différence.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On pose, pour tout entier naturel n :\nvₙ = 5 − 3n\nQuelle expression est égale à v₂ₙ₊₁ ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 − 6n"
+        },
+        {
+          "id": "b",
+          "text": "6 − 6n",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        },
+        {
+          "id": "c",
+          "text": "8 − 6n",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "d",
+          "text": "11 − 6n",
+          "misconceptionTag": "math.suite.indice-et-terme-confondus"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On remplace n par 2n + 1 partout : 5 − 3(2n + 1) = 5 − 6n − 3 = 2 − 6n. 8 − 6n écrit +3 au lieu de −3 en développant. 6 − 6n est v₂ₙ + 1. 11 − 6n est 2 × vₙ + 1 : il double la valeur au lieu de l'indice.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un capital est placé à intérêt simple au taux annuel de 5 %.\nAu bout de combien d'années a-t-il exactement doublé ?",
+      "answerKey": {
+        "value": 20,
+        "unit": "ans"
+      },
+      "explanation": "Chaque année, on ajoute 5 % du capital de départ C₀. Pour doubler, il faut ajouter C₀ en entier, soit 100 % de C₀ : 100/5 = 20 ans. Le résultat ne dépend pas de C₀ : avec 1 000 DT, on ajoute 50 DT par an et 20 × 50 = 1 000.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Une cuve contient 950 litres d'eau. Elle se vide de 35 litres par heure. Pour n de 0 à 27, uₙ est le nombre de litres restant au bout de n heures.\nQuelles affirmations sont vraies ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour tout n de 0 à 26, uₙ₊₁ = uₙ − 35"
+        },
+        {
+          "id": "b",
+          "text": "La raison de la suite est 35"
+        },
+        {
+          "id": "c",
+          "text": "Au bout de 20 heures, il reste 250 litres"
+        },
+        {
+          "id": "d",
+          "text": "u₃ dépasse u₇ de 140 litres"
+        },
+        {
+          "id": "e",
+          "text": "Au bout de 27 heures, il ne reste plus d'eau"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "Chaque heure retire 35 litres : uₙ₊₁ = uₙ − 35, et la raison est −35, pas 35. u₂₀ = 950 − 700 = 250. De u₃ à u₇, il y a 4 pas : 4 × 35 = 140 litres de moins. u₂₇ = 950 − 945 = 5 : il reste encore 5 litres.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une dette se rembourse par versements égaux. Le repère montre la dette restante uₙ, en DT, après n versements, pour n de 0 à 5. La suite continue de la même façon.\n<svg viewBox=\"0 0 310 230\"><title>Dette restante après n versements, pour n de 0 à 5</title><line x1=\"34\" y1=\"196\" x2=\"276\" y2=\"196\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"34\" y1=\"196\" x2=\"34\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"276,196 269,192.5 269,199.5\" fill=\"#0f172a\"/><polygon points=\"34,34 30.5,41 37.5,41\" fill=\"#0f172a\"/><line x1=\"70.7\" y1=\"193\" x2=\"70.7\" y2=\"199\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"70.7\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"107.3\" y1=\"193\" x2=\"107.3\" y2=\"199\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"107.3\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"144\" y1=\"193\" x2=\"144\" y2=\"199\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"144\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"180.7\" y1=\"193\" x2=\"180.7\" y2=\"199\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"180.7\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"217.3\" y1=\"193\" x2=\"217.3\" y2=\"199\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"217.3\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"254\" y1=\"193\" x2=\"254\" y2=\"199\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"254\" y=\"210\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"31\" y1=\"160.7\" x2=\"37\" y2=\"160.7\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"28\" y=\"164.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">240</text><line x1=\"31\" y1=\"125.3\" x2=\"37\" y2=\"125.3\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"28\" y=\"129.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">480</text><line x1=\"31\" y1=\"90\" x2=\"37\" y2=\"90\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"28\" y=\"94\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">720</text><line x1=\"31\" y1=\"54.6\" x2=\"37\" y2=\"54.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"28\" y=\"58.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">960</text><text x=\"272\" y=\"189\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">n</text><text x=\"42\" y=\"42\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">uₙ</text><line x1=\"34\" y1=\"160.7\" x2=\"261.3\" y2=\"160.7\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"34\" y1=\"125.3\" x2=\"261.3\" y2=\"125.3\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"34\" y1=\"90\" x2=\"261.3\" y2=\"90\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><line x1=\"34\" y1=\"54.6\" x2=\"261.3\" y2=\"54.6\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><circle cx=\"34\" cy=\"54.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"70.7\" cy=\"72.3\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"107.3\" cy=\"90\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"144\" cy=\"107.6\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"180.7\" cy=\"125.3\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"217.3\" cy=\"143\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>\nAprès combien de versements la dette est-elle nulle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On lit u₀ = 960 et u₂ = 720 : la dette baisse de 240 en deux versements, donc de 120 par versement. 960 − 120n = 0 donne n = 8. Trouver 4, c'est croire que chaque versement fait descendre d'une graduation, soit 240 DT. Après 7 versements, il reste encore 120 DT. 9 compte le point de départ (n = 0) comme un versement.",
+      "difficulty": 2
+    }
+  ]
+}

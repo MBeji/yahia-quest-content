@@ -1,0 +1,201 @@
+{
+  "title": "📚 Révision ⭐⭐ : Le carnet de route",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "La droite qui représente f(x) = ax + 6 coupe l'axe des abscisses au point d'abscisse 4.\nQue vaut a ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2/3"
+        },
+        {
+          "id": "b",
+          "text": "−2/3",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        },
+        {
+          "id": "c",
+          "text": "3/2"
+        },
+        {
+          "id": "d",
+          "text": "−3/2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le point (4 ; 0) est sur la droite : 4a + 6 = 0, donc a = −6/4 = −3/2. Autre voie : de (0 ; 6) à (4 ; 0), la pente est (0 − 6)/(4 − 0) = −3/2. 3/2 perd le signe. −2/3 divise l'écart des abscisses par celui des ordonnées, et 2/3 cumule les deux erreurs.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Le coût total C(x), en DT, est une fonction affine du nombre x d'unités.\nQuel relevé est compatible avec cette information ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "C(10) = 120, C(20) = 170, C(40) = 220"
+        },
+        {
+          "id": "b",
+          "text": "C(10) = 120, C(20) = 170, C(40) = 270"
+        },
+        {
+          "id": "c",
+          "text": "C(10) = 120, C(20) = 170, C(40) = 340"
+        },
+        {
+          "id": "d",
+          "text": "C(10) = 120, C(20) = 240, C(40) = 360"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La pente doit être la même partout. 120, 170, 270 : 50/10 = 5 puis 100/20 = 5. Avec 220, on ajoute 50 à chaque relevé, mais x augmente de 10 puis de 20. Avec 340, on double comme si le coût était proportionnel. Avec 240 et 360, les pentes sont 12 puis 6.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un fourgon acheté 42 000 DT perd la même valeur chaque année. Après 3 ans, il vaut 30 000 DT.\nAu bout de combien d'années après l'achat sa valeur sera-t-elle nulle ?",
+      "answerKey": {
+        "value": 10.5,
+        "unit": "ans"
+      },
+      "explanation": "Perte annuelle : (42 000 − 30 000)/3 = 4 000 DT, donc V(t) = −4 000t + 42 000. V(t) = 0 donne t = 42 000/4 000 = 10,5 ans. Diviser 30 000 par 4 000 donne 7,5 ans : c'est la durée qui reste après la troisième année.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un magasin de photocopies affiche le prix à payer, en DT, selon le nombre de copies. Au-delà de 100 copies, chaque copie supplémentaire est moins chère.\n<svg viewBox=\"0 0 330 220\"><title>Prix de photocopies : segment jusqu&#x27;à (100 ; 12), puis segment jusqu&#x27;à (250 ; 24)</title><line x1=\"28\" y1=\"192\" x2=\"302\" y2=\"192\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"192\" x2=\"28\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"302,192 295,188.5 295,195.5\" fill=\"#0f172a\"/><polygon points=\"28,28 24.5,35 31.5,35\" fill=\"#0f172a\"/><line x1=\"111\" y1=\"189\" x2=\"111\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"111\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">100</text><line x1=\"235.6\" y1=\"189\" x2=\"235.6\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"235.6\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">250</text><line x1=\"25\" y1=\"124.1\" x2=\"31\" y2=\"124.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"128.1\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><line x1=\"25\" y1=\"56.3\" x2=\"31\" y2=\"56.3\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"60.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">24</text><text x=\"298\" y=\"185\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">copies</text><text x=\"36\" y=\"36\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">DT</text><line x1=\"111\" y1=\"192\" x2=\"111\" y2=\"124.1\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"28\" y1=\"124.1\" x2=\"111\" y2=\"124.1\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"235.6\" y1=\"192\" x2=\"235.6\" y2=\"56.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"28\" y1=\"56.3\" x2=\"235.6\" y2=\"56.3\" stroke=\"#475569\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"28\" y1=\"192\" x2=\"111\" y2=\"124.1\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><line x1=\"111\" y1=\"124.1\" x2=\"235.6\" y2=\"56.3\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><circle cx=\"111\" cy=\"124.1\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"235.6\" cy=\"56.3\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/></svg>\nQuel est le prix d'une copie supplémentaire au-delà de 100 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "96 millimes"
+        },
+        {
+          "id": "b",
+          "text": "80 millimes"
+        },
+        {
+          "id": "c",
+          "text": "12,5 millimes",
+          "misconceptionTag": "math.fn.pente-quotient-inverse"
+        },
+        {
+          "id": "d",
+          "text": "0,08 millime",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C'est la pente du second segment : (24 − 12)/(250 − 100) = 12/150 = 0,08 DT, soit 80 millimes. 12,5 vient du quotient renversé 150/12. 96 millimes est le prix moyen des 250 copies, 24/250. 0,08 est le prix en dinars : écrire 0,08 millime oublie la conversion.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un site de vente retire 15 % du prix affiché, puis ajoute 7 DT de livraison. Une cliente paie 75 DT en tout.\nQuel était le prix affiché ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "70,75 DT"
+        },
+        {
+          "id": "b",
+          "text": "78,20 DT",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "c",
+          "text": "80 DT"
+        },
+        {
+          "id": "d",
+          "text": "82 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour un prix affiché x, on paie 0,85x + 7. 0,85x + 7 = 75 donne 0,85x = 68, donc x = 68/0,85 = 80 DT. 78,20 DT ajoute 15 % à 68 : mais la remise était calculée sur le prix affiché, pas sur 68. 70,75 DT applique la formule à 75 au lieu de la résoudre. 82 DT ajoute la livraison à 75 et oublie la remise.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "Le graphique montre quatre droites.\n<svg viewBox=\"0 0 320 290\"><title>Quatre droites D₁, D₂, D₃ et D₄ dans un repère</title><line x1=\"16\" y1=\"274\" x2=\"16\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"44.8\" y1=\"274\" x2=\"44.8\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"73.6\" y1=\"274\" x2=\"73.6\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"102.4\" y1=\"274\" x2=\"102.4\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"131.2\" y1=\"274\" x2=\"131.2\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"160\" y1=\"274\" x2=\"160\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"188.8\" y1=\"274\" x2=\"188.8\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"217.6\" y1=\"274\" x2=\"217.6\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"246.4\" y1=\"274\" x2=\"246.4\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"275.2\" y1=\"274\" x2=\"275.2\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"304\" y1=\"274\" x2=\"304\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"274\" x2=\"304\" y2=\"274\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"248.2\" x2=\"304\" y2=\"248.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"222.4\" x2=\"304\" y2=\"222.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"196.6\" x2=\"304\" y2=\"196.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"170.8\" x2=\"304\" y2=\"170.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"145\" x2=\"304\" y2=\"145\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"119.2\" x2=\"304\" y2=\"119.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"93.4\" x2=\"304\" y2=\"93.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"67.6\" x2=\"304\" y2=\"67.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"41.8\" x2=\"304\" y2=\"41.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"16\" x2=\"304\" y2=\"16\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"16\" y1=\"145\" x2=\"304\" y2=\"145\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"73.6\" y1=\"274\" x2=\"73.6\" y2=\"16\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"304,145 297,141.5 297,148.5\" fill=\"#0f172a\"/><polygon points=\"73.6,16 70.1,23 77.1,23\" fill=\"#0f172a\"/><line x1=\"44.8\" y1=\"142\" x2=\"44.8\" y2=\"148\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"44.8\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"102.4\" y1=\"142\" x2=\"102.4\" y2=\"148\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"102.4\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"131.2\" y1=\"142\" x2=\"131.2\" y2=\"148\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"131.2\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"160\" y1=\"142\" x2=\"160\" y2=\"148\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"160\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"188.8\" y1=\"142\" x2=\"188.8\" y2=\"148\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"188.8\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"246.4\" y1=\"142\" x2=\"246.4\" y2=\"148\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"246.4\" y=\"159\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"70.6\" y1=\"196.6\" x2=\"76.6\" y2=\"196.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"67.6\" y=\"200.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"70.6\" y1=\"170.8\" x2=\"76.6\" y2=\"170.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"67.6\" y=\"174.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"70.6\" y1=\"119.2\" x2=\"76.6\" y2=\"119.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"67.6\" y=\"123.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"70.6\" y1=\"93.4\" x2=\"76.6\" y2=\"93.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"67.6\" y=\"97.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"70.6\" y1=\"41.8\" x2=\"76.6\" y2=\"41.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"67.6\" y=\"45.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><text x=\"300\" y=\"138\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"81.6\" y=\"24\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><line x1=\"44.8\" y1=\"16\" x2=\"188.8\" y2=\"274\" stroke=\"#0f6e56\" stroke-width=\"2.4\"/><line x1=\"16\" y1=\"248.2\" x2=\"292.5\" y2=\"124.4\" stroke=\"#b45309\" stroke-width=\"2.4\"/><line x1=\"44.8\" y1=\"274\" x2=\"188.8\" y2=\"16\" stroke=\"#1d4ed8\" stroke-width=\"2.4\"/><line x1=\"16\" y1=\"41.8\" x2=\"292.5\" y2=\"165.6\" stroke=\"#7c3aed\" stroke-width=\"2.4\"/><text x=\"200.8\" y=\"276\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D₁</text><text x=\"277.2\" y=\"122.1\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D₂</text><text x=\"200.8\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D₃</text><text x=\"277.2\" y=\"175.9\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#7c3aed\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D₄</text></svg>\nAssocie chaque droite à la fonction qu'elle représente.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "D₁"
+        },
+        {
+          "id": "l2",
+          "text": "D₂"
+        },
+        {
+          "id": "l3",
+          "text": "D₃"
+        },
+        {
+          "id": "l4",
+          "text": "D₄"
+        },
+        {
+          "id": "r1",
+          "text": "x ↦ 2x − 3"
+        },
+        {
+          "id": "r2",
+          "text": "x ↦ −x/2 + 3"
+        },
+        {
+          "id": "r3",
+          "text": "x ↦ x/2 − 3"
+        },
+        {
+          "id": "r4",
+          "text": "x ↦ −2x + 3"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r4"],
+          ["l2", "r3"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "Deux droites coupent l'axe des ordonnées en 3 : D₁ descend de 2 quand x augmente de 1, c'est −2x + 3 ; D₄ descend de 1 quand x augmente de 2, c'est −x/2 + 3. Deux le coupent en −3 : D₃ monte de 2 par unité, c'est 2x − 3 ; D₂ monte de 1 pour 2 unités, c'est x/2 − 3.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "m est un réel et f est la fonction affine :\nf(x) = (m − 4)x + 7\nQuel est le plus grand entier m pour lequel f est strictement décroissante sur ℝ ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "Le coefficient de x est m − 4. f est strictement décroissante si et seulement si m − 4 < 0, donc m < 4. Le plus grand entier qui convient est 3 : le coefficient vaut alors −1. Pour m = 4, le coefficient est nul et f est constante. Le 7 ne joue aucun rôle.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un élève veut prouver que la fonction x ↦ x² est strictement croissante sur ℝ. Il prend deux réels u et v tels que u < v et écrit :\nv² − u² = (v − u)(v + u)\nIl affirme que ce produit est toujours positif, donc que u² < v². Quel choix de u et v montre que son affirmation est fausse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "u = −1 et v = 3"
+        },
+        {
+          "id": "b",
+          "text": "u = 3 et v = −2"
+        },
+        {
+          "id": "c",
+          "text": "u = −4 et v = 5"
+        },
+        {
+          "id": "d",
+          "text": "u = −3 et v = 1"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour u = −3 et v = 1, on a bien u < v, mais (v − u)(v + u) = 4 × (−2) = −8 : u² = 9 dépasse v² = 1. Avec −1 et 3, puis −4 et 5, la somme v + u est positive et l'ordre est gardé : 1 < 9 et 16 < 25. Avec u = 3 et v = −2, la condition u < v n'est pas respectée. L'affirmation n'est vraie que sur [0 ; +∞[, où v + u > 0.",
+      "difficulty": 2
+    }
+  ]
+}

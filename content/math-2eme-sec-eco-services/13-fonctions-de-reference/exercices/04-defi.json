@@ -1,0 +1,139 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : Au centre de la toile",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un terrain rectangulaire de 900 m² est 4 fois plus long que large. On l'entoure entièrement d'une clôture à 8 DT le mètre.\nCombien coûte la clôture, en DT ?",
+      "answerKey": {
+        "value": 1200,
+        "unit": "DT"
+      },
+      "explanation": "Si x est la largeur, la longueur est 900/x et aussi 4x : 900/x = 4x donne x² = 225, donc x = 15 (une largeur est positive). La longueur est 60 m, le périmètre 2 × (15 + 60) = 150 m, et la clôture coûte 150 × 8 = 1 200 DT. Un piège courant est de compter seulement 15 + 60 = 75 m, soit 600 DT.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boîte fermée, cubique, d'arête x dm est remplie de miel. Le miel vaut 0,400 DT le litre (1 dm³ = 1 L) et le carton 0,200 DT le dm². On néglige l'épaisseur et les plis du carton.\nPour quelles arêtes le miel vaut-il strictement plus que le carton ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x > 1/3"
+        },
+        {
+          "id": "b",
+          "text": "x > 1/2"
+        },
+        {
+          "id": "c",
+          "text": "x > 2",
+          "misconceptionTag": "math.mes.cube-coefficient-quatre-et-six-echanges"
+        },
+        {
+          "id": "d",
+          "text": "x > 3"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le miel vaut 0,4x³ DT. La boîte a 6 faces d'aire x² : le carton vaut 0,2 × 6x² = 1,2x² DT. 0,4x³ > 1,2x² s'écrit 0,4x²(x − 3) > 0, donc x > 3. Le piège courant est « x > 2 » : il compte 4 faces au lieu de 6. « x > 1/2 » n'en compte qu'une, et « x > 1/3 » renverse le quotient 1,2/0,4.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "a et b sont deux réels tels que 0 < a < b < 1. Quelles inégalités sont vraies pour tous les choix possibles de a et b ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a³ < b²"
+        },
+        {
+          "id": "b",
+          "text": "√a > b"
+        },
+        {
+          "id": "c",
+          "text": "1/b > √a"
+        },
+        {
+          "id": "d",
+          "text": "1/b > 1/a"
+        },
+        {
+          "id": "e",
+          "text": "√b > a²"
+        },
+        {
+          "id": "f",
+          "text": "b³ > a"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "a³ < a² car 0 < a < 1, et a² < b² : donc a³ < b². 1/b > 1 et √a < 1 : donc 1/b > √a. √b > b > a > a² : donc √b > a². L'erreur classique est de conclure sur un seul essai. Avec a = 0,01 et b = 0,9, √a = 0,1 est inférieur à b. Avec a = 0,5 et b = 0,6, b³ = 0,216 est inférieur à a. Enfin 1/b < 1/a, car l'inverse retourne l'ordre.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un artisan fabrique et vend n meubles par semaine, où n est un entier de 1 à 10. Le coût total, en DT, est :\nC(n) = n³ + 128\nIl vend tous les meubles au même prix p. Quel est le plus petit prix p, en DT, pour lequel il existe au moins une production sans perte ?",
+      "answerKey": {
+        "value": 48,
+        "unit": "DT"
+      },
+      "explanation": "Sans perte veut dire pn ≥ n³ + 128, soit p ≥ n² + 128/n : p doit atteindre le coût moyen. Pour n = 2 : 4 + 64 = 68 ; n = 3 : 9 + 128/3 ≈ 51,7 ; n = 4 : 16 + 32 = 48 ; n = 5 : 25 + 25,6 = 50,6 ; n = 6 : 36 + 21,3 ≈ 57,3. Le plus petit est 48 DT, pour 4 meubles. Avant 4, les frais fixes pèsent trop ; après, c'est le carré qui l'emporte. L'erreur courante est de chercher le coût total le plus bas, qui est à n = 1 : il donne un prix de 129 DT.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le coût de production de x cahiers, en DT, est C(x) = 400 + √(900x). Chaque cahier se vend 10 DT.\nÀ partir de combien de cahiers vendus le bénéfice est-il strictement positif ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "65"
+        },
+        {
+          "id": "b",
+          "text": "64"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "41"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "√(900x) = 30√x. Il faut 10x > 400 + 30√x. Pour x = 64 : 640 d'un côté, 400 + 30 × 8 = 640 de l'autre, donc un bénéfice nul. Pour x = 65 : 650 contre environ 641,9. Avant 64, le coût est plus grand : pour x = 49, 490 contre 610. Le piège courant est « 64 », où l'atelier ne gagne encore rien. « 41 » oublie la racine, « 44 » la remplace par 30.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le coût moyen d'un coussin, pour x coussins fabriqués, est 1 200/x + 8, en DT. Le prix hors taxe est ce coût moyen augmenté de 25 %. Le prix toutes taxes comprises est le prix hors taxe augmenté de 18 %. Il ne doit pas dépasser 29,500 DT.\nCombien de coussins faut-il fabriquer au minimum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "56"
+        },
+        {
+          "id": "b",
+          "text": "71"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        },
+        {
+          "id": "d",
+          "text": "119",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Prix hors taxe maximal : 29,5/1,18 = 25 DT. Coût moyen maximal : 25/1,25 = 20 DT. Il faut 1 200/x + 8 ≤ 20, donc 1 200/x ≤ 12 et x ≥ 100. L'erreur classique est de retirer 18 % puis 25 % de 29,500 DT au lieu de diviser : on trouve 119. « 71 » oublie la hausse de 25 % et compare le coût à 25 DT. « 56 » compare directement le coût à 29,500 DT.",
+      "difficulty": 3
+    }
+  ]
+}

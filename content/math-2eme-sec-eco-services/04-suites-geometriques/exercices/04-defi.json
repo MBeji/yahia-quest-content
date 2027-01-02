@@ -1,0 +1,116 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : Les pièges du temps long",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "La population d'une ville augmente de 10 % par an, mais on ne la compte que tous les 3 ans.\nLes nombres relevés à chaque comptage forment une suite géométrique. Quelle est sa raison ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,331"
+        },
+        {
+          "id": "b",
+          "text": "1,3",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "c",
+          "text": "1,1"
+        },
+        {
+          "id": "d",
+          "text": "0,331",
+          "misconceptionTag": "math.suite.taux-pris-pour-raison"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Entre deux comptages, la population est multipliée 3 fois par 1,1 : 1,1³ = 1,331. L'erreur classique est 1,3, qui additionne trois hausses de 10 %. 1,1 est la raison d'une année à la suivante, pas d'un comptage au suivant. 0,331 est la hausse sur 3 ans, soit 33,1 %, sans la population de départ.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une usine fabrique 18 200 chaises au cours de ses trois premières années. Chaque année, elle en fabrique 20 % de plus que l'année précédente.\nCombien en fabrique-t-elle pendant la 5e année, à elle seule ?",
+      "answerKey": {
+        "value": 10368,
+        "unit": "chaises"
+      },
+      "explanation": "Si x est la production de la 1re année, x + 1,2x + 1,44x = 18 200, donc 3,64x = 18 200 et x = 5 000. De la 1re à la 5e année, il y a 4 pas : 5 000 × 1,2⁴ = 5 000 × 2,0736 = 10 368 chaises. L'erreur classique est de diviser 18 200 par 3 : les trois années ne sont pas égales.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Karim place une somme pendant 2 ans. À intérêt simple, elle rapporterait 400 DT d'intérêts en tout. À intérêts composés, au même taux annuel, elle en rapporterait 410.\nQuelle somme place-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 000 DT"
+        },
+        {
+          "id": "b",
+          "text": "8 000 DT"
+        },
+        {
+          "id": "c",
+          "text": "8 200 DT"
+        },
+        {
+          "id": "d",
+          "text": "16 000 DT"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "À intérêt simple, chaque année rapporte 400/2 = 200 DT. Les 10 DT de plus sont l'intérêt des 200 DT de la 1re année pendant la 2e : le taux est 10/200 = 5 %. Alors 5 % de la somme font 200 DT, et la somme est 200/0,05 = 4 000 DT. L'erreur classique est 8 000 = 400/0,05, qui oublie que 400 DT couvrent deux ans. 8 200 fait de même avec 410. 16 000 = 400/0,025 cumule cet oubli et un taux de 10/400.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Nadia met de côté 1 millime le 1er jour, 2 le 2e, 4 le 3e, et ainsi de suite en doublant chaque jour pendant 30 jours. On donne 2¹⁰ = 1024, proche de 10³.\nQuel est l'ordre de grandeur du total, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 000 DT",
+          "misconceptionTag": "math.num.puissances-puissance-exposants-additionnes"
+        },
+        {
+          "id": "b",
+          "text": "1 million de DT"
+        },
+        {
+          "id": "c",
+          "text": "10 millions de DT"
+        },
+        {
+          "id": "d",
+          "text": "1 milliard de DT",
+          "misconceptionTag": "math.mes.unites-non-converties"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le total est 2³⁰ − 1 millimes. Or 2³⁰ = (2¹⁰)³, proche de (10³)³ = 10⁹ millimes. Comme 1 DT = 1000 millimes, cela fait 10⁹/10³ = 10⁶ DT, soit 1 million de DT. L'erreur classique est d'oublier la conversion et de répondre 1 milliard. 1 000 DT vient de (10³)³ = 10⁶, où l'on ajoute les exposants. 10 millions divise par 100 au lieu de 1000.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un employé gagne 1 200 DT par mois. On lui propose d'augmenter ce salaire mensuel chaque année, soit de 10 % (mode B), soit d'une somme fixe de r DT (mode A). On donne 1,1⁵ = 1,61051.\nQuel est le plus petit nombre entier r pour que, dans 5 ans, son salaire mensuel en mode A soit au moins égal à celui du mode B ?",
+      "answerKey": {
+        "value": 147,
+        "unit": "DT"
+      },
+      "explanation": "Dans 5 ans, B donne 1 200 × 1,61051 = 1 932,612 DT et A donne 1 200 + 5r. On veut 5r ≥ 732,612, donc r ≥ 146,5224 : le plus petit entier est 147. Contrôle : r = 146 donne 1 930 DT, trop peu, et r = 147 donne 1 935 DT. L'erreur classique est de prendre r = 120, soit 10 % de 1 200 : cela n'égale B que la première année.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un atelier de menuiserie veut une découpeuse. La louer coûte 2 000 DT la 1re année, puis 10 % de plus chaque année, entretien compris. L'acheter coûte 12 000 DT au départ, plus 300 DT d'entretien par an. Utilise la calculatrice.\nAu bout de combien d'années entières le total payé en location dépasse-t-il, pour la première fois, le total payé pour l'achat ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "ans"
+      },
+      "explanation": "Au bout de N années, la location coûte 2 000 × (1,1ᴺ − 1)/0,1 = 20 000 × (1,1ᴺ − 1) et l'achat 12 000 + 300N. Pour N = 5 : 12 210,200 DT contre 13 500. Pour N = 6 : 15 431,220 DT contre 13 800. Il faut donc 6 ans. L'erreur classique est de répondre 5, car la location dépasse alors 12 000 DT : elle oublie l'entretien de la machine achetée.",
+      "difficulty": 3
+    }
+  ]
+}

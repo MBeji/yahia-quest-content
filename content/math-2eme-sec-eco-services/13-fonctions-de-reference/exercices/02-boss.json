@@ -1,0 +1,130 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : L'araignée des coûts",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une maroquinerie fabrique et vend n sacs par jour, où n est un entier de 1 à 8. Son coût total, en DT, est :\nC(n) = n³ + 130\nChaque sac se vend 75 DT. Quel est, en DT, le plus grand bénéfice qu'elle peut faire en un jour ?",
+      "answerKey": {
+        "value": 120,
+        "unit": "DT"
+      },
+      "explanation": "Le bénéfice est 75n − (n³ + 130). Pour n = 3 : 225 − 157 = 68 ; n = 4 : 300 − 194 = 106 ; n = 5 : 375 − 255 = 120 ; n = 6 : 450 − 346 = 104 ; n = 7 : 525 − 473 = 52. Pour n = 1, 2 et 8, le résultat est négatif ou plus petit (−56, 12 et −42). Le plus grand bénéfice est 120 DT, pour 5 sacs. Produire au maximum n'est pas le bon choix : le cube finit par monter plus vite que la recette.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un baril de lessive, un magasin fait deux gestes à la fois : 12 % de remise sur le prix et 10 % de produit gratuit en plus.\nQuelle remise, sans produit gratuit, donnerait exactement le même prix au kilo ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3,2 %"
+        },
+        {
+          "id": "b",
+          "text": "20 %"
+        },
+        {
+          "id": "c",
+          "text": "20,8 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "d",
+          "text": "22 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le prix est multiplié par 0,88 et la masse par 1,1. Le prix du kilo est donc multiplié par 0,88/1,1 = 0,8 : il baisse de 20 %. « 20,8 % » compte le produit gratuit comme une seconde remise : 0,88 × 0,9 = 0,792. Or ce taux porte sur la masse, pas sur le prix. « 22 % » ajoute les deux taux. « 3,2 % » multiplie par 1,1 au lieu de diviser : 0,88 × 1,1 = 0,968.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour une serre de x m², avec x > 0, le loueur A demande 12√x DT par mois et le loueur B demande 3x DT par mois.\nPour quelles surfaces le loueur A est-il strictement moins cher ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x > 4",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "0 < x < 4"
+        },
+        {
+          "id": "c",
+          "text": "x > 16"
+        },
+        {
+          "id": "d",
+          "text": "0 < x < 16"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Les deux prix sont positifs : on compare leurs carrés, 144x et 9x². 144x < 9x² équivaut à 9x(x − 16) > 0, donc x > 16. Contrôle pour 25 m² : 60 DT chez A, 75 DT chez B. « 0 < x < 16 » donne les surfaces où B est le moins cher. « x > 4 » s'arrête à √x > 4 : il reste à revenir à x.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un promoteur découpe des lots rectangulaires de 960 m². Il veut que chacune des deux dimensions mesure au moins 20 m.\nDans quel ensemble peut-il choisir une dimension x, en mètres ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[20 ; 48]"
+        },
+        {
+          "id": "b",
+          "text": "[20 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]0 ; 48]"
+        },
+        {
+          "id": "d",
+          "text": "[48 ; +∞[",
+          "misconceptionTag": "math.num.inverse-conserve-l-ordre"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "L'autre dimension est 960/x. Il faut x ≥ 20 et 960/x ≥ 20 ; comme x > 0, la seconde condition donne x ≤ 960/20 = 48. Ensemble : [20 ; 48]. « [20 ; +∞[ » oublie l'autre dimension : un lot de 60 m n'aurait que 16 m de large. « ]0 ; 48] » oublie x elle-même. « [48 ; +∞[ » garde le sens de l'inégalité en isolant x.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un artisan fond trois cubes de cire pleins, d'arêtes 3 cm, 4 cm et 5 cm. Avec toute cette cire, il moule un seul cube, sans perte. Il couvre de papier les 6 faces de chaque cube, sans superposition.\nCombien de cm² de papier faut-il en moins pour le grand cube que pour les trois petits ensemble ?",
+      "answerKey": {
+        "value": 84,
+        "unit": "cm²"
+      },
+      "explanation": "La cire se conserve : 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 cm³. Le grand cube a une arête x telle que x³ = 216 = 6³, donc x = 6 cm. Papier des petits cubes : 6 × (9 + 16 + 25) = 300 cm². Papier du grand : 6 × 36 = 216 cm². Il en faut 300 − 216 = 84 cm² en moins. L'erreur courante est d'ajouter les arêtes : un cube d'arête 12 cm contiendrait 1 728 cm³, 8 fois trop.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Nadia place une somme qui lui rapporte 900 DT d'intérêt par an. Si le taux annuel était plus élevé de 1,5 point (par exemple 4,5 % au lieu de 3 %), il lui suffirait de placer 3 000 DT de moins pour le même intérêt.\nÀ quel taux son argent est-il placé aujourd'hui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,5 %"
+        },
+        {
+          "id": "b",
+          "text": "6 %"
+        },
+        {
+          "id": "c",
+          "text": "7,5 %",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "9 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "À t %, la somme est S = 90 000/t. On veut 90 000/t − 90 000/(t + 1,5) = 3 000, soit 45/(t(t + 1,5)) = 1, donc t(t + 1,5) = 45. Comme t > 0, t = 6 est la seule solution, car t(t + 1,5) augmente avec t. Contrôle : 15 000 DT à 6 %, 12 000 DT à 7,5 %. « 7,5 % » est le taux plus élevé, pas le taux actuel. À 4,5 %, l'écart serait 20 000 − 15 000 = 5 000 DT ; à 9 %, environ 1 429 DT.",
+      "difficulty": 3
+    }
+  ]
+}

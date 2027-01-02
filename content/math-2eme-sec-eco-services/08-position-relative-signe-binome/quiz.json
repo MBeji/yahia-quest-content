@@ -1,0 +1,154 @@
+{
+  "title": "Test de compréhension ⭐ : Position relative et signe d'un binôme",
+  "questions": [
+    {
+      "prompt": "Le tableau donne le signe d'une expression ax + b.\n| x | −∞ |  | −4 |  | +∞ |\n| --- | --- | --- | --- | --- | --- |\n| ax + b |  | + | 0 | − |  |\nDe quelle expression peut-il s'agir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3x + 12"
+        },
+        {
+          "id": "b",
+          "text": "−3x + 12"
+        },
+        {
+          "id": "c",
+          "text": "−3x − 12"
+        },
+        {
+          "id": "d",
+          "text": "3x − 12"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "−3x − 12 s'annule pour x = 12/(−3) = −4, et son coefficient −3 est négatif : signe + à gauche, − à droite. 3x + 12 s'annule aussi en −4, mais elle est négative à gauche. −3x + 12 et 3x − 12 s'annulent en 4, pas en −4.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "r(x) est le résultat d'une entreprise, en milliers de DT, x mois après le 1er janvier : un bénéfice s'il est positif, une perte s'il est négatif. Sur ]2 ; 7[, la courbe de r est au-dessous de l'axe des abscisses.\nQue peut-on affirmer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sur ]2 ; 7[, le résultat diminue"
+        },
+        {
+          "id": "b",
+          "text": "Sur ]2 ; 7[, l'entreprise fait une perte"
+        },
+        {
+          "id": "c",
+          "text": "En dehors de ]2 ; 7[, l'entreprise fait un bénéfice"
+        },
+        {
+          "id": "d",
+          "text": "Sur ]2 ; 7[, le bénéfice est faible mais positif"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au-dessous de l'axe des abscisses veut dire r(x) < 0 : c'est une perte. « Le résultat diminue » parle du sens de variation : une perte peut très bien se réduire. Rien n'est dit en dehors de ]2 ; 7[. Un bénéfice, même faible, serait au-dessus de l'axe.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces inéquations a pour ensemble de solutions ]−∞ ; −3] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x ≥ 6"
+        },
+        {
+          "id": "b",
+          "text": "−2x > 6",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "c",
+          "text": "−2x ≤ 6",
+          "misconceptionTag": "math.alg.inequation-sens-non-inverse"
+        },
+        {
+          "id": "d",
+          "text": "−2x ≥ 6"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "−2x ≥ 6 : on divise par −2, le sens s'inverse, x ≤ −3. −2x ≤ 6 donne x ≥ −3 : on croit trouver x ≤ −3 si on oublie d'inverser. −2x > 6 donne x < −3, sans −3. 2x ≥ 6 donne x ≥ 3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "A(x) et B(x) sont les prix, en DT, de x affiches chez deux imprimeurs A et B. Le tableau donne le signe de leur différence.\n| x | 0 |  | 20 |  | 80 |  | +∞ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| A(x) − B(x) |  | + | 0 | − | 0 | + |  |\nPour quelles valeurs de x l'imprimeur A est-il strictement moins cher que B ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]20 ; 80["
+        },
+        {
+          "id": "b",
+          "text": "[20 ; 80]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "c",
+          "text": "[0 ; 20[ ∪ ]80 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "]80 ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "A est moins cher quand A(x) < B(x), donc quand A(x) − B(x) est négatif : c'est la colonne « − », entre 20 et 80. En 20 et en 80 la différence est nulle, les deux prix sont égaux : on exclut ces valeurs. [0 ; 20[ ∪ ]80 ; +∞[ réunit les colonnes « + », où A est le plus cher. ]80 ; +∞[ n'en garde qu'une.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un atelier fabrique x tonnes de savon par mois, avec x ≥ 0. Il fait un bénéfice seulement si x est dans ]2 ; 5[.\nQuelle expression peut donner son résultat, en milliers de DT (positif pour un bénéfice) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x − 2)(x − 5)"
+        },
+        {
+          "id": "b",
+          "text": "(x − 2)(5 − x)"
+        },
+        {
+          "id": "c",
+          "text": "(x + 2)(x − 5)"
+        },
+        {
+          "id": "d",
+          "text": "(2 − x)(x + 5)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Entre 2 et 5, x − 2 et 5 − x sont tous deux positifs, donc (x − 2)(5 − x) > 0 ; ailleurs leurs signes sont contraires. (x − 2)(x − 5) est négatif entre 2 et 5. (x + 2)(x − 5) est positif seulement après 5 quand x ≥ 0. (2 − x)(x + 5) est positif avant 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "x est un réel strictement inférieur à −1.\nÀ quoi est égal |x + 1| + 3 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "x + 4",
+          "misconceptionTag": "math.num.valeur-absolue-signe-du-contenu-non-teste"
+        },
+        {
+          "id": "b",
+          "text": "−x − 4"
+        },
+        {
+          "id": "c",
+          "text": "−x + 4",
+          "misconceptionTag": "math.alg.moins-devant-parenthese"
+        },
+        {
+          "id": "d",
+          "text": "−x + 2"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x < −1, donc x + 1 est négatif et |x + 1| = −(x + 1) = −x − 1. On ajoute 3 : −x + 2. x + 4 enlève les barres sans regarder le signe. −x + 4 change seulement le signe de x. −x − 4 change aussi le signe du 3, qui est hors des barres.",
+      "difficulty": 2
+    }
+  ]
+}

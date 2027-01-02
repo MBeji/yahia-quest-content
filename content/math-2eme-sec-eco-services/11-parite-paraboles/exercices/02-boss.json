@@ -1,0 +1,132 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître du sommet",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un site de petites annonces a n milliers d'abonnés. En centaines de DT par mois, sa recette est R(n) = an² et sa dépense D(n) = 2n + 24. Avec 8 milliers d'abonnés, son bénéfice est nul.\nCalcule, en DT, son bénéfice mensuel avec 12 milliers d'abonnés.",
+      "answerKey": {
+        "value": 4200,
+        "unit": "DT"
+      },
+      "explanation": "Bénéfice nul pour n = 8 : 64a = 2 × 8 + 24 = 40, donc a = 40/64 = 0,625. Pour n = 12 : R(12) = 0,625 × 144 = 90 et D(12) = 48. Le bénéfice est 90 − 48 = 42 centaines de DT, soit 4 200 DT. Répondre 42 oublie l'unité.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "f est une fonction paire définie sur [−5 ; 5]. Elle est strictement décroissante sur [0 ; 5].\nQuelle affirmation est certainement vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(−4) < f(−2)"
+        },
+        {
+          "id": "b",
+          "text": "f(−3) > f(1)"
+        },
+        {
+          "id": "c",
+          "text": "f(−5) = −f(5)",
+          "misconceptionTag": "math.fn.axe-et-centre-de-symetrie-confondus"
+        },
+        {
+          "id": "d",
+          "text": "f(−4) > f(−2)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "f(−4) = f(4) et f(−2) = f(2). Comme f décroît strictement sur [0 ; 5], f(4) < f(2) : donc f(−4) < f(−2). Écrire f(−4) > f(−2) croit que f décroît aussi avant 0. f(−3) = f(3) est plus petit que f(1). f(−5) = −f(5) est la règle des fonctions impaires.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour un billet à p DT, la recette d'un musée, en DT par jour, est :\nr(p) = −50(p − 9)² + 4 050\nAujourd'hui, le billet coûte 12 DT. Le directeur note x le changement de prix, en DT : p = 12 + x, avec x < 0 pour une baisse. Il trace la recette en fonction de x.\nQuel est le sommet de sa parabole ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(−3 ; 4 050)"
+        },
+        {
+          "id": "b",
+          "text": "(3 ; 4 050)",
+          "misconceptionTag": "math.fn.translation-sens-inverse"
+        },
+        {
+          "id": "c",
+          "text": "(9 ; 4 050)"
+        },
+        {
+          "id": "d",
+          "text": "(21 ; 4 050)"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On remplace p par 12 + x : p − 9 = x + 3, donc la recette est −50(x + 3)² + 4 050. La parenthèse s'annule pour x = −3 : le sommet est (−3 ; 4 050). Contrôle : une baisse de 3 DT donne un billet à 9 DT, le prix de la plus grande recette. (3 ; 4 050) lit le signe écrit dans x + 3. (9 ; 4 050) donne le prix p, et non le changement x. (21 ; 4 050) ajoute 12 à 9 au lieu de le retrancher.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour un prix de x DT, le bénéfice d'un artisan, en DT par jour, est :\nB(x) = −2(x − 15)² + 200\nPour quels prix x ≥ 0 son bénéfice est-il d'au moins 150 DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; 20]",
+          "misconceptionTag": "math.num.racine-carree-negative-oubliee"
+        },
+        {
+          "id": "b",
+          "text": "[2,5 ; 27,5]",
+          "misconceptionTag": "math.num.racine-confondue-avec-moitie"
+        },
+        {
+          "id": "c",
+          "text": "[5 ; 25]"
+        },
+        {
+          "id": "d",
+          "text": "[10 ; 20]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "−2(x − 15)² ≥ −50 donne (x − 15)² ≤ 25, en divisant par −2. Donc −5 ≤ x − 15 ≤ 5, soit 10 ≤ x ≤ 20. Contrôle : B(10) = B(20) = 150. [0 ; 20] oublie que x − 15 peut valoir −5. [2,5 ; 27,5] prend la moitié de 25 au lieu de sa racine carrée. [5 ; 25] donne les prix où B(x) ≥ 0.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le bénéfice d'une salle de jeux, en DT, pour un prix d'entrée de x DT, est de la forme :\nB(x) = a(x + b)² + c\nIl vaut 300 DT pour une entrée à 12 DT, et aussi 300 DT pour une entrée à 20 DT. Le plus grand bénéfice possible est 460 DT.\nCalcule B(19), en DT.",
+      "answerKey": {
+        "value": 370,
+        "unit": "DT"
+      },
+      "explanation": "12 et 20 ont la même image, donc l'axe de la parabole passe au milieu : x = 16. Le plus grand bénéfice est au sommet (16 ; 460) : B(x) = a(x − 16)² + 460. B(12) = 300 donne 16a = −160, donc a = −10. Enfin B(19) = −10 × 9 + 460 = 370 DT.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un atelier solidaire fabrique x centaines de savons. En centaines de DT, son coût est C(x) = x². Sa recette est R(x) = 3x + 10, car il reçoit une aide fixe de 10. On pourra développer (x + 2)(x − 5).\nPour quelles valeurs de x l'atelier fait-il un bénéfice ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0 ; 5["
+        },
+        {
+          "id": "b",
+          "text": "]−2 ; 5[",
+          "misconceptionTag": "math.alg.solution-hors-contrainte-gardee"
+        },
+        {
+          "id": "c",
+          "text": "]2 ; 5[",
+          "misconceptionTag": "math.alg.produit-nul-racine-signe-non-oppose"
+        },
+        {
+          "id": "d",
+          "text": "]5 ; +∞["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "C(x) − R(x) = x² − 3x − 10 = (x + 2)(x − 5). Il y a bénéfice quand ce produit est négatif : −2 < x < 5. Comme x est une quantité, x ≥ 0, et on garde [0 ; 5[. ]−2 ; 5[ accepte des quantités négatives. ]2 ; 5[ lit 2 dans x + 2, qui s'annule en −2. ]5 ; +∞[ donne les pertes : pour x = 6, le coût est 36 et la recette 28.",
+      "difficulty": 3
+    }
+  ]
+}

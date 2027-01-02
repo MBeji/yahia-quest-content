@@ -1,0 +1,156 @@
+{
+  "title": "Test de compréhension ⭐ : Proportion et partages",
+  "questions": [
+    {
+      "prompt": "Un marchand vend le même tissu à un prix fixe par mètre. Une seule de ses quatre étiquettes contient une erreur.\n\n| Longueur (m) | 2 | 5 | 8 | 12 |\n| --- | --- | --- | --- | --- |\n| Prix (DT) | 17 | 42,5 | 64 | 102 |\n\nQuelle correction doit-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pour 8 m : 68 DT au lieu de 64 DT"
+        },
+        {
+          "id": "b",
+          "text": "Pour 2 m : 16 DT au lieu de 17 DT"
+        },
+        {
+          "id": "c",
+          "text": "Pour 5 m : 40 DT au lieu de 42,500 DT"
+        },
+        {
+          "id": "d",
+          "text": "Pour 12 m : 96 DT au lieu de 102 DT"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Prix par mètre : 17/2 = 8,5 ; 42,5/5 = 8,5 ; 64/8 = 8 ; 102/12 = 8,5. Trois quotients sont égaux à 8,5, un seul diffère : 8 m doivent coûter 8 × 8,5 = 68 DT. Écrire 16, 40 ou 96 DT, c'est appliquer 8 DT le mètre, le prix de la seule étiquette fausse : il faudrait alors corriger les trois autres.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans une proportion, les termes extrêmes sont 4 et 15, les termes moyens sont 6 et 10.\nQuelle est cette proportion ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4/6 = 10/15"
+        },
+        {
+          "id": "b",
+          "text": "6/4 = 15/10"
+        },
+        {
+          "id": "c",
+          "text": "4/6 = 15/10"
+        },
+        {
+          "id": "d",
+          "text": "4/15 = 6/10"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Dans a/b = c/d, les extrêmes sont a et d, les moyens b et c. Dans 4/6 = 10/15, les extrêmes sont 4 et 15, et 4 × 15 = 6 × 10 = 60. L'égalité 6/4 = 15/10 est vraie, mais ses extrêmes sont 6 et 10. Les écritures 4/6 = 15/10 et 4/15 = 6/10 sont fausses : 4 × 10 = 40, alors que 6 × 15 = 90.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un bureau de change, 80 euros valent 268 DT. Le taux est le même pour toutes les sommes.\nQuel calcul donne le nombre d'euros que l'on obtient pour 500 DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "500 × 268/80"
+        },
+        {
+          "id": "b",
+          "text": "80 × 268/500"
+        },
+        {
+          "id": "c",
+          "text": "80 + 500 − 268",
+          "misconceptionTag": "math.prop.additive-au-lieu-de-multiplicative"
+        },
+        {
+          "id": "d",
+          "text": "500 × 80/268"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "L'inconnue est en euros : 268 → 80 et 500 → x, donc x = 500 × 80/268 ≈ 149 euros. 500 × 268/80 convertit 500 euros en dinars. 80 + 500 − 268 ajoute l'écart en dinars à des euros. 80 × 268/500 donne moins de 80 euros, alors que l'on échange plus de 268 DT.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Chez un imprimeur, le prix d'une affiche carrée est proportionnel à son aire. Une grande affiche coûte 4 fois le prix d'une petite.\nPar combien faut-il multiplier le côté de la petite affiche pour obtenir celui de la grande ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Par 2"
+        },
+        {
+          "id": "b",
+          "text": "Par 4",
+          "misconceptionTag": "math.mes.echelle-aire-rapport-non-carre"
+        },
+        {
+          "id": "c",
+          "text": "Par 8"
+        },
+        {
+          "id": "d",
+          "text": "Par 16"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Le prix est proportionnel au carré du côté. Si le côté est multiplié par n, le prix est multiplié par n². On veut n² = 4 avec n positif, donc n = 2. Un côté 4 fois plus grand donnerait un prix 16 fois plus élevé : la longueur et l'aire ne grandissent pas au même rythme.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On partage une somme entre trois personnes, en parts proportionnelles à 5, 6 et 9. La deuxième personne reçoit 90 DT.\nQuelle somme a-t-on partagée ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "210 DT",
+          "misconceptionTag": "math.frac.rapport-denominateur-mal-choisi"
+        },
+        {
+          "id": "b",
+          "text": "270 DT"
+        },
+        {
+          "id": "c",
+          "text": "300 DT"
+        },
+        {
+          "id": "d",
+          "text": "1 800 DT",
+          "misconceptionTag": "math.alg.coefficient-non-divise"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La deuxième part vaut 6k = 90, donc k = 15. La somme est (5 + 6 + 9) × 15 = 20 × 15 = 300 DT. 210 DT suppose que la deuxième reçoit 6/14 du total : 14 = 5 + 9 est la somme des deux autres nombres, pas celle des trois. 270 DT suppose trois parts égales à 90. 1 800 DT prend k = 90 sans diviser par 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un éleveur a une réserve de foin qui nourrit 12 vaches pendant 30 jours. Toutes les vaches mangent la même quantité chaque jour.\nIl veut que la réserve dure 40 jours. Que doit-il faire dès le premier jour ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ajouter 4 vaches",
+          "misconceptionTag": "math.num.grandeurs-inversement-proportionnelles"
+        },
+        {
+          "id": "b",
+          "text": "Retirer 3 vaches"
+        },
+        {
+          "id": "c",
+          "text": "Retirer 9 vaches",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "Retirer 10 vaches",
+          "misconceptionTag": "math.prop.additive-au-lieu-de-multiplicative"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La réserve ne change pas : 12 × 30 = 360 rations d'une vache pour un jour. Pour tenir 40 jours : 360/40 = 9 vaches, donc il en retire 12 − 9 = 3. Ajouter 4 vaches vient de la règle de trois, 12 × 40/30 = 16 : plus de vaches videraient la réserve plus vite. En retirer 10 parce qu'il y a 10 jours de plus mélange des jours et des vaches. 9 est le nombre de vaches qui restent.",
+      "difficulty": 2
+    }
+  ]
+}

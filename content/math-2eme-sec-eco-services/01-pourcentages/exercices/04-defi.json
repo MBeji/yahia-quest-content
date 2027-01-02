@@ -1,0 +1,133 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : Les comptes à rebours",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Pour fabriquer une table, un menuisier dépense 60 % du coût en bois et 40 % en main-d'œuvre. Le prix du bois augmente de 15 %, celui de la main-d'œuvre de 5 %.\nDe quel pourcentage le coût de la table augmente-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 %",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "b",
+          "text": "11 %"
+        },
+        {
+          "id": "c",
+          "text": "20 %"
+        },
+        {
+          "id": "d",
+          "text": "20,75 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour un coût de départ de 100 DT : bois 60 × 1,15 = 69 DT, main-d'œuvre 40 × 1,05 = 42 DT, total 111 DT. Le coût augmente de 11 %. L'erreur classique, 10 %, fait la moyenne simple des deux taux, alors que le bois pèse plus lourd. 20,75 % multiplie 1,15 par 1,05, comme si les deux hausses portaient l'une après l'autre sur tout le coût.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un agriculteur relève sa production de blé et la surface semée.\n\n| Année | Production (t) | Surface (ha) |\n| --- | --- | --- |\n| 2020 | 240 | 120 |\n| 2021 | 250 | 100 |\n| 2022 | 270 | 150 |\n| 2023 | 330 | 150 |\n\nLe rendement est la production par hectare. Quel est l'indice du rendement de 2023, base 100 en 2020, arrondi au dixième ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "90,9",
+          "misconceptionTag": "math.stat.coefficient-multiplicateur-a-l-envers"
+        },
+        {
+          "id": "b",
+          "text": "110,0"
+        },
+        {
+          "id": "c",
+          "text": "112,5",
+          "misconceptionTag": "math.stat.ecart-d-indices-pris-pour-taux"
+        },
+        {
+          "id": "d",
+          "text": "137,5",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Rendement de 2020 : 240/120 = 2 t/ha. Rendement de 2023 : 330/150 = 2,2 t/ha. L'indice est 100 × 2,2/2 = 110,0. L'erreur classique, 137,5, est l'indice de la production seule : la surface a augmenté aussi (indice 125). 112,5 soustrait ces deux indices au lieu de les diviser (137,5/125 = 1,1). 90,9 divise la base par l'année.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un café augmente de 25 % le prix de sa tasse. Le nombre de tasses vendues baisse alors, mais la recette augmente quand même de 5 %. La recette est le prix d'une tasse multiplié par le nombre de tasses.\nDe quel pourcentage le nombre de tasses vendues a-t-il baissé ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16 %"
+        },
+        {
+          "id": "b",
+          "text": "19 %"
+        },
+        {
+          "id": "c",
+          "text": "20 %"
+        },
+        {
+          "id": "d",
+          "text": "84 %",
+          "misconceptionTag": "math.percent.of-confused-with-off"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les coefficients se multiplient : 1,25 × k = 1,05, donc k = 1,05/1,25 = 0,84 : une baisse de 16 %. L'erreur classique, 20 %, soustrait les taux (25 − 5). 84 % est la part des tasses encore vendues. 19 % vient du quotient inversé 1,25/1,05 ≈ 1,19.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un loyer a augmenté trois années de suite, toujours du même taux. Après les deux premières hausses, son indice était 121, base 100 au départ. Après la troisième, il vaut 532,400 DT.\nQuel était le loyer de départ, en DT ?",
+      "answerKey": {
+        "value": 400,
+        "unit": "DT"
+      },
+      "explanation": "L'indice 121 donne (1 + x/100)² = 1,21, avec 1 + x/100 positif : 1 + x/100 = 1,1. Les trois hausses multiplient par 1,21 × 1,1 = 1,331, donc le loyer de départ était 532,400/1,331 = 400 DT. L'erreur classique partage 21 % en deux et prend 10,5 % par an.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Dans une feuille de calcul, B2 à B5 contiennent les ventes de quatre années successives. B2 contient 240, mais B4 a été effacée par erreur.\n• C5 contient l'indice de B5, base 100 pour la valeur de B2, et affichait 130.\n• D5 contient =B5/B4*100-100 et affichait 4.\nQuelle valeur B4 contenait-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "312",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "300"
+        },
+        {
+          "id": "c",
+          "text": "299,52",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "d",
+          "text": "249,6"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "C5 est l'indice de B5, base B2 : B5 = 240 × 1,3 = 312. D5 est l'évolution en % de B4 à B5 : B5 = B4 × 1,04, donc B4 = 312/1,04 = 300. L'erreur classique, 299,52, retire 4 % à 312, alors que les 4 % se comptent sur B4. 312 est la valeur de B5. 249,6 applique les 4 % à B2.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une machine perd chaque année entre 10 % et 20 % de la valeur qu'elle avait au début de l'année. Deux ans après l'achat, elle vaut 5 184 DT.\nOn encadre son prix d'achat par la plus petite et la plus grande valeur possibles. Quelle est l'amplitude de cet encadrement, en DT ?",
+      "answerKey": {
+        "value": 1700,
+        "unit": "DT"
+      },
+      "explanation": "Si elle a perdu 10 % par an, le prix d'achat est 5 184/(0,9 × 0,9) = 5 184/0,81 = 6 400 DT. Si elle a perdu 20 % par an, il est 5 184/(0,8 × 0,8) = 5 184/0,64 = 8 100 DT. Donc 6 400 ≤ P ≤ 8 100, d'amplitude 8 100 − 6 400 = 1 700 DT. L'erreur classique additionne les taux et divise par 0,8 et par 0,6, ce qui donne 6 480 et 8 640.",
+      "difficulty": 3
+    }
+  ]
+}

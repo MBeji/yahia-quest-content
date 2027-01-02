@@ -1,0 +1,157 @@
+{
+  "title": "Test de compréhension ⭐ : Les pourcentages",
+  "questions": [
+    {
+      "prompt": "Lequel de ces nombres a pour arrondi à 10⁻² près le nombre 5,30 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5,2500",
+          "misconceptionTag": "math.num.arrondi-au-mauvais-rang"
+        },
+        {
+          "id": "b",
+          "text": "5,2949"
+        },
+        {
+          "id": "c",
+          "text": "5,2953"
+        },
+        {
+          "id": "d",
+          "text": "5,3051",
+          "misconceptionTag": "math.num.arrondi-par-troncature"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour 5,2953, on garde 5,29 ; le chiffre suivant est 5, donc on ajoute 1 au dernier 9 : 5,30. 5,2500 donne 5,3 seulement à 10⁻¹ près. 5,2949 donne 5,29, car seul le chiffre suivant, 4, compte. 5,3051 donne 5,31 : le couper à 5,30, ce n'est pas l'arrondir.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une entreprise emploie 24 cadres et 96 autres salariés.\nQuel pourcentage de tout le personnel les cadres représentent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "20 %"
+        },
+        {
+          "id": "b",
+          "text": "24 %",
+          "misconceptionTag": "math.prop.pourcentage-recopie-comme-resultat"
+        },
+        {
+          "id": "c",
+          "text": "25 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "d",
+          "text": "80 %",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La base est tout le personnel : 24 + 96 = 120. Les cadres représentent 24/120 = 0,2, soit 20 %. 25 % compare les cadres aux 96 autres salariés ; 24 % recopie l'effectif ; 80 % est la part des autres salariés.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Pour une promotion, le logiciel de caisse remplace chaque prix P par le prix suivant :\nP × 0,65\nQuelle affiche correspond à ce réglage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Remise de 65 %",
+          "misconceptionTag": "math.percent.of-confused-with-off"
+        },
+        {
+          "id": "b",
+          "text": "Remise de 35 %"
+        },
+        {
+          "id": "c",
+          "text": "Remise de 6,5 %"
+        },
+        {
+          "id": "d",
+          "text": "Remise de 0,35 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1 − t/100 = 0,65 donne t/100 = 0,35, donc une remise de 35 %. Le client paie 65 % du prix : 65 % est ce qui reste, pas ce qu'on retire. 0,35 % confond le nombre 0,35 et le taux, qui vaut 100 fois plus.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "En dix ans, le loyer d'un local commercial a été multiplié par 3,2.\nDe quel pourcentage a-t-il augmenté ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "320 %"
+        },
+        {
+          "id": "b",
+          "text": "220 %"
+        },
+        {
+          "id": "c",
+          "text": "32 %"
+        },
+        {
+          "id": "d",
+          "text": "2,2 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "1 + t/100 = 3,2 donne t/100 = 2,2, donc t = 220. Le nouveau loyer représente 320 % de l'ancien, mais l'ancien compte déjà pour 100 %. 2,2 % oublie de multiplier par 100. 32 % déplace mal la virgule de 3,2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un prix P augmente de 6 %, puis baisse de 25 %.\nQuelle expression donne le prix final ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "P × 1,6 × 0,75"
+        },
+        {
+          "id": "b",
+          "text": "P × 1,06 × 0,25",
+          "misconceptionTag": "math.percent.of-confused-with-off"
+        },
+        {
+          "id": "c",
+          "text": "P × 0,81"
+        },
+        {
+          "id": "d",
+          "text": "P × 1,06 × 0,75"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "+ 6 % multiplie par 1,06 et − 25 % multiplie par 0,75 ; les coefficients se multiplient : P × 1,06 × 0,75. P × 0,81 additionne les taux (6 − 25 = −19). 0,25 donne la baisse au lieu du prix qui reste. 1,6 correspond à + 60 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "En 2024, deux boulangeries ont toutes les deux l'indice 120 pour leur chiffre d'affaires, base 100 en 2020.\nQue peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elles ont le même chiffre d'affaires en 2024"
+        },
+        {
+          "id": "b",
+          "text": "Chaque chiffre d'affaires a augmenté de 120 %",
+          "misconceptionTag": "math.stat.indice-pris-pour-taux-d-evolution"
+        },
+        {
+          "id": "c",
+          "text": "Leurs chiffres d'affaires ont augmenté du même taux"
+        },
+        {
+          "id": "d",
+          "text": "Leurs chiffres d'affaires ont gagné autant de dinars"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'indice 120 dit que chaque chiffre d'affaires de 2024 vaut 1,2 fois celui de 2020 : + 20 % pour les deux. Il ne dit rien des montants : 100 000 DT devenus 120 000 DT et 50 000 DT devenus 60 000 DT donnent le même indice, sans la même valeur ni le même gain. 120 % de hausse oublie que la base compte pour 100.",
+      "difficulty": 2
+    }
+  ]
+}

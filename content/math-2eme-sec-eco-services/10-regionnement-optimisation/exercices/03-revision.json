@@ -1,0 +1,179 @@
+{
+  "title": "📚 Révision ⭐⭐ : L'arpenteur des régions",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Un atelier veut fabriquer 18 objets A et 10 objets B.\n| | Panneaux | Heures | Vernis |\n| --- | --- | --- | --- |\n| Un objet A | 2 | 4 | 0,5 L |\n| Un objet B | 3 | 2 | 1 L |\n| Stock | 65 | 92 | 20 L |\nCette production est-elle possible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oui, les stocks suffisent"
+        },
+        {
+          "id": "b",
+          "text": "Non, il manque seulement des panneaux"
+        },
+        {
+          "id": "c",
+          "text": "Non, il manque seulement des heures"
+        },
+        {
+          "id": "d",
+          "text": "Non, il manque des panneaux et des heures"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Panneaux : 36 + 30 = 66, et 66 > 65. Heures : 72 + 20 = 92, exactement le stock ; l'égalité est permise, il ne manque pas d'heures. Vernis : 9 + 10 = 19 L ≤ 20 L. Seuls les panneaux bloquent la production : il en manque un. Répondre « oui » après avoir contrôlé les heures et le vernis ne suffit pas.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "La région coloriée, bords compris, représente les productions possibles d'un atelier : x tables et y bancs, en nombres entiers.\n<svg viewBox=\"0 0 320 260\"><title>Région des productions permises</title><polygon points=\"24,236 241.6,236 214.4,156.5 24,63.8\" fill=\"#cfe9df\"/><line x1=\"24\" y1=\"236\" x2=\"24\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"51.2\" y1=\"236\" x2=\"51.2\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"78.4\" y1=\"236\" x2=\"78.4\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"105.6\" y1=\"236\" x2=\"105.6\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"132.8\" y1=\"236\" x2=\"132.8\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"160\" y1=\"236\" x2=\"160\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"187.2\" y1=\"236\" x2=\"187.2\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"214.4\" y1=\"236\" x2=\"214.4\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"241.6\" y1=\"236\" x2=\"241.6\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"268.8\" y1=\"236\" x2=\"268.8\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"296\" y1=\"236\" x2=\"296\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"236\" x2=\"296\" y2=\"236\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"209.5\" x2=\"296\" y2=\"209.5\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"183\" x2=\"296\" y2=\"183\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"156.5\" x2=\"296\" y2=\"156.5\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"130\" x2=\"296\" y2=\"130\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"103.5\" x2=\"296\" y2=\"103.5\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"77\" x2=\"296\" y2=\"77\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"50.5\" x2=\"296\" y2=\"50.5\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"24\" x2=\"296\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"236\" x2=\"296\" y2=\"236\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"24\" y1=\"236\" x2=\"24\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"296,236 289,232.5 289,239.5\" fill=\"#0f172a\"/><polygon points=\"24,24 20.5,31 27.5,31\" fill=\"#0f172a\"/><line x1=\"51.2\" y1=\"233\" x2=\"51.2\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"51.2\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"78.4\" y1=\"233\" x2=\"78.4\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"78.4\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"105.6\" y1=\"233\" x2=\"105.6\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"105.6\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"132.8\" y1=\"233\" x2=\"132.8\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"132.8\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"160\" y1=\"233\" x2=\"160\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"160\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"187.2\" y1=\"233\" x2=\"187.2\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"187.2\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"214.4\" y1=\"233\" x2=\"214.4\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"214.4\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">7</text><line x1=\"241.6\" y1=\"233\" x2=\"241.6\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"241.6\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"268.8\" y1=\"233\" x2=\"268.8\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"268.8\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9</text><line x1=\"21\" y1=\"209.5\" x2=\"27\" y2=\"209.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"213.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"21\" y1=\"183\" x2=\"27\" y2=\"183\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"187\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"21\" y1=\"156.5\" x2=\"27\" y2=\"156.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"160.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"21\" y1=\"130\" x2=\"27\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"134\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"21\" y1=\"103.5\" x2=\"27\" y2=\"103.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"107.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"21\" y1=\"77\" x2=\"27\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"81\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"21\" y1=\"50.5\" x2=\"27\" y2=\"50.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"54.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">7</text><text x=\"292\" y=\"229\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"32\" y=\"32\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><polygon points=\"24,236 241.6,236 214.4,156.5 24,63.8\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>\nL'atelier fabrique 4 tables. Combien de bancs peut-il fabriquer au maximum ?",
+      "answerKey": {
+        "value": 4,
+        "unit": "bancs"
+      },
+      "explanation": "On se place à x = 4 et on monte jusqu'au bord de la région : on lit y = 4,5. Un demi-banc n'a pas de sens, et 5 bancs donneraient un point hors de la région. Le maximum est donc 4 bancs. Arrondir 4,5 à 5 est l'erreur classique.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel système a pour ensemble de solutions l'intérieur de la figure coloriée, bords exclus ?\n<svg viewBox=\"0 0 320 210\"><title>Quadrilatère colorié</title><polygon points=\"268.8,105 160,51 51.2,105 160,159\" fill=\"#cfe9df\"/><line x1=\"24\" y1=\"186\" x2=\"24\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"51.2\" y1=\"186\" x2=\"51.2\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"78.4\" y1=\"186\" x2=\"78.4\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"105.6\" y1=\"186\" x2=\"105.6\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"132.8\" y1=\"186\" x2=\"132.8\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"160\" y1=\"186\" x2=\"160\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"187.2\" y1=\"186\" x2=\"187.2\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"214.4\" y1=\"186\" x2=\"214.4\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"241.6\" y1=\"186\" x2=\"241.6\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"268.8\" y1=\"186\" x2=\"268.8\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"296\" y1=\"186\" x2=\"296\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"186\" x2=\"296\" y2=\"186\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"159\" x2=\"296\" y2=\"159\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"132\" x2=\"296\" y2=\"132\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"105\" x2=\"296\" y2=\"105\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"78\" x2=\"296\" y2=\"78\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"51\" x2=\"296\" y2=\"51\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"24\" x2=\"296\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"105\" x2=\"296\" y2=\"105\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"186\" x2=\"160\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"296,105 289,101.5 289,108.5\" fill=\"#0f172a\"/><polygon points=\"160,24 156.5,31 163.5,31\" fill=\"#0f172a\"/><line x1=\"51.2\" y1=\"102\" x2=\"51.2\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"51.2\" y=\"119\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−4</text><line x1=\"105.6\" y1=\"102\" x2=\"105.6\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"105.6\" y=\"119\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"132.8\" y1=\"102\" x2=\"132.8\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"132.8\" y=\"119\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"187.2\" y1=\"102\" x2=\"187.2\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"187.2\" y=\"119\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"214.4\" y1=\"102\" x2=\"214.4\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"214.4\" y=\"119\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"268.8\" y1=\"102\" x2=\"268.8\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"268.8\" y=\"119\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"157\" y1=\"159\" x2=\"163\" y2=\"159\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"163\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−2</text><line x1=\"157\" y1=\"132\" x2=\"163\" y2=\"132\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"136\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">−1</text><line x1=\"157\" y1=\"78\" x2=\"163\" y2=\"78\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"82\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"157\" y1=\"51\" x2=\"163\" y2=\"51\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"154\" y=\"55\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><text x=\"292\" y=\"98\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"168\" y=\"32\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><polygon points=\"268.8,105 160,51 51.2,105 160,159\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+      "options": [
+        {
+          "id": "a",
+          "text": "−4 < 2x + y < 4 et −4 < 2x − y < 4"
+        },
+        {
+          "id": "b",
+          "text": "−4 < x < 4 et −2 < y < 2"
+        },
+        {
+          "id": "c",
+          "text": "−2 < x + 2y < 2 et −2 < x − 2y < 2"
+        },
+        {
+          "id": "d",
+          "text": "−4 < x + 2y < 4 et −4 < x − 2y < 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Le bord qui passe par (4 ; 0) et (0 ; 2) a pour équation x + 2y = 4. Le bord opposé, par (−4 ; 0) et (0 ; −2), est x + 2y = −4. Les deux autres bords sont x − 2y = 4 et x − 2y = −4. O est à l'intérieur et donne 0, compris entre −4 et 4. Avec 2x + y, la figure couperait l'axe des abscisses en 2. « −4 < x < 4 et −2 < y < 2 » décrit un rectangle. Avec ±2, le bord passerait par (2 ; 0).",
+      "difficulty": 2
+    },
+    {
+      "type": "ordering",
+      "prompt": "On part de la droite 2x + 3y = 6 et on la fait glisser, toujours parallèle à elle-même, en s'éloignant de O.\nRange ces droites dans l'ordre où elle les rencontre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4x + 6y = 36"
+        },
+        {
+          "id": "b",
+          "text": "x + 1,5y = 8"
+        },
+        {
+          "id": "c",
+          "text": "6x + 9y = 60"
+        },
+        {
+          "id": "d",
+          "text": "2x + 3y = 15"
+        }
+      ],
+      "answerKey": {
+        "order": ["d", "b", "a", "c"]
+      },
+      "explanation": "On écrit chaque équation avec 2x + 3y. 2x + 3y = 15 reste telle quelle. x + 1,5y = 8 se multiplie par 2 : 2x + 3y = 16. 4x + 6y = 36 se divise par 2 : 2x + 3y = 18. 6x + 9y = 60 se divise par 3 : 2x + 3y = 20. La droite qui s'éloigne de O rencontre donc 15, puis 16, 18 et 20. Comparer 8, 15, 36 et 60 sans transformer les équations donne un ordre faux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "On coupe une barre de 12 m en morceaux de 2,3 m et de 1,3 m. Il faut au moins un morceau de 2,3 m et au moins trois morceaux de 1,3 m.\nQuelle est la plus petite longueur perdue possible, en centimètres ?",
+      "answerKey": {
+        "value": 60,
+        "unit": "cm"
+      },
+      "explanation": "Avec x grands et y petits morceaux, la longueur perdue est, en cm, 1 200 − 230x − 130y. Pour x = 1, on loge 7 petits : 1 200 − 230 − 910 = 60. Pour x = 2, 5 petits : 90. Pour x = 3, 3 petits : 120. Pour x = 4, il ne reste la place que de 2 petits. Le minimum est 60 cm. L'erreur classique répond 20 cm, avec 4 grands et 2 petits, en oubliant qu'il faut trois petits morceaux.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise utilise deux machines. Un produit A demande 3 h de M₁ et 5 h de M₂. Un produit B demande 2 h de M₁ et 2 h de M₂. Par mois, M₁ est disponible 100 h et M₂ 150 h. Une panne retire 20 % du temps de M₂.\nL'entreprise doit fabriquer 20 produits B. Combien de produits A peut-elle fabriquer au plus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "24"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "M₂ n'est plus disponible que 150 × 0,8 = 120 h. Avec 20 produits B : M₁ donne 3x + 40 ≤ 100, donc x ≤ 20 ; M₂ donne 5x + 40 ≤ 120, donc x ≤ 16. La limite la plus petite commande : 16. « 20 » est la limite de M₁, et ce serait la réponse sans la panne. « 22 » est la limite de M₂ sans la panne. « 24 » est 120/5, qui oublie les 20 produits B.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Pour x articles P et y articles Q, un commerçant compare trois dépenses, en DT :\n• tout chez A : 9x + 14y + 30\n• tout chez B : 11x + 11y + 60\n• P chez A et Q chez B : 9x + 11y + 90\nDans chaque région ①, ②, ③, un seul de ces modes est le moins cher.\n<svg viewBox=\"0 0 300 260\"><title>Trois régions numérotées</title><line x1=\"24\" y1=\"236\" x2=\"276\" y2=\"236\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"24\" y1=\"236\" x2=\"24\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"276,236 269,232.5 269,239.5\" fill=\"#0f172a\"/><polygon points=\"24,24 20.5,31 27.5,31\" fill=\"#0f172a\"/><line x1=\"55.5\" y1=\"233\" x2=\"55.5\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"55.5\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"87\" y1=\"233\" x2=\"87\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"87\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"118.5\" y1=\"233\" x2=\"118.5\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"118.5\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">15</text><line x1=\"150\" y1=\"233\" x2=\"150\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"150\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"181.5\" y1=\"233\" x2=\"181.5\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"181.5\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">25</text><line x1=\"213\" y1=\"233\" x2=\"213\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"213\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30</text><line x1=\"244.5\" y1=\"233\" x2=\"244.5\" y2=\"239\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"244.5\" y=\"250\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">35</text><line x1=\"21\" y1=\"209.5\" x2=\"27\" y2=\"209.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"213.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"21\" y1=\"183\" x2=\"27\" y2=\"183\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"187\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"21\" y1=\"156.5\" x2=\"27\" y2=\"156.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"160.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">15</text><line x1=\"21\" y1=\"130\" x2=\"27\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"134\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"21\" y1=\"103.5\" x2=\"27\" y2=\"103.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"107.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">25</text><line x1=\"21\" y1=\"77\" x2=\"27\" y2=\"77\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"81\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">30</text><line x1=\"21\" y1=\"50.5\" x2=\"27\" y2=\"50.5\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"54.5\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">35</text><text x=\"272\" y=\"229\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"32\" y=\"32\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><line x1=\"24\" y1=\"183\" x2=\"118.5\" y2=\"130\" stroke=\"#0f6e56\" stroke-width=\"2\"/><line x1=\"118.5\" y1=\"130\" x2=\"276\" y2=\"130\" stroke=\"#0f6e56\" stroke-width=\"2\"/><line x1=\"118.5\" y1=\"130\" x2=\"118.5\" y2=\"24\" stroke=\"#0f6e56\" stroke-width=\"2\"/><text x=\"68.1\" y=\"97.9\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">①</text><text x=\"168.9\" y=\"76.7\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">②</text><text x=\"150\" y=\"203.9\" text-anchor=\"middle\" font-size=\"17\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">③</text></svg>\nIl commandait 30 articles P et 10 articles Q. Il ajoute 20 articles Q. Comment change le mode le moins cher ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De « tout chez B » à « P chez A et Q chez B »"
+        },
+        {
+          "id": "b",
+          "text": "De « tout chez A » à « tout chez B »"
+        },
+        {
+          "id": "c",
+          "text": "De « tout chez A » à « P chez A et Q chez B »"
+        },
+        {
+          "id": "d",
+          "text": "Il ne change pas et reste « tout chez A »"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "(30 ; 10) est dans la région ③. Les dépenses y sont 440, 500 et 470 DT : tout chez A. La nouvelle commande est (30 ; 30), dans la région ②. Les dépenses sont 720, 720 et 690 DT : P chez A et Q chez B. Les 3 DT gagnés sur chaque article Q dépassent alors les 60 DT de la seconde livraison. « Tout chez B » est le mode de la région ①, où il y a peu d'articles P.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un imprimeur dispose de 60 h et de 36 rames de papier. Un lot de catalogues demande 5 h et 1 rame et rapporte 60 DT. Un lot d'affiches demande 3 h et 4 rames et rapporte 50 DT. Il veut strictement moins de lots de catalogues que de lots d'affiches.\nQuel est le bénéfice maximal, en nombres entiers de lots ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "640 DT",
+          "misconceptionTag": "math.num.extremum-demande-ignore"
+        },
+        {
+          "id": "b",
+          "text": "710 DT"
+        },
+        {
+          "id": "c",
+          "text": "770 DT",
+          "misconceptionTag": "math.stat.seuil-strict-borne-incluse"
+        },
+        {
+          "id": "d",
+          "text": "790 DT"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Avec x lots de catalogues et y lots d'affiches : 5x + 3y ≤ 60, x + 4y ≤ 36 et x < y. Pour y = 7 : x < 7, donc x = 6, avec 51 h et 34 rames : 360 + 350 = 710 DT. Pour y = 8 : x ≤ 4, soit 640 DT. Pour y = 9 : x = 0, soit 450 DT. Pour y = 6 : x = 5, soit 600 DT, et moins encore si y diminue. « 770 DT » vient de (7 ; 7), exclu par « strictement moins ». « 790 DT » vient de (9 ; 5), le meilleur choix sans la règle x < y. « 640 DT » est réalisable, mais pas maximal.",
+      "difficulty": 3
+    }
+  ]
+}

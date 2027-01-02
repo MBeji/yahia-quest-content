@@ -1,0 +1,128 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : L'enquête du cabinet d'audit",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise compte 40 salariés, d'âge moyen 43 ans. Huit salariés de 60 ans partent à la retraite le même jour. Ils sont remplacés aussitôt par huit personnes qui ont toutes le même âge, et l'âge moyen descend à 36 ans.\nQuel est l'âge, en années, de chaque personne embauchée ?",
+      "answerKey": {
+        "value": 25,
+        "unit": "ans"
+      },
+      "explanation": "La somme des âges passe de 40 × 43 = 1 720 à 40 × 36 = 1 440 : elle baisse de 280 ans. Chaque remplacement fait donc baisser cette somme de 280/8 = 35 ans, et 60 − 35 = 25 ans. Vérification : 1 720 − 480 + 200 = 1 440. L'erreur classique est de retrancher à 60 la baisse de la moyenne, 7 ans, sans revenir aux sommes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le tableau donne les fréquences cumulées croissantes des achats de 250 clients.\n\n| Achat inférieur à (DT) | 40 | 80 | 120 | 160 |\n| --- | --- | --- | --- | --- |\n| Fréquence cumulée (%) | 30 | 74 | 90 | 100 |\n\nLes achats sont répartis régulièrement dans chaque classe. Le magasin offre un bon de 6 DT à chaque client qui achète pour 100 DT ou plus.\nCombien ces bons coûtent-ils, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "150 DT"
+        },
+        {
+          "id": "b",
+          "text": "270 DT"
+        },
+        {
+          "id": "c",
+          "text": "390 DT"
+        },
+        {
+          "id": "d",
+          "text": "1 230 DT"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "100 est au milieu de [80 ; 120[ : 74 + 16/2 = 82 % des achats sont inférieurs à 100 DT. Il reste 18 % des 250 clients, soit 45 clients, et 45 × 6 = 270 DT. L'erreur classique est de compter les 82 % d'achats inférieurs à 100 DT : 205 × 6 = 1 230 DT. 150 part de 120 DT (10 %), et 390 part de 80 DT (26 %), sans interpolation.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "L'entreprise A emploie 80 ouvriers, de salaire moyen 900 DT, et 20 cadres, de salaire moyen 1 800 DT. L'entreprise B emploie 60 ouvriers, de salaire moyen 860 DT, et des cadres de salaire moyen 1 740 DT.\nÀ partir de combien de cadres le salaire moyen de B dépasse-t-il strictement celui de A ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Moyenne de A : (80 × 900 + 20 × 1 800)/100 = 1 080 DT. Dans B, chaque ouvrier est 220 DT au-dessous de 1 080, chaque cadre 660 DT au-dessus. Il faut 660c > 60 × 220 = 13 200, donc c > 20 : au moins 21 cadres. Avec 20 cadres, les moyennes sont égales. L'erreur classique est de garder la part de cadres de A (20 %, soit 15 cadres sur 75) : B, qui paie moins chaque catégorie, resterait alors au-dessous. 12 prend 20 % des 60 ouvriers.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dix agences sont rangées par chiffre d'affaires croissant, en milliers de DT ; deux valeurs sont effacées :\n22 ; 26 ; 30 ; x ; y\n41 ; 47 ; 52 ; 55 ; 60\nLa moyenne des dix valeurs est 40 et leur médiane est 38.\nCombien vaut x ?",
+      "answerKey": {
+        "value": 32
+      },
+      "explanation": "N = 10 : la médiane est la moyenne des 5ᵉ et 6ᵉ valeurs, (y + 41)/2 = 38, donc y = 35. La somme des dix valeurs est 10 × 40 = 400 ; les huit connues font 333, donc x + y = 67 et x = 67 − 35 = 32. Vérification : 30 ≤ 32 ≤ 35, la liste est bien rangée. L'erreur classique est de donner 35, qui est y.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Les montants des achats d'une boutique se répartissent ainsi.\n\n| Montant (DT) | [0 ; 20[ | [20 ; 40[ | [40 ; 60[ | [60 ; 80[ | [80 ; 100[ |\n| --- | --- | --- | --- | --- | --- |\n| Fréquence (%) | 5 | 20 | 30 | 30 | 15 |\n\nOn calcule X̄ et σ en remplaçant chaque classe par son centre. Les achats sont répartis régulièrement dans chaque classe.\nQuel pourcentage des achats appartient à [X̄ − σ ; X̄ + σ] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "60 %"
+        },
+        {
+          "id": "b",
+          "text": "63 %"
+        },
+        {
+          "id": "c",
+          "text": "80 %"
+        },
+        {
+          "id": "d",
+          "text": "82 %"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "X̄ = 0,05 × 10 + 0,20 × 30 + 0,30 × 50 + 0,30 × 70 + 0,15 × 90 = 56. σ² = 0,05 × 46² + 0,20 × 26² + 0,30 × 6² + 0,30 × 14² + 0,15 × 34² = 484, donc σ = 22 et l'intervalle est [34 ; 78]. Cumul à 34 : 5 + (14/20) × 20 = 19 %. Cumul à 78 : 55 + (18/20) × 30 = 82 %. La part est 82 − 19 = 63 %. L'erreur classique est de s'arrêter à 82 %, la part inférieure à 78 DT. 60 % remplace 34 et 78 par les bornes les plus proches, 40 et 80 ; 80 % prend en entier toutes les classes touchées.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "L'histogramme représente les primes versées par une société à ses vendeurs. Les primes sont réparties régulièrement dans chaque classe.\n<svg viewBox=\"0 0 230 210\"><title>Histogramme des primes versées</title><line x1=\"14\" y1=\"174\" x2=\"14\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"37.3\" y1=\"174\" x2=\"37.3\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"60.7\" y1=\"174\" x2=\"60.7\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"84\" y1=\"174\" x2=\"84\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"107.3\" y1=\"174\" x2=\"107.3\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"130.7\" y1=\"174\" x2=\"130.7\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"154\" y1=\"174\" x2=\"154\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"177.3\" y1=\"174\" x2=\"177.3\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"200.7\" y1=\"174\" x2=\"200.7\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"174\" x2=\"200.7\" y2=\"174\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"150.7\" x2=\"200.7\" y2=\"150.7\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"127.3\" x2=\"200.7\" y2=\"127.3\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"104\" x2=\"200.7\" y2=\"104\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"80.7\" x2=\"200.7\" y2=\"80.7\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"57.3\" x2=\"200.7\" y2=\"57.3\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><line x1=\"14\" y1=\"34\" x2=\"200.7\" y2=\"34\" stroke=\"#cbd5e1\" stroke-width=\"0.9\"/><rect x=\"14\" y=\"127.3\" width=\"46.7\" height=\"46.7\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"60.7\" y=\"104\" width=\"70\" height=\"70\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"130.7\" y=\"57.3\" width=\"23.3\" height=\"116.7\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><rect x=\"154\" y=\"127.3\" width=\"23.3\" height=\"46.7\" fill=\"#0f6e56\" fill-opacity=\"0.25\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"14\" y1=\"174\" x2=\"200.7\" y2=\"174\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><text x=\"14\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"60.7\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">100</text><text x=\"130.7\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">250</text><text x=\"154\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">300</text><text x=\"177.3\" y=\"189\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">350</text><text x=\"115\" y=\"206\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">prime (DT)</text></svg>\nQuelle est la prime médiane, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "145",
+          "misconceptionTag": "math.stat.interpolation-mal-posee"
+        },
+        {
+          "id": "b",
+          "text": "175",
+          "misconceptionTag": "math.stat.mediane-egale-centre-ou-borne-de-la-classe"
+        },
+        {
+          "id": "c",
+          "text": "200"
+        },
+        {
+          "id": "d",
+          "text": "260",
+          "misconceptionTag": "math.stat.histogramme-hauteur-prise-pour-effectif"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'effectif est proportionnel à l'aire : 2 × 2 = 4, 3 × 3 = 9, 5 et 2 carreaux, soit 20 carreaux. La médiane laisse 10 carreaux de chaque côté. Le cumul est 4 à 100 DT et 13 à 250 DT : Mₑ = 100 + (10 − 4)/9 × 150 = 200 DT. L'erreur classique est de prendre les hauteurs 2, 3, 5, 2 pour des effectifs, ce qui donne 260. 145 divise par les 20 carreaux au lieu des 9 de la classe, et 175 est le centre de la classe.",
+      "difficulty": 3
+    }
+  ]
+}

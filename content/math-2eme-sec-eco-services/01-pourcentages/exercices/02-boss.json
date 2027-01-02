@@ -1,0 +1,133 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître des étiquettes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un vélo à 500 DT subit deux baisses successives de même taux. Il coûte alors 405 DT.\nQuel était son prix après la première baisse, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "445,500",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "b",
+          "text": "450"
+        },
+        {
+          "id": "c",
+          "text": "452,500"
+        },
+        {
+          "id": "d",
+          "text": "490"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le coefficient global est 405/500 = 0,81 = k². Comme k est positif, k = √0,81 = 0,9 : chaque baisse est de 10 %, et le prix intermédiaire est 500 × 0,9 = 450 DT. 452,500 DT partage la baisse de 19 % en deux fois 9,5 %. 445,500 DT ajoute 10 % à 405 DT, alors que la baisse se compte sur le prix d'avant. 490 DT retire 10 DT au lieu de 10 %.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une entreprise, 40 % des salariés sont des femmes. 70 % des femmes et 46 % de l'ensemble des salariés ont suivi une formation.\nQuel pourcentage des hommes a suivi une formation ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "18 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "b",
+          "text": "22 %",
+          "misconceptionTag": "math.stat.moyenne-des-moyennes-non-ponderee"
+        },
+        {
+          "id": "c",
+          "text": "30 %"
+        },
+        {
+          "id": "d",
+          "text": "45 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Femmes formées : 0,40 × 0,70 = 0,28, soit 28 % des salariés. Hommes formés : 46 − 28 = 18 % des salariés. Les hommes forment 60 % des salariés : 18/60 = 0,3, soit 30 % des hommes. 18 % est une part de tous les salariés ; 45 % = 18/40 divise par la part des femmes ; 22 % suppose que 46 est la moyenne simple de 70 et 22.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une boutique accorde 10 % de remise sur le total, mais seulement si ce total atteint 200 DT. Un client a payé 189 DT.\nQuel pouvait être le total de ses achats avant remise ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "189 DT seulement"
+        },
+        {
+          "id": "b",
+          "text": "210 DT seulement"
+        },
+        {
+          "id": "c",
+          "text": "189 DT ou bien 210 DT"
+        },
+        {
+          "id": "d",
+          "text": "207,900 DT ou bien 210 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Deux cas. Sans remise : le total est 189 DT, possible car il est inférieur à 200 DT. Avec remise : P × 0,9 = 189, donc P = 210 DT, possible car il dépasse 200 DT. Les deux totaux conviennent. 207,900 DT ajoute 10 % à 189 DT : avec la remise, ce total donnerait 187,110 DT.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Base 100 en 2015, l'indice des prix d'une ville vaut 120 en 2020 et 150 en 2024. De 2020 à 2024, le salaire de Nizar passe de 900 DT à 1 080 DT.\nComment le salaire a-t-il évolué par rapport aux prix sur cette période ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Autant que les prix : 20 % contre 20 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "b",
+          "text": "Moins que les prix : 20 % contre 30 %",
+          "misconceptionTag": "math.stat.ecart-d-indices-pris-pour-taux"
+        },
+        {
+          "id": "c",
+          "text": "Moins que les prix : 20 % contre 25 %"
+        },
+        {
+          "id": "d",
+          "text": "Moins que les prix : 20 % contre 50 %"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Salaire : 1 080/900 = 1,2, soit + 20 %. Prix : 150/120 = 1,25, soit + 25 %. Le salaire a moins augmenté que les prix : pour les suivre, il aurait dû atteindre 900 × 1,25 = 1 125 DT. 30 est l'écart des deux indices ; 50 % est la hausse depuis 2015 ; 20 % pour les prix divise l'écart 30 par l'indice d'arrivée 150.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un commerçant achète une lampe 40 DT. Il ajoute un bénéfice de 25 % du prix d'achat, puis la TVA de 18 %, et veut encaisser exactement ce prix TTC. Mais il souhaite annoncer une remise de 20 % sur l'étiquette.\nQuel prix TTC doit-il écrire sur l'étiquette, avant remise, en DT ?",
+      "answerKey": {
+        "value": 73.75,
+        "unit": "DT"
+      },
+      "explanation": "Prix à encaisser : 40 × 1,25 × 1,18 = 59 DT. Le prix P de l'étiquette vérifie P × 0,8 = 59, donc P = 59/0,8 = 73,750 DT (73,75). Ajouter 20 % à 59 DT donnerait 70,800 DT ; après la remise de 20 %, il n'encaisserait que 56,640 DT.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un magasin annonce « TVA offerte » : le client paie le prix hors taxe au lieu du prix TTC. La TVA est de 18 %.\nÀ quelle remise sur le prix TTC cette offre équivaut-elle ? Donne le taux en %, arrondi à 10⁻² près.",
+      "answerKey": {
+        "value": 15.25,
+        "tolerance": 0.005,
+        "unit": "%"
+      },
+      "explanation": "TTC = HT × 1,18, donc HT = TTC × 1/1,18 ≈ TTC × 0,84746. La remise est de 1 − 0,84746 ≈ 0,15254, soit 15,25 %. Ce n'est pas 18 % : la TVA se calcule sur le prix HT, la remise sur le prix TTC, plus grand.",
+      "difficulty": 3
+    }
+  ]
+}

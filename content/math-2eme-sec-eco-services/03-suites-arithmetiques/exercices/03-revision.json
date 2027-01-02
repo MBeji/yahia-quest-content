@@ -1,0 +1,169 @@
+{
+  "title": "📚 Révision ⭐⭐ : Le carnet du commerçant",
+  "difficulty": 2,
+  "mode": "practice",
+  "xpReward": 75,
+  "rewardCoins": 15,
+  "displayOrder": 3,
+  "questions": [
+    {
+      "prompt": "Le chiffre d'affaires d'un magasin, en milliers de DT, de 2022 à 2026 :\n| année | 2022 | 2023 | 2024 | 2025 | 2026 |\n|---|---|---|---|---|---|\n| montant | 84 | 91 | 98 | 105 | 113 |\nCes cinq nombres sont-ils des termes consécutifs d'une suite arithmétique ? Choisis la réponse bien justifiée.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Non, car 98 − 91 = 7 et 113 − 105 = 8"
+        },
+        {
+          "id": "b",
+          "text": "Oui, car 91 − 84 = 7, 98 − 91 = 7 et 105 − 98 = 7",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "c",
+          "text": "Oui, car 113 − 84 = 29 et 29/4 est proche de 7"
+        },
+        {
+          "id": "d",
+          "text": "Non, car 91/84 et 98/91 ne sont pas égaux",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Une suite arithmétique a toutes ses différences égales : 7 et 8 ne le sont pas, cela suffit pour dire non. S'arrêter aux trois écarts de 7 ignore la dernière année. Un écart moyen « proche de 7 » n'est pas une égalité. Des quotients qui changent ne prouvent rien ici : 84 ; 91 ; 98 a des quotients différents et une différence constante.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le prix d'un pain spécial augmente de la même somme chaque 1er janvier. Il coûte 1,350 DT au 1er janvier 2021 et 1,850 DT au 1er janvier 2026.\nAu 1er janvier de quelle année coûtera-t-il exactement 2,550 DT ?",
+      "answerKey": {
+        "value": 2033
+      },
+      "explanation": "De 2021 à 2026, il y a 5 pas : (1,850 − 1,350)/5 = 0,100 DT par an. De 1,850 à 2,550, il manque 0,700 DT, soit 0,700/0,100 = 7 pas : 2026 + 7 = 2033. Le piège courant est de compter 6 augmentations de 2021 à 2026, en comptant les dates au lieu des pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Le même jour, Amine place 3 000 DT à 4 % et Nour place 2 600 DT à 6 %, tous deux à intérêt simple et au taux annuel.\nAu bout de combien d'années entières la somme de Nour dépasse-t-elle pour la première fois celle d'Amine ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 ans"
+        },
+        {
+          "id": "b",
+          "text": "4 ans"
+        },
+        {
+          "id": "c",
+          "text": "11 ans"
+        },
+        {
+          "id": "d",
+          "text": "12 ans"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Amine gagne 120 DT par an, Nour 156 DT par an. On veut 2 600 + 156n > 3 000 + 120n, donc 36n > 400 et n > 11,1 environ : il faut 12 ans (4 472 DT contre 4 440 DT). 11 vient d'un arrondi au plus proche : Nour a alors 4 316 DT et Amine 4 320 DT. 3 oublie que la somme d'Amine augmente aussi ; 4 divise l'écart de 400 DT par les seuls 120 DT d'Amine.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une suite arithmétique (uₙ) vérifie :\nu₀ = 2 et u₄ + u₁₀ = 46\nQuelle est sa raison ?",
+      "answerKey": {
+        "value": 3
+      },
+      "explanation": "u₄ = 2 + 4r et u₁₀ = 2 + 10r. Leur somme est 4 + 14r = 46, donc 14r = 42 et r = 3. Contrôle : u₄ = 14, u₁₀ = 32 et 14 + 32 = 46. Le piège courant est d'écrire 2 + 14r en ne comptant u₀ qu'une fois.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Soit n un entier supérieur ou égal à 1.\nQuelle expression est égale à la somme suivante ?\n2 + 4 + 6 + … + 2n",
+      "options": [
+        {
+          "id": "a",
+          "text": "n(n + 1)/2"
+        },
+        {
+          "id": "b",
+          "text": "n(n + 1)"
+        },
+        {
+          "id": "c",
+          "text": "n(2n + 1)"
+        },
+        {
+          "id": "d",
+          "text": "2n(n + 1)"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La somme a n termes, de 2 à 2n : n × (2 + 2n)/2 = n(n + 1). Contrôle pour n = 3 : 2 + 4 + 6 = 12 = 3 × 4. n(n + 1)/2 est la somme 1 + 2 + … + n. n(2n + 1) est celle de tous les entiers de 1 à 2n : il compte aussi les impairs. 2n(n + 1) oublie de diviser par 2.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une employée reçoit une prime annuelle : 300 DT la 1re année, puis 40 DT de plus chaque année.\nQuel est le total de ses primes de la 4e à la 10e année incluses ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 240 DT",
+          "misconceptionTag": "math.suite.nombre-de-termes-faux"
+        },
+        {
+          "id": "b",
+          "text": "3 780 DT"
+        },
+        {
+          "id": "c",
+          "text": "4 060 DT",
+          "misconceptionTag": "math.suite.decalage-du-rang"
+        },
+        {
+          "id": "d",
+          "text": "4 800 DT"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "u₄ = 300 + 3 × 40 = 420 et u₁₀ = 300 + 9 × 40 = 660. Il y a 10 − 4 + 1 = 7 termes : 7 × (420 + 660)/2 = 3 780 DT. 3 240 ne compte que 6 primes. 4 060 ajoute 4 et 10 fois 40 au lieu de 3 et 9 fois. 4 800 est le total depuis la 1re année.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "Le prix hors taxes d'un article, en DT, au 1er janvier de l'année 2026 + n est pₙ = 50 + 4n.\nQuelles expressions sont le terme général d'une suite arithmétique ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le prix toutes taxes comprises, 1,19 × pₙ"
+        },
+        {
+          "id": "b",
+          "text": "Le prix avec une livraison de 7 DT, pₙ + 7"
+        },
+        {
+          "id": "c",
+          "text": "Le carré du prix hors taxes, pₙ²"
+        },
+        {
+          "id": "d",
+          "text": "Le quotient de 1000 par ce prix, 1000/pₙ"
+        },
+        {
+          "id": "e",
+          "text": "Le prix hors taxes en 2026 + 2n, p₂ₙ"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "e"]
+      },
+      "explanation": "1,19pₙ = 59,5 + 4,76n, pₙ + 7 = 57 + 4n et p₂ₙ = 50 + 8n ont la forme an + b. Pour pₙ² : 2500, 2916, 3364 ont pour différences 416 et 448. Pour 1000/pₙ : 20, puis environ 18,52 et 17,24 ont pour différences environ −1,48 et −1,28.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un salon est payé en 8 mensualités. Chaque mensualité vaut 15 DT de moins que la précédente, et le total payé est de 1 140 DT.\nQuel est le montant, en DT, de la première mensualité ?",
+      "answerKey": {
+        "value": 195,
+        "unit": "DT"
+      },
+      "explanation": "Si P est la première mensualité, la 8e vaut P − 7 × 15 = P − 105. Le total est 8 × (2P − 105)/2 = 4(2P − 105) = 1 140, donc 2P − 105 = 285 et P = 195 DT. Contrôle : la 8e vaut 90 DT et 4 × (195 + 90) = 1 140. Le piège courant est de retirer 8 × 15 pour trouver la 8e.",
+      "difficulty": 3
+    }
+  ]
+}
