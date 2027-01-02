@@ -140,7 +140,7 @@ On rappelle que :
   (lecture : tel qu'imprimé « = » ; la définition usuelle est « ≥ ».)
 - le facteur de qualité étant défini par : **Q = N₀/ΔN = 2πN₀L/(R + r)** ; où **N₀** est la fréquence propre de l'oscillateur.
 
-[Figure 9 (page 5/5) : U_Rm (V) en fonction de N (Hz), papier millimétré. Abscisses de 800 à 2200 Hz, graduées tous les 200 Hz (traits forts tous les 100 Hz, petits carreaux de 20 Hz). Ordonnées de 0 à 4,4, graduées 0 ; 0,8 ; 1,6 ; 2,4 ; 3,2 ; 4,0 (traits forts tous les 0,4 V, petits carreaux de 0,08 V). Courbe en cloche, maximum 4,0 V à N = 1500 Hz ; points lus ≈ : (800 ; 0,58), (1000 ; 0,92), (1100 ; 1,2), (1200 ; 1,6), (1300 ; 2,3), (1400 ; 3,35), (1600 ; 3,35), (1700 ; 2,5), (1800 ; 1,9), (2000 ; 1,3), (2200 ; 1,0). Aucune droite de construction n'est tracée.]
+[Figure 9 (page 5/5) : U_Rm (V) en fonction de N (Hz), papier millimétré. Abscisses de 800 à 2200 Hz, graduées tous les 200 Hz (traits forts tous les 100 Hz, petits carreaux de 20 Hz). Ordonnées de 0 à 4,4, graduées 0 ; 0,8 ; 1,6 ; 2,4 ; 3,2 ; 4,0 (traits forts tous les 0,4 V, petits carreaux de 0,08 V). Courbe en cloche, maximum 4,0 V à N = 1500 Hz ; points lus ≈ : (800 ; 0,58), (1000 ; 0,92), (1100 ; 1,2), (1200 ; 1,6), (1300 ; 2,3), (1400 ; 3,3), (1600 ; 3,4), (1700 ; 2,5), (1800 ; 1,9), (2000 ; 1,3), (2200 ; 1,0) ; elle coupe l'ordonnée 4,0/√2 ≈ 2,83 V en deux points, lus ≈ 1360 Hz et 1660 Hz. Aucune droite de construction n'est tracée.]
 
   **a-** Attribuer, en le justifiant, le ou les qualificatif(s) parmi les suivants pour caractériser le filtre réalisé: linéaire, passif, actif.
   **b-** En exploitant la courbe de la **figure 9** de la **page 5/5**, déterminer **N₀** et **ΔN**.

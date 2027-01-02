@@ -25,7 +25,7 @@ Pour ce faire, on réalise un mélange d'éthanol et d'acide éthanoïque, auque
 À un instant **t = 0**, on place les tubes dans un bain marie maintenu à une température constante. À des instants t donnés, on dose les acides (sulfurique et éthanoïque) présents dans chacun des tubes avec une solution aqueuse d'hydroxyde de sodium **NaOH** de concentration molaire **C_B = 2 mol.L⁻¹**, en présence d'un indicateur coloré approprié. On désigne par **V_B**, le volume de la solution d'hydroxyde de sodium nécessaire au dosage de l'acide éthanoïque seul.
 Les résultats obtenus ont permis de tracer la courbe de la **figure 1**, traduisant l'évolution de **V_B** en fonction du temps.
 
-[Figure 1 : V_B (mL) en fonction de t (min). Abscisses graduées 0, 20, 40 (un carreau = 10 min, quadrillage jusqu'à 70) ; ordonnées graduées 10 et 30 (un carreau = 5 mL, quadrillage jusqu'à 35). Courbe décroissante partant de (0 ; 30), passant par (lu ≈) (10 ; 17), (20 ; 12,5), (30 ; 11), puis palier à V_B = 10 mL à partir d'environ 40 min. Aucune tangente ni asymptote tracée.]
+[Figure 1 : V_B (mL) en fonction de t (min). Abscisses graduées 0, 20, 40 (un carreau = 10 min, quadrillage jusqu'à 70) ; ordonnées graduées 10 et 30 (un carreau = 5 mL, quadrillage jusqu'à 35). Courbe décroissante partant de (0 ; 30), passant par (lu ≈) (10 ; 17), (20 ; 12,6), (30 ; 11), (40 ; 10,3), et se confondant avec le palier V_B = 10 mL à partir d'environ 50 min. Aucune tangente ni asymptote tracée.]
 
 **1-** Donner le nom de la réaction chimique étudiée.
 **2-** **a-** Dresser le tableau descriptif en avancement **x** relatif à un prélèvement.
@@ -86,7 +86,7 @@ Lorsque Faraday établit le courant dans la première bobine, l'aiguille du galv
     **b₁-** Préciser la nature (nord ou sud) de la face **A** de la bobine.
     **b₂-** Représenter sur la **figure 2** de la **page 5/5 (à rendre avec la copie)**, le sens du courant induit. Justifier.
 
-[Figure 2 (page 5/5, à compléter) : à gauche, une bobine d'axe horizontal (cinq spires dessinées, moitié arrière en tirets), dont l'extrémité droite est marquée « Face A » ; ses deux fils sont reliés en un circuit fermé sur un microampèremètre (µA) placé en dessous. À droite, sur le même axe, un barreau aimanté tenu à la main : pôle N (bleu) tourné vers la face A, pôle S (rouge) côté main. Sous l'aimant, une flèche vers la gauche : « Sens de déplacement de l'aimant ». Aucun courant n'est fléché.]
+[Figure 2 (page 5/5, à compléter) : à gauche, une bobine d'axe horizontal (quatre spires complètes, puis un demi-arc de raccord à droite ; partie avant de chaque spire en trait plein, partie arrière en tirets), dont l'extrémité droite est marquée « Face A » ; ses deux fils sont reliés en un circuit fermé sur un microampèremètre (µA) placé en dessous. Sens d'enroulement : depuis le fil de gauche, le conducteur monte, passe par le haut, **descend par l'avant** (arc plein, à droite de chaque spire), puis remonte par l'arrière (tirets, à gauche) et avance ainsi vers le fil de droite. (lecture : un courant entrant par le fil de gauche descend donc sur la face avant de la bobine.) À droite, sur le même axe, un barreau aimanté tenu à la main : pôle N (bleu) tourné vers la face A, pôle S (rouge) côté main. Sous l'aimant, une flèche vers la gauche : « Sens de déplacement de l'aimant ». Aucun courant n'est fléché.]
 
 ## Physique — Exercice 2 (7,25 points)
 
@@ -105,7 +105,7 @@ On désigne par **x(t)** et **v(t)** respectivement l'élongation et la vitesse 
   **c-** Montrer que l'énergie mécanique **E** du système **{(S) + (R)}** se conserve.
 **3-** La courbe de la **figure 4** traduit l'évolution de l'énergie potentielle élastique **E_p(t)** du système **{(S) + (R)}** au cours du temps. En exploitant cette courbe :
 
-[Figure 4 : E_p (en 10⁻³ J) en fonction de t (s). Abscisses graduées 0,1π et 0,2π (huit carreaux de 0,025π s jusqu'à 0,2π) ; ordonnées : seules 0 et 12 sont écrites (un carreau = 3·10⁻³ J). Sinusoïde oscillant entre 0 et 12, de période 0,1π s : à t = 0 elle vaut 3 (premier carreau) et croît ; maximum (12) à t = π/30 s (au tiers du deuxième carreau, lu ≈ 0,033π) ; nulle à t ≈ 0,083π s ; maximum à t ≈ 0,133π s ; nulle à t ≈ 0,183π s ; revient à 3 à t = 0,2π.]
+[Figure 4 : E_p (en 10⁻³ J) en fonction de t (s). Abscisses graduées 0,1π et 0,2π (huit carreaux de 0,025π s jusqu'à 0,2π) ; ordonnées : seules 0 et 12 sont écrites (un carreau = 3·10⁻³ J, quadrillage jusqu'à 15). Sinusoïde oscillant entre 0 et 12, de période 0,1π s : à t = 0 elle vaut 3 (premier carreau) et croît ; maximum (12) à t = π/30 s (au tiers du deuxième carreau, lu ≈ 0,033π) ; nulle à t ≈ 0,083π s ; maximum à t ≈ 0,133π s ; nulle à t ≈ 0,183π s ; revient à 3 à t = 0,2π.]
 
   **a-** justifier qu'à l'instant **t = 0**, le solide **(S)** est lancé à partir du point **M₀** avec une vitesse **v₀ > 0** ;
   **b-** **b₁-** déterminer la valeur de **T₀** sachant que l'énergie potentielle **E_p(t)** est périodique de période **T = T₀/2** ;
@@ -145,6 +145,8 @@ Les courbes **(a)** et **(b)** de la **figure 5** de la **page 5/5** représente
 **3-** À un instant **t₂**, le point **O** cesse de vibrer ; le diagramme de mouvement d'un point **A** d'abscisse **x_A** de la corde qui débute son mouvement à l'instant **t_A** et qui s'arrête à l'instant **t′_A**, est donné par la courbe de la **figure 6** de la **page 5/5**.
 
 [Figure 6 (page 5/5) : y_A (mm) en fonction de t (10⁻² s), graduations 5, 0, −5. Nulle de t = 0 à t = 1,5 ; puis sinusoïde d'amplitude 5 mm partant vers le haut, deux périodes complètes jusqu'à t = 5,5 (où elle revient à 0 en montant) ; ensuite nulle.]
+
+(lecture : la figure 6 donne un arrêt de O après deux périodes, soit avant l'instant t₁ de la figure 5, alors que la courbe (a) montre O encore en vibration à t₁ et que la courbe (b) s'arrête 2,25 périodes après t₁. Les figures 5 et 6 ne décrivent donc pas la même expérience : le t₂ de la question 3 ne s'applique qu'à la figure 6.)
 
   **a-** En exploitant cette courbe, déterminer **t_A** et **t′_A**. En déduire **t₂**.
   **b-** Déterminer **x_A**.

@@ -54,7 +54,7 @@ Durant la décharge, le fonctionnement est identique à celui d'une pile où des
 **2)** Dans un accumulateur au plomb, symbolisé par : **Pb(sd) | PbSO₄(sd) ‖ PbO₂(sd) | Pb(sd)**, les réactions se produisant au niveau des électrodes lors de la décharge sont :
   Electrode de gauche (**G**) : **Pb(sd) + SO₄²⁻ → PbSO₄(sd) + 2 e⁻**
   Electrode de droite (**D**) : **PbO₂(sd) + 4H₃O⁺ + 4 e⁻ → Pb(sd) + 6H₂O**
-  (lecture : symbole et demi-équations recopiés tels qu'imprimés, vérifiés sur agrandissement.)
+  (lecture : symbole et demi-équations recopiés tels qu'imprimés, vérifiés sur agrandissement ; ce sont ceux du manuel, p. 247-248. La demi-équation (D) est simplifiée : en réalité PbO₂ se réduit en PbSO₄, mais le bilan obtenu en ajoutant deux fois (G) à (D) est juste.)
   **a-** Donner les couples redox impliqués dans le fonctionnement de l'accumulateur au plomb.
   **b-** Préciser parmi les deux électrodes (**G**) et (**D**), celle qui constitue la borne positive.
   **c-** Déduire l'équation bilan de la réaction modélisant la transformation chimique qui aura lieu lors de la charge. Préciser s'il s'agit d'une transformation spontanée ou imposée.
@@ -65,7 +65,7 @@ On réalise le circuit de la **figure 1a**. En approchant et en éloignant l'un 
 
 [Figure 1a : bobine (L, r) fermée sur un résistor R (une seule boucle, sans générateur). À droite de la bobine, un aimant droit horizontal (moitié grisée côté bobine, moitié blanche), surmonté d'une double flèche (va-et-vient).]
 
-[Figure 1b : u_R en fonction de t, sans aucune valeur, quadrillage de 7 carreaux sur 4, axe t au milieu (0). Nulle au début, puis une arche positive (≈ 1,5 carreau de haut, entre ≈ 0,5 et 2 carreaux), nulle sur ≈ 1 carreau, puis une arche négative moins haute et plus large (≈ 1,2 carreau, entre ≈ 3 et 5 carreaux), puis nulle.]
+[Figure 1b : u_R en fonction de t, sans aucune valeur, quadrillage de 7 carreaux sur 4, axe t au milieu (0). Nulle au début, puis une arche positive (≈ 1,5 carreau de haut, entre ≈ 0,5 et 2 carreaux), nulle sur ≈ 1 carreau, puis une arche négative moins haute et plus large (≈ 1,2 carreau, entre ≈ 3 et 4,8 carreaux), puis nulle.]
 
 **1) a-** Justifier que ce chronogramme permet de suivre l'évolution, au cours du temps, de l'intensité **i(t)** du courant électrique dans le circuit.
   **b-** Nommer le phénomène physique dont le circuit est le siège et préciser le rôle joué par l'aimant.
@@ -109,7 +109,7 @@ Lors d'une séance de travaux pratiques, les élèves se proposent de détermine
 **3)** Montrer que : **r = R (U_m/U_Rm − 1)**. Calculer la valeur de **r**.
 **4)** En modifiant l'emplacement de certains dipôles du circuit de la **figure 3a** et en gardant la fréquence du (**GBF**) à la valeur **N₁**, les élèves visualisent maintenant la tension **u(t)** délivrée par le (**GBF**) sur le canal **CH1** et la tension **u_c(t)** aux bornes du condensateur sur le canal **CH2**. Ils obtiennent les oscillogrammes (**c**) et (**d**) de la **figure 4**.
 
-[Figure 4 : écran de 10 × 8 divisions. « Sensibilité verticale : CH1 :2 V/div ; CH2 :5 V/div. » (sensibilité horizontale non répétée). Deux sinusoïdes de période 6 divisions : (c) amplitude 3 divisions ; (d) amplitude 2,4 divisions (lu ≈). (d) est en retard sur (c) d'un quart de période (1,5 division) ; (c) passe par zéro en montant au centre de l'écran, où (d) est à son minimum.]
+[Figure 4 : écran de 10 × 8 divisions. « Sensibilité verticale : CH1 :2 V/div ; CH2 :5 V/div. » (sensibilité horizontale non répétée). Deux sinusoïdes de période 6 divisions : (c) amplitude 3 divisions ; (d) amplitude 2,4 divisions (mesuré ; 5 petites graduations par division sur l'axe vertical, soit 2 divisions et 2 graduations). (d) est en retard sur (c) d'un quart de période (1,5 division) ; (c) passe par zéro en montant au centre de l'écran, où (d) est à son minimum.]
 
   **a-** Justifier que l'oscillogramme (**d**) correspond à la tension **u_c(t)**.
   **b-** Déterminer graphiquement son amplitude **U_cm**.

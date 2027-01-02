@@ -101,8 +101,8 @@ A l'instant **t = 0**, on ferme l'interrupteur **K**. On désigne par **i(t)** l
 **4/** Un dispositif d'acquisition de données, relié à un ordinateur non représenté sur le schéma du montage, permet de suivre l'évolution des tensions **u_R1(t)** et **u_B(t)** au cours du temps, on obtient, **à même échelle**, les deux courbes (**𝒞₁**) et (**𝒞₂**) de la **figure 3**.
 
 [Figure 3 : axe vertical « u_R1, u_b (V) » sans aucune valeur ; axe t (ms) chiffré 0 ; 2 ; 4 ; 6. Quadrillage de 14 colonnes (0,5 ms chacune, jusqu'à 7 ms) sur 14 carreaux de haut.
-(𝒞₁) : croît depuis 0, passe par environ (1 ms ; 4,4 carreaux), (2 ms ; 6 carreaux), asymptote ≈ 7 carreaux.
-(𝒞₂) : décroît depuis ≈ 12 carreaux (lu ≈ 11,8 à 12) à t = 0, vers 0 ; coupe (𝒞₁) vers t = 1 ms.
+(𝒞₁) : croît depuis 0, passe par environ (1 ms ; 4,4 carreaux), (2 ms ; 6 carreaux), asymptote 7 carreaux.
+(𝒞₂) : décroît depuis 12 carreaux à t = 0 vers 0, passe par environ (1 ms ; 4,4 carreaux), (2 ms ; 1,6 carreau), (3 ms ; 0,6 carreau) ; coupe (𝒞₁) à t = 1 ms.
 Tangente à l'origine à (𝒞₂) en tirets : elle coupe l'axe des temps à t = 1 ms.]
 
   **a)** Identifier, en le justifiant, la tension que représente chacune des courbes (**𝒞₁**) et (**𝒞₂**).
@@ -123,7 +123,7 @@ La tension de sortie **u_s(t)** est de la forme : **u_s(t) = U_sm sin(2πNt + φ
 
 La courbe de la **figure 5** représente l'évolution du gain **G** du filtre en fonction de la fréquence **N**.
 
-[Figure 5 : G(dB) en fonction de N (Hz), échelle logarithmique de 10² à 10⁴ (lignes verticales à chaque 1, 2, … 9 de la décade) ; ordonnées chiffrées 0 ; −6 ; −12, lignes horizontales tous les 1,5 dB. Courbe de type passe-bas : ≈ 0 dB à 10² Hz, environ −1 dB à 10³ Hz, −3 dB à 2·10³ Hz, environ −6 dB vers 3,5·10³ Hz, atteint −12 dB vers 7,7·10³ Hz (lu ≈).]
+[Figure 5 : G(dB) en fonction de N (Hz), échelle logarithmique de 10² à 10⁴ (lignes verticales à chaque 1, 2, … 9 de la décade) ; ordonnées chiffrées 0 ; −6 ; −12, lignes horizontales tous les 1,5 dB. Courbe de type passe-bas : ≈ 0 dB à 10² Hz, environ −1 dB à 10³ Hz, −3 dB à 2·10³ Hz, environ −5 dB à 3·10³ Hz, −6 dB vers 3,4·10³ Hz, atteint −12 dB vers 7,7·10³ Hz (lu ≈).]
 
 **1/ a-** Définir un filtre électrique.
   **b-** Préciser, en le justifiant, si le filtre **F** est :
@@ -149,7 +149,7 @@ F₂ : condensateur C en série sur le fil du haut, résistor R en sortie (u_s a
 **Le relief sonore**
 
 Les sons sont des alternances de compressions et de détentes, qui se propagent dans l'air ou dans tout autre milieu compressible. Dans les milieux solides, le son se propage encore plus rapidement que dans les liquides.
-Dans un gaz comme l'air, la propagation du son résulte d'une propriété essentielle : la mobilité des molécules, avec une vitesse moyenne de l'ordre de **480 ms⁻¹** dans les conditions normales. Or la vitesse de propagation du son dans l'air, que l'on appelle célérité, bien que liée à la vitesse moyenne des molécules, ne soit qu'une fraction de cette vitesse moyenne, elle est de l'ordre de **340 m.s⁻¹**.
+Dans un gaz comme l'air, la propagation du son résulte d'une propriété essentielle : la mobilité des molécules, avec une vitesse moyenne de l'ordre de **480 ms⁻¹** [sic] dans les conditions normales. Or la vitesse de propagation du son dans l'air, que l'on appelle célérité, bien que liée à la vitesse moyenne des molécules, ne soit [sic] qu'une fraction de cette vitesse moyenne, elle est de l'ordre de **340 m.s⁻¹**.
 L'une des propriétés principales des ondes de toute nature est leur période **T** ; dans le cas du son, **T** est la durée entre deux compressions ou détentes successives en un point donné. Au lieu de la période, il est courant et tout à fait équivalent d'utiliser son inverse, la fréquence qui représente le nombre d'oscillations par seconde. Par ailleurs, les oreilles humaines ne sont sensibles qu'à une bande de fréquences assez étroite, entre **20 Hz** et **20000 Hz**. D'une manière générale la célérité du son est pratiquement indépendante de la fréquence …
 En raison de la distance entre l'oreille gauche (**O_G**) et l'oreille droite (**O_D**), **d ≈ 17 cm**, les humains perçoivent dans l'air deux sons dont le déphasage permet de déceler la provenance. Si l'émetteur est situé devant cet humain (point **A** sur la **Figure 7**), à égale distance des deux oreilles, celles-ci perçoivent ce son en même temps, sans aucun déphasage. Mais si l'émetteur est situé dans la ligne qui joint les deux oreilles (point **B** sur la **Figure 7**), les sons perçus par celles-ci ont un décalage temporel qui se traduit par un déphasage **Δφ**. Ce déphasage significatif permet au cerveau de ressentir un relief sonore, c'est à dire de savoir d'où provient le son. C'est ce déphasage qui permet au chef d'orchestre de déceler le son émis par chaque instrument au sein d'un ensemble musical.
 
@@ -163,7 +163,7 @@ En raison de la distance entre l'oreille gauche (**O_G**) et l'oreille droite (*
   **a-** la source sonore est placée au point **A**.
   **b-** la source sonore est placée au point **B**.
 
-[Figure 7 : deux oreilles O_G (à gauche) et O_D (à droite) séparées par la distance d (double flèche). Point A devant, à égale distance des deux oreilles (deux segments A–O_G et A–O_D, médiatrice en pointillés). Point B loin à droite, sur la droite qui joint les deux oreilles (du côté de O_D).]
+[Figure 7 : deux oreilles O_G (à gauche) et O_D (à droite) séparées par la distance d (double flèche). Point A devant, à égale distance des deux oreilles (deux segments A–O_G et A–O_D, médiatrice en pointillés). Point B loin à droite, sur la droite qui joint les deux oreilles (du côté de O_D), relié à chacune des deux par un trait horizontal.]
 
 ## Rattachement
 

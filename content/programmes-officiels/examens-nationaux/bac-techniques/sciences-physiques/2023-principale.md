@@ -87,7 +87,7 @@ L'interrupteur **K** étant ouvert, on branche un voltmètre aux bornes de la pi
 À un instant de date **t = 0**, pris comme origine des dates, on ferme l'interrupteur **K**.
 À l'aide d'un système d'acquisition adéquat, on visualise la tension **u_R(t)** aux bornes du conducteur ohmique. On obtient la courbe de la **figure 3**.
 
-[Figure 3 : u_R (V) en fonction de t (ms), sur quadrillage. Abscisses chiffrées 0 ; 2 ; 4 ; 6 ; 8 (traits forts tous les 1 ms, 5 petits carreaux par ms, soit 0,2 ms) ; ordonnées chiffrées 0 ; 2 ; 4 (traits forts tous les 1 V, 5 petits carreaux par volt, soit 0,2 V). Courbe décroissante de type exponentiel partant de (0 ; 4 V), passant par environ (0,4 ms ; 3 V), (1 ms ; 2 V), (2 ms ; 1,05 V), (4 ms ; 0,3 V), puis tendant vers 0 (quasi nulle à 8 ms). Aucune tangente tracée.]
+[Figure 3 : u_R (V) en fonction de t (ms), sur quadrillage. Abscisses chiffrées 0 ; 2 ; 4 ; 6 ; 8 (traits forts tous les 1 ms, 5 petits carreaux par ms, soit 0,2 ms) ; ordonnées chiffrées 0 ; 2 ; 4 (traits forts tous les 1 V, 5 petits carreaux par volt, soit 0,2 V). Courbe décroissante de type exponentiel partant de (0 ; 4 V), passant par environ (0,4 ms ; 3 V), (1 ms ; 2 V), (1,5 ms ; 1,5 V), (2 ms ; 1,05 V), (4 ms ; 0,3 V), puis tendant vers 0 (quasi nulle à 8 ms). Aucune tangente tracée.]
 
 **1)** Vérifier que la fem de la pile est **E = 6 V**.
 **2) a-** En s'appuyant sur la courbe de **la figure 3**, justifier que le dipôle **D** est un condensateur.
@@ -116,7 +116,7 @@ Afin de déterminer les valeurs de **m** et **k** et d'étudier l'influence de l
 Les élèves écartent le solide (**S**) de sa position d'équilibre d'une distance **d** puis, à l'instant de date **t = 0**, ils l'abandonnent à lui-même sans vitesse initiale. Le solide (**S**) se met alors à osciller de part et d'autre du point **O**. Un dispositif approprié permet aux élèves d'obtenir les courbes (**𝒞₁**) et (**𝒞₂**) de la **figure 5**, traduisant l'évolution au cours du temps de l'élongation **x(t)** de **G** et de sa vitesse **v(t)**.
 
 [Figure 5 : un seul graphique, ordonnée « x(cm) ; v(m.s⁻¹) », abscisse t(s) sans aucune graduation. Ordonnées repérées 0 ; 0,4 (pointillé jusqu'au premier maximum de 𝒞₂) ; 4. Les deux échelles verticales sont distinctes : le repère 4 est deux fois plus haut que le repère 0,4. Sur environ deux périodes :
-(𝒞₁) : sinusoïde d'amplitude 4, maximale (+4) à t = 0, décroissante (zéro à T/4, −4 à T/2, +4 à T et à 2T).
+(𝒞₁) : sinusoïde d'amplitude 4, maximale (+4) à t = 0, décroissante (zéro à T/4, −4 à T/2, +4 à T et à 2T ; le tracé s'arrête juste après 2T).
 (𝒞₂) : sinusoïde d'amplitude 0,4, nulle à t = 0 puis négative (−0,4 à T/4, zéro à T/2, +0,4 à 3T/4).]
 
 **1)** Attribuer au mouvement de **G**, la nature des oscillations parmi les suivantes : amorties, libres, forcées.

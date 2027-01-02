@@ -119,11 +119,12 @@ La distance d est cotée entre les abscisses x = −5 cm et x = −3 cm (une lon
   **a-** Déterminer l'instant **t_A** à partir duquel le point **A** commence à vibrer sachant que la réglette débute son mouvement à l'instant de date **t = 0 s**.
   **b-** Représenter alors le diagramme de mouvement du point **A** et en déduire sans calcul la phase initiale du mouvement du point **O**.
   **c-** Représenter la coupe de la surface du liquide par le plan (**P**) à l'instant de date **t = 0,09 s**.
+  (lecture : ces données imposent un départ de A vers les y positifs, puisque t_A = 0,08 s et que le maximum est atteint un quart de période plus tard ; les fronts des **figures 7** et **8** sont au contraire des creux, donc un départ vers les y négatifs. Ne pas déduire la phase initiale de la question 2) de ces figures.)
 
 **B- Expérience 2 :**
 On remplace la réglette par une pointe vibrant sinusoïdalement à la même fréquence **N** et avec la même amplitude que la réglette. Au repos, la pointe affleure la surface du liquide au point **O** et elle débute son mouvement à l'instant de date **t = 0s**. La **figure 8** illustre la coupe de la surface du liquide par le plan (**P**) à un instant de date **t** ultérieure [sic].
 
-[Figure 8 : y (mm) en fonction de x (cm), graduations tous les 1 cm, chiffrées −2 ; 0 ; 2 ; pointillés à ±2 mm. Courbe symétrique par rapport à O, λ = 2 cm : crête en x = 0 (≈ 1,9 mm), crêtes en ±2, ±4, ±6, ±8 cm, creux en ±1, ±3, ±5, ±7, ±9 cm ; front d'onde (retour à y = 0, puis surface au repos) à x = ±9,5 cm (lu ≈). L'amplitude diminue quand on s'éloigne de O (≈ 1,9 mm en O, ≈ 1,5 mm aux extrémités).]
+[Figure 8 : y (mm) en fonction de x (cm), graduations tous les 1 cm, chiffrées −2 ; 0 ; 2 ; pointillés à ±2 mm. Courbe symétrique par rapport à O, λ = 2 cm : crête en x = 0 (≈ 1,9 mm), crêtes en ±2, ±4, ±6, ±8 cm, creux en ±1, ±3, ±5, ±7, ±9 cm ; front d'onde (retour à y = 0, puis surface au repos) à x = ±9,5 cm (mesuré : 4,75 λ). L'amplitude diminue quand on s'éloigne de O (≈ 1,9 mm en O, ≈ 1,5 mm aux extrémités).]
 
 Lors de cette expérience, on note une diminution de l'amplitude de l'onde au fur et à mesure qu'elle progresse.
 **1-** Décrire l'aspect de la surface du liquide en lumière ordinaire.

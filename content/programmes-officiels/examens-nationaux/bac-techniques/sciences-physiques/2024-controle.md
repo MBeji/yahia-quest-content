@@ -83,7 +83,7 @@ On écarte **G** de sa position d'équilibre **O** jusqu'à une abscisse **x₀*
 Lors de son mouvement, le solide est soumis à des forces de frottements équivalentes à une force **f⃗ = − h v⃗** où **h** est le coefficient de frottement et **v⃗** le vecteur vitesse de **G**.
 L'enregistrement des variations de l'élongation **x(t)** est représenté sur la **figure 3**.
 
-[Figure 3 : x (cm) en fonction de t (s). Ordonnées chiffrées −8 ; −4 ; 0 ; 4 ; 8 (quadrillage tous les 2 cm) ; abscisses chiffrées 0,5 ; 1 ; 1,5 ; 2 (quadrillage tous les 0,125 s). Oscillations amorties : x = −6 cm à t = 0 ; zéro à 0,25 s ; maximum ≈ 5,4 cm à 0,5 s ; zéro à 0,75 s ; minimum ≈ −4,4 cm à 1 s ; zéro à 1,25 s ; maximum ≈ 4,1 cm à 1,5 s ; zéro à 1,75 s ; ≈ −3,2 cm à t = 2 s (fin du tracé).]
+[Figure 3 : x (cm) en fonction de t (s). Ordonnées chiffrées −8 ; −4 ; 0 ; 4 ; 8 (quadrillage tous les 2 cm) ; abscisses chiffrées 0,5 ; 1 ; 1,5 ; 2 (quadrillage tous les 0,125 s). Oscillations amorties : x = −6 cm à t = 0 ; zéro à 0,25 s ; maximum ≈ 5,2 cm à 0,5 s ; zéro à 0,75 s ; minimum ≈ −4,5 cm à 1 s ; zéro à 1,25 s ; maximum 4 cm à 1,5 s (la courbe touche la ligne de quadrillage 4) ; zéro à 1,75 s ; ≈ −3,5 cm à t = 2 s (fin du tracé).]
 
 Le plan de référence de l'énergie potentielle de pesanteur coïncide avec le plan horizontal passant par (**O, i⃗**).
 **1) a-** Justifier la qualification des oscillations de (**S**) par les termes **libres** et **amorties**.
@@ -128,7 +128,7 @@ En se référant au document scientifique :
   **b-** En se référant au document scientifique, justifier qu'à la fréquence de coupure on a **G = G₀ − 3** en décibel.
   **c-** Déduire la bande passante de ce filtre.
 
-[Figure 5 : G(dB) en fonction de N (Hz). Abscisses chiffrées 400 ; 450 ; 500 ; 550 (quadrillage tous les 10 Hz) ; ordonnées chiffrées −2 ; 0 ; 2 ; 4 ; 6 (quadrillage tous les 1 dB). Courbe en cloche : maximum 6 dB à 500 Hz ; ≈ 3 dB vers 480 Hz et 521 Hz ; 0 dB vers 467 Hz et 536 Hz ; −2 dB vers 456 Hz et 549 Hz (lu ≈).]
+[Figure 5 : G(dB) en fonction de N (Hz). Abscisses chiffrées 400 ; 450 ; 500 ; 550 (quadrillage tous les 10 Hz) ; ordonnées chiffrées −2 ; 0 ; 2 ; 4 ; 6 (quadrillage tous les 1 dB). Courbe en cloche : maximum 6 dB à 500 Hz ; 3 dB à 480 Hz et à 520 Hz (croisements du quadrillage) ; 0 dB vers 467 Hz et 536 Hz ; −2 dB, bas du cadre et fin du tracé, vers 456 Hz et 549 Hz (lu ≈). (lecture : à 440 Hz la courbe n'est pas tracée ; T = 0,6 y donne G ≈ −4,4 dB, sous le cadre, donc compatible avec la figure.)]
 
 ## Physique — Exercice 3 (4,5 points)
 
@@ -162,7 +162,7 @@ Soient **M₁** et **M₂**, deux points de la corde d'abscisses respectives **x
 **2)** La sinusoïde du temps du point **M₁** est représentée par la **figure 8** de la page annexe (**numérotée 5 sur 5**).
 Sans recours à l'équation horaire, représenter le chronogramme du mouvement du point **M₂**, sur la **figure 8** de la page annexe (**numérotée 5 sur 5**). Cette page est à remplir et à rendre avec la copie.
 
-[Annexe, figure 8 : « y_M1 (mm) » en fonction de « t(ms) », aucune valeur chiffrée sur les axes ; quadrillage de 32 colonnes, 2 carreaux de part et d'autre de l'axe pour l'amplitude. M₁ au repos (courbe non tracée avant) jusqu'à la 10ᵉ colonne ; puis sinusoïde d'amplitude 2 carreaux et de période 8 colonnes, partant vers les y négatifs : creux à 12, zéro à 14, crête à 16, zéro à 18, creux à 20, zéro à 22, crête à 24, zéro à 26, creux à 28, arrêt juste avant 29 colonnes. Le chronogramme de M₂ est à ajouter. (lecture : avec N = 40 Hz et a = 5 mm, une colonne vaudrait 3,125 ms et un carreau 2,5 mm ; ces échelles ne sont pas imprimées.)]
+[Annexe, figure 8 : « y_M1 (mm) » en fonction de « t(ms) », aucune valeur chiffrée sur les axes ; quadrillage de 32 colonnes, axe du temps au milieu. M₁ au repos (courbe confondue avec l'axe) de t = 0 jusqu'à la fin de la 10ᵉ colonne ; puis sinusoïde d'amplitude 2 carreaux et de période 8 colonnes, partant vers les y négatifs : creux à 12, zéro à 14, crête à 16, zéro à 18, creux à 20, zéro à 22, crête à 24, zéro à 26, creux à 28, arrêt juste avant 29 colonnes. Le chronogramme de M₂ est à ajouter. (lecture : avec N = 40 Hz et a = 5 mm, une colonne vaudrait 3,125 ms et un carreau 2,5 mm ; ces échelles ne sont pas imprimées.)]
 
 ## Rattachement
 
