@@ -59,15 +59,15 @@ Consigne générale imprimée : يرجى من المترشح أن يستعمل �
 
 ### الوثيقة 3: تقسيم فلسطين طبقا لقرار الجمعية العامة للأمم المتحدة في 29 نوفمبر 1947
 
-[Carte encadrée, en noir et blanc, dans la moitié droite d'un tableau à deux cases (document 4 à gauche). Flèche du nord et échelle graphique « 50 كم » (chiffre lu ≈, impression pâteuse) en haut à gauche. Pas de source imprimée.
+[Carte encadrée, en noir et blanc, dans la moitié droite d'un tableau à deux cases (document 4 à gauche). Flèche du nord (« شمال ») et échelle graphique « 50 كم » en haut à gauche. Pas de source imprimée.
 
-États et étendues d'eau nommés autour : « لبنان », « سوريا », « المملكة الأردنية الهاشمية », « مصر », « البحر المتوسط », « البحر الميت » (en noir). Un second plan d'eau ou secteur hachuré sombre, sans nom, au nord-est, à la frontière syrienne (lac de Tibériade).
+États et étendues d'eau nommés autour : « لبنان », « سوريا », « المملكة الأردنية الهاشمية », « مصر », « البحر المتوسط », « البحر الميت » (en noir). Une petite tache sombre, sans nom imprimé, au nord-est, près de la frontière syrienne (emplacement du lac de Tibériade).
 
 Villes : « حيفا », « الناصرة », « نابلس », « تل أبيب », « القدس », « الخليل », « غـزة », « بئر السبع », « العقبة ».
 
 Légende imprimée :
-- « الدولة العربية » (trame grise oblique) : Galilée occidentale avec Nazareth ; bloc central de Naplouse à Hébron et Beer-Sheva ; bande côtière de Gaza prolongée le long de la frontière égyptienne ;
-- « الدولة اليهودية » (hachures horizontales) : plaine côtière de Haïfa à Tel-Aviv et au sud de celle-ci ; Galilée orientale ; Néguev jusqu'à Aqaba ;
+- « الدولة العربية » (trame grise oblique) : partie centrale et occidentale du nord, avec Nazareth ; bloc central de Naplouse à Hébron, jusqu'à Beer-Sheva, placée sur la limite ; bande côtière de Gaza prolongée le long de la frontière égyptienne ;
+- « الدولة اليهودية » (hachures horizontales) : plaine côtière de Haïfa à Tel-Aviv et au sud de celle-ci ; nord-est, autour de la tache sombre ; tout le sud jusqu'à Aqaba, avec une étroite bande à l'ouest de la mer Morte ;
 - « منطقة تحت إشراف الأمم المتحدة » (quadrillage) : Jérusalem.]
 
 ### الوثيقة 4: من المقررات السرية لحكومات الدول العربية بشأن القرار الأممي لتقسيم فلسطين.
@@ -150,7 +150,7 @@ Légende imprimée :
 - Quatre pages lisibles, aucun mot illisible. Pieds de page imprimés : « 4 / 1 » à « 4 / 4 ». **Aucun barème imprimé**, ni par partie ni par question.
 - L'en-tête porte « دورة جوان 2012 » et « دورة المراقبة » : c'est bien la session de contrôle.
 - Les crochets « [قد] » et « [لاسيّما النامية منها] » sont imprimés. Rien n'est souligné. « هونك كونغ » : tel qu'imprimé. « ديسمبر1947 », « بنسبة99 » : sans espace.
-- Document 3 de géographie : l'échelle est logarithmique, les longueurs de barres ne sont pas proportionnelles aux parts ; la somme des parts imprimées fait 94,1 %, pas 100 % (relu). Les en-têtes du tableau « البلد / الحصة » sont ajoutés pour la mise en forme.
+- Document 3 de géographie : l'échelle est logarithmique, les longueurs de barres ne sont pas proportionnelles aux parts ; la somme des parts imprimées fait 94,1 %, pas 100 % (relu). **L'écart vient de la dernière barre** : son étiquette imprimée dit « دول أخرى 19% » (zoom à 300 dpi), mais sa longueur, mesurée sur l'axe logarithmique, correspond à environ 25 %, ce qui ramènerait la somme à 100 %. L'étiquette est transcrite telle quelle. Les en-têtes du tableau « البلد / الحصة » sont ajoutés pour la mise en forme.
 - Document 1 d'histoire : la note donne Balfour ministre « بين 1916 و 1919 », tel qu'imprimé.
 - Carte du document 3 : impression pâteuse ; les noms de lieux se lisent, l'étendue des zones est décrite à l'œil.
 - Thèmes :
