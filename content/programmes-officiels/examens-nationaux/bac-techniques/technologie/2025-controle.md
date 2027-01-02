@@ -368,7 +368,7 @@ Non relié : LOAD̄ (9), CLK (2) et RCO̅ (15) des deux compteurs ; ENT̄ et ENP
 
 **1.2.2.** En se référant au schéma structurel du bloc1 page 4/7 du dossier technique, déterminer les équations de KM1 et KM2 en fonction de MA, QA>B et QA<B.
 
-(lecture : incohérence du sujet. Le schéma du bloc 1 commande KM1 par QA>B et KM2 par QA<B, avec A = Np et B = No ; le programme (1.4) et son cahier des charges commandent KM1 quand Np<No, et le compteur compte quand QA<B = 1.)
+(lecture : à signaler — le câblage du bloc 1 et le cahier des charges de la solution programmée n'associent pas KM1 au même résultat de la comparaison entre Np et No.)
 
 **1.2.3.** En se référant à la page 6/7 du dossier technique, analyser le fonctionnement du circuit 74LS151 et compléter le tableau ci-dessous.
 
@@ -466,7 +466,7 @@ Le degré d'acidité pH de l'eau doit être régulé et conservé dans une plage
 - KML : Contacteur de commande de la mini-pompe ML d'injection de la lessive de soude
 - KMA : Contacteur de commande de la mini-pompe MA d'injection de l'acide chlorhydrique
 
-(lecture : incohérence du sujet. Avec le pont diviseur du schéma et la question 2.4, Va = 4V (image de pH 7,7) et Vb = 3,6V (image de pH 6,9) : les définitions de Va et Vb ci-dessus sont inversées. De plus, le schéma et la ligne pré-remplie du tableau 2.4.1 font conduire T2 (KMA, acide) quand Vs < 3,6V, donc quand le pH est déjà trop bas.)
+(lecture : incohérence du sujet. La question 2.4 donne Va = 4V et Vb = 3,6V, soit Va > Vb, alors que les définitions ci-dessus font de Va l'image du pH le plus bas. De plus, la ligne pré-remplie du tableau 2.4.1 fait conduire T2 (KMA, acide) quand Vs < 3,6V, c'est-à-dire du côté des pH bas.)
 
 **2.1.** Calculer les tensions VpH pour les deux valeurs de pH. pH = 6,9 ⇒ VpH = …… ; pH = 7,7 ⇒ VpH = ……
 
