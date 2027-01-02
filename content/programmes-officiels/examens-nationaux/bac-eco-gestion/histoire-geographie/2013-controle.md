@@ -131,7 +131,7 @@ Consigne générale imprimée (encadrée) : على المترشح أن يستع�
 
 - Quatre pages, entièrement lisibles. Pieds imprimés : « 1 / 4 » à « 4 / 4 ». Histoire sur 8, géographie sur 12 ; aucun barème détaillé par question.
 - La phrase marquée `<u>` au texte d'histoire 1 n'est **pas** soulignée dans le sujet : la question 2 la cite, le repère est de la transcription.
-- Graphies imprimées (sic) : « انضمّ إليها كافة العمال التونسيين » (cas) ; « دينامكيّة » ; « الامبريالية » sans hamza ; « حصّة … للصّادرات » ; « حسابها.وقد » sans espace ; « الغاث » pour le GATT ; « قي بارفلي » (auteur français, graphie imprimée).
+- Graphies imprimées (sic) : « دينامكيّة » ; « الامبريالية » sans hamza ; « حصّة … للصّادرات » ; « حسابها.وقد » sans espace ; « الغاث » pour le GATT ; « قي بارفلي » (auteur français, graphie imprimée).
 - Document 3 : chaque colonne somme à 100. Séparateur décimal : point.
 - Deux notes différentes portent le numéro (1), une au document 1, une au document 3.
 - Thèmes :

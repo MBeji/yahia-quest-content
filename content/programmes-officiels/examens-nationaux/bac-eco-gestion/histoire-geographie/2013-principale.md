@@ -143,7 +143,7 @@ Consigne générale imprimée (encadrée) : على المترشح أن يستع�
 - Quatre pages, entièrement lisibles. Pieds imprimés : « 4 / 1 » à « 4 / 4 ». Histoire sur 8, géographie sur 12 ; aucun barème détaillé par question. Les questions d'histoire 1 sont en tête de la page 2.
 - Graphies imprimées (sic) : « (12 نقاط) » pour « نقطة » ; « الامبريالي », « للامبرياليّة » sans hamza ; « اليابانيين » ; « المحور[وذلك] » sans espace ; « ونستن تشرشل ».
 - « مليار ك/س » : kilowattheures, abréviation imprimée telle quelle.
-- **Donnée à surveiller** : avions, 1544 unités en 2010, relu agrandi, sans valeur de 1990 ni rang ; le tableau ne dit pas s'il s'agit d'une production annuelle. Ne pas bâtir de question dessus.
+- **Donnée à surveiller** : avions, 1544 unités en 2010, lu à 170 puis 110 dpi, sans valeur de 1990 ni rang ; le tableau ne dit pas s'il s'agit d'une production annuelle. Ne pas bâtir de question dessus.
 - Les documents 3 et 4 datent de 1998-1999, les tableaux vont jusqu'à 2010-2011.
 - Thèmes :
   - Histoire 1 : Moncef Bey, occupation de l'Axe, déposition, activité nationale, 1942-1945 → `08-tunis-harb-thaniya`.
