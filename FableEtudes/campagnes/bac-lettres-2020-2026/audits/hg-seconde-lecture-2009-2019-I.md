@@ -5,7 +5,7 @@ Périmètre : les 29 constats (18 M, 11 m) de `hg-I-2009-2019.md`, chapitres 11,
 ## Bilan
 
 - Remplacements du rapport tous en place ; **aucune clé fausse** ; 1962 − 1946 = 16 refait.
-- **15 questions retouchées dans 9 fichiers**, dont les deux « كم شهرا يفصل » remplacées : seules ces deux clés changent. Difficultés, nombre de questions, noms et `displayOrder` inchangés.
+- **14 questions retouchées dans 9 fichiers**, dont les deux « كم شهرا يفصل » remplacées : seules ces deux clés changent. Difficultés, nombre de questions, noms et `displayOrder` inchangés.
 - « Multi » des missions 05 à 19 : 9 × 2, 8 × 3, 7 × 4.
 
 ## Corrections
@@ -35,4 +35,4 @@ Périmètre : les 29 constats (18 M, 11 m) de `hg-I-2009-2019.md`, chapitres 11,
 - 14/07 Q2 : les bonnes options recopient presque l'énoncé ; difficulté 1, accepté.
 - 14/09 Q4 et 14/23 Q3 portent sur la même période que la nouvelle 14/09 Q3, avec une autre tâche.
 
-Limites : citations comparées aux transcriptions, pas aux images ; gates du moteur non lancés.
+Limites : rapport du premier audit lu avant la réponse, donc pas d'aveugle strict ; citations comparées aux transcriptions, pas aux images ; gates du moteur non lancés.
