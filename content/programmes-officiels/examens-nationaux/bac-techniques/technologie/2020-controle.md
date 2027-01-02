@@ -33,7 +33,7 @@ Ce système est constitué:
 [Figure 1 : vue 3D : trémie de remplissage de pâte en haut, afficheur LCD à droite, plateau et pâte de biscuit, compresseur de pâte, convoyeur à bande, table porte plateau, vérin électrique sous la table. Figure 2 : photo du plateau de biscuits sous la rangée de buses.]
 
 ### II. Description du mécanisme de déplacement vertical du plateau à pâtisserie
-Le déplacement vertical de la table porte plateau à pâtisserie est assuré par un vérin électrique représenté par son dessin d'ensemble (page 7/7).
+Le déplacement vertical de la table porte plateau est assuré par un vérin électrique représenté par son dessin d'ensemble (page 7/7).
 Ce vérin est composé:
 - d'un moteur (1) à deux sens de rotation, muni d'un réducteur de vitesse à roue et vis sans fin (15,3).
 - d'un système vis-écrou (7,6) qui assure la montée et la descente de la table porte plateau.
@@ -148,9 +148,9 @@ Le schéma synoptique (figure 5) présente :
 
 ### VIII. Extrait du document constructeur
 
-**a. Circuit intégré 74191.** [Figure 6 : CTR DIV 16 : CTEN barré broche 4 (G1) ; D/U barré broche 5 (M2 [DOWN] / M3 [UP]) ; CLK 14 ; LOAD barré 11 (C5) ; A 15, B 1, C 10, D 9 (5D, poids [1] [2] [4] [8]) ; QA 3, QB 2, QC 6, QD 7 ; MAX/MIN 12 ; RCO barré 13. Chronogramme : LOAD à 0 → 13 ; D/U = 0 et CTEN = 0 : « Compte » 14, 15, 0, 1, 2 ; CTEN = 1 : « Bloqué » à 2 ; D/U = 1 (monte pendant le blocage) et CTEN = 0 : « Décompte » 1, 0, 15, 14, 13. MAX/MIN à 1 à 15 en comptage et à 0 en décomptage ; RCO barré à 0 bref aux mêmes états.]
+**a. Circuit intégré 74191.** [Figure 6 : CTR DIV 16 : CTEN barré broche 4 (G1) ; D/U barré broche 5 (M2 [DOWN] / M3 [UP]) ; CLK 14 ; LOAD barré 11 (C5) ; A 15, B 1, C 10, D 9 (5D, poids [1] [2] [4] [8]) ; QA 3, QB 2, QC 6, QD 7 ; MAX/MIN 12 ; RCO barré 13. Chronogramme : LOAD à 0 → 13 ; D/U = 0 et CTEN = 0 : « Compte » 14, 15, 0, 1, 2 ; CTEN = 1 : « Bloqué » à 2 ; D/U = 1 (monte pendant le blocage) et CTEN = 0 : « Décompte » 1, 0, 15, 14, 13. MAX/MIN passe à 1 à l'état 15 en comptage et à l'état 0 en décomptage ; RCO barré passe à 0 aux mêmes états, pendant que CLK est à 0. Les sorties changent sur les fronts montants de CLK ; LOAD agit dès sa mise à 0. Pendant LOAD : A = 1, B = 0, C = 1, D = 1. QA (poids [1]) est le bit de poids faible. Le 74191 n'a pas d'entrée de remise à zéro.]
 
-**b. Circuit intégré 7485.** [Figure 7 : brochage : A1 (10), A2 (12), A3 (13), A4 (15), B1 (9), B2 (11), B3 (14), B4 (1) ; entrées de cascade A<B (2), A=B (3), A>B (4) ; sorties A<B (7), A=B (6), A>B (5). (lecture : le brochage numérote les bits 1 à 4, la table 0 à 3.)]
+**b. Circuit intégré 7485.** [Figure 7 : brochage : A1 (10), A2 (12), A3 (13), A4 (15), B1 (9), B2 (11), B3 (14), B4 (1) ; entrées de cascade A<B (2), A=B (3), A>B (4) ; sorties A<B (7), A=B (6), A>B (5). (lecture : le brochage numérote les bits 1 à 4, la table 0 à 3 : A1, B1 = poids faible, A4, B4 = poids fort.)]
 
 | A3, B3 | A2, B2 | A1, B1 | A0, B0 | casc. A>B | casc. A<B | casc. A=B | A>B | A<B | A=B |
 |---|---|---|---|---|---|---|---|---|---|
@@ -196,7 +196,7 @@ La configuration du registre ADCON1 du PIC16F876A est obtenue à partir du table
 
 (Trois colonnes « - » entre ADFM et PCFG3.) A : anlogique [sic] ; D : numérique ; VDD = VCC = 5V ; VSS = GND = 0V.
 
-[Figure 8 : PIC16F876A (U2), quartz CRY1 4MHz avec C1 = C2 = 15p ; MCLR relié au point milieu R1 = 1k (au +) / bouton RAZ (à la masse). S0 → RA0 ; S2 → RA1 ; S3 → RA2 ; ℓ0 → RA3 ; X → RA4 ; RA5 libre. LCD1 : RS → RB0, RW à la masse, E → RB1, D4–D7 → RB2–RB5, D0–D3 libres ; VSS à la masse, VDD au +, VEE au curseur du potentiomètre R 10k. RC3 → « buses » ; RC4 → « compresseur ». Pont en H du moteur Mt1 : RC1/CCP2 → bases de T2 et T3 ; RC2/CCP1 → bases de T1 et T4 ; T1 et T3 côté +, T2 et T4 côté masse.]
+[Figure 8 : PIC16F876A (U2), quartz CRY1 4MHz avec C1 = C2 = 15p ; MCLR relié au point milieu R1 = 1k (au +) / bouton RAZ (à la masse). S0 → RA0 ; S2 → RA1 ; S3 → RA2 ; ℓ0 → RA3 ; X → RA4 ; RA5 libre. LCD1 : RS → RB0, RW à la masse, E → RB1, D4–D7 → RB2–RB5, D0–D3 libres ; VSS à la masse, VDD au +, VEE au curseur du potentiomètre R 10k. RC3 → « buses » ; RC4 → « compresseur ». Pont en H du moteur Mt1 : RC1/CCP2 → bases de T2 et T3 ; RC2/CCP1 → bases de T1 et T4, sans résistance dessinée ; transistors NPN, T1 et T3 côté +, T2 et T4 côté masse.]
 
 ### X. Etude du moteur d'entrainement du tapis roulant
 Un tapis roulant est utilisé pour transporter les plateaux remplis vers les fours (figure 9). Ce tapis doit permettre une avance du plateau à une vitesse de (32m/min ±10%). Le problème consiste à choisir un moteur triphasé qui répond à ce besoin.
@@ -223,15 +223,15 @@ Ces trois moteurs électriques triphasés sont couplés en triangle et alimenté
 ### XI. Mise en forme du signal délivré par le capteur ℓ0
 Le signal délivré par le capteur ℓ0 est appliqué à un circuit de mise en forme à base d'A.L.I (figure 10).
 
-[Figure 10 : capteur ℓ0 alimenté par Uréf, sortie U1 (référencée à la masse) sur l'entrée + de l'A.L.I. (alimenté 5V / masse). Diviseur : Vcc = 5V → R1 = 1,2 KΩ → R0 = 0,12 KΩ → masse ; le point milieu (UR0) sur l'entrée − ; sortie U2. (lecture : le fil de Vcc croise le fil de U1 sans point de jonction visible.) Chronogrammes : U1 (V) monte en courbe de 0 à 1, palier, redescend à 0 ; niveau UR0 en pointillé, un peu sous la mi-hauteur. U2 : 0, puis 5 V de t0 à t1 (t0 et t1 = instants où U1 franchit UR0), puis 0.]
+[Figure 10 : capteur ℓ0 alimenté par Uréf, sortie U1 (référencée à la masse) sur l'entrée + de l'A.L.I. (alimenté 5V / masse). Diviseur : Vcc = 5V → R1 = 1,2 KΩ → R0 = 0,12 KΩ → masse ; le point milieu (UR0) sur l'entrée − ; sortie U2. (lecture : le fil de Vcc croise le fil de U1 ; la figure ne marque aucun point, pas même au nœud R1–R0–entrée −, donc l'absence de point ne prouve rien. C'est un simple croisement : relié à Vcc, U1 resterait à 5 V, alors que le chronogramme la fait varier de 0 à 1 V.) Chronogrammes : U1 (V) monte en courbe de 0 à 1, palier, redescend à 0 ; niveau UR0 en pointillé, lu ≈ 0,47 V sur l'échelle de U1. U2 : 0, puis 5 V de t0 à t1 (t0 et t1 = instants où U1 franchit UR0), puis 0.]
 
 ### Dessin d'ensemble (page 7/7) — Vérin électrique, échelle 1:2, A3
 [Coupes A-A et B-B, détails « Organe D » et « Organe E », un couvercle (27) en vue 3D. Aucune cote ni ajustement imprimé.
-- **Chaîne** : moteur (1), fixé au corps (2) par les vis (26) ; arbre moteur (38) → **organe D** → vis sans fin (3) (guidée en bout par la douille à aiguilles (24)) → roue creuse (15) clavetée (21) sur l'arbre (10) (vertical) → **organe E** → vis de manœuvre (7) → écrou (6) solidaire du fourreau (8) ; le fourreau coulisse dans le boitier (4), arrêté en rotation par la clavette à ergot (9) ; vis (5) repérées sur l'écrou.
-- **Arbre (10)** : roulement (14) en haut (contre la roue (15)), écrou à encoches (11) et rondelle frein (13) ; butée/roulement (23) en bas dans le couvercle (20), et bague (22) en bout ; cales clinquant (16) entre la roue (15) et l'épaulement de (10) ; cales (17) entre le couvercle (20) et le corps (2), rondelles (18) et vis (19). Boitier (4) fixé au corps par les vis (12).
-- **Organe D** : flasque (35) claveté sur (3), manchon (39) claveté sur (38) ; le plateau de (39) est pincé entre deux garnitures, par (35) et le contre flasque (41) ; serrage par les vis (36), écrous (40) et rondelles Belleville (37).
-- **Organe E** : plateau claveté/goupillé (29) sur la vis (7) et plateau goupillé sur l'arbre (10) (plateaux (32)), reliés par un disque d'accouplement (34) au moyen de vis (30), rondelles (31) et écrous (33), les vis alternant d'un plateau à l'autre.
-- **Autres** : pièce (25) vissée en bout de carter, dans l'axe de la vis (3), reliée à un canal percé dans celle-ci ; couvercles (27) fermant des trous oblongs (G) en face de l'organe D, fixés par les vis (28).]
+- **Chaîne** : moteur (1), fixé au corps (2) par les vis (26) ; arbre moteur (38) → **organe D** → vis sans fin (3) (guidée en bout, dans le corps (2), par la douille à aiguilles (24), avec une rondelle d'appui contre la vis) → roue creuse (15) clavetée (21) sur l'arbre (10) (vertical) → **organe E** → vis de manœuvre (7) → écrou (6) solidaire du fourreau (8) ; le fourreau coulisse dans l'alésage du boitier (4), arrêté en rotation par la clavette à ergot (9) : l'ergot est logé dans un trou du fourreau, la plaquette glisse dans une rainure longitudinale de (4). Écrou (6) : partie cylindrique centrée dans le bas du fourreau, collerette plane contre son extrémité inférieure, fixée par les vis (5) (dessinées par leurs axes). Deux trous taraudés en haut du fourreau.
+- **Arbre (10)** : roulement (14) en haut, bague extérieure dans le corps (2), arrêtée vers le haut par l'extrémité du boitier (4), centrée dans le même alésage. Empilage serré sur (10), de haut en bas : écrou à encoches (11), rondelle frein (13), bague intérieure de (14), moyeu de la roue (15), cales clinquant (16), épaulement de (10). En bas, butée à billes (23) entre la face inférieure de ce même épaulement et le fond du logement du couvercle (20), puis bague (22), montée dans (20), qui guide le bout de (10) ; cales (17) entre le couvercle (20) et le corps (2), rondelles (18) et vis (19). Boitier (4) fixé au corps par les vis (12).
+- **Organe D** : flasque (35) claveté sur (3), manchon (39) claveté sur (38) ; le plateau de (39) est pincé entre deux garnitures non repérées, par (35) et la contre flasque (41) ; serrage par les vis (36), qui traversent (35) et (41) hors du plateau de (39), les écrous (40) et les rondelles Belleville (37), placées entre (40) et (41).
+- **Organe E** : deux plateaux (32), l'un goupillé (29) sur la vis (7), l'autre goupillé (29, vue en bout) sur l'arbre (10), sans clavette ; jeu axial entre les bouts de (7) et (10) ; reliés par un disque d'accouplement (34) au moyen de vis (30), rondelles (31) et écrous (33), les vis alternant d'un plateau à l'autre.
+- **Autres** : pièce (25) à tête arrondie, vissée de l'extérieur dans le corps (2), dans l'axe de la vis (3), reliée à un canal percé dans celle-ci ; couvercles (27) fermant des trous oblongs (G) en face de l'organe D, fixés par les vis (28).]
 
 ## Partie A — Génie mécanique
 
@@ -264,7 +264,7 @@ Pièces tournantes : …… ; Pièces fixes : ……
 ### 2. Schéma cinématique
 Compléter le schéma cinématique ci-contre du vérin par les symboles normalisés.
 
-[Schéma vertical, quatre cercles pointillés à compléter, de haut en bas : (1) entre le sommet du bloc (6) et le bâti (2+4) ; (2) entre (6) et la vis (7) ; (3) entre (7) et l'arbre (10) ; (4) entre (10) et le bâti (2+4). En bas : la roue (15) liée à (10), engrenant avec la vis sans fin (3) déjà dessinée.]
+[Schéma vertical, quatre cercles pointillés à compléter, de haut en bas : premier cercle entre la tige qui surmonte le bloc (6) et le bâti (2+4) ; deuxième entre (6) et la vis (7) ; troisième entre (7) et l'arbre (10) ; quatrième entre (10) et le bâti (2+4). En bas : la roue (15) liée à (10), engrenant avec la vis sans fin (3) déjà dessinée.]
 
 ### 3. Etude des liaisons
 Analyser les liaisons demandées en complétant le tableau ci-dessous.
@@ -296,7 +296,7 @@ Préciser sur le tableau ci-dessous, les machines utilisées et les opérations 
 
 **5.3.** Installer une cote condition (B) permettant le mouvement de rotation correct de l'arbre (10) en évitant tout contact avec pièces fixes.
 
-[Figure : demi-coupe autour de l'arbre (10), repères 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23 (arbre dessiné horizontal, roulement (14) à gauche, butée (23) à droite dans le couvercle (20)). Condition A, flèche vers la droite, en bas à gauche : de l'extrémité gauche de l'arbre (10) à la face gauche de l'écrou à encoches (11).]
+[Figure : demi-coupe autour de l'arbre (10), repères 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23 (arbre dessiné horizontal, roulement (14) à gauche, butée (23) à droite dans le couvercle (20)). Condition A, flèche vers la droite, en bas à gauche : de l'extrémité gauche de l'arbre (10) à la face gauche de l'écrou à encoches (11), donc un dépassement de l'arbre. Seule la flèche A est tracée ; la butée (23), la bague (22, non repérée) et les cales (16), (17) sont dessinées.]
 
 ### 6. Etude cinématique
 L'objectif de cette étude est le choix d'un moteur électrique convenable pour la validation de la vitesse de déplacement (V8) de la table porte plateau.
@@ -331,7 +331,7 @@ On demande de compléter à l'échelle de dessin :
 
 **7.3.** Les tolérances des portées des roulements et l'ajustement nécessaire au montage de la roue dentée (15).
 
-[Dessin à compléter, arbre (10) vertical : roulement R2 en haut dans le corps (2) / boitier (4), roulement R1 en bas dans le couvercle (20), vis sans fin (3) et denture de la roue (15) au milieu (moyeu de la roue et épaulements de l'arbre non dessinés), pièce (25) à droite, rondelles (18) et vis (19) en bas. Repères 10, R2, 4, 15, 3, 25, 2, 18, 19, R1, 20. Le couvercle (20) est dessiné sans cales (17).]
+[Dessin à compléter, arbre (10) vertical : roulement R2 en haut dans le corps (2) / boitier (4), roulement R1 en bas dans le couvercle (20), vis sans fin (3) et denture de la roue (15) au milieu (moyeu de la roue et épaulements de l'arbre non dessinés ; (10) est un simple cylindre, sans filetage ni clavette). Les deux roulements sont entièrement dessinés, contacts obliques orientés en « X » (effort passant de la bague intérieure, côté roue, à la bague extérieure, côté extérieur) ; contours du couvercle (20) et des logements interrompus autour d'eux ; pièce (25) à droite, rondelles (18) et vis (19) en bas. Repères 10, R2, 4, 15, 3, 25, 2, 18, 19, R1, 20. Le couvercle (20) est dessiné sans cales (17).]
 
 ## Partie B — Génie électrique
 
@@ -348,6 +348,7 @@ En se référant aux pages 1, 3 et 4 du dossier technique, compléter le Grafcet
 **Tâche1 : plateau**
 - 10 (initiale) —……— 11 [……] —……— 12 [……] —……— 13 [KM2] —X3— 14 —……— 15 [C2:=C2+1].
 - Après 15, divergence en OU : —N2<N1— 16 —X4— retour à l'entrée de 13 ; —……— 17 —X7— 18 [……] —……— 19 —X0— retour à 10.
+- (lecture : « X3 » est bien imprimé sous l'étape 13, vérifié au zoom, mais c'est incohérent. Le cahier des charges arrête le recul KM2 au capteur ℓ0 ; et le grafcet de conduite n'atteint l'étape 3 qu'après X14 puis X22, donc attendre X3 pour quitter 13 bloque le cycle. On attendrait ℓ0 sous 13 et X3 sous 14, dont la réceptivité est laissée vide.)
 
 **Tâche2 : buses et compresseur de pâte**
 - 20 (initiale) —……— 21 […… | …… | T1] —……— 22.
@@ -371,7 +372,7 @@ Se référer, dans cette partie, aux pages 4 et 5 du dossier technique.
 - e. La sortie du résultat de la comparaison (N1 = N2).
 
 [Schéma.
-- **Déjà tracé** : deux 74191 (C2 en haut : comptage de rangées préparées ; C1 en bas : rangées à préparer), entrées A, B, C, D des deux compteurs à la masse ; portes isolées : ET (X15, ℓ0), NON (X0), ET (X0, S0) ; bouton RAZ à la masse avec résistance R au +Vcc (fil de sortie en attente) ; 7485 avec cascade A=B (3) au +Vcc, A<B (2) et A>B (4) à la masse ; en bas à droite un inverseur dont la sortie est étiquetée N1=N2 barré.
+- **Déjà tracé** : deux 74191 (C2 en haut : comptage de rangées préparées ; C1 en bas : rangées à préparer), entrées A, B, C, D des deux compteurs à la masse ; portes isolées : ET (X15, ℓ0), NON (X0), ET (X0, S0) ; bouton RAZ à la masse avec résistance R au +Vcc (fil de sortie en attente, à 0 quand on appuie) ; 7485 avec cascade A=B (3) au +Vcc, A<B (2) et A>B (4) à la masse ; en bas à droite un inverseur dont la sortie est étiquetée N1=N2 barré.
 - **À compléter** : CTEN̄ (4), D/Ū (5), CLK (14) et LOAD̄ (11) de chaque compteur ; sorties QA–QD vers A1–A4 et B1–B4 du 7485 ; sorties A<B, A=B, A>B (7, 6, 5) et entrée de l'inverseur de sortie.]
 
 ### 3. Etude du convoyeur de plateaux
@@ -386,7 +387,7 @@ Se référer dans cette étude à la page 6 du dossier technique.
 - b. Indiquer, sur la courbe ci-dessous, le point de fonctionnement nominal PN.
 - c. En déduire la vitesse correspondante du moteur.
 
-[Graphe Tu (Nm) en fonction de n (tr/min), axes interrompus. Ordonnées 1,4 ; 1,5 ; 1,6 ; 1,7 (un carreau = 0,05 Nm). Abscisses imprimées 1400 et 1500 (4 carreaux entre les deux, soit 25 tr/min par carreau). Courbe en trait mixte : part de l'axe à Tu ≈ 1,65, monte à un maximum lu ≈ 1,8 vers n ≈ 1350, redescend : lu ≈ 1,76 à 1400, 1,7 à 1425, 1,6 à ≈ 1450, puis tombe vers l'axe des abscisses à 1500.]
+[Graphe Tu (Nm) en fonction de n (tr/min), axes interrompus. Ordonnées 1,4 ; 1,5 ; 1,6 ; 1,7 (un carreau = 0,05 Nm). Abscisses imprimées 1400 et 1500 (4 carreaux entre les deux, soit 25 tr/min par carreau). Courbe en trait mixte : part de l'axe à Tu ≈ 1,65, monte à un maximum lu ≈ 1,8 vers n ≈ 1350, redescend : lu ≈ 1,76 à 1400, 1,7 à 1425, 1,6 à 1450, 1,46 à 1475, puis tombe vers l'axe des abscisses à 1500.]
 
 - d. Exprimer puis calculer la puissance utile produisant le couple Tr =1,6Nm.
 - e. Exprimer puis calculer le glissement correspondant à ce couple.
@@ -458,15 +459,15 @@ end; end; end.                                       // • Finir le programme
 ```
 
 ## Rattachement
-- A.1 Analyse fonctionnelle : chaîne de transmission, accouplement, limiteur de couple → technologie-bac-techniques/09-assemblages-extrudeuse-pate-a-savon (11-transmission-embrayage-a-disque, 01-analyse-fonctionnelle-micro-fraiseuse). Hors programme : non (1.2 à 1.6 impossibles sans le dessin).
-- A.2 Schéma cinématique du vérin : liaisons, vis-écrou → technologie-bac-techniques/05-communication-technique-poupee-mobile. Hors programme : non (impossible sans le dessin).
-- A.3 Étude des liaisons : surfaces, positionnement, fixation → technologie-bac-techniques/08-assemblages-tete-universelle-fraiseuse. Hors programme : non (impossible sans le dessin).
-- A.4 Usinage de la clavette à ergot : opérations et machines → technologie-bac-techniques/24-projet-maquette-train-epicycloidal (25-projet-maquette-mecanisme-a-came). Hors programme : non (faisable avec la description des surfaces).
+- A.1 Analyse fonctionnelle : chaîne de transmission, accouplement, limiteur de couple → technologie-bac-techniques/16-transmission-palan-electrique (12-transmission-tour-parallele, 09-assemblages-extrudeuse-pate-a-savon). Hors programme : non (1.1 faisable sans le dessin ; 1.2 à 1.6 seulement si l'énoncé reprend la description des organes D et E).
+- A.2 Schéma cinématique du vérin : liaisons, vis-écrou → technologie-bac-techniques/08-assemblages-tete-universelle-fraiseuse (05-communication-technique-poupee-mobile, 03-analyse-fonctionnelle-micro-tour). Hors programme : non (impossible sans le dessin).
+- A.3 Étude des liaisons : surfaces, positionnement, fixation → technologie-bac-techniques/10-assemblages-chariot-elevateur (09-assemblages-extrudeuse-pate-a-savon, 08-assemblages-tete-universelle-fraiseuse). Hors programme : non (impossible sans le dessin).
+- A.4 Usinage de la clavette à ergot : opérations et machines → technologie-bac-techniques/24-projet-maquette-train-epicycloidal (12-transmission-tour-parallele). Hors programme : non (faisable avec la description des surfaces).
 - A.5 Cotation fonctionnelle : conditions, chaîne de cotes → technologie-bac-techniques/05-communication-technique-poupee-mobile. Hors programme : non (5.2, 5.3 impossibles sans le dessin).
-- A.6 Étude cinématique : vis-écrou, roue et vis sans fin, puissance, choix du moteur → technologie-bac-techniques/09-assemblages-extrudeuse-pate-a-savon (10-assemblages-chariot-elevateur). Hors programme : non.
-- A.7 Conception : montage de roulements BT, encastrement de la roue, tolérances → technologie-bac-techniques/10-assemblages-chariot-elevateur (08-assemblages-tete-universelle-fraiseuse). Hors programme : non (impossible sans le dessin).
-- B.1 GRAFCET synchronisé → technologie-bac-techniques/33-grafcet-synchronise. Hors programme : non.
-- B.2 Comptage et comparaison : 74191, 7485 → technologie-bac-techniques/31-compteurs-integres-synchrones (29-additionneur-soustracteur-comparateur). Hors programme : non.
+- A.6 Étude cinématique : vis-écrou, roue et vis sans fin, puissance, choix du moteur → technologie-bac-techniques/16-transmission-palan-electrique (14-transmission-fraiseuse-universelle pour la vis à plusieurs filets, 12-transmission-tour-parallele pour la roue et vis sans fin). Hors programme : non.
+- A.7 Conception : montage de roulements BT, encastrement de la roue, tolérances → technologie-bac-techniques/10-assemblages-chariot-elevateur (09-assemblages-extrudeuse-pate-a-savon, 08-assemblages-tete-universelle-fraiseuse). Hors programme : non (impossible sans le dessin).
+- B.1 GRAFCET synchronisé → technologie-bac-techniques/33-grafcet-synchronise. Hors programme : non (réceptivité X3 sous l'étape 13 incohérente, voir la lecture).
+- B.2 Comptage et comparaison : 74191, 7485 → technologie-bac-techniques/31-compteurs-integres-synchrones (29-additionneur-soustracteur-comparateur). Hors programme : non ; le 74191 n'est pas dans le manuel, mais son document constructeur est fourni (à reprendre dans l'énoncé).
 - B.3 Moteur asynchrone du convoyeur : choix, couplage, caractéristique, puissance, glissement → technologie-bac-techniques/38-moteur-asynchrone-puissances (37-moteur-asynchrone-constitution-couplage). Hors programme : non.
 - B.4 A.L.I. en comparateur : diviseur de tension, UR0, U2(t) → technologie-bac-techniques/35-ali-comparateurs-astable. Hors programme : non.
-- B.5 Programme mikroPascal : E/S, PWM, LCD, compteurs → technologie-bac-techniques/32-compteurs-programmes-timer0 (41-hacheur-serie-variation-vitesse). Hors programme : non.
+- B.5 Programme mikroPascal : E/S, PWM, LCD, compteurs → technologie-bac-techniques/41-hacheur-serie-variation-vitesse (32-compteurs-programmes-timer0, 28-convertisseur-analogique-numerique). Hors programme : non pour les lignes à compléter ; [hors programme en vigueur : pont en H et inversion du sens de rotation], donné par la figure 8 sans question dessus.

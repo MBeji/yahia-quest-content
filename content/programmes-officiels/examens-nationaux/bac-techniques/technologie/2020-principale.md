@@ -146,8 +146,9 @@ N.B : Au début de chaque opération de torsion, le capteur S6=1. Les 12 tours d
 Le moteur Mt1 est à courant continu à excitation indépendante (Uex = constante) dont les caractéristiques Tu = f(n) et I = f(n), présentées à la (fig. 6), sont représentées à une tension d'induit constante U = 36V.
 
 [Fig.6, deux graphes, axes interrompus avant 960 ; abscisse n (tr/min) graduée 960, 970, 980, 990, 1000.
-- T (Nm) gradué 0,85 ; 0,90 ; 0,95 ; 1 : droite décroissante Tu = f(n) qui coupe l'axe des n en (1000 ; 0) ; lu ≈ (969 ; 0,95), (975 ; 0,90), (981 ; 0,85).
-- I (A) gradué 1, 2, 3, 4 : segment décroissant I = f(n) d'environ (962,5 ; 4) à (1000 ; 1) ; lu ≈ 3 A à 975 tr/min.]
+- Quadrillage : un carreau = 5 tr/min en abscisse ; en ordonnée 0,025 Nm (à gauche) ou 0,5 A (à droite). Les ordonnées sont aussi interrompues, entre la dernière graduation et l'axe des n.
+- T (Nm) gradué 0,85 ; 0,90 ; 0,95 ; 1 : droite décroissante Tu = f(n), de lu ≈ (960 ; 1,02) à (1000 ; 0) sur l'axe des n ; lu ≈ (962,5 ; 1), (969 ; 0,95), (975 ; 0,90), (981 ; 0,85).
+- I (A) gradué 1, 2, 3, 4 : segment décroissant I = f(n) d'environ (962,5 ; 4) à (1000 ; 1), où il s'arrête ; lu ≈ 3 A à 975 tr/min, 2,6 A à 980, 1,8 A à 990.]
 
 ### VII. Mise en forme du signal délivré par le capteur de position
 Le capteur S6 convertit la position angulaire du mandrin en une tension U1. Le signal délivré par ce capteur est mis en forme par un circuit à base d'amplificateur linéaire intégré considéré parfait (Fig.7). La tension de sortie U2 de ce circuit est représentée à la (Fig. 8).
@@ -168,8 +169,10 @@ Le comptage du nombre de tours du mandrin est assuré par une carte électroniqu
 
 [Fig.9 : Capteur S6 → Mise en forme → signal S6 (impulsions). Porte ET-NON à 3 entrées (Ma, S6, X13) → UP du 74193 ; porte ET-NON à 3 entrées (S6, X15, Mi) → DOWN. Sorties Q (4 bits) du 74193 → Ac du comparateur 7485 ; Bc (4 bits) = sortie Y de « 4 multiplexeurs 2 vers 1 74157 », entrées AM = 0(10) et BM = 12(10), sélection Ā/B fournie par un « circuit logique combinatoire » d'entrées X13 et X15. Sorties du 7485 : Ac<Bc = Ma, Ac=Bc = Eg, Ac>Bc = Mi. Eg → « Bascule D montée en bascule T », sorties N1 et N̄1. Chronogrammes : Eg : une brève impulsion (Ac=Bc= 0) au début de « Comptage », une autre (Ac=Bc= 12 tours) au début de « Décomptage » ; N1 vaut 1 avant la première impulsion, passe à 0 sur son front montant, revient à 1 sur le front montant de la seconde ; N̄1 est son complément.]
 
+(lecture : sujet incohérent, gardé tel quel. Le tableau et le câblage de B.2.3 donnent Ā/B = 0, donc Bc = AM = 0, pendant le comptage ; or compter exige Ma = 1, soit Ac < Bc, impossible avec Bc = 0. Le chronogramme place de même l'impulsion « Ac=Bc= 0 » au début du comptage. Ne pas faire calculer Bc pendant le comptage ni expliquer ce fonctionnement sans le signaler.)
+
 ### IX. Compteur / Décompteur binaire synchrone 74193
-[Fig.10, symbole CTRDIV 16 : CLR broche (14), CT=0 ; UP (5), 2+ et G1 ; DOWN (4), 1− et G2 ; LOAD barré (11), C3 ; entrées A (15), B (1), C (10), D (9), 3D, poids [1], [2], [4], [8] ; sorties QA (3), QB (2), QC (6), QD (7) ; CO barré (12), « 1̄CT = 15 » ; BO barré (13), « 2̄CT = 0 ». Chronogramme : CLEAR (CLR à 1 → 0), PRESET (LOAD à 0 → 13), « Compte » 14, 15, 0, 1, 2 (impulsions sur UP, DOWN à 1 ; CO barré à 0 bref à 15), « Décompte » 1, 0, 15, 14, 13 (impulsions sur DOWN, UP à 1 ; BO barré à 0 bref à 0).]
+[Fig.10, symbole CTRDIV 16 : CLR broche (14), CT=0 ; UP (5), 2+ et G1 ; DOWN (4), 1− et G2 ; LOAD barré (11), C3 ; entrées A (15), B (1), C (10), D (9), 3D, poids [1], [2], [4], [8] ; sorties QA (3), QB (2), QC (6), QD (7) ; CO barré (12), « 1̄CT = 15 » ; BO barré (13), « 2̄CT = 0 ». Chronogramme : CLEAR (CLR à 1 → 0), PRESET (LOAD à 0 → 13), « Compte » 14, 15, 0, 1, 2 (impulsions sur UP, DOWN à 1 ; CO barré à 0 pendant que UP est à 0, à l'état 15), « Décompte » 1, 0, 15, 14, 13 (impulsions sur DOWN, UP à 1 ; BO barré à 0 pendant que DOWN est à 0, à l'état 0). Les sorties changent sur les fronts montants de UP ou de DOWN ; LOAD agit dès sa mise à 0. Au PRESET : A = 1, B = 0, C = 1, D = 1. QA (poids [1]) est le bit de poids faible.]
 
 ### X. Quadruple multiplexeurs (2 vers 1) 74157
 [Fig.11 : 74LS157 : EN barré (actif à 0), Ā/B, entrées 1A, 1B, 2A, 2B, 3A, 3B, 4A, 4B, sorties 1Y à 4Y.]
@@ -207,14 +210,14 @@ L : Low "0" ; H : Hight [sic] "1" ; X : 0 ou 1 "Φ".
 ### XII. Commande par microcontrôleur Pic 16F876A
 Dans le but de diminuer le temps mis par le mandrin en effectuant 12 tours dans le sens anti-horaire, une carte électronique à base de PIC 16F876A (Fig. 13) est utilisée pour augmenter la vitesse du moteur Mt1. Ainsi, le temps mis par le trainard quand il avance de S2 à S3 coincide à celui mis par ce moteur.
 
-[Fig.13 : PIC16F876A (U1). X4 → RA0/AN0 ; X6 → RA1/AN1 ; « Signal d'horloge : S6 » → RA4/T0CKI ; MCLR au +. RB0–RB3 → A, B, C, D du 74LS47 U2 ; RB4–RB7 → A, B, C, D du 74LS47 U3 ; BI/RBO, RBI, LT des deux décodeurs au +. Sorties QA–QG de U2 et U3 → deux afficheurs 7 segments (U2 → afficheur de droite, U3 → afficheur de gauche), communs reliés au + par R3. Pont en H : RC1/CCP2 → R1 → bases de T1 et T4 ; RC2/CCP1 → R2 → bases de T2 et T3 ; T1 et T3 côté +, T2 et T4 côté masse ; Mt1 entre le point milieu T1/T2 et le point milieu T3/T4.]
+[Fig.13 : PIC16F876A (U1). X4 → RA0/AN0 ; X6 → RA1/AN1 ; « Signal d'horloge : S6 » → RA4/T0CKI ; MCLR au +. RB0–RB3 → A, B, C, D du 74LS47 U2 ; RB4–RB7 → A, B, C, D du 74LS47 U3 ; BI/RBO, RBI, LT des deux décodeurs au +. Sorties QA–QG de U2 et U3 → deux afficheurs 7 segments (U2 → afficheur de droite, U3 → afficheur de gauche), communs reliés au + par R3. Pont en H : RC1/CCP2 → R1 → bases de T1 et T4 ; RC2/CCP1 → R2 → bases de T2 et T3 ; quatre transistors NPN, T1 et T3 côté +, T2 et T4 côté masse ; Mt1 entre le point milieu T1/T2 et le point milieu T3/T4.]
 
 ### Dessin d'ensemble (page 7/7) — Boîte de vitesses, échelle 1:1, format A3-H
 [Une coupe développée et une vue éclatée de l'embrayage E2 (repères 20, 9, 41, 27, 16, 15, 8, 17, 40). Aucune cote ni ajustement imprimé. Moteur (Mt2) en haut à droite, fixé au support moteur (4) par les vis (44).
-- **Entrée** (en haut à droite) : arbre moteur (1), dans l'alésage du pignon (6), lié par la vis de pression (2) et la clavette (45) ; joint à lèvre autour du moyeu de (6) ; (4), flasque droite (5) et carter (7) assemblés par les vis (3).
-- **Arbre (24)** (en haut, horizontal), guidé par les roulements (12) à droite et à gauche (flasque gauche (31), paroi intermédiaire du carter) : pignon (10) à droite, sur clavette disque (11) ; entretoise (13) ; manchon cannelé (20) claveté (25), anneau (14), rondelle (15) ; roue (19) montée libre sur (24) par les roulements (22), entretoises (23), anneaux (26). La roue (19) porte, par les vis (21), l'embrayage **E2** : support bobine (41), bobine (27), bague collectrice (9), cloche (8), disques intérieurs (16) liés au manchon (20) et disques extérieurs (17) liés à la cloche, plateau de pression (40).
-- **Pignon arbré (30)** (arbre intermédiaire), guidé par les roulements (28) (flasques gauche et droite, anneaux (29), bague à collerette (43)) et le roulement à aiguilles (32) : sa denture (à gauche) engrène avec (19) ; la roue (42), clavetée (25) sur (30) à droite, engrène avec (6) ; la roue (33) est montée libre sur (30) par deux roulements (22) et porte l'embrayage **E1** (même constitution que E2, disques intérieurs liés au moyeu de (42)). (10) engrène avec (33).
-- **Pignon arbré (39)** (en bas, creux), guidé par deux roulements (37), anneaux élastiques, couvercle (38) avec joint à lèvre à droite : sa denture engrène avec (33). La vis mère (36) est emboîtée dans (39), clavetée et tenue par la vis (34) et une rondelle. Section « S » tracée à gauche de la denture de (39). Bouchon de remplissage (35) sur le carter ; vis (18) : fixation du flasque gauche (31).]
+- **Entrée** (en haut à droite) : arbre moteur (1), dans l'alésage du pignon (6), lié par la vis de pression (2) et la clavette (45) ; joint à lèvre, logé dans (4), autour du moyeu de (6) ; les vis (3) traversent le support moteur (4) et la flasque droite (5) et se vissent dans le carter (7).
+- **Arbre (24)** (en haut, horizontal), guidé par les deux roulements (12), à gauche dans la flasque gauche (31), à droite dans la paroi intermédiaire du carter (7). De gauche à droite sur (24) : anneau élastique (26), roulement (12), entretoise (23), roulement (22), entretoise (23), roulement (22), manchon cannelé (20) lié par deux clavettes (25), entretoise (13), roulement (12), pignon (10) en porte-à-faux sur la clavette disque (11), anneau élastique (26) : tout l'empilage est tenu entre les deux anneaux (26). La roue (19) est montée libre sur (24) par les deux roulements (22), arrêtés dans son alésage par un anneau élastique non repéré. Le manchon (20) porte la rondelle spéciale (15), arrêtée par l'anneau élastique (14). La roue (19) porte, par les vis (21), l'embrayage **E2** : support bobine (41), bobine (27), bague collectrice (9), cloche (8), deux disques intérieurs (16) liés en rotation aux cannelures du manchon (20), deux disques extérieurs (17) liés à la cloche (8), plateau de pression (40) monté sur le manchon (20), du côté de la rondelle (15). Ordre à partir du support (41) : (17), (16), (17), (16), (40).
+- **Pignon arbré (30)** (arbre intermédiaire), guidé par les deux roulements (28), à gauche dans la flasque gauche (31), à droite dans la flasque droite (5), et au milieu par le roulement à aiguilles (32) dans la paroi intermédiaire du carter ; un anneau élastique (29) à chaque bout ; bague extérieure du roulement de droite calée par la bague à collerette (43), elle-même serrée entre (5) et (4). Sa denture (à gauche) engrène avec (19) ; la roue (42), liée à (30) par deux clavettes (25), à droite, engrène avec (6) ; la roue (33) est montée libre sur (30) par deux roulements (22) séparés par une entretoise (23) et porte l'embrayage **E1** (mêmes pièces (8), (9), (16), (17), (27), (40), (41) que E2, mais sans manchon (20), rondelle (15) ni anneau (14) : les disques intérieurs sont liés au moyeu de (42), qui remplace (20)). E1 embrayé lie (33) à (42) ; E2 embrayé lie (19) à (24). (10) engrène avec (33).
+- **Pignon arbré (39)** (en bas, creux), guidé par deux roulements (37), à gauche dans le carter (7), à droite dans la flasque droite (5). Bagues intérieures serrées entre un épaulement de (39), côté intérieur, et un anneau élastique non repéré, côté extérieur ; bague extérieure de gauche arrêtée à gauche par un épaulement de (7), celle de droite arrêtée à droite par le couvercle (38), fixé sur (5) et portant un joint à lèvre. Sa denture engrène avec (33). La vis mère (36) est emboîtée dans (39), clavetée (clavette non repérée) et tenue axialement par la vis (34), vissée en bout de (36), et une rondelle appuyée sur un épaulement intérieur de (39). Section « S » tracée à gauche de la denture de (39), dans la partie creuse ; diamètres mesurés au pixel à l'échelle 1:1 : lu ≈ D = 31 mm, d = 19 mm. Bouchon de remplissage (35) sur le carter ; vis (18) : fixation de la flasque gauche (31) sur le carter (7), avec joint plat. Goupille non repérée entre (5) et (7), en bas.]
 
 ## Partie A — Génie mécanique
 
@@ -255,14 +258,14 @@ A partir du dossier technique, compléter le diagramme FAST descriptif relatif �
 
 **3.2.** La position débrayée de l'embrayage (E2) est représentée sur le dessin ci-contre dans la zone A. Compléter à la même échelle la position embrayée dans la zone B.
 
-[Dessin de E2 à l'échelle 3:2, repères 19, 9, 8, 41, 17, 16, 40, 15, 20 : demi-coupe haute (zone A) complète, position débrayée : quatre disques alternés (deux extérieurs (17), deux intérieurs (16)) espacés entre le support bobine (41) (bobine, croix) et le plateau de pression (40), jeu entre (40) et la rondelle (15). Demi-coupe basse (zone B) : disques et plateau absents, à dessiner.]
+[Dessin de E2 à l'échelle 3:2, repères 19, 9, 8, 41, 17, 16, 40, 15, 20 : demi-coupe haute (zone A) complète, position débrayée : quatre disques alternés (deux extérieurs (17), deux intérieurs (16)) espacés entre le support bobine (41) (bobine, croix) et le plateau de pression (40), (40) près de la rondelle (15). Ordre à partir de (41) : (17), (16), (17), (16), (40). Demi-coupe basse (zone B) : disques (16), (17) et plateau (40) absents, à dessiner ; support (41), bobine, manchon (20), rondelle (15) et anneau (14) déjà dessinés, bord droit de la cloche (8) interrompu.]
 
 **3.3.** Calculer le couple transmissible par cet embrayage « Ct » sachant que l'effort presseur F = 1200N et le coefficient de frottement f = 0,3.
 N.B. : - Relever les données nécessaires à partir du dessin ci-contre à l'échelle 3:2.
 - On donne : Ct = (2/3)·F·n·f·(R³ − r³)/(R² − r²)
 Ct = ……
 
-(lecture : n, R et r ne sont pas imprimés ; ils se lisent sur le dessin.)
+(lecture : n, R et r ne sont pas imprimés ; ils se lisent sur le dessin. Couronne commune aux disques (16) et (17), mesurée au pixel et ramenée à la taille réelle : du bord intérieur de (17), lu ≈ r = 15 mm, au bord extérieur de (16), lu ≈ R = 28 mm ; sur le dessin 3:2, ≈ 22,5 et 42 mm.)
 
 ### 4. Etude de transmission
 L'objectif de cette étude est de déterminer la vitesse de déplacement du trainard.
@@ -308,7 +311,7 @@ On donne :
 | E 295 | 32 |
 | C 25 | 45 |
 
-(lecture : d et D à la section S ne sont pas cotés ; ils se mesurent sur le dessin d'ensemble à l'échelle 1:1.)
+(lecture : d et D à la section S ne sont pas cotés ; ils se mesurent sur le dessin d'ensemble à l'échelle 1:1 ; lu ≈ D = 31 mm et d = 19 mm.)
 
 ### 6. Modification d'une solution constructive
 L'opération de torsion des limes dentaires provoque des charges axiales importantes sur le pignon-arbré (39), le constructeur propose de modifier le guidage en rotation de ce pignon-arbré en remplaçant les roulements BC (37) et (37') par deux roulements à une rangée de bille [sic] à contact oblique type BT (R1) et (R 2).
@@ -318,7 +321,7 @@ On demande :
 
 **6.2.** D'indiquer les tolérances dimensionnelles permettant un bon fonctionnement du système.
 
-[Dessin à compléter, repères 36, 7, R2, 39, 5, R1, 38 : pignon arbré (39) horizontal avec la vis (36) ; roulement R2 à gauche dans le carter (7), roulement R1 à droite dans la flasque (5), couvercle (38) avec joint à lèvre ; les contours extérieurs des roulements sont placés, les arrêts axiaux (épaulements, bagues) sont à dessiner. Côté droit, quatre cotes « Ø …… » à inscrire : bague extérieure de R1 dans (5), bague intérieure sur (39), portée du joint sur (39), logement du joint dans (38).]
+[Dessin à compléter, repères 36, 7, R2, 39, 5, R1, 38 : pignon arbré (39) horizontal avec la vis (36) ; roulement R2 à gauche dans le carter (7), roulement R1 à droite dans la flasque (5), couvercle (38) avec joint à lèvre ; les deux roulements sont entièrement dessinés, contacts obliques orientés en « X » (effort passant de la bague intérieure, côté denture, à la bague extérieure, côté extérieur) ; les contours de (39), (7), (5) et (38) sont interrompus autour d'eux : arrêts axiaux des bagues et réglage du jeu sont à dessiner. La clavette, la vis et la rondelle de (36) sont dessinées. Côté droit, quatre cotes « Ø …… » à inscrire : bague extérieure de R1 dans (5), bague intérieure sur (39), portée du joint sur (39), logement du joint dans (38).]
 
 ## Partie B — Génie électrique
 
@@ -377,7 +380,7 @@ Le mandrin est entraîné par le moteur Mt1 à courant continu à excitation ind
 |---|---|---|
 | Tu = …… | n = …… | I = …… |
 
-[Repère : même graphe T(Nm) que la Fig.6, Tu = f(n) déjà tracée (de T ≈ 1 vers n ≈ 962 jusqu'à (1000 ; 0)).]
+[Repère : même graphe T(Nm) que la Fig.6, même quadrillage, origine notée 0, Tu = f(n) déjà tracée de lu ≈ (960 ; 1,025) à (1000 ; 0) ; elle passe par lu ≈ (975 ; 0,90).]
 
 - **c.** Déterminer les pertes par effet joule dans l'inducteur sachant que le rendement est de 75%.
 - **d.** Le couple des pertes Tp = 0,05Nm, tracer la caractéristique du couple électromagnétique Tém = f(n) sur le même repère.
@@ -449,14 +452,14 @@ PWM1_Init(……………); PWM2_Init(……………);                      // 
 ```
 
 ## Rattachement
-- A.1 Analyse fonctionnelle (F.A.S.T.) : fonctions et processeurs → technologie-bac-techniques/21-machine-de-torsion-de-limes-dentaires. Hors programme : non (dessin nécessaire).
+- A.1 Analyse fonctionnelle (F.A.S.T.) : fonctions et processeurs → technologie-bac-techniques/16-transmission-palan-electrique (03-analyse-fonctionnelle-micro-tour, 21-machine-de-torsion-de-limes-dentaires). Hors programme : non (repères à lire dans la description du dessin). Le chapitre 21 porte sur la même machine, mais ne traite pas le F.A.S.T.
 - A.2 Schéma cinématique et sens de rotation : liaisons, engrenages → technologie-bac-techniques/13-transmission-boite-de-vitesses-engrenages-frein. Hors programme : non (2.1 impossible sans le dessin ; 2.2 faisable avec la chaîne d'engrenages décrite).
-- A.3 Embrayage E2 : type, commande, couple transmissible → technologie-bac-techniques/11-transmission-embrayage-a-disque. Hors programme : non (3.2 impossible sans le dessin ; 3.3 exige n, R, r mesurés).
-- A.4 Vitesses d'avance : rapports de transmission, vis-écrou → technologie-bac-techniques/13-transmission-boite-de-vitesses-engrenages-frein. Hors programme : non.
-- A.5 Torsion du pignon-arbré creux : couple, τmaxi, matériau → technologie-bac-techniques/21-machine-de-torsion-de-limes-dentaires (17-torsion-banc-d-essai). Hors programme : non (5.2.b exige d et D mesurés sur le dessin).
-- A.6 Montage de roulements à contact oblique et tolérances : guidage en rotation → technologie-bac-techniques/09-assemblages-extrudeuse-pate-a-savon (08-assemblages-tete-universelle-fraiseuse, 10-assemblages-chariot-elevateur). Hors programme : non (impossible sans le dessin).
+- A.3 Embrayage E2 : type, commande, couple transmissible → technologie-bac-techniques/16-transmission-palan-electrique (11-transmission-embrayage-a-disque, 14-transmission-fraiseuse-universelle). Hors programme : non (3.2 impossible sans le dessin ; 3.3 exige n, R, r, à donner dans l'énoncé).
+- A.4 Vitesses d'avance : rapports de transmission, vis-écrou → technologie-bac-techniques/14-transmission-fraiseuse-universelle (13-transmission-boite-de-vitesses-engrenages-frein, 12-transmission-tour-parallele). Hors programme : non.
+- A.5 Torsion du pignon-arbré creux : couple, τmaxi, matériau → technologie-bac-techniques/21-machine-de-torsion-de-limes-dentaires (17-torsion-banc-d-essai). Hors programme : non (torsion seule ; section creuse au programme ; 5.2.b exige d et D, à donner dans l'énoncé).
+- A.6 Montage de roulements à contact oblique et tolérances : guidage en rotation → technologie-bac-techniques/10-assemblages-chariot-elevateur (09-assemblages-extrudeuse-pate-a-savon, 08-assemblages-tete-universelle-fraiseuse). Hors programme : non (impossible sans le dessin).
 - B.1 GRAFCET des tâches : synchronisation, reprise de séquence → technologie-bac-techniques/33-grafcet-synchronise. Hors programme : non.
-- B.2 Circuit de comptage : 74193, 74157, 7485, bascule D → technologie-bac-techniques/31-compteurs-integres-synchrones (30-multiplexeur-demultiplexeur-ual, 29-additionneur-soustracteur-comparateur). Hors programme : non.
+- B.2 Circuit de comptage : 74193, 74157, 7485, bascule D → technologie-bac-techniques/31-compteurs-integres-synchrones (30-multiplexeur-demultiplexeur-ual, 29-additionneur-soustracteur-comparateur). Hors programme : non ; le 74157 n'est pas dans le manuel, mais sa table est fournie ; les bascules n'y sont pas étudiées, la bascule D est ici déjà câblée.
 - B.3 Moteur à courant continu : caractéristiques, point de fonctionnement, pertes → technologie-bac-techniques/40-moteur-courant-continu. Hors programme : non.
 - B.4 A.L.I. en comparateur : régime, Uréf → technologie-bac-techniques/35-ali-comparateurs-astable. Hors programme : non.
-- B.5 Programme mikroPascal : TMR0 en compteur, PWM, étapes de GRAFCET → technologie-bac-techniques/32-compteurs-programmes-timer0 (33-grafcet-synchronise, 27-timer0-temporisation). Hors programme : non.
+- B.5 Programme mikroPascal : TMR0 en compteur, PWM, étapes de GRAFCET → technologie-bac-techniques/41-hacheur-serie-variation-vitesse (32-compteurs-programmes-timer0, 33-grafcet-synchronise). Hors programme : non pour les lignes à compléter ; [hors programme en vigueur : pont en H et inversion du sens de rotation], donné par la figure 13 sans question dessus.

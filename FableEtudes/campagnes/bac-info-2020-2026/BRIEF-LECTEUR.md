@@ -38,6 +38,17 @@ Ne touche pas à l'en-tête ; remplace la ligne `A_TRANSCRIRE`. Si section, mati
   ou entraîne quoi. Schéma électrique : chaque composant, valeur, broche, bit de poids faible ou fort. GRAFCET : chaque étape, action, réceptivité. Programme : texte exact, ligne à ligne.
   Dossier réponses : ce qui est pré-rempli et ce qui est à compléter, case par case.
 - `## Rattachement` : une ligne par partie numérotée (`- A.1 <titre> : <notions> → technologie-bac-techniques/NN-slug.` ; hors programme ou question impossible sans le dessin : dis-le).
+- **Défauts relevés par les relecteurs, à éviter** :
+  1. Arbre : le décrire de gauche à droite, en disant ce que chaque anneau, entretoise ou épaulement arrête ; pas une simple liste de repères.
+  2. Ne pas inventer une liaison (« claveté » / « goupillé ») ni supposer deux sous-ensembles identiques : compter les « Nbr » de la nomenclature.
+  3. Ne pas compléter une phrase avec les mots du titre.
+  4. Graphe : valeur du carreau, extrémités du tracé, axe interrompu ou non.
+  5. Mesure à prendre sur le dessin : donner la valeur « lu ≈ », jamais seulement « se lit sur le dessin ».
+  6. Croiser table, câblage et chronogramme, et les étapes X des GRAFCET entre eux ; une incohérence du sujet se note « (lecture : …) ».
+  7. Compteur, bascule : front actif, poids faible, état de départ.
+  8. Jonction de fils : avant de conclure d'un point absent, regarder si la figure en marque ailleurs.
+  9. Dossier réponses : dire exactement ce qui est déjà tracé.
+  10. Rattacher au chapitre le plus avancé qui traite la notion ; hors programme vérifié dans les bornes de la fiche.
 
 Tu ne touches à rien d'autre dans le dépôt. Pas de commit, pas de sous-agent, pas d'accès au réseau.
 
