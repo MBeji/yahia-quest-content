@@ -12,13 +12,15 @@ regime: corpus officiel — reprise fidèle et citée
 
 ## Échantillon
 
-Les 22 sujets présents au Drive : session principale et session de contrôle, de 2009 à 2019. Tous portent
-l'en-tête du Ministère et ont été lus à l'image. Absentes de la source : toutes les sessions à partir de 2020.
+36 sujets, session principale et session de contrôle, de 2009 à 2026 : 22 sujets 2009-2019 présents au Drive, et
+14 sujets 2020-2026 pris sur des sites publics le 2027-01-02. Tous portent l'en-tête du Ministère et ont été lus à
+l'image. Aucune session ne manque.
 
 Chaque sujet propose trois مواضيع au choix : deux مقالات sur une œuvre ou un genre du programme, et un
-texte à analyser (تحليل نصّ) avec des questions-guides. Une mission par موضوع, soit 66, placée au chapitre de
-l'œuvre qu'il mobilise (`FableEtudes/campagnes/arabe-bac-lettres/ROUTAGE-EXAMENS.md`). Aucun sujet n'est hors
-programme en vigueur. Les chapitres 05, 12, 13 et 17 n'en reçoivent pas : les sujets sur une œuvre entière vont
+texte à analyser (تحليل نصّ) avec des questions-guides. Une mission par موضوع, soit 108, placée au chapitre de
+l'œuvre qu'il mobilise (`FableEtudes/campagnes/arabe-bac-lettres/ROUTAGE-EXAMENS.md` pour 2009-2019,
+`FableEtudes/campagnes/bac-lettres-2020-2026/ARABE-ROUTAGE.md` pour la suite). Aucun sujet n'est hors
+programme en vigueur. Les chapitres 05, 12 et 17 n'en reçoivent pas : les sujets sur une œuvre entière vont
 au chapitre qui la traite le plus complètement. Registre : `gisement.json`.
 
 ## Ce que les missions testent, et ce qu'elles laissent de côté
