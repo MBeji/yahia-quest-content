@@ -39,7 +39,7 @@ Le voltmètre et l'ampèremètre indiquent respectivement une tension efficace *
 **2.** On mesure dans les mêmes conditions expérimentales, la conductance **G** pour différentes valeurs de la concentration molaire **C** d'une solution aqueuse de chlorure de calcium.
 Les résultats des mesures ont permis de tracer la courbe de la **figure-2** traduisant les variations de la conductance **G** en fonction de la concentration molaire **C**.
 
-[**Figure-2** : **G(10⁻³S)** (graduations 0 ; 1,5 ; 3 ; 4,5 ; 6) en fonction de **C(10⁻³mol.L⁻¹)** (graduations 2.5 ; 5 ; 7.5 ; 10), quadrillage. Droite passant par (2,5 ; 1,5), (5 ; 3), (7,5 ; 4,5) et s'arrêtant à (10 ; 6) ; tracée en tirets entre l'origine et C ≈ 2,5.]
+[**Figure-2** : **G(10⁻³S)** (graduations 0 ; 1,5 ; 3 ; 4,5 ; 6) en fonction de **C(10⁻³mol.L⁻¹)** (graduations 2.5 ; 5 ; 7.5 ; 10), quadrillage. Droite passant par (2,5 ; 1,5), (5 ; 3), (7,5 ; 4,5) et s'arrêtant à (10 ; 6) ; tracée en tirets entre l'origine et C ≈ 1,8, en trait plein au-delà.]
 
   **a.** Nommer la courbe **G = f(C)**.
   **b.** Déterminer graphiquement la concentration molaire **C₁** de la solution **(S₁)**.
@@ -110,7 +110,7 @@ On désigne par **u_S(t)** la tension de sortie du filtre : **u_S(t) = U_Sm sin(
 
 **5.** Une étude expérimentale a permis de tracer la courbe d'évolution du gain **G** en fonction de la fréquence **N** donnée par la **figure-7 de la page annexe**.
 
-[**Figure-7** (annexe) : **G(dB)** (de 1 à −10, un trait par dB) en fonction de **N(Hz)**, échelle **logarithmique** : bord gauche à 50 Hz, traits à 60, 70, 80, 90, **100**, 200, 300, 400, 500, 600, 700, 800, 900, **1000**, 2000, 3000 ; seuls 50, 100 et 1000 sont chiffrés. Courbe de type passe-bas : ≈ 0 dB à basse fréquence, ≈ −1 dB à 500 Hz, **−3 dB à 1000 Hz**, ≈ −7 dB à 2000 Hz, ≈ −10 dB à 3000 Hz.]
+[**Figure-7** (annexe) : **G(dB)** (de 1 à −10, un trait par dB) en fonction de **N(Hz)**, échelle **logarithmique** : bord gauche à 50 Hz, traits à 60, 70, 80, 90, **100**, 200, 300, 400, 500, 600, 700, 800, 900, **1000**, 2000, 3000, bord droit à 4000 ; seuls 50, 100 et 1000 sont chiffrés. Courbe de type passe-bas : ≈ 0 dB à basse fréquence, ≈ −1 dB à 500 Hz, **−3 dB à 1000 Hz**, ≈ −7 dB à 2000 Hz, ≈ −10 dB à 3000 Hz.]
 
   **a.** Déterminer graphiquement la valeur de la fréquence de coupure **N_c**.
   **b.** En déduire la valeur de la résistance **R**.

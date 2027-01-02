@@ -111,7 +111,7 @@ Un vibreur muni d'une pointe **S** affleure, au repos, la surface libre d'une na
 
 **2.** La **figure 5** est une représentation de la partie centrale de la cuve à ondes à un instant où toute la surface de l'eau est en vibration.
 
-[**Fig.5** : rides circulaires concentriques (anneaux sombres et clairs alternés), axe horizontal en pointillés passant par le centre ; deux traits verticaux en tirets, à droite du centre, délimitent la distance **d** (double flèche). (lecture : la distance d, mesurée sur le dessin, couvre 4 longueurs d'onde.)]
+[**Fig.5** : rides circulaires concentriques (anneaux sombres et clairs alternés), axe horizontal en pointillés passant par le centre ; deux traits verticaux en tirets, à droite du centre, délimitent la distance **d** (double flèche). (lecture : 7 anneaux sombres autour d'un point central sombre ; les deux traits passent par le 1ᵉʳ et le 5ᵉ anneau sombre à partir du centre, donc la distance d couvre 4 longueurs d'onde.)]
 
   **a.** Déterminer, à partir de la **figure 5**, la longueur d'onde **λ** sachant que la distance **d = 32 mm**.
   **b.** Déduire la célérité **v** de l'onde.

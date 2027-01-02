@@ -52,7 +52,7 @@ D et S sont les points du segment [GF] tels que GS = SD = DF.
 
 Les parallèles à (EF) menées respectivement de D et S coupent (IE) et (IH) respectivement en O et en Q.
 
-[figure 2 (annexe, page 5/5) : rectangle EFGH avec E en bas à gauche, F en bas à droite, G en haut à droite, H en haut à gauche, plus large que haut ; I à l'intérieur, au milieu en hauteur, entre le côté [HE] et le côté [GF] (à peu près à la moitié de la largeur) ; segments [HI] et [IE] tracés ; sur [GF], de haut en bas : G, S, D, F régulièrement espacés ; Q sur [HI] et segment horizontal [QS] ; O sur [EI] et segment horizontal [OD].]
+[figure 2 (annexe, page 5/5) : rectangle EFGH avec E en bas à gauche, F en bas à droite, G en haut à droite, H en haut à gauche, plus large que haut (largeur/hauteur lu ≈ 1,5) ; I à l'intérieur, au milieu en hauteur, à peu près à la moitié de la largeur ; segments [HI] et [IE] tracés ; sur [GF], de haut en bas : G, S, D, F régulièrement espacés ; Q sur [HI] et segment horizontal [QS] ; O sur [EI] et segment horizontal [OD].]
 
 1) Soit f l'antidéplacement tel que f(F) = G et f(S) = D.
    a) Montrer que f est la symétrie orthogonale d'axe la médiatrice du segment [FG].
@@ -157,7 +157,7 @@ B/ Soit n ∈ ℕ* et F_n la fonction définie sur [0, +∞[ par F_n(x) = ∫ de
 ## Annexe (page 5/5, à rendre avec la copie)
 
 [annexe 5/5 : cadre d'identification (section, numéro d'inscription, série, nom et prénom, date et lieu de naissance, signatures des surveillants) ; Session de contrôle (2024).
-Figure 1 : repère orthonormé direct (O, vec(u), vec(v)) ; axe horizontal gradué de −7 à 3, axe vertical gradué de −5 à 2 (unité = 1) ; le cercle ζ de centre O et de rayon 2 est tracé ; le point K est placé en (−2, 0). Reste à construire : Ω, ζ'.
+Figure 1 : repère orthonormé direct (O, vec(u), vec(v)) ; axe horizontal gradué de −7 à 3, axe vertical gradué de −5 à 2 (unité = 1 ; lecture : le trait « −5 » est imprimé un peu trop haut, à ≈ 0,8 unité sous « −4 ») ; le cercle ζ de centre O et de rayon 2 est tracé ; le point K est placé en (−2, 0). Reste à construire : Ω, ζ'.
 Figure 2 : celle décrite à l'exercice 2 (rectangle EFGH, points I, O, Q, D, S, segments [HI], [IE], [QS], [OD]) ; les points M, N, A, B, Ω, P sont à construire ou à placer.]
 
 ## Rattachement

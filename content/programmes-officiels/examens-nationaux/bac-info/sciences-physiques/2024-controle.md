@@ -59,7 +59,7 @@ On considère un convertisseur à résistances pondérées à **n** bits. Son am
 On rappelle qu'un mot binaire à **n** bits s'écrit **[N] = [a_n-1…a₁a₀]**, où **N = 2ⁿ⁻¹a_n-1 + … + 2¹a₁ + 2⁰a₀** est son équivalent décimal et que le quantum s'écrit
 **q = U_smax / (2ⁿ − 1)**.
 
-[Figure-4 : à gauche, un générateur **U_ref** (symbole de pile : trait court épais en haut, trait long en bas ; flèche **U_ref** dirigée vers le bas) entre la masse et une ligne verticale commune. Trois branches en parallèle, de haut en bas : **K₂** — résistor **R/4** (courant **I₂**) ; **K₁** — résistor **R/2** (courant **I₁**) ; **K₀** — résistor **R** (courant **I₀**) ; cases **a₂, a₁, a₀** commandant les interrupteurs (pointillés). Les courants I_j sont fléchés vers l'A.O. ; les trois résistors se rejoignent à l'entrée inverseuse (−). Résistor **R'** entre l'entrée (−) et la sortie **S**, courant **I** fléché vers la sortie. Entrée (+) à la masse ; tension **ε** fléchée de l'entrée (−) vers l'entrée (+) (pointe côté +). **u_S** fléchée de la masse vers S.]
+[Figure-4 : à gauche, un générateur **U_ref** (symbole de pile : trait court épais en haut, trait long en bas ; flèche **U_ref** dirigée vers le bas) entre la masse et une ligne verticale commune. Trois branches en parallèle, de haut en bas : **K₂** — résistor **R/4** (courant **I₂**) ; **K₁** — résistor **R/2** (courant **I₁**) ; **K₀** — résistor **R** (courant **I₀**) ; cases **a₂, a₁, a₀** commandant les interrupteurs (pointillés), dessinés ouverts. Les courants I_j sont fléchés vers l'A.O. ; les trois résistors se rejoignent à l'entrée inverseuse (−). Résistor **R'** entre l'entrée (−) et la sortie **S**, courant **I** fléché vers la sortie. Entrée (+) à la masse ; tension **ε** fléchée de l'entrée (−) vers l'entrée (+) (pointe côté +). **u_S** fléchée de la masse vers S.]
 
   **a-** Pour **a₂ = 1** et **a₀ = a₁ = 0**, exprimer **U_ref** en fonction de **R** et **I₂**.
   En déduire que l'intensité **I₂** peut s'écrire sous la forme **I₂ = − 4 a₂U_ref / R**.
@@ -85,7 +85,7 @@ Le mouvement du point **O** obéit à la loi horaire : **y_O(t) = a.sin( 100πt 
   **c-** Déterminer l'instant **t₁**.
   **d-** Représenter, sur la **figure-6** de **la page annexe 5/5**, l'aspect de la surface de l'eau où l'on schématise les crêtes en traits continus et les creux en traits interrompus.
 
-[Figure-6 (annexe, à compléter) : en haut, deux axes perpendiculaires en pointillés se croisant en **O** (vue de dessus vierge, où tracer les cercles) ; en dessous, la coupe de la figure-5 reproduite à la même échelle.]
+[Figure-6 (annexe, à compléter) : en haut, deux axes perpendiculaires en pointillés se croisant en **O** (vue de dessus vierge, où tracer les cercles) ; en dessous, centrée sur le même axe vertical, la coupe de la figure-5 reproduite agrandie (≈ 1,2 fois), sans valeur chiffrée : elle donne l'échelle des cercles, à reporter verticalement ; les demi-axes horizontaux mesurent ≈ 2,8 λ, les verticaux ≈ 2,1 à 2,5 λ.]
 
   **e-** Déduire la valeur de la phase initiale **φ** de la source **O**.
 **3)** On considère un point **A** de la surface libre de l'eau d'abscisse **x_A = 25 mm**.
@@ -99,7 +99,7 @@ On dépose, parallèlement à la réglette, une plaque de plexiglas rectangulair
 
 [Figure-7 : cuve vue en coupe ; à droite, une plaque posée au fond ; zone **(Z₁)** à gauche, d'épaisseur d'eau **e₁** (du fond à la surface) ; zone **(Z₂)** au-dessus de la plaque, d'épaisseur **e₂ < e₁**.]
 
-[Figure-8 : vue de dessus : rides rectilignes parallèles entre elles et à la frontière (verticales sur le dessin), dans **Z₁** (à gauche) puis **Z₂** (à droite, grisée) ; l'interligne est nettement plus petit dans Z₂ (≈ les 6/10 de celui de Z₁, lu à l'œil).]
+[Figure-8 : vue de dessus : rides rectilignes parallèles entre elles et à la frontière (verticales sur le dessin), dans **Z₁** (à gauche) puis **Z₂** (à droite, grisée) ; 5 rides dans Z₁, 7 dans Z₂, la première de Z₂ étant sur la frontière ; l'interligne est nettement plus petit dans Z₂. (lecture : mesures en pixels sur un zoom à 400 DPI : interligne 88,8 dans Z₁, 55,0 dans Z₂, rapport Z₂/Z₁ ≈ 0,62.)]
 
 **1)** Préciser s'il s'agit d'une onde longitudinale ou transversale.
 **2) a-** En se référant à la **figure-8**, comparer les longueurs d'ondes **λ₁** et **λ₂** respectivement dans les zones (**Z₁**) et (**Z₂**).
@@ -107,7 +107,7 @@ On dépose, parallèlement à la réglette, une plaque de plexiglas rectangulair
   **c-** Conclure quant à l'effet de l'épaisseur de la nappe d'eau sur la célérité de propagation de l'onde.
 **3)** On remplace la plaque de plexiglas rectangulaire par une plaque trapézoïdale de façon à partager la cuve en deux zones (**Z₃**) et (**Z₄**) d'épaisseurs respectives **e₁** et **e₂**. La fréquence du vibreur étant toujours **N**. L'une des figures **9(a)** ou **9(b)** représente le phénomène observé lors du passage de l'onde incidente de la zone (**Z₃**) à la zone (**Z₄**).
 
-[Figures 9(a) et 9(b) : vues de dessus ; à gauche (**Z₃**) rides verticales ; la zone **Z₄** (grisée, en haut à droite) est limitée par une frontière oblique qui descend de gauche à droite ; dans Z₄ les rides sont inclinées (elles descendent de gauche à droite en se redressant par rapport à la frontière, le haut de la ride penché vers la gauche). 9(a) : dans Z₄ l'interligne reste grand, comparable à celui de Z₃ (un peu plus petit). 9(b) : dans Z₄ les rides sont très serrées (interligne nettement plus petit, environ le tiers de celui de Z₃, lu à l'œil).]
+[Figures 9(a) et 9(b) : vues de dessus ; à gauche (**Z₃**) rides verticales ; la zone **Z₄** (grisée, en haut à droite) est limitée par une frontière oblique qui descend de gauche à droite ; dans Z₄ les rides sont inclinées (elles descendent de gauche à droite en se redressant par rapport à la frontière, le haut de la ride penché vers la gauche). 9(a) : chaque ride de Z₃ se prolonge dans Z₄ par une seule ride ; l'interligne y est plus petit que dans Z₃, dans le même rapport que sur la figure-8. 9(b) : même inclinaison des rides dans Z₄, mais deux fois plus serrées (deux rides dans Z₄ pour une dans Z₃). (lecture : mesures en pixels sur un zoom à 400 DPI, interlignes pris perpendiculairement aux rides : 9(a) : 88,7 dans Z₃, ≈ 55 dans Z₄, rapport ≈ 0,62 ; 9(b) : ≈ 89 dans Z₃, ≈ 28 dans Z₄, rapport ≈ 0,31. Sur les deux figures, la frontière fait ≈ 45° avec les rides de Z₃ et ≈ 26° avec celles de Z₄.)]
 
   **a-** Nommer le phénomène physique observé.
   **b-** Préciser les changements que subit l'onde incidente lors de ce passage.
@@ -116,7 +116,7 @@ On dépose, parallèlement à la réglette, une plaque de plexiglas rectangulair
 **Expérience 2 :**
 On enlève la plaque trapézoïdale et on place parallèlement à la réglette un obstacle rectiligne menu [sic] d'une fente de largeur **ℓ**. La **figure-10** représente l'aspect de la nappe d'eau.
 
-[Figure-10 : vue de dessus : à gauche, rides rectilignes verticales ; obstacle vertical percé d'une fente étroite en son milieu ; à droite de la fente, rides en arcs de cercle centrés sur la fente.]
+[Figure-10 : vue de dessus : à gauche, rides rectilignes verticales ; obstacle vertical percé d'une fente étroite en son milieu ; à droite de la fente, cinq rides en arcs de cercle centrés sur la fente. (lecture : même interligne avant et après l'obstacle, ≈ 63 pixels sur un zoom à 400 DPI ; largeur de la fente ≈ 53 pixels, soit ≈ 0,85 interligne.)]
 
 **1)** Nommer le phénomène observé.
 **2)** Donner la condition à laquelle obéit la largeur **ℓ** par rapport à la longueur d'onde **λ₁** pour que les rides des ondes transmises soient quasiment circulaires.

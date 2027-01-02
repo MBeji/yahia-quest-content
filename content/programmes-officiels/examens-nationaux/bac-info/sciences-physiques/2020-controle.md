@@ -82,7 +82,7 @@ Les voies **Y_A** et **Y_B** représentent les entrées d'un oscilloscope, M rep
 
 Les oscillogrammes obtenus sont représentés dans la **figure 2**.
 
-[**Fig.2** : écran de 8 divisions horizontales × 8 verticales, zéro (« 0 ») au milieu de la hauteur. **Courbe triangulaire** (étiquette du bas, 𝒞₁) : entre −3 V et +3 V ; à −3 V à t = 0, monte à +3 V à t = 2 ms, redescend à −3 V à 4 ms, +3 V à 6 ms, −3 V à 8 ms. **Créneau** (étiquette du haut, 𝒞₂) : −2 V de 0 à 2 ms, +2 V de 2 à 4 ms, −2 V de 4 à 6 ms, +2 V de 6 à 8 ms. (lecture : les indices 1 et 2 des étiquettes sont très petits et flous dans le scan ; se repérer à la forme des courbes.)]
+[**Fig.2** : écran de 8 divisions horizontales × 8 verticales, zéro (« 0 ») au milieu de la hauteur. **Courbe triangulaire** (étiquette du bas, 𝒞₁) : entre −3 V et +3 V ; à −3 V à t = 0, monte à +3 V à t = 2 ms, redescend à −3 V à 4 ms, +3 V à 6 ms, −3 V à 8 ms. **Créneau** (étiquette du haut, 𝒞₂) : −2 V de 0 à 2 ms, +2 V de 2 à 4 ms, −2 V de 4 à 6 ms, +2 V de 6 à 8 ms. (lecture : les indices des étiquettes sont très petits dans le scan, image de 96 points par pouce ; comparés aux 𝒞₁ et 𝒞₂ imprimés en 3.c, celui du bas a la forme du 1, celui du haut celle du 2. Le texte de l'énoncé ne dit nulle part laquelle est 𝒞₁ : se repérer aussi à la forme des courbes.)]
 
 Déterminer la fréquence de la tension délivrée par le générateur.
 

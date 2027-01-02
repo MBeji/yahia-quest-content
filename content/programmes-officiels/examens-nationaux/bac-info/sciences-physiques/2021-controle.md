@@ -76,7 +76,7 @@ On se propose de déterminer l'inductance L et la résistance **r** d'une bobine
 
 **II-** Pour une valeur **N = N₂** de la fréquence du **G.B.F**, on visualise à l'oscilloscope, simultanément la tension **u(t)** aux bornes du générateur basse fréquence et la tension **u_R(t)** aux bornes du résistor **R**. On obtient l'oscillogramme de **la figure-2**.
 
-[**Figure-2** : écran quadrillé sans graduations chiffrées ; axe horizontal à mi-hauteur, 6 divisions au-dessus et 6 au-dessous ; environ 16 divisions en largeur. **𝒞'₂** : sinusoïde d'amplitude **5 divisions**, nulle et croissante au bord gauche, maximum à 3 divisions, période **12 divisions**. **𝒞'₁** : sinusoïde de même période, d'amplitude **3 divisions**, maximum à 2 divisions : elle est en **avance d'une division** sur 𝒞'₂.]
+[**Figure-2** : écran quadrillé sans graduations chiffrées ; axe horizontal à mi-hauteur, 6 divisions au-dessus et 6 au-dessous ; environ 16,5 divisions en largeur. **𝒞'₂** : sinusoïde d'amplitude **5 divisions**, nulle et croissante au bord gauche, maximum à 3 divisions, période **12 divisions**. **𝒞'₁** : sinusoïde de même période, d'amplitude **3 divisions**, à +1,5 division au bord gauche, maximum à 2 divisions, nulle et décroissante à 5 divisions : elle est en **avance d'une division** sur 𝒞'₂.]
 
 **1.** Identifier, en le justifiant, les deux courbes 𝒞'₁ et 𝒞'₂, sachant que la sensibilité verticale est la même pour les deux voies de l'oscilloscope.
 
@@ -85,7 +85,7 @@ On se propose de déterminer l'inductance L et la résistance **r** d'une bobine
   **b.** le déphasage de la tension **u(t)** par rapport à **u_R(t)** puis préciser le caractère (capacitif, inductif ou résistif) du circuit,
   **c.** l'intensité **I₂** indiquée par l'ampèremètre.
 
-(lecture : la figure-2 ne porte aucune sensibilité verticale chiffrée ; l'amplitude de u(t), 5 V d'après l'énoncé, permet de l'étalonner.)
+(lecture : la figure-2 ne porte aucune sensibilité verticale chiffrée ; l'amplitude de u(t), 5 V d'après l'énoncé, permet de l'étalonner. Désaccord interne du sujet, à ne pas corriger : le décalage dessiné, 1 division sur 12, donne un déphasage de π/6, alors que les amplitudes 3 et 5 divisions et la valeur de r tirée de la figure-1 donnent cos Δφ = (R + r)·I_m/U_m ≈ 0,64, soit environ 50°. Ne pas bâtir de question qui croise les deux.)
 
 ## Physique — Exercice 2 (5 points)
 

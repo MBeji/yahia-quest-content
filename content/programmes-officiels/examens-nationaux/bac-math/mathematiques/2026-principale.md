@@ -39,11 +39,11 @@ On désigne par ζ le cercle de diamètre [BC].
 
 3. a) Vérifier que O appartient au cercle ζ.
    b) En déduire qu'une mesure de l'angle de g est π/6.
-   c) En déduire que le rapport de g est (1 + √3)/2.
 
 4. La droite (EC) recoupe le cercle ζ en un point G.
    a) Montrer que le triangle OGE est rectangle et isocèle. En déduire que g(B) = G.
    b) Montrer que le quadrilatère ABGC est un rectangle.
+   c) En déduire que le rapport de g est (1 + √3)/2.
 
 5. La droite (AB) coupe la droite (OC) en un point H et la droite (AG) recoupe le cercle de diamètre [EG] en un point K. Montrer que g(H) = A puis que g(A) = K.
 

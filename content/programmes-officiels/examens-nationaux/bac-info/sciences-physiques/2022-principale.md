@@ -46,9 +46,9 @@ On réalise l'électrolyse d'une solution aqueuse de chlorure d'étain **(II) Sn
 Un système d'acquisition, dont les branchements au montage électrique sont analogues à ceux d'un oscilloscope, permet de visualiser l'évolution, au cours du temps, de la tension **u_R₀(t)** aux bornes du résistor.
 À **t = 0**, on ferme l'interrupteur **K** et on procède à l'acquisition. On obtient la courbe de la **figure-2**.
 
-[**figure-1** : maille unique. En haut, le générateur **E** (flèche vers la droite) puis l'interrupteur **K** ; courant **i** fléché vers le bas sur la branche de droite ; en bas, le conducteur ohmique **R₀** (à gauche) et la bobine **(L, r)** (à droite).]
+[**figure-1** : maille unique. En haut, le générateur **E** (flèche vers la droite) puis l'interrupteur **K** (dessiné fermé) ; courant **i** fléché vers le bas sur la branche de droite ; en bas, le conducteur ohmique **R₀** (à gauche) et la bobine **(L, r)** (à droite).]
 
-[**figure-2** : **u_R₀ (V)** (graduations 0 à 6) en fonction de **t (ms)** (graduations 0 à 9, axe prolongé jusqu'à 10), papier millimétré. Courbe croissante partant du point **A** (origine), ≈ 3,2 V à 1 ms, ≈ 4,3 V à 2 ms, passe par **B** (**5 ms ; 5 V**) puis reste horizontale à **5 V** jusqu'à **C** (10 ms ; 5 V). Tangente **(Δ)** à l'origine en tirets : elle atteint 5 V à t ≈ 1 ms.]
+[**figure-2** : **u_R₀ (V)** (graduations 0 à 6) en fonction de **t (ms)** (graduations 0 à 9, axe prolongé jusqu'à 10), papier millimétré. Courbe croissante partant du point **A** (origine), ≈ 3,2 V à 1 ms, ≈ 4,3 V à 2 ms, passe par **B** (**5 ms ; 5 V**) puis reste horizontale à **5 V** jusqu'à **C** (10 ms ; 5 V). Tangente **(Δ)** à l'origine en tirets : elle atteint 5 V à t ≈ 1 ms et s'arrête vers 5,8 V.]
 
 **1-a-** Justifier que la courbe d'évolution de la tension **u_R₀(t)** aux bornes du résistor et celle de l'intensité **i(t)** du courant, qui parcourt le circuit, ont la même allure.
   **b-** Indiquer, en le justifiant, parmi les deux portions **(AB)** et **(BC)** de la courbe, celle qui correspond au régime transitoire de l'établissement du courant.

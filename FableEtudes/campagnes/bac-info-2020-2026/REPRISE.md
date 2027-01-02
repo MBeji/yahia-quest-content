@@ -21,6 +21,20 @@ Branche de réservation : `wip/duet-info`. Consigne de Mohamed du 2026-12-31. Un
 - **À regarder à l'écran** (Chromium absent ici) : `content:overflow:check`, et les deux chapitres de physique et de chimie à 390 px.
 - **PILOTAGE.md** : ne pas y passer Prettier.
 
+## Sujets récents, à savoir
+
+Relevé par les lecteurs, à lire avant d'écrire la mission. Une valeur « lu ≈ » vient d'un dessin : une comparaison ou un sens, pas une donnée.
+
+- **Hors programme** : estérification en chimie (absente de la fiche) : principale 2024 question 6, contrôle 2025 question 2, principale 2026 question 3 c. Marquée dans le texte.
+- **Contrôle 2026, chimie** : l'équation de dosage imprimée est fausse (« 5 Ni²⁺ … → 5 Ni » : charges non équilibrées, aucun réducteur). Les nombres 2 et 5 servent au calcul ;
+  ne pas présenter l'équation comme juste ni interroger dessus.
+- **Principale 2026, chimie question 4** : (D₂) est un acide faible, hors fiche ; garder la seule relation à l'équivalence.
+- **Contrôle 2021, physique, figure 2** : le décalage dessiné (π/6) ne s'accorde pas avec les amplitudes et r (≈ 50°). Ne pas croiser les deux.
+- **Contrôle 2020, figure 2** : 𝒞₁ = triangle, 𝒞₂ = créneau, lus à la forme de l'indice ; nommer plutôt les courbes par leur forme.
+- **Contrôle 2023, partie B, 3 a** : on demande r alors que r = 10 Ω est déjà dans les données.
+- **Contrôle 2024, figures 8 et 9** : tout le choix 9(a) / 9(b) tient au rapport des interlignes (0,62 et 0,31) ; le dessin doit le garder.
+- **Maths, principale 2024, exercice 4, 5 b** : le sujet ne dit pas sur quel repère tracer la courbe.
+
 ## Journal
 
 - 2026-12-31, 8 h 30 UTC : section réservée, consignes écrites, contrôles verts au départ.
@@ -28,3 +42,4 @@ Branche de réservation : `wip/duet-info`. Consigne de Mohamed du 2026-12-31. Un
 - 2026-12-31, 9 h UTC : maths relues, 28 examens blancs composés, livraison par `duet/bac-info-mathematiques`. Sciences physiques à faire ensuite (examens blancs ordre 401, config déjà écrite).
 - 2026-12-31 : sciences physiques, correcteurs passés sur les 88 missions, chapitres physique 14 et chimie 10 écrits ; relecture à l'aveugle en cours.
 - 2026-12-31, 8 h 50 UTC : maths en ligne. Ensuite : sciences physiques prêtes, livraison.
+- 2027-01-02 : les 20 sujets récents sont transcrits et relus (session de lecture ; aucune mission écrite). La suite est à Duet.

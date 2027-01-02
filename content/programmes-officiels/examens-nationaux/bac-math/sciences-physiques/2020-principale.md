@@ -80,7 +80,7 @@ Lorsqu'on ferme l'interrupteur **K**, un courant électrique oscillant d'intensi
   **a₂-** la valeur de la phase initiale de l'intensité du courant **i(t)**.
   **b-** Les oscillations électriques de **i(t)** sont régies par l'équation différentielle suivante :
   **R i(t) + r i(t) + L di(t)/dt + (1/C) ∫i(t)dt = u(t)**.
-  La **figure 3 de la page 5/5** correspond à la construction de Fresnel relative au circuit étudié à la fréquence **N₁**. Dans cette construction, les vecteurs **OP**, **OQ** et **PQ** (vecteurs) sont associés respectivement à : la tension **u_R(t)**, la tension **u(t)** et la tension **u₁(t)** aux bornes de l'ensemble {bobine, condensateur}.
+  La **figure 3 de la page 5/5** correspond à la construction de Fresnel relative au circuit étudié à la fréquence **N₁**. Dans cette construction, les vecteurs **OP⃗**, **OQ⃗** et **PQ⃗** sont associés respectivement à : la tension **u_R(t)**, la tension **u(t)** et la tension **u₁(t)** aux bornes de l'ensemble {bobine, condensateur}.
   En exploitant cette construction :
   **b₁-** trouver la valeur de **r** ;
   **b₂-** vérifier que : **1/(2πN₁C) − 2πN₁L ≈ 60 Ω**.
