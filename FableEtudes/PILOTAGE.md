@@ -219,7 +219,7 @@ Lecture des colonnes :
 | mathematiques (`math-bac-sciences-exp`) | ✅ validée R-7 | 18/18 | ✅ 23 sujets 2015-2026 · 92 missions · 23 examens blancs | session principale 2015 illisible à la source |
 | chimie (`chimie-bac-techniques`) | ✅ validée R-7 (2026-12-19) | ✅ 11/11 (ch.11 : rédiger sa copie, 2026-12-31) | ✅ 22 sujets 2009-2019 (partie chimie) · 43 missions sur 43 · 18 examens blancs avec la physique | sujets 2020-2026 à transcrire (`campagnes/bac-techniques-2020-2026/REPRISE.md`) ; réponses imprimées fausses listées au §6 de la fiche |
 | mathematiques (`math-bac-techniques`) | ✅ validée R-7 | 17/17 (ch.17 : rédiger sa copie, 2026-12-31) | ✅ 28 sujets 2009-2023 transcrits · 112 missions · 28 examens blancs 2009-2023 | principales 2015 et 2021, et sujets 2024-2026, à transcrire (`campagnes/bac-techniques-2020-2026/REPRISE.md`) |
-| philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 8/8 | ✅ 18 sujets 2009-2019 · 54 missions | — (contrôles 2011, 2017, 2018, 2019 et sessions 2020 et suivantes absents à la source ; corrigés non lus, origine à établir) |
+| philosophie (`philosophie-bac-lettres`) | ✅ validée R-7 | 9/9 (ch.09 : écrire la copie, dissertation et texte, 2027-01-02) | ✅ 35 sujets 2009-2026 · 105 missions · 35 examens blancs (les trois sujets de chaque session) | contrôle 2011 introuvable ; corrigés non lus, origine à établir |
 | philosophie (`philosophie-…` × 5 sections) | ✅ validée R-7 | 6/6 (ch.06 : écrire la محاولة) | ✅ 18 sujets 2009-2026 (sessions principales) · 71 missions · 7 examens blancs 2020-2026 par section | — (sessions de contrôle absentes à la source ; corrigés non lus, origine à établir) |
 | physique (`physique-bac-info`) | ✅ validée R-7 | 14/14 (ch.14 : rédiger sa copie, 2026-12-31) | ✅ 22 sujets 2009-2019 (partie physique) · 66 missions sur 66 · 22 examens blancs avec la chimie | sujets 2020-2026 à transcrire (`campagnes/bac-info-2020-2026/REPRISE.md`) (annexe p. 5 du contrôle 2016 absente à la source) ; étiquettes d'erreur de filtres, d'ondes et de bobines absentes du registre |
 | physique (`physique-bac-math`) | ✅ validée R-7 | 12/12 (ch.12 : rédiger sa copie, 2026-12-31) | ✅ 22 sujets 2009-2019 transcrits · 66 missions sur 66, publiées · 22 examens blancs avec la chimie | sujets 2020-2026 à transcrire (`campagnes/bac-math-2020-2026/REPRISE.md`) ; corrigés du Ministère à établir |
@@ -365,6 +365,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | Bac Lettres et Économie-gestion : histoire-géographie (consignes, relectures R-7, audits) | `campagnes/histoire-geo-bac/` |
 | Bac, tronc commun : arabe (rapports d'audit par chapitre et par lot de missions) | `campagnes/arabe-bac/` |
 | Bac Lettres : missions d'examen de philosophie (rapports d'audit par chapitre) | `campagnes/philosophie-bac-lettres/` |
+| Bac Lettres et histoire-géographie : sujets 2020-2026, examens blancs, chapitres de rédaction (sources, consignes, routages, audits) | `campagnes/bac-lettres-2020-2026/` |
 | Bac, cinq sections : philosophie (briefs, relectures R-7, routage des examens, audits) | `campagnes/philosophie-bac-sections/` |
 | Bac Sciences techniques : physique | `campagnes/physique-bac-techniques/` |
 | Bac Sciences techniques : technologie, génie électrique | `campagnes/technologie-bac-techniques-genie-electrique/` |
