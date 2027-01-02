@@ -87,7 +87,7 @@ On se propose de déterminer le prix de chaque type de cahiers.
 
 [figure : annexe « à rendre avec la copie » (page 4 sur 4), « Épreuve: Mathématiques - Section : Sciences de l'informatique, Session principale (2025) ».
 Figure 1 : repère (O, vec(u), vec(v)) vide ; abscisses graduées de −2 à 5, ordonnées de −2 à 5.
-Figure 2 : repère (O, vec(i), vec(j)) ; abscisses graduées de −1 à 4 (l'axe se prolonge au-delà, sans graduation chiffrée), ordonnées de −3 à 3. Déjà placés : le vecteur vec(u), tracé depuis O jusqu'à ≈ (1 ; 1,55) (lu ≈) ; le point B sur l'axe des abscisses, d'abscisse β (lu ≈ 0,57) ; le point A d'abscisse α (lu ≈ 1,4) et d'ordonnée lue ≈ 0,43, avec un tireté vertical jusqu'à l'axe. À tracer : T et 𝒞.]
+Figure 2 : repère (O, vec(i), vec(j)) ; abscisses graduées de −1 à 4 (graduations sans chiffre en 5 et 6), ordonnées de −3 à 3. Déjà placés : le vecteur vec(u), tracé depuis O jusqu'à ≈ (1 ; 1,55) (lu ≈) ; le point B sur l'axe des abscisses, d'abscisse β (lu ≈ 0,57) ; le point A d'abscisse α (lu ≈ 1,4) et d'ordonnée lue ≈ 0,43, avec un tireté vertical jusqu'à l'axe. À tracer : T et 𝒞.]
 
 ## Rattachement
 

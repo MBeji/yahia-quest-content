@@ -102,7 +102,7 @@ II. **Dans l'annexe ci-jointe :**
    c) Déduire que 𝒜 = (9/2) ln 3 − 4.
 
 [figure : annexe « à rendre avec la copie » (page 4/4), « Épreuve: Mathématiques - Section : Sciences de l'informatique, Session de contrôle (2026) ».
-Repère (O, vec(i), vec(j)) ; abscisses chiffrées de −4 à 3 (graduations jusqu'à ≈ −6 et 4), ordonnées chiffrées de −4 à 3 (graduations jusqu'à ±5). Déjà tracés : la courbe (Γ) de f′, croissante et concave, qui plonge vers −∞ quand x → −3⁺ (la branche visible descend jusqu'à ≈ (−2,45 ; −5,3)), coupe l'axe des abscisses au point A d'abscisse α (lu ≈ −1,15), coupe l'axe des ordonnées à ≈ 1,1 et atteint ≈ (5,1 ; 2,7) (lu ≈) ; le point B d'abscisse α, sous A, d'ordonnée lue ≈ −0,7. À tracer : 𝒞 et T.]
+Repère (O, vec(i), vec(j)) ; abscisses chiffrées de −4 à 3 (graduations sans chiffre en −6, −5, 4 et 5), ordonnées chiffrées de −4 à 3 (graduations sans chiffre en −5, 4 et 5). Déjà tracés : la courbe (Γ) de f′, croissante et concave, qui plonge vers −∞ quand x → −3⁺ (la branche visible descend jusqu'à ≈ (−2,45 ; −5,3)), coupe l'axe des abscisses au point A d'abscisse α (lu ≈ −1,15), coupe l'axe des ordonnées à ≈ 1,1 et atteint ≈ (5,1 ; 2,7) (lu ≈) ; le point B d'abscisse α, sous A, d'ordonnée lue ≈ −0,7. À tracer : 𝒞 et T.]
 
 ## Rattachement
 

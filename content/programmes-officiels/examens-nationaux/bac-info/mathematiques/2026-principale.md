@@ -85,7 +85,7 @@ On désigne par (Γ) sa courbe représentative dans un repère orthonormé (O, v
       Déterminer Aₙ puis calculer lim_{n→+∞} Aₙ.
 
 [figure : annexe « à rendre avec la copie » (page 4/4), « Épreuve: Mathématiques - Section : Sciences de l'informatique, Session principale (2026) ».
-Repère (O, vec(i), vec(j)) ; abscisses graduées de −4 à 3 (l'axe se prolonge d'une graduation sans chiffre), ordonnées de −4 à 3 (de même, graduations sans chiffre aux extrémités). Déjà tracés : la droite Δ (y = x) et le point I, d'abscisse −2 et d'ordonnée lue ≈ −2,3, juste sous Δ. À placer : K ; à tracer : T et (Γ).]
+Repère (O, vec(i), vec(j)) ; abscisses graduées de −4 à 3 (graduation sans chiffre en 4), ordonnées de −4 à 3 (graduations sans chiffre en −5 et 4). Déjà tracés : la droite Δ (y = x) et le point I, d'abscisse −2 et d'ordonnée lue ≈ −2,3, juste sous Δ. À placer : K ; à tracer : T et (Γ).]
 
 ## Rattachement
 
