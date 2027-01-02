@@ -56,7 +56,7 @@ On considère trois dipôles (**D₁**), (**D₂**) et (**D₃**) dont l'un est 
 Le sens positif choisi de l'intensité **i** du courant est indiqué sur le schéma du circuit.
 Pour chaque dipôle, on ferme l'interrupteur **K** à l'instant **t = 0** et on enregistre l'évolution en fonction du temps de la tension **u_R₀(t) = u_AM(t) = R₀i(t)**. On obtient alors les chronogrammes (**𝒞₁**), (**𝒞₂**) et (**𝒞₃**) correspondant respectivement aux dipôles (**D₁**), (**D₂**) et (**D₃**). On reproduit ces chronogrammes sur le même système d'axes de la figure **3**. On trace également la tangente (**Δ₁**) au chronogramme (**𝒞₁**) à l'instant **t = 0**.
 
-[Figure 2 : circuit série : générateur E sur la branche de gauche (flèche E vers le haut), flèche i vers le haut ; interrupteur K sur le fil du haut ; sur la branche de droite, de haut en bas : dipôle (D_j), j = 1 ; 2 ; 3, puis point A, résistor R₀, point M ; le point M est relié à la masse.]
+[Figure 2 : circuit série : générateur E sur la branche de gauche (flèche E vers le haut), flèche i vers le haut ; interrupteur K (ouvert sur le dessin) sur le fil du haut ; sur la branche de droite, de haut en bas : dipôle (D_j), j = 1 ; 2 ; 3, puis point A, résistor R₀, point M ; le point M est relié à la masse.]
 
 [Figure 3 : u_R₀ (V) en fonction de t (ms). Quadrillage : 5 ms et 0,25 V par carreau ; repères 3 et 6 V, 100 et 200 ms. (𝒞₁) : part de 0, croît et atteint un palier à 4 V (vers 60 ms, lu). (Δ₁), en tirets : de l'origine à (15 ms ; 6 V). (𝒞₂) : part de 5 V et décroît vers 0 ; lu ≈ (10 ms ; 4 V), (35 ms ; 2,5 V), (50 ms ; 1,8 V), (100 ms ; 0,7 V), (115 ms ; 0,5 V). (𝒞₃) : droite horizontale à 2,5 V.]
 
@@ -119,4 +119,4 @@ Au départ, les deux microphones sont placés côte à côte au zéro de la règ
 - Chimie — Exercice 2 : base faible, taux d'avancement final, dilution, approximations, pH → chimie-bac-math/08-ph-solutions-aqueuses (chimie-bac-math/07-acide-base-action-de-masse). Hors programme : non.
 - Physique — Exercice 1 : identification de dipôles, dipôles RC et RL, énergie de la bobine → physique-bac-math/02-bobine-dipole-rl (physique-bac-math/01-condensateur-dipole-rc). Hors programme : non.
 - Physique — Exercice 2 : document, résonance d'un RLC série, facteur de surtension → physique-bac-math/04-oscillations-electriques-forcees. Hors programme : non.
-- Physique — Exercice 3 : onde sonore, périodicités, longueur d'onde, célérité → physique-bac-math/07-ondes-mecaniques-progressives. Hors programme : non.
+- Physique — Exercice 3 : onde sonore, périodicités, longueur d'onde, célérité, milieu non dispersif (question 1-c seule) → physique-bac-math/08-nature-ondulatoire-lumiere (physique-bac-math/07-ondes-mecaniques-progressives, pour tout le reste). Hors programme : non.

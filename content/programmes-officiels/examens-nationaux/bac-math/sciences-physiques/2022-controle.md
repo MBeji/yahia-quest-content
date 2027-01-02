@@ -86,7 +86,7 @@ Pour identifier les dipôles **D₁** et **D₂**, les élèves réalisent le ci
 Pour déterminer les grandeurs caractéristiques des deux dipôles, les élèves réalisent le circuit de la figure **4**.
 À l'instant **t = 0**, ils ferment l'interrupteur (**K**) et à l'aide du dispositif informatisé d'acquisition de données, ils enregistrent l'évolution au cours du temps de l'intensité **i(t)** du courant électrique traversant le circuit. La courbe obtenue est représentée sur la figure **5**.
 
-[Figure 4 : circuit série (une seule maille) : générateur (flèche E vers la droite), flèche i vers la droite, interrupteur (K), D₁, D₂.]
+[Figure 4 : circuit série (une seule maille) : générateur (flèche E vers la droite), flèche i vers la droite et interrupteur (K) sur la branche du haut ; D₁ puis D₂, de gauche à droite, sur la branche du bas.]
 
 L'équation différentielle régissant l'évolution de l'intensité **i(t)** est : **di(t)/dt + (1/τ) i(t) = E/L** ; où **τ** est la constante de temps du circuit.
 Cette équation admet une solution de la forme : **i(t) = A (1 − e^(−t/τ))**.
@@ -113,7 +113,7 @@ Pour déterminer les valeurs de **R**, **r**, **L** et **C**, on réalise les de
 **Expérience 1 :**
 On relie la masse d'un oscilloscope à mémoire numérique et ses deux entrées **Y₁** et **Y₂** à trois points du circuit et on effectue au niveau de l'oscilloscope une opération afin de visualiser simultanément la tension **u_R(t)** aux bornes du conducteur ohmique et la tension **u₁(t)** aux bornes de l'ensemble {bobine, condensateur} ; puis, on ajuste la fréquence **N** du (**GBF**) à une valeur **N₁ = 164 Hz**. Lorsqu'on ferme l'interrupteur (**K**), un courant électrique oscillant avec la même fréquence **N₁** s'établit dans le circuit ; l'ampèremètre indique **70,7 mA** et l'oscilloscope enregistre les courbes de la figure **7**. La sensibilité verticale sur les deux voies étant la même.
 
-[Figure 7 : écran de 10 divisions horizontales × 8 verticales. Deux sinusoïdes de même période, en phase (elles s'annulent aux mêmes instants et atteignent leurs maxima ensemble) : l'une d'amplitude 3 divisions, l'autre, désignée « u₁(t) », d'amplitude 1 division. Période ≈ 3,1 divisions (lu). Aucune sensibilité n'est indiquée.]
+[Figure 7 : écran de 10 divisions horizontales × 8 verticales. Deux sinusoïdes de même période, en phase (elles s'annulent aux mêmes instants et atteignent leurs maxima ensemble) : l'une d'amplitude 3 divisions, l'autre, désignée « u₁(t) », d'amplitude 1 division. Période ≈ 3,1 divisions (lu) ; au centre de l'écran, les deux courbes s'annulent en croissant. Aucune sensibilité n'est indiquée.]
 
 **1-** Reproduire le schéma du circuit de la figure **6**, en faisant apparaitre le branchement de l'oscilloscope et en indiquant l'opération effectuée pour visualiser simultanément **u_R(t)** et **u₁(t)**.
 **2-** Préciser en le justifiant, si les oscillations du courant électrique sont libres ou forcées.

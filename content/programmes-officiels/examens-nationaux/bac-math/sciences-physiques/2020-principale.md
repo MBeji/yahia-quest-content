@@ -73,7 +73,7 @@ Lorsqu'on ferme l'interrupteur **K**, un courant électrique oscillant d'intensi
   **b-** Préciser si les oscillations du courant électrique sont libres ou forcées. Justifier.
 **2-** Pour une valeur **N₁ = 360 Hz** de la fréquence **N** du (**GBF**), on observe sur l'écran de l'oscilloscope les courbes de la figure **2** et l'ampèremètre indique une valeur efficace **I₁ = 66 mA**.
 
-[Figure 2 : « tension (V) » en fonction de t (ms), sans valeurs de temps ; graduations régulières sur l'axe des temps, 8 par période. Deux sinusoïdes de même période : u(t), amplitude 8 V (repère « 8 » en pointillés), part de 0 à t = 0 en montant, maximum à la 2ᵉ graduation, zéro à la 4ᵉ, minimum à la 6ᵉ, zéro à la 8ᵉ ; u_R(t), amplitude 4,2 V (repère « 4,2 »), part d'une valeur positive (lu ≈ 3 V) en montant, maximum à la 1ʳᵉ graduation, zéro à la 3ᵉ, minimum à la 5ᵉ, zéro à la 7ᵉ. u_R(t) est en avance sur u(t) d'une graduation (T/8). Le tracé montre un peu plus d'une période.]
+[Figure 2 : « tension (V) » en fonction de t (ms), sans valeurs de temps ; graduations régulières sur l'axe des temps, 8 par période. Deux sinusoïdes de même période : u(t), amplitude 8 V (repère « 8 » en pointillés), part de 0 à t = 0 en montant, maximum à la 2ᵉ graduation, zéro à la 4ᵉ, minimum à la 6ᵉ, zéro à la 8ᵉ ; u_R(t), amplitude 4,2 V (repère « 4,2 »), part d'une valeur positive (lu ≈ 3 V) en montant, maximum à la 1ʳᵉ graduation, zéro à la 3ᵉ, minimum à la 5ᵉ, zéro à la 7ᵉ. u_R(t) est en avance sur u(t) d'une graduation (T/8). Le tracé s'arrête à la 12ᵉ graduation : une période et demie.]
 
   **a-** En exploitant les courbes de la figure **2**, déterminer :
   **a₁-** la valeur de **R** ;
@@ -86,7 +86,7 @@ Lorsqu'on ferme l'interrupteur **K**, un courant électrique oscillant d'intensi
   **b₂-** vérifier que : **1/(2πN₁C) − 2πN₁L ≈ 60 Ω**.
   (La trace du travail effectué par le candidat doit figurer sur la **figure 3 de la page 5/5**).
 
-[Figure 3 (annexe, à rendre) : « Échelle : 1 V ↔ 2 cm » ; sens positif (⊕) trigonométrique. Axe horizontal « axe origine des phases ». Triangle déjà tracé : vecteur OP, de O, faisant avec l'axe un angle d'environ +45° (lu), prolongé au-delà de P par des pointillés ; vecteur OQ porté par l'axe origine des phases, orienté vers la droite ; vecteur PQ, de P vers Q, descendant, incliné d'environ 30° sous l'horizontale (lu). Longueurs mesurées sur l'image (échelle du scan, lu ≈) : OP ≈ 4,2 V, OQ ≈ 8 V, PQ ≈ 5,9 V. Le candidat y porte la trace de son travail (rien d'autre n'est tracé : ni décomposition de PQ, ni cotes).]
+[Figure 3 (annexe, à rendre) : « Échelle : 1 V ↔ 2 cm » ; sens positif (⊕) trigonométrique. Axe horizontal « axe origine des phases ». Triangle déjà tracé : vecteur OP, de O, faisant avec l'axe un angle d'environ +45° (lu), prolongé au-delà de P par des pointillés ; vecteur OQ porté par l'axe origine des phases, orienté vers la droite ; vecteur PQ, de P vers Q, descendant, incliné d'environ 30° sous l'horizontale (lu). Longueurs mesurées sur l'image (échelle du scan, lu ≈) : OQ ≈ 8 V (16 cm), OP ≈ 4,2 V (rapport OP/OQ ≈ 0,52), PQ ≈ 5,8 V (rapport PQ/OQ ≈ 0,725) ; l'angle entre la direction de OP⃗ et celle de PQ⃗ est d'environ 74°. Le candidat y porte la trace de son travail (rien d'autre n'est tracé : ni décomposition de PQ, ni cotes).]
 
 **3-** On prendra dans ce qui suit : **r = 15 Ω**.
 En faisant varier la fréquence **N** du (**GBF**), on constate que la résonance d'intensité est obtenue pour une valeur **N₂ = 365 Hz**.
@@ -121,7 +121,7 @@ Les élèves réalisent alors l'expérience schématisée sur la **figure 4**. I
 Pour déterminer le diamètre du cheveu, les élèves remplacent dans le dispositif de la **figure 4**, la diapositive comportant le fil par celle comportant le cheveu, puis mesurent la largeur de la tache centrale ; ils trouvent : **L_ch = 30 mm**.
 En exploitant la droite d'étalonnage, déterminer le diamètre du cheveu utilisé.
 
-[Figure 6 (annexe) : L (10⁻³ m) en fonction de 1/a (10³ m⁻¹). Quadrillage ; abscisses 0 à 24 de 2 en 2 ; ordonnées 10, 20, 30, 40, 50. Droite passant par l'origine, par (10 ; 20) et (20 ; 40), jusqu'à (lu ≈ 25 ; 50) ; en tirets entre l'origine et 1/a ≈ 8, puis au-delà de 25.]
+[Figure 6 (annexe) : L (10⁻³ m) en fonction de 1/a (10³ m⁻¹). Quadrillage ; abscisses 0 à 24 de 2 en 2 ; ordonnées 10, 20, 30, 40, 50. Droite passant par l'origine, par (10 ; 20) et (20 ; 40), jusqu'à (lu ≈ 25 ; 50) ; en tirets entre l'origine et 1/a ≈ 8, puis au-delà de 25. Les points de mesure du tableau y sont marqués par de petites croix, (8,3 ; 16), (12,5 ; 24) et (25 ; 49) étant légèrement sous la droite.]
 
 **4-** L'un des élèves propose au groupe de déterminer l'indice de réfraction de l'eau. Pour ce faire, ils réalisent ensemble, avec le même dispositif de la **figure 4**, l'expérience schématisée sur la **figure 7**, où la diapositive et l'écran sont placés dans l'eau ; la distance **D** qui les sépare reste inchangée.
 

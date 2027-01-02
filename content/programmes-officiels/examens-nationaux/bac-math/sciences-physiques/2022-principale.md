@@ -102,7 +102,7 @@ Pour déterminer les valeurs de **C₂**, **L** et **r**, on réalise les trois 
 
 [Figure 3 : branche de gauche : générateur G₂ (flèche E vers le haut) ; de sa borne haute, l'ampèremètre A puis la position (1) de (K₂) ; de sa borne basse, le résistor R₁ jusqu'à un nœud en bas au centre. Branche centrale : point commun de (K₂), flèche i vers le bas, condensateur C₁, jusqu'au nœud du bas. Branche de droite : de la position (2), bobine (L, r), puis résistor R₂ jusqu'au nœud du bas. K₂ est dessiné sur la position (1).]
 
-[Figure 4 : u_C (V) en fonction de t (ms). Quadrillage : 4 ms par grand carreau (repère « 4 »), 2 V par grand carreau (repères 2, 4, 6). Oscillations amorties, lu ≈ : maximum 6 V à t = 0 ; minimum −5 V à 4,5 ms ; maximum 4,2 V à 9 ms ; minimum −3,6 V à 13 ms ; maximum 3 V à 17,5 ms ; zéro descendant à t₂ = 20 ms (point marqué) ; minimum −2,6 V à 22 ms ; remonte à ≈ 2,2 V vers 26 ms. (Δ), en tirets : tangente à la courbe à t₂, pente lue ≈ −2 V/ms (passe par (18 ms ; ≈ 4 V) et (20 ms ; 0)). Légende : « (Δ) : droite tangente à la courbe u_C = f(t) à l'instant t₂ ».]
+[Figure 4 : u_C (V) en fonction de t (ms). Quadrillage : 4 ms par grand carreau (repère « 4 »), 2 V par grand carreau (repères 2, 4, 6). Oscillations amorties, lu ≈ : maximum 6 V à t = 0 ; minimum −5 V à 4,5 ms ; maximum 4,2 V à 8,9 ms ; minimum −3,6 V à 13,3 ms ; maximum 3 V à 17,7 ms ; zéro descendant à t₂ = 20 ms (point marqué, sur le 5ᵉ trait fort) ; minimum −2,5 V à 22 ms ; remonte à ≈ 2,2 V vers 26 ms (fin du tracé). Zéros précédents lus ≈ 2,3 ; 6,8 ; 11,2 ; 15,6 ms : t₂ est le 5ᵉ zéro, soit 2,25 pseudo-périodes. (Δ), en tirets : tangente à la courbe à t₂, pente lue ≈ −2 V/ms (passe par (18 ms ; 4 V) et (20 ms ; 0)), tracée de ≈ (16,2 ms ; 7,6 V) à (21,5 ms ; −3 V). Légende : « (Δ) : droite tangente à la courbe u_C = f(t) à l'instant t₂ ».]
 
 **1-** Juste avant de basculer le commutateur (**K₂**) sur la position (**2**) :
   **a-** donner la valeur de la tension **u_C** aux bornes du condensateur ;
@@ -135,9 +135,9 @@ Avec le dispositif de la figure **5**, on réalise les trois expériences suivan
 ***Expérience 2 :*** La fréquence **N** du vibreur est maintenant réglée à une valeur **N₂ = 25 Hz**.
 La **figure 6** correspond à une photo de la surface de l'eau prise à un instant de date **t₁**. On donne sur la **figure 7**, une coupe de cette surface par un plan vertical perpendiculaire à la réglette et passant par **O**.
 
-[Figure 6 : la cuve en perspective avec des rides rectilignes parallèles à la réglette, qui n'occupent que la partie gauche ; surface encore plane au-delà ; axes Oy et Ox ; point M sur l'axe x, dans la zone non encore atteinte.]
+[Figure 6 : la cuve en perspective avec des rides rectilignes parallèles à la réglette, qui n'occupent que la partie gauche : à partir de la réglette, creux (tirets), crête (trait plein), creux, crête, creux ; surface encore plane au-delà ; axes Oy et Ox ; point M sur l'axe x, dans la zone non encore atteinte.]
 
-[Figure 7 : coupe de la surface : de O (à gauche, au niveau de repos) à P (au niveau de repos), d = 25 mm ; entre O et P la surface présente successivement creux, crête, creux, crête, creux (2,5 longueurs d'onde), en commençant par un creux juste après O et en finissant par un creux juste avant P ; au-delà de P la surface est plane (au repos).]
+[Figure 7 : coupe de la surface : de O (à gauche, au niveau de repos) à P (au niveau de repos), d = 25 mm ; entre O et P la surface présente successivement creux, crête, creux, crête, creux (2,5 longueurs d'onde), en commençant par un creux juste après O et en finissant par un creux juste avant P : le profil descend à partir de O et remonte vers P. Mesuré sur l'image (lu ≈) : creux à 2,5, 12,5 et 22,5 mm de O, crêtes à 7,5 et 17,5 mm ; niveau de repos en pointillés, aucune échelle verticale ; au-delà de P la surface est plane (au repos).]
 
 **1-** En exploitant la **figure 7** :
   **a-** déterminer la valeur de **t₁**. En déduire celle de **v** ;

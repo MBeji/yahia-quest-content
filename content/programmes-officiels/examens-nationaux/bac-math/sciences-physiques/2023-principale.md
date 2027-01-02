@@ -80,7 +80,7 @@ On règle la résistance R à la valeur **R₀ = 40 Ω**.
 
 [Figure 2 : une seule maille : générateur à gauche (flèche E vers le haut) ; interrupteur K (ouvert) en haut ; à droite, de haut en bas, bobine (B) puis résistor réglable R ; ampèremètre A en bas.]
 
-[Figure 3 : « Tension (V) » en fonction de t (ms), quadrillage (un carreau horizontal = 1 ms ; abscisses graduées 2, 6, 10). Aucune graduation en volts : seule la valeur E est repérée sur l'axe, à 10 carreaux de 0 (droite horizontale). Courbe u_R0(t) : exponentielle croissante depuis 0, tendant vers un palier à environ 8 carreaux (lu), soit ≈ 0,8 E. Tangente (Δ) en tirets depuis l'origine, qui coupe la droite E au point P d'abscisse 2,5 ms (lu).]
+[Figure 3 : « Tension (V) » en fonction de t (ms), quadrillage (un carreau horizontal = 1 ms ; abscisses graduées 2, 6, 10). Aucune graduation en volts : seule la valeur E est repérée sur l'axe, à 10 carreaux de 0 (droite horizontale : tension aux bornes du générateur) ; le quadrillage compte 13 carreaux sur 11. Courbe u_R0(t) : exponentielle croissante depuis 0, tendant vers un palier à environ 8 carreaux (lu), soit ≈ 0,8 E. Tangente (Δ) en tirets depuis l'origine, qui coupe la droite E au point P d'abscisse 2,5 ms (lu) ; un trait vertical en tirets descend de P à l'axe des temps.]
 
 **1)** **a-** Montrer que l'équation différentielle régissant l'évolution au cours du temps de la tension u_R0(t) s'écrit : **du_R0(t)/dt + (1/τ) u_R0(t) = (R₀/L) E** ; avec **τ = L / (R₀ + r)** la constante de temps du circuit.
   **b-** La solution de l'équation différentielle précédente s'écrit sous la forme : **u_R0(t) = U₀ (1 − e^(−t/τ))**.
@@ -98,7 +98,7 @@ La solution de cette équation s'écrit : **i(t) = Iₘ sin(2πNt + φᵢ)** ; a
 - sensibilité horizontale : **1 ms / div** ;
 - sensibilité verticale sur la **voie X** : **1,5 V / div**.
 
-[Figure 4 : écran de 10 divisions horizontales × 8 verticales. Deux sinusoïdes de même période, T ≈ 12 divisions (lu : demi-période ≈ 6 divisions). u(t) : nulle et croissante au bord gauche de l'écran, maximum ≈ 2,8 divisions (lu), s'annule en décroissant ≈ 1 division à droite de l'axe vertical central. u_R1(t) : maximum ≈ 3,3 divisions (lu), en avance sur u(t) d'environ 1 division (elle s'annule en décroissant sur l'axe vertical central). La sensibilité de la voie Y n'est pas donnée.]
+[Figure 4 : écran de 10 divisions horizontales × 8 verticales. Deux sinusoïdes de même période, T ≈ 12 divisions (lu : demi-période ≈ 6 divisions ; l'écran n'en montre donc que les 5/6). u(t) : nulle et croissante au bord gauche de l'écran, maximum ≈ 2,8 divisions (lu), s'annule en décroissant ≈ 1 division à droite de l'axe vertical central. u_R1(t) : maximum ≈ 3,3 divisions (lu), en avance sur u(t) d'environ 1 division (elle s'annule en décroissant sur l'axe vertical central). La sensibilité de la voie Y n'est pas donnée.]
 
 **1)** En exploitant les oscillogrammes de la figure **4**, déterminer :
   **a-** les valeurs de **Uₘ** et **N₁** ;
@@ -112,14 +112,14 @@ La solution de cette équation s'écrit : **i(t) = Iₘ sin(2πNt + φᵢ)** ; a
   **b₁-** montrer que : **N₁ = N₀/√2** ; N₀ étant la fréquence propre de l'oscillateur électrique ;
   **b₂-** déterminer les valeurs de **C** et **R₁**.
 
-[Figure 5 (annexe, à rendre) : « Échelle : 2 cm → 1 V » ; sens positif (⊕) trigonométrique. Déjà tracés : l'axe horizontal en pointillés « φ = 0 » (orienté vers la droite) et le vecteur V⃗₃, noté de norme Iₘ/(2πN₁C), dirigé vers le bas et la droite, faisant ≈ −60° avec l'axe φ = 0, son extrémité posée sur cet axe (son origine est en haut à gauche) ; sa longueur mesurée ≈ 8,5 cm sur la page (lu, soit ≈ 4,2 V). La droite qui le porte est prolongée en pointillés sous l'axe. Restent à tracer V⃗, V⃗₁ et V⃗₂.]
+[Figure 5 (annexe, à rendre) : « Échelle : 2 cm → 1 V » ; sens positif (⊕) trigonométrique. Déjà tracés : l'axe horizontal en pointillés « φ = 0 » (orienté vers la droite) et le vecteur V⃗₃, noté de norme Iₘ/(2πN₁C), dirigé vers le bas et la droite, faisant ≈ −60° avec l'axe φ = 0, son extrémité posée sur cet axe (son origine est en haut à gauche) ; sa longueur mesurée ≈ 8,5 cm sur la page (lu, soit ≈ 4,2 V) : son origine est ≈ 4,3 cm à gauche et ≈ 7,3 cm au-dessus de son extrémité ; celle-ci est à ≈ 12,7 cm du bout gauche de l'axe φ = 0. La droite qui le porte est prolongée en pointillés sous l'axe. Restent à tracer V⃗, V⃗₁ et V⃗₂.]
 
 ## Physique — Exercice 2 (3,75 points)
 
 On considère une corde élastique homogène de longueur **L = 1 m**, tendue horizontalement suivant un axe x'x dont l'origine coïncide avec l'extrémité S de la corde. Une lame vibrante impose à cette extrémité des vibrations sinusoïdales de fréquence **N**, d'amplitude **a = 3 mm** et se propageant le long de la corde à la célérité **v = 10 m.s⁻¹**. L'autre extrémité de la corde est reliée à un support fixe à travers une pelote de coton (voir la figure **6**). On néglige tout phénomène d'amortissement de l'onde issue de S. Le mouvement de S débute à l'instant **t = 0** et admet comme équation horaire : **y_S(t) = a sin(2πNt + φ_S)**.
 L'aspect de la corde à un instant **t₁** est représenté sur la figure **7** de la page 5/5.
 
-[Figure 6 : lame vibrante encastrée à gauche (axe x'), son extrémité S à l'origine, axe y vertical en S ; corde élastique horizontale de S vers la droite (axe x) jusqu'à la pelote de coton.]
+[Figure 6 : lame vibrante encastrée à gauche (axe x'), surmontée d'un petit bloc sans légende (électroaimant), son extrémité S à l'origine, axe y vertical en S ; corde élastique horizontale de S vers la droite (axe x) jusqu'à la pelote de coton.]
 
 [Figure 7 (annexe) : y (mm) en fonction de x (cm) à t₁. Ordonnées 3 ; 0 ; −3 ; abscisses 12,50 ; 50 ; 100 (un intervalle entre deux traits = 6,25 cm). Sinusoïde : y = +3 mm en x = 0 (crête), 0 en 6,25, −3 mm en 12,50, 0 en 18,75, +3 mm en 25, puis redescend à 0 en x = 31,25 cm (front d'onde) ; au-delà, corde au repos (y = 0) jusqu'à 100 cm.]
 
