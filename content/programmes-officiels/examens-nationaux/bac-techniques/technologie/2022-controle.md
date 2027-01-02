@@ -166,7 +166,7 @@ La carte électronique (figure 11) est destinée au contrôle de la vitesse de r
 ### VIII. Fonction comptage
 **Extrait de la datasheet du circuit intégré 74192.** [Symbole CTRDIV 10 : CLR (14) CT=0 ; UP (5) 2+ / G1 ; DOWN (4) 1− / G2 ; LOAD barré (11) C3 ; A (15), B (1), C (10), D (9) entrées 3D, poids (1), (2), (4), (8) ; QA (3), QB (2), QC (6), QD (7) ; CO barré (12) : 1̄CT=9 ; BO barré (13) : 2̄CT=0. Boîtier DIL 16 — Vcc 16 — GND 8. UP et DOWN actifs sur front montant ; QA est le bit de poids faible.]
 
-[Chronogramme (avant le CLEAR, sorties indéterminées, en traits interrompus) : CLEAR (impulsion CLR à 1) → 0 ; PRESET (LOAD barré à 0, A = B = C = 1, D = 0) → 7 ; comptage par impulsions sur UP (DOWN à 1) : 8, 9, 0, 1, 2, avec CO barré à 0 pendant la fin du 9 ; décomptage par impulsions sur DOWN (UP à 1) : 1, 0, 9, 8, 7, avec BO barré à 0 pendant le 0.]
+[Chronogramme (avant le CLEAR, sorties indéterminées, en traits interrompus) : CLEAR (impulsion CLR à 1) → 0 ; PRESET (LOAD barré à 0, A = B = C = 1, D = 0) → 7 ; comptage par impulsions sur UP (DOWN à 1) : 8, 9, 0, 1, 2, avec CO barré à 0 pendant la fin du 9 ; décomptage par impulsions sur DOWN (UP à 1) : 1, 0, 9, 8, 7, avec BO barré à 0 pendant la fin du 0 (seconde moitié, DOWN à 0, comme CO barré pendant UP à 0).]
 
 **Extrait de la datasheet du circuit intégré 7485** (figure 12). [Symbole : entrées A0–A3, B0–B3, entrées de cascade A>B, A=B, A<B ; sorties A>B, A=B, A<B.]
 

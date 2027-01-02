@@ -46,7 +46,7 @@ Relevé par les lecteurs, à lire avant d'écrire la mission. Une valeur « lu �
 
 **Technologie**
 
-- **En général** : les sujets sont en mikroPascal, le manuel en MikroC. Un circuit absent du manuel (74157, 74191, 74LS190, 74LS169, 4029, 4063, 4555, bascule RS, LDR, thermocouple, limiteur à billes) se donne avec sa table, fournie par le sujet.
+- **En général** : programmes en mikroPascal jusqu'en 2023, en mikroC depuis 2024 (nouveau régime), comme le manuel. Un circuit absent du manuel (74157, 74191, 74LS190, 74LS169, 4029, 4063, 4555, bascule RS, LDR, thermocouple, limiteur à billes) se donne avec sa table, fournie par le sujet.
   Une mesure prise sur le dessin se donne dans l'énoncé. Axes de moteur souvent interrompus : pas de pente à l'œil. Pont en H : hors programme, donné sans question.
 - **Principale 2020** : le câblage de la figure 9 impose Bc = 0 ; ne pas faire calculer Bc ni justifier le comptage (B.2.3). Donner n, R, r (3.3) et D, d (5.2.b).
 - **Contrôle 2020** : X3 sous l'étape 13 bloque le cycle de la tâche 1 ; ne pas poser cette réceptivité. « boitier (2) » : la nomenclature dit (4). LCD dit « au port A », câblé sur le port B.

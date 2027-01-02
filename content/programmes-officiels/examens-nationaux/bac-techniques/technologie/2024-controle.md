@@ -37,7 +37,7 @@ Le système présenté par la figure 1 est utilisé pour la manutention automati
 
 ### 2. Fonctionnement
 
-Le système étant à sa position initiale (S0, Z1 et ℓ0 sont actionnés), l'opérateur appui [sic] sur le bouton poussoir ST ou DST pour réaliser un cycle de stockage ou de déstockage comme le montre le grafcet suivant :
+Le système étant à sa position initiale (S0, Z1 et ℓ0 [imprimé « ℓc », sic] sont actionnés), l'opérateur appui [sic] sur le bouton poussoir ST ou DST pour réaliser un cycle de stockage ou de déstockage comme le montre le grafcet suivant :
 
 [Figure : grafcet de coordination de tâches. Étape initiale 0, puis divergence en OU.
 Branche de gauche : transition « choix stockage » → étape 1 « // Prendre batterie » → « fin préhension » → étape 2 « // Déplacer préhenseur vers destination » → « fin déplacement » → étape 3 « // Poser batterie » → « batterie posée » → étape 4 « // Rendre préhenseur en position initiale » → « préhenseur en position initiale ».
@@ -182,7 +182,7 @@ On propose de procéder à une analyse du mécanisme et particulièrement des di
 
 Le moteur Mt1 est du type asychrone [sic] triphasé dont les caractéristiques nominales sont inscrites sur sa plaque signalétique représentée ci-contre.
 
-[Figure : plaque LEROY - SOMER, « MOTEUR ASYNCHRONE » : TYPE LS 90 L ; N° 564069 ; IP 55-S1 ; kW 1.8 ; cos φ (case vide) ; ch 2.5 ; rd % (case vide) ; Δ V 230, A 6.9 ; Y V 400, A 4 ; tr/min 1438 ; isol. classe [illisible] ; amb. °C 40 ; Hz 50 ; ph 3 ; service S3 40.]
+[Figure : plaque LEROY - SOMER, « MOTEUR ASYNCHRONE — Rotor c! c!. C51 111 » (petits caractères, lu ≈) : TYPE LS 90 L ; N° 564069 ; IP 55-S1 ; kW 1.8 ; cos φ (case vide) ; ch 2.5 ; rd % (case vide) ; Δ V 230, A 6.9 ; Y V 400, A 4 ; tr/min 1438 ; isol. classe (case vide, comme cos φ et rd %) ; amb. °C 40 ; Hz 50 ; ph 3 ; service S3 40.]
 
 ### 7. Gestion de déplacement du préhenseur
 
@@ -205,7 +205,7 @@ La mise en œuvre de la tâche 2 est assurée par une carte électronique dont l
 - KM11 = sortie d'une porte ET(sortie A>B de U5, X2).
 - KM21 = sortie d'une porte ET(sortie A=B de U5, sortie A>B de U6).]
 
-X2, X15 : variables binaires associées aux étapes du grafcet tâche 2.
+X2, X15 : variables binaires associées aux étapes du grafcet tâche 2. (lecture : dans les grafcets de la page 5/8 du dossier réponses, X2 est l'étape 2 du grafcet de coordination, « Déplacer préhenseur vers destination », et X15 la dernière étape du grafcet de la tâche 1 ; les étapes du grafcet de la tâche 2 sont 20 à 23. Les valeurs affichées sur les switcheurs sont des exemples : SWX = 2 et SWZ = 3 sur la figure 5, SWX = 4 et SWZ = 5 sur la figure 6 ; aucune ne désigne la case n°11, colonne 3, niveau 3.)
 
 #### 7.2. Solution programmée
 
@@ -266,15 +266,15 @@ Page 7/7 (imprimée en largeur) : « SYSTEME AUTOMATIQUE DE STOCKAGE DE BATTERIE
 
 [Figure : coupe A-A développée, section B-B et vue 3D éclatée de l'accouplement. Dans la coupe A-A, l'ensemble de sortie (arbres 38 et 42) est horizontal, à gauche et au centre ; le réducteur est à droite, avec l'arbre intermédiaire (7) vertical et l'arbre moteur (18) vertical, en haut.
 
-Arbre porte pignon (38), de gauche à droite : le bouchon (41), vissé en bout, ferme un canal axial percé dans (38), qui débouche par un trou radial sous l'entretoise (32) ; l'écrou à encoches (40) et sa rondelle frein serrent le pignon (39), claveté (clavette non repérée à cet endroit), contre un épaulement de (38) ; le pignon (39) engrène avec la crémaillère ; joint à lèvre (37) dans le couvercle (35), fixé par vis (36) sur le palier (34) ; les deux roulements à billes (33), dans le palier (34), ont leurs bagues intérieures séparées par la bague entretoise (32) : la gauche s'appuie sur un épaulement de (38), la droite est serrée par l'écrou à encoches (29) et la rondelle frein (30) ; les couvercles (35) et (31) sont en regard des bagues extérieures ; le couvercle (31) porte un joint à lèvre (non repéré). Le palier (34) est fixé par des vis à tête hexagonale (non repérées).
+Arbre porte pignon (38), de gauche à droite : le bouchon (41), vissé en bout, ferme un canal axial percé dans (38), qui débouche par un trou radial sous l'entretoise (32) ; l'écrou à encoches (40) et sa rondelle frein serrent le pignon (39), claveté (clavette non repérée à cet endroit ; lecture : la nomenclature compte trois clavettes (27), or deux seulement sont dans le manchon), contre un épaulement de (38) ; le pignon (39) engrène avec la crémaillère ; joint à lèvre (37) dans le couvercle (35), fixé par vis (36) sur le palier (34) ; les deux roulements à billes (33), dans le palier (34), ont leurs bagues intérieures séparées par la bague entretoise (32) : la gauche s'appuie sur un épaulement de (38), la droite est serrée par l'écrou à encoches (29) et la rondelle frein (30) ; l'alésage du palier n'a pas d'épaulement ; le couvercle (35) touche la bague extérieure de gauche, un petit jeu reste entre le couvercle (31) et celle de droite ; le couvercle (31) porte un joint à lèvre (non repéré). Le palier (34) est fixé par des vis à tête hexagonale (non repérées).
 
 Accouplement : le manchon (28) coiffe le bout de (38) et le bout de (42), chacun lié au manchon par une clavette (27) ; les deux bouts d'arbre sont séparés par un jeu axial.
 
-Arbre de sortie (42), de gauche à droite : joint à lèvre (26) dans le couvercle (25), fixé sur le boitier (23) ; écrou à encoches (43) et rondelle frein serrant la bague intérieure du roulement (44) de gauche ; bague entretoise (24) entre les bagues intérieures des deux roulements (44), à billes ; la bague intérieure de droite s'appuie sur un épaulement de (42) ; (42) se termine par une collerette sur laquelle la roue conique (3) est fixée par les vis (2).
+Arbre de sortie (42), de gauche à droite : joint à lèvre (26) dans le couvercle (25), fixé sur le boitier (23) ; écrou à encoches (43) et rondelle frein serrant la bague intérieure du roulement (44) de gauche ; bague entretoise (24) entre les bagues intérieures des deux roulements (44), à billes ; la bague intérieure de droite s'appuie sur un épaulement de (42) ; les bagues extérieures s'appuient, côté intérieur, sur deux épaulements de l'alésage du boitier (23) ; (42) se termine par une collerette sur laquelle la roue conique (3) est fixée par les vis (2).
 
-Arbre intermédiaire (7), de haut en bas : couvercle (14) avec vis (16) et cales clinquant (11) ; roulement à rouleaux coniques (15) ; cale de réglage (12) ; roue dentée (10), liée par la clavette (13) ; portée cylindrique de l'arbre ; pignon conique (4), lié par la clavette (6), en prise avec la roue (3) ; cale de réglage (5) ; second roulement (15) ; couvercle (8) sur le boitier (9).
+Arbre intermédiaire (7), de haut en bas : couvercle (14) avec vis (16) et cales clinquant (11) ; roulement à rouleaux coniques (15), bague extérieure contre le couvercle (14) ; cale de réglage (12), entre la bague intérieure et la roue ; roue dentée (10), liée par la clavette (13), en appui en bas sur un épaulement de l'arbre ; partie centrale de l'arbre, de plus grand diamètre ; pignon conique (4), lié par la clavette (6), en appui en haut sur le second épaulement, en prise avec la roue (3) ; cale de réglage (5), entre le pignon et la bague intérieure ; second roulement (15), bague extérieure contre le couvercle (8), fixé sur le boitier (9).
 
-Arbre moteur (18) : moteur électrique Mt1 fixé sur le support (19) par les vis (20) ; pignon (21), lié par la clavette (17), retenu en bout d'arbre (pièces non repérées), en prise avec la roue (10). Le carter (1) reçoit le boitier (23) (vis (22)), le boitier (9) et le support moteur.
+Arbre moteur (18) : moteur électrique Mt1 fixé sur le support (19) par les vis (20) ; pignon (21), lié par la clavette (17), retenu en bout d'arbre par une rondelle et un anneau élastique (non repérés), en prise avec la roue (10). Le carter (1) reçoit le boitier (23) (vis (22)), le boitier (9) et le support moteur.
 
 Section B-B (« Seules les pièces (27), (28), (38) et (45) sont représentées ») : le manchon (28), fendu, est serré sur l'arbre (38) par la vis (45) qui traverse la fente ; la clavette (27) est entre (38) et (28).
 
@@ -363,7 +363,7 @@ a. JA est-elle maximale ou minimale ? Justifier
 
 b. Tracer la chaîne de cotes relative à la condition JA…
 
-[Figure : demi-coupe (moitié supérieure, au-dessus de l'axe) du palier et de l'accouplement, repères 38, 37, 36, 35, 34, 33, 32, 31, 30, 29, 28, 27, 42. La condition, notée « JA…… » (la suite de l'indice est à compléter), est une flèche horizontale orientée vers la droite, placée sous le dessin : son origine est sur la face d'extrémité droite du couvercle (31), son extrémité sur la ligne de rappel de la face gauche du manchon (28). Sous l'extrémité de la flèche, une case « 38 » (premier repère de la chaîne) est déjà portée.]
+[Figure : demi-coupe (moitié supérieure, au-dessus de l'axe) du palier et de l'accouplement, repères 38, 37, 36, 35, 34, 33, 32, 31, 30, 29, 28, 27, 42. La condition, notée « JA…… » (la suite de l'indice est à compléter), est une flèche horizontale orientée vers la droite, placée sous le dessin : son origine est sur la face d'extrémité droite du couvercle (31), son extrémité sur la ligne de rappel de la face gauche du manchon (28), qui est aussi celle de l'épaulement de (38). Dans le palier, la bague intérieure gauche (33) est contre un épaulement de (38), sa bague extérieure touche le couvercle (35), (35) et (31) sont en appui sur les deux faces du palier (34) ; un jeu sépare (31) de la bague extérieure droite. Sous l'extrémité de la flèche, une case « 38 » (premier repère de la chaîne) est déjà portée.]
 
 #### 2.3. Vérification du dimensionnement de l'arbre porte pignon (38)
 
@@ -387,7 +387,7 @@ dmin = ……
 d. En se référant au dessin d'ensemble (page 7/7 du dossier technique), relever le plus petit diamètre de l'arbre (38) et vérifier si le concepteur a respecté la condition de résistance ou non.
 dmesuré = ……
 
-(lecture : le diamètre est à mesurer sur le dessin, il n'est pas coté. La plus petite portée de (38) lue est son bout engagé dans le manchon, ≈ 20 mm réels, estimé en prenant pour étalon le diamètre primitif 72 mm du pignon (39).)
+(lecture : le diamètre est à mesurer sur le dessin, il n'est pas coté. La plus petite portée de (38) est son bout engagé dans le manchon, lu ≈ 24 mm réels, soit ≈ 12 mm sur le dessin d'origine au format A3 à l'échelle 1:2 ; le fichier numérisé est réduit au format A4. Étalons concordants : portées Ø40 et Ø32 de (42), cotées page 4/8, et entraxe de 98 mm entre (7) et (18). Le pignon (39) ne peut pas servir d'étalon : il est dessiné avec un diamètre primitif ≈ 85 mm au lieu de 2 × 36 = 72 mm.)
 
 #### 2.4. Etude de conception de la nouvelle solution
 
@@ -396,7 +396,7 @@ Suite à l'analyse et vérification des différents guidages, des moyens de tran
 a. A l'échelle du dessin, compléter le montage des roulements R1 et R2 et placer les tolérances demandées. (Voir page 5/7 du dossier technique)
 
 [Figure : dessin « Ech: 2:3 » à compléter, axe horizontal, repères 56, 54, 53, 52, 51, 26, 25, 23, R1, R2 (en haut), 50, 49, 48, 47, 46, 42 (en bas).
-Déjà dessinés : à gauche, l'accouplement élastique (plateau claveté sur l'arbre gauche (50), tampons (49) sur doigts (48)) et le limiteur de couple (disque conique (47) dans le plateau conique (46) claveté en bout de (42), plateau (56), goujons (54), empilages de rondelles (53), écrous (52) et contre-écrous (51)) ; au centre, le couvercle (25) avec le joint à lèvre (26), fixé par vis sur le boitier (23) ; à droite, l'arbre (42) avec ses portées, les deux roulements à rouleaux coniques R1 (à gauche) et R2 (à droite), les axes de leurs rouleaux concourant vers l'intérieur, entre les deux roulements, et la collerette de sortie avec sa pièce percée. Aucun arrêt axial des bagues n'est dessiné hormis ce qui appartient à l'arbre et au boitier tels que tracés.
+Déjà dessinés : à gauche, l'accouplement élastique (plateau (50) claveté sur l'arbre de gauche, non repéré ; tampons (49) montés sur les doigts (48), eux-mêmes vissés dans le disque conique (47)) et le limiteur de couple (disque conique (47) dans le plateau conique (46) claveté en bout de (42), plateau (56) où sont vissés les goujons (54), empilages de rondelles (53) entre (46) et les écrous (52), contre-écrous (51)) ; au centre, le couvercle (25) avec le joint à lèvre (26), fixé par vis sur le boitier (23) ; à droite, l'arbre (42) avec ses portées, les deux roulements à rouleaux coniques R1 (à gauche) et R2 (à droite), les axes de leurs rouleaux concourant vers l'intérieur, entre les deux roulements, et la collerette de (42), percée. L'arbre (42) a un épaulement contre la bague intérieure de R2, à droite ; à gauche de R1, une portée d'environ Ø40 est laissée avec des contours interrompus, à la place de l'écrou à encoches (43) et de sa rondelle frein. L'alésage du boitier (23) n'est pas tracé autour des bagues extérieures (hachures interrompues). Aucun arrêt axial des bagues n'est dessiné hormis ce qui appartient à l'arbre et au boitier tels que tracés.
 Cotes à compléter (pointillés pour la tolérance) : Ø50 …… (logement du joint dans (25)), Ø32 …… (portée du joint sur (42)), Ø90 …… et Ø40 …… (R1), Ø90 …… et Ø40 …… (R2).]
 
 b. En se référant à la page 4/7 du dossier technique et au dessin ci-dessus compléter le graphe pour le réglage du couple d'adhérence du limiteur (repères).
@@ -577,14 +577,14 @@ if(X23) {   ............... ;   ............... ;   }
 
 ## Rattachement
 
-- A.1 Analyse fonctionnelle : F.A.S.T, chaîne de transmission, accouplement → technologie-bac-techniques/16-transmission-palan-electrique (03-analyse-fonctionnelle-micro-tour, 42-rediger-sa-copie). Hors programme : non.
+- A.1 Analyse fonctionnelle : F.A.S.T, chaîne de transmission, accouplement → technologie-bac-techniques/16-transmission-palan-electrique (13-transmission-boite-de-vitesses-engrenages-frein, 03-analyse-fonctionnelle-micro-tour). Hors programme : non.
 - A.2.1 Vérification du choix du moteur : engrenages, pignon-crémaillère, vitesses, puissance → technologie-bac-techniques/16-transmission-palan-electrique (13-transmission-boite-de-vitesses-engrenages-frein, 12-transmission-tour-parallele). Hors programme : non.
-- A.2.2 Cotation fonctionnelle : condition JA, chaîne de cotes → technologie-bac-techniques/24-projet-maquette-train-epicycloidal (07-communication-technique-machine-essai-traction, 04-communication-technique-perceuse-sensitive). Hors programme : non.
-- A.2.3 Flexion-torsion de l'arbre porte pignon : moment idéal, diamètre minimal → technologie-bac-techniques/21-machine-de-torsion-de-limes-dentaires (20-sollicitations-composees-touret-a-meuler, 19-sollicitations-composees-micro-tour). Hors programme : non.
-- A.2.4 Nouvelle solution : roulements à rouleaux coniques, tolérances, limiteur de couple, accouplement élastique → technologie-bac-techniques/16-transmission-palan-electrique (10-assemblages-chariot-elevateur, 09-assemblages-extrudeuse-pate-a-savon). Hors programme : non.
+- A.2.2 Cotation fonctionnelle : condition JA, chaîne de cotes → technologie-bac-techniques/24-projet-maquette-train-epicycloidal (07-communication-technique-machine-essai-traction, 05-communication-technique-poupee-mobile). Hors programme : non (2.2.b impossible sans le dessin).
+- A.2.3 Flexion-torsion de l'arbre porte pignon : moment idéal, diamètre minimal → technologie-bac-techniques/21-machine-de-torsion-de-limes-dentaires (20-sollicitations-composees-touret-a-meuler, 19-sollicitations-composees-micro-tour). Hors programme : non (d : donner le diamètre mesuré, ≈ 24 mm).
+- A.2.4 Nouvelle solution : roulements à rouleaux coniques, tolérances, limiteur de couple, accouplement élastique → technologie-bac-techniques/16-transmission-palan-electrique (10-assemblages-chariot-elevateur, 09-assemblages-extrudeuse-pate-a-savon). Hors programme : non (2.4.a impossible sans le dessin).
 - A.3 Réalisation : croquis de phase, opérations de tournage et outils → technologie-bac-techniques/25-projet-maquette-mecanisme-a-came (24-projet-maquette-train-epicycloidal). Hors programme : non.
 - B.1 GRAFCET de coordination des tâches et grafcets de tâches → technologie-bac-techniques/33-grafcet-synchronise. Hors programme : non.
 - B.2 Mise en forme : A.L.I en linéaire et en comparateur → technologie-bac-techniques/35-ali-comparateurs-astable (34-ali-regime-lineaire). Hors programme : non.
 - B.3 Moteur asynchrone triphasé : couplage, glissement, méthode des deux wattmètres, puissances → technologie-bac-techniques/38-moteur-asynchrone-puissances (37-moteur-asynchrone-constitution-couplage, 36-reseau-triphase). Hors programme : non.
-- B.4.1 Solution câblée : compteur 4029, modulo, comparateur 4585 → technologie-bac-techniques/31-compteurs-integres-synchrones (29-additionneur-soustracteur-comparateur). Hors programme : non.
+- B.4.1 Solution câblée : compteur 4029, modulo, comparateur 4585 → technologie-bac-techniques/31-compteurs-integres-synchrones (29-additionneur-soustracteur-comparateur). Hors programme : non ; le 4029 et le 4585 ne sont pas dans la fiche, mais leur document constructeur est fourni.
 - B.4.2 Solution programmée : MikroC, interruption, mise en équation du GRAFCET → technologie-bac-techniques/33-grafcet-synchronise (26-interruptions-microcontroleur). Hors programme : non.
