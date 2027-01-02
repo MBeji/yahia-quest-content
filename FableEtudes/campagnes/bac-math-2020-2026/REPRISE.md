@@ -31,7 +31,12 @@ Relevé par les lecteurs, à lire avant d'écrire la mission. Une valeur « lu �
 - **Contrôle 2024, chimie exercice 1** : C₀ = 0,5 mol.L⁻¹ dépasse la limite de 0,1 mol.L⁻¹ du manuel pour le pH ; donnée imprimée ainsi.
 - **Contrôle 2024, physique exercice 1** : la résonance de tension se traite comme dans l'exercice résolu du ch.04 ; ne pas l'étendre à la charge q.
 - **Principale 2025, texte sur le polonium** : « ainsi que celle du thorium » est imprimé ainsi, mais l'affirmation est douteuse ; ne pas interroger dessus.
+- **Principale 2025, physique exercice 1, II-2-b** : la question demande la résonance de charge. Le manuel la donne par l'analogie électrique-mécanique (p. 172),
+  mais le cours publié du ch.06 ne l'a pas : la mission doit rappeler la formule.
+- **Principale 2025, figure 7** : réfraction, au programme (ch.08). Interlignes 1,0 et 0,70 cm, bord incliné de 30° : le dessin doit les garder.
 - **Contrôle 2025, chimie exercice 1** : les cases V_b des tubes 2 et 3 sont noircies dans le sujet, exprès.
+- **Contrôle 2025, figure 2** : le sens d'enroulement de la bobine est décrit ; la question 4-b (loi de Lenz) en dépend.
+- **Contrôle 2026, Franck et Hertz** : au programme, mais pas le montage électrique (grille, tension de freinage). Questions 1-a à 1-c : elles se répondent avec le texte.
 - **Contrôle 2026** : « Frank-Hertz » est imprimé ainsi (Franck-Hertz) ; la tangente de la figure 4 est imprécise.
 
 ## Journal
