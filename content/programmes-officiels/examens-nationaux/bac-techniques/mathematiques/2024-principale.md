@@ -114,9 +114,9 @@ On désigne par (C_f) sa courbe représentative dans un repère orthonormé (O, 
 
 Épreuve : Mathématiques - Section : Sciences Techniques - Session principale (2024)
 
-[figure 1 : repère (O, vec(u), vec(v)), sans graduations ; cercle ζ de centre O passant par les extrémités de vec(u) et vec(v) ; point A placé à l'extrémité de vec(u), en (1, 0). À compléter : B et C.]
+[figure 1 : repère (O, vec(u), vec(v)), sans graduations ; cercle ζ de centre O passant par les extrémités de vec(u) et vec(v) (celle de vec(v) est marquée d'un point sans nom) ; point A placé à l'extrémité de vec(u), en (1, 0). À compléter : B et C.]
 
-[figure 2 : repère orthonormé (O, vec(i), vec(j)) ; abscisses avec 1, 2, 3 écrits et des graduations non chiffrées jusqu'à 9, ordonnées avec 1, 2, 3 écrits et des graduations jusqu'à 6 ; droite Δ : y = x ; point E marqué sur l'axe des abscisses à l'abscisse e. À compléter : (C_f) et (Γ).]
+[figure 2 : repère orthonormé (O, vec(i), vec(j)) ; abscisses avec 1, 2, 3 écrits et des graduations non chiffrées en −1 et de 4 à 9, ordonnées avec 1, 2, 3 écrits et des graduations non chiffrées en −1 et de 4 à 6 ; droite Δ : y = x ; point E marqué sur l'axe des abscisses à l'abscisse e. À compléter : (C_f) et (Γ).]
 
 ## Rattachement
 

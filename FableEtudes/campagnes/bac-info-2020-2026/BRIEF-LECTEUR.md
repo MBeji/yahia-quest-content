@@ -30,6 +30,15 @@ Ne touche pas à l'en-tête ; remplace la ligne `A_TRANSCRIRE`. Si section, mati
   mobilise, puis les autres entre parenthèses, puis `Hors programme : non` ou les questions concernées. Chapitres publiés : `$S/chapitres-<section>.md`, slugs recopiés tels quels.
 - **Relis chaque page une seconde fois contre ton texte avant de passer au sujet suivant** : nombres, unités, signes, exposants, numéros. Écris chaque fichier dès qu'il est fini.
 
+## Technologie (section Techniques) : ce qui change
+- Un sujet = dossier technique (≈ 7 pages) + dossier réponses (8 pages) : images `<clé>-01.png` … ou, quand le PDF est en deux morceaux, `<clé>_1-…` et `<clé>_2-…` (dessin d'ensemble
+  souvent tourné : fais pivoter une copie du zoom). Modèle : `bac-techniques/technologie/2019-principale.md` : `## Dossier technique` (`### I. …`, nomenclature complète en tableau,
+  `### Dessin d'ensemble`), puis `## Partie A — Génie mécanique` et `## Partie B — Génie électrique` (`### 1. …`), barème de chaque partie et de chaque question tel qu'imprimé.
+- Zoome sur **chaque** schéma, chronogramme, GRAFCET, table, abaque, cotation et extrait de catalogue. Dessin d'ensemble : liaisons, ajustements imprimés, repères et qui guide, arrête
+  ou entraîne quoi. Schéma électrique : chaque composant, valeur, broche, bit de poids faible ou fort. GRAFCET : chaque étape, action, réceptivité. Programme : texte exact, ligne à ligne.
+  Dossier réponses : ce qui est pré-rempli et ce qui est à compléter, case par case.
+- `## Rattachement` : une ligne par partie numérotée (`- A.1 <titre> : <notions> → technologie-bac-techniques/NN-slug.` ; hors programme ou question impossible sans le dessin : dis-le).
+
 Tu ne touches à rien d'autre dans le dépôt. Pas de commit, pas de sous-agent, pas d'accès au réseau.
 
 ## Réponse finale (courte)

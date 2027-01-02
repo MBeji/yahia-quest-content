@@ -88,7 +88,7 @@ On admet que :
 
 I) Dans la figure ci-contre, on a tracé dans un repère orthonormé la courbe (C_g) représentative de la fonction g définie sur ]0, +∞[ par : g(x) = 1 − x² + ln(x). (C_g) coupe l'axe des abscisses exactement en deux points d'abscisses 1 et α avec 1/e < α < 1/2.
 
-[figure : repère orthonormé avec quadrillage en pointillés ; courbe (C_g) en cloche : elle monte depuis −∞ le long de l'axe des ordonnées, coupe l'axe des abscisses en α (entre 0 et 1), atteint un maximum faiblement positif (≈ 0,15) entre α et 1, recoupe l'axe en 1 puis descend vers −∞.]
+[figure : repère orthonormé avec quadrillage en pointillés (verticales x = 1 et x = 2, horizontales y = 1, y = −1 et y = −2) ; seuls O, α et 1 sont écrits sur l'axe des abscisses et 1 sur l'axe des ordonnées ; courbe (C_g) en cloche : elle monte depuis −∞ le long de l'axe des ordonnées, coupe l'axe des abscisses en α (lu ≈ 0,45), atteint un maximum faiblement positif (≈ 0,15) entre α et 1, recoupe l'axe en 1 puis descend vers −∞ (elle sort du cadre à y ≈ −2, vers x ≈ 1,9).]
 
 Par une lecture graphique, donner le signe de g(x), pour x ∈ ]0, +∞[
 

@@ -30,7 +30,7 @@ On se propose d'étudier expérimentalement à une température constante, la r�
 
 À différents instants t, on effectue, séparément et respectivement à partir de (M₁) et (M₂), un prélèvement de volume **V_p = 10 mL** auquel on ajoute de l'eau glacée puis, on y détermine la quantité du diiode formé à l'aide d'un dosage approprié. Les résultats obtenus permettent de tracer les courbes **𝒞₁** et **𝒞₂** de la figure **1** traduisant l'évolution au cours du temps de la quantité de matière **n(I⁻)** des ions iodure dans chaque prélèvement.
 
-[Figure 1 : n(I⁻) (10⁻³ mol) en fonction de t (min) ; abscisses 0 à 60 (graduées de 10 en 10) ; ordonnées 3,6 (origine de l'axe) ; 3,8 ; 4 ; 4,8 ; 5. 𝒞₁ : part de 4 à t = 0, décroît vers l'asymptote en tirets 3,8 (atteinte pratiquement vers 30 min). 𝒞₂ : part de 5, décroît vers l'asymptote en tirets 4,8. Tangentes à l'origine en pointillés : celle de 𝒞₁ coupe l'axe horizontal (3,6) à t ≈ 17,5 min (lu), celle de 𝒞₂ à t ≈ 51 min (lu).]
+[Figure 1 : n(I⁻) (10⁻³ mol) en fonction de t (min) ; abscisses 0 à 60 (graduées de 10 en 10, petites graduations de 1 min) ; ordonnées 3,6 (origine de l'axe) ; 3,8 ; 4 ; 4,8 ; 5. 𝒞₁ : part de 4 à t = 0, décroît vers l'asymptote en tirets 3,8 (atteinte pratiquement vers 30 min). 𝒞₂ : part de 5, décroît vers l'asymptote en tirets 4,8. Tangentes à l'origine en pointillés : celle de 𝒞₁ coupe l'axe horizontal (3,6) à t ≈ 18 min (lu), celle de 𝒞₂ à t ≈ 51 min (lu).]
 
 **1)** Chacun des deux mélanges réactionnels prend une coloration jaune-brunâtre qui devient de plus en plus foncée au cours du temps.
 Préciser en le justifiant, lequel des deux caractères lent ou total, est confirmé par cette observation.
@@ -88,7 +88,7 @@ On obtient la courbe de la figure **4** de la page 5/5.
   **b-** On désigne par **U_p** la tension aux bornes du conducteur ohmique en régime permanent. Montrer que : **r = R₁ (E/U_p − 1)**. Calculer sa valeur.
   **c-** Déterminer graphiquement la valeur de τ et en déduire celle de L.
 
-[Figure 4 (annexe) : u_R1 (V) en fonction de t (ms) ; ordonnées 0 à 6 (petites graduations de 0,2 V) ; abscisses 0 à 16 (graduées de 2 en 2). Courbe exponentielle croissante depuis 0, vers l'asymptote en pointillés u = 4,8 V. Tangente (Δ) à t = 0 en tirets, qui coupe l'asymptote à t ≈ 3,4 ms (lu). Points lus : ≈ 2 V à t = 2 ms ; ≈ 3,35 V à t = 4 ms ; ≈ 4 V à t = 6 ms.]
+[Figure 4 (annexe) : u_R1 (V) en fonction de t (ms) ; ordonnées 0 à 6 (petites graduations de 0,1 V) ; abscisses 0 à 16 (graduées de 2 en 2, petites graduations de 0,2 ms). Courbe exponentielle croissante depuis 0, vers l'asymptote en pointillés u = 4,8 V. Tangente (Δ) à t = 0 en tirets, qui coupe l'asymptote à t ≈ 3,4 ms (lu). Points lus : ≈ 2,1 V à t = 2 ms ; ≈ 3,3 V à t = 4 ms ; ≈ 4 V à t = 6 ms.]
 
 **Expérience 2**
 Pour déterminer la valeur de C, on réalise le circuit de la figure **5**.
@@ -109,7 +109,7 @@ En exploitant les courbes représentées sur les figures 6 et 7, comparer R₃ �
 
 [Figure 6 (annexe) : u_R2 (V) en fonction de t (ms) ; ordonnées −3 à 2 ; un trait de graduation par ms. Oscillation amortie partant de 0 vers les valeurs négatives : minimum ≈ −1,45 V vers t ≈ 0,95 ms (« 0,95 » encadré), zéro à 2 ms, maximum ≈ 0,65 V vers 2,9 ms, zéro à t₂ (= 4 ms, lu), minimum ≈ −0,35 V vers 4,9 ms, zéro à 6 ms, maximum ≈ 0,15 V vers 7 ms, zéro à 8 ms. Δ₁ : « tangente à la courbe à l'instant t₁ = 0 », de l'origine au point (0,95 ms ; −3 V). Δ₂ : « tangente à la courbe à l'instant t₂ », passant par (t₂ ; 0) et par le point (5 ms ; « −0,65 » V).]
 
-[Figure 7 (annexe) : u_R3 (V) en fonction de t (ms) ; abscisses 1 ; 2 ; ordonnées −2 à 2. Oscillation amortie : minimum ≈ −2,65 V vers 0,85 ms, zéro vers 2,2 ms, maximum ≈ 0,7 V vers 3 ms, zéro vers 4,3 ms, minimum ≈ −0,15 V vers 5,2 ms, puis quasi nulle (lu).]
+[Figure 7 (annexe) : u_R3 (V) en fonction de t (ms) ; abscisses 1 ; 2 ; ordonnées −2 à 2. Oscillation amortie : minimum ≈ −2,7 V vers 0,85 ms, zéro vers 2,2 ms, maximum ≈ 0,7 V vers 3 ms, zéro vers 4,3 ms, minimum ≈ −0,15 V vers 5,2 ms, puis quasi nulle (lu).]
 
 ## Physique — Exercice 2 (4 points)
 
@@ -139,7 +139,7 @@ Les points S et P sont distants de **d = 25 mm** lorsque la surface de l'eau est
 
 **Comment la matière absorbe la lumière ?**
 
-Il est aisé de comprendre au premier degré par quel procédé un objet – rouge par exemple – nous apparaît d'une certaine couleur. Éclairée par de la lumière dite blanche, il ne renvoie vers notre œil qu'une partie du rayonnement incident – les composantes rouges de la lumière. Les autres composantes sont absorbées ou diffusées dans d'autres directions.
+Il est aisé de comprendre au premier degré par quel procédé un objet – rouge par exemple – nous apparaît d'une certaine couleur. Éclairée [sic] par de la lumière dite blanche, il ne renvoie vers notre œil qu'une partie du rayonnement incident – les composantes rouges de la lumière. Les autres composantes sont absorbées ou diffusées dans d'autres directions.
 Dans le cas de l'absorption, que se passe-t-il à l'échelle des constituants de l'objet ?
 [...] La matière est composée d'atomes formés d'un noyau et d'électrons. En fonction des positions occupées dans l'espace par ces électrons, on définit des niveaux d'énergie de l'atome (l'énergie ne peut pas prendre n'importe quelle valeur : ces niveaux sont discrets). Pour passer d'un niveau d'énergie à un autre, un atome a besoin de recevoir exactement la quantité d'énergie qui correspond à l'écart entre ces deux niveaux. La lumière transporte des photons dont l'énergie est déterminée par la fréquence (ou la longueur d'onde). Si cette énergie est égale à l'écart entre deux niveaux atomiques, alors le photon sera absorbé et l'atome sera excité. À l'inverse, si l'énergie du photon est trop petite, mais également si elle est trop grande, le photon ne sera pas absorbé. Cela est la base de la spectroscopie d'absorption.
 Typiquement, l'excitation d'un atome de son état fondamental vers les premiers états excités correspond à l'absorption de photons dans le domaine visible ou proche de l'ultraviolet. Ainsi, si l'on éclaire une vapeur d'atomes métalliques avec de la lumière blanche et que l'on observe la lumière à la sortie, on constate qu'il manque certaines fréquences, qui ont été absorbées par les atomes. De même pour le spectre solaire : dès 1814, Joseph Von Fraunhofer observa que certaines composantes spectrales manquaient, que l'on attribua plus tard à l'absorption par certains éléments constitutifs du Soleil. <u>On analyse encore ainsi la composition superficielle des étoiles</u>.

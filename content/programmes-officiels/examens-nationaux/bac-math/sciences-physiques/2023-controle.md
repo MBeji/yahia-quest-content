@@ -98,7 +98,7 @@ Un pendule élastique est constitué d'un solide (**S**) de masse **m**, fixé �
 
 Un système approprié permet de suivre simultanément, l'évolution au cours du temps de x(t) et de F(t). Pour une valeur **N₁** de la fréquence N, on obtient les courbes (**ξ₁**) et (**ξ₂**) représentées sur la figure **7**.
 
-[Figure 7 : « x (cm) ; F (N) » en fonction de t (s), quadrillage (un carreau horizontal = 0,125 s ; graduations 0,25 et 1). Deux sinusoïdes de période 1 s (lu). (ξ₁) : part de 0 en croissant, maximum à t = 0,25 s, valeur maximale repérée « 0,38 ». (ξ₂) : part de « −3,54 » à t = 0, s'annule en croissant à t = 0,125 s, maximum « 5 » à t = 0,375 s ; elle est en retard sur (ξ₁) de 0,125 s.]
+[Figure 7 : « x (cm) ; F (N) » en fonction de t (s), quadrillage (un carreau horizontal = 0,125 s ; graduations 0,25 et 1 ; un carreau vertical = 1 cm pour x et, lu, 0,1 N pour F ; tracé de 0 à 1,5 s). Deux sinusoïdes de période 1 s (lu). (ξ₁) : part de 0 en croissant, maximum à t = 0,25 s, valeur maximale repérée « 0,38 ». (ξ₂) : part de « −3,54 » à t = 0, s'annule en croissant à t = 0,125 s, maximum « 5 » à t = 0,375 s ; elle est en retard sur (ξ₁) de 0,125 s.]
 
 **1)** **a-** Justifier que la courbe (ξ₁) correspond à F(t).
   **b-** Déterminer graphiquement les valeurs de **Xₘ**, **Fₘ**, **N₁** et **φₓ**.
@@ -118,7 +118,7 @@ La figure **8** de la page 5/5 (à compléter par le candidat et à remettre ave
   **c₁-** préciser les valeurs de **N_r** et **N₀** ;
   **c₂-** déterminer les valeurs de **h**, **m** et **k**.
 
-[Figure 9 (annexe) : « Xₘ (cm) ; Vₘ (m.s⁻¹) » en fonction de N (Hz) ; abscisses graduées 0 ; 0,4 ; 2,2 ; 2,6, plus les valeurs encadrées 1,22 et 1,49. Courbe (a) : commence vers N ≈ 0,25 Hz à une valeur non nulle, monte à un maximum en N = 1,22 Hz (ordonnée du maximum non indiquée), puis décroît ; en N = 1,49 Hz elle vaut 4,72. Courbe (b) : part de (0 ; 0), maximum 0,44 en N = 1,49 Hz, puis décroît. La courbe (a) est tracée au-dessus de (b).]
+[Figure 9 (annexe) : « Xₘ (cm) ; Vₘ (m.s⁻¹) » en fonction de N (Hz) ; abscisses graduées 0 ; 0,4 ; 2,2 ; 2,6, plus les valeurs encadrées 1,22 et 1,49. Courbe (a) : commence vers N ≈ 0,25 Hz à une valeur non nulle, monte à un maximum en N = 1,22 Hz (ordonnée du maximum non indiquée ; ≈ 5,3 cm d'après l'échelle fixée par 4,72, lu), puis décroît jusqu'à N ≈ 2,4 Hz ; en N = 1,49 Hz elle vaut 4,72. Courbe (b) : part de (0 ; 0), maximum 0,44 en N = 1,49 Hz, puis décroît jusqu'à N ≈ 2,5 Hz. Les deux grandeurs n'ont pas la même échelle verticale. La courbe (a) est tracée au-dessus de (b).]
 
 ## Physique — Exercice 3 (3 points) : « Étude d'un document scientifique »
 

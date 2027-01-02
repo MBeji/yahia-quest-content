@@ -87,7 +87,7 @@ Le condensateur étant initialement déchargé, on réalise le circuit de la fig
 
 [Figure 2 : une seule maille : générateur G à gauche (flèche E vers le haut) ; en haut, interrupteur K (ouvert) puis ampèremètre A ; à droite, condensateur C ; en bas, résistor R₁.]
 
-[Figure 3 (annexe) : u_R1 (V) en fonction de t (ms). Courbe exponentielle décroissante partant de 6 V à t = 0, tendant vers 0. « Δ : tangente à la courbe à l'instant t = 0 », en pointillés, qui coupe l'axe des temps à t = 5 ms.]
+[Figure 3 (annexe) : u_R1 (V) en fonction de t (ms). Courbe exponentielle décroissante partant de 6 V à t = 0, tendant vers 0 (tracée jusqu'à t ≈ 15 ms, lu) ; seules graduations : 6 et 5. « Δ : tangente à la courbe à l'instant t = 0 », en pointillés, qui coupe l'axe des temps à t = 5 ms.]
 
 **1)** Montrer que l'intensité du courant traversant le circuit est régie par l'équation différentielle : **di(t)/dt + (1/τ) i(t) = 0** ; où τ est une constante que l'on exprimera en fonction de R₁ et C.
 **2)** En exploitant la courbe de la figure 3 de la page 5/5 et l'indication de l'ampèremètre à t = 0, déterminer :

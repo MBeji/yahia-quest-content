@@ -32,7 +32,7 @@ Quelques résultats expérimentaux des titrages effectués sont consignés dans 
 
 (lecture : les cases V_b des tubes 2 et 3 sont noircies dans le sujet.)
 
-On désigne par **V_b₀** et **V_b_f** les volumes des solutions d'hydroxyde de sodium nécessaires au titrage de l'acide (**A**) respectivement à l'instant **t = 0** et à la fin de la réaction.
+On désigne par **V_b₀** et **V_b_f** les volumes de la solution d'hydroxyde de sodium nécessaires au titrage de l'acide (**A**) respectivement à l'instant **t = 0** et à la fin de la réaction.
 
 **1- a-** Nommer la réaction qui conduit à la formation de l'acétate d'éthyle à partir de l'acide carboxylique (**A**) et de l'alcool (**B**).
   **b-** Donner les formules semi-développées de (**A**) et (**B**).
@@ -78,7 +78,7 @@ On se propose de déterminer la valeur du **pKₐ** du couple acide/base associ�
 
 En 1820, le physicien et chimiste Hans Christian Œrsted (1777 − 1851) découvre qu'un courant électrique produit un champ magnétique. Les scientifiques se demandent alors s'il serait possible de produire un courant électrique à l'aide d'un champ magnétique. Deux scientifiques, Joseph Henry (1797 − 1878) et Michael Faraday (1791 − 1867) découvrent indépendamment que ceci est possible. En 1831, Faraday publie ses résultats (avant Henry) et effectue des expériences plus détaillées. L'une de ses expériences les plus célèbres impliquait un anneau de fer avec deux bobines de fil enroulées autour de lui comme le montre la **figure 1**.
 
-[Figure 1 : un anneau de fer portant deux enroulements. À gauche, circuit (X) : pile et interrupteur (ouvert) en série avec la bobine enroulée sur la partie gauche de l'anneau. À droite, circuit (Y) : la bobine enroulée sur la partie droite de l'anneau, reliée aux deux bornes d'un galvanomètre. Aucune liaison électrique entre (X) et (Y).]
+[Figure 1 : un anneau de fer portant deux enroulements. À gauche, circuit (X) : pile (grande barre, borne +, à gauche ; petite barre, borne −, du côté de l'interrupteur) et interrupteur (ouvert) sur le fil du haut, en série avec la bobine enroulée sur la partie gauche de l'anneau. À droite, circuit (Y) : la bobine enroulée sur la partie droite de l'anneau, reliée aux deux bornes d'un galvanomètre. Aucune liaison électrique entre (X) et (Y).]
 
 La bobine de fil du circuit (**X**) est reliée à une pile via un interrupteur. Faraday croit que s'il utilise une pile assez puissante, le courant circulant dans (**X**) produira dans la bobine un champ magnétique assez fort pour induire un courant dans le circuit (**Y**). Ce deuxième circuit n'est pas relié à une pile, mais est connecté à un galvanomètre afin de détecter tout courant qui y circule. Lorsque Faraday fait circuler un courant constant, le galvanomètre ne détecte aucun courant. Cependant, en fermant l'interrupteur, il observe une déviation momentanée de l'aiguille du galvanomètre. En ouvrant l'interrupteur, il observe aussi une déviation momentanée de l'aiguille, mais dans le sens inverse. Un courant est donc induit seulement lorsque le courant du circuit (**X**) s'arrête ou commence à circuler. Lorsqu'on ferme le circuit (**X**), le champ magnétique passe de zéro à sa valeur maximale. Lorsqu'on ouvre le circuit (**X**), le champ magnétique passe de sa valeur maximale à zéro. Faraday conclut donc qu'un champ magnétique doit varier afin d'induire un courant électrique dans un circuit. Peu de temps après (en 1834), le physicien Heinrich Lenz (1804 - 1865) formule une loi qui porte son nom et qui détermine le sens du courant induit.
 
@@ -93,7 +93,7 @@ La bobine de fil du circuit (**X**) est reliée à une pile via un interrupteur.
   **a-** Énoncer la loi de Lenz.
   **b-** Indiquer pour chacune des actions figurant dans le **tableau** donné à la **page 5/5**, l'observation correspondante en plaçant une croix (x) dans la case appropriée. Justifier uniquement l'observation liée à l'action 2.
 
-[Page 5/5, figure 2 : de gauche à droite sur un même axe horizontal (pointillé), un aimant droit (pôle N à gauche, pôle S à droite, le pôle S du côté de la bobine) puis une bobine ; les deux fils de la bobine descendent et rejoignent les deux bornes d'un galvanomètre à zéro central, placé en bas à droite : le fil issu de la droite de la bobine va à la borne « COM » (borne gauche), le fil issu de la gauche de la bobine va à la borne droite. Cadran : 0 au milieu, « − » à gauche, « + » à droite.]
+[Page 5/5, figure 2 : de gauche à droite sur un même axe horizontal (pointillé), un aimant droit (pôle N à gauche, pôle S à droite, le pôle S du côté de la bobine) puis une bobine ; les deux fils de la bobine descendent et rejoignent les deux bornes d'un galvanomètre à zéro central, placé en bas à droite : le fil issu de la droite de la bobine va à la borne « COM » (borne gauche), le fil issu de la gauche de la bobine va à la borne droite. Sens d'enroulement (utile pour la loi de Lenz) : le fil venant de la borne droite monte à l'extrémité gauche de la bobine, passe par-dessus, redescend devant (trait plein), remonte derrière (tirets), et ainsi de suite, environ cinq spires, jusqu'à l'extrémité droite où il passe par-dessus et redescend devant vers « COM ». Cadran : 0 au milieu, « − » à gauche, « + » à droite.]
 
 [Page 5/5, tableau à compléter :]
 

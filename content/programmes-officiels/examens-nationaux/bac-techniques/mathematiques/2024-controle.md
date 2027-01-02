@@ -113,7 +113,7 @@ On désigne par (C) sa courbe représentative dans un repère orthonormé (O, ve
 
 Épreuve : Mathématiques - Section : Sciences Techniques - Session de contrôle (2024)
 
-[figure : repère orthonormé (O, vec(i), vec(j)) ; abscisses chiffrées −2, −1, 1, 2, 3, 4 (graduations non chiffrées de −3 à 6), ordonnées chiffrées −2, −1, 1, 2, 3 ; droite horizontale Δ : y = 2 ; courbe (Γ), entièrement au-dessus de l'axe des abscisses : elle descend très raide depuis le haut à gauche, passe par (0, 2), continue de décroître jusqu'à environ 0,3 vers x ≈ 1,5, forme un palier presque horizontal (x ≈ 1,5 à 2,5) puis tend vers 0 en restant au-dessus de l'axe. À compléter : T et (C).]
+[figure : repère orthonormé (O, vec(i), vec(j)) ; abscisses chiffrées −2, −1, 1, 2, 3, 4 (graduations non chiffrées de −3 à 6), ordonnées chiffrées −2, −1, 1, 2, 3 (graduations non chiffrées en 4, −3 et −4) ; droite horizontale Δ : y = 2 ; courbe (Γ), entièrement au-dessus de l'axe des abscisses : elle descend très raide depuis le haut à gauche (point le plus haut tracé : x lu ≈ −0,4, y lu ≈ 4,5), passe par (0, 2), passe vers (1 ; 0,37) (lu), continue de décroître jusqu'à environ 0,3 vers x ≈ 1,5, forme un palier presque horizontal (x ≈ 1,5 à 2,5) puis tend vers 0 en restant au-dessus de l'axe. À compléter : T et (C).]
 
 ## Rattachement
 
