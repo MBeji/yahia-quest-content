@@ -57,6 +57,9 @@ Relevé par les lecteurs, à lire avant d'écrire la mission. Une valeur « lu �
 - **Principale 2023** : en B.4.6, la table contredit le schéma (V1 monte avec la lumière) ; donner la seule condition sur V1, sans jour ni nuit. Donner R et r (A.2.1).
 - **Contrôle 2023** : Vs = 2,4 V à 120 °C contredit le calcul du programme, ne pas croiser B.2 et B.5 ; 74LS190, pas de question sur MAX/MIN en décomptage ;
   ADCON1 est demandé en 2.2 et imprimé dans le programme ; « Sc » n'est défini nulle part. Donner R et r (A.3.2 ; rapport 2 sûr, mesures à 1 mm près).
+- **Principale 2024** : donner d ≈ 10 mm (A.2.5.d). Éviter la valeur exacte 440 V (« ≥ » dans le texte, « > » dans le programme) ; U.A.L. en 4 bits : écarts de 15 au plus.
+- **Contrôle 2024** : donner d ≈ 24 mm (A.2.3.d) ; ne pas faire mesurer le pignon (39) ; SWX et SWZ diffèrent d'une figure à l'autre, ce sont des exemples.
+- **74192** : les chronogrammes de la principale 2024 et du contrôle 2022 dessinent CO et BO différemment ; suivre la figure du sujet utilisé.
 @@SUITE@@
 
 ## Journal
