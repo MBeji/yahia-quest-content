@@ -10,6 +10,8 @@ for sec in sys.argv[1:]:
         m, a, t = k.split("-")
         p = f"{R}content/programmes-officiels/examens-nationaux/{sec}/{M[m]}/{a}-{t}.md"
         pb, x = [], open(p).read() if os.path.exists(p) else ""
+        if "TRANSCRIPTION INCOMPLÈTE" in x:
+            print(f"⚠ {sec}/{k} : source défectueuse, voir l'avertissement en tête du fichier"); continue
         if "A_TRANSCRIRE" in x or not x:
             print(f"… {sec}/{k} : à transcrire"); ko += 1; continue
         for kk, v in src.items():
