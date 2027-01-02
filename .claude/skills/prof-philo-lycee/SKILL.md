@@ -106,6 +106,10 @@ Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes s
 - **ضمنيّة** : c'est une condition sans laquelle la phrase tombe ; « certains hommes pourraient croire… » n'en est pas une.
 - **Conclusion à trous** : varie la tâche (juger, compléter, corriger) ; « quelle conclusion ? » finit par se répondre
   toute seule, car la clé est la seule option nuancée.
+- **Position rapportée** : avant de demander la thèse de l'auteur, remonter au début du paragraphe (« وفقا لهذا التأويل »,
+  « خطأ هذا… ») et redonner cette phrase dans l'énoncé.
+- **رهان** : les leurres sont les enjeux d'autres sujets du même محور ; un enjeu étranger au sujet tombe à vue.
+- **« تصلح لمناقشة »** accepte aussi un argument qui défend la thèse : demander une objection ou un appui.
 
 ## Workflow
 
