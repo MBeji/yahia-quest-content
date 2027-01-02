@@ -27,6 +27,8 @@ corrige: aucun
 
 [Figure d'ensemble : bassin couvert par les « volets télescopiques », qui roulent sur les rails gauches et droits ; motoréducteur Mv1 à droite, Mv2 à gauche ; repère x (vers la droite), y (vers le haut), z (direction de coulissement des volets). Circuit d'eau : skimmer et bonde de fond → pompe à eau (moteur Mp) → filtre à sable → pompe à chaleur (par vannes) → capteur de pH → injecteur de la lessive de soude, étiqueté « (pH-) » → injecteur de l'acide chlorhydrique, étiqueté « (pH+) » → cellule d'électrolyse → bouche de refoulement. Deux mini-pompes : ML (bidon « pH- ») et MA (bidon « pH+ »).]
 
+(lecture : étiquettes imprimées ainsi, mais inversées pour la chimie : la soude élève le pH, l'acide chlorhydrique l'abaisse. Le schéma de la carte suit ces étiquettes, voir partie B.2.)
+
 ### II. Description
 La piscine comporte deux unités distinctes :
 
@@ -50,8 +52,8 @@ Le contrôle de la valeur de pH est assuré par une carte électronique dont le 
 - Pont diviseur : 12V → 400Ω → 20Ω → 180Ω → masse. Va = tension du nœud entre 400Ω et 20Ω ; Vb = tension du nœud entre 20Ω et 180Ω.
 - Capteur de pH W013048, dessiné comme un potentiomètre entre 5V et masse : son curseur (VpH) est relié à l'entrée + de A1.
 - A1 (alimenté 12V / −12V) : R entre la masse et l'entrée − ; K.R entre la sortie et l'entrée −. Sortie Vs.
-- A2 (alimenté 5V / masse) : entrée − reliée à Va, entrée + reliée à Vs ; Vd2 fléchée entre les entrées. Sortie Vs1 → R1 → base de T1 ; collecteur de T1 → bobine KML (24V) avec D1 en parallèle ; émetteur à la masse.
-- A3 (alimenté 5V / masse) : entrée − reliée à Vs, entrée + reliée à Vb ; Vd3 fléchée entre les entrées. Sortie Vs2 → R2 → base de T2 ; collecteur de T2 → bobine KMA (24V) avec D2 en parallèle ; émetteur à la masse.]
+- A2 (alimenté 5V / masse) : entrée − reliée à Va, entrée + reliée à Vs ; Vd2 fléchée de l'entrée − vers l'entrée + (Vd2 = Vs − Va). Sortie Vs1 → R1 → base de T1 ; collecteur de T1 → bobine KML (24V) avec D1 en parallèle ; émetteur à la masse.
+- A3 (alimenté 5V / masse) : entrée − reliée à Vs, entrée + reliée à Vb ; Vd3 fléchée de l'entrée − vers l'entrée + (Vd3 = Vb − Vs). Sortie Vs2 → R2 → base de T2 ; collecteur de T2 → bobine KMA (24V) avec D2 en parallèle ; émetteur à la masse.]
 
 ### IV. Description de la motorisation des volets télescopiques
 La fermeture des volets télescopiques de l'abri de piscine est assurée par une motorisation synchrone à l'aide de deux moto-réducteurs identiques.
@@ -204,7 +206,7 @@ L : Low (0) ; H : High (1).
 **3. Chronogramme du C.I 74LS168**
 
 [Symbole CTRDIV10 « 74S168 » : LOAD barré (9) M1(LOAD)/M2(COUNT) ; U/D̄ (1) M3(UP)/M4(DOWN) ; ENT barré (10) G5 ; ENP barré (7) G6 ; CLK (2) front montant ; entrées A (3), B (4), C (5), D (6) ; sorties QA (14), QB (13), QC (12), QD (11) ; RCO barré (15) : « 3,5CT=9 », « 4,5CT=0 ».
-Chronogramme : LOAD̄ à 0 puis à 1, avec A = B = C = 1, D = 0 (chargement de 7, sur front montant de CLK). « Compte » (U/D̄ = 1, ENP̄ et ENT̄ = 0) : 7 → 8, 9, 0, 1, 2, 3. « Bloqué » (ENP̄ et ENT̄ = 1) : 3. « Décompte » (U/D̄ = 0, ENP̄ et ENT̄ = 0) : 2, 1, 0, 9, 8, 7. RCO̅ passe à 0 pendant l'état 9 en comptage et pendant l'état 0 en décomptage. QA est le bit de poids faible.]
+Chronogramme : LOAD̄ à 0 puis à 1, avec A = B = C = 1, D = 0 (chargement de 7 au front montant de CLK qui tombe pendant LOAD̄ = 0 ; état antérieur inconnu, en pointillés). Ensuite, A à D sont indifférents. « Compte » (U/D̄ = 1, ENP̄ et ENT̄ = 0), un pas à chaque front montant : 8, 9, 0, 1, 2, 3. « Bloqué » (ENP̄ et ENT̄ = 1) : 3 ; U/D̄ passe à 0 au milieu de cette phase, sans effet. « Décompte » (U/D̄ = 0, ENP̄ et ENT̄ = 0) : encore 3 jusqu'au premier front montant, puis 2, 1, 0, 9, 8, 7. RCO̅ passe à 0 pendant l'état 9 en comptage et pendant l'état 0 en décomptage. QA est le bit de poids faible.]
 
 ### IX. Codes ISO pour programmation sur machine CNC
 
@@ -219,13 +221,13 @@ Chronogramme : LOAD̄ à 0 puis à 1, avec A = B = C = 1, D = 0 (chargement de 7
 ### Dessin d'ensemble (page 7/7) — « Réducteur de vitesse », Piscine à volets télescopiques, échelle 1:1
 [Une coupe et une perspective « 3D de la transmission (1 ; 5 ; 6 ; 11 ; 23 ; 33 ; 38 ; 39 ; 42 ; 43 ; 47 ; 53) ». Aucune cote ni ajustement imprimé.
 
-- **Entrée** (en haut, axe vertical) : moteur Mv2 fixé sur le corps (2) par les vis H (63) et rondelles Grower (62). Sur l'arbre moteur (1) : pignon conique (5), clavette (60), cales de réglage (61) entre l'épaulement de (1) et le moyeu de (5), rondelle plate (59) et vis H (58) en bout.
+- **Entrée** (en haut, axe vertical) : la bride du moteur Mv2 s'appuie à plat sur la face supérieure du corps (2), avec un centrage cylindrique court dans l'alésage de (2) ; elle est serrée par les six vis H (63) et rondelles Grower (62), qui la traversent avec jeu et se vissent dans (2). Sur l'arbre moteur (1) : pignon conique (5), clavette (60), cales de réglage (61) entre l'épaulement de (1) et le moyeu de (5), rondelle plate (59) et vis H (58) en bout.
 - La flasque (3) ferme le corps à droite (pieds de centrage (4)) ; couvercle (8) et joint plat (7) sur la flasque ; bouchons (56) en haut et en bas du corps.
-- **Pignon arbré (11)** (axe horizontal du haut), guidé par les deux roulements BC (55), à gauche dans le corps (2), à droite dans la flasque (3). De gauche à droite : anneau élastique (54), roulement (55), épaulement, denture de (11), épaulement, cales de réglage (57), roue conique (6) (clavette (12)), roulement (55), rondelle frein (9), écrou à encoches (10). Bague intérieure de gauche entre (54) et un épaulement ; bague intérieure de droite entre le moyeu de (6) et (9)-(10). Bague extérieure de gauche arrêtée à gauche par un épaulement de (2) ; bague extérieure de droite arrêtée à droite par le centrage du couvercle (8) (lecture du dessin).
+- **Pignon arbré (11)** (axe horizontal du haut), guidé par les deux roulements BC (55), à gauche dans le corps (2), à droite dans la flasque (3). De gauche à droite : anneau élastique (54), roulement (55), épaulement, denture de (11), épaulement, cales de réglage (57), roue conique (6) (clavette (12)), roulement (55), rondelle frein (9), écrou à encoches (10). Bague intérieure de gauche entre (54) et un épaulement ; bague intérieure de droite entre le moyeu de (6) et (9)-(10). Bague extérieure de gauche arrêtée à gauche par un épaulement de (2) ; bague extérieure de droite arrêtée à droite par le centrage du couvercle (8) ; rien n'arrête les bagues extérieures vers l'intérieur (lecture du dessin). Mesuré à l'échelle 1:1 : portées des roulements lu ≈ Ø20, logements lu ≈ Ø42, arbre entre roulements et denture lu ≈ Ø24.
 - **Arbre intermédiaire (23)** (axe horizontal du bas), guidé par les deux roulements BC (28). De gauche à droite : anneau élastique (52), planétaire (53) monté sur cannelures, bague entretoise (34), roulement (28) de gauche (dans une paroi du corps), collet de (23), roue dentée (33) (clavette (32)), bague entretoise (29), roulement (28) de droite (dans la flasque (3)), anneau élastique (27), joint à deux lèvres (26), porte disque (21) (deux clavettes (22)), rondelle spéciale (24) et une vis avec rondelle Grower non repérées en bout. (11) engrène avec (33). Bague extérieure du roulement de gauche arrêtée à gauche par le corps, celle du roulement de droite arrêtée à droite par la flasque (lecture du dessin).
-- **Frein** (à droite, sous le capot (14)) : plateau fixe (13) contre la flasque ; trois vis CHC (16) traversant les trois bagues de guidage (15), qui portent le support de la bobine (17) ; plateau mobile (18), guidé sur (15) et repoussé par les trois ressorts (25) ; disque frein (20) avec une garniture (19) sur chaque face, riveté au porte disque (21). Rayons des garnitures relevés à l'échelle 1:1 : extérieur lu ≈ 27 mm, intérieur lu ≈ 19 mm.
+- **Frein** (à droite, sous le capot (14)) : plateau fixe (13) contre la flasque ; trois vis CHC (16) traversant le support de la bobine (17), les trois bagues de guidage (15) et le plateau fixe (13), vissées dans la flasque (3) ; les bagues (15) tiennent l'écart entre (13) et le support de la bobine ; plateau mobile (18), guidé sur (15) et repoussé vers (13) par les trois ressorts (25) logés dans le support de la bobine ; disque frein (20) avec une garniture (19) sur chaque face, riveté au porte disque (21). Rayons des garnitures relevés à l'échelle 1:1 : extérieur lu ≈ 27 mm, intérieur lu ≈ 19 mm (vérifié au pixel des deux côtés de l'axe : 27,0 et 19,2 mm). État dessiné : freiné, bobine non alimentée — (18), (19), (20), (13) au contact, entrefer lu ≈ 1,5 mm entre (18) et le support de la bobine.
 - **Train épicycloïdal** : planétaire (53) sur (23) ; trois satellites (38) montés sur les axes du porte satellite (47) avec coussinets (36), retenus par anneau élastique (35) ; couronne (39) fixe, serrée entre le boîtier (44) et le corps (2) par les vis H (37) et rondelles Grower (40).
-- **Sortie** (à gauche) : le porte satellite (47) se prolonge par un arbre cannelé engagé dans le moyeu cannelé (49), maintenu en bout par l'écrou à encoches (46) et la rondelle frein (48). (49) est guidé dans le boîtier (44) par les deux roulements KB (41) (rouleaux coniques) ; les deux bagues extérieures sont de part et d'autre d'un collet intérieur de (44) ; joint à deux lèvres (45) entre (44) et (49). La jante (43), qui porte la roue motrice (42), est fixée sur (49) par les vis CHC (50) et rondelles Grower (51). La roue (42) roule dans le rail, encastré dans le sol.]
+- **Sortie** (à gauche) : le porte satellite (47) se prolonge par un arbre cannelé engagé dans le moyeu cannelé (49), maintenu en bout par l'écrou à encoches (46) et la rondelle frein (48). (49) est guidé dans le boîtier (44) par les deux roulements KB (41) (rouleaux coniques) ; les deux bagues extérieures sont de part et d'autre d'un collet intérieur de (44), la bague intérieure de gauche s'appuie sur un épaulement de (49), celle de droite sur un épaulement de (47) ; le serrage de (46) rapproche (49) et (47) (disposition en O) ; joint à deux lèvres (45) entre (44) et (49). La jante (43), qui porte la roue motrice (42), est fixée sur (49) par les vis CHC (50) et rondelles Grower (51). La roue (42) roule dans le rail, encastré dans le sol.]
 
 ## Partie A — Génie mécanique
 
@@ -254,7 +256,7 @@ En se référant au dossier technique page (2/7) et au dessin d'ensemble du réd
 
 **2.1.** Compléter le schéma cinématique ci-contre par les symboles normalisés des liaisons et les repères des pièces.
 
-[Schéma : moteur Mv2 en haut à droite (sa liaison pivot avec le bâti est dessinée), engrenage conique, arbre supérieur, engrenage droit, arbre intermédiaire avec sa liaison pivot à droite et le frein (symbole déjà dessiné), train épicycloïdal à gauche, roue « 42+43 » tout à gauche. Repères déjà portés : « 42+43 » et « 53 ». Six repères en pointillés à compléter : la couronne fixe (en haut, reliée au bâti), la roue de l'engrenage droit portée par l'arbre supérieur, le pignon conique sous le moteur, la roue conique, le bras du porte-satellite (en bas à gauche), la grande roue droite de l'arbre intermédiaire (en bas). Quatre cercles pointillés à compléter : (a) entre l'arbre supérieur et le bâti ; (b) sur l'arbre intermédiaire, au droit de la grande roue droite ; (c) sur l'axe de sortie, entre 42+43, le bâti et le porte-satellite ; (d) entre le satellite et le porte-satellite.]
+[Schéma : moteur Mv2 en haut à droite (sa liaison pivot avec le bâti est dessinée), engrenage conique, arbre supérieur, engrenage droit, arbre intermédiaire avec sa liaison pivot à droite et le frein (symbole déjà dessiné), train épicycloïdal à gauche (couronne dessinée en haut et en bas, reliée au bâti), roue « 42+43 » tout à gauche. Repères déjà portés : « 42+43 » et « 53 ». Six repères en pointillés à compléter : la couronne fixe (en haut, reliée au bâti), la roue de l'engrenage droit portée par l'arbre supérieur, le pignon conique sous le moteur, la roue conique, le bras du porte-satellite (en bas à gauche), la grande roue droite de l'arbre intermédiaire (en bas). Quatre cercles pointillés à compléter : (a) entre l'arbre supérieur et le bâti ; (b) sur l'arbre intermédiaire, au droit de la grande roue droite ; (c) sur l'axe de sortie, entre 42+43, le bâti et le porte-satellite ; (d) entre le satellite et le porte-satellite.]
 
 **2.2.** En se référant au dessin d'ensemble page 7/7 du dossier technique, compléter le graphe des éléments qui caractérisent la liaison entre le moteur Mv2 et le corps (2).
 
@@ -295,14 +297,16 @@ En se référant au dossier technique page (2/7) et au dessin d'ensemble du réd
 - **b.** Justifier le choix du montage choisi.
 - **c.** Compléter à l'échelle du dessin ci-dessous : la représentation de la nouvelle solution ; les tolérances des portées des roulements.
 
-[Dessin à compléter (page 4/8), axe horizontal, de gauche à droite : paroi (2) avec le roulement R2, bout gauche de (11) (sans anneau élastique), denture de (11), cales, roue conique (6) clavetée, roulement R1 dans la flasque (3), couvercle (8). Le bout droit de (11) s'arrête dans R1 : ni rondelle frein ni écrou. Les roulements sont dessinés comme des roulements à billes, sans le détail d'un contact oblique. Deux cotes « Ø …… » à remplir : l'une au droit de R2 (à gauche), dont les flèches vont jusqu'à la bague extérieure (alésage du logement), l'autre au droit de R1 (à droite), dont les flèches portent sur la bague intérieure (portée de l'arbre).]
+[Dessin à compléter (page 4/8), axe horizontal, de gauche à droite : paroi (2) avec le roulement R2, bout gauche de (11) (sans anneau élastique), denture de (11), cales, roue conique (6) clavetée, roulement R1 dans la flasque (3), couvercle (8). Les roulements sont déjà dessinés à contact oblique : R2, épaulement haut de la bague extérieure à gauche et de la bague intérieure à droite ; R1, l'inverse (extérieure à droite, intérieure à gauche) ; c'est l'orientation d'un montage en X. Laissé ouvert, à compléter : l'arbre entre R2 et la denture (pas d'épaulement contre la bague intérieure de R2), le bout droit de (11) au-delà de R1 (deux traits interrompus ; ni rondelle frein ni écrou), la butée de (2) à gauche de la bague extérieure de R2, l'alésage de (3) à gauche de R1, le centrage du couvercle (8) vers R1 et le joint. Déjà en place : bague intérieure de R1 contre le moyeu de (6). Deux cotes « Ø …… » à remplir : l'une au droit de R2 (à gauche), dont les flèches vont jusqu'à la bague extérieure (alésage du logement), l'autre au droit de R1 (à droite), dont les flèches portent sur la bague intérieure (portée de l'arbre).]
 
 ### A.3. Réalisation et production
 Suite à la modification apportée sur le montage des roulements (55), on se propose de fabriquer le pignon arbré (11). Pour une partie de la phase 20, on demande de (d') :
 - **3.1.** Identifier les coordonnées des points du profil du pignon arbré (11).
 - **3.2.** Compléter le programme d'usinage correspondant.
 
-[Figure : axe Z horizontal vers la droite, axe X vertical, origine programme à gauche. Profil d'un demi-bout d'arbre, de droite à gauche : B sur l'axe (extrémité droite), face montant de B à D, chanfrein D–E, cylindre de E à F (vers la gauche), épaulement montant de F à G, puis cylindre vers la gauche (interrompu). C sur l'axe, à droite de B ; A au-dessus de la zone de D, plus haut que E ; H à la verticale de G, 2 au-dessus (cote « 2 ») ; O en haut à droite, position de l'outil. Trajets dessinés : O → A et H → O.]
+[Figure : axe Z horizontal vers la droite, axe X vertical, origine programme à gauche. Profil d'un demi-bout d'arbre, de droite à gauche : B sur l'axe (extrémité droite), face montant de B à D, chanfrein D–E, cylindre de E à F (vers la gauche), épaulement montant de F à G, puis cylindre vers la gauche (interrompu). C sur l'axe, à droite de B ; A au-dessus de la zone de D, plus haut que E ; H à la verticale de G, 2 au-dessus (cote « 2 ») ; O en haut à droite, position de l'outil. Trajets dessinés, en trait mixte : O → A et H → O. Les ordonnées du croquis ne sont pas à l'échelle (A y est à la hauteur de G).]
+
+(lecture : X se lit au rayon. Le chanfrein D–E est dessiné à 45° et le programme y avance de 1 en X (9 → 10) comme en Z (50 → 49) ; la portée X 10 correspond au Ø20 mesuré sur le dessin d'ensemble. La cote 2 entre G et H s'ajoute donc telle quelle à X.)
 
 | Point | X | Z |
 |---|---|---|
@@ -364,11 +368,11 @@ Se référer, dans cette partie, aux pages 4/7 et 6/7 du dossier technique.
 
 [Circuit : deux 74168 « Unités » et « Dizaines » (CTRDIV10) ; bloc « Horloge » à gauche, sortie Y, non relié.
 Déjà câblé : entrées de données (broches 3 à 6) des deux compteurs à la masse ; QA, QB, QC, QD (14, 13, 12, 11) de chaque compteur vers A0 à A3 de son 7485 (Np unités, Np dizaines) ; SW1 (affiche 7, No unités) vers B0–B3 du premier 7485 ; SW2 (affiche 2, No dizaines) vers B0–B3 du second ; comparateur des unités : entrées de cascade A<B et A>B à la masse, A=B au + ; QA<B du comparateur des dizaines vers l'entrée U/D̄ (1) des deux compteurs ; QA=B du comparateur des dizaines vers ENT̄ et ENP̄ (10 et 7) du compteur des unités.
-Non relié : LOAD̄ (9), CLK (2) et RCO̅ (15) des deux compteurs ; ENT̄ et ENP̄ du compteur des dizaines ; sorties du comparateur des unités ; entrées de cascade du comparateur des dizaines.]
+Non relié : LOAD̄ (9), CLK (2) et RCO̅ (15) des deux compteurs ; ENT̄ et ENP̄ du compteur des dizaines ; sorties du comparateur des unités ; entrées de cascade du comparateur des dizaines ; sortie QA>B (5) du comparateur des dizaines (étiquetée, sans fil). Un symbole d'alimentation « + » isolé attend en haut à gauche du compteur des unités.]
 
 **1.2.2.** En se référant au schéma structurel du bloc1 page 4/7 du dossier technique, déterminer les équations de KM1 et KM2 en fonction de MA, QA>B et QA<B.
 
-(lecture : à signaler — le câblage du bloc 1 et le cahier des charges de la solution programmée n'associent pas KM1 au même résultat de la comparaison entre Np et No.)
+(lecture : incohérence du sujet. A = Np et B = No. Dans le bloc 1 (p. 4/7), la porte ET de KM1 reçoit QA>B, donc Np > No, et celle de KM2 reçoit QA<B ; dans le programme (1.4), la ligne imprimée « if (Np<No){KM1=1; KM2=0; Dr=1;} » fait l'inverse. Chaque question se traite avec son propre document.)
 
 **1.2.3.** En se référant à la page 6/7 du dossier technique, analyser le fonctionnement du circuit 74LS151 et compléter le tableau ci-dessous.
 
@@ -455,7 +459,7 @@ portD=DEC2BCD(Np);
 }
 ```
 
-(lecture : dans la dernière partie, l'accolade fermant le bloc « else » n'est pas imprimée avant « //fin boucle ».)
+(lecture : trois blocs sont ouverts — main, la boucle infinie, « else » — et seules deux accolades fermantes sont imprimées à la fin, « //fin boucle » et « // fin programme » ; celle du bloc « else » manque.)
 
 ### 2. Étude du contrôle de la valeur de pH
 Se référer dans cette partie à la page 2/7 du dossier technique.
@@ -466,7 +470,7 @@ Le degré d'acidité pH de l'eau doit être régulé et conservé dans une plage
 - KML : Contacteur de commande de la mini-pompe ML d'injection de la lessive de soude
 - KMA : Contacteur de commande de la mini-pompe MA d'injection de l'acide chlorhydrique
 
-(lecture : incohérence du sujet. La question 2.4 donne Va = 4V et Vb = 3,6V, soit Va > Vb, alors que les définitions ci-dessus font de Va l'image du pH le plus bas. De plus, la ligne pré-remplie du tableau 2.4.1 fait conduire T2 (KMA, acide) quand Vs < 3,6V, c'est-à-dire du côté des pH bas.)
+(lecture : incohérence du sujet. La question 2.4 donne Va = 4V et Vb = 3,6V, valeurs que le pont diviseur de la p. 2/7 confirme ; or, avec Vs = 10.VpH, 3,6V correspond à pH = 6,9 et 4V à pH = 7,7 : les deux définitions ci-dessus sont interverties. De plus, la ligne pré-remplie du tableau 2.4.1, conforme au schéma, fait conduire T2 (KMA, acide) quand Vs < 3,6V, donc quand le pH est trop bas : c'est l'inverse de la chimie, comme les étiquettes « pH+ » et « pH- » de la p. 1/7.)
 
 **2.1.** Calculer les tensions VpH pour les deux valeurs de pH. pH = 6,9 ⇒ VpH = …… ; pH = 7,7 ⇒ VpH = ……
 
@@ -488,16 +492,16 @@ Le degré d'acidité pH de l'eau doit être régulé et conservé dans une plage
 
 **2.4.2.** Tracer l'allure de Vs1(t) et Vs2(t) selon la variation de Vs(t).
 
-[Trois graphes superposés quadrillés, 21 à 22 colonnes, même axe t sans graduation.
-- Vs(V) (tracé) : pointillés horizontaux à 4 et à 3,6 (axe non gradué ailleurs). En comptant les colonnes depuis l'origine : départ lu ≈ 3,8 ; maximum lu ≈ 3,9 vers 2 ; minimum lu ≈ 3,8 vers 5 ; franchit 4 en montant à 7 ; maximum lu ≈ 4,1 vers 9 ; repasse sous 4 à 11 ; palier ondulé lu ≈ 3,85 de 13 à 15 ; franchit 3,6 en descendant à 16 ; minimum lu ≈ 3,5 vers 17 ; repasse au-dessus de 3,6 à 19 ; fin lu ≈ 3,9 à 21.
-- Vs1(V) et Vs2(V) : vierges, repère 5 en pointillé en haut de chaque grille (cinq carreaux de hauteur).]
+[Trois graphes superposés quadrillés, 22 colonnes, même axe t sans graduation.
+- Vs(V) (tracé) : huit carreaux de hauteur, 0,1 V par carreau (quatre carreaux entre les deux pointillés horizontaux, à 3,6 et à 4) ; l'axe t est à 3,4 V, pas à 0. En comptant les colonnes depuis l'origine : départ lu ≈ 3,8 ; maximum lu ≈ 3,9 vers 2 ; minimum lu ≈ 3,8 vers 5 ; franchit 4 en montant à 7 ; maximum lu ≈ 4,1 vers 9 ; repasse sous 4 à 11 ; minimum lu ≈ 3,85 vers 13, léger maximum lu ≈ 3,87 vers 14,5 ; franchit 3,6 en descendant à 16 ; minimum lu ≈ 3,5 vers 17 ; repasse au-dessus de 3,6 à 19 ; fin lu ≈ 3,85 à 21.
+- Vs1(V) et Vs2(V) : vierges, repère 5 en pointillé en haut de chaque grille (cinq carreaux de hauteur, soit 1 V par carreau ; axe t à 0).]
 
 ## Rattachement
 - A.1 Analyse fonctionnelle : F.A.S.T. de la transmission et du frein → technologie-bac-techniques/16-transmission-palan-electrique (13-transmission-boite-de-vitesses-engrenages-frein, 01-analyse-fonctionnelle-micro-fraiseuse). Hors programme : non. Impossible sans le dessin.
-- A.2.1 Schéma cinématique avec train épicycloïdal : liaisons et repères → technologie-bac-techniques/24-projet-maquette-train-epicycloidal (14-transmission-fraiseuse-universelle). Hors programme : non. Impossible sans le dessin.
+- A.2.1 Schéma cinématique avec train épicycloïdal : liaisons et repères → technologie-bac-techniques/14-transmission-fraiseuse-universelle (24-projet-maquette-train-epicycloidal, 08-assemblages-tete-universelle-fraiseuse). Hors programme : non. Impossible sans le dessin.
 - A.2.2–2.3 Graphe de liaison, mise et maintien en position → technologie-bac-techniques/10-assemblages-chariot-elevateur (09-assemblages-extrudeuse-pate-a-savon, 08-assemblages-tete-universelle-fraiseuse). Hors programme : non. Impossible sans le dessin.
 - A.2.4 Formule de Willis, vitesse et puissance du moteur, choix → technologie-bac-techniques/24-projet-maquette-train-epicycloidal (13-transmission-boite-de-vitesses-engrenages-frein). Hors programme : non. Faisable sans le dessin.
-- A.2.5 Frein à manque de courant : type, surfaces, couple de freinage → technologie-bac-techniques/16-transmission-palan-electrique (13-transmission-boite-de-vitesses-engrenages-frein, 11-transmission-embrayage-a-disque). Hors programme : non. b exige le dessin (R et r non imprimés).
+- A.2.5 Frein à manque de courant : type, surfaces, couple de freinage → technologie-bac-techniques/16-transmission-palan-electrique (13-transmission-boite-de-vitesses-engrenages-frein, 11-transmission-embrayage-a-disque). Hors programme : non. b exige le dessin (R et r non imprimés ; valeurs relevées dans la description).
 - A.2.6 Roulements BT : type de montage, représentation, tolérances → technologie-bac-techniques/10-assemblages-chariot-elevateur (09-assemblages-extrudeuse-pate-a-savon). Hors programme : non. c est un tracé.
 - A.3 Tournage sur machine à commande numérique : coordonnées, programme ISO → technologie-bac-techniques/24-projet-maquette-train-epicycloidal (25-projet-maquette-mecanisme-a-came). Hors programme : non. Impossible sans le profil décrit.
 - B.1.1 Moteur asynchrone : puissance absorbée, méthode des deux wattmètres, calibres → technologie-bac-techniques/38-moteur-asynchrone-puissances (36-reseau-triphase). Hors programme : non.

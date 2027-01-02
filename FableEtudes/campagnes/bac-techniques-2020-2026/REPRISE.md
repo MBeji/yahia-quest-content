@@ -60,6 +60,10 @@ Relevé par les lecteurs, à lire avant d'écrire la mission. Une valeur « lu �
 - **Principale 2024** : donner d ≈ 10 mm (A.2.5.d). Éviter la valeur exacte 440 V (« ≥ » dans le texte, « > » dans le programme) ; U.A.L. en 4 bits : écarts de 15 au plus.
 - **Contrôle 2024** : donner d ≈ 24 mm (A.2.3.d) ; ne pas faire mesurer le pignon (39) ; SWX et SWZ diffèrent d'une figure à l'autre, ce sont des exemples.
 - **74192** : les chronogrammes de la principale 2024 et du contrôle 2022 dessinent CO et BO différemment ; suivre la figure du sujet utilisé.
+- **Principale 2025** : 2.3.d est ambiguë ((23) est lié au satellite, pas au plateau) ; demander plutôt la vitesse du porte-satellite (≈ 15,1 tr/min). KMA et KA désignent
+  le même contacteur : retenir KA. 2.4.e : la section la plus sollicitée n'est pas désignée (47, 48 ou 51 mm) ; la donner.
+- **Contrôle 2025** : les définitions de Va et Vb sont interverties et la chimie du pH est inversée dans tout le sujet (soude « pH- ») ; ne pas faire conclure sur l'effet chimique.
+  KM1 : le câblage et le programme ne disent pas la même chose, traiter chaque question avec son document. Il manque une accolade dans le programme. Tournage A.3 : X est un rayon.
 @@SUITE@@
 
 ## Journal
