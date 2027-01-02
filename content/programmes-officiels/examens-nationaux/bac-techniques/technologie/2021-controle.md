@@ -22,7 +22,7 @@ corrige: aucun
 
 ## Dossier technique
 
-### I. Présentation
+### 1. Présentation
 Le système de fabrication (figure 1) permet la production de cartons ondulés qui seront destinés à la fabrication de boîtes d'emballage de différents produits fragiles (verrerie, médicament …etc.).
 
 [Figure 1 : vue en perspective, quatre postes.
@@ -32,7 +32,7 @@ Le système de fabrication (figure 1) permet la production de cartons ondulés q
 - « Poste d'empilement et d'évacuation » : capteurs S2 et S3, rampe inclinée, carton ondulé, palette, tapis roulant T (« Arrivée des palettes vides », « Vers l'évacuation ») entraîné par le moto-réducteur frein M3, capteur Sp, vérin C1.
 - Bouton m. Détail : carton = bande cannelée entre deux bandes lisses.]
 
-### II. Description du système
+### 2. Description du système
 Le système de fabrication de cartons ondulés comprend :
 - un poste de fabrication de bandes cannelées permettant de réaliser des cannelures sur une bande déroulée du rouleau de papier (R1). Le déroulement est assuré par deux cylindres cannelés entraînés par le moto-réducteur M1 ;
 - un poste d'assemblage composé de deux cylindres, mus par le moto-réducteur M2, entrainant les deux bandes lisses et la bande cannelée. Il est composé aussi de deux autres cylindres d'injection de la colle assurant le collage de ces trois bandes ;
@@ -42,7 +42,7 @@ Le système de fabrication de cartons ondulés comprend :
 
 [Schéma-bloc : Rouleau R1 → « Réaliser des cannelures » → bande cannelée → « Assembler et avancer » (reçoit aussi Rouleau R2 et Rouleau R3) → bande ondulée → « Sécher » → bandes séchées → « Découper la bande » → carton ondulée [sic] → « Empiler et évacuer » → palette évacuée.]
 
-### III. Fonctionnement du système
+### 3. Fonctionnement du système
 **Etat initial du système :**
 - le four fonctionne en permanence et la température de séchage est atteinte (Th = 1) ;
 - le moteur M4 entrainant la cisaille fonctionne en permanence ;
@@ -63,7 +63,7 @@ L'opérateur fixe le nombre de cartons ondulés à préparer (N1).
 - si le nombre de cartons préparés (Nc) dans une palette est égal à N1, le vérin (C1) provoque l'évacuation de cette palette ;
 - le système s'arrête si les conditions initiales ne sont pas assurées.
 
-### IV. Choix technologique
+### 4. Choix technologique
 
 | Action | Actionneur | Pré-actionneur | Capteur / information de fin d'action |
 |---|---|---|---|
@@ -74,7 +74,7 @@ L'opérateur fixe le nombre de cartons ondulés à préparer (N1).
 | Compter le nombre de cartons ondulés | Compteur | C | N : N = 0 si Nc<N1 ; N = 1 si Nc=N1 |
 | Evacuer la palette | Vérin double effet C1 | 12M1 ; 14M1 | ℓ10 (12M1) ; ℓ11 (14M1) |
 
-### V. Gestion de la température du four électrique
+### 5. Gestion de la température du four électrique
 Le contrôle de la température à l'intérieur du four Th est assuré par une carte à base d'A.L.I supposés parfaits (figure 2) de façon qu'elle soit comprise entre 30°C et 60°C. Un capteur "LM35DZ" servant à mesurer cette température et fournir une tension U_Th proportionnelle à la température U_Th = 10⁻³. Th (U_Th en V). La tension U_Th, image de la température est amplifiée par l'A.L.I1 tel que : Av = U1/U_Th = 100. Le relais KA2 commande les résistances chauffantes du four.
 
 [Figure 2 :
@@ -87,13 +87,15 @@ Le contrôle de la température à l'intérieur du four Th est assuré par une c
 - Sortie Q → R_b → base du transistor T (émetteur à la masse) ; au collecteur, bobine KA2 sous Vcc = 15V avec diode D en parallèle.
 - Circuit de puissance : L1, L2, L3 → fusibles F → trois contacts KA2 → trois résistances Rch (reliées en un point commun), « Four de séchage ».]
 
-### VI. Étude du moteur d'entrainement du tapis roulant M3
+### 6. Etude du moteur d'entrainement du tapis roulant M3
 Le moteur M3 est du type asynchrone triphasé à cage de caractéristiques nominales : **400/690V ; 50Hz ; 1440tr/min.**
 On donne, ci-contre, les caractéristiques mécaniques Tu = f(n) et Tr = f(n).
 
-[Figure 3 : axes Tu, Tr (Nm) en fonction de n (tr/min), quadrillage. Graduations imprimées : n = 0, 500, 1000 (5 carreaux pour 500 tr/min) ; couple : 10 (2 carreaux pour 10 Nm). Courbe Tu : part du point A sur l'axe des couples (lu ≈ 58 Nm), monte jusqu'à un maximum (lu ≈ 98 Nm vers n ≈ 1150 tr/min), puis chute jusqu'au point B sur l'axe des vitesses (lu ≈ 1500 tr/min). Tr : droite issue de l'origine, coupant Tu vers n ≈ 1400 tr/min et Tr = Tu ≈ 54 Nm (lectures à l'œil).]
+[Figure 3 : axes Tu, Tr (Nm) en fonction de n (tr/min), quadrillage. Graduations imprimées : n = 0, 500, 1000 (5 carreaux pour 500 tr/min) ; couple : 10 (2 carreaux pour 10 Nm) ; un carreau = 100 tr/min et 5 Nm, axes partant de 0 sans interruption. Courbe Tu : part du point A sur l'axe des couples (lu ≈ 59 Nm, juste sous la ligne des 60), à peu près horizontale jusqu'à 200 tr/min, monte jusqu'à un maximum (lu ≈ 99 Nm vers n ≈ 1150 tr/min), puis chute jusqu'au point B sur l'axe des vitesses (lu ≈ 1500 tr/min). Tr : droite issue de l'origine, tracée jusqu'à (1500 tr/min ; ≈ 58 Nm), coupant Tu en (≈ 1400 tr/min ; ≈ 55 Nm), presque sur un nœud du quadrillage (mesures en pixels).]
 
-### VII. Description et fonctionnement du dispositif de découpage
+(lecture : le point d'intersection se lit à ≈ 1400 tr/min, alors que la vitesse nominale imprimée est 1440 tr/min ; ce sont deux régimes différents.)
+
+### 7. Description et fonctionnement du dispositif de découpage
 Le dessin d'ensemble de la page 7/7 du dossier technique et la (figure 4) représentent le dispositif de découpage (cisaillage) de la bande ondulée. Il est constitué essentiellement d' :
 - un moteur asynchrone triphasé M4 ;
 - un embrayage frein à commande électromagnétique non representé [sic] sur la (figure 4) assurant l'accouplement de l'arbre (1) avec l'arbre (15) ou l'arrêt immediat [sic] de ce dernier ;
@@ -102,7 +104,7 @@ Le dessin d'ensemble de la page 7/7 du dossier technique et la (figure 4) repré
 
 [Figure 4 : vue 3D écorchée : axe porte cisaille (33), bielle (32), arbre de sortie (25), roue (22), pignon (16), arbre d'entrée (15), cisaille (40), manivelle (27), pignon arbré (49), couronne (17).]
 
-### VIII. Nomenclature
+### 8. Nomenclature
 
 | Rep | Nb | Désignation |
 |---|---|---|
@@ -162,16 +164,16 @@ Le dessin d'ensemble de la page 7/7 du dossier technique et la (figure 4) repré
 | 54 | 1 | Support |
 | 55 | 1 | Rondelle spéciale |
 
-### IX. Gestion du nombre de cartons ondulés
+### 9. Gestion du nombre de cartons ondulés
 La gestion du nombre de cartons ondulés est assurée par une carte électronique (figure 5). L'opérateur choisit et fixe le nombre de cartons (N1) à remplir dans chaque palette. Un compteur assure le comptage des cartons préparés (Nc). Un comparateur binaire délivre un signal logique (N) lorsque Nc = N1.
 
 [Figure 5 : « Choix du nombre de cartons à préparer (N1) » → N1 (8 bits) → « Comparateur binaire » ; « Comptage des cartons ondulés préparés » (horloge X24, RAZ par X20) → Nc (8 bits) → comparateur. Sorties Nc>N1, Nc=N1 (→ N), Nc<N1.]
 
-### X. Extraits du document constructeur
+### 10. Extraits du document constructeur
 **10.1. Compteur synchrone 4510**
 
 [Figure 6 — brochage : 4510, CTR DIV 10 : MR (CT=0), U/D barré (M1 : U/D̄), CE barré (G2, actif à 0), PL (C3), CP (G1,2+/1,2−, front montant), sortie TC barré ; entrées P0–P3 (3D), sorties Q0–Q3.]
-[Figure 6 — chronogramme : MR à 1 au tout début (sorties 0) ; U/D̄ à 1 puis à 0 (pendant l'intervalle « 4 ») ; CE barré à 1 pendant l'état « 3 » répété ; PL à 1 avec P0 = P1 = P2 = 1, P3 = 0 (chargement de 7). États lus sous le chronogramme : 0, 1, 7, 8, 9, 0, 1, 2, 3, 3, 4, 3, 2, 1, 0, 9, 8, 7, 6, 5. TC barré à 0 (brièvement) à 9 en comptage et à 0 en décomptage.]
+[Figure 6 — chronogramme : MR à 1 au tout début (sorties 0) ; U/D̄ à 1 puis à 0 (pendant l'intervalle « 4 ») ; CE barré à 1 autour du front montant qui sépare les deux « 3 » : ce front est ignoré ; PL à 1, avec P0 = P1 = P2 = 1 et P3 = 0, autour du front qui suit l'état 1 : les sorties passent à 7. Les sorties changent sur les fronts montants de CP (fléchés). États lus sous le chronogramme : 0, 1, 7, 8, 9, 0, 1, 2, 3, 3, 4, 3, 2, 1, 0, 9, 8, 7, 6, 5. TC barré passe brièvement à 0 au début de l'état 9 en comptage, et de la fin de l'état 1 au début de l'état 0 en décomptage ; il vaut 1 ailleurs.]
 
 **10.2. Comparateur binaire 4063** (figure 7)
 
@@ -191,7 +193,7 @@ La gestion du nombre de cartons ondulés est assurée par une carte électroniqu
 
 [Brochage 4063 : A0 10, A1 12, A2 13, A3 15, B0 9, B1 11, B2 14, B3 1 ; cascade A>B 4, A=B 3, A<B 2 ; sorties QA>B 5, QA=B 6, QA<B 7.]
 
-### XI. Programmation du grafcet de la tâche 2 par microcontrôleur
+### 11. Programmation du grafcet de la tâche 2 par microcontrôleur
 Le grafcet de la tâche 2 (page 5/8 du dossier réponse) est traduit en un programme en microPascal Pro implanté dans un microcontrôleur du type 16F877A branché dans la carte électronique ci-dessous.
 
 [Figure 8 : 16F877A, quartz et deux condensateurs sur OSC1/OSC2 ; MCLR : résistance R vers VDD et bouton RAZ vers la masse. Capteurs (contact entre VDD et la broche, résistance R à la masse) : S3 → RB0 (33), S1 → RB1 (34), S2 → RB2 (35). X2 → RB3 (36), X4 → RB4 (37), CI → RB5 (38). Roues codeuses N1 (chiffres « 2 » et « 1 ») sur RC0–RC7 : le chiffre « 2 » sur RC0–RC3, le « 1 » sur RC4–RC7. RD0 (19) → KM1 et KM2 (même broche) ; RD1 (20) → KA1. LCD : RS ← RD2, EN ← RD3, D4–D7 ← RD4–RD7 ; VSS et R/W à la masse, VDD à VDD, VEE sur le curseur du potentiomètre P. Écran d'exemple : « N = 0 Repos / N1 = 12 ».]
@@ -203,11 +205,11 @@ Le choix d'un nombre (N1) de cartons par palette est obtenu à l'aide d'une roue
 
 [Figure, une coupe ; de droite à gauche :
 - Moteur (à droite) et son arbre (1) ; plateau moteur (6) claveté (5) sur (1), arrêté par rondelle et vis (11). Corps (3) portant la bobine (4), assemblé au support (54) et à la bride moteur par goujons (2) ; couvercle-frotteur (10) fixé par vis (7).
-- Disque (13) portant deux garnitures (9) rivetées (8), monté coulissant sur le bout de l'arbre d'entrée (15) ; ressorts (14) logés dans (13), en appui sur la rondelle spéciale (12) vissée en bout de (15). Dans la position dessinée, la garniture gauche touche (10) et un intervalle reste visible entre la garniture droite et le plateau (6).
-- Arbre d'entrée (15) guidé par deux roulements BC (51) séparés par la bague entretoise (50), joint à lèvres (53) dans le couvercle (52), calage (55) ; à gauche, pignon (16) claveté, arrêté par rondelle frein (19) et écrou à encoches (20).
-- Pignon arbré (49), en bas, guidé par deux roulements à rouleaux coniques (48) entre le corps (46) et le flasque intermédiaire (21) ; couronne (17) clavetée (47) sur (49), engrenant avec (16) ; le pignon taillé en bout gauche de (49) engrène avec la roue (22).
-- Arbre de sortie (25) guidé par deux roulements BC (51) dans le flasque réducteur (24) ; à droite roue (22) clavetée (23), rondelle frein et écrou ; à gauche manivelle (27) clavetée (30), anneau élastique (31).
-- Flasques assemblés par vis (43) avec cales (44) ; bouchons (18) en haut, (45) en bas.
+- Disque (13) portant deux garnitures (9) rivetées (8), monté coulissant sur le bout de l'arbre d'entrée (15) (lecture : liaison sans clavette repérée, l'aspect du bout d'arbre évoque des cannelures) ; six ressorts (14) logés dans (13), en appui à droite sur la rondelle spéciale (12) fixée en bout de (15) par la deuxième vis (11) : ils poussent (13) vers la gauche, vers le frotteur (10). Dans la position dessinée, la garniture gauche touche (10) et un intervalle reste visible entre la garniture droite et le plateau (6) ; la bobine (4) est de l'autre côté du plateau (6).
+- Arbre d'entrée (15), de gauche à droite : écrou à encoches (20) et rondelle frein (19), pignon (16) claveté (23), roulement BC (51), bague entretoise (50), roulement BC (51), gros épaulement de (15). L'écrou serre tout l'empilage (pignon, bagues intérieures, entretoise) contre l'épaulement. Bagues extérieures dans le corps (46) : celle du roulement gauche en regard d'un épaulement du corps, à gauche ; celle du roulement droit arrêtée à droite par le couvercle (52). La rondelle spéciale (55) est serrée entre le corps (46) et le couvercle (52) ; joint à lèvres (53) dans le couvercle.
+- Pignon arbré (49), en bas, de gauche à droite : pignon taillé dans l'arbre, qui engrène avec la roue (22) ; roulement à rouleaux coniques (48) dans le flasque intermédiaire (21) ; moyeu de la couronne (17), clavetée (47), qui engrène (denture intérieure) avec (16) ; collerette de (49) ; second roulement (48) dans le corps (46). Le moyeu de (17) est pris entre la bague intérieure gauche et la collerette ; la bague intérieure droite s'appuie sur la collerette. Bagues extérieures arrêtées côté extérieur, à gauche par (21), à droite par (46) (montage en X).
+- Arbre de sortie (25) guidé par deux roulements BC (51) dans le flasque réducteur (24) ; à droite roue (22) clavetée (23), rondelle frein (19) et écrou à encoches (20) ; à gauche manivelle (27) clavetée (30), serrée entre l'épaulement de (25) et l'anneau élastique (31). (lecture : autour des deux roulements, l'arbre, les arrêts et les logements ne sont pas dessinés : c'est l'objet de la question 7.)
+- Flasque réducteur (24), flasque intermédiaire (21) et corps (46) assemblés par les vis (43), avec des cales de réglage (44) de part et d'autre de (21) ; le corps (46) est posé sur le support (54) ; bouchons (18) en haut, (45) en bas.
 - Maneton 1 (28) vissé dans la manivelle, bielle (32) avec coussinets (35), anneaux (29), maneton 2 (34) vissé dans l'axe porte-cisaille (33) ; (33) vertical, guidé par deux coussinets (37) dans le support cisaille (26), fixé au flasque (24) par vis (36). En bas, cisaille (40) serrée entre les mâchoires (39) et (41) par vis (38) et rondelles (42). Vue 3D « Cisaille en 3D ».]
 
 ## Partie A — Génie mécanique
@@ -261,7 +263,7 @@ Compléter le diagramme F.A.S.T descriptif relatif à la fonction **FP1 : « Dé
 
 A_Maxi = …… ; A_mini = ……
 
-[Figure : demi-coupe autour de l'arbre (15) avec les repères 46, 18, 17, 19, 20, 16, 51', 50, 51, 55, 52, 53, 15. La condition A, flèche orientée vers la droite, va de la face droite de (16)/(17) (trait de gauche) à la face intérieure en regard du corps (46) (trait de droite, dévié pour être lisible). Une autre cote « Jeu » est déjà tracée en haut, vers la face gauche du roulement (51'). Aucune valeur imprimée.]
+[Figure : demi-coupe autour de l'arbre (15) avec les repères 46, 18, 17, 19, 20, 16, 51', 50, 51, 55, 52, 53, 15. La condition A, flèche orientée vers la droite, va de la face droite de la denture de (16) (trait de gauche, qui est aussi celle de (17)) à la face intérieure en regard du corps (46) (trait de droite, dévié pour être lisible). Une autre condition, « Jeu », flèche vers la droite, est déjà tracée en haut : entre l'épaulement du corps (46) (trait de gauche) et la face gauche de la bague extérieure du roulement (51') (trait de droite, dévié) ; les deux faces sont confondues sur le dessin. De gauche à droite sur (15) : écrou (20), rondelle (19), pignon (16), roulement (51'), entretoise (50), roulement (51), épaulement de (15) ; à droite, couvercle (52) contre la bague extérieure de (51), cale (55) entre (46) et (52). Aucune valeur imprimée.]
 
 ### 5. Etude cinématique
 
@@ -280,7 +282,7 @@ Sachant que le moteur M4 a une vitesse motrice Nm = 1440 tr/min.
 
 **5.5.** Vérifier si la condition imposée par le cahier de charges est respectée.
 
-(lecture : R27 n'est imprimé nulle part ; il se mesure sur le dessin d'ensemble. Sur le PDF, mis au format A4, la distance entre les axes de (28) et de (25) mesure ≈ 14 mm sur le papier ; l'échelle 1:2 imprimée ne vaut que pour le tirage d'origine, dont le format n'est pas indiqué.)
+(lecture : aucune valeur de R27 n'est imprimée, ni dans le dossier technique ni dans le dossier réponses ; il se mesure. Sur la figure de la question 7, à l'échelle 1:1 (page 4/8 du dossier réponses), la distance entre l'axe du trou du maneton (28) dans la manivelle (27) et l'axe de l'arbre (25) est lue ≈ 39 mm. Sur le dessin d'ensemble, dans le PDF au format A4, elle mesure ≈ 14,2 mm ; ce dessin y est réduit dans un rapport ≈ 0,72 par rapport à l'échelle 1:2 imprimée (comparaison de l'entraxe des roulements (51) sur les deux figures), ce qui donne encore R27 ≈ 39 mm. Ne pas appliquer l'échelle 1:2 directement aux 14,2 mm.)
 
 ### 6. Etude du maneton (34) à la flexion
 
@@ -311,7 +313,7 @@ La fonction FT26 : « Guider l'arbre de sortie du réducteur (25) en rotation »
 
 **7.2.** Indiquer les tolérances demandées nécessaires au bon fonctionnement de ce montage.
 
-[Figure : coupe à l'échelle 1:1 (repères 27, 26, 25, 51, 23, 24, 22). Déjà tracés : manivelle (27) clavetée à gauche avec anneau élastique, support (26) et sa vis, flasque (24), les deux roulements (51) posés en place sans leurs arrêts, un joint à lèvre à gauche (côté manivelle), roue (22) clavetée (23) avec rondelle frein et écrou à droite. À compléter : arbre (25) entre les roulements, épaulements et arrêts des bagues, logements dans (24). Lignes de cote « …… » : au diamètre de la portée du joint (deux cotes), à l'alésage du roulement gauche (portée sur l'arbre) et au diamètre extérieur du roulement droit (logement).]
+[Figure : coupe à l'échelle 1:1 (repères 27, 26, 25, 51, 23, 24, 22). Déjà tracés : manivelle (27) clavetée à gauche avec anneau élastique, support (26) et sa vis, flasque (24), les deux roulements (51) posés en place sans leurs arrêts, un joint à lèvre à gauche (côté manivelle), roue (22) clavetée (23) avec rondelle frein et écrou à droite. À compléter : arbre (25) entre les roulements, épaulements et arrêts des bagues, logements dans (24). Quatre lignes de cote « …… » : diamètre extérieur du joint (logement dans (26)), diamètre de l'arbre sous la lèvre du joint, diamètre intérieur du roulement gauche (portée sur l'arbre) et diamètre extérieur du roulement droit (logement dans (24)).]
 
 ## Partie B — Génie électrique
 
@@ -338,7 +340,7 @@ Se référer, dans cette partie, au schéma structurel, (Voir dossier technique 
 
 **2.3.** Analyser le fonctionnement de la carte de gestion de température en complétant le tableau ci-dessous.
 
-| Th(°C) | U_Th(mV) (Amplification) | U1(V) (Amplification) | U_S(V) (Comparaison) | U_R(V) (Comparaison) | S (0 ou 1) | R (0 ou 1) | Qn+1 (0 ou 1) |
+| Th(°C) | U_Th(mV) (Amplification) | U1(V) (Amplification) | U_S(V) (Comparaison) | U_R(V) (Comparaison) | S (0 ou 1) (Mémorisation) | R (0 ou 1) (Mémorisation) | Qn+1 (0 ou 1) (Mémorisation) |
 |---|---|---|---|---|---|---|---|
 | Th<30 | …… | …… | …… | …… | …… | …… | …… |
 | 30<Th<60 | 30<U_Th<60 | 3<U1<6 | …… | …… | …… | …… | Qn |
@@ -373,8 +375,8 @@ En se réferant [sic] au schéma synoptique (page 5/7 du dossier technique), com
 
 [Figure :
 - Rail +Vcc et masse à gauche ; bornes X20 et X24 en bas à gauche, à relier (pointillés).
-- Deux 4510 : celui du haut sort sur les « Dizaines », celui du bas sur les « Unités » de Nc (Q0–Q3 déjà tracés vers le bus Nc). Entrées à compléter sur chacun : MR, U/D̄, CE̅, PL, CP, P0–P3 ; sortie TC̅ (celle du 4510 du bas est prolongée en pointillés).
-- « Choix du nombre (N1) », sorties B7B6……B0, déjà reliées aux entrées B des deux 4063 (poids forts sur le 4063 du haut, poids faibles sur celui du bas).
+- Deux 4510 : celui du haut sort sur les « Dizaines », celui du bas sur les « Unités » de Nc (Q0–Q3 déjà tracés vers le bus Nc ; dans chaque groupe de quatre fils, Q3 est à gauche et Q0 à droite). Entrées à compléter sur chacun : MR, U/D̄, CE̅, PL, CP, P0–P3 ; sortie TC̅ (celle du 4510 du bas est prolongée en pointillés).
+- « Choix du nombre (N1) », sorties B7B6……B0, déjà reliées aux entrées B des deux 4063 (4063 du haut : B3 B2 B1 B0 = B7 B6 B5 B4 de N1 ; 4063 du bas : B3 B2 B1 B0 = B3 B2 B1 B0 de N1).
 - Entrées A0–A3 des deux 4063 non reliées au bus Nc (à compléter).
 - 4063 du bas : cascade A>B et A<B à la masse, A=B à +Vcc (déjà tracé) ; ses sorties QA>B, QA=B, QA<B partent en pointillés (à relier).
 - 4063 du haut : entrées de cascade A>B, A=B, A<B à relier ; sortie QA=B → N.]
@@ -435,20 +437,20 @@ if (  X20  ) then LCD_out (1,13, '-Repos-' );   // SI X20 =1 ALORS afficher '-Re
 end ;        end.                               // Fin de la boucle TANT QUE ; FIN du Programme
 ```
 
-(lecture : dans le programme, portb.0 désigne S3 (RB0, figure 8) ; l'écran d'exemple de la figure 8 affiche « N = » alors que le programme écrit 'Nc ='.)
+(lecture : dans le programme, portb.0 désigne S3 (RB0, figure 8) ; l'écran d'exemple de la figure 8 affiche « N = » alors que le programme écrit 'Nc ='. La ligne « if ((Button(PORTB, 0, 0, 0) AND NOT(X24)) then » a une parenthèse ouvrante de trop, et « program TacheDeux » n'a pas de point-virgule : imprimé ainsi. Le commentaire fait afficher '-Amener-' à l'étape 22 et '-Couper-' à l'étape 23, alors que KA1, qui commande le découpage, est l'action de l'étape 22.)
 
 ## Rattachement
 
-- A.1 Analyse fonctionnelle : FAST de « Découper les bandes assemblées » → technologie-bac-techniques/03-analyse-fonctionnelle-micro-tour (01-analyse-fonctionnelle-micro-fraiseuse). Hors programme : non.
-- A.2 Embrayage-frein électromagnétique : type, commande, efforts presseurs, position → technologie-bac-techniques/11-transmission-embrayage-a-disque (13-transmission-boite-de-vitesses-engrenages-frein). Question impossible sans le dessin (2.3 à 2.5).
-- A.3 Schéma cinématique bielle-manivelle → technologie-bac-techniques/16-transmission-palan-electrique (04-communication-technique-perceuse-sensitive). Question impossible sans le dessin.
-- A.4 Cotation fonctionnelle : condition A → technologie-bac-techniques/05-communication-technique-poupee-mobile. Question impossible sans le dessin.
-- A.5 Cinématique : rapport de réduction, vitesse du maneton → technologie-bac-techniques/13-transmission-boite-de-vitesses-engrenages-frein. Hors programme : non. 5.4 exige R27 (dessin).
-- A.6 Flexion du maneton (34) : T, Mf, diamètre → technologie-bac-techniques/18-flexion-banc-d-essai (19-sollicitations-composees-micro-tour). Hors programme : non. Faisable sans le dessin.
-- A.7 Montage de roulements et tolérances → technologie-bac-techniques/14-transmission-fraiseuse-universelle (08-assemblages-tete-universelle-fraiseuse). Question impossible sans le dessin.
+- A.1 Analyse fonctionnelle : FAST de « Découper les bandes assemblées » → technologie-bac-techniques/16-transmission-palan-electrique (03-analyse-fonctionnelle-micro-tour, 01-analyse-fonctionnelle-micro-fraiseuse). Hors programme : non.
+- A.2 Embrayage-frein électromagnétique : type, commande, efforts presseurs, position → technologie-bac-techniques/16-transmission-palan-electrique (14-transmission-fraiseuse-universelle, 11-transmission-embrayage-a-disque). Hors programme : non. Questions 2.3 à 2.5 impossibles sans le dessin ou sa description.
+- A.3 Schéma cinématique bielle-manivelle → technologie-bac-techniques/16-transmission-palan-electrique (15-transmission-moteur-a-explosion, 08-assemblages-tete-universelle-fraiseuse). Hors programme : non. Question impossible sans le dessin.
+- A.4 Cotation fonctionnelle : condition A → technologie-bac-techniques/24-projet-maquette-train-epicycloidal (07-communication-technique-machine-essai-traction, 05-communication-technique-poupee-mobile). Hors programme : non. Question impossible sans le dessin.
+- A.5 Cinématique : rapport de réduction, vitesse du maneton → technologie-bac-techniques/16-transmission-palan-electrique (15-transmission-moteur-a-explosion, 13-transmission-boite-de-vitesses-engrenages-frein). Hors programme : non. 5.4 exige R27, à donner (≈ 39 mm, mesuré).
+- A.6 Flexion du maneton (34) : actions en A, T, Mf, diamètre → technologie-bac-techniques/22-grue-d-atelier (18-flexion-banc-d-essai, 19-sollicitations-composees-micro-tour). Hors programme : non. Faisable sans le dessin.
+- A.7 Montage de roulements et tolérances → technologie-bac-techniques/10-assemblages-chariot-elevateur (09-assemblages-extrudeuse-pate-a-savon, 08-assemblages-tete-universelle-fraiseuse). Hors programme : non. Question impossible sans le dessin.
 - B.1 GRAFCET synchronisé → technologie-bac-techniques/33-grafcet-synchronise. Hors programme : non.
 - B.2 Régulation de température : A.L.I non inverseur, comparateurs, bascule RS → technologie-bac-techniques/35-ali-comparateurs-astable (34-ali-regime-lineaire). Hors programme : non.
 - B.3 Moteur asynchrone : vitesse, glissement, couplage, point de fonctionnement → technologie-bac-techniques/38-moteur-asynchrone-puissances (37-moteur-asynchrone-constitution-couplage). Hors programme : non.
 - B.4 Départ moteur : puissance et commande → technologie-bac-techniques/39-moteur-asynchrone-demarrage-protection. Hors programme : non.
-- B.5 Comptage (4510) et comparaison 8 bits (4063) → technologie-bac-techniques/31-compteurs-integres-synchrones (29-additionneur-soustracteur-comparateur). Hors programme : non.
-- B.6 Programmation d'un GRAFCET en mikroPascal, LCD → technologie-bac-techniques/32-compteurs-programmes-timer0 (33-grafcet-synchronise). Hors programme : non.
+- B.5 Comptage (4510) et comparaison 8 bits (4063) → technologie-bac-techniques/31-compteurs-integres-synchrones (29-additionneur-soustracteur-comparateur). Hors programme : non ; le 4063 n'est pas dans la fiche, mais son document constructeur est fourni (à reprendre dans l'énoncé).
+- B.6 Programmation d'un GRAFCET en mikroPascal, LCD → technologie-bac-techniques/33-grafcet-synchronise (32-compteurs-programmes-timer0, 28-convertisseur-analogique-numerique). Hors programme : non pour les lignes à compléter ; la fonction Button, déjà écrite dans le programme, n'est pas dans la fiche.

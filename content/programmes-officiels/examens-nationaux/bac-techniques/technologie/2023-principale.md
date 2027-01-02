@@ -161,7 +161,8 @@ Le dessin d'ensemble à la page (7/7) du dossier technique représente le mécan
 - Deux portes ET puis une porte OU vers CLK du 74LS169. ET du haut : entrées Q̄ de la bascule RS et X14. ET du bas : entrées X24 et Q de la bascule RS.
 - 74LS169 (CTRDIV16) : LOAD barré relié au niveau haut (+) ; U/D̄ relié à Q̄ de la bascule ; ENT barré et ENP barré à la masse ; entrées A, B, C, D à la masse.
 - Sorties QA, QB, QC, QD vers les entrées A (broche 7), B (1), C (2), D (6) d'un décodeur 7448 ; BI/RBO (4), RBI (5) et LE/STB (3) au niveau haut ; sorties QA (13), QB (12), QC (11), QD (10), QE (9), QF (15), QG (14) à travers 7 résistances de 220 (« 7x 220 ») vers un afficheur 7 segments à cathode commune à la masse.
-- QC est reliée à l'entrée S de la bascule RS. QA, QB et QC entrent dans une porte OU à 3 entrées, suivie d'un inverseur dont la sortie va à l'entrée R (QD n'y entre pas).]
+- QC est reliée à l'entrée S de la bascule RS. QA, QB et QC entrent dans une porte OU à 3 entrées, suivie d'un inverseur dont la sortie va à l'entrée R (QD n'y entre pas).
+(Compteur : QA est le poids faible [1], QD le poids fort [8] ; il avance sur front montant de CLK ; le tableau de la question 2.2 part de l'état 0000.)]
 
 **Document constructeur du circuit 74LS169 : Compteur-décompteur binaire synchrone**
 
@@ -203,6 +204,8 @@ On donne, ci-contre, le GRAFCET décrivant le fonctionnement du microcontrôleur
 - **Réducteur** : vis sans fin (11) → roue creuse (12), clavetée (15) en bout de l'arbre intermédiaire (19) et retenue par vis et rondelle ; (19) tourne sur deux roulements à rouleaux coniques (18) réglés par l'écrou à encoche (17) ; à l'autre bout, pignon conique (21) claveté, avec cales de réglage (20) ; roue conique (23) clavetée (26) sur l'arbre de sortie (28), arrêtée par l'anneau élastique (25). Carters : demi-carter haut (13, avec pattes de fixation) et demi-carter bas (27), assemblés par vis (14) et positionnés par pieds (10) ; graisseur (16) ; plaque (24) de visite vissée sur (27).
 - **Guidage de l'arbre de sortie (28)** : deux roulements à billes à contact radial (29) séparés par la bague entretoise (30), logés dans le flasque (32) fixé à (27) par vis (31) ; bague entretoise (33) ; couvercle (34) portant un joint à lèvres.
 - **Limiteur de couple** : le disque (40) est monté sur le bout de (28) (clavette 43), maintenu par la rondelle spéciale (45) et la vis à tête fraisée (41) ; il porte les garnitures (46) sur ses deux faces et est pincé entre le plateau (38) et le plateau (42) ; 6 goujons (39) implantés dans (42), 6 ressorts (37) appuyés sur (38), écrous (36) et contre écrous (35) ; (42) est claveté (43) sur l'arbre du rouleau (44).
+- **Arbre intermédiaire (19), de gauche à droite** (côté pignon conique à gauche, côté roue creuse à droite) : vis et rondelle en bout, qui tiennent axialement le pignon (21) ; pignon (21) claveté (15), calé contre un épaulement de (19) par l'intermédiaire des cales (20) ; épaulement arrêtant la bague intérieure du premier roulement (18) ; second roulement (18) dont la bague intérieure est poussée par l'écrou à encoche (17), avec rondelle frein ; roue creuse (12) clavetée (15), tenue en bout par vis et rondelle. Les bagues extérieures des deux roulements (18) s'appuient sur les épaulements du logement, côté intérieur (entre les deux roulements).
+- **Arbre de sortie (28), de la roue conique vers le limiteur** : anneau élastique (25), qui arrête la roue (23) en bout ; roue (23) clavetée (26), appuyée de l'autre côté sur un épaulement de (28) ; épaulement arrêtant la bague intérieure du premier roulement (29) ; entretoise (30), qui écarte les deux bagues intérieures ; second roulement (29) ; entretoise (33), qui appuie sur sa bague intérieure et passe sous le joint à lèvres ; moyeu du disque (40), qui appuie sur (33), lui-même retenu par la rondelle spéciale (45) et la vis (41). Bagues extérieures : d'un côté contre un épaulement du flasque (32), de l'autre contre le couvercle (34) (lecture sur le dessin).
 - Vues 3D : cinématique (11, 12, 21, 23, limiteur avec 38 et 42).]
 
 ## Partie A — Génie mécanique
@@ -234,7 +237,7 @@ FP : Transmettre et adapter le mouvement de rotation de l'arbre moteur (1) à l'
 
 **b.** Quel est le rôle des pièces suivantes : (36) : …… ; (35) : ……
 
-**c.** Relever à partir du dessin d'ensemble le nombre de surfaces de frottement « n » et les rayons correspondants « r » et « R ». n = …… ; r = …… ; R = ……  (lecture : r et R se mesurent sur les garnitures (46) du dessin à l'échelle 1:1 ; aucune valeur imprimée — question impossible sans le dessin.)
+**c.** Relever à partir du dessin d'ensemble le nombre de surfaces de frottement « n » et les rayons correspondants « r » et « R ». n = …… ; r = …… ; R = ……  (lecture : aucune valeur imprimée ; mesure au pixel sur les garnitures (46) du dessin d'ensemble à l'échelle 1:1 : rayon intérieur lu ≈ r = 15 mm, rayon extérieur lu ≈ R = 25,5 mm.)
 
 **d.** Calculer l'effort presseur Fr fourni par les 6 ressorts (37), permettant de transmettre un couple Ct=25 N.m. On donne : Ct = (2/3)·n·N·f·(R³ − r³)/(R² − r²) ; Coefficient de frottement f = 0,6. Fr = ……
 
@@ -409,6 +412,8 @@ Se référer, dans cette partie, à la figure 4 de la page 3/7 du dossier techni
 | Avant le coucher du soleil | V1< 4,8V | …… | …… | …… | …… |
 | Après le coucher du soleil | V1> 4,8V | …… | …… | …… | …… |
 
+(lecture : avec la LDR entre Vcc et le nœud de V0 comme sur la figure 4, V0, donc V1, est d'ordinaire plus grande au jour qu'à la nuit ; le tableau du sujet associe au contraire « avant le coucher du soleil » à V1 < 4,8V. Incohérence du sujet, laissée telle quelle.)
+
 **4.7.** Compléter le chronogramme de l'état d'une LED d'éclairage "E" en fonction de la variation de la tension V1.
 
 [Figure : en haut V1(t) sur un quadrillage de 18 colonnes (numérotées ici de 0 à 18 de gauche à droite) avec la droite horizontale 4,8V. La courbe part de 4,8 V à 0, reste sous 4,8 V jusqu'à l'abscisse ≈ 5, passe au-dessus (maximum vers ≈ 6,5), reste au-dessus en décroissant jusqu'à ≈ 12, repasse sous 4,8 V, reste en dessous jusqu'à ≈ 17, puis remonte au-dessus jusqu'à 18. En bas, axes E (niveaux 0 et 1) et t, même quadrillage, entièrement vierge.]
@@ -440,7 +445,7 @@ Le moteur d'entrainement du rouleau Mt1 est un moteur à courant continu à aima
 - A.1 Analyse fonctionnelle : diagramme FAST partiel → technologie-bac-techniques/03-analyse-fonctionnelle-micro-tour. Hors programme : non.
 - A.2 Etude technologique : limiteur de couple à friction (effort presseur), accouplement élastique à plots → technologie-bac-techniques/16-transmission-palan-electrique (11-transmission-embrayage-a-disque). Hors programme : non. Dessin d'ensemble indispensable (2.1.a, 2.1.c).
 - A.3 Cotation fonctionnelle : chaîne de cotes relative à A → technologie-bac-techniques/05-communication-technique-poupee-mobile. Hors programme : non. Impossible sans la figure.
-- A.4 Etude de transmission : roue et vis sans fin, engrenage conique, vitesse linéaire → technologie-bac-techniques/13-transmission-boite-de-vitesses-engrenages-frein (09-assemblages-extrudeuse-pate-a-savon). Hors programme : non.
+- A.4 Etude de transmission : roue et vis sans fin, engrenage conique, vitesse linéaire → technologie-bac-techniques/13-transmission-boite-de-vitesses-engrenages-frein (12-transmission-tour-parallele, 09-assemblages-extrudeuse-pate-a-savon). Hors programme : non.
 - A.5 Résistance de la vis sans fin : flexion plane simple → technologie-bac-techniques/18-flexion-banc-d-essai. Hors programme : non.
 - A.6 Guidage de l'arbre de sortie : roulements BC et contact oblique, conception, tolérances → technologie-bac-techniques/10-assemblages-chariot-elevateur (08-assemblages-tete-universelle-fraiseuse). Hors programme : non. 6.3 est une construction graphique sur le dessin.
 - B.1 Grafcet synchronisé → technologie-bac-techniques/33-grafcet-synchronise. Hors programme : non.

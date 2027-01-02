@@ -175,9 +175,9 @@ L'action sur l'une des touches du pupitre de commande permet simultanément au m
 | 39 | 1 | Rondelle spéciale |
 | 40 | 2 | Vis CHc |
 
-[Figure, coupe A-A (à droite), de gauche à droite : moteur et son arbre (3) ; cloche (6), fixée d'un côté à la bride du moteur et de l'autre au corps par des vis CHc (5) ; accouplement à soufflet (20) entre l'arbre moteur (3) et le bout de la vis (2), avec clavette (4) et vis de pression (19) ; joint à lèvres (7) dans la cloche ; cales (8) entre la cloche et la bague extérieure du roulement (9) ; vis sans fin (2) horizontale, guidée par deux roulements à rouleaux coniques (9) à gauche et (12) à droite ; couvercle (13) en bout droit. Au-dessus de la vis : couronne (15) en prise, montée sur la noix (18) avec l'ajustement « ØH7p6 » ; la périphérie de (18) présente des saillies (quatre) logées dans (15) ; au centre l'arbre (30) claveté dans (18). Bouchon de remplissage (17) et joint (16) en haut, bouchon de vidange (10) et joint (11) en bas, tirants (14).]
-[Figure, coupe B-B (à gauche) : arbre de sortie (30) horizontal, emmanché dans la noix creuse (18) avec la clavette (25) ; à droite, rondelle spéciale (22) et vis (21) en bout ; la noix (18), qui porte la couronne (15), est guidée par deux roulements à contact radial (26) logés dans le boîtier gauche (29) et le boîtier droit (23), avec anneaux élastiques (24) et joints à lèvres (28) ; cales (27) entre le corps et les boîtiers ; vis (2) en section sous la couronne. À gauche, pignon double (32) sur le bout de (30), clavettes (31), rondelle (33) et vis (34).]
-[Figure, détail : pignon fou (37) monté sur le coussinet à collerette (38) sur l'arbre (36), retenu par la rondelle (39) et une vis ; chaîne double (35) entre (32) et (37). Vue 3D : (32), (30), (18), (15), (2), (20).]
+[Figure, coupe A-A (à droite), de gauche à droite : moteur et son arbre (3) ; cloche (6), fixée à la bride du moteur par des vis CHc (5) et au corps (1) par d'autres vis CHc (5) (8 au total) ; son nez cylindrique est centré dans l'alésage du corps, un joint mince non repéré sépare les deux faces planes. Accouplement à soufflet (20) : manchon gauche sur l'arbre moteur (3), manchon droit sur le bout de la vis (2), une clavette (4) et une vis de pression (19) par manchon (Nb = 2 et 2 ; seules celles du côté (2) sont repérées). Joint à lèvres (7) logé dans la cloche, lèvre sur la vis (2). Vis sans fin (2), horizontale, d'une seule pièce avec son arbre, guidée par deux roulements à rouleaux coniques : bague extérieure de (9), à gauche, arrêtée à gauche par les cales (8) serrées contre le nez de la cloche (6) ; bague intérieure de (9) arrêtée à droite par le gros épaulement de (2) ; bague intérieure de (12), à droite, arrêtée à gauche par un épaulement de (2) ; bague extérieure de (12) arrêtée à droite par le corps (1) (montage en X ; les cales (8) règlent le jeu). Couvercle (13) emboîté dans l'alésage du corps, au bout droit. Au-dessus de la vis : couronne (15) en prise, montée sur la noix (18) avec l'ajustement « ØH7p6 » ; la noix (18) porte quatre rainures à 90° dans lesquelles se logent quatre saillies intérieures de la couronne (15), avec un jeu à fond de rainure ; au centre l'arbre (30), claveté dans (18) (une clavette, en haut). Bouchon de remplissage (17) et joint (16) en haut, bouchon de vidange (10) et joint (11) en bas, tirants (14) dans les deux angles supérieurs du corps.]
+[Figure, coupe B-B (à gauche), de gauche à droite : vis à tête hexagonale (34) et rondelle spéciale (33), vissées en bout de (30), serrent le moyeu du pignon double (32) contre la collerette de l'arbre de sortie (30) ; (32) est lié en rotation par deux clavettes (31) diamétralement opposées. De l'autre côté de la même collerette, l'arbre (30) entre dans la noix creuse (18), dont la face gauche s'appuie sur la collerette ; clavette (25) ; à droite, la rondelle spéciale (22) et la vis (21), vissée dans un trou taraudé borgne de (30), plaquent la noix contre la collerette (un jeu reste entre le bout de (30) et la rondelle). La noix (18), qui porte la couronne (15) en son milieu, est guidée par deux roulements à contact radial (26), symétriques : bague intérieure arrêtée côté intérieur par un épaulement de (18), côté extérieur par un anneau élastique (24) ; bague extérieure arrêtée côté extérieur par un épaulement du boîtier gauche (29) ou droit (23). (lecture : côté intérieur, l'alésage de chaque boîtier porte une gorge, sans anneau repéré ni inscrit à la nomenclature.) Joints à lèvres (28), lèvre sur (18), à l'extérieur des roulements ; cales (27) entre le corps (1) et chaque boîtier ; vis (2) en section sous la couronne.]
+[Figure, détail : pignon fou (37) monté sur le coussinet à collerette (38) sur l'arbre (36), entre l'épaulement de (36) et la rondelle (39) serrée par une vis à tête hexagonale non repérée ; la collerette du coussinet est côté rondelle ; chaîne double (35) entre (32) et (37). Vue 3D : (32), (30), (18), (15), (2), (20).]
 
 ## Partie A — Génie mécanique
 
@@ -264,7 +264,7 @@ Sachant que :
 
 **7.2.** Ecrire les équations de A_Maxi et de A_mini relatives à la condition A. A_Maxi = …… ; A_mini = ……
 
-[Figure : demi-coupe B-B supérieure (repères 34, 33, 32, 31, 30, 29, 28, 27, 26, 18, 25, 24, 23, 22, 21). La condition A, flèche orientée vers la droite, est cotée sous l'axe, dans le bout droit de l'arbre (30), entre la fin du filetage du trou taraudé (trait de gauche) et l'extrémité de la vis (21) (trait de droite) : c'est le jeu en bout de vis. Aucune valeur n'est imprimée.]
+[Figure : demi-coupe B-B supérieure (repères 34, 33, 32, 31, 30, 29, 28, 27, 26, 18, 25, 24, 23, 22, 21). La condition A, flèche orientée vers la droite, est cotée sous l'axe, dans le bout droit de l'arbre (30), entre la fin du filetage du trou taraudé (trait de gauche) et l'extrémité de la vis (21) (trait de droite) : c'est la réserve de taraudage en bout de vis (lu ≈ 4,5 mm sur la page). Aucune valeur n'est imprimée.]
 
 ### 8. Dessin d'un produit fini
 
@@ -282,7 +282,7 @@ Sur le même dessin de définition de la noix (18) :
 
 **8.5.** indiquer les tolérances dimensionnelles nécessaires au montage des roulements (26) et des joints à lèvres (28).
 
-[Figure : à gauche, contour extérieur seul de la noix (18), axe horizontal : portée avec gorge d'anneau de chaque côté, collerettes étagées et partie centrale avec les saillies ; section S-S au milieu. Déjà tracés : à gauche en haut, cadre de tolérance « [case vide] [symbole à compléter, case barrée d'une croix] A » avec flèche sur la portée gauche, référence B posée sur cette portée ; en bas à gauche, cadre « [vide] [croix] B » pointant l'épaulement gauche ; référence A sur la portée droite ; deux lignes de cote « Ø…… » sur la partie droite (une de chaque côté de la gorge). À droite, seul l'axe vertical B-B est tracé (place de la vue en coupe). « Echelle 1:1 ».]
+[Figure : à gauche, vue de face à compléter : contour extérieur de la noix (18), axe horizontal ; de chaque côté une portée Ø égale avec une gorge d'anneau et un chanfrein en bout, puis un épaulement (la partie gauche, entre la portée et la couronne centrale, est légèrement conique, la droite cylindrique) ; au milieu, la couronne centrale, où le fond des rainures est déjà tracé (un trait horizontal en haut, un en bas) ; trace du plan de coupe S-S au milieu de cette couronne, flèches vers la droite. L'alésage, la rainure de clavette et les hachures restent à tracer. Cotation déjà tracée : à gauche en haut, cadre de tolérance « [case vide] [symbole à compléter, case barrée d'une croix] A » avec flèche sur la portée gauche, référence B posée sur cette portée ; en bas à gauche, cadre « [vide] [croix] B » pointant l'épaulement gauche ; référence A sur la portée droite ; deux lignes de cote « Ø…… » sur la partie droite (une de chaque côté de la gorge). À droite, seuls l'axe horizontal prolongé et la trace verticale du plan de coupe B-B, flèches vers la gauche, sont tracés : c'est la place de la section sortie S-S (question 8.2). « Echelle 1:1 ».]
 
 ## Partie B — Génie électrique
 
@@ -307,7 +307,7 @@ Le radiologue a choisi la position 4 de la roue codeuse du pupitre de commande. 
 
 **1.7.** Tracer l'allure de V_S = f(t). Interpréter cette allure.
 
-[Figure : deux graphes superposés sur quadrillage. Graphe du haut, V3(V) en fonction de t(s) : courbe en cloche, pic imprimé 4,94 (ligne de rappel), droite horizontale pointillée « V_réf = 2V ». La courbe part un peu sous 2 V (≈ 1,7 V), coupe 2 V à t ≈ 1 s, culmine à t ≈ 3 s, recoupe 2 V à t ≈ 5 s et finit vers 1,8 V à t ≈ 6 s (lu ≈, sur la graduation du graphe du bas, alignée). Graphe du bas, V_S(V) vierge : axe vertical gradué « 2 », puis « …. » et « …. » (deux graduations à remplir, au même pas) ; axe des temps gradué « 1 », puis cinq « … » (2 carreaux par graduation).]
+[Figure : deux graphes superposés sur quadrillage. Graphe du haut, V3(V) en fonction de t(s) : courbe en cloche, pic imprimé 4,94 (ligne de rappel), droite horizontale pointillée « V_réf = 2V ». Un carreau = 0,5 V et 0,5 s. La courbe part un peu sous 2 V (≈ 1,8 V), coupe 2 V à t ≈ 1 s, culmine à t ≈ 3 s, recoupe 2 V à t ≈ 5 s et finit vers 1,9 V à t ≈ 6 s (lu ≈, sur la graduation du graphe du bas, alignée). Graphe du bas, V_S(V) vierge : axe vertical gradué « 2 », puis « …. » et « …. » (deux graduations à remplir, au même pas : 2 carreaux, soit 2 V par graduation) ; axe des temps gradué « 1 », puis cinq « … » (2 carreaux par graduation).]
 
 (lecture : le pic imprimé est 4,94 V alors que S × W_RX × R2/R1 = 0,82 mV × 60 × 100 = 4,92 V.)
 
@@ -329,7 +329,7 @@ Se référer, dans cette partie, aux pages 3/6, 4/6 et 5/6 du dossier technique.
 
 [Figure : rail +Vcc en haut, rail 0V (masse) en bas.
 - Déjà tracés : bouton poussoir RAZ entre +Vcc et un nœud ; résistance R entre ce nœud et 0V ; une amorce de fil partant du nœud ; porte « & » avec entrées V_S (venant du « Circuit de conditionnement ») et H (signal carré), sortie reliée à UP du compteur des unités ; les entrées A, B, C, D des trois 74192 (Unités, Dizaines, Centaines) reliées à la masse.
-- Non reliés : CLR, DOWN, LOAD barré, CO barré, BO barré des trois compteurs (UP des dizaines et centaines aussi) ; sorties Q1A…, Q2A…, Q3A–Q3D ; roue codeuse « Pupitre de commande » (sorties B0, B1, B2, B3) ; 7485 : entrées A0 (10), A1 (12), A2 (13), A3 (15), B0 (9), B1 (11), B2 (14), B3 (1), cascade A<B (2), A=B (3), A>B (4) ; une borne +Vcc est dessinée à côté des entrées de cascade.
+- Non reliés : CLR, DOWN, LOAD barré, CO barré, BO barré des trois compteurs (UP des dizaines et centaines aussi) ; sorties des unités (imprimées Q1A, Q1B, Q1C, QC [sic]), des dizaines (Q2A, Q2B, Q2C, Q2C [sic]) et des centaines (Q3A, Q3B, Q3C, Q3D), de haut en bas, poids faible en haut ; roue codeuse « Pupitre de commande » (sorties B0, B1, B2, B3) ; 7485 : entrées A0 (10), A1 (12), A2 (13), A3 (15), B0 (9), B1 (11), B2 (14), B3 (1), cascade A<B (2), A=B (3), A>B (4) ; une borne +Vcc est dessinée à côté des entrées de cascade.
 - Sorties du 7485 : QA<B (7), QA=B (6, tracée en trait épais), QA>B (5).]
 
 **2.4.** Compléter le tableau ci-dessous en indiquant les valeurs logiques des sorties du comparateur.
@@ -426,26 +426,26 @@ begin                                          // DEBUT
   PortC.1:=((t=1000)OR(t=2000)OR(t=3000)OR(t=4000)OR(t=5000)OR(t=6000));
  end;                                          // FIN ;
   begin                                        // DEBUT
-  if((X1)OR……) …… ……                           // SI ((X1) +(X2)+(X3)+(X4)+(X5)+(X6))ALORS
-                                               // DEBUT
+  if((X1)OR……) ……                              // SI ((X1) +(X2)+(X3)+(X4)+(X5)+(X6))ALORS
+  ……                                           // DEBUT
   t:= ……;  delay_ms(……);                        // t←t+1 ;  temporisation ← (1ms)
  ……;                                           // FIN ;
 end ; end ; end ; end.                         // FIN; FIN; FIN; FIN.
 ```
 
-(lecture : le commentaire imprime « SI portc.0=1 » en face de « if(RAZ=1) », alors que RAZ est sur portc.7.)
+(lecture : le commentaire imprime « SI portc.0=1 » en face de « if(RAZ=1) », alors que RAZ est sur portc.7. Le programme imprimé ouvre sept « begin », celui à compléter compris, et n'en ferme que six : il manque un « end » avant « end. ». Les lignes sont recopiées telles quelles.)
 
 ## Rattachement
 
-- A.1 Analyse fonctionnelle : FAST de « Pivoter la colonne » → technologie-bac-techniques/03-analyse-fonctionnelle-micro-tour (01-analyse-fonctionnelle-micro-fraiseuse). Hors programme : non.
+- A.1 Analyse fonctionnelle : FAST de « Pivoter la colonne » → technologie-bac-techniques/16-transmission-palan-electrique (03-analyse-fonctionnelle-micro-tour, 01-analyse-fonctionnelle-micro-fraiseuse). Hors programme : non.
 - A.2 Accouplement à soufflet : type, défauts corrigés → technologie-bac-techniques/16-transmission-palan-electrique (11-transmission-embrayage-a-disque). Hors programme : non. Nécessite de savoir que (20) est à soufflet (imprimé).
-- A.3 Assemblages : mise et maintien en position → technologie-bac-techniques/10-assemblages-chariot-elevateur. Question impossible sans le dessin.
-- A.4 Schéma cinématique → technologie-bac-techniques/16-transmission-palan-electrique (04-communication-technique-perceuse-sensitive). Question impossible sans le dessin.
-- A.5 Vitesses et puissance du moteur (chaîne, roue et vis) → technologie-bac-techniques/16-transmission-palan-electrique (13-transmission-boite-de-vitesses-engrenages-frein). Hors programme : non. Faisable sans le dessin.
+- A.3 Assemblages : mise et maintien en position → technologie-bac-techniques/10-assemblages-chariot-elevateur (09-assemblages-extrudeuse-pate-a-savon, 08-assemblages-tete-universelle-fraiseuse). Hors programme : non. Question impossible sans le dessin ou sa description. (lecture : le chapitre 25 parle aussi de MIP et de MAP, mais pour une pièce sur son porte-pièce, pas pour un assemblage.)
+- A.4 Schéma cinématique → technologie-bac-techniques/14-transmission-fraiseuse-universelle (08-assemblages-tete-universelle-fraiseuse, 05-communication-technique-poupee-mobile, 03-analyse-fonctionnelle-micro-tour). Hors programme : non. Question impossible sans le dessin.
+- A.5 Vitesses et puissance du moteur (chaîne, roue et vis sans fin, rendement) → technologie-bac-techniques/16-transmission-palan-electrique (12-transmission-tour-parallele pour la roue et la vis sans fin). Hors programme : non. Faisable sans le dessin.
 - A.6 Torsion de l'arbre (30) : résistance et rigidité → technologie-bac-techniques/21-machine-de-torsion-de-limes-dentaires (17-torsion-banc-d-essai). Hors programme : non. Faisable sans le dessin.
-- A.7 Cotation fonctionnelle : chaîne de cotes A → technologie-bac-techniques/25-projet-maquette-mecanisme-a-came (05-communication-technique-poupee-mobile). Question impossible sans le dessin.
-- A.8 Dessin de définition de la noix (18) → technologie-bac-techniques/25-projet-maquette-mecanisme-a-came (05-communication-technique-poupee-mobile). Question impossible sans le dessin.
+- A.7 Cotation fonctionnelle : chaîne de cotes A → technologie-bac-techniques/24-projet-maquette-train-epicycloidal (07-communication-technique-machine-essai-traction, 05-communication-technique-poupee-mobile). Hors programme : non. Question impossible sans le dessin.
+- A.8 Dessin de définition de la noix (18) : coupe, section sortie, tolérances → technologie-bac-techniques/25-projet-maquette-mecanisme-a-came (24-projet-maquette-train-epicycloidal, 07-communication-technique-machine-essai-traction). Hors programme : non. Question impossible sans le dessin.
 - B.1 Conditionnement : suiveur, inverseurs, comparateur → technologie-bac-techniques/35-ali-comparateurs-astable (34-ali-regime-lineaire). Hors programme : non.
 - B.2 Comptage (74192 en cascade) et comparaison (7485) → technologie-bac-techniques/31-compteurs-integres-synchrones (29-additionneur-soustracteur-comparateur). Hors programme : non.
 - B.3 Moteur asynchrone triphasé : bilan des puissances → technologie-bac-techniques/38-moteur-asynchrone-puissances (37-moteur-asynchrone-constitution-couplage). Hors programme : non.
-- B.4 Programme mikroPascal : entrées-sorties, LCD, temporisation → technologie-bac-techniques/32-compteurs-programmes-timer0 (27-timer0-temporisation). Hors programme : non.
+- B.4 Programme mikroPascal : entrées-sorties, LCD, temporisation → technologie-bac-techniques/32-compteurs-programmes-timer0 (28-convertisseur-analogique-numerique pour le LCD). Hors programme : non.
