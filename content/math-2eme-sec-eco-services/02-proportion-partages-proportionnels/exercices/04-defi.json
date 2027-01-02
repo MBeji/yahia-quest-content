@@ -1,0 +1,129 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : Le grand partage",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un torréfacteur mélange un café à 18 DT le kilo et un café à 26 DT le kilo. Il obtient 44 kg de mélange. En divisant la dépense totale par 44, il trouve que le mélange lui revient à 20 DT le kilo.\nCombien de kilos du café à 18 DT a-t-il utilisés ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "11 kg"
+        },
+        {
+          "id": "b",
+          "text": "18 kg"
+        },
+        {
+          "id": "c",
+          "text": "22 kg"
+        },
+        {
+          "id": "d",
+          "text": "33 kg"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On note x et y les masses à 18 DT et à 26 DT : la dépense totale est 18x + 26y = 20(x + y), donc 6y = 2x, c'est-à-dire x/3 = y/1. Ainsi x/3 = y/1 = 44/4 = 11, d'où x = 33 kg et y = 11 kg. Contrôle : 33 × 18 + 11 × 26 = 880 = 44 × 20. L'erreur classique, 18 kg, partage 44 selon les prix 18 et 26. 11 kg échange les deux cafés. 22 kg donnerait un mélange à 22 DT le kilo.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Trois associées ont apporté 20 000, 30 000 et 50 000 DT. Chaque année, la gérante reçoit d'abord 10 % du bénéfice pour son travail. Le reste est partagé entre les trois associées, gérante comprise, proportionnellement aux apports.\nLa gérante est celle qui a apporté 30 000 DT. Elle reçoit 9 250 DT en tout. Quel est le bénéfice, en DT ?",
+      "answerKey": {
+        "value": 25000,
+        "unit": "DT"
+      },
+      "explanation": "On note B le bénéfice. Pour son travail : 0,1 × B. Il reste 0,9 × B, et son apport représente 30 000/100 000 = 0,3 du total : elle reçoit 0,3 × 0,9 × B = 0,27 × B. En tout, 0,37 × B = 9 250, donc B = 9 250/0,37 = 25 000 DT. L'erreur classique prend 30 % de tout le bénéfice, soit 0,4 × B, et trouve 23 125 DT.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un grand-père partage 540 DT entre ses petits-enfants de 6, 10 et 14 ans, proportionnellement à leurs âges. Il se demande ce que donnerait le même partage dans 5 ans, avec la même somme.\nQue se passerait-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le plus jeune recevrait 24 DT de plus"
+        },
+        {
+          "id": "b",
+          "text": "Le plus âgé recevrait 24 DT de plus"
+        },
+        {
+          "id": "c",
+          "text": "Le plus jeune recevrait 90 DT de plus"
+        },
+        {
+          "id": "d",
+          "text": "Chacun recevrait la même part qu'avant",
+          "misconceptionTag": "math.prop.additive-au-lieu-de-multiplicative"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Aujourd'hui : 540/30 = 18, donc 108, 180 et 252 DT. Dans 5 ans, les âges sont 11, 15 et 19, de somme 45 : 540/45 = 12, donc 132, 180 et 228 DT. Le plus jeune gagne 132 − 108 = 24 DT, le plus âgé les perd. L'erreur classique croit qu'ajouter 5 à chaque âge garde les rapports : 6/14 n'est pas égal à 11/19. 90 DT garde 18 DT par an, alors que le rapport change aussi.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "On place 12 900 DT en deux parts pendant un an, l'une à 5 %, l'autre à 10 %. Au bout de l'année, les valeurs acquises (capital et revenu) des deux parts sont égales.\nQuelle est la part placée à 5 % ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 300 DT"
+        },
+        {
+          "id": "b",
+          "text": "6 450 DT"
+        },
+        {
+          "id": "c",
+          "text": "6 600 DT"
+        },
+        {
+          "id": "d",
+          "text": "8 600 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On note x la part à 5 % et y la part à 10 % : 1,05x = 1,10y, donc x/1,10 = y/1,05, c'est-à-dire x/22 = y/21. Le rapport commun est 12 900/43 = 300, donc x = 6 600 DT et y = 6 300 DT. Contrôle : 6 600 × 1,05 = 6 300 × 1,10 = 6 930 DT. L'erreur classique, 8 600 DT, rend égaux les revenus 0,05x et 0,10y. 6 300 DT est l'autre part. 6 450 DT partage en deux moitiés.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une machine A étiquette une commande de bouteilles en 6 heures. Une machine B étiquette la même commande en 4 heures. On les fait travailler ensemble, chacune à son rythme habituel.\nEn combien de minutes la commande est-elle terminée ?",
+      "answerKey": {
+        "value": 144,
+        "unit": "min"
+      },
+      "explanation": "On imagine une commande de 1 200 bouteilles : A en étiquette 1 200/6 = 200 par heure et B 1 200/4 = 300 par heure. Ensemble : 500 par heure, donc 1 200/500 = 2,4 heures, soit 2,4 × 60 = 144 minutes. Le résultat ne dépend pas du nombre choisi. L'erreur classique fait la moyenne, 5 heures : à deux, on finit forcément avant la machine la plus rapide.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Deux exploitations se partagent une taxe de 4 620 DT, proportionnellement à l'aire réelle de leurs terrains. Le terrain de Sami occupe 12 cm² sur un plan à l'échelle 1/1 000. Celui de Rania occupe 32 cm² sur un plan à l'échelle 1/500.\nCombien Sami doit-il payer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 260 DT"
+        },
+        {
+          "id": "b",
+          "text": "1 848 DT",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "1 980 DT",
+          "misconceptionTag": "math.mes.echelle-aire-rapport-non-carre"
+        },
+        {
+          "id": "d",
+          "text": "2 772 DT"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Sami : 12 × 1 000² = 12 000 000 cm², soit 1 200 m². Rania : 32 × 500² = 8 000 000 cm², soit 800 m². La taxe par m² est 4 620/2 000 = 2,310 DT, donc Sami paie 1 200 × 2,310 = 2 772 DT. L'erreur classique, 1 980 DT, multiplie les aires par 1 000 et par 500 sans les carrés. 1 260 DT partage selon 12 et 32 en oubliant les échelles. 1 848 DT est la part de Rania.",
+      "difficulty": 3
+    }
+  ]
+}

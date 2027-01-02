@@ -1,0 +1,154 @@
+{
+  "title": "Test de compréhension ⭐ : Dénombrement et simulation",
+  "questions": [
+    {
+      "prompt": "Une pizzeria propose 3 pâtes et 5 garnitures ; une pizza est formée d'une pâte et d'une garniture. Elle ajoute une quatrième pâte.\nCombien de nouvelles pizzas apparaissent sur la carte ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "8",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La nouvelle pâte se combine avec chacune des 5 garnitures : 5 pizzas de plus. La carte passe de 3 × 5 = 15 à 4 × 5 = 20 pizzas. 15 et 20 sont donc les totaux avant et après, pas l'augmentation ; 8 additionne 3 et 5.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On lance ensemble deux pièces non truquées. Amine gagne si les deux pièces montrent le même côté, Sonia gagne si elles montrent des côtés différents.\nQui a le plus de chances de gagner ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Amine, avec 2 résultats sur 3",
+          "misconceptionTag": "math.prob.equiprobabilite-supposee"
+        },
+        {
+          "id": "b",
+          "text": "Amine, avec 3 résultats sur 4"
+        },
+        {
+          "id": "c",
+          "text": "Sonia, avec 3 résultats sur 4"
+        },
+        {
+          "id": "d",
+          "text": "Égalité, à 2 résultats sur 4"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les quatre résultats PP, PF, FP et FF ont autant de chances. Amine gagne avec PP et FF, Sonia avec PF et FP : 2 résultats sur 4 pour chacun, donc autant de chances. Compter 2 sur 3 pour Amine revient à prendre PF et FP pour un seul résultat.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "« Au plus un des stands A, B, C et D peut ouvrir ce soir. »\nOn représente chaque stand par un point et on relie par un segment deux stands incompatibles. Combien de segments faut-il tracer entre ces quatre points ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "12",
+          "misconceptionTag": "math.prob.denombrement-cas-comptes-plusieurs-fois"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Au plus un » interdit toutes les paires : AB, AC, AD, BC, BD, CD, soit 4 × 3/2 = 6 segments. 3 ne relie que A aux autres et laisse B et C ouvrir ensemble ; 4 ne trace que le tour du carré ; 12 compte chaque segment à ses deux bouts.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un client a oublié son code : quatre chiffres deux à deux distincts, pris de 0 à 9. Il se souvient seulement des deux premiers, 3 et 7, dans cet ordre.\nCombien de codes peut-il avoir à essayer, au maximum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "b",
+          "text": "56"
+        },
+        {
+          "id": "c",
+          "text": "90"
+        },
+        {
+          "id": "d",
+          "text": "100",
+          "misconceptionTag": "math.prob.denombrement-repetition-ignoree"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les chiffres 3 et 7 sont déjà pris : il reste 8 choix pour le troisième chiffre, puis 7 pour le dernier, soit 8 × 7 = 56 codes. 90 = 10 × 9 oublie que 3 et 7 ne sont plus disponibles ; 100 = 10 × 10 permet en plus une répétition ; 15 = 8 + 7 additionne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Quatre stagiaires ont chacun relevé 100 commandes : combien sont payées en ligne, combien sont livrées à domicile, et combien sont les deux à la fois.\nQuel relevé contient forcément une erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "En ligne 40, à domicile 30, les deux 30"
+        },
+        {
+          "id": "b",
+          "text": "En ligne 50, à domicile 20, les deux 0"
+        },
+        {
+          "id": "c",
+          "text": "En ligne 70, à domicile 60, les deux 30"
+        },
+        {
+          "id": "d",
+          "text": "En ligne 70, à domicile 60, les deux 20"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Au moins un des deux : 70 + 60 − 20 = 110, plus que les 100 commandes : impossible. Avec 30 communes, on trouve exactement 100 : c'est possible, si chaque commande a au moins un des deux caractères. Avec 40, 30 et 30, toutes les livraisons à domicile sont payées en ligne. Avec 0 commune, on trouve 70 commandes.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On lance 1 200 fois un dé. Le 6 sort 203 fois.\nQue peut-on conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il est plausible que le dé soit non truqué"
+        },
+        {
+          "id": "b",
+          "text": "Il est prouvé que le dé est non truqué"
+        },
+        {
+          "id": "c",
+          "text": "Il est prouvé que le dé avantage le 6"
+        },
+        {
+          "id": "d",
+          "text": "Il est très douteux que le dé soit non truqué"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Pour un dé non truqué, on attend le 6 environ 1 200/6 = 200 fois. 203 en est très proche : l'hypothèse « dé non truqué » est plausible. Elle n'est pas prouvée, car des fréquences ne prouvent jamais une hypothèse. Un écart de 3 sorties sur 1 200 lancers est trop petit pour rendre le dé douteux, et encore moins pour prouver qu'il avantage le 6.",
+      "difficulty": 2
+    }
+  ]
+}

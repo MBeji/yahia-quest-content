@@ -171,6 +171,7 @@ Lecture des colonnes :
 | anglais (`english-…` × 4 sections) | ✅ complète (2026-12-19) | 11/11 | — pas d'examen national | — (les 20 leçons Arts/Économie sont transcrites au §4 quater de la fiche ; en faire du contenu est à décider) |
 | francais (`french-…` × 4 sections) | ✅ complète | 18/19 | — pas d'examen national | rattacher 3 sujet(s) à cette fiche ; ch.19 optionnel non écrit ; étiquettes de piège à créer (ch.08, 09, 14, 17) ; défi et blocs `:::` absents des ch.01-07 |
 | mathematiques (`math-2eme-sec-info`) | — sujet sans fiche rattachée | 19/19 | — pas d'examen national | rattacher 1 sujet(s) à une fiche |
+| mathematiques (`math-2eme-sec-eco-services`) | ✅ validée R-7 (2027-01-01) | 13/13 (2027-01-01) | — pas d'examen national | — |
 | chimie (`chimie-2eme-sec-sciences`) | ✅ validée R-7 (2026-12-19) | ✅ 18/18 (publiés le 2026-12-20) | — pas d'examen national | — |
 | chimie (`chimie-2eme-sec-info`) | ✅ validée R-7 (2026-12-19) | 9/9 (2026-12-22) | — pas d'examen national | — |
 | mathematiques (`math-2eme-sec-sciences`) | ✅ validée R-7 | 20/20 | — pas d'examen national | — |
@@ -357,6 +358,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | Bac Économie et gestion (maths, gestion) : même chantier | `campagnes/bac-eco-gestion-2020-2026/` |
 | Bac Sciences techniques (maths, physique-chimie, technologie) : même chantier | `campagnes/bac-techniques-2020-2026/` |
 | Bac Sciences expérimentales : sujets 2020-2026, examens blancs, « rédiger sa copie » (consignes, affectations, audits) | `campagnes/bac-sciences-exp-2020-2026/` |
+| 2ᵉ secondaire Économie et services : maths (consignes, relectures R-7, audits, passe finale) | `campagnes/math-2eme-sec-eco-services/` |
 | 2ᵉ secondaire Sciences : physique (consignes, notes de lecture, relectures R-7, audits) | `campagnes/physique-2eme-sec-sciences/` |
 | 2ᵉ secondaire Sciences : SVT (consignes, notes de lecture, relectures R-7) | `campagnes/svt-2eme-sec-sciences/` |
 | Bac Lettres : arabe (décodeur, consignes, journal R-7, routage des sujets) | `campagnes/arabe-bac-lettres/` |

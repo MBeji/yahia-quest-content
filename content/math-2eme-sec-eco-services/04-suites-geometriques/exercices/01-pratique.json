@@ -1,0 +1,206 @@
+{
+  "title": "⚔️ Pratique ⭐ : Les premiers tours de machine",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "Chaque semaine, un magasin vend le quart du stock qu'il avait au début de la semaine, et ne reçoit rien. sₙ est le stock au bout de n semaines.\nQuelle relation est vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "sₙ₊₁ = 0,25 × sₙ"
+        },
+        {
+          "id": "b",
+          "text": "sₙ₊₁ = 0,75 × sₙ"
+        },
+        {
+          "id": "c",
+          "text": "sₙ₊₁ = 1,25 × sₙ"
+        },
+        {
+          "id": "d",
+          "text": "sₙ₊₁ = sₙ − 0,25",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Il part un quart du stock, il reste donc 1 − 1/4 = 3/4 : sₙ₊₁ = 0,75 × sₙ. 0,25 × sₙ est la partie vendue, pas ce qui reste. 1,25 correspond à une hausse d'un quart. sₙ − 0,25 retire toujours un quart d'article, et non un quart du stock.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Le nombre d'abonnés d'une page double tous les 3 mois. Elle en a 150 aujourd'hui.\nCombien en aura-t-elle dans un an ?",
+      "answerKey": {
+        "value": 2400,
+        "unit": "abonnés"
+      },
+      "explanation": "Un an compte 12 mois, donc 12/3 = 4 périodes de 3 mois. Le nombre est multiplié 4 fois par 2 : 150 × 2⁴ = 150 × 16 = 2 400. Multiplier par 4 × 2 = 8 ajouterait les doublements au lieu de les enchaîner.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une jeune entreprise compte 500 clients le 1er mois, 1 000 le 2e et 2 000 le 3e.\nQuelle information permet d'affirmer que son nombre de clients est une suite géométrique ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le 4e mois, elle compte 4 000 clients",
+          "misconceptionTag": "math.suite.conclusion-sur-premiers-termes"
+        },
+        {
+          "id": "b",
+          "text": "Chaque mois, elle gagne plus de clients que le mois d'avant"
+        },
+        {
+          "id": "c",
+          "text": "À partir du 3e mois, elle gagne 1 000 clients par mois",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Chaque mois, son nombre de clients augmente de 100 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Augmenter de 100 % chaque mois, c'est multiplier par 2 chaque mois : uₙ₊₁ = 2 × uₙ pour tout n. Un quatrième terme égal à 4 000 ne dit rien du cinquième. Gagner plus de clients chaque mois ne fixe pas le facteur : 2 000 pourrait devenir 3 500. Gagner 1 000 clients par mois ajoute un nombre fixe.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un capital de 20 000 DT est placé à intérêts composés au taux annuel de 5 %.\nCombien d'intérêts la 3e année rapporte-t-elle, à elle seule ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 000 DT",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "b",
+          "text": "1 102,500 DT"
+        },
+        {
+          "id": "c",
+          "text": "1 157,625 DT",
+          "misconceptionTag": "math.suite.decalage-du-rang"
+        },
+        {
+          "id": "d",
+          "text": "3 152,500 DT"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La 3e année commence avec le capital obtenu après 2 ans : 20 000 × 1,05² = 22 050 DT. Son intérêt est 5 % de 22 050, soit 1 102,500 DT. 1 000 DT est l'intérêt simple, compté sur le capital de départ. 1 157,625 DT est l'intérêt de la 4e année. 3 152,500 DT est le total des trois années.",
+      "difficulty": 2
+    },
+    {
+      "type": "matching",
+      "prompt": "uₙ est une somme, en centaines de DT, au bout de n mois. Associe chaque situation à l'expression de uₙ.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "800 DT au départ, et la somme double chaque mois"
+        },
+        {
+          "id": "l2",
+          "text": "800 DT au départ, et la somme est divisée par 2 chaque mois"
+        },
+        {
+          "id": "l3",
+          "text": "100 DT au départ, et la somme est multipliée par 8 chaque mois"
+        },
+        {
+          "id": "l4",
+          "text": "800 DT au départ, et on ajoute 200 DT chaque mois"
+        },
+        {
+          "id": "r1",
+          "text": "uₙ = 2ⁿ⁺³"
+        },
+        {
+          "id": "r2",
+          "text": "uₙ = 8/2ⁿ"
+        },
+        {
+          "id": "r3",
+          "text": "uₙ = 2³ⁿ"
+        },
+        {
+          "id": "r4",
+          "text": "uₙ = 8 + 2n"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "En centaines de DT, 800 DT s'écrit 8. Doubler : 8 × 2ⁿ = 2³ × 2ⁿ = 2ⁿ⁺³. Diviser par 2 : 8 × (1/2)ⁿ = 8/2ⁿ. Partir de 1 et multiplier par 8 : 1 × 8ⁿ = (2³)ⁿ = 2³ⁿ. Ajouter 200 DT, soit 2 centaines : 8 + 2n, une suite arithmétique. On peut contrôler avec n = 0 et n = 1 : 2ⁿ⁺³ donne 8 puis 16, alors que 2³ⁿ donne 1 puis 8.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On multiplie un terme par le même réel q pour passer au suivant. On part de u₀ = 6 et on trouve u₃ = 0.\nQue vaut q ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−6"
+        },
+        {
+          "id": "b",
+          "text": "−2",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "u₁ = 6q, u₂ = 6q² et u₃ = 6q³. Comme 6q³ = 0, le facteur q est nul : q = 0, et la suite est 6 ; 0 ; 0 ; 0… Avec −2, on ajoute −2 trois fois : c'est une raison de suite arithmétique. Avec −6, on ajoute −6 une fois pour arriver à 0. Si q = 1, tous les termes valent 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces évolutions donne une suite géométrique de raison 0,9 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Un prix divisé par 1,1 chaque mois"
+        },
+        {
+          "id": "b",
+          "text": "Un stock dont il reste 10 % chaque mois",
+          "misconceptionTag": "math.percent.of-confused-with-off"
+        },
+        {
+          "id": "c",
+          "text": "Une cuve qui perd 1 litre sur 10 chaque jour"
+        },
+        {
+          "id": "d",
+          "text": "Une dette de 500 DT qui baisse de 50 DT par mois",
+          "misconceptionTag": "math.suite.arithmetique-geometrique-confondues"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Perdre 1 litre sur 10, c'est perdre 10 % et garder 90 % : chaque jour, le volume est multiplié par 0,9. Diviser par 1,1 revient à multiplier par 1/1,1, soit environ 0,909, et non 0,9. S'il reste 10 %, la raison est 0,1. La dette perd 10 % le premier mois, mais toujours 50 DT ensuite : 500 ; 450 ; 400 est arithmétique.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une chaîne vidéo gagne 7 abonnés la 1re semaine, puis, chaque semaine, deux fois plus que la semaine d'avant. Elle a gagné 889 abonnés en tout depuis le début.\nDepuis combien de semaines existe-t-elle ?",
+      "answerKey": {
+        "value": 7,
+        "unit": "semaines"
+      },
+      "explanation": "Le total de N semaines est 7 × (2ᴺ − 1)/(2 − 1) = 889, donc 2ᴺ − 1 = 127 et 2ᴺ = 128 = 2⁷ : N = 7 semaines. Contrôle : 7 + 14 + 28 + 56 + 112 + 224 + 448 = 889. Il ne faut pas chercher la semaine où l'on gagne 889 abonnés : 889 est un total.",
+      "difficulty": 2
+    }
+  ]
+}

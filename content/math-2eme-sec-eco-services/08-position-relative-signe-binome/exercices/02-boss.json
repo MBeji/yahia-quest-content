@@ -1,0 +1,125 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le maître du seuil",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Un commerçant achète 80 lampes à 30 DT pièce et paie 150 DT de transport. Il vend chaque lampe avec un bénéfice de 40 % du prix d'achat. Les lampes invendues sont perdues.\nCombien de lampes doit-il vendre au minimum pour que son bénéfice total soit d'au moins 300 DT ?",
+      "answerKey": {
+        "value": 68
+      },
+      "explanation": "Prix de vente : 30 × 1,4 = 42 DT. Dépenses : 80 × 30 + 150 = 2 550 DT, même si des lampes restent. Il faut 42n − 2 550 ≥ 300, donc n ≥ 2 850/42 ≈ 67,9 : au moins 68 lampes. Écrire 12n − 150 ≥ 300 donnerait 38 : ce calcul oublie le prix des lampes perdues.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une machine remplit des sachets de thé. Pour un sachet de x grammes, l'atelier compte une pénalité de P(x) millimes :\nP(x) = |ax + b|\nLa pénalité est nulle pour 40 g et vaut 30 millimes pour 25 g. Calcule, en millimes, la pénalité pour 52 g.",
+      "answerKey": {
+        "value": 24
+      },
+      "explanation": "ax + b s'annule en 40, donc ax + b = a(x − 40). Pour 25 g : |a × (−15)| = 30, donc a = 2 ou a = −2. Pour 52 g : |a × 12| = 24 millimes, dans les deux cas. Les deux demi-droites ont la même inclinaison : 2 millimes par gramme d'écart.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un représentant compare deux contrats mensuels.\n• Contrat 1 : 720 DT, plus 4 % de toutes ses ventes.\n• Contrat 2 : 12 % de toutes ses ventes, mais jamais moins de 900 DT.\nQuel est le plus grand montant de ventes pour lequel les deux contrats donnent le même salaire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 500 DT"
+        },
+        {
+          "id": "b",
+          "text": "6 000 DT"
+        },
+        {
+          "id": "c",
+          "text": "9 000 DT"
+        },
+        {
+          "id": "d",
+          "text": "11 250 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le contrat 2 donne 900 DT tant que 0,12x ≤ 900, donc jusqu'à x = 7 500, puis 0,12x. Si x ≤ 7 500 : 0,04x + 720 = 900 donne x = 4 500. Si x > 7 500 : 0,04x + 720 = 0,12x donne 0,08x = 720, donc x = 9 000. Il y a deux égalités, et la plus grande est 9 000 DT. 4 500 DT s'arrête à la première. 6 000 DT, 720/0,12, oublie les 4 %. 11 250 DT, 900/0,08, met le minimum de 900 DT à la place du fixe.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une salle de spectacle vend 300 places à 15 DT. Chaque dinar de hausse lui fait perdre 12 spectateurs : pour une hausse de x DT, avec 0 ≤ x ≤ 25, sa recette en DT est la suivante.\n(15 + x)(300 − 12x)\nQuelle est la plus grande hausse pour laquelle la recette n'est pas inférieure à celle d'aujourd'hui ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 DT"
+        },
+        {
+          "id": "b",
+          "text": "10 DT"
+        },
+        {
+          "id": "c",
+          "text": "15 DT"
+        },
+        {
+          "id": "d",
+          "text": "25 DT"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Recette d'aujourd'hui : 15 × 300 = 4 500 DT. On développe : 4 500 + 120x − 12x² ≥ 4 500, soit 12x(10 − x) ≥ 0. Comme x ≥ 0, il faut x ≤ 10. Avec 5 DT la recette est encore de 4 800 DT : on peut augmenter plus. Avec 15 DT elle tombe à 3 600 DT. À 25 DT, la salle est vide.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un atelier vend chaque pièce 12 DT. Le coût total de x pièces, en DT, est :\n• 8x + 240 si x ∈ [0 ; 100]\n• 16x − 560 si x > 100\nPour quelles valeurs de x l'atelier fait-il un bénéfice ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "]60 ; 140["
+        },
+        {
+          "id": "b",
+          "text": "]60 ; 100]"
+        },
+        {
+          "id": "c",
+          "text": "]60 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "]100 ; 140["
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On compare morceau par morceau. Si x ≤ 100 : 12x − (8x + 240) = 4x − 240 > 0, donc 60 < x ≤ 100. Si x > 100 : 12x − (16x − 560) = −4x + 560 > 0, donc 100 < x < 140. En tout : ]60 ; 140[. ]60 ; 100] et ]100 ; 140[ gardent un seul morceau. ]60 ; +∞[ applique la première formule partout.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour résoudre cette inéquation dans ℝ, un élève divise les deux membres par x − 6 :\n(x − 6)(x + 2) > (x − 6)(10 − x)\nIl obtient x + 2 > 10 − x et conclut S = ]4 ; +∞[. En comparant avec les vraies solutions, que constate-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Il oublie ]−∞ ; 4[ et garde à tort la seule valeur 6"
+        },
+        {
+          "id": "b",
+          "text": "Il garde à tort ]4 ; 6], mais rien ne manque",
+          "misconceptionTag": "math.int.produit-signes-negatifs"
+        },
+        {
+          "id": "c",
+          "text": "Il oublie ]−∞ ; −4[ et garde à tort ]4 ; 6]"
+        },
+        {
+          "id": "d",
+          "text": "Il oublie ]−∞ ; 4[ et garde à tort ]4 ; 6]"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On compare à 0 et on factorise : (x − 6)[(x + 2) − (10 − x)] = (x − 6)(2x − 8) > 0. Les facteurs s'annulent en 6 et en 4 : S = ]−∞ ; 4[ ∪ ]6 ; +∞[. L'élève oublie donc ]−∞ ; 4[ et garde à tort ]4 ; 6] tout entier, et pas seulement 6 : x − 6 y est négatif ou nul. Croire que rien ne manque, c'est oublier le cas de deux facteurs négatifs. Avec −4, on a lu 2x + 8.",
+      "difficulty": 3
+    }
+  ]
+}

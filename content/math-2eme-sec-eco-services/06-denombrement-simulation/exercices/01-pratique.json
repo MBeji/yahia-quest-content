@@ -1,0 +1,210 @@
+{
+  "title": "⚔️ Pratique ⭐ : Les allées du bazar",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Une coopérative possède 4 serres. Chaque serre contient 6 rangées de 10 plants, et chaque plant donne 15 poivrons. En moyenne, 8 poivrons pèsent 1 kg.\nQuelle est la récolte totale, en kg ?",
+      "answerKey": {
+        "value": 450,
+        "unit": "kg"
+      },
+      "explanation": "On multiplie à chaque étape : 4 × 6 = 24 rangées, 24 × 10 = 240 plants, 240 × 15 = 3 600 poivrons. Il faut 8 poivrons pour 1 kg : 3 600/8 = 450 kg. L'erreur courante est de multiplier par 8 au lieu de diviser.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur la figure, un segment relie deux kiosques qui ne peuvent pas ouvrir le même soir. Le kiosque A ouvre ce soir.\n<svg viewBox=\"0 0 240 210\"><title>Six kiosques et leurs incompatibilités</title><circle cx=\"120\" cy=\"105\" r=\"78\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"3 4\"/><line x1=\"120\" y1=\"27\" x2=\"187.5\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"120\" y1=\"27\" x2=\"120\" y2=\"183\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"187.5\" y1=\"66\" x2=\"52.5\" y2=\"144\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"187.5\" y1=\"144\" x2=\"52.5\" y2=\"144\" stroke=\"#b45309\" stroke-width=\"2.2\"/><line x1=\"187.5\" y1=\"144\" x2=\"52.5\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"2.2\"/><circle cx=\"120\" cy=\"27\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"120\" y=\"16.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><circle cx=\"187.5\" cy=\"66\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"200.5\" y=\"63\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><circle cx=\"187.5\" cy=\"144\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"200.5\" y=\"156\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text><circle cx=\"120\" cy=\"183\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"120\" y=\"202.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">D</text><circle cx=\"52.5\" cy=\"144\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"39.5\" y=\"156\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">E</text><circle cx=\"52.5\" cy=\"66\" r=\"4.5\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"39.5\" y=\"63\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">F</text></svg>\nQuel est le plus grand groupe, A compris, qui peut ouvrir ce soir ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A, C, E et F",
+          "misconceptionTag": "math.prob.denombrement-contrainte-ignoree"
+        },
+        {
+          "id": "b",
+          "text": "A, B et F"
+        },
+        {
+          "id": "c",
+          "text": "A, C et F"
+        },
+        {
+          "id": "d",
+          "text": "A, E et F"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "A est relié à B et à D : il reste C, E et F. Mais C est relié à E et à F. On garde donc E et F, qui ne sont pas reliés entre eux : A, E et F. Le groupe A, C, E et F ne vérifie que les segments partant de A ; A, B et F contient le segment AB, et A, C et F contient CF.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Douze commerçants se rencontrent à une foire. Chacun donne sa carte de visite à chacun des autres.\nCombien de cartes sont données en tout ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "24",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "b",
+          "text": "66",
+          "misconceptionTag": "math.prob.denombrement-ordre-ignore"
+        },
+        {
+          "id": "c",
+          "text": "132"
+        },
+        {
+          "id": "d",
+          "text": "144"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Chacun des 12 commerçants donne 11 cartes : 12 × 11 = 132. Ici on ne divise pas par 2, car la carte donnée par X à Y n'est pas celle donnée par Y à X. 66 serait le nombre de paires, par exemple de poignées de main ; 144 compte une carte donnée à soi-même.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un centre d'appels de 200 employés, 130 parlent français et 75 parlent anglais. 40 ne parlent aucune de ces deux langues.\nCombien d'employés parlent anglais mais PAS français ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "35"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "70"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "200 − 40 = 160 employés parlent au moins une des deux langues. Parmi eux, 130 parlent français ; les 160 − 130 = 30 autres parlent anglais seulement. 45 = 75 − 30 est le nombre de bilingues ; 70 = 200 − 130 compte aussi ceux qui ne parlent aucune des deux langues ; 35 = 75 − 40 retire ceux-ci des anglophones, où ils ne sont pas.",
+      "difficulty": 1
+    },
+    {
+      "type": "multi",
+      "prompt": "Coche toutes les expériences aléatoires.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laisser tomber une punaise et noter si sa pointe est en l'air"
+        },
+        {
+          "id": "b",
+          "text": "Lancer un dé truqué et noter la face obtenue"
+        },
+        {
+          "id": "c",
+          "text": "Tirer un ticket dans l'urne d'une tombola bien mélangée"
+        },
+        {
+          "id": "d",
+          "text": "Calculer la TVA de 19 % sur un article à 50 DT"
+        },
+        {
+          "id": "e",
+          "text": "Ajouter les numéros des six faces d'un dé cubique"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "b", "c"]
+      },
+      "explanation": "Une expérience est aléatoire quand on ne peut pas prévoir son résultat : c'est le cas de la punaise, du ticket et du dé truqué. Un dé truqué favorise une face, mais on ne sait pas laquelle sortira. Le calcul de la TVA donne toujours 9,5 DT et la somme des six faces d'un dé vaut toujours 21 : il n'y a pas de hasard.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un sandwich se compose ainsi : un pain parmi 2, une viande parmi 4, et une sauce parmi 3 ou pas de sauce.\nCombien de sandwichs différents peut-on commander ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9",
+          "misconceptionTag": "math.prob.denombrement-somme-au-lieu-de-produit"
+        },
+        {
+          "id": "b",
+          "text": "24",
+          "misconceptionTag": "math.prob.denombrement-cas-oublie"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "64"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "« Pas de sauce » est une possibilité de plus : 3 + 1 = 4 choix pour la sauce. Le total est 2 × 4 × 4 = 32. 24 = 2 × 4 × 3 oublie les sandwichs sans sauce ; 9 additionne 2, 4 et 3 ; 64 = 2 × 4 × 8 permettrait de mélanger les sauces.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Dans une boutique, 3 clients sur 10 paient par carte. Pour simuler 40 clients, on tire 40 chiffres au hasard de 0 à 9 : les chiffres 0, 1 et 2 représentent un paiement par carte.\n38150 27946 90583 61074\n25139 86402 71053 48126\nDans cette simulation, quelle est la fréquence des paiements par carte, en % ?",
+      "answerKey": {
+        "value": 35,
+        "unit": "%"
+      },
+      "explanation": "On compte les chiffres 0, 1 et 2 dans la liste : il y en a 14. La fréquence est 14/40 = 0,35, soit 35 %. Ce n'est pas exactement la valeur attendue, 30 %, et c'est normal pour une simulation aussi courte.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Une association compte 7 membres. Associe chaque situation au calcul qui donne le nombre de possibilités.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "Nommer un responsable des ventes et un responsable des stocks, deux personnes différentes"
+        },
+        {
+          "id": "l2",
+          "text": "Désigner deux délégués qui ont le même rôle"
+        },
+        {
+          "id": "l3",
+          "text": "Donner un vélo et un livre, un membre pouvant recevoir les deux"
+        },
+        {
+          "id": "l4",
+          "text": "Donner deux places de cinéma identiques, un membre pouvant recevoir les deux"
+        },
+        {
+          "id": "r1",
+          "text": "7 × 6"
+        },
+        {
+          "id": "r2",
+          "text": "(7 × 6)/2"
+        },
+        {
+          "id": "r3",
+          "text": "7 × 7"
+        },
+        {
+          "id": "r4",
+          "text": "(7 × 6)/2 + 7"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r1"],
+          ["l2", "r2"],
+          ["l3", "r3"],
+          ["l4", "r4"]
+        ]
+      },
+      "explanation": "Ventes et stocks : les rôles sont différents, sans répétition, 7 × 6 = 42. Deux délégués de même rôle : paires sans ordre, 42/2 = 21. Vélo et livre : les lots sont différents et la répétition est permise, 7 × 7 = 49. Deux places identiques : 21 paires de membres, plus 7 cas où un seul membre reçoit les deux, soit 28.",
+      "difficulty": 2
+    }
+  ]
+}

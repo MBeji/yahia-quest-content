@@ -1,0 +1,141 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : Les tranches et les pentes",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "Un barème d'impôt annuel comporte trois tranches de revenu : 0 % jusqu'à 8 000 DT, 5 % de 8 000 à 20 000 DT, 15 % au-delà de 20 000 DT. Chaque taux s'applique seulement à la partie du revenu comprise dans sa tranche.\nPour un revenu x > 20 000, quelle expression donne l'impôt I(x), en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "I(x) = 0,15x − 2 400"
+        },
+        {
+          "id": "b",
+          "text": "I(x) = 0,15x − 3 000"
+        },
+        {
+          "id": "c",
+          "text": "I(x) = 0,15x − 1 200"
+        },
+        {
+          "id": "d",
+          "text": "I(x) = 0,15x",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "La tranche à 5 % est pleine : 0,05 × 12 000 = 600 DT. Puis I(x) = 600 + 0,15(x − 20 000) = 0,15x − 2 400. 0,15x − 3 000 oublie ces 600 DT. 0,15x − 1 200 taxe à 15 % tout ce qui dépasse 8 000 DT. L'erreur classique est 0,15x, qui taxe tout le revenu. Contrôle à la borne : 0,15 × 20 000 − 2 400 = 600.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "On donne une fonction f par intervalles :\n• f(x) = 2x + 7 si x ∈ [−2 ; −1]\n• f(x) = −2x + 3 si x ∈ ]−1 ; 3]\n• f(x) = x − 6 si x ∈ ]3 ; 7]\nQuelles sont les solutions de l'équation f(x) = f(−2) ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "−2 et 0"
+        },
+        {
+          "id": "b",
+          "text": "−2 seulement"
+        },
+        {
+          "id": "c",
+          "text": "0 et 9"
+        },
+        {
+          "id": "d",
+          "text": "−2, 0 et 9",
+          "misconceptionTag": "math.alg.solution-hors-contrainte-gardee"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "−2 est dans [−2 ; −1], donc f(−2) = −4 + 7 = 3. On résout f(x) = 3 : 2x + 7 = 3 donne −2, accepté ; −2x + 3 = 3 donne 0, accepté ; x − 6 = 3 donne 9, hors de ]3 ; 7], rejeté. Les solutions sont −2 et 0. Le piège courant est de garder 9, qui n'a pas d'image. « −2 seulement » oublie que deux réels différents peuvent avoir la même image.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un artisan vend chaque lampe 22 DT. Son coût total est une fonction affine du nombre de lampes. S'il fabrique et vend 40 lampes, il perd 120 DT ; avec 90 lampes, il gagne 330 DT.\nQuel est le coût total de 60 lampes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "780 DT"
+        },
+        {
+          "id": "b",
+          "text": "1 020 DT"
+        },
+        {
+          "id": "c",
+          "text": "1 260 DT"
+        },
+        {
+          "id": "d",
+          "text": "1 320 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le bénéfice passe de −120 à 330 pour 50 lampes de plus : 450/50 = 9 DT par lampe, puis B(x) = 9x − 480. Une lampe coûte donc 22 − 9 = 13 DT, et le coût fixe est 480 DT. Coût de 60 lampes : 13 × 60 + 480 = 1 260 DT. Le piège classique est 1 020 DT, qui prend 9 DT pour le coût d'une lampe. 780 DT oublie le coût fixe. 1 320 DT est la recette.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "La production d'une usine, selon le nombre x d'heures écoulées, est strictement croissante sur [0 ; 4], constante sur [4 ; 7], strictement décroissante sur [7 ; 10], et ses morceaux se rejoignent.\nQuelles expressions peuvent la donner sur [0 ; 4], ]4 ; 7] et ]7 ; 10], dans cet ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x + 1 puis 9 puis −3x + 9"
+        },
+        {
+          "id": "b",
+          "text": "2x + 9 puis 9 puis −2x + 23"
+        },
+        {
+          "id": "c",
+          "text": "−2x + 17 puis 9 puis 3x − 12"
+        },
+        {
+          "id": "d",
+          "text": "2x + 1 puis 9 puis −3x + 30"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Les coefficients doivent être positif, nul, négatif, et les bornes doivent donner 9. 2 × 4 + 1 = 9 et −3 × 7 + 30 = 9 : 2x + 1, 9, −3x + 30 convient. −3x + 9 vaut −12 en 7, la courbe saute. 2x + 9 vaut 17 en 4, même défaut. −2x + 17 et 3x − 12 se raccordent bien, mais les sens sont renversés : l'erreur classique est de contrôler seulement les bornes.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "On donne une fonction g par intervalles :\n• g(x) = ax + 4 si x ≤ 3\n• g(x) = 2x + b si x > 3\nSa courbe passe par le point E(5 ; 1), et ses deux morceaux se rejoignent.\nCalcule g(−3).",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "5 > 3, donc E donne 1 = 2 × 5 + b et b = −9. À la borne 3, le second morceau donne 2 × 3 − 9 = −3, donc 3a + 4 = −3 et a = −7/3. Alors g(−3) = −3 × (−7/3) + 4 = 11. Le piège est de placer E dans le premier morceau : 5a + 4 = 1 ne respecte pas l'intervalle.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une facture d'électricité compte un premier prix pour chacun des 100 premiers kWh, et un autre prix pour chaque kWh au-delà de 100. Il n'y a aucun montant fixe. Pour 150 kWh, on paie 31 DT ; pour 200 kWh, 43 DT.\nCombien paie-t-on pour 60 kWh ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "9,4 DT"
+        },
+        {
+          "id": "b",
+          "text": "11,4 DT"
+        },
+        {
+          "id": "c",
+          "text": "12,4 DT"
+        },
+        {
+          "id": "d",
+          "text": "14,4 DT"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Au-delà de 100 : (43 − 31)/(200 − 150) = 0,24 DT par kWh. Les 50 derniers kWh de la première facture coûtent 12 DT, donc les 100 premiers coûtent 31 − 12 = 19 DT, soit 0,19 DT chacun. Pour 60 kWh : 60 × 0,19 = 11,4 DT. Le piège classique est 9,4 DT : il prolonge 0,24x − 5 hors de son intervalle. 14,4 DT applique 0,24 DT partout. 12,4 DT suppose la facture de 150 kWh proportionnelle.",
+      "difficulty": 3
+    }
+  ]
+}

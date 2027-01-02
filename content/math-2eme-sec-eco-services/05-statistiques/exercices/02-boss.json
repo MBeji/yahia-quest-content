@@ -1,0 +1,150 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le contrôleur des comptes",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Un fabricant a relevé la pointure de 200 clientes. Il ne produit une pointure que si sa fréquence dépasse strictement 5 %.\n\n| Pointure | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Clientes | 6 | 10 | 34 | 52 | 48 | 30 | 14 | 6 |\n\nQuel pourcentage de ces clientes ne trouveront pas leur pointure ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 %"
+        },
+        {
+          "id": "b",
+          "text": "8 %"
+        },
+        {
+          "id": "c",
+          "text": "11 %"
+        },
+        {
+          "id": "d",
+          "text": "22 %",
+          "misconceptionTag": "math.stat.effectif-frequence-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "5 % de 200 font 10 clientes : il faut plus de 10 clientes. Les pointures 36 (6), 37 (exactement 10) et 43 (6) ne sont pas produites : 22 clientes, soit 22/200 = 11 %. 6 % garde à tort la pointure 37 ; 8 % oublie la pointure 43 ; 22 est l'effectif, pas le pourcentage.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Des abonnements ont les durées suivantes, en mois : 15 % dans [0 ; 10[, 25 % dans [10 ; 20[, 35 % dans [20 ; 40[ et 25 % dans [40 ; 60[. Un stagiaire trace le polygone des fréquences cumulées croissantes en joignant ces points :\n(5 ; 15), (15 ; 40),\n(30 ; 75), (50 ; 100)\nQuelle correction doit-il faire ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mettre en abscisse la borne supérieure de chaque classe"
+        },
+        {
+          "id": "b",
+          "text": "Mettre en abscisse la borne inférieure de chaque classe"
+        },
+        {
+          "id": "c",
+          "text": "Mettre en ordonnée la fréquence non cumulée de chaque classe"
+        },
+        {
+          "id": "d",
+          "text": "Mettre en ordonnée le centre de chaque classe de durées"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Les ordonnées 15, 40, 75, 100 sont bien cumulées. Mais 40 % des abonnements durent moins de 20 mois, pas moins de 15 : le cumul se place à la borne supérieure. On obtient (10 ; 15), (20 ; 40), (40 ; 75), (60 ; 100), et la ligne part de (0 ; 0). Le centre d'une classe sert à calculer la moyenne.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un histogramme aux classes d'amplitudes inégales représente l'ancienneté, en années, des salariés d'un groupe. Le rectangle de [10 ; 15[ a une hauteur de 6 cm et représente 30 salariés. Celui de [15 ; 30[ a une hauteur de 2 cm.\nCombien de salariés représente-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10",
+          "misconceptionTag": "math.stat.histogramme-hauteur-prise-pour-effectif"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "90"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "L'effectif est proportionnel à l'aire. La classe [15 ; 30[ est 3 fois plus large que [10 ; 15[ et son rectangle est 3 fois moins haut : les aires sont égales, donc 30 salariés. 10 ne tient compte que des hauteurs, 90 que des largeurs ; 20 prend la borne 30 et la borne 15 pour des largeurs.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise de 30 salariés verse les salaires mensuels suivants, en DT.\n\n| Salaire | 600 | 650 | 720 | 900 | 1200 | 1800 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Salariés | 4 | 3 | 5 | 10 | 6 | 2 |\n\nElle relève au niveau de Q₁ tous les salaires inférieurs à Q₁, et ne change pas les autres. Q₁ est la plus petite valeur telle qu'au moins le quart des salaires lui sont inférieurs ou égaux.\nDe combien de DT le salaire moyen augmente-t-il ?",
+      "answerKey": {
+        "value": 23,
+        "unit": "DT"
+      },
+      "explanation": "30/4 = 7,5 : Q₁ est la valeur de rang 8. Les cumuls 4, 7, 12 donnent Q₁ = 720 DT. Les hausses sont de 120 DT pour 4 salariés et de 70 DT pour 3 salariés, soit 480 + 210 = 690 DT en tout. Partagées entre les 30 salariés, elles relèvent la moyenne de 690/30 = 23 DT. Diviser par les 7 salariés concernés donnerait leur hausse moyenne, pas celle de l'entreprise.",
+      "difficulty": 3
+    },
+    {
+      "type": "multi",
+      "prompt": "Le graphique donne les polygones des fréquences cumulées croissantes, en %, des montants d'achat de deux magasins : A en trait plein, B en pointillés.\n<svg viewBox=\"0 0 320 230\"><title>Polygones des fréquences cumulées croissantes des magasins A et B</title><line x1=\"38\" y1=\"176.6\" x2=\"306\" y2=\"176.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"159.2\" x2=\"306\" y2=\"159.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"141.8\" x2=\"306\" y2=\"141.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"124.4\" x2=\"306\" y2=\"124.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"107\" x2=\"306\" y2=\"107\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"89.6\" x2=\"306\" y2=\"89.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"72.2\" x2=\"306\" y2=\"72.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"54.8\" x2=\"306\" y2=\"54.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"37.4\" x2=\"306\" y2=\"37.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"20\" x2=\"306\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"194\" x2=\"306\" y2=\"194\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"194\" x2=\"38\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"38\" y1=\"191\" x2=\"38\" y2=\"197\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"38\" y=\"209\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><line x1=\"91.6\" y1=\"191\" x2=\"91.6\" y2=\"197\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"91.6\" y=\"209\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"145.2\" y1=\"191\" x2=\"145.2\" y2=\"197\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"145.2\" y=\"209\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><line x1=\"198.8\" y1=\"191\" x2=\"198.8\" y2=\"197\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"198.8\" y=\"209\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><line x1=\"252.4\" y1=\"191\" x2=\"252.4\" y2=\"197\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"252.4\" y=\"209\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">80</text><line x1=\"306\" y1=\"191\" x2=\"306\" y2=\"197\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"306\" y=\"209\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">100</text><text x=\"32\" y=\"198\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">0</text><text x=\"32\" y=\"163.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><text x=\"32\" y=\"128.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><text x=\"32\" y=\"93.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><text x=\"32\" y=\"58.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">80</text><text x=\"32\" y=\"24\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">100</text><text x=\"172\" y=\"226\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">montant (DT)</text><text x=\"8\" y=\"10\" text-anchor=\"start\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">%</text><line x1=\"91.6\" y1=\"194\" x2=\"91.6\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"145.2\" y1=\"194\" x2=\"145.2\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"198.8\" y1=\"194\" x2=\"198.8\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"252.4\" y1=\"194\" x2=\"252.4\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"306\" y1=\"194\" x2=\"306\" y2=\"20\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><polyline points=\"38,194 91.6,185.3 145.2,141.8 198.8,72.2 252.4,28.7 306,20\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"194\" r=\"3.2\" fill=\"#0f6e56\"/><circle cx=\"91.6\" cy=\"185.3\" r=\"3.2\" fill=\"#0f6e56\"/><circle cx=\"145.2\" cy=\"141.8\" r=\"3.2\" fill=\"#0f6e56\"/><circle cx=\"198.8\" cy=\"72.2\" r=\"3.2\" fill=\"#0f6e56\"/><circle cx=\"252.4\" cy=\"28.7\" r=\"3.2\" fill=\"#0f6e56\"/><circle cx=\"306\" cy=\"20\" r=\"3.2\" fill=\"#0f6e56\"/><polyline points=\"38,194 91.6,150.5 145.2,107 198.8,89.6 252.4,63.5 306,20\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-dasharray=\"7 4\"/><circle cx=\"38\" cy=\"194\" r=\"3.2\" fill=\"#1d4ed8\"/><circle cx=\"91.6\" cy=\"150.5\" r=\"3.2\" fill=\"#1d4ed8\"/><circle cx=\"145.2\" cy=\"107\" r=\"3.2\" fill=\"#1d4ed8\"/><circle cx=\"198.8\" cy=\"89.6\" r=\"3.2\" fill=\"#1d4ed8\"/><circle cx=\"252.4\" cy=\"63.5\" r=\"3.2\" fill=\"#1d4ed8\"/><circle cx=\"306\" cy=\"20\" r=\"3.2\" fill=\"#1d4ed8\"/><text x=\"220.2\" y=\"37.4\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"72.8\" y=\"145.3\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text></svg>\nCoche toutes les affirmations vraies.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le montant médian est plus élevé dans A que dans B"
+        },
+        {
+          "id": "b",
+          "text": "La part des achats inférieurs à 20 DT est plus grande dans A que dans B"
+        },
+        {
+          "id": "c",
+          "text": "L'intervalle interquartile est plus large pour B que pour A"
+        },
+        {
+          "id": "d",
+          "text": "La part des achats de 80 DT ou plus est cinq fois plus grande dans B que dans A"
+        },
+        {
+          "id": "e",
+          "text": "Dans B, les trois quarts des achats dépassent 80 DT"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "d"]
+      },
+      "explanation": "À 50 %, on lit 50 DT pour A et 40 DT pour B : la médiane de A est plus élevée. À 20 DT, A est à 5 % et B à 25 % : la part des achats inférieurs à 20 DT est plus grande dans B. Les quartiles sont environ 36 et 64 DT pour A, 20 et 80 DT pour B : l'intervalle [20 ; 80] est le plus large. À 80 DT, A est à 95 % et B à 75 % : il reste 5 % d'achats de 80 DT ou plus dans A, 25 % dans B, cinq fois plus. Dans B, c'est donc un quart des achats, et non trois quarts, qui atteint 80 DT.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un transporteur a mesuré des délais de 7, 10 ou 13 jours : 6 livraisons en 7 jours, k livraisons en 10 jours et 6 livraisons en 13 jours. L'écart type de cette série est 1,5 jour.\nCombien vaut k ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "36"
+        },
+        {
+          "id": "c",
+          "text": "48",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "d",
+          "text": "60"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "La série est symétrique autour de 10, donc X̄ = 10. Les k délais de 10 jours ont un écart nul : σ² = (6 × 9 + 6 × 9)/N = 108/N. Or σ² = 1,5² = 2,25, donc N = 108/2,25 = 48 et k = 48 − 12 = 36. 48 est l'effectif total ; 60 vient de 108/1,5 = 72, sans élever 1,5 au carré ; 12 ne compte qu'un seul des deux groupes éloignés.",
+      "difficulty": 3
+    }
+  ]
+}

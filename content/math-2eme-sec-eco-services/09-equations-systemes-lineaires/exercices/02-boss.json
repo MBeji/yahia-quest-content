@@ -1,0 +1,132 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le gardien du carrefour",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Une papeterie garde les mêmes prix toute la semaine. Lundi, un client paie 38 DT pour 6 stylos et 10 cahiers. Jeudi, il paie 63,500 DT pour 9 stylos, 15 cahiers et une agrafeuse.\nQuel est le prix de l'agrafeuse ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4,333 DT"
+        },
+        {
+          "id": "b",
+          "text": "6,500 DT"
+        },
+        {
+          "id": "c",
+          "text": "25,500 DT"
+        },
+        {
+          "id": "d",
+          "text": "Impossible à trouver"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Soit x, y et z les prix d'un stylo, d'un cahier et de l'agrafeuse, avec L₁ : 6x + 10y = 38 et L₂ : 9x + 15y + z = 63,500. 9 et 15 valent 1,5 fois 6 et 10 : L₂ − 1,5L₁ élimine x et y à la fois, et donne z = 63,500 − 57 = 6,500 DT. « Impossible à trouver » serait vrai pour le stylo et le cahier, pas pour l'agrafeuse. 25,500 DT oublie de multiplier 38 par 1,5. 4,333 DT divise aussi le prix de l'agrafeuse par 1,5.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Dans une société, deux services se facturent leurs prestations. Le coût du service Informatique est de 840 DT plus 20 % du coût du service Transport. Le coût du service Transport est de 550 DT plus 25 % du coût du service Informatique.\nQuel est le coût du service Informatique, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "800",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "950"
+        },
+        {
+          "id": "c",
+          "text": "1 000"
+        },
+        {
+          "id": "d",
+          "text": "1 008",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Soit i et t les deux coûts : i = 840 + 0,2t et t = 550 + 0,25i. On remplace t : i = 840 + 110 + 0,05i, donc 0,95i = 950 et i = 1 000. Alors t = 800. 950 prend 20 % de 550, sans compter la part d'Informatique dans Transport. 1 008 ajoute 20 % de 840 : les 20 % se calculent sur le coût de Transport.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un grossiste livre pour 1 200 DT hors taxe (HT) de marchandises. Une partie est taxée à 7 %, l'autre à 19 %. La TVA, calculée sur les prix HT, s'élève à 168 DT en tout.\nQuel est le prix toutes taxes comprises (TTC), en DT, de la partie taxée à 19 % ?",
+      "answerKey": {
+        "value": 833,
+        "unit": "DT"
+      },
+      "explanation": "Soit x et y les prix HT taxés à 7 % et à 19 % : x + y = 1 200 et 0,07x + 0,19y = 168. On remplace x par 1 200 − y : 84 + 0,12y = 168, donc y = 700. Son prix TTC est 700 × 1,19 = 833 DT. Le piège courant : s'arrêter à 700 DT, qui est un prix HT. Contrôle : 0,07 × 500 + 0,19 × 700 = 35 + 133 = 168.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un parc vend des billets à 15 DT (plein tarif), 10 DT (réduit) et 6 DT (enfant). Un jour, 120 billets rapportent 1 363 DT. Il y a deux fois plus de billets enfant que de billets à tarif réduit.\nCombien rapportent les billets à plein tarif, en DT ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "190",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "b",
+          "text": "228",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        },
+        {
+          "id": "c",
+          "text": "765"
+        },
+        {
+          "id": "d",
+          "text": "945"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Soit x, y, z les nombres de billets plein, réduit et enfant : x + y + z = 120, z = 2y et 15x + 10y + 6z = 1 363. Donc x = 120 − 3y, puis 1 800 − 45y + 10y + 12y = 1 363, soit 23y = 437 et y = 19. Alors z = 38 et x = 63 : 63 × 15 = 945 DT. 765 DT vient de y = 2z, la phrase traduite à l'envers. 190 et 228 sont les recettes des deux autres tarifs.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "x est le prix d'un article, en DT, et y une quantité, en milliers. Le graphique donne la demande (trait plein) et l'offre (tirets). Les quatre points marqués ont des coordonnées entières.\n<svg viewBox=\"0 0 280 250\"><title>Droite d&#x27;offre et droite de demande</title><line x1=\"16\" y1=\"234\" x2=\"264\" y2=\"234\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"16\" y1=\"234\" x2=\"16\" y2=\"16\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"264,234 257,230.5 257,237.5\" fill=\"#0f172a\"/><polygon points=\"16,16 12.5,23 19.5,23\" fill=\"#0f172a\"/><line x1=\"61.9\" y1=\"231\" x2=\"61.9\" y2=\"237\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"61.9\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"107.9\" y1=\"231\" x2=\"107.9\" y2=\"237\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"107.9\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"153.8\" y1=\"231\" x2=\"153.8\" y2=\"237\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"153.8\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"199.7\" y1=\"231\" x2=\"199.7\" y2=\"237\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"199.7\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"245.6\" y1=\"231\" x2=\"245.6\" y2=\"237\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"245.6\" y=\"248\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"13\" y1=\"202.9\" x2=\"19\" y2=\"202.9\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"10\" y=\"206.9\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"13\" y1=\"171.7\" x2=\"19\" y2=\"171.7\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"10\" y=\"175.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"13\" y1=\"140.6\" x2=\"19\" y2=\"140.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"10\" y=\"144.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"13\" y1=\"109.4\" x2=\"19\" y2=\"109.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"10\" y=\"113.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"13\" y1=\"78.3\" x2=\"19\" y2=\"78.3\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"10\" y=\"82.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"13\" y1=\"47.1\" x2=\"19\" y2=\"47.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"10\" y=\"51.1\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><text x=\"260\" y=\"227\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">x</text><text x=\"24\" y=\"24\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">y</text><polyline points=\"16,47.1 16.7,48.1 17.4,49 18.1,49.9 18.8,50.9 19.4,51.8 20.1,52.7 20.8,53.7 21.5,54.6 22.2,55.6 22.9,56.5 23.6,57.4 24.3,58.4 25,59.3 25.6,60.2 26.3,61.2 27,62.1 27.7,63 28.4,64 29.1,64.9 29.8,65.8 30.5,66.8 31.2,67.7 31.8,68.6 32.5,69.6 33.2,70.5 33.9,71.4 34.6,72.4 35.3,73.3 36,74.2 36.7,75.2 37.4,76.1 38,77 38.7,78 39.4,78.9 40.1,79.8 40.8,80.8 41.5,81.7 42.2,82.6 42.9,83.6 43.6,84.5 44.2,85.4 44.9,86.4 45.6,87.3 46.3,88.3 47,89.2 47.7,90.1 48.4,91.1 49.1,92 49.8,92.9 50.4,93.9 51.1,94.8 51.8,95.7 52.5,96.7 53.2,97.6 53.9,98.5 54.6,99.5 55.3,100.4 56,101.3 56.6,102.3 57.3,103.2 58,104.1 58.7,105.1 59.4,106 60.1,106.9 60.8,107.9 61.5,108.8 62.2,109.7 62.8,110.7 63.5,111.6 64.2,112.5 64.9,113.5 65.6,114.4 66.3,115.3 67,116.3 67.7,117.2 68.4,118.1 69,119.1 69.7,120 70.4,121 71.1,121.9 71.8,122.8 72.5,123.8 73.2,124.7 73.9,125.6 74.6,126.6 75.2,127.5 75.9,128.4 76.6,129.4 77.3,130.3 78,131.2 78.7,132.2 79.4,133.1 80.1,134 80.8,135 81.4,135.9 82.1,136.8 82.8,137.8 83.5,138.7 84.2,139.6 84.9,140.6 85.6,141.5 86.3,142.4 87,143.4 87.6,144.3 88.3,145.2 89,146.2 89.7,147.1 90.4,148 91.1,149 91.8,149.9 92.5,150.8 93.2,151.8 93.8,152.7 94.5,153.7 95.2,154.6 95.9,155.5 96.6,156.5 97.3,157.4 98,158.3 98.7,159.3 99.4,160.2 100,161.1 100.7,162.1 101.4,163 102.1,163.9 102.8,164.9 103.5,165.8 104.2,166.7 104.9,167.7 105.6,168.6 106.2,169.5 106.9,170.5 107.6,171.4 108.3,172.3 109,173.3 109.7,174.2 110.4,175.1 111.1,176.1 111.8,177 112.4,177.9 113.1,178.9 113.8,179.8 114.5,180.7 115.2,181.7 115.9,182.6 116.6,183.5 117.3,184.5 118,185.4 118.6,186.4 119.3,187.3 120,188.2 120.7,189.2 121.4,190.1 122.1,191 122.8,192 123.5,192.9 124.2,193.8 124.8,194.8 125.5,195.7 126.2,196.6 126.9,197.6 127.6,198.5 128.3,199.4 129,200.4 129.7,201.3 130.4,202.2 131,203.2 131.7,204.1 132.4,205 133.1,206 133.8,206.9 134.5,207.8 135.2,208.8 135.9,209.7 136.6,210.6 137.2,211.6 137.9,212.5 138.6,213.4 139.3,214.4 140,215.3 140.7,216.2 141.4,217.2 142.1,218.1 142.8,219.1 143.4,220 144.1,220.9 144.8,221.9 145.5,222.8 146.2,223.7 146.9,224.7 147.6,225.6 148.3,226.5 149,227.5 149.6,228.4 150.3,229.3 151,230.3 151.7,231.2 152.4,232.1 153.1,233.1 153.8,234\" fill=\"none\" stroke=\"#0f6e56\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"16,218.4 17.1,218 18.3,217.7 19.4,217.3 20.6,216.9 21.7,216.5 22.9,216.1 24,215.7 25.2,215.3 26.3,214.9 27.5,214.5 28.6,214.1 29.8,213.8 30.9,213.4 32.1,213 33.2,212.6 34.4,212.2 35.5,211.8 36.7,211.4 37.8,211 39,210.6 40.1,210.3 41.3,209.9 42.4,209.5 43.6,209.1 44.7,208.7 45.9,208.3 47,207.9 48.1,207.5 49.3,207.1 50.4,206.8 51.6,206.4 52.7,206 53.9,205.6 55,205.2 56.2,204.8 57.3,204.4 58.5,204 59.6,203.6 60.8,203.2 61.9,202.9 63.1,202.5 64.2,202.1 65.4,201.7 66.5,201.3 67.7,200.9 68.8,200.5 70,200.1 71.1,199.7 72.3,199.4 73.4,199 74.6,198.6 75.7,198.2 76.9,197.8 78,197.4 79.1,197 80.3,196.6 81.4,196.2 82.6,195.8 83.7,195.5 84.9,195.1 86,194.7 87.2,194.3 88.3,193.9 89.5,193.5 90.6,193.1 91.8,192.7 92.9,192.3 94.1,192 95.2,191.6 96.4,191.2 97.5,190.8 98.7,190.4 99.8,190 101,189.6 102.1,189.2 103.3,188.8 104.4,188.5 105.6,188.1 106.7,187.7 107.9,187.3 109,186.9 110.1,186.5 111.3,186.1 112.4,185.7 113.6,185.3 114.7,184.9 115.9,184.6 117,184.2 118.2,183.8 119.3,183.4 120.5,183 121.6,182.6 122.8,182.2 123.9,181.8 125.1,181.4 126.2,181.1 127.4,180.7 128.5,180.3 129.7,179.9 130.8,179.5 132,179.1 133.1,178.7 134.3,178.3 135.4,177.9 136.6,177.6 137.7,177.2 138.9,176.8 140,176.4 141.1,176 142.3,175.6 143.4,175.2 144.6,174.8 145.7,174.4 146.9,174.1 148,173.7 149.2,173.3 150.3,172.9 151.5,172.5 152.6,172.1 153.8,171.7 154.9,171.3 156.1,170.9 157.2,170.5 158.4,170.2 159.5,169.8 160.7,169.4 161.8,169 163,168.6 164.1,168.2 165.3,167.8 166.4,167.4 167.6,167 168.7,166.7 169.9,166.3 171,165.9 172.1,165.5 173.3,165.1 174.4,164.7 175.6,164.3 176.7,163.9 177.9,163.5 179,163.2 180.2,162.8 181.3,162.4 182.5,162 183.6,161.6 184.8,161.2 185.9,160.8 187.1,160.4 188.2,160 189.4,159.6 190.5,159.3 191.7,158.9 192.8,158.5 194,158.1 195.1,157.7 196.3,157.3 197.4,156.9 198.6,156.5 199.7,156.1 200.9,155.8 202,155.4 203.1,155 204.3,154.6 205.4,154.2 206.6,153.8 207.7,153.4 208.9,153 210,152.6 211.2,152.2 212.3,151.9 213.5,151.5 214.6,151.1 215.8,150.7 216.9,150.3 218.1,149.9 219.2,149.5 220.4,149.1 221.5,148.7 222.7,148.4 223.8,148 225,147.6 226.1,147.2 227.3,146.8 228.4,146.4 229.6,146 230.7,145.6 231.9,145.2 233,144.9 234.1,144.5 235.3,144.1 236.4,143.7 237.6,143.3 238.7,142.9 239.9,142.5 241,142.1 242.2,141.7 243.3,141.3 244.5,141 245.6,140.6\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"16\" cy=\"47.1\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"153.8\" cy=\"234\" r=\"4\" fill=\"#0f6e56\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"61.9\" cy=\"202.9\" r=\"4\" fill=\"#b45309\" stroke=\"#0f172a\" stroke-width=\"1\"/><circle cx=\"245.6\" cy=\"140.6\" r=\"4\" fill=\"#b45309\" stroke=\"#0f172a\" stroke-width=\"1\"/><text x=\"84.7\" y=\"79.4\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">demande</text><text x=\"213.5\" y=\"125.9\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">offre</text></svg>\nAu point d'équilibre, l'offre est égale à la demande. Quelles sont ses coordonnées exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(1,6 ; 2,2)",
+          "misconceptionTag": "math.vec.coordonnees-point-inversees"
+        },
+        {
+          "id": "b",
+          "text": "(2 ; 2)",
+          "misconceptionTag": "math.alg.systeme-verification-partielle"
+        },
+        {
+          "id": "c",
+          "text": "(2,2 ; 1,6)"
+        },
+        {
+          "id": "d",
+          "text": "(2,4 ; 1,7)",
+          "misconceptionTag": "math.alg.systeme-verification-partielle"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "La demande passe par (0 ; 6) et (3 ; 0) : 2x + y = 6. L'offre passe par (1 ; 1) et (5 ; 3) : x − 2y = −1. On remplace y par 6 − 2x : x − 12 + 4x = −1, donc 5x = 11, x = 2,2 et y = 6 − 4,4 = 1,6. (2 ; 2) ne vérifie que la demande, et (2,4 ; 1,7) que l'offre. (1,6 ; 2,2) échange le prix et la quantité.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "k est un réel. Pour une seule valeur de k, ce système n'a aucune solution :\nx + 2y − z = 3\n2x − y + 3z = 4\n3x + y + kz = 9\nQuelle est cette valeur de k ?",
+      "answerKey": {
+        "value": 2
+      },
+      "explanation": "On note L₁, L₂, L₃ les équations. L₁ + L₂ donne 3x + y + 2z = 7. En retranchant cette équation de L₃ : (k − 2)z = 2. Si k ≠ 2, on trouve z, puis x et y. Si k = 2, on obtient 0 = 2, une égalité fausse : aucune solution. La valeur cherchée est 2.",
+      "difficulty": 3
+    }
+  ]
+}

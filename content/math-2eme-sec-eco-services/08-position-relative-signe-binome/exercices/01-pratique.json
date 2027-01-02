@@ -1,0 +1,183 @@
+{
+  "title": "⚔️ Pratique ⭐ : Le marché aux courbes",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "type": "numeric",
+      "prompt": "Le graphique donne le stock d'un magasin, en caisses, selon le temps en jours.\n<svg viewBox=\"0 0 340 250\"><title>Stock du magasin, en caisses, selon le temps en jours</title><line x1=\"28\" y1=\"222\" x2=\"28\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"46.9\" y1=\"222\" x2=\"46.9\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"65.9\" y1=\"222\" x2=\"65.9\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"84.8\" y1=\"222\" x2=\"84.8\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"103.7\" y1=\"222\" x2=\"103.7\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"122.7\" y1=\"222\" x2=\"122.7\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"141.6\" y1=\"222\" x2=\"141.6\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"160.5\" y1=\"222\" x2=\"160.5\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"179.5\" y1=\"222\" x2=\"179.5\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"198.4\" y1=\"222\" x2=\"198.4\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"217.3\" y1=\"222\" x2=\"217.3\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"236.3\" y1=\"222\" x2=\"236.3\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"255.2\" y1=\"222\" x2=\"255.2\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"274.1\" y1=\"222\" x2=\"274.1\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"293.1\" y1=\"222\" x2=\"293.1\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"312\" y1=\"222\" x2=\"312\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"222\" x2=\"312\" y2=\"222\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"200.4\" x2=\"312\" y2=\"200.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"178.9\" x2=\"312\" y2=\"178.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"157.3\" x2=\"312\" y2=\"157.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"135.8\" x2=\"312\" y2=\"135.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"114.2\" x2=\"312\" y2=\"114.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"92.7\" x2=\"312\" y2=\"92.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"71.1\" x2=\"312\" y2=\"71.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"49.6\" x2=\"312\" y2=\"49.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"28\" x2=\"312\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"222\" x2=\"312\" y2=\"222\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"222\" x2=\"28\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"312,222 305,218.5 305,225.5\" fill=\"#0f172a\"/><polygon points=\"28,28 24.5,35 31.5,35\" fill=\"#0f172a\"/><line x1=\"65.9\" y1=\"219\" x2=\"65.9\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"65.9\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"103.7\" y1=\"219\" x2=\"103.7\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"103.7\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"141.6\" y1=\"219\" x2=\"141.6\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"141.6\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"179.5\" y1=\"219\" x2=\"179.5\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"179.5\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"217.3\" y1=\"219\" x2=\"217.3\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"217.3\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"255.2\" y1=\"219\" x2=\"255.2\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"255.2\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><line x1=\"293.1\" y1=\"219\" x2=\"293.1\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"293.1\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">14</text><line x1=\"25\" y1=\"178.9\" x2=\"31\" y2=\"178.9\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"182.9\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"25\" y1=\"135.8\" x2=\"31\" y2=\"135.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"139.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">40</text><line x1=\"25\" y1=\"92.7\" x2=\"31\" y2=\"92.7\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"96.7\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">60</text><line x1=\"25\" y1=\"49.6\" x2=\"31\" y2=\"49.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"53.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">80</text><text x=\"308\" y=\"215\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">jours</text><text x=\"36\" y=\"36\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">caisses</text><line x1=\"28\" y1=\"49.6\" x2=\"141.6\" y2=\"178.9\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><line x1=\"141.6\" y1=\"178.9\" x2=\"179.5\" y2=\"178.9\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><line x1=\"179.5\" y1=\"178.9\" x2=\"255.2\" y2=\"92.7\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><line x1=\"255.2\" y1=\"92.7\" x2=\"293.1\" y2=\"135.8\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/></svg>\nPendant quelle durée, en jours, le stock reste-t-il inférieur ou égal à 30 caisses ?",
+      "answerKey": {
+        "value": 4
+      },
+      "explanation": "On lit les abscisses des points d'ordonnée 30 : 5 et 9. Entre les deux, la courbe est à 30 ou plus bas. La durée est 9 − 5 = 4 jours. Le palier à 20 caisses ne dure que 2 jours, de 6 à 8 : il ne compte pas toute la période.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Trois loueurs de vélos, A, B et C, affichent leur prix selon la durée.\n<svg viewBox=\"0 0 340 270\"><title>Prix de trois locations selon la durée</title><line x1=\"28\" y1=\"242\" x2=\"28\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"53.8\" y1=\"242\" x2=\"53.8\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"79.6\" y1=\"242\" x2=\"79.6\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"105.5\" y1=\"242\" x2=\"105.5\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"131.3\" y1=\"242\" x2=\"131.3\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"157.1\" y1=\"242\" x2=\"157.1\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"182.9\" y1=\"242\" x2=\"182.9\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"208.7\" y1=\"242\" x2=\"208.7\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"234.5\" y1=\"242\" x2=\"234.5\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"260.4\" y1=\"242\" x2=\"260.4\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"286.2\" y1=\"242\" x2=\"286.2\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"312\" y1=\"242\" x2=\"312\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"242\" x2=\"312\" y2=\"242\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"218.2\" x2=\"312\" y2=\"218.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"194.4\" x2=\"312\" y2=\"194.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"170.7\" x2=\"312\" y2=\"170.7\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"146.9\" x2=\"312\" y2=\"146.9\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"123.1\" x2=\"312\" y2=\"123.1\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"99.3\" x2=\"312\" y2=\"99.3\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"75.6\" x2=\"312\" y2=\"75.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"51.8\" x2=\"312\" y2=\"51.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"28\" x2=\"312\" y2=\"28\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"242\" x2=\"312\" y2=\"242\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"28\" y1=\"242\" x2=\"28\" y2=\"28\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"312,242 305,238.5 305,245.5\" fill=\"#0f172a\"/><polygon points=\"28,28 24.5,35 31.5,35\" fill=\"#0f172a\"/><line x1=\"79.6\" y1=\"239\" x2=\"79.6\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"79.6\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"131.3\" y1=\"239\" x2=\"131.3\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"131.3\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"182.9\" y1=\"239\" x2=\"182.9\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"182.9\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">12</text><line x1=\"234.5\" y1=\"239\" x2=\"234.5\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"234.5\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">16</text><line x1=\"286.2\" y1=\"239\" x2=\"286.2\" y2=\"245\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"286.2\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">20</text><line x1=\"25\" y1=\"194.4\" x2=\"31\" y2=\"194.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"198.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"25\" y1=\"146.9\" x2=\"31\" y2=\"146.9\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"150.9\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">16</text><line x1=\"25\" y1=\"99.3\" x2=\"31\" y2=\"99.3\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"103.3\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">24</text><line x1=\"25\" y1=\"51.8\" x2=\"31\" y2=\"51.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"22\" y=\"55.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">32</text><text x=\"308\" y=\"235\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">heures</text><text x=\"36\" y=\"36\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">DT</text><line x1=\"28\" y1=\"242\" x2=\"173.9\" y2=\"40.5\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><line x1=\"28\" y1=\"194.4\" x2=\"292.6\" y2=\"72.6\" stroke=\"#b45309\" stroke-width=\"2.8\"/><line x1=\"28\" y1=\"99.3\" x2=\"299.1\" y2=\"99.3\" stroke=\"#1d4ed8\" stroke-width=\"2.8\"/><text x=\"145.1\" y=\"63.7\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">A</text><text x=\"44.9\" y=\"178.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">B</text><text x=\"53.8\" y=\"92.3\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1d4ed8\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">C</text></svg>\nPour quelles durées le loueur C est-il le moins cher des trois ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moins de 8 heures"
+        },
+        {
+          "id": "b",
+          "text": "Plus de 16 heures"
+        },
+        {
+          "id": "c",
+          "text": "Plus de 8 heures"
+        },
+        {
+          "id": "d",
+          "text": "Plus de 24 heures",
+          "misconceptionTag": "math.ana.image-antecedent-confondus"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le moins cher a la ligne la plus basse. C passe sous B à 16 heures, et il est déjà sous A : plus de 16 heures. Avant 8 heures, C est la ligne la plus haute, donc le plus cher. À partir de 8 heures, C bat A mais pas encore B. 24 est le prix de C, lu sur l'axe des ordonnées.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Chaque expression est strictement positive pour certaines valeurs de x. Associe chaque expression à la condition correspondante.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "6 − 2x"
+        },
+        {
+          "id": "l2",
+          "text": "2x + 3"
+        },
+        {
+          "id": "l3",
+          "text": "−3x − 2"
+        },
+        {
+          "id": "l4",
+          "text": "3x − 2"
+        },
+        {
+          "id": "r1",
+          "text": "x > −3/2"
+        },
+        {
+          "id": "r2",
+          "text": "x < 3"
+        },
+        {
+          "id": "r3",
+          "text": "x > 2/3"
+        },
+        {
+          "id": "r4",
+          "text": "x < −2/3"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r2"],
+          ["l2", "r1"],
+          ["l3", "r4"],
+          ["l4", "r3"]
+        ]
+      },
+      "explanation": "6 − 2x s'annule en 3 et a = −2 : positif avant, x < 3. 2x + 3 s'annule en −3/2 et a = 2 : positif après, x > −3/2. −3x − 2 s'annule en −2/3 et a = −3 : x < −2/3. 3x − 2 s'annule en 2/3 et a = 3 : x > 2/3.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une cuve d'usine contient 600 L d'huile. On en retire 40 L par heure.\nAprès combien d'heures reste-t-il entre 120 et 240 L ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Entre 3 et 6"
+        },
+        {
+          "id": "b",
+          "text": "Entre 9 et 12"
+        },
+        {
+          "id": "c",
+          "text": "Entre 9 et 15"
+        },
+        {
+          "id": "d",
+          "text": "Entre 12 et 15"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Après x heures il reste 600 − 40x. On résout 120 ≤ 600 − 40x ≤ 240 : −480 ≤ −40x ≤ −360, puis, en divisant par −40, 9 ≤ x ≤ 12. De 9 à 15 h, on oublie la condition « au moins 120 L ». De 12 à 15 h, il reste moins de 120 L. 3 et 6 viennent de 120/40 et 240/40 : ce sont les heures qu'il faudrait pour retirer 120 ou 240 L.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Combien d'entiers relatifs x rendent ce produit strictement négatif ?\n(x − 7)(2x + 9)",
+      "answerKey": {
+        "value": 11
+      },
+      "explanation": "Les facteurs s'annulent en 7 et en −4,5. Ils ont des signes contraires entre ces deux valeurs : x ∈ ]−4,5 ; 7[. Les entiers vont de −4 à 6, soit 4 négatifs, zéro et 6 positifs : 11 entiers. 7 annule le produit, on ne le compte pas.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise suit pendant 10 mois ses ventes en boutique (trait plein) et en ligne (tirets).\n<svg viewBox=\"0 0 340 280\"><title>Ventes en boutique et en ligne, en milliers de DT</title><line x1=\"24\" y1=\"256\" x2=\"24\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"49.8\" y1=\"256\" x2=\"49.8\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"75.7\" y1=\"256\" x2=\"75.7\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"101.5\" y1=\"256\" x2=\"101.5\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"127.4\" y1=\"256\" x2=\"127.4\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"153.2\" y1=\"256\" x2=\"153.2\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"179\" y1=\"256\" x2=\"179\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"204.9\" y1=\"256\" x2=\"204.9\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"230.7\" y1=\"256\" x2=\"230.7\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"256.6\" y1=\"256\" x2=\"256.6\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"282.4\" y1=\"256\" x2=\"282.4\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"308.2\" y1=\"256\" x2=\"308.2\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"256\" x2=\"316\" y2=\"256\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"232.8\" x2=\"316\" y2=\"232.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"209.6\" x2=\"316\" y2=\"209.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"186.4\" x2=\"316\" y2=\"186.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"163.2\" x2=\"316\" y2=\"163.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"140\" x2=\"316\" y2=\"140\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"116.8\" x2=\"316\" y2=\"116.8\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"93.6\" x2=\"316\" y2=\"93.6\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"70.4\" x2=\"316\" y2=\"70.4\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"47.2\" x2=\"316\" y2=\"47.2\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"24\" x2=\"316\" y2=\"24\" stroke=\"#cbd5e1\" stroke-width=\"0.8\"/><line x1=\"24\" y1=\"256\" x2=\"316\" y2=\"256\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"24\" y1=\"256\" x2=\"24\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><polygon points=\"316,256 309,252.5 309,259.5\" fill=\"#0f172a\"/><polygon points=\"24,24 20.5,31 27.5,31\" fill=\"#0f172a\"/><line x1=\"49.8\" y1=\"253\" x2=\"49.8\" y2=\"259\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"49.8\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"75.7\" y1=\"253\" x2=\"75.7\" y2=\"259\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"75.7\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"101.5\" y1=\"253\" x2=\"101.5\" y2=\"259\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"101.5\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"127.4\" y1=\"253\" x2=\"127.4\" y2=\"259\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"127.4\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"153.2\" y1=\"253\" x2=\"153.2\" y2=\"259\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"153.2\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"179\" y1=\"253\" x2=\"179\" y2=\"259\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"179\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"204.9\" y1=\"253\" x2=\"204.9\" y2=\"259\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"204.9\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">7</text><line x1=\"230.7\" y1=\"253\" x2=\"230.7\" y2=\"259\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"230.7\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><line x1=\"256.6\" y1=\"253\" x2=\"256.6\" y2=\"259\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"256.6\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">9</text><line x1=\"282.4\" y1=\"253\" x2=\"282.4\" y2=\"259\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"282.4\" y=\"270\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">10</text><line x1=\"21\" y1=\"232.8\" x2=\"27\" y2=\"232.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"236.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">1</text><line x1=\"21\" y1=\"209.6\" x2=\"27\" y2=\"209.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"213.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">2</text><line x1=\"21\" y1=\"186.4\" x2=\"27\" y2=\"186.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"190.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">3</text><line x1=\"21\" y1=\"163.2\" x2=\"27\" y2=\"163.2\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"167.2\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">4</text><line x1=\"21\" y1=\"140\" x2=\"27\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"144\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">5</text><line x1=\"21\" y1=\"116.8\" x2=\"27\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"120.8\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">6</text><line x1=\"21\" y1=\"93.6\" x2=\"27\" y2=\"93.6\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"97.6\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">7</text><line x1=\"21\" y1=\"70.4\" x2=\"27\" y2=\"70.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><text x=\"18\" y=\"74.4\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">8</text><text x=\"312\" y=\"249\" text-anchor=\"end\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">mois</text><text x=\"32\" y=\"32\" text-anchor=\"start\" font-size=\"12\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">milliers de DT</text><line x1=\"24\" y1=\"209.6\" x2=\"127.4\" y2=\"70.4\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><line x1=\"127.4\" y1=\"70.4\" x2=\"282.4\" y2=\"140\" stroke=\"#0f6e56\" stroke-width=\"2.8\"/><line x1=\"24\" y1=\"186.4\" x2=\"282.4\" y2=\"70.4\" stroke=\"#b45309\" stroke-width=\"2.6\" stroke-dasharray=\"4 3\"/><text x=\"167.5\" y=\"77.6\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#0f6e56\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">boutique</text><text x=\"146.9\" y=\"151\" text-anchor=\"start\" font-size=\"13\" font-weight=\"700\" fill=\"#b45309\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">en ligne</text></svg>\nSur lequel de ces intervalles les ventes en boutique baissent-elles, tout en restant strictement supérieures aux ventes en ligne ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "[4 ; 7["
+        },
+        {
+          "id": "b",
+          "text": "]1 ; 7["
+        },
+        {
+          "id": "c",
+          "text": "[4 ; 10]"
+        },
+        {
+          "id": "d",
+          "text": "]7 ; 10]"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "Deux conditions à réunir. La courbe « boutique » est au-dessus de l'autre entre les croisements, sur ]1 ; 7[. Elle descend à partir du mois 4, sur [4 ; 10]. Les deux à la fois : [4 ; 7[. Sur ]1 ; 7[, les ventes en boutique commencent par monter. Sur ]7 ; 10], elles sont au-dessous des ventes en ligne. « Descendre » et « être au-dessous » sont deux choses différentes.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Au cinéma, le billet coûte 9 DT. Avec la carte d'abonné, on paie 45 DT une fois, puis p DT par séance. Les deux formules reviennent exactement au même prix pour 15 séances.\nCalcule p, en DT.",
+      "answerKey": {
+        "value": 6,
+        "unit": "DT"
+      },
+      "explanation": "Pour 15 séances, les billets coûtent 9 × 15 = 135 DT. Avec la carte : 45 + 15p = 135, donc 15p = 90 et p = 6 DT. Autre façon de voir : la carte fait gagner 45/15 = 3 DT par séance, et 9 − 3 = 6.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Laquelle de ces inéquations a pour ensemble de solutions ]−3 ; 1] ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "(x + 3)(x − 1) ≤ 0"
+        },
+        {
+          "id": "b",
+          "text": "(x − 1)/(x + 3) < 0"
+        },
+        {
+          "id": "c",
+          "text": "(x + 3)/(x − 1) ≤ 0"
+        },
+        {
+          "id": "d",
+          "text": "(x − 1)/(x + 3) ≤ 0"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "(x − 1)/(x + 3) ≤ 0 : les signes sont contraires entre −3 et 1 ; en 1 le quotient est nul, on garde 1 ; en −3 il n'existe pas, on l'exclut. Le produit (x + 3)(x − 1) ≤ 0 garde les deux bornes. Avec < 0, 1 est exclu aussi. (x + 3)/(x − 1) ≤ 0 garde −3 et exclut 1.",
+      "difficulty": 2
+    }
+  ]
+}

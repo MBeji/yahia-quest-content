@@ -1,0 +1,158 @@
+{
+  "title": "Test de compréhension ⭐ : Les statistiques",
+  "questions": [
+    {
+      "prompt": "Une société de taxis relève, pour chacune des 300 courses d'une journée, le mode de paiement : espèces, carte ou application.\nQuelle description de cette série est juste ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Population : les courses ; caractère qualitatif"
+        },
+        {
+          "id": "b",
+          "text": "Population : les courses ; caractère quantitatif"
+        },
+        {
+          "id": "c",
+          "text": "Population : les modes de paiement ; caractère qualitatif",
+          "misconceptionTag": "math.stat.population-et-caractere-confondus"
+        },
+        {
+          "id": "d",
+          "text": "Population : les modes de paiement ; caractère quantitatif"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "On étudie les 300 courses : c'est la population. Ce que l'on observe sur chacune est le mode de paiement : c'est le caractère. Il ne se mesure pas, il est donc qualitatif. Le nombre 300 est l'effectif total, il ne rend pas le caractère quantitatif.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quatre boutiques en ligne comptent leurs réclamations du mois.\n\n| Boutique | A | B | C | D |\n| --- | --- | --- | --- | --- |\n| Commandes | 900 | 600 | 1000 | 300 |\n| Réclamations | 45 | 36 | 40 | 21 |\n\nDans quelle boutique la fréquence des réclamations est-elle la plus faible ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "La boutique A"
+        },
+        {
+          "id": "b",
+          "text": "La boutique B"
+        },
+        {
+          "id": "c",
+          "text": "La boutique C"
+        },
+        {
+          "id": "d",
+          "text": "La boutique D",
+          "misconceptionTag": "math.stat.effectif-frequence-confondus"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On divise les réclamations par les commandes : A 45/900 = 5 %, B 36/600 = 6 %, C 40/1000 = 4 %, D 21/300 = 7 %. La plus faible est celle de C. La boutique D a le plus petit effectif de réclamations, mais la fréquence la plus forte.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Une librairie relève le nombre d'articles de 25 tickets de caisse.\n\n| Articles | 1 | 2 | 3 | 4 | 6 |\n| --- | --- | --- | --- | --- | --- |\n| Tickets | 9 | 5 | 3 | 4 | 4 |\n\nQuelle est la médiane du nombre d'articles ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1",
+          "misconceptionTag": "math.stat.mode-mediane-confondus"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3",
+          "misconceptionTag": "math.stat.mediane-sans-tenir-compte-des-effectifs"
+        },
+        {
+          "id": "d",
+          "text": "3,5",
+          "misconceptionTag": "math.stat.mediane-au-milieu-des-extremes"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "N = 25 est impair : la médiane est la valeur de rang (25 + 1)/2 = 13. Les effectifs cumulés croissants sont 9, 14, 17, 21, 25, donc le 13ᵉ ticket porte 2 articles. 1 est le mode ; 3 est au milieu des colonnes, sans les effectifs ; 3,5 est le milieu de 1 et 6.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Dans un immeuble de bureaux, les loyers mensuels ont pour quartiles Q₁ = 450 DT, Mₑ = 600 DT et Q₃ = 900 DT. Un cabinet paie 950 DT.\nQue peut-on affirmer à coup sûr ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Son loyer est le plus élevé de l'immeuble"
+        },
+        {
+          "id": "b",
+          "text": "Son loyer fait partie de la moitié centrale des loyers"
+        },
+        {
+          "id": "c",
+          "text": "Son loyer est supérieur au loyer moyen",
+          "misconceptionTag": "math.stat.moyenne-et-mediane-confondues"
+        },
+        {
+          "id": "d",
+          "text": "Son loyer fait partie du quart le plus élevé"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Au moins les trois quarts des loyers sont inférieurs ou égaux à 900 DT : un loyer de 950 DT est donc dans le quart le plus élevé. La moitié centrale est entre 450 et 900 DT. D'autres loyers peuvent dépasser 950 DT, et quelques loyers très élevés peuvent porter la moyenne au-dessus de 950 DT : les quartiles ne donnent ni le plus grand loyer, ni la moyenne.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Un site marchand classe 50 colis selon leur masse.\n\n| Masse (kg) | [0 ; 2[ | [2 ; 4[ | [4 ; 12[ |\n| --- | --- | --- | --- |\n| Colis | 20 | 20 | 10 |\n\nQuelle est la masse moyenne obtenue en remplaçant chaque classe par son centre, en kg ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1,6",
+          "misconceptionTag": "math.stat.borne-de-classe-au-lieu-du-centre"
+        },
+        {
+          "id": "b",
+          "text": "3,2"
+        },
+        {
+          "id": "c",
+          "text": "4",
+          "misconceptionTag": "math.stat.moyenne-sans-ponderation"
+        },
+        {
+          "id": "d",
+          "text": "4,8",
+          "misconceptionTag": "math.stat.borne-de-classe-au-lieu-du-centre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Les centres sont 1, 3 et 8. X̄ ≈ (20 × 1 + 20 × 3 + 10 × 8)/50 = 160/50 = 3,2 kg. 1,6 utilise les bornes de gauche, 4,8 les bornes de droite, et 4 est la moyenne de 1, 3 et 8 sans les effectifs.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Voici les délais de livraison, en jours, de quatre fournisseurs. Le délai moyen est 10 jours pour chacun.\nLequel a le plus grand écart type ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fournisseur 1 : 3 ; 10 ; 10 ; 10 ; 10 ; 17"
+        },
+        {
+          "id": "b",
+          "text": "Fournisseur 2 : 6 ; 7 ; 8 ; 12 ; 13 ; 14"
+        },
+        {
+          "id": "c",
+          "text": "Fournisseur 3 : 5 ; 5 ; 5 ; 15 ; 15 ; 15"
+        },
+        {
+          "id": "d",
+          "text": "Fournisseur 4 : 4 ; 9 ; 10 ; 10 ; 11 ; 16"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Pour 5 ; 5 ; 5 ; 15 ; 15 ; 15, chaque valeur est à 5 jours de la moyenne : σ² = 25 et σ = 5. Pour 3 ; 10 ; 10 ; 10 ; 10 ; 17, l'étendue est la plus grande (14), mais quatre valeurs sont égales à la moyenne : σ² = 98/6, soit σ ≈ 4,0. Pour 6 ; 7 ; 8 ; 12 ; 13 ; 14, σ ≈ 3,1 ; pour 4 ; 9 ; 10 ; 10 ; 11 ; 16, σ ≈ 3,5.",
+      "difficulty": 2
+    }
+  ]
+}

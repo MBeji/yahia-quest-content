@@ -1,0 +1,117 @@
+{
+  "title": "🔥 Défi élite ⭐⭐⭐⭐ : Le dernier point utile",
+  "difficulty": 4,
+  "mode": "challenge",
+  "xpReward": 300,
+  "rewardCoins": 60,
+  "displayOrder": 4,
+  "questions": [
+    {
+      "prompt": "m est un réel. Le point M a pour coordonnées (m ; 2m). Pour quelles valeurs de m est-il dans la région définie par ce système ?\n3x − y ≥ 4\nx + 2y < 40",
+      "options": [
+        {
+          "id": "a",
+          "text": "[0,8 ; 8["
+        },
+        {
+          "id": "b",
+          "text": "[4 ; 8]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "c",
+          "text": "]4 ; 8]",
+          "misconceptionTag": "math.num.intervalle-borne-mal-incluse"
+        },
+        {
+          "id": "d",
+          "text": "[4 ; 8["
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "On remplace x par m et y par 2m. 3m − 2m ≥ 4 donne m ≥ 4, et l'égalité est permise. m + 4m < 40 donne 5m < 40, donc m < 8, et 8 est exclu. Les deux conditions doivent être vraies : m est dans [4 ; 8[. « [0,8 ; 8[ » perd un signe et écrit 3m + 2m ≥ 4. Les deux autres intervalles ferment à tort la borne 8 : pour m = 8, on a 40 < 40, ce qui est faux.",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un artisan vend 95 DT un coffre A, dont la fabrication lui coûte 60 DT, et 110 DT un coffre B, dont la fabrication lui coûte 70 DT. Un coffre A demande 4 h et 3 kg de bois, un coffre B 2 h et 4 kg de bois. Il dispose de 56 h et de 56 kg de bois, et il ne peut pas vendre plus de 6 coffres B.\nQuel est son bénéfice maximal, en DT, en nombres entiers ?",
+      "answerKey": {
+        "value": 590,
+        "unit": "DT"
+      },
+      "explanation": "Un coffre A rapporte 95 − 60 = 35 DT, un coffre B 40 DT. Contraintes : 4x + 2y ≤ 56, 3x + 4y ≤ 56 et y ≤ 6. Pour y = 6 : x ≤ 11 et 3x ≤ 32, donc x = 10 : 350 + 240 = 590 DT. Pour y = 5 : x = 11, soit 585 DT. Pour y = 4 : x = 12, soit 580 DT. Si y diminue encore, x augmente d'au plus 1 pour deux coffres B retirés, et le bénéfice baisse. Le maximum est 590 DT. L'erreur classique donne 600 DT avec 8 A et 8 B, le croisement des deux premières frontières : deux coffres B resteraient invendus.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Une usine fabrique x produits A et y produits B, sous les contraintes :\n3x + y ≤ 48\nx + 2y ≤ 36\nx ≥ 0 et y ≥ 0\nx et y sont des entiers et tout est vendu. Pour quels bénéfices par produit la production (12 ; 12) est-elle celle qui rapporte le plus ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A : 10 DT et B : 30 DT"
+        },
+        {
+          "id": "b",
+          "text": "A : 50 DT et B : 20 DT"
+        },
+        {
+          "id": "c",
+          "text": "A : 70 DT et B : 20 DT"
+        },
+        {
+          "id": "d",
+          "text": "A : 20 DT et B : 50 DT"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(12 ; 12) est le point commun aux deux frontières. Ses concurrents sont (16 ; 0) et (0 ; 18), au bout des frontières. Avec 50 et 20 : 840 DT, contre 800 et 360. Avec 70 et 20 : 1 080 DT, mais (16 ; 0) rapporte 1 120 DT. Avec 20 et 50 : 840 DT, mais (0 ; 18) rapporte 900 DT. Avec 10 et 30 : 480 DT, mais (0 ; 18) rapporte 540 DT. Le croisement des frontières n'est donc pas toujours le meilleur point : tout dépend de l'inclinaison de la droite de bénéfice. Avec 50x + 20y, elle est comprise entre celles des deux frontières.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Pour x articles P et y articles Q, un magasin a le choix entre trois modes d'achat, en DT :\n• tout chez A : 5x + 9y + 20\n• tout chez B : 6x + 7y + 60\n• P chez A et Q chez B : 5x + 7y + 80\nIl commande toujours deux fois plus d'articles P que d'articles Q et dispose de 760 DT.\nCombien d'articles Q peut-il acheter au maximum ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "36",
+          "misconceptionTag": "math.num.extremum-demande-ignore"
+        },
+        {
+          "id": "b",
+          "text": "38",
+          "misconceptionTag": "math.num.extremum-demande-ignore"
+        },
+        {
+          "id": "c",
+          "text": "40"
+        },
+        {
+          "id": "d",
+          "text": "80",
+          "misconceptionTag": "math.alg.reponse-a-l-autre-inconnue"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Avec n articles Q et 2n articles P, les dépenses sont 19n + 20, 19n + 60 et 17n + 80. Tout chez A : 19n ≤ 740, donc n ≤ 38. Tout chez B : 19n ≤ 700, donc n ≤ 36. Mode mixte : 17n ≤ 680, donc n ≤ 40, et le budget est entièrement dépensé. Le maximum est 40 articles Q. « 38 » garde le mode qui est le moins cher pour les petites commandes ; il ne l'est plus dès que 2n dépasse 60. « 80 » est le nombre d'articles P.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une agence crée x sites simples et y sites complets par mois. Un site simple demande 1 semaine de dessin et 3 jours de tests ; un site complet, 2 semaines de dessin et 1 jour de tests. Elle dispose par mois de 14 semaines de dessin et de 18 jours de tests, pour toute l'équipe. Un site simple rapporte 300 DT et un site complet 400 DT.\nCombien de programmes (x ; y), en nombres entiers, rapportent au moins 2 800 DT ?",
+      "answerKey": {
+        "value": 5,
+        "unit": "programmes"
+      },
+      "explanation": "Contraintes : x + 2y ≤ 14 et 3x + y ≤ 18. Objectif, en centaines de DT : 3x + 4y ≥ 28. On compte les points de la région situés sur la droite 3x + 4y = 28 ou au-delà, valeur de y par valeur de y. y = 7 : x = 0. y = 6 : x = 2. y = 5 : x = 3 ou 4. y = 4 : x = 4. Pour y = 3, il faudrait x ≥ 6, or 3x ≤ 15 ; pour y plus petit, c'est encore impossible. Il y a 5 programmes : (0 ; 7), (2 ; 6), (3 ; 5), (4 ; 5) et (4 ; 4). L'erreur classique oublie les points situés sur la droite elle-même, (0 ; 7) et (4 ; 4).",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une entreprise dispose de 39 h de machine et de 36 kg de matière. Un produit A demande 3 h et 2 kg et rapporte 40 DT. Un produit B demande 2 h et 3 kg et rapporte 30 DT. Elle peut louer 5 h de machine de plus, pas moins. Les quantités sont des entiers et tout est vendu.\nQuel est le prix maximal qu'elle peut payer par heure louée, en DT, sans perdre d'argent par rapport à sa situation actuelle ?",
+      "answerKey": {
+        "value": 12,
+        "unit": "DT"
+      },
+      "explanation": "Sans location : 3x + 2y ≤ 39 et 2x + 3y ≤ 36. Les frontières se coupent en (9 ; 6), qui est entier : le maximum est 360 + 180 = 540 DT. Avec 44 h : les frontières se coupent en (12 ; 4), et le maximum est 480 + 120 = 600 DT. Les 5 heures font gagner 60 DT : elles valent au plus 60/5 = 12 DT chacune. L'erreur classique utilise les 5 h pour des produits A seulement et oublie la matière, déjà toute employée.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "👑 Boss ⭐⭐⭐ : Le gardien des parts",
+  "difficulty": 3,
+  "mode": "boss",
+  "xpReward": 120,
+  "rewardCoins": 30,
+  "displayOrder": 2,
+  "questions": [
+    {
+      "prompt": "Trois associés se partagent un bénéfice proportionnellement à leurs apports. Le premier a apporté 30 000 DT et reçoit 4 000 DT. Le deuxième a apporté 45 000 DT. Le troisième reçoit 7 000 DT.\nQuel est le bénéfice total ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "11 000 DT"
+        },
+        {
+          "id": "b",
+          "text": "16 500 DT"
+        },
+        {
+          "id": "c",
+          "text": "17 000 DT"
+        },
+        {
+          "id": "d",
+          "text": "30 000 DT",
+          "misconceptionTag": "math.prop.additive-au-lieu-de-multiplicative"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le deuxième a apporté 1,5 fois l'apport du premier, donc il reçoit 1,5 fois sa part : 6 000 DT. Le bénéfice est 4 000 + 6 000 + 7 000 = 17 000 DT. 30 000 DT ajoute à la part du premier l'écart des apports, 15 000, et donne 19 000 DT au deuxième. 16 500 DT lui donne la moyenne des deux autres parts. 11 000 DT l'oublie.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Un terrain est vendu 18 000 DT, au prix de 120 DT le m². Sur le plan du quartier, il occupe une aire de 6 cm².\nQuelle est l'échelle de ce plan ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/50",
+          "misconceptionTag": "math.mes.conversion-aire-facteur-errone"
+        },
+        {
+          "id": "b",
+          "text": "1/500"
+        },
+        {
+          "id": "c",
+          "text": "1/5 000"
+        },
+        {
+          "id": "d",
+          "text": "1/250 000",
+          "misconceptionTag": "math.mes.echelle-aire-rapport-non-carre"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "L'aire réelle est 18 000/120 = 150 m², soit 150 × 10 000 = 1 500 000 cm². Du plan à la réalité, l'aire est multipliée par 1 500 000/6 = 250 000. À l'échelle 1/k, ce nombre est k², donc k = √250 000 = 500 : l'échelle est 1/500. 1/250 000 oublie la racine carrée et prend le rapport des aires pour celui des longueurs. 1/50 convertit les m² en cm² par 100 au lieu de 10 000 ; 1/5 000 les convertit par 1 000 000.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "12 ouvriers peuvent construire un mur en 20 jours. Après 8 jours de travail, 4 ouvriers quittent le chantier et les autres terminent. Tous travaillent au même rythme, le même nombre d'heures par jour.\nCombien de jours de retard le chantier prend-il ?",
+      "answerKey": {
+        "value": 6,
+        "unit": "jours"
+      },
+      "explanation": "Travail total : 12 × 20 = 240 journées d'ouvrier. Travail déjà fait : 12 × 8 = 96. Il reste 240 − 96 = 144 journées pour 8 ouvriers, soit 144/8 = 18 jours. Le chantier dure 8 + 18 = 26 jours au lieu de 20 : il a 6 jours de retard. Compter 240/8 = 30 jours oublie que les 8 premiers jours ont été faits à 12.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Un épargnant place les 3/5 de son capital à 4 % par an, et le reste à un taux annuel t. Les revenus annuels des deux placements sont proportionnels à 2 et 3, dans cet ordre.\nQuel est le taux t ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 %"
+        },
+        {
+          "id": "b",
+          "text": "5 %",
+          "misconceptionTag": "math.prop.additive-au-lieu-de-multiplicative"
+        },
+        {
+          "id": "c",
+          "text": "6 %"
+        },
+        {
+          "id": "d",
+          "text": "9 %"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "Pour un capital de 500 DT : 300 DT à 4 % rapportent 12 DT. Les revenus sont proportionnels à 2 et 3, donc le second vaut 12 × 3/2 = 18 DT. Il est produit par les 200 DT restants : t = 18/200 = 9 %. 6 % multiplie le taux par 3/2, comme si les deux parts étaient égales. 4 % échange 2 et 3 : le second revenu serait de 8 DT. 5 % ajoute 1, l'écart entre 2 et 3.",
+      "difficulty": 3
+    },
+    {
+      "prompt": "Le prix d'une pierre précieuse est proportionnel au carré de sa masse. Un bijoutier a deux pierres dont les masses sont proportionnelles à 3 et 5. La plus lourde vaut 2 000 DT.\nQuel serait le prix d'une seule pierre ayant la masse des deux réunies ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 720 DT"
+        },
+        {
+          "id": "b",
+          "text": "3 200 DT"
+        },
+        {
+          "id": "c",
+          "text": "5 120 DT"
+        },
+        {
+          "id": "d",
+          "text": "8 192 DT"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "On note 3u et 5u les deux masses. La pierre réunie aurait pour masse 8u, soit 8/5 = 1,6 fois la plus lourde. Son prix serait donc 1,6² = 2,56 fois plus élevé : 2 000 × 2,56 = 5 120 DT. 3 200 DT multiplie par 1,6, comme si le prix était proportionnel à la masse. 2 720 DT additionne les prix des deux pierres (720 et 2 000). 8 192 DT multiplie par 1,6³.",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "prompt": "Un constructeur annonce qu'un fourgon consomme 6 litres de carburant pour 100 km. En pratique, la consommation dépasse cette valeur de 10 % à 20 %, selon la route.\nLe réservoir plein contient 45 litres. Quelle distance, en km, le chauffeur est-il certain de pouvoir parcourir avec ce plein ?",
+      "answerKey": {
+        "value": 625,
+        "unit": "km"
+      },
+      "explanation": "Pour être certain, on se place dans le cas le plus défavorable, + 20 % : 6 × 1,2 = 7,2 litres pour 100 km. Puis 7,2 → 100 et 45 → x, donc x = 4 500/7,2 = 625 km. Avec + 10 %, il ferait environ 682 km, mais ce n'est pas garanti. Retirer 20 % à 750 km donne 600 km : la consommation augmente de 20 %, la distance ne baisse pas de 20 %.",
+      "difficulty": 3
+    }
+  ]
+}

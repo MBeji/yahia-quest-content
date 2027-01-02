@@ -1,0 +1,207 @@
+{
+  "title": "⚔️ Pratique ⭐ : La balance du souk",
+  "difficulty": 1,
+  "mode": "practice",
+  "xpReward": 50,
+  "rewardCoins": 10,
+  "displayOrder": 1,
+  "questions": [
+    {
+      "prompt": "L'étiquette d'un produit de nettoyage indique : « 60 ml de produit pour 4 litres d'eau ».\nQuel mélange respecte ce dosage ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "45 ml pour 3,5 litres d'eau"
+        },
+        {
+          "id": "b",
+          "text": "105 ml pour 7 litres d'eau"
+        },
+        {
+          "id": "c",
+          "text": "64 ml pour 8 litres d'eau",
+          "misconceptionTag": "math.prop.additive-au-lieu-de-multiplicative"
+        },
+        {
+          "id": "d",
+          "text": "160 ml pour 10 litres d'eau"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Le dosage est de 60/4 = 15 ml par litre. 105/7 = 15 : c'est le même rapport. 45/3,5 ≈ 12,9 et 160/10 = 16 s'en approchent, sans être égaux. 64 ml pour 8 litres ajoute 4 de chaque côté : le rapport tombe à 8 ml par litre, le mélange est presque deux fois trop faible.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Une imprimante sort 18 pages en 45 secondes, toujours à la même vitesse.\nCombien de minutes lui faut-il pour imprimer un dossier de 300 pages ?",
+      "answerKey": {
+        "value": 12.5,
+        "unit": "min"
+      },
+      "explanation": "18 → 45 et 300 → x, donc x = (300 × 45)/18 = 750 secondes. On convertit : 750/60 = 12,5 minutes, soit 12 minutes et 30 secondes. Répondre 750 oublie que la durée demandée est en minutes.",
+      "difficulty": 1
+    },
+    {
+      "type": "matching",
+      "prompt": "Dans chaque situation, y dépend de x. Associe chaque situation à sa formule.",
+      "options": [
+        {
+          "id": "l1",
+          "text": "y est le périmètre, en m, d'un carré de côté x mètres"
+        },
+        {
+          "id": "l2",
+          "text": "y est le prix, en DT, d'un tapis carré de côté x mètres vendu 4 DT le m²"
+        },
+        {
+          "id": "l3",
+          "text": "y est le temps, en minutes, pour vider 400 litres au débit de x litres par minute"
+        },
+        {
+          "id": "l4",
+          "text": "y est le prix payé, en DT, pour un article à x DT, avec 4 DT de livraison"
+        },
+        {
+          "id": "r1",
+          "text": "y = 400/x"
+        },
+        {
+          "id": "r2",
+          "text": "y = x + 4"
+        },
+        {
+          "id": "r3",
+          "text": "y = 4x"
+        },
+        {
+          "id": "r4",
+          "text": "y = 4x²"
+        }
+      ],
+      "answerKey": {
+        "pairs": [
+          ["l1", "r3"],
+          ["l2", "r4"],
+          ["l3", "r1"],
+          ["l4", "r2"]
+        ]
+      },
+      "explanation": "Périmètre : 4 côtés, donc y = 4x, proportionnel au côté. Tapis : l'aire est x², donc y = 4x², proportionnel au carré du côté. Vidange : x × y = 400, donc y = 400/x : c'est le produit qui est constant. Livraison : on ajoute un montant fixe, y = x + 4, et le rapport y/x n'est pas constant.",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "prompt": "Les charges d'un centre commercial sont réparties proportionnellement à la superficie des boutiques. Une boutique de 75 m² paie 127,500 DT. L'ensemble des boutiques paie 612 DT.\nQuelle est, en m², la superficie totale des boutiques ?",
+      "answerKey": {
+        "value": 360,
+        "unit": "m²"
+      },
+      "explanation": "Charge par m² : 127,5/75 = 1,7 DT. Superficie totale : 612/1,7 = 360 m². Par la règle de trois : 127,5 → 75 et 612 → x, donc x = (612 × 75)/127,5 = 360.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Sur une carte à l'échelle 1/200 000, une route mesure 3 cm.\nCombien mesure la même route sur une carte à l'échelle 1/50 000 ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "0,75 cm"
+        },
+        {
+          "id": "b",
+          "text": "3 cm"
+        },
+        {
+          "id": "c",
+          "text": "12 cm"
+        },
+        {
+          "id": "d",
+          "text": "48 cm"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Longueur réelle : 3 × 200 000 = 600 000 cm, soit 6 km. Sur la seconde carte : 600 000/50 000 = 12 cm. 1/50 000 est une échelle plus grande que 1/200 000 : la route y est dessinée 4 fois plus longue, pas 4 fois plus courte (0,75 cm). 48 cm multiplie par 4², ce qui ne vaut que pour une aire.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une entreprise emploie 250 personnes. Le diagramme montre leur répartition entre trois services.\n<svg viewBox=\"0 0 300 176\"><title>Demi-disque des services d'une entreprise : Production, Vente, Bureau</title><path d=\"M150 150 L30.0 150.0 A120 120 0 0 1 95.5 43.1 Z\" fill=\"#a7f3d0\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M150 150 L95.5 43.1 A120 120 0 0 1 234.9 65.1 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><path d=\"M150 150 L234.9 65.1 A120 120 0 0 1 270.0 150.0 Z\" fill=\"#bfdbfe\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"82.5\" y=\"108.6\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Production</text><text x=\"162.4\" y=\"71.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Vente</text><text x=\"162.4\" y=\"85.8\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">72°</text><text x=\"223.2\" y=\"119.7\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" paint-order=\"stroke\" stroke=\"#ffffff\" stroke-width=\"3.5\" stroke-linejoin=\"round\">Bureau</text></svg>\nCombien de personnes travaillent au service Vente ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "50"
+        },
+        {
+          "id": "b",
+          "text": "72"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        },
+        {
+          "id": "d",
+          "text": "180"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Le demi-disque entier, 180°, représente les 250 personnes : 180 → 250 et 72 → x, donc x = (72 × 250)/180 = 100. Le service Vente compte 100 personnes, soit 40 % de l'effectif. 50 divise par 360°, l'angle d'un disque entier. 180 lit 72° comme 72 %. 72 recopie l'angle.",
+      "difficulty": 2
+    },
+    {
+      "type": "multi",
+      "prompt": "a, b, c et d sont quatre réels strictement positifs tels que a/b = c/d.\nQuelles égalités sont alors toujours vraies ? Sélectionne toutes les bonnes réponses.",
+      "options": [
+        {
+          "id": "a",
+          "text": "a/c = b/d"
+        },
+        {
+          "id": "b",
+          "text": "(a + 1)/(b + 1) = (c + 1)/(d + 1)"
+        },
+        {
+          "id": "c",
+          "text": "b/a = d/c"
+        },
+        {
+          "id": "d",
+          "text": "a × c = b × d"
+        },
+        {
+          "id": "e",
+          "text": "(a + c)/(b + d) = c/d"
+        }
+      ],
+      "answerKey": {
+        "correct": ["a", "c", "e"]
+      },
+      "explanation": "On part de ad = bc. a/c = b/d et b/a = d/c donnent les mêmes produits, ad et bc : elles sont vraies. (a + c)/(b + d) = c/d est la propriété de la somme. Essai avec 1/2 = 3/6 : 1 × 3 = 3, mais 2 × 6 = 12, donc a × c = b × d est fausse ; 2/3 n'est pas égal à 4/7, donc ajouter 1 partout casse la proportion.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Une fuite d'eau commence à minuit dans la cuisine d'un restaurant. Elle perd 1,2 litre toutes les 40 minutes, jour et nuit.\nAu cours de quel jour la perte totale atteint-elle 1 m³, soit 1 000 litres ? Le 1er jour est celui qui commence à ce minuit.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Le 14e jour",
+          "misconceptionTag": "math.mes.duree-convertie-en-base-cent"
+        },
+        {
+          "id": "b",
+          "text": "Le 23e jour"
+        },
+        {
+          "id": "c",
+          "text": "Le 24e jour"
+        },
+        {
+          "id": "d",
+          "text": "Le 43e jour"
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "Un jour dure 24 × 60 = 1 440 minutes, soit 36 fois 40 minutes : la fuite perd 36 × 1,2 = 43,2 litres par jour. 1 000/43,2 ≈ 23,1 : à la fin du 23e jour, il manque encore 6,4 litres, donc on atteint 1 000 litres pendant le 24e jour. Le 14e jour vient de 40 minutes prises pour 0,40 heure. Le 43e jour recopie la perte d'une journée.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "title": "Test de compréhension ⭐ : Les fonctions de référence",
+  "questions": [
+    {
+      "prompt": "Le tableau donne trois images d'une fonction f.\n| x | −2 | −1 | 2 |\n| --- | --- | --- | --- |\n| f(x) | 4 | 0,5 | −4 |\nLaquelle de ces expressions donne les trois images ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "f(x) = −0,5x³"
+        },
+        {
+          "id": "b",
+          "text": "f(x) = 0,5x³",
+          "misconceptionTag": "math.num.puissance-signe-parite-exposant"
+        },
+        {
+          "id": "c",
+          "text": "f(x) = −2x"
+        },
+        {
+          "id": "d",
+          "text": "f(x) = −0,5/x"
+        }
+      ],
+      "correctOption": "a",
+      "explanation": "−0,5 × (−2)³ = −0,5 × (−8) = 4, −0,5 × (−1)³ = 0,5 et −0,5 × 2³ = −4 : les trois images sont bonnes. 0,5x³ donne −4 pour x = −2 : croire que (−2)³ vaut 8 fait choisir cette écriture. −2x convient pour −2 et pour 2, mais donne 2 pour x = −1. −0,5/x convient pour −1 seulement.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Quel est l'ensemble de définition de la fonction suivante ?\nx ↦ √x − 4/x",
+      "options": [
+        {
+          "id": "a",
+          "text": "ℝ*"
+        },
+        {
+          "id": "b",
+          "text": "[0 ; +∞["
+        },
+        {
+          "id": "c",
+          "text": "]0 ; +∞["
+        },
+        {
+          "id": "d",
+          "text": "[4 ; +∞["
+        }
+      ],
+      "correctOption": "c",
+      "explanation": "√x demande x ≥ 0 et 4/x demande x ≠ 0. Il faut les deux conditions à la fois : x > 0, soit ]0 ; +∞[. [0 ; +∞[ oublie que 0 n'a pas d'inverse. ℝ* oublie qu'un nombre négatif n'a pas de racine carrée. [4 ; +∞[ met le 4 sous la racine, alors que la barre ne couvre que x.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "Laquelle de ces courbes a l'axe des abscisses pour asymptote ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = √x"
+        },
+        {
+          "id": "b",
+          "text": "y = x³/100"
+        },
+        {
+          "id": "c",
+          "text": "y = 5/x + 2"
+        },
+        {
+          "id": "d",
+          "text": "y = −5/x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "y = −5/x est l'équation d'une hyperbole : ses asymptotes sont les deux axes. Quand x tend vers +∞, −5/x tend vers 0 sans jamais valoir 0. 5/x + 2 tend vers 2, pas vers 0 : sa courbe est montée de 2. y = √x monte de moins en moins vite, mais s'éloigne de l'axe. y = x³/100 touche l'axe en O, puis s'en éloigne.",
+      "difficulty": 1
+    },
+    {
+      "prompt": "On déplace la courbe d'équation y = (2x + 6)/x par la translation de vecteur −5OJ⃗. Quelle est l'équation de la nouvelle courbe ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = (−5x + 6)/x"
+        },
+        {
+          "id": "b",
+          "text": "y = (−3x + 6)/x"
+        },
+        {
+          "id": "c",
+          "text": "y = (2x + 1)/x"
+        },
+        {
+          "id": "d",
+          "text": "y = (7x + 6)/x"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "(2x + 6)/x = 2 + 6/x. La courbe descend de 5 : y = 6/x + 2 − 5 = 6/x − 3 = (−3x + 6)/x. (2x + 1)/x retranche 5 au numérateur, alors que 5 = 5x/x. (7x + 6)/x fait monter la courbe de 5. (−5x + 6)/x = 6/x − 5 oublie le 2 de départ.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "x est un réel strictement positif tel que x² < x.\nQuelle inégalité est certainement vraie ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/x < 1",
+          "misconceptionTag": "math.num.inverse-conserve-l-ordre"
+        },
+        {
+          "id": "b",
+          "text": "x³ > x²"
+        },
+        {
+          "id": "c",
+          "text": "√x < x²",
+          "misconceptionTag": "math.num.carre-et-racine-entre-zero-et-un"
+        },
+        {
+          "id": "d",
+          "text": "√x > x"
+        }
+      ],
+      "correctOption": "d",
+      "explanation": "x² − x = x(x − 1) est négatif avec x > 0 : donc 0 < x < 1. La racine est alors plus grande que le nombre : √x > x (par exemple √0,25 = 0,5). √x < x² suppose que la racine diminue toujours et que le carré agrandit toujours. 1/x < 1 garde l'ordre au lieu de l'inverser. x³ > x² est vrai seulement si x > 1.",
+      "difficulty": 2
+    },
+    {
+      "prompt": "Sami veut toucher chaque année le même intérêt, en DT. Le taux annuel de son placement passe de 4 % à 5 %. Comment change la somme qu'il doit placer ?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Elle baisse de 1 %"
+        },
+        {
+          "id": "b",
+          "text": "Elle baisse de 20 %"
+        },
+        {
+          "id": "c",
+          "text": "Elle baisse de 25 %",
+          "misconceptionTag": "math.prop.pourcentage-base-erronee"
+        },
+        {
+          "id": "d",
+          "text": "Elle augmente de 25 %",
+          "misconceptionTag": "math.num.grandeurs-inversement-proportionnelles"
+        }
+      ],
+      "correctOption": "b",
+      "explanation": "Pour un intérêt I, la somme est 100I/t : 25I à 4 %, puis 20I à 5 %. Elle perd 5I sur 25I, soit 5/25 = 20 %. « Baisse de 25 % » divise par la nouvelle somme, 20I. « Augmente de 25 % » fait varier la somme comme le taux, alors que leur produit est constant. « Baisse de 1 % » retranche les deux taux.",
+      "difficulty": 2
+    }
+  ]
+}
