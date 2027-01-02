@@ -108,6 +108,9 @@ Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes s
 - **L'encadré de synthèse du manuel** (« أدعّم مكتسباتي ») se retrouve point par point dans le cours et le résumé : c'est l'oubli
   le plus fréquent. Une inférence de l'auteur porte « (استنتاج منّا) » et n'est jamais la clé.
 - **Une carte se lit en entier** : légende, projection, classes de flèches.
+- **Mission tirée d'un examen** : le passage ou le tableau interrogé est affiché dans l'énoncé, coupé par « … » quand
+  il l'est ; le nombre de bonnes réponses d'un `multi` varie d'une mission à l'autre ; deux dates ne donnent pas
+  chaque fois « كم شهرا يفصل » ; un مظهر de la puissance n'est pas une دعامة.
 - **Chapitre de méthode** : chaque mauvaise option a un défaut qu'on sait nommer. Un quart de questions de calcul
   au plus.
 
