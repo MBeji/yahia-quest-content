@@ -9,7 +9,7 @@ R = {'lettres': {
 'eco': {
  '2009-principale': '14 02 32 20', '2010-principale': '14 09 30 41', '2011-principale': '05 14 41 29', '2011-controle': '09 07 22 34', '2012-principale': '07 01 35 42',
  '2012-controle': '14 09 40 28', '2013-principale': '08 09 26 40', '2013-controle': '06 11 23 20', '2014-principale': '06 05 39 27', '2014-controle': '09 14 21 32',
- '2015-principale': '08 09 28 41', '2015-controle': '07 11 43 22', '2016-principale': '07 02 27 39', '2017-principale': '09 06 33 23', '2017-controle': '08 11 33 24',
+ '2015-principale': '08 09 29 41', '2015-controle': '07 11 43 22', '2016-principale': '07 02 27 39', '2017-principale': '09 06 33 23', '2017-controle': '08 11 33 24',
  '2018-principale': '11 14 33 44', '2018-controle': '14 01 35 23', '2019-principale': '11 07 20 41', '2019-controle': '06 05 42 30'}}
 LOTS = {'G': '01 02 03 04 05 09', 'H': '06 07 08', 'I': '10 11 12 13 14 15 16', 'J': '19 20 21 22 23 24', 'K': '26 27 28 29 30 31 32 33 34 35 36 37', 'L': '39 40 41 42 43 44'}
 c = collections.defaultdict(list)

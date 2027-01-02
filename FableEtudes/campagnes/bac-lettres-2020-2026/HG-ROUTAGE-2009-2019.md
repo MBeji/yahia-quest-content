@@ -27,8 +27,8 @@ Même lecture que `HG-ROUTAGE.md`. Numéros : 2015-2019 dès 12, 2009-2014 dès 
 | J | `24-tarkibat-majal-alami` | lettres 2013-principale g1 → n° 05 ; lettres 2015-principale g1 → n° 12 ; eco 2017-controle g2 → n° 13 |
 | K | `26-wm-quwwa-intajiyya` | eco 2013-principale g1 → n° 05 ; lettres 2013-controle g1 → n° 06 ; lettres 2015-controle g2 → n° 12 ; lettres 2019-controle g1 → n° 13 |
 | K | `27-wm-nufudh-alami` | lettres 2012-controle g1 → n° 05 ; eco 2014-principale g2 → n° 06 ; lettres 2014-controle g1 → n° 07 ; eco 2016-principale g1 → n° 12 ; lettres 2016-principale g2 → n° 13 |
-| K | `28-wm-mawarid-bashariyya` | eco 2012-controle g2 → n° 05 ; eco 2015-principale g1 → n° 12 ; lettres 2016-controle g1 → n° 13 |
-| K | `29-wm-tanzim-iqtisadi` | eco 2011-principale g2 → n° 05 |
+| K | `28-wm-mawarid-bashariyya` | eco 2012-controle g2 → n° 05 ; lettres 2016-controle g1 → n° 12 |
+| K | `29-wm-tanzim-iqtisadi` | eco 2011-principale g2 → n° 05 ; eco 2015-principale g1 → n° 12 |
 | K | `30-wm-majal` | eco 2010-principale g1 → n° 05 ; lettres 2010-principale g1 → n° 06 ; eco 2019-controle g2 → n° 12 |
 | K | `31-mighalubulis-amrikiyya` | lettres 2011-controle g1 → n° 05 |
 | K | `32-ia-quwwa-intajiyya` | eco 2009-principale g1 → n° 05 ; lettres 2011-principale g2 → n° 06 ; eco 2014-controle g2 → n° 07 ; lettres 2017-principale g2 → n° 12 |
