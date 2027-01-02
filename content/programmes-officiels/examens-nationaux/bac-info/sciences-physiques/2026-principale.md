@@ -63,7 +63,7 @@ Le générateur fournit un courant d'intensité constante **I₀ = 1 μA**.
 
 [**Figure 1** : boucle rectangulaire. En haut : générateur de courant (cercle barré d'un trait vertical) puis interrupteur **K₁** (ouvert). Le côté gauche porte la flèche **I₀** orientée vers le bas. Côté du bas de la boucle : condensateur **C**. Aux bornes de C, en parallèle : le voltmètre **V** (au-dessus) et l'interrupteur **K₂** (au-dessous, ouvert).]
 
-[**Figure 2** (annexe) : **u_c(V)** en fonction de **t(s)**. Droite issue de l'origine passant par le point repéré en tirets-points **(10 s ; 5 V)**, tracée jusqu'à t ≈ 25 s. Graduations étiquetées 0, 5, 10 en abscisse (puis deux traits non étiquetés) ; seule valeur **5** en ordonnée.]
+[**Figure 2** (annexe) : **u_c(V)** en fonction de **t(s)**. Droite issue de l'origine passant par le point repéré en tirets-points **(10 s ; 5 V)**, tracée jusqu'à t ≈ 25 s (u_c lu ≈ 12,5 V). Graduations étiquetées 0, 5, 10 en abscisse (puis deux traits non étiquetés, à 15 et 20 s) ; seule valeur **5** en ordonnée (puis trois traits non étiquetés, à 10, 15 et 20 V).]
 
 **1)** Vérifier que le condensateur est initialement déchargé.
 **2) a-** Rappeler la relation entre la charge instantanée **q(t)** du condensateur et l'intensité **I₀** du courant électrique.
@@ -75,7 +75,7 @@ Le générateur fournit un courant d'intensité constante **I₀ = 1 μA**.
 
 Après avoir déchargé le condensateur les élèves réalisent le montage de la **figure 3** constitué du même condensateur de capacité **C**, d'un conducteur ohmique de résistance **R = 1 kΩ**, d'un interrupteur **K** et d'un générateur de tension de fem **E**.
 
-[**Figure 3** : boucle série. Côté gauche : générateur de tension (cercle), flèche **E** vers le haut. En haut à droite : interrupteur **K** (dessiné ouvert). Côté droit, de haut en bas : condensateur **C** puis résistor **R**.]
+[**Figure 3** : boucle série. Côté gauche : générateur de tension (cercle traversé par le fil), flèche **E** vers le haut. En haut à droite : interrupteur **K** (dessiné ouvert). Côté droit, de haut en bas : condensateur **C** puis résistor **R**.]
 
 **1) a-** Montrer que l'équation différentielle régissant les variations de la tension **u_c(t)** aux bornes du condensateur est de la forme : **du_c/dt + (1/τ) u_c = E/τ** ; avec **τ** est [sic] la constante de temps du circuit obtenu, qu'on exprimera en fonction de **R** et **C**.
  **b-** En déduire que : **(du_c/dt)_t=0 = E/τ**.
@@ -120,7 +120,7 @@ Les variables logiques **a_j** (**j** allant de **0** à **3**) commandent les i
 
  **a-** Donner, pour ce convertisseur, la pleine échelle **PE** et le quantum **q**.
  **b-** Déterminer l'équation numérique de la courbe **U_s = f(N)**.
- **c-** Déduire la valeur de la résistance **R** sachant que l'intensité **I₃ = −1,2 mA**.
+ **c-** Déduire la valeur de la résistance **R** sachant que l'intensité du courant **I₃ = −1,2 mA**.
  **d-** Déterminer la valeur de **U_ref** sachant que : **R' = 2R**.
 
 ## Physique — Exercice 3 (3 points) : « Etude d'un document scientifique »
@@ -142,7 +142,7 @@ En se référant au texte :
 
 ## Rattachement
 
-- Chimie — Exercice 1 : alcools isomères (chaîne, position), oxydation ménagée, tests D.N.P.H, Schiff, pH, estérification, dosage acido-basique → chimie-bac-info/09-oxydation-menagee-alcools (08-alcools-aliphatiques-satures, 01-dosage-acide-fort-base-forte). Hors programme : question 3)c (estérification).
+- Chimie — Exercice 1 : alcools isomères (chaîne, position), oxydation ménagée, tests D.N.P.H, Schiff, pH, estérification, dosage acido-basique → chimie-bac-info/09-oxydation-menagee-alcools (08-alcools-aliphatiques-satures, 01-dosage-acide-fort-base-forte). Hors programme : question 3)c (estérification). (lecture : en 4), (D₂) est un acide carboxylique, donc un acide faible ; la fiche borne le dosage aux acides forts, mais la question n'utilise que l'équivalence.)
 - Physique — Exercice 1 : charge d'un condensateur à courant constant, dipôle RC, équation différentielle, constante de temps → physique-bac-info/01-condensateur-dipole-rc. Hors programme : non.
 - Physique — Exercice 2 : CNA à résistances pondérées, amplificateur opérationnel, pleine échelle, quantum → physique-bac-info/09-conversion-de-signaux. Hors programme : non.
 - Physique — Exercice 3 : document scientifique, onde sonore, écho, réflexion, fréquence, longueur d'onde, célérité → physique-bac-info/11-interactions-onde-matiere (10-ondes-mecaniques-progressives). Hors programme : non.

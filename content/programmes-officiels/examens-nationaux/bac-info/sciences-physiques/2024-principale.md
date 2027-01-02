@@ -44,7 +44,7 @@ Où **–R** est un groupement alkyle.
   **a-** Préciser la fonction chimique du composé **A₂**.
   **b-** Ecrire la formule semi-développée de **B** puis préciser sa fonction chimique.
 **5)** Le composé **A₂** est à son tour obtenu par oxydation ménagée d'un composé **C**. Donner la formule semi-développée du composé **C** et son nom.
-**6)** Le composé **C** réagit avec un acide carboxylique **D** pour donner le composé **A₅**.
+**6)** Le composé **C** réagit avec un acide carboxylique **D** pour donner le composé **A₅**. [hors programme en vigueur : estérification — absente du manuel de chimie de la section]
   **a-** Ecrire la formule semi-développée du composé **D**.
   **b-** Nommer cette réaction et donner deux de ses caractères.
 
@@ -95,7 +95,7 @@ On considère le circuit électrique représenté sur la **figure-3**. Il est co
      **c.1-** Déterminer les expressions de **α** et **β** en fonction de **E**, **R₁** et **C₁** puis, écrire **u_R1(t)** en fonction de ces grandeurs.
      **c.2-** Exprimer, à l'instant **t = τ₁**, la tension **u_R1** en fonction de **E**.
      **c.3-** Déterminer les valeurs de **τ₁**, de **R₁** et de l'intensité maximale **I_max** que peut prendre le courant électrique circulant dans le circuit.
-**3)** On fixe maintenant la valeur de la résistance **R** du conducteur ohmique à une nouvelle valeur **R₂ = 2R₁**. Représenter, sur la **figure-6** de la **feuille annexe 5/5**, l'allure de la courbe **u_R2(t)** en y indiquant les points **P** et **Q** d'abscisses respectifs **t = 0** et **t' = R₂C₁**.
+**3)** On fixe maintenant la valeur de la résistance **R** du conducteur ohmique à une nouvelle valeur **R₂ = 2R₁**. Représenter, sur la **figure-6** de la **feuille annexe 5/5**, l'allure de la courbe **u_R2(t)** en y indiquant les points **P** et **Q** d'abscisses respectifs [sic] **t = 0** et **t' = R₂C₁**.
 
 [Figure-6 (annexe, à compléter) : quadrillage **u (V)** (0 à 6) en fonction de **t (ms)** (0 à 14) ; la courbe **𝒞₂** y est déjà tracée en pointillés (6 V à t = 0 ; ≈ 3,6 V à 1 ms ; ≈ 2,2 V à 2 ms ; ≈ 0,8 V à 4 ms ; ≈ 0 à partir de ≈ 10 ms). La courbe u_R2(t) est à tracer.]
 
@@ -104,7 +104,7 @@ On considère le circuit électrique représenté sur la **figure-3**. Il est co
 On considère le filtre (**F**) schématisé par la **figure-7** constitué d'un conducteur ohmique de résistance **R₁**, d'un conducteur ohmique de résistance **R₂**, d'un condensateur de capacité **C = 2,65 μF**, d'un générateur de basse fréquence (**GBF**) de fréquence **N** réglable délivrant une tension **u_E(t) = U_Em sin(2πNt)** et de deux interrupteurs **K₁** et **K₂**. La tension obtenue à la sortie de ce filtre s'écrit :
 **u_S(t) = U_Sm sin(2πNt + φ)**.
 
-[Figure-7 : **GBF** à gauche (tension **u_E** fléchée vers le haut) ; condensateur **C** en série sur le fil du haut ; après C, deux branches en parallèle entre le fil du haut et le fil commun du bas : (**R₁** en série avec **K₁**) et (**R₂** en série avec **K₂**) ; sortie **u_S** fléchée vers le haut, aux bornes de ces branches.]
+[Figure-7 : **GBF** à gauche (tension **u_E** fléchée vers le haut) ; condensateur **C** en série sur le fil du haut ; après C, deux branches en parallèle entre le fil du haut et le fil commun du bas : (**R₁** en série avec **K₁**) et (**R₂** en série avec **K₂**), résistor en haut, interrupteur en bas, les deux interrupteurs dessinés fermés ; sortie **u_S** fléchée vers le haut, aux bornes de ces branches.]
 
 **I-1) a-** Définir un filtre électrique.
   **b-** Préciser en le justifiant si le filtre (**F**) est passif ou actif et indiquer s'il s'agit d'un filtre passe-haut, passe-bas ou passe-bande.
@@ -115,7 +115,7 @@ On considère le filtre (**F**) schématisé par la **figure-7** constitué d'un
 
 **Expérience 1** : On ouvre **K₂** et on laisse **K₁** fermé puis on suit l'évolution de l'amplitude **U_Sm** en fonction de la fréquence **N** du (**GBF**). On obtient la courbe de la **figure-8**.
 
-[Figure-8 : **U_Sm (V)** (0 à 3, graduations 1, 2, 3 ; un trait tous les 0,1 V) en fonction de **N (Hz)**, axe logarithmique (repères 10¹, 10², 10³, 10⁴, 10⁵). Courbe croissante en S : ≈ 0 jusqu'à 10 Hz, ≈ 0,13 V à 10² Hz, ≈ 1,2 V à 10³ Hz, 2 V vers ≈ 2·10³ Hz, ≈ 2,75 V à 10⁴ Hz, palier ≈ 2,8 V au-delà.]
+[Figure-8 : **U_Sm (V)** (0 à 3, graduations 1, 2, 3 ; un trait tous les 0,1 V) en fonction de **N (Hz)**, axe logarithmique (repères 10¹, 10², 10³, 10⁴, 10⁵). Courbe croissante en S : ≈ 0 jusqu'à 10 Hz, ≈ 0,14 V à 10² Hz, 1 V vers ≈ 750 Hz, ≈ 1,25 V à 10³ Hz, **2 V à 2·10³ Hz** (croisement de deux traits du quadrillage), ≈ 2,75 V à 10⁴ Hz, palier ≈ 2,8 V au-delà.]
 
 **1)** Déterminer graphiquement la fréquence de coupure **N_C1** sachant que **U_Em = 2√2 V**.
 **2)** En déduire la valeur de **R₁** sachant que **N_C1 = 1 / (2πR₁C)**.
@@ -123,7 +123,7 @@ On considère le filtre (**F**) schématisé par la **figure-7** constitué d'un
 
 **Expérience 2** : On ferme **K₂** et on ouvre **K₁**, puis on visualise à l'aide d'un oscilloscope bicourbe les tensions **u_s(t)** et **u_E(t)** pour une fréquence **N = N₂** du (**GBF**). La **figure-9** représente les chronogrammes de ces deux tensions.
 
-[Figure-9 : **u (V)** (−2, 0, 1, 2 ; un trait horizontal tous les 0,2 V) en fonction de **t (ms)** (repère **0,25** au premier quart de période). Deux sinusoïdes de période **1 ms** : **u_E(t)** d'amplitude ≈ 2,8 V, nulle et croissante à t = 0, maximale à 0,25 ms ; **u_S(t)** d'amplitude **2 V**, ≈ 1,4 V à t = 0, maximale à ≈ 0,125 ms. **u_S** est **en avance** sur **u_E** d'un huitième de période.]
+[Figure-9 : **u (V)** (−2, −1, 0, 1, 2 ; un trait horizontal tous les 0,2 V) en fonction de **t (ms)** (repères tous les 0,25 ms, seul **0,25** est chiffré ; l'axe va jusqu'à 2,25 ms). Deux sinusoïdes de période **1 ms** : **u_E(t)** d'amplitude ≈ 2,8 V, nulle et croissante à t = 0, maximale à 0,25 ms ; **u_S(t)** d'amplitude **2 V**, ≈ 1,4 V à t = 0, maximale à ≈ 0,125 ms. **u_S** est **en avance** sur **u_E** d'un huitième de période.]
 
 **1)** Justifier que **N₂** est la fréquence de coupure de ce filtre et déterminer sa valeur.
 **2) a-** Préciser, en le justifiant, parmi les signaux de fréquences **N' = 1300 Hz** et **N'' = 800 Hz** celui qui sera transmis par le filtre.
@@ -154,7 +154,7 @@ On donne : Célérité de la lumière dans le vide : **c = 3.10⁸ m.s⁻¹**
 
 ## Rattachement
 
-- Chimie — Exercice 1 : alcools (nomenclature, classe), oxydation ménagée, aldéhyde, cétone, tests DNPH et Schiff, estérification → chimie-bac-info/09-oxydation-menagee-alcools (aussi chimie-bac-info/08-alcools-aliphatiques-satures). Hors programme : à arbitrer pour la question 6 (estérification : aucune occurrence du mot dans la fiche `programme/bac-info/chimie.md`).
+- Chimie — Exercice 1 : alcools (nomenclature, classe), oxydation ménagée, aldéhyde, cétone, tests DNPH et Schiff, estérification → chimie-bac-info/09-oxydation-menagee-alcools (aussi chimie-bac-info/08-alcools-aliphatiques-satures). Hors programme : question 6 (estérification).
 - Physique — Exercice 1 : condensateur chargé à courant constant, tension de claquage ; dipôle RC, équation différentielle en u_R, constante de temps → physique-bac-info/01-condensateur-dipole-rc. Hors programme : non.
 - Physique — Exercice 2 : filtre CR passe-haut passif, transmittance, gain, fréquence de coupure, chronogrammes → physique-bac-info/07-exemples-de-filtres (aussi physique-bac-info/06-generalites-sur-les-filtres). Hors programme : non.
 - Physique — Exercice 3 : document scientifique sur la nature ondulatoire de la lumière (diffraction, dispersion) → physique-bac-info/11-interactions-onde-matiere. Hors programme : non.

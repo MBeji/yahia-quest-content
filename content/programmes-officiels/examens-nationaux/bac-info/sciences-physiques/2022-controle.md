@@ -26,7 +26,7 @@ Dans une deuxième expérience on a repris le dosage après avoir dilué **100 f
 
 **1-** Compléter le schéma du dispositif expérimental de **la figure-1 dans la page annexe à remettre avec la copie.**
 
-[Figure-1 (page annexe, à compléter) : dispositif de dosage dessiné : burette graduée verticale avec robinet, tenue par une pince sur un support ; dessous, un bécher contenant un liquide et un barreau aimanté, posé sur un agitateur magnétique. Quatre flèches en pointillés à légender : deux pointent vers la burette (son haut ; son milieu), une vers le bécher (sa paroi), une vers le liquide du bécher.]
+[Figure-1 (page annexe, à compléter) : dispositif de dosage dessiné : burette graduée verticale avec robinet, tenue par une pince sur un support ; dessous, un bécher contenant un liquide et un barreau aimanté, posé sur un agitateur magnétique. Quatre flèches en pointillés à légender : deux pointent vers la burette (l'une en haut, juste sous la surface du liquide qu'elle contient ; l'autre vers son milieu), une vers le bécher (sa paroi), une vers le liquide du bécher.]
 
 **2-** Définir l'équivalence. Dire comment peut-on la repérer?
 **3-** Choisir parmi les propositions suivantes celle qui correspond à la raison pour laquelle on a décidé de refaire le dosage :
@@ -85,7 +85,7 @@ La représentation incomplète du diagramme vectoriel de Fresnel relatif aux ten
   - de l'inductance **L** de la bobine,
   - de la capacité **C** du condensateur.
 
-[Figure-3 (annexe, à compléter) : « Echelle : 1V → 1cm ». Axe des phases horizontal (pointillés, orienté vers la droite) issu de **O**. Vecteur **OA** porté par l'axe, noté **RI_m** (longueur lue ≈ 3 cm). Point **B** sur l'axe, au-delà de A (OB lu ≈ 5 cm). Vecteur **OC** noté **U_m**, faisant avec l'axe l'angle **π/3 rad** (longueur lue ≈ 10 cm) ; C est à la verticale de B (segment BC en pointillés, lu ≈ 8,7 cm). Point **D** à la verticale au-dessus de C ; vecteur **DC**, dirigé vers le bas (de D vers C), noté **I_m/(2πN.C)** (lu ≈ 6,5 cm). Les vecteurs AB et BD ne sont pas tracés.]
+[Figure-3 (annexe, à compléter) : « Echelle : 1V → 1cm ». Axe des phases horizontal (pointillés, orienté vers la droite) issu de **O**. Vecteur **OA** porté par l'axe, noté **RI_m** (longueur lue ≈ 3 cm). Point **B** sur l'axe, au-delà de A (OB lu ≈ 5 cm). Vecteur **OC** noté **U_m**, faisant avec l'axe l'angle **π/3 rad** (longueur lue ≈ 10 cm) ; C est à la verticale de B (segment BC en pointillés, lu ≈ 8,7 cm). Point **D** à la verticale au-dessus de C ; vecteur **DC**, dirigé vers le bas (de D vers C), noté **I_m/(2πN.C)** (lu ≈ 6,5 cm). Les vecteurs AB et BD ne sont pas tracés. (lecture : mesures en pixels sur un zoom à 250 DPI : OA = 307, AB = 202, OB = 509, OC = 996, BC = 862, DC = 645, soit, rapportées à OC, OA/OC ≈ 0,31, AB/OC ≈ 0,20, OB/OC ≈ 0,51, BC/OC ≈ 0,87, DC/OC ≈ 0,65 ; avec OC = 10 cm pour 10 V : OA ≈ 3 cm, AB ≈ 2 cm, DC ≈ 6,5 cm.)]
 
 **4-** On remplace le condensateur précédent par un autre de capacité **C₀** de façon à mettre le circuit en état de résonance d'intensité. Comparer, sans faire de calcul et en justifiant votre réponse, les valeurs des capacités **C** et **C₀**.
 
@@ -103,7 +103,7 @@ On applique à l'entrée de ce quadripôle une tension alternative sinusoïdale 
 **1-** Définir ce qu'est un filtre électrique.
 **2-** On donne sur **la figure-5** de la **page annexe**, la courbe représentant l'évolution du gain **G** du quadripôle **(F)** en fonction de la fréquence **N**.
 
-[Figure-5 (annexe) : **G(dB)** (graduations 0, −1, −2, … −7 ; un trait tous les 0,5 dB) en fonction de **N(Hz)**, axe logarithmique de 1 à 10000 (repères 10, 100, 1000, 10000). Courbe confondue avec G = 0 aux basses fréquences (jusqu'à ≈ 20 Hz), puis décroissante : ≈ −1 dB à 100 Hz, ≈ −3 dB à ≈ 200 Hz, ≈ −6 dB à ≈ 340 Hz, sort du quadrillage (≈ −8 dB) vers ≈ 450 Hz.]
+[Figure-5 (annexe) : **G(dB)** (graduations 0, −1, −2, … −7 ; un trait tous les 0,5 dB, quadrillage de +1 à −8 dB) en fonction de **N(Hz)**, axe logarithmique de 1 à 10000 (repères 10, 100, 1000, 10000). Courbe confondue avec G = 0 aux basses fréquences (jusqu'à ≈ 20 Hz), puis décroissante : ≈ −1 dB à 100 Hz, −3 dB à 200 Hz (croisement de deux traits du quadrillage), ≈ −5 dB à ≈ 300 Hz, ≈ −6 dB à ≈ 350 Hz, ≈ −7 dB à ≈ 400 Hz, sort du quadrillage (−8 dB) vers ≈ 465 Hz.]
 
   **a-** Montrer qu'il s'agit d'un filtre passe-bas.
   **b-** Identifier alors, chacun des deux dipôles **D₁** et **D₂**.

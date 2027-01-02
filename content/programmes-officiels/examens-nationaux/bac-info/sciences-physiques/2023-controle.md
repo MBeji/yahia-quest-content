@@ -81,7 +81,7 @@ On rappelle qu'un filtre est passant lorsque le gain **G** vérifie la condition
 
 La **figure-4-** représente la courbe d'évolution du gain **G** en fonction de la fréquence **N**.
 
-[Figure-4- : **G(dB)** (0 à −8, graduations tous les 1 dB, un trait tous les 0,5 dB) en fonction de **N(Hz)** (axe linéaire : 180, 200, 220, 240, 260 ; un trait tous les 5 Hz). Courbe en cloche de sommet **(225 Hz ; −1,5 dB)** ; lu ≈ −4,5 dB vers 215 Hz et 235 Hz ; sort du quadrillage (−8 dB) vers 206 Hz et 246 Hz.]
+[Figure-4- : **G(dB)** (0 à −8, graduations tous les 1 dB, un trait tous les 0,5 dB) en fonction de **N(Hz)** (axe linéaire : 180, 200, 220, 240, 260 ; un trait tous les 5 Hz, quadrillage jusqu'à 280 Hz). Courbe en cloche de sommet **(225 Hz ; −1,5 dB)** ; −4,5 dB à 215 Hz et à 235 Hz ; lu ≈ −2,5 dB à 220 et 230 Hz, ≈ −6,7 dB à 210 Hz, ≈ −6,1 dB à 240 Hz ; sort du quadrillage (−8 dB) vers 206 Hz et 246 Hz.]
 
 **1-a-** En exploitant la courbe de la **figure-4-**, déterminer :
     **a₁-** le gain maximal **G₀** du filtre ;
@@ -90,7 +90,7 @@ La **figure-4-** représente la courbe d'évolution du gain **G** en fonction de
 **2-a-** Calculer la valeur du facteur de qualité **Q** du filtre étudié, sachant qu'il s'exprime par : **Q = N₀ / ΔN**, **ΔN** est la largeur de la bande passante et **N₀** est la fréquence propre.
   **b-** Pour **N = N₀**, déterminer la valeur de la tension maximale de sortie **U_Sm0**.
 **3-** On donne les expressions du facteur de qualité **Q = L2πN₀ / (R + r)** et du gain maximal **G₀ = 20 log (R / (R + r))**.
-  **a-** Déterminer les valeurs de l'inductance **L** de la bobine et de sa résistance **r**.
+  **a-** Déterminer les valeurs de l'inductance **L** de la bobine et de sa résistance **r**. (lecture : la valeur r = 10 Ω est déjà imprimée dans les données de la partie B.)
   **b-** Déduire la valeur de la capacité **C** du condensateur.
 **4-** On règle la résistance du conducteur ohmique à une valeur **R' = 24 Ω**, sans changer les autres composants du circuit.
   **a-** Indiquer en le justifiant, si les grandeurs suivantes sont modifiées ou non :

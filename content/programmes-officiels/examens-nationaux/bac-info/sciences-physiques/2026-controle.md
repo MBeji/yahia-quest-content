@@ -38,7 +38,7 @@ L'équation bilan de la réaction, supposée totale, qui se produit au cours du 
 
 **2MnO₄⁻ + 5Ni²⁺ + 16H₃O⁺ ⟶ 2Mn²⁺ + 5Ni + 24H₂O** [sic]
 
-*(lecture : le produit est bien imprimé « 5Ni », sans exposant ; ainsi écrite, l'équation n'équilibre pas les charges (+24 à gauche, +4 à droite) ; les coefficients 2 et 5 sont ceux imprimés.)*
+*(lecture : le produit est bien imprimé « 5Ni », sans exposant ; ainsi écrite, l'équation n'équilibre pas les charges (+24 à gauche, +4 à droite) ; les coefficients 2 et 5 sont ceux imprimés ; Ni²⁺ → Ni serait une réduction, comme MnO₄⁻ → Mn²⁺ : aucun réducteur n'y figure. Le résultat affirmé n₁ = 1,25.10⁻² mol s'accorde avec ces coefficients, pour 500 mL.)*
 
 **1)** Dire comment peut-on repérer le point d'équivalence.
 **2)** Montrer que la quantité de matière des ions **Ni²⁺** présents dans la solution (**S**) à la fin de l'électrolyse est **n₁ = 1,25.10⁻² mol**.

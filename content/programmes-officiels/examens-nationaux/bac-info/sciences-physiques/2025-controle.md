@@ -63,7 +63,7 @@ On considère un circuit électrique monté en série, constitué par un génér
 
 **1)** Compléter le schéma du montage du circuit électrique de la **figure-2** de la page **annexe 5/5** en ajoutant les connexions nécessaires pour visualiser **u_R(t)** et **u_b(t)** et en précisant la voie qu'on doit inverser.
 
-[**Figure-2** (annexe 5/5, à rendre) : boucle rectangulaire. Côté du haut : générateur (cercle sans polarité), flèche **E** vers la droite au-dessus. Côté droit : interrupteur **K** (dessiné comme un petit trait épais sur le fil). Côté gauche : ampèremètre **A**. Côté du bas : trois amorces de fil (à gauche, au milieu, à droite) laissant **deux vides** où placer le conducteur ohmique et la bobine. Aucune masse, aucune voie tracée.]
+[**Figure-2** (annexe 5/5, à rendre) : boucle rectangulaire. Côté du haut : générateur de tension (cercle traversé par le fil, sans signe + ni −), flèche **E** vers la droite au-dessus. Côté droit : interrupteur **K** (dessiné comme un petit trait épais sur le fil). Côté gauche : ampèremètre **A**. Côté du bas : trois amorces de fil (à gauche, au milieu, à droite) laissant **deux vides** où placer le conducteur ohmique et la bobine. Aucune masse, aucune voie tracée.]
 
 **2) a-** Etablir l'équation différentielle régissant l'évolution temporelle de la tension instantanée **u_R(t)**.
  **b-** La solution de cette équation s'écrit sous la forme **u_R(t) = (R/(R+r)) E(1 − e^(−t/α))**.
