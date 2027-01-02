@@ -158,7 +158,7 @@ Lecture des colonnes :
 | chimie (`chimie-1ere-sec`) | ✅ validée R-7 | 11/11 | — pas d'examen national | — |
 | anglais (`english-1ere-sec`) | ✅ validée R-7 | 35/35 | — pas d'examen national | vérifier sur le manuel papier deux détails (ch.23 *fussy*, ch.24 salaire) |
 | francais (`french-1ere-sec`) | ✅ validée R-7 | 7/7 | — pas d'examen national | — |
-| histoire-geo (`histoire-geo-1ere-sec`) | ⚠️ partielle 7 % | ❌ 0/34 | — pas d'examen national | compléter la fiche ; écrire la matière |
+| histoire-geo (`histoire-geo-1ere-sec`) | ⚠️ partielle (histoire validée R-7 le 2027-01-01, géographie non lue) | 18/34 (histoire) | — pas d'examen national | lire puis écrire la géographie (16 chapitres) : manuel `206103P00` à déposer au Drive en fichiers de moins de 10 Mo |
 | mathematiques (`math-1ere-sec`) | ✅ complète | 16/16 | — pas d'examen national | — |
 | sciences-physiques (`physique-1ere-sec`) | ✅ complète | 17/17 | — pas d'examen national | — |
 | svt (`svt-1ere-sec`) | ✅ validée R-7 | 8/8 | — pas d'examen national | — |
@@ -260,7 +260,7 @@ Liste **sans ordre** : c'est l'inventaire, pas un plan. Chaque point renvoie aux
 **B. Chapitres à écrire**
 
 - 5ᵉ : mathématiques : mise à niveau de 02-05 et 12 sur la fiche (les 20 chapitres sont en place).
-- Matières entières : histoire-géographie de 1ʳᵉ secondaire, et les matières du tableau « sans fiche ni contenu ».
+- Matières entières : géographie de 1ʳᵉ secondaire (l'histoire est écrite), et les matières du tableau « sans fiche ni contenu ».
 
 **C. Fiches à compléter** (lecture du manuel ; tant qu'une fiche est partielle, les chapitres en
 place ne sont pas adossés au manuel page par page)
@@ -268,7 +268,7 @@ place ne sont pas adossés au manuel page par page)
 - Primaire, 1ʳᵉ à 5ᵉ : toutes les matières, sauf l'arabe de 2ᵉ ; et, en 5ᵉ, l'éducation islamique, l'éveil et les mathématiques.
 - 7ᵉ : arabe, anglais. 8ᵉ : anglais.
 - 9ᵉ : arabe (fiche partielle à dessein : manuel `101908` lu en entier, `101909` aux pages utiles).
-- 1ʳᵉ secondaire : histoire-géographie. 2ᵉ secondaire : arabe (Lettres), le théâtre des autres sections.
+- 1ʳᵉ secondaire : géographie. 2ᵉ secondaire : arabe (Lettres), le théâtre des autres sections.
 
 **D. Sujets à rattacher à leur fiche** (étape A5.4, 31 sujets au 2026-12-27) : 8 de 2ᵉ secondaire
 (anglais, français, mathématiques de la section informatique), 5 d'anglais de 3ᵉ secondaire, 18 du
@@ -344,6 +344,7 @@ rangés le 2026-12-12). L'historique daté des sessions n'est plus tenu ici : il
 | 6ᵉ : anglais, arabe, éveil, français, maths | `campagnes/anglais-6eme/`, `arabe-6eme/`, `eveil-6eme/`, `francais-6eme/`, `maths-6eme/` |
 | 5ᵉ : maths | `campagnes/maths-5eme/` |
 | 1ʳᵉ secondaire : anglais (audits par chapitre) | `campagnes/anglais-1ere-sec/` |
+| 1ʳᵉ secondaire : histoire-géographie (consignes, relecture R-7, audits, reprise) | `campagnes/histoire-geo-1ere-sec/` |
 | 3ᵉ secondaire Mathématiques : mathématiques (consignes, relectures R-7, audits) | `campagnes/math-3eme-sec-math/` |
 | 3ᵉ secondaire Sciences expérimentales : SVT, physique-chimie | `campagnes/svt-3eme-sec-sciences-exp/`, `pc-3eme-sec-sciences-exp/` |
 | 3ᵉ secondaire Économie et gestion : gestion (consignes, relectures R-7, audits) | `campagnes/gestion-3eme-sec-eco-gestion/` |

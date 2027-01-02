@@ -105,6 +105,8 @@ Ce que les audits trouvent dans CETTE matière. Les défauts communs à toutes s
 - **Listes et programmes politiques** : point par point, dans l'ordre du manuel, avec les termes de son lexique.
 - **Une accusation s'attribue à son auteur** ; un sujet disputé présente les positions. Aucune thèse haineuse ou
   négationniste, même en distracteur ; une contrainte (esclavage, travail forcé) n'est jamais un « avantage ».
+- **L'encadré de synthèse du manuel** (« أدعّم مكتسباتي ») se retrouve point par point dans le cours et le résumé : c'est l'oubli
+  le plus fréquent. Une inférence de l'auteur porte « (استنتاج منّا) » et n'est jamais la clé.
 - **Une carte se lit en entier** : légende, projection, classes de flèches.
 - **Chapitre de méthode** : chaque mauvaise option a un défaut qu'on sait nommer. Un quart de questions de calcul
   au plus.
