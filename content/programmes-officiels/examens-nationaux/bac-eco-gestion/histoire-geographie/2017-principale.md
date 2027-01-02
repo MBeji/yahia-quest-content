@@ -112,7 +112,7 @@ Consigne générale imprimée (encadrée) : على المترشّح أن يست�
 - « كتلتين عظيمتين » est imprimé en gras et souligné dans le texte ; la question 3 le désigne.
 - Graphies imprimées (sic) : « الذّي », « التّي », « التيّ » (chadda déplacée) ; « حيث أنّه » ; « الأمميين » ; « استعداداتها » (le pronom renvoie à la France, non nommée) ; « بين 1914– 1920 ». Le signe ⁽¹⁾ appelle la note sur la région du Rhin.
 - Document 2 : prix en francs, par quintal, y compris pour l'huile.
-- L'extrait parle de la fuite des prix jusqu'en 1920 et de la presse d'août 1925 ; la question 3 s'arrête à 1925.
+- Le document 2 donne la hausse des prix jusqu'en 1920, le document 3 est un article de presse du 16 août 1925 ; la question 3 s'arrête à 1925.
 - Thèmes :
   - Histoire 1 : situation internationale de 1947, deux blocs, de Gaulle, causes du conflit → `09-harb-barida`.
   - Histoire 2 : Tunisie des années 1920, conditions, revendications, Thaalbi, mouvement ouvrier → `06-tunis-ishrinat`.

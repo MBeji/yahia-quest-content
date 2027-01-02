@@ -163,7 +163,7 @@ Bandeau imprimé : الجغرافيا شعبة الاقتصاد والتصرف �
 
 ## Notes de lecture
 
-- Cinq pages, entièrement lisibles (papier vert). Pieds imprimés : « 5 / 1 » à « 5 / 5 ». Chaque matière sur 20 ; aucun barème détaillé par question. Cette session, l'histoire ne propose que des essais (le mot « مقال » n'est pas imprimé) et la géographie que des études de documents.
+- Cinq pages, entièrement lisibles (pages 1 à 4 sur papier vert, page 5 sur papier bleu pâle). Pieds imprimés : « 5 / 1 » à « 5 / 5 ». Chaque matière sur 20 ; aucun barème détaillé par question. Cette session, l'histoire ne propose que des essais (le mot « مقال » n'est pas imprimé) et la géographie que des études de documents.
 - Les deux totaux du document 3 tombent juste (1790,7 et 1726,5). Document 2 : 100 % de chaque côté.
 - **Colonne des investissements à surveiller** : l'intitulé imprimé dit « الصادر والوارد » (sortant et entrant) sans préciser s'il s'agit d'une somme ; les valeurs (États-Unis 92, Chine 128) paraissent faibles pour une somme. Ne pas bâtir de question sur ce libellé.
 - La part du Niger (« 0,0001 ») est imprimée en pourcentage, pour 2014 ; valeur douteuse, transcrite telle quelle.

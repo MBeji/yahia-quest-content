@@ -158,7 +158,7 @@ Même cartouche d'identification. Bandeau imprimé : الجغرافيا – شع
 
 ## Notes de lecture
 
-- Cinq pages, entièrement lisibles (pages 1 à 3 sur papier vert, page 4 sur papier jaune). Pieds imprimés : « 5/1 » à « 5/5 ». Chaque matière sur 20 ; les quatre barèmes font 20.
+- Cinq pages, entièrement lisibles (pages 1 à 3 sur papier vert, page 4 sur papier jaune, page 5 sur papier blanc). Pieds imprimés : « 5/1 » à « 5/5 ». Chaque matière sur 20 ; les quatre barèmes font 20.
 - Les lettres de la carte sont imprimées seules. Lecture probable, non imprimée : Manaus, Recife, Brasilia, Belo Horizonte, Rio de Janeiro, São Paulo.
 - Document 2 : les valeurs additionnées font 152,7 pour un total imprimé de 152.6 (arrondi) ; les parts font 100.
 - La colonne « الحصّة العالميّة » est bien la troisième du tableau imprimé si l'on compte celle des noms ; la question 3 la désigne ainsi.
